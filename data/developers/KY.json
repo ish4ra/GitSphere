@@ -5,7 +5,7 @@
 "country": {"code":"KY","name":"Cayman Islands","slug":"cayman-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":308,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":64,"terms":67,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":308,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":66,"terms":67,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBaG15Q","login":"nodersteam","name":"[NODERS]TEAM","url":"https://github.com/nodersteam","avatarUrl":"https://avatars.githubusercontent.com/u/94483941?s=80&v=4","followers":154,"publicRepos":58,"location":"Cayman islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDQ6VXNlcjQ4NjAzMTk0","login":"pjdurden","name":"Prajjwal Chittori","url":"https://github.com/pjdurden","avatarUrl":"https://avatars.githubusercontent.com/u/48603194?s=80&v=4","followers":146,"publicRepos":174,"location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -316,8 +316,8 @@
   {"rank":307,"id":"U_kgDOB5iJkA","login":"yiojo","name":null,"url":"https://github.com/yiojo","avatarUrl":"https://avatars.githubusercontent.com/u/127437200?s=80&v=4","followers":0,"publicRepos":0,"location":"Bodden Town","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17"},
   {"rank":308,"id":"U_kgDODptLQQ","login":"zcw7qgkj6p-a11y","name":"YldLock Wallet","url":"https://github.com/zcw7qgkj6p-a11y","avatarUrl":"https://avatars.githubusercontent.com/u/245058369?s=80&v=4","followers":0,"publicRepos":0,"location":"George Town, Midland, Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "3f5a754ee7b209e0",
-"updatedAt": "2026-12-18T10:09:22.206Z",
+"contentHash": "7bee2b187cbcf802",
+"updatedAt": "2026-12-18T11:34:01.393Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T10:09:22.206Z"
+"generatedAt": "2026-12-18T11:34:01.393Z"
 }

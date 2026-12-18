@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 386</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -346,52 +346,52 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/Sami64"><img src="https://avatars.githubusercontent.com/u/18492770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sami64"><b>Samuel Kow Paintsil</b></a><br><sub>&#64;Sami64</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">163</td>
+<td><sub>KNUST - Kumasi, GHANA</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/noahalorwu"><img src="https://avatars.githubusercontent.com/u/7665391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahalorwu"><b>Noah Alorwu</b></a><br><sub>&#64;noahalorwu</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">26</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><a href="https://github.com/Sami64"><img src="https://avatars.githubusercontent.com/u/18492770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sami64"><b>Samuel Kow Paintsil</b></a><br><sub>&#64;Sami64</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">163</td>
-<td><sub>KNUST - Kumasi, GHANA</sub></td>
+<td align="right">49</td>
+<td><a href="https://github.com/AnimBadger"><img src="https://avatars.githubusercontent.com/u/109007785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnimBadger"><b>Stephen Ansah Anim</b></a><br><sub>&#64;AnimBadger</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">57</td>
+<td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/arkhurst"><img src="https://avatars.githubusercontent.com/u/42737537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arkhurst"><b>Fiifi Foh Arkhurst Jr.</b></a><br><sub>&#64;arkhurst</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">36</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/lesliearkorful"><img src="https://avatars.githubusercontent.com/u/4087388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesliearkorful"><b>Leslie Arkorful</b></a><br><sub>&#64;lesliearkorful</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">31</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
-<td><a href="https://github.com/AnimBadger"><img src="https://avatars.githubusercontent.com/u/109007785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnimBadger"><b>Stephen Ansah Anim</b></a><br><sub>&#64;AnimBadger</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">57</td>
-<td><sub>Accra, Ghana</sub></td>
+<td align="right">52</td>
+<td><a href="https://github.com/devkad09"><img src="https://avatars.githubusercontent.com/u/277531487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devkad09"><b>Kelvin Atsu Djayouri</b></a><br><sub>&#64;devkad09</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">15</td>
+<td><sub>Accra Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/helooselassie"><img src="https://avatars.githubusercontent.com/u/180268346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helooselassie"><b>Selassie Kwabla Heloo</b></a><br><sub>&#64;helooselassie</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">41</td>
 <td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/devkad09"><img src="https://avatars.githubusercontent.com/u/277531487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devkad09"><b>Kelvin Atsu Djayouri</b></a><br><sub>&#64;devkad09</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">15</td>
-<td><sub>Accra Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,782 attributed developers are tracked; the cutoff is 22 followers.
+- Organizations are excluded. 1,849 attributed developers are tracked; the cutoff is 22 followers.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

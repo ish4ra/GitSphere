@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 420</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 428</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -472,23 +472,23 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/yeabtsega45"><img src="https://avatars.githubusercontent.com/u/118176644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeabtsega45"><b>Yeabtsega Yeshidnber</b></a><br><sub>&#64;yeabtsega45</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">36</td>
+<td><sub>Addis Ababa, Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/bonatolasa"><img src="https://avatars.githubusercontent.com/u/146835715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonatolasa"><b>BonaTolasa</b></a><br><sub>&#64;bonatolasa</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">24</td>
 <td><sub>Jimma, Ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/YohannesTz"><img src="https://avatars.githubusercontent.com/u/52599607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YohannesTz"><b>Yohannes Tezera</b></a><br><sub>&#64;YohannesTz</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">143</td>
-<td><sub>Addis Ababa, Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/yeabtsega45"><img src="https://avatars.githubusercontent.com/u/118176644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeabtsega45"><b>Yeabtsega Yeshidnber</b></a><br><sub>&#64;yeabtsega45</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">36</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/Barniva"><img src="https://avatars.githubusercontent.com/u/123116734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Barniva"><b>Barnabas Endashaw</b></a><br><sub>&#64;Barniva</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">25</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
@@ -1671,7 +1671,7 @@
 | Adama | 18 | ▎ | #68 <a href="https://github.com/noble-ch">&#64;noble-ch</a> |
 | Bahir Dar | 12 | ▎ | #106 <a href="https://github.com/jenberu">&#64;jenberu</a> |
 | Addis Ababa Ethiopia | 9 | ▏ | #9 <a href="https://github.com/bayisagit">&#64;bayisagit</a> |
-| Jimma | 6 | ▏ | #65 <a href="https://github.com/bonatolasa">&#64;bonatolasa</a> |
+| Jimma | 6 | ▏ | #66 <a href="https://github.com/bonatolasa">&#64;bonatolasa</a> |
 | Debre Berhan | 5 | ▏ | #71 <a href="https://github.com/Bushra-KB">&#64;Bushra-KB</a> |
 | Dire Dawa | 5 | ▏ | #264 <a href="https://github.com/zdnahom">&#64;zdnahom</a> |
 | Addis Abeba Ethiopia | 3 | ▏ | #32 <a href="https://github.com/biruk1122">&#64;biruk1122</a> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,935 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 1,947 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

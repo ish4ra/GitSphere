@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 270</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 274</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -816,16 +816,16 @@
 | 182 | [Khalid Dabbour](https://github.com/D7br) <sub>&#64;D7br</sub> | **40** | 1 | <sub>Amman, Jordan</sub> |
 | 183 | [Khadeejah Hamdan](https://github.com/khadeejah-hamdan) <sub>&#64;khadeejah-hamdan</sub> | **40** | 0 | <sub>Jordan</sub> |
 | 184 | [Hadi Aji](https://github.com/Hadeaji) <sub>&#64;Hadeaji</sub> | **39** | 107 | <sub>Not Jordan (Thank god)</sub> |
-| 185 | [Alameen Sabbah](https://github.com/ZeroNeroIV) <sub>&#64;ZeroNeroIV</sub> | **39** | 50 | <sub>Jordan</sub> |
-| 186 | [Yazan Dabain](https://github.com/yazd) <sub>&#64;yazd</sub> | **39** | 39 | <sub>Amman, Jordan</sub> |
-| 187 | [Mutlaq](https://github.com/Mut1aq) <sub>&#64;Mut1aq</sub> | **39** | 38 | <sub>Amman, Jordan</sub> |
-| 188 | [Moe Imad](https://github.com/Iceo96) <sub>&#64;Iceo96</sub> | **39** | 23 | <sub>Jordan/Amman</sub> |
-| 189 | [Mohammad Farhan](https://github.com/mehmetfarhan) <sub>&#64;mehmetfarhan</sub> | **39** | 6 | <sub>Jordan/amman</sub> |
-| 190 | [Amani M AL-Zoubi](https://github.com/amani51) <sub>&#64;amani51</sub> | **39** | 2 | <sub>Amman, Jordan</sub> |
-| 191 | [Leen hazaimeh](https://github.com/Leenhazaimeh) <sub>&#64;Leenhazaimeh</sub> | **38** | 107 | <sub>IRBID - JORDAN</sub> |
-| 192 | [Khaled Al-Selwady](https://github.com/khaled-alselwady) <sub>&#64;khaled-alselwady</sub> | **38** | 58 | <sub>Jordan</sub> |
-| 193 | [Ahmad AL-Quraan](https://github.com/AhmadAL-Quraan) <sub>&#64;AhmadAL-Quraan</sub> | **38** | 57 | <sub>Jordan</sub> |
-| 194 | [Mamod Mehyar](https://github.com/mamod) <sub>&#64;mamod</sub> | **38** | 56 | <sub>Amman, Jordan</sub> |
+| 185 | [Yazan Dabain](https://github.com/yazd) <sub>&#64;yazd</sub> | **39** | 39 | <sub>Amman, Jordan</sub> |
+| 186 | [Mutlaq](https://github.com/Mut1aq) <sub>&#64;Mut1aq</sub> | **39** | 38 | <sub>Amman, Jordan</sub> |
+| 187 | [Moe Imad](https://github.com/Iceo96) <sub>&#64;Iceo96</sub> | **39** | 23 | <sub>Jordan/Amman</sub> |
+| 188 | [Mohammad Farhan](https://github.com/mehmetfarhan) <sub>&#64;mehmetfarhan</sub> | **39** | 6 | <sub>Jordan/amman</sub> |
+| 189 | [Amani M AL-Zoubi](https://github.com/amani51) <sub>&#64;amani51</sub> | **39** | 2 | <sub>Amman, Jordan</sub> |
+| 190 | [Leen hazaimeh](https://github.com/Leenhazaimeh) <sub>&#64;Leenhazaimeh</sub> | **38** | 107 | <sub>IRBID - JORDAN</sub> |
+| 191 | [Khaled Al-Selwady](https://github.com/khaled-alselwady) <sub>&#64;khaled-alselwady</sub> | **38** | 58 | <sub>Jordan</sub> |
+| 192 | [Ahmad AL-Quraan](https://github.com/AhmadAL-Quraan) <sub>&#64;AhmadAL-Quraan</sub> | **38** | 57 | <sub>Jordan</sub> |
+| 193 | [Mamod Mehyar](https://github.com/mamod) <sub>&#64;mamod</sub> | **38** | 56 | <sub>Amman, Jordan</sub> |
+| 194 | [Alameen Sabbah](https://github.com/ZeroNeroIV) <sub>&#64;ZeroNeroIV</sub> | **38** | 51 | <sub>Jordan</sub> |
 | 195 | [Ahmad Abu Yahia 🇵🇸](https://github.com/software-ace) <sub>&#64;software-ace</sub> | **38** | 34 | <sub>Amman, Jordan</sub> |
 | 196 | [Sally Ammous](https://github.com/sallytareq) <sub>&#64;sallytareq</sub> | **38** | 12 | <sub>Amman, Jordan</sub> |
 | 197 | [Ayoub AbuAsbeh](https://github.com/AyoubAref) <sub>&#64;AyoubAref</sub> | **38** | 9 | <sub>Amman - Jordan</sub> |
@@ -1674,7 +1674,7 @@
 | Jordan - Amman | 16 | ▍ | #143 <a href="https://github.com/AhmedSakkijha">&#64;AhmedSakkijha</a> |
 | Irbid | 8 | ▎ | #21 <a href="https://github.com/Mohammed-jalamneh">&#64;Mohammed-jalamneh</a> |
 | Zarqa | 6 | ▏ | #519 <a href="https://github.com/Viltho">&#64;Viltho</a> |
-| Irbid - Jordan | 5 | ▏ | #191 <a href="https://github.com/Leenhazaimeh">&#64;Leenhazaimeh</a> |
+| Irbid - Jordan | 5 | ▏ | #190 <a href="https://github.com/Leenhazaimeh">&#64;Leenhazaimeh</a> |
 | Irbid-Jordan | 4 | ▏ | #264 <a href="https://github.com/WllaTalafha">&#64;WllaTalafha</a> |
 | Amman -Jordan | 3 | ▏ | #137 <a href="https://github.com/shathasmadi">&#64;shathasmadi</a> |
 | Amman- Jordan | 3 | ▏ | #324 <a href="https://github.com/Khaled-AlKhateeb">&#64;Khaled-AlKhateeb</a> |

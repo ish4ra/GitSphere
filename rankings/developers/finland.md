@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 461</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -834,7 +834,7 @@
 | 200 | [Jani Anttonen](https://github.com/JaniAnttonen) <sub>&#64;JaniAnttonen</sub> | **186** | 59 | <sub>Turku, Finland</sub> |
 | 201 | [Dmitry Kan](https://github.com/DmitryKey) <sub>&#64;DmitryKey</sub> | **186** | 53 | <sub>Espoo, Finland</sub> |
 | 202 | [Ari Arnbjörnsson](https://github.com/Flassari) <sub>&#64;Flassari</sub> | **186** | 22 | <sub>Helsinki, Finland</sub> |
-| 203 | [GQ](https://github.com/gq23401) <sub>&#64;gq23401</sub> | **185** | 22 | <sub>Helsinki</sub> |
+| 203 | [GQ](https://github.com/gq23401) <sub>&#64;gq23401</sub> | **186** | 22 | <sub>Helsinki</sub> |
 | 204 | [Jari Oksanen](https://github.com/jarioksa) <sub>&#64;jarioksa</sub> | **184** | 44 | <sub>Helsinki, Finland</sub> |
 | 205 | [Inan Evin](https://github.com/inanevin) <sub>&#64;inanevin</sub> | **184** | 32 | <sub>Helsinki, Finland</sub> |
 | 206 | [Vincent Cantin](https://github.com/green-coder) <sub>&#64;green-coder</sub> | **183** | 30 | <sub>Tampere, Finland</sub> |
@@ -842,9 +842,9 @@
 | 208 | [Mikael Sand](https://github.com/msand) <sub>&#64;msand</sub> | **182** | 174 | <sub>Finland</sub> |
 | 209 | [Leo Lahti](https://github.com/antagomir) <sub>&#64;antagomir</sub> | **181** | 23 | <sub>Finland</sub> |
 | 210 | [Ha-Duong Nguyen](https://github.com/cmpitg) <sub>&#64;cmpitg</sub> | **180** | 58 | <sub>Finland</sub> |
-| 211 | [Samuel Husso](https://github.com/shusso) <sub>&#64;shusso</sub> | **179** | 34 | <sub>Finland</sub> |
-| 212 | [Petter Holmström](https://github.com/peholmst) <sub>&#64;peholmst</sub> | **178** | 33 | <sub>Turku / Pargas, Finland</sub> |
-| 213 | [Jesse Luoto](https://github.com/jehna) <sub>&#64;jehna</sub> | **177** | 122 | <sub>Finland</sub> |
+| 211 | [Petter Holmström](https://github.com/peholmst) <sub>&#64;peholmst</sub> | **178** | 33 | <sub>Turku / Pargas, Finland</sub> |
+| 212 | [Jesse Luoto](https://github.com/jehna) <sub>&#64;jehna</sub> | **177** | 122 | <sub>Finland</sub> |
+| 213 | [Samuel Husso](https://github.com/shusso) <sub>&#64;shusso</sub> | **177** | 34 | <sub>Finland</sub> |
 | 214 | [Ilmari Vacklin](https://github.com/wolverian) <sub>&#64;wolverian</sub> | **175** | 109 | <sub>Helsinki, Finland</sub> |
 | 215 | [Vladyslav Moiseiev](https://github.com/vladduucckk) <sub>&#64;vladduucckk</sub> | **175** | 17 | <sub>Helsinki</sub> |
 | 216 | [Timo Westkämper](https://github.com/timowest) <sub>&#64;timowest</sub> | **173** | 16 | <sub>Helsinki, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,989 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,011 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

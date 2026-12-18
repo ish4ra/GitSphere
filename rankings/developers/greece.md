@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 441</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1260,17 +1260,17 @@
 | 610 | [Ana](https://github.com/solaunar) <sub>&#64;solaunar</sub> | **47** | 11 | <sub>Athens, Greece</sub> |
 | 611 | [Athanasios Emmanouilidis](https://github.com/athanasiosem) <sub>&#64;athanasiosem</sub> | **47** | 9 | <sub>Thessaloniki, Greece</sub> |
 | 612 | [Γιάννης Τραχαλάκης](https://github.com/trachalakis) <sub>&#64;trachalakis</sub> | **47** | 2 | <sub>Greece</sub> |
-| 613 | [Pandora Konofagou](https://github.com/avvie) <sub>&#64;avvie</sub> | **46** | 41 | <sub>Athens, Greece</sub> |
-| 614 | [Steve Niafas](https://github.com/sniafas) <sub>&#64;sniafas</sub> | **46** | 37 | <sub>Athens,Greece</sub> |
-| 615 | [cgeopapa](https://github.com/cgeopapa) <sub>&#64;cgeopapa</sub> | **46** | 32 | <sub>Greece</sub> |
-| 616 | [Nick Nikitas](https://github.com/nikoshet) <sub>&#64;nikoshet</sub> | **46** | 30 | <sub>Athens, Greece</sub> |
-| 617 | [Nikos Petalidis](https://github.com/npetalid) <sub>&#64;npetalid</sub> | **46** | 28 | <sub>Serres, Greece</sub> |
-| 618 | [Spyridon Eftychios Kokotos](https://github.com/Greekforce1821) <sub>&#64;Greekforce1821</sub> | **46** | 23 | <sub>Corfu, Greece</sub> |
-| 619 | [Panagiotis Giannoulis](https://github.com/pangiann) <sub>&#64;pangiann</sub> | **46** | 15 | <sub>Athens, Greece</sub> |
-| 620 | [Ntanis](https://github.com/ntanis-dev) <sub>&#64;ntanis-dev</sub> | **46** | 7 | <sub>Athens, Greece</sub> |
-| 621 | [Alex Bogias](https://github.com/alexbogias) <sub>&#64;alexbogias</sub> | **46** | 4 | <sub>Greece</sub> |
-| 622 | [Kyriakos Mandalas](https://github.com/kmandalas) <sub>&#64;kmandalas</sub> | **45** | 113 | <sub>Athens, Greece</sub> |
-| 623 | [Christos Kotsis](https://github.com/ulfox) <sub>&#64;ulfox</sub> | **45** | 101 | <sub>Athens, Greece</sub> |
+| 613 | [Christos Kotsis](https://github.com/ulfox) <sub>&#64;ulfox</sub> | **46** | 101 | <sub>Athens, Greece</sub> |
+| 614 | [Pandora Konofagou](https://github.com/avvie) <sub>&#64;avvie</sub> | **46** | 41 | <sub>Athens, Greece</sub> |
+| 615 | [Steve Niafas](https://github.com/sniafas) <sub>&#64;sniafas</sub> | **46** | 37 | <sub>Athens,Greece</sub> |
+| 616 | [cgeopapa](https://github.com/cgeopapa) <sub>&#64;cgeopapa</sub> | **46** | 32 | <sub>Greece</sub> |
+| 617 | [Nick Nikitas](https://github.com/nikoshet) <sub>&#64;nikoshet</sub> | **46** | 30 | <sub>Athens, Greece</sub> |
+| 618 | [Nikos Petalidis](https://github.com/npetalid) <sub>&#64;npetalid</sub> | **46** | 28 | <sub>Serres, Greece</sub> |
+| 619 | [Spyridon Eftychios Kokotos](https://github.com/Greekforce1821) <sub>&#64;Greekforce1821</sub> | **46** | 23 | <sub>Corfu, Greece</sub> |
+| 620 | [Panagiotis Giannoulis](https://github.com/pangiann) <sub>&#64;pangiann</sub> | **46** | 15 | <sub>Athens, Greece</sub> |
+| 621 | [Ntanis](https://github.com/ntanis-dev) <sub>&#64;ntanis-dev</sub> | **46** | 7 | <sub>Athens, Greece</sub> |
+| 622 | [Alex Bogias](https://github.com/alexbogias) <sub>&#64;alexbogias</sub> | **46** | 4 | <sub>Greece</sub> |
+| 623 | [Kyriakos Mandalas](https://github.com/kmandalas) <sub>&#64;kmandalas</sub> | **45** | 113 | <sub>Athens, Greece</sub> |
 | 624 | [Ilias Papastratis](https://github.com/iliasprc) <sub>&#64;iliasprc</sub> | **45** | 87 | <sub>Sparti, Greece</sub> |
 | 625 | [Ilias Papoutsidis](https://github.com/ipapoutsidis) <sub>&#64;ipapoutsidis</sub> | **45** | 83 | <sub>Athens, Greece</sub> |
 | 626 | [Konstantinos Xenos](https://github.com/mrxkon) <sub>&#64;mrxkon</sub> | **45** | 78 | <sub>Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,948 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 1,988 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

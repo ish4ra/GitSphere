@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 376</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -799,9 +799,9 @@
 | 165 | [Theron Radley](https://github.com/TheronRadley) <sub>&#64;TheronRadley</sub> | **194** | 15 | <sub>United Arab Emirates, Dubai</sub> |
 | 166 | [Prof. Dr. Oğuz Ergin](https://github.com/prof-oguzergin) <sub>&#64;prof-oguzergin</sub> | **194** | 12 | <sub>Sharjah, UAE</sub> |
 | 167 | [Priyansh Gupta](https://github.com/priyansh19) <sub>&#64;priyansh19</sub> | **193** | 152 | <sub>Dubai</sub> |
-| 168 | [CSK](https://github.com/cr2007) <sub>&#64;cr2007</sub> | **191** | 103 | <sub>Dubai, United Arab Emirates</sub> |
-| 169 | [John Letey](https://github.com/johnletey) <sub>&#64;johnletey</sub> | **191** | 75 | <sub>Dubai</sub> |
-| 170 | [Amira Ahmad](https://github.com/ademtewold) <sub>&#64;ademtewold</sub> | **191** | 2 | <sub>Dubai, United Arab Emirates</sub> |
+| 168 | [Amira Ahmad](https://github.com/ademtewold) <sub>&#64;ademtewold</sub> | **192** | 2 | <sub>Dubai, United Arab Emirates</sub> |
+| 169 | [CSK](https://github.com/cr2007) <sub>&#64;cr2007</sub> | **191** | 103 | <sub>Dubai, United Arab Emirates</sub> |
+| 170 | [John Letey](https://github.com/johnletey) <sub>&#64;johnletey</sub> | **191** | 75 | <sub>Dubai</sub> |
 | 171 | [Super&#95;Creator&#95;](https://github.com/super28creator) <sub>&#64;super28creator</sub> | **190** | 299 | <sub>Dubai</sub> |
 | 172 | [Muhammad Farhan KT](https://github.com/muhammadfarhankt) <sub>&#64;muhammadfarhankt</sub> | **189** | 40 | <sub>Dubai, UAE</sub> |
 | 173 | [Roderik van der Veer](https://github.com/roderik) <sub>&#64;roderik</sub> | **188** | 157 | <sub>Dubai</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 362</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 366</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/PYTHON01100100"><img src="https://avatars.githubusercontent.com/u/66333040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PYTHON01100100"><b>ABDULRAHMAN ALMYMAN</b></a><br><sub>&#64;PYTHON01100100</sub></td>
 <td align="right"><b>186</b></td>
-<td align="right">234</td>
+<td align="right">236</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anqorithm"><b>Abdullah Alqahtani</b></a><br><sub>&#64;anqorithm</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">213</td>
+<td><sub>Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/mubassirhayat"><img src="https://avatars.githubusercontent.com/u/6506964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mubassirhayat"><b>Mubassir Hayat</b></a><br><sub>&#64;mubassirhayat</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">399</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anqorithm"><b>Abdullah Alqahtani</b></a><br><sub>&#64;anqorithm</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">213</td>
-<td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>

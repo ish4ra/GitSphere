@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 415</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/hamzahjamad"><img src="https://avatars.githubusercontent.com/u/16928309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamzahjamad"><b>Hamzah Jamad</b></a><br><sub>&#64;hamzahjamad</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">40</td>
 <td><sub>Kota Kinabalu, Sabah</sub></td>
 </tr>
@@ -907,12 +907,12 @@
 | 265 | [iReka Soft](https://github.com/irekasoft) <sub>&#64;irekasoft</sub> | **77** | 90 | <sub>Cyberjaya, Malaysia / &#64;irekasoft</sub> |
 | 266 | [Muhammad Firdaus](https://github.com/firdauskotp) <sub>&#64;firdauskotp</sub> | **77** | 79 | <sub>Malaysia</sub> |
 | 267 | [Shahmir Varqha](https://github.com/Light2Dark) <sub>&#64;Light2Dark</sub> | **77** | 75 | <sub>Malaysia</sub> |
-| 268 | [Yudhishthra Sugumaran](https://github.com/0xYudhishthra) <sub>&#64;0xYudhishthra</sub> | **77** | 48 | <sub>Malaysia</sub> |
-| 269 | [Stanley Seow](https://github.com/stanleyseow) <sub>&#64;stanleyseow</sub> | **77** | 0 | <sub>Kuala Lumpur</sub> |
-| 270 | [Kamarul Imran Musa (KIM)](https://github.com/drkamarul) <sub>&#64;drkamarul</sub> | **76** | 111 | <sub>School of Medical Sciences, Hea…</sub> |
-| 271 | [Anthony Law](https://github.com/AnthonyLaw) <sub>&#64;AnthonyLaw</sub> | **76** | 84 | <sub>Malaysia</sub> |
-| 272 | [Ugenteraan Manogaran](https://github.com/Ugenteraan) <sub>&#64;Ugenteraan</sub> | **76** | 79 | <sub>Cyberjaya, Malaysia</sub> |
-| 273 | [Charlie Tang Hoong](https://github.com/tanghoong) <sub>&#64;tanghoong</sub> | **76** | 75 | <sub>Malaysia</sub> |
+| 268 | [Charlie Tang Hoong](https://github.com/tanghoong) <sub>&#64;tanghoong</sub> | **77** | 75 | <sub>Malaysia</sub> |
+| 269 | [Yudhishthra Sugumaran](https://github.com/0xYudhishthra) <sub>&#64;0xYudhishthra</sub> | **77** | 48 | <sub>Malaysia</sub> |
+| 270 | [Stanley Seow](https://github.com/stanleyseow) <sub>&#64;stanleyseow</sub> | **77** | 0 | <sub>Kuala Lumpur</sub> |
+| 271 | [Kamarul Imran Musa (KIM)](https://github.com/drkamarul) <sub>&#64;drkamarul</sub> | **76** | 111 | <sub>School of Medical Sciences, Hea…</sub> |
+| 272 | [Anthony Law](https://github.com/AnthonyLaw) <sub>&#64;AnthonyLaw</sub> | **76** | 84 | <sub>Malaysia</sub> |
+| 273 | [Ugenteraan Manogaran](https://github.com/Ugenteraan) <sub>&#64;Ugenteraan</sub> | **76** | 79 | <sub>Cyberjaya, Malaysia</sub> |
 | 274 | [Harisfazillah Jamel](https://github.com/linuxmalaysia) <sub>&#64;linuxmalaysia</sub> | **76** | 43 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 275 | [Raymai (Chee Boon)](https://github.com/Raymai97) <sub>&#64;Raymai97</sub> | **76** | 37 | <sub>Malaysia</sub> |
 | 276 | [MARChannels](https://github.com/marchannels) <sub>&#64;marchannels</sub> | **76** | 1 | <sub>Malaysia</sub> |

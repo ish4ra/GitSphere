@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 436</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann</sub></td>
-<td align="right"><b>10,339</b></td>
+<td align="right"><b>10,357</b></td>
 <td align="right">152</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -845,10 +845,10 @@
 | 211 | [Xu-Vision-Group](https://github.com/danxuhk) <sub>&#64;danxuhk</sub> | **181** | 18 | <sub>Clear Water Bay, Kowloon, Hong…</sub> |
 | 212 | [luckyzhou](https://github.com/zslucky) <sub>&#64;zslucky</sub> | **180** | 68 | <sub>Hong Kong</sub> |
 | 213 | [Larry Salibra](https://github.com/larrysalibra) <sub>&#64;larrysalibra</sub> | **180** | 47 | <sub>Hong Kong</sub> |
-| 214 | [Xiao Fu](https://github.com/fuxiao0719) <sub>&#64;fuxiao0719</sub> | **179** | 4 | <sub>Hong Kong</sub> |
-| 215 | [Kris Stern](https://github.com/krisstern) <sub>&#64;krisstern</sub> | **178** | 93 | <sub>Hong Kong</sub> |
-| 216 | [zhujiem](https://github.com/zhujiem) <sub>&#64;zhujiem</sub> | **177** | 35 | <sub>Hong Kong</sub> |
-| 217 | [Coff0xc](https://github.com/Coff0xc) <sub>&#64;Coff0xc</sub> | **177** | 11 | <sub>Hong kong</sub> |
+| 214 | [Coff0xc](https://github.com/Coff0xc) <sub>&#64;Coff0xc</sub> | **180** | 11 | <sub>Hong kong</sub> |
+| 215 | [Xiao Fu](https://github.com/fuxiao0719) <sub>&#64;fuxiao0719</sub> | **179** | 4 | <sub>Hong Kong</sub> |
+| 216 | [Kris Stern](https://github.com/krisstern) <sub>&#64;krisstern</sub> | **178** | 93 | <sub>Hong Kong</sub> |
+| 217 | [zhujiem](https://github.com/zhujiem) <sub>&#64;zhujiem</sub> | **177** | 35 | <sub>Hong Kong</sub> |
 | 218 | [Jiwen Yu](https://github.com/yujiwen) <sub>&#64;yujiwen</sub> | **177** | 11 | <sub>Hong Kong</sub> |
 | 219 | [tiptiptip](https://github.com/timip) <sub>&#64;timip</sub> | **175** | 54 | <sub>Hong Kong / San Francisco</sub> |
 | 220 | [Alan Tang](https://github.com/tangzhenyu) <sub>&#64;tangzhenyu</sub> | **175** | 38 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,014 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,037 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

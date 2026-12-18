@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T03:00:01.493Z",
 "terms": {"count":111,"fingerprint":"111:70343189"},
-"termIndex": 9,
+"termIndex": 12,
 "specIndex": 0,
-"active": {"term":"Comayagua","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T05:51:22.568Z","stats":{"pages":1}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":138,"pages":109,"accounts":3479},
-"updatedAt": "2026-12-18T05:51:22.568Z"
+"stats": {"requests":144,"pages":115,"accounts":3526},
+"updatedAt": "2026-12-18T11:11:30.296Z"
 }

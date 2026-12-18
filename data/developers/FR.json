@@ -5,7 +5,7 @@
 "country": {"code":"FR","name":"France","slug":"france"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":218,"candidates":2153,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":195,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":218,"candidates":2175,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":195,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOB-44MQ","login":"elder-plinius","name":"pliny","url":"https://github.com/elder-plinius","avatarUrl":"https://avatars.githubusercontent.com/u/133052465?s=80&v=4","followers":25709,"publicRepos":49,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjU0Mzk5OTE=","login":"brunosimon","name":"Bruno Simon","url":"https://github.com/brunosimon","avatarUrl":"https://avatars.githubusercontent.com/u/5439991?s=80&v=4","followers":22680,"publicRepos":83,"location":"Paris","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
@@ -63,7 +63,7 @@
   {"rank":54,"id":"MDQ6VXNlcjExNjk5NjU1","login":"angristan","name":"Stanislas","url":"https://github.com/angristan","avatarUrl":"https://avatars.githubusercontent.com/u/11699655?s=80&v=4","followers":2286,"publicRepos":293,"location":"Paris","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
   {"rank":55,"id":"MDQ6VXNlcjU1NTY0OA==","login":"sdispater","name":"Sébastien Eustace","url":"https://github.com/sdispater","avatarUrl":"https://avatars.githubusercontent.com/u/555648?s=80&v=4","followers":2261,"publicRepos":30,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":56,"id":"MDQ6VXNlcjI0NDk2NDE3","login":"GitSquared","name":"Gabriel Saillard","url":"https://github.com/GitSquared","avatarUrl":"https://avatars.githubusercontent.com/u/24496417?s=80&v=4","followers":2233,"publicRepos":24,"location":"Paris, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
-  {"rank":57,"id":"MDQ6VXNlcjUwNjkzMg==","login":"emersion","name":"Simon Ser","url":"https://github.com/emersion","avatarUrl":"https://avatars.githubusercontent.com/u/506932?s=80&v=4","followers":2202,"publicRepos":283,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
+  {"rank":57,"id":"MDQ6VXNlcjUwNjkzMg==","login":"emersion","name":"Simon Ser","url":"https://github.com/emersion","avatarUrl":"https://avatars.githubusercontent.com/u/506932?s=80&v=4","followers":2203,"publicRepos":283,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":58,"id":"MDQ6VXNlcjI0MzY3NA==","login":"nicolas-grekas","name":"Nicolas Grekas","url":"https://github.com/nicolas-grekas","avatarUrl":"https://avatars.githubusercontent.com/u/243674?s=80&v=4","followers":2182,"publicRepos":175,"location":"Paris, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":59,"id":"MDQ6VXNlcjQzOTQwMQ==","login":"stof","name":"Christophe Coevoet","url":"https://github.com/stof","avatarUrl":"https://avatars.githubusercontent.com/u/439401?s=80&v=4","followers":2141,"publicRepos":709,"location":"Paris","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
   {"rank":60,"id":"MDQ6VXNlcjc0OTM3NA==","login":"slorber","name":"Sébastien Lorber","url":"https://github.com/slorber","avatarUrl":"https://avatars.githubusercontent.com/u/749374?s=80&v=4","followers":2122,"publicRepos":348,"location":"Paris","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjMwNjY5MjA5","login":"bugsounet","name":"Bugsounet - Cédric","url":"https://github.com/bugsounet","avatarUrl":"https://avatars.githubusercontent.com/u/30669209?s=80&v=4","followers":219,"publicRepos":5,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjE3NjMzMTE=","login":"Romakita","name":"Romain Lenzotti","url":"https://github.com/Romakita","avatarUrl":"https://avatars.githubusercontent.com/u/1763311?s=80&v=4","followers":218,"publicRepos":195,"location":"Ile-de-france, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "3cc2a1c3f5398153",
-"updatedAt": "2026-12-18T10:53:08.514Z",
+"contentHash": "cd6f46e3d9e3b535",
+"updatedAt": "2026-12-18T11:34:01.393Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-18T10:53:08.514Z"
+"generatedAt": "2026-12-18T11:34:01.393Z"
 }

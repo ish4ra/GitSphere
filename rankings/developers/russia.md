@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
+| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -966,7 +966,7 @@
 | 324 | [Никита Арипов](https://github.com/Oxotka) <sub>&#64;Oxotka</sub> | **180** | 50 | <sub>Moscow</sub> |
 | 325 | [Mikhail Shugay](https://github.com/mikessh) <sub>&#64;mikessh</sub> | **180** | 21 | <sub>Moscow, Russia</sub> |
 | 326 | [Vladimir Bukhtoyarov](https://github.com/vladimir-bukhtoyarov) <sub>&#64;vladimir-bukhtoyarov</sub> | **180** | 10 | <sub>Saint-Petersburg, Russia</sub> |
-| 327 | [Aleksandr Loktionov](https://github.com/loktionov129) <sub>&#64;loktionov129</sub> | **179** | 10 | <sub>Russian Federation</sub> |
+| 327 | [Aleksandr Loktionov](https://github.com/loktionov129) <sub>&#64;loktionov129</sub> | **178** | 10 | <sub>Russian Federation</sub> |
 | 328 | [Oleg Konkov](https://github.com/bakNa2t) <sub>&#64;bakNa2t</sub> | **177** | 38 | <sub>Tula, Russia</sub> |
 | 329 | [Denis](https://github.com/constverum) <sub>&#64;constverum</sub> | **177** | 3 | <sub>Russia</sub> |
 | 330 | [Alexey Avdeev](https://github.com/avdeev) <sub>&#64;avdeev</sub> | **176** | 62 | <sub>Moscow</sub> |

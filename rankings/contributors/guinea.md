@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 531</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 226</sub> |
+| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 531</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 229</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>226</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>229</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–226
+### Ranks 101–229
 
 <details>
-<summary><b>Ranks 101–226</b></summary>
+<summary><b>Ranks 101–229</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1059,7 +1059,10 @@
 | 223 | [Guezz CrossStyle](https://github.com/guezzcrossstyle) <sub>&#64;guezzcrossstyle</sub> | **1** | 0 | 0 | 0 | 0 |
 | 224 | [Gustave HABA](https://github.com/gustavehaba) <sub>&#64;gustavehaba</sub> | **1** | 0 | 0 | 0 | 0 |
 | 225 | [Raymond Rarapi](https://github.com/h5y8gpdk4r-coder) <sub>&#64;h5y8gpdk4r-coder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 226 | [Toure](https://github.com/tizotoure) <sub>&#64;tizotoure</sub> | **1** | 0 | 0 | 0 | 0 |
+| 226 | [Julian-GI-Camara](https://github.com/Julien-CAMARA-GI) <sub>&#64;Julien-CAMARA-GI</sub> | **1** | 0 | 0 | 0 | 0 |
+| 227 | [Kamein](https://github.com/kamein-gn) <sub>&#64;kamein-gn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 228 | [camara kerfala marie](https://github.com/kerssus) <sub>&#64;kerssus</sub> | **1** | 0 | 0 | 0 | 0 |
+| 229 | [Toure](https://github.com/tizotoure) <sub>&#64;tizotoure</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1118,10 +1121,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 484 of 531 discovered developers (47 awaiting measurement).
+- **Measured:** 492 of 531 discovered developers (39 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 34 of 76 in round 2.
+- **Location discovery:** term 37 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

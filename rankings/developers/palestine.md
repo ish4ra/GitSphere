@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 338</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1606,10 +1606,10 @@
 | 948 | [Mustafa Altaweel](https://github.com/altaweelmustafa) <sub>&#64;altaweelmustafa</sub> | **7** | 48 | <sub>Al-Bireh, Palestine</sub> |
 | 949 | [Ahmed Abuwaked](https://github.com/AhmedAbuWaked) <sub>&#64;AhmedAbuWaked</sub> | **7** | 43 | <sub>Palestine, Gaza</sub> |
 | 950 | [Mohammad Abddelfattah](https://github.com/mohammadimad) <sub>&#64;mohammadimad</sub> | **7** | 43 | <sub>Tulkarm, Palestine</sub> |
-| 951 | [Anas Badran](https://github.com/AnsBdran) <sub>&#64;AnsBdran</sub> | **7** | 40 | <sub>Palestine, Gaza strip</sub> |
-| 952 | [Shoaib Jadallah](https://github.com/Sh0aib-Ja0allah) <sub>&#64;Sh0aib-Ja0allah</sub> | **7** | 40 | <sub>Nablus - Palestine</sub> |
-| 953 | [muhammad qzih](https://github.com/muhammadqzaih) <sub>&#64;muhammadqzaih</sub> | **7** | 39 | <sub>Palestine-Nablus</sub> |
-| 954 | [Abdullah Ayyad](https://github.com/abdullahayyad) <sub>&#64;abdullahayyad</sub> | **7** | 37 | <sub>Palestine</sub> |
+| 951 | [Abdullah Ayyad](https://github.com/abdullahayyad) <sub>&#64;abdullahayyad</sub> | **7** | 40 | <sub>Palestine</sub> |
+| 952 | [Anas Badran](https://github.com/AnsBdran) <sub>&#64;AnsBdran</sub> | **7** | 40 | <sub>Palestine, Gaza strip</sub> |
+| 953 | [Shoaib Jadallah](https://github.com/Sh0aib-Ja0allah) <sub>&#64;Sh0aib-Ja0allah</sub> | **7** | 40 | <sub>Nablus - Palestine</sub> |
+| 954 | [muhammad qzih](https://github.com/muhammadqzaih) <sub>&#64;muhammadqzaih</sub> | **7** | 39 | <sub>Palestine-Nablus</sub> |
 | 955 | [khalid khader](https://github.com/KhalidKhader) <sub>&#64;KhalidKhader</sub> | **7** | 36 | <sub>Palestine - West Bank</sub> |
 | 956 | [Mohammed Alefrangy](https://github.com/mohammedAlefrangy) <sub>&#64;mohammedAlefrangy</sub> | **7** | 35 | <sub>Palestine - Gaza</sub> |
 | 957 | [Mohammad Abo Jazar](https://github.com/mohAnan-CS) <sub>&#64;mohAnan-CS</sub> | **7** | 35 | <sub>Palestine , Ramallah</sub> |

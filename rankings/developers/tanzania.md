@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 346</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 353</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -817,11 +817,11 @@
 | 183 | [James Sinkala](https://github.com/xinnks) <sub>&#64;xinnks</sub> | **39** | 142 | <sub>Tanzania</sub> |
 | 184 | [Ahmad Abdullah](https://github.com/ahmad1284) <sub>&#64;ahmad1284</sub> | **39** | 126 | <sub>Zanzibar, Tanzania</sub> |
 | 185 | [Daniel Mawalla](https://github.com/fierylion) <sub>&#64;fierylion</sub> | **39** | 70 | <sub>Coict, University of Daresalaam…</sub> |
-| 186 | [mrisho](https://github.com/babually) <sub>&#64;babually</sub> | **39** | 43 | <sub>Dar es salaam, Tanzania</sub> |
-| 187 | [Patrick Paul](https://github.com/patrick-paul) <sub>&#64;patrick-paul</sub> | **39** | 31 | <sub>Kilimanjaro Tanzania</sub> |
-| 188 | [Isaka Mabagala](https://github.com/isaka-mabagala) <sub>&#64;isaka-mabagala</sub> | **39** | 23 | <sub>Dar es Salaam, Tanzania</sub> |
-| 189 | [Daud Abas](https://github.com/daudmabena) <sub>&#64;daudmabena</sub> | **38** | 346 | <sub>Dar es salaam, Tanzania</sub> |
-| 190 | [Gwamaka](https://github.com/GwamakaCharles) <sub>&#64;GwamakaCharles</sub> | **38** | 253 | <sub>Tanzania</sub> |
+| 186 | [Patrick Paul](https://github.com/patrick-paul) <sub>&#64;patrick-paul</sub> | **39** | 31 | <sub>Kilimanjaro Tanzania</sub> |
+| 187 | [Isaka Mabagala](https://github.com/isaka-mabagala) <sub>&#64;isaka-mabagala</sub> | **39** | 23 | <sub>Dar es Salaam, Tanzania</sub> |
+| 188 | [Daud Abas](https://github.com/daudmabena) <sub>&#64;daudmabena</sub> | **38** | 346 | <sub>Dar es salaam, Tanzania</sub> |
+| 189 | [Gwamaka](https://github.com/GwamakaCharles) <sub>&#64;GwamakaCharles</sub> | **38** | 253 | <sub>Tanzania</sub> |
+| 190 | [mrisho](https://github.com/babually) <sub>&#64;babually</sub> | **38** | 43 | <sub>Dar es salaam, Tanzania</sub> |
 | 191 | [Ramadhan Mohammed Mkoma](https://github.com/Ramadhanmkoma) <sub>&#64;Ramadhanmkoma</sub> | **38** | 34 | <sub>Tanzania</sub> |
 | 192 | [Jackson Kitundu](https://github.com/JacksonKitundu) <sub>&#64;JacksonKitundu</sub> | **38** | 11 | <sub>Dar es Salaam, Tanzania</sub> |
 | 193 | [Japhet Paul](https://github.com/Butawantemi) <sub>&#64;Butawantemi</sub> | **38** | 8 | <sub>Arusha-Tanzania</sub> |

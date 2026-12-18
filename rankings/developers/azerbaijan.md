@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 381</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 385</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/MuradIsazade777"><img src="https://avatars.githubusercontent.com/u/202436042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuradIsazade777"><b>Murad</b></a><br><sub>&#64;MuradIsazade777</sub></td>
-<td align="right"><b>522</b></td>
+<td align="right"><b>523</b></td>
 <td align="right">38</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/nadjafov05"><img src="https://avatars.githubusercontent.com/u/67289560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadjafov05"><b>Parviz Najafov</b></a><br><sub>&#64;nadjafov05</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">9</td>
 <td><sub>Baku,Azerbaijan</sub></td>
 </tr>
@@ -1367,7 +1367,7 @@
 | 717 | [Kamran Khalilov](https://github.com/xelilovkamran) <sub>&#64;xelilovkamran</sub> | **18** | 57 | <sub>Azerbaijan, Baku</sub> |
 | 718 | [Hamza Nuruzada](https://github.com/nrzdhmz) <sub>&#64;nrzdhmz</sub> | **18** | 50 | <sub>Azerbaijan, Baku</sub> |
 | 719 | [abdullayeff.ar](https://github.com/UserAAR) <sub>&#64;UserAAR</sub> | **18** | 50 | <sub>Azerbaijan,Baku</sub> |
-| 720 | [abdulazizsama](https://github.com/Semulli) <sub>&#64;Semulli</sub> | **18** | 49 | <sub>Baku,Azerbaijan</sub> |
+| 720 | [abdulazizsama](https://github.com/Semulli) <sub>&#64;Semulli</sub> | **18** | 47 | <sub>Baku,Azerbaijan</sub> |
 | 721 | [Dayanat](https://github.com/DANI2999) <sub>&#64;DANI2999</sub> | **18** | 43 | <sub>Azerbaijan</sub> |
 | 722 | [Jalil](https://github.com/JalilAbdullayev) <sub>&#64;JalilAbdullayev</sub> | **18** | 40 | <sub>Baku, Azerbaijan</sub> |
 | 723 | [Elshan Mammadov](https://github.com/ElshanMov) <sub>&#64;ElshanMov</sub> | **18** | 37 | <sub>Baku, Azerbaijan</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 395</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 401</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/Hanuel08"><img src="https://avatars.githubusercontent.com/u/142633691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanuel08"><b>Hanuel Martínez</b></a><br><sub>&#64;Hanuel08</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">50</td>
+<td><sub>Republica Dominicana</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/crystalduran"><img src="https://avatars.githubusercontent.com/u/109189597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crystalduran"><b>Crystal D</b></a><br><sub>&#64;crystalduran</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">26</td>
 <td><sub>Santo Domingo, Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/Hanuel08"><img src="https://avatars.githubusercontent.com/u/142633691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanuel08"><b>Hanuel Martínez</b></a><br><sub>&#64;Hanuel08</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">50</td>
-<td><sub>Republica Dominicana</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>

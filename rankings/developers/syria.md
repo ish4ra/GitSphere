@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 357</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1223,8 +1223,8 @@
 | 573 | [seba-gh](https://github.com/ssebag) <sub>&#64;ssebag</sub> | **4** | 27 | <sub>Syria, Damascus</sub> |
 | 574 | [Abeer Alsayed](https://github.com/AbeerAlsayed) <sub>&#64;AbeerAlsayed</sub> | **4** | 24 | <sub>syria-damascus</sub> |
 | 575 | [Somaia Hamada](https://github.com/somaia96) <sub>&#64;somaia96</sub> | **4** | 24 | <sub>Damascus Syria</sub> |
-| 576 | [Mhd Taha Daboul](https://github.com/motaha123) <sub>&#64;motaha123</sub> | **4** | 23 | <sub>Damascus - Syria</sub> |
-| 577 | [SÜLEYMAN ABBUD](https://github.com/suleymanabbud) <sub>&#64;suleymanabbud</sub> | **4** | 23 | <sub>Syria</sub> |
+| 576 | [SÜLEYMAN ABBUD](https://github.com/suleymanabbud) <sub>&#64;suleymanabbud</sub> | **4** | 24 | <sub>Syria</sub> |
+| 577 | [Mhd Taha Daboul](https://github.com/motaha123) <sub>&#64;motaha123</sub> | **4** | 23 | <sub>Damascus - Syria</sub> |
 | 578 | [Aisha Khair Allah](https://github.com/AishaKhairAllahOIO) <sub>&#64;AishaKhairAllahOIO</sub> | **4** | 22 | <sub>Syria Damascus</sub> |
 | 579 | [Amani Al-Masri](https://github.com/amanimasri) <sub>&#64;amanimasri</sub> | **4** | 22 | <sub>Syria</sub> |
 | 580 | [Amer Shammout](https://github.com/Amer-Shammout) <sub>&#64;Amer-Shammout</sub> | **4** | 22 | <sub>Damascus, Syria</sub> |

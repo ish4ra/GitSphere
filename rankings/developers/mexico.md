@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 403</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 410</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -813,7 +813,7 @@
 | 179 | [Isaac Gonzalez Gamas](https://github.com/IsaacHoreb) <sub>&#64;IsaacHoreb</sub> | **191** | 27 | <sub>Tabasco, México</sub> |
 | 180 | [Luis Novelo](https://github.com/PhinanceScientist) <sub>&#64;PhinanceScientist</sub> | **191** | 12 | <sub>Merida, México</sub> |
 | 181 | [Vicente Guzmán](https://github.com/LucioD3v) <sub>&#64;LucioD3v</sub> | **190** | 148 | <sub>México City</sub> |
-| 182 | [Luis Bocanegra](https://github.com/luisbocanegra) <sub>&#64;luisbocanegra</sub> | **189** | 74 | <sub>México</sub> |
+| 182 | [Luis Bocanegra](https://github.com/luisbocanegra) <sub>&#64;luisbocanegra</sub> | **190** | 74 | <sub>México</sub> |
 | 183 | [Erick Camacho](https://github.com/ecamacho) <sub>&#64;ecamacho</sub> | **188** | 63 | <sub>Mexico city</sub> |
 | 184 | [Hector Benitez](https://github.com/hectorbenitez) <sub>&#64;hectorbenitez</sub> | **187** | 55 | <sub>San Luis Potosi, S.L.P. Mexico</sub> |
 | 185 | [Manuel Ortiz](https://github.com/ManuOSMx) <sub>&#64;ManuOSMx</sub> | **186** | 74 | <sub>Mexico</sub> |
@@ -822,12 +822,12 @@
 | 188 | [Emmanuel Arenas](https://github.com/EmmanuelArenas) <sub>&#64;EmmanuelArenas</sub> | **184** | 8 | <sub>Minatitlan, Veracruz. México</sub> |
 | 189 | [Ish Ot Jr.](https://github.com/ishotjr) <sub>&#64;ishotjr</sub> | **183** | 193 | <sub>MEXICO?</sub> |
 | 190 | [Andrew Backes](https://github.com/adback03) <sub>&#64;adback03</sub> | **183** | 4 | <sub>Mexico</sub> |
-| 191 | [Erick Lobatón](https://github.com/lo7eser) <sub>&#64;lo7eser</sub> | **182** | 3 | <sub>CDMX</sub> |
-| 192 | [Pixelaspin](https://github.com/Pixelaspin) <sub>&#64;Pixelaspin</sub> | **181** | 54 | <sub>Mexico</sub> |
-| 193 | [Miguel Bernal Marin](https://github.com/miguelinux) <sub>&#64;miguelinux</sub> | **180** | 122 | <sub>Guadalajara, Mexico</sub> |
-| 194 | [Diana Nerd](https://github.com/diananerd) <sub>&#64;diananerd</sub> | **180** | 91 | <sub>México</sub> |
-| 195 | [Felipe de Jesús Maqueda](https://github.com/FelipeMG-16) <sub>&#64;FelipeMG-16</sub> | **180** | 78 | <sub>México</sub> |
-| 196 | [Alvaro Cabrera Durán](https://github.com/pateketrueke) <sub>&#64;pateketrueke</sub> | **180** | 59 | <sub>Guadalajara Jalisco</sub> |
+| 191 | [Pixelaspin](https://github.com/Pixelaspin) <sub>&#64;Pixelaspin</sub> | **181** | 54 | <sub>Mexico</sub> |
+| 192 | [Miguel Bernal Marin](https://github.com/miguelinux) <sub>&#64;miguelinux</sub> | **180** | 122 | <sub>Guadalajara, Mexico</sub> |
+| 193 | [Diana Nerd](https://github.com/diananerd) <sub>&#64;diananerd</sub> | **180** | 91 | <sub>México</sub> |
+| 194 | [Felipe de Jesús Maqueda](https://github.com/FelipeMG-16) <sub>&#64;FelipeMG-16</sub> | **180** | 78 | <sub>México</sub> |
+| 195 | [Alvaro Cabrera Durán](https://github.com/pateketrueke) <sub>&#64;pateketrueke</sub> | **180** | 59 | <sub>Guadalajara Jalisco</sub> |
+| 196 | [Erick Lobatón](https://github.com/lo7eser) <sub>&#64;lo7eser</sub> | **180** | 3 | <sub>CDMX</sub> |
 | 197 | [Magio Bustillos](https://github.com/magiobus) <sub>&#64;magiobus</sub> | **179** | 56 | <sub>Mexico</sub> |
 | 198 | [Oscar Mier](https://github.com/voscarmv) <sub>&#64;voscarmv</sub> | **178** | 169 | <sub>Mexico</sub> |
 | 199 | [Eduardo Gómez](https://github.com/eddiesigner) <sub>&#64;eddiesigner</sub> | **178** | 79 | <sub>México</sub> |

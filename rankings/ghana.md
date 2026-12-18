@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 386</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,72 +654,72 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/boadusamuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boadusamuel/laravel-inertia-react"><b>boadusamuel/laravel-inertia-react</b></a><br><sub>Simple Laravel Inertia React Dashboard Template with PrimeReact and Sakai Custom CSS</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">19</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/mclintprojects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mclintprojects/ideabag2"><b>mclintprojects/ideabag2</b></a><br><sub>Idea Bag 2 provides programmers of all proficiency levels ideas for pet projects to work on when they are looking to in…</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">6</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/elidotco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elidotco/CONTENT"><b>elidotco/CONTENT</b></a></td>
 <td align="right"><b>46</b></td>
 <td align="right">13</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ket-c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ket-c/huaweiv3calculator"><b>ket-c/huaweiv3calculator</b></a><br><sub>Calculate the unlock code for huawei devices 3G/4G v1, v2, v3/v201</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">19</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/nodamu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodamu/sign-language-recogntion"><b>nodamu/sign-language-recogntion</b></a><br><sub>Cross platform sign language translation with mediapipe</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">6</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/samora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samora/ng-launchpad"><b>samora/ng-launchpad</b></a><br><sub>Opinionated kickstarter for Angular JS projects. Inspired by ngBoilerplate.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/philkam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/philkam/AI_Personality-Prediction-System-Through-CV-Analysis"><b>philkam/AI&#95;Personality-Prediction-System-Through-CV-Analysis</b></a><br><sub>Job vacancies come with the need to manually go through numerous applications and CVs. We seek an effective way to shor…</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">20</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/joeyboli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joeyboli/RadioPlayer"><b>joeyboli/RadioPlayer</b></a><br><sub>HTML5 Internet Radio Web Player.</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/codeoverdoze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeoverdoze/cs-web-tech-legon"><b>codeoverdoze/cs-web-tech-legon</b></a><br><sub>This repo contains the teaching and study material for the CSCD311 (Web Design and Development) course at the Universit…</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/kangah-codes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kangah-codes/bolt-react-native"><b>kangah-codes/bolt-react-native</b></a></td>
 <td align="right"><b>41</b></td>
 <td align="right">21</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/AndyOsei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyOsei/rn-onboarding-screens"><b>AndyOsei/rn-onboarding-screens</b></a><br><sub>Beautiful Onboarding Screens for use in your next react native project.</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 </tbody>
@@ -728,28 +728,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by JavaScript (19 repositories)</summary>
+<summary><b>18 languages</b> — led by JavaScript (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 19 | ████████ | 1.8k | #16 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
-| Dart | 14 | █████▉ | 2.2k | #4 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
-| TypeScript | 12 | █████ | 2.5k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
-| PHP | 11 | ████▋ | 1.5k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
-| No language detected | 8 | ███▍ | 892 | #12 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
-| Python | 7 | ███ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
-| Java | 7 | ███ | 829 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
-| C++ | 3 | █▎ | 395 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
-| Rust | 3 | █▎ | 321 | #26 <a href="https://github.com/joanonline1987/topogun">joanonline1987/topogun</a> |
-| Go | 3 | █▎ | 317 | #29 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
-| CSS | 3 | █▎ | 197 | #44 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
+| JavaScript | 18 | ████████ | 1.8k | #16 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
+| Dart | 14 | ██████▎ | 2.2k | #4 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
+| TypeScript | 12 | █████▍ | 2.5k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
+| PHP | 11 | ████▉ | 1.5k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
+| No language detected | 8 | ███▌ | 892 | #12 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
+| Python | 7 | ███▏ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
+| Java | 7 | ███▏ | 829 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
+| CSS | 4 | █▊ | 244 | #44 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
+| C++ | 3 | █▍ | 395 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
+| Rust | 3 | █▍ | 321 | #26 <a href="https://github.com/joanonline1987/topogun">joanonline1987/topogun</a> |
+| Go | 3 | █▍ | 317 | #29 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
 | C# | 2 | ▉ | 180 | #32 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
 | HTML | 2 | ▉ | 180 | #36 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
 | Jupyter Notebook | 2 | ▉ | 149 | #39 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
-| Lua | 1 | ▍ | 247 | #13 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
-| Shell | 1 | ▍ | 90 | #52 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
-| Crystal | 1 | ▍ | 57 | #73 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |
-| HCL | 1 | ▍ | 53 | #81 <a href="https://github.com/NanaGyamfiPrempeh30/k8s-devsecops">NanaGyamfiPrempeh30/k8s-devsecops</a> |
+| Lua | 1 | ▌ | 247 | #13 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
+| Shell | 1 | ▌ | 90 | #52 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
+| Crystal | 1 | ▌ | 57 | #73 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |
+| HCL | 1 | ▌ | 53 | #81 <a href="https://github.com/NanaGyamfiPrempeh30/k8s-devsecops">NanaGyamfiPrempeh30/k8s-devsecops</a> |
 
 </details>
 
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 41 stars; 150 attributed candidates are tracked.
-- 81 multi-repository owners are queued for expansion.
+- 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

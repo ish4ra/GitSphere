@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/amazingandyyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amazingandyyy/solidity-contracts"><b>amazingandyyy/solidity-contracts</b></a><br><sub>📦 Resources for the Ethereum Smart Contract Development tutorial series.</sub></td>
 <td align="right"><b>63</b></td>
-<td align="right">11</td>
+<td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>

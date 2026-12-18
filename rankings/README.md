@@ -219,7 +219,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 42 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟡 100 | 11k | <sub>TokenMarketNet/smart-contracts · ★ 1.3k</sub> |
 | 43 | 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟡 100 | 8.0k | <sub>msanft/CVE-2025-55182 · ★ 1.4k</sub> |
 | 44 | 🇽🇰 [Kosovo](./kosovo.md) | 🟡 100 | 7.3k | <sub>arddluma/awesome-list-rpc-nodes-pro… · ★ 917</sub> |
-| 45 | 🇯🇪 [Jersey](./jersey.md) | 🟡 100 | 6.4k | <sub>structurizr/java · ★ 1.1k</sub> |
+| 45 | 🇯🇪 [Jersey](./jersey.md) | 🟡 100 | 6.5k | <sub>structurizr/java · ★ 1.1k</sub> |
 | 46 | 🇬🇬 [Guernsey](./guernsey.md) | 🟡 100 | 3.2k | <sub>tris203/precognition.nvim · ★ 1.4k</sub> |
 | 47 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟡 100 | 2.8k | <sub>mayabot/mynlp · ★ 686</sub> |
 | 48 | 🇲🇨 [Monaco](./monaco.md) | 🟡 100 | 2.4k | <sub>flowkeeper-org/fk-desktop · ★ 274</sub> |

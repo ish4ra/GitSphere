@@ -5,7 +5,7 @@
 "country": {"code":"FJ","name":"Fiji","slug":"fiji"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":102,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":30,"terms":32,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":102,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":32,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDORrasTQ","name":"ppt-agent-workflow-san","nameWithOwner":"mucsbr/ppt-agent-workflow-san","url":"https://github.com/mucsbr/ppt-agent-workflow-san","description":"渐进交互式ppt生成skill","stars":662,"forks":67,"primaryLanguage":"JavaScript","license":null,"createdAt":"2026-03-19T15:03:16Z","pushedAt":"2026-09-02T15:14:03Z","archived":false,"owner":{"login":"mucsbr","name":"beingS","type":"User","url":"https://github.com/mucsbr","location":"0558 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"R_kgDOG6nywg","name":"PrivacySpace","nameWithOwner":"GeekTR/PrivacySpace","url":"https://github.com/GeekTR/PrivacySpace","description":"隐秘空间/PrivacySpace","stars":271,"forks":35,"primaryLanguage":"Kotlin","license":{"spdxId":"MIT"},"createdAt":"2022-02-27T11:54:25Z","pushedAt":"2022-05-18T08:39:22Z","archived":false,"owner":{"login":"GeekTR","name":"Rui Tang","type":"User","url":"https://github.com/GeekTR","location":"0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOUYEkMQ","name":"Lumora-WiKi","nameWithOwner":"OneManJS/Lumora-WiKi","url":"https://github.com/OneManJS/Lumora-WiKi","description":"NextMediaHub使用说明","stars":4,"forks":1,"primaryLanguage":null,"license":null,"createdAt":"2026-09-12T15:20:40Z","pushedAt":"2026-10-04T14:55:15Z","archived":false,"owner":{"login":"OneManJS","name":"OneMan","type":"User","url":"https://github.com/OneManJS","location":"9858 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyMTY1NzI3NzI=","name":"osharp-master_TEMP","nameWithOwner":"188867052/osharp-master_TEMP","url":"https://github.com/188867052/osharp-master_TEMP","description":null,"stars":4,"forks":0,"primaryLanguage":"C#","license":{"spdxId":"Apache-2.0"},"createdAt":"2019-10-21T13:17:37Z","pushedAt":"2022-12-08T14:44:56Z","archived":false,"owner":{"login":"188867052","name":"Lueilwit","type":"User","url":"https://github.com/188867052","location":"0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "a5189f9c61c17fab",
-"updatedAt": "2026-12-18T06:14:27.638Z",
+"contentHash": "8b00d2d4a57e2184",
+"updatedAt": "2026-12-18T11:34:01.393Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-18T06:14:27.638Z"
+"generatedAt": "2026-12-18T11:34:01.393Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../iran.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 426</sub></a> |
+| <a href="../iran.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1073,9 +1073,9 @@
 | 431 | [haftani&#95;developer](https://github.com/Haftani-developer) <sub>&#64;Haftani-developer</sub> | **194** | 12 | <sub>tehran</sub> |
 | 432 | [mahdi bayati](https://github.com/mahdi-bayati-dev) <sub>&#64;mahdi-bayati-dev</sub> | **192** | 14 | <sub>Iran/Lorestan</sub> |
 | 433 | [Sahar Akkashe](https://github.com/SaharAkkashe) <sub>&#64;SaharAkkashe</sub> | **192** | 4 | <sub>Tehran</sub> |
-| 434 | [Mohamad Halakoei](https://github.com/eric-py) <sub>&#64;eric-py</sub> | **192** | 2 | <sub>Tehran, Iran</sub> |
-| 435 | [Hosein Baseri](https://github.com/Ho3einWave) <sub>&#64;Ho3einWave</sub> | **191** | 61 | <sub>Iran</sub> |
-| 436 | [NavidEvx](https://github.com/NavidEvx) <sub>&#64;NavidEvx</sub> | **191** | 13 | <sub>Iran, Alborz</sub> |
+| 434 | [Hosein Baseri](https://github.com/Ho3einWave) <sub>&#64;Ho3einWave</sub> | **191** | 61 | <sub>Iran</sub> |
+| 435 | [NavidEvx](https://github.com/NavidEvx) <sub>&#64;NavidEvx</sub> | **191** | 13 | <sub>Iran, Alborz</sub> |
+| 436 | [Mohamad Halakoei](https://github.com/eric-py) <sub>&#64;eric-py</sub> | **191** | 2 | <sub>Tehran, Iran</sub> |
 | 437 | [Mohammad ebrahim Adibzadeh](https://github.com/pwdz) <sub>&#64;pwdz</sub> | **190** | 42 | <sub>Tehran, Iran</sub> |
 | 438 | [Max Shahdoost](https://github.com/maxtsh) <sub>&#64;maxtsh</sub> | **190** | 40 | <sub>Tehran, Iran</sub> |
 | 439 | [Saeideh-Moghaddam](https://github.com/saeideh-moghaddam) <sub>&#64;saeideh-moghaddam</sub> | **190** | 32 | <sub>Mashhad/Iran</sub> |
@@ -1087,9 +1087,9 @@
 | 445 | [Amirali Fadishei](https://github.com/amirali-fadishei) <sub>&#64;amirali-fadishei</sub> | **188** | 20 | <sub>iran</sub> |
 | 446 | [HAMED](https://github.com/hamedaskari) <sub>&#64;hamedaskari</sub> | **188** | 17 | <sub>iran</sub> |
 | 447 | [رضا رستگار](https://github.com/inforastegar) <sub>&#64;inforastegar</sub> | **187** | 68 | <sub>Iran, Mashhad</sub> |
-| 448 | [Unique Sources](https://github.com/irAbs174) <sub>&#64;irAbs174</sub> | **186** | 24 | <sub>Iran</sub> |
-| 449 | [Mohamad Jafari](https://github.com/Kebabist) <sub>&#64;Kebabist</sub> | **186** | 24 | <sub>Iran</sub> |
-| 450 | [Hamidreza Karimi](https://github.com/Hkarimi561) <sub>&#64;Hkarimi561</sub> | **185** | 112 | <sub>Iran Tehran</sub> |
+| 448 | [Mohamad Jafari](https://github.com/Kebabist) <sub>&#64;Kebabist</sub> | **187** | 24 | <sub>Iran</sub> |
+| 449 | [Hamidreza Karimi](https://github.com/Hkarimi561) <sub>&#64;Hkarimi561</sub> | **186** | 112 | <sub>Iran Tehran</sub> |
+| 450 | [Unique Sources](https://github.com/irAbs174) <sub>&#64;irAbs174</sub> | **186** | 24 | <sub>Iran</sub> |
 | 451 | [Mehrsa Mohajeri](https://github.com/mehrsamohajeri) <sub>&#64;mehrsamohajeri</sub> | **185** | 59 | <sub>Tehran, Tehran, Iran</sub> |
 | 452 | [Shayan Shahrabi-Farahani](https://github.com/ShayanShahrabi) <sub>&#64;ShayanShahrabi</sub> | **185** | 26 | <sub>Tehran, Iran</sub> |
 | 453 | [Iman Daneshi](https://github.com/Imandaneshi) <sub>&#64;Imandaneshi</sub> | **185** | 24 | <sub>Iran / Tehran</sub> |
@@ -1097,10 +1097,10 @@
 | 455 | [Arman Daneshdoost](https://github.com/armanjscript) <sub>&#64;armanjscript</sub> | **184** | 63 | <sub>Karaj, Alborz</sub> |
 | 456 | [Mohsen Rajabi](https://github.com/EngRajabi) <sub>&#64;EngRajabi</sub> | **184** | 46 | <sub>Iran</sub> |
 | 457 | [Alireza Keshavarz](https://github.com/mrkeshi) <sub>&#64;mrkeshi</sub> | **184** | 26 | <sub>iran</sub> |
-| 458 | [Yousef Ataei](https://github.com/u-ataei) <sub>&#64;u-ataei</sub> | **184** | 0 | <sub>Iran,Esfahan</sub> |
-| 459 | [Ali Ahmadi](https://github.com/AliAhmadi-Software) <sub>&#64;AliAhmadi-Software</sub> | **183** | 61 | <sub>Iran - Tehran</sub> |
-| 460 | [Reza Khosroshahi](https://github.com/rzkhosroshahi) <sub>&#64;rzkhosroshahi</sub> | **183** | 26 | <sub>Iran, Tehran</sub> |
-| 461 | [Arash](https://github.com/UndeadMe) <sub>&#64;UndeadMe</sub> | **183** | 12 | <sub>Iran, Tehran</sub> |
+| 458 | [Ali Ahmadi](https://github.com/AliAhmadi-Software) <sub>&#64;AliAhmadi-Software</sub> | **183** | 61 | <sub>Iran - Tehran</sub> |
+| 459 | [Reza Khosroshahi](https://github.com/rzkhosroshahi) <sub>&#64;rzkhosroshahi</sub> | **183** | 26 | <sub>Iran, Tehran</sub> |
+| 460 | [Arash](https://github.com/UndeadMe) <sub>&#64;UndeadMe</sub> | **183** | 12 | <sub>Iran, Tehran</sub> |
+| 461 | [Yousef Ataei](https://github.com/u-ataei) <sub>&#64;u-ataei</sub> | **183** | 0 | <sub>Iran,Esfahan</sub> |
 | 462 | [arfa](https://github.com/arfrix) <sub>&#64;arfrix</sub> | **182** | 28 | <sub>Tehran,Iran</sub> |
 | 463 | [Behrokh Naderi](https://github.com/behrokh-dev) <sub>&#64;behrokh-dev</sub> | **182** | 21 | <sub>Tehran, Iran</sub> |
 | 464 | [Parsa](https://github.com/ParsaKSH) <sub>&#64;ParsaKSH</sub> | **182** | 21 | <sub>Tehran, Iran</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,108 attributed developers are tracked; the cutoff is 100 followers.
+- Organizations are excluded. 2,130 attributed developers are tracked; the cutoff is 100 followers.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

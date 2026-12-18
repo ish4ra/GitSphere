@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 383</sub> | <a href="../contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟢 144</sub></a> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 383</sub> | <a href="../contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟢 145</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -781,9 +781,9 @@
 | 147 | [Viacheslav Bondar](https://github.com/SAVKALEGA) <sub>&#64;SAVKALEGA</sub> | **0** | 17 | <sub>Monaco</sub> |
 | 148 | [Azfa Fairuzia Hartoyo](https://github.com/azffaa) <sub>&#64;azffaa</sub> | **0** | 15 | <sub>Monaco</sub> |
 | 149 | [iceman](https://github.com/icemanhash) <sub>&#64;icemanhash</sub> | **0** | 15 | <sub>Monaco</sub> |
-| 150 | [Andrea Bergamasco](https://github.com/andreakeesys) <sub>&#64;andreakeesys</sub> | **0** | 13 | <sub>Monaco</sub> |
-| 151 | [JeffNotBooman](https://github.com/jeffnotbooman) <sub>&#64;jeffnotbooman</sub> | **0** | 13 | <sub>Monaco</sub> |
-| 152 | [thomascibersport](https://github.com/thomascibersport) <sub>&#64;thomascibersport</sub> | **0** | 13 | <sub>Monaco</sub> |
+| 150 | [thomascibersport](https://github.com/thomascibersport) <sub>&#64;thomascibersport</sub> | **0** | 14 | <sub>Monaco</sub> |
+| 151 | [Andrea Bergamasco](https://github.com/andreakeesys) <sub>&#64;andreakeesys</sub> | **0** | 13 | <sub>Monaco</sub> |
+| 152 | [JeffNotBooman](https://github.com/jeffnotbooman) <sub>&#64;jeffnotbooman</sub> | **0** | 13 | <sub>Monaco</sub> |
 | 153 | [Augusto](https://github.com/augustoAdd3) <sub>&#64;augustoAdd3</sub> | **0** | 12 | <sub>Monaco</sub> |
 | 154 | [InfHorus](https://github.com/InfHorus) <sub>&#64;InfHorus</sub> | **0** | 12 | <sub>Monaco</sub> |
 | 155 | [Maxime MULTARI](https://github.com/pol-multar) <sub>&#64;pol-multar</sub> | **0** | 11 | <sub>MONACO</sub> |

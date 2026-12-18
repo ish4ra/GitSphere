@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 327</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -752,19 +752,19 @@
 | 118 | [MerkZadok](https://github.com/Merkzadok) <sub>&#64;Merkzadok</sub> | **15** | 22 | <sub>Ulaanbaatar Mongolia</sub> |
 | 119 | [Zoljargal Gantumur](https://github.com/zoloogg) <sub>&#64;zoloogg</sub> | **15** | 14 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 120 | [Jagaa.Ch](https://github.com/Jagaa1122) <sub>&#64;Jagaa1122</sub> | **15** | 12 | <sub>Mongolia</sub> |
-| 121 | [Lkhagvasuren](https://github.com/lhagwasuren) <sub>&#64;lhagwasuren</sub> | **15** | 10 | <sub>Ulaanbaatar - Mongolia</sub> |
-| 122 | [Batmunkh](https://github.com/mongolia) <sub>&#64;mongolia</sub> | **15** | 7 | <sub>Mongolia</sub> |
-| 123 | [Munkhbold](https://github.com/reamb) <sub>&#64;reamb</sub> | **15** | 7 | <sub>Mongolia,</sub> |
-| 124 | [DavgaBeelog](https://github.com/helicopteresdc) <sub>&#64;helicopteresdc</sub> | **15** | 5 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 125 | [sembuk](https://github.com/sembuk) <sub>&#64;sembuk</sub> | **15** | 5 | <sub>Mongolia</sub> |
-| 126 | [Bilguun](https://github.com/bek-shiki) <sub>&#64;bek-shiki</sub> | **15** | 2 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 127 | [munkhsaikhan](https://github.com/munkhsaikhan) <sub>&#64;munkhsaikhan</sub> | **15** | 0 | <sub>mongolia</sub> |
-| 128 | [Haru](https://github.com/sezenteen) <sub>&#64;sezenteen</sub> | **14** | 48 | <sub>Mongolia</sub> |
-| 129 | [Javkhlan Rentsendorj](https://github.com/janubis) <sub>&#64;janubis</sub> | **14** | 40 | <sub>ulaanbaatar, mongolia</sub> |
-| 130 | [orshih](https://github.com/batorshih) <sub>&#64;batorshih</sub> | **14** | 27 | <sub>mongolia</sub> |
-| 131 | [Anar Nyambayar](https://github.com/pomegranar) <sub>&#64;pomegranar</sub> | **14** | 27 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 132 | [Temuulen Enkhtamir](https://github.com/Ar-temis) <sub>&#64;Ar-temis</sub> | **14** | 14 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 133 | [Battulga](https://github.com/battulga-l) <sub>&#64;battulga-l</sub> | **14** | 10 | <sub>Mongolia</sub> |
+| 121 | [Battulga](https://github.com/battulga-l) <sub>&#64;battulga-l</sub> | **15** | 10 | <sub>Mongolia</sub> |
+| 122 | [Lkhagvasuren](https://github.com/lhagwasuren) <sub>&#64;lhagwasuren</sub> | **15** | 10 | <sub>Ulaanbaatar - Mongolia</sub> |
+| 123 | [Batmunkh](https://github.com/mongolia) <sub>&#64;mongolia</sub> | **15** | 7 | <sub>Mongolia</sub> |
+| 124 | [Munkhbold](https://github.com/reamb) <sub>&#64;reamb</sub> | **15** | 7 | <sub>Mongolia,</sub> |
+| 125 | [DavgaBeelog](https://github.com/helicopteresdc) <sub>&#64;helicopteresdc</sub> | **15** | 5 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 126 | [sembuk](https://github.com/sembuk) <sub>&#64;sembuk</sub> | **15** | 5 | <sub>Mongolia</sub> |
+| 127 | [Bilguun](https://github.com/bek-shiki) <sub>&#64;bek-shiki</sub> | **15** | 2 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 128 | [munkhsaikhan](https://github.com/munkhsaikhan) <sub>&#64;munkhsaikhan</sub> | **15** | 0 | <sub>mongolia</sub> |
+| 129 | [Haru](https://github.com/sezenteen) <sub>&#64;sezenteen</sub> | **14** | 48 | <sub>Mongolia</sub> |
+| 130 | [Javkhlan Rentsendorj](https://github.com/janubis) <sub>&#64;janubis</sub> | **14** | 40 | <sub>ulaanbaatar, mongolia</sub> |
+| 131 | [orshih](https://github.com/batorshih) <sub>&#64;batorshih</sub> | **14** | 27 | <sub>mongolia</sub> |
+| 132 | [Anar Nyambayar](https://github.com/pomegranar) <sub>&#64;pomegranar</sub> | **14** | 27 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 133 | [Temuulen Enkhtamir](https://github.com/Ar-temis) <sub>&#64;Ar-temis</sub> | **14** | 14 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 134 | [Buyantogtokh](https://github.com/Buyantogtokh) <sub>&#64;Buyantogtokh</sub> | **14** | 4 | <sub>Mongolia</sub> |
 | 135 | [Hosono](https://github.com/ca4mi) <sub>&#64;ca4mi</sub> | **14** | 3 | <sub>Mongolia</sub> |
 | 136 | [Munkhuu](https://github.com/HeroPD) <sub>&#64;HeroPD</sub> | **13** | 49 | <sub>Ulaanbaatar , Mongolia</sub> |

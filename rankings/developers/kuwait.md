@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 302</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -769,7 +769,7 @@
 | 135 | [Mohamed Reda](https://github.com/mr-socialmedia) <sub>&#64;mr-socialmedia</sub> | **11** | 49 | <sub>Kuwait</sub> |
 | 136 | [olamonir](https://github.com/olamonir) <sub>&#64;olamonir</sub> | **11** | 35 | <sub>Kuwait</sub> |
 | 137 | [MUHAMMED HARIF N](https://github.com/arifkaruvarakundu) <sub>&#64;arifkaruvarakundu</sub> | **11** | 20 | <sub>Kuwait</sub> |
-| 138 | [Shehroz Khan](https://github.com/shehrozskhan) <sub>&#64;shehrozskhan</sub> | **11** | 10 | <sub>Kuwait</sub> |
+| 138 | [Shehroz Khan](https://github.com/shehrozskhan) <sub>&#64;shehrozskhan</sub> | **11** | 11 | <sub>Kuwait</sub> |
 | 139 | [AJ](https://github.com/bluebit) <sub>&#64;bluebit</sub> | **11** | 3 | <sub>Kuwait</sub> |
 | 140 | [Abdullah Alrashidi](https://github.com/KuwaitiSt) <sub>&#64;KuwaitiSt</sub> | **11** | 2 | <sub>Kuwait</sub> |
 | 141 | [Wadha Alajmi](https://github.com/Wadha08) <sub>&#64;Wadha08</sub> | **10** | 56 | <sub>kuwait</sub> |
@@ -1679,7 +1679,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,442 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 9 of 32 in round 1.
+- **Location discovery:** term 12 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

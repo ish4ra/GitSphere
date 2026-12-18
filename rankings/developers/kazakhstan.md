@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -791,12 +791,12 @@
 | 157 | [Maxim Gorbatyuk](https://github.com/maximgorbatyuk) <sub>&#64;maximgorbatyuk</sub> | **51** | 33 | <sub>Kazakhstan</sub> |
 | 158 | [Nikita Medvedev](https://github.com/nikallass) <sub>&#64;nikallass</sub> | **50** | 71 | <sub>Almaty, Kazakhstan</sub> |
 | 159 | [kumardastan](https://github.com/kdastan) <sub>&#64;kdastan</sub> | **50** | 29 | <sub>Almaty, Kazakhstan</sub> |
-| 160 | [Salam Hiyali](https://github.com/hiyali) <sub>&#64;hiyali</sub> | **49** | 41 | <sub>Somewhere nearby Kazakhstan</sub> |
-| 161 | [Anton Kucherov](https://github.com/idexter) <sub>&#64;idexter</sub> | **49** | 31 | <sub>Kazakhstan</sub> |
-| 162 | [Andrey Fedoseev](https://github.com/andreyfedoseev) <sub>&#64;andreyfedoseev</sub> | **49** | 0 | <sub>Astana</sub> |
-| 163 | [Altair Zhambyl](https://github.com/altairzhambyl) <sub>&#64;altairzhambyl</sub> | **48** | 87 | <sub>Almaty, Kazakhstan</sub> |
-| 164 | [Bekbol Bolatov](https://github.com/bekbull) <sub>&#64;bekbull</sub> | **48** | 47 | <sub>Almaty, Kazakhstan</sub> |
-| 165 | [Shoqan](https://github.com/shoqqan) <sub>&#64;shoqqan</sub> | **48** | 47 | <sub>Almaty, Kazakhstan</sub> |
+| 160 | [Bekbol Bolatov](https://github.com/bekbull) <sub>&#64;bekbull</sub> | **49** | 47 | <sub>Almaty, Kazakhstan</sub> |
+| 161 | [Salam Hiyali](https://github.com/hiyali) <sub>&#64;hiyali</sub> | **49** | 41 | <sub>Somewhere nearby Kazakhstan</sub> |
+| 162 | [Anton Kucherov](https://github.com/idexter) <sub>&#64;idexter</sub> | **49** | 31 | <sub>Kazakhstan</sub> |
+| 163 | [Andrey Fedoseev](https://github.com/andreyfedoseev) <sub>&#64;andreyfedoseev</sub> | **49** | 0 | <sub>Astana</sub> |
+| 164 | [Altair Zhambyl](https://github.com/altairzhambyl) <sub>&#64;altairzhambyl</sub> | **48** | 87 | <sub>Almaty, Kazakhstan</sub> |
+| 165 | [Shoqan](https://github.com/shoqqan) <sub>&#64;shoqqan</sub> | **48** | 48 | <sub>Almaty, Kazakhstan</sub> |
 | 166 | [Miras Ibrayev](https://github.com/SsToRR) <sub>&#64;SsToRR</sub> | **48** | 23 | <sub>Almaty, Kazakhstan</sub> |
 | 167 | [Catherine Edelveis](https://github.com/des-felins) <sub>&#64;des-felins</sub> | **48** | 21 | <sub>Almaty, Kazakhstan</sub> |
 | 168 | [Kuanysh Beisembayev](https://github.com/kuanysh-beisembayev) <sub>&#64;kuanysh-beisembayev</sub> | **48** | 3 | <sub>Almaty, Kazakhstan</sub> |
