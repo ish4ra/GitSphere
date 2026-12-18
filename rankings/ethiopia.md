@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 432</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/adilmohak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adilmohak/django-lms"><b>adilmohak/django-lms</b></a> <sub>archived</sub><br><sub>A learning management system using django web framework. Course add and drop, grade and assessment result management, o…</sub></td>
-<td align="right"><b>733</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">309</td>
 <td>Python</td>
 </tr>

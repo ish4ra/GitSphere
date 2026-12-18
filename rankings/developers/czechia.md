@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 494</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 501</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -834,13 +834,13 @@
 | 200 | [Michal Krenek (Mikos)](https://github.com/xmikos) <sub>&#64;xmikos</sub> | **163** | 24 | <sub>Prague, Czech Republic</sub> |
 | 201 | [Lukáš Huvar](https://github.com/huv1k) <sub>&#64;huv1k</sub> | **162** | 25 | <sub>Czech Republic</sub> |
 | 202 | [Alban Crequy](https://github.com/alban) <sub>&#64;alban</sub> | **161** | 90 | <sub>Brno, Czech Republic</sub> |
-| 203 | [martinrotter](https://github.com/martinrotter) <sub>&#64;martinrotter</sub> | **159** | 50 | <sub>Svésedlice, Czech Republic</sub> |
-| 204 | [Yasan Glass](https://github.com/yasanglass) <sub>&#64;yasanglass</sub> | **159** | 26 | <sub>Prague, Czechia</sub> |
+| 203 | [Yasan Glass](https://github.com/yasanglass) <sub>&#64;yasanglass</sub> | **160** | 26 | <sub>Prague, Czechia</sub> |
+| 204 | [martinrotter](https://github.com/martinrotter) <sub>&#64;martinrotter</sub> | **159** | 50 | <sub>Svésedlice, Czech Republic</sub> |
 | 205 | [Patrik Votoček](https://github.com/Vrtak-CZ) <sub>&#64;Vrtak-CZ</sub> | **159** | 22 | <sub>Prague, Czech Republic</sub> |
 | 206 | [David Landa](https://github.com/nalvid) <sub>&#64;nalvid</sub> | **158** | 49 | <sub>Prague, Czech Republic</sub> |
 | 207 | [Luboš Doležel](https://github.com/LubosD) <sub>&#64;LubosD</sub> | **156** | 52 | <sub>Czech Republic</sub> |
 | 208 | [Jan Bednář](https://github.com/Creeperface01) <sub>&#64;Creeperface01</sub> | **155** | 170 | <sub>Havířov, Czech Republic</sub> |
-| 209 | [Jiri Pechanec](https://github.com/jpechane) <sub>&#64;jpechane</sub> | **155** | 92 | <sub>Brno, Czech Republic</sub> |
+| 209 | [Jiri Pechanec](https://github.com/jpechane) <sub>&#64;jpechane</sub> | **155** | 93 | <sub>Brno, Czech Republic</sub> |
 | 210 | [Jan Žák](https://github.com/zakjan) <sub>&#64;zakjan</sub> | **155** | 88 | <sub>Prague, Czech Republic</sub> |
 | 211 | [Jan Šafránek](https://github.com/jsafrane) <sub>&#64;jsafrane</sub> | **154** | 163 | <sub>Brno, Czech Republic</sub> |
 | 212 | [Jakub Kulhan](https://github.com/jakubkulhan) <sub>&#64;jakubkulhan</sub> | **154** | 94 | <sub>Czech Republic</sub> |
@@ -849,7 +849,7 @@
 | 215 | [Petr Havlena](https://github.com/havlenapetr) <sub>&#64;havlenapetr</sub> | **153** | 51 | <sub>Czech Republic, Olomouc</sub> |
 | 216 | [Boris Letocha](https://github.com/Bobris) <sub>&#64;Bobris</sub> | **152** | 37 | <sub>Hradec Kralove, Czech Republic</sub> |
 | 217 | [Srigi](https://github.com/srigi) <sub>&#64;srigi</sub> | **152** | 26 | <sub>Czechia</sub> |
-| 218 | [Jan Vorlicek](https://github.com/janvorli) <sub>&#64;janvorli</sub> | **151** | 25 | <sub>Prague</sub> |
+| 218 | [Jan Vorlicek](https://github.com/janvorli) <sub>&#64;janvorli</sub> | **152** | 25 | <sub>Prague</sub> |
 | 219 | [Adam Farden](https://github.com/stellirin) <sub>&#64;stellirin</sub> | **151** | 5 | <sub>Czech Republic</sub> |
 | 220 | [Lubomir Rintel](https://github.com/lkundrak) <sub>&#64;lkundrak</sub> | **150** | 216 | <sub>Brno, Czech Republic</sub> |
 | 221 | [Vladimír Čunát](https://github.com/vcunat) <sub>&#64;vcunat</sub> | **150** | 64 | <sub>Czech Republic</sub> |

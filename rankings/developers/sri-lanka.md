@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 420</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 426</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -748,10 +748,10 @@
 | 114 | [Kavindu Samarasinghe](https://github.com/KavinduAkash) <sub>&#64;KavinduAkash</sub> | **160** | 78 | <sub>Sri Lanka</sub> |
 | 115 | [Wickramaranga Abeygunawardhana](https://github.com/umstek) <sub>&#64;umstek</sub> | **159** | 88 | <sub>Sri Lanka</sub> |
 | 116 | [sithi](https://github.com/Supersonic) <sub>&#64;Supersonic</sub> | **159** | 14 | <sub>Sri Lanka</sub> |
-| 117 | [Trevin Rodrigo](https://github.com/Trevin07) <sub>&#64;Trevin07</sub> | **158** | 23 | <sub>Sri Lanka</sub> |
+| 117 | [Malisha A.P.D.](https://github.com/Malisha4065) <sub>&#64;Malisha4065</sub> | **158** | 95 | <sub>Galle, Sri Lanka</sub> |
 | 118 | [Maneesha Gunawardhana](https://github.com/mgunawardhana) <sub>&#64;mgunawardhana</sub> | **157** | 103 | <sub>Sri Lanka</sub> |
 | 119 | [K.Dileepa Thushan Peiris](https://github.com/dileepapeiris) <sub>&#64;dileepapeiris</sub> | **157** | 100 | <sub>Colombo, Sri Lanka</sub> |
-| 120 | [Malisha A.P.D.](https://github.com/Malisha4065) <sub>&#64;Malisha4065</sub> | **157** | 95 | <sub>Galle, Sri Lanka</sub> |
+| 120 | [Trevin Rodrigo](https://github.com/Trevin07) <sub>&#64;Trevin07</sub> | **157** | 23 | <sub>Sri Lanka</sub> |
 | 121 | [Loki](https://github.com/Loki-TheGodOfMischief) <sub>&#64;Loki-TheGodOfMischief</sub> | **157** | 9 | <sub>Sri Lanka</sub> |
 | 122 | [Nimsara De Zoysa](https://github.com/nimdz) <sub>&#64;nimdz</sub> | **156** | 65 | <sub>Sri Lanka</sub> |
 | 123 | [Suhas Dissanayake](https://github.com/SuhasDissa) <sub>&#64;SuhasDissa</sub> | **155** | 79 | <sub>Sri Lanka</sub> |

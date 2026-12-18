@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -472,52 +472,52 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/mixooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixooo/Soranix"><b>mixooo/Soranix</b></a><br><sub>Soranix: classic-style desktop music player for Spotify Free/Premium, SoundCloud, YouTube Music, Plex, Pandora, Navidro…</sub></td>
+<td align="right"><b>791</b></td>
+<td align="right">88</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/bakrianoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bakrianoo/mini-rag"><b>bakrianoo/mini-rag</b></a><br><sub>An Educational Project (step by step) to teach how to build a production-ready app for RAG application.</sub></td>
 <td align="right"><b>785</b></td>
 <td align="right">355</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/anycost-gan"><b>mit-han-lab/anycost-gan</b></a><br><sub>&#91;CVPR 2021&#93; Anycost GANs for Interactive Image Synthesis and Editing</sub></td>
 <td align="right"><b>778</b></td>
 <td align="right">98</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/mohyware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohyware/clip-js"><b>mohyware/clip-js</b></a><br><sub>online video editor built with nextjs, remotion and ffmpeg (web assembly port) for render.</sub></td>
 <td align="right"><b>778</b></td>
 <td align="right">96</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/alash3al.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alash3al/stash"><b>alash3al/stash</b></a><br><sub>Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server incl…</sub></td>
 <td align="right"><b>773</b></td>
 <td align="right">46</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/mnist_challenge"><b>MadryLab/mnist&#95;challenge</b></a><br><sub>A challenge to explore adversarial robustness of neural networks on MNIST.</sub></td>
 <td align="right"><b>756</b></td>
 <td align="right">179</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/A-Hemeda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/A-Hemeda/Remote-Jobs-List"><b>A-Hemeda/Remote-Jobs-List</b></a></td>
 <td align="right"><b>754</b></td>
 <td align="right">44</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/mixooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixooo/Soranix"><b>mixooo/Soranix</b></a><br><sub>Soranix: classic-style desktop music player for Spotify Free/Premium, SoundCloud, YouTube Music, Plex, Pandora, Navidro…</sub></td>
-<td align="right"><b>745</b></td>
-<td align="right">80</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/AhmedLSayed9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedLSayed9/deliverzler"><b>AhmedLSayed9/deliverzler</b></a><br><sub>Delivery App for Restaurants built on Flutter using Domain-Driven Design (DDD) and Layered Architecture along with Rive…</sub></td>
-<td align="right"><b>735</b></td>
+<td align="right"><b>736</b></td>
 <td align="right">196</td>
 <td>Dart</td>
 </tr>
@@ -549,17 +549,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/mcunet"><b>mit-han-lab/mcunet</b></a><br><sub>&#91;NeurIPS 2020&#93; MCUNet: Tiny Deep Learning on IoT Devices; &#91;NeurIPS 2021&#93; MCUNetV2: Memory-Efficient Patch-based Inferen…</sub></td>
+<td align="right"><b>728</b></td>
+<td align="right">111</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/MinaSamir11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MinaSamir11/react-native-in-app-review"><b>MinaSamir11/react-native-in-app-review</b></a><br><sub>The Google Play In-App Review API, App store rating API lets you prompt users to submit Play Store or App store ratings…</sub></td>
 <td align="right"><b>728</b></td>
 <td align="right">75</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/mcunet"><b>mit-han-lab/mcunet</b></a><br><sub>&#91;NeurIPS 2020&#93; MCUNet: Tiny Deep Learning on IoT Devices; &#91;NeurIPS 2021&#93; MCUNetV2: Memory-Efficient Patch-based Inferen…</sub></td>
-<td align="right"><b>726</b></td>
-<td align="right">111</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -579,13 +579,13 @@
 <td align="right">80</td>
 <td><img src="https://github.com/mbadry1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbadry1/Trending-Deep-Learning"><b>mbadry1/Trending-Deep-Learning</b></a><br><sub>Top 100 trending deep learning repositories sorted by the number of stars gained on a specific day.</sub></td>
 <td align="right"><b>711</b></td>
-<td align="right">217</td>
+<td align="right">216</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/baianat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baianat/hooper"><b>baianat/hooper</b></a><br><sub>🎠 A customizable accessible carousel slider optimized for Vue</sub></td>
-<td align="right"><b>703</b></td>
+<td align="right"><b>702</b></td>
 <td align="right">130</td>
 <td>JavaScript</td>
 </tr>
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/dinaashraf20003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dinaashraf20003/Software-Internship-Guide"><b>dinaashraf20003/Software-Internship-Guide</b></a><br><sub>Software Internship Guide for Egyptian Undergraduates</sub></td>
 <td align="right"><b>697</b></td>
-<td align="right">21</td>
+<td align="right">20</td>
 <td>—</td>
 </tr>
 <tr>
@@ -746,7 +746,7 @@
 | Cuda | 1 | ▎ | 1.5k | #35 <a href="https://github.com/mit-han-lab/torchsparse">mit-han-lab/torchsparse</a> |
 | C | 1 | ▎ | 972 | #54 <a href="https://github.com/mit-han-lab/tinyengine">mit-han-lab/tinyengine</a> |
 | PHP | 1 | ▎ | 944 | #58 <a href="https://github.com/laramint/laravel-brain">laramint/laravel-brain</a> |
-| Dart | 1 | ▎ | 735 | #74 <a href="https://github.com/AhmedLSayed9/deliverzler">AhmedLSayed9/deliverzler</a> |
+| Dart | 1 | ▎ | 736 | #74 <a href="https://github.com/AhmedLSayed9/deliverzler">AhmedLSayed9/deliverzler</a> |
 | Rust | 1 | ▎ | 685 | #86 <a href="https://github.com/MindPatch/scant3r">MindPatch/scant3r</a> |
 | ShaderLab | 1 | ▎ | 655 | #88 <a href="https://github.com/marcozakaria/URP-LWRP-Shaders">marcozakaria/URP-LWRP-Shaders</a> |
 | GDScript | 1 | ▎ | 628 | #91 <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot">ywmaa/Advanced-Movement-System-Godot</a> |

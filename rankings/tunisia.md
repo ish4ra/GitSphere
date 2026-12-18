@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ahmedmani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedmani/pairipfix"><b>ahmedmani/pairipfix</b></a><br><sub>A simple LSPosed module to bypass signature checks for apks installed from outside google play</sub></td>
-<td align="right"><b>745</b></td>
+<td align="right"><b>749</b></td>
 <td align="right">56</td>
 <td>Java</td>
 </tr>
@@ -117,13 +117,13 @@
 <td align="right">14</td>
 <td><img src="https://github.com/omarabid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarabid/rust-companies"><b>omarabid/rust-companies</b></a><br><sub>A list of companies using Rust in production.</sub></td>
 <td align="right"><b>723</b></td>
-<td align="right">82</td>
+<td align="right">81</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/sigmaSd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaSd/IRust"><b>sigmaSd/IRust</b></a><br><sub>Cross Platform Rust Repl</sub></td>
-<td align="right"><b>716</b></td>
+<td align="right"><b>717</b></td>
 <td align="right">38</td>
 <td>Rust</td>
 </tr>

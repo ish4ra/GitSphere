@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T21:25:34.814Z",
 "terms": {"count":131,"fingerprint":"131:b1d33c80"},
-"termIndex": 5,
-"specIndex": 0,
-"active": {"term":"اليمن","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T09:51:42.393Z","stats":{"pages":6}},
+"termIndex": 7,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":138,"pages":108,"accounts":3768},
-"updatedAt": "2026-12-18T04:38:29.182Z"
+"stats": {"requests":144,"pages":114,"accounts":3905},
+"updatedAt": "2026-12-18T12:36:56.720Z"
 }

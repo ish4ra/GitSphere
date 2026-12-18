@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 416</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 420</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -774,8 +774,8 @@
 | 140 | [Ivan Weiler](https://github.com/ivanweiler) <sub>&#64;ivanweiler</sub> | **70** | 30 | <sub>Osijek, Croatia</sub> |
 | 141 | [Matej](https://github.com/dekadentno) <sub>&#64;dekadentno</sub> | **70** | 28 | <sub>Croatia</sub> |
 | 142 | [Aleksandar Erkalović](https://github.com/aerkalov) <sub>&#64;aerkalov</sub> | **70** | 23 | <sub>Zagreb, Croatia</sub> |
-| 143 | [Mladen Golo](https://github.com/kernel-dev) <sub>&#64;kernel-dev</sub> | **70** | 18 | <sub>Zagreb, Croatia</sub> |
-| 144 | [Ante Maršić](https://github.com/amarsic1990) <sub>&#64;amarsic1990</sub> | **70** | 2 | <sub>Croatia</sub> |
+| 143 | [Ante Maršić](https://github.com/amarsic1990) <sub>&#64;amarsic1990</sub> | **70** | 2 | <sub>Croatia</sub> |
+| 144 | [Mladen Golo](https://github.com/kernel-dev) <sub>&#64;kernel-dev</sub> | **69** | 18 | <sub>Zagreb, Croatia</sub> |
 | 145 | [Marko Milos](https://github.com/MarkoMilos) <sub>&#64;MarkoMilos</sub> | **69** | 6 | <sub>Zagreb, Croatia</sub> |
 | 146 | [Marko Budiselić](https://github.com/gitbuda) <sub>&#64;gitbuda</sub> | **68** | 20 | <sub>Zagreb, Croatia</sub> |
 | 147 | [Tomislav Capan](https://github.com/zappan) <sub>&#64;zappan</sub> | **67** | 69 | <sub>Zagreb, Croatia</sub> |

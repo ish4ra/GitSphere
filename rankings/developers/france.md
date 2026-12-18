@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
+| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 491</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/cyrilmottier"><img src="https://avatars.githubusercontent.com/u/92794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyrilmottier"><b>Cyril Mottier</b></a><br><sub>&#64;cyrilmottier</sub></td>
-<td align="right"><b>4,306</b></td>
+<td align="right"><b>4,307</b></td>
 <td align="right">25</td>
 <td><sub>France</sub></td>
 </tr>
@@ -1088,8 +1088,8 @@
 | 446 | [Xavier Roche](https://github.com/xroche) <sub>&#64;xroche</sub> | **425** | 29 | <sub>Paris</sub> |
 | 447 | [Adrien Torris](https://github.com/AdrienTorris) <sub>&#64;AdrienTorris</sub> | **424** | 23 | <sub>France</sub> |
 | 448 | [Alexandre Attia](https://github.com/alexattia) <sub>&#64;alexattia</sub> | **424** | 19 | <sub>Paris</sub> |
-| 449 | [Alexia Toulmet](https://github.com/atoulmet) <sub>&#64;atoulmet</sub> | **423** | 46 | <sub>Paris</sub> |
-| 450 | [Gabriel de Marmiesse](https://github.com/gabrieldemarmiesse) <sub>&#64;gabrieldemarmiesse</sub> | **422** | 89 | <sub>Paris, France</sub> |
+| 449 | [Gabriel de Marmiesse](https://github.com/gabrieldemarmiesse) <sub>&#64;gabrieldemarmiesse</sub> | **423** | 89 | <sub>Paris, France</sub> |
+| 450 | [Alexia Toulmet](https://github.com/atoulmet) <sub>&#64;atoulmet</sub> | **423** | 46 | <sub>Paris</sub> |
 | 451 | [Flo](https://github.com/thoas) <sub>&#64;thoas</sub> | **422** | 66 | <sub>Paris, France</sub> |
 | 452 | [Julien Palard](https://github.com/JulienPalard) <sub>&#64;JulienPalard</sub> | **421** | 115 | <sub>Paris, France</sub> |
 | 453 | [Vincent Velociter](https://github.com/veloce) <sub>&#64;veloce</sub> | **421** | 76 | <sub>France</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,175 attributed developers are tracked; the cutoff is 218 followers.
+- Organizations are excluded. 2,177 attributed developers are tracked; the cutoff is 218 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

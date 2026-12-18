@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 345</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/main"><b>ublue-os/main</b></a><br><sub>OCI base images of Fedora with batteries included</sub></td>
-<td align="right"><b>708</b></td>
-<td align="right">88</td>
+<td align="right"><b>709</b></td>
+<td align="right">87</td>
 <td>Just</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/ucore"><b>ublue-os/ucore</b></a><br><sub>An OCI base image of Fedora CoreOS with batteries included</sub></td>
-<td align="right"><b>706</b></td>
+<td align="right"><b>707</b></td>
 <td align="right">63</td>
 <td>Shell</td>
 </tr>

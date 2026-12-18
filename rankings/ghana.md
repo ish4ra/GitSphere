@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 397</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 404</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/kossisoroyce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kossisoroyce/timber"><b>kossisoroyce/timber</b></a><br><sub>Ollama for classical ML models. AOT compiler that turns XGBoost, LightGBM, scikit-learn, CatBoost &amp; ONNX models into na…</sub></td>
-<td align="right"><b>693</b></td>
+<td align="right"><b>691</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 398</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -291,14 +291,14 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/smarzban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smarzban/herdr-file-viewer"><b>smarzban/herdr-file-viewer</b></a><br><sub>A git-aware, read-only file viewer for herdr. Mouse friendly, keyboard-driven TUI: tree + content pane with diffs, rend…</sub></td>
-<td align="right"><b>742</b></td>
+<td align="right"><b>745</b></td>
 <td align="right">68</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/bookdash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bookdash/bookdash-android-app"><b>bookdash/bookdash-android-app</b></a><br><sub>An Android app that lets you download free children&#39;s books in different languages from non-profit publisher Book Dash</sub></td>
-<td align="right"><b>712</b></td>
+<td align="right"><b>711</b></td>
 <td align="right">256</td>
 <td>Java</td>
 </tr>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/tiaanduplessis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiaanduplessis/awesome-react-talks"><b>tiaanduplessis/awesome-react-talks</b></a><br><sub>:sunglasses: A curated list of talks about React or topics related to React</sub></td>
 <td align="right"><b>684</b></td>
-<td align="right">42</td>
+<td align="right">41</td>
 <td>—</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/AbsaOSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbsaOSS/spline"><b>AbsaOSS/spline</b></a><br><sub>Data Lineage Tracking And Visualization Solution</sub></td>
-<td align="right"><b>669</b></td>
+<td align="right"><b>670</b></td>
 <td align="right">153</td>
 <td>Scala</td>
 </tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/ej52.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ej52/proxmox-scripts"><b>ej52/proxmox-scripts</b></a></td>
 <td align="right"><b>662</b></td>
-<td align="right">304</td>
+<td align="right">303</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -751,7 +751,7 @@
 | Ruby | 2 | ▊ | 874 | #57 <a href="https://github.com/danini-the-panini/mittsu">danini-the-panini/mittsu</a> |
 | Objective-C | 1 | ▍ | 2.5k | #11 <a href="https://github.com/mrackwitz/MRProgress">mrackwitz/MRProgress</a> |
 | Lua | 1 | ▍ | 1.1k | #20 <a href="https://github.com/AlexvZyl/nordic.nvim">AlexvZyl/nordic.nvim</a> |
-| Scala | 1 | ▍ | 669 | #47 <a href="https://github.com/AbsaOSS/spline">AbsaOSS/spline</a> |
+| Scala | 1 | ▍ | 670 | #47 <a href="https://github.com/AbsaOSS/spline">AbsaOSS/spline</a> |
 | Vue | 1 | ▍ | 523 | #60 <a href="https://github.com/ThaumRystra/DiceCloud">ThaumRystra/DiceCloud</a> |
 | Elixir | 1 | ▍ | 512 | #63 <a href="https://github.com/redrabbit/git.limo">redrabbit/git.limo</a> |
 | Kotlin | 1 | ▍ | 433 | #74 <a href="https://github.com/ricknout/android-mdc-theming">ricknout/android-mdc-theming</a> |

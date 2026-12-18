@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><a href="https://github.com/amarjedou1993"><img src="https://avatars.githubusercontent.com/u/31528768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amarjedou1993"><b>Amar</b></a><br><sub>&#64;amarjedou1993</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>

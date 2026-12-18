@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 486</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 493</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;266k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;266k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AR.json">JSON</a>
 
 </div>
 
@@ -696,30 +696,30 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/bogkonstantin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bogkonstantin/android_income_sms_gateway_webhook"><b>bogkonstantin/android&#95;income&#95;sms&#95;gateway&#95;webhook</b></a><br><sub>Simple Android incoming SMS to URL forwarder</sub></td>
+<td align="right"><b>724</b></td>
+<td align="right">205</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/shots"><b>bevacqua/shots</b></a><br><sub>:gun: pull down the entire Internet into a single animated gif.</sub></td>
 <td align="right"><b>723</b></td>
 <td align="right">16</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/bogkonstantin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bogkonstantin/android_income_sms_gateway_webhook"><b>bogkonstantin/android&#95;income&#95;sms&#95;gateway&#95;webhook</b></a><br><sub>Simple Android incoming SMS to URL forwarder</sub></td>
-<td align="right"><b>722</b></td>
-<td align="right">203</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">99</td>
 <td><img src="https://github.com/valpackett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valpackett/httpotion"><b>valpackett/httpotion</b></a><br><sub>&#91;Deprecated because ibrowse is not maintained&#93; HTTP client for Elixir (use Tesla please)</sub></td>
-<td align="right"><b>719</b></td>
-<td align="right">99</td>
+<td align="right"><b>718</b></td>
+<td align="right">98</td>
 <td>Elixir</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/dacap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dacap/clip"><b>dacap/clip</b></a><br><sub>Cross-platform C++ library to copy/paste clipboard content</sub></td>
 <td align="right"><b>708</b></td>
-<td align="right">117</td>
+<td align="right">120</td>
 <td>C++</td>
 </tr>
 </tbody>
@@ -757,7 +757,7 @@
 | Processing | 1 | ▍ | 879 | #81 <a href="https://github.com/manoloide/AllSketchs">manoloide/AllSketchs</a> |
 | CSS | 1 | ▍ | 817 | #87 <a href="https://github.com/atom-material/atom-material-ui">atom-material/atom-material-ui</a> |
 | Dockerfile | 1 | ▍ | 773 | #91 <a href="https://github.com/aaaguirrep/offensive-docker">aaaguirrep/offensive-docker</a> |
-| Elixir | 1 | ▍ | 719 | #99 <a href="https://github.com/valpackett/httpotion">valpackett/httpotion</a> |
+| Elixir | 1 | ▍ | 718 | #99 <a href="https://github.com/valpackett/httpotion">valpackett/httpotion</a> |
 
 </details>
 

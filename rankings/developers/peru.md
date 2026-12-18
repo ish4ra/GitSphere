@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 367</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 374</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1516,8 +1516,8 @@
 | 858 | [Omar Rafael Toribio](https://github.com/OmerJuve2023) <sub>&#64;OmerJuve2023</sub> | **11** | 82 | <sub>Lima-Huaura -Peru</sub> |
 | 859 | [Jose Paye](https://github.com/zerok06) <sub>&#64;zerok06</sub> | **11** | 80 | <sub>Peru</sub> |
 | 860 | [Carlos Enciso O](https://github.com/carlosenciso) <sub>&#64;carlosenciso</sub> | **11** | 78 | <sub>Peru</sub> |
-| 861 | [Edwin Ortiz](https://github.com/kaspydev) <sub>&#64;kaspydev</sub> | **11** | 67 | <sub>Peru</sub> |
-| 862 | [Luis Felipe](https://github.com/luisfelipe18) <sub>&#64;luisfelipe18</sub> | **11** | 67 | <sub>Peru</sub> |
+| 861 | [Edwin Ortiz](https://github.com/kaspydev) <sub>&#64;kaspydev</sub> | **11** | 68 | <sub>Peru</sub> |
+| 862 | [Luis Felipe](https://github.com/luisfelipe18) <sub>&#64;luisfelipe18</sub> | **11** | 68 | <sub>Peru</sub> |
 | 863 | [Yeffrey Espinoza](https://github.com/yeffreydev) <sub>&#64;yeffreydev</sub> | **11** | 66 | <sub>peru</sub> |
 | 864 | [Alex Stefano Falcon Flores](https://github.com/alexfalconflores) <sub>&#64;alexfalconflores</sub> | **11** | 56 | <sub>Peru</sub> |
 | 865 | [Renatto Oyague](https://github.com/dev-nekko) <sub>&#64;dev-nekko</sub> | **11** | 56 | <sub>Lima, Peru</sub> |

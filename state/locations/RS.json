@@ -6,9 +6,9 @@
 "terms": {"count":148,"fingerprint":"148:31f6f0b7"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Serbia","kind":"users","queue":[{"metric":[6,8],"created":null,"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:14:59.069Z","stats":{"splits":25,"leaves":24,"pages":77}},
+"active": {"term":"Serbia","kind":"users","queue":[{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:14:59.069Z","stats":{"splits":25,"leaves":25,"pages":83}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":102,"pages":77,"accounts":2892},
+"stats": {"requests":108,"pages":83,"accounts":3151},
 "updatedAt": "2026-12-10T03:14:59.069Z"
 }

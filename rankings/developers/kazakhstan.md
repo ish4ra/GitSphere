@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 369</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 376</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64</sub></td>
-<td align="right"><b>8,491</b></td>
+<td align="right"><b>8,492</b></td>
 <td align="right">10</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/godz1llla"><img src="https://avatars.githubusercontent.com/u/150043338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godz1llla"><b>Gubaidulla Orynbekov</b></a><br><sub>&#64;godz1llla</sub></td>
-<td align="right"><b>159</b></td>
+<td align="right"><b>160</b></td>
 <td align="right">3</td>
 <td><sub>Kazakhstan, Kyzylorda</sub></td>
 </tr>
@@ -944,7 +944,7 @@
 | 302 | [Aidar Maratbekov](https://github.com/maratbekovaidar) <sub>&#64;maratbekovaidar</sub> | **29** | 77 | <sub>Kazakhstan Astana</sub> |
 | 303 | [Daniyar](https://github.com/luckytiger1) <sub>&#64;luckytiger1</sub> | **29** | 59 | <sub>Astana, Kazakhstan</sub> |
 | 304 | [Vlad](https://github.com/vladkalyuzhny) <sub>&#64;vladkalyuzhny</sub> | **29** | 55 | <sub>Kazakhstan</sub> |
-| 305 | [Loot Nurakhmetov](https://github.com/Lootjs) <sub>&#64;Lootjs</sub> | **29** | 47 | <sub>Kazakhstan, Almaty</sub> |
+| 305 | [Loot Nurakhmetov](https://github.com/Lootjs) <sub>&#64;Lootjs</sub> | **29** | 48 | <sub>Kazakhstan, Almaty</sub> |
 | 306 | [Nursultan Zhantuar](https://github.com/n-n06) <sub>&#64;n-n06</sub> | **29** | 34 | <sub>Almaty, Kazakhstan</sub> |
 | 307 | [Khangeldy](https://github.com/Khangeldy) <sub>&#64;Khangeldy</sub> | **29** | 30 | <sub>Kazakhstan, Almaty</sub> |
 | 308 | [Vitaliy Volynskiy](https://github.com/vitalyavolyn) <sub>&#64;vitalyavolyn</sub> | **29** | 30 | <sub>Kazakhstan, Astana</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 411</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -793,12 +793,12 @@
 | 159 | [Narciso E. Núñez Arias](https://github.com/narcisonunez) <sub>&#64;narcisonunez</sub> | **35** | 7 | <sub>Dominican Republic</sub> |
 | 160 | [Xavier Flix](https://github.com/morphx666) <sub>&#64;morphx666</sub> | **34** | 101 | <sub>Dominican Republic</sub> |
 | 161 | [Jorge Massih](https://github.com/plusiv) <sub>&#64;plusiv</sub> | **34** | 47 | <sub>Dominican Republic</sub> |
-| 162 | [Luis A.Tavarez 🇩🇴](https://github.com/uppy19d0) <sub>&#64;uppy19d0</sub> | **34** | 31 | <sub>Dominican Republic🇩🇴</sub> |
-| 163 | [Dariel Cruz Hernandez](https://github.com/DCruz22) <sub>&#64;DCruz22</sub> | **34** | 26 | <sub>Dominican Republic</sub> |
-| 164 | [Javier Acevedo](https://github.com/javieracevedo) <sub>&#64;javieracevedo</sub> | **34** | 18 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 165 | [Yesniel](https://github.com/YesnielX) <sub>&#64;YesnielX</sub> | **33** | 64 | <sub>Dominican Republic</sub> |
-| 166 | [Nathaniel Calderon](https://github.com/ncalderon) <sub>&#64;ncalderon</sub> | **33** | 50 | <sub>Dominican Republic</sub> |
-| 167 | [Marino Gomez](https://github.com/DarthMarino) <sub>&#64;DarthMarino</sub> | **33** | 38 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 162 | [Marino Gomez](https://github.com/DarthMarino) <sub>&#64;DarthMarino</sub> | **34** | 38 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 163 | [Luis A.Tavarez 🇩🇴](https://github.com/uppy19d0) <sub>&#64;uppy19d0</sub> | **34** | 31 | <sub>Dominican Republic🇩🇴</sub> |
+| 164 | [Dariel Cruz Hernandez](https://github.com/DCruz22) <sub>&#64;DCruz22</sub> | **34** | 26 | <sub>Dominican Republic</sub> |
+| 165 | [Javier Acevedo](https://github.com/javieracevedo) <sub>&#64;javieracevedo</sub> | **34** | 18 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 166 | [Yesniel](https://github.com/YesnielX) <sub>&#64;YesnielX</sub> | **33** | 64 | <sub>Dominican Republic</sub> |
+| 167 | [Nathaniel Calderon](https://github.com/ncalderon) <sub>&#64;ncalderon</sub> | **33** | 50 | <sub>Dominican Republic</sub> |
 | 168 | [Jeremy Muñoz Torres](https://github.com/JeremyTechDev) <sub>&#64;JeremyTechDev</sub> | **33** | 22 | <sub>Dominican Republic</sub> |
 | 169 | [Ed Duran](https://github.com/Thedurancode) <sub>&#64;Thedurancode</sub> | **32** | 333 | <sub>Mao, Dominican Republic</sub> |
 | 170 | [David Lafontant](https://github.com/david-lafontant) <sub>&#64;david-lafontant</sub> | **32** | 139 | <sub>Santiago De Los Caballeros, Dom…</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 428</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1039,7 +1039,7 @@
 | 397 | [Ruined](https://github.com/SunchhayK) <sub>&#64;SunchhayK</sub> | **11** | 52 | <sub>Phnom Penh, Cambodia</sub> |
 | 398 | [Soklong HIM](https://github.com/himsoklong) <sub>&#64;himsoklong</sub> | **11** | 51 | <sub>Phnom Penh, Cambodia</sub> |
 | 399 | [Ear Pengai](https://github.com/Earpengai) <sub>&#64;Earpengai</sub> | **11** | 50 | <sub>Cambodia</sub> |
-| 400 | [PICH CHAN THORN](https://github.com/pichchanthorn) <sub>&#64;pichchanthorn</sub> | **11** | 47 | <sub>cambodia</sub> |
+| 400 | [PICH CHAN THORN](https://github.com/pichchanthorn) <sub>&#64;pichchanthorn</sub> | **11** | 48 | <sub>cambodia</sub> |
 | 401 | [Ma veasna](https://github.com/veasnama) <sub>&#64;veasnama</sub> | **11** | 44 | <sub>Phnom Penh, Cambodia</sub> |
 | 402 | [Song Pitou](https://github.com/Pitou911) <sub>&#64;Pitou911</sub> | **11** | 42 | <sub>Phnom Penh Cambodia</sub> |
 | 403 | [សុផល តាំងឆាយ](https://github.com/taingchhay) <sub>&#64;taingchhay</sub> | **11** | 42 | <sub>Phnom Penh, Cambodia</sub> |

@@ -69,7 +69,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 16 | 🇦🇴 [Angola](./angola.md) | 🟡 1,000 | 12k | <sub>&#64;ismaely · 1.1k</sub> |
 | 17 | 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟡 1,000 | 10k | <sub>&#64;sehmaluva · 1.3k</sub> |
 | 18 | 🇸🇴 [Somalia](./somalia.md) | 🟡 1,000 | 9.7k | <sub>&#64;CanoGel · 780</sub> |
-| 19 | 🇸🇳 [Senegal](./senegal.md) | 🟡 1,000 | 9.3k | <sub>&#64;ManuSquall · 528</sub> |
+| 19 | 🇸🇳 [Senegal](./senegal.md) | 🟡 1,000 | 9.7k | <sub>&#64;ManuSquall · 528</sub> |
 | 20 | 🇧🇯 [Benin](./benin.md) | 🟡 1,000 | 8.8k | <sub>&#64;JideGuru · 2.2k</sub> |
 | 21 | 🇿🇲 [Zambia](./zambia.md) | 🟡 1,000 | 8.5k | <sub>&#64;malgamves · 437</sub> |
 | 22 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 1,000 | 8.1k | <sub>&#64;DandelionSprout · 455</sub> |
@@ -266,7 +266,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 30 | 🇦🇼 [Aruba](./aruba.md) | 🟢 157 | 249 | <sub>&#64;EstherPlomp · 70</sub> |
 | 31 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 48 | 218 | <sub>&#64;UncleJ4ck · 153</sub> |
 | 32 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟢 43 | 193 | <sub>&#64;karimcambridge · 147</sub> |
-| 33 | 🇩🇲 [Dominica](./dominica.md) | 🟢 90 | 87 | <sub>&#64;josuejs23 · 19</sub> |
+| 33 | 🇩🇲 [Dominica](./dominica.md) | 🟢 90 | 88 | <sub>&#64;josuejs23 · 19</sub> |
 | 34 | 🇹🇨 [Turks &amp; Caicos Islands](./turks-caicos-islands.md) | 🟢 35 | 76 | <sub>&#64;doobeh · 39</sub> |
 | 35 | 🇲🇫 [St. Martin](./st-martin.md) | 🟢 26 | 51 | <sub>&#64;Sandra97 · 21</sub> |
 | 36 | 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟢 43 | 49 | <sub>&#64;Rotgarg · 14</sub> |

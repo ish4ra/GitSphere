@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/refaktor"><img src="https://avatars.githubusercontent.com/u/1375005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refaktor"><b>Refaktor</b></a><br><sub>&#64;refaktor</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>164</b></td>
 <td align="right">44</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -797,32 +797,32 @@
 | 163 | [Martin Jagodic](https://github.com/martinjagodic) <sub>&#64;martinjagodic</sub> | **44** | 14 | <sub>Slovenia</sub> |
 | 164 | [Dep](https://github.com/DeprecatedNether) <sub>&#64;DeprecatedNether</sub> | **44** | 10 | <sub>Slovenia</sub> |
 | 165 | [Miha Stopar](https://github.com/miha-stopar) <sub>&#64;miha-stopar</sub> | **43** | 48 | <sub>Slovenia</sub> |
-| 166 | [Nikola Tasev](https://github.com/steelsnake93) <sub>&#64;steelsnake93</sub> | **43** | 35 | <sub>Slovenia</sub> |
-| 167 | [Artyom](https://github.com/ArutyunyanA) <sub>&#64;ArutyunyanA</sub> | **43** | 15 | <sub>Slovenia, Ljubljana</sub> |
-| 168 | [Erika Pogorelc](https://github.com/ercchy) <sub>&#64;ercchy</sub> | **42** | 108 | <sub>Looblanah, Slovenia</sub> |
-| 169 | [Milovan Tomašević](https://github.com/MilovanTomasevic) <sub>&#64;MilovanTomasevic</sub> | **42** | 105 | <sub>Slovenia</sub> |
-| 170 | [Damir Arh](https://github.com/damirarh) <sub>&#64;damirarh</sub> | **42** | 69 | <sub>Jesenice, Slovenia</sub> |
-| 171 | [Matjaz Mozetic](https://github.com/sysadminmatmoz) <sub>&#64;sysadminmatmoz</sub> | **42** | 14 | <sub>Slovenia</sub> |
-| 172 | [Janez Urevc](https://github.com/slashrsm) <sub>&#64;slashrsm</sub> | **41** | 135 | <sub>Porotorož, Slovenia</sub> |
-| 173 | [Matic Babnik](https://github.com/MaticBabnik) <sub>&#64;MaticBabnik</sub> | **41** | 57 | <sub>Grosuplje, Slovenia</sub> |
-| 174 | [Klemen Skerbiš](https://github.com/aha999) <sub>&#64;aha999</sub> | **41** | 39 | <sub>Slovenia</sub> |
-| 175 | [Ziga Besal](https://github.com/ekranac) <sub>&#64;ekranac</sub> | **41** | 39 | <sub>Ljubljana, Slovenia</sub> |
-| 176 | [Jure Sotosek](https://github.com/JureSotosek) <sub>&#64;JureSotosek</sub> | **41** | 29 | <sub>Ljubljana, Slovenia</sub> |
-| 177 | [Radovan Lozej](https://github.com/xrado) <sub>&#64;xrado</sub> | **41** | 28 | <sub>Slovenia</sub> |
-| 178 | [Zoran Tica](https://github.com/zorantica) <sub>&#64;zorantica</sub> | **41** | 7 | <sub>Ljubljana, Slovenia</sub> |
-| 179 | [Zmago Devetak](https://github.com/ZmagoD) <sub>&#64;ZmagoD</sub> | **40** | 169 | <sub>Slovenia</sub> |
-| 180 | [Jakob Maležič](https://github.com/Blarc) <sub>&#64;Blarc</sub> | **40** | 74 | <sub>Ljubljana, Slovenia</sub> |
-| 181 | [Vlada Petrović](https://github.com/VladaPetrovic) <sub>&#64;VladaPetrovic</sub> | **40** | 47 | <sub>Ptuj, Slovenia</sub> |
-| 182 | [Rok Žitko](https://github.com/rokzitko) <sub>&#64;rokzitko</sub> | **40** | 25 | <sub>Ljubljana, Slovenia</sub> |
-| 183 | [Tomaž Kovačič](https://github.com/tomazk) <sub>&#64;tomazk</sub> | **40** | 21 | <sub>Slovenia, EU</sub> |
-| 184 | [Matevž Jekovec](https://github.com/matevz) <sub>&#64;matevz</sub> | **40** | 20 | <sub>Kranj, Slovenia</sub> |
-| 185 | [Jan Guth](https://github.com/fentas) <sub>&#64;fentas</sub> | **39** | 140 | <sub>Slovenia</sub> |
-| 186 | [Sebastjan Mislej](https://github.com/sebastjanm) <sub>&#64;sebastjanm</sub> | **39** | 99 | <sub>Slovenia</sub> |
-| 187 | [Miha Zidar](https://github.com/zidarsk8) <sub>&#64;zidarsk8</sub> | **39** | 63 | <sub>Slovenia</sub> |
-| 188 | [Yalchin403](https://github.com/Yalchin403) <sub>&#64;Yalchin403</sub> | **39** | 59 | <sub>Slovenia, Slovenske Konjice</sub> |
-| 189 | [Marcello Pontes](https://github.com/marpontes) <sub>&#64;marpontes</sub> | **39** | 57 | <sub>Visoko, Slovenia</sub> |
-| 190 | [Klemen Nagode](https://github.com/knagode) <sub>&#64;knagode</sub> | **39** | 49 | <sub>Slovenia, EU</sub> |
-| 191 | [Urban](https://github.com/pseudobun) <sub>&#64;pseudobun</sub> | **39** | 35 | <sub>Maribor, Slovenia</sub> |
+| 166 | [Artyom](https://github.com/ArutyunyanA) <sub>&#64;ArutyunyanA</sub> | **43** | 15 | <sub>Slovenia, Ljubljana</sub> |
+| 167 | [Erika Pogorelc](https://github.com/ercchy) <sub>&#64;ercchy</sub> | **42** | 108 | <sub>Looblanah, Slovenia</sub> |
+| 168 | [Milovan Tomašević](https://github.com/MilovanTomasevic) <sub>&#64;MilovanTomasevic</sub> | **42** | 105 | <sub>Slovenia</sub> |
+| 169 | [Damir Arh](https://github.com/damirarh) <sub>&#64;damirarh</sub> | **42** | 69 | <sub>Jesenice, Slovenia</sub> |
+| 170 | [Matjaz Mozetic](https://github.com/sysadminmatmoz) <sub>&#64;sysadminmatmoz</sub> | **42** | 14 | <sub>Slovenia</sub> |
+| 171 | [Janez Urevc](https://github.com/slashrsm) <sub>&#64;slashrsm</sub> | **41** | 135 | <sub>Porotorož, Slovenia</sub> |
+| 172 | [Matic Babnik](https://github.com/MaticBabnik) <sub>&#64;MaticBabnik</sub> | **41** | 57 | <sub>Grosuplje, Slovenia</sub> |
+| 173 | [Klemen Skerbiš](https://github.com/aha999) <sub>&#64;aha999</sub> | **41** | 39 | <sub>Slovenia</sub> |
+| 174 | [Ziga Besal](https://github.com/ekranac) <sub>&#64;ekranac</sub> | **41** | 39 | <sub>Ljubljana, Slovenia</sub> |
+| 175 | [Jure Sotosek](https://github.com/JureSotosek) <sub>&#64;JureSotosek</sub> | **41** | 29 | <sub>Ljubljana, Slovenia</sub> |
+| 176 | [Radovan Lozej](https://github.com/xrado) <sub>&#64;xrado</sub> | **41** | 28 | <sub>Slovenia</sub> |
+| 177 | [Zoran Tica](https://github.com/zorantica) <sub>&#64;zorantica</sub> | **41** | 7 | <sub>Ljubljana, Slovenia</sub> |
+| 178 | [Zmago Devetak](https://github.com/ZmagoD) <sub>&#64;ZmagoD</sub> | **40** | 169 | <sub>Slovenia</sub> |
+| 179 | [Jakob Maležič](https://github.com/Blarc) <sub>&#64;Blarc</sub> | **40** | 74 | <sub>Ljubljana, Slovenia</sub> |
+| 180 | [Vlada Petrović](https://github.com/VladaPetrovic) <sub>&#64;VladaPetrovic</sub> | **40** | 47 | <sub>Ptuj, Slovenia</sub> |
+| 181 | [Rok Žitko](https://github.com/rokzitko) <sub>&#64;rokzitko</sub> | **40** | 25 | <sub>Ljubljana, Slovenia</sub> |
+| 182 | [Tomaž Kovačič](https://github.com/tomazk) <sub>&#64;tomazk</sub> | **40** | 21 | <sub>Slovenia, EU</sub> |
+| 183 | [Matevž Jekovec](https://github.com/matevz) <sub>&#64;matevz</sub> | **40** | 20 | <sub>Kranj, Slovenia</sub> |
+| 184 | [Jan Guth](https://github.com/fentas) <sub>&#64;fentas</sub> | **39** | 140 | <sub>Slovenia</sub> |
+| 185 | [Sebastjan Mislej](https://github.com/sebastjanm) <sub>&#64;sebastjanm</sub> | **39** | 99 | <sub>Slovenia</sub> |
+| 186 | [Miha Zidar](https://github.com/zidarsk8) <sub>&#64;zidarsk8</sub> | **39** | 63 | <sub>Slovenia</sub> |
+| 187 | [Yalchin403](https://github.com/Yalchin403) <sub>&#64;Yalchin403</sub> | **39** | 59 | <sub>Slovenia, Slovenske Konjice</sub> |
+| 188 | [Marcello Pontes](https://github.com/marpontes) <sub>&#64;marpontes</sub> | **39** | 57 | <sub>Visoko, Slovenia</sub> |
+| 189 | [Klemen Nagode](https://github.com/knagode) <sub>&#64;knagode</sub> | **39** | 49 | <sub>Slovenia, EU</sub> |
+| 190 | [Urban](https://github.com/pseudobun) <sub>&#64;pseudobun</sub> | **39** | 35 | <sub>Maribor, Slovenia</sub> |
+| 191 | [Nikola Tasev](https://github.com/steelsnake93) <sub>&#64;steelsnake93</sub> | **39** | 35 | <sub>Slovenia</sub> |
 | 192 | [Gregor Sulcer](https://github.com/sulcer) <sub>&#64;sulcer</sub> | **39** | 31 | <sub>Maribor, Slovenia</sub> |
 | 193 | [Erik Novak](https://github.com/eriknovak) <sub>&#64;eriknovak</sub> | **39** | 23 | <sub>Slovenia</sub> |
 | 194 | [Nikita Verkhovin](https://github.com/nikashitsa) <sub>&#64;nikashitsa</sub> | **39** | 21 | <sub>Slovenia</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,741 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,759 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

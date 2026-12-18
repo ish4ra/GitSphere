@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 414</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -827,20 +827,20 @@
 | 193 | [Sajjad Rajaee](https://github.com/sajjadrajaee) <sub>&#64;sajjadrajaee</sub> | **22** | 47 | <sub>Kabul, Afghanistan</sub> |
 | 194 | [Mohammad Baqeri](https://github.com/mohd-baqeri) <sub>&#64;mohd-baqeri</sub> | **22** | 34 | <sub>Afghanistan, Kabul</sub> |
 | 195 | [Hanifa Tavassoli](https://github.com/HanifaTavassoli) <sub>&#64;HanifaTavassoli</sub> | **22** | 32 | <sub>Herat, Afghanistan</sub> |
-| 196 | [Reza Naeemi](https://github.com/0xRezaNaeemi) <sub>&#64;0xRezaNaeemi</sub> | **22** | 16 | <sub>Afghanistan</sub> |
-| 197 | [Elham Mohmand](https://github.com/elhammohmand2006-stack) <sub>&#64;elhammohmand2006-stack</sub> | **22** | 14 | <sub>Herat, Afghanistan</sub> |
-| 198 | [AbdulQaharRahmani](https://github.com/AbdulQaharRahmani) <sub>&#64;AbdulQaharRahmani</sub> | **22** | 11 | <sub>Herat , Afghanistan</sub> |
-| 199 | [NUCSF (Ningarhar University: Computer S…](https://github.com/csfacultynu) <sub>&#64;csfacultynu</sub> | **22** | 4 | <sub>Ningarhar, Afghanistan</sub> |
-| 200 | [sᴀᴊᴊᴀᴅ ᴀквᴀʀi](https://github.com/infosajjad) <sub>&#64;infosajjad</sub> | **22** | 2 | <sub>Kabul, Afghanistan</sub> |
-| 201 | [Mashal Rashidy](https://github.com/Mashal-Rashidy) <sub>&#64;Mashal-Rashidy</sub> | **22** | 2 | <sub>Kabul Afghanistan</sub> |
-| 202 | [Sodais Alokozay](https://github.com/SodaisDev) <sub>&#64;SodaisDev</sub> | **22** | 2 | <sub>Kabul, Afghanistan</sub> |
-| 203 | [Saboor Hakimi](https://github.com/Saboor-Hakimi) <sub>&#64;Saboor-Hakimi</sub> | **21** | 86 | <sub>Kabul Afghanistan</sub> |
-| 204 | [Haseebullah Miakhil](https://github.com/HaseebullahMiakhil) <sub>&#64;HaseebullahMiakhil</sub> | **21** | 69 | <sub>Kabul, Afghanistan</sub> |
-| 205 | [M.Edriss Aria](https://github.com/EdrissAria) <sub>&#64;EdrissAria</sub> | **21** | 39 | <sub>Afghanistan</sub> |
-| 206 | [Zabih Keraam](https://github.com/Zabihkeraam1) <sub>&#64;Zabihkeraam1</sub> | **21** | 36 | <sub>Kabul, Afghanistan</sub> |
-| 207 | [Habib](https://github.com/yar-tal-de-we) <sub>&#64;yar-tal-de-we</sub> | **21** | 27 | <sub>Kabul. Afghanistan.</sub> |
-| 208 | [Mahdi Atlas](https://github.com/MahdiAtlas2004) <sub>&#64;MahdiAtlas2004</sub> | **21** | 24 | <sub>Herat, Afghanistan</sub> |
-| 209 | [omid](https://github.com/omid3699) <sub>&#64;omid3699</sub> | **21** | 20 | <sub>Ghazni Afghanistan</sub> |
+| 196 | [omid](https://github.com/omid3699) <sub>&#64;omid3699</sub> | **22** | 20 | <sub>Ghazni Afghanistan</sub> |
+| 197 | [Reza Naeemi](https://github.com/0xRezaNaeemi) <sub>&#64;0xRezaNaeemi</sub> | **22** | 16 | <sub>Afghanistan</sub> |
+| 198 | [Elham Mohmand](https://github.com/elhammohmand2006-stack) <sub>&#64;elhammohmand2006-stack</sub> | **22** | 14 | <sub>Herat, Afghanistan</sub> |
+| 199 | [AbdulQaharRahmani](https://github.com/AbdulQaharRahmani) <sub>&#64;AbdulQaharRahmani</sub> | **22** | 11 | <sub>Herat , Afghanistan</sub> |
+| 200 | [NUCSF (Ningarhar University: Computer S…](https://github.com/csfacultynu) <sub>&#64;csfacultynu</sub> | **22** | 4 | <sub>Ningarhar, Afghanistan</sub> |
+| 201 | [sᴀᴊᴊᴀᴅ ᴀквᴀʀi](https://github.com/infosajjad) <sub>&#64;infosajjad</sub> | **22** | 2 | <sub>Kabul, Afghanistan</sub> |
+| 202 | [Mashal Rashidy](https://github.com/Mashal-Rashidy) <sub>&#64;Mashal-Rashidy</sub> | **22** | 2 | <sub>Kabul Afghanistan</sub> |
+| 203 | [Sodais Alokozay](https://github.com/SodaisDev) <sub>&#64;SodaisDev</sub> | **22** | 2 | <sub>Kabul, Afghanistan</sub> |
+| 204 | [Saboor Hakimi](https://github.com/Saboor-Hakimi) <sub>&#64;Saboor-Hakimi</sub> | **21** | 86 | <sub>Kabul Afghanistan</sub> |
+| 205 | [Haseebullah Miakhil](https://github.com/HaseebullahMiakhil) <sub>&#64;HaseebullahMiakhil</sub> | **21** | 69 | <sub>Kabul, Afghanistan</sub> |
+| 206 | [M.Edriss Aria](https://github.com/EdrissAria) <sub>&#64;EdrissAria</sub> | **21** | 39 | <sub>Afghanistan</sub> |
+| 207 | [Zabih Keraam](https://github.com/Zabihkeraam1) <sub>&#64;Zabihkeraam1</sub> | **21** | 36 | <sub>Kabul, Afghanistan</sub> |
+| 208 | [Habib](https://github.com/yar-tal-de-we) <sub>&#64;yar-tal-de-we</sub> | **21** | 27 | <sub>Kabul. Afghanistan.</sub> |
+| 209 | [Mahdi Atlas](https://github.com/MahdiAtlas2004) <sub>&#64;MahdiAtlas2004</sub> | **21** | 24 | <sub>Herat, Afghanistan</sub> |
 | 210 | [Farzana Ebrahimi](https://github.com/FarzanaEbrahimi) <sub>&#64;FarzanaEbrahimi</sub> | **21** | 18 | <sub>Herat,Afghanistan</sub> |
 | 211 | [Naieb Yousefi](https://github.com/yousefi2002) <sub>&#64;yousefi2002</sub> | **21** | 11 | <sub>Herat, Afghanistan</sub> |
 | 212 | [Khalida Ghanizada](https://github.com/khalida-ghanizada) <sub>&#64;khalida-ghanizada</sub> | **21** | 10 | <sub>Kabul, Afghanistan</sub> |

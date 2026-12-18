@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 402</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 408</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/azure-cheat-sheet"><b>milanm/azure-cheat-sheet</b></a><br><sub>Every product, feature and service in the Azure family.</sub></td>
-<td align="right"><b>726</b></td>
+<td align="right"><b>727</b></td>
 <td align="right">160</td>
 <td>—</td>
 </tr>
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/sevdokimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sevdokimov/log-viewer"><b>sevdokimov/log-viewer</b></a><br><sub>Web UI for viewing logs</sub></td>
 <td align="right"><b>704</b></td>
-<td align="right">139</td>
+<td align="right">138</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/open-bamboo-networking"><b>ClusterM/open-bamboo-networking</b></a><br><sub>Open-source drop-in replacement for Bambu Studio&#39;s proprietary &#96;bambu&#95;networking&#96; plugin.</sub></td>
 <td align="right"><b>657</b></td>
-<td align="right">159</td>
+<td align="right">158</td>
 <td>C++</td>
 </tr>
 <tr>

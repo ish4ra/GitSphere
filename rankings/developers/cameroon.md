@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 440</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 448</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1628,9 +1628,9 @@
 | 970 | [VOUKENG DONGMO FRANKY STEVE](https://github.com/voukengdongmofrankysteve) <sub>&#64;voukengdongmofrankysteve</sub> | **3** | 56 | <sub>CAMEROON</sub> |
 | 971 | [Lontchi Lionelle](https://github.com/Lontchi12) <sub>&#64;Lontchi12</sub> | **3** | 53 | <sub>Douala, Cameroon</sub> |
 | 972 | [Agbor boniventure(debug king)](https://github.com/kingburna1) <sub>&#64;kingburna1</sub> | **3** | 51 | <sub>douala/cameroon</sub> |
-| 973 | [KEVIN DEFFO](https://github.com/kevindeffo) <sub>&#64;kevindeffo</sub> | **3** | 49 | <sub>Douala Cameroon, Bonamoussadi</sub> |
-| 974 | [Fouda Aime Emmanuel Kalvin](https://github.com/Fouda-Emmanuel) <sub>&#64;Fouda-Emmanuel</sub> | **3** | 47 | <sub>Cameroon, North Region, Garoua</sub> |
-| 975 | [JORAN FRED](https://github.com/Fred120-code) <sub>&#64;Fred120-code</sub> | **3** | 47 | <sub>Cameroon/Yaoundé</sub> |
+| 973 | [Fouda Aime Emmanuel Kalvin](https://github.com/Fouda-Emmanuel) <sub>&#64;Fouda-Emmanuel</sub> | **3** | 50 | <sub>Cameroon, North Region, Garoua</sub> |
+| 974 | [KEVIN DEFFO](https://github.com/kevindeffo) <sub>&#64;kevindeffo</sub> | **3** | 49 | <sub>Douala Cameroon, Bonamoussadi</sub> |
+| 975 | [JORAN FRED](https://github.com/Fred120-code) <sub>&#64;Fred120-code</sub> | **3** | 48 | <sub>Cameroon/Yaoundé</sub> |
 | 976 | [NGUINABE JOSUE](https://github.com/Nguinabe3) <sub>&#64;Nguinabe3</sub> | **3** | 47 | <sub>Ngaoundere, Cameroon</sub> |
 | 977 | [Blaise Tayou 🇨🇲](https://github.com/gnopor) <sub>&#64;gnopor</sub> | **3** | 45 | <sub>Cameroon</sub> |
 | 978 | [Jonathan GuiGui](https://github.com/GuiGui2401) <sub>&#64;GuiGui2401</sub> | **3** | 45 | <sub>Yaoundé, Cameroon</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 495</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1117,10 +1117,10 @@
 | 475 | [Nadia Holmquist Pedersen](https://github.com/nadiaholmquist) <sub>&#64;nadiaholmquist</sub> | **86** | 43 | <sub>Denmark</sub> |
 | 476 | [Andres R. Masegosa](https://github.com/andresmasegosa) <sub>&#64;andresmasegosa</sub> | **86** | 18 | <sub>Denmark</sub> |
 | 477 | [Carl Emil Carlsen](https://github.com/cecarlsen) <sub>&#64;cecarlsen</sub> | **86** | 0 | <sub>Copenhagen</sub> |
-| 478 | [Torben Leth](https://github.com/SShadowS) <sub>&#64;SShadowS</sub> | **85** | 77 | <sub>Denmark</sub> |
-| 479 | [Peter Suhm](https://github.com/petersuhm) <sub>&#64;petersuhm</sub> | **85** | 75 | <sub>Copenhagen, Denmark</sub> |
-| 480 | [Gary Coady](https://github.com/fiadliel) <sub>&#64;fiadliel</sub> | **84** | 104 | <sub>Copenhagen, Denmark</sub> |
-| 481 | [Yulian Kuncheff](https://github.com/daegalus) <sub>&#64;daegalus</sub> | **84** | 85 | <sub>Copenhagen, Denmark</sub> |
+| 478 | [Peter Suhm](https://github.com/petersuhm) <sub>&#64;petersuhm</sub> | **85** | 75 | <sub>Copenhagen, Denmark</sub> |
+| 479 | [Gary Coady](https://github.com/fiadliel) <sub>&#64;fiadliel</sub> | **84** | 104 | <sub>Copenhagen, Denmark</sub> |
+| 480 | [Yulian Kuncheff](https://github.com/daegalus) <sub>&#64;daegalus</sub> | **84** | 85 | <sub>Copenhagen, Denmark</sub> |
+| 481 | [Torben Leth](https://github.com/SShadowS) <sub>&#64;SShadowS</sub> | **84** | 77 | <sub>Denmark</sub> |
 | 482 | [Jas](https://github.com/jsmnbom) <sub>&#64;jsmnbom</sub> | **84** | 54 | <sub>Denmark</sub> |
 | 483 | [Nicolas Loizeau](https://github.com/nicolasloizeau) <sub>&#64;nicolasloizeau</sub> | **84** | 0 | <sub>Copenhagen</sub> |
 | 484 | [Russell Sim](https://github.com/russell) <sub>&#64;russell</sub> | **83** | 181 | <sub>Copenhagen, Denmark</sub> |

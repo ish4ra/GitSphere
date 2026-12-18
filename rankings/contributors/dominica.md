@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Nexxus-LMT"><img src="https://avatars.githubusercontent.com/u/64750108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nexxus-LMT"><b>WaitukuNexx</b></a><br><sub>&#64;Nexxus-LMT · 3 followers</sub></td>
+<td><a href="https://github.com/Nexxus-LMT"><img src="https://avatars.githubusercontent.com/u/64750108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nexxus-LMT"><b>WaitukuNexx</b></a><br><sub>&#64;Nexxus-LMT · 4 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

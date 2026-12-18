@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 388</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 394</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/rasadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasadov/EcommerceAPI"><b>rasadov/EcommerceAPI</b></a><br><sub>Modular e-commerce backend with a GraphQL gateway and gRPC microservices for accounts, products, orders, payments, and…</sub></td>
-<td align="right"><b>697</b></td>
+<td align="right"><b>696</b></td>
 <td align="right">108</td>
 <td>Go</td>
 </tr>
@@ -739,7 +739,7 @@
 | Dart | 8 | ██▌ | 813 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
 | JavaScript | 8 | ██▌ | 412 | #49 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
 | Swift | 6 | █▉ | 556 | #29 <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater">Nijat-Hamid/Debloatfy-Android&#95;App&#95;Deblo…</a> |
-| Go | 4 | █▎ | 991 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
+| Go | 4 | █▎ | 990 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | Kotlin | 4 | █▎ | 519 | #15 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Astro | 3 | █ | 1.7k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
 | Rust | 3 | █ | 856 | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |

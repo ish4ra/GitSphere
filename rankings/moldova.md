@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 341</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 346</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/btdu"><b>CyberShadow/btdu</b></a><br><sub>sampling disk usage profiler for btrfs</sub></td>
-<td align="right"><b>696</b></td>
+<td align="right"><b>698</b></td>
 <td align="right">11</td>
 <td>D</td>
 </tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/powersemmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/powersemmi/ruststream"><b>powersemmi/ruststream</b></a><br><sub>An async messaging framework for Rust</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">1</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/sandulat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandulat/remix-docs-gen"><b>sandulat/remix-docs-gen</b></a><br><sub>Automatically document all of your Remix loaders and actions typings per each route. 📚</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/gophertuts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gophertuts/reminders-cli"><b>gophertuts/reminders-cli</b></a><br><sub>Reminders CLI app in Go</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">23</td>
-<td>Go</td>
 </tr>
 </tbody>
 </table>
@@ -733,13 +733,13 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 17 | ████████ | 2.2k | #20 <a href="https://github.com/alexeisavca/webtorrentapp">alexeisavca/webtorrentapp</a> |
-| Go | 14 | ██████▋ | 16k | #1 <a href="https://github.com/uptrace/bun">uptrace/bun</a> |
+| Go | 13 | ██████▏ | 15k | #1 <a href="https://github.com/uptrace/bun">uptrace/bun</a> |
 | Python | 10 | ████▊ | 1.5k | #32 <a href="https://github.com/andrei-zgirvaci/Arbitrage-Bot">andrei-zgirvaci/Arbitrage-Bot</a> |
 | TypeScript | 9 | ████▎ | 1.8k | #14 <a href="https://github.com/face-hh/bussin">face-hh/bussin</a> |
 | D | 7 | ███▎ | 2.5k | #13 <a href="https://github.com/CyberShadow/btdu">CyberShadow/btdu</a> |
 | PHP | 7 | ███▎ | 1.1k | #22 <a href="https://github.com/matiaspub/bxApiDocs">matiaspub/bxApiDocs</a> |
+| Rust | 5 | ██▍ | 2.5k | #6 <a href="https://github.com/face-hh/webx">face-hh/webx</a> |
 | C# | 5 | ██▍ | 2.3k | #10 <a href="https://github.com/AddictedCS/soundfingerprinting">AddictedCS/soundfingerprinting</a> |
-| Rust | 4 | █▉ | 2.4k | #6 <a href="https://github.com/face-hh/webx">face-hh/webx</a> |
 | Swift | 3 | █▍ | 448 | #39 <a href="https://github.com/andrei-zgirvaci/expo-stable-diffusion">andrei-zgirvaci/expo-stable-diffusion</a> |
 | Ruby | 2 | █ | 389 | #19 <a href="https://github.com/alisnic/nyny">alisnic/nyny</a> |
 | Pascal | 2 | █ | 294 | #41 <a href="https://github.com/madorin/fibplus">madorin/fibplus</a> |
@@ -768,7 +768,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 59 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 60 stars; 150 attributed candidates are tracked.
 - 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

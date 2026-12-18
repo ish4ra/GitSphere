@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 457</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 464</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
+<td align="right"><b>771</b></td>
+<td align="right">112</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/lfades.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lfades/next-with-apollo"><b>lfades/next-with-apollo</b></a><br><sub>Apollo HOC for Next.js</sub></td>
 <td align="right"><b>760</b></td>
 <td align="right">75</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
-<td align="right"><b>728</b></td>
-<td align="right">104</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/mario-andreschak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mario-andreschak/FLUJO"><b>mario-andreschak/FLUJO</b></a><br><sub>Multi-Agent + Automation Harness: Graph-based Workflows, MCP, Self-Improving Agents. NextJs+React</sub></td>
-<td align="right"><b>679</b></td>
+<td align="right"><b>678</b></td>
 <td align="right">90</td>
 <td>TypeScript</td>
 </tr>
@@ -736,7 +736,7 @@
 | No language detected | 12 | ██████▉ | 8.3k | #6 <a href="https://github.com/GTRONICK/QSS">GTRONICK/QSS</a> |
 | JavaScript | 11 | ██████▎ | 6.9k | #10 <a href="https://github.com/sdkcarlos/artyom.js">sdkcarlos/artyom.js</a> |
 | TypeScript | 10 | █████▊ | 5.0k | #22 <a href="https://github.com/elpapi42/pi-observational-memory">elpapi42/pi-observational-memory</a> |
-| Java | 9 | █████▏ | 5.1k | #8 <a href="https://github.com/proyecto26/react-native-inappbrowser">proyecto26/react-native-inappbrowser</a> |
+| Java | 9 | █████▏ | 5.2k | #8 <a href="https://github.com/proyecto26/react-native-inappbrowser">proyecto26/react-native-inappbrowser</a> |
 | C# | 7 | ████ | 3.7k | #9 <a href="https://github.com/proyecto26/RestClient">proyecto26/RestClient</a> |
 | Shell | 6 | ███▍ | 16k | #1 <a href="https://github.com/nodesource/distributions">nodesource/distributions</a> |
 | Kotlin | 5 | ██▉ | 2.9k | #15 <a href="https://github.com/jahirfiquitiva/Blueprint">jahirfiquitiva/Blueprint</a> |

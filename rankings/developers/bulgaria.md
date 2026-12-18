@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -746,8 +746,8 @@
 | 112 | [Ivan Yonkov](https://github.com/RoYaLBG) <sub>&#64;RoYaLBG</sub> | **164** | 36 | <sub>Sofia, Bulgaria</sub> |
 | 113 | [Slavomir Kaslev](https://github.com/skaslev) <sub>&#64;skaslev</sub> | **162** | 61 | <sub>Sofia, Bulgaria</sub> |
 | 114 | [Simeon Radivoev](https://github.com/simeonradivoev) <sub>&#64;simeonradivoev</sub> | **160** | 67 | <sub>Plovdiv, Bulgaria</sub> |
-| 115 | [Ivan Vasilev](https://github.com/ivan-vasilev) <sub>&#64;ivan-vasilev</sub> | **160** | 13 | <sub>Sofia, Bulgaria</sub> |
-| 116 | [Nikolay Vitkov](https://github.com/Lightning00Blade) <sub>&#64;Lightning00Blade</sub> | **159** | 26 | <sub>Plovdiv, Bulgaria</sub> |
+| 115 | [Nikolay Vitkov](https://github.com/Lightning00Blade) <sub>&#64;Lightning00Blade</sub> | **159** | 26 | <sub>Plovdiv, Bulgaria</sub> |
+| 116 | [Ivan Vasilev](https://github.com/ivan-vasilev) <sub>&#64;ivan-vasilev</sub> | **159** | 13 | <sub>Sofia, Bulgaria</sub> |
 | 117 | [Stoyan Cheresharov](https://github.com/wingman007) <sub>&#64;wingman007</sub> | **158** | 53 | <sub>Bulgaria</sub> |
 | 118 | [Ivaylo Bachvarov](https://github.com/Ivaylo-Bachvarov) <sub>&#64;Ivaylo-Bachvarov</sub> | **157** | 2 | <sub>Sofia Bulgaria</sub> |
 | 119 | [Peter Ivanov](https://github.com/peter-mw) <sub>&#64;peter-mw</sub> | **156** | 30 | <sub>Bulgaria</sub> |
@@ -819,7 +819,7 @@
 | 185 | [Igor Nepipenko](https://github.com/NepipenkoIgor) <sub>&#64;NepipenkoIgor</sub> | **111** | 150 | <sub>Sveti Vlas, Bulgaria</sub> |
 | 186 | [Nikola Svetoslavov](https://github.com/Justsvetoslavov) <sub>&#64;Justsvetoslavov</sub> | **110** | 5 | <sub>Sofia, Bulgaria</sub> |
 | 187 | [Dimitar Danailov (a.k.a Mitco)](https://github.com/dimitardanailov) <sub>&#64;dimitardanailov</sub> | **109** | 233 | <sub>Bulgaria</sub> |
-| 188 | [Rumen Damyanov](https://github.com/RumenDamyanov) <sub>&#64;RumenDamyanov</sub> | **108** | 74 | <sub>Bulgaria (EU)</sub> |
+| 188 | [Rumen Damyanov](https://github.com/RumenDamyanov) <sub>&#64;RumenDamyanov</sub> | **109** | 74 | <sub>Bulgaria (EU)</sub> |
 | 189 | [Panayot Kindalov](https://github.com/pkindalov) <sub>&#64;pkindalov</sub> | **107** | 115 | <sub>Yambol, Bulgaria</sub> |
 | 190 | [Hristo Deshev](https://github.com/hdeshev) <sub>&#64;hdeshev</sub> | **107** | 95 | <sub>Sofia, Bulgaria</sub> |
 | 191 | [Radoslav Pavlinchov](https://github.com/RadoslavPavlinchov) <sub>&#64;RadoslavPavlinchov</sub> | **107** | 49 | <sub>Bulgaria</sub> |

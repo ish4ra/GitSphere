@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 336</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 340</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -819,7 +819,7 @@
 | 185 | [Duncan Moyo](https://github.com/DuncanMoyo) <sub>&#64;DuncanMoyo</sub> | **19** | 115 | <sub>Zimbabwe</sub> |
 | 186 | [Mgcini Shaun Moyo](https://github.com/mgcinishaun524-source) <sub>&#64;mgcinishaun524-source</sub> | **19** | 37 | <sub>Zimbabwe Bulawayo</sub> |
 | 187 | [Kelvin zawala](https://github.com/Zawala) <sub>&#64;Zawala</sub> | **19** | 35 | <sub>Harare, Zimbabwe</sub> |
-| 188 | [Pritchard Mambambo](https://github.com/SirSanctified) <sub>&#64;SirSanctified</sub> | **19** | 29 | <sub>Harare, Zimbabwe</sub> |
+| 188 | [Pritchard Mambambo](https://github.com/SirSanctified) <sub>&#64;SirSanctified</sub> | **19** | 31 | <sub>Harare, Zimbabwe</sub> |
 | 189 | [Anesu Chimbi](https://github.com/Anesu-Chimbi) <sub>&#64;Anesu-Chimbi</sub> | **19** | 17 | <sub>Zimbabwe</sub> |
 | 190 | [Dilonne Muchingami](https://github.com/dilonne) <sub>&#64;dilonne</sub> | **19** | 13 | <sub>Harare, Zimbabwe</sub> |
 | 191 | [Tadiwanashe Shangwa](https://github.com/Tadiwr) <sub>&#64;Tadiwr</sub> | **19** | 13 | <sub>Zimbabwe</sub> |

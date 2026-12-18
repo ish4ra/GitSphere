@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 271</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/ppt-agent-workflow-san"><b>mucsbr/ppt-agent-workflow-san</b></a><br><sub>渐进交互式ppt生成skill</sub></td>
-<td align="right"><b>662</b></td>
-<td align="right">67</td>
+<td align="right"><b>663</b></td>
+<td align="right">68</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | TypeScript | 9 | ███▏ | 82 | #22 <a href="https://github.com/rht-fsang/ai-blog-public">rht-fsang/ai-blog-public</a> |
 | No language detected | 9 | ███▏ | 64 | #33 <a href="https://github.com/JonGates/infobright">JonGates/infobright</a> |
 | Java | 7 | ██▍ | 201 | #7 <a href="https://github.com/LPTim/Stop-master">LPTim/Stop-master</a> |
-| JavaScript | 6 | ██▏ | 689 | #1 <a href="https://github.com/mucsbr/ppt-agent-workflow-san">mucsbr/ppt-agent-workflow-san</a> |
+| JavaScript | 6 | ██▏ | 690 | #1 <a href="https://github.com/mucsbr/ppt-agent-workflow-san">mucsbr/ppt-agent-workflow-san</a> |
 | C | 3 | █ | 270 | #3 <a href="https://github.com/JonGates/jon">JonGates/jon</a> |
 | HTML | 3 | █ | 78 | #8 <a href="https://github.com/mucsbr/aliyun-captcha-fake">mucsbr/aliyun-captcha-fake</a> |
 | Rust | 3 | █ | 69 | #11 <a href="https://github.com/open-source-force/dyrah">open-source-force/dyrah</a> |

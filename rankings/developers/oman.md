@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 356</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 362</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/salahalmahmeed"><img src="https://avatars.githubusercontent.com/u/301924676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahalmahmeed"><b>Mohammad</b></a><br><sub>&#64;salahalmahmeed</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">1</td>
+<td><sub>Sultan Qaboos, Oman</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/alexanderjohnso"><img src="https://avatars.githubusercontent.com/u/301923318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderjohnso"><b>Musallama Mohammed Al-Kharusi</b></a><br><sub>&#64;alexanderjohnso</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">1</td>
 <td><sub>Seeb, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/salahalmahmeed"><img src="https://avatars.githubusercontent.com/u/301924676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahalmahmeed"><b>Mohammad</b></a><br><sub>&#64;salahalmahmeed</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">1</td>
-<td><sub>Sultan Qaboos, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -717,9 +717,9 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/abdofallah"><img src="https://avatars.githubusercontent.com/u/38984510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdofallah"><b>Abdullah bin Amir</b></a><br><sub>&#64;abdofallah</sub></td>
+<td><a href="https://github.com/Astroa7m"><img src="https://avatars.githubusercontent.com/u/90382113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Astroa7m"><b>Ahmed Samir</b></a><br><sub>&#64;Astroa7m</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">16</td>
+<td align="right">31</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 </tbody>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Mohammed Al Othman](https://github.com/moham1233) <sub>&#64;moham1233</sub> | **21** | 2 | <sub>Oman</sub> |
-| 102 | [Ahmed Samir](https://github.com/Astroa7m) <sub>&#64;Astroa7m</sub> | **20** | 31 | <sub>Muscat, Oman</sub> |
+| 101 | [Abdullah bin Amir](https://github.com/abdofallah) <sub>&#64;abdofallah</sub> | **21** | 16 | <sub>Muscat, Oman</sub> |
+| 102 | [Mohammed Al Othman](https://github.com/moham1233) <sub>&#64;moham1233</sub> | **21** | 2 | <sub>Oman</sub> |
 | 103 | [SultanBuilds](https://github.com/SultanMuqimi) <sub>&#64;SultanMuqimi</sub> | **20** | 31 | <sub>Oman Muscat</sub> |
 | 104 | [Soufiane Arbib](https://github.com/ArbibSoufiane) <sub>&#64;ArbibSoufiane</sub> | **20** | 11 | <sub>Oman, Muscat</sub> |
 | 105 | [HajarMakeen](https://github.com/makeengit) <sub>&#64;makeengit</sub> | **20** | 9 | <sub>Oman</sub> |

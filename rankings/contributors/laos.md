@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟡 696</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 241</sub> |
+| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟡 696</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 242</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>241</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>242</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–241
+### Ranks 101–242
 
 <details>
-<summary><b>Ranks 101–241</b></summary>
+<summary><b>Ranks 101–242</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1059,22 +1059,23 @@
 | 223 | [Keooudone](https://github.com/Laosmartsoft) <sub>&#64;Laosmartsoft</sub> | **2** | 0 | 1 | 0 | 0 |
 | 224 | [tanasoke](https://github.com/thanasoke) <sub>&#64;thanasoke</sub> | **2** | 0 | 0 | 0 | 0 |
 | 225 | [Phetsakhone Souliyavong](https://github.com/coltonxste5q0) <sub>&#64;coltonxste5q0</sub> | **2** | 0 | 0 | 0 | 0 |
-| 226 | [LeoDesu](https://github.com/LeoDesu) <sub>&#64;LeoDesu</sub> | **1** | 1 | 0 | 0 | 0 |
-| 227 | [Meng Moua✅](https://github.com/Meng221) <sub>&#64;Meng221</sub> | **1** | 1 | 0 | 0 | 0 |
-| 228 | [Aphisit Rasphong](https://github.com/Aekzy) <sub>&#64;Aekzy</sub> | **1** | 1 | 0 | 0 | 0 |
-| 229 | [Phumvilay383828](https://github.com/Phumvilay383828) <sub>&#64;Phumvilay383828</sub> | **1** | 1 | 0 | 0 | 0 |
-| 230 | [Sengxay Xayachack](https://github.com/frankxayachack) <sub>&#64;frankxayachack</sub> | **1** | 0 | 0 | 0 | 0 |
-| 231 | [Kritsana](https://github.com/lexsmoke) <sub>&#64;lexsmoke</sub> | **1** | 0 | 0 | 0 | 0 |
-| 232 | [Dorn Chanthasone](https://github.com/Dorntk4) <sub>&#64;Dorntk4</sub> | **1** | 0 | 0 | 0 | 0 |
-| 233 | [Lemthong](https://github.com/lemthong) <sub>&#64;lemthong</sub> | **1** | 0 | 0 | 0 | 0 |
-| 234 | [Yu Moua](https://github.com/ucoder80) <sub>&#64;ucoder80</sub> | **1** | 0 | 0 | 0 | 0 |
-| 235 | [bilake](https://github.com/bilake) <sub>&#64;bilake</sub> | **1** | 0 | 0 | 0 | 1 |
-| 236 | [Bobo Bouahom](https://github.com/bouahth2018) <sub>&#64;bouahth2018</sub> | **1** | 0 | 0 | 0 | 0 |
-| 237 | [keo](https://github.com/keo12) <sub>&#64;keo12</sub> | **1** | 0 | 0 | 0 | 0 |
-| 238 | [Xaykham INTHAVONG](https://github.com/xaykham) <sub>&#64;xaykham</sub> | **1** | 0 | 0 | 0 | 0 |
-| 239 | [ArchiBo](https://github.com/ArchiB0) <sub>&#64;ArchiB0</sub> | **1** | 0 | 0 | 0 | 0 |
-| 240 | [Nanthigna Phissamay](https://github.com/Nanthigna) <sub>&#64;Nanthigna</sub> | **1** | 0 | 0 | 0 | 1 |
-| 241 | [Dueo](https://github.com/Taithong) <sub>&#64;Taithong</sub> | **1** | 0 | 0 | 0 | 0 |
+| 226 | [Phetsavanh Vilaysane](https://github.com/nolanrdug04s) <sub>&#64;nolanrdug04s</sub> | **2** | 0 | 0 | 0 | 0 |
+| 227 | [LeoDesu](https://github.com/LeoDesu) <sub>&#64;LeoDesu</sub> | **1** | 1 | 0 | 0 | 0 |
+| 228 | [Meng Moua✅](https://github.com/Meng221) <sub>&#64;Meng221</sub> | **1** | 1 | 0 | 0 | 0 |
+| 229 | [Aphisit Rasphong](https://github.com/Aekzy) <sub>&#64;Aekzy</sub> | **1** | 1 | 0 | 0 | 0 |
+| 230 | [Phumvilay383828](https://github.com/Phumvilay383828) <sub>&#64;Phumvilay383828</sub> | **1** | 1 | 0 | 0 | 0 |
+| 231 | [Sengxay Xayachack](https://github.com/frankxayachack) <sub>&#64;frankxayachack</sub> | **1** | 0 | 0 | 0 | 0 |
+| 232 | [Kritsana](https://github.com/lexsmoke) <sub>&#64;lexsmoke</sub> | **1** | 0 | 0 | 0 | 0 |
+| 233 | [Dorn Chanthasone](https://github.com/Dorntk4) <sub>&#64;Dorntk4</sub> | **1** | 0 | 0 | 0 | 0 |
+| 234 | [Lemthong](https://github.com/lemthong) <sub>&#64;lemthong</sub> | **1** | 0 | 0 | 0 | 0 |
+| 235 | [Yu Moua](https://github.com/ucoder80) <sub>&#64;ucoder80</sub> | **1** | 0 | 0 | 0 | 0 |
+| 236 | [bilake](https://github.com/bilake) <sub>&#64;bilake</sub> | **1** | 0 | 0 | 0 | 1 |
+| 237 | [Bobo Bouahom](https://github.com/bouahth2018) <sub>&#64;bouahth2018</sub> | **1** | 0 | 0 | 0 | 0 |
+| 238 | [keo](https://github.com/keo12) <sub>&#64;keo12</sub> | **1** | 0 | 0 | 0 | 0 |
+| 239 | [Xaykham INTHAVONG](https://github.com/xaykham) <sub>&#64;xaykham</sub> | **1** | 0 | 0 | 0 | 0 |
+| 240 | [ArchiBo](https://github.com/ArchiB0) <sub>&#64;ArchiB0</sub> | **1** | 0 | 0 | 0 | 0 |
+| 241 | [Nanthigna Phissamay](https://github.com/Nanthigna) <sub>&#64;Nanthigna</sub> | **1** | 0 | 0 | 0 | 1 |
+| 242 | [Dueo](https://github.com/Taithong) <sub>&#64;Taithong</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1138,7 +1139,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 485 of 696 discovered developers (211 awaiting measurement).
+- **Measured:** 492 of 696 discovered developers (204 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 63 of 112 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 369</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 376</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/pagekite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pagekite/PyPagekite"><b>pagekite/PyPagekite</b></a><br><sub>Python implementation of the PageKite remote front-end protocols.</sub></td>
-<td align="right"><b>751</b></td>
+<td align="right"><b>750</b></td>
 <td align="right">122</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 18 | ████████ | 83k | #1 <a href="https://github.com/asgeirtj/system_prompts_leaks">asgeirtj/system&#95;prompts&#95;leaks</a> |
 | TypeScript | 15 | ██████▋ | 11k | #9 <a href="https://github.com/jeremybarbet/react-native-modalize">jeremybarbet/react-native-modalize</a> |
-| Python | 10 | ████▌ | 6.9k | #7 <a href="https://github.com/imbue-bit/AlphaGPT">imbue-bit/AlphaGPT</a> |
+| Python | 10 | ████▌ | 6.8k | #7 <a href="https://github.com/imbue-bit/AlphaGPT">imbue-bit/AlphaGPT</a> |
 | Go | 7 | ███▏ | 9.9k | #4 <a href="https://github.com/unidoc/unioffice">unidoc/unioffice</a> |
 | Objective-C | 5 | ██▎ | 15k | #2 <a href="https://github.com/sveinbjornt/Sloth">sveinbjornt/Sloth</a> |
 | No language detected | 4 | █▊ | 3.7k | #10 <a href="https://github.com/technomancy/emacs-starter-kit">technomancy/emacs-starter-kit</a> |

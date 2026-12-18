@@ -6,9 +6,9 @@
 "terms": {"count":220,"fingerprint":"220:7c3454d"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Slovenia","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-28T00:35:14Z","2022-02-09T12:52:50Z"],"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:35:13Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:10:27.375Z","stats":{"splits":29,"leaves":28,"pages":109}},
+"active": {"term":"Slovenia","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:35:13Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:10:27.375Z","stats":{"splits":29,"leaves":29,"pages":115}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":138,"pages":109,"accounts":4359},
+"stats": {"requests":144,"pages":115,"accounts":4611},
 "updatedAt": "2026-11-24T01:10:27.375Z"
 }

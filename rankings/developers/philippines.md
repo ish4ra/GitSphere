@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 423</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -805,13 +805,13 @@
 | 171 | [Martin](https://github.com/JM-creater) <sub>&#64;JM-creater</sub> | **168** | 26 | <sub>Cebu City</sub> |
 | 172 | [Pochi](https://github.com/starkfire) <sub>&#64;starkfire</sub> | **164** | 30 | <sub>Philippines</sub> |
 | 173 | [Erna-kristi Martinez](https://github.com/emartinezUBaguio) <sub>&#64;emartinezUBaguio</sub> | **164** | 7 | <sub>Baguio City, Philippines</sub> |
-| 174 | [ZYRO](https://github.com/ZyroGlitch) <sub>&#64;ZyroGlitch</sub> | **162** | 94 | <sub>Davao City</sub> |
-| 175 | [Philipp Andrew Redondo](https://github.com/HolliShake) <sub>&#64;HolliShake</sub> | **162** | 61 | <sub>University of Science and Techn…</sub> |
-| 176 | [Earl Willan](https://github.com/EARL146) <sub>&#64;EARL146</sub> | **162** | 28 | <sub>New bataan Davao de oro</sub> |
-| 177 | [Joshua Solidum](https://github.com/vmmandalorian) <sub>&#64;vmmandalorian</sub> | **162** | 9 | <sub>Philippines</sub> |
-| 178 | [Danielle Meer](https://github.com/ALGOREX-PH) <sub>&#64;ALGOREX-PH</sub> | **160** | 85 | <sub>Makati City, PH</sub> |
+| 174 | [Earl Willan](https://github.com/EARL146) <sub>&#64;EARL146</sub> | **162** | 28 | <sub>New bataan Davao de oro</sub> |
+| 175 | [Joshua Solidum](https://github.com/vmmandalorian) <sub>&#64;vmmandalorian</sub> | **162** | 9 | <sub>Philippines</sub> |
+| 176 | [ZYRO](https://github.com/ZyroGlitch) <sub>&#64;ZyroGlitch</sub> | **161** | 94 | <sub>Davao City</sub> |
+| 177 | [Danielle Meer](https://github.com/ALGOREX-PH) <sub>&#64;ALGOREX-PH</sub> | **160** | 85 | <sub>Makati City, PH</sub> |
+| 178 | [Philipp Andrew Redondo](https://github.com/HolliShake) <sub>&#64;HolliShake</sub> | **160** | 61 | <sub>University of Science and Techn…</sub> |
 | 179 | [Nicole Shayne Elim](https://github.com/ncleshyne) <sub>&#64;ncleshyne</sub> | **159** | 86 | <sub>Philippines</sub> |
-| 180 | [Vustronus](https://github.com/Vustron) <sub>&#64;Vustron</sub> | **159** | 75 | <sub>Somewhere on the Philippines</sub> |
+| 180 | [Vustronus](https://github.com/Vustron) <sub>&#64;Vustron</sub> | **158** | 75 | <sub>Somewhere on the Philippines</sub> |
 | 181 | [Benjamin Intal](https://github.com/bfintal) <sub>&#64;bfintal</sub> | **156** | 56 | <sub>Philippines</sub> |
 | 182 | [Ayman Cabotaje](https://github.com/apcabotaje) <sub>&#64;apcabotaje</sub> | **156** | 36 | <sub>Manila, Philippines</sub> |
 | 183 | [Ma. Nikka Herrera](https://github.com/nikxherrera) <sub>&#64;nikxherrera</sub> | **156** | 20 | <sub>Philippines</sub> |

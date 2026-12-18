@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 326</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/jackson-storm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackson-storm/DynamicNotch"><b>jackson-storm/DynamicNotch</b></a><br><sub>The native Dynamic Island and notch experience for macOS.</sub></td>
-<td align="right"><b>733</b></td>
+<td align="right"><b>738</b></td>
 <td align="right">67</td>
 <td>Swift</td>
 </tr>
@@ -192,23 +192,23 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/Bayselonarrend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayselonarrend/OpenIntegrations"><b>Bayselonarrend/OpenIntegrations</b></a><br><sub>Набор инструментов интеграции с популярными сервисами и технологиями для 1С:Предприятие, OneScript и CLI+MCP (Telegram,…</sub></td>
-<td align="right"><b>704</b></td>
-<td align="right">85</td>
-<td>1C Enterprise</td>
+<td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/compottie"><b>alexzhirkevich/compottie</b></a><br><sub>Compose Multiplatform library for rendering Lottie animations with a custom pure Kotlin renderer</sub></td>
+<td align="right"><b>705</b></td>
+<td align="right">27</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/compottie"><b>alexzhirkevich/compottie</b></a><br><sub>Compose Multiplatform library for rendering Lottie animations with a custom pure Kotlin renderer</sub></td>
+<td><img src="https://github.com/Bayselonarrend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayselonarrend/OpenIntegrations"><b>Bayselonarrend/OpenIntegrations</b></a><br><sub>Набор инструментов интеграции с популярными сервисами и технологиями для 1С:Предприятие, OneScript и CLI+MCP (Telegram,…</sub></td>
 <td align="right"><b>703</b></td>
-<td align="right">27</td>
-<td>Kotlin</td>
+<td align="right">85</td>
+<td>1C Enterprise</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Mixaill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mixaill/FakePDB"><b>Mixaill/FakePDB</b></a><br><sub>Tool for PDB generation from IDA Pro database</sub></td>
 <td align="right"><b>659</b></td>
-<td align="right">97</td>
+<td align="right">98</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | Rust | 2 | █▍ | 2.6k | #6 <a href="https://github.com/zhiburt/tabled">zhiburt/tabled</a> |
 | Scala | 2 | █▍ | 878 | #24 <a href="https://github.com/oleg-py/better-monadic-for">oleg-py/better-monadic-for</a> |
 | Vue | 1 | ▋ | 2.3k | #9 <a href="https://github.com/staniel359/muffon">staniel359/muffon</a> |
-| 1C Enterprise | 1 | ▋ | 704 | #25 <a href="https://github.com/Bayselonarrend/OpenIntegrations">Bayselonarrend/OpenIntegrations</a> |
+| 1C Enterprise | 1 | ▋ | 703 | #26 <a href="https://github.com/Bayselonarrend/OpenIntegrations">Bayselonarrend/OpenIntegrations</a> |
 | Vim Script | 1 | ▋ | 352 | #43 <a href="https://github.com/eugen0329/vim-esearch">eugen0329/vim-esearch</a> |
 | Erlang | 1 | ▋ | 329 | #44 <a href="https://github.com/yzh44yzh/practical_erlang">yzh44yzh/practical&#95;erlang</a> |
 | Assembly | 1 | ▋ | 322 | #46 <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly">cyneprepou4uk/NES-Games-Disassembly</a> |

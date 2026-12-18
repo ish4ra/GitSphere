@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 420</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 426</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,23 +214,23 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/arunoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arunoda/react-komposer"><b>arunoda/react-komposer</b></a><br><sub>Feed data into React components by composing containers.</sub></td>
-<td align="right"><b>722</b></td>
+<td align="right"><b>721</b></td>
 <td align="right">69</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/IsuruMaduranga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IsuruMaduranga/harness-engineering-101"><b>IsuruMaduranga/harness-engineering-101</b></a><br><sub>Harness Engineering 101 — building AI agents from first principles. The LLM is the brain; the harness is the body.</sub></td>
+<td align="right"><b>682</b></td>
+<td align="right">76</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/nimsandu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nimsandu/spicetify-bloom"><b>nimsandu/spicetify-bloom</b></a><br><sub>Spicetify theme inspired by Microsoft&#39;s Fluent Design, Always up-to-date!, A Powerful Theme to Calm your Eyes While Lis…</sub></td>
 <td align="right"><b>680</b></td>
 <td align="right">55</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/IsuruMaduranga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IsuruMaduranga/harness-engineering-101"><b>IsuruMaduranga/harness-engineering-101</b></a><br><sub>Harness Engineering 101 — building AI agents from first principles. The LLM is the brain; the harness is the body.</sub></td>
-<td align="right"><b>677</b></td>
-<td align="right">76</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -741,7 +741,7 @@
 | C | 3 | ▉ | 12k | #1 <a href="https://github.com/neutralinojs/neutralinojs">neutralinojs/neutralinojs</a> |
 | Kotlin | 3 | ▉ | 8.3k | #4 <a href="https://github.com/sameerasw/essentials">sameerasw/essentials</a> |
 | Swift | 3 | ▉ | 2.0k | #20 <a href="https://github.com/sameerasw/airsync-mac">sameerasw/airsync-mac</a> |
-| CSS | 3 | ▉ | 1.8k | #29 <a href="https://github.com/nimsandu/spicetify-bloom">nimsandu/spicetify-bloom</a> |
+| CSS | 3 | ▉ | 1.8k | #30 <a href="https://github.com/nimsandu/spicetify-bloom">nimsandu/spicetify-bloom</a> |
 | PHP | 3 | ▉ | 1.2k | #51 <a href="https://github.com/Thavarshan/fetch-php">Thavarshan/fetch-php</a> |
 | Go | 2 | ▋ | 907 | #38 <a href="https://github.com/kasvith/simplelb">kasvith/simplelb</a> |
 | Java | 2 | ▋ | 857 | #36 <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices">JavatoDev-com/internet-banking-concept-…</a> |

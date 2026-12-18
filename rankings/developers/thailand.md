@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 424</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -789,18 +789,18 @@
 | 155 | [Suthep Chanchuphol](https://github.com/rootEnginear) <sub>&#64;rootEnginear</sub> | **164** | 60 | <sub>Thailand</sub> |
 | 156 | [TatyanaSD](https://github.com/AlpacaLayer2) <sub>&#64;AlpacaLayer2</sub> | **164** | 44 | <sub>Bangkok</sub> |
 | 157 | [Murat Kasimov](https://github.com/iokasimov) <sub>&#64;iokasimov</sub> | **161** | 68 | <sub>เชียงใหม่</sub> |
-| 158 | [Eak Netpanya](https://github.com/ilmsg) <sub>&#64;ilmsg</sub> | **159** | 244 | <sub>thailand</sub> |
-| 159 | [Ben](https://github.com/zfben) <sub>&#64;zfben</sub> | **159** | 101 | <sub>Bangkok, Thailand</sub> |
+| 158 | [Ben](https://github.com/zfben) <sub>&#64;zfben</sub> | **159** | 101 | <sub>Bangkok, Thailand</sub> |
+| 159 | [Eak Netpanya](https://github.com/ilmsg) <sub>&#64;ilmsg</sub> | **158** | 244 | <sub>thailand</sub> |
 | 160 | [Ye Lwin Oo](https://github.com/YeLwinOo-Steve) <sub>&#64;YeLwinOo-Steve</sub> | **158** | 68 | <sub>Thailand</sub> |
 | 161 | [Piyush Chauhan](https://github.com/piyushchauhan2011) <sub>&#64;piyushchauhan2011</sub> | **156** | 361 | <sub>Bangkok, Thailand</sub> |
 | 162 | [Juk - Chukkrit V.](https://github.com/jukbot) <sub>&#64;jukbot</sub> | **156** | 245 | <sub>Bangkok, Thailand</sub> |
 | 163 | [Prawee Wongsa](https://github.com/prawee) <sub>&#64;prawee</sub> | **155** | 439 | <sub>LakSi , Bangkok , Thailand</sub> |
 | 164 | [Vee Satayamas](https://github.com/veer66) <sub>&#64;veer66</sub> | **155** | 318 | <sub>Thailand</sub> |
 | 165 | [Nathachai Thongniran](https://github.com/jojoee) <sub>&#64;jojoee</sub> | **154** | 98 | <sub>Bangkok Thailand</sub> |
-| 166 | [Di Warachet S.](https://github.com/zdk) <sub>&#64;zdk</sub> | **154** | 87 | <sub>Thailand</sub> |
+| 166 | [Di Warachet S.](https://github.com/zdk) <sub>&#64;zdk</sub> | **154** | 88 | <sub>Thailand</sub> |
 | 167 | [Monody Le](https://github.com/monodyle) <sub>&#64;monodyle</sub> | **153** | 64 | <sub>NOT from Krungthepmahanakhonamo…</sub> |
 | 168 | [Weerasak Chongnguluam](https://github.com/iporsut) <sub>&#64;iporsut</sub> | **151** | 279 | <sub>Bangkok Thailand</sub> |
-| 169 | [Markus Moenig](https://github.com/markusmoenig) <sub>&#64;markusmoenig</sub> | **151** | 62 | <sub>Phrae, Thailand</sub> |
+| 169 | [Markus Moenig](https://github.com/markusmoenig) <sub>&#64;markusmoenig</sub> | **151** | 60 | <sub>Phrae, Thailand</sub> |
 | 170 | [Vitalik Marinčenko](https://github.com/vm06007) <sub>&#64;vm06007</sub> | **151** | 37 | <sub>Thailand</sub> |
 | 171 | [Richard Guay](https://github.com/raguay) <sub>&#64;raguay</sub> | **150** | 57 | <sub>Tak, Thailand</sub> |
 | 172 | [Martin Rue](https://github.com/martinrue) <sub>&#64;martinrue</sub> | **150** | 46 | <sub>Bangkok</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,955 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 1,981 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

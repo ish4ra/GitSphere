@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 424</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -570,38 +570,38 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
+<td align="right"><b>706</b></td>
+<td align="right">73</td>
+<td>Zig</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/phnx47.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phnx47/dapper-repositories"><b>phnx47/dapper-repositories</b></a><br><sub>Generate SQL for CRUD operations based on your POCO classes for Dapper</sub></td>
-<td align="right"><b>705</b></td>
+<td align="right"><b>704</b></td>
 <td align="right">206</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/earthchie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/earthchie/jquery.Thailand.js"><b>earthchie/jquery.Thailand.js</b></a><br><sub>ตัวช่วยกรอกที่อยู่ที่ดีที่สุดในไทย ไม่ต้องใช้ Server Side!</sub></td>
 <td align="right"><b>696</b></td>
-<td align="right">458</td>
+<td align="right">459</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/mightyiam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mightyiam/dendritic"><b>mightyiam/dendritic</b></a><br><sub>A Nixpkgs module system usage pattern</sub></td>
-<td align="right"><b>694</b></td>
+<td align="right"><b>696</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/5argon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5argon/NotchSolution"><b>5argon/NotchSolution</b></a><br><sub>A set of components and tools to solve notched/cutout phones layout problems for Unity.</sub></td>
 <td align="right"><b>692</b></td>
 <td align="right">94</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
-<td align="right"><b>682</b></td>
-<td align="right">69</td>
-<td>Zig</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -753,7 +753,7 @@
 | Game Maker Language | 1 | ▌ | 1.5k | #39 <a href="https://github.com/Ttanasart-pt/Pixel-Composer">Ttanasart-pt/Pixel-Composer</a> |
 | Elixir | 1 | ▌ | 1.3k | #43 <a href="https://github.com/riverrun/comeonin">riverrun/comeonin</a> |
 | Ruby | 1 | ▌ | 1.1k | #49 <a href="https://github.com/james2m/seedbank">james2m/seedbank</a> |
-| Zig | 1 | ▌ | 682 | #83 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
+| Zig | 1 | ▌ | 706 | #79 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
 | C | 1 | ▌ | 646 | #86 <a href="https://github.com/DevL0rd/SkyNX">DevL0rd/SkyNX</a> |
 
 </details>

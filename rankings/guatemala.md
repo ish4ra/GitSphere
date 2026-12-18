@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 354</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 362</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/TaTo30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaTo30/vue-pdf"><b>TaTo30/vue-pdf</b></a><br><sub>PDF component for Vue 3</sub></td>
-<td align="right"><b>690</b></td>
+<td align="right"><b>691</b></td>
 <td align="right">113</td>
 <td>TypeScript</td>
 </tr>
@@ -738,7 +738,7 @@
 | Java | 6 | ███▊ | 241 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
 | Shell | 5 | ███▏ | 157 | #47 <a href="https://github.com/JoseLorenzana272/fortress-in-a-box">JoseLorenzana272/fortress-in-a-box</a> |
 | Swift | 4 | ██▌ | 2.4k | #2 <a href="https://github.com/josejuanqm/docky">josejuanqm/docky</a> |
-| TypeScript | 4 | ██▌ | 841 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
+| TypeScript | 4 | ██▌ | 842 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
 | PHP | 4 | ██▌ | 395 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
 | C# | 4 | ██▌ | 253 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
 | HTML | 4 | ██▌ | 230 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |

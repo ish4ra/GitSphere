@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 531</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 232</sub> |
+| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 531</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 237</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>232</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>237</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–232
+### Ranks 101–237
 
 <details>
-<summary><b>Ranks 101–232</b></summary>
+<summary><b>Ranks 101–237</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1065,7 +1065,12 @@
 | 229 | [maralicesarl](https://github.com/maralicesarl-svg) <sub>&#64;maralicesarl-svg</sub> | **1** | 0 | 0 | 0 | 0 |
 | 230 | [Mamadou Mouctar SOW](https://github.com/mmsowdev) <sub>&#64;mmsowdev</sub> | **1** | 0 | 0 | 0 | 0 |
 | 231 | [Mohamed camara](https://github.com/Mohamed24syli) <sub>&#64;Mohamed24syli</sub> | **1** | 0 | 0 | 0 | 0 |
-| 232 | [Toure](https://github.com/tizotoure) <sub>&#64;tizotoure</sub> | **1** | 0 | 0 | 0 | 0 |
+| 232 | [Mohamed Sylla](https://github.com/mohamedsyllat465-cmyk) <sub>&#64;mohamedsyllat465-cmyk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 233 | [Moniakh Guinée](https://github.com/moniakh) <sub>&#64;moniakh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 234 | [MAk FAF 224](https://github.com/Moud55) <sub>&#64;Moud55</sub> | **1** | 0 | 0 | 0 | 0 |
+| 235 | [David Doxa](https://github.com/ndongdavidella-gif) <sub>&#64;ndongdavidella-gif</sub> | **1** | 0 | 0 | 0 | 0 |
+| 236 | [Nèma Pierre KOUROUMA](https://github.com/nemapierrekourouma-cyber) <sub>&#64;nemapierrekourouma-cyber</sub> | **1** | 0 | 0 | 0 | 0 |
+| 237 | [Toure](https://github.com/tizotoure) <sub>&#64;tizotoure</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1124,7 +1129,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 496 of 531 discovered developers (35 awaiting measurement).
+- **Measured:** 504 of 531 discovered developers (27 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 37 of 76 in round 2.

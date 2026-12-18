@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -813,11 +813,11 @@
 | 179 | [amine harrabi](https://github.com/Amineharrabi) <sub>&#64;Amineharrabi</sub> | **77** | 48 | <sub>tunisia , sfax</sub> |
 | 180 | [Imen Bakir](https://github.com/imenbkr) <sub>&#64;imenbkr</sub> | **77** | 35 | <sub>Tunisia</sub> |
 | 181 | [Mohamed Salam JEDIDI](https://github.com/JedidiMohamed) <sub>&#64;JedidiMohamed</sub> | **77** | 11 | <sub>Tunis, Tunisia.</sub> |
-| 182 | [bassem jadoui](https://github.com/bassem97) <sub>&#64;bassem97</sub> | **76** | 95 | <sub>Tunisia</sub> |
-| 183 | [Oussema Zouaghi](https://github.com/Mellywins) <sub>&#64;Mellywins</sub> | **76** | 73 | <sub>Tunisia</sub> |
-| 184 | [Bessem Hmdi &#64;BessemHmidi](https://github.com/bessemHmidi) <sub>&#64;bessemHmidi</sub> | **76** | 19 | <sub>Tunisia</sub> |
-| 185 | [Atef Najar](https://github.com/ATF19) <sub>&#64;ATF19</sub> | **76** | 16 | <sub>Tunis, Tunisia</sub> |
-| 186 | [Anas Limem](https://github.com/anaslimem) <sub>&#64;anaslimem</sub> | **76** | 0 | <sub>Tunis</sub> |
+| 182 | [Anas Limem](https://github.com/anaslimem) <sub>&#64;anaslimem</sub> | **77** | 0 | <sub>Tunis</sub> |
+| 183 | [bassem jadoui](https://github.com/bassem97) <sub>&#64;bassem97</sub> | **76** | 95 | <sub>Tunisia</sub> |
+| 184 | [Oussema Zouaghi](https://github.com/Mellywins) <sub>&#64;Mellywins</sub> | **76** | 73 | <sub>Tunisia</sub> |
+| 185 | [Bessem Hmdi &#64;BessemHmidi](https://github.com/bessemHmidi) <sub>&#64;bessemHmidi</sub> | **76** | 19 | <sub>Tunisia</sub> |
+| 186 | [Atef Najar](https://github.com/ATF19) <sub>&#64;ATF19</sub> | **76** | 16 | <sub>Tunis, Tunisia</sub> |
 | 187 | [Anas Mnasri](https://github.com/anasmnasri2023) <sub>&#64;anasmnasri2023</sub> | **75** | 74 | <sub>Tunisia,Gafsa</sub> |
 | 188 | [Mohamed Talbi](https://github.com/m-talbi) <sub>&#64;m-talbi</sub> | **75** | 54 | <sub>Tunisia</sub> |
 | 189 | [Houssem Lahmer](https://github.com/HoussemLahmar) <sub>&#64;HoussemLahmar</sub> | **75** | 53 | <sub>Tunis, Tunisia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,878 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 1,913 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

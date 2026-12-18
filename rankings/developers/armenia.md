@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 417</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 423</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1117,7 +1117,7 @@
 | 475 | [Narek](https://github.com/NarekHakobyanJS) <sub>&#64;NarekHakobyanJS</sub> | **16** | 55 | <sub>Armenia</sub> |
 | 476 | [Vardges](https://github.com/ArmSershant) <sub>&#64;ArmSershant</sub> | **16** | 49 | <sub>Armenia, Yerevan</sub> |
 | 477 | [Edvard Avagyan](https://github.com/Ea0011) <sub>&#64;Ea0011</sub> | **16** | 43 | <sub>Yerevan, Armenia</sub> |
-| 478 | [Levon Arakelyan](https://github.com/lvnr) <sub>&#64;lvnr</sub> | **16** | 34 | <sub>Yerevan, Armenia</sub> |
+| 478 | [Levon Arakelyan](https://github.com/lvnr) <sub>&#64;lvnr</sub> | **16** | 35 | <sub>Yerevan, Armenia</sub> |
 | 479 | [Tiko Abelyan](https://github.com/TikoAbelyan) <sub>&#64;TikoAbelyan</sub> | **16** | 33 | <sub>armenia yerevan</sub> |
 | 480 | [Alexey Shil](https://github.com/ashl1) <sub>&#64;ashl1</sub> | **16** | 31 | <sub>Armenia, Yerevan</sub> |
 | 481 | [Dmitrii Mistrikov](https://github.com/Dm1stry) <sub>&#64;Dm1stry</sub> | **16** | 31 | <sub>Armenia, Yerevan</sub> |

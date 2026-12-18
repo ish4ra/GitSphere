@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/mayabot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mayabot/mynlp"><b>mayabot/mynlp</b></a> <sub>archived</sub><br><sub>一个生产级、高性能、模块化、可扩展的中文NLP工具包。（中文分词、平均感知机、fastText、拼音、新词发现、分词纠错、BM25、人名识别、命名实体、自定义词典）</sub></td>
-<td align="right"><b>686</b></td>
+<td align="right"><b>683</b></td>
 <td align="right">86</td>
 <td>Java</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 18 | ████████ | 594 | #2 <a href="https://github.com/namnlos-io/choc_keycaps">namnlos-io/choc&#95;keycaps</a> |
 | Python | 11 | ████▉ | 336 | #6 <a href="https://github.com/Serendipity-Theme/vs-code">Serendipity-Theme/vs-code</a> |
-| Java | 10 | ████▌ | 719 | #1 <a href="https://github.com/mayabot/mynlp">mayabot/mynlp</a> |
+| Java | 10 | ████▌ | 716 | #1 <a href="https://github.com/mayabot/mynlp">mayabot/mynlp</a> |
 | HCL | 9 | ████ | 354 | #4 <a href="https://github.com/rahulwagh/Terraform-Topics">rahulwagh/Terraform-Topics</a> |
 | HTML | 6 | ██▋ | 30 | #24 <a href="https://github.com/rahulwagh/ansible-zero-to-expert-masterclass">rahulwagh/ansible-zero-to-expert-master…</a> |
 | JavaScript | 6 | ██▋ | 26 | #18 <a href="https://github.com/October45/piscine-js">October45/piscine-js</a> |

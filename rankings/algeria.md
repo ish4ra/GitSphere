@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 443</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/YasserNull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserNull/shappky"><b>YasserNull/shappky</b></a><br><sub>A simple app to boost performance by stopping background apps, relying on Root/Shizuku permissions.</sub></td>
-<td align="right"><b>679</b></td>
-<td align="right">21</td>
+<td align="right"><b>681</b></td>
+<td align="right">20</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | TypeScript | 12 | ███▍ | 8.7k | #4 <a href="https://github.com/Younesfdj/gitfut">Younesfdj/gitfut</a> |
 | No language detected | 7 | ██ | 3.6k | #9 <a href="https://github.com/h4x0r-dz/Leaked-Credentials">h4x0r-dz/Leaked-Credentials</a> |
 | Dart | 7 | ██ | 2.0k | #11 <a href="https://github.com/aissat/easy_localization">aissat/easy&#95;localization</a> |
-| Kotlin | 6 | █▊ | 2.8k | #7 <a href="https://github.com/abdallahmehiz/mpvKt">abdallahmehiz/mpvKt</a> |
+| Kotlin | 6 | █▊ | 2.9k | #7 <a href="https://github.com/abdallahmehiz/mpvKt">abdallahmehiz/mpvKt</a> |
 | HTML | 6 | █▊ | 2.0k | #12 <a href="https://github.com/azouaoui-med/pro-sidebar-template">azouaoui-med/pro-sidebar-template</a> |
 | Shell | 4 | █▏ | 1.8k | #10 <a href="https://github.com/M4sc3r4n0/Evil-Droid">M4sc3r4n0/Evil-Droid</a> |
 | JavaScript | 4 | █▏ | 971 | #33 <a href="https://github.com/samirdjelal/mail-dev">samirdjelal/mail-dev</a> |

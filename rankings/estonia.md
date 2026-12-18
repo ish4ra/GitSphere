@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 416</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 421</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -493,23 +493,23 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/janesmae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janesmae/awesome-drones"><b>janesmae/awesome-drones</b></a><br><sub>A curated list of Awesome Drones resources</sub></td>
+<td align="right"><b>687</b></td>
+<td align="right">113</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/rubygarage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubygarage/collection-view-layouts"><b>rubygarage/collection-view-layouts</b></a><br><sub>A library that implements custom flow layouts for iOS apps</sub></td>
 <td align="right"><b>687</b></td>
 <td align="right">86</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/janesmae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janesmae/awesome-drones"><b>janesmae/awesome-drones</b></a><br><sub>A curated list of Awesome Drones resources</sub></td>
-<td align="right"><b>685</b></td>
-<td align="right">110</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">70</td>
 <td><img src="https://github.com/zone-eu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zone-eu/zone-mta"><b>zone-eu/zone-mta</b></a><br><sub>📤 Modern outbound MTA cross platform and extendable server application</sub></td>
 <td align="right"><b>677</b></td>
-<td align="right">110</td>
+<td align="right">111</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/moll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moll/vim-bbye"><b>moll/vim-bbye</b></a><br><sub>Delete buffers and close files in Vim without closing your windows or messing up your layout. Like Bclose.vim, but rewr…</sub></td>
-<td align="right"><b>675</b></td>
+<td align="right"><b>674</b></td>
 <td align="right">38</td>
 <td>Vim Script</td>
 </tr>
@@ -550,14 +550,14 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/rrebase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rrebase/knboard"><b>rrebase/knboard</b></a> <sub>archived</sub><br><sub>Kanban boards with React &amp; Django.</sub></td>
-<td align="right"><b>656</b></td>
+<td align="right"><b>655</b></td>
 <td align="right">181</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/ukupat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ukupat/trolol"><b>ukupat/trolol</b></a><br><sub>Troll your friends with simple commands AS QUICKLY AS POSSIBLE</sub></td>
-<td align="right"><b>652</b></td>
+<td align="right"><b>653</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
@@ -752,8 +752,8 @@
 | Lua | 1 | ▍ | 1.3k | #37 <a href="https://github.com/JoosepAlviste/nvim-ts-context-commentstring">JoosepAlviste/nvim-ts-context-commentst…</a> |
 | Markdown | 1 | ▍ | 1.1k | #46 <a href="https://github.com/emotixco/claude-skills-founder">emotixco/claude-skills-founder</a> |
 | C | 1 | ▍ | 910 | #51 <a href="https://github.com/zendtech/ZendOptimizerPlus">zendtech/ZendOptimizerPlus</a> |
-| Swift | 1 | ▍ | 687 | #68 <a href="https://github.com/rubygarage/collection-view-layouts">rubygarage/collection-view-layouts</a> |
-| Vim Script | 1 | ▍ | 675 | #72 <a href="https://github.com/moll/vim-bbye">moll/vim-bbye</a> |
+| Swift | 1 | ▍ | 687 | #69 <a href="https://github.com/rubygarage/collection-view-layouts">rubygarage/collection-view-layouts</a> |
+| Vim Script | 1 | ▍ | 674 | #72 <a href="https://github.com/moll/vim-bbye">moll/vim-bbye</a> |
 | PowerShell | 1 | ▍ | 615 | #83 <a href="https://github.com/teeotsa/windows-11-debloat">teeotsa/windows-11-debloat</a> |
 | CSS | 1 | ▍ | 543 | #92 <a href="https://github.com/usetania/tania">usetania/tania</a> |
 

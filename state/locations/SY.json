@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:11:10.608Z",
 "terms": {"count":136,"fingerprint":"136:cca53f1b"},
-"termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Syria","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:35:35Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:11:10.609Z","stats":{"splits":31,"leaves":31,"pages":107}},
+"termIndex": 1,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":138,"pages":107,"accounts":4141},
-"updatedAt": "2026-11-24T11:11:10.608Z"
+"stats": {"requests":144,"pages":113,"accounts":4354},
+"updatedAt": "2026-12-18T12:33:02.804Z"
 }

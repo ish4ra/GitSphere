@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;64 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ST.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;65 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ST.json">JSON</a>
 
 </div>
 
@@ -164,280 +164,280 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/danielneto81.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danielneto81/Tool-System"><b>danielneto81/Tool-System</b></a><br><sub>Help update phones &amp; Alls</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/API-GraphQL"><b>denisquintasluiz/API-GraphQL</b></a><br><sub>Projeto Introdutório de criação de uma API com GraphQL, que é a terceira forma de criação de uma API e que também é mui…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/consumidor-cep"><b>denisquintasluiz/consumidor-cep</b></a><br><sub>Aplicação web que consome os dados de um webservice de terceiro no formato Json, faz o tratamento dos mesmos e mostra o…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/Fiscalizacao-aluno-ustp"><b>denisquintasluiz/Fiscalizacao-aluno-ustp</b></a><br><sub>Webservice que fornece serviço de fiscalização da situação escolar de todos os alunos da universidade de USTP através d…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/gestor-situacao-escolar-alunos"><b>denisquintasluiz/gestor-situacao-escolar-alunos</b></a><br><sub>webservice que faz a fiscalização da situação escolar dos alunos da USTP</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/Jogo_de_Galo"><b>denisquintasluiz/Jogo&#95;de&#95;Galo</b></a><br><sub>Este projeto consiste na criação do jogo de galo, onde pode ser disputado entre duas pessoas ou contra o computador(IA)…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/Salos.stp"><b>denisquintasluiz/Salos.stp</b></a><br><sub>Plataforma de divulgação de vagas de emprego, específicamente na area de programação em São Tomé e Príncipe.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Handlebars</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/aula_jquery_ajax"><b>henilcioterras/aula&#95;jquery&#95;ajax</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/Gest_Desport_Pyhon"><b>henilcioterras/Gest&#95;Desport&#95;Pyhon</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/henilcioterras"><b>henilcioterras/henilcioterras</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/matches-simulator-api"><b>henilcioterras/matches-simulator-api</b></a><br><sub>Repositorio que simula uma api Rest para obtencao de paridas</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/Padr_mvc_php"><b>henilcioterras/Padr&#95;mvc&#95;php</b></a><br><sub>Este repositório contem o padrão desenvolvido por mim para Projetos Web com PHP usando o MVC</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/PHP-Jedai-Curso"><b>henilcioterras/PHP-Jedai-Curso</b></a><br><sub>Ficheiros do curso de PHP Jedai</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/SGEUSTP"><b>henilcioterras/SGEUSTP</b></a><br><sub>Sistema desenvolvido em php para gestão escolar Henilcio e Josenasio</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/calculadoraIMC"><b>JoelGraca/calculadoraIMC</b></a><br><sub>Construção e desenvolvimento de uma calculadora de IMC, em JavaScript usando HTML e CSS.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/clone_tela_facebook"><b>JoelGraca/clone&#95;tela&#95;facebook</b></a><br><sub>Um clone da tela do facebook feito, usando apenas HTML, CSS e JS.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/clone_tela_instagram"><b>JoelGraca/clone&#95;tela&#95;instagram</b></a><br><sub>Um clone da tela do instagram feito, usando apenas HTML, CSS e JS.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/contagem_de_n-meros"><b>JoelGraca/contagem&#95;de&#95;n-meros</b></a><br><sub>Contagem de números em Js, dando o início, fim e a quantidade de passos.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/controlar_uma_dieta"><b>JoelGraca/controlar&#95;uma&#95;dieta</b></a><br><sub>Um projetos em java, que controla uma dieta, realizando queima (perda) e ingestão(calorias ganhas) de calorias numa ref…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/curva_bezier"><b>JoelGraca/curva&#95;bezier</b></a><br><sub>Projeto feito em computação gráfica, sobre a curva de Bezier, usando a linguagem Java.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/game_jokenpo"><b>JoelGraca/game&#95;jokenpo</b></a><br><sub>Um pequeno jogo feito em python, o jogo de pedra, papel e tesoura(JOKENPO)</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/gin-sio"><b>JoelGraca/gin-sio</b></a><br><sub>Um projeto de instalação desportiva em python, que faz o controlo em um ginásio, do horário de início ao término.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/JoelGraca"><b>JoelGraca/JoelGraca</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/procurando_jogador"><b>JoelGraca/procurando&#95;jogador</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/restaurante"><b>JoelGraca/restaurante</b></a><br><sub>Gerir um restaurante usando a linguagem java, projeto de LP.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/semafaro"><b>JoelGraca/semafaro</b></a><br><sub>Simulando um semáforo usando JavaScript HTML e CSS.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/Snake"><b>JoelGraca/Snake</b></a><br><sub>Um projetinho simples do jogo de cobre em Scratch.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/totoloto"><b>JoelGraca/totoloto</b></a><br><sub>Jogo STP Milhoes em Java, projeto que realiza uma aposta na qual temos 5 números e 2 estrelas a serem escolhida pelo ut…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/verificador_de_idade"><b>JoelGraca/verificador&#95;de&#95;idade</b></a><br><sub>Projeto em JavaScript que verifica a idade da pessoa e a sua faixa etária bem como a imagem da pessoa.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/app-bank-transfert"><b>nevesade/app-bank-transfert</b></a><br><sub>Aplicação de transferências bancárias</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/BDS-projectclient"><b>nevesade/BDS-projectclient</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/dsmovieflix"><b>nevesade/dsmovieflix</b></a><br><sub>Back-end do sistema de avaliação de filmes.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/projectGithub-User-Search-"><b>nevesade/projectGithub-User-Search-</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/Buscador_Cep_Aplicacao_web_Service_terceiro"><b>benildebonfim/Buscador&#95;Cep&#95;Aplicacao&#95;web&#95;Service&#95;terceiro</b></a><br><sub>Projecto8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/exercicio_Spring-Boot-"><b>benildebonfim/exercicio&#95;Spring-Boot-</b></a><br><sub>Projeto6</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/Jogo-da-Velha"><b>benildebonfim/Jogo-da-Velha</b></a><br><sub>Projeto7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/JogoScratch"><b>benildebonfim/JogoScratch</b></a><br><sub>Projecto9</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/MiniAplicacaoVestuario"><b>benildebonfim/MiniAplicacaoVestuario</b></a><br><sub>Projecto11</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/Procurar_Bi_Aluno_Aplicacao_web_Service_Meu"><b>benildebonfim/Procurar&#95;Bi&#95;Aluno&#95;Aplicacao&#95;web&#95;Service&#95;Meu</b></a><br><sub>Projecto10</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">59</td>
-<td><img src="https://github.com/bigdaddydobby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigdaddydobby/bigdaddydobby"><b>bigdaddydobby/bigdaddydobby</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">60</td>
-<td><img src="https://github.com/danielneto81.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danielneto81/Tool-System"><b>danielneto81/Tool-System</b></a><br><sub>Help update phones &amp; Alls</sub></td>
+<td><img src="https://github.com/bigdaddydobby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigdaddydobby/bigdaddydobby"><b>bigdaddydobby/bigdaddydobby</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,17 +732,17 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 27 | ████████ | 11 | #7 <a href="https://github.com/denisquintasluiz/denisquintasluiz">denisquintasluiz/denisquintasluiz</a> |
+| No language detected | 27 | ████████ | 12 | #7 <a href="https://github.com/denisquintasluiz/denisquintasluiz">denisquintasluiz/denisquintasluiz</a> |
 | JavaScript | 18 | █████▍ | 16 | #4 <a href="https://github.com/denisquintasluiz/Calculo-de-IMC">denisquintasluiz/Calculo-de-IMC</a> |
 | Java | 18 | █████▍ | 12 | #3 <a href="https://github.com/denisquintasluiz/Calculadora-Basica">denisquintasluiz/Calculadora-Basica</a> |
 | HTML | 11 | ███▎ | 9 | #1 <a href="https://github.com/benildebonfim/Proj_Apresentacao">benildebonfim/Proj&#95;Apresentacao</a> |
 | CSS | 6 | █▊ | 5 | #5 <a href="https://github.com/denisquintasluiz/Clima_Global">denisquintasluiz/Clima&#95;Global</a> |
-| TypeScript | 6 | █▊ | 2 | #23 <a href="https://github.com/denisquintasluiz/Fiscalizacao-aluno-ustp">denisquintasluiz/Fiscalizacao-aluno-ustp</a> |
-| Python | 4 | █▏ | 3 | #28 <a href="https://github.com/henilcioterras/Gest_Desport_Pyhon">henilcioterras/Gest&#95;Desport&#95;Pyhon</a> |
-| PHP | 3 | ▉ | 2 | #31 <a href="https://github.com/henilcioterras/Padr_mvc_php">henilcioterras/Padr&#95;mvc&#95;php</a> |
-| C# | 2 | ▋ | 1 | #49 <a href="https://github.com/nevesade/app-bank-transfert">nevesade/app-bank-transfert</a> |
+| TypeScript | 6 | █▊ | 2 | #24 <a href="https://github.com/denisquintasluiz/Fiscalizacao-aluno-ustp">denisquintasluiz/Fiscalizacao-aluno-ustp</a> |
+| Python | 4 | █▏ | 3 | #29 <a href="https://github.com/henilcioterras/Gest_Desport_Pyhon">henilcioterras/Gest&#95;Desport&#95;Pyhon</a> |
+| PHP | 3 | ▉ | 2 | #32 <a href="https://github.com/henilcioterras/Padr_mvc_php">henilcioterras/Padr&#95;mvc&#95;php</a> |
+| C# | 2 | ▋ | 1 | #50 <a href="https://github.com/nevesade/app-bank-transfert">nevesade/app-bank-transfert</a> |
 | C | 1 | ▎ | 2 | #10 <a href="https://github.com/denisquintasluiz/Linguagem-C-e-MYSQL">denisquintasluiz/Linguagem-C-e-MYSQL</a> |
-| Handlebars | 1 | ▎ | 1 | #26 <a href="https://github.com/denisquintasluiz/Salos.stp">denisquintasluiz/Salos.stp</a> |
+| Handlebars | 1 | ▎ | 1 | #27 <a href="https://github.com/denisquintasluiz/Salos.stp">denisquintasluiz/Salos.stp</a> |
 | Go | 1 | ▎ | 0 | #63 <a href="https://github.com/denisquintasluiz/nlw_journey_devops">denisquintasluiz/nlw&#95;journey&#95;devops</a> |
 | Hack | 1 | ▎ | 0 | #79 <a href="https://github.com/JoaoNoel/mees">JoaoNoel/mees</a> |
 | Jupyter Notebook | 1 | ▎ | 0 | #67 <a href="https://github.com/EdmyPenhor/customer-shopping-eda">EdmyPenhor/customer-shopping-eda</a> |
