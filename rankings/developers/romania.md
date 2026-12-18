@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 413</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;139k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;139k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RO.json">JSON</a>
 
 </div>
 
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/andreiverse"><img src="https://avatars.githubusercontent.com/u/35298550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreiverse"><b>Andrei Sonea</b></a><br><sub>&#64;andreiverse</sub></td>
 <td align="right"><b>241</b></td>
-<td align="right">140</td>
+<td align="right">134</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/alinaduca"><img src="https://avatars.githubusercontent.com/u/94075775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alinaduca"><b>Alina Duca</b></a><br><sub>&#64;alinaduca</sub></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">32</td>
 <td><sub>Iași, România</sub></td>
 </tr>
@@ -867,12 +867,12 @@
 | 233 | [Șandor Sergiu](https://github.com/micku7zu) <sub>&#64;micku7zu</sub> | **100** | 22 | <sub>Cluj-Napoca</sub> |
 | 234 | [Alexandru Ungur](https://github.com/alexaandru) <sub>&#64;alexaandru</sub> | **100** | 20 | <sub>Oradea, Romania</sub> |
 | 235 | [Valentin Soare](https://github.com/valentinnsoare) <sub>&#64;valentinnsoare</sub> | **100** | 10 | <sub>Bucharest, Romania</sub> |
-| 236 | [Roland Szabo](https://github.com/rolisz) <sub>&#64;rolisz</sub> | **99** | 82 | <sub>Oradea, Romania</sub> |
-| 237 | [Irina Dumitrascu](https://github.com/dira) <sub>&#64;dira</sub> | **99** | 0 | <sub>Bucharest</sub> |
+| 236 | [Irina Dumitrascu](https://github.com/dira) <sub>&#64;dira</sub> | **99** | 0 | <sub>Bucharest</sub> |
+| 237 | [Roland Szabo](https://github.com/rolisz) <sub>&#64;rolisz</sub> | **98** | 82 | <sub>Oradea, Romania</sub> |
 | 238 | [Nicola Mustone](https://github.com/SirDarcanos) <sub>&#64;SirDarcanos</sub> | **98** | 34 | <sub>Romania</sub> |
 | 239 | [Emanuel Constantin](https://github.com/Vegas007) <sub>&#64;Vegas007</sub> | **98** | 28 | <sub>Timisoara, Romania</sub> |
 | 240 | [alinradut](https://github.com/alinradut) <sub>&#64;alinradut</sub> | **97** | 103 | <sub>Targu Mures, Romania</sub> |
-| 241 | [Teodor Dutu](https://github.com/teodutu) <sub>&#64;teodutu</sub> | **97** | 76 | <sub>Bucharest, Romania</sub> |
+| 241 | [Teodor Dutu](https://github.com/teodutu) <sub>&#64;teodutu</sub> | **96** | 76 | <sub>Bucharest, Romania</sub> |
 | 242 | [Andrei Gatej](https://github.com/Andrei0872) <sub>&#64;Andrei0872</sub> | **96** | 58 | <sub>Romania</sub> |
 | 243 | [Radu Nichita](https://github.com/RaduNichita) <sub>&#64;RaduNichita</sub> | **96** | 43 | <sub>Bucharest, Romania</sub> |
 | 244 | [Fekete Mihai](https://github.com/feketemihai) <sub>&#64;feketemihai</sub> | **96** | 42 | <sub>Peciu Nou, Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,952 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 1,986 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

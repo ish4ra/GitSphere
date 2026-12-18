@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 355</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -823,18 +823,18 @@
 | 189 | [Yumna Chalak](https://github.com/yumnaAlshalak) <sub>&#64;yumnaAlshalak</sub> | **14** | 29 | <sub>Damascus-syhnaya, Damascus, Syr…</sub> |
 | 190 | [Zohir Boshi](https://github.com/ZohirB) <sub>&#64;ZohirB</sub> | **14** | 27 | <sub>Aleppo, Syria</sub> |
 | 191 | [Masa](https://github.com/Masa-Beydoun) <sub>&#64;Masa-Beydoun</sub> | **14** | 24 | <sub>Damascuse ,Syria</sub> |
-| 192 | [Jafar Marouf](https://github.com/JafarKMarouf) <sub>&#64;JafarKMarouf</sub> | **14** | 23 | <sub>Syria, Tartous</sub> |
-| 193 | [Ahmad Abotrab](https://github.com/ahmad-abotrab) <sub>&#64;ahmad-abotrab</sub> | **14** | 21 | <sub>Damascus-Syria</sub> |
-| 194 | [Ammar Samrah](https://github.com/AbSamrah) <sub>&#64;AbSamrah</sub> | **14** | 16 | <sub>Damascus, Syria</sub> |
-| 195 | [Youssef Shamass](https://github.com/youssefshamass) <sub>&#64;youssefshamass</sub> | **14** | 16 | <sub>Syria, Damascus</sub> |
-| 196 | [AymanBakleh](https://github.com/AymanBakleh) <sub>&#64;AymanBakleh</sub> | **14** | 15 | <sub>Damascus Syria</sub> |
-| 197 | [AbdulHafez](https://github.com/AbdulHafez-Alkrudi) <sub>&#64;AbdulHafez-Alkrudi</sub> | **14** | 14 | <sub>Syria,Damascus</sub> |
-| 198 | [Cyber Max](https://github.com/CyberX101) <sub>&#64;CyberX101</sub> | **14** | 9 | <sub>Syria</sub> |
-| 199 | [Mahdi](https://github.com/n313s) <sub>&#64;n313s</sub> | **14** | 5 | <sub>Syria</sub> |
-| 200 | [Aalaa AlJaddoaa](https://github.com/Aalaaj) <sub>&#64;Aalaaj</sub> | **14** | 4 | <sub>Syria - Daraa</sub> |
-| 201 | [Omar AL-Shakaki](https://github.com/OmrSi) <sub>&#64;OmrSi</sub> | **14** | 1 | <sub>Syria</sub> |
-| 202 | [Dr Abdulmalek Al-Husseini](https://github.com/DrAbdulmalek) <sub>&#64;DrAbdulmalek</sub> | **13** | 50 | <sub>Syria</sub> |
-| 203 | [ABDULKARIM ALBAIK](https://github.com/ABDULKARIMALBAIK) <sub>&#64;ABDULKARIMALBAIK</sub> | **13** | 32 | <sub>Syria</sub> |
+| 192 | [Ahmad Abotrab](https://github.com/ahmad-abotrab) <sub>&#64;ahmad-abotrab</sub> | **14** | 21 | <sub>Damascus-Syria</sub> |
+| 193 | [Ammar Samrah](https://github.com/AbSamrah) <sub>&#64;AbSamrah</sub> | **14** | 16 | <sub>Damascus, Syria</sub> |
+| 194 | [Youssef Shamass](https://github.com/youssefshamass) <sub>&#64;youssefshamass</sub> | **14** | 16 | <sub>Syria, Damascus</sub> |
+| 195 | [AymanBakleh](https://github.com/AymanBakleh) <sub>&#64;AymanBakleh</sub> | **14** | 15 | <sub>Damascus Syria</sub> |
+| 196 | [AbdulHafez](https://github.com/AbdulHafez-Alkrudi) <sub>&#64;AbdulHafez-Alkrudi</sub> | **14** | 14 | <sub>Syria,Damascus</sub> |
+| 197 | [Cyber Max](https://github.com/CyberX101) <sub>&#64;CyberX101</sub> | **14** | 9 | <sub>Syria</sub> |
+| 198 | [Mahdi](https://github.com/n313s) <sub>&#64;n313s</sub> | **14** | 5 | <sub>Syria</sub> |
+| 199 | [Aalaa AlJaddoaa](https://github.com/Aalaaj) <sub>&#64;Aalaaj</sub> | **14** | 4 | <sub>Syria - Daraa</sub> |
+| 200 | [Omar AL-Shakaki](https://github.com/OmrSi) <sub>&#64;OmrSi</sub> | **14** | 1 | <sub>Syria</sub> |
+| 201 | [Dr Abdulmalek Al-Husseini](https://github.com/DrAbdulmalek) <sub>&#64;DrAbdulmalek</sub> | **13** | 50 | <sub>Syria</sub> |
+| 202 | [ABDULKARIM ALBAIK](https://github.com/ABDULKARIMALBAIK) <sub>&#64;ABDULKARIMALBAIK</sub> | **13** | 32 | <sub>Syria</sub> |
+| 203 | [Jafar Marouf](https://github.com/JafarKMarouf) <sub>&#64;JafarKMarouf</sub> | **13** | 23 | <sub>Syria, Tartous</sub> |
 | 204 | [0.1Arafa](https://github.com/0Arafa) <sub>&#64;0Arafa</sub> | **13** | 18 | <sub>Syria, Hama</sub> |
 | 205 | [Ayman Al-Khatib](https://github.com/aymansalkhatib) <sub>&#64;aymansalkhatib</sub> | **13** | 15 | <sub>Damascus, Syria</sub> |
 | 206 | [Thamer AlSaiad](https://github.com/Thamer-AlSaiad) <sub>&#64;Thamer-AlSaiad</sub> | **13** | 14 | <sub>Syria, Damascus</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,681 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,709 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

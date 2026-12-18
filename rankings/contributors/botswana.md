@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 323</sub> |
+| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 326</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>323</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>326</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BW.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–323
+### Ranks 101–326
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -962,209 +962,212 @@
 | 126 | [Daniel Modiri Ditlhare](https://github.com/fcse24-007) <sub>&#64;fcse24-007</sub> | **45** | 39 | 1 | 0 | 0 |
 | 127 | [KasiStack](https://github.com/Kasistack) <sub>&#64;Kasistack</sub> | **44** | 36 | 1 | 0 | 0 |
 | 128 | [Chandapiwa Malema](https://github.com/Chanda5) <sub>&#64;Chanda5</sub> | **44** | 35 | 6 | 0 | 0 |
-| 129 | [Kitso Gidion Namane](https://github.com/kitsoNamane) <sub>&#64;kitsoNamane</sub> | **43** | 27 | 6 | 0 | 0 |
-| 130 | [Billi](https://github.com/billylebogang) <sub>&#64;billylebogang</sub> | **43** | 24 | 19 | 0 | 0 |
-| 131 | [Tetlo Aone Nkadile](https://github.com/TetloNkadile) <sub>&#64;TetloNkadile</sub> | **42** | 31 | 0 | 0 | 0 |
-| 132 | [Phazha Chakalisa](https://github.com/PhazhaChakalisa) <sub>&#64;PhazhaChakalisa</sub> | **41** | 39 | 0 | 0 | 0 |
-| 133 | [Jakida](https://github.com/jak-ida) <sub>&#64;jak-ida</sub> | **40** | 34 | 0 | 0 | 0 |
-| 134 | [Maatla Ookeditse Mosimanyane](https://github.com/mm200120) <sub>&#64;mm200120</sub> | **40** | 32 | 0 | 0 | 0 |
-| 135 | [Amogelang Maforaga](https://github.com/m4lc01mexe) <sub>&#64;m4lc01mexe</sub> | **39** | 34 | 0 | 0 | 0 |
-| 136 | [Loago Montsho](https://github.com/loagoMov) <sub>&#64;loagoMov</sub> | **39** | 19 | 12 | 0 | 0 |
-| 137 | [motheomoshageng](https://github.com/motheomoshageng) <sub>&#64;motheomoshageng</sub> | **38** | 34 | 0 | 0 | 0 |
-| 138 | [Brandon Pilane](https://github.com/brandonpilane) <sub>&#64;brandonpilane</sub> | **38** | 32 | 1 | 0 | 0 |
-| 139 | [Baone Hail Mfolwe](https://github.com/baonemfolwe977-rgb) <sub>&#64;baonemfolwe977-rgb</sub> | **38** | 31 | 0 | 0 | 0 |
-| 140 | [Edgar Kealeboga](https://github.com/Ed1ezac) <sub>&#64;Ed1ezac</sub> | **38** | 28 | 6 | 2 | 0 |
-| 141 | [Keletso Joy Ditlhotlhole](https://github.com/KeletsoJoyDitlhotlhole) <sub>&#64;KeletsoJoyDitlhotlhole</sub> | **37** | 34 | 1 | 0 | 0 |
-| 142 | [Oduetse Moaletsane](https://github.com/omoaletsane) <sub>&#64;omoaletsane</sub> | **37** | 32 | 0 | 0 | 0 |
-| 143 | [Kgosi Ruri Molebatsi](https://github.com/kgosiruri) <sub>&#64;kgosiruri</sub> | **37** | 29 | 0 | 0 | 1 |
-| 144 | [Trent Daka](https://github.com/trenttprescott) <sub>&#64;trenttprescott</sub> | **37** | 25 | 0 | 0 | 0 |
-| 145 | [Lebang Aaron](https://github.com/aaronlebang27-stack) <sub>&#64;aaronlebang27-stack</sub> | **35** | 29 | 0 | 0 | 0 |
-| 146 | [Modise Kgosi Moremedi](https://github.com/Modise-Kgosi) <sub>&#64;Modise-Kgosi</sub> | **35** | 18 | 10 | 0 | 0 |
-| 147 | [ditiro1](https://github.com/ditiro1) <sub>&#64;ditiro1</sub> | **34** | 32 | 0 | 0 | 0 |
-| 148 | [Brandon Kongwe](https://github.com/brandonkongwe) <sub>&#64;brandonkongwe</sub> | **33** | 29 | 0 | 0 | 0 |
-| 149 | [GOITSEMANG MAJAGA](https://github.com/goitsemangmajaga) <sub>&#64;goitsemangmajaga</sub> | **33** | 27 | 1 | 0 | 0 |
-| 150 | [AOBAKWE MOERANE](https://github.com/AJmoe) <sub>&#64;AJmoe</sub> | **33** | 14 | 1 | 0 | 0 |
-| 151 | [Tumo Samakata](https://github.com/bida23-056Proliferator) <sub>&#64;bida23-056Proliferator</sub> | **32** | 22 | 0 | 0 | 0 |
-| 152 | [Tshireletso&#95;Thabo](https://github.com/lungievargas) <sub>&#64;lungievargas</sub> | **31** | 28 | 0 | 0 | 0 |
-| 153 | [Leatile King Baaitse](https://github.com/kingbaaitse) <sub>&#64;kingbaaitse</sub> | **31** | 28 | 0 | 0 | 0 |
-| 154 | [David Andreu Modise](https://github.com/DreuDavids) <sub>&#64;DreuDavids</sub> | **31** | 25 | 0 | 0 | 0 |
-| 155 | [Ineeleng Bagalatia](https://github.com/Juniorcarl) <sub>&#64;Juniorcarl</sub> | **31** | 20 | 0 | 0 | 2 |
-| 156 | [Unity Ndimande](https://github.com/UnityNdimande) <sub>&#64;UnityNdimande</sub> | **30** | 21 | 0 | 3 | 0 |
-| 157 | [Tum](https://github.com/tumi-geo) <sub>&#64;tumi-geo</sub> | **29** | 28 | 0 | 0 | 0 |
-| 158 | [Ofentse Nglazi](https://github.com/prosperincode) <sub>&#64;prosperincode</sub> | **29** | 27 | 0 | 0 | 0 |
-| 159 | [Yo Mothowamodimo](https://github.com/y-HOLIDAY) <sub>&#64;y-HOLIDAY</sub> | **29** | 27 | 0 | 0 | 0 |
-| 160 | [Branden Ellwood](https://github.com/Branden-Ellwood) <sub>&#64;Branden-Ellwood</sub> | **29** | 23 | 1 | 0 | 0 |
-| 161 | [Botshelo J Moilwenyane](https://github.com/bmoilwenyane) <sub>&#64;bmoilwenyane</sub> | **29** | 20 | 0 | 0 | 0 |
-| 162 | [Malcolm](https://github.com/iam-malc) <sub>&#64;iam-malc</sub> | **29** | 0 | 0 | 0 | 27 |
-| 163 | [Aobakwe-ramogojwana](https://github.com/Aobakwe-ramogojwana) <sub>&#64;Aobakwe-ramogojwana</sub> | **28** | 21 | 0 | 0 | 0 |
-| 164 | [Samuel Kabelo](https://github.com/samKenpachi011) <sub>&#64;samKenpachi011</sub> | **28** | 19 | 8 | 0 | 0 |
-| 165 | [Phemelo Khetho](https://github.com/kingzuru) <sub>&#64;kingzuru</sub> | **26** | 20 | 2 | 0 | 0 |
-| 166 | [samdev](https://github.com/samdevbw) <sub>&#64;samdevbw</sub> | **26** | 16 | 9 | 0 | 0 |
-| 167 | [ditiro](https://github.com/ditirodt) <sub>&#64;ditirodt</sub> | **25** | 21 | 1 | 0 | 0 |
-| 168 | [Garenosi-Motlalepuo](https://github.com/gmotlalepuo) <sub>&#64;gmotlalepuo</sub> | **25** | 20 | 0 | 0 | 0 |
-| 169 | [Shannel Segwabe](https://github.com/Segwabekgomotso) <sub>&#64;Segwabekgomotso</sub> | **25** | 18 | 1 | 0 | 3 |
-| 170 | [Bongai Muswerakuenda](https://github.com/bongaimuswerakuenda-design) <sub>&#64;bongaimuswerakuenda-design</sub> | **25** | 17 | 0 | 0 | 0 |
-| 171 | [Tony Onkgopotse Richard](https://github.com/Onkgopotse007) <sub>&#64;Onkgopotse007</sub> | **25** | 13 | 11 | 0 | 0 |
-| 172 | [Tshekedi Gaamangwe](https://github.com/gaamangwetshekedi) <sub>&#64;gaamangwetshekedi</sub> | **24** | 20 | 0 | 0 | 0 |
-| 173 | [Kwame-Michael](https://github.com/Kwame-Michael361) <sub>&#64;Kwame-Michael361</sub> | **24** | 17 | 1 | 0 | 0 |
-| 174 | [Maatla](https://github.com/maatlamotsumi05-ui) <sub>&#64;maatlamotsumi05-ui</sub> | **24** | 17 | 0 | 0 | 0 |
-| 175 | [Gaone09](https://github.com/Gaone09) <sub>&#64;Gaone09</sub> | **23** | 21 | 0 | 0 | 0 |
-| 176 | [Rahul Pragji](https://github.com/rahulPragji) <sub>&#64;rahulPragji</sub> | **23** | 19 | 0 | 0 | 1 |
-| 177 | [THABO MANTSIMA](https://github.com/BLKamau) <sub>&#64;BLKamau</sub> | **23** | 19 | 1 | 0 | 1 |
-| 178 | [Oageng Motlapele](https://github.com/oagengmotlapele) <sub>&#64;oagengmotlapele</sub> | **22** | 20 | 0 | 0 | 0 |
-| 179 | [Olorato Nthula](https://github.com/Nthula) <sub>&#64;Nthula</sub> | **22** | 19 | 0 | 0 | 0 |
-| 180 | [Cliff Keabetswe](https://github.com/kcee01) <sub>&#64;kcee01</sub> | **22** | 18 | 2 | 0 | 0 |
-| 181 | [Boitumelo Tubabwene](https://github.com/Blackytuvavwene) <sub>&#64;Blackytuvavwene</sub> | **21** | 20 | 0 | 0 | 0 |
-| 182 | [Bonolo K Nyoni](https://github.com/nbonolok) <sub>&#64;nbonolok</sub> | **21** | 19 | 0 | 0 | 0 |
-| 183 | [Mandla](https://github.com/Mandla-tech) <sub>&#64;Mandla-tech</sub> | **21** | 18 | 0 | 0 | 0 |
-| 184 | [Thato Mmusi](https://github.com/Mmusi) <sub>&#64;Mmusi</sub> | **21** | 18 | 0 | 0 | 0 |
-| 185 | [Andreas Iithindi](https://github.com/TheBearerOfTheTorch) <sub>&#64;TheBearerOfTheTorch</sub> | **21** | 15 | 0 | 0 | 0 |
-| 186 | [Karabo Motlaleselelo](https://github.com/Skaramot) <sub>&#64;Skaramot</sub> | **21** | 15 | 0 | 0 | 0 |
-| 187 | [Bogolo Balapi](https://github.com/LordBOB72) <sub>&#64;LordBOB72</sub> | **21** | 11 | 0 | 0 | 0 |
-| 188 | [MAVADA-AI-ML-CODING](https://github.com/mavada00721-sys) <sub>&#64;mavada00721-sys</sub> | **21** | 3 | 0 | 0 | 0 |
-| 189 | [Phineous Koketso Sebopelo](https://github.com/Phinnydngo) <sub>&#64;Phinnydngo</sub> | **20** | 16 | 1 | 0 | 0 |
-| 190 | [Mphoyaone Frekkie](https://github.com/FREKKIE123) <sub>&#64;FREKKIE123</sub> | **20** | 16 | 0 | 0 | 0 |
-| 191 | [Thabisile Britta Ngwenya](https://github.com/ThabisileBritta) <sub>&#64;ThabisileBritta</sub> | **20** | 14 | 0 | 0 | 0 |
-| 192 | [killswitch27-cmd](https://github.com/killswitch27-cmd) <sub>&#64;killswitch27-cmd</sub> | **20** | 13 | 1 | 0 | 0 |
-| 193 | [DeeOriel](https://github.com/DeeOriel) <sub>&#64;DeeOriel</sub> | **20** | 13 | 0 | 0 | 0 |
-| 194 | [Gomolemo D.](https://github.com/GomolemoDitlhong) <sub>&#64;GomolemoDitlhong</sub> | **19** | 18 | 0 | 0 | 0 |
-| 195 | [Tsholofelo Hope Motlhatlhedi](https://github.com/TsholofeloMotlhatlhedi) <sub>&#64;TsholofeloMotlhatlhedi</sub> | **19** | 13 | 0 | 0 | 1 |
-| 196 | [Kgosietsile Modise](https://github.com/modisek) <sub>&#64;modisek</sub> | **18** | 16 | 0 | 0 | 0 |
-| 197 | [Morekolodi Motsumi](https://github.com/mrmotsumi) <sub>&#64;mrmotsumi</sub> | **18** | 13 | 0 | 0 | 0 |
-| 198 | [Tsholofelo Blessing Bathusi](https://github.com/Ackeroid) <sub>&#64;Ackeroid</sub> | **18** | 11 | 6 | 0 | 0 |
-| 199 | [Tumisang Mogotsi](https://github.com/tumisangStarfire) <sub>&#64;tumisangStarfire</sub> | **18** | 4 | 4 | 0 | 10 |
-| 200 | [Moks Sebina](https://github.com/mokssebina) <sub>&#64;mokssebina</sub> | **17** | 17 | 0 | 0 | 0 |
-| 201 | [ikgopoleng-pearl](https://github.com/ikgopoleng-pearl) <sub>&#64;ikgopoleng-pearl</sub> | **17** | 16 | 0 | 0 | 0 |
-| 202 | [Oduetse Machete](https://github.com/machetedropout) <sub>&#64;machetedropout</sub> | **17** | 14 | 0 | 0 | 0 |
-| 203 | [Aobakwe Mosothwane](https://github.com/Baks020) <sub>&#64;Baks020</sub> | **17** | 12 | 0 | 0 | 0 |
-| 204 | [Pitsa](https://github.com/Morukuru) <sub>&#64;Morukuru</sub> | **16** | 0 | 0 | 0 | 0 |
-| 205 | [General May](https://github.com/generalmay-en) <sub>&#64;generalmay-en</sub> | **15** | 11 | 2 | 0 | 0 |
-| 206 | [Kopo Lebo](https://github.com/bida24-234) <sub>&#64;bida24-234</sub> | **14** | 10 | 0 | 0 | 0 |
-| 207 | [Bakang Lebang](https://github.com/lebangbakang4-pixel) <sub>&#64;lebangbakang4-pixel</sub> | **14** | 8 | 0 | 0 | 0 |
-| 208 | [Judith Abram](https://github.com/Judith-l) <sub>&#64;Judith-l</sub> | **13** | 12 | 0 | 0 | 0 |
-| 209 | [Tamtonkhe Nkambule](https://github.com/Tami75) <sub>&#64;Tami75</sub> | **13** | 11 | 0 | 0 | 0 |
-| 210 | [Barson, Valentine T](https://github.com/SirBarson) <sub>&#64;SirBarson</sub> | **13** | 10 | 0 | 0 | 0 |
-| 211 | [VernonCK](https://github.com/VernonCK) <sub>&#64;VernonCK</sub> | **13** | 10 | 0 | 0 | 0 |
-| 212 | [Tumisang wantle](https://github.com/tumi1234-art) <sub>&#64;tumi1234-art</sub> | **13** | 7 | 0 | 0 | 0 |
-| 213 | [Olwethu Mahlathini (Thuu)](https://github.com/Lethu-hub) <sub>&#64;Lethu-hub</sub> | **12** | 11 | 0 | 0 | 0 |
-| 214 | [ELIYAHU Toronga](https://github.com/EGTT) <sub>&#64;EGTT</sub> | **12** | 9 | 0 | 0 | 0 |
-| 215 | [LegaRams](https://github.com/legarams) <sub>&#64;legarams</sub> | **12** | 9 | 1 | 0 | 0 |
-| 216 | [Tsholofelo Molosiwa](https://github.com/Molosiwa25) <sub>&#64;Molosiwa25</sub> | **12** | 7 | 0 | 0 | 0 |
-| 217 | [Bakang Raphael Radithobane](https://github.com/Bakang1961) <sub>&#64;Bakang1961</sub> | **12** | 7 | 0 | 0 | 0 |
-| 218 | [Tumisang Bennedict Sengate](https://github.com/tholosengate-dotcom) <sub>&#64;tholosengate-dotcom</sub> | **12** | 7 | 0 | 0 | 0 |
-| 219 | [Alfonzo kgakole](https://github.com/Alfonzo-Kgakole) <sub>&#64;Alfonzo-Kgakole</sub> | **12** | 6 | 2 | 0 | 0 |
-| 220 | [Botswana&#39;s Finest](https://github.com/Designer-BW) <sub>&#64;Designer-BW</sub> | **12** | 5 | 0 | 0 | 0 |
-| 221 | [Lawrence Bray](https://github.com/lawrencebray10) <sub>&#64;lawrencebray10</sub> | **11** | 10 | 0 | 0 | 0 |
-| 222 | [ben-modise](https://github.com/ben-modise) <sub>&#64;ben-modise</sub> | **11** | 10 | 0 | 0 | 0 |
-| 223 | [Deirdre G. Mmolotsa](https://github.com/Deirdre24) <sub>&#64;Deirdre24</sub> | **11** | 9 | 0 | 0 | 0 |
-| 224 | [Emmanuel Junior Sisimogang III](https://github.com/swae-afk-jay) <sub>&#64;swae-afk-jay</sub> | **11** | 7 | 0 | 0 | 0 |
-| 225 | [mohubu](https://github.com/mohubu) <sub>&#64;mohubu</sub> | **11** | 5 | 1 | 0 | 0 |
-| 226 | [KITSO DADA KAKAMBI](https://github.com/Kitso3rd) <sub>&#64;Kitso3rd</sub> | **11** | 4 | 2 | 1 | 0 |
-| 227 | [Tafadzwa Mary-Anne Chigwada](https://github.com/TafadzwaMC) <sub>&#64;TafadzwaMC</sub> | **10** | 9 | 0 | 0 | 0 |
-| 228 | [One Lobadi](https://github.com/oslobadiDev) <sub>&#64;oslobadiDev</sub> | **10** | 7 | 0 | 0 | 0 |
-| 229 | [Kgosimore Kgosimore](https://github.com/datakg0si) <sub>&#64;datakg0si</sub> | **10** | 6 | 0 | 0 | 0 |
-| 230 | [SAMUEL WILLIAMS](https://github.com/samuelowilliams) <sub>&#64;samuelowilliams</sub> | **10** | 0 | 0 | 0 | 1 |
-| 231 | [TrixusCode](https://github.com/TrixusCode) <sub>&#64;TrixusCode</sub> | **9** | 7 | 0 | 0 | 0 |
-| 232 | [Mr. Oats , Unotjari](https://github.com/Kautja) <sub>&#64;Kautja</sub> | **9** | 7 | 0 | 0 | 0 |
-| 233 | [Noel Simela](https://github.com/Nqabeni) <sub>&#64;Nqabeni</sub> | **9** | 3 | 0 | 0 | 1 |
-| 234 | [Pako Tumelo Ikobeng](https://github.com/phakow) <sub>&#64;phakow</sub> | **9** | 2 | 1 | 0 | 0 |
-| 235 | [matsididionalenna](https://github.com/onalenna) <sub>&#64;onalenna</sub> | **8** | 7 | 0 | 0 | 0 |
-| 236 | [Otumiseng Tsotlhe Letebele](https://github.com/codinggeeked) <sub>&#64;codinggeeked</sub> | **8** | 5 | 0 | 0 | 0 |
-| 237 | [Lastie Jason Pule](https://github.com/lpule) <sub>&#64;lpule</sub> | **8** | 5 | 0 | 0 | 0 |
-| 238 | [Wazha E. Mbikiwa](https://github.com/wazhambk) <sub>&#64;wazhambk</sub> | **8** | 4 | 1 | 0 | 0 |
-| 239 | [Kagiso Segobye](https://github.com/KagisoSegobye) <sub>&#64;KagisoSegobye</sub> | **8** | 2 | 0 | 0 | 0 |
-| 240 | [mightykelwiz](https://github.com/mightykelwiz) <sub>&#64;mightykelwiz</sub> | **8** | 2 | 0 | 0 | 0 |
-| 241 | [Bonno Mbereki](https://github.com/mbesco) <sub>&#64;mbesco</sub> | **8** | 0 | 0 | 0 | 0 |
-| 242 | [PULA LINK TECHNOLOGIES](https://github.com/Pula-Link-Main) <sub>&#64;Pula-Link-Main</sub> | **8** | 0 | 0 | 0 | 0 |
-| 243 | [Kago](https://github.com/MysticKago) <sub>&#64;MysticKago</sub> | **7** | 6 | 0 | 0 | 0 |
-| 244 | [Mosimanegape Mholo](https://github.com/Mosimanegape) <sub>&#64;Mosimanegape</sub> | **7** | 6 | 0 | 0 | 0 |
-| 245 | [Ofentse Jabari](https://github.com/ofentsejabari) <sub>&#64;ofentsejabari</sub> | **7** | 5 | 0 | 0 | 0 |
-| 246 | [Mmopiemang Mmopiemang](https://github.com/kopo-mmops) <sub>&#64;kopo-mmops</sub> | **7** | 5 | 0 | 0 | 0 |
-| 247 | [Rebaone Lesly Mochabeng](https://github.com/rebaone-m) <sub>&#64;rebaone-m</sub> | **7** | 5 | 1 | 0 | 0 |
-| 248 | [Violet Lebogang](https://github.com/Violet-art) <sub>&#64;Violet-art</sub> | **7** | 5 | 0 | 0 | 0 |
-| 249 | [Adetipe Toluwalope Adeleke](https://github.com/adetipe-toluwalope) <sub>&#64;adetipe-toluwalope</sub> | **7** | 5 | 0 | 0 | 0 |
-| 250 | [Jason Seretse &#124; BI &amp; Data Analytics](https://github.com/JasonSeretse) <sub>&#64;JasonSeretse</sub> | **7** | 4 | 0 | 0 | 0 |
+| 129 | [Hailey&#95;Makane](https://github.com/HaileyMakane) <sub>&#64;HaileyMakane</sub> | **43** | 39 | 0 | 0 | 0 |
+| 130 | [Kitso Gidion Namane](https://github.com/kitsoNamane) <sub>&#64;kitsoNamane</sub> | **43** | 27 | 6 | 0 | 0 |
+| 131 | [Billi](https://github.com/billylebogang) <sub>&#64;billylebogang</sub> | **43** | 24 | 19 | 0 | 0 |
+| 132 | [Tetlo Aone Nkadile](https://github.com/TetloNkadile) <sub>&#64;TetloNkadile</sub> | **42** | 31 | 0 | 0 | 0 |
+| 133 | [Phazha Chakalisa](https://github.com/PhazhaChakalisa) <sub>&#64;PhazhaChakalisa</sub> | **41** | 39 | 0 | 0 | 0 |
+| 134 | [Jakida](https://github.com/jak-ida) <sub>&#64;jak-ida</sub> | **40** | 34 | 0 | 0 | 0 |
+| 135 | [Maatla Ookeditse Mosimanyane](https://github.com/mm200120) <sub>&#64;mm200120</sub> | **40** | 32 | 0 | 0 | 0 |
+| 136 | [Amogelang Maforaga](https://github.com/m4lc01mexe) <sub>&#64;m4lc01mexe</sub> | **39** | 34 | 0 | 0 | 0 |
+| 137 | [Loago Montsho](https://github.com/loagoMov) <sub>&#64;loagoMov</sub> | **39** | 19 | 12 | 0 | 0 |
+| 138 | [motheomoshageng](https://github.com/motheomoshageng) <sub>&#64;motheomoshageng</sub> | **38** | 34 | 0 | 0 | 0 |
+| 139 | [Brandon Pilane](https://github.com/brandonpilane) <sub>&#64;brandonpilane</sub> | **38** | 32 | 1 | 0 | 0 |
+| 140 | [Baone Hail Mfolwe](https://github.com/baonemfolwe977-rgb) <sub>&#64;baonemfolwe977-rgb</sub> | **38** | 31 | 0 | 0 | 0 |
+| 141 | [Edgar Kealeboga](https://github.com/Ed1ezac) <sub>&#64;Ed1ezac</sub> | **38** | 28 | 6 | 2 | 0 |
+| 142 | [Keletso Joy Ditlhotlhole](https://github.com/KeletsoJoyDitlhotlhole) <sub>&#64;KeletsoJoyDitlhotlhole</sub> | **37** | 34 | 1 | 0 | 0 |
+| 143 | [Oduetse Moaletsane](https://github.com/omoaletsane) <sub>&#64;omoaletsane</sub> | **37** | 32 | 0 | 0 | 0 |
+| 144 | [Kgosi Ruri Molebatsi](https://github.com/kgosiruri) <sub>&#64;kgosiruri</sub> | **37** | 29 | 0 | 0 | 1 |
+| 145 | [Trent Daka](https://github.com/trenttprescott) <sub>&#64;trenttprescott</sub> | **37** | 25 | 0 | 0 | 0 |
+| 146 | [Lebang Aaron](https://github.com/aaronlebang27-stack) <sub>&#64;aaronlebang27-stack</sub> | **35** | 29 | 0 | 0 | 0 |
+| 147 | [Modise Kgosi Moremedi](https://github.com/Modise-Kgosi) <sub>&#64;Modise-Kgosi</sub> | **35** | 18 | 10 | 0 | 0 |
+| 148 | [ditiro1](https://github.com/ditiro1) <sub>&#64;ditiro1</sub> | **34** | 32 | 0 | 0 | 0 |
+| 149 | [Brandon Kongwe](https://github.com/brandonkongwe) <sub>&#64;brandonkongwe</sub> | **33** | 29 | 0 | 0 | 0 |
+| 150 | [GOITSEMANG MAJAGA](https://github.com/goitsemangmajaga) <sub>&#64;goitsemangmajaga</sub> | **33** | 27 | 1 | 0 | 0 |
+| 151 | [AOBAKWE MOERANE](https://github.com/AJmoe) <sub>&#64;AJmoe</sub> | **33** | 14 | 1 | 0 | 0 |
+| 152 | [Tumo Samakata](https://github.com/bida23-056Proliferator) <sub>&#64;bida23-056Proliferator</sub> | **32** | 22 | 0 | 0 | 0 |
+| 153 | [Tshireletso&#95;Thabo](https://github.com/lungievargas) <sub>&#64;lungievargas</sub> | **31** | 28 | 0 | 0 | 0 |
+| 154 | [Leatile King Baaitse](https://github.com/kingbaaitse) <sub>&#64;kingbaaitse</sub> | **31** | 28 | 0 | 0 | 0 |
+| 155 | [David Andreu Modise](https://github.com/DreuDavids) <sub>&#64;DreuDavids</sub> | **31** | 25 | 0 | 0 | 0 |
+| 156 | [Ineeleng Bagalatia](https://github.com/Juniorcarl) <sub>&#64;Juniorcarl</sub> | **31** | 20 | 0 | 0 | 2 |
+| 157 | [Unity Ndimande](https://github.com/UnityNdimande) <sub>&#64;UnityNdimande</sub> | **30** | 21 | 0 | 3 | 0 |
+| 158 | [Tum](https://github.com/tumi-geo) <sub>&#64;tumi-geo</sub> | **29** | 28 | 0 | 0 | 0 |
+| 159 | [Ofentse Nglazi](https://github.com/prosperincode) <sub>&#64;prosperincode</sub> | **29** | 27 | 0 | 0 | 0 |
+| 160 | [Yo Mothowamodimo](https://github.com/y-HOLIDAY) <sub>&#64;y-HOLIDAY</sub> | **29** | 27 | 0 | 0 | 0 |
+| 161 | [Branden Ellwood](https://github.com/Branden-Ellwood) <sub>&#64;Branden-Ellwood</sub> | **29** | 23 | 1 | 0 | 0 |
+| 162 | [Botshelo J Moilwenyane](https://github.com/bmoilwenyane) <sub>&#64;bmoilwenyane</sub> | **29** | 20 | 0 | 0 | 0 |
+| 163 | [Malcolm](https://github.com/iam-malc) <sub>&#64;iam-malc</sub> | **29** | 0 | 0 | 0 | 27 |
+| 164 | [Aobakwe-ramogojwana](https://github.com/Aobakwe-ramogojwana) <sub>&#64;Aobakwe-ramogojwana</sub> | **28** | 21 | 0 | 0 | 0 |
+| 165 | [Samuel Kabelo](https://github.com/samKenpachi011) <sub>&#64;samKenpachi011</sub> | **28** | 19 | 8 | 0 | 0 |
+| 166 | [Phemelo Khetho](https://github.com/kingzuru) <sub>&#64;kingzuru</sub> | **26** | 20 | 2 | 0 | 0 |
+| 167 | [samdev](https://github.com/samdevbw) <sub>&#64;samdevbw</sub> | **26** | 16 | 9 | 0 | 0 |
+| 168 | [ditiro](https://github.com/ditirodt) <sub>&#64;ditirodt</sub> | **25** | 21 | 1 | 0 | 0 |
+| 169 | [Garenosi-Motlalepuo](https://github.com/gmotlalepuo) <sub>&#64;gmotlalepuo</sub> | **25** | 20 | 0 | 0 | 0 |
+| 170 | [Shannel Segwabe](https://github.com/Segwabekgomotso) <sub>&#64;Segwabekgomotso</sub> | **25** | 18 | 1 | 0 | 3 |
+| 171 | [Bongai Muswerakuenda](https://github.com/bongaimuswerakuenda-design) <sub>&#64;bongaimuswerakuenda-design</sub> | **25** | 17 | 0 | 0 | 0 |
+| 172 | [Tony Onkgopotse Richard](https://github.com/Onkgopotse007) <sub>&#64;Onkgopotse007</sub> | **25** | 13 | 11 | 0 | 0 |
+| 173 | [Tshekedi Gaamangwe](https://github.com/gaamangwetshekedi) <sub>&#64;gaamangwetshekedi</sub> | **24** | 20 | 0 | 0 | 0 |
+| 174 | [Kwame-Michael](https://github.com/Kwame-Michael361) <sub>&#64;Kwame-Michael361</sub> | **24** | 17 | 1 | 0 | 0 |
+| 175 | [Maatla](https://github.com/maatlamotsumi05-ui) <sub>&#64;maatlamotsumi05-ui</sub> | **24** | 17 | 0 | 0 | 0 |
+| 176 | [Gaone09](https://github.com/Gaone09) <sub>&#64;Gaone09</sub> | **23** | 21 | 0 | 0 | 0 |
+| 177 | [Rahul Pragji](https://github.com/rahulPragji) <sub>&#64;rahulPragji</sub> | **23** | 19 | 0 | 0 | 1 |
+| 178 | [THABO MANTSIMA](https://github.com/BLKamau) <sub>&#64;BLKamau</sub> | **23** | 19 | 1 | 0 | 1 |
+| 179 | [Oageng Motlapele](https://github.com/oagengmotlapele) <sub>&#64;oagengmotlapele</sub> | **22** | 20 | 0 | 0 | 0 |
+| 180 | [Olorato Nthula](https://github.com/Nthula) <sub>&#64;Nthula</sub> | **22** | 19 | 0 | 0 | 0 |
+| 181 | [Cliff Keabetswe](https://github.com/kcee01) <sub>&#64;kcee01</sub> | **22** | 18 | 2 | 0 | 0 |
+| 182 | [Boitumelo Tubabwene](https://github.com/Blackytuvavwene) <sub>&#64;Blackytuvavwene</sub> | **21** | 20 | 0 | 0 | 0 |
+| 183 | [Bonolo K Nyoni](https://github.com/nbonolok) <sub>&#64;nbonolok</sub> | **21** | 19 | 0 | 0 | 0 |
+| 184 | [Mandla](https://github.com/Mandla-tech) <sub>&#64;Mandla-tech</sub> | **21** | 18 | 0 | 0 | 0 |
+| 185 | [Thato Mmusi](https://github.com/Mmusi) <sub>&#64;Mmusi</sub> | **21** | 18 | 0 | 0 | 0 |
+| 186 | [Andreas Iithindi](https://github.com/TheBearerOfTheTorch) <sub>&#64;TheBearerOfTheTorch</sub> | **21** | 15 | 0 | 0 | 0 |
+| 187 | [Karabo Motlaleselelo](https://github.com/Skaramot) <sub>&#64;Skaramot</sub> | **21** | 15 | 0 | 0 | 0 |
+| 188 | [Bogolo Balapi](https://github.com/LordBOB72) <sub>&#64;LordBOB72</sub> | **21** | 11 | 0 | 0 | 0 |
+| 189 | [MAVADA-AI-ML-CODING](https://github.com/mavada00721-sys) <sub>&#64;mavada00721-sys</sub> | **21** | 3 | 0 | 0 | 0 |
+| 190 | [Phineous Koketso Sebopelo](https://github.com/Phinnydngo) <sub>&#64;Phinnydngo</sub> | **20** | 16 | 1 | 0 | 0 |
+| 191 | [Mphoyaone Frekkie](https://github.com/FREKKIE123) <sub>&#64;FREKKIE123</sub> | **20** | 16 | 0 | 0 | 0 |
+| 192 | [Thabisile Britta Ngwenya](https://github.com/ThabisileBritta) <sub>&#64;ThabisileBritta</sub> | **20** | 14 | 0 | 0 | 0 |
+| 193 | [killswitch27-cmd](https://github.com/killswitch27-cmd) <sub>&#64;killswitch27-cmd</sub> | **20** | 13 | 1 | 0 | 0 |
+| 194 | [DeeOriel](https://github.com/DeeOriel) <sub>&#64;DeeOriel</sub> | **20** | 13 | 0 | 0 | 0 |
+| 195 | [Gomolemo D.](https://github.com/GomolemoDitlhong) <sub>&#64;GomolemoDitlhong</sub> | **19** | 18 | 0 | 0 | 0 |
+| 196 | [Tsholofelo Hope Motlhatlhedi](https://github.com/TsholofeloMotlhatlhedi) <sub>&#64;TsholofeloMotlhatlhedi</sub> | **19** | 13 | 0 | 0 | 1 |
+| 197 | [Kgosietsile Modise](https://github.com/modisek) <sub>&#64;modisek</sub> | **18** | 16 | 0 | 0 | 0 |
+| 198 | [Morekolodi Motsumi](https://github.com/mrmotsumi) <sub>&#64;mrmotsumi</sub> | **18** | 13 | 0 | 0 | 0 |
+| 199 | [Tsholofelo Blessing Bathusi](https://github.com/Ackeroid) <sub>&#64;Ackeroid</sub> | **18** | 11 | 6 | 0 | 0 |
+| 200 | [Tumisang Mogotsi](https://github.com/tumisangStarfire) <sub>&#64;tumisangStarfire</sub> | **18** | 4 | 4 | 0 | 10 |
+| 201 | [Moks Sebina](https://github.com/mokssebina) <sub>&#64;mokssebina</sub> | **17** | 17 | 0 | 0 | 0 |
+| 202 | [ikgopoleng-pearl](https://github.com/ikgopoleng-pearl) <sub>&#64;ikgopoleng-pearl</sub> | **17** | 16 | 0 | 0 | 0 |
+| 203 | [Oduetse Machete](https://github.com/machetedropout) <sub>&#64;machetedropout</sub> | **17** | 14 | 0 | 0 | 0 |
+| 204 | [Aobakwe Mosothwane](https://github.com/Baks020) <sub>&#64;Baks020</sub> | **17** | 12 | 0 | 0 | 0 |
+| 205 | [Pitsa](https://github.com/Morukuru) <sub>&#64;Morukuru</sub> | **16** | 0 | 0 | 0 | 0 |
+| 206 | [General May](https://github.com/generalmay-en) <sub>&#64;generalmay-en</sub> | **15** | 11 | 2 | 0 | 0 |
+| 207 | [Kopo Lebo](https://github.com/bida24-234) <sub>&#64;bida24-234</sub> | **14** | 10 | 0 | 0 | 0 |
+| 208 | [Bakang Lebang](https://github.com/lebangbakang4-pixel) <sub>&#64;lebangbakang4-pixel</sub> | **14** | 8 | 0 | 0 | 0 |
+| 209 | [Judith Abram](https://github.com/Judith-l) <sub>&#64;Judith-l</sub> | **13** | 12 | 0 | 0 | 0 |
+| 210 | [Tamtonkhe Nkambule](https://github.com/Tami75) <sub>&#64;Tami75</sub> | **13** | 11 | 0 | 0 | 0 |
+| 211 | [Barson, Valentine T](https://github.com/SirBarson) <sub>&#64;SirBarson</sub> | **13** | 10 | 0 | 0 | 0 |
+| 212 | [VernonCK](https://github.com/VernonCK) <sub>&#64;VernonCK</sub> | **13** | 10 | 0 | 0 | 0 |
+| 213 | [Tumisang wantle](https://github.com/tumi1234-art) <sub>&#64;tumi1234-art</sub> | **13** | 7 | 0 | 0 | 0 |
+| 214 | [Olwethu Mahlathini (Thuu)](https://github.com/Lethu-hub) <sub>&#64;Lethu-hub</sub> | **12** | 11 | 0 | 0 | 0 |
+| 215 | [ELIYAHU Toronga](https://github.com/EGTT) <sub>&#64;EGTT</sub> | **12** | 9 | 0 | 0 | 0 |
+| 216 | [LegaRams](https://github.com/legarams) <sub>&#64;legarams</sub> | **12** | 9 | 1 | 0 | 0 |
+| 217 | [Tsholofelo Molosiwa](https://github.com/Molosiwa25) <sub>&#64;Molosiwa25</sub> | **12** | 7 | 0 | 0 | 0 |
+| 218 | [Bakang Raphael Radithobane](https://github.com/Bakang1961) <sub>&#64;Bakang1961</sub> | **12** | 7 | 0 | 0 | 0 |
+| 219 | [Tumisang Bennedict Sengate](https://github.com/tholosengate-dotcom) <sub>&#64;tholosengate-dotcom</sub> | **12** | 7 | 0 | 0 | 0 |
+| 220 | [Alfonzo kgakole](https://github.com/Alfonzo-Kgakole) <sub>&#64;Alfonzo-Kgakole</sub> | **12** | 6 | 2 | 0 | 0 |
+| 221 | [Botswana&#39;s Finest](https://github.com/Designer-BW) <sub>&#64;Designer-BW</sub> | **12** | 5 | 0 | 0 | 0 |
+| 222 | [Lawrence Bray](https://github.com/lawrencebray10) <sub>&#64;lawrencebray10</sub> | **11** | 10 | 0 | 0 | 0 |
+| 223 | [ben-modise](https://github.com/ben-modise) <sub>&#64;ben-modise</sub> | **11** | 10 | 0 | 0 | 0 |
+| 224 | [Deirdre G. Mmolotsa](https://github.com/Deirdre24) <sub>&#64;Deirdre24</sub> | **11** | 9 | 0 | 0 | 0 |
+| 225 | [Emmanuel Junior Sisimogang III](https://github.com/swae-afk-jay) <sub>&#64;swae-afk-jay</sub> | **11** | 7 | 0 | 0 | 0 |
+| 226 | [mohubu](https://github.com/mohubu) <sub>&#64;mohubu</sub> | **11** | 5 | 1 | 0 | 0 |
+| 227 | [KITSO DADA KAKAMBI](https://github.com/Kitso3rd) <sub>&#64;Kitso3rd</sub> | **11** | 4 | 2 | 1 | 0 |
+| 228 | [Tafadzwa Mary-Anne Chigwada](https://github.com/TafadzwaMC) <sub>&#64;TafadzwaMC</sub> | **10** | 9 | 0 | 0 | 0 |
+| 229 | [One Lobadi](https://github.com/oslobadiDev) <sub>&#64;oslobadiDev</sub> | **10** | 7 | 0 | 0 | 0 |
+| 230 | [Kgosimore Kgosimore](https://github.com/datakg0si) <sub>&#64;datakg0si</sub> | **10** | 6 | 0 | 0 | 0 |
+| 231 | [SAMUEL WILLIAMS](https://github.com/samuelowilliams) <sub>&#64;samuelowilliams</sub> | **10** | 0 | 0 | 0 | 1 |
+| 232 | [TrixusCode](https://github.com/TrixusCode) <sub>&#64;TrixusCode</sub> | **9** | 7 | 0 | 0 | 0 |
+| 233 | [Mr. Oats , Unotjari](https://github.com/Kautja) <sub>&#64;Kautja</sub> | **9** | 7 | 0 | 0 | 0 |
+| 234 | [Noel Simela](https://github.com/Nqabeni) <sub>&#64;Nqabeni</sub> | **9** | 3 | 0 | 0 | 1 |
+| 235 | [Pako Tumelo Ikobeng](https://github.com/phakow) <sub>&#64;phakow</sub> | **9** | 2 | 1 | 0 | 0 |
+| 236 | [matsididionalenna](https://github.com/onalenna) <sub>&#64;onalenna</sub> | **8** | 7 | 0 | 0 | 0 |
+| 237 | [Otumiseng Tsotlhe Letebele](https://github.com/codinggeeked) <sub>&#64;codinggeeked</sub> | **8** | 5 | 0 | 0 | 0 |
+| 238 | [Lastie Jason Pule](https://github.com/lpule) <sub>&#64;lpule</sub> | **8** | 5 | 0 | 0 | 0 |
+| 239 | [Wazha E. Mbikiwa](https://github.com/wazhambk) <sub>&#64;wazhambk</sub> | **8** | 4 | 1 | 0 | 0 |
+| 240 | [Kagiso Segobye](https://github.com/KagisoSegobye) <sub>&#64;KagisoSegobye</sub> | **8** | 2 | 0 | 0 | 0 |
+| 241 | [mightykelwiz](https://github.com/mightykelwiz) <sub>&#64;mightykelwiz</sub> | **8** | 2 | 0 | 0 | 0 |
+| 242 | [Bonno Mbereki](https://github.com/mbesco) <sub>&#64;mbesco</sub> | **8** | 0 | 0 | 0 | 0 |
+| 243 | [PULA LINK TECHNOLOGIES](https://github.com/Pula-Link-Main) <sub>&#64;Pula-Link-Main</sub> | **8** | 0 | 0 | 0 | 0 |
+| 244 | [Kago](https://github.com/MysticKago) <sub>&#64;MysticKago</sub> | **7** | 6 | 0 | 0 | 0 |
+| 245 | [Bixente Motheo Mooketsi](https://github.com/Bixente290) <sub>&#64;Bixente290</sub> | **7** | 6 | 0 | 0 | 0 |
+| 246 | [Mosimanegape Mholo](https://github.com/Mosimanegape) <sub>&#64;Mosimanegape</sub> | **7** | 6 | 0 | 0 | 0 |
+| 247 | [Ofentse Jabari](https://github.com/ofentsejabari) <sub>&#64;ofentsejabari</sub> | **7** | 5 | 0 | 0 | 0 |
+| 248 | [Mmopiemang Mmopiemang](https://github.com/kopo-mmops) <sub>&#64;kopo-mmops</sub> | **7** | 5 | 0 | 0 | 0 |
+| 249 | [Rebaone Lesly Mochabeng](https://github.com/rebaone-m) <sub>&#64;rebaone-m</sub> | **7** | 5 | 1 | 0 | 0 |
+| 250 | [Violet Lebogang](https://github.com/Violet-art) <sub>&#64;Violet-art</sub> | **7** | 5 | 0 | 0 | 0 |
 
 </details>
 
 <details>
-<summary><b>Ranks 251–323</b></summary>
+<summary><b>Ranks 251–326</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Kesego Tumisang](https://github.com/impurefunctions) <sub>&#64;impurefunctions</sub> | **7** | 3 | 3 | 0 | 0 |
-| 252 | [-QuantumBunny](https://github.com/blufox) <sub>&#64;blufox</sub> | **7** | 3 | 0 | 0 | 0 |
-| 253 | [Kaone](https://github.com/IzzyDevOps) <sub>&#64;IzzyDevOps</sub> | **6** | 5 | 0 | 0 | 0 |
-| 254 | [Keletso Botsalano](https://github.com/KeletsoBotsalano) <sub>&#64;KeletsoBotsalano</sub> | **6** | 5 | 0 | 0 | 0 |
-| 255 | [Elias](https://github.com/eliasbayona) <sub>&#64;eliasbayona</sub> | **6** | 4 | 1 | 1 | 0 |
-| 256 | [Kago383](https://github.com/Kago383) <sub>&#64;Kago383</sub> | **6** | 4 | 0 | 0 | 0 |
-| 257 | [Melchizedek Toteng](https://github.com/MelToteng) <sub>&#64;MelToteng</sub> | **6** | 3 | 1 | 0 | 1 |
-| 258 | [Timothy Mulenga](https://github.com/timothykmulenga) <sub>&#64;timothykmulenga</sub> | **6** | 3 | 0 | 0 | 0 |
-| 259 | [Thabo Ketlhaetse](https://github.com/Mr-Ketlhaetse) <sub>&#64;Mr-Ketlhaetse</sub> | **6** | 2 | 0 | 0 | 0 |
-| 260 | [Obokeng Makwati](https://github.com/The-ai-syndicate) <sub>&#64;The-ai-syndicate</sub> | **6** | 0 | 0 | 0 | 0 |
-| 261 | [Timothy Monyake](https://github.com/timothymonyake) <sub>&#64;timothymonyake</sub> | **5** | 5 | 0 | 0 | 0 |
-| 262 | [Lefika Andrew Setuke](https://github.com/DR5Y) <sub>&#64;DR5Y</sub> | **5** | 4 | 0 | 0 | 0 |
-| 263 | [Nyangasi Mhozya](https://github.com/Fuzzworth) <sub>&#64;Fuzzworth</sub> | **5** | 3 | 0 | 0 | 0 |
-| 264 | [Mosimanegape Rampefe](https://github.com/CLONEZYGA) <sub>&#64;CLONEZYGA</sub> | **5** | 3 | 0 | 0 | 0 |
-| 265 | [Bolokang Mpoma](https://github.com/mpomabk) <sub>&#64;mpomabk</sub> | **5** | 3 | 0 | 0 | 0 |
-| 266 | [Moses Chawawa](https://github.com/geek911) <sub>&#64;geek911</sub> | **5** | 2 | 1 | 0 | 0 |
-| 267 | [Zie](https://github.com/zibusiso-ndlovu) <sub>&#64;zibusiso-ndlovu</sub> | **5** | 0 | 0 | 0 | 0 |
-| 268 | [Aobakwe Robyn P Kenosi](https://github.com/pelonomiken) <sub>&#64;pelonomiken</sub> | **4** | 4 | 0 | 0 | 0 |
-| 269 | [Tshepo Molotsi](https://github.com/VoltronFrost) <sub>&#64;VoltronFrost</sub> | **4** | 2 | 0 | 0 | 0 |
-| 270 | [Ketshephaone Abednigo Titus](https://github.com/cse24-069) <sub>&#64;cse24-069</sub> | **4** | 2 | 0 | 0 | 0 |
-| 271 | [Bakang Gaolekwe](https://github.com/bakanggaolekwe) <sub>&#64;bakanggaolekwe</sub> | **4** | 1 | 0 | 0 | 0 |
-| 272 | [mohammed](https://github.com/mohammed-bw) <sub>&#64;mohammed-bw</sub> | **4** | 0 | 0 | 0 | 0 |
-| 273 | [Wangu Thupa](https://github.com/waetawangu) <sub>&#64;waetawangu</sub> | **4** | 0 | 0 | 0 | 0 |
-| 274 | [Lesedi Ramahobo](https://github.com/devlesedi) <sub>&#64;devlesedi</sub> | **3** | 3 | 0 | 0 | 0 |
-| 275 | [Arnold Kgabi](https://github.com/arnold402) <sub>&#64;arnold402</sub> | **3** | 2 | 0 | 0 | 0 |
-| 276 | [Abel Ange Ntite Tshimbalanga](https://github.com/Abel3047) <sub>&#64;Abel3047</sub> | **3** | 2 | 1 | 0 | 0 |
-| 277 | [Leslie](https://github.com/LesGit-dev) <sub>&#64;LesGit-dev</sub> | **3** | 2 | 0 | 0 | 0 |
-| 278 | [Gobe Mphusu](https://github.com/GodCode-cpp) <sub>&#64;GodCode-cpp</sub> | **3** | 2 | 0 | 0 | 0 |
-| 279 | [Mopati](https://github.com/24blac) <sub>&#64;24blac</sub> | **3** | 2 | 0 | 0 | 0 |
-| 280 | [Kaloso Mpho Tlotleng](https://github.com/Kaloso11) <sub>&#64;Kaloso11</sub> | **3** | 2 | 0 | 0 | 0 |
-| 281 | [Loeto Nkukubane](https://github.com/LordVaiider) <sub>&#64;LordVaiider</sub> | **3** | 2 | 0 | 0 | 0 |
-| 282 | [Les Chinyanga](https://github.com/ChinyangaTL) <sub>&#64;ChinyangaTL</sub> | **3** | 1 | 0 | 0 | 1 |
-| 283 | [Itumeleng Kesebonye](https://github.com/coolname101) <sub>&#64;coolname101</sub> | **3** | 1 | 2 | 0 | 0 |
-| 284 | [Robyn Kgosikebatho](https://github.com/Robyxnet-DigitalHub) <sub>&#64;Robyxnet-DigitalHub</sub> | **3** | 1 | 0 | 0 | 0 |
-| 285 | [Laone Moalosi](https://github.com/Laomoalosi) <sub>&#64;Laomoalosi</sub> | **3** | 0 | 0 | 0 | 0 |
-| 286 | [Tsogang Mosweswe](https://github.com/PolaroidZone) <sub>&#64;PolaroidZone</sub> | **3** | 0 | 0 | 0 | 0 |
-| 287 | [localhostapps](https://github.com/localhostapps) <sub>&#64;localhostapps</sub> | **3** | 0 | 0 | 0 | 0 |
-| 288 | [SADC Climate Services Centre](https://github.com/sadccsc) <sub>&#64;sadccsc</sub> | **2** | 2 | 0 | 0 | 0 |
-| 289 | [Sandile Desmond Mfazi](https://github.com/SandileDesmondMfazi) <sub>&#64;SandileDesmondMfazi</sub> | **2** | 2 | 0 | 0 | 0 |
-| 290 | [Kabo Letsogo](https://github.com/KaboLetsogo) <sub>&#64;KaboLetsogo</sub> | **2** | 2 | 0 | 0 | 0 |
-| 291 | [Batsile Badiniwe](https://github.com/batsile-b3rtz) <sub>&#64;batsile-b3rtz</sub> | **2** | 1 | 0 | 0 | 0 |
-| 292 | [BonangKadimo](https://github.com/BonangKadimo) <sub>&#64;BonangKadimo</sub> | **2** | 1 | 0 | 0 | 0 |
-| 293 | [Carl Junior Makuane](https://github.com/cse23-108) <sub>&#64;cse23-108</sub> | **2** | 1 | 0 | 0 | 0 |
-| 294 | [Tautona Tautona](https://github.com/tautonatautona) <sub>&#64;tautonatautona</sub> | **2** | 1 | 1 | 0 | 0 |
-| 295 | [Enges](https://github.com/tmaenge-dot) <sub>&#64;tmaenge-dot</sub> | **2** | 1 | 0 | 0 | 0 |
-| 296 | [Tiro Modibedi](https://github.com/tiromodibedi) <sub>&#64;tiromodibedi</sub> | **2** | 0 | 0 | 0 | 0 |
-| 297 | [Robert Setlhako](https://github.com/setlhako) <sub>&#64;setlhako</sub> | **2** | 0 | 0 | 0 | 0 |
-| 298 | [aase aaron](https://github.com/aaronaase090-blip) <sub>&#64;aaronaase090-blip</sub> | **2** | 0 | 0 | 0 | 0 |
-| 299 | [MartinNtlhe](https://github.com/MartinNtlhe) <sub>&#64;MartinNtlhe</sub> | **2** | 0 | 0 | 0 | 0 |
-| 300 | [Bopaki](https://github.com/Tebalo) <sub>&#64;Tebalo</sub> | **1** | 1 | 0 | 0 | 0 |
-| 301 | [Aryaan Lambe](https://github.com/aryaanlambe) <sub>&#64;aryaanlambe</sub> | **1** | 1 | 0 | 0 | 0 |
-| 302 | [Goitsemang Lebane](https://github.com/GoitsemangLebane) <sub>&#64;GoitsemangLebane</sub> | **1** | 1 | 0 | 0 | 0 |
-| 303 | [imbra](https://github.com/imbraintl) <sub>&#64;imbraintl</sub> | **1** | 1 | 0 | 0 | 0 |
-| 304 | [Boago Mos](https://github.com/BoaMos) <sub>&#64;BoaMos</sub> | **1** | 1 | 0 | 0 | 0 |
-| 305 | [Janki Mochampi](https://github.com/Janki-Mochampi) <sub>&#64;Janki-Mochampi</sub> | **1** | 1 | 0 | 0 | 0 |
-| 306 | [W3sly](https://github.com/Wesly1924) <sub>&#64;Wesly1924</sub> | **1** | 1 | 0 | 0 | 0 |
-| 307 | [Primordial](https://github.com/PrimordialOrigin) <sub>&#64;PrimordialOrigin</sub> | **1** | 0 | 0 | 0 | 0 |
-| 308 | [Calvin Akoonyatse](https://github.com/snglenote) <sub>&#64;snglenote</sub> | **1** | 0 | 0 | 0 | 0 |
-| 309 | [Kaene K. Lebakeng](https://github.com/Kayne103) <sub>&#64;Kayne103</sub> | **1** | 0 | 0 | 0 | 0 |
-| 310 | [Kelebogile Mildred Malope](https://github.com/KelebogileMildredMalope091) <sub>&#64;KelebogileMildredMalope091</sub> | **1** | 0 | 0 | 0 | 0 |
-| 311 | [undefined](https://github.com/the-javatar) <sub>&#64;the-javatar</sub> | **1** | 0 | 0 | 0 | 0 |
-| 312 | [Moithaopi Monwela](https://github.com/moithaopi) <sub>&#64;moithaopi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 313 | [Nathan](https://github.com/Nathiington) <sub>&#64;Nathiington</sub> | **1** | 0 | 0 | 0 | 0 |
-| 314 | [Tlotlo Patriot Kgotlafela](https://github.com/Tlotlo-pat) <sub>&#64;Tlotlo-pat</sub> | **1** | 0 | 0 | 0 | 0 |
-| 315 | [Samson Mabetho](https://github.com/samsonmabetho) <sub>&#64;samsonmabetho</sub> | **1** | 0 | 0 | 0 | 0 |
-| 316 | [Thabo Malete](https://github.com/quantamc) <sub>&#64;quantamc</sub> | **1** | 0 | 0 | 0 | 0 |
-| 317 | [Mr-Tlow](https://github.com/Mr-Tlow) <sub>&#64;Mr-Tlow</sub> | **1** | 0 | 0 | 0 | 0 |
-| 318 | [Tseme Botlhe Tseme](https://github.com/Tsemester) <sub>&#64;Tsemester</sub> | **1** | 0 | 0 | 0 | 0 |
-| 319 | [Tlhalefang Ntshilane](https://github.com/ThalefangN) <sub>&#64;ThalefangN</sub> | **1** | 0 | 0 | 0 | 0 |
-| 320 | [Bongani Bigboy Otsile Mokgotle](https://github.com/4tlas-Mokgotle) <sub>&#64;4tlas-Mokgotle</sub> | **1** | 0 | 0 | 0 | 0 |
-| 321 | [Felix Kanyeto](https://github.com/EagleVision97) <sub>&#64;EagleVision97</sub> | **1** | 0 | 0 | 0 | 0 |
-| 322 | [Maverick Kraken Aries](https://github.com/Cooding-Toast) <sub>&#64;Cooding-Toast</sub> | **1** | 0 | 0 | 0 | 0 |
-| 323 | [Neo Megan Nthebolang](https://github.com/Nthebolang) <sub>&#64;Nthebolang</sub> | **1** | 0 | 0 | 0 | 0 |
+| 251 | [Adetipe Toluwalope Adeleke](https://github.com/adetipe-toluwalope) <sub>&#64;adetipe-toluwalope</sub> | **7** | 5 | 0 | 0 | 0 |
+| 252 | [Jason Seretse &#124; BI &amp; Data Analytics](https://github.com/JasonSeretse) <sub>&#64;JasonSeretse</sub> | **7** | 4 | 0 | 0 | 0 |
+| 253 | [Kesego Tumisang](https://github.com/impurefunctions) <sub>&#64;impurefunctions</sub> | **7** | 3 | 3 | 0 | 0 |
+| 254 | [-QuantumBunny](https://github.com/blufox) <sub>&#64;blufox</sub> | **7** | 3 | 0 | 0 | 0 |
+| 255 | [Kaone](https://github.com/IzzyDevOps) <sub>&#64;IzzyDevOps</sub> | **6** | 5 | 0 | 0 | 0 |
+| 256 | [Keletso Botsalano](https://github.com/KeletsoBotsalano) <sub>&#64;KeletsoBotsalano</sub> | **6** | 5 | 0 | 0 | 0 |
+| 257 | [Elias](https://github.com/eliasbayona) <sub>&#64;eliasbayona</sub> | **6** | 4 | 1 | 1 | 0 |
+| 258 | [Kago383](https://github.com/Kago383) <sub>&#64;Kago383</sub> | **6** | 4 | 0 | 0 | 0 |
+| 259 | [Melchizedek Toteng](https://github.com/MelToteng) <sub>&#64;MelToteng</sub> | **6** | 3 | 1 | 0 | 1 |
+| 260 | [Timothy Mulenga](https://github.com/timothykmulenga) <sub>&#64;timothykmulenga</sub> | **6** | 3 | 0 | 0 | 0 |
+| 261 | [Thabo Ketlhaetse](https://github.com/Mr-Ketlhaetse) <sub>&#64;Mr-Ketlhaetse</sub> | **6** | 2 | 0 | 0 | 0 |
+| 262 | [Obokeng Makwati](https://github.com/The-ai-syndicate) <sub>&#64;The-ai-syndicate</sub> | **6** | 0 | 0 | 0 | 0 |
+| 263 | [Timothy Monyake](https://github.com/timothymonyake) <sub>&#64;timothymonyake</sub> | **5** | 5 | 0 | 0 | 0 |
+| 264 | [Lefika Andrew Setuke](https://github.com/DR5Y) <sub>&#64;DR5Y</sub> | **5** | 4 | 0 | 0 | 0 |
+| 265 | [Nyangasi Mhozya](https://github.com/Fuzzworth) <sub>&#64;Fuzzworth</sub> | **5** | 3 | 0 | 0 | 0 |
+| 266 | [Mosimanegape Rampefe](https://github.com/CLONEZYGA) <sub>&#64;CLONEZYGA</sub> | **5** | 3 | 0 | 0 | 0 |
+| 267 | [Bolokang Mpoma](https://github.com/mpomabk) <sub>&#64;mpomabk</sub> | **5** | 3 | 0 | 0 | 0 |
+| 268 | [Moses Chawawa](https://github.com/geek911) <sub>&#64;geek911</sub> | **5** | 2 | 1 | 0 | 0 |
+| 269 | [Zie](https://github.com/zibusiso-ndlovu) <sub>&#64;zibusiso-ndlovu</sub> | **5** | 0 | 0 | 0 | 0 |
+| 270 | [Aobakwe Robyn P Kenosi](https://github.com/pelonomiken) <sub>&#64;pelonomiken</sub> | **4** | 4 | 0 | 0 | 0 |
+| 271 | [Tshepo Molotsi](https://github.com/VoltronFrost) <sub>&#64;VoltronFrost</sub> | **4** | 2 | 0 | 0 | 0 |
+| 272 | [Ketshephaone Abednigo Titus](https://github.com/cse24-069) <sub>&#64;cse24-069</sub> | **4** | 2 | 0 | 0 | 0 |
+| 273 | [Bakang Gaolekwe](https://github.com/bakanggaolekwe) <sub>&#64;bakanggaolekwe</sub> | **4** | 1 | 0 | 0 | 0 |
+| 274 | [mohammed](https://github.com/mohammed-bw) <sub>&#64;mohammed-bw</sub> | **4** | 0 | 0 | 0 | 0 |
+| 275 | [Wangu Thupa](https://github.com/waetawangu) <sub>&#64;waetawangu</sub> | **4** | 0 | 0 | 0 | 0 |
+| 276 | [Lesedi Ramahobo](https://github.com/devlesedi) <sub>&#64;devlesedi</sub> | **3** | 3 | 0 | 0 | 0 |
+| 277 | [Arnold Kgabi](https://github.com/arnold402) <sub>&#64;arnold402</sub> | **3** | 2 | 0 | 0 | 0 |
+| 278 | [Abel Ange Ntite Tshimbalanga](https://github.com/Abel3047) <sub>&#64;Abel3047</sub> | **3** | 2 | 1 | 0 | 0 |
+| 279 | [Leslie](https://github.com/LesGit-dev) <sub>&#64;LesGit-dev</sub> | **3** | 2 | 0 | 0 | 0 |
+| 280 | [Gobe Mphusu](https://github.com/GodCode-cpp) <sub>&#64;GodCode-cpp</sub> | **3** | 2 | 0 | 0 | 0 |
+| 281 | [Mopati](https://github.com/24blac) <sub>&#64;24blac</sub> | **3** | 2 | 0 | 0 | 0 |
+| 282 | [Kaloso Mpho Tlotleng](https://github.com/Kaloso11) <sub>&#64;Kaloso11</sub> | **3** | 2 | 0 | 0 | 0 |
+| 283 | [Loeto Nkukubane](https://github.com/LordVaiider) <sub>&#64;LordVaiider</sub> | **3** | 2 | 0 | 0 | 0 |
+| 284 | [Les Chinyanga](https://github.com/ChinyangaTL) <sub>&#64;ChinyangaTL</sub> | **3** | 1 | 0 | 0 | 1 |
+| 285 | [Itumeleng Kesebonye](https://github.com/coolname101) <sub>&#64;coolname101</sub> | **3** | 1 | 2 | 0 | 0 |
+| 286 | [Robyn Kgosikebatho](https://github.com/Robyxnet-DigitalHub) <sub>&#64;Robyxnet-DigitalHub</sub> | **3** | 1 | 0 | 0 | 0 |
+| 287 | [Laone Moalosi](https://github.com/Laomoalosi) <sub>&#64;Laomoalosi</sub> | **3** | 0 | 0 | 0 | 0 |
+| 288 | [Tsogang Mosweswe](https://github.com/PolaroidZone) <sub>&#64;PolaroidZone</sub> | **3** | 0 | 0 | 0 | 0 |
+| 289 | [localhostapps](https://github.com/localhostapps) <sub>&#64;localhostapps</sub> | **3** | 0 | 0 | 0 | 0 |
+| 290 | [SADC Climate Services Centre](https://github.com/sadccsc) <sub>&#64;sadccsc</sub> | **2** | 2 | 0 | 0 | 0 |
+| 291 | [Sandile Desmond Mfazi](https://github.com/SandileDesmondMfazi) <sub>&#64;SandileDesmondMfazi</sub> | **2** | 2 | 0 | 0 | 0 |
+| 292 | [Kabo Letsogo](https://github.com/KaboLetsogo) <sub>&#64;KaboLetsogo</sub> | **2** | 2 | 0 | 0 | 0 |
+| 293 | [Batsile Badiniwe](https://github.com/batsile-b3rtz) <sub>&#64;batsile-b3rtz</sub> | **2** | 1 | 0 | 0 | 0 |
+| 294 | [BonangKadimo](https://github.com/BonangKadimo) <sub>&#64;BonangKadimo</sub> | **2** | 1 | 0 | 0 | 0 |
+| 295 | [Carl Junior Makuane](https://github.com/cse23-108) <sub>&#64;cse23-108</sub> | **2** | 1 | 0 | 0 | 0 |
+| 296 | [Tautona Tautona](https://github.com/tautonatautona) <sub>&#64;tautonatautona</sub> | **2** | 1 | 1 | 0 | 0 |
+| 297 | [Enges](https://github.com/tmaenge-dot) <sub>&#64;tmaenge-dot</sub> | **2** | 1 | 0 | 0 | 0 |
+| 298 | [Tiro Modibedi](https://github.com/tiromodibedi) <sub>&#64;tiromodibedi</sub> | **2** | 0 | 0 | 0 | 0 |
+| 299 | [Robert Setlhako](https://github.com/setlhako) <sub>&#64;setlhako</sub> | **2** | 0 | 0 | 0 | 0 |
+| 300 | [aase aaron](https://github.com/aaronaase090-blip) <sub>&#64;aaronaase090-blip</sub> | **2** | 0 | 0 | 0 | 0 |
+| 301 | [MartinNtlhe](https://github.com/MartinNtlhe) <sub>&#64;MartinNtlhe</sub> | **2** | 0 | 0 | 0 | 0 |
+| 302 | [Bopaki](https://github.com/Tebalo) <sub>&#64;Tebalo</sub> | **1** | 1 | 0 | 0 | 0 |
+| 303 | [Aryaan Lambe](https://github.com/aryaanlambe) <sub>&#64;aryaanlambe</sub> | **1** | 1 | 0 | 0 | 0 |
+| 304 | [Goitsemang Lebane](https://github.com/GoitsemangLebane) <sub>&#64;GoitsemangLebane</sub> | **1** | 1 | 0 | 0 | 0 |
+| 305 | [imbra](https://github.com/imbraintl) <sub>&#64;imbraintl</sub> | **1** | 1 | 0 | 0 | 0 |
+| 306 | [Boago Mos](https://github.com/BoaMos) <sub>&#64;BoaMos</sub> | **1** | 1 | 0 | 0 | 0 |
+| 307 | [Janki Mochampi](https://github.com/Janki-Mochampi) <sub>&#64;Janki-Mochampi</sub> | **1** | 1 | 0 | 0 | 0 |
+| 308 | [W3sly](https://github.com/Wesly1924) <sub>&#64;Wesly1924</sub> | **1** | 1 | 0 | 0 | 0 |
+| 309 | [Primordial](https://github.com/PrimordialOrigin) <sub>&#64;PrimordialOrigin</sub> | **1** | 0 | 0 | 0 | 0 |
+| 310 | [Calvin Akoonyatse](https://github.com/snglenote) <sub>&#64;snglenote</sub> | **1** | 0 | 0 | 0 | 0 |
+| 311 | [Kaene K. Lebakeng](https://github.com/Kayne103) <sub>&#64;Kayne103</sub> | **1** | 0 | 0 | 0 | 0 |
+| 312 | [Kelebogile Mildred Malope](https://github.com/KelebogileMildredMalope091) <sub>&#64;KelebogileMildredMalope091</sub> | **1** | 0 | 0 | 0 | 0 |
+| 313 | [undefined](https://github.com/the-javatar) <sub>&#64;the-javatar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 314 | [Moithaopi Monwela](https://github.com/moithaopi) <sub>&#64;moithaopi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 315 | [Nathan](https://github.com/Nathiington) <sub>&#64;Nathiington</sub> | **1** | 0 | 0 | 0 | 0 |
+| 316 | [Tlotlo Patriot Kgotlafela](https://github.com/Tlotlo-pat) <sub>&#64;Tlotlo-pat</sub> | **1** | 0 | 0 | 0 | 0 |
+| 317 | [Samson Mabetho](https://github.com/samsonmabetho) <sub>&#64;samsonmabetho</sub> | **1** | 0 | 0 | 0 | 0 |
+| 318 | [Thabo Malete](https://github.com/quantamc) <sub>&#64;quantamc</sub> | **1** | 0 | 0 | 0 | 0 |
+| 319 | [Mr-Tlow](https://github.com/Mr-Tlow) <sub>&#64;Mr-Tlow</sub> | **1** | 0 | 0 | 0 | 0 |
+| 320 | [Tseme Botlhe Tseme](https://github.com/Tsemester) <sub>&#64;Tsemester</sub> | **1** | 0 | 0 | 0 | 0 |
+| 321 | [Tlhalefang Ntshilane](https://github.com/ThalefangN) <sub>&#64;ThalefangN</sub> | **1** | 0 | 0 | 0 | 0 |
+| 322 | [Bongani Bigboy Otsile Mokgotle](https://github.com/4tlas-Mokgotle) <sub>&#64;4tlas-Mokgotle</sub> | **1** | 0 | 0 | 0 | 0 |
+| 323 | [Oarabile Tome](https://github.com/seragasebonwe) <sub>&#64;seragasebonwe</sub> | **1** | 0 | 0 | 0 | 0 |
+| 324 | [Felix Kanyeto](https://github.com/EagleVision97) <sub>&#64;EagleVision97</sub> | **1** | 0 | 0 | 0 | 0 |
+| 325 | [Maverick Kraken Aries](https://github.com/Cooding-Toast) <sub>&#64;Cooding-Toast</sub> | **1** | 0 | 0 | 0 | 0 |
+| 326 | [Neo Megan Nthebolang](https://github.com/Nthebolang) <sub>&#64;Nthebolang</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1197,12 +1200,12 @@
 | 🥈 | [Phemelo Moloi](https://github.com/WyvernPirate) <sub>&#64;WyvernPirate</sub> | **5** | #25 |
 | 🥉 | [Olebogeng Mbedzi](https://github.com/darula-hpp) <sub>&#64;darula-hpp</sub> | **4** | #5 |
 | 4 | [Kagiso Lesley Setilo](https://github.com/lesley-cyborg) <sub>&#64;lesley-cyborg</sub> | **4** | #32 |
-| 5 | [Unity Ndimande](https://github.com/UnityNdimande) <sub>&#64;UnityNdimande</sub> | **3** | #156 |
+| 5 | [Unity Ndimande](https://github.com/UnityNdimande) <sub>&#64;UnityNdimande</sub> | **3** | #157 |
 | 6 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **2** | #21 |
 | 7 | [ISOTOPE &#124; THEMBA](https://github.com/Goitseone-Themba) <sub>&#64;Goitseone-Themba</sub> | **2** | #45 |
 | 8 | [Alakanani Itireleng](https://github.com/alakanani) <sub>&#64;alakanani</sub> | **2** | #51 |
 | 9 | [Brent](https://github.com/Brent26) <sub>&#64;Brent26</sub> | **2** | #87 |
-| 10 | [Edgar Kealeboga](https://github.com/Ed1ezac) <sub>&#64;Ed1ezac</sub> | **2** | #140 |
+| 10 | [Edgar Kealeboga](https://github.com/Ed1ezac) <sub>&#64;Ed1ezac</sub> | **2** | #141 |
 
 </details>
 
@@ -1215,10 +1218,10 @@
 | 🥈 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **39** | #21 |
 | 🥉 | [justin](https://github.com/justindotdevv) <sub>&#64;justindotdevv</sub> | **33** | #22 |
 | 4 | [Jesutomiwo Ogundare](https://github.com/Stormmzyy) <sub>&#64;Stormmzyy</sub> | **28** | #14 |
-| 5 | [Malcolm](https://github.com/iam-malc) <sub>&#64;iam-malc</sub> | **27** | #162 |
+| 5 | [Malcolm](https://github.com/iam-malc) <sub>&#64;iam-malc</sub> | **27** | #163 |
 | 6 | [Allen G Meti](https://github.com/AllenGMeti) <sub>&#64;AllenGMeti</sub> | **17** | #37 |
 | 7 | [Keletso Ronald Mosidila](https://github.com/Kelronmos) <sub>&#64;Kelronmos</sub> | **10** | #10 |
-| 8 | [Tumisang Mogotsi](https://github.com/tumisangStarfire) <sub>&#64;tumisangStarfire</sub> | **10** | #199 |
+| 8 | [Tumisang Mogotsi](https://github.com/tumisangStarfire) <sub>&#64;tumisangStarfire</sub> | **10** | #200 |
 | 9 | [ISOTOPE &#124; THEMBA](https://github.com/Goitseone-Themba) <sub>&#64;Goitseone-Themba</sub> | **8** | #45 |
 | 10 | [Alakanani Itireleng](https://github.com/alakanani) <sub>&#64;alakanani</sub> | **7** | #51 |
 
@@ -1228,7 +1231,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 509 of 1,334 discovered developers (825 awaiting measurement).
+- **Measured:** 516 of 1,334 discovered developers (818 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 26 of 118 in round 1.

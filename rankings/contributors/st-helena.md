@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SH.json">JSON</a>
 
 </div>
 
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/neverzov1337"><img src="https://avatars.githubusercontent.com/u/230760057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neverzov1337"><b>neverzov</b></a><br><sub>&#64;neverzov1337 · 0 followers</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">11</td>
+<td align="right"><b>15</b></td>
+<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

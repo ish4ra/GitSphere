@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 385</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/VladanStar"><img src="https://avatars.githubusercontent.com/u/47221439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladanStar"><b>Vladan Cupric</b></a><br><sub>&#64;VladanStar</sub></td>
-<td align="right"><b>217</b></td>
+<td align="right"><b>218</b></td>
 <td align="right">384</td>
 <td><sub>Serbia, Kragujevac</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,802 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 1,849 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

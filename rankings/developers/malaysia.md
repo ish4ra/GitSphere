@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 400</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -318,16 +318,16 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/Kiyoraka"><img src="https://avatars.githubusercontent.com/u/94098971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kiyoraka"><b>Afif Maahi</b></a><br><sub>&#64;Kiyoraka</sub></td>
+<td><a href="https://github.com/AnuarRazii"><img src="https://avatars.githubusercontent.com/u/182597573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnuarRazii"><b>AnuarRazii</b></a><br><sub>&#64;AnuarRazii</sub></td>
 <td align="right"><b>228</b></td>
-<td align="right">103</td>
+<td align="right">200</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/AnuarRazii"><img src="https://avatars.githubusercontent.com/u/182597573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnuarRazii"><b>Human In The Loop</b></a><br><sub>&#64;AnuarRazii</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">200</td>
+<td><a href="https://github.com/Kiyoraka"><img src="https://avatars.githubusercontent.com/u/94098971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kiyoraka"><b>Afif Maahi</b></a><br><sub>&#64;Kiyoraka</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">103</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>

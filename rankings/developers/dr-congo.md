@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 382</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 388</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
 
 </div>
 
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/guillainbisimwa"><img src="https://avatars.githubusercontent.com/u/10418211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillainbisimwa"><b>Guillain bisimwa</b></a><br><sub>&#64;guillainbisimwa</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">114</td>
 <td><sub>DRC</sub></td>
 </tr>
@@ -654,31 +654,31 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/bienvni"><img src="https://avatars.githubusercontent.com/u/221630368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bienvni"><b>Bienvni Keba</b></a><br><sub>&#64;bienvni</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">6</td>
+<td><sub>Kinshasa DRC</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/Edemaga-Heritier"><img src="https://avatars.githubusercontent.com/u/122431209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edemaga-Heritier"><b>Heritier EDEMAGA</b></a><br><sub>&#64;Edemaga-Heritier</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">45</td>
 <td><sub>Kinshasa</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Joetdz"><img src="https://avatars.githubusercontent.com/u/102449386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joetdz"><b>Joel Tondozi</b></a><br><sub>&#64;Joetdz</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">29</td>
 <td><sub>Congo Kinshasa</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/rougeEloma"><img src="https://avatars.githubusercontent.com/u/65862835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rougeEloma"><b>Alain ELOMA</b></a><br><sub>&#64;rougeEloma</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">17</td>
 <td><sub>Kinshasa</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/bienvni"><img src="https://avatars.githubusercontent.com/u/221630368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bienvni"><b>Bienvni Keba</b></a><br><sub>&#64;bienvni</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">6</td>
-<td><sub>Kinshasa DRC</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>

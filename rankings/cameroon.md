@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 428</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/ababdotai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ababdotai/awesome-agent-quickstart"><b>ababdotai/awesome-agent-quickstart</b></a><br><sub>Helloworld for agentic frameworks, minimial but runnable! LangGraph, Agno, AutoGen, Smolagents, OpenAI Agents, etc.</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>

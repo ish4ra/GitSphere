@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 384</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SK.json">JSON</a>
 
 </div>
 
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/developer-samuel"><img src="https://avatars.githubusercontent.com/u/56800212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer-samuel"><b>Samuel Šteiner</b></a><br><sub>&#64;developer-samuel</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">11</td>
 <td><sub>Slovakia</sub></td>
 </tr>
@@ -751,14 +751,14 @@
 | 117 | [Tomáš Jašek](https://github.com/tomsik68) <sub>&#64;tomsik68</sub> | **70** | 100 | <sub>Bratislava, Slovakia</sub> |
 | 118 | [Robin Cussol](https://github.com/RobinCsl) <sub>&#64;RobinCsl</sub> | **70** | 63 | <sub>Trenčín, Slovakia</sub> |
 | 119 | [Mykyta S.](https://github.com/MykytaSalykin) <sub>&#64;MykytaSalykin</sub> | **70** | 8 | <sub>Slovakia</sub> |
-| 120 | [Jan Margeta](https://github.com/jmargeta) <sub>&#64;jmargeta</sub> | **69** | 107 | <sub>Trencianska Tepla, Slovakia</sub> |
+| 120 | [Jan Margeta](https://github.com/jmargeta) <sub>&#64;jmargeta</sub> | **68** | 107 | <sub>Trencianska Tepla, Slovakia</sub> |
 | 121 | [Ivan Dlugos](https://github.com/vaind) <sub>&#64;vaind</sub> | **68** | 93 | <sub>Bratislava, Slovakia</sub> |
 | 122 | [Pavol Pidanič](https://github.com/PaulNoth) <sub>&#64;PaulNoth</sub> | **68** | 17 | <sub>Slovakia</sub> |
 | 123 | [Peter Oravec](https://github.com/peteroravec) <sub>&#64;peteroravec</sub> | **68** | 3 | <sub>Slovakia</sub> |
 | 124 | [Rastislav Vysoky](https://github.com/recrof) <sub>&#64;recrof</sub> | **67** | 41 | <sub>Bratislava, Slovakia</sub> |
 | 125 | [Stanislav](https://github.com/sv222) <sub>&#64;sv222</sub> | **65** | 0 | <sub>Bratislava</sub> |
 | 126 | [Robert Starsi](https://github.com/klevo) <sub>&#64;klevo</sub> | **64** | 46 | <sub>Slovakia</sub> |
-| 127 | [Ivan Mincik](https://github.com/imincik) <sub>&#64;imincik</sub> | **63** | 109 | <sub>Slovakia</sub> |
+| 127 | [Ivan Mincik](https://github.com/imincik) <sub>&#64;imincik</sub> | **63** | 110 | <sub>Slovakia</sub> |
 | 128 | [Michal Chovanec](https://github.com/michalnand) <sub>&#64;michalnand</sub> | **63** | 99 | <sub>Slovakia</sub> |
 | 129 | [Peter Kaššák](https://github.com/cache-sk) <sub>&#64;cache-sk</sub> | **63** | 34 | <sub>Slovakia</sub> |
 | 130 | [Filip Papranec](https://github.com/filippofilip95) <sub>&#64;filippofilip95</sub> | **63** | 29 | <sub>Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,813 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,816 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

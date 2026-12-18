@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 424</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/nunomaduro"><img src="https://avatars.githubusercontent.com/u/5457236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nunomaduro"><b>nunomaduro</b></a><br><sub>&#64;nunomaduro</sub></td>
-<td align="right"><b>9,560</b></td>
+<td align="right"><b>9,562</b></td>
 <td align="right">331</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -813,10 +813,10 @@
 | 179 | [Jordan Zimmerman](https://github.com/Randgalt) <sub>&#64;Randgalt</sub> | **225** | 84 | <sub>Azeitão, Portugal</sub> |
 | 180 | [André Freire Ferreira](https://github.com/anfreire) <sub>&#64;anfreire</sub> | **224** | 21 | <sub>Portugal</sub> |
 | 181 | [Bruno Vieira](https://github.com/bmpvieira) <sub>&#64;bmpvieira</sub> | **222** | 87 | <sub>Portugal</sub> |
-| 182 | [Pamela Rondina](https://github.com/PamelaRondina) <sub>&#64;PamelaRondina</sub> | **222** | 22 | <sub>Lisbon, Portugal</sub> |
-| 183 | [Guillermo Musumeci](https://github.com/guillermo-musumeci) <sub>&#64;guillermo-musumeci</sub> | **221** | 107 | <sub>Lisboa, Portugal</sub> |
-| 184 | [Marcio Vale](https://github.com/marciocamello) <sub>&#64;marciocamello</sub> | **219** | 207 | <sub>Portugal</sub> |
-| 185 | [Francisco](https://github.com/fbaiodias) <sub>&#64;fbaiodias</sub> | **219** | 104 | <sub>Ericeira, Portugal</sub> |
+| 182 | [Guillermo Musumeci](https://github.com/guillermo-musumeci) <sub>&#64;guillermo-musumeci</sub> | **221** | 107 | <sub>Lisboa, Portugal</sub> |
+| 183 | [Pamela Rondina](https://github.com/PamelaRondina) <sub>&#64;PamelaRondina</sub> | **221** | 22 | <sub>Lisbon, Portugal</sub> |
+| 184 | [Francisco](https://github.com/fbaiodias) <sub>&#64;fbaiodias</sub> | **219** | 104 | <sub>Ericeira, Portugal</sub> |
+| 185 | [Marcio Vale](https://github.com/marciocamello) <sub>&#64;marciocamello</sub> | **218** | 207 | <sub>Portugal</sub> |
 | 186 | [Sérgio Ramos](https://github.com/sergioramos) <sub>&#64;sergioramos</sub> | **218** | 126 | <sub>Leiria, Portugal</sub> |
 | 187 | [João Antunes](https://github.com/joaofbantunes) <sub>&#64;joaofbantunes</sub> | **217** | 92 | <sub>Cascais, Portugal</sub> |
 | 188 | [Scott D](https://github.com/gottagetgit) <sub>&#64;gottagetgit</sub> | **215** | 25 | <sub>Lisbon, PT</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,947 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 1,984 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

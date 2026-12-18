@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/iwtem"><img src="https://avatars.githubusercontent.com/u/76606053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iwtem"><b>Iwtem</b></a><br><sub>&#64;iwtem</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Samoa</sub></td>
 </tr>
 <tr>

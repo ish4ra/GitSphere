@@ -5,7 +5,7 @@
 "country": {"code":"FJ","name":"Fiji","slug":"fiji"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":1255,"measuredAccounts":484,"measurementBacklog":771,"window":{"from":"2025-12-14T04:00:00Z","to":"2026-12-14T04:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":30,"terms":32,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":1255,"measuredAccounts":491,"measurementBacklog":764,"window":{"from":"2025-12-14T04:00:00Z","to":"2026-12-14T04:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":30,"terms":32,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjMwNTcxMTgy","login":"Amdeo","name":"Cooper","url":"https://github.com/Amdeo","avatarUrl":"https://avatars.githubusercontent.com/u/30571182?s=80&v=4","followers":7,"publicRepos":37,"location":"0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":1462,"commits":1442,"pullRequests":2,"reviews":0,"issues":6,"repositories":12,"windowFrom":"2025-12-14T04:00:00Z","windowTo":"2026-12-14T04:00:00Z","measuredOn":"2026-12-14"}},
   {"rank":2,"id":"MDQ6VXNlcjcxMDA3MjU4","login":"anav5704","name":"Anav Chand","url":"https://github.com/anav5704","avatarUrl":"https://avatars.githubusercontent.com/u/71007258?s=80&v=4","followers":67,"publicRepos":119,"location":"Fiji","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":769,"commits":635,"pullRequests":34,"reviews":15,"issues":73,"repositories":12,"windowFrom":"2025-12-13T06:00:00Z","windowTo":"2026-12-13T06:00:00Z","measuredOn":"2026-12-13"}},
@@ -273,8 +273,8 @@
   {"rank":264,"id":"MDQ6VXNlcjIyNjk0NDUw","login":"swizermeng","name":"Liam Yang","url":"https://github.com/swizermeng","avatarUrl":"https://avatars.githubusercontent.com/u/22694450?s=80&v=4","followers":0,"publicRepos":19,"location":"0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":1,"repositories":0,"windowFrom":"2025-12-15T14:00:00Z","windowTo":"2026-12-15T14:00:00Z","measuredOn":"2026-12-15"}},
   {"rank":265,"id":"U_kgDOBzzLfQ","login":"tslcoder","name":"Lueilwitz Group","url":"https://github.com/tslcoder","avatarUrl":"https://avatars.githubusercontent.com/u/121424765?s=80&v=4","followers":0,"publicRepos":4,"location":"0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T22:00:00Z","windowTo":"2026-12-17T22:00:00Z","measuredOn":"2026-12-17"}}
 ],
-"contentHash": "9ca92d4012ce735e",
-"updatedAt": "2026-12-18T06:57:49.386Z",
+"contentHash": "8ba4308591f20efe",
+"updatedAt": "2026-12-18T10:09:22.206Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-18T06:57:49.386Z"
+"generatedAt": "2026-12-18T10:09:22.206Z"
 }

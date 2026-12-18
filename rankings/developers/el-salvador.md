@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 384</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SV.json">JSON</a>
 
 </div>
 
@@ -1052,7 +1052,7 @@
 | 410 | [Julio](https://github.com/julioolivares90) <sub>&#64;julioolivares90</sub> | **11** | 48 | <sub>san salvador El Salvador</sub> |
 | 411 | [Victor José López Rivera](https://github.com/vjlr20) <sub>&#64;vjlr20</sub> | **11** | 46 | <sub>El Salvador</sub> |
 | 412 | [ISAAC OSVALDO CASTILLO QUINTEROS](https://github.com/epmyas2022) <sub>&#64;epmyas2022</sub> | **11** | 45 | <sub>San Salvador, El Salvador</sub> |
-| 413 | [HardCode](https://github.com/Hardcode275) <sub>&#64;Hardcode275</sub> | **11** | 40 | <sub>El Salvador</sub> |
+| 413 | [HardCode](https://github.com/Hardcode275) <sub>&#64;Hardcode275</sub> | **11** | 41 | <sub>El Salvador</sub> |
 | 414 | [Alejandro Paz](https://github.com/alepaz) <sub>&#64;alepaz</sub> | **11** | 39 | <sub>El Salvador</sub> |
 | 415 | [Elias Torres](https://github.com/eliato) <sub>&#64;eliato</sub> | **11** | 39 | <sub>El Salvador</sub> |
 | 416 | [Oscar Cordero](https://github.com/OsCordero) <sub>&#64;OsCordero</sub> | **11** | 37 | <sub>El Salvador</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,766 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,798 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

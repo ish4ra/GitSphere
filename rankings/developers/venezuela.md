@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 329</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 335</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VE.json">JSON</a>
 
 </div>
 
@@ -689,23 +689,23 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/aristides1000"><img src="https://avatars.githubusercontent.com/u/42152103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aristides1000"><b>Arístides José Molina Pérez</b></a><br><sub>&#64;aristides1000</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">247</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/gregoryvicent"><img src="https://avatars.githubusercontent.com/u/64163594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gregoryvicent"><b>Gregory Vicent</b></a><br><sub>&#64;gregoryvicent</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">53</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/krysal"><img src="https://avatars.githubusercontent.com/u/9145885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krysal"><b>Krystle Salazar</b></a><br><sub>&#64;krysal</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">26</td>
+<td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/aristides1000"><img src="https://avatars.githubusercontent.com/u/42152103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aristides1000"><b>Arístides José Molina Pérez</b></a><br><sub>&#64;aristides1000</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">265</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
@@ -733,9 +733,9 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [accessmodifier364](https://github.com/accessmodifier364) <sub>&#64;accessmodifier364</sub> | **63** | 9 | <sub>Venezuela</sub> |
-| 102 | [Neftalí Yagua](https://github.com/NeftaliYagua) <sub>&#64;NeftaliYagua</sub> | **62** | 243 | <sub>San Felipe, Venezuela</sub> |
-| 103 | [Marco](https://github.com/Marco90v) <sub>&#64;Marco90v</sub> | **61** | 53 | <sub>Venezuela</sub> |
-| 104 | [Angel Uray](https://github.com/angeluray) <sub>&#64;angeluray</sub> | **61** | 47 | <sub>Venezuela</sub> |
+| 102 | [Marco](https://github.com/Marco90v) <sub>&#64;Marco90v</sub> | **61** | 53 | <sub>Venezuela</sub> |
+| 103 | [Angel Uray](https://github.com/angeluray) <sub>&#64;angeluray</sub> | **61** | 47 | <sub>Venezuela</sub> |
+| 104 | [Neftalí Yagua](https://github.com/NeftaliYagua) <sub>&#64;NeftaliYagua</sub> | **60** | 243 | <sub>San Felipe, Venezuela</sub> |
 | 105 | [Iván Rodríguez](https://github.com/ivanosquis10) <sub>&#64;ivanosquis10</sub> | **60** | 111 | <sub>Venezuela</sub> |
 | 106 | [Henrry Bourgeot](https://github.com/henrriusdev) <sub>&#64;henrriusdev</sub> | **60** | 63 | <sub>Venezuela</sub> |
 | 107 | [John Aldana](https://github.com/johnaldana) <sub>&#64;johnaldana</sub> | **60** | 11 | <sub>Venezuela</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,954 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 1,983 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

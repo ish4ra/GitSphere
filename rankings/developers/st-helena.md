@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;97 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;97 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SH.json">JSON</a>
 
 </div>
 
@@ -185,24 +185,24 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/neverzov1337"><img src="https://avatars.githubusercontent.com/u/230760057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neverzov1337"><b>neverzov</b></a><br><sub>&#64;neverzov1337</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Tristan-da-Cunha</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/openprojectlabs"><img src="https://avatars.githubusercontent.com/u/260987096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/openprojectlabs"><b>Open Projects</b></a><br><sub>&#64;openprojectlabs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>St. Helena</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/megacrafthoney"><img src="https://avatars.githubusercontent.com/u/181610297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/megacrafthoney"><b>megacrafthoney</b></a><br><sub>&#64;megacrafthoney</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sint-Helena (SH)</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/neverzov1337"><img src="https://avatars.githubusercontent.com/u/230760057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neverzov1337"><b>neverzov</b></a><br><sub>&#64;neverzov1337</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Tristan-da-Cunha</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

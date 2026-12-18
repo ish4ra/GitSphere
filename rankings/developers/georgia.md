@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 666</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 252</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 666</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 259</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>666</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>666</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GE.json">JSON</a>
 
 </div>
 
@@ -999,11 +999,11 @@
 | 357 | [1irstcoin](https://github.com/1irstcoin) <sub>&#64;1irstcoin</sub> | **5** | 3 | <sub>1irstcoin LLC Free Industrial Z…</sub> |
 | 358 | [Alexander Sionetta](https://github.com/sionetta) <sub>&#64;sionetta</sub> | **5** | 2 | <sub>Georgia, Batumi</sub> |
 | 359 | [HardwareLevel](https://github.com/HardwareLevel) <sub>&#64;HardwareLevel</sub> | **5** | 0 | <sub>Georgia 🇬🇪</sub> |
-| 360 | [Irakli Tatarashvili](https://github.com/monoira) <sub>&#64;monoira</sub> | **5** | 0 | <sub>Georgia, Tbilisi.</sub> |
-| 361 | [Ryochan Eng](https://github.com/engryochan) <sub>&#64;engryochan</sub> | **4** | 14 | <sub>格鲁吉亚</sub> |
-| 362 | [G.Zirakashvili](https://github.com/gzirakashvili) <sub>&#64;gzirakashvili</sub> | **4** | 14 | <sub>საქართველო</sub> |
-| 363 | [gmukeria](https://github.com/gmukeria) <sub>&#64;gmukeria</sub> | **4** | 10 | <sub>Tbilisi, Georgia (საქართველო)</sub> |
-| 364 | [Maksim Ramzaev](https://github.com/max-ramas) <sub>&#64;max-ramas</sub> | **4** | 0 | <sub>Georgia, Kobuleti</sub> |
+| 360 | [Maksim Ramzaev](https://github.com/max-ramas) <sub>&#64;max-ramas</sub> | **5** | 0 | <sub>Georgia, Kobuleti</sub> |
+| 361 | [Irakli Tatarashvili](https://github.com/monoira) <sub>&#64;monoira</sub> | **5** | 0 | <sub>Georgia, Tbilisi.</sub> |
+| 362 | [Ryochan Eng](https://github.com/engryochan) <sub>&#64;engryochan</sub> | **4** | 14 | <sub>格鲁吉亚</sub> |
+| 363 | [G.Zirakashvili](https://github.com/gzirakashvili) <sub>&#64;gzirakashvili</sub> | **4** | 14 | <sub>საქართველო</sub> |
+| 364 | [gmukeria](https://github.com/gmukeria) <sub>&#64;gmukeria</sub> | **4** | 10 | <sub>Tbilisi, Georgia (საქართველო)</sub> |
 | 365 | [Lasha Deisadze](https://github.com/lashadeiso) <sub>&#64;lashadeiso</sub> | **3** | 16 | <sub>Georgia,Imereti,Kutaisi</sub> |
 | 366 | [Jeko abuladze](https://github.com/Mrleani) <sub>&#64;Mrleani</sub> | **2** | 33 | <sub>საქართველო</sub> |
 | 367 | [Undefined](https://github.com/KIKN4) <sub>&#64;KIKN4</sub> | **2** | 25 | <sub>Georgia (საქართველო)</sub> |
@@ -1328,7 +1328,7 @@
 | Batumi | 44 | ▉ | #27 <a href="https://github.com/python273">&#64;python273</a> |
 | Грузия | 19 | ▍ | #326 <a href="https://github.com/ImedaSheriphadze">&#64;ImedaSheriphadze</a> |
 | Abkhazia | 12 | ▎ | #239 <a href="https://github.com/rakivo">&#64;rakivo</a> |
-| საქართველო | 11 | ▎ | #362 <a href="https://github.com/gzirakashvili">&#64;gzirakashvili</a> |
+| საქართველო | 11 | ▎ | #363 <a href="https://github.com/gzirakashvili">&#64;gzirakashvili</a> |
 | Georgia Tbilisi | 9 | ▏ | #88 <a href="https://github.com/mahmudoffeldeniz">&#64;mahmudoffeldeniz</a> |
 | Tbilisi Georgia | 6 | ▏ | #315 <a href="https://github.com/er77">&#64;er77</a> |
 | Rustavi | 3 | ▏ | #45 <a href="https://github.com/nikanoza">&#64;nikanoza</a> |

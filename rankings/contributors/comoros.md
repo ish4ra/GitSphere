@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KM.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/soirfaneabdallah"><img src="https://avatars.githubusercontent.com/u/204439368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soirfaneabdallah"><b>Abdallah Houmad SOIRFANE</b></a><br><sub>&#64;soirfaneabdallah · 0 followers</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">206</td>
+<td align="right"><b>261</b></td>
+<td align="right">240</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/azad-YM"><img src="https://avatars.githubusercontent.com/u/72213526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azad-YM"><b>Abdoul-wahid</b></a><br><sub>&#64;azad-YM · 5 followers</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">185</td>
+<td align="right"><b>187</b></td>
+<td align="right">184</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

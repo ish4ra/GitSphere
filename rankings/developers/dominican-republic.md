@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 389</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DO.json">JSON</a>
 
 </div>
 
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/rcarlosjorge"><img src="https://avatars.githubusercontent.com/u/73889269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcarlosjorge"><b>Carlos Jorge</b></a><br><sub>&#64;rcarlosjorge</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">18</td>
-<td><sub>Santo Domingo, Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/valentineg8"><img src="https://avatars.githubusercontent.com/u/57881358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valentineg8"><b>Lorenzo Araujo</b></a><br><sub>&#64;valentineg8</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">13</td>
 <td><sub>Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/rcarlosjorge"><img src="https://avatars.githubusercontent.com/u/73889269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcarlosjorge"><b>Carlos Jorge</b></a><br><sub>&#64;rcarlosjorge</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">18</td>
+<td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -584,38 +584,38 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/mataHash"><img src="https://avatars.githubusercontent.com/u/173734827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mataHash"><b>Jorysniel Mata Núñez</b></a><br><sub>&#64;mataHash</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">15</td>
+<td><sub>Dominican republic</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/Seventty"><img src="https://avatars.githubusercontent.com/u/47706299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seventty"><b>Rainiery Valerio</b></a><br><sub>&#64;Seventty</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">150</td>
 <td><sub>Dominican Republic 🇩🇴</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/carlosbensant"><img src="https://avatars.githubusercontent.com/u/3604917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosbensant"><b>Carlos Bensant</b></a><br><sub>&#64;carlosbensant</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">40</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/ADelRosarioH"><img src="https://avatars.githubusercontent.com/u/3265130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ADelRosarioH"><b>Anthony Del Rosario</b></a><br><sub>&#64;ADelRosarioH</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">16</td>
 <td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/difo23"><img src="https://avatars.githubusercontent.com/u/6710444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/difo23"><b>Lizandro</b></a><br><sub>&#64;difo23</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">262</td>
 <td><sub>Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/mataHash"><img src="https://avatars.githubusercontent.com/u/173734827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mataHash"><b>Jorysniel Mata Núñez</b></a><br><sub>&#64;mataHash</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">15</td>
-<td><sub>Dominican republic</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -1671,7 +1671,7 @@
 | Santiago De Los Caballeros | 9 | ▌ | #46 <a href="https://github.com/felixalguzman">&#64;felixalguzman</a> |
 | República Dominicana | 6 | ▍ | #2 <a href="https://github.com/gavilanch">&#64;gavilanch</a> |
 | La Vega | 6 | ▍ | #274 <a href="https://github.com/mjimenez07">&#64;mjimenez07</a> |
-| Dominican Republic 🇩🇴 | 3 | ▏ | #81 <a href="https://github.com/Seventty">&#64;Seventty</a> |
+| Dominican Republic 🇩🇴 | 3 | ▏ | #82 <a href="https://github.com/Seventty">&#64;Seventty</a> |
 | Puerto Plata | 3 | ▏ | #101 <a href="https://github.com/emmanuelrf">&#64;emmanuelrf</a> |
 | San Francisco de Macoris | 3 | ▏ | #246 <a href="https://github.com/rafieltq">&#64;rafieltq</a> |
 | Santo Domingo Este | 3 | ▏ | #523 <a href="https://github.com/luisjjavier">&#64;luisjjavier</a> |

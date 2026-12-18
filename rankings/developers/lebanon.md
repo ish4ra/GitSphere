@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 331</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 337</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LB.json">JSON</a>
 
 </div>
 
@@ -374,23 +374,23 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/KarimAkra"><img src="https://avatars.githubusercontent.com/u/144803230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarimAkra"><b>Karim Akra</b></a><br><sub>&#64;KarimAkra</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">19</td>
-<td><sub>Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/MAHcodes"><img src="https://avatars.githubusercontent.com/u/69465962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MAHcodes"><b>MAH</b></a><br><sub>&#64;MAHcodes</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">69</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/aliabbani"><img src="https://avatars.githubusercontent.com/u/60292761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliabbani"><b>Ali Abbani</b></a><br><sub>&#64;aliabbani</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">68</td>
+<td><sub>Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/KarimAkra"><img src="https://avatars.githubusercontent.com/u/144803230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarimAkra"><b>Karim Akra</b></a><br><sub>&#64;KarimAkra</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">19</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>

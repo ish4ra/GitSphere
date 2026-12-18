@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 397</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 403</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;52k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;52k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CY.json">JSON</a>
 
 </div>
 
@@ -761,9 +761,9 @@
 | 127 | [Sandro Trianni](https://github.com/5andr0) <sub>&#64;5andr0</sub> | **65** | 54 | <sub>Cyprus</sub> |
 | 128 | [Ayodeji Adesola](https://github.com/TheProtonGuy) <sub>&#64;TheProtonGuy</sub> | **65** | 25 | <sub>Cyprus</sub> |
 | 129 | [Aleksey Lovchikov](https://github.com/alekseylovchikov) <sub>&#64;alekseylovchikov</sub> | **64** | 152 | <sub>Cyprus</sub> |
-| 130 | [Artem Vorobev](https://github.com/artall64) <sub>&#64;artall64</sub> | **64** | 65 | <sub>Cyprus, Limassol</sub> |
-| 131 | [ClevCode Ltd](https://github.com/clevcode) <sub>&#64;clevcode</sub> | **64** | 20 | <sub>Limassol, Cyprus</sub> |
-| 132 | [Waqas Ahmed](https://github.com/wakqasahmed) <sub>&#64;wakqasahmed</sub> | **63** | 280 | <sub>Cyprus</sub> |
+| 130 | [ClevCode Ltd](https://github.com/clevcode) <sub>&#64;clevcode</sub> | **64** | 20 | <sub>Limassol, Cyprus</sub> |
+| 131 | [Waqas Ahmed](https://github.com/wakqasahmed) <sub>&#64;wakqasahmed</sub> | **63** | 280 | <sub>Cyprus</sub> |
+| 132 | [Artem Vorobev](https://github.com/artall64) <sub>&#64;artall64</sub> | **63** | 65 | <sub>Cyprus, Limassol</sub> |
 | 133 | [Rafael Papallas](https://github.com/rpapallas) <sub>&#64;rpapallas</sub> | **63** | 37 | <sub>Pafos, Cyprus</sub> |
 | 134 | [Denis Bezrukov](https://github.com/denbezrukov) <sub>&#64;denbezrukov</sub> | **63** | 28 | <sub>Cyprus</sub> |
 | 135 | [Anton Sukhachev](https://github.com/mrsuh) <sub>&#64;mrsuh</sub> | **62** | 77 | <sub>Cyprus</sub> |
@@ -906,19 +906,19 @@
 | 264 | [Victor Yenokh](https://github.com/VKTRenokh) <sub>&#64;VKTRenokh</sub> | **32** | 33 | <sub>Cyprus, Paphos</sub> |
 | 265 | [Alexandros Magos](https://github.com/alexandrosmagos) <sub>&#64;alexandrosmagos</sub> | **32** | 16 | <sub>Larnaca, Cyprus</sub> |
 | 266 | [LimaYes](https://github.com/LimaYes) <sub>&#64;LimaYes</sub> | **32** | 15 | <sub>Limassol, Cyprus</sub> |
-| 267 | [Denis Ivanov](https://github.com/denis-ivanov) <sub>&#64;denis-ivanov</sub> | **32** | 7 | <sub>Larnaca, Cyprus</sub> |
-| 268 | [Konstantin Gretskyi](https://github.com/Chinaski1) <sub>&#64;Chinaski1</sub> | **32** | 6 | <sub>Cyprus</sub> |
-| 269 | [Richard Anthony Fernandes](https://github.com/rfernand387) <sub>&#64;rfernand387</sub> | **32** | 0 | <sub>terra</sub> |
-| 270 | [George Alexandrou](https://github.com/rumbis) <sub>&#64;rumbis</sub> | **31** | 193 | <sub>Cyprus</sub> |
-| 271 | [Ruslan Gainanov](https://github.com/GRomR1) <sub>&#64;GRomR1</sub> | **31** | 152 | <sub>Cyprus</sub> |
-| 272 | [Pamphile Musonda](https://github.com/Pamphilemkp) <sub>&#64;Pamphilemkp</sub> | **31** | 76 | <sub>North Cyprus, Nicosia.</sub> |
-| 273 | [Artur Shamsiev](https://github.com/ZorgeR) <sub>&#64;ZorgeR</sub> | **31** | 56 | <sub>Cyprus</sub> |
-| 274 | [Sergey Shevchenko](https://github.com/sergeyshevch) <sub>&#64;sergeyshevch</sub> | **31** | 45 | <sub>Limassol, Cyprus</sub> |
-| 275 | [Nikolas Petrou](https://github.com/nikopetr) <sub>&#64;nikopetr</sub> | **31** | 36 | <sub>Limassol, Cyprus</sub> |
-| 276 | [Adel Khamatov](https://github.com/chaosmirage) <sub>&#64;chaosmirage</sub> | **31** | 30 | <sub>Cyprus</sub> |
-| 277 | [Kugushev Aleksandr](https://github.com/kugushev) <sub>&#64;kugushev</sub> | **31** | 22 | <sub>Cyprus, Paphos</sub> |
-| 278 | [Daniel Emeka-Ilozor](https://github.com/Dan4Life) <sub>&#64;Dan4Life</sub> | **31** | 16 | <sub>Paphos, Cyprus</sub> |
-| 279 | [Alireza Mohagheghi](https://github.com/irzix) <sub>&#64;irzix</sub> | **31** | 13 | <sub>Cyprus</sub> |
+| 267 | [Konstantin Gretskyi](https://github.com/Chinaski1) <sub>&#64;Chinaski1</sub> | **32** | 6 | <sub>Cyprus</sub> |
+| 268 | [Richard Anthony Fernandes](https://github.com/rfernand387) <sub>&#64;rfernand387</sub> | **32** | 0 | <sub>terra</sub> |
+| 269 | [George Alexandrou](https://github.com/rumbis) <sub>&#64;rumbis</sub> | **31** | 193 | <sub>Cyprus</sub> |
+| 270 | [Ruslan Gainanov](https://github.com/GRomR1) <sub>&#64;GRomR1</sub> | **31** | 152 | <sub>Cyprus</sub> |
+| 271 | [Pamphile Musonda](https://github.com/Pamphilemkp) <sub>&#64;Pamphilemkp</sub> | **31** | 76 | <sub>North Cyprus, Nicosia.</sub> |
+| 272 | [Artur Shamsiev](https://github.com/ZorgeR) <sub>&#64;ZorgeR</sub> | **31** | 56 | <sub>Cyprus</sub> |
+| 273 | [Sergey Shevchenko](https://github.com/sergeyshevch) <sub>&#64;sergeyshevch</sub> | **31** | 45 | <sub>Limassol, Cyprus</sub> |
+| 274 | [Nikolas Petrou](https://github.com/nikopetr) <sub>&#64;nikopetr</sub> | **31** | 36 | <sub>Limassol, Cyprus</sub> |
+| 275 | [Adel Khamatov](https://github.com/chaosmirage) <sub>&#64;chaosmirage</sub> | **31** | 30 | <sub>Cyprus</sub> |
+| 276 | [Kugushev Aleksandr](https://github.com/kugushev) <sub>&#64;kugushev</sub> | **31** | 22 | <sub>Cyprus, Paphos</sub> |
+| 277 | [Daniel Emeka-Ilozor](https://github.com/Dan4Life) <sub>&#64;Dan4Life</sub> | **31** | 16 | <sub>Paphos, Cyprus</sub> |
+| 278 | [Alireza Mohagheghi](https://github.com/irzix) <sub>&#64;irzix</sub> | **31** | 13 | <sub>Cyprus</sub> |
+| 279 | [Denis Ivanov](https://github.com/denis-ivanov) <sub>&#64;denis-ivanov</sub> | **31** | 7 | <sub>Limassol, Cyprus</sub> |
 | 280 | [Antonis Flangofas](https://github.com/flangofas) <sub>&#64;flangofas</sub> | **31** | 5 | <sub>Limassol, Cyprus</sub> |
 | 281 | [Tseren Tserenov](https://github.com/TserenTserenov) <sub>&#64;TserenTserenov</sub> | **31** | 0 | <sub>Pafos</sub> |
 | 282 | [Christos Ploutarchou](https://github.com/cploutarchou) <sub>&#64;cploutarchou</sub> | **30** | 68 | <sub>Cyprus</sub> |
@@ -1666,13 +1666,13 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Limassol | 184 | ████████ | #7 <a href="https://github.com/zakirullin">&#64;zakirullin</a> |
-| Nicosia | 88 | ███▉ | #10 <a href="https://github.com/KaterinaPetrova">&#64;KaterinaPetrova</a> |
+| Limassol | 185 | ████████ | #7 <a href="https://github.com/zakirullin">&#64;zakirullin</a> |
+| Nicosia | 88 | ███▊ | #10 <a href="https://github.com/KaterinaPetrova">&#64;KaterinaPetrova</a> |
 | Paphos | 44 | █▉ | #16 <a href="https://github.com/fedosejev">&#64;fedosejev</a> |
-| Larnaca | 19 | ▉ | #8 <a href="https://github.com/bravit">&#64;bravit</a> |
+| Larnaca | 18 | ▊ | #8 <a href="https://github.com/bravit">&#64;bravit</a> |
 | Terra | 11 | ▌ | #22 <a href="https://github.com/shahules786">&#64;shahules786</a> |
 | Famagusta | 9 | ▍ | #24 <a href="https://github.com/asimcanyagiz">&#64;asimcanyagiz</a> |
-| North Cyprus | 7 | ▎ | #272 <a href="https://github.com/Pamphilemkp">&#64;Pamphilemkp</a> |
+| North Cyprus | 7 | ▎ | #271 <a href="https://github.com/Pamphilemkp">&#64;Pamphilemkp</a> |
 | Northern Cyprus | 5 | ▎ | #5 <a href="https://github.com/lyushher">&#64;lyushher</a> |
 | Pafos | 5 | ▎ | #23 <a href="https://github.com/atercattus">&#64;atercattus</a> |
 | Kyrenia | 3 | ▏ | #62 <a href="https://github.com/asenabeshiktepeli">&#64;asenabeshiktepeli</a> |

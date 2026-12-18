@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 327</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PS.json">JSON</a>
 
 </div>
 
@@ -353,38 +353,38 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/Amid68"><img src="https://avatars.githubusercontent.com/u/101926910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amid68"><b>Amid عميد</b></a><br><sub>&#64;Amid68</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">85</td>
+<td><sub>Nablus, Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/Basmala-Sabbah"><img src="https://avatars.githubusercontent.com/u/199144589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Basmala-Sabbah"><b>Basmala Sabbah 🌸</b></a><br><sub>&#64;Basmala-Sabbah</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">43</td>
 <td><sub>Tulkarm-Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/JamilaHajAhmad"><img src="https://avatars.githubusercontent.com/u/124258273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamilaHajAhmad"><b>Jamila HajAhmad</b></a><br><sub>&#64;JamilaHajAhmad</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">35</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/abdalazeezS"><img src="https://avatars.githubusercontent.com/u/78351407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdalazeezS"><b>Abdalazeez Shahateet</b></a><br><sub>&#64;abdalazeezS</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">10</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/ahmadRagheb"><img src="https://avatars.githubusercontent.com/u/23044675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadRagheb"><b>ahmadRagheb</b></a><br><sub>&#64;ahmadRagheb</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">127</td>
 <td><sub>Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/Amid68"><img src="https://avatars.githubusercontent.com/u/101926910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amid68"><b>Amid عميد</b></a><br><sub>&#64;Amid68</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">85</td>
-<td><sub>Nablus, Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/Abdalrhman-Abuwarda"><img src="https://avatars.githubusercontent.com/u/114994888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdalrhman-Abuwarda"><b>Abdalrhman Abuwarda</b></a><br><sub>&#64;Abdalrhman-Abuwarda</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">37</td>
-<td><sub>Palestine - Gaza</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/Belal-Alkhatib"><img src="https://avatars.githubusercontent.com/u/87735826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Belal-Alkhatib"><b>Belal Alkhatib</b></a><br><sub>&#64;Belal-Alkhatib</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">51</td>
 <td><sub>palestine, Gaza</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/Abdalrhman-Abuwarda"><img src="https://avatars.githubusercontent.com/u/114994888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdalrhman-Abuwarda"><b>Abdalrhman Abuwarda</b></a><br><sub>&#64;Abdalrhman-Abuwarda</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">37</td>
+<td><sub>Palestine - Gaza</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,773 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,803 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

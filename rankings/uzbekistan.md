@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 345</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -431,8 +431,8 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">8</td>
+<td align="right"><b>122</b></td>
+<td align="right">7</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -755,7 +755,7 @@
 | PLpgSQL | 1 | ▎ | 185 | #37 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
 | MDX | 1 | ▎ | 143 | #50 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |
 | Erlang | 1 | ▎ | 130 | #57 <a href="https://github.com/selectel/yawndb">selectel/yawndb</a> |
-| Swift | 1 | ▎ | 121 | #59 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
+| Swift | 1 | ▎ | 122 | #59 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
 | Objective-C | 1 | ▎ | 118 | #62 <a href="https://github.com/Shamsiddin/SHMultipleSelect">Shamsiddin/SHMultipleSelect</a> |
 | C | 1 | ▎ | 86 | #78 <a href="https://github.com/Andrey0189/dwm-gruvbox">Andrey0189/dwm-gruvbox</a> |
 
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 71 stars; 150 attributed candidates are tracked.
-- 108 multi-repository owners are queued for expansion.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

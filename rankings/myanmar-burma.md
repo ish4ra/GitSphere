@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 336</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 340</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,31 +339,31 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/HiveOracle"><b>sailay1996/HiveOracle</b></a><br><sub>Raw NTFS volume oracle: locked-file read and offline SAM hashes without LSASS</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">9</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/trhura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trhura/clojure-term-colors"><b>trhura/clojure-term-colors</b></a><br><sub>clojure ASCII color formatting for terminal output</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">7</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/thixpin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thixpin/agentic-basic"><b>thixpin/agentic-basic</b></a><br><sub>AGENTIC CODING Basic for Junior Developers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/spata"><b>eimg/spata</b></a><br><sub>SPA Starter</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/HiveOracle"><b>sailay1996/HiveOracle</b></a><br><sub>Raw NTFS volume oracle: locked-file read and offline SAM hashes without LSASS</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">9</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -739,7 +739,7 @@
 | C | 7 | ███▊ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
 | PHP | 6 | ███▎ | 695 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
 | Java | 5 | ██▋ | 1.3k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
-| C++ | 5 | ██▋ | 711 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
+| C++ | 5 | ██▋ | 712 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
 | Kotlin | 3 | █▋ | 242 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
 | HTML | 3 | █▋ | 216 | #31 <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook">lwinmoepaing/html-and-css-beginner-to-s…</a> |
 | Shell | 3 | █▋ | 185 | #37 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
@@ -748,7 +748,7 @@
 | Jupyter Notebook | 2 | █▏ | 105 | #54 <a href="https://github.com/Wathon/data_engineering_with_python-track-datacamp">Wathon/data&#95;engineering&#95;with&#95;python-tra…</a> |
 | Go | 1 | ▌ | 902 | #2 <a href="https://github.com/netgoat-xyz/netgoat">netgoat-xyz/netgoat</a> |
 | VBScript | 1 | ▌ | 604 | #5 <a href="https://github.com/sailay1996/awesome_windows_logical_bugs">sailay1996/awesome&#95;windows&#95;logical&#95;bugs</a> |
-| Clojure | 1 | ▌ | 65 | #46 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |
+| Clojure | 1 | ▌ | 65 | #47 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |
 | Swift | 1 | ▌ | 62 | #50 <a href="https://github.com/sethuaung/ITIL_V4_Materials">sethuaung/ITIL&#95;V4&#95;Materials</a> |
 | CSS | 1 | ▌ | 45 | #69 <a href="https://github.com/eimg/tinymvc">eimg/tinymvc</a> |
 | C# | 1 | ▌ | 41 | #73 <a href="https://github.com/sannlynnhtun-coding/DotNetTrainingBatch4">sannlynnhtun-coding/DotNetTrainingBatch4</a> |

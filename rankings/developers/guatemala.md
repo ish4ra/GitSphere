@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 338</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 343</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GT.json">JSON</a>
 
 </div>
 
@@ -472,16 +472,16 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/p-jacobo2012240"><img src="https://avatars.githubusercontent.com/u/18681549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p-jacobo2012240"><b>Pablo J. Sánchez</b></a><br><sub>&#64;p-jacobo2012240</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">33</td>
+<td><a href="https://github.com/cesarhernandezgt"><img src="https://avatars.githubusercontent.com/u/1454523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cesarhernandezgt"><b>Cesar Hernandez</b></a><br><sub>&#64;cesarhernandezgt</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">158</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/cesarhernandezgt"><img src="https://avatars.githubusercontent.com/u/1454523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cesarhernandezgt"><b>Cesar Hernandez</b></a><br><sub>&#64;cesarhernandezgt</sub></td>
+<td><a href="https://github.com/p-jacobo2012240"><img src="https://avatars.githubusercontent.com/u/18681549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p-jacobo2012240"><b>Pablo J. Sánchez</b></a><br><sub>&#64;p-jacobo2012240</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">158</td>
+<td align="right">33</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -948,8 +948,8 @@
 | 306 | [Nery Alexis Orellana Cuy](https://github.com/norellanac) <sub>&#64;norellanac</sub> | **17** | 76 | <sub>Guatemala</sub> |
 | 307 | [Diana de León](https://github.com/dianaxime) <sub>&#64;dianaxime</sub> | **17** | 73 | <sub>Guatemala</sub> |
 | 308 | [Roberto SLopez](https://github.com/roberto-slopez) <sub>&#64;roberto-slopez</sub> | **17** | 63 | <sub>Guatemala</sub> |
-| 309 | [Ruldin Ayala](https://github.com/ruldin) <sub>&#64;ruldin</sub> | **17** | 61 | <sub>Guatemala</sub> |
-| 310 | [Carlos Soto](https://github.com/Desconocido502) <sub>&#64;Desconocido502</sub> | **17** | 59 | <sub>Guatemala City, Guatemala</sub> |
+| 309 | [Carlos Soto](https://github.com/Desconocido502) <sub>&#64;Desconocido502</sub> | **17** | 62 | <sub>Guatemala City, Guatemala</sub> |
+| 310 | [Ruldin Ayala](https://github.com/ruldin) <sub>&#64;ruldin</sub> | **17** | 61 | <sub>Guatemala</sub> |
 | 311 | [Enner Mendizabal](https://github.com/ennero) <sub>&#64;ennero</sub> | **17** | 53 | <sub>Guatemala, Guatemala city</sub> |
 | 312 | [Pablo Muralles](https://github.com/PabloMuralles) <sub>&#64;PabloMuralles</sub> | **17** | 40 | <sub>Guatemala City</sub> |
 | 313 | [Luis Ramos](https://github.com/guicho0601) <sub>&#64;guicho0601</sub> | **17** | 39 | <sub>Guatemala</sub> |

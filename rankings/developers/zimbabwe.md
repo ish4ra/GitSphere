@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 330</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZW.json">JSON</a>
 
 </div>
 
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/iamngoni"><img src="https://avatars.githubusercontent.com/u/38191932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamngoni"><b>Ngonidzashe Mangudya</b></a><br><sub>&#64;iamngoni</sub></td>
-<td align="right"><b>232</b></td>
+<td align="right"><b>233</b></td>
 <td align="right">290</td>
 <td><sub>Harare</sub></td>
 </tr>
@@ -744,10 +744,10 @@
 | 110 | [Isheunesu Tembo](https://github.com/isheunesutembo) <sub>&#64;isheunesutembo</sub> | **30** | 68 | <sub>Zimbabwe</sub> |
 | 111 | [Tauya Mtowodzwa](https://github.com/Tauya2003) <sub>&#64;Tauya2003</sub> | **30** | 58 | <sub>Harare, Zimbabwe</sub> |
 | 112 | [Shelton shamuyarira](https://github.com/sheltshamu) <sub>&#64;sheltshamu</sub> | **30** | 47 | <sub>Zimbabwe</sub> |
-| 113 | [Extacia Fakero](https://github.com/Extacia21) <sub>&#64;Extacia21</sub> | **30** | 30 | <sub>Zimbabwe</sub> |
-| 114 | [tsitsi-flora](https://github.com/tsitsiflora) <sub>&#64;tsitsiflora</sub> | **30** | 30 | <sub>Harare ,Zimbabwe</sub> |
-| 115 | [Rodney Mupanduki](https://github.com/rodney-m) <sub>&#64;rodney-m</sub> | **29** | 117 | <sub>Zimbabwe</sub> |
-| 116 | [Farai Mugaviri](https://github.com/foxxmg) <sub>&#64;foxxmg</sub> | **29** | 61 | <sub>Harare, Zimbabwe</sub> |
+| 113 | [tsitsi-flora](https://github.com/tsitsiflora) <sub>&#64;tsitsiflora</sub> | **30** | 30 | <sub>Harare ,Zimbabwe</sub> |
+| 114 | [Rodney Mupanduki](https://github.com/rodney-m) <sub>&#64;rodney-m</sub> | **29** | 117 | <sub>Zimbabwe</sub> |
+| 115 | [Farai Mugaviri](https://github.com/foxxmg) <sub>&#64;foxxmg</sub> | **29** | 61 | <sub>Harare, Zimbabwe</sub> |
+| 116 | [Extacia Fakero](https://github.com/Extacia21) <sub>&#64;Extacia21</sub> | **29** | 30 | <sub>Zimbabwe</sub> |
 | 117 | [Mpumelelo Nyathi](https://github.com/mpumzee) <sub>&#64;mpumzee</sub> | **29** | 30 | <sub>Bulawayo, ZImbabwe</sub> |
 | 118 | [Takudzwa Nyanhanga](https://github.com/abcdOfficialzw) <sub>&#64;abcdOfficialzw</sub> | **28** | 58 | <sub>Harare, Zimbabwe</sub> |
 | 119 | [Tinashe Murambinda](https://github.com/Draxeytina) <sub>&#64;Draxeytina</sub> | **28** | 54 | <sub>Zimbabwe</sub> |

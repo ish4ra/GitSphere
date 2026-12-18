@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>131</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>131</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>11 Dec 2025</b> to <b>11 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>18 Dec 2025</b> to <b>18 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/compot-dev"><img src="https://avatars.githubusercontent.com/u/328990203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/compot-dev"><b>Compot Developer</b></a><br><sub>&#64;compot-dev · 2 followers</sub></td>
-<td align="right"><b>3,089</b></td>
-<td align="right">2,206</td>
+<td align="right"><b>3,090</b></td>
+<td align="right">2,207</td>
 <td align="right">487</td>
 <td align="right">0</td>
 <td align="right">394</td>
@@ -225,9 +225,9 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/JerryHamm"><img src="https://avatars.githubusercontent.com/u/106247774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerryHamm"><b>Jeremiah Hammond</b></a><br><sub>&#64;JerryHamm · 3 followers</sub></td>
-<td align="right"><b>78</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">38</td>
-<td align="right">18</td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">22</td>
 </tr>
@@ -983,8 +983,8 @@
 | 6 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **53** | #8 |
 | 7 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **24** | #22 |
 | 8 | [Teryn-Guzman](https://github.com/Teryn-Guzman) <sub>&#64;Teryn-Guzman</sub> | **21** | #9 |
-| 9 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **19** | #7 |
-| 10 | [Maurice Rogers](https://github.com/cruzer45) <sub>&#64;cruzer45</sub> | **19** | #30 |
+| 9 | [Jeremiah Hammond](https://github.com/JerryHamm) <sub>&#64;JerryHamm</sub> | **20** | #23 |
+| 10 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **19** | #7 |
 
 </details>
 

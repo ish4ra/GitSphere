@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 355</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 359</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
 
 </div>
 
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/samuraswife"><img src="https://avatars.githubusercontent.com/u/236795549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuraswife"><b>❤︎ 𓏼 ︶ ba ku ᣟ݂ ㅤ ㅤ ㅤ ㅤ</b></a><br><sub>&#64;samuraswife</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">1</td>
 <td><sub>docks, island, sometimes danganronpa spot</sub></td>
 </tr>
@@ -741,9 +741,9 @@
 | 107 | [FollowMeYouDo](https://github.com/followfemale) <sub>&#64;followfemale</sub> | **85** | 0 | <sub>The Territory of Christmas Isla…</sub> |
 | 108 | [Anthony Clark](https://github.com/driftingly) <sub>&#64;driftingly</sub> | **84** | 0 | <sub>Vancouver Island</sub> |
 | 109 | [Hobert Desager](https://github.com/cryptodiamond) <sub>&#64;cryptodiamond</sub> | **82** | 1 | <sub>iceland</sub> |
-| 110 | [Bruno Ghisi](https://github.com/brunogh) <sub>&#64;brunogh</sub> | **82** | 0 | <sub>Florianópolis - Silicon Island</sub> |
-| 111 | [Matt Riggott](https://github.com/flother) <sub>&#64;flother</sub> | **81** | 45 | <sub>Reykjavík, Iceland</sub> |
-| 112 | [Gamithra Marga](https://github.com/Gamithra) <sub>&#64;Gamithra</sub> | **81** | 26 | <sub>Iceland</sub> |
+| 110 | [Matt Riggott](https://github.com/flother) <sub>&#64;flother</sub> | **81** | 45 | <sub>Reykjavík, Iceland</sub> |
+| 111 | [Gamithra Marga](https://github.com/Gamithra) <sub>&#64;Gamithra</sub> | **81** | 26 | <sub>Iceland</sub> |
+| 112 | [Bruno Ghisi](https://github.com/brunogh) <sub>&#64;brunogh</sub> | **81** | 0 | <sub>Florianópolis - Silicon Island</sub> |
 | 113 | [Róbert Viðar Bjarnason](https://github.com/rbjarnason) <sub>&#64;rbjarnason</sub> | **80** | 104 | <sub>Iceland</sub> |
 | 114 | [Borgar](https://github.com/borgar) <sub>&#64;borgar</sub> | **80** | 43 | <sub>Reykjavik, Iceland</sub> |
 | 115 | [Cherishao](https://github.com/Cherishao) <sub>&#64;Cherishao</sub> | **78** | 0 | <sub>Ísland</sub> |
@@ -775,8 +775,8 @@
 | 141 | [Stefan Kjartansson](https://github.com/StefanKjartansson) <sub>&#64;StefanKjartansson</sub> | **56** | 88 | <sub>Reykjavík, Iceland</sub> |
 | 142 | [David Blurton](https://github.com/davidblurton) <sub>&#64;davidblurton</sub> | **56** | 85 | <sub>Reykjavik, Iceland</sub> |
 | 143 | [noahwilliamsson](https://github.com/noahwilliamsson) <sub>&#64;noahwilliamsson</sub> | **56** | 44 | <sub>Reykjavík, Iceland</sub> |
-| 144 | [Gunnar Torfi Steinarsson](https://github.com/gunnartorfis) <sub>&#64;gunnartorfis</sub> | **55** | 43 | <sub>Reykjavik, Iceland</sub> |
-| 145 | [Hugi Hlynsson](https://github.com/hugihlynsson) <sub>&#64;hugihlynsson</sub> | **55** | 38 | <sub>Reykjavík, Iceland</sub> |
+| 144 | [Hugi Hlynsson](https://github.com/hugihlynsson) <sub>&#64;hugihlynsson</sub> | **56** | 38 | <sub>Reykjavík, Iceland</sub> |
+| 145 | [Gunnar Torfi Steinarsson](https://github.com/gunnartorfis) <sub>&#64;gunnartorfis</sub> | **55** | 43 | <sub>Reykjavik, Iceland</sub> |
 | 146 | [Halldór Eldjárn](https://github.com/halldorel) <sub>&#64;halldorel</sub> | **55** | 35 | <sub>Iceland</sub> |
 | 147 | [Dev Ned](https://github.com/Nader-Sl) <sub>&#64;Nader-Sl</sub> | **54** | 0 | <sub>Remote Island</sub> |
 | 148 | [Davíð Halldór Lúðvíksson](https://github.com/davidhalldor) <sub>&#64;davidhalldor</sub> | **53** | 14 | <sub>Iceland</sub> |
@@ -788,7 +788,7 @@
 | 154 | [Sveinn Flóki Guðmundsson](https://github.com/Loknar) <sub>&#64;Loknar</sub> | **49** | 43 | <sub>Iceland</sub> |
 | 155 | [Gilli Sigurdsson](https://github.com/gillisig) <sub>&#64;gillisig</sub> | **49** | 28 | <sub>Reykjavik, Iceland</sub> |
 | 156 | [Joshua Samaniego](https://github.com/joshuasamaniego) <sub>&#64;joshuasamaniego</sub> | **48** | 112 | <sub>Reykjavík, Iceland</sub> |
-| 157 | [Gumeo](https://github.com/gumeo) <sub>&#64;gumeo</sub> | **48** | 40 | <sub>Reykjavík Iceland</sub> |
+| 157 | [Gumeo](https://github.com/gumeo) <sub>&#64;gumeo</sub> | **47** | 40 | <sub>Reykjavík Iceland</sub> |
 | 158 | [Matt Mueller](https://github.com/mattmueller) <sub>&#64;mattmueller</sub> | **47** | 0 | <sub>Amelia Island, FL</sub> |
 | 159 | [AShujiao](https://github.com/AShujiao) <sub>&#64;AShujiao</sub> | **46** | 0 | <sub>China Ice Fire Island</sub> |
 | 160 | [Alex Couper](https://github.com/alexcouper) <sub>&#64;alexcouper</sub> | **45** | 65 | <sub>Reykjavik, Iceland</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 309</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1255,9 +1255,9 @@
 | 605 | [Pranav Nenooth](https://github.com/vnpranav) <sub>&#64;vnpranav</sub> | **1** | 13 | <sub>Mauritius</sub> |
 | 606 | [Haider Razvi](https://github.com/Haiderriz07) <sub>&#64;Haiderriz07</sub> | **1** | 12 | <sub>Mauritius</sub> |
 | 607 | [RFeiz](https://github.com/RFeiz) <sub>&#64;RFeiz</sub> | **1** | 12 | <sub>Rose-Hill, Mauritius</sub> |
-| 608 | [Bagha Charuduth](https://github.com/Charuduth) <sub>&#64;Charuduth</sub> | **1** | 11 | <sub>Mauritius</sub> |
-| 609 | [Gavina Beharee](https://github.com/Gavina2404) <sub>&#64;Gavina2404</sub> | **1** | 11 | <sub>Curepipe, Mauritius</sub> |
-| 610 | [Rhodes Technologies Ltd](https://github.com/Rhodestechnologiesltd) <sub>&#64;Rhodestechnologiesltd</sub> | **1** | 11 | <sub>Mauritius</sub> |
+| 608 | [Rhodes Technologies Ltd](https://github.com/Rhodestechnologiesltd) <sub>&#64;Rhodestechnologiesltd</sub> | **1** | 12 | <sub>Mauritius</sub> |
+| 609 | [Bagha Charuduth](https://github.com/Charuduth) <sub>&#64;Charuduth</sub> | **1** | 11 | <sub>Mauritius</sub> |
+| 610 | [Gavina Beharee](https://github.com/Gavina2404) <sub>&#64;Gavina2404</sub> | **1** | 11 | <sub>Curepipe, Mauritius</sub> |
 | 611 | [Shane Brendon](https://github.com/RshaneTD) <sub>&#64;RshaneTD</sub> | **1** | 11 | <sub>mauritius</sub> |
 | 612 | [Vikesh Rooplall](https://github.com/vikeshrooplall) <sub>&#64;vikeshrooplall</sub> | **1** | 11 | <sub>Mauritius</sub> |
 | 613 | [Vina 07](https://github.com/Vina07) <sub>&#64;Vina07</sub> | **1** | 11 | <sub>Mauritius</sub> |

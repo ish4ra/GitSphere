@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>32</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>32</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
 
 </div>
 
@@ -144,15 +144,15 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/S3F1RO"><img src="https://avatars.githubusercontent.com/u/120464982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/S3F1RO"><b>su1y&#95;</b></a><br><sub>&#64;S3F1RO · 6 followers</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">12</td>
+<td align="right"><b>16</b></td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Saint-Paulin"><img src="https://avatars.githubusercontent.com/u/56250140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saint-Paulin"><b>Saint-Paulin</b></a><br><sub>&#64;Saint-Paulin · 7 followers</sub></td>
+<td><a href="https://github.com/Saint-Paulin"><img src="https://avatars.githubusercontent.com/u/56250140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saint-Paulin"><b>Saint-Paulin</b></a><br><sub>&#64;Saint-Paulin · 8 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">13</td>
 <td align="right">0</td>

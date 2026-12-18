@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>22</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>22</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KN.json">JSON</a>
 
 </div>
 
@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/typebrook"><img src="https://avatars.githubusercontent.com/u/19887090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/typebrook"><b>Hsieh Chin Fan</b></a><br><sub>&#64;typebrook · 51 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">49</td>
+<td align="right"><b>62</b></td>
+<td align="right">56</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>

@@ -264,7 +264,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 794 | <sub>astros3x/Astri · ★ 131</sub> |
 | 29 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 100 | 457 | <sub>IanLKaplan/matchingEngine · ★ 119</sub> |
 | 30 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 100 | 392 | <sub>peakshift/bitcoin-ux · ★ 41</sub> |
-| 31 | 🇦🇼 [Aruba](./aruba.md) | 🟢 100 | 324 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 122</sub> |
+| 31 | 🇦🇼 [Aruba](./aruba.md) | 🟢 100 | 390 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 122</sub> |
 | 32 | 🇲🇸 [Montserrat](./montserrat.md) | 🟢 100 | 213 | <sub>m3f157O/combine&#95;harvester · ★ 109</sub> |
 | 33 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟢 100 | 190 | <sub>findonflow/find · ★ 33</sub> |
 | 34 | 🇹🇨 [Turks &amp; Caicos Islands](./turks-caicos-islands.md) | 🟢 100 | 159 | <sub>doobeh/Flask-S3-Uploader · ★ 97</sub> |

@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DM.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>11 Dec 2025</b> to <b>11 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>18 Dec 2025</b> to <b>18 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/CodeAriCos28"><img src="https://avatars.githubusercontent.com/u/200033447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeAriCos28"><b>ChimaloCode</b></a><br><sub>&#64;CodeAriCos28 · 0 followers</sub></td>
-<td align="right"><b>1,103</b></td>
-<td align="right">1,039</td>
-<td align="right">52</td>
+<td align="right"><b>1,093</b></td>
+<td align="right">1,028</td>
+<td align="right">54</td>
 <td align="right">11</td>
 <td align="right">0</td>
 </tr>
@@ -359,7 +359,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Jeriel Francis](https://github.com/Seityl) <sub>&#64;Seityl</sub> | **67** | #3 |
-| 🥈 | [ChimaloCode](https://github.com/CodeAriCos28) <sub>&#64;CodeAriCos28</sub> | **52** | #1 |
+| 🥈 | [ChimaloCode](https://github.com/CodeAriCos28) <sub>&#64;CodeAriCos28</sub> | **54** | #1 |
 | 🥉 | [DerejSoft](https://github.com/DerejSoftt) <sub>&#64;DerejSoftt</sub> | **28** | #6 |
 | 4 | [Aylon Johnson](https://github.com/xeno3dev) <sub>&#64;xeno3dev</sub> | **17** | #5 |
 | 5 | [Clatasha](https://github.com/Clatasha) <sub>&#64;Clatasha</sub> | **11** | #2 |

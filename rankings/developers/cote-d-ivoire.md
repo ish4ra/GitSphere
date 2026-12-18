@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 375</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CI.json">JSON</a>
 
 </div>
 
@@ -108,24 +108,24 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/detygon"><img src="https://avatars.githubusercontent.com/u/25983025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/detygon"><b>Salomon Dion</b></a><br><sub>&#64;detygon</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">5</td>
-<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/Sedrickgael"><img src="https://avatars.githubusercontent.com/u/36696703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sedrickgael"><b>Sédrick Gael KOUAGNI</b></a><br><sub>&#64;Sedrickgael</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">92</td>
 <td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Yaya12085"><img src="https://avatars.githubusercontent.com/u/63175231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yaya12085"><b>Yaya Mohamed</b></a><br><sub>&#64;Yaya12085</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">45</td>
 <td><sub>Côte d&#39;Ivoire, Abidjan</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/detygon"><img src="https://avatars.githubusercontent.com/u/25983025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/detygon"><b>Salomon Dion</b></a><br><sub>&#64;detygon</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">5</td>
+<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -381,45 +381,45 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/sylvestreseni"><img src="https://avatars.githubusercontent.com/u/10410330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sylvestreseni"><b>sylvestreseni</b></a><br><sub>&#64;sylvestreseni</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">6</td>
-<td><sub>Côte d&#39;Ivoire, Abidjan , Cocody</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/mansasidibe"><img src="https://avatars.githubusercontent.com/u/87320382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mansasidibe"><b>Arouna SIDIBE</b></a><br><sub>&#64;mansasidibe</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">49</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/adrielzimbril"><img src="https://avatars.githubusercontent.com/u/109924237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrielzimbril"><b>Adriel Zimbril</b></a><br><sub>&#64;adrielzimbril</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">37</td>
 <td><sub>Abidjan, Ivory Coast</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/itsketii"><img src="https://avatars.githubusercontent.com/u/260279161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsketii"><b>Kouadio Ketsia Marie-Aude Affoua</b></a><br><sub>&#64;itsketii</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">29</td>
 <td><sub>Grand-Bassam, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/cnidev"><img src="https://avatars.githubusercontent.com/u/18330038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cnidev"><b>N&#39;golo Issa Coulibaly</b></a><br><sub>&#64;cnidev</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">25</td>
 <td><sub>Abidjan/Ivory Coast</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/matthewyoungjr"><img src="https://avatars.githubusercontent.com/u/74780141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matthewyoungjr"><b>Matthew Young</b></a><br><sub>&#64;matthewyoungjr</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">12</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/sylvestreseni"><img src="https://avatars.githubusercontent.com/u/10410330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sylvestreseni"><b>sylvestreseni</b></a><br><sub>&#64;sylvestreseni</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">6</td>
+<td><sub>Côte d&#39;Ivoire, Abidjan , Cocody</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>

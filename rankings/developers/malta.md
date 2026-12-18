@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MT.json">JSON</a>
 
 </div>
 
@@ -360,44 +360,44 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/mariamo101"><img src="https://avatars.githubusercontent.com/u/117212859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariamo101"><b>Mariami Makhniashvili</b></a><br><sub>&#64;mariamo101</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/josefeg"><img src="https://avatars.githubusercontent.com/u/2032603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josefeg"><b>Josef Galea</b></a><br><sub>&#64;josefeg</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">14</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/ozgeonec"><img src="https://avatars.githubusercontent.com/u/53258721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozgeonec"><b>Özge Öneç-Erkmen</b></a><br><sub>&#64;ozgeonec</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">55</td>
 <td><sub>St.Julians, Malta</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/diegudeveloper"><img src="https://avatars.githubusercontent.com/u/62949966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegudeveloper"><b>Diego Gutiérrez</b></a><br><sub>&#64;diegudeveloper</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">31</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/frankly034"><img src="https://avatars.githubusercontent.com/u/31358867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankly034"><b>Lewis Ugege</b></a><br><sub>&#64;frankly034</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">40</td>
 <td><sub>Msida, Malta</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/jecrs687"><img src="https://avatars.githubusercontent.com/u/45917859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jecrs687"><b>Emanuel Cascone</b></a><br><sub>&#64;jecrs687</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">38</td>
+<td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/mariamo101"><img src="https://avatars.githubusercontent.com/u/117212859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariamo101"><b>Mariami Makhniashvili</b></a><br><sub>&#64;mariamo101</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">16</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 429</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -763,16 +763,16 @@
 | 129 | [Ben Foxall](https://github.com/benfoxall) <sub>&#64;benfoxall</sub> | **243** | 299 | <sub>Dublin</sub> |
 | 130 | [Hossein Abbasi](https://github.com/Drjacky) <sub>&#64;Drjacky</sub> | **243** | 77 | <sub>Ireland</sub> |
 | 131 | [Rishabh Malhotra](https://github.com/Rishabh-malhotraa) <sub>&#64;Rishabh-malhotraa</sub> | **243** | 36 | <sub>Ireland</sub> |
-| 132 | [Paul Campbell](https://github.com/paulca) <sub>&#64;paulca</sub> | **237** | 109 | <sub>Dublin, Ireland</sub> |
-| 133 | [Mike Brady](https://github.com/mikebrady) <sub>&#64;mikebrady</sub> | **237** | 16 | <sub>Dublin, Ireland</sub> |
-| 134 | [Mehmet Kose](https://github.com/mehmetkose) <sub>&#64;mehmetkose</sub> | **236** | 169 | <sub>Dublin, Ireland</sub> |
+| 132 | [Mehmet Kose](https://github.com/mehmetkose) <sub>&#64;mehmetkose</sub> | **237** | 169 | <sub>Dublin, Ireland</sub> |
+| 133 | [Paul Campbell](https://github.com/paulca) <sub>&#64;paulca</sub> | **237** | 109 | <sub>Dublin, Ireland</sub> |
+| 134 | [Mike Brady](https://github.com/mikebrady) <sub>&#64;mikebrady</sub> | **237** | 16 | <sub>Dublin, Ireland</sub> |
 | 135 | [Tom Moroney](https://github.com/tmoroney) <sub>&#64;tmoroney</sub> | **236** | 25 | <sub>Dublin</sub> |
 | 136 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **235** | 436 | <sub>Kilkenny, Ireland</sub> |
 | 137 | [Amir M. Saeid](https://github.com/amir) <sub>&#64;amir</sub> | **233** | 87 | <sub>Dublin, Ireland</sub> |
 | 138 | [Ciara McGuire](https://github.com/ciaramcguire) <sub>&#64;ciaramcguire</sub> | **233** | 11 | <sub>Dublin</sub> |
 | 139 | [Hassy Veldstra](https://github.com/hassy) <sub>&#64;hassy</sub> | **232** | 94 | <sub>Ireland</sub> |
 | 140 | [David Coallier](https://github.com/davidcoallier) <sub>&#64;davidcoallier</sub> | **231** | 149 | <sub>Cork, Ireland</sub> |
-| 141 | [Kieran](https://github.com/v0l) <sub>&#64;v0l</sub> | **230** | 247 | <sub>Ireland</sub> |
+| 141 | [Kieran](https://github.com/v0l) <sub>&#64;v0l</sub> | **230** | 249 | <sub>Ireland</sub> |
 | 142 | [Owen Shepherd](https://github.com/414owen) <sub>&#64;414owen</sub> | **227** | 193 | <sub>Ireland</sub> |
 | 143 | [Pablo Gonzalez](https://github.com/pgonzaleznetwork) <sub>&#64;pgonzaleznetwork</sub> | **227** | 75 | <sub>Ireland</sub> |
 | 144 | [Dealga McArdle](https://github.com/zeffii) <sub>&#64;zeffii</sub> | **226** | 117 | <sub>Ireland, Clonmel</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 311</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 316</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -810,7 +810,7 @@
 | 176 | [Akar](https://github.com/akarm13) <sub>&#64;akarm13</sub> | **39** | 5 | <sub>Erbil, Iraq</sub> |
 | 177 | [Ayoob Mohammed](https://github.com/AyoobMH) <sub>&#64;AyoobMH</sub> | **38** | 45 | <sub>Baghdad, Iraq</sub> |
 | 178 | [Rawa Hamid](https://github.com/rawahamid) <sub>&#64;rawahamid</sub> | **38** | 41 | <sub>Erbil, KRI, Iraq</sub> |
-| 179 | [Ali Faris](https://github.com/alicompiler) <sub>&#64;alicompiler</sub> | **38** | 36 | <sub>Iraq</sub> |
+| 179 | [Ali Faris](https://github.com/alicompiler) <sub>&#64;alicompiler</sub> | **38** | 37 | <sub>Iraq</sub> |
 | 180 | [Rawand](https://github.com/RawandKurdy) <sub>&#64;RawandKurdy</sub> | **38** | 13 | <sub>Iraq</sub> |
 | 181 | [Safin Saber Nori](https://github.com/Safin-dev) <sub>&#64;Safin-dev</sub> | **38** | 7 | <sub>Iraq,Duhok</sub> |
 | 182 | [Mohamad Oday](https://github.com/MohamadOday) <sub>&#64;MohamadOday</sub> | **38** | 5 | <sub>Iraq/Diyala</sub> |

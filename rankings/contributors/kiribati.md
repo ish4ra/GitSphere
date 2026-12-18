@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 40</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 17</sub> |
+| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 39</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 16</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>17</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KI.json">JSON</a>
 
 </div>
 
@@ -62,15 +62,6 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/oricci27184"><img src="https://avatars.githubusercontent.com/u/330816456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oricci27184"><b>Amelia</b></a><br><sub>&#64;oricci27184 · 0 followers</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/MoteNakau"><img src="https://avatars.githubusercontent.com/u/216803943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoteNakau"><b>Mote Nakau</b></a><br><sub>&#64;MoteNakau · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
@@ -79,7 +70,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/James1348"><img src="https://avatars.githubusercontent.com/u/121978938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/James1348"><b>WhyTho?</b></a><br><sub>&#64;James1348 · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
@@ -88,7 +79,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/truneosprinter"><img src="https://avatars.githubusercontent.com/u/118486931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truneosprinter"><b>truneosprinter</b></a><br><sub>&#64;truneosprinter · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
@@ -97,7 +88,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/xcctsu"><img src="https://avatars.githubusercontent.com/u/98788201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcctsu"><b>Artem</b></a><br><sub>&#64;xcctsu · 2 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
@@ -106,7 +97,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/hellopir2"><img src="https://avatars.githubusercontent.com/u/104927802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellopir2"><b>hellopir2</b></a><br><sub>&#64;hellopir2 · 8 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -115,7 +106,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><a href="https://github.com/riteta-rimon"><img src="https://avatars.githubusercontent.com/u/182829735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riteta-rimon"><b>Riteta Rimon</b></a><br><sub>&#64;riteta-rimon · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
@@ -124,7 +115,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/XxFulecoxX"><img src="https://avatars.githubusercontent.com/u/334698413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XxFulecoxX"><b>Fuleco</b></a><br><sub>&#64;XxFulecoxX · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
@@ -133,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/rakobubauro-beep"><img src="https://avatars.githubusercontent.com/u/245166333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakobubauro-beep"><b>KT-LAM SERVICES KIRITIMATI</b></a><br><sub>&#64;rakobubauro-beep · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -142,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/jormguy"><img src="https://avatars.githubusercontent.com/u/171606591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jormguy"><b>jorm</b></a><br><sub>&#64;jormguy · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -151,7 +142,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/awesomebehnam-collab"><img src="https://avatars.githubusercontent.com/u/259205737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awesomebehnam-collab"><b>behnam asady</b></a><br><sub>&#64;awesomebehnam-collab · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -160,7 +151,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/karotu"><img src="https://avatars.githubusercontent.com/u/40752981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karotu"><b>Karotu Tannang</b></a><br><sub>&#64;karotu · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -169,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/marukiyoko"><img src="https://avatars.githubusercontent.com/u/17765027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marukiyoko"><b>Aleksandr</b></a><br><sub>&#64;marukiyoko · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -189,8 +180,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Daniil](https://github.com/Lambdius) <sub>&#64;Lambdius</sub> | **197** | #1 |
 | 🥈 | [Ari-John Katia](https://github.com/Aj-Kazza) <sub>&#64;Aj-Kazza</sub> | **8** | #3 |
-| 🥉 | [Mote Nakau](https://github.com/MoteNakau) <sub>&#64;MoteNakau</sub> | **2** | #6 |
-| 4 | [WhyTho?](https://github.com/James1348) <sub>&#64;James1348</sub> | **1** | #7 |
+| 🥉 | [Mote Nakau](https://github.com/MoteNakau) <sub>&#64;MoteNakau</sub> | **2** | #5 |
+| 4 | [WhyTho?](https://github.com/James1348) <sub>&#64;James1348</sub> | **1** | #6 |
 
 </details>
 
@@ -199,12 +190,12 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Riteta Rimon](https://github.com/riteta-rimon) <sub>&#64;riteta-rimon</sub> | **5** | #11 |
-| 🥈 | [jorm](https://github.com/jormguy) <sub>&#64;jormguy</sub> | **2** | #14 |
+| 🥇 | [Riteta Rimon](https://github.com/riteta-rimon) <sub>&#64;riteta-rimon</sub> | **5** | #10 |
+| 🥈 | [jorm](https://github.com/jormguy) <sub>&#64;jormguy</sub> | **2** | #13 |
 | 🥉 | [Daniil](https://github.com/Lambdius) <sub>&#64;Lambdius</sub> | **1** | #1 |
-| 4 | [truneosprinter](https://github.com/truneosprinter) <sub>&#64;truneosprinter</sub> | **1** | #8 |
-| 5 | [hellopir2](https://github.com/hellopir2) <sub>&#64;hellopir2</sub> | **1** | #10 |
-| 6 | [Aleksandr](https://github.com/marukiyoko) <sub>&#64;marukiyoko</sub> | **1** | #17 |
+| 4 | [truneosprinter](https://github.com/truneosprinter) <sub>&#64;truneosprinter</sub> | **1** | #7 |
+| 5 | [hellopir2](https://github.com/hellopir2) <sub>&#64;hellopir2</sub> | **1** | #9 |
+| 6 | [Aleksandr](https://github.com/marukiyoko) <sub>&#64;marukiyoko</sub> | **1** | #16 |
 
 </details>
 
@@ -212,7 +203,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 40 of 40 discovered developers (0 awaiting measurement).
+- **Measured:** 39 of 39 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

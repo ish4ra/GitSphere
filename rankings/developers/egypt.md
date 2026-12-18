@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 442</sub></a> |
+| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 448</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/0xRick"><img src="https://avatars.githubusercontent.com/u/26961201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xRick"><b>Ahmed Hesham</b></a><br><sub>&#64;0xRick</sub></td>
-<td align="right"><b>1,025</b></td>
+<td align="right"><b>1,026</b></td>
 <td align="right">6</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -825,10 +825,10 @@
 | 191 | [Aly Alsayed](https://github.com/alyalsayed) <sub>&#64;alyalsayed</sub> | **230** | 58 | <sub>Egypt</sub> |
 | 192 | [Mohamed Gaber](https://github.com/Gue3bara) <sub>&#64;Gue3bara</sub> | **230** | 20 | <sub>Egypt</sub> |
 | 193 | [Abdulrahman Mohammed](https://github.com/De3vil) <sub>&#64;De3vil</sub> | **230** | 16 | <sub>Egypt</sub> |
-| 194 | [Hussein Galal](https://github.com/galal-hussein) <sub>&#64;galal-hussein</sub> | **228** | 277 | <sub>Egypt, Remote</sub> |
-| 195 | [Loaiabdalslam](https://github.com/loaiabdalslam) <sub>&#64;loaiabdalslam</sub> | **228** | 186 | <sub>Egypt</sub> |
-| 196 | [Abdelrahman Bayoumi](https://github.com/AbdelrahmanBayoumi) <sub>&#64;AbdelrahmanBayoumi</sub> | **228** | 93 | <sub>Alexandria, Egypt</sub> |
-| 197 | [Azzaz Akl](https://github.com/3zzazakl) <sub>&#64;3zzazakl</sub> | **228** | 76 | <sub>Cairo, Egypt</sub> |
+| 194 | [Azzaz Akl](https://github.com/3zzazakl) <sub>&#64;3zzazakl</sub> | **229** | 76 | <sub>Cairo, Egypt</sub> |
+| 195 | [Hussein Galal](https://github.com/galal-hussein) <sub>&#64;galal-hussein</sub> | **228** | 277 | <sub>Egypt, Remote</sub> |
+| 196 | [Loaiabdalslam](https://github.com/loaiabdalslam) <sub>&#64;loaiabdalslam</sub> | **228** | 186 | <sub>Egypt</sub> |
+| 197 | [Abdelrahman Bayoumi](https://github.com/AbdelrahmanBayoumi) <sub>&#64;AbdelrahmanBayoumi</sub> | **228** | 93 | <sub>Alexandria, Egypt</sub> |
 | 198 | [Yousif Abozid](https://github.com/YousifAbozid) <sub>&#64;YousifAbozid</sub> | **228** | 48 | <sub>Cairo, Egypt</sub> |
 | 199 | [Eslam Salem](https://github.com/netcode) <sub>&#64;netcode</sub> | **225** | 176 | <sub>Alexandria, Egypt</sub> |
 | 200 | [Mark Rizkalla](https://github.com/markrizkalla) <sub>&#64;markrizkalla</sub> | **225** | 55 | <sub>Egypt</sub> |
@@ -844,10 +844,10 @@
 | 210 | [Ibrahim Abou Elenein](https://github.com/aboueleyes) <sub>&#64;aboueleyes</sub> | **218** | 36 | <sub>Cairo</sub> |
 | 211 | [KHALED MOHAMED FATHALLAH](https://github.com/THEKINGSTAR) <sub>&#64;THEKINGSTAR</sub> | **217** | 104 | <sub>Alexandria, EGYPT</sub> |
 | 212 | [Shalaby](https://github.com/Shalaby-VBS) <sub>&#64;Shalaby-VBS</sub> | **217** | 79 | <sub>Egypt</sub> |
-| 213 | [Sara Ibrahim](https://github.com/Sara-ibrahiim) <sub>&#64;Sara-ibrahiim</sub> | **217** | 27 | <sub>Egypt</sub> |
+| 213 | [Nada Badawy](https://github.com/NadaBadawyFathy) <sub>&#64;NadaBadawyFathy</sub> | **217** | 74 | <sub>Beni Suef - Egypt</sub> |
 | 214 | [3xploit](https://github.com/3xploit666) <sub>&#64;3xploit666</sub> | **217** | 16 | <sub>cairo</sub> |
 | 215 | [Amr Yasser](https://github.com/amr-yasser226) <sub>&#64;amr-yasser226</sub> | **216** | 49 | <sub>Cairo, Egypt</sub> |
-| 216 | [Nada Badawy](https://github.com/NadaBadawyFathy) <sub>&#64;NadaBadawyFathy</sub> | **215** | 74 | <sub>Beni Suef - Egypt</sub> |
+| 216 | [Sara Ibrahim](https://github.com/Sara-ibrahiim) <sub>&#64;Sara-ibrahiim</sub> | **216** | 27 | <sub>Egypt</sub> |
 | 217 | [Zeyad](https://github.com/zeyadetman) <sub>&#64;zeyadetman</sub> | **214** | 48 | <sub>Egypt</sub> |
 | 218 | [Mostafa Mokhtar](https://github.com/mostsfa538) <sub>&#64;mostsfa538</sub> | **214** | 37 | <sub>Egypt</sub> |
 | 219 | [Jackson Burns](https://github.com/JacksonBurns) <sub>&#64;JacksonBurns</sub> | **211** | 103 | <sub>MIT</sub> |

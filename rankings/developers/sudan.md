@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 283</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 288</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,38 +556,38 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/Mohamad-Isam"><img src="https://avatars.githubusercontent.com/u/116897631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamad-Isam"><b>Mohamed Isam</b></a><br><sub>&#64;Mohamad-Isam</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">8</td>
+<td><sub>Khartoum / Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/abazramin"><img src="https://avatars.githubusercontent.com/u/135216609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abazramin"><b>Abazr Amin</b></a><br><sub>&#64;abazramin</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">4</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/tariq3erwa"><img src="https://avatars.githubusercontent.com/u/20065721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tariq3erwa"><b>Tariq Erwa</b></a><br><sub>&#64;tariq3erwa</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td><sub>Khartoum, Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/YahyaAtta"><img src="https://avatars.githubusercontent.com/u/109026844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YahyaAtta"><b>YAHYA ATTA</b></a><br><sub>&#64;YahyaAtta</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">20</td>
 <td><sub>Sudan Khartoum</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/harranali"><img src="https://avatars.githubusercontent.com/u/28562302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harranali"><b>harranali</b></a><br><sub>&#64;harranali</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">18</td>
 <td><sub>Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/Mohamad-Isam"><img src="https://avatars.githubusercontent.com/u/116897631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamad-Isam"><b>Mohamed Isam</b></a><br><sub>&#64;Mohamad-Isam</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">8</td>
-<td><sub>Khartoum / Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,316 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 12 of 106 in round 1.
+- Organizations are excluded. 1,320 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 15 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

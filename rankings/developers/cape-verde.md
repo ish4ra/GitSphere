@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>444</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>444</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CV.json">JSON</a>
 
 </div>
 
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/crispadjas"><img src="https://avatars.githubusercontent.com/u/65461463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crispadjas"><b>crispiniano</b></a><br><sub>&#64;crispadjas</sub></td>
+<td><a href="https://github.com/RuiSantosCV"><img src="https://avatars.githubusercontent.com/u/66311620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuiSantosCV"><b>Rui Emanuel Santos Lopes</b></a><br><sub>&#64;RuiSantosCV</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">5</td>
-<td><sub>Cabo-Verde</sub></td>
+<td align="right">3</td>
+<td><sub>Cidade da Praia - cabo verde</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Rui Emanuel Santos Lopes](https://github.com/RuiSantosCV) <sub>&#64;RuiSantosCV</sub> | **8** | 3 | <sub>Cidade da Praia - cabo verde</sub> |
-| 102 | [01100011100100100011100](https://github.com/01010110001001000) <sub>&#64;01010110001001000</sub> | **8** | 2 | <sub>cabo verde</sub> |
-| 103 | [Elton Moreno](https://github.com/SilvaMoreno) <sub>&#64;SilvaMoreno</sub> | **7** | 23 | <sub>Cabo Verde</sub> |
-| 104 | [Luis Tavares](https://github.com/luistava) <sub>&#64;luistava</sub> | **7** | 8 | <sub>Praia, Cabo Verde</sub> |
+| 101 | [01100011100100100011100](https://github.com/01010110001001000) <sub>&#64;01010110001001000</sub> | **8** | 2 | <sub>cabo verde</sub> |
+| 102 | [Elton Moreno](https://github.com/SilvaMoreno) <sub>&#64;SilvaMoreno</sub> | **7** | 23 | <sub>Cabo Verde</sub> |
+| 103 | [Luis Tavares](https://github.com/luistava) <sub>&#64;luistava</sub> | **7** | 8 | <sub>Praia, Cabo Verde</sub> |
+| 104 | [crispiniano](https://github.com/crispadjas) <sub>&#64;crispadjas</sub> | **7** | 5 | <sub>Cabo-Verde</sub> |
 | 105 | [Elton Rodrigues](https://github.com/jorgeeg11) <sub>&#64;jorgeeg11</sub> | **7** | 0 | <sub>Praia, Cabo Verde</sub> |
 | 106 | [Eril TS Carvalho](https://github.com/erilshackle) <sub>&#64;erilshackle</sub> | **6** | 34 | <sub>Cape Verde</sub> |
 | 107 | [Rogerio Silva](https://github.com/rogys88) <sub>&#64;rogys88</sub> | **6** | 19 | <sub>Praia, Cape Verde</sub> |
@@ -776,7 +776,7 @@
 | 142 | [Kevin Developer](https://github.com/kjunior-dev) <sub>&#64;kjunior-dev</sub> | **3** | 31 | <sub>Cabo Verde - Praia</sub> |
 | 143 | [Edilson Lopes](https://github.com/edilsonynad) <sub>&#64;edilsonynad</sub> | **3** | 21 | <sub>Cabo Verde</sub> |
 | 144 | [Leonardo](https://github.com/Leoxznn) <sub>&#64;Leoxznn</sub> | **3** | 20 | <sub>Mindelo, Cabo Verde</sub> |
-| 145 | [Belarmino Silva](https://github.com/belarmino) <sub>&#64;belarmino</sub> | **3** | 18 | <sub>Cape Verde</sub> |
+| 145 | [Belarmino Silva](https://github.com/belarmino) <sub>&#64;belarmino</sub> | **3** | 19 | <sub>Cape Verde</sub> |
 | 146 | [Prime Consulting](https://github.com/primecv) <sub>&#64;primecv</sub> | **3** | 16 | <sub>Praia, Cabo Verde</sub> |
 | 147 | [Dario Neves](https://github.com/kyw5lien) <sub>&#64;kyw5lien</sub> | **3** | 10 | <sub>Cape Verde</sub> |
 | 148 | [Ailson Moreira](https://github.com/AilsonEsi) <sub>&#64;AilsonEsi</sub> | **3** | 9 | <sub>Cape Verde</sub> |

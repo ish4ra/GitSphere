@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/SchanielDiffmann"><img src="https://avatars.githubusercontent.com/u/170527406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SchanielDiffmann"><b>BenLaurinFranz</b></a><br><sub>&#64;SchanielDiffmann</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td><sub>Avarua,Cookinseln,Ozeanien</sub></td>
 </tr>
 <tr>

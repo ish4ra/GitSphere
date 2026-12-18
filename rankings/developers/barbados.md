@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BB.json">JSON</a>
 
 </div>
 
@@ -332,77 +332,77 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/MsElectronicKrazy"><img src="https://avatars.githubusercontent.com/u/55341203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MsElectronicKrazy"><b>MsElectronicKrazy</b></a><br><sub>&#64;MsElectronicKrazy</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/idbrooker"><img src="https://avatars.githubusercontent.com/u/89042563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idbrooker"><b>Isaac</b></a><br><sub>&#64;idbrooker</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/JMoore96"><img src="https://avatars.githubusercontent.com/u/47923231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JMoore96"><b>Joel Moore</b></a><br><sub>&#64;JMoore96</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/Thomas-Heniart"><img src="https://avatars.githubusercontent.com/u/10446295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thomas-Heniart"><b>Thomas Heniart</b></a><br><sub>&#64;Thomas-Heniart</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">82</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/ronaldwalcott"><img src="https://avatars.githubusercontent.com/u/34167625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronaldwalcott"><b>Ronald Walcott</b></a><br><sub>&#64;ronaldwalcott</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">36</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/d-alleyne"><img src="https://avatars.githubusercontent.com/u/31164683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d-alleyne"><b>Damien Alleyne</b></a><br><sub>&#64;d-alleyne</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">26</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/mattsLastNeuron"><img src="https://avatars.githubusercontent.com/u/107130488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattsLastNeuron"><b>Matthew Ward</b></a><br><sub>&#64;mattsLastNeuron</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">22</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/aquonbovell"><img src="https://avatars.githubusercontent.com/u/105439761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aquonbovell"><b>Aquon Bovell</b></a><br><sub>&#64;aquonbovell</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">12</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/starsden"><img src="https://avatars.githubusercontent.com/u/159563356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starsden"><b>den</b></a><br><sub>&#64;starsden</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">11</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/BarbadosPropertyList"><img src="https://avatars.githubusercontent.com/u/1721300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BarbadosPropertyList"><b>Barbados Property List</b></a><br><sub>&#64;BarbadosPropertyList</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/gammaguy"><img src="https://avatars.githubusercontent.com/u/11431640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gammaguy"><b>gammaguy</b></a><br><sub>&#64;gammaguy</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td><sub>Barbados</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/MsElectronicKrazy"><img src="https://avatars.githubusercontent.com/u/55341203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MsElectronicKrazy"><b>MsElectronicKrazy</b></a><br><sub>&#64;MsElectronicKrazy</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>Barbados</sub></td>
