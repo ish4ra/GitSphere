@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 386</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 392</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AShujiao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AShujiao/vscode-background-cover"><b>AShujiao/vscode-background-cover</b></a><br><sub>vscode扩展，添加一张你喜欢的图片铺满整个vscode ..</sub></td>
-<td align="right"><b>468</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">45</td>
 <td>HTML</td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/island-is.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/island-is/island.is"><b>island-is/island.is</b></a><br><sub>Monorepo for Iceland&#39;s digital services.</sub></td>
-<td align="right"><b>446</b></td>
+<td align="right"><b>445</b></td>
 <td align="right">76</td>
 <td>TypeScript</td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/frontend-v2"><b>penguin-statistics/frontend-v2</b></a><br><sub>The frontend of the Penguin Statistics website.</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>410</b></td>
 <td align="right">55</td>
 <td>Vue</td>
 </tr>
@@ -750,7 +750,7 @@
 | Java | 2 | ▉ | 425 | #79 <a href="https://github.com/penguin-statistics/backend">penguin-statistics/backend</a> |
 | SCSS | 1 | ▌ | 1.8k | #13 <a href="https://github.com/jh3y/whirl">jh3y/whirl</a> |
 | TeX | 1 | ▌ | 922 | #21 <a href="https://github.com/SuprDewd/T-414-AFLV">SuprDewd/T-414-AFLV</a> |
-| Vue | 1 | ▌ | 411 | #46 <a href="https://github.com/penguin-statistics/frontend-v2">penguin-statistics/frontend-v2</a> |
+| Vue | 1 | ▌ | 410 | #46 <a href="https://github.com/penguin-statistics/frontend-v2">penguin-statistics/frontend-v2</a> |
 | Mathematica | 1 | ▌ | 403 | #48 <a href="https://github.com/szhorvat/MaTeX">szhorvat/MaTeX</a> |
 | C# | 1 | ▌ | 371 | #50 <a href="https://github.com/ncatlin/rgat">ncatlin/rgat</a> |
 | Shell | 1 | ▌ | 330 | #55 <a href="https://github.com/phunterlau/wangfeng-rnn">phunterlau/wangfeng-rnn</a> |

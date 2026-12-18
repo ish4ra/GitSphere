@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 440</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 447</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -760,8 +760,8 @@
 | 126 | [Awis](https://github.com/qir4ni) <sub>&#64;qir4ni</sub> | **132** | 35 | <sub>Malaysia</sub> |
 | 127 | [Rozilawati Dollah &#64; Md Zain](https://github.com/rozilawati) <sub>&#64;rozilawati</sub> | **132** | 17 | <sub>UTM, Skudai, Johor</sub> |
 | 128 | [Howard13KamMunFu](https://github.com/Howard13Kam) <sub>&#64;Howard13Kam</sub> | **132** | 8 | <sub>No31 JALAN TAS 26 TAMAN TAS 251…</sub> |
-| 129 | [Shahril Hamzan](https://github.com/shahrilhamzan) <sub>&#64;shahrilhamzan</sub> | **132** | 2 | <sub>Kota Bharu, Kelantan, Malaysia</sub> |
-| 130 | [Muhammad Norzariman Razari](https://github.com/shiburagi) <sub>&#64;shiburagi</sub> | **131** | 104 | <sub>Petaling Jaya, Selangor, Malays…</sub> |
+| 129 | [Muhammad Norzariman Razari](https://github.com/shiburagi) <sub>&#64;shiburagi</sub> | **131** | 104 | <sub>Petaling Jaya, Selangor, Malays…</sub> |
+| 130 | [Shahril Hamzan](https://github.com/shahrilhamzan) <sub>&#64;shahrilhamzan</sub> | **131** | 2 | <sub>Kota Bharu, Kelantan, Malaysia</sub> |
 | 131 | [&#64;Capcon Asia I Headhunter I Executive S…](https://github.com/Capcon-Asia) <sub>&#64;Capcon-Asia</sub> | **130** | 2 | <sub>Kuala Lumpur</sub> |
 | 132 | [Azizul Hakimi Mohd Yussuf Izzudin](https://github.com/ahmyi) <sub>&#64;ahmyi</sub> | **128** | 53 | <sub>Malaysia</sub> |
 | 133 | [zypeh](https://github.com/zypeh) <sub>&#64;zypeh</sub> | **127** | 121 | <sub>Kuala Lumpur, Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,944 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 1,976 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

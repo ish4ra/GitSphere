@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 267</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 271</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -865,9 +865,9 @@
 | 231 | [rlopc](https://github.com/rlopc) <sub>&#64;rlopc</sub> | **10** | 23 | <sub>Granada</sub> |
 | 232 | [Nicole Yranzo Ghisolfi](https://github.com/niyranzo) <sub>&#64;niyranzo</sub> | **10** | 22 | <sub>Granada</sub> |
 | 233 | [Bianca Mesa](https://github.com/BiancaMesa) <sub>&#64;BiancaMesa</sub> | **10** | 18 | <sub>Granada</sub> |
-| 234 | [Marina Muñoz](https://github.com/marinamuca) <sub>&#64;marinamuca</sub> | **10** | 16 | <sub>Granada</sub> |
-| 235 | [Rubén Perblac](https://github.com/perblac) <sub>&#64;perblac</sub> | **10** | 16 | <sub>Granada</sub> |
-| 236 | [Alberto](https://github.com/4lverto) <sub>&#64;4lverto</sub> | **10** | 15 | <sub>Granada</sub> |
+| 234 | [Alberto](https://github.com/4lverto) <sub>&#64;4lverto</sub> | **10** | 16 | <sub>Granada</sub> |
+| 235 | [Marina Muñoz](https://github.com/marinamuca) <sub>&#64;marinamuca</sub> | **10** | 16 | <sub>Granada</sub> |
+| 236 | [Rubén Perblac](https://github.com/perblac) <sub>&#64;perblac</sub> | **10** | 16 | <sub>Granada</sub> |
 | 237 | [Jose Bolivar](https://github.com/Brolivar) <sub>&#64;Brolivar</sub> | **10** | 12 | <sub>Granada</sub> |
 | 238 | [MenaBarrera](https://github.com/MenaBarrera) <sub>&#64;MenaBarrera</sub> | **10** | 10 | <sub>Granada</sub> |
 | 239 | [yeeiisi](https://github.com/yeeiisi) <sub>&#64;yeeiisi</sub> | **10** | 10 | <sub>Granada</sub> |

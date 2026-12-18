@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 531</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 244</sub> |
+| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 531</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 245</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>244</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>245</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–244
+### Ranks 101–245
 
 <details>
-<summary><b>Ranks 101–244</b></summary>
+<summary><b>Ranks 101–245</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1078,6 +1078,7 @@
 | 242 | [SlayerAlpha](https://github.com/SlayerAlpha) <sub>&#64;SlayerAlpha</sub> | **1** | 0 | 0 | 0 | 0 |
 | 243 | [Nobe224](https://github.com/sow523531-jpg) <sub>&#64;sow523531-jpg</sub> | **1** | 0 | 0 | 0 | 0 |
 | 244 | [Toure](https://github.com/tizotoure) <sub>&#64;tizotoure</sub> | **1** | 0 | 0 | 0 | 0 |
+| 245 | [Wattane-Dev](https://github.com/wattaneamara-a11y) <sub>&#64;wattaneamara-a11y</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1136,7 +1137,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 520 of 531 discovered developers (11 awaiting measurement).
+- **Measured:** 529 of 531 discovered developers (2 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 40 of 76 in round 2.

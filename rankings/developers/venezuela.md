@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 367</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 373</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1139,7 +1139,7 @@
 | 497 | [Leonardo Tapia](https://github.com/barinascode) <sub>&#64;barinascode</sub> | **20** | 2 | <sub>Venezuela</sub> |
 | 498 | [Wilter Díaz](https://github.com/WilterD) <sub>&#64;WilterD</sub> | **19** | 68 | <sub>Venezuela</sub> |
 | 499 | [Lenin Alberto](https://github.com/leninalbertolp) <sub>&#64;leninalbertolp</sub> | **19** | 66 | <sub>Venezuela</sub> |
-| 500 | [Carlos Osuna](https://github.com/Carlososuna11) <sub>&#64;Carlososuna11</sub> | **19** | 57 | <sub>Caracas, Venezuela</sub> |
+| 500 | [Carlos Osuna](https://github.com/Carlososuna11) <sub>&#64;Carlososuna11</sub> | **19** | 58 | <sub>Caracas, Venezuela</sub> |
 
 </details>
 

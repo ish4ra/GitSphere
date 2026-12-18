@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 459</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,14 +186,14 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/linuxscout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxscout/pyarabic"><b>linuxscout/pyarabic</b></a><br><sub>pyarabic</sub></td>
-<td align="right"><b>498</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">96</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/0xHadyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xHadyy/isl-python"><b>0xHadyy/isl-python</b></a><br><sub>Documenting my study of&quot; An Introduction to Statistical Learning with Python &quot; book - theory, code, exercises, notes an…</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">44</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/sales-outreach-automation-langgraph"><b>kaymen99/sales-outreach-automation-langgraph</b></a><br><sub>Automate lead research, qualification, and outreach with AI agents and Langgraph, creating personalized messaging and c…</sub></td>
-<td align="right"><b>423</b></td>
-<td align="right">98</td>
+<td align="right"><b>425</b></td>
+<td align="right">99</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/edaywalid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edaywalid/undo"><b>edaywalid/undo</b></a><br><sub>Undo what the last shell command did to the filesystem</sub></td>
-<td align="right"><b>401</b></td>
+<td align="right"><b>400</b></td>
 <td align="right">14</td>
 <td>Go</td>
 </tr>
@@ -747,7 +747,7 @@
 | Swift | 2 | ▋ | 663 | #22 <a href="https://github.com/aimen08/noty">aimen08/noty</a> |
 | Batchfile | 2 | ▋ | 286 | #73 <a href="https://github.com/haithamaouati/BW11">haithamaouati/BW11</a> |
 | HLSL | 1 | ▎ | 13k | #1 <a href="https://github.com/skuza-oss/vodka">skuza-oss/vodka</a> |
-| Go | 1 | ▎ | 401 | #30 <a href="https://github.com/edaywalid/undo">edaywalid/undo</a> |
+| Go | 1 | ▎ | 400 | #30 <a href="https://github.com/edaywalid/undo">edaywalid/undo</a> |
 | GDScript | 1 | ▎ | 368 | #32 <a href="https://github.com/OBKF/Godot-Trail-System">OBKF/Godot-Trail-System</a> |
 | Pascal | 1 | ▎ | 319 | #36 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |
 | C | 1 | ▎ | 305 | #38 <a href="https://github.com/skuza-oss/downhill-revived">skuza-oss/downhill-revived</a> |

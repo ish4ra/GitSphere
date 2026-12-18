@@ -6,9 +6,9 @@
 "terms": {"count":126,"fingerprint":"126:363186cc"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Moldova","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-23T21:01:23Z","2026-12-13T04:01:49Z"],"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0},{"metric":[0,0],"created":["2017-05-07T14:00:55Z","2022-02-23T21:01:22Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-07T14:00:54Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-13T04:01:49.190Z","stats":{"splits":29,"leaves":27,"pages":73}},
+"active": {"term":"Moldova","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-07T14:00:55Z","2022-02-23T21:01:22Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-07T14:00:54Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-13T04:01:49.190Z","stats":{"splits":29,"leaves":28,"pages":79}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":102,"pages":73,"accounts":2500},
+"stats": {"requests":108,"pages":79,"accounts":2755},
 "updatedAt": "2026-12-13T04:01:49.190Z"
 }

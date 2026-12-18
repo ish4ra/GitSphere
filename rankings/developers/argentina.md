@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 509</sub></a> |
+| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -993,14 +993,14 @@
 | 351 | [Nacho Caiafa](https://github.com/NachoKai) <sub>&#64;NachoKai</sub> | **125** | 78 | <sub>Buenos Aires, Argentina</sub> |
 | 352 | [Tomás Capretto](https://github.com/tomicapretto) <sub>&#64;tomicapretto</sub> | **125** | 45 | <sub>Argentina</sub> |
 | 353 | [Mário Becker](https://github.com/mariorobertobr) <sub>&#64;mariorobertobr</sub> | **125** | 40 | <sub>Buenos Aires</sub> |
-| 354 | [mateoiba30](https://github.com/mateoiba30) <sub>&#64;mateoiba30</sub> | **125** | 22 | <sub>Argentina</sub> |
-| 355 | [eze](https://github.com/EzequielMadrid) <sub>&#64;EzequielMadrid</sub> | **125** | 2 | <sub>ARG</sub> |
-| 356 | [Martín Acosta](https://github.com/tinchoz49) <sub>&#64;tinchoz49</sub> | **124** | 121 | <sub>La Plata - Buenos Aires - Argen…</sub> |
-| 357 | [Dario Farzati](https://github.com/lufzle) <sub>&#64;lufzle</sub> | **124** | 81 | <sub>Argentina</sub> |
-| 358 | [Matias N. Goldberg](https://github.com/darksylinc) <sub>&#64;darksylinc</sub> | **124** | 56 | <sub>Mar del Plata, Buenos Aires, Ar…</sub> |
-| 359 | [Juan Cruz Linsalata](https://github.com/linsaftw) <sub>&#64;linsaftw</sub> | **124** | 56 | <sub>Argentina</sub> |
-| 360 | [Maximiliano Burgos](https://github.com/maxwellnewage) <sub>&#64;maxwellnewage</sub> | **124** | 46 | <sub>Argentina</sub> |
-| 361 | [Ernesto Gigliotti](https://github.com/ernesto-g) <sub>&#64;ernesto-g</sub> | **124** | 45 | <sub>Argentina</sub> |
+| 354 | [eze](https://github.com/EzequielMadrid) <sub>&#64;EzequielMadrid</sub> | **125** | 2 | <sub>ARG</sub> |
+| 355 | [Martín Acosta](https://github.com/tinchoz49) <sub>&#64;tinchoz49</sub> | **124** | 121 | <sub>La Plata - Buenos Aires - Argen…</sub> |
+| 356 | [Dario Farzati](https://github.com/lufzle) <sub>&#64;lufzle</sub> | **124** | 81 | <sub>Argentina</sub> |
+| 357 | [Matias N. Goldberg](https://github.com/darksylinc) <sub>&#64;darksylinc</sub> | **124** | 56 | <sub>Mar del Plata, Buenos Aires, Ar…</sub> |
+| 358 | [Juan Cruz Linsalata](https://github.com/linsaftw) <sub>&#64;linsaftw</sub> | **124** | 56 | <sub>Argentina</sub> |
+| 359 | [Maximiliano Burgos](https://github.com/maxwellnewage) <sub>&#64;maxwellnewage</sub> | **124** | 46 | <sub>Argentina</sub> |
+| 360 | [Ernesto Gigliotti](https://github.com/ernesto-g) <sub>&#64;ernesto-g</sub> | **124** | 45 | <sub>Argentina</sub> |
+| 361 | [mateoiba30](https://github.com/mateoiba30) <sub>&#64;mateoiba30</sub> | **124** | 22 | <sub>Argentina</sub> |
 | 362 | [Franco Marsico](https://github.com/MarsicoFL) <sub>&#64;MarsicoFL</sub> | **124** | 18 | <sub>Argentina</sub> |
 | 363 | [Franco Hilt](https://github.com/francohilt) <sub>&#64;francohilt</sub> | **124** | 10 | <sub>Buenos Aires, Argentina</sub> |
 | 364 | [phlinhng](https://github.com/phlinhng) <sub>&#64;phlinhng</sub> | **123** | 140 | <sub>Formosa</sub> |
@@ -1314,13 +1314,13 @@
 | 664 | [Diego Mayer](https://github.com/Chrono79) <sub>&#64;Chrono79</sub> | **78** | 11 | <sub>Ciudad Autónoma de Buenos Aires…</sub> |
 | 665 | [Erick Nunes](https://github.com/malucooo) <sub>&#64;malucooo</sub> | **78** | 8 | <sub>Rosário - Argentina</sub> |
 | 666 | [Agus Marchi](https://github.com/agusmdev) <sub>&#64;agusmdev</sub> | **77** | 78 | <sub>Argentina, Cordoba</sub> |
-| 667 | [Sergio Rafael Gianazza](https://github.com/gianu) <sub>&#64;gianu</sub> | **77** | 53 | <sub>Buenos Aires, Argentina</sub> |
-| 668 | [Iván Luna](https://github.com/imprvhub) <sub>&#64;imprvhub</sub> | **77** | 23 | <sub>Buenos Aires, Argentina</sub> |
-| 669 | [Pablo Tilotta](https://github.com/ptilotta) <sub>&#64;ptilotta</sub> | **77** | 20 | <sub>Argentina</sub> |
-| 670 | [Valentina Marenda](https://github.com/valenmarenda) <sub>&#64;valenmarenda</sub> | **77** | 15 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
-| 671 | [Luis Gabriel Gomez](https://github.com/lggomez) <sub>&#64;lggomez</sub> | **76** | 146 | <sub>Buenos Aires, Argentina</sub> |
-| 672 | [NCM](https://github.com/azimut) <sub>&#64;azimut</sub> | **76** | 103 | <sub>Argentina</sub> |
-| 673 | [Marcos Antonio Maceo](https://github.com/stdevMac) <sub>&#64;stdevMac</sub> | **76** | 77 | <sub>Buenos Aires, Argentina</sub> |
+| 667 | [Marcos Antonio Maceo](https://github.com/stdevMac) <sub>&#64;stdevMac</sub> | **77** | 77 | <sub>Buenos Aires, Argentina</sub> |
+| 668 | [Sergio Rafael Gianazza](https://github.com/gianu) <sub>&#64;gianu</sub> | **77** | 53 | <sub>Buenos Aires, Argentina</sub> |
+| 669 | [Iván Luna](https://github.com/imprvhub) <sub>&#64;imprvhub</sub> | **77** | 23 | <sub>Buenos Aires, Argentina</sub> |
+| 670 | [Pablo Tilotta](https://github.com/ptilotta) <sub>&#64;ptilotta</sub> | **77** | 20 | <sub>Argentina</sub> |
+| 671 | [Valentina Marenda](https://github.com/valenmarenda) <sub>&#64;valenmarenda</sub> | **77** | 15 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
+| 672 | [Luis Gabriel Gomez](https://github.com/lggomez) <sub>&#64;lggomez</sub> | **76** | 146 | <sub>Buenos Aires, Argentina</sub> |
+| 673 | [NCM](https://github.com/azimut) <sub>&#64;azimut</sub> | **76** | 103 | <sub>Argentina</sub> |
 | 674 | [Ariel Juodziukynas](https://github.com/arielj) <sub>&#64;arielj</sub> | **76** | 68 | <sub>Buenos Aires, Argentina</sub> |
 | 675 | [Federico Pereira](https://github.com/lordbasex) <sub>&#64;lordbasex</sub> | **76** | 57 | <sub>La Plata,Buenos Aires, Argentina</sub> |
 | 676 | [Santiago Fernandez](https://github.com/safernandez666) <sub>&#64;safernandez666</sub> | **76** | 54 | <sub>Argentina</sub> |

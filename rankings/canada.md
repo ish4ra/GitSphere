@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 539</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/eyaltoledano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyaltoledano/claude-task-master"><b>eyaltoledano/claude-task-master</b></a><br><sub>An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.</sub></td>
-<td align="right"><b>28,623</b></td>
-<td align="right">2,646</td>
+<td align="right"><b>28,633</b></td>
+<td align="right">2,647</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/bloc97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bloc97/Anime4K"><b>bloc97/Anime4K</b></a><br><sub>A High-Quality Real Time Upscaler for Anime Video</sub></td>
-<td align="right"><b>21,764</b></td>
+<td align="right"><b>21,793</b></td>
 <td align="right">1,411</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -501,8 +501,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/spencermountain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spencermountain/compromise"><b>spencermountain/compromise</b></a><br><sub>modest natural-language processing</sub></td>
-<td align="right"><b>12,179</b></td>
-<td align="right">678</td>
+<td align="right"><b>12,180</b></td>
+<td align="right">680</td>
 <td>JavaScript</td>
 </tr>
 <tr>

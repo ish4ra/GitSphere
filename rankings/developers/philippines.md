@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 450</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -858,11 +858,11 @@
 | 224 | [Charles Jason](https://github.com/selrahcjt) <sub>&#64;selrahcjt</sub> | **133** | 10 | <sub>Philippines</sub> |
 | 225 | [Josh Daniel Bañares](https://github.com/joshxfi) <sub>&#64;joshxfi</sub> | **132** | 54 | <sub>Bacolod City, Philippines</sub> |
 | 226 | [J457](https://github.com/7wp81x) <sub>&#64;7wp81x</sub> | **131** | 53 | <sub>Phillipines</sub> |
-| 227 | [Rn Santos](https://github.com/rn-santos227) <sub>&#64;rn-santos227</sub> | **130** | 101 | <sub>Philippines</sub> |
-| 228 | [Jap Alekhin Llemos](https://github.com/japalekhin) <sub>&#64;japalekhin</sub> | **130** | 44 | <sub>Palo, Leyte, PH</sub> |
-| 229 | [Julius Francisco](https://github.com/baldrailers) <sub>&#64;baldrailers</sub> | **130** | 34 | <sub>Paranaque City, PH</sub> |
-| 230 | [Yves Casio](https://github.com/yvez404notfound) <sub>&#64;yvez404notfound</sub> | **130** | 30 | <sub>Metro Manila, Philippines</sub> |
-| 231 | [⋆. ୨ THEREALEXAৎ🎀](https://github.com/badlything) <sub>&#64;badlything</sub> | **130** | 15 | <sub>Philippines</sub> |
+| 227 | [⋆. ୨ THEREALEXAৎ🎀](https://github.com/badlything) <sub>&#64;badlything</sub> | **131** | 15 | <sub>Philippines</sub> |
+| 228 | [Rn Santos](https://github.com/rn-santos227) <sub>&#64;rn-santos227</sub> | **130** | 101 | <sub>Philippines</sub> |
+| 229 | [Jap Alekhin Llemos](https://github.com/japalekhin) <sub>&#64;japalekhin</sub> | **130** | 44 | <sub>Palo, Leyte, PH</sub> |
+| 230 | [Julius Francisco](https://github.com/baldrailers) <sub>&#64;baldrailers</sub> | **130** | 34 | <sub>Paranaque City, PH</sub> |
+| 231 | [Yves Casio](https://github.com/yvez404notfound) <sub>&#64;yvez404notfound</sub> | **130** | 30 | <sub>Metro Manila, Philippines</sub> |
 | 232 | [James F](https://github.com/jamesflorentino) <sub>&#64;jamesflorentino</sub> | **129** | 72 | <sub>Philippines</sub> |
 | 233 | [. 𝚖𝚊𝚌](https://github.com/BigM4Cc) <sub>&#64;BigM4Cc</sub> | **129** | 4 | <sub>tadc area / cav</sub> |
 | 234 | [Micaela Reyes](https://github.com/codemickeycode) <sub>&#64;codemickeycode</sub> | **128** | 47 | <sub>Makati, Philippines</sub> |
@@ -871,14 +871,14 @@
 | 237 | [Melvin Cabatuan](https://github.com/melvincabatuan) <sub>&#64;melvincabatuan</sub> | **127** | 337 | <sub>Manila, Philippines</sub> |
 | 238 | [Lloric Mayuga Garcia](https://github.com/lloricode) <sub>&#64;lloricode</sub> | **127** | 125 | <sub>Philippines</sub> |
 | 239 | [Werald Opolento](https://github.com/weraldco) <sub>&#64;weraldco</sub> | **127** | 60 | <sub>Metro Manila, Philippines</sub> |
-| 240 | [RhonzKieee](https://github.com/darknecrocities) <sub>&#64;darknecrocities</sub> | **125** | 231 | <sub>Philippines</sub> |
-| 241 | [Lily Gonzales](https://github.com/aishahasecs) <sub>&#64;aishahasecs</sub> | **125** | 15 | <sub>Manila, Philippines</sub> |
-| 242 | [Frouen M. Medina Jr.](https://github.com/WenDEVLIFE) <sub>&#64;WenDEVLIFE</sub> | **124** | 148 | <sub>Davao City, Philippines</sub> |
-| 243 | [Rhalp Darren Cabrera](https://github.com/rhalp10) <sub>&#64;rhalp10</sub> | **124** | 97 | <sub>Province of Cavite Trece Martir…</sub> |
-| 244 | [Benjie Jiao](https://github.com/benjiao) <sub>&#64;benjiao</sub> | **123** | 81 | <sub>Philippines</sub> |
-| 245 | [MrValdez](https://github.com/MrValdez) <sub>&#64;MrValdez</sub> | **123** | 75 | <sub>Philippines</sub> |
-| 246 | [Doji Creates](https://github.com/dojicreates) <sub>&#64;dojicreates</sub> | **123** | 4 | <sub>Philippines</sub> |
-| 247 | [Wxse](https://github.com/WiseHax) <sub>&#64;WiseHax</sub> | **123** | 4 | <sub>Philippines</sub> |
+| 240 | [RhonzKieee](https://github.com/darknecrocities) <sub>&#64;darknecrocities</sub> | **125** | 232 | <sub>Philippines</sub> |
+| 241 | [Frouen M. Medina Jr.](https://github.com/WenDEVLIFE) <sub>&#64;WenDEVLIFE</sub> | **124** | 148 | <sub>Davao City, Philippines</sub> |
+| 242 | [Rhalp Darren Cabrera](https://github.com/rhalp10) <sub>&#64;rhalp10</sub> | **124** | 97 | <sub>Province of Cavite Trece Martir…</sub> |
+| 243 | [Lily Gonzales](https://github.com/aishahasecs) <sub>&#64;aishahasecs</sub> | **124** | 15 | <sub>Manila, Philippines</sub> |
+| 244 | [Wxse](https://github.com/WiseHax) <sub>&#64;WiseHax</sub> | **124** | 4 | <sub>Philippines</sub> |
+| 245 | [Benjie Jiao](https://github.com/benjiao) <sub>&#64;benjiao</sub> | **123** | 81 | <sub>Philippines</sub> |
+| 246 | [MrValdez](https://github.com/MrValdez) <sub>&#64;MrValdez</sub> | **123** | 75 | <sub>Philippines</sub> |
+| 247 | [Doji Creates](https://github.com/dojicreates) <sub>&#64;dojicreates</sub> | **123** | 4 | <sub>Philippines</sub> |
 | 248 | [Toni-Jan Keith Monserrat](https://github.com/tjmonsi) <sub>&#64;tjmonsi</sub> | **122** | 235 | <sub>Philippines</sub> |
 | 249 | [Jumar Macato](https://github.com/jmacato) <sub>&#64;jmacato</sub> | **122** | 127 | <sub>Manila</sub> |
 | 250 | [Jeffrey Carandang](https://github.com/phpbits) <sub>&#64;phpbits</sub> | **122** | 111 | <sub>Philippines</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,014 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,043 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

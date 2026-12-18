@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 366</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 369</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eimg"><b>Ei Maung</b></a><br><sub>&#64;eimg</sub></td>
-<td align="right"><b>4,421</b></td>
+<td align="right"><b>4,424</b></td>
 <td align="right">111</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -1487,7 +1487,7 @@
 | 829 | [Santhosh Basina](https://github.com/BVSanthosh) <sub>&#64;BVSanthosh</sub> | **5** | 46 | <sub>Yangon. Myanmar</sub> |
 | 830 | [Ricky](https://github.com/pyaetheiN) <sub>&#64;pyaetheiN</sub> | **5** | 43 | <sub>Yangon, Myanmar</sub> |
 | 831 | [Khant Thu](https://github.com/KhantThuHtet) <sub>&#64;KhantThuHtet</sub> | **5** | 42 | <sub>Taunggyi, Myanmar.</sub> |
-| 832 | [Phyo Myat Oo](https://github.com/Phyo-Myat-Oo) <sub>&#64;Phyo-Myat-Oo</sub> | **5** | 37 | <sub>East Dagon,Yangon,Myanmar</sub> |
+| 832 | [Phyo Myat Oo](https://github.com/Phyo-Myat-Oo) <sub>&#64;Phyo-Myat-Oo</sub> | **5** | 38 | <sub>East Dagon,Yangon,Myanmar</sub> |
 | 833 | [Thwin Htet](https://github.com/ThwinHtetWin) <sub>&#64;ThwinHtetWin</sub> | **5** | 37 | <sub>Myanmar</sub> |
 | 834 | [Pyae Phone Kyaw](https://github.com/pkphone) <sub>&#64;pkphone</sub> | **5** | 34 | <sub>Yangon, Myanmar</sub> |
 | 835 | [Kyaw Thet](https://github.com/kyawthetkt) <sub>&#64;kyawthetkt</sub> | **5** | 33 | <sub>Myanmar</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,726 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,753 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

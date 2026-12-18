@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 478</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 485</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/DeveloperMDCM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeveloperMDCM/Youtube-tools-extension"><b>DeveloperMDCM/Youtube-tools-extension</b></a><br><sub>add extra options to youtube page / añade opciones extras a la pagina de youtube</sub></td>
 <td align="right"><b>491</b></td>
-<td align="right">67</td>
+<td align="right">69</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/DragonJAR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DragonJAR/Android-Pentesting-Skill"><b>DragonJAR/Android-Pentesting-Skill</b></a><br><sub>Skill de Pentesting para Android</sub></td>
-<td align="right"><b>446</b></td>
+<td align="right"><b>447</b></td>
 <td align="right">69</td>
 <td>JavaScript</td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/fabirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabirt/podcast-app"><b>fabirt/podcast-app</b></a><br><sub>Podcast App</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>429</b></td>
 <td align="right">72</td>
 <td>Kotlin</td>
 </tr>
@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/juanluisbaptiste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanluisbaptiste/docker-postfix"><b>juanluisbaptiste/docker-postfix</b></a><br><sub>Simple SMTP relay docker image.</sub></td>
 <td align="right"><b>420</b></td>
-<td align="right">179</td>
+<td align="right">180</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -430,16 +430,16 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/understanding-npm"><b>nodesource/understanding-npm</b></a> <sub>archived</sub><br><sub>A regularly updating survey of the npm community</sub></td>
+<td><img src="https://github.com/Alorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alorse/pinescript-strategies"><b>Alorse/pinescript-strategies</b></a><br><sub>A collection of custom Pinescript files for TradingView. Includes indicators, multi-alert scripts, and over 50 custom t…</sub></td>
 <td align="right"><b>400</b></td>
-<td align="right">33</td>
+<td align="right">111</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/Alorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alorse/pinescript-strategies"><b>Alorse/pinescript-strategies</b></a><br><sub>A collection of custom Pinescript files for TradingView. Includes indicators, multi-alert scripts, and over 50 custom t…</sub></td>
-<td align="right"><b>399</b></td>
-<td align="right">110</td>
+<td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/understanding-npm"><b>nodesource/understanding-npm</b></a> <sub>archived</sub><br><sub>A regularly updating survey of the npm community</sub></td>
+<td align="right"><b>400</b></td>
+<td align="right">33</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -480,14 +480,14 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/marlonlom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marlonlom/timeago"><b>marlonlom/timeago</b></a><br><sub>Simple java library for displaying dates as relative time ago language.</sub></td>
-<td align="right"><b>382</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">79</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/MakinGiants.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MakinGiants/awesome-android-learner"><b>MakinGiants/awesome-android-learner</b></a> <sub>archived</sub><br><sub>Awesome for mobile dev learning</sub></td>
-<td align="right"><b>376</b></td>
+<td align="right"><b>375</b></td>
 <td align="right">37</td>
 <td>—</td>
 </tr>

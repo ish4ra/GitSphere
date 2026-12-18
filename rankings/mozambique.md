@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 347</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 354</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MZ.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/KevenGoncalves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevenGoncalves/lig"><b>KevenGoncalves/lig</b></a><br><sub>IDE-style autocomplete for your terminal on macOS, Linux and Windows.</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>428</b></td>
 <td align="right">25</td>
 <td>Rust</td>
 </tr>
@@ -738,7 +738,7 @@
 | No language detected | 10 | ██████▏ | 186 | #18 <a href="https://github.com/PauloPhagula/awesome-mpesa">PauloPhagula/awesome-mpesa</a> |
 | Python | 8 | ████▉ | 672 | #3 <a href="https://github.com/americo/sqlifinder">americo/sqlifinder</a> |
 | JavaScript | 8 | ████▉ | 145 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |
-| Rust | 5 | ███▏ | 475 | #2 <a href="https://github.com/KevenGoncalves/lig">KevenGoncalves/lig</a> |
+| Rust | 5 | ███▏ | 476 | #2 <a href="https://github.com/KevenGoncalves/lig">KevenGoncalves/lig</a> |
 | C# | 5 | ███▏ | 208 | #5 <a href="https://github.com/kezerocom/Netly">kezerocom/Netly</a> |
 | HTML | 5 | ███▏ | 134 | #8 <a href="https://github.com/isneezy/open-weather-icons">isneezy/open-weather-icons</a> |
 | Kotlin | 5 | ███▏ | 82 | #22 <a href="https://github.com/doilio/Dowy">doilio/Dowy</a> |

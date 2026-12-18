@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 413</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/leosuncin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leosuncin/nest-auth-example"><b>leosuncin/nest-auth-example</b></a><br><sub>Nest.js authentication with Passport. Realworld example</sub></td>
 <td align="right"><b>489</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/grempe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grempe/ex_rated"><b>grempe/ex&#95;rated</b></a><br><sub>ExRated, the Elixir OTP GenServer with the naughty name that allows you to rate-limit calls to any service that require…</sub></td>
-<td align="right"><b>458</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">50</td>
 <td>Elixir</td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/ManifestEditor"><b>WindySha/ManifestEditor</b></a><br><sub>This is a tool used to modify Android Manifest binary file.</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">115</td>
 <td>Java</td>
 </tr>
@@ -751,7 +751,7 @@
 | Less | 1 | ▋ | 919 | #18 <a href="https://github.com/Androz2091/AtlantaBot">Androz2091/AtlantaBot</a> |
 | Svelte | 1 | ▋ | 866 | #20 <a href="https://github.com/Androz2091/discord-data-package-explorer">Androz2091/discord-data-package-explorer</a> |
 | Vim Script | 1 | ▋ | 738 | #23 <a href="https://github.com/liangxianzhe/oh-my-vim">liangxianzhe/oh-my-vim</a> |
-| Elixir | 1 | ▋ | 458 | #33 <a href="https://github.com/grempe/ex_rated">grempe/ex&#95;rated</a> |
+| Elixir | 1 | ▋ | 459 | #33 <a href="https://github.com/grempe/ex_rated">grempe/ex&#95;rated</a> |
 | Elm | 1 | ▋ | 308 | #44 <a href="https://github.com/huytd/kanelm">huytd/kanelm</a> |
 | Dart | 1 | ▋ | 211 | #62 <a href="https://github.com/liangxianzhe/creator">liangxianzhe/creator</a> |
 | Assembly | 1 | ▋ | 201 | #65 <a href="https://github.com/jmwilson/oshw-active-probe">jmwilson/oshw-active-probe</a> |

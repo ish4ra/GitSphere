@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 362</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 369</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1590,11 +1590,11 @@
 | 932 | [Elias Dargham](https://github.com/edargham) <sub>&#64;edargham</sub> | **4** | 32 | <sub>Jounieh, Lebanon</sub> |
 | 933 | [Ihab Abou Ghannam](https://github.com/ihab-ag) <sub>&#64;ihab-ag</sub> | **4** | 32 | <sub>Beirut, Lebanon</sub> |
 | 934 | [Yahya Darwich](https://github.com/YahyaDarwich) <sub>&#64;YahyaDarwich</sub> | **4** | 32 | <sub>Lebanon</sub> |
-| 935 | [hadihakim](https://github.com/hadihakim) <sub>&#64;hadihakim</sub> | **4** | 29 | <sub>Beirut, Lebanon</sub> |
-| 936 | [Youssef Al-Hassan](https://github.com/youssef-hsn) <sub>&#64;youssef-hsn</sub> | **4** | 29 | <sub>Halba, Lebanon</sub> |
-| 937 | [Abbas Abdallah](https://github.com/abbasabdallah13) <sub>&#64;abbasabdallah13</sub> | **4** | 28 | <sub>Beirut, Lebanon</sub> |
-| 938 | [Abdallah Nehme](https://github.com/abdallahnh) <sub>&#64;abdallahnh</sub> | **4** | 28 | <sub>Lebanon</sub> |
-| 939 | [Mohammad Rostom](https://github.com/MohammadRstm) <sub>&#64;MohammadRstm</sub> | **4** | 28 | <sub>Beirut - Lebanon</sub> |
+| 935 | [Mohammad Rostom](https://github.com/MohammadRstm) <sub>&#64;MohammadRstm</sub> | **4** | 30 | <sub>Beirut - Lebanon</sub> |
+| 936 | [hadihakim](https://github.com/hadihakim) <sub>&#64;hadihakim</sub> | **4** | 29 | <sub>Beirut, Lebanon</sub> |
+| 937 | [Youssef Al-Hassan](https://github.com/youssef-hsn) <sub>&#64;youssef-hsn</sub> | **4** | 29 | <sub>Halba, Lebanon</sub> |
+| 938 | [Abbas Abdallah](https://github.com/abbasabdallah13) <sub>&#64;abbasabdallah13</sub> | **4** | 28 | <sub>Beirut, Lebanon</sub> |
+| 939 | [Abdallah Nehme](https://github.com/abdallahnh) <sub>&#64;abdallahnh</sub> | **4** | 28 | <sub>Lebanon</sub> |
 | 940 | [Richard Younes](https://github.com/Richard-Younes) <sub>&#64;Richard-Younes</sub> | **4** | 27 | <sub>Lebanon</sub> |
 | 941 | [Lucas Purdy](https://github.com/uqAw) <sub>&#64;uqAw</sub> | **4** | 27 | <sub>Beirut, Lebanon</sub> |
 | 942 | [Raneem Aljamal](https://github.com/raneem13j) <sub>&#64;raneem13j</sub> | **4** | 26 | <sub>Lebanon</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,881 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,912 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

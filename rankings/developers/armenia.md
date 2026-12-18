@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 436</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 442</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/karpetrosyan"><img src="https://avatars.githubusercontent.com/u/92274156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karpetrosyan"><b>Kar Petrosyan</b></a><br><sub>&#64;karpetrosyan</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">43</td>
-<td><sub>Armenia</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/amungo"><img src="https://avatars.githubusercontent.com/u/19947496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amungo"><b>Amungo</b></a><br><sub>&#64;amungo</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">23</td>
 <td><sub>Yerevan, Armenia</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/karpetrosyan"><img src="https://avatars.githubusercontent.com/u/92274156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karpetrosyan"><b>Kar Petrosyan</b></a><br><sub>&#64;karpetrosyan</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">43</td>
+<td><sub>Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>

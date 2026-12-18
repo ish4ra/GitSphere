@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 397</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1650,12 +1650,12 @@
 | 992 | [Watipaso Chideru](https://github.com/watipasochideru) <sub>&#64;watipasochideru</sub> | **1** | 0 | <sub>Blantyre, Malawi</sub> |
 | 993 | [William C. Lubaini](https://github.com/WilliamCodeWriter) <sub>&#64;WilliamCodeWriter</sub> | **1** | 0 | <sub>Africa, Malawi</sub> |
 | 994 | [Hope Kanyika](https://github.com/zapaniahope-programmer) <sub>&#64;zapaniahope-programmer</sub> | **1** | 0 | <sub>Blantyre, Malawi</sub> |
-| 995 | [Blessings Chizala Ngwira](https://github.com/chizala) <sub>&#64;chizala</sub> | **0** | 63 | <sub>Malawi</sub> |
-| 996 | [Emmanuel Mwinama](https://github.com/emmmwinama) <sub>&#64;emmmwinama</sub> | **0** | 44 | <sub>Malawi</sub> |
-| 997 | [Andrew kanyinji](https://github.com/Risetech4drew) <sub>&#64;Risetech4drew</sub> | **0** | 36 | <sub>Malawi, Northern region, Mzuzu</sub> |
-| 998 | [Tony Milanzi](https://github.com/tonymphomilanzi) <sub>&#64;tonymphomilanzi</sub> | **0** | 35 | <sub>Blantyre,Malawi</sub> |
-| 999 | [Gideon Phiri](https://github.com/Gideon-Phiri) <sub>&#64;Gideon-Phiri</sub> | **0** | 29 | <sub>Malawi</sub> |
-| 1000 | [Mac.](https://github.com/MacNkhata) <sub>&#64;MacNkhata</sub> | **0** | 29 | <sub>Blantyre, Malawi</sub> |
+| 995 | [Carol khembo](https://github.com/carolkmajawa) <sub>&#64;carolkmajawa</sub> | **0** | 77 | <sub>Lilongwe, Area 22</sub> |
+| 996 | [Blessings Chizala Ngwira](https://github.com/chizala) <sub>&#64;chizala</sub> | **0** | 63 | <sub>Malawi</sub> |
+| 997 | [Emmanuel Mwinama](https://github.com/emmmwinama) <sub>&#64;emmmwinama</sub> | **0** | 44 | <sub>Malawi</sub> |
+| 998 | [Andrew kanyinji](https://github.com/Risetech4drew) <sub>&#64;Risetech4drew</sub> | **0** | 36 | <sub>Malawi, Northern region, Mzuzu</sub> |
+| 999 | [Tony Milanzi](https://github.com/tonymphomilanzi) <sub>&#64;tonymphomilanzi</sub> | **0** | 35 | <sub>Blantyre,Malawi</sub> |
+| 1000 | [Gideon Phiri](https://github.com/Gideon-Phiri) <sub>&#64;Gideon-Phiri</sub> | **0** | 29 | <sub>Malawi</sub> |
 
 </details>
 
@@ -1666,8 +1666,8 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Lilongwe | 283 | ████████ | #5 <a href="https://github.com/zikani03">&#64;zikani03</a> |
-| Blantyre | 159 | ████▌ | #3 <a href="https://github.com/ACT91">&#64;ACT91</a> |
+| Lilongwe | 284 | ████████ | #5 <a href="https://github.com/zikani03">&#64;zikani03</a> |
+| Blantyre | 158 | ████▌ | #3 <a href="https://github.com/ACT91">&#64;ACT91</a> |
 | Zomba | 27 | ▊ | #31 <a href="https://github.com/ntumbuka">&#64;ntumbuka</a> |
 | Lilongwe Malawi | 23 | ▋ | #17 <a href="https://github.com/melodykellys">&#64;melodykellys</a> |
 | Mzuzu | 16 | ▌ | #13 <a href="https://github.com/i-christian">&#64;i-christian</a> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,474 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,501 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 17 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

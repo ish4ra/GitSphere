@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 464</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 472</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/anoniscoding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anoniscoding/yorlang"><b>anoniscoding/yorlang</b></a><br><sub>A programming language with yoruba language construct</sub></td>
-<td align="right"><b>458</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">71</td>
 <td>JavaScript</td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/adigunsherif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adigunsherif/Django-School-Management-System"><b>adigunsherif/Django-School-Management-System</b></a><br><sub>School Management System based on Django framework.</sub></td>
-<td align="right"><b>396</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">214</td>
 <td>JavaScript</td>
 </tr>
@@ -758,7 +758,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 173 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

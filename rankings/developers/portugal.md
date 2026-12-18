@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 453</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 461</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/andremion"><img src="https://avatars.githubusercontent.com/u/12762356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andremion"><b>André Mion</b></a><br><sub>&#64;andremion</sub></td>
-<td align="right"><b>581</b></td>
+<td align="right"><b>580</b></td>
 <td align="right">31</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -996,9 +996,9 @@
 | 354 | [Conie Menezes](https://github.com/coniemenezes) <sub>&#64;coniemenezes</sub> | **132** | 16 | <sub>Lisboa, Portugal</sub> |
 | 355 | [Ricardo Tavares](https://github.com/ricardotavaresit) <sub>&#64;ricardotavaresit</sub> | **132** | 12 | <sub>Portugal</sub> |
 | 356 | [Adolfo Usier](https://github.com/adolfousier) <sub>&#64;adolfousier</sub> | **131** | 144 | <sub>Coimbra, Portugal</sub> |
-| 357 | [Surya Rose](https://github.com/GearsDatapacks) <sub>&#64;GearsDatapacks</sub> | **131** | 82 | <sub>Portugal</sub> |
-| 358 | [Acidiney Dias](https://github.com/acidiney) <sub>&#64;acidiney</sub> | **130** | 140 | <sub>Aveiro, Portugal</sub> |
-| 359 | [Nuno Facha](https://github.com/nfacha) <sub>&#64;nfacha</sub> | **130** | 131 | <sub>Azores, Portugal</sub> |
+| 357 | [Acidiney Dias](https://github.com/acidiney) <sub>&#64;acidiney</sub> | **131** | 140 | <sub>Aveiro, Portugal</sub> |
+| 358 | [Nuno Facha](https://github.com/nfacha) <sub>&#64;nfacha</sub> | **131** | 131 | <sub>Azores, Portugal</sub> |
+| 359 | [Surya Rose](https://github.com/GearsDatapacks) <sub>&#64;GearsDatapacks</sub> | **131** | 82 | <sub>Portugal</sub> |
 | 360 | [João Reis](https://github.com/joaocgreis) <sub>&#64;joaocgreis</sub> | **130** | 47 | <sub>Portugal</sub> |
 | 361 | [Diogo Fernandes](https://github.com/diogotvf7) <sub>&#64;diogotvf7</sub> | **130** | 35 | <sub>Portugal</sub> |
 | 362 | [Kofhisho](https://github.com/secp192k1) <sub>&#64;secp192k1</sub> | **130** | 27 | <sub>Lisbon, Portugal</sub> |
@@ -1006,14 +1006,14 @@
 | 364 | [Tomás Pinho](https://github.com/tomaspinho) <sub>&#64;tomaspinho</sub> | **129** | 67 | <sub>Portugal</sub> |
 | 365 | [Mariana Morais](https://github.com/marianaobmorais) <sub>&#64;marianaobmorais</sub> | **129** | 17 | <sub>Portugal</sub> |
 | 366 | [José Luis Pereira](https://github.com/oNaiPs) <sub>&#64;oNaiPs</sub> | **127** | 22 | <sub>Marco de Canaveses, Portugal</sub> |
-| 367 | [Manindra Rana Magar](https://github.com/manindrarana) <sub>&#64;manindrarana</sub> | **127** | 15 | <sub>Portugal,Braganca</sub> |
-| 368 | [Mariana](https://github.com/golangis) <sub>&#64;golangis</sub> | **127** | 12 | <sub>Porto, Portugal</sub> |
-| 369 | [Ruandré Janse van Rensburg](https://github.com/ruandre) <sub>&#64;ruandre</sub> | **127** | 5 | <sub>Castelo Branco, Portugal</sub> |
-| 370 | [João Galego](https://github.com/JGalego) <sub>&#64;JGalego</sub> | **126** | 189 | <sub>Lisbon, Portugal</sub> |
-| 371 | [Pedro Gaspar](https://github.com/pgaspar) <sub>&#64;pgaspar</sub> | **126** | 60 | <sub>Coimbra, Portugal</sub> |
-| 372 | [Aitor Viana](https://github.com/aitorvs) <sub>&#64;aitorvs</sub> | **126** | 57 | <sub>Portugal</sub> |
-| 373 | [Bruno Oliveira](https://github.com/Process-ing) <sub>&#64;Process-ing</sub> | **126** | 41 | <sub>Vila Nova de Gaia, Portugal</sub> |
-| 374 | [Nick](https://github.com/stanch) <sub>&#64;stanch</sub> | **126** | 35 | <sub>Lisbon, Portugal</sub> |
+| 367 | [Mariana](https://github.com/golangis) <sub>&#64;golangis</sub> | **127** | 12 | <sub>Porto, Portugal</sub> |
+| 368 | [Ruandré Janse van Rensburg](https://github.com/ruandre) <sub>&#64;ruandre</sub> | **127** | 5 | <sub>Castelo Branco, Portugal</sub> |
+| 369 | [João Galego](https://github.com/JGalego) <sub>&#64;JGalego</sub> | **126** | 189 | <sub>Lisbon, Portugal</sub> |
+| 370 | [Pedro Gaspar](https://github.com/pgaspar) <sub>&#64;pgaspar</sub> | **126** | 60 | <sub>Coimbra, Portugal</sub> |
+| 371 | [Aitor Viana](https://github.com/aitorvs) <sub>&#64;aitorvs</sub> | **126** | 57 | <sub>Portugal</sub> |
+| 372 | [Bruno Oliveira](https://github.com/Process-ing) <sub>&#64;Process-ing</sub> | **126** | 41 | <sub>Vila Nova de Gaia, Portugal</sub> |
+| 373 | [Nick](https://github.com/stanch) <sub>&#64;stanch</sub> | **126** | 35 | <sub>Lisbon, Portugal</sub> |
+| 374 | [Manindra Rana Magar](https://github.com/manindrarana) <sub>&#64;manindrarana</sub> | **126** | 15 | <sub>Portugal,Braganca</sub> |
 | 375 | [Ana Phi Sancho](https://github.com/anasancho) <sub>&#64;anasancho</sub> | **125** | 419 | <sub>Lisbon,Portugal</sub> |
 | 376 | [Henrique Melanda](https://github.com/hjdesigner) <sub>&#64;hjdesigner</sub> | **125** | 189 | <sub>Porto, Portugal</sub> |
 | 377 | [Samuel](https://github.com/samyuh) <sub>&#64;samyuh</sub> | **125** | 49 | <sub>Porto, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,007 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,029 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

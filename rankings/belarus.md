@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 342</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 346</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,21 +284,21 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Lolendor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lolendor/reVCDOS"><b>Lolendor/reVCDOS</b></a><br><sub>Web-based port of GTA: Vice City running in browser via WebAssembly.</sub></td>
-<td align="right"><b>432</b></td>
-<td align="right">200</td>
+<td align="right"><b>433</b></td>
+<td align="right">202</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/Python-100-days"><b>BEPb/Python-100-days</b></a><br><sub>Изучи питон / python за 100 дней</sub></td>
-<td align="right"><b>394</b></td>
-<td align="right">61</td>
+<td align="right"><b>397</b></td>
+<td align="right">62</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/basiliscos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/basiliscos/cpp-rotor"><b>basiliscos/cpp-rotor</b></a><br><sub>Event loop friendly C++ actor micro-framework, supervisable</sub></td>
-<td align="right"><b>393</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">37</td>
 <td>C++</td>
 </tr>
@@ -735,7 +735,7 @@
 | C++ | 12 | ████████ | 73k | #1 <a href="https://github.com/boykopovar/AnyPS5">boykopovar/AnyPS5</a> |
 | Kotlin | 10 | ██████▋ | 6.0k | #15 <a href="https://github.com/alexzhirkevich/compose-cupertino">alexzhirkevich/compose-cupertino</a> |
 | JavaScript | 9 | ██████ | 6.5k | #4 <a href="https://github.com/YauhenKavalchuk/interview-questions">YauhenKavalchuk/interview-questions</a> |
-| Python | 9 | ██████ | 2.8k | #20 <a href="https://github.com/Duff89/parser_avito">Duff89/parser&#95;avito</a> |
+| Python | 9 | ██████ | 2.9k | #20 <a href="https://github.com/Duff89/parser_avito">Duff89/parser&#95;avito</a> |
 | No language detected | 7 | ████▋ | 6.1k | #10 <a href="https://github.com/DockStation/dockstation">DockStation/dockstation</a> |
 | C# | 7 | ████▋ | 3.4k | #13 <a href="https://github.com/ermig1979/AntiDupl">ermig1979/AntiDupl</a> |
 | Go | 5 | ███▍ | 9.4k | #2 <a href="https://github.com/asaskevich/govalidator">asaskevich/govalidator</a> |

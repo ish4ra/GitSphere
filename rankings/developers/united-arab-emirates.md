@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 414</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -910,13 +910,13 @@
 | 268 | [Francisco Javier Reina Campo](https://github.com/PacoReinaCampo) <sub>&#64;PacoReinaCampo</sub> | **130** | 58 | <sub>Abu Dhabi</sub> |
 | 269 | [Roan](https://github.com/roan-maverick) <sub>&#64;roan-maverick</sub> | **130** | 9 | <sub>Dubai</sub> |
 | 270 | [Marko Kevac](https://github.com/mkevac) <sub>&#64;mkevac</sub> | **129** | 86 | <sub>Dubai, UAE</sub> |
-| 271 | [Mohamed A.](https://github.com/benyounesahmed) <sub>&#64;benyounesahmed</sub> | **129** | 15 | <sub>Dubai, United Arab Emirates</sub> |
+| 271 | [Mo](https://github.com/mohamedsaif) <sub>&#64;mohamedsaif</sub> | **128** | 106 | <sub>Dubai, UAE</sub> |
 | 272 | [Vamshi Krishna Bonagiri](https://github.com/vamshibon) <sub>&#64;vamshibon</sub> | **128** | 57 | <sub>Abu Dhabi, UAE</sub> |
 | 273 | [senthilkumar2185](https://github.com/sk2185) <sub>&#64;sk2185</sub> | **128** | 25 | <sub>AbuDhabi, United Arab Emirates</sub> |
-| 274 | [Mo](https://github.com/mohamedsaif) <sub>&#64;mohamedsaif</sub> | **127** | 106 | <sub>Dubai, UAE</sub> |
-| 275 | [Niamul Hasan](https://github.com/niamrox) <sub>&#64;niamrox</sub> | **127** | 98 | <sub>Dubai</sub> |
-| 276 | [Gurubalan Harikrishnan](https://github.com/Gurubalan-GIT) <sub>&#64;Gurubalan-GIT</sub> | **127** | 65 | <sub>Abu Dhabi, United Arab Emirates</sub> |
-| 277 | [Mohamed Adam](https://github.com/Ramahadam) <sub>&#64;Ramahadam</sub> | **127** | 31 | <sub>Dubai - United Arab Emirates</sub> |
+| 274 | [Niamul Hasan](https://github.com/niamrox) <sub>&#64;niamrox</sub> | **127** | 98 | <sub>Dubai</sub> |
+| 275 | [Gurubalan Harikrishnan](https://github.com/Gurubalan-GIT) <sub>&#64;Gurubalan-GIT</sub> | **127** | 65 | <sub>Abu Dhabi, United Arab Emirates</sub> |
+| 276 | [Mohamed Adam](https://github.com/Ramahadam) <sub>&#64;Ramahadam</sub> | **127** | 31 | <sub>Dubai - United Arab Emirates</sub> |
+| 277 | [Mohamed A.](https://github.com/benyounesahmed) <sub>&#64;benyounesahmed</sub> | **127** | 15 | <sub>Dubai, United Arab Emirates</sub> |
 | 278 | [Katja Sirazitdinova](https://github.com/katjasrz) <sub>&#64;katjasrz</sub> | **127** | 14 | <sub>Dubai, UAE</sub> |
 | 279 | [pujie1216](https://github.com/pujie1216) <sub>&#64;pujie1216</sub> | **127** | 7 | <sub>Dubai</sub> |
 | 280 | [Zaryab](https://github.com/zaryab2000) <sub>&#64;zaryab2000</sub> | **126** | 108 | <sub>Dubai</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,724 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 1,725 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

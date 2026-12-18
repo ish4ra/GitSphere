@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 411</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1043,7 +1043,7 @@
 | 401 | [KananKarim](https://github.com/KananKarim) <sub>&#64;KananKarim</sub> | **29** | 60 | <sub>Azerbaijan</sub> |
 | 402 | [Seymur Umudov](https://github.com/umudov-seymur) <sub>&#64;umudov-seymur</sub> | **29** | 53 | <sub>Baku Azerbaijan</sub> |
 | 403 | [ParvizHajili](https://github.com/ParvizHajili) <sub>&#64;ParvizHajili</sub> | **29** | 47 | <sub>Azerbaijan,Baku</sub> |
-| 404 | [themuku](https://github.com/themuku) <sub>&#64;themuku</sub> | **29** | 46 | <sub>Baku, Azerbaijan</sub> |
+| 404 | [themuku](https://github.com/themuku) <sub>&#64;themuku</sub> | **29** | 47 | <sub>Baku, Azerbaijan</sub> |
 | 405 | [Pervin Pashazade](https://github.com/pervinpashazade) <sub>&#64;pervinpashazade</sub> | **29** | 44 | <sub>Baku, Azerbaijan</sub> |
 | 406 | [Mahabbat Zakariyayev](https://github.com/mahabbatzakariyayev) <sub>&#64;mahabbatzakariyayev</sub> | **29** | 39 | <sub>Baku, Azerbaijan</sub> |
 | 407 | [Ilkin Zilfiyev](https://github.com/ilkin944) <sub>&#64;ilkin944</sub> | **29** | 32 | <sub>Baku, Azerbaijan</sub> |

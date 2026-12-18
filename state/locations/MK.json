@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:48:18.732Z",
 "terms": {"count":142,"fingerprint":"142:4b57df91"},
-"termIndex": 1,
+"termIndex": 4,
 "specIndex": 1,
-"active": {"term":"Macedonia","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T11:50:41.109Z","stats":{"pages":6}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":142,"pages":113,"accounts":4319},
-"updatedAt": "2026-12-18T06:31:27.295Z"
+"stats": {"requests":148,"pages":119,"accounts":4324},
+"updatedAt": "2026-12-18T16:28:58.242Z"
 }

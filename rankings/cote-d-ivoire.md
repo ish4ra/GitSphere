@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 400</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/finlandhl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finlandhl/kali-ios"><b>finlandhl/kali-ios</b></a><br><sub>Kali-ios brings the power and versatility of Kali Linux right at your fingertips. It allows users to access Kali in tex…</sub></td>
-<td align="right"><b>490</b></td>
+<td align="right"><b>492</b></td>
 <td align="right">89</td>
 <td>—</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 21 | ████████ | 743 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
+| No language detected | 21 | ████████ | 745 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
 | TypeScript | 12 | ████▋ | 219 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
 | JavaScript | 11 | ████▎ | 467 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | Python | 8 | ███ | 59 | #38 <a href="https://github.com/alzeph/django-forge-log">alzeph/django-forge-log</a> |

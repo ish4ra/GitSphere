@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 414</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;701k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;701k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TR.json">JSON</a>
 
 </div>
 
@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/frknkrc44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frknkrc44/HMA-OSS"><b>frknkrc44/HMA-OSS</b></a><br><sub>A Zygisk module to hide your app list, settings, package installers and some more. It is a fork of Hide My Applist proj…</sub></td>
-<td align="right"><b>4,637</b></td>
-<td align="right">285</td>
+<td align="right"><b>4,689</b></td>
+<td align="right">291</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/mewebstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mewebstudio/captcha"><b>mewebstudio/captcha</b></a><br><sub>Captcha for Laravel 5+</sub></td>
-<td align="right"><b>2,588</b></td>
+<td align="right"><b>2,587</b></td>
 <td align="right">460</td>
 <td>PHP</td>
 </tr>
@@ -741,7 +741,7 @@
 | C# | 5 | █▉ | 17k | #19 <a href="https://github.com/sharpemu/sharpemu">sharpemu/sharpemu</a> |
 | Java | 5 | █▉ | 11k | #44 <a href="https://github.com/iammert/ScalingLayout">iammert/ScalingLayout</a> |
 | HTML | 3 | █▏ | 30k | #5 <a href="https://github.com/hasaneyldrm/exercises-dataset">hasaneyldrm/exercises-dataset</a> |
-| Kotlin | 3 | █▏ | 8.7k | #28 <a href="https://github.com/frknkrc44/HMA-OSS">frknkrc44/HMA-OSS</a> |
+| Kotlin | 3 | █▏ | 8.8k | #28 <a href="https://github.com/frknkrc44/HMA-OSS">frknkrc44/HMA-OSS</a> |
 | Vim Script | 2 | ▊ | 18k | #7 <a href="https://github.com/fatih/vim-go">fatih/vim-go</a> |
 | C++ | 2 | ▊ | 14k | #12 <a href="https://github.com/oguzhaninan/Stacer">oguzhaninan/Stacer</a> |
 | Jupyter Notebook | 2 | ▊ | 4.8k | #50 <a href="https://github.com/FurkanGozukara/Stable-Diffusion">FurkanGozukara/Stable-Diffusion</a> |

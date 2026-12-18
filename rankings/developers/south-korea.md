@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 449</sub></a> |
+| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 457</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/hahwul"><img src="https://avatars.githubusercontent.com/u/13212227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hahwul"><b>hahwul</b></a><br><sub>&#64;hahwul</sub></td>
-<td align="right"><b>3,162</b></td>
+<td align="right"><b>3,161</b></td>
 <td align="right">234</td>
 <td><sub>Republic of Korea</sub></td>
 </tr>
@@ -955,8 +955,8 @@
 | 313 | [Youngwan Lee](https://github.com/youngwanLEE) <sub>&#64;youngwanLEE</sub> | **308** | 41 | <sub>South Korea</sub> |
 | 314 | [Junsuk Oh](https://github.com/junsuk5) <sub>&#64;junsuk5</sub> | **307** | 267 | <sub>Osan, South Korea</sub> |
 | 315 | [Minyeob Kim](https://github.com/minyeamer) <sub>&#64;minyeamer</sub> | **307** | 47 | <sub>Seoul, South Korea</sub> |
-| 316 | [Namhyeon, Go](https://github.com/gnh1201) <sub>&#64;gnh1201</sub> | **306** | 234 | <sub>Republic of Korea</sub> |
-| 317 | [Cheolkie Kim](https://github.com/ckiekim) <sub>&#64;ckiekim</sub> | **306** | 135 | <sub>Seoul, Korea</sub> |
+| 316 | [Cheolkie Kim](https://github.com/ckiekim) <sub>&#64;ckiekim</sub> | **306** | 135 | <sub>Seoul, Korea</sub> |
+| 317 | [Namhyeon, Go](https://github.com/gnh1201) <sub>&#64;gnh1201</sub> | **305** | 234 | <sub>Republic of Korea</sub> |
 | 318 | [devfon](https://github.com/Huffon) <sub>&#64;Huffon</sub> | **305** | 30 | <sub>Seoul, Korea</sub> |
 | 319 | [Yeongsu Han (zero)](https://github.com/heyman333) <sub>&#64;heyman333</sub> | **304** | 272 | <sub>Seoul</sub> |
 | 320 | [InSeong-So](https://github.com/InSeong-So) <sub>&#64;InSeong-So</sub> | **304** | 110 | <sub>Korea</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,069 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 2,070 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

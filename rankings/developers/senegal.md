@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 376</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 382</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1168,7 +1168,7 @@
 | 518 | [DJIGA SENE](https://github.com/jiga7) <sub>&#64;jiga7</sub> | **2** | 17 | <sub>SENEGAL</sub> |
 | 519 | [Abdoulaye Wade](https://github.com/PrsidentWade) <sub>&#64;PrsidentWade</sub> | **2** | 17 | <sub>Senegal</sub> |
 | 520 | [seydou sow](https://github.com/seydousoow) <sub>&#64;seydousoow</sub> | **2** | 17 | <sub>Dakar, Senegal</sub> |
-| 521 | [Ndagua](https://github.com/Ndagua) <sub>&#64;Ndagua</sub> | **2** | 16 | <sub>Senegal,Dakar</sub> |
+| 521 | [Ndagua](https://github.com/Ndagua) <sub>&#64;Ndagua</sub> | **2** | 16 | <sub>Dakar, Sénégal</sub> |
 | 522 | [Moussa Sow](https://github.com/SHERLOCKSOW) <sub>&#64;SHERLOCKSOW</sub> | **2** | 16 | <sub>Dakar , Senegal</sub> |
 | 523 | [Benewende Sofiane KOINDA](https://github.com/SofianeKOINDA) <sub>&#64;SofianeKOINDA</sub> | **2** | 16 | <sub>dakar, SENEGAL</sub> |
 | 524 | [jibbril-mb](https://github.com/jibbril-mb) <sub>&#64;jibbril-mb</sub> | **2** | 15 | <sub>Senegal / Dakar</sub> |
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Dakar | 411 | ████████ | #1 <a href="https://github.com/ManuSquall">&#64;ManuSquall</a> |
+| Dakar | 412 | ████████ | #1 <a href="https://github.com/ManuSquall">&#64;ManuSquall</a> |
 | Dakar Senegal | 25 | ▌ | #86 <a href="https://github.com/pape-medoune">&#64;pape-medoune</a> |
 | Dakar - Senegal | 16 | ▎ | #18 <a href="https://github.com/ridwanediallo">&#64;ridwanediallo</a> |
 | Dakar-Senegal | 14 | ▎ | #212 <a href="https://github.com/Bouba6">&#64;Bouba6</a> |

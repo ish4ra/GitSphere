@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 351</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 356</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;28k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;28k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MK.json">JSON</a>
 
 </div>
 
@@ -96,14 +96,14 @@
 <td align="right">11</td>
 <td><img src="https://github.com/ZoranPandovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZoranPandovski/design-patterns"><b>ZoranPandovski/design-patterns</b></a><br><sub>:briefcase: Design patterns written in different programming languages :triangular&#95;ruler:</sub></td>
 <td align="right"><b>394</b></td>
-<td align="right">312</td>
+<td align="right">311</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ZoranPandovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZoranPandovski/awesome-testing-tools"><b>ZoranPandovski/awesome-testing-tools</b></a><br><sub>A curated collection of the best software testing tools for QA, automation, accessibility, performance, API, security,…</sub></td>
 <td align="right"><b>390</b></td>
-<td align="right">254</td>
+<td align="right">264</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
 - 71 multi-repository owners are queued for expansion.
-- **Location discovery:** term 1 of 142 in round 1.
+- **Location discovery:** term 4 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

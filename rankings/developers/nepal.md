@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 449</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -765,7 +765,7 @@
 | 131 | [Dinesh Singh Dhami](https://github.com/dineshsinghdhami) <sub>&#64;dineshsinghdhami</sub> | **130** | 25 | <sub>Kathmandu, Nepal</sub> |
 | 132 | [Bibek Oli](https://github.com/bibekoli) <sub>&#64;bibekoli</sub> | **129** | 16 | <sub>Jhapa, Nepal</sub> |
 | 133 | [Aayush Shrestha](https://github.com/Aayushstha1) <sub>&#64;Aayushstha1</sub> | **128** | 58 | <sub>Gauradaha - jhapa</sub> |
-| 134 | [Shashin](https://github.com/LuluW8071) <sub>&#64;LuluW8071</sub> | **128** | 35 | <sub>Kathmandu, Nepal</sub> |
+| 134 | [Shashin](https://github.com/LuluW8071) <sub>&#64;LuluW8071</sub> | **128** | 36 | <sub>Kathmandu, Nepal</sub> |
 | 135 | [Yadab Raj Ojha](https://github.com/yrojha4ever) <sub>&#64;yrojha4ever</sub> | **126** | 100 | <sub>Kathmandu, Nepal</sub> |
 | 136 | [Santosh Bhandari](https://github.com/bsantosh909) <sub>&#64;bsantosh909</sub> | **125** | 96 | <sub>Kathmandu, Nepal</sub> |
 | 137 | [Pankaj Koirala](https://github.com/koiralapankaj7) <sub>&#64;koiralapankaj7</sub> | **124** | 113 | <sub>Kathmandu Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,969 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 1,996 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

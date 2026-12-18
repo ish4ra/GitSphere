@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 410</sub></a> |
+| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 417</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -992,10 +992,10 @@
 | 350 | [BOLD](https://github.com/boldvn) <sub>&#64;boldvn</sub> | **133** | 1 | <sub>Vietnam</sub> |
 | 351 | [Huỳnh Tấn Phát](https://github.com/Kanvad) <sub>&#64;Kanvad</sub> | **132** | 48 | <sub>Vietnam</sub> |
 | 352 | [Trong Duong](https://github.com/duongductrong) <sub>&#64;duongductrong</sub> | **132** | 30 | <sub>Ho Chi Minh City</sub> |
-| 353 | [Khuong L. Nguyen](https://github.com/khuonglnguyen) <sub>&#64;khuonglnguyen</sub> | **131** | 107 | <sub>Can Tho, Viet Nam</sub> |
-| 354 | [Thinh Tran](https://github.com/duythinht) <sub>&#64;duythinht</sub> | **131** | 71 | <sub>Vietnam</sub> |
-| 355 | [Linh Vu](https://github.com/Linh777GKOG) <sub>&#64;Linh777GKOG</sub> | **130** | 168 | <sub>Vietnam</sub> |
-| 356 | [Pham Cong Dinh](https://github.com/pcdinh) <sub>&#64;pcdinh</sub> | **130** | 154 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 353 | [Thinh Tran](https://github.com/duythinht) <sub>&#64;duythinht</sub> | **131** | 71 | <sub>Vietnam</sub> |
+| 354 | [Linh Vu](https://github.com/Linh777GKOG) <sub>&#64;Linh777GKOG</sub> | **130** | 168 | <sub>Vietnam</sub> |
+| 355 | [Pham Cong Dinh](https://github.com/pcdinh) <sub>&#64;pcdinh</sub> | **130** | 154 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 356 | [Khuong L. Nguyen](https://github.com/khuonglnguyen) <sub>&#64;khuonglnguyen</sub> | **130** | 107 | <sub>Can Tho, Viet Nam</sub> |
 | 357 | [phatjk](https://github.com/phatjkk) <sub>&#64;phatjkk</sub> | **130** | 99 | <sub>Vietnam</sub> |
 | 358 | [Hai Phan](https://github.com/SakaDream) <sub>&#64;SakaDream</sub> | **130** | 57 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 359 | [Logan Nguyen](https://github.com/quiet-node) <sub>&#64;quiet-node</sub> | **129** | 83 | <sub>Vietnam</sub> |
@@ -1013,9 +1013,9 @@
 | 371 | [Jin](https://github.com/minhhungit) <sub>&#64;minhhungit</sub> | **125** | 469 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 372 | [Truong Nguyen](https://github.com/truongnh1992) <sub>&#64;truongnh1992</sub> | **125** | 69 | <sub>Hanoi, Vietnam</sub> |
 | 373 | [Cuong Quach Chi](https://github.com/cuongquach) <sub>&#64;cuongquach</sub> | **125** | 25 | <sub>Ho Chi Minh City</sub> |
-| 374 | [Ho Duc Vu](https://github.com/HODUCVU) <sub>&#64;HODUCVU</sub> | **124** | 57 | <sub>Danang, Vietnam</sub> |
-| 375 | [Grosse](https://github.com/RFS-ADRENO) <sub>&#64;RFS-ADRENO</sub> | **124** | 35 | <sub>Vietnam</sub> |
-| 376 | [messifan](https://github.com/naruto9554) <sub>&#64;naruto9554</sub> | **124** | 20 | <sub>Vietnam</sub> |
+| 374 | [messifan](https://github.com/naruto9554) <sub>&#64;naruto9554</sub> | **125** | 20 | <sub>Vietnam</sub> |
+| 375 | [Ho Duc Vu](https://github.com/HODUCVU) <sub>&#64;HODUCVU</sub> | **124** | 57 | <sub>Danang, Vietnam</sub> |
+| 376 | [Grosse](https://github.com/RFS-ADRENO) <sub>&#64;RFS-ADRENO</sub> | **124** | 35 | <sub>Vietnam</sub> |
 | 377 | [AHappySlime(Bonmiuken)](https://github.com/Bonmiuken) <sub>&#64;Bonmiuken</sub> | **124** | 0 | <sub>Vietnam,Hanoi</sub> |
 | 378 | [Kyaw Zay Ya Lin Tun](https://github.com/KyawTheMonkey) <sub>&#64;KyawTheMonkey</sub> | **123** | 99 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 379 | [PhuocLe](https://github.com/phuocle) <sub>&#64;phuocle</sub> | **123** | 81 | <sub>Hồ Chí Minh</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,034 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,033 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

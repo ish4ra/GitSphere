@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 296</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/mimikatz-missing-manual"><b>darkoperator/mimikatz-missing-manual</b></a><br><sub>The Mimikatz Missing Manual</sub></td>
-<td align="right"><b>470</b></td>
+<td align="right"><b>471</b></td>
 <td align="right">66</td>
 <td>—</td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Keinta15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Keinta15/Magisk-iOS-Emoji"><b>Keinta15/Magisk-iOS-Emoji</b></a><br><sub>Systemlessly replaces emoji font with iOS Emoji</sub></td>
-<td align="right"><b>420</b></td>
+<td align="right"><b>422</b></td>
 <td align="right">55</td>
 <td>Shell</td>
 </tr>
@@ -766,7 +766,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 49 stars; 150 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
-- **Location discovery:** term 8 of 84 in round 1.
+- **Location discovery:** term 11 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

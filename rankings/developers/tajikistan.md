@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 340</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 346</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,24 +122,24 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/veyxov"><img src="https://avatars.githubusercontent.com/u/78646870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veyxov"><b>Shekhov Ismoil</b></a><br><sub>&#64;veyxov</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">18</td>
-<td><sub>Tajikistan</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/SharifzodaIbrohim"><img src="https://avatars.githubusercontent.com/u/246934907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharifzodaIbrohim"><b>Sharifzoda Ibrohim</b></a><br><sub>&#64;SharifzodaIbrohim</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">9</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/awtb"><img src="https://avatars.githubusercontent.com/u/56587546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awtb"><b>Ilyas Qalandarzoda</b></a><br><sub>&#64;awtb</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">19</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/veyxov"><img src="https://avatars.githubusercontent.com/u/78646870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veyxov"><b>Shekhov Ismoil</b></a><br><sub>&#64;veyxov</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">18</td>
+<td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -297,31 +297,31 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/Dzheka"><img src="https://avatars.githubusercontent.com/u/16388685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dzheka"><b>Eraj Sherov</b></a><br><sub>&#64;Dzheka</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">8</td>
+<td><sub>Tajikistan</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/sr-44"><img src="https://avatars.githubusercontent.com/u/128609088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sr-44"><b>Shahrom</b></a><br><sub>&#64;sr-44</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">8</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/itsisoev"><img src="https://avatars.githubusercontent.com/u/100797336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsisoev"><b>Daler</b></a><br><sub>&#64;itsisoev</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">4</td>
 <td><sub>Dushanbe</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Muhammad0602"><img src="https://avatars.githubusercontent.com/u/113791476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhammad0602"><b>Muhammad Davlatov</b></a><br><sub>&#64;Muhammad0602</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">55</td>
 <td><sub>Dushanbe, Tajikistan.</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/Dzheka"><img src="https://avatars.githubusercontent.com/u/16388685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dzheka"><b>Eraj Sherov</b></a><br><sub>&#64;Dzheka</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">8</td>
-<td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>

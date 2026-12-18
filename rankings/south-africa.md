@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 426</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/expression-ui"><b>FilledStacks/expression-ui</b></a><br><sub>A framework that allows you to build UI&#39;s using animation software</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">23</td>
 <td>Dart</td>
 </tr>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/MWR-CyberSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MWR-CyberSec/PXEThief"><b>MWR-CyberSec/PXEThief</b></a><br><sub>PXEThief is a set of tooling that can extract passwords from the Operating System Deployment functionality in Microsoft…</sub></td>
 <td align="right"><b>440</b></td>
-<td align="right">74</td>
+<td align="right">75</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/gregzaal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gregzaal/Gaffer"><b>gregzaal/Gaffer</b></a><br><sub>A light-manager add-on for Blender</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>428</b></td>
 <td align="right">32</td>
 <td>Python</td>
 </tr>
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/executing"><b>alexmojaki/executing</b></a><br><sub>Get information about what a Python frame is currently doing, particularly the AST node being executed</sub></td>
 <td align="right"><b>406</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/xXxTheDarkprogramerxXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xXxTheDarkprogramerxXx/PS4_Tools"><b>xXxTheDarkprogramerxXx/PS4&#95;Tools</b></a><br><sub>Collection Of Open Source PS4 Tools all in one Library All Written in C#</sub></td>
-<td align="right"><b>379</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">47</td>
 <td>Java</td>
 </tr>

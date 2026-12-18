@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 352</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 355</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/salitronic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salitronic/eda-agent"><b>salitronic/eda-agent</b></a><br><sub>Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, ed…</sub></td>
-<td align="right"><b>484</b></td>
-<td align="right">106</td>
+<td align="right"><b>498</b></td>
+<td align="right">113</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -89,27 +89,27 @@
 <td align="right">10</td>
 <td><img src="https://github.com/dalerank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerank/nanogui-sdl"><b>dalerank/nanogui-sdl</b></a><br><sub>Minimalistic port of NanoGUI claim works with SDL API w/o external dependencies.</sub></td>
 <td align="right"><b>453</b></td>
-<td align="right">80</td>
+<td align="right">79</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/marian2js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marian2js/opengoat"><b>marian2js/opengoat</b></a><br><sub>Build organizations of OpenClaw agents that coordinate work across Codex, Claude Code, Cursor, OpenCode, and more 🐐 🐐…</sub></td>
+<td align="right"><b>434</b></td>
+<td align="right">53</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/devtools"><b>crabnebula-dev/devtools</b></a><br><sub>Inspect and Debug your Tauri applications in style 💃</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><img src="https://github.com/marian2js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marian2js/opengoat"><b>marian2js/opengoat</b></a><br><sub>Build organizations of OpenClaw agents that coordinate work across Codex, Claude Code, Cursor, OpenCode, and more 🐐 🐐…</sub></td>
-<td align="right"><b>433</b></td>
-<td align="right">53</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">13</td>
 <td><img src="https://github.com/waynebonc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public"><b>waynebonc/iDeviceLogAnalyzer-public</b></a><br><sub>A quick and easy panic log extraction and analysis tool for iDevices.</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>400</b></td>
 <td align="right">112</td>
 <td>—</td>
 </tr>
@@ -737,7 +737,7 @@
 | Ruby | 10 | ████▊ | 3.4k | #2 <a href="https://github.com/mbj/mutant">mbj/mutant</a> |
 | C++ | 8 | ███▊ | 1.9k | #5 <a href="https://github.com/dalerank/imspinner">dalerank/imspinner</a> |
 | No language detected | 8 | ███▊ | 1.5k | #13 <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public">waynebonc/iDeviceLogAnalyzer-public</a> |
-| TypeScript | 7 | ███▎ | 1.7k | #11 <a href="https://github.com/crabnebula-dev/devtools">crabnebula-dev/devtools</a> |
+| TypeScript | 7 | ███▎ | 1.7k | #11 <a href="https://github.com/marian2js/opengoat">marian2js/opengoat</a> |
 | Shell | 6 | ██▉ | 776 | #25 <a href="https://github.com/CM2Walki/CSGO">CM2Walki/CSGO</a> |
 | C | 5 | ██▍ | 1.0k | #16 <a href="https://github.com/dottedmag/x2x">dottedmag/x2x</a> |
 | HTML | 3 | █▍ | 146k | #1 <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 69 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 9 of 104 in round 1.
+- **Location discovery:** term 12 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

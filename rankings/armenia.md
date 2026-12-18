@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 436</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 442</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/donbarbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donbarbos/telegram-bot-template"><b>donbarbos/telegram-bot-template</b></a><br><sub>🤖 Template for telegram bot using postgres, pgbouncer, redis, docker, amplitude, prometheus, grafana, CI with admin pa…</sub></td>
 <td align="right"><b>481</b></td>
-<td align="right">82</td>
+<td align="right">84</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/rockbite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockbite/talos"><b>rockbite/talos</b></a><br><sub>Talos Particle Engine</sub></td>
-<td align="right"><b>460</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">45</td>
 <td>Java</td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/karpetrosyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karpetrosyan/hishel"><b>karpetrosyan/hishel</b></a><br><sub>Elegant HTTP Caching for Python</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">59</td>
 <td>Python</td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/camerax-demo"><b>robertlevonyan/camerax-demo</b></a><br><sub>A sample camera app with CameraX API from Android Jetpack</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">97</td>
 <td>Kotlin</td>
 </tr>

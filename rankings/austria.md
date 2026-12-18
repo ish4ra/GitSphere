@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/austria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 541</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/austria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/majodev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majodev/google-webfonts-helper"><b>majodev/google-webfonts-helper</b></a><br><sub>A Hassle-Free Way to Self-Host Google Fonts. Get eot, ttf, svg, woff and woff2 files + CSS snippets</sub></td>
-<td align="right"><b>13,099</b></td>
+<td align="right"><b>13,097</b></td>
 <td align="right">436</td>
 <td>TypeScript</td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Arthur-Ficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arthur-Ficial/apfel"><b>Arthur-Ficial/apfel</b></a><br><sub>The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Int…</sub></td>
-<td align="right"><b>6,659</b></td>
+<td align="right"><b>6,666</b></td>
 <td align="right">255</td>
 <td>Swift</td>
 </tr>
@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/pbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbek/QOwnNotes"><b>pbek/QOwnNotes</b></a><br><sub>QOwnNotes is a plain-text file notepad and todo-list manager with Markdown support and Nextcloud / ownCloud integration.</sub></td>
-<td align="right"><b>6,001</b></td>
-<td align="right">496</td>
+<td align="right"><b>6,005</b></td>
+<td align="right">494</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/chassing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chassing/linux-sysadmin-interview-questions"><b>chassing/linux-sysadmin-interview-questions</b></a><br><sub>Collection of Linux Sysadmin/DevOps interview questions</sub></td>
-<td align="right"><b>5,355</b></td>
+<td align="right"><b>5,356</b></td>
 <td align="right">1,214</td>
 <td>—</td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/KingSora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KingSora/OverlayScrollbars"><b>KingSora/OverlayScrollbars</b></a><br><sub>A javascript scrollbar plugin that hides the native scrollbars, provides custom styleable overlay scrollbars, and prese…</sub></td>
-<td align="right"><b>5,258</b></td>
+<td align="right"><b>5,257</b></td>
 <td align="right">250</td>
 <td>TypeScript</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/serratus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serratus/quaggaJS"><b>serratus/quaggaJS</b></a><br><sub>An advanced barcode-scanner written in JavaScript</sub></td>
-<td align="right"><b>5,204</b></td>
+<td align="right"><b>5,202</b></td>
 <td align="right">961</td>
 <td>JavaScript</td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/rfjakob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rfjakob/gocryptfs"><b>rfjakob/gocryptfs</b></a><br><sub>Encrypted overlay filesystem written in Go</sub></td>
-<td align="right"><b>4,848</b></td>
+<td align="right"><b>4,849</b></td>
 <td align="right">311</td>
 <td>Go</td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/r0f1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0f1/datascience"><b>r0f1/datascience</b></a><br><sub>Curated list of Python resources for data science.</sub></td>
 <td align="right"><b>4,702</b></td>
-<td align="right">729</td>
+<td align="right">728</td>
 <td>—</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/sehmaschine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sehmaschine/django-grappelli"><b>sehmaschine/django-grappelli</b></a><br><sub>A jazzy skin for the Django Admin-Interface (official repository).</sub></td>
-<td align="right"><b>3,950</b></td>
+<td align="right"><b>3,953</b></td>
 <td align="right">649</td>
 <td>HTML</td>
 </tr>
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/thp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thp/urlwatch"><b>thp/urlwatch</b></a><br><sub>Watch (parts of) webpages and get notified when something changes via e-mail, on your phone or via other means. Highly…</sub></td>
+<td align="right"><b>3,151</b></td>
+<td align="right">356</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/sebhildebrandt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebhildebrandt/systeminformation"><b>sebhildebrandt/systeminformation</b></a><br><sub>System Information Library for Node.JS</sub></td>
 <td align="right"><b>3,150</b></td>
 <td align="right">350</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/thp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thp/urlwatch"><b>thp/urlwatch</b></a><br><sub>Watch (parts of) webpages and get notified when something changes via e-mail, on your phone or via other means. Highly…</sub></td>
-<td align="right"><b>3,149</b></td>
-<td align="right">356</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/glennreyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glennreyes/react-countup"><b>glennreyes/react-countup</b></a><br><sub>💫 A configurable React component wrapper around CountUp.js</sub></td>
-<td align="right"><b>2,068</b></td>
+<td align="right"><b>2,067</b></td>
 <td align="right">137</td>
 <td>JavaScript</td>
 </tr>

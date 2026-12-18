@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 450</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -514,31 +514,31 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
+<td align="right"><b>509</b></td>
+<td align="right">88</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/rustaccato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustaccato/road-to-being-master-rustacean"><b>rustaccato/road-to-being-master-rustacean</b></a></td>
 <td align="right"><b>504</b></td>
 <td align="right">130</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/jedld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jedld/tensor_stream"><b>jedld/tensor&#95;stream</b></a><br><sub>A ground-up and standalone reimplementation of TensorFlow for ruby. Comes with a pure ruby and OpenCL opcode evaluator</sub></td>
 <td align="right"><b>502</b></td>
 <td align="right">16</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/AngeloJacobo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloJacobo/UberDDR3"><b>AngeloJacobo/UberDDR3</b></a><br><sub>Opensource DDR3 Controller</sub></td>
 <td align="right"><b>498</b></td>
 <td align="right">84</td>
 <td>Verilog</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
-<td align="right"><b>495</b></td>
-<td align="right">84</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -550,14 +550,14 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/WisdomSky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WisdomSky/Cloudflared-web"><b>WisdomSky/Cloudflared-web</b></a><br><sub>Cloudflared-web is a docker image that packages both cloudflared cli and a simple Web UI to easily start or stop remote…</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">53</td>
-<td>Vue</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/jeffreycayao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeffreycayao/pinginfoview"><b>jeffreycayao/pinginfoview</b></a><br><sub>PingInfoView is a small utility that allows you to easily ping multiple host names and IP addresses, and watch the resu…</sub></td>
-<td align="right"><b>475</b></td>
+<td align="right"><b>476</b></td>
 <td align="right">86</td>
 <td>—</td>
 </tr>
@@ -565,13 +565,13 @@
 <td align="right">78</td>
 <td><img src="https://github.com/benjsicam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benjsicam/react-nestjs-rest-microservices"><b>benjsicam/react-nestjs-rest-microservices</b></a><br><sub>Full stack Web Application built on React + NestJS with REST API and gRPC back-end microservices. Used for learning/tri…</sub></td>
 <td align="right"><b>464</b></td>
-<td align="right">118</td>
+<td align="right">117</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/WisdomSky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WisdomSky/LinuxServer-AppStore"><b>WisdomSky/LinuxServer-AppStore</b></a><br><sub>A CasaOS and ZimaOS custom Appstore containing over 100+ LinuxServer.io images.</sub></td>
-<td align="right"><b>455</b></td>
+<td align="right"><b>456</b></td>
 <td align="right">67</td>
 <td>—</td>
 </tr>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/codeitlikemiley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeitlikemiley/DSA"><b>codeitlikemiley/DSA</b></a><br><sub>Free Premium Books For Learning Data Structure and Algorithm</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>429</b></td>
 <td align="right">219</td>
 <td>—</td>
 </tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/AeolusUX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AeolusUX/R36S-DTB"><b>AeolusUX/R36S-DTB</b></a><br><sub>RetroBox Console / Game Station / Game Console R33S/R35S/R36S/PowKiddy RGB20S with Functional Function (FN) Button</sub></td>
-<td align="right"><b>407</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">85</td>
 <td>—</td>
 </tr>
@@ -661,17 +661,17 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/warengonzaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warengonzaga/css-text-portrait-builder"><b>warengonzaga/css-text-portrait-builder</b></a><br><sub>A popular pure CSS text portrait builder for your loved ones. 🥰</sub></td>
-<td align="right"><b>374</b></td>
-<td align="right">79</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><img src="https://github.com/goldcoders-corp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldcoders-corp/vuetified"><b>goldcoders-corp/vuetified</b></a><br><sub>Laravel Starter App Using Vue ,Vuetify, and InertiaJS.</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">80</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/warengonzaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warengonzaga/css-text-portrait-builder"><b>warengonzaga/css-text-portrait-builder</b></a><br><sub>A popular pure CSS text portrait builder for your loved ones. 🥰</sub></td>
+<td align="right"><b>373</b></td>
+<td align="right">79</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -728,35 +728,35 @@
 ## 🧩 By language
 
 <details>
-<summary><b>27 languages</b> — led by JavaScript (17 repositories)</summary>
+<summary><b>27 languages</b> — led by JavaScript (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 17 | ████████ | 20k | #8 <a href="https://github.com/mikeric/rivets">mikeric/rivets</a> |
-| TypeScript | 14 | ██████▋ | 12k | #14 <a href="https://github.com/lodev09/react-native-true-sheet">lodev09/react-native-true-sheet</a> |
-| PHP | 11 | █████▏ | 12k | #3 <a href="https://github.com/yajra/laravel-datatables">yajra/laravel-datatables</a> |
-| No language detected | 10 | ████▊ | 18k | #1 <a href="https://github.com/audreyfeldroy/favicon-cheat-sheet">audreyfeldroy/favicon-cheat-sheet</a> |
-| Rust | 6 | ██▉ | 12k | #5 <a href="https://github.com/ivanceras/svgbob">ivanceras/svgbob</a> |
-| Python | 5 | ██▍ | 7.2k | #4 <a href="https://github.com/audreyfeldroy/cookiecutter-pypackage">audreyfeldroy/cookiecutter-pypackage</a> |
-| C# | 4 | █▉ | 2.1k | #64 <a href="https://github.com/accntech/shad-ui">accntech/shad-ui</a> |
+| JavaScript | 18 | ████████ | 21k | #8 <a href="https://github.com/mikeric/rivets">mikeric/rivets</a> |
+| TypeScript | 14 | ██████▎ | 12k | #14 <a href="https://github.com/lodev09/react-native-true-sheet">lodev09/react-native-true-sheet</a> |
+| PHP | 11 | ████▉ | 12k | #3 <a href="https://github.com/yajra/laravel-datatables">yajra/laravel-datatables</a> |
+| No language detected | 10 | ████▌ | 18k | #1 <a href="https://github.com/audreyfeldroy/favicon-cheat-sheet">audreyfeldroy/favicon-cheat-sheet</a> |
+| Rust | 6 | ██▋ | 12k | #5 <a href="https://github.com/ivanceras/svgbob">ivanceras/svgbob</a> |
+| Python | 5 | ██▎ | 7.2k | #4 <a href="https://github.com/audreyfeldroy/cookiecutter-pypackage">audreyfeldroy/cookiecutter-pypackage</a> |
+| C# | 4 | █▊ | 2.1k | #64 <a href="https://github.com/accntech/shad-ui">accntech/shad-ui</a> |
 | HTML | 3 | █▍ | 3.4k | #17 <a href="https://github.com/AeolusUX/ArkOS-R3XS">AeolusUX/ArkOS-R3XS</a> |
 | CSS | 3 | █▍ | 3.1k | #23 <a href="https://github.com/kleo/evilportals">kleo/evilportals</a> |
 | C | 3 | █▍ | 2.5k | #26 <a href="https://github.com/Lameguy64/PSn00bSDK">Lameguy64/PSn00bSDK</a> |
-| Jupyter Notebook | 2 | █ | 6.4k | #2 <a href="https://github.com/pageman/sutskever-30-implementations">pageman/sutskever-30-implementations</a> |
-| Lua | 2 | █ | 3.1k | #10 <a href="https://github.com/eromatiya/the-glorious-dotfiles">eromatiya/the-glorious-dotfiles</a> |
-| C++ | 2 | █ | 1.7k | #27 <a href="https://github.com/smoochiee/Bluetooth-jammer-esp32">smoochiee/Bluetooth-jammer-esp32</a> |
-| Java | 2 | █ | 1.6k | #29 <a href="https://github.com/adonespitogo/AdoBot">adonespitogo/AdoBot</a> |
-| Vue | 2 | █ | 1.5k | #30 <a href="https://github.com/markterence/discord-quest-completer">markterence/discord-quest-completer</a> |
-| Go | 2 | █ | 1.2k | #39 <a href="https://github.com/angelofallars/htmx-go">angelofallars/htmx-go</a> |
-| Ruby | 2 | █ | 1.1k | #62 <a href="https://github.com/kbparagua/paloma">kbparagua/paloma</a> |
+| Jupyter Notebook | 2 | ▉ | 6.4k | #2 <a href="https://github.com/pageman/sutskever-30-implementations">pageman/sutskever-30-implementations</a> |
+| Lua | 2 | ▉ | 3.1k | #10 <a href="https://github.com/eromatiya/the-glorious-dotfiles">eromatiya/the-glorious-dotfiles</a> |
+| C++ | 2 | ▉ | 1.7k | #27 <a href="https://github.com/smoochiee/Bluetooth-jammer-esp32">smoochiee/Bluetooth-jammer-esp32</a> |
+| Java | 2 | ▉ | 1.6k | #29 <a href="https://github.com/adonespitogo/AdoBot">adonespitogo/AdoBot</a> |
+| Go | 2 | ▉ | 1.2k | #39 <a href="https://github.com/angelofallars/htmx-go">angelofallars/htmx-go</a> |
+| Ruby | 2 | ▉ | 1.1k | #62 <a href="https://github.com/kbparagua/paloma">kbparagua/paloma</a> |
 | Kotlin | 1 | ▌ | 2.3k | #12 <a href="https://github.com/tyron12233/CodeAssist">tyron12233/CodeAssist</a> |
 | Astro | 1 | ▌ | 1.5k | #18 <a href="https://github.com/bryllim/workout-guide">bryllim/workout-guide</a> |
+| Vue | 1 | ▌ | 1.0k | #30 <a href="https://github.com/markterence/discord-quest-completer">markterence/discord-quest-completer</a> |
 | Shell | 1 | ▌ | 934 | #31 <a href="https://github.com/janleigh/dotfiles">janleigh/dotfiles</a> |
 | QML | 1 | ▌ | 796 | #42 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
 | Visual Basic .NET | 1 | ▌ | 631 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
 | Swift | 1 | ▌ | 600 | #61 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
 | Typst | 1 | ▌ | 519 | #69 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
-| Verilog | 1 | ▌ | 498 | #73 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
+| Verilog | 1 | ▌ | 498 | #74 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
 | Go Template | 1 | ▌ | 368 | #99 <a href="https://github.com/guerzon/vaultwarden">guerzon/vaultwarden</a> |
 | SCSS | 1 | ▌ | 363 | #100 <a href="https://github.com/jayehernandez/letra-extension">jayehernandez/letra-extension</a> |
 

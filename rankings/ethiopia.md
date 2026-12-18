@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 450</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 459</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/mintesnot-teshome.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mintesnot-teshome/llm-verify"><b>mintesnot-teshome/llm-verify</b></a><br><sub>Detect fake AI APIs — Verify if an LLM API is actually serving the model it claims. Catch resellers selling &quot;Claude&quot; or…</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/nibmangit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibmangit/Manjaro-Linux-OS-installation-"><b>nibmangit/Manjaro-Linux-OS-installation-</b></a></td>
 <td align="right"><b>56</b></td>
 <td align="right">0</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/yonassera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yonassera/Zorin-OS"><b>yonassera/Zorin-OS</b></a><br><sub>This repository provides the installation step, system call implementation and other info about Zorin OS.</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -734,12 +734,12 @@
 | :-- | --: | :-- | --: | :-- |
 | C | 16 | ████████ | 1.2k | #35 <a href="https://github.com/degnethab/Ubuntu-25.04-Server-OS">degnethab/Ubuntu-25.04-Server-OS</a> |
 | Dart | 15 | ███████▌ | 2.9k | #2 <a href="https://github.com/devefy/Flutter-Story-App-UI">devefy/Flutter-Story-App-UI</a> |
-| Python | 11 | █████▌ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
+| Python | 12 | ██████ | 2.7k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
 | PHP | 11 | █████▌ | 994 | #16 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | TypeScript | 10 | █████ | 1.1k | #11 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
 | No language detected | 8 | ████ | 743 | #14 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | Rust | 6 | ███ | 5.2k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
-| C++ | 6 | ███ | 370 | #73 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
+| C++ | 5 | ██▌ | 314 | #73 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | JavaScript | 4 | ██ | 363 | #19 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █ | 944 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █ | 192 | #33 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |

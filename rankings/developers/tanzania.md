@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 374</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 381</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -297,16 +297,16 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/fredygerman"><img src="https://avatars.githubusercontent.com/u/26197540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredygerman"><b>Fredy Mgimba</b></a><br><sub>&#64;fredygerman</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">105</td>
+<td><a href="https://github.com/AuxGrep"><img src="https://avatars.githubusercontent.com/u/103135612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AuxGrep"><b>AuxGrep</b></a><br><sub>&#64;AuxGrep</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">44</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/AuxGrep"><img src="https://avatars.githubusercontent.com/u/103135612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AuxGrep"><b>AuxGrep</b></a><br><sub>&#64;AuxGrep</sub></td>
+<td><a href="https://github.com/fredygerman"><img src="https://avatars.githubusercontent.com/u/26197540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredygerman"><b>Fredy Mgimba</b></a><br><sub>&#64;fredygerman</sub></td>
 <td align="right"><b>123</b></td>
-<td align="right">44</td>
+<td align="right">105</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
@@ -1226,7 +1226,7 @@
 | 576 | [Kunambi](https://github.com/Wisdom-Kunambi) <sub>&#64;Wisdom-Kunambi</sub> | **12** | 57 | <sub>Tanzania</sub> |
 | 577 | [Issa Mdoe](https://github.com/Mdoe-Tech) <sub>&#64;Mdoe-Tech</sub> | **12** | 55 | <sub>Dar-es-salaam,Tanzania</sub> |
 | 578 | [Michael Michael](https://github.com/michaelcyril) <sub>&#64;michaelcyril</sub> | **12** | 55 | <sub>Dar es salaam, Tanzania</sub> |
-| 579 | [Muhammad Mwinchande](https://github.com/ammwinchande) <sub>&#64;ammwinchande</sub> | **12** | 41 | <sub>Dar es Salaam, Tanzania</sub> |
+| 579 | [Muhammad Mwinchande](https://github.com/ammwinchande) <sub>&#64;ammwinchande</sub> | **12** | 42 | <sub>Dar es Salaam, Tanzania</sub> |
 | 580 | [Alkado heneliko](https://github.com/alkadoHs) <sub>&#64;alkadoHs</sub> | **12** | 40 | <sub>Tanzania</sub> |
 | 581 | [Gerald Sanga](https://github.com/geraldsanga) <sub>&#64;geraldsanga</sub> | **12** | 39 | <sub>Dar es Salaam - Tanzania</sub> |
 | 582 | [Feisal Ramadhan Ali](https://github.com/feisalramar) <sub>&#64;feisalramar</sub> | **12** | 32 | <sub>Zanzibar, Tanzania</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 438</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -409,64 +409,64 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/PopupBlocker"><b>AdguardTeam/PopupBlocker</b></a><br><sub>Popup blocking userscript</sub></td>
+<td align="right"><b>481</b></td>
+<td align="right">42</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/tony2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tony2001/pinba_engine"><b>tony2001/pinba&#95;engine</b></a><br><sub>Pinba - MySQL plugin and storage engine</sub></td>
 <td align="right"><b>480</b></td>
 <td align="right">51</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/5andr0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5andr0/PogoLocationFeeder"><b>5andr0/PogoLocationFeeder</b></a><br><sub>Json feed of pokemon location data</sub></td>
 <td align="right"><b>478</b></td>
 <td align="right">158</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/PopupBlocker"><b>AdguardTeam/PopupBlocker</b></a><br><sub>Popup blocking userscript</sub></td>
-<td align="right"><b>478</b></td>
-<td align="right">42</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">59</td>
 <td><img src="https://github.com/vladimir-kotikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladimir-kotikov/clink-completions"><b>vladimir-kotikov/clink-completions</b></a><br><sub>Completion files to clink util</sub></td>
-<td align="right"><b>474</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">95</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/alexanderskulikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts"><b>alexanderskulikov/discrete-math-python-scripts</b></a><br><sub>Python code snippets from Discrete Mathematics for Computer Science specialization at Coursera</sub></td>
+<td align="right"><b>467</b></td>
+<td align="right">175</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/v4rl-ucy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/v4rl-ucy/covins"><b>v4rl-ucy/covins</b></a><br><sub>COVINS-(G) -- A (Generic) Framework for Collaborative Visual-Inertial SLAM and Multi-Agent 3D Mapping</sub></td>
 <td align="right"><b>466</b></td>
 <td align="right">73</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">61</td>
-<td><img src="https://github.com/alexanderskulikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts"><b>alexanderskulikov/discrete-math-python-scripts</b></a><br><sub>Python code snippets from Discrete Mathematics for Computer Science specialization at Coursera</sub></td>
-<td align="right"><b>465</b></td>
-<td align="right">175</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
 <td align="right">62</td>
-<td><img src="https://github.com/blackhatethicalhacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackhatethicalhacking/DDoSlayer"><b>blackhatethicalhacking/DDoSlayer</b></a><br><sub>An Advanced Layer 7 DDoS tool, Able to bypass CF and offers various DoS Techniques</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">102</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><img src="https://github.com/lisachenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lisachenko/z-engine"><b>lisachenko/z-engine</b></a><br><sub>:zap: PHP Engine Direct API</sub></td>
 <td align="right"><b>464</b></td>
 <td align="right">25</td>
 <td>C</td>
 </tr>
 <tr>
+<td align="right">63</td>
+<td><img src="https://github.com/blackhatethicalhacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackhatethicalhacking/DDoSlayer"><b>blackhatethicalhacking/DDoSlayer</b></a><br><sub>An Advanced Layer 7 DDoS tool, Able to bypass CF and offers various DoS Techniques</sub></td>
+<td align="right"><b>463</b></td>
+<td align="right">102</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">64</td>
 <td><img src="https://github.com/alekseylovchikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alekseylovchikov/ch-download"><b>alekseylovchikov/ch-download</b></a><br><sub>Download videos (course) from coursehunter.net</sub></td>
-<td align="right"><b>461</b></td>
+<td align="right"><b>460</b></td>
 <td align="right">109</td>
 <td>JavaScript</td>
 </tr>
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/debut-js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debut-js/Indicators"><b>debut-js/Indicators</b></a><br><sub>Technical indicators for cryptocurrencies, stocks and forex. To work with historical and real price data. One of the mo…</sub></td>
 <td align="right"><b>448</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -501,21 +501,21 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/adguardcert"><b>AdguardTeam/adguardcert</b></a><br><sub>Magisk module that allows using AdGuard&#39;s HTTPS filtering for all apps</sub></td>
-<td align="right"><b>434</b></td>
+<td align="right"><b>435</b></td>
 <td align="right">37</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/HostlistsRegistry"><b>AdguardTeam/HostlistsRegistry</b></a><br><sub>Known hosts blocklists that are made available to the users of AdGuard products</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">116</td>
+<td align="right"><b>426</b></td>
+<td align="right">117</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/frangoud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frangoud/ZoteroDuplicatesMerger"><b>frangoud/ZoteroDuplicatesMerger</b></a><br><sub>A zotero plugin to automatically merge duplicate items</sub></td>
-<td align="right"><b>415</b></td>
+<td align="right"><b>416</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/merikbest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/merikbest/ecommerce-spring-reactjs"><b>merikbest/ecommerce-spring-reactjs</b></a><br><sub>🌺 eCommerce online shop. Using Java, Spring Boot, JWT, OAuth2.0, React.js, Redux Toolkit, Ant Design, REST API, GraphQL</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">210</td>
 <td>Java</td>
 </tr>
@@ -584,29 +584,29 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/Johnsheng1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johnsheng1/cf-ai-TGbot"><b>Johnsheng1/cf-ai-TGbot</b></a><br><sub>CF-ai-TGbot is a customizable Telegram bot powered by Node.js, integrating Cloudflare AI Gateway for smart, context-awa…</sub></td>
-<td align="right"><b>379</b></td>
-<td align="right">11</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/aporetic"><b>protesilaos/aporetic</b></a><br><sub>Aporetic fonts are a custom build of Iosevka with different style and metrics than the default. This is the successor t…</sub></td>
 <td align="right"><b>379</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">82</td>
+<td><img src="https://github.com/Johnsheng1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johnsheng1/cf-ai-TGbot"><b>Johnsheng1/cf-ai-TGbot</b></a><br><sub>CF-ai-TGbot is a customizable Telegram bot powered by Node.js, integrating Cloudflare AI Gateway for smart, context-awa…</sub></td>
+<td align="right"><b>378</b></td>
+<td align="right">11</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">83</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/FiltersRegistry"><b>AdguardTeam/FiltersRegistry</b></a><br><sub>Known filters subscriptions transformed for better compatibility with AdGuard</sub></td>
-<td align="right"><b>375</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">76</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Xiaohan-Chen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xiaohan-Chen/transfer-learning-fault-diagnosis-pytorch"><b>Xiaohan-Chen/transfer-learning-fault-diagnosis-pytorch</b></a><br><sub>A transfer learning fault diagnosis repository covering popular algorithms</sub></td>
-<td align="right"><b>375</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>
@@ -747,11 +747,11 @@
 | Rust | 2 | █▎ | 4.4k | #11 <a href="https://github.com/TrustTunnel/TrustTunnel">TrustTunnel/TrustTunnel</a> |
 | HTML | 2 | █▎ | 1.3k | #33 <a href="https://github.com/paracycle/slackthemes">paracycle/slackthemes</a> |
 | Java | 2 | █▎ | 1.2k | #35 <a href="https://github.com/AdguardTeam/ContentBlocker">AdguardTeam/ContentBlocker</a> |
-| Jupyter Notebook | 2 | █▎ | 920 | #61 <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts">alexanderskulikov/discrete-math-python-…</a> |
-| Shell | 2 | █▎ | 767 | #69 <a href="https://github.com/AdguardTeam/adguardcert">AdguardTeam/adguardcert</a> |
+| Jupyter Notebook | 2 | █▎ | 922 | #60 <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts">alexanderskulikov/discrete-math-python-…</a> |
+| Shell | 2 | █▎ | 768 | #69 <a href="https://github.com/AdguardTeam/adguardcert">AdguardTeam/adguardcert</a> |
 | Vue | 1 | ▋ | 697 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
 | SCSS | 1 | ▋ | 578 | #51 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
-| Lua | 1 | ▋ | 474 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |
+| Lua | 1 | ▋ | 473 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |
 | Groovy | 1 | ▋ | 385 | #80 <a href="https://github.com/jk1/Gradle-License-Report">jk1/Gradle-License-Report</a> |
 | Rich Text Format | 1 | ▋ | 335 | #97 <a href="https://github.com/nival/Blitzkrieg">nival/Blitzkrieg</a> |
 | CSS | 1 | ▋ | 331 | #100 <a href="https://github.com/arturpanteleev/backendinterview">arturpanteleev/backendinterview</a> |

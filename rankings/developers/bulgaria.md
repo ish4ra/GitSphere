@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 481</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 488</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -782,10 +782,10 @@
 | 148 | [Yanko Rashkov](https://github.com/qceka88) <sub>&#64;qceka88</sub> | **133** | 36 | <sub>Varna, Bulgaria</sub> |
 | 149 | [Viktor Aleksandrov](https://github.com/Mandarin0016) <sub>&#64;Mandarin0016</sub> | **133** | 26 | <sub>Sofia, Bulgaria</sub> |
 | 150 | [Ivaylo Jelev](https://github.com/DCay) <sub>&#64;DCay</sub> | **132** | 14 | <sub>Sofia, Bulgaria</sub> |
-| 151 | [Nikolay Tsenkov](https://github.com/nicroto) <sub>&#64;nicroto</sub> | **131** | 72 | <sub>Bulgaria</sub> |
-| 152 | [Andrey Stoev](https://github.com/andy489) <sub>&#64;andy489</sub> | **131** | 50 | <sub>Sofia, Bulgaria</sub> |
-| 153 | [Alexander Vakrilov](https://github.com/vakrilov) <sub>&#64;vakrilov</sub> | **130** | 101 | <sub>Sofia, Bulgaria</sub> |
-| 154 | [Vladimir Enchev](https://github.com/enchev) <sub>&#64;enchev</sub> | **130** | 11 | <sub>Sofia, Bulgaria</sub> |
+| 151 | [Andrey Stoev](https://github.com/andy489) <sub>&#64;andy489</sub> | **131** | 49 | <sub>Sofia, Bulgaria</sub> |
+| 152 | [Alexander Vakrilov](https://github.com/vakrilov) <sub>&#64;vakrilov</sub> | **130** | 101 | <sub>Sofia, Bulgaria</sub> |
+| 153 | [Vladimir Enchev](https://github.com/enchev) <sub>&#64;enchev</sub> | **130** | 11 | <sub>Sofia, Bulgaria</sub> |
+| 154 | [Nikolay Tsenkov](https://github.com/nicroto) <sub>&#64;nicroto</sub> | **129** | 72 | <sub>Bulgaria</sub> |
 | 155 | [Muksin Muksin](https://github.com/muki01) <sub>&#64;muki01</sub> | **129** | 35 | <sub>Haskovo, Bulgaria</sub> |
 | 156 | [Vladimir Georgiev](https://github.com/VladiGGeorgiev) <sub>&#64;VladiGGeorgiev</sub> | **128** | 31 | <sub>Sofia, Bulgaria</sub> |
 | 157 | [Stoycho Kyosev](https://github.com/stoychoX) <sub>&#64;stoychoX</sub> | **125** | 21 | <sub>Sofia, Bulgaria</sub> |

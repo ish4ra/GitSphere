@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><a href="https://github.com/nestorgt"><img src="https://avatars.githubusercontent.com/u/4219449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nestorgt"><b>Nestor Garcia</b></a><br><sub>&#64;nestorgt</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

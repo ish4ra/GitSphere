@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 420</sub></a> |
+| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 428</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1118,14 +1118,14 @@
 | 476 | [Mikhail Dvorkin](https://github.com/mikhail-dvorkin) <sub>&#64;mikhail-dvorkin</sub> | **130** | 18 | <sub>St. Petersburg, Russia</sub> |
 | 477 | [DRCrypter RU](https://github.com/drcrypterdotru) <sub>&#64;drcrypterdotru</sub> | **130** | 12 | <sub>Russia</sub> |
 | 478 | [Rustam Zagirov](https://github.com/stamm) <sub>&#64;stamm</sub> | **129** | 122 | <sub>Moscow, Russia</sub> |
-| 479 | [Vasilii Karpenko](https://github.com/invweb) <sub>&#64;invweb</sub> | **129** | 96 | <sub>Russia, Saint Petersburg</sub> |
-| 480 | [Alexander Sokolov](https://github.com/Alex-Sokolov) <sub>&#64;Alex-Sokolov</sub> | **129** | 78 | <sub>Krasnodar, Russia</sub> |
-| 481 | [comol](https://github.com/comol) <sub>&#64;comol</sub> | **129** | 39 | <sub>Moscow</sub> |
-| 482 | [Bulanov Konstantin](https://github.com/leech001) <sub>&#64;leech001</sub> | **129** | 35 | <sub>Moscow</sub> |
-| 483 | [Vadim Boev](https://github.com/VadimBoev) <sub>&#64;VadimBoev</sub> | **129** | 30 | <sub>Russia</sub> |
-| 484 | [fpgasystems](https://github.com/FPGA-Systems) <sub>&#64;FPGA-Systems</sub> | **129** | 23 | <sub>Russia</sub> |
-| 485 | [Irina Voronkova](https://github.com/Afkeomre) <sub>&#64;Afkeomre</sub> | **129** | 15 | <sub>Russia, Kazan</sub> |
-| 486 | [Konstantin Dipež](https://github.com/d3pre5s) <sub>&#64;d3pre5s</sub> | **129** | 6 | <sub>Sankt-Peterburg</sub> |
+| 479 | [Alexander Sokolov](https://github.com/Alex-Sokolov) <sub>&#64;Alex-Sokolov</sub> | **129** | 78 | <sub>Krasnodar, Russia</sub> |
+| 480 | [comol](https://github.com/comol) <sub>&#64;comol</sub> | **129** | 39 | <sub>Moscow</sub> |
+| 481 | [Bulanov Konstantin](https://github.com/leech001) <sub>&#64;leech001</sub> | **129** | 35 | <sub>Moscow</sub> |
+| 482 | [Vadim Boev](https://github.com/VadimBoev) <sub>&#64;VadimBoev</sub> | **129** | 30 | <sub>Russia</sub> |
+| 483 | [fpgasystems](https://github.com/FPGA-Systems) <sub>&#64;FPGA-Systems</sub> | **129** | 23 | <sub>Russia</sub> |
+| 484 | [Irina Voronkova](https://github.com/Afkeomre) <sub>&#64;Afkeomre</sub> | **129** | 15 | <sub>Russia, Kazan</sub> |
+| 485 | [Konstantin Dipež](https://github.com/d3pre5s) <sub>&#64;d3pre5s</sub> | **129** | 6 | <sub>Sankt-Peterburg</sub> |
+| 486 | [Vasilii Karpenko](https://github.com/invweb) <sub>&#64;invweb</sub> | **128** | 96 | <sub>Russia, Saint Petersburg</sub> |
 | 487 | [Eugene Sladkov](https://github.com/Neikan) <sub>&#64;Neikan</sub> | **128** | 68 | <sub>Russia</sub> |
 | 488 | [Vasya](https://github.com/vm03) <sub>&#64;vm03</sub> | **128** | 56 | <sub>Russia, Odintsovo</sub> |
 | 489 | [Mikhail Troshev](https://github.com/mishanga) <sub>&#64;mishanga</sub> | **128** | 53 | <sub>Moscow, Russia</sub> |

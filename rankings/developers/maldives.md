@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 888</sub> | <a href="../contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
+| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 888</sub> | <a href="../contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟡 301</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1002,23 +1002,23 @@
 | 360 | [Alzam](https://github.com/alxam) <sub>&#64;alxam</sub> | **1** | 1 | <sub>Maldives</sub> |
 | 361 | [Hassan Nooree](https://github.com/Cordey) <sub>&#64;Cordey</sub> | **1** | 1 | <sub>Maldives</sub> |
 | 362 | [Ghashaan Ali](https://github.com/gassan-ali) <sub>&#64;gassan-ali</sub> | **1** | 1 | <sub>Maldives</sub> |
-| 363 | [Hussain Habeeb](https://github.com/ikusen0950) <sub>&#64;ikusen0950</sub> | **1** | 1 | <sub>Maldives</sub> |
-| 364 | [Genie](https://github.com/jinansharyf) <sub>&#64;jinansharyf</sub> | **1** | 1 | <sub>Maldives</sub> |
-| 365 | [Costel](https://github.com/LOCOcostica) <sub>&#64;LOCOcostica</sub> | **1** | 1 | <sub>maldive</sub> |
-| 366 | [mov](https://github.com/madeinmoscow) <sub>&#64;madeinmoscow</sub> | **1** | 1 | <sub>Maldives</sub> |
-| 367 | [Mahjoom Hussain](https://github.com/mahujoomhussain-alt) <sub>&#64;mahujoomhussain-alt</sub> | **1** | 1 | <sub>Maldives</sub> |
-| 368 | [Fauzaan Shareef](https://github.com/mfauzaanshareef) <sub>&#64;mfauzaanshareef</sub> | **1** | 1 | <sub>Maldives</sub> |
-| 369 | [Eako](https://github.com/Mode-Eako) <sub>&#64;Mode-Eako</sub> | **1** | 1 | <sub>Maldives</sub> |
-| 370 | [Mohamed Ali](https://github.com/mohamedeli) <sub>&#64;mohamedeli</sub> | **1** | 1 | <sub>Maldives</sub> |
-| 371 | [Mohamed Eman](https://github.com/mohamedeman) <sub>&#64;mohamedeman</sub> | **1** | 1 | <sub>Maldives</sub> |
-| 372 | [Muawwaz Yoosuf](https://github.com/MuawwazYoosuf) <sub>&#64;MuawwazYoosuf</sub> | **1** | 1 | <sub>Male&#39;, Maldives</sub> |
-| 373 | [Tahlil Solutions](https://github.com/Tahlil-Solutions) <sub>&#64;Tahlil-Solutions</sub> | **1** | 1 | <sub>Maldives</sub> |
-| 374 | [Vaahaka](https://github.com/Vaahaka) <sub>&#64;Vaahaka</sub> | **1** | 1 | <sub>Maldives</sub> |
-| 375 | [abdnabyh](https://github.com/abdnabyh) <sub>&#64;abdnabyh</sub> | **1** | 0 | <sub>Male&#39;, Maldives</sub> |
-| 376 | [Mohamed Ameer](https://github.com/astrenko) <sub>&#64;astrenko</sub> | **1** | 0 | <sub>Maldives</sub> |
-| 377 | [Hassan Yasir](https://github.com/c0deslayer) <sub>&#64;c0deslayer</sub> | **1** | 0 | <sub>Maldives</sub> |
-| 378 | [exponentmv](https://github.com/exponentmv) <sub>&#64;exponentmv</sub> | **1** | 0 | <sub>Maldives</sub> |
-| 379 | [FollowMe Maldives](https://github.com/followmemaldives) <sub>&#64;followmemaldives</sub> | **1** | 0 | <sub>Maldives</sub> |
+| 363 | [Genie](https://github.com/jinansharyf) <sub>&#64;jinansharyf</sub> | **1** | 1 | <sub>Maldives</sub> |
+| 364 | [Costel](https://github.com/LOCOcostica) <sub>&#64;LOCOcostica</sub> | **1** | 1 | <sub>maldive</sub> |
+| 365 | [mov](https://github.com/madeinmoscow) <sub>&#64;madeinmoscow</sub> | **1** | 1 | <sub>Maldives</sub> |
+| 366 | [Mahjoom Hussain](https://github.com/mahujoomhussain-alt) <sub>&#64;mahujoomhussain-alt</sub> | **1** | 1 | <sub>Maldives</sub> |
+| 367 | [Fauzaan Shareef](https://github.com/mfauzaanshareef) <sub>&#64;mfauzaanshareef</sub> | **1** | 1 | <sub>Maldives</sub> |
+| 368 | [Eako](https://github.com/Mode-Eako) <sub>&#64;Mode-Eako</sub> | **1** | 1 | <sub>Maldives</sub> |
+| 369 | [Mohamed Ali](https://github.com/mohamedeli) <sub>&#64;mohamedeli</sub> | **1** | 1 | <sub>Maldives</sub> |
+| 370 | [Mohamed Eman](https://github.com/mohamedeman) <sub>&#64;mohamedeman</sub> | **1** | 1 | <sub>Maldives</sub> |
+| 371 | [Muawwaz Yoosuf](https://github.com/MuawwazYoosuf) <sub>&#64;MuawwazYoosuf</sub> | **1** | 1 | <sub>Male&#39;, Maldives</sub> |
+| 372 | [Tahlil Solutions](https://github.com/Tahlil-Solutions) <sub>&#64;Tahlil-Solutions</sub> | **1** | 1 | <sub>Maldives</sub> |
+| 373 | [Vaahaka](https://github.com/Vaahaka) <sub>&#64;Vaahaka</sub> | **1** | 1 | <sub>Maldives</sub> |
+| 374 | [abdnabyh](https://github.com/abdnabyh) <sub>&#64;abdnabyh</sub> | **1** | 0 | <sub>Male&#39;, Maldives</sub> |
+| 375 | [Mohamed Ameer](https://github.com/astrenko) <sub>&#64;astrenko</sub> | **1** | 0 | <sub>Maldives</sub> |
+| 376 | [Hassan Yasir](https://github.com/c0deslayer) <sub>&#64;c0deslayer</sub> | **1** | 0 | <sub>Maldives</sub> |
+| 377 | [exponentmv](https://github.com/exponentmv) <sub>&#64;exponentmv</sub> | **1** | 0 | <sub>Maldives</sub> |
+| 378 | [FollowMe Maldives](https://github.com/followmemaldives) <sub>&#64;followmemaldives</sub> | **1** | 0 | <sub>Maldives</sub> |
+| 379 | [Hussain Habeeb](https://github.com/ikusen0950) <sub>&#64;ikusen0950</sub> | **1** | 0 | <sub>Maldives</sub> |
 | 380 | [Takee](https://github.com/irazzan) <sub>&#64;irazzan</sub> | **1** | 0 | <sub>Maldives</sub> |
 | 381 | [Arkady Konkashev](https://github.com/konkashev) <sub>&#64;konkashev</sub> | **1** | 0 | <sub>Maldives</sub> |
 | 382 | [Maniu](https://github.com/maaniu) <sub>&#64;maaniu</sub> | **1** | 0 | <sub>Maldives</sub> |
@@ -1559,7 +1559,7 @@
 | Malé | 19 | ██▉ | #9 <a href="https://github.com/aharen">&#64;aharen</a> |
 | Male&#39; Maldives | 8 | █▎ | #40 <a href="https://github.com/Anjum9694">&#64;Anjum9694</a> |
 | Male Maldives | 6 | ▉ | #290 <a href="https://github.com/Riyaislam">&#64;Riyaislam</a> |
-| Maldive | 6 | ▉ | #365 <a href="https://github.com/LOCOcostica">&#64;LOCOcostica</a> |
+| Maldive | 6 | ▉ | #364 <a href="https://github.com/LOCOcostica">&#64;LOCOcostica</a> |
 | Maldivas | 5 | ▊ | #130 <a href="https://github.com/lairafreiberger">&#64;lairafreiberger</a> |
 | Male&#39; City | 5 | ▊ | #224 <a href="https://github.com/Yaniu09">&#64;Yaniu09</a> |
 | мальдивы | 5 | ▊ | #400 <a href="https://github.com/KONISkuni1703">&#64;KONISkuni1703</a> |
@@ -1577,7 +1577,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 888 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 61 of 68 in round 1.
+- **Location discovery:** term 64 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

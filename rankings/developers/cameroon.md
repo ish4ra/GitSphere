@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 462</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -514,24 +514,24 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/djantche"><img src="https://avatars.githubusercontent.com/u/165845809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djantche"><b>Djantche Ngamo</b></a><br><sub>&#64;djantche</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">10</td>
+<td><sub>Yaoundé, Cameroon.</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/fais2017"><img src="https://avatars.githubusercontent.com/u/26574062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fais2017"><b>Fais Crypto</b></a><br><sub>&#64;fais2017</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">3</td>
 <td><sub>Bamenda Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/CWSpear"><img src="https://avatars.githubusercontent.com/u/495855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CWSpear"><b>Cameron Spear</b></a><br><sub>&#64;CWSpear</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">0</td>
 <td><sub>Northwest, US of A</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/djantche"><img src="https://avatars.githubusercontent.com/u/165845809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djantche"><b>Djantche Ngamo</b></a><br><sub>&#64;djantche</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">10</td>
-<td><sub>Yaoundé, Cameroon.</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1113,7 +1113,7 @@
 | 471 | [Kamadje Allen](https://github.com/allenbangai) <sub>&#64;allenbangai</sub> | **11** | 50 | <sub>Buea, Cameroon</sub> |
 | 472 | [JUA YUOH](https://github.com/juayuohcarineneng19) <sub>&#64;juayuohcarineneng19</sub> | **11** | 50 | <sub>Buea Cameroon</sub> |
 | 473 | [Nchinde Josue](https://github.com/nchindejosue) <sub>&#64;nchindejosue</sub> | **11** | 49 | <sub>Bamenda, Cameroon</sub> |
-| 474 | [Shinaïda Megane Temfack Ngnintedem](https://github.com/meganeshinaida) <sub>&#64;meganeshinaida</sub> | **11** | 45 | <sub>Yaoundé, Cameroon</sub> |
+| 474 | [Shinaïda Megane Temfack Ngnintedem](https://github.com/meganeshinaida) <sub>&#64;meganeshinaida</sub> | **11** | 46 | <sub>Yaoundé, Cameroon</sub> |
 | 475 | [Obi Obi Etchu Junior](https://github.com/Obi-Etchu) <sub>&#64;Obi-Etchu</sub> | **11** | 44 | <sub>Cameroon Buea</sub> |
 | 476 | [WilBrown&#95;D&#64;rkness](https://github.com/BrownofDarkness) <sub>&#64;BrownofDarkness</sub> | **11** | 42 | <sub>Cameroon-Yaounde</sub> |
 | 477 | [Nfor Nde Nyambi](https://github.com/ndenyambi) <sub>&#64;ndenyambi</sub> | **11** | 42 | <sub>Buea, Cameroon</sub> |
@@ -1675,7 +1675,7 @@
 | Douala Cameroon | 16 | █ | #20 <a href="https://github.com/patrick-thadeus01">&#64;patrick-thadeus01</a> |
 | Buea Cameroon | 14 | ▉ | #213 <a href="https://github.com/alicendeh">&#64;alicendeh</a> |
 | Douala-Cameroon | 10 | ▋ | #74 <a href="https://github.com/DipandaAser">&#64;DipandaAser</a> |
-| Bamenda Cameroon | 9 | ▋ | #71 <a href="https://github.com/fais2017">&#64;fais2017</a> |
+| Bamenda Cameroon | 9 | ▋ | #72 <a href="https://github.com/fais2017">&#64;fais2017</a> |
 | Yaoundé - Cameroon | 7 | ▌ | #79 <a href="https://github.com/na2axl">&#64;na2axl</a> |
 | Buea-Cameroon | 5 | ▍ | #166 <a href="https://github.com/yaya-mamoudou">&#64;yaya-mamoudou</a> |
 | Maroua | 5 | ▍ | #640 <a href="https://github.com/bounyamine">&#64;bounyamine</a> |

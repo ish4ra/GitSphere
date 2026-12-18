@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 400</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Bleu-Yves-Sopoude"><img src="https://avatars.githubusercontent.com/u/101183454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bleu-Yves-Sopoude"><b>Bleu Yves Sopoude</b></a><br><sub>&#64;Bleu-Yves-Sopoude</sub></td>
-<td align="right"><b>281</b></td>
+<td align="right"><b>280</b></td>
 <td align="right">74</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>
@@ -1126,17 +1126,17 @@
 | 484 | [Kouassi Léon ABY](https://github.com/AKL2412) <sub>&#64;AKL2412</sub> | **1** | 10 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 485 | [Marketing digital et Web design](https://github.com/KOUASSI91) <sub>&#64;KOUASSI91</sub> | **1** | 10 | <sub>Côte d&#39;Ivoire</sub> |
 | 486 | [Fofana Brahima](https://github.com/Brahima-Fofana) <sub>&#64;Brahima-Fofana</sub> | **1** | 9 | <sub>Côte d&#39;Ivoire - Abidjan</sub> |
-| 487 | [Fees](https://github.com/Fees-Inc) <sub>&#64;Fees-Inc</sub> | **1** | 9 | <sub>Abidjan, Côte D&#39;ivoire</sub> |
-| 488 | [Ruben.Kouame](https://github.com/kouameruben) <sub>&#64;kouameruben</sub> | **1** | 9 | <sub>Ivory coast</sub> |
-| 489 | [AlmamyDEV](https://github.com/almamydev) <sub>&#64;almamydev</sub> | **1** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 490 | [Christ Eden Kouame](https://github.com/ChristEdenKouame) <sub>&#64;ChristEdenKouame</sub> | **1** | 8 | <sub>Côte d&#39;Ivoire, Abidjan</sub> |
-| 491 | [Kobsdevs](https://github.com/Kobsdevs) <sub>&#64;Kobsdevs</sub> | **1** | 8 | <sub>Abidjan, Ivory Coast</sub> |
-| 492 | [Yoann BOSSON](https://github.com/YoannAchairE) <sub>&#64;YoannAchairE</sub> | **1** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 493 | [Zema-Dev](https://github.com/Zema-Dev) <sub>&#64;Zema-Dev</sub> | **1** | 8 | <sub>Côte d&#39;Ivoire</sub> |
-| 494 | [Ange Steve](https://github.com/angesteve333) <sub>&#64;angesteve333</sub> | **1** | 7 | <sub>Ivory Coast, Abidjan</sub> |
-| 495 | [WOLLE JR](https://github.com/ArnaudJunior) <sub>&#64;ArnaudJunior</sub> | **1** | 7 | <sub>Ivory Coast</sub> |
-| 496 | [MrFaycal](https://github.com/Batigma) <sub>&#64;Batigma</sub> | **1** | 7 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 497 | [Aïcha Déborah GBANE](https://github.com/deborah-gbane) <sub>&#64;deborah-gbane</sub> | **1** | 7 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 487 | [Aïcha Déborah GBANE](https://github.com/deborah-gbane) <sub>&#64;deborah-gbane</sub> | **1** | 9 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 488 | [Fees](https://github.com/Fees-Inc) <sub>&#64;Fees-Inc</sub> | **1** | 9 | <sub>Abidjan, Côte D&#39;ivoire</sub> |
+| 489 | [Ruben.Kouame](https://github.com/kouameruben) <sub>&#64;kouameruben</sub> | **1** | 9 | <sub>Ivory coast</sub> |
+| 490 | [AlmamyDEV](https://github.com/almamydev) <sub>&#64;almamydev</sub> | **1** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 491 | [Christ Eden Kouame](https://github.com/ChristEdenKouame) <sub>&#64;ChristEdenKouame</sub> | **1** | 8 | <sub>Côte d&#39;Ivoire, Abidjan</sub> |
+| 492 | [Kobsdevs](https://github.com/Kobsdevs) <sub>&#64;Kobsdevs</sub> | **1** | 8 | <sub>Abidjan, Ivory Coast</sub> |
+| 493 | [Yoann BOSSON](https://github.com/YoannAchairE) <sub>&#64;YoannAchairE</sub> | **1** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 494 | [Zema-Dev](https://github.com/Zema-Dev) <sub>&#64;Zema-Dev</sub> | **1** | 8 | <sub>Côte d&#39;Ivoire</sub> |
+| 495 | [Ange Steve](https://github.com/angesteve333) <sub>&#64;angesteve333</sub> | **1** | 7 | <sub>Ivory Coast, Abidjan</sub> |
+| 496 | [WOLLE JR](https://github.com/ArnaudJunior) <sub>&#64;ArnaudJunior</sub> | **1** | 7 | <sub>Ivory Coast</sub> |
+| 497 | [MrFaycal](https://github.com/Batigma) <sub>&#64;Batigma</sub> | **1** | 7 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 498 | [Degré](https://github.com/devDegre) <sub>&#64;devDegre</sub> | **1** | 7 | <sub>Côte d&#39;ivoire</sub> |
 | 499 | [DigitalPaye Côte d&#39;Ivoire](https://github.com/digitalpaye) <sub>&#64;digitalpaye</sub> | **1** | 7 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 500 | [TRAORE Khadidia Mahamane](https://github.com/khadidiamahamane) <sub>&#64;khadidiamahamane</sub> | **1** | 7 | <sub>Abidjan , Côte d&#39;Ivoire</sub> |

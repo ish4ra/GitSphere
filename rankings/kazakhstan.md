@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -319,29 +319,29 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/interactive-courses"><b>Hexlet/interactive-courses</b></a><br><sub>Список небольших интерактивных курсов (игровых) по разным направлениям</sub></td>
-<td align="right"><b>477</b></td>
+<td align="right"><b>478</b></td>
 <td align="right">74</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/mduisenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mduisenov/GrokkingAlgorithms"><b>mduisenov/GrokkingAlgorithms</b></a><br><sub>java samples of Grokking Algorithm book by Aditya Y. Bhargava</sub></td>
+<td align="right"><b>463</b></td>
+<td align="right">168</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/franzose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franzose/ClosureTable"><b>franzose/ClosureTable</b></a><br><sub>Adjacency List’ed Closure Table database design pattern implementation for the Laravel framework.</sub></td>
 <td align="right"><b>463</b></td>
 <td align="right">106</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">45</td>
-<td><img src="https://github.com/mduisenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mduisenov/GrokkingAlgorithms"><b>mduisenov/GrokkingAlgorithms</b></a><br><sub>java samples of Grokking Algorithm book by Aditya Y. Bhargava</sub></td>
-<td align="right"><b>462</b></td>
-<td align="right">168</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">46</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-template"><b>icerockdev/moko-template</b></a> <sub>archived</sub><br><sub>Template project of a Mobile (Android &amp; iOS) Kotlin MultiPlatform project with the MOKO libraries and modularized archi…</sub></td>
-<td align="right"><b>459</b></td>
-<td align="right">45</td>
+<td align="right"><b>458</b></td>
+<td align="right">44</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/hexletguides.github.io"><b>Hexlet/hexletguides.github.io</b></a> <sub>archived</sub><br><sub>Hexlet Guides</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>437</b></td>
 <td align="right">154</td>
 <td>SCSS</td>
 </tr>
@@ -741,14 +741,14 @@
 | Swift | 5 | ██▌ | 4.5k | #7 <a href="https://github.com/artemnovichkov/iOS-11-by-Examples">artemnovichkov/iOS-11-by-Examples</a> |
 | Go | 4 | ██ | 2.9k | #10 <a href="https://github.com/0xAX/go-algorithms">0xAX/go-algorithms</a> |
 | Java | 4 | ██ | 1.6k | #37 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
-| PHP | 4 | ██ | 1.1k | #44 <a href="https://github.com/franzose/ClosureTable">franzose/ClosureTable</a> |
+| PHP | 4 | ██ | 1.1k | #45 <a href="https://github.com/franzose/ClosureTable">franzose/ClosureTable</a> |
 | C++ | 3 | █▌ | 5.0k | #8 <a href="https://github.com/fnc12/sqlite_orm">fnc12/sqlite&#95;orm</a> |
 | TypeScript | 3 | █▌ | 1.7k | #17 <a href="https://github.com/millida/launcher">millida/launcher</a> |
 | C# | 3 | █▌ | 1.6k | #25 <a href="https://github.com/Sh3lldon/FullBypass">Sh3lldon/FullBypass</a> |
 | Dart | 3 | █▌ | 869 | #58 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
 | Rust | 2 | █ | 1.4k | #22 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
 | Rich Text Format | 1 | ▌ | 6.8k | #4 <a href="https://github.com/Hexlet/ru-test-assignments">Hexlet/ru-test-assignments</a> |
-| SCSS | 1 | ▌ | 436 | #49 <a href="https://github.com/Hexlet/hexletguides.github.io">Hexlet/hexletguides.github.io</a> |
+| SCSS | 1 | ▌ | 437 | #49 <a href="https://github.com/Hexlet/hexletguides.github.io">Hexlet/hexletguides.github.io</a> |
 | Objective-C | 1 | ▌ | 390 | #52 <a href="https://github.com/mixdesign/AAShareBubbles">mixdesign/AAShareBubbles</a> |
 | CSS | 1 | ▌ | 344 | #56 <a href="https://github.com/ninsent/Ore-UI-theme-pack">ninsent/Ore-UI-theme-pack</a> |
 | Vue | 1 | ▌ | 220 | #88 <a href="https://github.com/hiyali/vue-smooth-picker">hiyali/vue-smooth-picker</a> |

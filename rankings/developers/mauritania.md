@@ -1002,10 +1002,10 @@
 | 360 | [Dhmd Beyhi](https://github.com/dhmdbeyhi096-commits) <sub>&#64;dhmdbeyhi096-commits</sub> | **0** | 11 | <sub>موريتانيا</sub> |
 | 361 | [Moulaye El Hacen Moulaye](https://github.com/moulay-selam) <sub>&#64;moulay-selam</sub> | **0** | 10 | <sub>Nouakchott, Mauritania</sub> |
 | 362 | [Ahmed Abdellahi Lemana](https://github.com/lemana12) <sub>&#64;lemana12</sub> | **0** | 9 | <sub>Nouakchott, Mauritanie</sub> |
-| 363 | [Hamdinou yahya](https://github.com/hamdinouyhy) <sub>&#64;hamdinouyhy</sub> | **0** | 8 | <sub>Nouakchott, Mauritania</sub> |
-| 364 | [Mohamed Abdellahi](https://github.com/Med-Abdellahi-07) <sub>&#64;Med-Abdellahi-07</sub> | **0** | 8 | <sub>Nouadhibou, Mauritania</sub> |
-| 365 | [Ahmed Mohamed Lemine](https://github.com/Ahmed23028) <sub>&#64;Ahmed23028</sub> | **0** | 7 | <sub>nouakchott</sub> |
-| 366 | [Amanetoullah](https://github.com/Amanetoullah) <sub>&#64;Amanetoullah</sub> | **0** | 7 | <sub>Mauritania</sub> |
+| 363 | [Amanetoullah](https://github.com/Amanetoullah) <sub>&#64;Amanetoullah</sub> | **0** | 8 | <sub>Mauritania</sub> |
+| 364 | [Hamdinou yahya](https://github.com/hamdinouyhy) <sub>&#64;hamdinouyhy</sub> | **0** | 8 | <sub>Nouakchott, Mauritania</sub> |
+| 365 | [Mohamed Abdellahi](https://github.com/Med-Abdellahi-07) <sub>&#64;Med-Abdellahi-07</sub> | **0** | 8 | <sub>Nouadhibou, Mauritania</sub> |
+| 366 | [Ahmed Mohamed Lemine](https://github.com/Ahmed23028) <sub>&#64;Ahmed23028</sub> | **0** | 7 | <sub>nouakchott</sub> |
 | 367 | [cheibe4](https://github.com/cheibe4) <sub>&#64;cheibe4</sub> | **0** | 7 | <sub>Mauritania</sub> |
 | 368 | [محمد عبد](https://github.com/danabja-spec) <sub>&#64;danabja-spec</sub> | **0** | 7 | <sub>موريتانيا</sub> |
 | 369 | [Demba A. DIENG](https://github.com/DembaAD) <sub>&#64;DembaAD</sub> | **0** | 7 | <sub>Nouakchott, Mauritanie</sub> |
@@ -1145,7 +1145,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 473 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 65 of 104 in round 1.
+- **Location discovery:** term 68 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

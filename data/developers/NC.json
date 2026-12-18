@@ -3,9 +3,9 @@
 "mode": "developers",
 "methodologyVersion": "1.0.0",
 "country": {"code":"NC","name":"New Caledonia","slug":"new-caledonia"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":320,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":65,"terms":65,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":320,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":65,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjExOTU4MzU5","login":"AkiraLaine","name":"Akira Laine","url":"https://github.com/AkiraLaine","avatarUrl":"https://avatars.githubusercontent.com/u/11958359?s=80&v=4","followers":263,"publicRepos":45,"location":"Noumea, New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjU3NDA1NzA=","login":"ellisp","name":"Peter Ellis","url":"https://github.com/ellisp","avatarUrl":"https://avatars.githubusercontent.com/u/5740570?s=80&v=4","followers":236,"publicRepos":74,"location":"Nouméa, Nouvelle-Calédonie","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -328,8 +328,8 @@
   {"rank":319,"id":"MDQ6VXNlcjEwMDEzOTc2","login":"Y-anon","name":"Yoann Nouveau","url":"https://github.com/Y-anon","avatarUrl":"https://avatars.githubusercontent.com/u/10013976?s=80&v=4","followers":0,"publicRepos":0,"location":"Nouméa, New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":320,"id":"MDQ6VXNlcjYwOTA5MTQz","login":"Yoan-VDNnc","name":"Yoan-VDN.nc","url":"https://github.com/Yoan-VDNnc","avatarUrl":"https://avatars.githubusercontent.com/u/60909143?s=80&v=4","followers":0,"publicRepos":0,"location":"New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "4eba2dc01f5218dd",
-"updatedAt": "2026-12-18T12:13:57.069Z",
+"contentHash": "3a1a304d658dcfae",
+"updatedAt": "2026-12-18T16:52:05.349Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T12:13:57.069Z"
+"generatedAt": "2026-12-18T16:52:05.349Z"
 }

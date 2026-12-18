@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-10T03:11:36.772Z",
 "terms": {"count":46,"fingerprint":"46:9e0a5d79"},
-"termIndex": 0,
+"termIndex": 2,
 "specIndex": 1,
-"active": {"term":"Oman","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T11:54:12.769Z","stats":{"pages":4}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":108,"pages":79,"accounts":2743},
-"updatedAt": "2026-12-18T11:54:12.769Z"
+"stats": {"requests":114,"pages":85,"accounts":2851},
+"updatedAt": "2026-12-18T16:32:33.044Z"
 }

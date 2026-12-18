@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 478</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/rodyherrera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodyherrera/Quantum"><b>rodyherrera/Quantum</b></a><br><sub>🚀 Hackable &amp; Self-hosted Open-Source alternative to Vercel, Heroku, Netlify, etc. All your applications, just in one p…</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/CleoMenezesJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CleoMenezesJr/MosaicWM"><b>CleoMenezesJr/MosaicWM</b></a><br><sub>Rethinking window management for GNOME Shell</sub></td>
 <td align="right"><b>462</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/clbustos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clbustos/statsample"><b>clbustos/statsample</b></a><br><sub>A suite for basic and advanced statistics on Ruby.</sub></td>
-<td align="right"><b>406</b></td>
-<td align="right">92</td>
-<td>Ruby</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><img src="https://github.com/rhobuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhobuild/runpool"><b>rhobuild/runpool</b></a><br><sub>Docker-native control plane for autoscaling ephemeral CI runners on a single host—without Kubernetes.</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">0</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/clbustos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clbustos/statsample"><b>clbustos/statsample</b></a><br><sub>A suite for basic and advanced statistics on Ruby.</sub></td>
+<td align="right"><b>405</b></td>
+<td align="right">92</td>
+<td>Ruby</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/CoffeSiberian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoffeSiberian/truck-tools"><b>CoffeSiberian/truck-tools</b></a><br><sub>Edit your saves game in Euro Truck Simulator 2 and American Truck Simulator with this simple Desktop App</sub></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 453</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 462</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -437,64 +437,64 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/Dashboard-Design.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dashboard-Design/Power-BI-Design-Files"><b>Dashboard-Design/Power-BI-Design-Files</b></a><br><sub>A library of Power BI dashboards, design files, datasets, and visualization resources. Learn dashboard design, explore…</sub></td>
+<td align="right"><b>474</b></td>
+<td align="right">135</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/icubaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icubaby/SideRail"><b>icubaby/SideRail</b></a><br><sub>Bold control panel for your server, one-click deploy on Railway</sub></td>
 <td align="right"><b>473</b></td>
 <td align="right">1,306</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/erfanmola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erfanmola/DontAskToAsk"><b>erfanmola/DontAskToAsk</b></a><br><sub>Practical, multilingual guides to asking clear questions, giving useful answers, sharing solutions, and choosing progra…</sub></td>
 <td align="right"><b>472</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><img src="https://github.com/Dashboard-Design.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dashboard-Design/Power-BI-Design-Files"><b>Dashboard-Design/Power-BI-Design-Files</b></a><br><sub>A library of Power BI dashboards, design files, datasets, and visualization resources. Learn dashboard design, explore…</sub></td>
-<td align="right"><b>471</b></td>
-<td align="right">134</td>
-<td>Jupyter Notebook</td>
+<td align="right">63</td>
+<td><img src="https://github.com/AzadNetCH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzadNetCH/Clash"><b>AzadNetCH/Clash</b></a><br><sub>Free ShadowSocks &amp; V2ray Config</sub></td>
+<td align="right"><b>465</b></td>
+<td align="right">56</td>
+<td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/mnwato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mnwato/tradingview-scraper"><b>mnwato/tradingview-scraper</b></a><br><sub>This is a tool to scrape everything on https://tradingview.com &lt;Thank to contributers&gt;</sub></td>
 <td align="right"><b>464</b></td>
 <td align="right">106</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><img src="https://github.com/AzadNetCH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzadNetCH/Clash"><b>AzadNetCH/Clash</b></a><br><sub>Free ShadowSocks &amp; V2ray Config</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">56</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">65</td>
 <td><img src="https://github.com/a-shygun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-shygun/Terrascope"><b>a-shygun/Terrascope</b></a><br><sub>Braille-rendered terminal world map with live weather, aircraft, earthquakes, and day/night layers.</sub></td>
-<td align="right"><b>462</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/TeleKiller"><b>ultrasecurity/TeleKiller</b></a> <sub>archived</sub><br><sub>A Tools Session Hijacking And Stealer Local Passcode Telegram Windows</sub></td>
+<td align="right"><b>459</b></td>
+<td align="right">103</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/ErfanRht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ErfanRht/MovieLab"><b>ErfanRht/MovieLab</b></a><br><sub>An open source movie tracker and movie finder.</sub></td>
 <td align="right"><b>457</b></td>
 <td align="right">103</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/TeleKiller"><b>ultrasecurity/TeleKiller</b></a> <sub>archived</sub><br><sub>A Tools Session Hijacking And Stealer Local Passcode Telegram Windows</sub></td>
-<td align="right"><b>457</b></td>
-<td align="right">103</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">68</td>
 <td><img src="https://github.com/macan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macan-dev/EasySNI"><b>macan-dev/EasySNI</b></a><br><sub>Bypass censorships using Go Lang</sub></td>
-<td align="right"><b>455</b></td>
+<td align="right"><b>454</b></td>
 <td align="right">83</td>
 <td>Go</td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/MatrixTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatrixTM/OutlookGen"><b>MatrixTM/OutlookGen</b></a><br><sub>✨ Outlook Account Generator Written in Python ✨</sub></td>
-<td align="right"><b>444</b></td>
+<td align="right"><b>445</b></td>
 <td align="right">96</td>
 <td>Python</td>
 </tr>
@@ -620,14 +620,14 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/erfjab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erfjab/Backuper"><b>erfjab/Backuper</b></a><br><sub>Backuper is an automated backup script with full customization options.</sub></td>
-<td align="right"><b>387</b></td>
+<td align="right"><b>388</b></td>
 <td align="right">80</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ALIILAPRO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ALIILAPRO/v2rayNG-Config"><b>ALIILAPRO/v2rayNG-Config</b></a><br><sub>Get new and fast config for bypassing net.</sub></td>
-<td align="right"><b>383</b></td>
+<td align="right"><b>382</b></td>
 <td align="right">54</td>
 <td>HTML</td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/mehrabmp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mehrabmp/kara-shop"><b>mehrabmp/kara-shop</b></a> <sub>archived</sub><br><sub>KARA - Ecommerce built with T3 Stack : NextJS, TypeScript, tRPC, Prisma, NextAuth and styled with Tailwind CSS</sub></td>
-<td align="right"><b>376</b></td>
+<td align="right"><b>375</b></td>
 <td align="right">65</td>
 <td>TypeScript</td>
 </tr>
@@ -739,7 +739,7 @@
 | PHP | 9 | ████▊ | 5.0k | #21 <a href="https://github.com/shetabit/payment">shetabit/payment</a> |
 | No language detected | 8 | ████▎ | 19k | #3 <a href="https://github.com/rzashakeri/beautify-github-profile">rzashakeri/beautify-github-profile</a> |
 | HTML | 6 | ███▎ | 9.5k | #4 <a href="https://github.com/ultrasecurity/Storm-Breaker">ultrasecurity/Storm-Breaker</a> |
-| Go | 6 | ███▎ | 3.6k | #26 <a href="https://github.com/IRNova/Nova-Proxy-App">IRNova/Nova-Proxy-App</a> |
+| Go | 6 | ███▎ | 3.5k | #26 <a href="https://github.com/IRNova/Nova-Proxy-App">IRNova/Nova-Proxy-App</a> |
 | Shell | 6 | ███▎ | 3.3k | #16 <a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller">HirbodBehnam/MTProtoProxyInstaller</a> |
 | Kotlin | 5 | ██▋ | 23k | #1 <a href="https://github.com/amir1376/ab-download-manager">amir1376/ab-download-manager</a> |
 | Java | 3 | █▋ | 3.3k | #7 <a href="https://github.com/The404Hacking/AndroRAT">The404Hacking/AndroRAT</a> |

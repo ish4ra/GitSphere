@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerasw"><b>sameerasw.com</b></a><br><sub>&#64;sameerasw</sub></td>
+<td align="right"><b>1,132</b></td>
+<td align="right">135</td>
+<td><sub>Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/ravindu01manoj"><img src="https://avatars.githubusercontent.com/u/88134633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravindu01manoj"><b>Manoj</b></a><br><sub>&#64;ravindu01manoj</sub></td>
 <td align="right"><b>1,132</b></td>
 <td align="right">30</td>
 <td><sub>SRI LANKA</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerasw"><b>sameerasw.com</b></a><br><sub>&#64;sameerasw</sub></td>
-<td align="right"><b>1,131</b></td>
-<td align="right">135</td>
-<td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1022,17 +1022,17 @@
 | 380 | [Anjana Edirisinghe](https://github.com/anjanaed) <sub>&#64;anjanaed</sub> | **73** | 26 | <sub>Colombo, Sri Lanka</sub> |
 | 381 | [Heshan Padmasiri](https://github.com/heshanpadmasiri) <sub>&#64;heshanpadmasiri</sub> | **72** | 185 | <sub>Sri Lanka</sub> |
 | 382 | [NIMENDRA](https://github.com/nmdra) <sub>&#64;nmdra</sub> | **72** | 102 | <sub>Sri Lanka</sub> |
-| 383 | [Chamidu Amarasinghe](https://github.com/chamiduu) <sub>&#64;chamiduu</sub> | **72** | 75 | <sub>Sri Lanka, Colombo</sub> |
-| 384 | [Nandula Perera](https://github.com/nandulaperera) <sub>&#64;nandulaperera</sub> | **72** | 70 | <sub>Sri Lanka</sub> |
-| 385 | [Jerome Thayananthajothy](https://github.com/Thavarshan) <sub>&#64;Thavarshan</sub> | **72** | 62 | <sub>Colombo, Sri Lanka</sub> |
-| 386 | [Nadil de Silva](https://github.com/BaranaNadil) <sub>&#64;BaranaNadil</sub> | **72** | 40 | <sub>Sri Lanka</sub> |
-| 387 | [Hansana Prabath](https://github.com/DevHanza) <sub>&#64;DevHanza</sub> | **72** | 29 | <sub>Sri Lanka</sub> |
-| 388 | [Pavan Pitiwaduge](https://github.com/codebyrpp) <sub>&#64;codebyrpp</sub> | **72** | 23 | <sub>Colombo, Sri Lanka</sub> |
-| 389 | [Senuri Thilakarathne](https://github.com/SenuriRT) <sub>&#64;SenuriRT</sub> | **72** | 23 | <sub>Sri Lanka</sub> |
-| 390 | [Prasad Lakshan](https://github.com/Prasadkpd) <sub>&#64;Prasadkpd</sub> | **71** | 132 | <sub>Galle, Sri Lanka</sub> |
-| 391 | [Sangeeth Kariyapperuma](https://github.com/NipunSGeeTH) <sub>&#64;NipunSGeeTH</sub> | **71** | 115 | <sub>Sri Lanka</sub> |
-| 392 | [GHDB ASHEN](https://github.com/GHDBASHEN) <sub>&#64;GHDBASHEN</sub> | **71** | 110 | <sub>Wadduwa , Sri Lanka</sub> |
-| 393 | [Devon Wijesinghe](https://github.com/wdevon99) <sub>&#64;wdevon99</sub> | **71** | 84 | <sub>Sri Lanka</sub> |
+| 383 | [Devon Wijesinghe](https://github.com/wdevon99) <sub>&#64;wdevon99</sub> | **72** | 84 | <sub>Sri Lanka</sub> |
+| 384 | [Chamidu Amarasinghe](https://github.com/chamiduu) <sub>&#64;chamiduu</sub> | **72** | 75 | <sub>Sri Lanka, Colombo</sub> |
+| 385 | [Nandula Perera](https://github.com/nandulaperera) <sub>&#64;nandulaperera</sub> | **72** | 70 | <sub>Sri Lanka</sub> |
+| 386 | [Jerome Thayananthajothy](https://github.com/Thavarshan) <sub>&#64;Thavarshan</sub> | **72** | 62 | <sub>Colombo, Sri Lanka</sub> |
+| 387 | [Nadil de Silva](https://github.com/BaranaNadil) <sub>&#64;BaranaNadil</sub> | **72** | 40 | <sub>Sri Lanka</sub> |
+| 388 | [Hansana Prabath](https://github.com/DevHanza) <sub>&#64;DevHanza</sub> | **72** | 29 | <sub>Sri Lanka</sub> |
+| 389 | [Pavan Pitiwaduge](https://github.com/codebyrpp) <sub>&#64;codebyrpp</sub> | **72** | 23 | <sub>Colombo, Sri Lanka</sub> |
+| 390 | [Senuri Thilakarathne](https://github.com/SenuriRT) <sub>&#64;SenuriRT</sub> | **72** | 23 | <sub>Sri Lanka</sub> |
+| 391 | [Prasad Lakshan](https://github.com/Prasadkpd) <sub>&#64;Prasadkpd</sub> | **71** | 132 | <sub>Galle, Sri Lanka</sub> |
+| 392 | [Sangeeth Kariyapperuma](https://github.com/NipunSGeeTH) <sub>&#64;NipunSGeeTH</sub> | **71** | 115 | <sub>Sri Lanka</sub> |
+| 393 | [GHDB ASHEN](https://github.com/GHDBASHEN) <sub>&#64;GHDBASHEN</sub> | **71** | 110 | <sub>Wadduwa , Sri Lanka</sub> |
 | 394 | [Zainab Fahim](https://github.com/Zainab-Fahim) <sub>&#64;Zainab-Fahim</sub> | **71** | 82 | <sub>Sri Lanka</sub> |
 | 395 | [Shen Sandaru](https://github.com/ShenSandaru) <sub>&#64;ShenSandaru</sub> | **71** | 53 | <sub>Sri Lanka</sub> |
 | 396 | [Sandeepa Wimalasiri](https://github.com/Sandeepa-git) <sub>&#64;Sandeepa-git</sub> | **71** | 50 | <sub>Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,004 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,034 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

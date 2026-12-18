@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 429</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelpatro"><b>Samuel</b></a><br><sub>&#64;samuelpatro</sub></td>
 <td align="right"><b>126</b></td>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChmaraX"><b>Adam Chmara</b></a><br><sub>&#64;ChmaraX</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">31</td>
+<td><sub>Slovakia, Bratislava</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/mostypc123"><img src="https://avatars.githubusercontent.com/u/140317448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostypc123"><b>Juraj Kollár</b></a><br><sub>&#64;mostypc123</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">83</td>
 <td><sub>Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChmaraX"><b>Adam Chmara</b></a><br><sub>&#64;ChmaraX</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">31</td>
-<td><sub>Slovakia, Bratislava</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -734,9 +734,9 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Lukas Lukac](https://github.com/web3coach) <sub>&#64;web3coach</sub> | **83** | 1 | <sub>Slovakia</sub> |
 | 102 | [Andrej Shadura](https://github.com/andrewshadura) <sub>&#64;andrewshadura</sub> | **80** | 197 | <sub>Bratislava, Slovakia</sub> |
-| 103 | [Jozef Butko](https://github.com/jbutko) <sub>&#64;jbutko</sub> | **80** | 25 | <sub>Slovakia</sub> |
-| 104 | [Peter Javorsky](https://github.com/tekk) <sub>&#64;tekk</sub> | **79** | 157 | <sub>Banska Bystrica, Slovakia</sub> |
-| 105 | [Boris](https://github.com/oreqizer) <sub>&#64;oreqizer</sub> | **79** | 65 | <sub>Slovakia</sub> |
+| 103 | [Peter Javorsky](https://github.com/tekk) <sub>&#64;tekk</sub> | **79** | 157 | <sub>Banska Bystrica, Slovakia</sub> |
+| 104 | [Boris](https://github.com/oreqizer) <sub>&#64;oreqizer</sub> | **79** | 65 | <sub>Slovakia</sub> |
+| 105 | [Jozef Butko](https://github.com/jbutko) <sub>&#64;jbutko</sub> | **79** | 25 | <sub>Slovakia</sub> |
 | 106 | [Ján Trenčanský](https://github.com/j91321) <sub>&#64;j91321</sub> | **78** | 37 | <sub>Slovakia</sub> |
 | 107 | [adrianmihalko](https://github.com/adrianmihalko) <sub>&#64;adrianmihalko</sub> | **75** | 51 | <sub>Slovakia</sub> |
 | 108 | [Lubomir Carik](https://github.com/horar) <sub>&#64;horar</sub> | **75** | 28 | <sub>Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,818 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,817 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

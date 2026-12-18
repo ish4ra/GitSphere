@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 377</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/nicegram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicegram/Nicegram-Android"><b>nicegram/Nicegram-Android</b></a><br><sub>Nicegram for Android — an independent Telegram client with Nicegram-specific integrations.</sub></td>
+<td align="right"><b>452</b></td>
+<td align="right">95</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/ramojus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramojus/mellifluous.nvim"><b>ramojus/mellifluous.nvim</b></a><br><sub>Pleasant and productive colorscheme for Neovim</sub></td>
 <td align="right"><b>452</b></td>
 <td align="right">16</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/nicegram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicegram/Nicegram-Android"><b>nicegram/Nicegram-Android</b></a><br><sub>Nicegram for Android — an independent Telegram client with Nicegram-specific integrations.</sub></td>
-<td align="right"><b>451</b></td>
-<td align="right">95</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/it-incubator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/it-incubator/musicfun-react-all-stacks"><b>it-incubator/musicfun-react-all-stacks</b></a><br><sub>Musicfun - state management showcase</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/zmedelis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zmedelis/bosquet"><b>zmedelis/bosquet</b></a><br><sub>Tooling to build LLM applications: prompt templating and composition, agents, LLM memory, and other instruments for bui…</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">28</td>
 <td>Clojure</td>
 </tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/quassum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quassum/SwiftUI-Tooltip"><b>quassum/SwiftUI-Tooltip</b></a><br><sub>Easy Tooltip for your SwiftUI Project</sub></td>
 <td align="right"><b>374</b></td>
-<td align="right">48</td>
+<td align="right">47</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -755,7 +755,7 @@
 | Zig | 1 | ▋ | 589 | #43 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
 | Kotlin | 1 | ▋ | 570 | #46 <a href="https://github.com/olshevski/compose-navigation-reimagined">olshevski/compose-navigation-reimagined</a> |
 | CoffeeScript | 1 | ▋ | 447 | #63 <a href="https://github.com/Nedomas/databound">Nedomas/databound</a> |
-| Clojure | 1 | ▋ | 378 | #74 <a href="https://github.com/zmedelis/bosquet">zmedelis/bosquet</a> |
+| Clojure | 1 | ▋ | 377 | #74 <a href="https://github.com/zmedelis/bosquet">zmedelis/bosquet</a> |
 | Jupyter Notebook | 1 | ▋ | 367 | #78 <a href="https://github.com/Miceuz/PlantWateringAlarm">Miceuz/PlantWateringAlarm</a> |
 | MDX | 1 | ▋ | 325 | #91 <a href="https://github.com/bring-shrubbery/squircle-js">bring-shrubbery/squircle-js</a> |
 

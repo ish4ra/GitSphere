@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 440</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 447</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/CITF-Malaysia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CITF-Malaysia/citf-public"><b>CITF-Malaysia/citf-public</b></a><br><sub>Official data on Malaysia&#39;s National Covid-19 Immunisation Programme (PICK). Powered by MySejahtera.</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>488</b></td>
 <td align="right">185</td>
 <td>—</td>
 </tr>
@@ -479,22 +479,22 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/parser"><b>orchestral/parser</b></a><br><sub>&#91;Package&#93; XML Document Parser for Laravel and PHP</sub></td>
-<td align="right"><b>458</b></td>
-<td align="right">52</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><img src="https://github.com/limkokhole.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limkokhole/pinterest-downloader"><b>limkokhole/pinterest-downloader</b></a><br><sub>Download all images/videos from Pinterest user/board/section.</sub></td>
-<td align="right"><b>457</b></td>
+<td align="right"><b>458</b></td>
 <td align="right">62</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">67</td>
+<td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/parser"><b>orchestral/parser</b></a><br><sub>&#91;Package&#93; XML Document Parser for Laravel and PHP</sub></td>
+<td align="right"><b>458</b></td>
+<td align="right">53</td>
+<td>PHP</td>
+</tr>
+<tr>
 <td align="right">68</td>
 <td><img src="https://github.com/natsu90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/natsu90/dial2verify-twilio"><b>natsu90/dial2verify-twilio</b></a><br><sub>Phone verification at no cost (Deprecated)</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">17</td>
 <td>PHP</td>
 </tr>

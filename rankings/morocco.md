@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,14 +284,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/SoIG"><b>yezz123/SoIG</b></a><br><sub>OSINT Tool gets a range of information from an Instagram account 🛠</sub></td>
-<td align="right"><b>467</b></td>
-<td align="right">44</td>
+<td align="right"><b>469</b></td>
+<td align="right">45</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/ayoub0x1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoub0x1/C-Piscine-exam"><b>ayoub0x1/C-Piscine-exam</b></a><br><sub>Get ready for your 1337/42 exams</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>467</b></td>
 <td align="right">47</td>
 <td>C</td>
 </tr>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/mouadessalim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouadessalim/CookedGrabber"><b>mouadessalim/CookedGrabber</b></a> <sub>archived</sub><br><sub>Discord, Twitter, Instagram, Netflix cookies, token grabber and also password grabber. Grabbing from all web browsers !</sub></td>
-<td align="right"><b>444</b></td>
-<td align="right">1</td>
-<td>Python</td>
+<td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/Shellcode-Hide"><b>SaadAhla/Shellcode-Hide</b></a><br><sub>This repo contains : simple shellcode Loader , Encoders (base64 - custom - UUID - IPv4 - MAC), Encryptors (AES), Filele…</sub></td>
+<td align="right"><b>443</b></td>
+<td align="right">109</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/Shellcode-Hide"><b>SaadAhla/Shellcode-Hide</b></a><br><sub>This repo contains : simple shellcode Loader , Encoders (base64 - custom - UUID - IPv4 - MAC), Encryptors (AES), Filele…</sub></td>
+<td><img src="https://github.com/mouadessalim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouadessalim/CookedGrabber"><b>mouadessalim/CookedGrabber</b></a> <sub>archived</sub><br><sub>Discord, Twitter, Instagram, Netflix cookies, token grabber and also password grabber. Grabbing from all web browsers !</sub></td>
 <td align="right"><b>442</b></td>
-<td align="right">109</td>
-<td>C++</td>
+<td align="right">1</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/Santofer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Santofer/Remindian"><b>Santofer/Remindian</b></a><br><sub>Sync Obsidian Tasks or TaskNotes with Apple Reminders or Things 3 — two-way sync, surgical edits, tag mapping, menu-bar…</sub></td>
-<td align="right"><b>379</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">26</td>
 <td>Swift</td>
 </tr>
@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/xM0kht4r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xM0kht4r/VEN0m-Ransomware"><b>xM0kht4r/VEN0m-Ransomware</b></a><br><sub>Fully undetectable and evasive ransomware written in Rust, leveraging a BYOVD technique to disable AV/EDR solutions on…</sub></td>
+<td align="right"><b>374</b></td>
+<td align="right">94</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/StateViews"><b>medyo/StateViews</b></a><br><sub>Create &amp; Show progress, data or error views, the easy way!</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">36</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/xM0kht4r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xM0kht4r/VEN0m-Ransomware"><b>xM0kht4r/VEN0m-Ransomware</b></a><br><sub>Fully undetectable and evasive ransomware written in Rust, leveraging a BYOVD technique to disable AV/EDR solutions on…</sub></td>
-<td align="right"><b>373</b></td>
-<td align="right">94</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -747,11 +747,11 @@
 | Vue | 2 | █▏ | 1.4k | #18 <a href="https://github.com/Datlyfe/jira_clone">Datlyfe/jira&#95;clone</a> |
 | Ruby | 2 | █▏ | 1.2k | #29 <a href="https://github.com/seuros/capistrano-puma">seuros/capistrano-puma</a> |
 | Dart | 2 | █▏ | 975 | #28 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
-| C | 2 | █▏ | 692 | #39 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
+| C | 2 | █▏ | 693 | #39 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
 | PLSQL | 1 | ▋ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
 | Kotlin | 1 | ▋ | 597 | #31 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
 | C# | 1 | ▋ | 510 | #34 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
-| Swift | 1 | ▋ | 379 | #50 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
+| Swift | 1 | ▋ | 380 | #50 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
 | R | 1 | ▋ | 363 | #56 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |
 | OCaml | 1 | ▋ | 322 | #62 <a href="https://github.com/mirleft/ocaml-tls">mirleft/ocaml-tls</a> |
 | Blade | 1 | ▋ | 307 | #69 <a href="https://github.com/sheafui/components">sheafui/components</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 216 stars; 150 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

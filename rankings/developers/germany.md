@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 516</sub></a> |
+| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 524</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -824,8 +824,8 @@
 | 190 | [marc j. schmidt](https://github.com/marcj) <sub>&#64;marcj</sub> | **1,265** | 157 | <sub>The Island of Rügen, Germany</sub> |
 | 191 | [Alexey Migutsky](https://github.com/mr-mig) <sub>&#64;mr-mig</sub> | **1,256** | 54 | <sub>Berlin, Germany</sub> |
 | 192 | [Christian Lück](https://github.com/clue) <sub>&#64;clue</sub> | **1,247** | 102 | <sub>~Aachen, Germany</sub> |
-| 193 | [Stefan Judis](https://github.com/stefanjudis) <sub>&#64;stefanjudis</sub> | **1,242** | 201 | <sub>Berlin</sub> |
-| 194 | [Stefan Wagner](https://github.com/wagiminator) <sub>&#64;wagiminator</sub> | **1,242** | 89 | <sub>Germany</sub> |
+| 193 | [Stefan Wagner](https://github.com/wagiminator) <sub>&#64;wagiminator</sub> | **1,243** | 89 | <sub>Germany</sub> |
+| 194 | [Stefan Judis](https://github.com/stefanjudis) <sub>&#64;stefanjudis</sub> | **1,242** | 201 | <sub>Berlin</sub> |
 | 195 | [Stefan Scherer](https://github.com/StefanScherer) <sub>&#64;StefanScherer</sub> | **1,229** | 180 | <sub>Erlangen, Germany</sub> |
 | 196 | [Peter Jung](https://github.com/ptr1337) <sub>&#64;ptr1337</sub> | **1,225** | 160 | <sub>Germany</sub> |
 | 197 | [Andreas Rumpf](https://github.com/Araq) <sub>&#64;Araq</sub> | **1,224** | 97 | <sub>Germany</sub> |
@@ -918,7 +918,7 @@
 | 276 | [Jan Schaffranek](https://github.com/franneck94) <sub>&#64;franneck94</sub> | **949** | 73 | <sub>Bochum, Germany</sub> |
 | 277 | [Roman V Polonsky](https://github.com/rpolonsky) <sub>&#64;rpolonsky</sub> | **940** | 5 | <sub>Berlin</sub> |
 | 278 | [Andrey Vasnetsov](https://github.com/generall) <sub>&#64;generall</sub> | **939** | 106 | <sub>Berlin</sub> |
-| 279 | [Sebastian Aigner](https://github.com/SebastianAigner) <sub>&#64;SebastianAigner</sub> | **938** | 190 | <sub>Bavaria, Germany</sub> |
+| 279 | [Sebastian Aigner](https://github.com/SebastianAigner) <sub>&#64;SebastianAigner</sub> | **937** | 190 | <sub>Bavaria, Germany</sub> |
 | 280 | [Nicolai Parlog](https://github.com/nipafx) <sub>&#64;nipafx</sub> | **930** | 40 | <sub>Karlsruhe, Europe</sub> |
 | 281 | [cococry](https://github.com/cococry) <sub>&#64;cococry</sub> | **927** | 64 | <sub>Germany</sub> |
 | 282 | [Dominik Liebler](https://github.com/domnikl) <sub>&#64;domnikl</sub> | **927** | 7 | <sub>Germany</sub> |
@@ -1154,9 +1154,9 @@
 | 504 | [Kilian Schulte](https://github.com/schultek) <sub>&#64;schultek</sub> | **603** | 70 | <sub>Munich</sub> |
 | 505 | [Thomas Roth](https://github.com/nezza) <sub>&#64;nezza</sub> | **603** | 61 | <sub>Germany</sub> |
 | 506 | [Manash Kumar Mandal](https://github.com/manashmandal) <sub>&#64;manashmandal</sub> | **602** | 220 | <sub>Berlin, Germany</sub> |
-| 507 | [Torsten Curdt](https://github.com/tcurdt) <sub>&#64;tcurdt</sub> | **602** | 65 | <sub>Berlin</sub> |
-| 508 | [Uday Hiwarale](https://github.com/thatisuday) <sub>&#64;thatisuday</sub> | **602** | 63 | <sub>Berlin, Germany</sub> |
-| 509 | [Serhii Potapov](https://github.com/greyblake) <sub>&#64;greyblake</sub> | **601** | 126 | <sub>Berlin</sub> |
+| 507 | [Serhii Potapov](https://github.com/greyblake) <sub>&#64;greyblake</sub> | **602** | 126 | <sub>Berlin</sub> |
+| 508 | [Torsten Curdt](https://github.com/tcurdt) <sub>&#64;tcurdt</sub> | **602** | 65 | <sub>Berlin</sub> |
+| 509 | [Uday Hiwarale](https://github.com/thatisuday) <sub>&#64;thatisuday</sub> | **602** | 63 | <sub>Berlin, Germany</sub> |
 | 510 | [The foxBMS Team](https://github.com/foxBMS) <sub>&#64;foxBMS</sub> | **600** | 29 | <sub>Erlangen (Germany)</sub> |
 | 511 | [Ugur Koc](https://github.com/ugurkocde) <sub>&#64;ugurkocde</sub> | **599** | 69 | <sub>Germany</sub> |
 | 512 | [Ahmed Ammar](https://github.com/ahmedash95) <sub>&#64;ahmedash95</sub> | **598** | 320 | <sub>Berlin, Germany</sub> |
@@ -1184,7 +1184,7 @@
 | 534 | [LM](https://github.com/emptymalei) <sub>&#64;emptymalei</sub> | **575** | 159 | <sub>Germany</sub> |
 | 535 | [Tasdik Rahman](https://github.com/tasdikrahman) <sub>&#64;tasdikrahman</sub> | **575** | 138 | <sub>Berlin, Germany</sub> |
 | 536 | [Dominik Hauser](https://github.com/dasdom) <sub>&#64;dasdom</sub> | **574** | 183 | <sub>Düsseldorf, Germany</sub> |
-| 537 | [TheAssassin](https://github.com/TheAssassin) <sub>&#64;TheAssassin</sub> | **573** | 151 | <sub>Germany</sub> |
+| 537 | [TheAssassin](https://github.com/TheAssassin) <sub>&#64;TheAssassin</sub> | **574** | 151 | <sub>Germany</sub> |
 | 538 | [Ibrahim Serdar Acikgoz](https://github.com/isacikgoz) <sub>&#64;isacikgoz</sub> | **573** | 73 | <sub>Munich, DE</sub> |
 | 539 | [Marc Toussaint](https://github.com/MarcToussaint) <sub>&#64;MarcToussaint</sub> | **573** | 28 | <sub>Germany</sub> |
 | 540 | [Mahmoud Ahmed 🇵🇸](https://github.com/Mahmoud-Italy) <sub>&#64;Mahmoud-Italy</sub> | **571** | 80 | <sub>Berlin, Germany</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,260 attributed developers are tracked; the cutoff is 345 followers.
+- Organizations are excluded. 2,263 attributed developers are tracked; the cutoff is 345 followers.
 - **Location discovery:** term 0 of 137 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

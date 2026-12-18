@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 243</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/echox"><b>labstack/echox</b></a><br><sub>Echo cookbook and website</sub></td>
-<td align="right"><b>439</b></td>
+<td align="right"><b>438</b></td>
 <td align="right">298</td>
 <td>MDX</td>
 </tr>
@@ -750,7 +750,7 @@
 | YAML | 1 | ▌ | 908 | #7 <a href="https://github.com/trinib/AdGuard-WireGuard-Unbound-DNScrypt">trinib/AdGuard-WireGuard-Unbound-DNScry…</a> |
 | Objective-C | 1 | ▌ | 619 | #9 <a href="https://github.com/inket/Autoclick">inket/Autoclick</a> |
 | Markdown | 1 | ▌ | 520 | #12 <a href="https://github.com/trinib/trinib">trinib/trinib</a> |
-| MDX | 1 | ▌ | 439 | #16 <a href="https://github.com/labstack/echox">labstack/echox</a> |
+| MDX | 1 | ▌ | 438 | #16 <a href="https://github.com/labstack/echox">labstack/echox</a> |
 | Haskell | 1 | ▌ | 93 | #34 <a href="https://github.com/dwayne/haskell-programming">dwayne/haskell-programming</a> |
 | Jupyter Notebook | 1 | ▌ | 68 | #48 <a href="https://github.com/aaanthonyyy/CircuitNet">aaanthonyyy/CircuitNet</a> |
 | Elixir | 1 | ▌ | 62 | #50 <a href="https://github.com/matteing/opal">matteing/opal</a> |

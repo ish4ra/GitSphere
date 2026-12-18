@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/404name.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/404name/winter"><b>404name/winter</b></a><br><sub>C语言 课程设计+大作业+小程序集，纯字符画逻辑实现【笔记本电脑，哔哩哔哩移动端，超级玛丽，QQ，绝地求生等】让C语言课设不仅仅局限于图书馆管理系统！配套视频演示，代码均通过自己思考无任何参考实现，规范性只能说是相当于我大一的标准，欢迎分…</sub></td>
-<td align="right"><b>444</b></td>
+<td align="right"><b>443</b></td>
 <td align="right">121</td>
 <td>C</td>
 </tr>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/async_sinatra"><b>raggi/async&#95;sinatra</b></a> <sub>archived</sub><br><sub>A plugin for Sinatra to provide a DSL extension for using Thin for asynchronous responses</sub></td>
 <td align="right"><b>434</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | C++ | 5 | ███▏ | 312 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
 | R | 5 | ███▏ | 222 | #14 <a href="https://github.com/nvelden/geneviewer">nvelden/geneviewer</a> |
 | HTML | 5 | ███▏ | 82 | #34 <a href="https://github.com/OwshenNetwork/OwshenNetwork.github.io">OwshenNetwork/OwshenNetwork.github.io</a> |
-| C | 4 | ██▌ | 507 | #4 <a href="https://github.com/404name/winter">404name/winter</a> |
+| C | 4 | ██▌ | 506 | #4 <a href="https://github.com/404name/winter">404name/winter</a> |
 | JavaScript | 4 | ██▌ | 115 | #25 <a href="https://github.com/colinbate/redux-form-submit-saga">colinbate/redux-form-submit-saga</a> |
 | Rust | 2 | █▎ | 2.0k | #1 <a href="https://github.com/OwshenNetwork/owshen">OwshenNetwork/owshen</a> |
 | Svelte | 2 | █▎ | 78 | #21 <a href="https://github.com/colinbate/svelte-ts-tailwind-template">colinbate/svelte-ts-tailwind-template</a> |

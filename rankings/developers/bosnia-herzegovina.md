@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 364</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1334,8 +1334,8 @@
 | 684 | [Davor Bujak](https://github.com/bujakasha21) <sub>&#64;bujakasha21</sub> | **3** | 14 | <sub>Sarajevo, Bosnia &amp; Herzegovina</sub> |
 | 685 | [Milica Milaković](https://github.com/MilicaMilakovic) <sub>&#64;MilicaMilakovic</sub> | **3** | 13 | <sub>Banja Luka, Bosnia and Herzegov…</sub> |
 | 686 | [Sadžida Valjevac](https://github.com/Sadzida02) <sub>&#64;Sadzida02</sub> | **3** | 13 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 687 | [Berina Suljić](https://github.com/bsuljic1) <sub>&#64;bsuljic1</sub> | **3** | 12 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 688 | [Tarik Mujanović](https://github.com/tarxton) <sub>&#64;tarxton</sub> | **3** | 12 | <sub>Bosnia and Herzegovina</sub> |
+| 687 | [Tarik Mujanović](https://github.com/tarxton) <sub>&#64;tarxton</sub> | **3** | 13 | <sub>Bosnia and Herzegovina</sub> |
+| 688 | [Berina Suljić](https://github.com/bsuljic1) <sub>&#64;bsuljic1</sub> | **3** | 12 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 689 | [Amina Dervišić](https://github.com/DeFactin) <sub>&#64;DeFactin</sub> | **3** | 11 | <sub>Bosnia and Herzegovina</sub> |
 | 690 | [Srdjan Cengic](https://github.com/srkimir) <sub>&#64;srkimir</sub> | **3** | 11 | <sub>Bosnia and Herzegovina, Sarajevo</sub> |
 | 691 | [Aleksandar Lekić](https://github.com/alekic) <sub>&#64;alekic</sub> | **3** | 10 | <sub>Banja Luka, Bosnia and Herzegov…</sub> |

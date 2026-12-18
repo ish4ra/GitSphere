@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/snip"><b>edouard-claude/snip</b></a><br><sub>CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rt…</sub></td>
-<td align="right"><b>492</b></td>
-<td align="right">50</td>
+<td align="right"><b>491</b></td>
+<td align="right">51</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | Java | 7 | ████ | 137 | #7 <a href="https://github.com/alwyn974/MinecraftBOT">alwyn974/MinecraftBOT</a> |
 | No language detected | 6 | ███▍ | 351 | #3 <a href="https://github.com/Diablolend/Alternative-A2DP-Driver">Diablolend/Alternative-A2DP-Driver</a> |
 | Lua | 5 | ██▉ | 28 | #44 <a href="https://github.com/theo-futol/xAdminV2">theo-futol/xAdminV2</a> |
-| Go | 4 | ██▎ | 513 | #1 <a href="https://github.com/edouard-claude/snip">edouard-claude/snip</a> |
+| Go | 4 | ██▎ | 512 | #1 <a href="https://github.com/edouard-claude/snip">edouard-claude/snip</a> |
 | Haskell | 4 | ██▎ | 106 | #10 <a href="https://github.com/guibou/PyF">guibou/PyF</a> |
 | CSS | 4 | ██▎ | 24 | #64 <a href="https://github.com/fvsch/sass-mq-build">fvsch/sass-mq-build</a> |
 | HTML | 3 | █▊ | 118 | #9 <a href="https://github.com/jonathan-pyt/pepite">jonathan-pyt/pepite</a> |

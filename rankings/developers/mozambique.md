@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 347</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 354</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1540,13 +1540,13 @@
 | 882 | [Glu](https://github.com/gluttm) <sub>&#64;gluttm</sub> | **1** | 15 | <sub>Mozambique</sub> |
 | 883 | [Jerry de Jesus](https://github.com/JerryAlafo) <sub>&#64;JerryAlafo</sub> | **1** | 15 | <sub>Mozambique</sub> |
 | 884 | [Soluções Digitais LDA](https://github.com/sdigitais) <sub>&#64;sdigitais</sub> | **1** | 15 | <sub>Mocuba, Moçambique</sub> |
-| 885 | [Gerson Alsinar](https://github.com/Alsinar) <sub>&#64;Alsinar</sub> | **1** | 14 | <sub>Maputo, Mozambique</sub> |
-| 886 | [Denilson Guedes](https://github.com/den-gu) <sub>&#64;den-gu</sub> | **1** | 14 | <sub>Maputo, Mozambique</sub> |
-| 887 | [Grace Wanna](https://github.com/gracewanna) <sub>&#64;gracewanna</sub> | **1** | 14 | <sub>Mozambique</sub> |
-| 888 | [Hezio Cumba](https://github.com/hezio10) <sub>&#64;hezio10</sub> | **1** | 14 | <sub>Maputo, Mozambique</sub> |
-| 889 | [Milton Héber](https://github.com/Miltonheber) <sub>&#64;Miltonheber</sub> | **1** | 14 | <sub>Mozambique Maputo</sub> |
-| 890 | [Omar Vayani](https://github.com/Omar-Vayani) <sub>&#64;Omar-Vayani</sub> | **1** | 14 | <sub>Mozambique</sub> |
-| 891 | [José Jaime](https://github.com/thatgeekdev) <sub>&#64;thatgeekdev</sub> | **1** | 14 | <sub>Maputo, Mozambique</sub> |
+| 885 | [José Jaime](https://github.com/thatgeekdev) <sub>&#64;thatgeekdev</sub> | **1** | 15 | <sub>Maputo, Mozambique</sub> |
+| 886 | [Gerson Alsinar](https://github.com/Alsinar) <sub>&#64;Alsinar</sub> | **1** | 14 | <sub>Maputo, Mozambique</sub> |
+| 887 | [Denilson Guedes](https://github.com/den-gu) <sub>&#64;den-gu</sub> | **1** | 14 | <sub>Maputo, Mozambique</sub> |
+| 888 | [Grace Wanna](https://github.com/gracewanna) <sub>&#64;gracewanna</sub> | **1** | 14 | <sub>Mozambique</sub> |
+| 889 | [Hezio Cumba](https://github.com/hezio10) <sub>&#64;hezio10</sub> | **1** | 14 | <sub>Maputo, Mozambique</sub> |
+| 890 | [Milton Héber](https://github.com/Miltonheber) <sub>&#64;Miltonheber</sub> | **1** | 14 | <sub>Mozambique Maputo</sub> |
+| 891 | [Omar Vayani](https://github.com/Omar-Vayani) <sub>&#64;Omar-Vayani</sub> | **1** | 14 | <sub>Mozambique</sub> |
 | 892 | [Eloid Novela](https://github.com/eloid-novela) <sub>&#64;eloid-novela</sub> | **1** | 13 | <sub>Beira, Mozambique</sub> |
 | 893 | [Eronides Guiamba](https://github.com/Eronides-Raimundo) <sub>&#64;Eronides-Raimundo</sub> | **1** | 13 | <sub>Moçambique</sub> |
 | 894 | [Augusto Domingos Luis](https://github.com/augustodluis) <sub>&#64;augustodluis</sub> | **1** | 12 | <sub>Mozambique</sub> |

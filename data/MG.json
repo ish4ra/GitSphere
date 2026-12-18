@@ -5,7 +5,7 @@
 "country": {"code":"MG","name":"Madagascar","slug":"madagascar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":17,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":17,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":174,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOR6wIEw","name":"leaf","nameWithOwner":"RivoLink/leaf","url":"https://github.com/RivoLink/leaf","description":"Terminal Markdown previewer — GUI-like experience.","stars":2586,"forks":135,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-04-06T03:31:32Z","pushedAt":"2026-12-17T16:43:51Z","archived":false,"owner":{"login":"RivoLink","name":"Rivo Link","type":"User","url":"https://github.com/RivoLink","location":"Antananarivo - Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOLhnxUg","name":"tailwind-tools.nvim","nameWithOwner":"luckasRanarison/tailwind-tools.nvim","url":"https://github.com/luckasRanarison/tailwind-tools.nvim","description":"An unofficial Tailwind CSS integration and tooling for Neovim","stars":586,"forks":56,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2024-03-17T17:43:07Z","pushedAt":"2025-05-23T05:27:55Z","archived":true,"owner":{"login":"luckasRanarison","name":"Luckas","type":"User","url":"https://github.com/luckasRanarison","location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOK4VfYw","name":"josoavj","nameWithOwner":"josoavj/josoavj","url":"https://github.com/josoavj/josoavj","description":"My GitHub Readme Profile","stars":17,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2023-12-11T10:35:19Z","pushedAt":"2026-09-05T16:09:08Z","archived":false,"owner":{"login":"josoavj","name":"Josoa Vonjiniaina","type":"User","url":"https://github.com/josoavj","location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOMz8Rpw","name":"MrMeuble","nameWithOwner":"NicolasMaku/MrMeuble","url":"https://github.com/NicolasMaku/MrMeuble","description":"Devoir de gestion d'entreprise","stars":17,"forks":0,"primaryLanguage":"Java","license":null,"createdAt":"2024-09-19T08:51:50Z","pushedAt":"2024-11-14T19:10:03Z","archived":false,"owner":{"login":"NicolasMaku","name":"Nicolas","type":"User","url":"https://github.com/NicolasMaku","location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "72ce9e6cb0616de3",
-"updatedAt": "2026-12-18T14:17:19.728Z",
+"contentHash": "b581c2ae80f12b25",
+"updatedAt": "2026-12-18T16:52:05.349Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-18T14:17:19.728Z"
+"generatedAt": "2026-12-18T16:52:05.349Z"
 }

@@ -1,14 +1,16 @@
 {
 "schemaVersion": 3,
 "country": "NC",
-"round": 1,
-"roundStartedAt": "2026-11-24T01:03:46.046Z",
+"round": 2,
+"roundStartedAt": "2026-12-18T16:30:40.558Z",
 "terms": {"count":65,"fingerprint":"65:d3bcff9a"},
-"termIndex": 65,
+"termIndex": 0,
 "specIndex": 0,
 "active": null,
 "unresolved": [],
-"completedRounds": [],
+"completedRounds": [
+  {"round":1,"startedAt":"2026-11-24T01:03:46.046Z","completedAt":"2026-12-18T16:30:40.558Z","terms":65,"unresolved":0}
+],
 "stats": {"requests":144,"pages":144,"accounts":844},
 "updatedAt": "2026-12-18T11:52:25.234Z"
 }

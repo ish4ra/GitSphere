@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 429</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/skiselkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skiselkov/BetterPushbackC"><b>skiselkov/BetterPushbackC</b></a> <sub>archived</sub><br><sub>This is the BetterPushback plugin for X-Plane 11 and X-Plane 12</sub></td>
 <td align="right"><b>497</b></td>
-<td align="right">141</td>
+<td align="right">140</td>
 <td>C</td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/SourceCode-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SourceCode-AI/aura"><b>SourceCode-AI/aura</b></a><br><sub>Python source code auditing and static analysis on a large scale</sub></td>
-<td align="right"><b>496</b></td>
+<td align="right"><b>495</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
 <td align="right"><b>492</b></td>
-<td align="right">47</td>
+<td align="right">46</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/AndraxDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndraxDev/speak-gpt"><b>AndraxDev/speak-gpt</b></a><br><sub>Your personal voice assistant based on OpenAI ChatGPT.</sub></td>
 <td align="right"><b>449</b></td>
-<td align="right">82</td>
+<td align="right">80</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -592,14 +592,14 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/yanokusnir-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yanokusnir-ai/one-node-flux-2-klein"><b>yanokusnir-ai/one-node-flux-2-klein</b></a><br><sub>ComfyUI custom node for Flux 2 Klein: image generation, image editing, inpainting, outpainting, faceswap and more. All…</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">32</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>417</b></td>
 <td align="right">63</td>
 <td>Rust</td>
 </tr>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Flashlight"><b>SimpleMobileTools/Simple-Flashlight</b></a><br><sub>A simple modern flashlight with SOS, stroboscope &amp; bright display, has no ads.</sub></td>
-<td align="right"><b>373</b></td>
-<td align="right">177</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><img src="https://github.com/Burgyn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Burgyn/MMLib.SwaggerForOcelot"><b>Burgyn/MMLib.SwaggerForOcelot</b></a><br><sub>This repo contains swagger extension for ocelot.</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">98</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Flashlight"><b>SimpleMobileTools/Simple-Flashlight</b></a><br><sub>A simple modern flashlight with SOS, stroboscope &amp; bright display, has no ads.</sub></td>
+<td align="right"><b>372</b></td>
+<td align="right">177</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">93</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 374</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,23 +123,23 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/iota-uz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iota-uz/iota-sdk"><b>iota-uz/iota-sdk</b></a><br><sub>IOTA-SDK - is an open-source modular ERP. An alternative to SAP, Oracle, Odoo written in Go with modern look &amp; feel</sub></td>
-<td align="right"><b>491</b></td>
+<td align="right"><b>492</b></td>
 <td align="right">86</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/Karimov-Akbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karimov-Akbar/sa-coop"><b>Karimov-Akbar/sa-coop</b></a><br><sub>Cooperative mod for GTA: San Andreas</sub></td>
+<td align="right"><b>467</b></td>
+<td align="right">50</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/KazanExpress.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KazanExpress/vue-simple-suggest"><b>KazanExpress/vue-simple-suggest</b></a><br><sub>Feature-rich autocomplete component for Vue.js</sub></td>
 <td align="right"><b>457</b></td>
 <td align="right">75</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/Karimov-Akbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karimov-Akbar/sa-coop"><b>Karimov-Akbar/sa-coop</b></a><br><sub>Cooperative mod for GTA: San Andreas</sub></td>
-<td align="right"><b>455</b></td>
-<td align="right">48</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -744,9 +744,9 @@
 | Rust | 3 | ▉ | 345 | #49 <a href="https://github.com/kozalosev/DickGrowerBot">kozalosev/DickGrowerBot</a> |
 | HTML | 3 | ▉ | 273 | #58 <a href="https://github.com/aislam23/links">aislam23/links</a> |
 | Shell | 2 | ▌ | 1.7k | #6 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
-| C++ | 2 | ▌ | 963 | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
-| Go | 2 | ▌ | 580 | #15 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
-| Vue | 2 | ▌ | 529 | #16 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
+| C++ | 2 | ▌ | 975 | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
+| Go | 2 | ▌ | 581 | #15 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
+| Vue | 2 | ▌ | 529 | #17 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
 | FreeBASIC | 2 | ▌ | 317 | #29 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Jupyter Notebook | 2 | ▌ | 244 | #43 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
 | Dart | 2 | ▌ | 212 | #55 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |

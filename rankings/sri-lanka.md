@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -319,21 +319,21 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/menukaonline.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/menukaonline/goindex-extended"><b>menukaonline/goindex-extended</b></a><br><sub>A Google Drive Index, which has a lot of extra features, running on Cloudflare Workers.</sub></td>
-<td align="right"><b>494</b></td>
-<td align="right">258</td>
+<td align="right"><b>493</b></td>
+<td align="right">259</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/my-internet"><b>sameerasw/my-internet</b></a><br><sub>Custom CSS to make the web transparent, beautiful and zen. Main style repo for the Zen Internet add-on</sub></td>
-<td align="right"><b>490</b></td>
-<td align="right">141</td>
+<td align="right"><b>491</b></td>
+<td align="right">140</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/Suvink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suvink/cut-it-out"><b>Suvink/cut-it-out</b></a><br><sub>A browser based background removal tool for images.</sub></td>
-<td align="right"><b>488</b></td>
+<td align="right"><b>489</b></td>
 <td align="right">61</td>
 <td>TypeScript</td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/madushadhanushka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madushadhanushka/github-readme"><b>madushadhanushka/github-readme</b></a><br><sub>Collection of GitHub readme widgets</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>461</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/wdevon99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wdevon99/Next-js-starter"><b>wdevon99/Next-js-starter</b></a><br><sub>Full-stack starter template 2024</sub></td>
-<td align="right"><b>415</b></td>
-<td align="right">123</td>
+<td align="right"><b>416</b></td>
+<td align="right">124</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -431,8 +431,8 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/darkalphaxteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkalphaxteam/CYBER-X-WHATSAPP-BOT"><b>darkalphaxteam/CYBER-X-WHATSAPP-BOT</b></a><br><sub>A 3ʳᵈ Party user bot for WhatsApp. Developed by &#64;darkalphaxteam</sub></td>
-<td align="right"><b>385</b></td>
-<td align="right">2,502</td>
+<td align="right"><b>384</b></td>
+<td align="right">2,500</td>
 <td>JavaScript</td>
 </tr>
 <tr>
