@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/mhaddon"><img src="https://avatars.githubusercontent.com/u/2070570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhaddon"><b>Michael Haddon</b></a><br><sub>&#64;mhaddon · 10 followers</sub></td>
+<td><a href="https://github.com/mhaddon"><img src="https://avatars.githubusercontent.com/u/2070570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhaddon"><b>Michael Haddon</b></a><br><sub>&#64;mhaddon · 11 followers</sub></td>
 <td align="right"><b>367</b></td>
 <td align="right">249</td>
 <td align="right">85</td>

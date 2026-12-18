@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 437</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -822,7 +822,7 @@
 | 188 | [David Yu](https://github.com/dyu) <sub>&#64;dyu</sub> | **151** | 418 | <sub>Cebu, Philippines</sub> |
 | 189 | [Jovanni Lo](https://github.com/lodev09) <sub>&#64;lodev09</sub> | **150** | 102 | <sub>Philippines</sub> |
 | 190 | [Joenell Canlas Alonzo](https://github.com/alonzojoe) <sub>&#64;alonzojoe</sub> | **149** | 119 | <sub>Pampanga, Philippines 2020</sub> |
-| 191 | [rindoo](https://github.com/Polqt) <sub>&#64;Polqt</sub> | **149** | 39 | <sub>Philippines</sub> |
+| 191 | [rindoo](https://github.com/Polqt) <sub>&#64;Polqt</sub> | **149** | 41 | <sub>Philippines</sub> |
 | 192 | [Gene Diaz](https://github.com/genediazjr) <sub>&#64;genediazjr</sub> | **149** | 24 | <sub>Philippines</sub> |
 | 193 | [R4TKN](https://github.com/rusyln) <sub>&#64;rusyln</sub> | **148** | 35 | <sub>Philippines</sub> |
 | 194 | [Jan Leigh Muñoz](https://github.com/janleigh) <sub>&#64;janleigh</sub> | **147** | 28 | <sub>Aklan, Philippines</sub> |

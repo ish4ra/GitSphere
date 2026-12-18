@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 410</sub></a> |
+| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 417</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1178,18 +1178,18 @@
 | 528 | [Karim Idbouhouch](https://github.com/karimidbouhouch) <sub>&#64;karimidbouhouch</sub> | **77** | 17 | <sub>Morocco</sub> |
 | 529 | [Hasnae 🍒](https://github.com/Hasnaaaae) <sub>&#64;Hasnaaaae</sub> | **77** | 15 | <sub>Morocco</sub> |
 | 530 | [Mohamed Lamrabet](https://github.com/MohamedLamrabet) <sub>&#64;MohamedLamrabet</sub> | **77** | 4 | <sub>Morocco</sub> |
-| 531 | [Aymane El Maini](https://github.com/aymaneelmaini) <sub>&#64;aymaneelmaini</sub> | **76** | 83 | <sub>Morocco, Marrakesh</sub> |
-| 532 | [Abdessamad Bettal](https://github.com/abdessamadbettal) <sub>&#64;abdessamadbettal</sub> | **76** | 82 | <sub>marrakech-safi</sub> |
-| 533 | [Ait Said Mehdi](https://github.com/mehdiaitsaid) <sub>&#64;mehdiaitsaid</sub> | **76** | 81 | <sub>Morocco</sub> |
-| 534 | [Idriss Khattabi](https://github.com/drisskhattabi6) <sub>&#64;drisskhattabi6</sub> | **76** | 65 | <sub>Morocco</sub> |
-| 535 | [Ahmed Idrissi 🇲🇦](https://github.com/ahmedidrissi) <sub>&#64;ahmedidrissi</sub> | **76** | 31 | <sub>Casablanca, Morocco</sub> |
-| 536 | [Mohamed Boukhlif - محمد بوخليف](https://github.com/bondif) <sub>&#64;bondif</sub> | **76** | 28 | <sub>Morocco</sub> |
-| 537 | [Mohamed Aitmiloud](https://github.com/aitmiloud) <sub>&#64;aitmiloud</sub> | **76** | 22 | <sub>Rabat, Morocco</sub> |
-| 538 | [Ophen](https://github.com/ImOphen) <sub>&#64;ImOphen</sub> | **76** | 19 | <sub>Morocco</sub> |
-| 539 | [Hossame JABBOURI](https://github.com/hjabbouri) <sub>&#64;hjabbouri</sub> | **76** | 15 | <sub>Rabat, Morocco</sub> |
-| 540 | [Badr El Houari](https://github.com/eBadr) <sub>&#64;eBadr</sub> | **76** | 10 | <sub>Morocco</sub> |
-| 541 | [Mohamed El Bergui](https://github.com/mohamedelbergui) <sub>&#64;mohamedelbergui</sub> | **76** | 10 | <sub>Morocco, Marrakesh</sub> |
-| 542 | [Jamal El Hizazi](https://github.com/elhizazi1) <sub>&#64;elhizazi1</sub> | **76** | 0 | <sub>casablanca</sub> |
+| 531 | [Jamal El Hizazi](https://github.com/elhizazi1) <sub>&#64;elhizazi1</sub> | **77** | 0 | <sub>casablanca</sub> |
+| 532 | [Aymane El Maini](https://github.com/aymaneelmaini) <sub>&#64;aymaneelmaini</sub> | **76** | 83 | <sub>Morocco, Marrakesh</sub> |
+| 533 | [Abdessamad Bettal](https://github.com/abdessamadbettal) <sub>&#64;abdessamadbettal</sub> | **76** | 82 | <sub>marrakech-safi</sub> |
+| 534 | [Ait Said Mehdi](https://github.com/mehdiaitsaid) <sub>&#64;mehdiaitsaid</sub> | **76** | 81 | <sub>Morocco</sub> |
+| 535 | [Idriss Khattabi](https://github.com/drisskhattabi6) <sub>&#64;drisskhattabi6</sub> | **76** | 65 | <sub>Morocco</sub> |
+| 536 | [Ahmed Idrissi 🇲🇦](https://github.com/ahmedidrissi) <sub>&#64;ahmedidrissi</sub> | **76** | 31 | <sub>Casablanca, Morocco</sub> |
+| 537 | [Mohamed Boukhlif - محمد بوخليف](https://github.com/bondif) <sub>&#64;bondif</sub> | **76** | 28 | <sub>Morocco</sub> |
+| 538 | [Mohamed Aitmiloud](https://github.com/aitmiloud) <sub>&#64;aitmiloud</sub> | **76** | 22 | <sub>Rabat, Morocco</sub> |
+| 539 | [Ophen](https://github.com/ImOphen) <sub>&#64;ImOphen</sub> | **76** | 19 | <sub>Morocco</sub> |
+| 540 | [Hossame JABBOURI](https://github.com/hjabbouri) <sub>&#64;hjabbouri</sub> | **76** | 15 | <sub>Rabat, Morocco</sub> |
+| 541 | [Badr El Houari](https://github.com/eBadr) <sub>&#64;eBadr</sub> | **76** | 10 | <sub>Morocco</sub> |
+| 542 | [Mohamed El Bergui](https://github.com/mohamedelbergui) <sub>&#64;mohamedelbergui</sub> | **76** | 10 | <sub>Morocco, Marrakesh</sub> |
 | 543 | [sakuun&#95;aah](https://github.com/amineaith3) <sub>&#64;amineaith3</sub> | **75** | 74 | <sub>Morocco</sub> |
 | 544 | [Souad El Mansouri](https://github.com/souad988) <sub>&#64;souad988</sub> | **75** | 70 | <sub>Morocco</sub> |
 | 545 | [Ayman Baioumy](https://github.com/Vulpes19) <sub>&#64;Vulpes19</sub> | **75** | 34 | <sub>Morocco</sub> |

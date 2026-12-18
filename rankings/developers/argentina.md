@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 493</sub></a> |
+| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 501</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -929,10 +929,10 @@
 | 287 | [Juan Pablo Ruiz Nicolini](https://github.com/TuQmano) <sub>&#64;TuQmano</sub> | **149** | 103 | <sub>Buenos Aires, Argentina</sub> |
 | 288 | [Mati Lopez](https://github.com/Nicolopez603) <sub>&#64;Nicolopez603</sub> | **149** | 49 | <sub>Argentina</sub> |
 | 289 | [Hernán Baravalle](https://github.com/hbaravalle) <sub>&#64;hbaravalle</sub> | **149** | 20 | <sub>Buenos Aires, Argentina</sub> |
-| 290 | [Lautaro Ifran](https://github.com/lautaroIed) <sub>&#64;lautaroIed</sub> | **149** | 20 | <sub>Argentina</sub> |
-| 291 | [Perberos](https://github.com/perberos) <sub>&#64;perberos</sub> | **149** | 20 | <sub>Cipolletti, Río Negro, Argentina</sub> |
-| 292 | [Agustin Bustos Piasentini](https://github.com/abustosp) <sub>&#64;abustosp</sub> | **149** | 2 | <sub>Argentina</sub> |
-| 293 | [Guido Ferreyra](https://github.com/guidoferreyra) <sub>&#64;guidoferreyra</sub> | **148** | 27 | <sub>Córdoba, Argentina</sub> |
+| 290 | [Perberos](https://github.com/perberos) <sub>&#64;perberos</sub> | **149** | 20 | <sub>Cipolletti, Río Negro, Argentina</sub> |
+| 291 | [Agustin Bustos Piasentini](https://github.com/abustosp) <sub>&#64;abustosp</sub> | **149** | 2 | <sub>Argentina</sub> |
+| 292 | [Guido Ferreyra](https://github.com/guidoferreyra) <sub>&#64;guidoferreyra</sub> | **148** | 27 | <sub>Córdoba, Argentina</sub> |
+| 293 | [Lautaro Ifran](https://github.com/lautaroIed) <sub>&#64;lautaroIed</sub> | **148** | 20 | <sub>Argentina</sub> |
 | 294 | [Daniel Riverol](https://github.com/DanielRiverol) <sub>&#64;DanielRiverol</sub> | **147** | 91 | <sub>Argentina</sub> |
 | 295 | [Alejandro Autalán](https://github.com/alejandroautalan) <sub>&#64;alejandroautalan</sub> | **147** | 13 | <sub>Argentina</sub> |
 | 296 | [Matias Gimenez Agustin](https://github.com/matiasgimenezagustin) <sub>&#64;matiasgimenezagustin</sub> | **146** | 105 | <sub>Argentina, Bs As</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,114 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,147 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

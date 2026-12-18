@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 565</sub> | <a href="../contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
+| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 565</sub> | <a href="../contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/panchenko-maxim"><img src="https://avatars.githubusercontent.com/u/60844142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panchenko-maxim"><b>Max Pnch</b></a><br><sub>&#64;panchenko-maxim</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>143</b></td>
 <td align="right">30</td>
 <td><sub>North Korea</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 336</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/OpenCursor"><b>PawanOsman/OpenCursor</b></a><br><sub>Open-source Cursor-like AI coding agent for VS Code - agentic chat, multi-provider LLMs (OpenAI, Ollama, llama.cpp), se…</sub></td>
-<td align="right"><b>6,051</b></td>
+<td align="right"><b>6,054</b></td>
 <td align="right">1,033</td>
 <td>TypeScript</td>
 </tr>
@@ -33,14 +33,14 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/chatify"><b>munafio/chatify</b></a><br><sub>Laravel’s #1 real-time chat package. Direct messages, groups, voice notes, and much more, with a full messenger UI — pl…</sub></td>
 <td align="right"><b>2,464</b></td>
-<td align="right">481</td>
+<td align="right">480</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/DDos-Attack"><b>Ha3MrX/DDos-Attack</b></a><br><sub>DDos-Attack Is A Python script online Attack</sub></td>
-<td align="right"><b>1,844</b></td>
-<td align="right">918</td>
+<td align="right"><b>1,841</b></td>
+<td align="right">917</td>
 <td>Python</td>
 </tr>
 <tr>

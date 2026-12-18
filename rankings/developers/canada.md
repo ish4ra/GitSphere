@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 514</sub></a> |
+| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/wesbos"><img src="https://avatars.githubusercontent.com/u/176013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesbos"><b>Wes Bos</b></a><br><sub>&#64;wesbos</sub></td>
-<td align="right"><b>36,564</b></td>
+<td align="right"><b>36,563</b></td>
 <td align="right">444</td>
 <td><sub>Hamilton, Ontario</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/himself65"><img src="https://avatars.githubusercontent.com/u/14026360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/himself65"><b>Alex Yang</b></a><br><sub>&#64;himself65</sub></td>
-<td align="right"><b>6,394</b></td>
+<td align="right"><b>6,395</b></td>
 <td align="right">414</td>
 <td><sub>Toronto, Canada</sub></td>
 </tr>
@@ -1243,8 +1243,8 @@
 | 593 | [John Lindsay](https://github.com/jblindsay) <sub>&#64;jblindsay</sub> | **396** | 20 | <sub>Canada</sub> |
 | 594 | [Renaud Forestié](https://github.com/reunono) <sub>&#64;reunono</sub> | **396** | 9 | <sub>Montreal, Canada</sub> |
 | 595 | [Allan Jude](https://github.com/allanjude) <sub>&#64;allanjude</sub> | **395** | 62 | <sub>Hamilton, Ontario, Canada</sub> |
-| 596 | [Piyush Mehta](https://github.com/piyush97) <sub>&#64;piyush97</sub> | **395** | 26 | <sub>Toronto, Canada</sub> |
-| 597 | [Eric Tech](https://github.com/EricTechPro) <sub>&#64;EricTechPro</sub> | **394** | 51 | <sub>Vancouver, BC</sub> |
+| 596 | [Eric Tech](https://github.com/EricTechPro) <sub>&#64;EricTechPro</sub> | **395** | 51 | <sub>Vancouver, BC</sub> |
+| 597 | [Piyush Mehta](https://github.com/piyush97) <sub>&#64;piyush97</sub> | **395** | 26 | <sub>Toronto, Canada</sub> |
 | 598 | [Thibaut Vidal](https://github.com/vidalt) <sub>&#64;vidalt</sub> | **394** | 27 | <sub>Montréal</sub> |
 | 599 | [Eric prvncher](https://github.com/provencher) <sub>&#64;provencher</sub> | **393** | 72 | <sub>Canada</sub> |
 | 600 | [Willem van Bergen](https://github.com/wvanbergen) <sub>&#64;wvanbergen</sub> | **393** | 50 | <sub>Ottawa, Canada</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,148 attributed developers are tracked; the cutoff is 256 followers.
+- Organizations are excluded. 2,186 attributed developers are tracked; the cutoff is 256 followers.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

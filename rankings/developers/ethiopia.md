@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 444</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/dawitterefe"><img src="https://avatars.githubusercontent.com/u/118431181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dawitterefe"><b>Dawit Terefe</b></a><br><sub>&#64;dawitterefe</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">10</td>
-<td><sub>Addis Abeba, Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/dagimg-dot"><img src="https://avatars.githubusercontent.com/u/106905365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagimg-dot"><b>Dagim G. Astatkie</b></a><br><sub>&#64;dagimg-dot</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">115</td>
 <td><sub>Addis Ababa, Ethiopiia</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/dawitterefe"><img src="https://avatars.githubusercontent.com/u/118431181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dawitterefe"><b>Dawit Terefe</b></a><br><sub>&#64;dawitterefe</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">10</td>
+<td><sub>Addis Abeba, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -626,17 +626,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/petrostsibika-sudo"><img src="https://avatars.githubusercontent.com/u/343470187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrostsibika-sudo"><b>Petros Tsibika</b></a><br><sub>&#64;petrostsibika-sudo</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">17</td>
+<td><sub>Addis Ababa</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/amxson"><img src="https://avatars.githubusercontent.com/u/91834366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amxson"><b>Amar Asfaw</b></a><br><sub>&#64;amxson</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">33</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/petrostsibika-sudo"><img src="https://avatars.githubusercontent.com/u/343470187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrostsibika-sudo"><b>Petros Tsibika</b></a><br><sub>&#64;petrostsibika-sudo</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">17</td>
-<td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -812,9 +812,9 @@
 | 178 | [Gemechis Chala](https://github.com/venopyX) <sub>&#64;venopyX</sub> | **75** | 224 | <sub>Addis Ababa, Ethiopia</sub> |
 | 179 | [Abdelmejid Oumer Ali](https://github.com/amejid) <sub>&#64;amejid</sub> | **75** | 72 | <sub>Addis Ababa, Ethiopia</sub> |
 | 180 | [Dagim Assefa](https://github.com/Dagimassefa) <sub>&#64;Dagimassefa</sub> | **75** | 54 | <sub>Ethiopia, Addis Ababa</sub> |
-| 181 | [Miliyon Ayalew](https://github.com/Miliyonayalew) <sub>&#64;Miliyonayalew</sub> | **73** | 113 | <sub>Addis Ababa, Ethiopia</sub> |
-| 182 | [Fireayehu Zekarias](https://github.com/fireayehu) <sub>&#64;fireayehu</sub> | **73** | 70 | <sub>Ethiopia</sub> |
-| 183 | [Eyuel Engida](https://github.com/Eul45) <sub>&#64;Eul45</sub> | **73** | 30 | <sub>Ethiopia, Addis Ababa</sub> |
+| 181 | [Eyuel Engida](https://github.com/Eul45) <sub>&#64;Eul45</sub> | **75** | 30 | <sub>Ethiopia, Addis Ababa</sub> |
+| 182 | [Miliyon Ayalew](https://github.com/Miliyonayalew) <sub>&#64;Miliyonayalew</sub> | **73** | 113 | <sub>Addis Ababa, Ethiopia</sub> |
+| 183 | [Fireayehu Zekarias](https://github.com/fireayehu) <sub>&#64;fireayehu</sub> | **73** | 70 | <sub>Ethiopia</sub> |
 | 184 | [Heiliger](https://github.com/Heiliger4) <sub>&#64;Heiliger4</sub> | **73** | 26 | <sub>Addis Ababa, Ethiopia</sub> |
 | 185 | [Mistire](https://github.com/Mistire) <sub>&#64;Mistire</sub> | **72** | 105 | <sub>Addsi Ababa, Ethiopia</sub> |
 | 186 | [Ezra K](https://github.com/ezoltech) <sub>&#64;ezoltech</sub> | **72** | 82 | <sub>Addis Ababa, Ethiopia</sub> |

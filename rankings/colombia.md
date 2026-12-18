@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 464</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 471</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/AngelSanchezT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelSanchezT/books-1"><b>AngelSanchezT/books-1</b></a><br><sub>Books about Nodejs, Angular2, Agile, Clean Code, Docker, Golang, Microservices, REST, TDD, BDD, and Startups.</sub></td>
 <td align="right"><b>626</b></td>
-<td align="right">234</td>
+<td align="right">235</td>
 <td>—</td>
 </tr>
 <tr>
@@ -242,15 +242,15 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/zarfadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zarfadev/Navicat_Patch_v18"><b>zarfadev/Navicat&#95;Patch&#95;v18</b></a><br><sub>This repository provides a simple and effective solution to unlock all premium features of Navicat Premium v18. Follow…</sub></td>
-<td align="right"><b>606</b></td>
-<td align="right">108</td>
+<td align="right"><b>605</b></td>
+<td align="right">109</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/DevCop95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCop95/bugbounty-lab101"><b>DevCop95/bugbounty-lab101</b></a><br><sub>A complete bug bounty workspace for HackerOne researchers. Includes scope enforcement, automated recon/vuln pipeline (4…</sub></td>
-<td align="right"><b>596</b></td>
-<td align="right">97</td>
+<td align="right"><b>603</b></td>
+<td align="right">96</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/johmsalas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johmsalas/text-case.nvim"><b>johmsalas/text-case.nvim</b></a><br><sub>An all in one plugin for converting text case in Neovim</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>568</b></td>
 <td align="right">28</td>
 <td>Lua</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -697,22 +697,22 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/wyounas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wyounas/homer"><b>wyounas/homer</b></a><br><sub>Homer, a text analyser in Python, can help make your text more clear, simple and useful for your readers.</sub></td>
-<td align="right"><b>630</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/Razee4315.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Razee4315/Paperling"><b>Razee4315/Paperling</b></a><br><sub>A minimal, distraction-free markdown editor built with Tauri, React, and TypeScript</sub></td>
-<td align="right"><b>610</b></td>
+<td align="right"><b>611</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/umarz317.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umarz317/WatchPointer"><b>umarz317/WatchPointer</b></a><br><sub>Use your Apple Watch as a pointer for your Mac. Point to move, tap to click, hold to drag.</sub></td>
-<td align="right"><b>604</b></td>
-<td align="right">50</td>
+<td align="right"><b>609</b></td>
+<td align="right">51</td>
 <td>Swift</td>
 </tr>
 <tr>

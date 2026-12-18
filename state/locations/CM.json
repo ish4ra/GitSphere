@@ -6,9 +6,9 @@
 "terms": {"count":115,"fingerprint":"115:624078a2"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Cameroon","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T10:30:19.577Z","stats":{"pages":4}},
+"active": {"term":"Cameroon","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T10:30:19.577Z","stats":{"pages":10}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":141,"pages":111,"accounts":4349},
+"stats": {"requests":147,"pages":117,"accounts":4649},
 "updatedAt": "2026-12-18T10:30:19.577Z"
 }

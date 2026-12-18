@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 378</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,21 +137,21 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/hamedbaatour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamedbaatour/minimus"><b>hamedbaatour/minimus</b></a><br><sub>🌦️ A fully featured production ready Angular weather app (tutorial)</sub></td>
-<td align="right"><b>629</b></td>
-<td align="right">327</td>
+<td align="right"><b>627</b></td>
+<td align="right">326</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Mino260806.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mino260806/MessengerPro"><b>Mino260806/MessengerPro</b></a><br><sub>A mod that enhances Facebook Messenger with loads of powerful features !</sub></td>
-<td align="right"><b>603</b></td>
-<td align="right">63</td>
+<td align="right"><b>604</b></td>
+<td align="right">64</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/BetterViewer"><b>Ademking/BetterViewer</b></a><br><sub>A fast image viewer and editor for your browser and desktop</sub></td>
-<td align="right"><b>589</b></td>
+<td align="right"><b>591</b></td>
 <td align="right">32</td>
 <td>TypeScript</td>
 </tr>
@@ -745,7 +745,7 @@
 | Jupyter Notebook | 3 | █▊ | 540 | #42 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
 | Clojure | 3 | █▊ | 429 | #71 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |
 | C# | 2 | █▏ | 5.8k | #1 <a href="https://github.com/rayenghanmi/RyTuneX">rayenghanmi/RyTuneX</a> |
-| HTML | 2 | █▏ | 871 | #17 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
+| HTML | 2 | █▏ | 869 | #17 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
 | Svelte | 2 | █▏ | 380 | #48 <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte">RiadhAdrani/slick-portfolio-svelte</a> |
 | Go | 1 | ▋ | 4.0k | #2 <a href="https://github.com/Adembc/lazyssh">Adembc/lazyssh</a> |
 | ASL | 1 | ▋ | 1.0k | #11 <a href="https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive">Zephkek/Asus-ROG-Aml-Deep-Dive</a> |

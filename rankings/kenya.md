@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 408</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 416</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/youngflysky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youngflysky/KaoYanZhenTi-PDF"><b>youngflysky/KaoYanZhenTi-PDF</b></a><br><sub>408真题 六级真题 考研数学 考研英语 计算机考研 考研真题</sub></td>
-<td align="right"><b>628</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">57</td>
 <td>—</td>
 </tr>

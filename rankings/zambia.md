@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zambia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 361</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zambia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 368</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><img src="https://github.com/Raph049.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raph049/Raph049"><b>Raph049/Raph049</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><img src="https://github.com/daz-b-like.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daz-b-like/ProCam2D_Godot4.x"><b>daz-b-like/ProCam2D&#95;Godot4.x</b></a><br><sub>The ultimate camera for all your 2D needs.</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">3</td>
 <td>GDScript</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><img src="https://github.com/Raph049.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raph049/Raph049"><b>Raph049/Raph049</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -745,7 +745,7 @@
 | Vue | 2 | ▋ | 30 | #56 <a href="https://github.com/malgamves/strapi-dynamic-zones-company-site">malgamves/strapi-dynamic-zones-company-…</a> |
 | HTML | 2 | ▋ | 22 | #75 <a href="https://github.com/chaw-bot/TipCalculator">chaw-bot/TipCalculator</a> |
 | Svelte | 1 | ▍ | 292 | #2 <a href="https://github.com/kampsy/ui">kampsy/ui</a> |
-| GDScript | 1 | ▍ | 58 | #10 <a href="https://github.com/daz-b-like/ProCam2D_Godot4.x">daz-b-like/ProCam2D&#95;Godot4.x</a> |
+| GDScript | 1 | ▍ | 58 | #11 <a href="https://github.com/daz-b-like/ProCam2D_Godot4.x">daz-b-like/ProCam2D&#95;Godot4.x</a> |
 | Visual Basic .NET | 1 | ▍ | 31 | #31 <a href="https://github.com/ritchiemwewa/rug">ritchiemwewa/rug</a> |
 | Go | 1 | ▍ | 27 | #35 <a href="https://github.com/kampsy/gwizo">kampsy/gwizo</a> |
 | Nunjucks | 1 | ▍ | 18 | #48 <a href="https://github.com/malgamves/11ty-x-strapi">malgamves/11ty-x-strapi</a> |

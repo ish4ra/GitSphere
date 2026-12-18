@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 432</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/luckasRanarison.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luckasRanarison/tailwind-tools.nvim"><b>luckasRanarison/tailwind-tools.nvim</b></a> <sub>archived</sub><br><sub>An unofficial Tailwind CSS integration and tooling for Neovim</sub></td>
-<td align="right"><b>585</b></td>
+<td align="right"><b>586</b></td>
 <td align="right">56</td>
 <td>Lua</td>
 </tr>
@@ -737,7 +737,7 @@
 | Rust | 13 | █████▌ | 3.7k | #1 <a href="https://github.com/RivoLink/leaf">RivoLink/leaf</a> |
 | No language detected | 13 | █████▌ | 399 | #21 <a href="https://github.com/julkwel/madagascar-map">julkwel/madagascar-map</a> |
 | PHP | 6 | ██▌ | 308 | #17 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
-| Lua | 4 | █▋ | 988 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
+| Lua | 4 | █▋ | 989 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
 | C | 4 | █▋ | 100 | #58 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |
 | JavaScript | 3 | █▎ | 142 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
 | Java | 3 | █▎ | 95 | #35 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |

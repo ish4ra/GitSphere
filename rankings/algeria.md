@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 443</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 451</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,22 +144,22 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/WALID1618Y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WALID1618Y/GTA-V-android-PORT"><b>WALID1618Y/GTA-V-android-PORT</b></a></td>
-<td align="right"><b>646</b></td>
-<td align="right">102</td>
+<td align="right"><b>661</b></td>
+<td align="right">107</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/codiume.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codiume/orbit"><b>codiume/orbit</b></a><br><sub>Collection of useful integrations &amp; components for the Astro ecosystem. ⭐️ Star to support our work!</sub></td>
-<td align="right"><b>630</b></td>
+<td align="right"><b>628</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/01walid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01walid/awesome-arabic"><b>01walid/awesome-arabic</b></a><br><sub>A curated list of awesome projects and dev/design resources for supporting Arabic computational needs.</sub></td>
-<td align="right"><b>565</b></td>
-<td align="right">154</td>
+<td align="right"><b>566</b></td>
+<td align="right">159</td>
 <td>—</td>
 </tr>
 <tr>

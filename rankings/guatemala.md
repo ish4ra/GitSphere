@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 362</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/herokudev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/herokudev/C-Sharp-30-days-of-code"><b>herokudev/C-Sharp-30-days-of-code</b></a><br><sub>Learn the basics of this popular programming language.</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>59</b></td>
 <td align="right">10</td>
 <td>C#</td>
 </tr>
@@ -740,7 +740,7 @@
 | Swift | 4 | ██▌ | 2.4k | #2 <a href="https://github.com/josejuanqm/docky">josejuanqm/docky</a> |
 | TypeScript | 4 | ██▌ | 842 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
 | PHP | 4 | ██▌ | 395 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
-| C# | 4 | ██▌ | 253 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
+| C# | 4 | ██▌ | 254 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
 | HTML | 4 | ██▌ | 230 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |
 | C++ | 4 | ██▌ | 197 | #35 <a href="https://github.com/siidney/Cpp-How-To-Program-9E">siidney/Cpp-How-To-Program-9E</a> |
 | Dart | 3 | █▉ | 1.7k | #1 <a href="https://github.com/robertodevs/flutter_ecommerce_template">robertodevs/flutter&#95;ecommerce&#95;template</a> |

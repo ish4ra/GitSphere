@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 415</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/flow"><b>totaljs/flow</b></a><br><sub>Visual Programming Interface</sub></td>
 <td align="right"><b>606</b></td>
-<td align="right">138</td>
+<td align="right">137</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -369,14 +369,14 @@
 <td align="right">50</td>
 <td><img src="https://github.com/mrshu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrshu/github-statuses"><b>mrshu/github-statuses</b></a><br><sub>The &quot;Missing GitHub Status Page&quot; -- a Flat Data attempt at historically documenting GitHub statuses</sub></td>
 <td align="right"><b>583</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/darsain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darsain/fpsmeter"><b>darsain/fpsmeter</b></a><br><sub>Sexy, fast, and themable FPS meter.</sub></td>
 <td align="right"><b>582</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td>JavaScript</td>
 </tr>
 <tr>

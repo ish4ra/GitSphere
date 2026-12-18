@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../turkiye.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 394</sub></a> |
+| <a href="../turkiye.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 402</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/ramazancetinkaya"><img src="https://avatars.githubusercontent.com/u/75214035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramazancetinkaya"><b>Ramazan Çetinkaya</b></a><br><sub>&#64;ramazancetinkaya</sub></td>
-<td align="right"><b>3,586</b></td>
+<td align="right"><b>3,585</b></td>
 <td align="right">46</td>
 <td><sub>Ankara, Türkiye</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/iammert"><img src="https://avatars.githubusercontent.com/u/11799296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iammert"><b>Mert Şimşek</b></a><br><sub>&#64;iammert</sub></td>
-<td align="right"><b>2,522</b></td>
+<td align="right"><b>2,523</b></td>
 <td align="right">104</td>
 <td><sub>Izmir</sub></td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/erkamyaman"><img src="https://avatars.githubusercontent.com/u/88717125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erkamyaman"><b>erKam</b></a><br><sub>&#64;erkamyaman</sub></td>
-<td align="right"><b>886</b></td>
+<td align="right"><b>888</b></td>
 <td align="right">109</td>
 <td><sub>Istanbul, Türkiye (Turkey)</sub></td>
 </tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 421</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 428</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;225k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;226k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EE.json">JSON</a>
 
 </div>
 
@@ -565,50 +565,50 @@
 <td align="right">78</td>
 <td><img src="https://github.com/daniilrobnikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daniilrobnikov/vits2"><b>daniilrobnikov/vits2</b></a><br><sub>VITS2: Improving Quality and Efficiency of Single-Stage Text-to-Speech with Adversarial Learning and Architecture Design</sub></td>
 <td align="right"><b>644</b></td>
-<td align="right">75</td>
+<td align="right">74</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
+<td align="right"><b>644</b></td>
+<td align="right">35</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/taivop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taivop/joke-dataset"><b>taivop/joke-dataset</b></a> <sub>archived</sub><br><sub>A dataset of 200k English plaintext jokes.</sub></td>
-<td align="right"><b>628</b></td>
+<td align="right"><b>627</b></td>
 <td align="right">120</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
+<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
+<td align="right"><b>627</b></td>
+<td align="right">72</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/ali-zahedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ali-zahedi/az-iranian-bank-gateways"><b>ali-zahedi/az-iranian-bank-gateways</b></a><br><sub>درگاه اتصال به بانک های ایرانی ( درگاه پرداخت بانک ملی ایران،بانک سامان، بانک ملت، درگاه پرداخت زرین پال و ... ) با است…</sub></td>
 <td align="right"><b>622</b></td>
 <td align="right">115</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
-<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
-<td align="right"><b>615</b></td>
-<td align="right">72</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/taivop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taivop/awesome-data-annotation"><b>taivop/awesome-data-annotation</b></a> <sub>archived</sub><br><sub>A list of tools for annotating data, managing annotations, etc.</sub></td>
 <td align="right"><b>615</b></td>
 <td align="right">68</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/teeotsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teeotsa/windows-11-debloat"><b>teeotsa/windows-11-debloat</b></a><br><sub>Script to optimize your installation of Windows 11.</sub></td>
 <td align="right"><b>615</b></td>
 <td align="right">57</td>
 <td>PowerShell</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
-<td align="right"><b>613</b></td>
-<td align="right">32</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -635,20 +635,20 @@
 <td align="right">88</td>
 <td><img src="https://github.com/openscoring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openscoring/openscoring"><b>openscoring/openscoring</b></a><br><sub>REST web service for the true real-time scoring (&lt;1 ms) of Scikit-Learn, R and Apache Spark models</sub></td>
 <td align="right"><b>588</b></td>
-<td align="right">176</td>
+<td align="right">174</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/postal-mime"><b>postalsys/postal-mime</b></a><br><sub>Email parser for browser and serverless environments</sub></td>
-<td align="right"><b>572</b></td>
+<td align="right"><b>575</b></td>
 <td align="right">51</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/Zverik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zverik/every_door"><b>Zverik/every&#95;door</b></a><br><sub>A dedicated app for collecting thousands of POI for OpenStreetMap</sub></td>
-<td align="right"><b>571</b></td>
+<td align="right"><b>572</b></td>
 <td align="right">59</td>
 <td>Dart</td>
 </tr>
@@ -741,7 +741,7 @@
 | Python | 6 | ██▍ | 5.4k | #17 <a href="https://github.com/Wirasm/prp">Wirasm/prp</a> |
 | C++ | 5 | ██ | 23k | #4 <a href="https://github.com/organicmaps/organicmaps">organicmaps/organicmaps</a> |
 | HTML | 3 | █▎ | 3.3k | #39 <a href="https://github.com/AvaloniaUI/Avalonia.Samples">AvaloniaUI/Avalonia.Samples</a> |
-| Rust | 3 | █▎ | 2.6k | #33 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
+| Rust | 3 | █▎ | 2.7k | #33 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
 | Shell | 2 | ▊ | 2.2k | #31 <a href="https://github.com/dockovpn/dockovpn">dockovpn/dockovpn</a> |
 | Dart | 2 | ▊ | 2.1k | #29 <a href="https://github.com/tomialagbe/flutter_ui_challenges">tomialagbe/flutter&#95;ui&#95;challenges</a> |
 | Ruby | 2 | ▊ | 1.4k | #61 <a href="https://github.com/moll/vim-node">moll/vim-node</a> |
@@ -754,7 +754,7 @@
 | C | 1 | ▍ | 910 | #51 <a href="https://github.com/zendtech/ZendOptimizerPlus">zendtech/ZendOptimizerPlus</a> |
 | Swift | 1 | ▍ | 687 | #69 <a href="https://github.com/rubygarage/collection-view-layouts">rubygarage/collection-view-layouts</a> |
 | Vim Script | 1 | ▍ | 674 | #72 <a href="https://github.com/moll/vim-bbye">moll/vim-bbye</a> |
-| PowerShell | 1 | ▍ | 615 | #83 <a href="https://github.com/teeotsa/windows-11-debloat">teeotsa/windows-11-debloat</a> |
+| PowerShell | 1 | ▍ | 615 | #84 <a href="https://github.com/teeotsa/windows-11-debloat">teeotsa/windows-11-debloat</a> |
 | CSS | 1 | ▍ | 543 | #92 <a href="https://github.com/usetania/tania">usetania/tania</a> |
 
 </details>

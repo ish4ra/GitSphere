@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 376</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -795,17 +795,17 @@
 | 161 | [Sana Atrash](https://github.com/sanaatrsh) <sub>&#64;sanaatrsh</sub> | **16** | 25 | <sub>📍 Based in Aleppo, Syria &#124; 🌍…</sub> |
 | 162 | [Mohamad](https://github.com/SourceM7) <sub>&#64;SourceM7</sub> | **16** | 24 | <sub>Syria</sub> |
 | 163 | [Malek Tarboush](https://github.com/Blacktoviche) <sub>&#64;Blacktoviche</sub> | **16** | 23 | <sub>Syria</sub> |
-| 164 | [Kyros70](https://github.com/Kyros70) <sub>&#64;Kyros70</sub> | **16** | 22 | <sub>Syria</sub> |
-| 165 | [Mahmud Elseyyidomer](https://github.com/OmarElseyyid) <sub>&#64;OmarElseyyid</sub> | **16** | 22 | <sub>Syria / Aleppo</sub> |
-| 166 | [Waseem AlBizreh](https://github.com/WaseemAlBizreh) <sub>&#64;WaseemAlBizreh</sub> | **16** | 19 | <sub>Damascus, Syria</sub> |
-| 167 | [Soulyma](https://github.com/Soulyma) <sub>&#64;Soulyma</sub> | **16** | 15 | <sub>Damascus / Syria</sub> |
-| 168 | [Ahmet Basmacı](https://github.com/ahmetbasmaci) <sub>&#64;ahmetbasmaci</sub> | **16** | 13 | <sub>Idlib/Syria</sub> |
-| 169 | [Anas Shakaki](https://github.com/ansshkki-sb) <sub>&#64;ansshkki-sb</sub> | **16** | 13 | <sub>Syria</sub> |
-| 170 | [Samir Ajaj](https://github.com/samirajaj) <sub>&#64;samirajaj</sub> | **16** | 10 | <sub>Damascus, Syria</sub> |
-| 171 | [Qotayba Mohammad](https://github.com/AiQotayba) <sub>&#64;AiQotayba</sub> | **15** | 65 | <sub>Syria</sub> |
-| 172 | [Taj Al Den Ajek](https://github.com/TajAlDenAjek) <sub>&#64;TajAlDenAjek</sub> | **15** | 35 | <sub>Damascus , Syria</sub> |
-| 173 | [Rasheed K Mozaffar](https://github.com/rasheed-k-mozaffar) <sub>&#64;rasheed-k-mozaffar</sub> | **15** | 31 | <sub>Damascus, Syria</sub> |
-| 174 | [Yhya syrian](https://github.com/yhyasyrian) <sub>&#64;yhyasyrian</sub> | **15** | 30 | <sub>Syria</sub> |
+| 164 | [Mahmud Elseyyidomer](https://github.com/OmarElseyyid) <sub>&#64;OmarElseyyid</sub> | **16** | 22 | <sub>Syria / Aleppo</sub> |
+| 165 | [Waseem AlBizreh](https://github.com/WaseemAlBizreh) <sub>&#64;WaseemAlBizreh</sub> | **16** | 19 | <sub>Damascus, Syria</sub> |
+| 166 | [Soulyma](https://github.com/Soulyma) <sub>&#64;Soulyma</sub> | **16** | 15 | <sub>Damascus / Syria</sub> |
+| 167 | [Ahmet Basmacı](https://github.com/ahmetbasmaci) <sub>&#64;ahmetbasmaci</sub> | **16** | 13 | <sub>Idlib/Syria</sub> |
+| 168 | [Anas Shakaki](https://github.com/ansshkki-sb) <sub>&#64;ansshkki-sb</sub> | **16** | 13 | <sub>Syria</sub> |
+| 169 | [Samir Ajaj](https://github.com/samirajaj) <sub>&#64;samirajaj</sub> | **16** | 10 | <sub>Damascus, Syria</sub> |
+| 170 | [Qotayba Mohammad](https://github.com/AiQotayba) <sub>&#64;AiQotayba</sub> | **15** | 65 | <sub>Syria</sub> |
+| 171 | [Taj Al Den Ajek](https://github.com/TajAlDenAjek) <sub>&#64;TajAlDenAjek</sub> | **15** | 35 | <sub>Damascus , Syria</sub> |
+| 172 | [Rasheed K Mozaffar](https://github.com/rasheed-k-mozaffar) <sub>&#64;rasheed-k-mozaffar</sub> | **15** | 31 | <sub>Damascus, Syria</sub> |
+| 173 | [Yhya syrian](https://github.com/yhyasyrian) <sub>&#64;yhyasyrian</sub> | **15** | 30 | <sub>Syria</sub> |
+| 174 | [Kyros70](https://github.com/Kyros70) <sub>&#64;Kyros70</sub> | **15** | 23 | <sub>Syria</sub> |
 | 175 | [kareem alkoul](https://github.com/kareemalkoul) <sub>&#64;kareemalkoul</sub> | **15** | 21 | <sub>Damascus, Syria</sub> |
 | 176 | [Ali Tarmoush](https://github.com/ali-tarmoush) <sub>&#64;ali-tarmoush</sub> | **15** | 20 | <sub>Syria, Tartous, Banias</sub> |
 | 177 | [Majd Alkatan](https://github.com/MajdAlkatan) <sub>&#64;MajdAlkatan</sub> | **15** | 19 | <sub>syria</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 448</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -798,7 +798,7 @@
 | 164 | [Zvi Mints](https://github.com/ZviMints) <sub>&#64;ZviMints</sub> | **146** | 36 | <sub>Israel</sub> |
 | 165 | [Yoav Ram](https://github.com/yoavram) <sub>&#64;yoavram</sub> | **144** | 176 | <sub>Israel</sub> |
 | 166 | [Adam Goldschmidt](https://github.com/AdamGold) <sub>&#64;AdamGold</sub> | **144** | 65 | <sub>Israel</sub> |
-| 167 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **144** | 37 | <sub>Haifa, Israel</sub> |
+| 167 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **144** | 29 | <sub>Haifa, Israel</sub> |
 | 168 | [David Yahalomi](https://github.com/davidyaha) <sub>&#64;davidyaha</sub> | **142** | 87 | <sub>Tel Aviv</sub> |
 | 169 | [Gilad Shoham](https://github.com/GiladShoham) <sub>&#64;GiladShoham</sub> | **141** | 83 | <sub>Tel-Aviv, Israel</sub> |
 | 170 | [Tomer Shalev](https://github.com/HendrixString) <sub>&#64;HendrixString</sub> | **141** | 27 | <sub>Israel</sub> |
@@ -1382,8 +1382,8 @@
 | 732 | [Yoav Kadosh](https://github.com/ykadosh) <sub>&#64;ykadosh</sub> | **39** | 5 | <sub>Israel</sub> |
 | 733 | [Yoav Voichek](https://github.com/voichek) <sub>&#64;voichek</sub> | **39** | 2 | <sub>Tel-Aviv, Israel</sub> |
 | 734 | [Mor Shemesh](https://github.com/morsh) <sub>&#64;morsh</sub> | **38** | 74 | <sub>Israel</sub> |
-| 735 | [Dor Lugasi-Gal](https://github.com/dorlugasigal) <sub>&#64;dorlugasigal</sub> | **38** | 71 | <sub>Israel</sub> |
-| 736 | [Omri Bar-Zik](https://github.com/OmriBarZik) <sub>&#64;OmriBarZik</sub> | **38** | 71 | <sub>Israel, Petah Tikva</sub> |
+| 735 | [Omri Bar-Zik](https://github.com/OmriBarZik) <sub>&#64;OmriBarZik</sub> | **38** | 74 | <sub>Israel, Petah Tikva</sub> |
+| 736 | [Dor Lugasi-Gal](https://github.com/dorlugasigal) <sub>&#64;dorlugasigal</sub> | **38** | 71 | <sub>Israel</sub> |
 | 737 | [David Shlemayev](https://github.com/Wazzaps) <sub>&#64;Wazzaps</sub> | **38** | 58 | <sub>Israel</sub> |
 | 738 | [Jonathan Zarecki](https://github.com/jonzarecki) <sub>&#64;jonzarecki</sub> | **38** | 55 | <sub>Tel Aviv, Israel</sub> |
 | 739 | [magicode](https://github.com/magicode) <sub>&#64;magicode</sub> | **38** | 52 | <sub>israel</sub> |

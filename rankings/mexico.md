@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 417</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/elxris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elxris/Turnip-Calculator"><b>elxris/Turnip-Calculator</b></a><br><sub>ACNH Turnip Calculator Responsive Web App</sub></td>
-<td align="right"><b>631</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">104</td>
 <td>JavaScript</td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ONElua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONElua/AutoPlugin2"><b>ONElua/AutoPlugin2</b></a><br><sub>Next AutoPlugin 2</sub></td>
-<td align="right"><b>602</b></td>
+<td align="right"><b>601</b></td>
 <td align="right">53</td>
 <td>Lua</td>
 </tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/samacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samacs/simple_html_dom"><b>samacs/simple&#95;html&#95;dom</b></a><br><sub>Just a Simple HTML DOM library fork. (http://simplehtmldom.sourceforge.net/)</sub></td>
 <td align="right"><b>581</b></td>
-<td align="right">521</td>
+<td align="right">520</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/samboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samboy/MaraDNS"><b>samboy/MaraDNS</b></a><br><sub>MaraDNS: A small open-source DNS server</sub></td>
+<td align="right"><b>574</b></td>
+<td align="right">68</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/maquina-app.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maquina-app/rails-mcp-server"><b>maquina-app/rails-mcp-server</b></a> <sub>archived</sub><br><sub>A Ruby gem implementation of a Model Context Protocol (MCP) server for Rails projects. This server allows LLMs (Large L…</sub></td>
 <td align="right"><b>574</b></td>
 <td align="right">36</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/samboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samboy/MaraDNS"><b>samboy/MaraDNS</b></a><br><sub>MaraDNS: A small open-source DNS server</sub></td>
-<td align="right"><b>573</b></td>
-<td align="right">68</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -753,7 +753,7 @@
 | Swift | 1 | ▋ | 1.1k | #28 <a href="https://github.com/ronaldo-avalos/Maya">ronaldo-avalos/Maya</a> |
 | Go | 1 | ▋ | 704 | #51 <a href="https://github.com/gbrayhan/microservices-go">gbrayhan/microservices-go</a> |
 | Dart | 1 | ▋ | 674 | #53 <a href="https://github.com/andresaraujo/timeago.dart">andresaraujo/timeago.dart</a> |
-| C | 1 | ▋ | 573 | #67 <a href="https://github.com/samboy/MaraDNS">samboy/MaraDNS</a> |
+| C | 1 | ▋ | 574 | #66 <a href="https://github.com/samboy/MaraDNS">samboy/MaraDNS</a> |
 | Makefile | 1 | ▋ | 571 | #68 <a href="https://github.com/gamaral/rpi-buildroot">gamaral/rpi-buildroot</a> |
 
 </details>

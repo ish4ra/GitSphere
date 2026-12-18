@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -935,9 +935,9 @@
 | 293 | [Simon Menke](https://github.com/fd) <sub>&#64;fd</sub> | **144** | 191 | <sub>Belgium</sub> |
 | 294 | [Nedjima Belgacem](https://github.com/NEDJIMAbelgacem) <sub>&#64;NEDJIMAbelgacem</sub> | **143** | 32 | <sub>Belgium</sub> |
 | 295 | [Christophe Beyls](https://github.com/cbeyls) <sub>&#64;cbeyls</sub> | **143** | 27 | <sub>Belgium</sub> |
-| 296 | [Baptiste Grosjean](https://github.com/grosjeanbaptiste) <sub>&#64;grosjeanbaptiste</sub> | **143** | 18 | <sub>Bruxelles</sub> |
-| 297 | [Azdine](https://github.com/AzdineElJattari) <sub>&#64;AzdineElJattari</sub> | **143** | 1 | <sub>Belgium</sub> |
-| 298 | [Nicolas De Boose](https://github.com/Nikoms) <sub>&#64;Nikoms</sub> | **142** | 55 | <sub>Brussels</sub> |
+| 296 | [Azdine](https://github.com/AzdineElJattari) <sub>&#64;AzdineElJattari</sub> | **143** | 1 | <sub>Belgium</sub> |
+| 297 | [Nicolas De Boose](https://github.com/Nikoms) <sub>&#64;Nikoms</sub> | **142** | 55 | <sub>Brussels</sub> |
+| 298 | [Baptiste Grosjean](https://github.com/grosjeanbaptiste) <sub>&#64;grosjeanbaptiste</sub> | **142** | 18 | <sub>Bruxelles</sub> |
 | 299 | [Charles Moulliard](https://github.com/cmoulliard) <sub>&#64;cmoulliard</sub> | **142** | 17 | <sub>Belgium</sub> |
 | 300 | [Olivier Bonaventure](https://github.com/obonaventure) <sub>&#64;obonaventure</sub> | **141** | 78 | <sub>Louvain-la-Neuve, Belgium</sub> |
 | 301 | [Ramkrishna Acharya](https://github.com/q-viper) <sub>&#64;q-viper</sub> | **141** | 48 | <sub>Leuven, Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,995 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,012 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

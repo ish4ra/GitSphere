@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 376</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 382</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/memreduct"><b>henrypp/memreduct</b></a><br><sub>Lightweight real-time memory management application to monitor and clean system memory on your computer.</sub></td>
-<td align="right"><b>11,617</b></td>
-<td align="right">657</td>
+<td align="right"><b>11,727</b></td>
+<td align="right">659</td>
 <td>C</td>
 </tr>
 <tr>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/adilkhash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adilkhash/Data-Engineering-HowTo"><b>adilkhash/Data-Engineering-HowTo</b></a><br><sub>A list of useful resources to learn Data Engineering from scratch</sub></td>
-<td align="right"><b>4,055</b></td>
-<td align="right">574</td>
+<td align="right"><b>4,054</b></td>
+<td align="right">575</td>
 <td>—</td>
 </tr>
 <tr>

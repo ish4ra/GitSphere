@@ -5,7 +5,7 @@
 "country": {"code":"EC","name":"Ecuador","slug":"ecuador"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":1992,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":117,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":2018,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":117,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjYxMTIxMTU4","login":"Darkmux","name":"Darkmux","url":"https://github.com/Darkmux","avatarUrl":"https://avatars.githubusercontent.com/u/61121158?s=80&v=4","followers":1548,"publicRepos":48,"location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjc4MjcwNA==","login":"mikehardy","name":"Mike Hardy","url":"https://github.com/mikehardy","avatarUrl":"https://avatars.githubusercontent.com/u/782704?s=80&v=4","followers":1278,"publicRepos":41,"location":"Cuenca, Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjM1MDg5MzI2","login":"sebasurto","name":"Sergio Basurto","url":"https://github.com/sebasurto","avatarUrl":"https://avatars.githubusercontent.com/u/35089326?s=80&v=4","followers":8,"publicRepos":35,"location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjQ2NDAwNzcz","login":"epulla","name":"Erick Pulla Zambrano","url":"https://github.com/epulla","avatarUrl":"https://avatars.githubusercontent.com/u/46400773?s=80&v=4","followers":8,"publicRepos":34,"location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "766ea59406810b27",
-"updatedAt": "2026-12-18T12:55:38.811Z",
+"contentHash": "2d6fc9c5d139ba59",
+"updatedAt": "2026-12-18T13:36:19.233Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T12:55:38.811Z"
+"generatedAt": "2026-12-18T13:36:19.233Z"
 }

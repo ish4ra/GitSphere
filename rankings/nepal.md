@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 441</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/Dovakiin0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dovakiin0/Kitsune"><b>Dovakiin0/Kitsune</b></a><br><sub>Stream anime with no Ads</sub></td>
+<td align="right"><b>592</b></td>
+<td align="right">251</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/Saran-pariyar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saran-pariyar/100_Days_Of_Frontend_Interview_Questions"><b>Saran-pariyar/100&#95;Days&#95;Of&#95;Frontend&#95;Interview&#95;Questions</b></a><br><sub>500 HTML, CSS, JavaScript, ReactJS &amp; Typescript Interview Questions.</sub></td>
 <td align="right"><b>592</b></td>
 <td align="right">107</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/Dovakiin0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dovakiin0/Kitsune"><b>Dovakiin0/Kitsune</b></a><br><sub>Stream anime with no Ads</sub></td>
-<td align="right"><b>591</b></td>
-<td align="right">251</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">23</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 346</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 352</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/face-hh"><img src="https://avatars.githubusercontent.com/u/69168154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/face-hh"><b>Face</b></a><br><sub>&#64;face-hh</sub></td>
-<td align="right"><b>2,308</b></td>
+<td align="right"><b>2,309</b></td>
 <td align="right">40</td>
 <td><sub>Moldova</sub></td>
 </tr>
@@ -860,7 +860,7 @@
 | 226 | [veet](https://github.com/g0ddest) <sub>&#64;g0ddest</sub> | **13** | 40 | <sub>Bendery, Moldova</sub> |
 | 227 | [Stas Beccev](https://github.com/markneh) <sub>&#64;markneh</sub> | **13** | 36 | <sub>Chishinau, Moldova</sub> |
 | 228 | [Vuzzy](https://github.com/VuzzyM) <sub>&#64;VuzzyM</sub> | **13** | 31 | <sub>Moldova</sub> |
-| 229 | [Pavel Bugaian](https://github.com/PavelBugaian) <sub>&#64;PavelBugaian</sub> | **13** | 28 | <sub>Chisinau, Moldova</sub> |
+| 229 | [Pavel Bugaian](https://github.com/PavelBugaian) <sub>&#64;PavelBugaian</sub> | **13** | 29 | <sub>Chisinau, Moldova</sub> |
 | 230 | [Alexander](https://github.com/Mollivex) <sub>&#64;Mollivex</sub> | **13** | 27 | <sub>Republic of Moldova, Chisinau</sub> |
 | 231 | [Anton Zhuchkov](https://github.com/fireton) <sub>&#64;fireton</sub> | **13** | 25 | <sub>Chișinau, MOLDOVA</sub> |
 | 232 | [Nico](https://github.com/NikSays) <sub>&#64;NikSays</sub> | **13** | 20 | <sub>Moldova</sub> |

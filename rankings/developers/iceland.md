@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 376</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -472,24 +472,24 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/T00DLZ"><img src="https://avatars.githubusercontent.com/u/181496981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T00DLZ"><b>𓆟- 𝕄𝕌𝕃𝕋𝕀𝔽𝔸ℕ𝔻𝕆𝕄 -౨ৎ</b></a><br><sub>&#64;T00DLZ</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">0</td>
+<td><sub>𝘿𝙤𝙘𝙠𝙨 , 𝙄𝙨𝙡𝙖𝙣𝙙 , (𝘼𝙣𝙮 𝙛𝙖𝙣𝙙𝙤�…</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/sayapakailinuxpak"><img src="https://avatars.githubusercontent.com/u/55786451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sayapakailinuxpak"><b>Eldis Simone</b></a><br><sub>&#64;sayapakailinuxpak</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">21</td>
 <td><sub>Tanjungpinang, Riau Island</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/sinistereagle"><img src="https://avatars.githubusercontent.com/u/220268209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinistereagle"><b>ℜ𝔢𝔫 ݁ᛪ༙</b></a><br><sub>&#64;sinistereagle</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">1</td>
 <td><sub>bsd , jjk or island</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/T00DLZ"><img src="https://avatars.githubusercontent.com/u/181496981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T00DLZ"><b>𓆟- 𝕄𝕌𝕃𝕋𝕀𝔽𝔸ℕ𝔻𝕆𝕄 -౨ৎ</b></a><br><sub>&#64;T00DLZ</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">0</td>
-<td><sub>𝘿𝙤𝙘𝙠𝙨 , 𝙄𝙨𝙡𝙖𝙣𝙙 , (𝘼𝙣𝙮 𝙛𝙖𝙣𝙙𝙤�…</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Zai Santillan](https://github.com/plskz) <sub>&#64;plskz</sub> | **93** | 0 | <sub>Raccoon Island</sub> |
-| 102 | [Emanuel Borsboom](https://github.com/borsboom) <sub>&#64;borsboom</sub> | **92** | 0 | <sub>SḴŦAḴ, unceded territory of the…</sub> |
+| 102 | [Emanuel Borsboom](https://github.com/borsboom) <sub>&#64;borsboom</sub> | **91** | 0 | <sub>SḴŦAḴ, unceded territory of the…</sub> |
 | 103 | [shiey](https://github.com/sh13y) <sub>&#64;sh13y</sub> | **90** | 0 | <sub>On the byte-sized island</sub> |
 | 104 | [Stefán Jökull Sigurðarson](https://github.com/stebet) <sub>&#64;stebet</sub> | **88** | 75 | <sub>Iceland</sub> |
 | 105 | [Donna](https://github.com/naglalakk) <sub>&#64;naglalakk</sub> | **88** | 44 | <sub>Iceland</sub> |
@@ -1205,7 +1205,7 @@
 | 555 | [Hedinn Eiriksson](https://github.com/hedinne) <sub>&#64;hedinne</sub> | **7** | 19 | <sub>Iceland</sub> |
 | 556 | [Oskar Eiriksson](https://github.com/oskarei) <sub>&#64;oskarei</sub> | **7** | 19 | <sub>Reykjavik Iceland</sub> |
 | 557 | [Eyþór Máni Steinarsson](https://github.com/eythormani-zz) <sub>&#64;eythormani-zz</sub> | **7** | 18 | <sub>Iceland</sub> |
-| 558 | [Julian M. Burgos](https://github.com/jmburgos) <sub>&#64;jmburgos</sub> | **7** | 16 | <sub>Iceland</sub> |
+| 558 | [Julian M. Burgos](https://github.com/jmburgos) <sub>&#64;jmburgos</sub> | **7** | 17 | <sub>Iceland</sub> |
 | 559 | [Kjartan Sverrisson](https://github.com/kjartansverrisson) <sub>&#64;kjartansverrisson</sub> | **7** | 14 | <sub>Iceland</sub> |
 | 560 | [Hlynur Hansen](https://github.com/netscream) <sub>&#64;netscream</sub> | **7** | 14 | <sub>Iceland</sub> |
 | 561 | [Brian](https://github.com/barabrian) <sub>&#64;barabrian</sub> | **7** | 13 | <sub>Iceland</sub> |

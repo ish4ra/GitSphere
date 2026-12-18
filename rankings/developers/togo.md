@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 389</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 395</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1246,11 +1246,11 @@
 | 596 | [honore AGALA](https://github.com/fromSoundToDev) <sub>&#64;fromSoundToDev</sub> | **1** | 16 | <sub>TOGO</sub> |
 | 597 | [H-Dela](https://github.com/H-Dela) <sub>&#64;H-Dela</sub> | **1** | 16 | <sub>togo</sub> |
 | 598 | [Paulin Tepe](https://github.com/TKPinaul) <sub>&#64;TKPinaul</sub> | **1** | 16 | <sub>Togo/Agodeke</sub> |
-| 599 | [emilecodeur](https://github.com/githemile) <sub>&#64;githemile</sub> | **1** | 15 | <sub>Togo-Lomé</sub> |
-| 600 | [TronkaD](https://github.com/TronkaD) <sub>&#64;TronkaD</sub> | **1** | 15 | <sub>Lomé-TOGO</sub> |
-| 601 | [PALOU Arlette](https://github.com/AreuShou) <sub>&#64;AreuShou</sub> | **1** | 14 | <sub>Togo</sub> |
-| 602 | [tountoun](https://github.com/Atountoun) <sub>&#64;Atountoun</sub> | **1** | 14 | <sub>Lomé - TOGO</sub> |
-| 603 | [CHALS](https://github.com/chals-stack) <sub>&#64;chals-stack</sub> | **1** | 14 | <sub>TOGO</sub> |
+| 599 | [CHALS](https://github.com/chals-stack) <sub>&#64;chals-stack</sub> | **1** | 15 | <sub>TOGO</sub> |
+| 600 | [emilecodeur](https://github.com/githemile) <sub>&#64;githemile</sub> | **1** | 15 | <sub>Togo-Lomé</sub> |
+| 601 | [TronkaD](https://github.com/TronkaD) <sub>&#64;TronkaD</sub> | **1** | 15 | <sub>Lomé-TOGO</sub> |
+| 602 | [PALOU Arlette](https://github.com/AreuShou) <sub>&#64;AreuShou</sub> | **1** | 14 | <sub>Togo</sub> |
+| 603 | [tountoun](https://github.com/Atountoun) <sub>&#64;Atountoun</sub> | **1** | 14 | <sub>Lomé - TOGO</sub> |
 | 604 | [Kévin](https://github.com/DevBy-Kevin) <sub>&#64;DevBy-Kevin</sub> | **1** | 14 | <sub>Togo</sub> |
 | 605 | [HODOME Kokou Achille](https://github.com/CyberAchille) <sub>&#64;CyberAchille</sub> | **1** | 13 | <sub>TOGO-Lomé</sub> |
 | 606 | [Esso](https://github.com/EssoToni) <sub>&#64;EssoToni</sub> | **1** | 13 | <sub>Togo</sub> |

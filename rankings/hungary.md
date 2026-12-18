@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HU.json">JSON</a>
 
 </div>
 
@@ -682,22 +682,22 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/kripod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kripod/otion"><b>kripod/otion</b></a><br><sub>Atomic CSS-in-JS with a featherweight runtime</sub></td>
+<td align="right"><b>625</b></td>
+<td align="right">21</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/istvan-ujjmeszaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/istvan-ujjmeszaros/bootstrap-duallistbox"><b>istvan-ujjmeszaros/bootstrap-duallistbox</b></a><br><sub>Bootstrap Dual Listbox</sub></td>
 <td align="right"><b>624</b></td>
 <td align="right">260</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/kripod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kripod/otion"><b>kripod/otion</b></a><br><sub>Atomic CSS-in-JS with a featherweight runtime</sub></td>
-<td align="right"><b>624</b></td>
-<td align="right">21</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">97</td>
 <td><img src="https://github.com/VoidXH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VoidXH/Cavern"><b>VoidXH/Cavern</b></a><br><sub>Object-based audio engine and codec pack with Dolby Atmos rendering, room correction, HRTF, one-click Unity audio takeo…</sub></td>
-<td align="right"><b>622</b></td>
+<td align="right"><b>623</b></td>
 <td align="right">49</td>
 <td>C#</td>
 </tr>

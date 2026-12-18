@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 353</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/nadirbad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadirbad/VerticalSliceArchitecture"><b>nadirbad/VerticalSliceArchitecture</b></a><br><sub>Vertical Slice Architecture solution template in .NET 10</sub></td>
 <td align="right"><b>606</b></td>
-<td align="right">100</td>
+<td align="right">101</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -193,8 +193,8 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Toni-d-e-v.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Toni-d-e-v/Aurora-Icloud-bypass"><b>Toni-d-e-v/Aurora-Icloud-bypass</b></a><br><sub>Free set of tools and scripts for unlocking older IOS devices using checkra1n and python</sub></td>
-<td align="right"><b>488</b></td>
-<td align="right">140</td>
+<td align="right"><b>489</b></td>
+<td align="right">141</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
-- 118 multi-repository owners are queued for expansion.
+- 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

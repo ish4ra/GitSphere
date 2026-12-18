@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 362</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 368</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/Insality.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Insality/druid"><b>Insality/druid</b></a><br><sub>Powerful Defold UI component framework</sub></td>
+<td align="right"><b>622</b></td>
+<td align="right">61</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/podo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/podo/awesome-framer"><b>podo/awesome-framer</b></a><br><sub>A curated list of awesome things related to Framer prototyping tool</sub></td>
 <td align="right"><b>622</b></td>
 <td align="right">58</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/Insality.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Insality/druid"><b>Insality/druid</b></a><br><sub>Powerful Defold UI component framework</sub></td>
-<td align="right"><b>620</b></td>
-<td align="right">60</td>
-<td>Lua</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/if-not-nil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/if-not-nil/revo"><b>if-not-nil/revo</b></a><br><sub>a dynamic language for the joy of programming</sub></td>
-<td align="right"><b>588</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">26</td>
 <td>Zig</td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/olshevski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olshevski/compose-navigation-reimagined"><b>olshevski/compose-navigation-reimagined</b></a><br><sub>🌈 Type-safe navigation library for Jetpack Compose</sub></td>
-<td align="right"><b>571</b></td>
+<td align="right"><b>570</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -739,7 +739,7 @@
 | Python | 7 | ████ | 4.5k | #23 <a href="https://github.com/ivelum/djangoql">ivelum/djangoql</a> |
 | Go | 6 | ███▍ | 14k | #2 <a href="https://github.com/DATA-DOG/go-sqlmock">DATA-DOG/go-sqlmock</a> |
 | JavaScript | 6 | ███▍ | 5.2k | #6 <a href="https://github.com/viliusle/miniPaint">viliusle/miniPaint</a> |
-| No language detected | 5 | ██▉ | 2.1k | #39 <a href="https://github.com/podo/awesome-framer">podo/awesome-framer</a> |
+| No language detected | 5 | ██▉ | 2.1k | #40 <a href="https://github.com/podo/awesome-framer">podo/awesome-framer</a> |
 | Vue | 4 | ██▎ | 19k | #1 <a href="https://github.com/epicmaxco/vuestic-admin">epicmaxco/vuestic-admin</a> |
 | C# | 4 | ██▎ | 5.8k | #7 <a href="https://github.com/aras-p/UnityGaussianSplatting">aras-p/UnityGaussianSplatting</a> |
 | C | 3 | █▊ | 2.9k | #14 <a href="https://github.com/aras-p/glsl-optimizer">aras-p/glsl-optimizer</a> |
@@ -748,12 +748,12 @@
 | Dart | 2 | █▏ | 2.4k | #13 <a href="https://github.com/mkobuolys/flutter-design-patterns">mkobuolys/flutter-design-patterns</a> |
 | Swift | 2 | █▏ | 2.3k | #12 <a href="https://github.com/sauliusgrigaitis/Swifton">sauliusgrigaitis/Swifton</a> |
 | HTML | 2 | █▏ | 1.2k | #33 <a href="https://github.com/CreativeIT/material-dashboard-lite">CreativeIT/material-dashboard-lite</a> |
-| Lua | 2 | █▏ | 1.1k | #40 <a href="https://github.com/Insality/druid">Insality/druid</a> |
+| Lua | 2 | █▏ | 1.1k | #39 <a href="https://github.com/Insality/druid">Insality/druid</a> |
 | Ruby | 2 | █▏ | 728 | #66 <a href="https://github.com/Nedomas/zapata">Nedomas/zapata</a> |
 | F# | 1 | ▋ | 1.0k | #28 <a href="https://github.com/razzmatazz/csharp-language-server">razzmatazz/csharp-language-server</a> |
 | Shell | 1 | ▋ | 628 | #37 <a href="https://github.com/schors/tgdante2">schors/tgdante2</a> |
-| Zig | 1 | ▋ | 588 | #43 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
-| Kotlin | 1 | ▋ | 571 | #46 <a href="https://github.com/olshevski/compose-navigation-reimagined">olshevski/compose-navigation-reimagined</a> |
+| Zig | 1 | ▋ | 589 | #43 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
+| Kotlin | 1 | ▋ | 570 | #46 <a href="https://github.com/olshevski/compose-navigation-reimagined">olshevski/compose-navigation-reimagined</a> |
 | CoffeeScript | 1 | ▋ | 447 | #63 <a href="https://github.com/Nedomas/databound">Nedomas/databound</a> |
 | Clojure | 1 | ▋ | 378 | #74 <a href="https://github.com/zmedelis/bosquet">zmedelis/bosquet</a> |
 | Jupyter Notebook | 1 | ▋ | 367 | #78 <a href="https://github.com/Miceuz/PlantWateringAlarm">Miceuz/PlantWateringAlarm</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
+| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 415</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/K1rsN7"><img src="https://avatars.githubusercontent.com/u/123446875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K1rsN7"><b>Kirill Sukhorukov</b></a><br><sub>&#64;K1rsN7</sub></td>
-<td align="right"><b>9,119</b></td>
+<td align="right"><b>9,117</b></td>
 <td align="right">22</td>
 <td><sub>Russia, Nizhny Novgorod</sub></td>
 </tr>
@@ -1058,17 +1058,17 @@
 | 416 | [Ilia Pirozhenko](https://github.com/sochix) <sub>&#64;sochix</sub> | **147** | 19 | <sub>Moscow</sub> |
 | 417 | [Mahach Imangazaliev](https://github.com/ImangazalievM) <sub>&#64;ImangazalievM</sub> | **147** | 18 | <sub>Russia</sub> |
 | 418 | [Pavel Argentov](https://github.com/argent-smith) <sub>&#64;argent-smith</sub> | **145** | 97 | <sub>Tver, Russia</sub> |
-| 419 | [Филипченко Марина](https://github.com/MarinaPaley) <sub>&#64;MarinaPaley</sub> | **144** | 51 | <sub>Moscow</sub> |
-| 420 | [Nicholas Veselov](https://github.com/nvjob) <sub>&#64;nvjob</sub> | **144** | 34 | <sub>Saint Petersburg</sub> |
-| 421 | [Nikita Fedotov](https://github.com/FedotovN) <sub>&#64;FedotovN</sub> | **144** | 31 | <sub>St. Petersburg</sub> |
-| 422 | [KOLANICH](https://github.com/KOLANICH) <sub>&#64;KOLANICH</sub> | **144** | 10 | <sub>Moscow, Russia</sub> |
-| 423 | [Dmitrii Mironov](https://github.com/massivemadness) <sub>&#64;massivemadness</sub> | **144** | 8 | <sub>Russia, Moscow</sub> |
-| 424 | [John Silver](https://github.com/Sts0mrg0) <sub>&#64;Sts0mrg0</sub> | **143** | 7,665 | <sub>Russia</sub> |
+| 419 | [John Silver](https://github.com/Sts0mrg0) <sub>&#64;Sts0mrg0</sub> | **144** | 7,665 | <sub>Russia</sub> |
+| 420 | [Филипченко Марина](https://github.com/MarinaPaley) <sub>&#64;MarinaPaley</sub> | **144** | 51 | <sub>Moscow</sub> |
+| 421 | [Nicholas Veselov](https://github.com/nvjob) <sub>&#64;nvjob</sub> | **144** | 34 | <sub>Saint Petersburg</sub> |
+| 422 | [Nikita Fedotov](https://github.com/FedotovN) <sub>&#64;FedotovN</sub> | **144** | 31 | <sub>St. Petersburg</sub> |
+| 423 | [KOLANICH](https://github.com/KOLANICH) <sub>&#64;KOLANICH</sub> | **144** | 10 | <sub>Moscow, Russia</sub> |
+| 424 | [Dmitrii Mironov](https://github.com/massivemadness) <sub>&#64;massivemadness</sub> | **144** | 8 | <sub>Russia, Moscow</sub> |
 | 425 | [Vadim Vetrov](https://github.com/Waujito) <sub>&#64;Waujito</sub> | **143** | 24 | <sub>Russia</sub> |
 | 426 | [Ivan Sviloguzov](https://github.com/morevo) <sub>&#64;morevo</sub> | **143** | 22 | <sub>Russia</sub> |
-| 427 | [Dmitry Tatarintsev](https://github.com/DmitryTatarintsev) <sub>&#64;DmitryTatarintsev</sub> | **143** | 9 | <sub>Saint-Petersburg, Russia.</sub> |
-| 428 | [⏤͟͟͞͞ ✧ - 𝑛𝑜𝑣𝑎 - ꧁ 罪と罰 ꧂](https://github.com/fyodorpleasebarkforme) <sub>&#64;fyodorpleasebarkforme</sub> | **143** | 1 | <sub>&#96; ଘ . ╭✧The Russian Federation꒦…</sub> |
-| 429 | [Daniel Podolsky](https://github.com/onokonem) <sub>&#64;onokonem</sub> | **142** | 44 | <sub>St-Petersburg, Russia</sub> |
+| 427 | [⏤͟͟͞͞ ✧ - 𝑛𝑜𝑣𝑎 - ꧁ 罪と罰 ꧂](https://github.com/fyodorpleasebarkforme) <sub>&#64;fyodorpleasebarkforme</sub> | **143** | 1 | <sub>&#96; ଘ . ╭✧The Russian Federation꒦…</sub> |
+| 428 | [Daniel Podolsky](https://github.com/onokonem) <sub>&#64;onokonem</sub> | **142** | 44 | <sub>St-Petersburg, Russia</sub> |
+| 429 | [Dmitry Tatarintsev](https://github.com/DmitryTatarintsev) <sub>&#64;DmitryTatarintsev</sub> | **142** | 9 | <sub>Saint-Petersburg, Russia.</sub> |
 | 430 | [Aleksandr](https://github.com/Borisov93) <sub>&#64;Borisov93</sub> | **142** | 6 | <sub>Murmansk</sub> |
 | 431 | [Sergey Chudakov](https://github.com/meteoritt) <sub>&#64;meteoritt</sub> | **141** | 587 | <sub>Russia, Perm</sub> |
 | 432 | [Oleg Strizhechenko](https://github.com/strizhechenko) <sub>&#64;strizhechenko</sub> | **141** | 130 | <sub>Yekaterinburg, Russia</sub> |

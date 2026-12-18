@@ -6,9 +6,9 @@
 "terms": {"count":125,"fingerprint":"125:f70ae0bb"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Bolivia","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T05:26:08Z","2022-02-08T08:09:11Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:26:07Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:52:14.714Z","stats":{"splits":31,"leaves":30,"pages":113}},
+"active": {"term":"Bolivia","kind":"users","queue":[{"metric":[0,0],"created":["2019-09-18T06:47:40Z","2022-02-08T08:09:11Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,0],"created":["2017-04-27T05:26:08Z","2019-09-18T06:47:39Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:26:07Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:52:14.714Z","stats":{"splits":32,"leaves":30,"pages":118}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":144,"pages":113,"accounts":4394},
+"stats": {"requests":150,"pages":118,"accounts":4644},
 "updatedAt": "2026-11-22T10:52:14.714Z"
 }

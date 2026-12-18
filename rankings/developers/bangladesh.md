@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../bangladesh.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 507</sub></a> |
+| <a href="../bangladesh.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 513</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1222,10 +1222,10 @@
 | 572 | [dovi](https://github.com/ovebepari) <sub>&#64;ovebepari</sub> | **149** | 39 | <sub>Dhaka, Bangladesh</sub> |
 | 573 | [Zubair Ahmed Rafi](https://github.com/walleeva2018) <sub>&#64;walleeva2018</sub> | **148** | 70 | <sub>Dhaka</sub> |
 | 574 | [Shiuly Akhter](https://github.com/shiuly-28) <sub>&#64;shiuly-28</sub> | **148** | 63 | <sub>Kishoregonj/Dhaka/Bangladesh</sub> |
-| 575 | [Md Feroz Ahmed](https://github.com/feroz-afm) <sub>&#64;feroz-afm</sub> | **148** | 39 | <sub>Bogura, Bangladesh</sub> |
-| 576 | [Romman Sabbir](https://github.com/rommansabbir) <sub>&#64;rommansabbir</sub> | **147** | 118 | <sub>Dhaka, Bangladesh</sub> |
-| 577 | [Md. Moshfiqur Rahman Rony](https://github.com/moshfiqrony) <sub>&#64;moshfiqrony</sub> | **147** | 110 | <sub>Dhaka, Bangladesh</sub> |
-| 578 | [Awal Bashar](https://github.com/bashar0091) <sub>&#64;bashar0091</sub> | **147** | 61 | <sub>Dhaka,Bangladesh</sub> |
+| 575 | [Romman Sabbir](https://github.com/rommansabbir) <sub>&#64;rommansabbir</sub> | **147** | 118 | <sub>Dhaka, Bangladesh</sub> |
+| 576 | [Md. Moshfiqur Rahman Rony](https://github.com/moshfiqrony) <sub>&#64;moshfiqrony</sub> | **147** | 110 | <sub>Dhaka, Bangladesh</sub> |
+| 577 | [Awal Bashar](https://github.com/bashar0091) <sub>&#64;bashar0091</sub> | **147** | 61 | <sub>Dhaka,Bangladesh</sub> |
+| 578 | [Md Feroz Ahmed](https://github.com/feroz-afm) <sub>&#64;feroz-afm</sub> | **147** | 39 | <sub>Bogura, Bangladesh</sub> |
 | 579 | [mdNURUZZAMAN](https://github.com/mdnuruzzamanKALLOL) <sub>&#64;mdnuruzzamanKALLOL</sub> | **147** | 15 | <sub>Pabna, Bangladesh</sub> |
 | 580 | [naime-hossain](https://github.com/naime-hossain) <sub>&#64;naime-hossain</sub> | **146** | 337 | <sub>bangladesh</sub> |
 | 581 | [Md. Fazley Rabbi](https://github.com/fazleyrabby) <sub>&#64;fazleyrabby</sub> | **146** | 113 | <sub>Bangladesh</sub> |
@@ -1252,16 +1252,16 @@
 | 602 | [Md Rahul Ali](https://github.com/rahulfordev) <sub>&#64;rahulfordev</sub> | **141** | 141 | <sub>Natore</sub> |
 | 603 | [Rohid](https://github.com/iam-rohid) <sub>&#64;iam-rohid</sub> | **141** | 124 | <sub>Bangladesh</sub> |
 | 604 | [Sharafat Karim](https://github.com/SharafatKarim) <sub>&#64;SharafatKarim</sub> | **141** | 97 | <sub>Bangladesh</sub> |
-| 605 | [Engr. Md Ashikur Rahman](https://github.com/MdAshikurRahman) <sub>&#64;MdAshikurRahman</sub> | **141** | 33 | <sub>Dhaka, Bangladesh</sub> |
-| 606 | [Sheikh Heera](https://github.com/heera) <sub>&#64;heera</sub> | **141** | 25 | <sub>Sylhet, Bangladesh.</sub> |
-| 607 | [Abdur Rahman](https://github.com/abdurrahman1746) <sub>&#64;abdurrahman1746</sub> | **141** | 1 | <sub>Rajshahi</sub> |
-| 608 | [Shah Arafat](https://github.com/Shaharafat) <sub>&#64;Shaharafat</sub> | **141** | 1 | <sub>Dhaka, Bangladesh</sub> |
-| 609 | [Mobarak Hosen](https://github.com/imShakil) <sub>&#64;imShakil</sub> | **140** | 145 | <sub>Dhaka, Bangladesh</sub> |
-| 610 | [Abir Alahe](https://github.com/abir-alahe) <sub>&#64;abir-alahe</sub> | **140** | 93 | <sub>Dhaka, Bangladesh</sub> |
-| 611 | [Mubashshir](https://github.com/ahmubashshir) <sub>&#64;ahmubashshir</sub> | **140** | 46 | <sub>Dhaka, Bangladesh</sub> |
-| 612 | [Shunjid Rahman Showrov](https://github.com/shunjid) <sub>&#64;shunjid</sub> | **140** | 41 | <sub>Dhaka, Bangladesh</sub> |
-| 613 | [Ramisa Alam](https://github.com/ramisa2108) <sub>&#64;ramisa2108</sub> | **140** | 19 | <sub>Dhaka, Bangladesh</sub> |
-| 614 | [Onelpawarai-X](https://github.com/onelpawarai-X) <sub>&#64;onelpawarai-X</sub> | **140** | 10 | <sub>Bangladesh &#124; Operating Globally</sub> |
+| 605 | [Abir Alahe](https://github.com/abir-alahe) <sub>&#64;abir-alahe</sub> | **141** | 93 | <sub>Dhaka, Bangladesh</sub> |
+| 606 | [Engr. Md Ashikur Rahman](https://github.com/MdAshikurRahman) <sub>&#64;MdAshikurRahman</sub> | **141** | 33 | <sub>Dhaka, Bangladesh</sub> |
+| 607 | [Sheikh Heera](https://github.com/heera) <sub>&#64;heera</sub> | **141** | 25 | <sub>Sylhet, Bangladesh.</sub> |
+| 608 | [Onelpawarai-X](https://github.com/onelpawarai-X) <sub>&#64;onelpawarai-X</sub> | **141** | 10 | <sub>Bangladesh &#124; Operating Globally</sub> |
+| 609 | [Abdur Rahman](https://github.com/abdurrahman1746) <sub>&#64;abdurrahman1746</sub> | **141** | 1 | <sub>Rajshahi</sub> |
+| 610 | [Shah Arafat](https://github.com/Shaharafat) <sub>&#64;Shaharafat</sub> | **141** | 1 | <sub>Dhaka, Bangladesh</sub> |
+| 611 | [Mobarak Hosen](https://github.com/imShakil) <sub>&#64;imShakil</sub> | **140** | 145 | <sub>Dhaka, Bangladesh</sub> |
+| 612 | [Mubashshir](https://github.com/ahmubashshir) <sub>&#64;ahmubashshir</sub> | **140** | 46 | <sub>Dhaka, Bangladesh</sub> |
+| 613 | [Shunjid Rahman Showrov](https://github.com/shunjid) <sub>&#64;shunjid</sub> | **140** | 41 | <sub>Dhaka, Bangladesh</sub> |
+| 614 | [Ramisa Alam](https://github.com/ramisa2108) <sub>&#64;ramisa2108</sub> | **140** | 19 | <sub>Dhaka, Bangladesh</sub> |
 | 615 | [Rayed Bin Wahed](https://github.com/rayed-therap) <sub>&#64;rayed-therap</sub> | **139** | 107 | <sub>Dhaka, Bangladesh</sub> |
 | 616 | [Sabbir Ahmed](https://github.com/sabbir1991) <sub>&#64;sabbir1991</sub> | **139** | 98 | <sub>Dhaka, Bangladesh</sub> |
 | 617 | [Tasnim Ahmed](https://github.com/tasnim7ahmed) <sub>&#64;tasnim7ahmed</sub> | **139** | 49 | <sub>Kushtia, Bangladesh</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,095 attributed developers are tracked; the cutoff is 89 followers.
+- Organizations are excluded. 2,146 attributed developers are tracked; the cutoff is 89 followers.
 - **Location discovery:** term 0 of 172 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

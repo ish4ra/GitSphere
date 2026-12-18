@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;49 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;48 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VI.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Rotgarg"><img src="https://avatars.githubusercontent.com/u/127252407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rotgarg"><b>rotgang</b></a><br><sub>&#64;Rotgarg</sub></td>
-<td align="right"><b>14</b></td>
+<td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td><sub>Little Saint James, U.S. Virgin Islands</sub></td>
 </tr>

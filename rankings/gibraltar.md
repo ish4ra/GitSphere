@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/PeterKottas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PeterKottas/DotNetCore.WindowsService"><b>PeterKottas/DotNetCore.WindowsService</b></a><br><sub>Simple library that allows one to host dot net core application as windows services. Perfect solution to power micro-se…</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">144</td>
 <td>C#</td>
 </tr>
@@ -743,7 +743,7 @@
 | Swift | 3 | ▉ | 679 | #3 <a href="https://github.com/ivpn/ios-app">ivpn/ios-app</a> |
 | Shell | 3 | ▉ | 417 | #9 <a href="https://github.com/miohtama/ztanesh">miohtama/ztanesh</a> |
 | CSS | 3 | ▉ | 157 | #35 <a href="https://github.com/TokenMarketNet/ethereum-smart-contract-transaction-demo">TokenMarketNet/ethereum-smart-contract-…</a> |
-| C# | 2 | ▋ | 592 | #4 <a href="https://github.com/PeterKottas/DotNetCore.WindowsService">PeterKottas/DotNetCore.WindowsService</a> |
+| C# | 2 | ▋ | 591 | #4 <a href="https://github.com/PeterKottas/DotNetCore.WindowsService">PeterKottas/DotNetCore.WindowsService</a> |
 | No language detected | 2 | ▋ | 162 | #19 <a href="https://github.com/gnosis/GECO">gnosis/GECO</a> |
 | Jupyter Notebook | 1 | ▎ | 91 | #31 <a href="https://github.com/gnosis/prediction-market-agent">gnosis/prediction-market-agent</a> |
 | TeX | 1 | ▎ | 91 | #32 <a href="https://github.com/gnosis/dex-research">gnosis/dex-research</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/OBattler"><img src="https://avatars.githubusercontent.com/u/10365853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OBattler"><b>Miran Grča</b></a><br><sub>&#64;OBattler</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">9</td>
 <td><sub>Koper, Slovenia</sub></td>
 </tr>
@@ -821,8 +821,8 @@
 | 187 | [Yalchin403](https://github.com/Yalchin403) <sub>&#64;Yalchin403</sub> | **39** | 59 | <sub>Slovenia, Slovenske Konjice</sub> |
 | 188 | [Marcello Pontes](https://github.com/marpontes) <sub>&#64;marpontes</sub> | **39** | 57 | <sub>Visoko, Slovenia</sub> |
 | 189 | [Klemen Nagode](https://github.com/knagode) <sub>&#64;knagode</sub> | **39** | 49 | <sub>Slovenia, EU</sub> |
-| 190 | [Urban](https://github.com/pseudobun) <sub>&#64;pseudobun</sub> | **39** | 35 | <sub>Maribor, Slovenia</sub> |
-| 191 | [Nikola Tasev](https://github.com/steelsnake93) <sub>&#64;steelsnake93</sub> | **39** | 35 | <sub>Slovenia</sub> |
+| 190 | [Nikola Tasev](https://github.com/steelsnake93) <sub>&#64;steelsnake93</sub> | **39** | 35 | <sub>Slovenia</sub> |
+| 191 | [Urban](https://github.com/pseudobun) <sub>&#64;pseudobun</sub> | **39** | 33 | <sub>Maribor, Slovenia</sub> |
 | 192 | [Gregor Sulcer](https://github.com/sulcer) <sub>&#64;sulcer</sub> | **39** | 31 | <sub>Maribor, Slovenia</sub> |
 | 193 | [Erik Novak](https://github.com/eriknovak) <sub>&#64;eriknovak</sub> | **39** | 23 | <sub>Slovenia</sub> |
 | 194 | [Nikita Verkhovin](https://github.com/nikashitsa) <sub>&#64;nikashitsa</sub> | **39** | 21 | <sub>Slovenia</sub> |

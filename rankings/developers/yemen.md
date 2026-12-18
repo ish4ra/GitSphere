@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 350</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 357</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -816,15 +816,15 @@
 | 182 | [Hamza Balala](https://github.com/HamzaBlala49) <sub>&#64;HamzaBlala49</sub> | **21** | 44 | <sub>Yemen</sub> |
 | 183 | [Khattab Ahmed Al-zubairi](https://github.com/khattabAlAhmed) <sub>&#64;khattabAlAhmed</sub> | **21** | 30 | <sub>Yemen - Sana&#39;a</sub> |
 | 184 | [Salem bahattab](https://github.com/salembht) <sub>&#64;salembht</sub> | **21** | 26 | <sub>Yemen, Mukalla</sub> |
-| 185 | [Ibrahim A. Al-Omari](https://github.com/Ibrahim-Abdulraqeeb) <sub>&#64;Ibrahim-Abdulraqeeb</sub> | **21** | 6 | <sub>yemen</sub> |
-| 186 | [Riyad Alshatbi](https://github.com/riyadalshatbi) <sub>&#64;riyadalshatbi</sub> | **21** | 5 | <sub>Sana&#39;a Yemen</sub> |
-| 187 | [Hala Alafoori](https://github.com/HalaAlafoori) <sub>&#64;HalaAlafoori</sub> | **20** | 53 | <sub>Yemen</sub> |
-| 188 | [Adeeb Alsilwy](https://github.com/adeebalsilwy) <sub>&#64;adeebalsilwy</sub> | **20** | 45 | <sub>YEMEN</sub> |
-| 189 | [Bin Zidane](https://github.com/binzidane) <sub>&#64;binzidane</sub> | **20** | 41 | <sub>Yemen</sub> |
-| 190 | [Asem Abdullah Najee](https://github.com/AsemNajee) <sub>&#64;AsemNajee</sub> | **20** | 40 | <sub>Yemen</sub> |
-| 191 | [bashar galal esmail](https://github.com/BashargalalAlhimyari) <sub>&#64;BashargalalAlhimyari</sub> | **20** | 23 | <sub>تعز/ اليمن</sub> |
-| 192 | [Waleed Bensumaidea](https://github.com/WALEED-NET) <sub>&#64;WALEED-NET</sub> | **20** | 22 | <sub>Yemen, Hadramout</sub> |
-| 193 | [Khalid Ahmed](https://github.com/khalid99io) <sub>&#64;khalid99io</sub> | **20** | 21 | <sub>Mukalla City - Yemen</sub> |
+| 185 | [Khalid Ahmed](https://github.com/khalid99io) <sub>&#64;khalid99io</sub> | **21** | 21 | <sub>Mukalla City - Yemen</sub> |
+| 186 | [Ibrahim A. Al-Omari](https://github.com/Ibrahim-Abdulraqeeb) <sub>&#64;Ibrahim-Abdulraqeeb</sub> | **21** | 6 | <sub>yemen</sub> |
+| 187 | [Riyad Alshatbi](https://github.com/riyadalshatbi) <sub>&#64;riyadalshatbi</sub> | **21** | 5 | <sub>Sana&#39;a Yemen</sub> |
+| 188 | [Hala Alafoori](https://github.com/HalaAlafoori) <sub>&#64;HalaAlafoori</sub> | **20** | 53 | <sub>Yemen</sub> |
+| 189 | [Adeeb Alsilwy](https://github.com/adeebalsilwy) <sub>&#64;adeebalsilwy</sub> | **20** | 45 | <sub>YEMEN</sub> |
+| 190 | [Bin Zidane](https://github.com/binzidane) <sub>&#64;binzidane</sub> | **20** | 41 | <sub>Yemen</sub> |
+| 191 | [Asem Abdullah Najee](https://github.com/AsemNajee) <sub>&#64;AsemNajee</sub> | **20** | 40 | <sub>Yemen</sub> |
+| 192 | [bashar galal esmail](https://github.com/BashargalalAlhimyari) <sub>&#64;BashargalalAlhimyari</sub> | **20** | 23 | <sub>تعز/ اليمن</sub> |
+| 193 | [Waleed Bensumaidea](https://github.com/WALEED-NET) <sub>&#64;WALEED-NET</sub> | **20** | 22 | <sub>Yemen, Hadramout</sub> |
 | 194 | [Amjad Fouad Al-Aghbari](https://github.com/amjadfqs) <sub>&#64;amjadfqs</sub> | **20** | 14 | <sub>Sana&#39;a, Yemen</sub> |
 | 195 | [Alaa Al-Hattami](https://github.com/AlaaAl-Hattami) <sub>&#64;AlaaAl-Hattami</sub> | **20** | 11 | <sub>yemen</sub> |
 | 196 | [Heba Fayad](https://github.com/HebaFayad) <sub>&#64;HebaFayad</sub> | **19** | 142 | <sub>Sana&#39;a, Yemen</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 447</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 455</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/Zyrexnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zyrexnn/Cybermes"><b>Zyrexnn/Cybermes</b></a><br><sub>Autonomous Offensive Security, Bug Bounty &amp; Red Teaming Agent Framework powered by Hermes Agent, specialized reasoning…</sub></td>
-<td align="right"><b>1,111</b></td>
+<td align="right"><b>1,117</b></td>
 <td align="right">190</td>
 <td>Python</td>
 </tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/lakasir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakasir/lakasir"><b>lakasir/lakasir</b></a><br><sub>POS open-source, simple things only need simple solutions</sub></td>
-<td align="right"><b>931</b></td>
-<td align="right">350</td>
-<td>PHP</td>
+<td><img src="https://github.com/hayyaoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hayyaoe/zenities"><b>hayyaoe/zenities</b></a><br><sub>A Hyprland custom configuration</sub></td>
+<td align="right"><b>933</b></td>
+<td align="right">32</td>
+<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -736,9 +736,9 @@
 | JavaScript | 13 | █████▊ | 36k | #6 <a href="https://github.com/faisalman/ua-parser-js">faisalman/ua-parser-js</a> |
 | TypeScript | 12 | █████▍ | 42k | #2 <a href="https://github.com/rmyndharis/OpenWA">rmyndharis/OpenWA</a> |
 | No language detected | 11 | ████▉ | 46k | #4 <a href="https://github.com/Kristories/awesome-guidelines">Kristories/awesome-guidelines</a> |
-| PHP | 9 | ████ | 12k | #35 <a href="https://github.com/laravolt/avatar">laravolt/avatar</a> |
 | Go | 8 | ███▌ | 19k | #12 <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice">aldinokemal/go-whatsapp-web-multidevice</a> |
-| Shell | 6 | ██▋ | 17k | #7 <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS">alsyundawy/Microsoft-Office-For-MacOS</a> |
+| PHP | 8 | ███▌ | 11k | #35 <a href="https://github.com/laravolt/avatar">laravolt/avatar</a> |
+| Shell | 7 | ███▏ | 18k | #7 <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS">alsyundawy/Microsoft-Office-For-MacOS</a> |
 | CSS | 4 | █▊ | 9.0k | #17 <a href="https://github.com/stisla/stisla">stisla/stisla</a> |
 | HTML | 3 | █▍ | 10k | #16 <a href="https://github.com/bangtutorial/bang-motion">bangtutorial/bang-motion</a> |
 | Kotlin | 3 | █▍ | 10k | #8 <a href="https://github.com/zetbaitsu/Compressor">zetbaitsu/Compressor</a> |
@@ -762,7 +762,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 931 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 933 stars; 150 attributed candidates are tracked.
 - 88 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

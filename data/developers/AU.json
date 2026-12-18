@@ -5,7 +5,7 @@
 "country": {"code":"AU","name":"Australia","slug":"australia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":154,"candidates":2178,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":124,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":154,"candidates":2202,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":124,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjU5NDg5MzQ=","login":"nicknochnack","name":"Nicholas Renotte","url":"https://github.com/nicknochnack","avatarUrl":"https://avatars.githubusercontent.com/u/5948934?s=80&v=4","followers":13158,"publicRepos":221,"location":"Sydney, Australia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjE0NzUyOTA=","login":"TheCherno","name":"Yan Chernikov","url":"https://github.com/TheCherno","avatarUrl":"https://avatars.githubusercontent.com/u/1475290?s=80&v=4","followers":13125,"publicRepos":38,"location":"Melbourne, Australia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjEyNzIzOTgw","login":"crankyoldgit","name":"David Conran","url":"https://github.com/crankyoldgit","avatarUrl":"https://avatars.githubusercontent.com/u/12723980?s=80&v=4","followers":155,"publicRepos":11,"location":"Australia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjg1NTQ1MjE=","login":"davidobrien1985","name":"David O'Brien","url":"https://github.com/davidobrien1985","avatarUrl":"https://avatars.githubusercontent.com/u/8554521?s=80&v=4","followers":154,"publicRepos":83,"location":"Melbourne / Australia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "ecac26eab31170c5",
-"updatedAt": "2026-12-18T12:55:38.811Z",
+"contentHash": "8f9d9876d99ef24f",
+"updatedAt": "2026-12-18T13:36:19.233Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-18T12:55:38.811Z"
+"generatedAt": "2026-12-18T13:36:19.233Z"
 }

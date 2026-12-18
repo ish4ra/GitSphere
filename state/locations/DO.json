@@ -6,9 +6,9 @@
 "terms": {"count":134,"fingerprint":"134:6273efa1"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Dominican Republic","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T11:01:39Z","2022-02-08T16:32:28Z"],"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:38Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:17.167Z","stats":{"splits":30,"leaves":29,"pages":114}},
+"active": {"term":"Dominican Republic","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:38Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:17.167Z","stats":{"splits":30,"leaves":30,"pages":120}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":144,"pages":114,"accounts":4471},
+"stats": {"requests":150,"pages":120,"accounts":4750},
 "updatedAt": "2026-11-22T22:03:17.167Z"
 }

@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/unicorn.js"><b>AlexAltea/unicorn.js</b></a><br><sub>Unicorn CPU emulator framework port for JavaScript</sub></td>
-<td align="right"><b>608</b></td>
+<td align="right"><b>607</b></td>
 <td align="right">45</td>
 <td>JavaScript</td>
 </tr>

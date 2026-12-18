@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 356</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 361</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -845,7 +845,7 @@
 | 211 | [Naing Min Khant](https://github.com/naingminkhant16) <sub>&#64;naingminkhant16</sub> | **26** | 99 | <sub>Yangon,Myanmar</sub> |
 | 212 | [Htoo Pyae Linn](https://github.com/htoopyaelinn56) <sub>&#64;htoopyaelinn56</sub> | **26** | 81 | <sub>Yangon, Myanmar</sub> |
 | 213 | [Min Phone Aung](https://github.com/PeterHyperAung) <sub>&#64;PeterHyperAung</sub> | **26** | 71 | <sub>Yangon,Myanmar</sub> |
-| 214 | [Shin Thant Phyo](https://github.com/NanGyeThote) <sub>&#64;NanGyeThote</sub> | **26** | 38 | <sub>Myanmar</sub> |
+| 214 | [Shin Thant Phyo](https://github.com/NanGyeThote) <sub>&#64;NanGyeThote</sub> | **26** | 39 | <sub>Myanmar</sub> |
 | 215 | [Htet Aung Hlaing](https://github.com/kimmichDev) <sub>&#64;kimmichDev</sub> | **26** | 36 | <sub>Hlaing Tsp, Yangon, Myanmar</sub> |
 | 216 | [Phone Myat Pyae Sone](https://github.com/PhoneMyatPyaeSone) <sub>&#64;PhoneMyatPyaeSone</sub> | **26** | 34 | <sub>Myanmar</sub> |
 | 217 | [Thet Htar Yee Maung](https://github.com/its-aprilleon) <sub>&#64;its-aprilleon</sub> | **26** | 23 | <sub>Yangon, Myanmar</sub> |

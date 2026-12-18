@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 336</sub></a> |
+| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1355,49 +1355,49 @@
 | 705 | [Bolokang Mpoma](https://github.com/mpomabk) <sub>&#64;mpomabk</sub> | **0** | 8 | <sub>Gaborone, Botswana</sub> |
 | 706 | [Aobakwe Ramoleko](https://github.com/Sephatodi) <sub>&#64;Sephatodi</sub> | **0** | 8 | <sub>Botswana</sub> |
 | 707 | [Baone Hail Mfolwe](https://github.com/baonemfolwe977-rgb) <sub>&#64;baonemfolwe977-rgb</sub> | **0** | 7 | <sub>Gaborone, Botswana</sub> |
-| 708 | [Boi](https://github.com/bktumisang) <sub>&#64;bktumisang</sub> | **0** | 7 | <sub>Gaborone, Botswana</sub> |
-| 709 | [Bongai Muswerakuenda](https://github.com/bongaimuswerakuenda-design) <sub>&#64;bongaimuswerakuenda-design</sub> | **0** | 7 | <sub>Palapye</sub> |
-| 710 | [Kgosimore Kgosimore](https://github.com/datakg0si) <sub>&#64;datakg0si</sub> | **0** | 7 | <sub>Botswana</sub> |
-| 711 | [Emmanuel Shonga](https://github.com/EmmanuelShonga) <sub>&#64;EmmanuelShonga</sub> | **0** | 7 | <sub>Gaborone, Botswana</sub> |
-| 712 | [Evans Phuswane](https://github.com/Evans101) <sub>&#64;Evans101</sub> | **0** | 7 | <sub>Gaborone</sub> |
-| 713 | [Gomolemo](https://github.com/GomolemoOnGithub) <sub>&#64;GomolemoOnGithub</sub> | **0** | 7 | <sub>Gaborone, Botswana</sub> |
-| 714 | [KITSO DADA KAKAMBI](https://github.com/Kitso3rd) <sub>&#64;Kitso3rd</sub> | **0** | 7 | <sub>Botswana</sub> |
-| 715 | [Kwame Michael Kwashie](https://github.com/Kwame-Michael3614) <sub>&#64;Kwame-Michael3614</sub> | **0** | 7 | <sub>Gaborone, Botswana</sub> |
-| 716 | [Motheo&#95;Dev](https://github.com/motheo26) <sub>&#64;motheo26</sub> | **0** | 7 | <sub>Gaborone, Botswaba</sub> |
-| 717 | [PULA LINK TECHNOLOGIES](https://github.com/Pula-Link-Main) <sub>&#64;Pula-Link-Main</sub> | **0** | 7 | <sub>BOTSWANA</sub> |
-| 718 | [CSE21-031 Takura Kurewaseka](https://github.com/TakuraKurewaseka) <sub>&#64;TakuraKurewaseka</sub> | **0** | 7 | <sub>Gaborone</sub> |
-| 719 | [Tshenolo Letshwiti](https://github.com/TH-ACE22) <sub>&#64;TH-ACE22</sub> | **0** | 7 | <sub>Botswana</sub> |
-| 720 | [bat-bot](https://github.com/bat-bot) <sub>&#64;bat-bot</sub> | **0** | 6 | <sub>Gaborone,Botswana</sub> |
-| 721 | [Carl Junior Makuane](https://github.com/cse23-108) <sub>&#64;cse23-108</sub> | **0** | 6 | <sub>Gaborone</sub> |
-| 722 | [dorakingsize](https://github.com/dorakingsize) <sub>&#64;dorakingsize</sub> | **0** | 6 | <sub>Botswana (BW)</sub> |
-| 723 | [Kamal Ahmed Dhakane](https://github.com/Kamalkhashoggi) <sub>&#64;Kamalkhashoggi</sub> | **0** | 6 | <sub>Francistown Botswana</sub> |
-| 724 | [Kopano Tsaro](https://github.com/KopanoTsaro) <sub>&#64;KopanoTsaro</sub> | **0** | 6 | <sub>Gaborone</sub> |
-| 725 | [L Lebogang](https://github.com/L-Lebogang) <sub>&#64;L-Lebogang</sub> | **0** | 6 | <sub>Gaborone</sub> |
-| 726 | [molefeji](https://github.com/molefeji) <sub>&#64;molefeji</sub> | **0** | 6 | <sub>Gaborone</sub> |
-| 727 | [Ofentse Prince Kgomotso](https://github.com/ofentsekgomotso94) <sub>&#64;ofentsekgomotso94</sub> | **0** | 6 | <sub>botswana gaborone</sub> |
-| 728 | [Wilson Moses](https://github.com/WilsonMoses-Data) <sub>&#64;WilsonMoses-Data</sub> | **0** | 6 | <sub>Botswana</sub> |
-| 729 | [Lebang Aaron](https://github.com/aaronlebang27-stack) <sub>&#64;aaronlebang27-stack</sub> | **0** | 5 | <sub>Botswana</sub> |
-| 730 | [Kealeboga Gakenne](https://github.com/AmosKea) <sub>&#64;AmosKea</sub> | **0** | 5 | <sub>Gaborone , Botswana</sub> |
-| 731 | [Busani Phumusa](https://github.com/BPhumusa) <sub>&#64;BPhumusa</sub> | **0** | 5 | <sub>Gaborone,Botswana</sub> |
-| 732 | [Chandapiwa Mokgethi](https://github.com/chandamokgethi) <sub>&#64;chandamokgethi</sub> | **0** | 5 | <sub>Gaborone, Botswana</sub> |
-| 733 | [Joe](https://github.com/ducksoup79) <sub>&#64;ducksoup79</sub> | **0** | 5 | <sub>Maun, Botswana</sub> |
-| 734 | [Tshekedi Gaamangwe](https://github.com/gaamangwetshekedi) <sub>&#64;gaamangwetshekedi</sub> | **0** | 5 | <sub>Gaborone</sub> |
-| 735 | [Gabriel](https://github.com/GabrielG101) <sub>&#64;GabrielG101</sub> | **0** | 5 | <sub>Sefhare,Botswana</sub> |
-| 736 | [Gaolefufa Lebasa](https://github.com/Gaolefufa) <sub>&#64;Gaolefufa</sub> | **0** | 5 | <sub>Gaborone,Botswana</sub> |
-| 737 | [ikgopoleng-pearl](https://github.com/ikgopoleng-pearl) <sub>&#64;ikgopoleng-pearl</sub> | **0** | 5 | <sub>Botswana</sub> |
-| 738 | [Justin Leon Wearing](https://github.com/jl-wearing) <sub>&#64;jl-wearing</sub> | **0** | 5 | <sub>Gaborone, Botswana</sub> |
-| 739 | [Tuelo Joseph Ntshingane](https://github.com/josephntshingane) <sub>&#64;josephntshingane</sub> | **0** | 5 | <sub>Gaborone, Botswana</sub> |
-| 740 | [Kago383](https://github.com/Kago383) <sub>&#64;Kago383</sub> | **0** | 5 | <sub>Botswana</sub> |
-| 741 | [MatthScientik](https://github.com/MatthewsTPhale) <sub>&#64;MatthewsTPhale</sub> | **0** | 5 | <sub>Botswana</sub> |
-| 742 | [Neo Megan Nthebolang](https://github.com/Nthebolang) <sub>&#64;Nthebolang</sub> | **0** | 5 | <sub>Mochudi, Botswana</sub> |
-| 743 | [Bennet&#95;Ramasedi](https://github.com/Raven63) <sub>&#64;Raven63</sub> | **0** | 5 | <sub>Botswana</sub> |
-| 744 | [Ketumile Maitlhamako](https://github.com/Sinclair05) <sub>&#64;Sinclair05</sub> | **0** | 5 | <sub>Botswana</sub> |
-| 745 | [Taliah Karabo Gakebao](https://github.com/Taliahgk) <sub>&#64;Taliahgk</sub> | **0** | 5 | <sub>Gaborone</sub> |
-| 746 | [Obokeng Makwati](https://github.com/The-ai-syndicate) <sub>&#64;The-ai-syndicate</sub> | **0** | 5 | <sub>Botswana, Gaborone</sub> |
-| 747 | [Tumisang Bennedict Sengate](https://github.com/tholosengate-dotcom) <sub>&#64;tholosengate-dotcom</sub> | **0** | 5 | <sub>Gaborone</sub> |
-| 748 | [Wapelo Tumisang Zaphaniah](https://github.com/Wapelo-tumi) <sub>&#64;Wapelo-tumi</sub> | **0** | 5 | <sub>Botswana</sub> |
-| 749 | [WhereIsAndrew](https://github.com/WhereIsBaron) <sub>&#64;WhereIsBaron</sub> | **0** | 5 | <sub>Gaborone, BOtswana</sub> |
-| 750 | [Shinny Kodie](https://github.com/08sokodie-design) <sub>&#64;08sokodie-design</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
+| 708 | [Esera](https://github.com/Bknewbee) <sub>&#64;Bknewbee</sub> | **0** | 7 | <sub>Letlhakane</sub> |
+| 709 | [Boi](https://github.com/bktumisang) <sub>&#64;bktumisang</sub> | **0** | 7 | <sub>Gaborone, Botswana</sub> |
+| 710 | [Bongai Muswerakuenda](https://github.com/bongaimuswerakuenda-design) <sub>&#64;bongaimuswerakuenda-design</sub> | **0** | 7 | <sub>Palapye</sub> |
+| 711 | [Kgosimore Kgosimore](https://github.com/datakg0si) <sub>&#64;datakg0si</sub> | **0** | 7 | <sub>Botswana</sub> |
+| 712 | [Emmanuel Shonga](https://github.com/EmmanuelShonga) <sub>&#64;EmmanuelShonga</sub> | **0** | 7 | <sub>Gaborone, Botswana</sub> |
+| 713 | [Evans Phuswane](https://github.com/Evans101) <sub>&#64;Evans101</sub> | **0** | 7 | <sub>Gaborone</sub> |
+| 714 | [Gomolemo](https://github.com/GomolemoOnGithub) <sub>&#64;GomolemoOnGithub</sub> | **0** | 7 | <sub>Gaborone, Botswana</sub> |
+| 715 | [KITSO DADA KAKAMBI](https://github.com/Kitso3rd) <sub>&#64;Kitso3rd</sub> | **0** | 7 | <sub>Botswana</sub> |
+| 716 | [Kwame Michael Kwashie](https://github.com/Kwame-Michael3614) <sub>&#64;Kwame-Michael3614</sub> | **0** | 7 | <sub>Gaborone, Botswana</sub> |
+| 717 | [Motheo&#95;Dev](https://github.com/motheo26) <sub>&#64;motheo26</sub> | **0** | 7 | <sub>Gaborone, Botswaba</sub> |
+| 718 | [PULA LINK TECHNOLOGIES](https://github.com/Pula-Link-Main) <sub>&#64;Pula-Link-Main</sub> | **0** | 7 | <sub>BOTSWANA</sub> |
+| 719 | [CSE21-031 Takura Kurewaseka](https://github.com/TakuraKurewaseka) <sub>&#64;TakuraKurewaseka</sub> | **0** | 7 | <sub>Gaborone</sub> |
+| 720 | [Tshenolo Letshwiti](https://github.com/TH-ACE22) <sub>&#64;TH-ACE22</sub> | **0** | 7 | <sub>Botswana</sub> |
+| 721 | [bat-bot](https://github.com/bat-bot) <sub>&#64;bat-bot</sub> | **0** | 6 | <sub>Gaborone,Botswana</sub> |
+| 722 | [Carl Junior Makuane](https://github.com/cse23-108) <sub>&#64;cse23-108</sub> | **0** | 6 | <sub>Gaborone</sub> |
+| 723 | [dorakingsize](https://github.com/dorakingsize) <sub>&#64;dorakingsize</sub> | **0** | 6 | <sub>Botswana (BW)</sub> |
+| 724 | [Kamal Ahmed Dhakane](https://github.com/Kamalkhashoggi) <sub>&#64;Kamalkhashoggi</sub> | **0** | 6 | <sub>Francistown Botswana</sub> |
+| 725 | [Kopano Tsaro](https://github.com/KopanoTsaro) <sub>&#64;KopanoTsaro</sub> | **0** | 6 | <sub>Gaborone</sub> |
+| 726 | [L Lebogang](https://github.com/L-Lebogang) <sub>&#64;L-Lebogang</sub> | **0** | 6 | <sub>Gaborone</sub> |
+| 727 | [molefeji](https://github.com/molefeji) <sub>&#64;molefeji</sub> | **0** | 6 | <sub>Gaborone</sub> |
+| 728 | [Ofentse Prince Kgomotso](https://github.com/ofentsekgomotso94) <sub>&#64;ofentsekgomotso94</sub> | **0** | 6 | <sub>botswana gaborone</sub> |
+| 729 | [Wilson Moses](https://github.com/WilsonMoses-Data) <sub>&#64;WilsonMoses-Data</sub> | **0** | 6 | <sub>Botswana</sub> |
+| 730 | [Lebang Aaron](https://github.com/aaronlebang27-stack) <sub>&#64;aaronlebang27-stack</sub> | **0** | 5 | <sub>Botswana</sub> |
+| 731 | [Kealeboga Gakenne](https://github.com/AmosKea) <sub>&#64;AmosKea</sub> | **0** | 5 | <sub>Gaborone , Botswana</sub> |
+| 732 | [Busani Phumusa](https://github.com/BPhumusa) <sub>&#64;BPhumusa</sub> | **0** | 5 | <sub>Gaborone,Botswana</sub> |
+| 733 | [Chandapiwa Mokgethi](https://github.com/chandamokgethi) <sub>&#64;chandamokgethi</sub> | **0** | 5 | <sub>Gaborone, Botswana</sub> |
+| 734 | [Joe](https://github.com/ducksoup79) <sub>&#64;ducksoup79</sub> | **0** | 5 | <sub>Maun, Botswana</sub> |
+| 735 | [Tshekedi Gaamangwe](https://github.com/gaamangwetshekedi) <sub>&#64;gaamangwetshekedi</sub> | **0** | 5 | <sub>Gaborone</sub> |
+| 736 | [Gabriel](https://github.com/GabrielG101) <sub>&#64;GabrielG101</sub> | **0** | 5 | <sub>Sefhare,Botswana</sub> |
+| 737 | [Gaolefufa Lebasa](https://github.com/Gaolefufa) <sub>&#64;Gaolefufa</sub> | **0** | 5 | <sub>Gaborone,Botswana</sub> |
+| 738 | [ikgopoleng-pearl](https://github.com/ikgopoleng-pearl) <sub>&#64;ikgopoleng-pearl</sub> | **0** | 5 | <sub>Botswana</sub> |
+| 739 | [Justin Leon Wearing](https://github.com/jl-wearing) <sub>&#64;jl-wearing</sub> | **0** | 5 | <sub>Gaborone, Botswana</sub> |
+| 740 | [Tuelo Joseph Ntshingane](https://github.com/josephntshingane) <sub>&#64;josephntshingane</sub> | **0** | 5 | <sub>Gaborone, Botswana</sub> |
+| 741 | [Kago383](https://github.com/Kago383) <sub>&#64;Kago383</sub> | **0** | 5 | <sub>Botswana</sub> |
+| 742 | [MatthScientik](https://github.com/MatthewsTPhale) <sub>&#64;MatthewsTPhale</sub> | **0** | 5 | <sub>Botswana</sub> |
+| 743 | [Neo Megan Nthebolang](https://github.com/Nthebolang) <sub>&#64;Nthebolang</sub> | **0** | 5 | <sub>Mochudi, Botswana</sub> |
+| 744 | [Bennet&#95;Ramasedi](https://github.com/Raven63) <sub>&#64;Raven63</sub> | **0** | 5 | <sub>Botswana</sub> |
+| 745 | [Ketumile Maitlhamako](https://github.com/Sinclair05) <sub>&#64;Sinclair05</sub> | **0** | 5 | <sub>Botswana</sub> |
+| 746 | [Taliah Karabo Gakebao](https://github.com/Taliahgk) <sub>&#64;Taliahgk</sub> | **0** | 5 | <sub>Gaborone</sub> |
+| 747 | [Obokeng Makwati](https://github.com/The-ai-syndicate) <sub>&#64;The-ai-syndicate</sub> | **0** | 5 | <sub>Botswana, Gaborone</sub> |
+| 748 | [Tumisang Bennedict Sengate](https://github.com/tholosengate-dotcom) <sub>&#64;tholosengate-dotcom</sub> | **0** | 5 | <sub>Gaborone</sub> |
+| 749 | [Wapelo Tumisang Zaphaniah](https://github.com/Wapelo-tumi) <sub>&#64;Wapelo-tumi</sub> | **0** | 5 | <sub>Botswana</sub> |
+| 750 | [WhereIsAndrew](https://github.com/WhereIsBaron) <sub>&#64;WhereIsBaron</sub> | **0** | 5 | <sub>Gaborone, BOtswana</sub> |
 
 </details>
 
@@ -1406,256 +1406,256 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Baboloki Alecks Gabaagelwe](https://github.com/bgabaagelwe) <sub>&#64;bgabaagelwe</sub> | **0** | 4 | <sub>Botswana, Gaborone</sub> |
-| 752 | [deeperlytics](https://github.com/deeperlytics) <sub>&#64;deeperlytics</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
-| 753 | [Tebo Daman](https://github.com/Demitri-Jace) <sub>&#64;Demitri-Jace</sub> | **0** | 4 | <sub>Botswana</sub> |
-| 754 | [FazeLKhan](https://github.com/FazeLKhan) <sub>&#64;FazeLKhan</sub> | **0** | 4 | <sub>Botswana</sub> |
-| 755 | [FennahChereka](https://github.com/FennahChereka) <sub>&#64;FennahChereka</sub> | **0** | 4 | <sub>Palapye ,Botswana</sub> |
-| 756 | [ICanLearnProgram Inernational](https://github.com/ICanlearnProgram) <sub>&#64;ICanlearnProgram</sub> | **0** | 4 | <sub>International (Botswana - Head…</sub> |
-| 757 | [Jared Allyn](https://github.com/JaredAllyn) <sub>&#64;JaredAllyn</sub> | **0** | 4 | <sub>Botswana</sub> |
-| 758 | [charles](https://github.com/KckDEV) <sub>&#64;KckDEV</sub> | **0** | 4 | <sub>BOTSWANA</sub> |
-| 759 | [Kess](https://github.com/kesegontshebe) <sub>&#64;kesegontshebe</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
-| 760 | [Khumo Masego Phologe](https://github.com/Kmphologe) <sub>&#64;Kmphologe</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
-| 761 | [Dorothy Olorato Ghanie](https://github.com/Lamty97) <sub>&#64;Lamty97</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
-| 762 | [Amantle Gabolekwe](https://github.com/Malkia23) <sub>&#64;Malkia23</sub> | **0** | 4 | <sub>Botswana</sub> |
-| 763 | [ngwenyam](https://github.com/Megan-cmd) <sub>&#64;Megan-cmd</sub> | **0** | 4 | <sub>Botswana</sub> |
-| 764 | [Twanda](https://github.com/mikirosoft) <sub>&#64;mikirosoft</sub> | **0** | 4 | <sub>Botswana</sub> |
-| 765 | [Mooketsi Katlego Khupe](https://github.com/Mkatlego) <sub>&#64;Mkatlego</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
-| 766 | [Mmabatho Kealotswe](https://github.com/mmabathokealotswe) <sub>&#64;mmabathokealotswe</sub> | **0** | 4 | <sub>Botswana</sub> |
-| 767 | [Mmoloki-creator](https://github.com/Mmoloki-creator) <sub>&#64;Mmoloki-creator</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
-| 768 | [Ndlovu Mogolodi](https://github.com/mogolodi-ndlovu) <sub>&#64;mogolodi-ndlovu</sub> | **0** | 4 | <sub>Selebi Phikwe</sub> |
-| 769 | [Motswedi Mankwe](https://github.com/MotswediMankwe) <sub>&#64;MotswediMankwe</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
-| 770 | [Atang Mutema](https://github.com/Mutema05) <sub>&#64;Mutema05</sub> | **0** | 4 | <sub>Gaborone</sub> |
-| 771 | [OpTech](https://github.com/OpMatrix1) <sub>&#64;OpMatrix1</sub> | **0** | 4 | <sub>Gaborone</sub> |
-| 772 | [oatmeal](https://github.com/owoatmeal) <sub>&#64;owoatmeal</sub> | **0** | 4 | <sub>botswana</sub> |
-| 773 | [Patrick Morolong](https://github.com/PatMorolong) <sub>&#64;PatMorolong</sub> | **0** | 4 | <sub>Gaborone</sub> |
-| 774 | [Thapong Car Wash](https://github.com/prospertsogang2-cloud) <sub>&#64;prospertsogang2-cloud</sub> | **0** | 4 | <sub>Village , Gaborone</sub> |
-| 775 | [Richbase](https://github.com/richbase) <sub>&#64;richbase</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
-| 776 | [Oreneetse Ripley Wadikonyana](https://github.com/RipleyDesignsStuff) <sub>&#64;RipleyDesignsStuff</sub> | **0** | 4 | <sub>Mogoditshane, Botswana</sub> |
-| 777 | [Seepamore](https://github.com/seepsmore) <sub>&#64;seepsmore</sub> | **0** | 4 | <sub>Botswana</sub> |
-| 778 | [Sharmaine Bernard](https://github.com/Sharmie-codes) <sub>&#64;Sharmie-codes</sub> | **0** | 4 | <sub>Gaborone</sub> |
-| 779 | [sliperannymars](https://github.com/sliperannymars) <sub>&#64;sliperannymars</sub> | **0** | 4 | <sub>Botswana (BW)</sub> |
-| 780 | [Baone Clifford Nelson](https://github.com/TheAnt23) <sub>&#64;TheAnt23</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
-| 781 | [Tshiamo Seithamo](https://github.com/Tshiamo16Seithamo) <sub>&#64;Tshiamo16Seithamo</sub> | **0** | 4 | <sub>Gaborone</sub> |
-| 782 | [yltimatkalulu](https://github.com/yltimatkalulu) <sub>&#64;yltimatkalulu</sub> | **0** | 4 | <sub>Botswana (BW)</sub> |
-| 783 | [Edward Zimudzi](https://github.com/zimudzie) <sub>&#64;zimudzie</sub> | **0** | 4 | <sub>Botswana</sub> |
-| 784 | [Ahmadiah693](https://github.com/Ahmadiah693) <sub>&#64;Ahmadiah693</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 785 | [Amogelang Connie Modise](https://github.com/amogelangmodise) <sub>&#64;amogelangmodise</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 786 | [Tlamelo Angela Madidimalo](https://github.com/angela-madidimalo) <sub>&#64;angela-madidimalo</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
-| 787 | [Atina](https://github.com/atina-script) <sub>&#64;atina-script</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 788 | [doitbest.com](https://github.com/bida-050) <sub>&#64;bida-050</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 789 | [Blac Heir](https://github.com/blacheir) <sub>&#64;blacheir</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 790 | [Brandon Maatlaaone Seditse](https://github.com/breezyseditse) <sub>&#64;breezyseditse</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 791 | [Carl](https://github.com/carl022) <sub>&#64;carl022</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 792 | [Kozibaw](https://github.com/CybernetLords) <sub>&#64;CybernetLords</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 793 | [ElijahAmirr](https://github.com/ElijahAmirr) <sub>&#64;ElijahAmirr</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 794 | [Elvis Thari](https://github.com/ElvisAsh4) <sub>&#64;ElvisAsh4</sub> | **0** | 3 | <sub>Francistown, Botswana</sub> |
-| 795 | [Helpful Handlers](https://github.com/Federic0Ayus0) <sub>&#64;Federic0Ayus0</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 796 | [LEFA MOLOKWE](https://github.com/fluidair) <sub>&#64;fluidair</sub> | **0** | 3 | <sub>BOTSWANA</sub> |
-| 797 | [Kewinne Gaokobelwe](https://github.com/Gaokobelwe) <sub>&#64;Gaokobelwe</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 798 | [Gontebanye kotomw](https://github.com/griffinktmw-debug) <sub>&#64;griffinktmw-debug</sub> | **0** | 3 | <sub>Botswana, Gaborone</sub> |
-| 799 | [Hilton R Mbwemanga](https://github.com/HiltonMbwemanga) <sub>&#64;HiltonMbwemanga</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 800 | [Isaac Ugburo](https://github.com/ilyisaac) <sub>&#64;ilyisaac</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 801 | [Katlego Isaac-mogapi](https://github.com/isaacmogapikatlegoelcah-dot) <sub>&#64;isaacmogapikatlegoelcah-dot</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 802 | [Ms Engr👩🏼💻🫧](https://github.com/Isabellak817) <sub>&#64;Isabellak817</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 803 | [Jabulani Nathaniel](https://github.com/JabulaniNathaniel007) <sub>&#64;JabulaniNathaniel007</sub> | **0** | 3 | <sub>Botswana , Fracistown</sub> |
-| 804 | [Josephat Mugumba](https://github.com/JosephaMugumba) <sub>&#64;JosephaMugumba</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
-| 805 | [Joel Mooke](https://github.com/JTmola) <sub>&#64;JTmola</sub> | **0** | 3 | <sub>gaborone</sub> |
-| 806 | [Kabelo Gabalaolwe](https://github.com/kabelosg) <sub>&#64;kabelosg</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 807 | [KagoChombo](https://github.com/KagoChombo) <sub>&#64;KagoChombo</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 808 | [Vusi Kalamore](https://github.com/kalamorevusi-tech) <sub>&#64;kalamorevusi-tech</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
-| 809 | [Kaone Roberts](https://github.com/kaonerobert) <sub>&#64;kaonerobert</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 810 | [Letsweletse Karambuka](https://github.com/karambukaletsweletse7-hub) <sub>&#64;karambukaletsweletse7-hub</sub> | **0** | 3 | <sub>Botswana, Maun</sub> |
-| 811 | [Katso Aratwa Outlule](https://github.com/KatsoAratwa) <sub>&#64;KatsoAratwa</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 812 | [Kelagamang Khuwe](https://github.com/Kelagamang) <sub>&#64;Kelagamang</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 813 | [Kerapetse Phorano](https://github.com/kerapetse) <sub>&#64;kerapetse</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
-| 814 | [Kgotla Mokgaotsane](https://github.com/KgotlaBathoMokgaotsane) <sub>&#64;KgotlaBathoMokgaotsane</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 815 | [LefikaSetuke](https://github.com/LefikaSetuke) <sub>&#64;LefikaSetuke</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
-| 816 | [Loeto Letty Setsile](https://github.com/LoetoLettySetsile) <sub>&#64;LoetoLettySetsile</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 817 | [Lyden Wame Sebinyane](https://github.com/lwse-1) <sub>&#64;lwse-1</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
-| 818 | [Tshepiso Marques Molefe](https://github.com/marquesmolefe) <sub>&#64;marquesmolefe</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
-| 819 | [MONTLE FREDAH SEGOMOTSO](https://github.com/Mendel-bug) <sub>&#64;Mendel-bug</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 820 | [Valentinah Modipane](https://github.com/modipanevalentinah-svg) <sub>&#64;modipanevalentinah-svg</sub> | **0** | 3 | <sub>Francistown, Botswana</sub> |
-| 821 | [Oneh Martha Lebogang](https://github.com/OnehML) <sub>&#64;OnehML</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 822 | [Ontefile Madakwa](https://github.com/Ontefile15) <sub>&#64;Ontefile15</sub> | **0** | 3 | <sub>Gaborone Botswana</sub> |
-| 823 | [Patience](https://github.com/Patiencethab) <sub>&#64;Patiencethab</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 824 | [Peter G. Muchena](https://github.com/PeterMuchena) <sub>&#64;PeterMuchena</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 825 | [Sakhile](https://github.com/sakhile8) <sub>&#64;sakhile8</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 826 | [sakie elliot](https://github.com/sakielliot) <sub>&#64;sakielliot</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
-| 827 | [Sandile Kapaya](https://github.com/sandyCRO-bit) <sub>&#64;sandyCRO-bit</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 828 | [Thaps](https://github.com/segosebethapelo408-pixel) <sub>&#64;segosebethapelo408-pixel</sub> | **0** | 3 | <sub>Botswana</sub> |
-| 829 | [Shalom Mbakile](https://github.com/shalomkagiso84-cloud) <sub>&#64;shalomkagiso84-cloud</sub> | **0** | 3 | <sub>Francistown Botswana</sub> |
-| 830 | [Takula](https://github.com/Takula) <sub>&#64;Takula</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 831 | [Ernest Monyatsi](https://github.com/thabange14) <sub>&#64;thabange14</sub> | **0** | 3 | <sub>gaborone</sub> |
-| 832 | [ttlhong](https://github.com/ttlhong) <sub>&#64;ttlhong</sub> | **0** | 3 | <sub>Gaborone</sub> |
-| 833 | [Oteng Boitshepo Olaetse](https://github.com/0126FinGuy) <sub>&#64;0126FinGuy</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 834 | [Oaitse Slave](https://github.com/267-Code) <sub>&#64;267-Code</sub> | **0** | 2 | <sub>Gaborone,Botswana</sub> |
-| 835 | [Aobakwe Mooketsi](https://github.com/ajmt-stack) <sub>&#64;ajmt-stack</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 836 | [Andrewseisa](https://github.com/Andrewseisa) <sub>&#64;Andrewseisa</sub> | **0** | 2 | <sub>serowe</sub> |
-| 837 | [Aone Seanego](https://github.com/aone-seanego) <sub>&#64;aone-seanego</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 838 | [Atang Tshireletso Mazebedi](https://github.com/atangmazebedi) <sub>&#64;atangmazebedi</sub> | **0** | 2 | <sub>Palapye, Botswana</sub> |
-| 839 | [Kago Isang](https://github.com/bida22-035) <sub>&#64;bida22-035</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 840 | [Nandi Maretlwaneng](https://github.com/bida24Nandi) <sub>&#64;bida24Nandi</sub> | **0** | 2 | <sub>Gaborone Botswana</sub> |
-| 841 | [Prod by. A1m](https://github.com/BillClickvendam) <sub>&#64;BillClickvendam</sub> | **0** | 2 | <sub>Africa,Botswana ,Mahalapye</sub> |
-| 842 | [boemo.sosong](https://github.com/Boemo267) <sub>&#64;Boemo267</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 843 | [bonniemod](https://github.com/bonniemod) <sub>&#64;bonniemod</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 844 | [TSHEPISO LAME LEPOTOKISI](https://github.com/botlholetl-rgb) <sub>&#64;botlholetl-rgb</sub> | **0** | 2 | <sub>GABORONE</sub> |
-| 845 | [Thapediso Motshabi](https://github.com/Braks) <sub>&#64;Braks</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 846 | [Carol Masvisvi](https://github.com/carolt22) <sub>&#64;carolt22</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 847 | [Charity Mese](https://github.com/charitymese) <sub>&#64;charitymese</sub> | **0** | 2 | <sub>Palapye</sub> |
-| 848 | [cyndaAnalyst](https://github.com/cyndaAnalyst) <sub>&#64;cyndaAnalyst</sub> | **0** | 2 | <sub>Gaborone,Botswana</sub> |
-| 849 | [Letlotlo Mphafe](https://github.com/daeguna) <sub>&#64;daeguna</sub> | **0** | 2 | <sub>Ramotswa, Botswana</sub> |
-| 850 | [🔎 Ras Torkey // 0xDFIR 🖥️](https://github.com/darrelloeto-collab) <sub>&#64;darrelloeto-collab</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 851 | [Debonix1](https://github.com/debonix1) <sub>&#64;debonix1</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 852 | [Desmond](https://github.com/Deskid0129) <sub>&#64;Deskid0129</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 853 | [Disang Dodi Thato Disang](https://github.com/DisangDodi) <sub>&#64;DisangDodi</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 854 | [Dostizhimaia Tekhnologiya](https://github.com/dostizhimaiatekhnologiya) <sub>&#64;dostizhimaiatekhnologiya</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 855 | [EddyMuz](https://github.com/EddyMuz) <sub>&#64;EddyMuz</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 856 | [G.Bulayani](https://github.com/gofaone-coder) <sub>&#64;gofaone-coder</sub> | **0** | 2 | <sub>Gaborone ,Botswana</sub> |
-| 857 | [Goitseone Privilege Wanano Babitseng](https://github.com/Goitseonebabitseng96) <sub>&#64;Goitseonebabitseng96</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 858 | [Modisa Ketshogileng](https://github.com/GraphTechnologies) <sub>&#64;GraphTechnologies</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 859 | [Mohammed Fouad](https://github.com/hissa17cpw) <sub>&#64;hissa17cpw</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 860 | [I-i Lesh](https://github.com/I-1Lesh) <sub>&#64;I-1Lesh</sub> | **0** | 2 | <sub>Botswana, Gaborone</sub> |
-| 861 | [Ike Ramanteba](https://github.com/ikehippie) <sub>&#64;ikehippie</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 862 | [Isabella Tshekiso](https://github.com/IsabellaTshekiso) <sub>&#64;IsabellaTshekiso</sub> | **0** | 2 | <sub>Gaborone ,Botswana</sub> |
-| 863 | [JOSHUA ANTON THABIWA](https://github.com/itsmejosh11850) <sub>&#64;itsmejosh11850</sub> | **0** | 2 | <sub>Botswana, Gaborone</sub> |
-| 864 | [Jah bw musiq](https://github.com/Jahbwwaxszula) <sub>&#64;Jahbwwaxszula</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 865 | [Marshe Consultancy](https://github.com/jmbengineering) <sub>&#64;jmbengineering</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 866 | [JonTe Technologies](https://github.com/JonTe-Tech) <sub>&#64;JonTe-Tech</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 867 | [Kabelo Lawrence](https://github.com/kabelolaw) <sub>&#64;kabelolaw</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 868 | [Musa](https://github.com/KagoMandevu) <sub>&#64;KagoMandevu</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 869 | [Kalu Ubi Kalu](https://github.com/kalu209) <sub>&#64;kalu209</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 870 | [Kaone Thobega](https://github.com/Kaone-76) <sub>&#64;Kaone-76</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 871 | [Katlo Tito Pule](https://github.com/Katlo-T) <sub>&#64;Katlo-T</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 872 | [Koketso Tsheko](https://github.com/kjtsheko) <sub>&#64;kjtsheko</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 873 | [Letsibogo Ramadi](https://github.com/letsibogo-pcg) <sub>&#64;letsibogo-pcg</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 874 | [Thembelihle Majoro](https://github.com/lihlemajor) <sub>&#64;lihlemajor</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 875 | [Lucianah Gofhamodimo](https://github.com/Lucianah333) <sub>&#64;Lucianah333</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 876 | [nash trader](https://github.com/luka2-nash) <sub>&#64;luka2-nash</sub> | **0** | 2 | <sub>Botswana 🇧🇼</sub> |
-| 877 | [Thubelihle W Mabandhla](https://github.com/mabandhlathubelihleW) <sub>&#64;mabandhlathubelihleW</sub> | **0** | 2 | <sub>Tlokweng Gabz Botswana</sub> |
-| 878 | [Mompati Dikunwane](https://github.com/MDikunwane) <sub>&#64;MDikunwane</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 879 | [Tito Mike Mmokele](https://github.com/MikeTito95) <sub>&#64;MikeTito95</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 880 | [Thapelo Emmanuel Molefe](https://github.com/molfas08-lgtm) <sub>&#64;molfas08-lgtm</sub> | **0** | 2 | <sub>Gaborone,Botswana</sub> |
-| 881 | [Olebogeng Daphne Matseba](https://github.com/MonaeLefifi) <sub>&#64;MonaeLefifi</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 882 | [Mooch](https://github.com/MoocH423) <sub>&#64;MoocH423</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 883 | [Bakang Motsisi](https://github.com/Motsisi) <sub>&#64;Motsisi</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 884 | [Khumo Muzila](https://github.com/muzilakhumo-crypto) <sub>&#64;muzilakhumo-crypto</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 885 | [Tefo Stanley Ramonoko](https://github.com/MyArrival) <sub>&#64;MyArrival</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 886 | [Nabil Azadi](https://github.com/nabilazadi) <sub>&#64;nabilazadi</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 887 | [Anesu Banda](https://github.com/nebzz) <sub>&#64;nebzz</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 888 | [Mmoloki](https://github.com/Nickie-NicTech) <sub>&#64;Nickie-NicTech</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 889 | [Thabang Brandon Nkhumisang](https://github.com/nkhumisang) <sub>&#64;nkhumisang</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 890 | [Johnson Ian Banda](https://github.com/nores7) <sub>&#64;nores7</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 891 | [Onalenna Abednego Motsiane](https://github.com/Onalenna17) <sub>&#64;Onalenna17</sub> | **0** | 2 | <sub>Botswana, Gaborone</sub> |
-| 892 | [One Selaelo](https://github.com/OneSelaelo) <sub>&#64;OneSelaelo</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 893 | [Orphans Of The World Dapp](https://github.com/OrphansOfTheWorld) <sub>&#64;OrphansOfTheWorld</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 894 | [Pamela](https://github.com/Pambrain) <sub>&#64;Pambrain</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 895 | [Passionate Lebeko](https://github.com/Passionate07) <sub>&#64;Passionate07</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 896 | [Phemelo Wazha luza](https://github.com/phemelo207) <sub>&#64;phemelo207</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 897 | [Prince](https://github.com/princefrance101-weber) <sub>&#64;princefrance101-weber</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 898 | [Aobakwe Pule](https://github.com/PuleT) <sub>&#64;PuleT</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 899 | [pullix](https://github.com/pullix) <sub>&#64;pullix</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 900 | [Oratile Moloko](https://github.com/ratimoloko) <sub>&#64;ratimoloko</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 901 | [Rethabile Konopo](https://github.com/rethabilekonopo) <sub>&#64;rethabilekonopo</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 902 | [Ria Matt](https://github.com/riamatt-glitch) <sub>&#64;riamatt-glitch</sub> | **0** | 2 | <sub>Palapye, Central</sub> |
-| 903 | [Saint Parca](https://github.com/Saintparca) <sub>&#64;Saintparca</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 904 | [Segomotso](https://github.com/Sego648) <sub>&#64;Sego648</sub> | **0** | 2 | <sub>Gaborone Botswana</sub> |
-| 905 | [Ryan Kenaope](https://github.com/skoolboykenny) <sub>&#64;skoolboykenny</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 906 | [Chemelani Solomon](https://github.com/solly267) <sub>&#64;solly267</sub> | **0** | 2 | <sub>Botswana,Gaborone</sub> |
-| 907 | [Tapiwa Abel](https://github.com/TapiwAbel84) <sub>&#64;TapiwAbel84</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 908 | [Best Signals 🔥](https://github.com/temogomolapisi226-cpu) <sub>&#64;temogomolapisi226-cpu</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 909 | [Thabo Magotho](https://github.com/thabomagotho) <sub>&#64;thabomagotho</sub> | **0** | 2 | <sub>Gaborone</sub> |
-| 910 | [Edwin H](https://github.com/thezimdesigns) <sub>&#64;thezimdesigns</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 911 | [Thabang Kgopisi](https://github.com/Thkgopisi) <sub>&#64;Thkgopisi</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 912 | [Othusitse Thulaganyo](https://github.com/Thusy570) <sub>&#64;Thusy570</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 913 | [Timothy S. Muvuti](https://github.com/timothymuvuti) <sub>&#64;timothymuvuti</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 914 | [Tinashe Mutenheri](https://github.com/Tnice9874) <sub>&#64;Tnice9874</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 915 | [Tsaone Othusitse](https://github.com/tsaoneothusitse04) <sub>&#64;tsaoneothusitse04</sub> | **0** | 2 | <sub>Palapye, Botswana</sub> |
-| 916 | [Tshegofatso Khumoetsile Molefi](https://github.com/tshegofatsomolefi733-cell) <sub>&#64;tshegofatsomolefi733-cell</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 917 | [Tshepang O&#39;Brien Christmas](https://github.com/tshepang-christmas) <sub>&#64;tshepang-christmas</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
-| 918 | [TSHEPO GOCHELA](https://github.com/TSHEPOG) <sub>&#64;TSHEPOG</sub> | **0** | 2 | <sub>Gaborone,Botswana</sub> |
-| 919 | [Tumelo Nthaga](https://github.com/Tumelo-mtec) <sub>&#64;Tumelo-mtec</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 920 | [Unoda](https://github.com/unodak) <sub>&#64;unodak</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 921 | [WackieMath](https://github.com/WackieMath) <sub>&#64;WackieMath</sub> | **0** | 2 | <sub>Botswana</sub> |
-| 922 | [yame modimo](https://github.com/ymodimo) <sub>&#64;ymodimo</sub> | **0** | 2 | <sub>GABORONE</sub> |
-| 923 | [Kabelo Ngele](https://github.com/0087kb) <sub>&#64;0087kb</sub> | **0** | 1 | <sub>FRANCISTOWN, BOTSWANA, AFRICA</sub> |
-| 924 | [musawenkosi sifani](https://github.com/0xOhze) <sub>&#64;0xOhze</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 925 | [Keagile Keikitse](https://github.com/38101409) <sub>&#64;38101409</sub> | **0** | 1 | <sub>Gbaorone, Botswana</sub> |
-| 926 | [Vi Vantè](https://github.com/72941030) <sub>&#64;72941030</sub> | **0** | 1 | <sub>Jwaneng</sub> |
-| 927 | [aase aaron](https://github.com/aaronaase090-blip) <sub>&#64;aaronaase090-blip</sub> | **0** | 1 | <sub>botswana</sub> |
-| 928 | [Tshepo Kgoboko](https://github.com/abc20-027) <sub>&#64;abc20-027</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 929 | [Abigail Larona Mototegi](https://github.com/AbigailLM03) <sub>&#64;AbigailLM03</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 930 | [ABSKD SOLUTIONS](https://github.com/abskdsolutions) <sub>&#64;abskdsolutions</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 931 | [AbysiniaThathana](https://github.com/Abysinia-Thathana) <sub>&#64;Abysinia-Thathana</sub> | **0** | 1 | <sub>gaborone,botswana</sub> |
-| 932 | [Adetipe Toluwalope Adeleke](https://github.com/adetipe-toluwalope) <sub>&#64;adetipe-toluwalope</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 933 | [Agape.exe](https://github.com/AgapeKgomotso) <sub>&#64;AgapeKgomotso</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 934 | [Agatha Osenotse](https://github.com/agathaosenotse07) <sub>&#64;agathaosenotse07</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 935 | [mosha-Sealetsa](https://github.com/alokasealetsa-prog) <sub>&#64;alokasealetsa-prog</sub> | **0** | 1 | <sub>Gaborone, Botwana</sub> |
-| 936 | [Amantle Mmolotsi](https://github.com/Amantle2) <sub>&#64;Amantle2</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 937 | [Ame Pule](https://github.com/AmePule) <sub>&#64;AmePule</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 938 | [Nadia Seboka](https://github.com/ashby-tenzinac6j) <sub>&#64;ashby-tenzinac6j</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 939 | [Atang Fino Mokamogo](https://github.com/AtangMokamogo) <sub>&#64;AtangMokamogo</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 940 | [babyplayarts](https://github.com/babyplayarts-glitch) <sub>&#64;babyplayarts-glitch</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 941 | [Bakang Victor K Keakantse](https://github.com/bakang-pcg) <sub>&#64;bakang-pcg</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 942 | [Bame](https://github.com/Bamegg) <sub>&#64;Bamegg</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 943 | [Benny](https://github.com/Benny-H47) <sub>&#64;Benny-H47</sub> | **0** | 1 | <sub>Maun. Botswana 🇧🇼</sub> |
-| 944 | [Binoh](https://github.com/Binohran) <sub>&#64;Binohran</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 945 | [Birgitta](https://github.com/Birgitta1) <sub>&#64;Birgitta1</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 946 | [Boineelo&#95;Analytics](https://github.com/BoineeloRamabu) <sub>&#64;BoineeloRamabu</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 947 | [Bokamoso Hill](https://github.com/bokamosoh) <sub>&#64;bokamosoh</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 948 | [BoneEfex](https://github.com/Bone365) <sub>&#64;Bone365</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 949 | [Bonno](https://github.com/Bonno-Tamisinyana) <sub>&#64;Bonno-Tamisinyana</sub> | **0** | 1 | <sub>Kanye,Gakgolo</sub> |
-| 950 | [Botsangp](https://github.com/Botsangp) <sub>&#64;Botsangp</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 951 | [Brian Mokhuchedi](https://github.com/BRAVIBRIAN) <sub>&#64;BRAVIBRIAN</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 952 | [Bright Selogelo](https://github.com/bseldjselogelo-sys) <sub>&#64;bseldjselogelo-sys</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 953 | [Thabo Momphi](https://github.com/CAPO222-OPS) <sub>&#64;CAPO222-OPS</sub> | **0** | 1 | <sub>Francistown, Botswana</sub> |
-| 954 | [Chobe Research Institute](https://github.com/Choberesearchinstitute) <sub>&#64;Choberesearchinstitute</sub> | **0** | 1 | <sub>Kasane Botswana</sub> |
-| 955 | [Chris-2013-web](https://github.com/Chris-2013-web) <sub>&#64;Chris-2013-web</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 956 | [Matshidiso Moyo](https://github.com/colton8khj2j) <sub>&#64;colton8khj2j</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 957 | [Conrad](https://github.com/coucee) <sub>&#64;coucee</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 958 | [Jabulani Nathaniel](https://github.com/Dev-Jabulani-Nathaniel) <sub>&#64;Dev-Jabulani-Nathaniel</sub> | **0** | 1 | <sub>Francistown, Botswana</sub> |
-| 959 | [Jabulani-Nathaniel](https://github.com/Developer-Jabulani-Nathaniel) <sub>&#64;Developer-Jabulani-Nathaniel</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 960 | [Digital-DebutsBW](https://github.com/Digital-DebutsBW) <sub>&#64;Digital-DebutsBW</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 961 | [Dikitso Lephirimile](https://github.com/dirft) <sub>&#64;dirft</sub> | **0** | 1 | <sub>Serowe</sub> |
-| 962 | [djjezzerofficial-web](https://github.com/djjezzerofficial-web) <sub>&#64;djjezzerofficial-web</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 963 | [DroVNik](https://github.com/drovnik) <sub>&#64;drovnik</sub> | **0** | 1 | <sub>GABORONE</sub> |
-| 964 | [Shanganani Tshekiso](https://github.com/DS-Tshekiso) <sub>&#64;DS-Tshekiso</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 965 | [eddiekatso](https://github.com/eddiekatso) <sub>&#64;eddiekatso</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 966 | [Comfort Ramakgala](https://github.com/Edge911) <sub>&#64;Edge911</sub> | **0** | 1 | <sub>Palapye</sub> |
-| 967 | [Mogomotsi Edson Matenje](https://github.com/Edson-14) <sub>&#64;Edson-14</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 968 | [EdwardVL21](https://github.com/edwardvl21) <sub>&#64;edwardvl21</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 969 | [Esiabab Ash](https://github.com/Eisbab) <sub>&#64;Eisbab</sub> | **0** | 1 | <sub>Mochudi,Botswana</sub> |
-| 970 | [Elvis Mawire](https://github.com/emawirecredbase) <sub>&#64;emawirecredbase</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 971 | [Mr. Shinima](https://github.com/ErobyShine) <sub>&#64;ErobyShine</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 972 | [Eugene Maraura](https://github.com/eugenemaraura) <sub>&#64;eugenemaraura</sub> | **0** | 1 | <sub>GABORONE, BOTSWANA</sub> |
-| 973 | [exponent28](https://github.com/exponent28) <sub>&#64;exponent28</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 974 | [fifimay](https://github.com/fifimay) <sub>&#64;fifimay</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 975 | [Florah498](https://github.com/Florah498) <sub>&#64;Florah498</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 976 | [Fraser Masebe](https://github.com/fraser-7) <sub>&#64;fraser-7</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 977 | [Tshiamo Moloi](https://github.com/gablet8lfsyk) <sub>&#64;gablet8lfsyk</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 978 | [Galaletsang Dintwe](https://github.com/galaletsangdintwe) <sub>&#64;galaletsangdintwe</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 979 | [Alec Agisanyang](https://github.com/GanstaBW) <sub>&#64;GanstaBW</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 980 | [Mishingo Germy Masole](https://github.com/germymasole) <sub>&#64;germymasole</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 981 | [Joh Esse](https://github.com/git-bash-sys) <sub>&#64;git-bash-sys</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 982 | [Tom](https://github.com/Gnomeo919) <sub>&#64;Gnomeo919</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 983 | [Golekane Moepeng](https://github.com/GoleTM) <sub>&#64;GoleTM</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 984 | [Graham Munengami](https://github.com/Grahamm-sudo) <sub>&#64;Grahamm-sudo</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 985 | [Gabosianelwe Senyathi](https://github.com/gsenyathi) <sub>&#64;gsenyathi</sub> | **0** | 1 | <sub>Gaborone,Botswana</sub> |
-| 986 | [Gabriel Diteko](https://github.com/gtditeko) <sub>&#64;gtditeko</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 987 | [hamis&#95;mlazie](https://github.com/hamismlazie) <sub>&#64;hamismlazie</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 988 | [Bakang Tau](https://github.com/hermesauragen) <sub>&#64;hermesauragen</sub> | **0** | 1 | <sub>Jwaneng, Botswana</sub> |
-| 989 | [Igobe](https://github.com/igobev) <sub>&#64;igobev</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 990 | [Floyd](https://github.com/infusedigitalbw) <sub>&#64;infusedigitalbw</sub> | **0** | 1 | <sub>Gaborone</sub> |
-| 991 | [JoAlpha](https://github.com/JoAlpha) <sub>&#64;JoAlpha</sub> | **0** | 1 | <sub>Francistown, Botswana</sub> |
-| 992 | [John Templar](https://github.com/JohnTemplar2025) <sub>&#64;JohnTemplar2025</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 993 | [jack](https://github.com/JuicyJew22NothinsNew) <sub>&#64;JuicyJew22NothinsNew</sub> | **0** | 1 | <sub>botswana</sub> |
-| 994 | [Will](https://github.com/JusttWill) <sub>&#64;JusttWill</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 995 | [kagisomochabaki](https://github.com/kagisomochabaki) <sub>&#64;kagisomochabaki</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 996 | [KAMOGELO NGONI](https://github.com/Kamogelo2000) <sub>&#64;Kamogelo2000</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 997 | [Karabo Mandipa Thapelo](https://github.com/KaraboMHT) <sub>&#64;KaraboMHT</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 998 | [Abdelkareem Abdallah](https://github.com/karemo151) <sub>&#64;karemo151</sub> | **0** | 1 | <sub>Botswana</sub> |
-| 999 | [Katlego Frank Letota](https://github.com/KatFrank267) <sub>&#64;KatFrank267</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
-| 1000 | [Katlego Jacob Moilwa](https://github.com/katlegomoilwa) <sub>&#64;katlegomoilwa</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 751 | [Shinny Kodie](https://github.com/08sokodie-design) <sub>&#64;08sokodie-design</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
+| 752 | [Baboloki Alecks Gabaagelwe](https://github.com/bgabaagelwe) <sub>&#64;bgabaagelwe</sub> | **0** | 4 | <sub>Botswana, Gaborone</sub> |
+| 753 | [deeperlytics](https://github.com/deeperlytics) <sub>&#64;deeperlytics</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
+| 754 | [Tebo Daman](https://github.com/Demitri-Jace) <sub>&#64;Demitri-Jace</sub> | **0** | 4 | <sub>Botswana</sub> |
+| 755 | [FazeLKhan](https://github.com/FazeLKhan) <sub>&#64;FazeLKhan</sub> | **0** | 4 | <sub>Botswana</sub> |
+| 756 | [FennahChereka](https://github.com/FennahChereka) <sub>&#64;FennahChereka</sub> | **0** | 4 | <sub>Palapye ,Botswana</sub> |
+| 757 | [ICanLearnProgram Inernational](https://github.com/ICanlearnProgram) <sub>&#64;ICanlearnProgram</sub> | **0** | 4 | <sub>International (Botswana - Head…</sub> |
+| 758 | [Jared Allyn](https://github.com/JaredAllyn) <sub>&#64;JaredAllyn</sub> | **0** | 4 | <sub>Botswana</sub> |
+| 759 | [charles](https://github.com/KckDEV) <sub>&#64;KckDEV</sub> | **0** | 4 | <sub>BOTSWANA</sub> |
+| 760 | [Kess](https://github.com/kesegontshebe) <sub>&#64;kesegontshebe</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
+| 761 | [Khumo Masego Phologe](https://github.com/Kmphologe) <sub>&#64;Kmphologe</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
+| 762 | [Dorothy Olorato Ghanie](https://github.com/Lamty97) <sub>&#64;Lamty97</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
+| 763 | [Amantle Gabolekwe](https://github.com/Malkia23) <sub>&#64;Malkia23</sub> | **0** | 4 | <sub>Botswana</sub> |
+| 764 | [ngwenyam](https://github.com/Megan-cmd) <sub>&#64;Megan-cmd</sub> | **0** | 4 | <sub>Botswana</sub> |
+| 765 | [Twanda](https://github.com/mikirosoft) <sub>&#64;mikirosoft</sub> | **0** | 4 | <sub>Botswana</sub> |
+| 766 | [Mooketsi Katlego Khupe](https://github.com/Mkatlego) <sub>&#64;Mkatlego</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
+| 767 | [Mmabatho Kealotswe](https://github.com/mmabathokealotswe) <sub>&#64;mmabathokealotswe</sub> | **0** | 4 | <sub>Botswana</sub> |
+| 768 | [Mmoloki-creator](https://github.com/Mmoloki-creator) <sub>&#64;Mmoloki-creator</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
+| 769 | [Ndlovu Mogolodi](https://github.com/mogolodi-ndlovu) <sub>&#64;mogolodi-ndlovu</sub> | **0** | 4 | <sub>Selebi Phikwe</sub> |
+| 770 | [Motswedi Mankwe](https://github.com/MotswediMankwe) <sub>&#64;MotswediMankwe</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
+| 771 | [Atang Mutema](https://github.com/Mutema05) <sub>&#64;Mutema05</sub> | **0** | 4 | <sub>Gaborone</sub> |
+| 772 | [OpTech](https://github.com/OpMatrix1) <sub>&#64;OpMatrix1</sub> | **0** | 4 | <sub>Gaborone</sub> |
+| 773 | [oatmeal](https://github.com/owoatmeal) <sub>&#64;owoatmeal</sub> | **0** | 4 | <sub>botswana</sub> |
+| 774 | [Patrick Morolong](https://github.com/PatMorolong) <sub>&#64;PatMorolong</sub> | **0** | 4 | <sub>Gaborone</sub> |
+| 775 | [Thapong Car Wash](https://github.com/prospertsogang2-cloud) <sub>&#64;prospertsogang2-cloud</sub> | **0** | 4 | <sub>Village , Gaborone</sub> |
+| 776 | [Richbase](https://github.com/richbase) <sub>&#64;richbase</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
+| 777 | [Oreneetse Ripley Wadikonyana](https://github.com/RipleyDesignsStuff) <sub>&#64;RipleyDesignsStuff</sub> | **0** | 4 | <sub>Mogoditshane, Botswana</sub> |
+| 778 | [Seepamore](https://github.com/seepsmore) <sub>&#64;seepsmore</sub> | **0** | 4 | <sub>Botswana</sub> |
+| 779 | [Sharmaine Bernard](https://github.com/Sharmie-codes) <sub>&#64;Sharmie-codes</sub> | **0** | 4 | <sub>Gaborone</sub> |
+| 780 | [sliperannymars](https://github.com/sliperannymars) <sub>&#64;sliperannymars</sub> | **0** | 4 | <sub>Botswana (BW)</sub> |
+| 781 | [Baone Clifford Nelson](https://github.com/TheAnt23) <sub>&#64;TheAnt23</sub> | **0** | 4 | <sub>Gaborone, Botswana</sub> |
+| 782 | [Tshiamo Seithamo](https://github.com/Tshiamo16Seithamo) <sub>&#64;Tshiamo16Seithamo</sub> | **0** | 4 | <sub>Gaborone</sub> |
+| 783 | [yltimatkalulu](https://github.com/yltimatkalulu) <sub>&#64;yltimatkalulu</sub> | **0** | 4 | <sub>Botswana (BW)</sub> |
+| 784 | [Edward Zimudzi](https://github.com/zimudzie) <sub>&#64;zimudzie</sub> | **0** | 4 | <sub>Botswana</sub> |
+| 785 | [Ahmadiah693](https://github.com/Ahmadiah693) <sub>&#64;Ahmadiah693</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 786 | [Amogelang Connie Modise](https://github.com/amogelangmodise) <sub>&#64;amogelangmodise</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 787 | [Tlamelo Angela Madidimalo](https://github.com/angela-madidimalo) <sub>&#64;angela-madidimalo</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
+| 788 | [Atina](https://github.com/atina-script) <sub>&#64;atina-script</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 789 | [doitbest.com](https://github.com/bida-050) <sub>&#64;bida-050</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 790 | [Blac Heir](https://github.com/blacheir) <sub>&#64;blacheir</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 791 | [Brandon Maatlaaone Seditse](https://github.com/breezyseditse) <sub>&#64;breezyseditse</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 792 | [Carl](https://github.com/carl022) <sub>&#64;carl022</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 793 | [Kozibaw](https://github.com/CybernetLords) <sub>&#64;CybernetLords</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 794 | [ElijahAmirr](https://github.com/ElijahAmirr) <sub>&#64;ElijahAmirr</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 795 | [Elvis Thari](https://github.com/ElvisAsh4) <sub>&#64;ElvisAsh4</sub> | **0** | 3 | <sub>Francistown, Botswana</sub> |
+| 796 | [Helpful Handlers](https://github.com/Federic0Ayus0) <sub>&#64;Federic0Ayus0</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 797 | [LEFA MOLOKWE](https://github.com/fluidair) <sub>&#64;fluidair</sub> | **0** | 3 | <sub>BOTSWANA</sub> |
+| 798 | [Kewinne Gaokobelwe](https://github.com/Gaokobelwe) <sub>&#64;Gaokobelwe</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 799 | [Gontebanye kotomw](https://github.com/griffinktmw-debug) <sub>&#64;griffinktmw-debug</sub> | **0** | 3 | <sub>Botswana, Gaborone</sub> |
+| 800 | [Hilton R Mbwemanga](https://github.com/HiltonMbwemanga) <sub>&#64;HiltonMbwemanga</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 801 | [Isaac Ugburo](https://github.com/ilyisaac) <sub>&#64;ilyisaac</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 802 | [Katlego Isaac-mogapi](https://github.com/isaacmogapikatlegoelcah-dot) <sub>&#64;isaacmogapikatlegoelcah-dot</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 803 | [Ms Engr👩🏼💻🫧](https://github.com/Isabellak817) <sub>&#64;Isabellak817</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 804 | [Jabulani Nathaniel](https://github.com/JabulaniNathaniel007) <sub>&#64;JabulaniNathaniel007</sub> | **0** | 3 | <sub>Botswana , Fracistown</sub> |
+| 805 | [Josephat Mugumba](https://github.com/JosephaMugumba) <sub>&#64;JosephaMugumba</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
+| 806 | [Joel Mooke](https://github.com/JTmola) <sub>&#64;JTmola</sub> | **0** | 3 | <sub>gaborone</sub> |
+| 807 | [Kabelo Gabalaolwe](https://github.com/kabelosg) <sub>&#64;kabelosg</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 808 | [KagoChombo](https://github.com/KagoChombo) <sub>&#64;KagoChombo</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 809 | [Vusi Kalamore](https://github.com/kalamorevusi-tech) <sub>&#64;kalamorevusi-tech</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
+| 810 | [Kaone Roberts](https://github.com/kaonerobert) <sub>&#64;kaonerobert</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 811 | [Letsweletse Karambuka](https://github.com/karambukaletsweletse7-hub) <sub>&#64;karambukaletsweletse7-hub</sub> | **0** | 3 | <sub>Botswana, Maun</sub> |
+| 812 | [Katso Aratwa Outlule](https://github.com/KatsoAratwa) <sub>&#64;KatsoAratwa</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 813 | [Kelagamang Khuwe](https://github.com/Kelagamang) <sub>&#64;Kelagamang</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 814 | [Kerapetse Phorano](https://github.com/kerapetse) <sub>&#64;kerapetse</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
+| 815 | [Kgotla Mokgaotsane](https://github.com/KgotlaBathoMokgaotsane) <sub>&#64;KgotlaBathoMokgaotsane</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 816 | [LefikaSetuke](https://github.com/LefikaSetuke) <sub>&#64;LefikaSetuke</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
+| 817 | [Loeto Letty Setsile](https://github.com/LoetoLettySetsile) <sub>&#64;LoetoLettySetsile</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 818 | [Lyden Wame Sebinyane](https://github.com/lwse-1) <sub>&#64;lwse-1</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
+| 819 | [Tshepiso Marques Molefe](https://github.com/marquesmolefe) <sub>&#64;marquesmolefe</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
+| 820 | [MONTLE FREDAH SEGOMOTSO](https://github.com/Mendel-bug) <sub>&#64;Mendel-bug</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 821 | [Valentinah Modipane](https://github.com/modipanevalentinah-svg) <sub>&#64;modipanevalentinah-svg</sub> | **0** | 3 | <sub>Francistown, Botswana</sub> |
+| 822 | [Oneh Martha Lebogang](https://github.com/OnehML) <sub>&#64;OnehML</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 823 | [Ontefile Madakwa](https://github.com/Ontefile15) <sub>&#64;Ontefile15</sub> | **0** | 3 | <sub>Gaborone Botswana</sub> |
+| 824 | [Patience](https://github.com/Patiencethab) <sub>&#64;Patiencethab</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 825 | [Peter G. Muchena](https://github.com/PeterMuchena) <sub>&#64;PeterMuchena</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 826 | [Sakhile](https://github.com/sakhile8) <sub>&#64;sakhile8</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 827 | [sakie elliot](https://github.com/sakielliot) <sub>&#64;sakielliot</sub> | **0** | 3 | <sub>Gaborone, Botswana</sub> |
+| 828 | [Sandile Kapaya](https://github.com/sandyCRO-bit) <sub>&#64;sandyCRO-bit</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 829 | [Thaps](https://github.com/segosebethapelo408-pixel) <sub>&#64;segosebethapelo408-pixel</sub> | **0** | 3 | <sub>Botswana</sub> |
+| 830 | [Shalom Mbakile](https://github.com/shalomkagiso84-cloud) <sub>&#64;shalomkagiso84-cloud</sub> | **0** | 3 | <sub>Francistown Botswana</sub> |
+| 831 | [Takula](https://github.com/Takula) <sub>&#64;Takula</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 832 | [Ernest Monyatsi](https://github.com/thabange14) <sub>&#64;thabange14</sub> | **0** | 3 | <sub>gaborone</sub> |
+| 833 | [ttlhong](https://github.com/ttlhong) <sub>&#64;ttlhong</sub> | **0** | 3 | <sub>Gaborone</sub> |
+| 834 | [Oteng Boitshepo Olaetse](https://github.com/0126FinGuy) <sub>&#64;0126FinGuy</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 835 | [Oaitse Slave](https://github.com/267-Code) <sub>&#64;267-Code</sub> | **0** | 2 | <sub>Gaborone,Botswana</sub> |
+| 836 | [Aobakwe Mooketsi](https://github.com/ajmt-stack) <sub>&#64;ajmt-stack</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 837 | [Andrewseisa](https://github.com/Andrewseisa) <sub>&#64;Andrewseisa</sub> | **0** | 2 | <sub>serowe</sub> |
+| 838 | [Aone Seanego](https://github.com/aone-seanego) <sub>&#64;aone-seanego</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 839 | [Atang Tshireletso Mazebedi](https://github.com/atangmazebedi) <sub>&#64;atangmazebedi</sub> | **0** | 2 | <sub>Palapye, Botswana</sub> |
+| 840 | [Kago Isang](https://github.com/bida22-035) <sub>&#64;bida22-035</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 841 | [Nandi Maretlwaneng](https://github.com/bida24Nandi) <sub>&#64;bida24Nandi</sub> | **0** | 2 | <sub>Gaborone Botswana</sub> |
+| 842 | [Prod by. A1m](https://github.com/BillClickvendam) <sub>&#64;BillClickvendam</sub> | **0** | 2 | <sub>Africa,Botswana ,Mahalapye</sub> |
+| 843 | [boemo.sosong](https://github.com/Boemo267) <sub>&#64;Boemo267</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 844 | [bonniemod](https://github.com/bonniemod) <sub>&#64;bonniemod</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 845 | [TSHEPISO LAME LEPOTOKISI](https://github.com/botlholetl-rgb) <sub>&#64;botlholetl-rgb</sub> | **0** | 2 | <sub>GABORONE</sub> |
+| 846 | [Thapediso Motshabi](https://github.com/Braks) <sub>&#64;Braks</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 847 | [Carol Masvisvi](https://github.com/carolt22) <sub>&#64;carolt22</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 848 | [Charity Mese](https://github.com/charitymese) <sub>&#64;charitymese</sub> | **0** | 2 | <sub>Palapye</sub> |
+| 849 | [cyndaAnalyst](https://github.com/cyndaAnalyst) <sub>&#64;cyndaAnalyst</sub> | **0** | 2 | <sub>Gaborone,Botswana</sub> |
+| 850 | [Letlotlo Mphafe](https://github.com/daeguna) <sub>&#64;daeguna</sub> | **0** | 2 | <sub>Ramotswa, Botswana</sub> |
+| 851 | [🔎 Ras Torkey // 0xDFIR 🖥️](https://github.com/darrelloeto-collab) <sub>&#64;darrelloeto-collab</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 852 | [Debonix1](https://github.com/debonix1) <sub>&#64;debonix1</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 853 | [Desmond](https://github.com/Deskid0129) <sub>&#64;Deskid0129</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 854 | [Disang Dodi Thato Disang](https://github.com/DisangDodi) <sub>&#64;DisangDodi</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 855 | [Dostizhimaia Tekhnologiya](https://github.com/dostizhimaiatekhnologiya) <sub>&#64;dostizhimaiatekhnologiya</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 856 | [EddyMuz](https://github.com/EddyMuz) <sub>&#64;EddyMuz</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 857 | [G.Bulayani](https://github.com/gofaone-coder) <sub>&#64;gofaone-coder</sub> | **0** | 2 | <sub>Gaborone ,Botswana</sub> |
+| 858 | [Goitseone Privilege Wanano Babitseng](https://github.com/Goitseonebabitseng96) <sub>&#64;Goitseonebabitseng96</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 859 | [Modisa Ketshogileng](https://github.com/GraphTechnologies) <sub>&#64;GraphTechnologies</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 860 | [Mohammed Fouad](https://github.com/hissa17cpw) <sub>&#64;hissa17cpw</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 861 | [I-i Lesh](https://github.com/I-1Lesh) <sub>&#64;I-1Lesh</sub> | **0** | 2 | <sub>Botswana, Gaborone</sub> |
+| 862 | [Ike Ramanteba](https://github.com/ikehippie) <sub>&#64;ikehippie</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 863 | [Isabella Tshekiso](https://github.com/IsabellaTshekiso) <sub>&#64;IsabellaTshekiso</sub> | **0** | 2 | <sub>Gaborone ,Botswana</sub> |
+| 864 | [JOSHUA ANTON THABIWA](https://github.com/itsmejosh11850) <sub>&#64;itsmejosh11850</sub> | **0** | 2 | <sub>Botswana, Gaborone</sub> |
+| 865 | [Jah bw musiq](https://github.com/Jahbwwaxszula) <sub>&#64;Jahbwwaxszula</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 866 | [Marshe Consultancy](https://github.com/jmbengineering) <sub>&#64;jmbengineering</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 867 | [JonTe Technologies](https://github.com/JonTe-Tech) <sub>&#64;JonTe-Tech</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 868 | [Kabelo Lawrence](https://github.com/kabelolaw) <sub>&#64;kabelolaw</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 869 | [Musa](https://github.com/KagoMandevu) <sub>&#64;KagoMandevu</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 870 | [Kalu Ubi Kalu](https://github.com/kalu209) <sub>&#64;kalu209</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 871 | [Kaone Thobega](https://github.com/Kaone-76) <sub>&#64;Kaone-76</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 872 | [Katlo Tito Pule](https://github.com/Katlo-T) <sub>&#64;Katlo-T</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 873 | [Koketso Tsheko](https://github.com/kjtsheko) <sub>&#64;kjtsheko</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 874 | [Letsibogo Ramadi](https://github.com/letsibogo-pcg) <sub>&#64;letsibogo-pcg</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 875 | [Thembelihle Majoro](https://github.com/lihlemajor) <sub>&#64;lihlemajor</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 876 | [Lucianah Gofhamodimo](https://github.com/Lucianah333) <sub>&#64;Lucianah333</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 877 | [nash trader](https://github.com/luka2-nash) <sub>&#64;luka2-nash</sub> | **0** | 2 | <sub>Botswana 🇧🇼</sub> |
+| 878 | [Thubelihle W Mabandhla](https://github.com/mabandhlathubelihleW) <sub>&#64;mabandhlathubelihleW</sub> | **0** | 2 | <sub>Tlokweng Gabz Botswana</sub> |
+| 879 | [Mompati Dikunwane](https://github.com/MDikunwane) <sub>&#64;MDikunwane</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 880 | [Tito Mike Mmokele](https://github.com/MikeTito95) <sub>&#64;MikeTito95</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 881 | [Thapelo Emmanuel Molefe](https://github.com/molfas08-lgtm) <sub>&#64;molfas08-lgtm</sub> | **0** | 2 | <sub>Gaborone,Botswana</sub> |
+| 882 | [Olebogeng Daphne Matseba](https://github.com/MonaeLefifi) <sub>&#64;MonaeLefifi</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 883 | [Mooch](https://github.com/MoocH423) <sub>&#64;MoocH423</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 884 | [Bakang Motsisi](https://github.com/Motsisi) <sub>&#64;Motsisi</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 885 | [Khumo Muzila](https://github.com/muzilakhumo-crypto) <sub>&#64;muzilakhumo-crypto</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 886 | [Tefo Stanley Ramonoko](https://github.com/MyArrival) <sub>&#64;MyArrival</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 887 | [Nabil Azadi](https://github.com/nabilazadi) <sub>&#64;nabilazadi</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 888 | [Anesu Banda](https://github.com/nebzz) <sub>&#64;nebzz</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 889 | [Mmoloki](https://github.com/Nickie-NicTech) <sub>&#64;Nickie-NicTech</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 890 | [Thabang Brandon Nkhumisang](https://github.com/nkhumisang) <sub>&#64;nkhumisang</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 891 | [Johnson Ian Banda](https://github.com/nores7) <sub>&#64;nores7</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 892 | [Onalenna Abednego Motsiane](https://github.com/Onalenna17) <sub>&#64;Onalenna17</sub> | **0** | 2 | <sub>Botswana, Gaborone</sub> |
+| 893 | [One Selaelo](https://github.com/OneSelaelo) <sub>&#64;OneSelaelo</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 894 | [Orphans Of The World Dapp](https://github.com/OrphansOfTheWorld) <sub>&#64;OrphansOfTheWorld</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 895 | [Pamela](https://github.com/Pambrain) <sub>&#64;Pambrain</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 896 | [Passionate Lebeko](https://github.com/Passionate07) <sub>&#64;Passionate07</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 897 | [Phemelo Wazha luza](https://github.com/phemelo207) <sub>&#64;phemelo207</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 898 | [Prince](https://github.com/princefrance101-weber) <sub>&#64;princefrance101-weber</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 899 | [Aobakwe Pule](https://github.com/PuleT) <sub>&#64;PuleT</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 900 | [pullix](https://github.com/pullix) <sub>&#64;pullix</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 901 | [Oratile Moloko](https://github.com/ratimoloko) <sub>&#64;ratimoloko</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 902 | [Rethabile Konopo](https://github.com/rethabilekonopo) <sub>&#64;rethabilekonopo</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 903 | [Ria Matt](https://github.com/riamatt-glitch) <sub>&#64;riamatt-glitch</sub> | **0** | 2 | <sub>Palapye, Central</sub> |
+| 904 | [Saint Parca](https://github.com/Saintparca) <sub>&#64;Saintparca</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 905 | [Segomotso](https://github.com/Sego648) <sub>&#64;Sego648</sub> | **0** | 2 | <sub>Gaborone Botswana</sub> |
+| 906 | [Ryan Kenaope](https://github.com/skoolboykenny) <sub>&#64;skoolboykenny</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 907 | [Chemelani Solomon](https://github.com/solly267) <sub>&#64;solly267</sub> | **0** | 2 | <sub>Botswana,Gaborone</sub> |
+| 908 | [Tapiwa Abel](https://github.com/TapiwAbel84) <sub>&#64;TapiwAbel84</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 909 | [Best Signals 🔥](https://github.com/temogomolapisi226-cpu) <sub>&#64;temogomolapisi226-cpu</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 910 | [Thabo Magotho](https://github.com/thabomagotho) <sub>&#64;thabomagotho</sub> | **0** | 2 | <sub>Gaborone</sub> |
+| 911 | [Edwin H](https://github.com/thezimdesigns) <sub>&#64;thezimdesigns</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 912 | [Thabang Kgopisi](https://github.com/Thkgopisi) <sub>&#64;Thkgopisi</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 913 | [Othusitse Thulaganyo](https://github.com/Thusy570) <sub>&#64;Thusy570</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 914 | [Timothy S. Muvuti](https://github.com/timothymuvuti) <sub>&#64;timothymuvuti</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 915 | [Tinashe Mutenheri](https://github.com/Tnice9874) <sub>&#64;Tnice9874</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 916 | [Tsaone Othusitse](https://github.com/tsaoneothusitse04) <sub>&#64;tsaoneothusitse04</sub> | **0** | 2 | <sub>Palapye, Botswana</sub> |
+| 917 | [Tshegofatso Khumoetsile Molefi](https://github.com/tshegofatsomolefi733-cell) <sub>&#64;tshegofatsomolefi733-cell</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 918 | [Tshepang O&#39;Brien Christmas](https://github.com/tshepang-christmas) <sub>&#64;tshepang-christmas</sub> | **0** | 2 | <sub>Gaborone, Botswana</sub> |
+| 919 | [TSHEPO GOCHELA](https://github.com/TSHEPOG) <sub>&#64;TSHEPOG</sub> | **0** | 2 | <sub>Gaborone,Botswana</sub> |
+| 920 | [Tumelo Nthaga](https://github.com/Tumelo-mtec) <sub>&#64;Tumelo-mtec</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 921 | [Unoda](https://github.com/unodak) <sub>&#64;unodak</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 922 | [WackieMath](https://github.com/WackieMath) <sub>&#64;WackieMath</sub> | **0** | 2 | <sub>Botswana</sub> |
+| 923 | [yame modimo](https://github.com/ymodimo) <sub>&#64;ymodimo</sub> | **0** | 2 | <sub>GABORONE</sub> |
+| 924 | [Kabelo Ngele](https://github.com/0087kb) <sub>&#64;0087kb</sub> | **0** | 1 | <sub>FRANCISTOWN, BOTSWANA, AFRICA</sub> |
+| 925 | [musawenkosi sifani](https://github.com/0xOhze) <sub>&#64;0xOhze</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 926 | [Keagile Keikitse](https://github.com/38101409) <sub>&#64;38101409</sub> | **0** | 1 | <sub>Gbaorone, Botswana</sub> |
+| 927 | [Vi Vantè](https://github.com/72941030) <sub>&#64;72941030</sub> | **0** | 1 | <sub>Jwaneng</sub> |
+| 928 | [aase aaron](https://github.com/aaronaase090-blip) <sub>&#64;aaronaase090-blip</sub> | **0** | 1 | <sub>botswana</sub> |
+| 929 | [Tshepo Kgoboko](https://github.com/abc20-027) <sub>&#64;abc20-027</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 930 | [Abigail Larona Mototegi](https://github.com/AbigailLM03) <sub>&#64;AbigailLM03</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 931 | [ABSKD SOLUTIONS](https://github.com/abskdsolutions) <sub>&#64;abskdsolutions</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 932 | [AbysiniaThathana](https://github.com/Abysinia-Thathana) <sub>&#64;Abysinia-Thathana</sub> | **0** | 1 | <sub>gaborone,botswana</sub> |
+| 933 | [Adetipe Toluwalope Adeleke](https://github.com/adetipe-toluwalope) <sub>&#64;adetipe-toluwalope</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 934 | [Agape.exe](https://github.com/AgapeKgomotso) <sub>&#64;AgapeKgomotso</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 935 | [Agatha Osenotse](https://github.com/agathaosenotse07) <sub>&#64;agathaosenotse07</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 936 | [mosha-Sealetsa](https://github.com/alokasealetsa-prog) <sub>&#64;alokasealetsa-prog</sub> | **0** | 1 | <sub>Gaborone, Botwana</sub> |
+| 937 | [Amantle Mmolotsi](https://github.com/Amantle2) <sub>&#64;Amantle2</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 938 | [Ame Pule](https://github.com/AmePule) <sub>&#64;AmePule</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 939 | [Nadia Seboka](https://github.com/ashby-tenzinac6j) <sub>&#64;ashby-tenzinac6j</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 940 | [Atang Fino Mokamogo](https://github.com/AtangMokamogo) <sub>&#64;AtangMokamogo</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 941 | [babyplayarts](https://github.com/babyplayarts-glitch) <sub>&#64;babyplayarts-glitch</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 942 | [Bakang Victor K Keakantse](https://github.com/bakang-pcg) <sub>&#64;bakang-pcg</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 943 | [Bame](https://github.com/Bamegg) <sub>&#64;Bamegg</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 944 | [Benny](https://github.com/Benny-H47) <sub>&#64;Benny-H47</sub> | **0** | 1 | <sub>Maun. Botswana 🇧🇼</sub> |
+| 945 | [Binoh](https://github.com/Binohran) <sub>&#64;Binohran</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 946 | [Birgitta](https://github.com/Birgitta1) <sub>&#64;Birgitta1</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 947 | [Boineelo&#95;Analytics](https://github.com/BoineeloRamabu) <sub>&#64;BoineeloRamabu</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 948 | [Bokamoso Hill](https://github.com/bokamosoh) <sub>&#64;bokamosoh</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 949 | [BoneEfex](https://github.com/Bone365) <sub>&#64;Bone365</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 950 | [Bonno](https://github.com/Bonno-Tamisinyana) <sub>&#64;Bonno-Tamisinyana</sub> | **0** | 1 | <sub>Kanye,Gakgolo</sub> |
+| 951 | [Botsangp](https://github.com/Botsangp) <sub>&#64;Botsangp</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 952 | [Brian Mokhuchedi](https://github.com/BRAVIBRIAN) <sub>&#64;BRAVIBRIAN</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 953 | [Bright Selogelo](https://github.com/bseldjselogelo-sys) <sub>&#64;bseldjselogelo-sys</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 954 | [Thabo Momphi](https://github.com/CAPO222-OPS) <sub>&#64;CAPO222-OPS</sub> | **0** | 1 | <sub>Francistown, Botswana</sub> |
+| 955 | [Chobe Research Institute](https://github.com/Choberesearchinstitute) <sub>&#64;Choberesearchinstitute</sub> | **0** | 1 | <sub>Kasane Botswana</sub> |
+| 956 | [Chris-2013-web](https://github.com/Chris-2013-web) <sub>&#64;Chris-2013-web</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 957 | [Matshidiso Moyo](https://github.com/colton8khj2j) <sub>&#64;colton8khj2j</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 958 | [Conrad](https://github.com/coucee) <sub>&#64;coucee</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 959 | [Jabulani Nathaniel](https://github.com/Dev-Jabulani-Nathaniel) <sub>&#64;Dev-Jabulani-Nathaniel</sub> | **0** | 1 | <sub>Francistown, Botswana</sub> |
+| 960 | [Jabulani-Nathaniel](https://github.com/Developer-Jabulani-Nathaniel) <sub>&#64;Developer-Jabulani-Nathaniel</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 961 | [Digital-DebutsBW](https://github.com/Digital-DebutsBW) <sub>&#64;Digital-DebutsBW</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 962 | [Dikitso Lephirimile](https://github.com/dirft) <sub>&#64;dirft</sub> | **0** | 1 | <sub>Serowe</sub> |
+| 963 | [djjezzerofficial-web](https://github.com/djjezzerofficial-web) <sub>&#64;djjezzerofficial-web</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 964 | [DroVNik](https://github.com/drovnik) <sub>&#64;drovnik</sub> | **0** | 1 | <sub>GABORONE</sub> |
+| 965 | [Shanganani Tshekiso](https://github.com/DS-Tshekiso) <sub>&#64;DS-Tshekiso</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 966 | [eddiekatso](https://github.com/eddiekatso) <sub>&#64;eddiekatso</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 967 | [Comfort Ramakgala](https://github.com/Edge911) <sub>&#64;Edge911</sub> | **0** | 1 | <sub>Palapye</sub> |
+| 968 | [Mogomotsi Edson Matenje](https://github.com/Edson-14) <sub>&#64;Edson-14</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 969 | [EdwardVL21](https://github.com/edwardvl21) <sub>&#64;edwardvl21</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 970 | [Esiabab Ash](https://github.com/Eisbab) <sub>&#64;Eisbab</sub> | **0** | 1 | <sub>Mochudi,Botswana</sub> |
+| 971 | [Elvis Mawire](https://github.com/emawirecredbase) <sub>&#64;emawirecredbase</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 972 | [Mr. Shinima](https://github.com/ErobyShine) <sub>&#64;ErobyShine</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 973 | [Eugene Maraura](https://github.com/eugenemaraura) <sub>&#64;eugenemaraura</sub> | **0** | 1 | <sub>GABORONE, BOTSWANA</sub> |
+| 974 | [exponent28](https://github.com/exponent28) <sub>&#64;exponent28</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 975 | [fifimay](https://github.com/fifimay) <sub>&#64;fifimay</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 976 | [Florah498](https://github.com/Florah498) <sub>&#64;Florah498</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 977 | [Fraser Masebe](https://github.com/fraser-7) <sub>&#64;fraser-7</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 978 | [Tshiamo Moloi](https://github.com/gablet8lfsyk) <sub>&#64;gablet8lfsyk</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 979 | [Galaletsang Dintwe](https://github.com/galaletsangdintwe) <sub>&#64;galaletsangdintwe</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 980 | [Alec Agisanyang](https://github.com/GanstaBW) <sub>&#64;GanstaBW</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 981 | [Mishingo Germy Masole](https://github.com/germymasole) <sub>&#64;germymasole</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 982 | [Joh Esse](https://github.com/git-bash-sys) <sub>&#64;git-bash-sys</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 983 | [Tom](https://github.com/Gnomeo919) <sub>&#64;Gnomeo919</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 984 | [Golekane Moepeng](https://github.com/GoleTM) <sub>&#64;GoleTM</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 985 | [Graham Munengami](https://github.com/Grahamm-sudo) <sub>&#64;Grahamm-sudo</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 986 | [Gabosianelwe Senyathi](https://github.com/gsenyathi) <sub>&#64;gsenyathi</sub> | **0** | 1 | <sub>Gaborone,Botswana</sub> |
+| 987 | [Gabriel Diteko](https://github.com/gtditeko) <sub>&#64;gtditeko</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 988 | [hamis&#95;mlazie](https://github.com/hamismlazie) <sub>&#64;hamismlazie</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 989 | [Bakang Tau](https://github.com/hermesauragen) <sub>&#64;hermesauragen</sub> | **0** | 1 | <sub>Jwaneng, Botswana</sub> |
+| 990 | [Igobe](https://github.com/igobev) <sub>&#64;igobev</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 991 | [Floyd](https://github.com/infusedigitalbw) <sub>&#64;infusedigitalbw</sub> | **0** | 1 | <sub>Gaborone</sub> |
+| 992 | [JoAlpha](https://github.com/JoAlpha) <sub>&#64;JoAlpha</sub> | **0** | 1 | <sub>Francistown, Botswana</sub> |
+| 993 | [John Templar](https://github.com/JohnTemplar2025) <sub>&#64;JohnTemplar2025</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 994 | [jack](https://github.com/JuicyJew22NothinsNew) <sub>&#64;JuicyJew22NothinsNew</sub> | **0** | 1 | <sub>botswana</sub> |
+| 995 | [Will](https://github.com/JusttWill) <sub>&#64;JusttWill</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 996 | [kagisomochabaki](https://github.com/kagisomochabaki) <sub>&#64;kagisomochabaki</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 997 | [KAMOGELO NGONI](https://github.com/Kamogelo2000) <sub>&#64;Kamogelo2000</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 998 | [Karabo Mandipa Thapelo](https://github.com/KaraboMHT) <sub>&#64;KaraboMHT</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
+| 999 | [Abdelkareem Abdallah](https://github.com/karemo151) <sub>&#64;karemo151</sub> | **0** | 1 | <sub>Botswana</sub> |
+| 1000 | [Katlego Frank Letota](https://github.com/KatFrank267) <sub>&#64;KatFrank267</sub> | **0** | 1 | <sub>Gaborone, Botswana</sub> |
 
 </details>
 
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Gaborone | 512 | ████████ | #2 <a href="https://github.com/ramokhua">&#64;ramokhua</a> |
+| Gaborone | 511 | ████████ | #2 <a href="https://github.com/ramokhua">&#64;ramokhua</a> |
 | Gaborone Botswana | 27 | ▍ | #16 <a href="https://github.com/samKenpachi011">&#64;samKenpachi011</a> |
 | Palapye | 23 | ▍ | #8 <a href="https://github.com/Timbar09">&#64;Timbar09</a> |
 | Francistown | 19 | ▎ | #94 <a href="https://github.com/lesley-cyborg">&#64;lesley-cyborg</a> |
@@ -1675,7 +1675,7 @@
 | Botswana 🇧🇼 | 4 | ▏ | #164 <a href="https://github.com/Todd366">&#64;Todd366</a> |
 | Mochudi | 4 | ▏ | #405 <a href="https://github.com/ThabangBW">&#64;ThabangBW</a> |
 | Serowe | 3 | ▏ | #96 <a href="https://github.com/Mr-Ketlhaetse">&#64;Mr-Ketlhaetse</a> |
-| Botswana (BW) | 3 | ▏ | #722 <a href="https://github.com/dorakingsize">&#64;dorakingsize</a> |
+| Botswana (BW) | 3 | ▏ | #723 <a href="https://github.com/dorakingsize">&#64;dorakingsize</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,338 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 29 of 118 in round 1.
+- Organizations are excluded. 1,339 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 32 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

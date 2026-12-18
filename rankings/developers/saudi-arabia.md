@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 373</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 377</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1654,8 +1654,8 @@
 | 996 | [Sayed Ahmed](https://github.com/SASayed) <sub>&#64;SASayed</sub> | **15** | 4 | <sub>Riyadh, Riyadh, Saudi Arabia</sub> |
 | 997 | [JackoLeeno JL](https://github.com/lovely1day) <sub>&#64;lovely1day</sub> | **15** | 1 | <sub>Saudi Arabia</sub> |
 | 998 | [Osama Khaled](https://github.com/osama-khaled) <sub>&#64;osama-khaled</sub> | **15** | 1 | <sub>Riyadh, Saudi Arabia</sub> |
-| 999 | [Haya ALShammari](https://github.com/MissHaya) <sub>&#64;MissHaya</sub> | **15** | 0 | <sub>Saudi Arabia Riyadh</sub> |
-| 1000 | [Muhammad Aleem Siddiqui](https://github.com/a4aleem) <sub>&#64;a4aleem</sub> | **14** | 296 | <sub>Al Kharj, Saudi Arabia</sub> |
+| 999 | [MaratBektemirov](https://github.com/MaratBektemirov) <sub>&#64;MaratBektemirov</sub> | **15** | 0 | <sub>Jeddah</sub> |
+| 1000 | [Haya ALShammari](https://github.com/MissHaya) <sub>&#64;MissHaya</sub> | **15** | 0 | <sub>Saudi Arabia Riyadh</sub> |
 
 </details>
 
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Riyadh | 291 | ████████ | #1 <a href="https://github.com/Elbagoury">&#64;Elbagoury</a> |
-| Jeddah | 55 | █▌ | #8 <a href="https://github.com/drmakerr">&#64;drmakerr</a> |
+| Jeddah | 56 | █▌ | #8 <a href="https://github.com/drmakerr">&#64;drmakerr</a> |
 | Thuwal | 16 | ▌ | #22 <a href="https://github.com/davidrpugh">&#64;davidrpugh</a> |
 | Dhahran | 15 | ▍ | #14 <a href="https://github.com/zaidalyafeai">&#64;zaidalyafeai</a> |
 | Dammam | 14 | ▍ | #13 <a href="https://github.com/pr-Mais">&#64;pr-Mais</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,923 attributed developers are tracked; the cutoff is 14 followers.
+- Organizations are excluded. 1,923 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 304</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 308</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,31 +556,31 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/Maksbicoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maksbicoin/Pwarpcast"><b>Maksbicoin/Pwarpcast</b></a></td>
+<td><img src="https://github.com/d010b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d010b/custom_geoip"><b>d010b/custom&#95;geoip</b></a><br><sub>Russian whitelist &amp; Lean GeoIP and Geosite datasets are now available for download — stripped of all unnecessary conten…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/Maksbicoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maksbicoin/Pwarpcast"><b>Maksbicoin/Pwarpcast</b></a></td>
+<td align="right"><b>18</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/MorgueMorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MorgueMorg/Blockchain-Web3.0-App"><b>MorgueMorg/Blockchain-Web3.0-App</b></a><br><sub>Responsive modern web 3.0 application made for cryptocurrency transfer.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/constantinekg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/constantinekg/pcpo"><b>constantinekg/pcpo</b></a><br><sub>PC Park observer</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">4</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/d010b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d010b/custom_geoip"><b>d010b/custom&#95;geoip</b></a><br><sub>Russian whitelist &amp; Lean GeoIP and Geosite datasets are now available for download — stripped of all unnecessary conten…</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 25 | ████████ | 2.8k | #3 <a href="https://github.com/dontsovcmc/waterius">dontsovcmc/waterius</a> |
-| No language detected | 16 | █████▏ | 382 | #39 <a href="https://github.com/auca/com.122-119">auca/com.122-119</a> |
+| No language detected | 16 | █████▏ | 383 | #39 <a href="https://github.com/auca/com.122-119">auca/com.122-119</a> |
 | JavaScript | 15 | ████▊ | 698 | #12 <a href="https://github.com/CyberLight/caninclude">CyberLight/caninclude</a> |
 | PHP | 6 | █▉ | 473 | #6 <a href="https://github.com/intelliants/subrion">intelliants/subrion</a> |
 | Go | 5 | █▋ | 130 | #40 <a href="https://github.com/gotidy/copy">gotidy/copy</a> |

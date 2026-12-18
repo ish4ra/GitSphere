@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T21:26:17.458Z",
 "terms": {"count":66,"fingerprint":"66:9a0f41f1"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Zimbabwe","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T05:08:23.165Z","stats":{"pages":8}},
+"termIndex": 3,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":138,"pages":108,"accounts":4192},
-"updatedAt": "2026-12-18T05:08:23.165Z"
+"stats": {"requests":144,"pages":114,"accounts":4289},
+"updatedAt": "2026-12-18T13:10:03.114Z"
 }

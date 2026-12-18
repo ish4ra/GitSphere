@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 341</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 345</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -346,38 +346,38 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Pecevski"><img src="https://avatars.githubusercontent.com/u/49444973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pecevski"><b>Ilija Pecevski</b></a><br><sub>&#64;Pecevski</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">18</td>
-<td><sub>Skopje, Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/igorkol91"><img src="https://avatars.githubusercontent.com/u/73760803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorkol91"><b>Igor Koloski</b></a><br><sub>&#64;igorkol91</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">40</td>
 <td><sub>Struga, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/vasilaking"><img src="https://avatars.githubusercontent.com/u/46768443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasilaking"><b>Vasilaki Totsili</b></a><br><sub>&#64;vasilaking</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">20</td>
 <td><sub>Skopje, N. Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/TsTrv"><img src="https://avatars.githubusercontent.com/u/3759959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsTrv"><b>Tosho Trajanov</b></a><br><sub>&#64;TsTrv</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">26</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/claxten10"><img src="https://avatars.githubusercontent.com/u/136853788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claxten10"><b>Claxten</b></a><br><sub>&#64;claxten10</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">23</td>
 <td><sub>Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/Pecevski"><img src="https://avatars.githubusercontent.com/u/49444973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pecevski"><b>Ilija Pecevski</b></a><br><sub>&#64;Pecevski</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">18</td>
+<td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

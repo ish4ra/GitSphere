@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 432</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/NightFurySL2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightFurySL2001/CJK-character-count"><b>NightFurySL2001/CJK-character-count</b></a><br><sub>Program that counts the amount of CJK characters based on Unicode ranges and Chinese encoding standards 字体汉字计数软件</sub></td>
-<td align="right"><b>621</b></td>
+<td align="right"><b>622</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
@@ -353,38 +353,38 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
+<td align="right"><b>589</b></td>
+<td align="right">67</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/Amjad50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amjad50/plastic"><b>Amjad50/plastic</b></a><br><sub>NES emulator in rust with egui and TUI</sub></td>
 <td align="right"><b>589</b></td>
 <td align="right">18</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/tenanti"><b>orchestral/tenanti</b></a><br><sub>&#91;Package&#93; Multi-tenant Database Schema Manager for Laravel</sub></td>
 <td align="right"><b>587</b></td>
 <td align="right">54</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/AbedElazizShe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbedElazizShe/LightCompressor"><b>AbedElazizShe/LightCompressor</b></a> <sub>archived</sub><br><sub>A powerful and easy-to-use video compression library for android uses MediaCodec API.</sub></td>
 <td align="right"><b>584</b></td>
-<td align="right">133</td>
+<td align="right">132</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/bluwy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluwy/whyframe"><b>bluwy/whyframe</b></a><br><sub>Develop components in isolation with just an iframe</sub></td>
 <td align="right"><b>578</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
-<td align="right"><b>576</b></td>
-<td align="right">65</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -755,7 +755,7 @@
 | Lua | 2 | █▋ | 713 | #70 <a href="https://github.com/Blacksuan19/init.nvim">Blacksuan19/init.nvim</a> |
 | Odin | 1 | ▊ | 3.1k | #6 <a href="https://github.com/pluk-inc/markdown-preview">pluk-inc/markdown-preview</a> |
 | Go | 1 | ▊ | 874 | #29 <a href="https://github.com/kha7iq/pingme">kha7iq/pingme</a> |
-| Rust | 1 | ▊ | 589 | #48 <a href="https://github.com/Amjad50/plastic">Amjad50/plastic</a> |
+| Rust | 1 | ▊ | 589 | #49 <a href="https://github.com/Amjad50/plastic">Amjad50/plastic</a> |
 | SCSS | 1 | ▊ | 527 | #56 <a href="https://github.com/heiswayi/the-plain">heiswayi/the-plain</a> |
 
 </details>

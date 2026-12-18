@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 446</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;123k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;122k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IR.json">JSON</a>
 
 </div>
 
@@ -283,24 +283,24 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/icubaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icubaby/SideRail"><b>icubaby/SideRail</b></a><br><sub>Bold control panel for your server, one-click deploy on Railway</sub></td>
-<td align="right"><b>606</b></td>
-<td align="right">1,601</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><img src="https://github.com/mavinoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mavinoo/laravelBatch"><b>mavinoo/laravelBatch</b></a><br><sub>insert batch and update batch in laravel</sub></td>
 <td align="right"><b>592</b></td>
 <td align="right">124</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><img src="https://github.com/binafy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binafy/laravel-user-monitoring"><b>binafy/laravel-user-monitoring</b></a><br><sub>Laravel User Monitoring is a package that tracks user activities like logins, page visits, and model interactions in La…</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">43</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/AminMGMT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AminMGMT/BackPack"><b>AminMGMT/BackPack</b></a><br><sub>BackPack is a high-performance tunnel engine for connecting Iran ⇄ abroad (kharej) servers</sub></td>
+<td align="right"><b>588</b></td>
+<td align="right">125</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -311,136 +311,136 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/AminMGMT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AminMGMT/BackPack"><b>AminMGMT/BackPack</b></a><br><sub>BackPack is a high-performance tunnel engine for connecting Iran ⇄ abroad (kharej) servers</sub></td>
-<td align="right"><b>587</b></td>
-<td align="right">124</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><img src="https://github.com/irbigdata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irbigdata/data-dockerfiles"><b>irbigdata/data-dockerfiles</b></a><br><sub>a curated list of docker-compose files prepared for testing data engineering tools, databases and open source libraries.</sub></td>
-<td align="right"><b>581</b></td>
+<td align="right"><b>580</b></td>
 <td align="right">57</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><img src="https://github.com/matnbaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matnbaz/matnbaz"><b>matnbaz/matnbaz</b></a> <sub>archived</sub><br><sub>Source-code for the &quot;matnbaz&quot; project (Archived)</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><img src="https://github.com/shetabit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shetabit/visitor"><b>shetabit/visitor</b></a><br><sub>a laravel package to work with visitors and retrieve their informations</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">78</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><img src="https://github.com/massoudss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massoudss/waveformSeekBar"><b>massoudss/waveformSeekBar</b></a><br><sub>Android Waveform SeekBar library</sub></td>
 <td align="right"><b>564</b></td>
 <td align="right">98</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><img src="https://github.com/B3hnamR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B3hnamR/PsiphonOverMITM"><b>B3hnamR/PsiphonOverMITM</b></a></td>
 <td align="right"><b>546</b></td>
 <td align="right">75</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><img src="https://github.com/bkhezry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bkhezry/weather"><b>bkhezry/weather</b></a><br><sub>⛈ Weather app with OpenWeatherMap API</sub></td>
 <td align="right"><b>544</b></td>
 <td align="right">198</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><img src="https://github.com/NarimanN2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarimanN2/ollama-playground"><b>NarimanN2/ollama-playground</b></a><br><sub>Interesting LLM projects that I created for my YouTube channel using Ollama&#39;s open-source models.</sub></td>
 <td align="right"><b>544</b></td>
 <td align="right">190</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/tconfig"><b>ircfspace/tconfig</b></a><br><sub>Free V2RAY Proxy List</sub></td>
 <td align="right"><b>541</b></td>
 <td align="right">155</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/DarkSide"><b>ultrasecurity/DarkSide</b></a> <sub>archived</sub><br><sub>Tool Information Gathering &amp; social engineering Write By &#91;Python,JS,PHP&#93;</sub></td>
 <td align="right"><b>540</b></td>
 <td align="right">149</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><img src="https://github.com/AhmadRafiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadRafiee/DevOps_Certification"><b>AhmadRafiee/DevOps&#95;Certification</b></a><br><sub>A comprehensive repository for mastering DevOps skills and tools. Explore topics like Docker, Kubernetes, Ansible, Terr…</sub></td>
 <td align="right"><b>529</b></td>
 <td align="right">137</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Ali-Azmoud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ali-Azmoud/flutter_xlider"><b>Ali-Azmoud/flutter&#95;xlider</b></a><br><sub>A material design slider and range slider with rtl support and lots of options and customization for flutter</sub></td>
 <td align="right"><b>523</b></td>
 <td align="right">181</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><img src="https://github.com/majidh1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majidh1/iranianNationalCode"><b>majidh1/iranianNationalCode</b></a><br><sub>NationalCode - CodeMelli Generator &amp; Validator</sub></td>
 <td align="right"><b>513</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/cf-ip-scanner"><b>vfarid/cf-ip-scanner</b></a><br><sub>Cloudflare IP Scanner</sub></td>
 <td align="right"><b>510</b></td>
 <td align="right">233</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><img src="https://github.com/ThisIsDara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThisIsDara/mhr-cfw-go"><b>ThisIsDara/mhr-cfw-go</b></a><br><sub>A local proxy that runs on your machine and forwards traffic through Google.</sub></td>
 <td align="right"><b>509</b></td>
 <td align="right">50</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><img src="https://github.com/AhmadRafiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadRafiee/Docker_training_with_DockerMe"><b>AhmadRafiee/Docker&#95;training&#95;with&#95;DockerMe</b></a><br><sub>The tools and sample needed to learn the Docker</sub></td>
 <td align="right"><b>507</b></td>
 <td align="right">58</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Incognito-Coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Incognito-Coder/tx-ui"><b>Incognito-Coder/tx-ui</b></a><br><sub>Advanced Xray Panel Support Multi Protocols and External Nodes</sub></td>
 <td align="right"><b>502</b></td>
 <td align="right">91</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/warpkey"><b>ircfspace/warpkey</b></a> <sub>archived</sub><br><sub>WARP+ Keys Collector</sub></td>
 <td align="right"><b>491</b></td>
 <td align="right">122</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><img src="https://github.com/hkalbasi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hkalbasi/zngur"><b>hkalbasi/zngur</b></a><br><sub>A C++/Rust interop tool</sub></td>
 <td align="right"><b>486</b></td>
 <td align="right">25</td>
 <td>Rust</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/icubaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icubaby/SideRail"><b>icubaby/SideRail</b></a><br><sub>Bold control panel for your server, one-click deploy on Railway</sub></td>
+<td align="right"><b>473</b></td>
+<td align="right">1,306</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -735,20 +735,20 @@
 | Python | 15 | ████████ | 26k | #2 <a href="https://github.com/MatrixTM/MHDDoS">MatrixTM/MHDDoS</a> |
 | C# | 11 | █████▉ | 8.7k | #8 <a href="https://github.com/bezzad/Downloader">bezzad/Downloader</a> |
 | JavaScript | 10 | █████▍ | 8.6k | #5 <a href="https://github.com/IRNova/NovaWorker">IRNova/NovaWorker</a> |
-| TypeScript | 9 | ████▊ | 5.6k | #10 <a href="https://github.com/vfarid/v2ray-worker">vfarid/v2ray-worker</a> |
+| TypeScript | 9 | ████▊ | 5.4k | #10 <a href="https://github.com/vfarid/v2ray-worker">vfarid/v2ray-worker</a> |
 | PHP | 9 | ████▊ | 5.0k | #21 <a href="https://github.com/shetabit/payment">shetabit/payment</a> |
 | No language detected | 8 | ████▎ | 19k | #3 <a href="https://github.com/rzashakeri/beautify-github-profile">rzashakeri/beautify-github-profile</a> |
 | HTML | 6 | ███▎ | 9.5k | #4 <a href="https://github.com/ultrasecurity/Storm-Breaker">ultrasecurity/Storm-Breaker</a> |
-| Go | 6 | ███▎ | 3.5k | #26 <a href="https://github.com/IRNova/Nova-Proxy-App">IRNova/Nova-Proxy-App</a> |
+| Go | 6 | ███▎ | 3.6k | #26 <a href="https://github.com/IRNova/Nova-Proxy-App">IRNova/Nova-Proxy-App</a> |
 | Shell | 6 | ███▎ | 3.3k | #16 <a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller">HirbodBehnam/MTProtoProxyInstaller</a> |
 | Kotlin | 5 | ██▋ | 23k | #1 <a href="https://github.com/amir1376/ab-download-manager">amir1376/ab-download-manager</a> |
 | Java | 3 | █▋ | 3.3k | #7 <a href="https://github.com/The404Hacking/AndroRAT">The404Hacking/AndroRAT</a> |
-| Jupyter Notebook | 2 | █▏ | 1.1k | #43 <a href="https://github.com/irbigdata/data-dockerfiles">irbigdata/data-dockerfiles</a> |
-| Dart | 2 | █▏ | 980 | #53 <a href="https://github.com/Ali-Azmoud/flutter_xlider">Ali-Azmoud/flutter&#95;xlider</a> |
-| PowerShell | 2 | █▏ | 960 | #47 <a href="https://github.com/B3hnamR/PsiphonOverMITM">B3hnamR/PsiphonOverMITM</a> |
+| Jupyter Notebook | 2 | █▏ | 1.1k | #42 <a href="https://github.com/irbigdata/data-dockerfiles">irbigdata/data-dockerfiles</a> |
+| Dart | 2 | █▏ | 980 | #52 <a href="https://github.com/Ali-Azmoud/flutter_xlider">Ali-Azmoud/flutter&#95;xlider</a> |
+| PowerShell | 2 | █▏ | 960 | #46 <a href="https://github.com/B3hnamR/PsiphonOverMITM">B3hnamR/PsiphonOverMITM</a> |
 | C | 1 | ▌ | 1.3k | #15 <a href="https://github.com/KaisenAmin/c_std">KaisenAmin/c&#95;std</a> |
 | Lua | 1 | ▌ | 905 | #24 <a href="https://github.com/artart222/CodeArt">artart222/CodeArt</a> |
-| Rust | 1 | ▌ | 486 | #60 <a href="https://github.com/hkalbasi/zngur">hkalbasi/zngur</a> |
+| Rust | 1 | ▌ | 486 | #59 <a href="https://github.com/hkalbasi/zngur">hkalbasi/zngur</a> |
 | QML | 1 | ▌ | 434 | #74 <a href="https://github.com/saeedmasoudie/pywarp">saeedmasoudie/pywarp</a> |
 | GDScript | 1 | ▌ | 431 | #75 <a href="https://github.com/maktoobgar/scene_manager">maktoobgar/scene&#95;manager</a> |
 | Markdown | 1 | ▌ | 399 | #83 <a href="https://github.com/mthri/dfp-persian">mthri/dfp-persian</a> |
