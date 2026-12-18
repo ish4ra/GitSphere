@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 490</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng</sub></td>
 <td align="right"><b>110</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><sub>West, Cameroon</sub></td>
 </tr>
 <tr>
@@ -741,11 +741,11 @@
 | 107 | [Youmbi Leo (Why-Lord)](https://github.com/yll0rd) <sub>&#64;yll0rd</sub> | **48** | 78 | <sub>Bamenda, Cameroon</sub> |
 | 108 | [Ndonyi Maurice Djam](https://github.com/citec-47) <sub>&#64;citec-47</sub> | **48** | 77 | <sub>Cameroon</sub> |
 | 109 | [ngimdock](https://github.com/ngimdock) <sub>&#64;ngimdock</sub> | **47** | 97 | <sub>cameroon</sub> |
-| 110 | [ONANA GREGOIRE LEGRAND](https://github.com/psycho237-prog) <sub>&#64;psycho237-prog</sub> | **47** | 74 | <sub>Cameroon</sub> |
-| 111 | [Zeh Brien](https://github.com/Brien123) <sub>&#64;Brien123</sub> | **47** | 46 | <sub>Buea, Cameroon</sub> |
-| 112 | [Bryan Ngongeh](https://github.com/bryanngongeh) <sub>&#64;bryanngongeh</sub> | **47** | 24 | <sub>Cameroon</sub> |
-| 113 | [Fomonyuytar Joseph](https://github.com/Fomonyuytar-Joseph) <sub>&#64;Fomonyuytar-Joseph</sub> | **46** | 117 | <sub>Buea ,Cameroon</sub> |
-| 114 | [Fombi Favour](https://github.com/Fombi-Favour) <sub>&#64;Fombi-Favour</sub> | **46** | 95 | <sub>Bamenda, Cameroon</sub> |
+| 110 | [Zeh Brien](https://github.com/Brien123) <sub>&#64;Brien123</sub> | **47** | 46 | <sub>Buea, Cameroon</sub> |
+| 111 | [Bryan Ngongeh](https://github.com/bryanngongeh) <sub>&#64;bryanngongeh</sub> | **47** | 24 | <sub>Cameroon</sub> |
+| 112 | [Fomonyuytar Joseph](https://github.com/Fomonyuytar-Joseph) <sub>&#64;Fomonyuytar-Joseph</sub> | **46** | 117 | <sub>Buea ,Cameroon</sub> |
+| 113 | [Fombi Favour](https://github.com/Fombi-Favour) <sub>&#64;Fombi-Favour</sub> | **46** | 95 | <sub>Bamenda, Cameroon</sub> |
+| 114 | [ONANA GREGOIRE LEGRAND](https://github.com/psycho237-prog) <sub>&#64;psycho237-prog</sub> | **46** | 74 | <sub>Cameroon</sub> |
 | 115 | [Kongnyuy Livingston Tardzenyuy](https://github.com/LivingstonTardzenyuy) <sub>&#64;LivingstonTardzenyuy</sub> | **46** | 72 | <sub>Cameroon-Bamenda</sub> |
 | 116 | [Mih Frederick](https://github.com/FrederickMih) <sub>&#64;FrederickMih</sub> | **46** | 51 | <sub>Cameroon</sub> |
 | 117 | [&#95;Wrath&#95;](https://github.com/KENMOEmarc) <sub>&#64;KENMOEmarc</sub> | **45** | 45 | <sub>Cameroon</sub> |

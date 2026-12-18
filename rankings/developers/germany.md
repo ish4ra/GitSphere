@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 539</sub></a> |
+| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 547</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1340,8 +1340,8 @@
 | 690 | [Jens Maus](https://github.com/jens-maus) <sub>&#64;jens-maus</sub> | **463** | 51 | <sub>Dresden, Germany</sub> |
 | 691 | [Fabian Morón Zirfas](https://github.com/ff6347) <sub>&#64;ff6347</sub> | **462** | 549 | <sub>Berlin</sub> |
 | 692 | [Stefan Walther](https://github.com/stefanwalther) <sub>&#64;stefanwalther</sub> | **462** | 234 | <sub>Landsberg a. Lech, Germany</sub> |
-| 693 | [Tim Ermilov](https://github.com/yamalight) <sub>&#64;yamalight</sub> | **462** | 33 | <sub>Germany</sub> |
-| 694 | [Hendrik Leppkes](https://github.com/Nevcairiel) <sub>&#64;Nevcairiel</sub> | **461** | 58 | <sub>Germany</sub> |
+| 693 | [Hendrik Leppkes](https://github.com/Nevcairiel) <sub>&#64;Nevcairiel</sub> | **461** | 58 | <sub>Germany</sub> |
+| 694 | [Tim Ermilov](https://github.com/yamalight) <sub>&#64;yamalight</sub> | **461** | 33 | <sub>Germany</sub> |
 | 695 | [Mani Mozaffar](https://github.com/ManiMozaffar) <sub>&#64;ManiMozaffar</sub> | **460** | 58 | <sub>Berlin</sub> |
 | 696 | [Dirk Wetter](https://github.com/drwetter) <sub>&#64;drwetter</sub> | **460** | 45 | <sub>Hamburg, Germany</sub> |
 | 697 | [Benedikt Groß](https://github.com/b-g) <sub>&#64;b-g</sub> | **460** | 22 | <sub>Ravensburg</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,281 attributed developers are tracked; the cutoff is 345 followers.
+- Organizations are excluded. 2,285 attributed developers are tracked; the cutoff is 345 followers.
 - **Location discovery:** term 0 of 137 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

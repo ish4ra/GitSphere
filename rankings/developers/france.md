@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 531</sub></a> |
+| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 539</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/atinux"><img src="https://avatars.githubusercontent.com/u/904724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atinux"><b>Sébastien Chopin</b></a><br><sub>&#64;atinux</sub></td>
-<td align="right"><b>5,548</b></td>
+<td align="right"><b>5,546</b></td>
 <td align="right">329</td>
 <td><sub>France</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/noraj"><img src="https://avatars.githubusercontent.com/u/16578570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noraj"><b>Alexandre ZANNI</b></a><br><sub>&#64;noraj</sub></td>
-<td align="right"><b>2,432</b></td>
+<td align="right"><b>2,433</b></td>
 <td align="right">745</td>
 <td><sub>FRANCE</sub></td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/sdispater"><img src="https://avatars.githubusercontent.com/u/555648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdispater"><b>Sébastien Eustace</b></a><br><sub>&#64;sdispater</sub></td>
-<td align="right"><b>2,261</b></td>
+<td align="right"><b>2,262</b></td>
 <td align="right">30</td>
 <td><sub>France</sub></td>
 </tr>
@@ -779,7 +779,7 @@
 | 145 | [Siegfried Bozza](https://github.com/SiegfriedBz) <sub>&#64;SiegfriedBz</sub> | **1,038** | 120 | <sub>France (CET) · remote or APAC</sub> |
 | 146 | [Suraj Patil](https://github.com/patil-suraj) <sub>&#64;patil-suraj</sub> | **1,029** | 52 | <sub>Paris</sub> |
 | 147 | [Boulanouar Walid](https://github.com/walidboulanouar) <sub>&#64;walidboulanouar</sub> | **1,025** | 381 | <sub>Paris, France</sub> |
-| 148 | [Chrissy LeMaire](https://github.com/potatoqualitee) <sub>&#64;potatoqualitee</sub> | **1,023** | 118 | <sub>North of France</sub> |
+| 148 | [Chrissy LeMaire](https://github.com/potatoqualitee) <sub>&#64;potatoqualitee</sub> | **1,024** | 118 | <sub>North of France</sub> |
 | 149 | [Matthieu Graziani](https://github.com/matthieugraziani) <sub>&#64;matthieugraziani</sub> | **1,013** | 22 | <sub>France</sub> |
 | 150 | [Bastien Dejean](https://github.com/baskerville) <sub>&#64;baskerville</sub> | **1,005** | 70 | <sub>France</sub> |
 | 151 | [Thomas Cauquil](https://github.com/thomasync) <sub>&#64;thomasync</sub> | **1,005** | 41 | <sub>Montpellier, France</sub> |
@@ -973,8 +973,8 @@
 | 331 | [Adrien Navratil](https://github.com/Litarvan) <sub>&#64;Litarvan</sub> | **557** | 101 | <sub>Paris, France</sub> |
 | 332 | [pierre](https://github.com/millsp) <sub>&#64;millsp</sub> | **557** | 51 | <sub>France</sub> |
 | 333 | [Julien Genoud](https://github.com/JulienGenoud) <sub>&#64;JulienGenoud</sub> | **554** | 87 | <sub>Poitiers</sub> |
-| 334 | [Yoan Bernabeu](https://github.com/yoanbernabeu) <sub>&#64;yoanbernabeu</sub> | **552** | 178 | <sub>France</sub> |
-| 335 | [FemtoTrader](https://github.com/femtotrader) <sub>&#64;femtotrader</sub> | **551** | 357 | <sub>France</sub> |
+| 334 | [FemtoTrader](https://github.com/femtotrader) <sub>&#64;femtotrader</sub> | **552** | 357 | <sub>France</sub> |
+| 335 | [Yoan Bernabeu](https://github.com/yoanbernabeu) <sub>&#64;yoanbernabeu</sub> | **552** | 178 | <sub>France</sub> |
 | 336 | [Thomas Parisot](https://github.com/thom4parisot) <sub>&#64;thom4parisot</sub> | **551** | 212 | <sub>Crest, Drôme, France</sub> |
 | 337 | [Loubna Ben Allal](https://github.com/loubnabnl) <sub>&#64;loubnabnl</sub> | **545** | 33 | <sub>Paris, France</sub> |
 | 338 | [Clement Bobin](https://github.com/ClementBobin) <sub>&#64;ClementBobin</sub> | **537** | 42 | <sub>France</sub> |
@@ -1361,10 +1361,10 @@
 | 711 | [&#64;Decorator](https://github.com/thisoverride) <sub>&#64;thisoverride</sub> | **296** | 25 | <sub>Paris</sub> |
 | 712 | [Sharon Rosner](https://github.com/noteflakes) <sub>&#64;noteflakes</sub> | **296** | 22 | <sub>Bourgogne, France</sub> |
 | 713 | [Florian Klein](https://github.com/docteurklein) <sub>&#64;docteurklein</sub> | **295** | 157 | <sub>France</sub> |
-| 714 | [Julien Duponchelle](https://github.com/julien-duponchelle) <sub>&#64;julien-duponchelle</sub> | **295** | 86 | <sub>Paris</sub> |
-| 715 | [Cyril Tovena](https://github.com/cyriltovena) <sub>&#64;cyriltovena</sub> | **295** | 74 | <sub>Avignon, France</sub> |
-| 716 | [CHOSSY Lucas](https://github.com/LTHCTheMaster) <sub>&#64;LTHCTheMaster</sub> | **295** | 57 | <sub>France</sub> |
-| 717 | [Stéphane d&#39;Ascoli](https://github.com/sdascoli) <sub>&#64;sdascoli</sub> | **295** | 19 | <sub>Paris</sub> |
+| 714 | [Cyril Tovena](https://github.com/cyriltovena) <sub>&#64;cyriltovena</sub> | **295** | 74 | <sub>Avignon, France</sub> |
+| 715 | [CHOSSY Lucas](https://github.com/LTHCTheMaster) <sub>&#64;LTHCTheMaster</sub> | **295** | 57 | <sub>France</sub> |
+| 716 | [Stéphane d&#39;Ascoli](https://github.com/sdascoli) <sub>&#64;sdascoli</sub> | **295** | 19 | <sub>Paris</sub> |
+| 717 | [Julien Duponchelle](https://github.com/julien-duponchelle) <sub>&#64;julien-duponchelle</sub> | **294** | 86 | <sub>Paris</sub> |
 | 718 | [Pablo](https://github.com/pablo-1610) <sub>&#64;pablo-1610</sub> | **294** | 64 | <sub>Lille, France</sub> |
 | 719 | [Julien Elbaz](https://github.com/elbywan) <sub>&#64;elbywan</sub> | **294** | 53 | <sub>Paris, France</sub> |
 | 720 | [David Dale](https://github.com/avidale) <sub>&#64;avidale</sub> | **293** | 87 | <sub>Paris</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,209 attributed developers are tracked; the cutoff is 218 followers.
+- Organizations are excluded. 2,238 attributed developers are tracked; the cutoff is 218 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 514</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/ustbhuangyi"><img src="https://avatars.githubusercontent.com/u/5359011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ustbhuangyi"><b>HuangYi</b></a><br><sub>&#64;ustbhuangyi</sub></td>
-<td align="right"><b>9,674</b></td>
+<td align="right"><b>9,673</b></td>
 <td align="right">75</td>
 <td><sub>HeFei,China</sub></td>
 </tr>
@@ -740,7 +740,7 @@
 | 106 | [BaiFu](https://github.com/666ghj) <sub>&#64;666ghj</sub> | **4,928** | 10 | <sub>Shanghai, China</sub> |
 | 107 | [TZ &#124; 天猪](https://github.com/atian25) <sub>&#64;atian25</sub> | **4,923** | 117 | <sub>GuangZhou, China</sub> |
 | 108 | [lvy010](https://github.com/lvy010) <sub>&#64;lvy010</sub> | **4,920** | 493 | <sub>Beijing</sub> |
-| 109 | [开源中国](https://github.com/oschina) <sub>&#64;oschina</sub> | **4,847** | 31 | <sub>SZ China</sub> |
+| 109 | [开源中国](https://github.com/oschina) <sub>&#64;oschina</sub> | **4,849** | 31 | <sub>SZ China</sub> |
 | 110 | [Blankj](https://github.com/Blankj) <sub>&#64;Blankj</sub> | **4,824** | 44 | <sub>Hangzhou</sub> |
 | 111 | [Yi Shen](https://github.com/pissang) <sub>&#64;pissang</sub> | **4,751** | 100 | <sub>Shanghai, China</sub> |
 | 112 | [Barret李靖](https://github.com/barretlee) <sub>&#64;barretlee</sub> | **4,705** | 92 | <sub>Hangzhou,China</sub> |
@@ -913,7 +913,7 @@
 | 271 | [小林coding](https://github.com/xiaolincoder) <sub>&#64;xiaolincoder</sub> | **2,290** | 10 | <sub>ShenZhen, China</sub> |
 | 272 | [daofeng](https://github.com/lexburner) <sub>&#64;lexburner</sub> | **2,281** | 56 | <sub>Hangzhou, China</sub> |
 | 273 | [C. L. Wang](https://github.com/SpikeKing) <sub>&#64;SpikeKing</sub> | **2,276** | 161 | <sub>China</sub> |
-| 274 | [nilaoda](https://github.com/nilaoda) <sub>&#64;nilaoda</sub> | **2,274** | 92 | <sub>China</sub> |
+| 274 | [nilaoda](https://github.com/nilaoda) <sub>&#64;nilaoda</sub> | **2,276** | 92 | <sub>China</sub> |
 | 275 | [Zilin Zhu](https://github.com/zhuzilin) <sub>&#64;zhuzilin</sub> | **2,273** | 85 | <sub>Beijing</sub> |
 | 276 | [xiaoyaocz](https://github.com/xiaoyaocz) <sub>&#64;xiaoyaocz</sub> | **2,273** | 18 | <sub>China</sub> |
 | 277 | [轻微](https://github.com/zzz40500) <sub>&#64;zzz40500</sub> | **2,246** | 47 | <sub>Shanghai China</sub> |
@@ -1176,8 +1176,8 @@
 | 526 | [咖啡伴侣](https://github.com/YueChan) <sub>&#64;YueChan</sub> | **1,333** | 4 | <sub>Peking</sub> |
 | 527 | [coderyi](https://github.com/coderyi) <sub>&#64;coderyi</sub> | **1,332** | 52 | <sub>Hangzhou, China</sub> |
 | 528 | [Joker](https://github.com/pcqpcq) <sub>&#64;pcqpcq</sub> | **1,332** | 36 | <sub>Fuzhou, China</sub> |
-| 529 | [XiNGRZ](https://github.com/xingrz) <sub>&#64;xingrz</sub> | **1,331** | 427 | <sub>Shenzhen, China</sub> |
-| 530 | [围巾哥萧尘](https://github.com/xiaochenwin) <sub>&#64;xiaochenwin</sub> | **1,330** | 981 | <sub>beijing,China</sub> |
+| 529 | [围巾哥萧尘](https://github.com/xiaochenwin) <sub>&#64;xiaochenwin</sub> | **1,330** | 981 | <sub>beijing,China</sub> |
+| 530 | [XiNGRZ](https://github.com/xingrz) <sub>&#64;xingrz</sub> | **1,330** | 427 | <sub>Shenzhen, China</sub> |
 | 531 | [后山人](https://github.com/houshanren) <sub>&#64;houshanren</sub> | **1,325** | 153 | <sub>杭州市</sub> |
 | 532 | [程序亦非猿](https://github.com/czn6) <sub>&#64;czn6</sub> | **1,323** | 82 | <sub>HangZhou,China</sub> |
 | 533 | [whyour](https://github.com/whyour) <sub>&#64;whyour</sub> | **1,321** | 49 | <sub>Beijing, China</sub> |
@@ -1298,7 +1298,7 @@
 | 648 | [鱼哥](https://github.com/smartyuge) <sub>&#64;smartyuge</sub> | **1,119** | 31 | <sub>ShenZhen, China</sub> |
 | 649 | [明城](https://github.com/mingcheng) <sub>&#64;mingcheng</sub> | **1,118** | 76 | <sub>Hangzhou, Mainland China</sub> |
 | 650 | [Urinx](https://github.com/Urinx) <sub>&#64;Urinx</sub> | **1,118** | 47 | <sub>Wuhan, China</sub> |
-| 651 | [杨轩帅](https://github.com/nicejade) <sub>&#64;nicejade</sub> | **1,116** | 66 | <sub>ShenZhen</sub> |
+| 651 | [杨轩帅](https://github.com/nicejade) <sub>&#64;nicejade</sub> | **1,117** | 66 | <sub>ShenZhen</sub> |
 | 652 | [Jeffery Liao](https://github.com/ty4z2008) <sub>&#64;ty4z2008</sub> | **1,116** | 31 | <sub>Shenzhen, China</sub> |
 | 653 | [kbengine](https://github.com/kbengine) <sub>&#64;kbengine</sub> | **1,115** | 21 | <sub>Shenzhen, China</sub> |
 | 654 | [phobal](https://github.com/phobal) <sub>&#64;phobal</sub> | **1,114** | 85 | <sub>China, Chengdu</sub> |
@@ -1327,11 +1327,11 @@
 | 677 | [Xinzhao Xu](https://github.com/iawia002) <sub>&#64;iawia002</sub> | **1,072** | 34 | <sub>Chengdu, China</sub> |
 | 678 | [hardfist](https://github.com/hardfist) <sub>&#64;hardfist</sub> | **1,071** | 373 | <sub>HangZhou</sub> |
 | 679 | [刘凡](https://github.com/liufan321) <sub>&#64;liufan321</sub> | **1,070** | 21 | <sub>中国</sub> |
-| 680 | [Dan Zhang](https://github.com/bsspirit) <sub>&#64;bsspirit</sub> | **1,069** | 120 | <sub>Beijing</sub> |
-| 681 | [门心叼龙](https://github.com/mxdldev) <sub>&#64;mxdldev</sub> | **1,069** | 77 | <sub>Beijing,China</sub> |
+| 680 | [门心叼龙](https://github.com/mxdldev) <sub>&#64;mxdldev</sub> | **1,069** | 77 | <sub>Beijing,China</sub> |
+| 681 | [Dan Zhang](https://github.com/bsspirit) <sub>&#64;bsspirit</sub> | **1,068** | 120 | <sub>Beijing</sub> |
 | 682 | [Lijie Xu](https://github.com/JerryLead) <sub>&#64;JerryLead</sub> | **1,067** | 58 | <sub>Beijing</sub> |
-| 683 | [trigkit4](https://github.com/hawx1993) <sub>&#64;hawx1993</sub> | **1,065** | 61 | <sub>Hangzhou,China</sub> |
-| 684 | [Yukang](https://github.com/chenyukang) <sub>&#64;chenyukang</sub> | **1,064** | 247 | <sub>Shenzhen, China</sub> |
+| 683 | [Yukang](https://github.com/chenyukang) <sub>&#64;chenyukang</sub> | **1,065** | 247 | <sub>Shenzhen, China</sub> |
+| 684 | [trigkit4](https://github.com/hawx1993) <sub>&#64;hawx1993</sub> | **1,065** | 61 | <sub>Hangzhou,China</sub> |
 | 685 | [追逐时光者](https://github.com/YSGStudyHards) <sub>&#64;YSGStudyHards</sub> | **1,061** | 110 | <sub>ShenZhen,China</sub> |
 | 686 | [卡色](https://github.com/cipchk) <sub>&#64;cipchk</sub> | **1,061** | 105 | <sub>ShangHai, China</sub> |
 | 687 | [Jeff](https://github.com/9Michael-Cooley) <sub>&#64;9Michael-Cooley</sub> | **1,061** | 53 | <sub>Guangdong, China</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 773 followers.
+- Organizations are excluded. 2,468 attributed developers are tracked; the cutoff is 773 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

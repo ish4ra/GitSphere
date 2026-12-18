@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 412</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 416</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,24 +402,24 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/silvvrodriguez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silvvrodriguez/favicon-generator"><b>silvvrodriguez/favicon-generator</b></a><br><sub>Generate all favicon formats from a single image</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/kennym.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kennym/cf7-to-api"><b>kennym/cf7-to-api</b></a><br><sub>WordPress plugin to send Contact Form 7 entries to a remote API using POST or GET.</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">32</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/bitcav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitcav/nitr"><b>bitcav/nitr</b></a><br><sub>:computer: Nitr is a System and Hardware Inspection and Monitoring Web API.</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">7</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/silvvrodriguez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silvvrodriguez/favicon-generator"><b>silvvrodriguez/favicon-generator</b></a><br><sub>Generate all favicon formats from a single image</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">58</td>

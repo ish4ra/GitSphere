@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 428</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -563,38 +563,38 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/chatops"><b>martian56/chatops</b></a><br><sub>Monitor and manage all your servers from a single, intuitive web dashboard. Real-time metrics, Docker container control…</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/iamnijat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamnijat/habitonic"><b>iamnijat/habitonic</b></a><br><sub>Habit Tracker helps you build positive habits and keeps track of your day-to-day habits and routines. Made with Clean a…</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">12</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/ufazien-cli"><b>martian56/ufazien-cli</b></a><br><sub>Command-line interface for working with the Ufazien hosting platform.</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/nihaddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nihaddev/hastebin-site"><b>nihaddev/hastebin-site</b></a></td>
 <td align="right"><b>52</b></td>
 <td align="right">5</td>
 <td>EJS</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Elorucov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elorucov/Laney-Avalonia"><b>Elorucov/Laney-Avalonia</b></a><br><sub>Кросс-платформенная версия Laney на UI-фреймворке Avalonia</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">3</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/chatops"><b>martian56/chatops</b></a><br><sub>Monitor and manage all your servers from a single, intuitive web dashboard. Real-time metrics, Docker container control…</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -750,7 +750,7 @@
 | QML | 1 | ▍ | 165 | #24 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
 | CSS | 1 | ▍ | 63 | #61 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
 | Shell | 1 | ▍ | 57 | #69 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
-| EJS | 1 | ▍ | 52 | #80 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |
+| EJS | 1 | ▍ | 52 | #81 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |
 
 </details>
 

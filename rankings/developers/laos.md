@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 696</sub> | <a href="../contributors/laos.md">🔥<br><sub>Contributors</sub><br><sub>🟡 248</sub></a> |
+| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 696</sub> | <a href="../contributors/laos.md">🔥<br><sub>Contributors</sub><br><sub>🟡 251</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -949,18 +949,18 @@
 | 307 | [mef&#95;llq](https://github.com/ttlynotamef) <sub>&#64;ttlynotamef</sub> | **2** | 2 | <sub>laos</sub> |
 | 308 | [Phetsamai Phoutthavong](https://github.com/18maynak-gif) <sub>&#64;18maynak-gif</sub> | **2** | 1 | <sub>Laos</sub> |
 | 309 | [Ajay Delfin](https://github.com/ajaydelfin57-web) <sub>&#64;ajaydelfin57-web</sub> | **2** | 1 | <sub>Luang Prabang, Laos</sub> |
-| 310 | [Mr.Khemphet](https://github.com/bbom3123-max) <sub>&#64;bbom3123-max</sub> | **2** | 1 | <sub>Laos</sub> |
-| 311 | [Bridge Mekong](https://github.com/bridgemekong) <sub>&#64;bridgemekong</sub> | **2** | 1 | <sub>Laos</sub> |
-| 312 | [Dirk Koolmees](https://github.com/dirkkoolmees4GOA) <sub>&#64;dirkkoolmees4GOA</sub> | **2** | 1 | <sub>Vientiane, Lao PDR</sub> |
-| 313 | [Jarnyod](https://github.com/JarnGit) <sub>&#64;JarnGit</sub> | **2** | 1 | <sub>Vientiane, Laos</sub> |
-| 314 | [Kanok ITH](https://github.com/kanokith) <sub>&#64;kanokith</sub> | **2** | 1 | <sub>Laos</sub> |
-| 315 | [Lemthong](https://github.com/lemthong) <sub>&#64;lemthong</sub> | **2** | 1 | <sub>Laos</sub> |
-| 316 | [LMV](https://github.com/lmvnaturalherbs-creator) <sub>&#64;lmvnaturalherbs-creator</sub> | **2** | 1 | <sub>VIENTIANE LAOS</sub> |
-| 317 | [Nilun Vanhnala](https://github.com/LunNinG23) <sub>&#64;LunNinG23</sub> | **2** | 1 | <sub>Laos, Vientiane</sub> |
-| 318 | [#Little&#95;Bear](https://github.com/Meenoy-Dev) <sub>&#64;Meenoy-Dev</sub> | **2** | 1 | <sub>Laos</sub> |
-| 319 | [Mirai Code Studio](https://github.com/miraicodestudio) <sub>&#64;miraicodestudio</sub> | **2** | 1 | <sub>Vientiane, Laos</sub> |
-| 320 | [Thavone](https://github.com/Tawom) <sub>&#64;Tawom</sub> | **2** | 1 | <sub>Laos</sub> |
-| 321 | [ALO Technology Group](https://github.com/ALO-TECHNOLOGY-GROUP) <sub>&#64;ALO-TECHNOLOGY-GROUP</sub> | **2** | 0 | <sub>Vientiane, Laos</sub> |
+| 310 | [ALO Technology Group](https://github.com/ALO-TECHNOLOGY-GROUP) <sub>&#64;ALO-TECHNOLOGY-GROUP</sub> | **2** | 1 | <sub>Vientiane, Laos</sub> |
+| 311 | [Mr.Khemphet](https://github.com/bbom3123-max) <sub>&#64;bbom3123-max</sub> | **2** | 1 | <sub>Laos</sub> |
+| 312 | [Bridge Mekong](https://github.com/bridgemekong) <sub>&#64;bridgemekong</sub> | **2** | 1 | <sub>Laos</sub> |
+| 313 | [Dirk Koolmees](https://github.com/dirkkoolmees4GOA) <sub>&#64;dirkkoolmees4GOA</sub> | **2** | 1 | <sub>Vientiane, Lao PDR</sub> |
+| 314 | [Jarnyod](https://github.com/JarnGit) <sub>&#64;JarnGit</sub> | **2** | 1 | <sub>Vientiane, Laos</sub> |
+| 315 | [Kanok ITH](https://github.com/kanokith) <sub>&#64;kanokith</sub> | **2** | 1 | <sub>Laos</sub> |
+| 316 | [Lemthong](https://github.com/lemthong) <sub>&#64;lemthong</sub> | **2** | 1 | <sub>Laos</sub> |
+| 317 | [LMV](https://github.com/lmvnaturalherbs-creator) <sub>&#64;lmvnaturalherbs-creator</sub> | **2** | 1 | <sub>VIENTIANE LAOS</sub> |
+| 318 | [Nilun Vanhnala](https://github.com/LunNinG23) <sub>&#64;LunNinG23</sub> | **2** | 1 | <sub>Laos, Vientiane</sub> |
+| 319 | [#Little&#95;Bear](https://github.com/Meenoy-Dev) <sub>&#64;Meenoy-Dev</sub> | **2** | 1 | <sub>Laos</sub> |
+| 320 | [Mirai Code Studio](https://github.com/miraicodestudio) <sub>&#64;miraicodestudio</sub> | **2** | 1 | <sub>Vientiane, Laos</sub> |
+| 321 | [Thavone](https://github.com/Tawom) <sub>&#64;Tawom</sub> | **2** | 1 | <sub>Laos</sub> |
 | 322 | [ALOUNKONE XAYYAMOUNGKHOUN](https://github.com/ALOUNKONE) <sub>&#64;ALOUNKONE</sub> | **2** | 0 | <sub>LAOS</sub> |
 | 323 | [Jonhny](https://github.com/ounalomjonhny) <sub>&#64;ounalomjonhny</sub> | **2** | 0 | <sub>Laos</sub> |
 | 324 | [LUE XIONG](https://github.com/Ramikio) <sub>&#64;Ramikio</sub> | **2** | 0 | <sub>Vientiane, Laos</sub> |
@@ -1375,7 +1375,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 696 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 65 of 112 in round 1.
+- **Location discovery:** term 68 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

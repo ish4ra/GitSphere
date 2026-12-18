@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../turkiye.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 424</sub></a> |
+| <a href="../turkiye.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1165,11 +1165,11 @@
 | 515 | [Adem ATİCİ](https://github.com/aticiadem) <sub>&#64;aticiadem</sub> | **259** | 57 | <sub>Kocaeli</sub> |
 | 516 | [Selçuk Usta](https://github.com/selcukusta) <sub>&#64;selcukusta</sub> | **258** | 75 | <sub>Istanbul / TURKEY</sub> |
 | 517 | [Mehmet Burak Sayıcı](https://github.com/mburaksayici) <sub>&#64;mburaksayici</sub> | **258** | 53 | <sub>İstanbul</sub> |
-| 518 | [Muhammet Dilmaç](https://github.com/MuhammetDilmac) <sub>&#64;MuhammetDilmac</sub> | **258** | 14 | <sub>Karabük</sub> |
-| 519 | [Coderian](https://github.com/coderianx) <sub>&#64;coderianx</sub> | **257** | 85 | <sub>Türkiye</sub> |
-| 520 | [Ata Gülalan](https://github.com/atagulalan) <sub>&#64;atagulalan</sub> | **257** | 79 | <sub>Kocaeli, Turkey</sub> |
-| 521 | [Kevser BAHADIR](https://github.com/Kevserbahadr) <sub>&#64;Kevserbahadr</sub> | **257** | 16 | <sub>Istanbul</sub> |
-| 522 | [Gökçehan Kara](https://github.com/gokcehan) <sub>&#64;gokcehan</sub> | **257** | 15 | <sub>Istanbul, Turkey</sub> |
+| 518 | [Gökçehan Kara](https://github.com/gokcehan) <sub>&#64;gokcehan</sub> | **258** | 15 | <sub>Istanbul, Turkey</sub> |
+| 519 | [Muhammet Dilmaç](https://github.com/MuhammetDilmac) <sub>&#64;MuhammetDilmac</sub> | **258** | 14 | <sub>Karabük</sub> |
+| 520 | [Coderian](https://github.com/coderianx) <sub>&#64;coderianx</sub> | **257** | 85 | <sub>Türkiye</sub> |
+| 521 | [Ata Gülalan](https://github.com/atagulalan) <sub>&#64;atagulalan</sub> | **257** | 79 | <sub>Kocaeli, Turkey</sub> |
+| 522 | [Kevser BAHADIR](https://github.com/Kevserbahadr) <sub>&#64;Kevserbahadr</sub> | **257** | 16 | <sub>Istanbul</sub> |
 | 523 | [Ahmet Erdoğan](https://github.com/aerdogan) <sub>&#64;aerdogan</sub> | **257** | 6 | <sub>TURKEY</sub> |
 | 524 | [Abdurrahim Nas](https://github.com/AbdurrahimNas) <sub>&#64;AbdurrahimNas</sub> | **256** | 23 | <sub>Bursa, Turkey</sub> |
 | 525 | [FURKAN YILDIRIM](https://github.com/FurkanYildirim) <sub>&#64;FurkanYildirim</sub> | **256** | 20 | <sub>İstanbul</sub> |
@@ -1309,7 +1309,7 @@
 | 659 | [Mustafa Yusuf Aksoy](https://github.com/mustafayusufaksoy) <sub>&#64;mustafayusufaksoy</sub> | **221** | 13 | <sub>Turkey/İstanbul</sub> |
 | 660 | [Mehmet Özgül](https://github.com/mehmetozguldev) <sub>&#64;mehmetozguldev</sub> | **221** | 12 | <sub>Izmir, Turkey</sub> |
 | 661 | [Mustafa Enes Ertarhanaci](https://github.com/scriptype) <sub>&#64;scriptype</sub> | **219** | 93 | <sub>Istanbul</sub> |
-| 662 | [Emre Can Yılmaz](https://github.com/ecylmz) <sub>&#64;ecylmz</sub> | **219** | 73 | <sub>Samsun, Turkey</sub> |
+| 662 | [Emre Can Yılmaz](https://github.com/ecylmz) <sub>&#64;ecylmz</sub> | **219** | 74 | <sub>Samsun, Turkey</sub> |
 | 663 | [Gökay Çetinakdoğan](https://github.com/gokaycetinn) <sub>&#64;gokaycetinn</sub> | **219** | 41 | <sub>Ankara</sub> |
 | 664 | [Nesrin](https://github.com/nesrinkalender) <sub>&#64;nesrinkalender</sub> | **219** | 17 | <sub>Istanbul</sub> |
 | 665 | [Metin Günay](https://github.com/mtngunay) <sub>&#64;mtngunay</sub> | **219** | 14 | <sub>Turkey</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,030 attributed developers are tracked; the cutoff is 166 followers.
+- Organizations are excluded. 2,033 attributed developers are tracked; the cutoff is 166 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

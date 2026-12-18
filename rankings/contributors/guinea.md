@@ -728,6 +728,15 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/mkd555"><img src="https://avatars.githubusercontent.com/u/192968458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkd555"><b>Mamadou korka DIALLO</b></a><br><sub>&#64;mkd555 · 4 followers</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">21</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/ballagnaonivogui53-star"><img src="https://avatars.githubusercontent.com/u/232203254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ballagnaonivogui53-star"><b>ballagnaonivogui53-star</b></a><br><sub>&#64;ballagnaonivogui53-star · 2 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">23</td>
@@ -736,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/alpha947"><img src="https://avatars.githubusercontent.com/u/83733852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alpha947"><b>Elhadj Alpha Amadou Diallo</b></a><br><sub>&#64;alpha947 · 7 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">10</td>
@@ -745,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/sysavane-u"><img src="https://avatars.githubusercontent.com/u/278620893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sysavane-u"><b>Usman Sysavane</b></a><br><sub>&#64;sysavane-u · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">19</td>
@@ -754,7 +763,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
+<td><a href="https://github.com/innovsolution-global"><img src="https://avatars.githubusercontent.com/u/221346416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innovsolution-global"><b>Alphonse N&#39;wocé Loua</b></a><br><sub>&#64;innovsolution-global · 3 followers</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/NDONGANDEME"><img src="https://avatars.githubusercontent.com/u/51475300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NDONGANDEME"><b>DANA</b></a><br><sub>&#64;NDONGANDEME · 2 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">21</td>
@@ -763,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><a href="https://github.com/yvtraore"><img src="https://avatars.githubusercontent.com/u/60517401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvtraore"><b>Youssouf vessou TRAORE</b></a><br><sub>&#64;yvtraore · 1 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">20</td>
@@ -772,7 +790,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><a href="https://github.com/morymara7-collab"><img src="https://avatars.githubusercontent.com/u/332650166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morymara7-collab"><b>Mory Mara</b></a><br><sub>&#64;morymara7-collab · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">18</td>
@@ -781,29 +799,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><a href="https://github.com/mkd555"><img src="https://avatars.githubusercontent.com/u/192968458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkd555"><b>Mamadou korka DIALLO</b></a><br><sub>&#64;mkd555 · 4 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/daniel65684"><img src="https://avatars.githubusercontent.com/u/116072482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daniel65684"><b>Daniel Lelano</b></a><br><sub>&#64;daniel65684 · 2 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">16</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><a href="https://github.com/innovsolution-global"><img src="https://avatars.githubusercontent.com/u/221346416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innovsolution-global"><b>Alphonse N&#39;wocé Loua</b></a><br><sub>&#64;innovsolution-global · 3 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">15</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1142,7 +1142,7 @@
 - **Measured:** 531 of 531 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 40 of 76 in round 2.
+- **Location discovery:** term 43 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

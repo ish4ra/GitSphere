@@ -5,7 +5,7 @@
 "country": {"code":"KG","name":"Kyrgyzstan","slug":"kyrgyzstan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":14,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":89,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":14,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":89,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDcwMzA2NTk=","name":"PhotonCamera","nameWithOwner":"eszdman/PhotonCamera","url":"https://github.com/eszdman/PhotonCamera","description":"Android Camera that uses Enhanced image processing","stars":1161,"forks":113,"primaryLanguage":"C++","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-09-07T22:03:02Z","pushedAt":"2026-12-14T20:25:21Z","archived":false,"owner":{"login":"eszdman","name":null,"type":"User","url":"https://github.com/eszdman","location":"Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNjA2OTkyMA==","name":"vim-javacomplete2","nameWithOwner":"artur-shaik/vim-javacomplete2","url":"https://github.com/artur-shaik/vim-javacomplete2","description":"DEPRECATED in favor of jc.nvim","stars":963,"forks":79,"primaryLanguage":"Vim Script","license":{"spdxId":"Vim"},"createdAt":"2015-05-22T11:57:45Z","pushedAt":"2023-04-25T11:09:16Z","archived":false,"owner":{"login":"artur-shaik","name":"Artur Shaik","type":"User","url":"https://github.com/artur-shaik","location":"Bishkek, KG","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyNjk1NDc5","name":"django-cached-modelforms","nameWithOwner":"bashu/django-cached-modelforms","url":"https://github.com/bashu/django-cached-modelforms","description":"🌟 ModelChoiceField implementation that can accept lists of objects, not just querysets","stars":14,"forks":1,"primaryLanguage":"Python","license":{"spdxId":"BSD-2-Clause"},"createdAt":"2011-11-02T14:32:31Z","pushedAt":"2020-10-09T05:22:40Z","archived":true,"owner":{"login":"bashu","name":"Basil Sh.","type":"User","url":"https://github.com/bashu","location":"Bishkek, Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-16"},
   {"rank":100,"id":"R_kgDOQILT6g","name":"restify","nameWithOwner":"emilov2501/restify","url":"https://github.com/emilov2501/restify","description":"A TypeScript library for HTTP requests with decorators, inspired by Retrofit.","stars":14,"forks":1,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-10-24T04:06:28Z","pushedAt":"2025-12-03T08:12:15Z","archived":false,"owner":{"login":"emilov2501","name":"xsander","type":"User","url":"https://github.com/emilov2501","location":"Kyrgyzstan, Bishkek","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "d4dea44e690c6632",
-"updatedAt": "2026-12-18T14:17:19.728Z",
+"contentHash": "980824bb6a71471f",
+"updatedAt": "2026-12-18T18:54:46.858Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-18T14:17:19.728Z"
+"generatedAt": "2026-12-18T18:54:46.858Z"
 }

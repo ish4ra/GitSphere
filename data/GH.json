@@ -5,7 +5,7 @@
 "country": {"code":"GH","name":"Ghana","slug":"ghana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":41,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":79,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":108,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":41,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":78,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":108,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk4Mjk4MTA0Ng==","name":"QuickApp","nameWithOwner":"emonney/QuickApp","url":"https://github.com/emonney/QuickApp","description":"AI-ready reference architecture for Angular / ASP.NET Core projects. A hardened foundation with secure authentication, authorization, role and user management,…","stars":1352,"forks":619,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2017-02-23T23:22:36Z","pushedAt":"2026-09-01T00:54:46Z","archived":false,"owner":{"login":"emonney","name":"Ebenezer Monney","type":"User","url":"https://github.com/emonney","location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"R_kgDORawAmA","name":"timber","nameWithOwner":"kossisoroyce/timber","url":"https://github.com/kossisoroyce/timber","description":"Ollama for classical ML models. AOT compiler that turns XGBoost, LightGBM, scikit-learn, CatBoost & ONNX models into native C99 inference code. One command to…","stars":691,"forks":23,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-02-27T23:27:36Z","pushedAt":"2026-04-16T16:38:25Z","archived":false,"owner":{"login":"kossisoroyce","name":"Kossiso Udodi","type":"User","url":"https://github.com/kossisoroyce","location":"Accra","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyMDAwNDU5ODg=","name":"cs-web-tech-legon","nameWithOwner":"codeoverdoze/cs-web-tech-legon","url":"https://github.com/codeoverdoze/cs-web-tech-legon","description":"This repo contains the teaching and study material for the CSCD311 (Web Design and Development) course at the University of Ghana, Legon - Department of Comput…","stars":42,"forks":19,"primaryLanguage":"JavaScript","license":null,"createdAt":"2019-08-01T12:24:46Z","pushedAt":"2021-04-23T21:26:05Z","archived":false,"owner":{"login":"codeoverdoze","name":"Codeoverdoze","type":"User","url":"https://github.com/codeoverdoze","location":"Accra, Ghana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"},
   {"rank":100,"id":"R_kgDOGOvyAQ","name":"bolt-react-native","nameWithOwner":"kangah-codes/bolt-react-native","url":"https://github.com/kangah-codes/bolt-react-native","description":null,"stars":41,"forks":21,"primaryLanguage":"JavaScript","license":null,"createdAt":"2021-10-17T11:59:24Z","pushedAt":"2021-10-21T12:39:00Z","archived":false,"owner":{"login":"kangah-codes","name":"Joshua Akangah","type":"User","url":"https://github.com/kangah-codes","location":"Accra, Ghana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "05493530369f203b",
-"updatedAt": "2026-12-18T18:14:08.499Z",
+"contentHash": "3b357fa7facfa8db",
+"updatedAt": "2026-12-18T18:54:46.858Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-18T18:14:08.499Z"
+"generatedAt": "2026-12-18T18:54:46.858Z"
 }

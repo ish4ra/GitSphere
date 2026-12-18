@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 290</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 126</sub> |
+| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 296</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 128</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>128</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JE.json">JSON</a>
 
 </div>
 
@@ -863,6 +863,15 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><a href="https://github.com/nathannicholls"><img src="https://avatars.githubusercontent.com/u/6506195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathannicholls"><b>Nathan Nicholls</b></a><br><sub>&#64;nathannicholls · 2 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">4</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/jackleriche"><img src="https://avatars.githubusercontent.com/u/397182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackleriche"><b>Jack Le Riche</b></a><br><sub>&#64;jackleriche · 4 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -871,7 +880,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/lonnie-souder-ii"><img src="https://avatars.githubusercontent.com/u/15933766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lonnie-souder-ii"><b>Lonnie L. Souder II</b></a><br><sub>&#64;lonnie-souder-ii · 9 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
@@ -880,7 +889,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Sun-Wukong"><img src="https://avatars.githubusercontent.com/u/5842787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sun-Wukong"><b>Jason</b></a><br><sub>&#64;Sun-Wukong · 45 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -889,7 +898,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/bharath-viz"><img src="https://avatars.githubusercontent.com/u/39288305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bharath-viz"><b>Bharath Sunkavalli</b></a><br><sub>&#64;bharath-viz · 7 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -898,7 +907,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/jonnyjones99"><img src="https://avatars.githubusercontent.com/u/72031997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonnyjones99"><b>Jonny Jones</b></a><br><sub>&#64;jonnyjones99 · 3 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
@@ -907,7 +916,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/PandaBearz"><img src="https://avatars.githubusercontent.com/u/28508352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PandaBearz"><b>Samuel VanCuren</b></a><br><sub>&#64;PandaBearz · 32 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -915,51 +924,44 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Mick66"><img src="https://avatars.githubusercontent.com/u/17249746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mick66"><b>Mick Brennan</b></a><br><sub>&#64;Mick66 · 0 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
 
-### Ranks 101–126
+### Ranks 101–128
 
 <details>
-<summary><b>Ranks 101–126</b></summary>
+<summary><b>Ranks 101–128</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [br1an.m0ran](https://github.com/brianmoran) <sub>&#64;brianmoran</sub> | **3** | 1 | 1 | 0 | 0 |
-| 102 | [Chris Mousdale](https://github.com/Chrisedmo) <sub>&#64;Chrisedmo</sub> | **3** | 0 | 0 | 0 | 0 |
-| 103 | [Tom Andrews](https://github.com/SirElTomato) <sub>&#64;SirElTomato</sub> | **2** | 2 | 0 | 0 | 0 |
-| 104 | [david bania](https://github.com/dmbania) <sub>&#64;dmbania</sub> | **2** | 1 | 0 | 0 | 0 |
-| 105 | [lzhu06](https://github.com/lzhu06) <sub>&#64;lzhu06</sub> | **2** | 1 | 0 | 0 | 0 |
-| 106 | [shotkin](https://github.com/shotkin) <sub>&#64;shotkin</sub> | **2** | 1 | 0 | 0 | 0 |
-| 107 | [Mike Nakhimovich](https://github.com/digitalbuddha) <sub>&#64;digitalbuddha</sub> | **2** | 0 | 0 | 1 | 0 |
-| 108 | [Nick Cappadona](https://github.com/cappadona) <sub>&#64;cappadona</sub> | **2** | 0 | 1 | 1 | 0 |
-| 109 | [MilaFabio](https://github.com/MilaFabio) <sub>&#64;MilaFabio</sub> | **2** | 0 | 0 | 0 | 1 |
-| 110 | [Dominic Samphier](https://github.com/wildgeodude) <sub>&#64;wildgeodude</sub> | **2** | 0 | 0 | 2 | 0 |
-| 111 | [Andrew Blanco](https://github.com/ablanco24) <sub>&#64;ablanco24</sub> | **2** | 0 | 0 | 1 | 0 |
-| 112 | [Diane M. Napolitano](https://github.com/dmnapolitano) <sub>&#64;dmnapolitano</sub> | **1** | 1 | 0 | 0 | 0 |
-| 113 | [John Mullanaphy](https://github.com/mullanaphy) <sub>&#64;mullanaphy</sub> | **1** | 1 | 0 | 0 | 0 |
-| 114 | [Lee Carré](https://github.com/Lee-Carre) <sub>&#64;Lee-Carre</sub> | **1** | 1 | 0 | 0 | 0 |
-| 115 | [Dan Gautsch](https://github.com/dgautsch) <sub>&#64;dgautsch</sub> | **1** | 0 | 0 | 0 | 1 |
-| 116 | [Richard Moore](https://github.com/r-moore) <sub>&#64;r-moore</sub> | **1** | 0 | 0 | 0 | 0 |
-| 117 | [Mike Coles](https://github.com/MikeColes) <sub>&#64;MikeColes</sub> | **1** | 0 | 0 | 0 | 1 |
-| 118 | [Daniel Mullin](https://github.com/danielmullin) <sub>&#64;danielmullin</sub> | **1** | 0 | 1 | 0 | 0 |
-| 119 | [Christopher Allen-Poole](https://github.com/cwallenpoole) <sub>&#64;cwallenpoole</sub> | **1** | 0 | 0 | 0 | 0 |
-| 120 | [Isaul Vargas](https://github.com/isaulv) <sub>&#64;isaulv</sub> | **1** | 0 | 0 | 0 | 0 |
-| 121 | [Conor](https://github.com/Corgiii) <sub>&#64;Corgiii</sub> | **1** | 0 | 0 | 0 | 0 |
-| 122 | [Frank Tang](https://github.com/FT1006) <sub>&#64;FT1006</sub> | **1** | 0 | 0 | 0 | 0 |
-| 123 | [Dan](https://github.com/devdanio) <sub>&#64;devdanio</sub> | **1** | 0 | 0 | 0 | 1 |
-| 124 | [Jonathan Gabriel Romero](https://github.com/yahoofinanceSPv1) <sub>&#64;yahoofinanceSPv1</sub> | **1** | 0 | 0 | 0 | 0 |
-| 125 | [Yann](https://github.com/EpicYann10) <sub>&#64;EpicYann10</sub> | **1** | 0 | 0 | 0 | 0 |
-| 126 | [Joshua Raslowksy](https://github.com/joshraslowsky) <sub>&#64;joshraslowsky</sub> | **1** | 0 | 1 | 0 | 0 |
+| 101 | [Mick Brennan](https://github.com/Mick66) <sub>&#64;Mick66</sub> | **3** | 2 | 0 | 0 | 0 |
+| 102 | [br1an.m0ran](https://github.com/brianmoran) <sub>&#64;brianmoran</sub> | **3** | 1 | 1 | 0 | 0 |
+| 103 | [Chris Mousdale](https://github.com/Chrisedmo) <sub>&#64;Chrisedmo</sub> | **3** | 0 | 0 | 0 | 0 |
+| 104 | [Tom Andrews](https://github.com/SirElTomato) <sub>&#64;SirElTomato</sub> | **2** | 2 | 0 | 0 | 0 |
+| 105 | [david bania](https://github.com/dmbania) <sub>&#64;dmbania</sub> | **2** | 1 | 0 | 0 | 0 |
+| 106 | [lzhu06](https://github.com/lzhu06) <sub>&#64;lzhu06</sub> | **2** | 1 | 0 | 0 | 0 |
+| 107 | [shotkin](https://github.com/shotkin) <sub>&#64;shotkin</sub> | **2** | 1 | 0 | 0 | 0 |
+| 108 | [Mike Nakhimovich](https://github.com/digitalbuddha) <sub>&#64;digitalbuddha</sub> | **2** | 0 | 0 | 1 | 0 |
+| 109 | [Nick Cappadona](https://github.com/cappadona) <sub>&#64;cappadona</sub> | **2** | 0 | 1 | 1 | 0 |
+| 110 | [MilaFabio](https://github.com/MilaFabio) <sub>&#64;MilaFabio</sub> | **2** | 0 | 0 | 0 | 1 |
+| 111 | [Dominic Samphier](https://github.com/wildgeodude) <sub>&#64;wildgeodude</sub> | **2** | 0 | 0 | 2 | 0 |
+| 112 | [Andrew Blanco](https://github.com/ablanco24) <sub>&#64;ablanco24</sub> | **2** | 0 | 0 | 1 | 0 |
+| 113 | [Diane M. Napolitano](https://github.com/dmnapolitano) <sub>&#64;dmnapolitano</sub> | **1** | 1 | 0 | 0 | 0 |
+| 114 | [John Mullanaphy](https://github.com/mullanaphy) <sub>&#64;mullanaphy</sub> | **1** | 1 | 0 | 0 | 0 |
+| 115 | [Lee Carré](https://github.com/Lee-Carre) <sub>&#64;Lee-Carre</sub> | **1** | 1 | 0 | 0 | 0 |
+| 116 | [Dan Gautsch](https://github.com/dgautsch) <sub>&#64;dgautsch</sub> | **1** | 0 | 0 | 0 | 1 |
+| 117 | [Richard Moore](https://github.com/r-moore) <sub>&#64;r-moore</sub> | **1** | 0 | 0 | 0 | 0 |
+| 118 | [Mike Coles](https://github.com/MikeColes) <sub>&#64;MikeColes</sub> | **1** | 0 | 0 | 0 | 1 |
+| 119 | [Daniel Mullin](https://github.com/danielmullin) <sub>&#64;danielmullin</sub> | **1** | 0 | 1 | 0 | 0 |
+| 120 | [Christopher Allen-Poole](https://github.com/cwallenpoole) <sub>&#64;cwallenpoole</sub> | **1** | 0 | 0 | 0 | 0 |
+| 121 | [Isaul Vargas](https://github.com/isaulv) <sub>&#64;isaulv</sub> | **1** | 0 | 0 | 0 | 0 |
+| 122 | [Conor](https://github.com/Corgiii) <sub>&#64;Corgiii</sub> | **1** | 0 | 0 | 0 | 0 |
+| 123 | [Frank Tang](https://github.com/FT1006) <sub>&#64;FT1006</sub> | **1** | 0 | 0 | 0 | 0 |
+| 124 | [Dan](https://github.com/devdanio) <sub>&#64;devdanio</sub> | **1** | 0 | 0 | 0 | 1 |
+| 125 | [Jonathan Gabriel Romero](https://github.com/yahoofinanceSPv1) <sub>&#64;yahoofinanceSPv1</sub> | **1** | 0 | 0 | 0 | 0 |
+| 126 | [Yann](https://github.com/EpicYann10) <sub>&#64;EpicYann10</sub> | **1** | 0 | 0 | 0 | 0 |
+| 127 | [Reed Rosenberg](https://github.com/spacecoffin) <sub>&#64;spacecoffin</sub> | **1** | 0 | 0 | 0 | 1 |
+| 128 | [Joshua Raslowksy](https://github.com/joshraslowsky) <sub>&#64;joshraslowsky</sub> | **1** | 0 | 1 | 0 | 0 |
 
 </details>
 
@@ -997,7 +999,7 @@
 | 7 | [Michael Butler](https://github.com/michaelbutler1998) <sub>&#64;michaelbutler1998</sub> | **7** | #15 |
 | 8 | [Gary Feltham](https://github.com/garyfeltham) <sub>&#64;garyfeltham</sub> | **7** | #30 |
 | 9 | [Daniel Nunns](https://github.com/nunnsy) <sub>&#64;nunnsy</sub> | **6** | #31 |
-| 10 | [Lonnie L. Souder II](https://github.com/lonnie-souder-ii) <sub>&#64;lonnie-souder-ii</sub> | **4** | #95 |
+| 10 | [Lonnie L. Souder II](https://github.com/lonnie-souder-ii) <sub>&#64;lonnie-souder-ii</sub> | **4** | #96 |
 
 </details>
 
@@ -1023,7 +1025,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 290 of 290 discovered developers (0 awaiting measurement).
+- **Measured:** 296 of 296 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 17 in round 1.

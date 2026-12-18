@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 473</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/cojocaru-david"><img src="https://avatars.githubusercontent.com/u/85460567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cojocaru-david"><b>Cojocaru David</b></a><br><sub>&#64;cojocaru-david</sub></td>
-<td align="right"><b>876</b></td>
+<td align="right"><b>875</b></td>
 <td align="right">10</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -840,12 +840,12 @@
 | 206 | [Andrei Silviu Dragnea](https://github.com/andreisilviudragnea) <sub>&#64;andreisilviudragnea</sub> | **107** | 119 | <sub>Bucharest, Romania</sub> |
 | 207 | [Mihai Vilcu](https://github.com/mihai-vlc) <sub>&#64;mihai-vlc</sub> | **107** | 110 | <sub>Romania</sub> |
 | 208 | [Kuran Kaname](https://github.com/celtare21) <sub>&#64;celtare21</sub> | **107** | 102 | <sub>Romania</sub> |
-| 209 | [Petre Costin Robert](https://github.com/PetreCostin) <sub>&#64;PetreCostin</sub> | **107** | 47 | <sub>Bucharest</sub> |
-| 210 | [Tarek Bohdima](https://github.com/Tarek-Bohdima) <sub>&#64;Tarek-Bohdima</sub> | **107** | 25 | <sub>Bucharest, Romania</sub> |
-| 211 | [sei](https://github.com/H3ALINGBREEZE) <sub>&#64;H3ALINGBREEZE</sub> | **107** | 0 | <sub>Safe server spawn or hoyo area.…</sub> |
-| 212 | [Alex Objelean](https://github.com/alexo) <sub>&#64;alexo</sub> | **106** | 69 | <sub>Cluj-Napoca, Romania</sub> |
-| 213 | [Stefan Neculai](https://github.com/stefanneculai) <sub>&#64;stefanneculai</sub> | **106** | 54 | <sub>Bucharest</sub> |
-| 214 | [Alexandra Iordache](https://github.com/alxiord) <sub>&#64;alxiord</sub> | **106** | 41 | <sub>Bucharest</sub> |
+| 209 | [Tarek Bohdima](https://github.com/Tarek-Bohdima) <sub>&#64;Tarek-Bohdima</sub> | **107** | 25 | <sub>Bucharest, Romania</sub> |
+| 210 | [Alex Objelean](https://github.com/alexo) <sub>&#64;alexo</sub> | **106** | 69 | <sub>Cluj-Napoca, Romania</sub> |
+| 211 | [Stefan Neculai](https://github.com/stefanneculai) <sub>&#64;stefanneculai</sub> | **106** | 54 | <sub>Bucharest</sub> |
+| 212 | [Petre Costin Robert](https://github.com/PetreCostin) <sub>&#64;PetreCostin</sub> | **106** | 47 | <sub>Bucharest</sub> |
+| 213 | [Alexandra Iordache](https://github.com/alxiord) <sub>&#64;alxiord</sub> | **106** | 41 | <sub>Bucharest</sub> |
+| 214 | [sei](https://github.com/H3ALINGBREEZE) <sub>&#64;H3ALINGBREEZE</sub> | **106** | 0 | <sub>Safe server spawn or hoyo area.…</sub> |
 | 215 | [Andrei Diaconu](https://github.com/andreidiaconu) <sub>&#64;andreidiaconu</sub> | **105** | 42 | <sub>Iasi, Romania</sub> |
 | 216 | [Catalin Cristu](https://github.com/catalinc) <sub>&#64;catalinc</sub> | **105** | 40 | <sub>Bucharest, Romania</sub> |
 | 217 | [Costin Pal](https://github.com/YouGotHitByGunner) <sub>&#64;YouGotHitByGunner</sub> | **105** | 12 | <sub>Bucharest, Romania</sub> |

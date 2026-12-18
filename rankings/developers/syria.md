@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 412</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Makihataima-Ken"><img src="https://avatars.githubusercontent.com/u/153117787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makihataima-Ken"><b>Ahmad Soud</b></a><br><sub>&#64;Makihataima-Ken</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">39</td>
 <td><sub>Damascus</sub></td>
 </tr>
@@ -1084,8 +1084,8 @@
 | 442 | [Mohamed Nazer Al-habshe](https://github.com/InfoSecNazir) <sub>&#64;InfoSecNazir</sub> | **6** | 23 | <sub>Syria</sub> |
 | 443 | [Hamid Alhaj](https://github.com/hamidAlhaj) <sub>&#64;hamidAlhaj</sub> | **6** | 22 | <sub>Syria</sub> |
 | 444 | [Mohamad-Ammis](https://github.com/Mohamad-Ammis) <sub>&#64;Mohamad-Ammis</sub> | **6** | 21 | <sub>Damascus , Syria</sub> |
-| 445 | [Saeed Al-Haj Hussein](https://github.com/Sa3ed-031) <sub>&#64;Sa3ed-031</sub> | **6** | 21 | <sub>Syria</sub> |
-| 446 | [Hamza Nabulsi](https://github.com/hamzanabulse) <sub>&#64;hamzanabulse</sub> | **6** | 20 | <sub>syria</sub> |
+| 445 | [Hamza Nabulsi](https://github.com/hamzanabulse) <sub>&#64;hamzanabulse</sub> | **6** | 20 | <sub>syria</sub> |
+| 446 | [Saeed Al-Haj Hussein](https://github.com/Sa3ed-031) <sub>&#64;Sa3ed-031</sub> | **6** | 20 | <sub>Syria</sub> |
 | 447 | [Haneen Hariri](https://github.com/haneenhariri) <sub>&#64;haneenhariri</sub> | **6** | 19 | <sub>syria,daraa</sub> |
 | 448 | [MayarHammed-FronEnd Devoloper](https://github.com/MayarHammed) <sub>&#64;MayarHammed</sub> | **6** | 18 | <sub>Syria</sub> |
 | 449 | [Mohammad Momen Defdaa](https://github.com/d3fd44) <sub>&#64;d3fd44</sub> | **6** | 17 | <sub>Damascus - Syria</sub> |

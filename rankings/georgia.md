@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/Samukashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samukashvili/LUMEN-PS"><b>Samukashvili/LUMEN-PS</b></a><br><sub>Flatbed-scanner photometric stereo for generating normal, albedo, height, and alpha texture maps.</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/n7olkachev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n7olkachev/db-ui"><b>n7olkachev/db-ui</b></a><br><sub>simple database management UI</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/lobibox"><b>thecodeholic/lobibox</b></a><br><sub>Responsive jQuery notification plugin</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">87</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/express-react-redux-starter"><b>DimiMikadze/express-react-redux-starter</b></a> <sub>archived</sub><br><sub>Starter for Express, React, Redux, SCSS applications</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">37</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/yii2-ecommerce-website"><b>thecodeholic/yii2-ecommerce-website</b></a><br><sub>E-commerce website with admin panel build on Yii2 framework</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">55</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/entGriff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/entGriff/Python-Synopsis"><b>entGriff/Python-Synopsis</b></a><br><sub>Python Study Guide</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">13</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/swift-pretextkit"><b>tornikegomareli/swift-pretextkit</b></a><br><sub>Swift port of chenglou/pretext, arithmetic text measurement for Apple platforms</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">10</td>
-<td>Swift</td>
 </tr>
 </tbody>
 </table>
@@ -734,15 +734,15 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 11k | #2 <a href="https://github.com/rlidwka/sinopia">rlidwka/sinopia</a> |
 | TypeScript | 18 | ███████▋ | 11k | #5 <a href="https://github.com/samgozman/YoptaScript">samgozman/YoptaScript</a> |
-| Python | 12 | █████ | 6.8k | #13 <a href="https://github.com/python273/vk_api">python273/vk&#95;api</a> |
+| Python | 13 | █████▌ | 7.0k | #13 <a href="https://github.com/python273/vk_api">python273/vk&#95;api</a> |
 | C# | 10 | ████▎ | 6.4k | #8 <a href="https://github.com/Giorgi/EntityFramework.Exceptions">Giorgi/EntityFramework.Exceptions</a> |
 | PHP | 10 | ████▎ | 5.4k | #7 <a href="https://github.com/Stichoza/google-translate-php">Stichoza/google-translate-php</a> |
 | No language detected | 6 | ██▌ | 5.3k | #4 <a href="https://github.com/thecodeholic/php-developer-roadmap">thecodeholic/php-developer-roadmap</a> |
 | Shell | 3 | █▎ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
 | HTML | 3 | █▎ | 1.8k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
-| Swift | 3 | █▎ | 1.1k | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
 | Go | 2 | ▉ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
 | Java | 2 | ▉ | 960 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
+| Swift | 2 | ▉ | 908 | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
 | Objective-C | 2 | ▉ | 809 | #34 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
 | CSS | 2 | ▉ | 479 | #78 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
 | Dart | 1 | ▍ | 4.6k | #3 <a href="https://github.com/gokadzev/Musify">gokadzev/Musify</a> |
@@ -761,8 +761,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 187 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 190 stars; 150 attributed candidates are tracked.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 25 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

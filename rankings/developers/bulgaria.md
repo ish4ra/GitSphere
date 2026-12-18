@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 500</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 507</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -815,8 +815,8 @@
 | 181 | [Мартин Симеонов](https://github.com/martinsimeonov) <sub>&#64;martinsimeonov</sub> | **113** | 4 | <sub>София, България</sub> |
 | 182 | [Atanas Vasilev](https://github.com/NaskoIT) <sub>&#64;NaskoIT</sub> | **112** | 79 | <sub>Sofia, Bulgaria</sub> |
 | 183 | [Dimitar](https://github.com/bulgariamitko) <sub>&#64;bulgariamitko</sub> | **112** | 41 | <sub>Bulgaria</sub> |
-| 184 | [Ivan Tcholakov](https://github.com/ivantcholakov) <sub>&#64;ivantcholakov</sub> | **112** | 18 | <sub>Sofia, BULGARIA</sub> |
-| 185 | [Igor Nepipenko](https://github.com/NepipenkoIgor) <sub>&#64;NepipenkoIgor</sub> | **111** | 150 | <sub>Sveti Vlas, Bulgaria</sub> |
+| 184 | [Igor Nepipenko](https://github.com/NepipenkoIgor) <sub>&#64;NepipenkoIgor</sub> | **111** | 150 | <sub>Sveti Vlas, Bulgaria</sub> |
+| 185 | [Ivan Tcholakov](https://github.com/ivantcholakov) <sub>&#64;ivantcholakov</sub> | **111** | 18 | <sub>Sofia, BULGARIA</sub> |
 | 186 | [Nikola Svetoslavov](https://github.com/Justsvetoslavov) <sub>&#64;Justsvetoslavov</sub> | **110** | 5 | <sub>Sofia, Bulgaria</sub> |
 | 187 | [Dimitar Danailov (a.k.a Mitco)](https://github.com/dimitardanailov) <sub>&#64;dimitardanailov</sub> | **109** | 233 | <sub>Bulgaria</sub> |
 | 188 | [Rumen Damyanov](https://github.com/RumenDamyanov) <sub>&#64;RumenDamyanov</sub> | **109** | 74 | <sub>Bulgaria (EU)</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 427</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/xandro2021"><img src="https://avatars.githubusercontent.com/u/88587370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xandro2021"><b>xandro2021</b></a><br><sub>&#64;xandro2021</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">68</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -744,11 +744,11 @@
 | 110 | [Jorge Araya Navarro](https://github.com/elzorrorebelde) <sub>&#64;elzorrorebelde</sub> | **46** | 38 | <sub>Costa Rica</sub> |
 | 111 | [Alvaro Figueroa](https://github.com/fede2cr) <sub>&#64;fede2cr</sub> | **45** | 236 | <sub>Costa Rica</sub> |
 | 112 | [Nahúm Murillo](https://github.com/nahum0804) <sub>&#64;nahum0804</sub> | **45** | 52 | <sub>San Carlos, Costa Rica.</sub> |
-| 113 | [Hemanuel Vargas Ugalde](https://github.com/henmanuel) <sub>&#64;henmanuel</sub> | **45** | 43 | <sub>Costa Rica</sub> |
-| 114 | [Marco Araya Jiménez](https://github.com/coxmars) <sub>&#64;coxmars</sub> | **45** | 20 | <sub>Costa Rica</sub> |
-| 115 | [Ars](https://github.com/arschz) <sub>&#64;arschz</sub> | **45** | 12 | <sub>Costa Rica</sub> |
-| 116 | [Robert Cerdas Gómez](https://github.com/Robertcego) <sub>&#64;Robertcego</sub> | **44** | 75 | <sub>Costa Rica</sub> |
-| 117 | [Kevin A. Hernández Rostrán](https://github.com/kevinah95) <sub>&#64;kevinah95</sub> | **44** | 70 | <sub>San José, Costa Rica</sub> |
+| 113 | [Marco Araya Jiménez](https://github.com/coxmars) <sub>&#64;coxmars</sub> | **45** | 20 | <sub>Costa Rica</sub> |
+| 114 | [Ars](https://github.com/arschz) <sub>&#64;arschz</sub> | **45** | 12 | <sub>Costa Rica</sub> |
+| 115 | [Robert Cerdas Gómez](https://github.com/Robertcego) <sub>&#64;Robertcego</sub> | **44** | 75 | <sub>Costa Rica</sub> |
+| 116 | [Kevin A. Hernández Rostrán](https://github.com/kevinah95) <sub>&#64;kevinah95</sub> | **44** | 70 | <sub>San José, Costa Rica</sub> |
+| 117 | [Hemanuel Vargas Ugalde](https://github.com/henmanuel) <sub>&#64;henmanuel</sub> | **44** | 43 | <sub>Costa Rica</sub> |
 | 118 | [Leonardo Murillo](https://github.com/murillodigital) <sub>&#64;murillodigital</sub> | **44** | 43 | <sub>San Jose, Costa Rica</sub> |
 | 119 | [Gaby](https://github.com/m0000g) <sub>&#64;m0000g</sub> | **44** | 12 | <sub>Costa Rica</sub> |
 | 120 | [Georgina Grey](https://github.com/ggrey) <sub>&#64;ggrey</sub> | **44** | 0 | <sub>San José, Costa Rica</sub> |

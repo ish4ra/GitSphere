@@ -5,7 +5,7 @@
 "country": {"code":"ID","name":"Indonesia","slug":"indonesia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":119,"candidates":2161,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":183,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":119,"candidates":2190,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":183,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI2ODE4OTQ=","login":"sandhikagalih","name":"Sandhika Galih","url":"https://github.com/sandhikagalih","avatarUrl":"https://avatars.githubusercontent.com/u/2681894?s=80&v=4","followers":18742,"publicRepos":109,"location":"Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"U_kgDOB7ummA","login":"rasidi3112","name":"Ahmad-Rasidi","url":"https://github.com/rasidi3112","avatarUrl":"https://avatars.githubusercontent.com/u/129738392?s=80&v=4","followers":6944,"publicRepos":49,"location":"Lombok, Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -33,7 +33,7 @@
   {"rank":24,"id":"MDQ6VXNlcjY3ODk5OTE=","login":"alfianlosari","name":"Alfian Losari","url":"https://github.com/alfianlosari","avatarUrl":"https://avatars.githubusercontent.com/u/6789991?s=80&v=4","followers":1592,"publicRepos":258,"location":"Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":25,"id":"MDQ6VXNlcjU1MzE4MTcy","login":"theodorusclarence","name":"Theodorus Clarence","url":"https://github.com/theodorusclarence","avatarUrl":"https://avatars.githubusercontent.com/u/55318172?s=80&v=4","followers":1480,"publicRepos":169,"location":"Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":26,"id":"MDQ6VXNlcjQxMzEzNzg1","login":"Ranginang67","name":"Ms.ambari","url":"https://github.com/Ranginang67","avatarUrl":"https://avatars.githubusercontent.com/u/41313785?s=80&v=4","followers":1406,"publicRepos":11,"location":"Indonesia - Tangerang","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
-  {"rank":27,"id":"U_kgDOB8nQRw","login":"HunxByts","name":"K1LLU","url":"https://github.com/HunxByts","avatarUrl":"https://avatars.githubusercontent.com/u/130666567?s=80&v=4","followers":1366,"publicRepos":26,"location":"Kaltimantan, Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
+  {"rank":27,"id":"U_kgDOB8nQRw","login":"HunxByts","name":"K1LLU","url":"https://github.com/HunxByts","avatarUrl":"https://avatars.githubusercontent.com/u/130666567?s=80&v=4","followers":1367,"publicRepos":26,"location":"Kaltimantan, Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":28,"id":"MDQ6VXNlcjg3NzAzMzIy","login":"theodevoid","name":"theodevoid","url":"https://github.com/theodevoid","avatarUrl":"https://avatars.githubusercontent.com/u/87703322?s=80&v=4","followers":1324,"publicRepos":39,"location":"Tangerang Selatan, Indonesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":29,"id":"MDQ6VXNlcjUxMTIyODQ=","login":"imrenagi","name":"Imre Nagi","url":"https://github.com/imrenagi","avatarUrl":"https://avatars.githubusercontent.com/u/5112284?s=80&v=4","followers":1309,"publicRepos":146,"location":"Jakarta","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":30,"id":"MDQ6VXNlcjExNDc5MTg=","login":"rizafahmi","name":"Riza Fahmi","url":"https://github.com/rizafahmi","avatarUrl":"https://avatars.githubusercontent.com/u/1147918?s=80&v=4","followers":1280,"publicRepos":435,"location":"Jakarta","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQwOTQ1NQ==","login":"za","name":"za","url":"https://github.com/za","avatarUrl":"https://avatars.githubusercontent.com/u/409455?s=80&v=4","followers":119,"publicRepos":215,"location":"Jakarta, Indonesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjQ5NTMwNjk=","login":"DrSensor","name":"૮༼⚆︿⚆༽つ","url":"https://github.com/DrSensor","avatarUrl":"https://avatars.githubusercontent.com/u/4953069?s=80&v=4","followers":119,"publicRepos":166,"location":"Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "5a0c5c3ad664acd8",
-"updatedAt": "2026-12-18T17:33:16.018Z",
+"contentHash": "804d6d1de0b9e459",
+"updatedAt": "2026-12-18T18:54:46.858Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-18T17:33:16.018Z"
+"generatedAt": "2026-12-18T18:54:46.858Z"
 }

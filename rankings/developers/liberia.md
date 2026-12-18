@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 895</sub> | <a href="../contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
+| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 895</sub> | <a href="../contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 288</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1054,92 +1054,92 @@
 | 412 | [Blama A Konneh](https://github.com/Blama2004) <sub>&#64;Blama2004</sub> | **0** | 3 | <sub>Liberia</sub> |
 | 413 | [Bill Wriyee](https://github.com/blessboi-dev) <sub>&#64;blessboi-dev</sub> | **0** | 3 | <sub>West Africa, Liberia</sub> |
 | 414 | [bubaragressor](https://github.com/bubaragressor) <sub>&#64;bubaragressor</sub> | **0** | 3 | <sub>Liberia (LR)</sub> |
-| 415 | [Charles W Gamys](https://github.com/ClassicBoy2022) <sub>&#64;ClassicBoy2022</sub> | **0** | 3 | <sub>Tubmanburg</sub> |
-| 416 | [Reuben V. Kaliku](https://github.com/diotoomey-source) <sub>&#64;diotoomey-source</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 417 | [Emmanuel G. Ballah](https://github.com/eballah92) <sub>&#64;eballah92</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 418 | [Emmanuel Mollyzainnyy Peters](https://github.com/epeters-byui) <sub>&#64;epeters-byui</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
-| 419 | [ernestsia](https://github.com/ernestsia) <sub>&#64;ernestsia</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
-| 420 | [Samuel Isaac Zahn](https://github.com/evangzahn) <sub>&#64;evangzahn</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
-| 421 | [Fred George Morris Jr](https://github.com/fredmorris231) <sub>&#64;fredmorris231</sub> | **0** | 3 | <sub>Monrovia</sub> |
-| 422 | [Gardiner](https://github.com/Gardinermorris) <sub>&#64;Gardinermorris</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
-| 423 | [GlobeScholars Pathways, LLC](https://github.com/GlobeScholarsPathways) <sub>&#64;GlobeScholarsPathways</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
-| 424 | [ImpactTEEN](https://github.com/ImpactTEEN) <sub>&#64;ImpactTEEN</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 425 | [Jerry Jaweh Tiehn](https://github.com/Jaweh) <sub>&#64;Jaweh</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
-| 426 | [Jean Kangar](https://github.com/jeankangar) <sub>&#64;jeankangar</sub> | **0** | 3 | <sub>Oldest Congo Town, Monrovia Lib…</sub> |
-| 427 | [Jerome S. Patrick](https://github.com/jeromespatrick) <sub>&#64;jeromespatrick</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 428 | [Julius M. Howard](https://github.com/jhiword) <sub>&#64;jhiword</sub> | **0** | 3 | <sub>Voinjama City, Lofa County-Libe…</sub> |
-| 429 | [Joseph Boyah](https://github.com/Joseph3499) <sub>&#64;Joseph3499</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 430 | [KARSOR MULBAH](https://github.com/KarsRepo) <sub>&#64;KarsRepo</sub> | **0** | 3 | <sub>PAYNESVILLE CITY, MONROVIA LIBE…</sub> |
-| 431 | [Last Hope Foundation](https://github.com/lasthopefoundation2025-arch) <sub>&#64;lasthopefoundation2025-arch</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 432 | [LegalJoel](https://github.com/LegalJoel) <sub>&#64;LegalJoel</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 433 | [Leroy Dayougar](https://github.com/Leodeebo) <sub>&#64;Leodeebo</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 434 | [Lex](https://github.com/llexxchad-hash) <sub>&#64;llexxchad-hash</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
-| 435 | [Mark Garbee](https://github.com/markgarbee) <sub>&#64;markgarbee</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
-| 436 | [Marshall Teah](https://github.com/Marshallteah) <sub>&#64;Marshallteah</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 437 | [Mitchell Kanneh](https://github.com/mitchellsbkanneh-web) <sub>&#64;mitchellsbkanneh-web</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 438 | [Morris V Gray](https://github.com/morrisvgray-droid) <sub>&#64;morrisvgray-droid</sub> | **0** | 3 | <sub>Monrovia</sub> |
-| 439 | [philipArt277](https://github.com/philipArt277) <sub>&#64;philipArt277</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 440 | [Prince W. Dahn Jr](https://github.com/princedahn-14) <sub>&#64;princedahn-14</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
-| 441 | [Prince Q. Dolo](https://github.com/Princequalledolo) <sub>&#64;Princequalledolo</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
-| 442 | [Prince G. Tarr](https://github.com/ptarr9748-wq) <sub>&#64;ptarr9748-wq</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 443 | [TimothyDavis231](https://github.com/TimothyDavis231) <sub>&#64;TimothyDavis231</sub> | **0** | 3 | <sub>Lower Johnsonville Monsterrado…</sub> |
-| 444 | [Top Notch Africa](https://github.com/topnotchafrica54) <sub>&#64;topnotchafrica54</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 445 | [tutuingying](https://github.com/tutuingying) <sub>&#64;tutuingying</sub> | **0** | 3 | <sub>Monrovia</sub> |
-| 446 | [Victor Kabaku Jarlwood Jr](https://github.com/vjarlwood) <sub>&#64;vjarlwood</sub> | **0** | 3 | <sub>Monrovia</sub> |
-| 447 | [William Carter](https://github.com/william-389) <sub>&#64;william-389</sub> | **0** | 3 | <sub>Liberia</sub> |
-| 448 | [Francis Yelorbah](https://github.com/0880033609) <sub>&#64;0880033609</sub> | **0** | 2 | <sub>Oldest Congo Town, Monrovia, Li…</sub> |
-| 449 | [Christine Sweede](https://github.com/123chri) <sub>&#64;123chri</sub> | **0** | 2 | <sub>Airfield, Monrovia, Liberia</sub> |
-| 450 | [Aaron Morris Devine](https://github.com/Aaron517162) <sub>&#64;Aaron517162</sub> | **0** | 2 | <sub>Monrovia,Liberia</sub> |
-| 451 | [Alphez King](https://github.com/alphezking) <sub>&#64;alphezking</sub> | **0** | 2 | <sub>Liberia,Maryland</sub> |
-| 452 | [Angela Diahkah](https://github.com/angeladiahkah9-prog) <sub>&#64;angeladiahkah9-prog</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 453 | [ANDREW M. DIGGS](https://github.com/apexscholar4-dev) <sub>&#64;apexscholar4-dev</sub> | **0** | 2 | <sub>LIBERIA</sub> |
-| 454 | [astainy](https://github.com/astainy) <sub>&#64;astainy</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 455 | [James Acquoi Suworgo](https://github.com/asuworgo) <sub>&#64;asuworgo</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 456 | [Adventist University of West Africa](https://github.com/auwaliberia) <sub>&#64;auwaliberia</sub> | **0** | 2 | <sub>Margibi, Liberia</sub> |
-| 457 | [Bessidag Mission School](https://github.com/bessidag) <sub>&#64;bessidag</sub> | **0** | 2 | <sub>Montserrado Liberia</sub> |
-| 458 | [Bruno B. Ricks](https://github.com/BR5BB) <sub>&#64;BR5BB</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 459 | [yazir zuñiga](https://github.com/cabothepenguin) <sub>&#64;cabothepenguin</sub> | **0** | 2 | <sub>liberia</sub> |
-| 460 | [Caifa Korsor](https://github.com/Caifa2000) <sub>&#64;Caifa2000</sub> | **0** | 2 | <sub>Weala, Margibi County</sub> |
-| 461 | [Carenetliberia](https://github.com/Carenetliberia) <sub>&#64;Carenetliberia</sub> | **0** | 2 | <sub>Monrovia</sub> |
-| 462 | [Christian Weah](https://github.com/cweah) <sub>&#64;cweah</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 463 | [Darius Enoch Harmon Jr](https://github.com/dariusenochharmonjr) <sub>&#64;dariusenochharmonjr</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 464 | [Dave M. Weedor](https://github.com/Davera7) <sub>&#64;Davera7</sub> | **0** | 2 | <sub>Yekepa, Liberia</sub> |
-| 465 | [Children Care and Development Program S…](https://github.com/debamoonnsjtoe-alt) <sub>&#64;debamoonnsjtoe-alt</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 466 | [Dembo Micheal Mieh](https://github.com/debmo) <sub>&#64;debmo</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 467 | [Dennis R. Nimely, Jr.](https://github.com/dennisnimelyr) <sub>&#64;dennisnimelyr</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 468 | [Ephraim IC Doherty](https://github.com/dephraim) <sub>&#64;dephraim</sub> | **0** | 2 | <sub>liberia</sub> |
-| 469 | [DiggyGibson](https://github.com/DiggyGibson) <sub>&#64;DiggyGibson</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 470 | [Diamond J Zogbay](https://github.com/Dzogbay) <sub>&#64;Dzogbay</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 471 | [Edward Valentine](https://github.com/EdwardV25) <sub>&#64;EdwardV25</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 472 | [Ellison J. Kweh](https://github.com/EJK46) <sub>&#64;EJK46</sub> | **0** | 2 | <sub>Block C, Swankamore Community,…</sub> |
-| 473 | [Emmanuel Yormie](https://github.com/Emman77495) <sub>&#64;Emman77495</sub> | **0** | 2 | <sub>LIBERIA</sub> |
-| 474 | [Emmanuel The Lone Fighter](https://github.com/Emmanuelksackie) <sub>&#64;Emmanuelksackie</sub> | **0** | 2 | <sub>LIBERIA</sub> |
-| 475 | [Eric Karblee](https://github.com/EricKARBLEE) <sub>&#64;EricKARBLEE</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 476 | [Eric D. Mason](https://github.com/EricMasonuUoPeo) <sub>&#64;EricMasonuUoPeo</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 477 | [F. Mulbah Zig Forkpa, Jr.](https://github.com/fmulbahzig-debug) <sub>&#64;fmulbahzig-debug</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 478 | [Fofie Nyei](https://github.com/FN244) <sub>&#64;FN244</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 479 | [Emmanuel B. Dorbor Jr](https://github.com/FormulaMan) <sub>&#64;FormulaMan</sub> | **0** | 2 | <sub>Liberia/West Africa</sub> |
-| 480 | [Frontbook SMS Security](https://github.com/frontbook1922) <sub>&#64;frontbook1922</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 481 | [Kelvin Tour](https://github.com/GONTORWON) <sub>&#64;GONTORWON</sub> | **0** | 2 | <sub>Gardnersville, Liberia</sub> |
-| 482 | [Joshua Goodluck](https://github.com/goodluckjoshua) <sub>&#64;goodluckjoshua</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 483 | [guankeyigu](https://github.com/guankeyigu) <sub>&#64;guankeyigu</sub> | **0** | 2 | <sub>Monrovia</sub> |
-| 484 | [hadassah99](https://github.com/hadassah99) <sub>&#64;hadassah99</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 485 | [Differences](https://github.com/harrisongarteh-bot) <sub>&#64;harrisongarteh-bot</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 486 | [ITcient](https://github.com/ITcient) <sub>&#64;ITcient</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 487 | [Joshua Paye Nessian](https://github.com/J-PNessian) <sub>&#64;J-PNessian</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 488 | [Ja-mas N. Mulbah](https://github.com/jamas13) <sub>&#64;jamas13</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 489 | [James W. Russell](https://github.com/jameswrussell) <sub>&#64;jameswrussell</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 490 | [Jerry Keah Senapo](https://github.com/jerry-web-2025) <sub>&#64;jerry-web-2025</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 491 | [Jerry Yeakarzuah](https://github.com/Jerry-Yeakarzuah) <sub>&#64;Jerry-Yeakarzuah</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 492 | [Morris J. Sheriff](https://github.com/jheriff) <sub>&#64;jheriff</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 493 | [Joseph M Wilson](https://github.com/jmwilson-collab) <sub>&#64;jmwilson-collab</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 494 | [JOY N. ADESOKAN](https://github.com/JOYEE-ADE) <sub>&#64;JOYEE-ADE</sub> | **0** | 2 | <sub>MONROVIA LIBERIA</sub> |
-| 495 | [Shopora](https://github.com/justbecool27) <sub>&#64;justbecool27</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 496 | [Lakshmana Rao](https://github.com/lakshmanarao09) <sub>&#64;lakshmanarao09</sub> | **0** | 2 | <sub>liberia</sub> |
-| 497 | [Larry Kanwee](https://github.com/larrykanwee) <sub>&#64;larrykanwee</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 498 | [Lewis T. Doe](https://github.com/Lewis23-gif) <sub>&#64;Lewis23-gif</sub> | **0** | 2 | <sub>Monrovia Liberia</sub> |
-| 499 | [Lucas T. Knight](https://github.com/Lucasknight) <sub>&#64;Lucasknight</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 500 | [Stephen M. Gbanyan, Jr.](https://github.com/mambu9) <sub>&#64;mambu9</sub> | **0** | 2 | <sub>Montserrado</sub> |
+| 415 | [Christian Astainy Harris](https://github.com/c-astainyharris) <sub>&#64;c-astainyharris</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 416 | [Charles W Gamys](https://github.com/ClassicBoy2022) <sub>&#64;ClassicBoy2022</sub> | **0** | 3 | <sub>Tubmanburg</sub> |
+| 417 | [Reuben V. Kaliku](https://github.com/diotoomey-source) <sub>&#64;diotoomey-source</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 418 | [Emmanuel G. Ballah](https://github.com/eballah92) <sub>&#64;eballah92</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 419 | [Emmanuel Mollyzainnyy Peters](https://github.com/epeters-byui) <sub>&#64;epeters-byui</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
+| 420 | [ernestsia](https://github.com/ernestsia) <sub>&#64;ernestsia</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
+| 421 | [Samuel Isaac Zahn](https://github.com/evangzahn) <sub>&#64;evangzahn</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
+| 422 | [Fred George Morris Jr](https://github.com/fredmorris231) <sub>&#64;fredmorris231</sub> | **0** | 3 | <sub>Monrovia</sub> |
+| 423 | [Gardiner](https://github.com/Gardinermorris) <sub>&#64;Gardinermorris</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
+| 424 | [GlobeScholars Pathways, LLC](https://github.com/GlobeScholarsPathways) <sub>&#64;GlobeScholarsPathways</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
+| 425 | [ImpactTEEN](https://github.com/ImpactTEEN) <sub>&#64;ImpactTEEN</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 426 | [Jerry Jaweh Tiehn](https://github.com/Jaweh) <sub>&#64;Jaweh</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
+| 427 | [Jean Kangar](https://github.com/jeankangar) <sub>&#64;jeankangar</sub> | **0** | 3 | <sub>Oldest Congo Town, Monrovia Lib…</sub> |
+| 428 | [Jerome S. Patrick](https://github.com/jeromespatrick) <sub>&#64;jeromespatrick</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 429 | [Julius M. Howard](https://github.com/jhiword) <sub>&#64;jhiword</sub> | **0** | 3 | <sub>Voinjama City, Lofa County-Libe…</sub> |
+| 430 | [Joseph Boyah](https://github.com/Joseph3499) <sub>&#64;Joseph3499</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 431 | [KARSOR MULBAH](https://github.com/KarsRepo) <sub>&#64;KarsRepo</sub> | **0** | 3 | <sub>PAYNESVILLE CITY, MONROVIA LIBE…</sub> |
+| 432 | [Last Hope Foundation](https://github.com/lasthopefoundation2025-arch) <sub>&#64;lasthopefoundation2025-arch</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 433 | [LegalJoel](https://github.com/LegalJoel) <sub>&#64;LegalJoel</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 434 | [Leroy Dayougar](https://github.com/Leodeebo) <sub>&#64;Leodeebo</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 435 | [Lex](https://github.com/llexxchad-hash) <sub>&#64;llexxchad-hash</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
+| 436 | [Mark Garbee](https://github.com/markgarbee) <sub>&#64;markgarbee</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
+| 437 | [Marshall Teah](https://github.com/Marshallteah) <sub>&#64;Marshallteah</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 438 | [Mitchell Kanneh](https://github.com/mitchellsbkanneh-web) <sub>&#64;mitchellsbkanneh-web</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 439 | [Morris V Gray](https://github.com/morrisvgray-droid) <sub>&#64;morrisvgray-droid</sub> | **0** | 3 | <sub>Monrovia</sub> |
+| 440 | [philipArt277](https://github.com/philipArt277) <sub>&#64;philipArt277</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 441 | [Prince W. Dahn Jr](https://github.com/princedahn-14) <sub>&#64;princedahn-14</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
+| 442 | [Prince Q. Dolo](https://github.com/Princequalledolo) <sub>&#64;Princequalledolo</sub> | **0** | 3 | <sub>Monrovia, Liberia</sub> |
+| 443 | [Prince G. Tarr](https://github.com/ptarr9748-wq) <sub>&#64;ptarr9748-wq</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 444 | [TimothyDavis231](https://github.com/TimothyDavis231) <sub>&#64;TimothyDavis231</sub> | **0** | 3 | <sub>Lower Johnsonville Monsterrado…</sub> |
+| 445 | [Top Notch Africa](https://github.com/topnotchafrica54) <sub>&#64;topnotchafrica54</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 446 | [tutuingying](https://github.com/tutuingying) <sub>&#64;tutuingying</sub> | **0** | 3 | <sub>Monrovia</sub> |
+| 447 | [Victor Kabaku Jarlwood Jr](https://github.com/vjarlwood) <sub>&#64;vjarlwood</sub> | **0** | 3 | <sub>Monrovia</sub> |
+| 448 | [William Carter](https://github.com/william-389) <sub>&#64;william-389</sub> | **0** | 3 | <sub>Liberia</sub> |
+| 449 | [Francis Yelorbah](https://github.com/0880033609) <sub>&#64;0880033609</sub> | **0** | 2 | <sub>Oldest Congo Town, Monrovia, Li…</sub> |
+| 450 | [Christine Sweede](https://github.com/123chri) <sub>&#64;123chri</sub> | **0** | 2 | <sub>Airfield, Monrovia, Liberia</sub> |
+| 451 | [Aaron Morris Devine](https://github.com/Aaron517162) <sub>&#64;Aaron517162</sub> | **0** | 2 | <sub>Monrovia,Liberia</sub> |
+| 452 | [Alphez King](https://github.com/alphezking) <sub>&#64;alphezking</sub> | **0** | 2 | <sub>Liberia,Maryland</sub> |
+| 453 | [Angela Diahkah](https://github.com/angeladiahkah9-prog) <sub>&#64;angeladiahkah9-prog</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 454 | [ANDREW M. DIGGS](https://github.com/apexscholar4-dev) <sub>&#64;apexscholar4-dev</sub> | **0** | 2 | <sub>LIBERIA</sub> |
+| 455 | [astainy](https://github.com/astainy) <sub>&#64;astainy</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 456 | [James Acquoi Suworgo](https://github.com/asuworgo) <sub>&#64;asuworgo</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 457 | [Adventist University of West Africa](https://github.com/auwaliberia) <sub>&#64;auwaliberia</sub> | **0** | 2 | <sub>Margibi, Liberia</sub> |
+| 458 | [Bessidag Mission School](https://github.com/bessidag) <sub>&#64;bessidag</sub> | **0** | 2 | <sub>Montserrado Liberia</sub> |
+| 459 | [Bruno B. Ricks](https://github.com/BR5BB) <sub>&#64;BR5BB</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 460 | [yazir zuñiga](https://github.com/cabothepenguin) <sub>&#64;cabothepenguin</sub> | **0** | 2 | <sub>liberia</sub> |
+| 461 | [Caifa Korsor](https://github.com/Caifa2000) <sub>&#64;Caifa2000</sub> | **0** | 2 | <sub>Weala, Margibi County</sub> |
+| 462 | [Carenetliberia](https://github.com/Carenetliberia) <sub>&#64;Carenetliberia</sub> | **0** | 2 | <sub>Monrovia</sub> |
+| 463 | [Christian Weah](https://github.com/cweah) <sub>&#64;cweah</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 464 | [Darius Enoch Harmon Jr](https://github.com/dariusenochharmonjr) <sub>&#64;dariusenochharmonjr</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 465 | [Dave M. Weedor](https://github.com/Davera7) <sub>&#64;Davera7</sub> | **0** | 2 | <sub>Yekepa, Liberia</sub> |
+| 466 | [Children Care and Development Program S…](https://github.com/debamoonnsjtoe-alt) <sub>&#64;debamoonnsjtoe-alt</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 467 | [Dembo Micheal Mieh](https://github.com/debmo) <sub>&#64;debmo</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 468 | [Dennis R. Nimely, Jr.](https://github.com/dennisnimelyr) <sub>&#64;dennisnimelyr</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 469 | [Ephraim IC Doherty](https://github.com/dephraim) <sub>&#64;dephraim</sub> | **0** | 2 | <sub>liberia</sub> |
+| 470 | [DiggyGibson](https://github.com/DiggyGibson) <sub>&#64;DiggyGibson</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 471 | [Diamond J Zogbay](https://github.com/Dzogbay) <sub>&#64;Dzogbay</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 472 | [Edward Valentine](https://github.com/EdwardV25) <sub>&#64;EdwardV25</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 473 | [Ellison J. Kweh](https://github.com/EJK46) <sub>&#64;EJK46</sub> | **0** | 2 | <sub>Block C, Swankamore Community,…</sub> |
+| 474 | [Emmanuel Yormie](https://github.com/Emman77495) <sub>&#64;Emman77495</sub> | **0** | 2 | <sub>LIBERIA</sub> |
+| 475 | [Emmanuel The Lone Fighter](https://github.com/Emmanuelksackie) <sub>&#64;Emmanuelksackie</sub> | **0** | 2 | <sub>LIBERIA</sub> |
+| 476 | [Eric Karblee](https://github.com/EricKARBLEE) <sub>&#64;EricKARBLEE</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 477 | [Eric D. Mason](https://github.com/EricMasonuUoPeo) <sub>&#64;EricMasonuUoPeo</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 478 | [F. Mulbah Zig Forkpa, Jr.](https://github.com/fmulbahzig-debug) <sub>&#64;fmulbahzig-debug</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 479 | [Fofie Nyei](https://github.com/FN244) <sub>&#64;FN244</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 480 | [Emmanuel B. Dorbor Jr](https://github.com/FormulaMan) <sub>&#64;FormulaMan</sub> | **0** | 2 | <sub>Liberia/West Africa</sub> |
+| 481 | [Frontbook SMS Security](https://github.com/frontbook1922) <sub>&#64;frontbook1922</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 482 | [Kelvin Tour](https://github.com/GONTORWON) <sub>&#64;GONTORWON</sub> | **0** | 2 | <sub>Gardnersville, Liberia</sub> |
+| 483 | [Joshua Goodluck](https://github.com/goodluckjoshua) <sub>&#64;goodluckjoshua</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 484 | [guankeyigu](https://github.com/guankeyigu) <sub>&#64;guankeyigu</sub> | **0** | 2 | <sub>Monrovia</sub> |
+| 485 | [hadassah99](https://github.com/hadassah99) <sub>&#64;hadassah99</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 486 | [Differences](https://github.com/harrisongarteh-bot) <sub>&#64;harrisongarteh-bot</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 487 | [ITcient](https://github.com/ITcient) <sub>&#64;ITcient</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 488 | [Joshua Paye Nessian](https://github.com/J-PNessian) <sub>&#64;J-PNessian</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 489 | [Ja-mas N. Mulbah](https://github.com/jamas13) <sub>&#64;jamas13</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 490 | [James W. Russell](https://github.com/jameswrussell) <sub>&#64;jameswrussell</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 491 | [Jerry Keah Senapo](https://github.com/jerry-web-2025) <sub>&#64;jerry-web-2025</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 492 | [Jerry Yeakarzuah](https://github.com/Jerry-Yeakarzuah) <sub>&#64;Jerry-Yeakarzuah</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 493 | [Morris J. Sheriff](https://github.com/jheriff) <sub>&#64;jheriff</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 494 | [Joseph M Wilson](https://github.com/jmwilson-collab) <sub>&#64;jmwilson-collab</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 495 | [JOY N. ADESOKAN](https://github.com/JOYEE-ADE) <sub>&#64;JOYEE-ADE</sub> | **0** | 2 | <sub>MONROVIA LIBERIA</sub> |
+| 496 | [Shopora](https://github.com/justbecool27) <sub>&#64;justbecool27</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 497 | [Lakshmana Rao](https://github.com/lakshmanarao09) <sub>&#64;lakshmanarao09</sub> | **0** | 2 | <sub>liberia</sub> |
+| 498 | [Larry Kanwee](https://github.com/larrykanwee) <sub>&#64;larrykanwee</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 499 | [Lewis T. Doe](https://github.com/Lewis23-gif) <sub>&#64;Lewis23-gif</sub> | **0** | 2 | <sub>Monrovia Liberia</sub> |
+| 500 | [Lucas T. Knight](https://github.com/Lucasknight) <sub>&#64;Lucasknight</sub> | **0** | 2 | <sub>Liberia</sub> |
 
 </details>
 
@@ -1148,70 +1148,70 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Mark NESHER](https://github.com/markNESHER) <sub>&#64;markNESHER</sub> | **0** | 2 | <sub>Old Road, Sinkor, Monrovia Libe…</sub> |
-| 502 | [maxcash](https://github.com/maxcashmn) <sub>&#64;maxcashmn</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 503 | [Moses Dwana](https://github.com/mdwana) <sub>&#64;mdwana</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 504 | [Melissa](https://github.com/Melissa180) <sub>&#64;Melissa180</sub> | **0** | 2 | <sub>Monrovia,Liberia</sub> |
-| 505 | [Kennedy&#95;James Leenue](https://github.com/menhue) <sub>&#64;menhue</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 506 | [Menekeh Research Hub (MRH)](https://github.com/MRH2010) <sub>&#64;MRH2010</sub> | **0** | 2 | <sub>Vokar Mission, Paynesville City…</sub> |
-| 507 | [Cece Nonamou](https://github.com/mygtech) <sub>&#64;mygtech</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 508 | [Ngaima Sandiman](https://github.com/nsandiman) <sub>&#64;nsandiman</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 509 | [Omaru A. Kamara](https://github.com/oakconsultancyliberia) <sub>&#64;oakconsultancyliberia</sub> | **0** | 2 | <sub>Paynesville, Monrovia, Liberia</sub> |
-| 510 | [Edward Feldman](https://github.com/obvislycool) <sub>&#64;obvislycool</sub> | **0** | 2 | <sub>845 W Colorado Blvd, Monrovia,…</sub> |
-| 511 | [GlobeScholars Pathways, LLC](https://github.com/officialglobescholarspathways-crypto) <sub>&#64;officialglobescholarspathways-crypto</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 512 | [Oscars19](https://github.com/Oscars19) <sub>&#64;Oscars19</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 513 | [Patrick Prince Stewart](https://github.com/patrickstewart24) <sub>&#64;patrickstewart24</sub> | **0** | 2 | <sub>Monrovia Liberia</sub> |
-| 514 | [P Sampson G. Tokpah](https://github.com/pattern-studio) <sub>&#64;pattern-studio</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 515 | [Paul S. Gee Jr.](https://github.com/paulgee-network) <sub>&#64;paulgee-network</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 516 | [Paul D. Norris](https://github.com/Pdnorrislbr) <sub>&#64;Pdnorrislbr</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 517 | [Prince Wungko](https://github.com/princewungko) <sub>&#64;princewungko</sub> | **0** | 2 | <sub>Monrovia</sub> |
-| 518 | [LUIS ALONSO DELGADO LOBO](https://github.com/profeluisdelgado) <sub>&#64;profeluisdelgado</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 519 | [A. Nicholas Harris Jr.](https://github.com/rjmy43) <sub>&#64;rjmy43</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 520 | [Roseline S Kerkula](https://github.com/Roseline00) <sub>&#64;Roseline00</sub> | **0** | 2 | <sub>Monrovia Liberia</sub> |
-| 521 | [Alex Sivro](https://github.com/saltyalex) <sub>&#64;saltyalex</sub> | **0** | 2 | <sub>Monrovia</sub> |
-| 522 | [sikiru Tijani Raji](https://github.com/sikiruraji604-commits) <sub>&#64;sikiruraji604-commits</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 523 | [Mustapha B. Dukuly](https://github.com/sirrduke1996) <sub>&#64;sirrduke1996</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 524 | [Alfred Smart](https://github.com/smartnaija) <sub>&#64;smartnaija</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 525 | [Doumbouyah Solomon K Youhn](https://github.com/soloyouhn) <sub>&#64;soloyouhn</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 526 | [Lawrence Sumo](https://github.com/sumolawrencegenesis-commits) <sub>&#64;sumolawrencegenesis-commits</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 527 | [Yarzue Zolia](https://github.com/tarlee12345) <sub>&#64;tarlee12345</sub> | **0** | 2 | <sub>liberia</sub> |
-| 528 | [Amadou J. Barry](https://github.com/TechJBarry) <sub>&#64;TechJBarry</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 529 | [Tec&#95;Shuraleff&#95;Lib](https://github.com/TechnologyShuraleff) <sub>&#64;TechnologyShuraleff</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 530 | [C. Divine K Nah](https://github.com/Tecno248) <sub>&#64;Tecno248</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 531 | [Tess-Mammie Solutions](https://github.com/tessa28-bit) <sub>&#64;tessa28-bit</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 532 | [Theo T. Thompson](https://github.com/theotthompson944-svg) <sub>&#64;theotthompson944-svg</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 533 | [Thom-2005](https://github.com/Thom-2005) <sub>&#64;Thom-2005</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 534 | [Jonathan Mator](https://github.com/TidyJay) <sub>&#64;TidyJay</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 535 | [Oluwatomisin Komolafe](https://github.com/Tomtom09-ktd) <sub>&#64;Tomtom09-ktd</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 536 | [Gborgar Borbor](https://github.com/TYG-I) <sub>&#64;TYG-I</sub> | **0** | 2 | <sub>Old Road, Monrovia Liberia</sub> |
-| 537 | [Vaanii F. Gborkorquellie](https://github.com/Vaanii1) <sub>&#64;Vaanii1</sub> | **0** | 2 | <sub>Paynesville, Liberia</sub> |
-| 538 | [Sir Alvin Doleh](https://github.com/web509-sketch) <sub>&#64;web509-sketch</sub> | **0** | 2 | <sub>Liberia</sub> |
-| 539 | [Peter](https://github.com/wensay900) <sub>&#64;wensay900</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
-| 540 | [Ebenezer Teto Jacobs](https://github.com/0555262479) <sub>&#64;0555262479</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 541 | [ABT](https://github.com/abelblayeetenty-sys) <sub>&#64;abelblayeetenty-sys</sub> | **0** | 1 | <sub>Monrovia, Liberia</sub> |
-| 542 | [Ace Learning Foundation](https://github.com/acejeffrey26) <sub>&#64;acejeffrey26</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 543 | [Adihamu Karneh](https://github.com/Adihamu) <sub>&#64;Adihamu</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 544 | [Archie Forpoh](https://github.com/aforpoh) <sub>&#64;aforpoh</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 545 | [Kerkula Aketella Blama](https://github.com/Aketella) <sub>&#64;Aketella</sub> | **0** | 1 | <sub>Monrovia, Liberia</sub> |
-| 546 | [Edi Mallam](https://github.com/allisonvictor2003-bit) <sub>&#64;allisonvictor2003-bit</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 547 | [M Alphonso Singnnah](https://github.com/Alphonso222) <sub>&#64;Alphonso222</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 548 | [Amos B Kortu](https://github.com/amoskortub-create) <sub>&#64;amoskortub-create</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 549 | [Annita LLC](https://github.com/an-nita-llc) <sub>&#64;an-nita-llc</sub> | **0** | 1 | <sub>Monrovia, Liberia</sub> |
-| 550 | [Ansu News blog](https://github.com/Ansu2025) <sub>&#64;Ansu2025</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 551 | [Anthonita K](https://github.com/Anthonita) <sub>&#64;Anthonita</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 552 | [Anthony Treme Borbor](https://github.com/Anthony2Borbor) <sub>&#64;Anthony2Borbor</sub> | **0** | 1 | <sub>Duport Road, Monrovia-Liberia.</sub> |
-| 553 | [Boniface T. Jasper](https://github.com/Art277) <sub>&#64;Art277</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 554 | [Asutaking](https://github.com/Asutaking) <sub>&#64;Asutaking</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 555 | [Augustus Wrobeh Jr.](https://github.com/augustuswrobeh75-sys) <sub>&#64;augustuswrobeh75-sys</sub> | **0** | 1 | <sub>Monrovia, Liberia</sub> |
-| 556 | [Azariah Gbeta](https://github.com/azariahgbeta) <sub>&#64;azariahgbeta</sub> | **0** | 1 | <sub>Liberia, West Africa</sub> |
-| 557 | [Barry 1834](https://github.com/Barry1835) <sub>&#64;Barry1835</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 558 | [Bedell](https://github.com/BedellGithubit) <sub>&#64;BedellGithubit</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 559 | [Jonathan S D Benda Jr](https://github.com/bendaJon) <sub>&#64;bendaJon</sub> | **0** | 1 | <sub>Paynesville, Liberia</sub> |
-| 560 | [Washie](https://github.com/BigWashie) <sub>&#64;BigWashie</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 561 | [Prince E. Ndoinjeh](https://github.com/BizDev231) <sub>&#64;BizDev231</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 562 | [Berexford Saylee Jallah](https://github.com/bjallah) <sub>&#64;bjallah</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 563 | [Bobby K. Kamawo](https://github.com/BobbyKKamawo) <sub>&#64;BobbyKKamawo</sub> | **0** | 1 | <sub>Liberia</sub> |
-| 564 | [Christian Astainy Harris](https://github.com/c-astainyharris) <sub>&#64;c-astainyharris</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 501 | [Stephen M. Gbanyan, Jr.](https://github.com/mambu9) <sub>&#64;mambu9</sub> | **0** | 2 | <sub>Montserrado</sub> |
+| 502 | [Mark NESHER](https://github.com/markNESHER) <sub>&#64;markNESHER</sub> | **0** | 2 | <sub>Old Road, Sinkor, Monrovia Libe…</sub> |
+| 503 | [maxcash](https://github.com/maxcashmn) <sub>&#64;maxcashmn</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 504 | [Moses Dwana](https://github.com/mdwana) <sub>&#64;mdwana</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 505 | [Melissa](https://github.com/Melissa180) <sub>&#64;Melissa180</sub> | **0** | 2 | <sub>Monrovia,Liberia</sub> |
+| 506 | [Kennedy&#95;James Leenue](https://github.com/menhue) <sub>&#64;menhue</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 507 | [Menekeh Research Hub (MRH)](https://github.com/MRH2010) <sub>&#64;MRH2010</sub> | **0** | 2 | <sub>Vokar Mission, Paynesville City…</sub> |
+| 508 | [Cece Nonamou](https://github.com/mygtech) <sub>&#64;mygtech</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 509 | [Ngaima Sandiman](https://github.com/nsandiman) <sub>&#64;nsandiman</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 510 | [Omaru A. Kamara](https://github.com/oakconsultancyliberia) <sub>&#64;oakconsultancyliberia</sub> | **0** | 2 | <sub>Paynesville, Monrovia, Liberia</sub> |
+| 511 | [Edward Feldman](https://github.com/obvislycool) <sub>&#64;obvislycool</sub> | **0** | 2 | <sub>845 W Colorado Blvd, Monrovia,…</sub> |
+| 512 | [GlobeScholars Pathways, LLC](https://github.com/officialglobescholarspathways-crypto) <sub>&#64;officialglobescholarspathways-crypto</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 513 | [Oscars19](https://github.com/Oscars19) <sub>&#64;Oscars19</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 514 | [Patrick Prince Stewart](https://github.com/patrickstewart24) <sub>&#64;patrickstewart24</sub> | **0** | 2 | <sub>Monrovia Liberia</sub> |
+| 515 | [P Sampson G. Tokpah](https://github.com/pattern-studio) <sub>&#64;pattern-studio</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 516 | [Paul S. Gee Jr.](https://github.com/paulgee-network) <sub>&#64;paulgee-network</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 517 | [Paul D. Norris](https://github.com/Pdnorrislbr) <sub>&#64;Pdnorrislbr</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 518 | [Prince Wungko](https://github.com/princewungko) <sub>&#64;princewungko</sub> | **0** | 2 | <sub>Monrovia</sub> |
+| 519 | [LUIS ALONSO DELGADO LOBO](https://github.com/profeluisdelgado) <sub>&#64;profeluisdelgado</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 520 | [A. Nicholas Harris Jr.](https://github.com/rjmy43) <sub>&#64;rjmy43</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 521 | [Roseline S Kerkula](https://github.com/Roseline00) <sub>&#64;Roseline00</sub> | **0** | 2 | <sub>Monrovia Liberia</sub> |
+| 522 | [Alex Sivro](https://github.com/saltyalex) <sub>&#64;saltyalex</sub> | **0** | 2 | <sub>Monrovia</sub> |
+| 523 | [sikiru Tijani Raji](https://github.com/sikiruraji604-commits) <sub>&#64;sikiruraji604-commits</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 524 | [Mustapha B. Dukuly](https://github.com/sirrduke1996) <sub>&#64;sirrduke1996</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 525 | [Alfred Smart](https://github.com/smartnaija) <sub>&#64;smartnaija</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 526 | [Doumbouyah Solomon K Youhn](https://github.com/soloyouhn) <sub>&#64;soloyouhn</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 527 | [Lawrence Sumo](https://github.com/sumolawrencegenesis-commits) <sub>&#64;sumolawrencegenesis-commits</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 528 | [Yarzue Zolia](https://github.com/tarlee12345) <sub>&#64;tarlee12345</sub> | **0** | 2 | <sub>liberia</sub> |
+| 529 | [Amadou J. Barry](https://github.com/TechJBarry) <sub>&#64;TechJBarry</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 530 | [Tec&#95;Shuraleff&#95;Lib](https://github.com/TechnologyShuraleff) <sub>&#64;TechnologyShuraleff</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 531 | [C. Divine K Nah](https://github.com/Tecno248) <sub>&#64;Tecno248</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 532 | [Tess-Mammie Solutions](https://github.com/tessa28-bit) <sub>&#64;tessa28-bit</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 533 | [Theo T. Thompson](https://github.com/theotthompson944-svg) <sub>&#64;theotthompson944-svg</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 534 | [Thom-2005](https://github.com/Thom-2005) <sub>&#64;Thom-2005</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 535 | [Jonathan Mator](https://github.com/TidyJay) <sub>&#64;TidyJay</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 536 | [Oluwatomisin Komolafe](https://github.com/Tomtom09-ktd) <sub>&#64;Tomtom09-ktd</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 537 | [Gborgar Borbor](https://github.com/TYG-I) <sub>&#64;TYG-I</sub> | **0** | 2 | <sub>Old Road, Monrovia Liberia</sub> |
+| 538 | [Vaanii F. Gborkorquellie](https://github.com/Vaanii1) <sub>&#64;Vaanii1</sub> | **0** | 2 | <sub>Paynesville, Liberia</sub> |
+| 539 | [Sir Alvin Doleh](https://github.com/web509-sketch) <sub>&#64;web509-sketch</sub> | **0** | 2 | <sub>Liberia</sub> |
+| 540 | [Peter](https://github.com/wensay900) <sub>&#64;wensay900</sub> | **0** | 2 | <sub>Monrovia, Liberia</sub> |
+| 541 | [Ebenezer Teto Jacobs](https://github.com/0555262479) <sub>&#64;0555262479</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 542 | [ABT](https://github.com/abelblayeetenty-sys) <sub>&#64;abelblayeetenty-sys</sub> | **0** | 1 | <sub>Monrovia, Liberia</sub> |
+| 543 | [Ace Learning Foundation](https://github.com/acejeffrey26) <sub>&#64;acejeffrey26</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 544 | [Adihamu Karneh](https://github.com/Adihamu) <sub>&#64;Adihamu</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 545 | [Archie Forpoh](https://github.com/aforpoh) <sub>&#64;aforpoh</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 546 | [Kerkula Aketella Blama](https://github.com/Aketella) <sub>&#64;Aketella</sub> | **0** | 1 | <sub>Monrovia, Liberia</sub> |
+| 547 | [Edi Mallam](https://github.com/allisonvictor2003-bit) <sub>&#64;allisonvictor2003-bit</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 548 | [M Alphonso Singnnah](https://github.com/Alphonso222) <sub>&#64;Alphonso222</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 549 | [Amos B Kortu](https://github.com/amoskortub-create) <sub>&#64;amoskortub-create</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 550 | [Annita LLC](https://github.com/an-nita-llc) <sub>&#64;an-nita-llc</sub> | **0** | 1 | <sub>Monrovia, Liberia</sub> |
+| 551 | [Ansu News blog](https://github.com/Ansu2025) <sub>&#64;Ansu2025</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 552 | [Anthonita K](https://github.com/Anthonita) <sub>&#64;Anthonita</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 553 | [Anthony Treme Borbor](https://github.com/Anthony2Borbor) <sub>&#64;Anthony2Borbor</sub> | **0** | 1 | <sub>Duport Road, Monrovia-Liberia.</sub> |
+| 554 | [Boniface T. Jasper](https://github.com/Art277) <sub>&#64;Art277</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 555 | [Asutaking](https://github.com/Asutaking) <sub>&#64;Asutaking</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 556 | [Augustus Wrobeh Jr.](https://github.com/augustuswrobeh75-sys) <sub>&#64;augustuswrobeh75-sys</sub> | **0** | 1 | <sub>Monrovia, Liberia</sub> |
+| 557 | [Azariah Gbeta](https://github.com/azariahgbeta) <sub>&#64;azariahgbeta</sub> | **0** | 1 | <sub>Liberia, West Africa</sub> |
+| 558 | [Barry 1834](https://github.com/Barry1835) <sub>&#64;Barry1835</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 559 | [Bedell](https://github.com/BedellGithubit) <sub>&#64;BedellGithubit</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 560 | [Jonathan S D Benda Jr](https://github.com/bendaJon) <sub>&#64;bendaJon</sub> | **0** | 1 | <sub>Paynesville, Liberia</sub> |
+| 561 | [Washie](https://github.com/BigWashie) <sub>&#64;BigWashie</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 562 | [Prince E. Ndoinjeh](https://github.com/BizDev231) <sub>&#64;BizDev231</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 563 | [Berexford Saylee Jallah](https://github.com/bjallah) <sub>&#64;bjallah</sub> | **0** | 1 | <sub>Liberia</sub> |
+| 564 | [Bobby K. Kamawo](https://github.com/BobbyKKamawo) <sub>&#64;BobbyKKamawo</sub> | **0** | 1 | <sub>Liberia</sub> |
 | 565 | [CONSTANT WESLEY LAILEY](https://github.com/cebud1) <sub>&#64;cebud1</sub> | **0** | 1 | <sub>MONROVIA, LIBERIA</sub> |
 | 566 | [Charles G. Kpan, Jr.](https://github.com/cgk2) <sub>&#64;cgk2</sub> | **0** | 1 | <sub>Monrovia, Liberia</sub> |
 | 567 | [Xavier](https://github.com/chinecherememmanuel455-alt) <sub>&#64;chinecherememmanuel455-alt</sub> | **0** | 1 | <sub>Monrovia Liberia</sub> |
@@ -1572,7 +1572,7 @@
 | Liberia Monrovia | 3 | ▏ | #29 <a href="https://github.com/dixon-kun">&#64;dixon-kun</a> |
 | Oldest Congo Town | 3 | ▏ | #115 <a href="https://github.com/TammaCorporation">&#64;TammaCorporation</a> |
 | Harper | 3 | ▏ | #208 <a href="https://github.com/luisbaker-shi">&#64;luisbaker-shi</a> |
-| Yekepa | 3 | ▏ | #464 <a href="https://github.com/Davera7">&#64;Davera7</a> |
+| Yekepa | 3 | ▏ | #465 <a href="https://github.com/Davera7">&#64;Davera7</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

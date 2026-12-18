@@ -6,9 +6,9 @@
 "terms": {"count":111,"fingerprint":"111:70343189"},
 "termIndex": 15,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Tegucigalpa","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T18:31:24.688Z","stats":{"pages":6}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":150,"pages":121,"accounts":3550},
+"stats": {"requests":156,"pages":127,"accounts":3850},
 "updatedAt": "2026-12-18T13:54:23.066Z"
 }

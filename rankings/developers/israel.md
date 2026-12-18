@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 486</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 492</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -864,21 +864,21 @@
 | 230 | [itay hubara](https://github.com/itayhubara) <sub>&#64;itayhubara</sub> | **112** | 46 | <sub>Israel</sub> |
 | 231 | [Oran Avraham](https://github.com/oranav) <sub>&#64;oranav</sub> | **112** | 24 | <sub>Israel</sub> |
 | 232 | [Samsonov Dima](https://github.com/sdima1357) <sub>&#64;sdima1357</sub> | **112** | 22 | <sub>Israel</sub> |
-| 233 | [Noa Katsoer](https://github.com/noa1020) <sub>&#64;noa1020</sub> | **112** | 17 | <sub>israel</sub> |
-| 234 | [Tom Cohen](https://github.com/TomCo2210) <sub>&#64;TomCo2210</sub> | **112** | 17 | <sub>Tel Aviv</sub> |
-| 235 | [KunYuChen](https://github.com/18z) <sub>&#64;18z</sub> | **111** | 125 | <sub>Tel Aviv</sub> |
-| 236 | [Lighto](https://github.com/adirh3) <sub>&#64;adirh3</sub> | **111** | 51 | <sub>Israel</sub> |
+| 233 | [Tom Cohen](https://github.com/TomCo2210) <sub>&#64;TomCo2210</sub> | **112** | 17 | <sub>Tel Aviv</sub> |
+| 234 | [KunYuChen](https://github.com/18z) <sub>&#64;18z</sub> | **111** | 125 | <sub>Tel Aviv</sub> |
+| 235 | [Lighto](https://github.com/adirh3) <sub>&#64;adirh3</sub> | **111** | 51 | <sub>Israel</sub> |
+| 236 | [Noa Katsoer](https://github.com/noa1020) <sub>&#64;noa1020</sub> | **111** | 17 | <sub>israel</sub> |
 | 237 | [TorahBibleCodes.com](https://github.com/TorahBibleCodes) <sub>&#64;TorahBibleCodes</sub> | **111** | 15 | <sub>Jerusalem, Israel</sub> |
 | 238 | [Alexandr](https://github.com/kotbegemot) <sub>&#64;kotbegemot</sub> | **111** | 8 | <sub>Israel</sub> |
 | 239 | [Israel Cohen&#39;s Lab](https://github.com/IsraelCohenLab) <sub>&#64;IsraelCohenLab</sub> | **110** | 5 | <sub>Israel</sub> |
-| 240 | [Rami Yushuvaev](https://github.com/ramiy) <sub>&#64;ramiy</sub> | **109** | 160 | <sub>Israel</sub> |
-| 241 | [Yaron Shahrabani](https://github.com/yarons) <sub>&#64;yarons</sub> | **109** | 122 | <sub>Israel</sub> |
-| 242 | [Anatoliy](https://github.com/TheQmaks) <sub>&#64;TheQmaks</sub> | **109** | 50 | <sub>Israel</sub> |
-| 243 | [Alexey Korolev](https://github.com/Pulimet) <sub>&#64;Pulimet</sub> | **108** | 77 | <sub>Israel</sub> |
-| 244 | [Matanya](https://github.com/matfish2) <sub>&#64;matfish2</sub> | **107** | 37 | <sub>Israel</sub> |
-| 245 | [Daniel Shemesh](https://github.com/DanielShemesh) <sub>&#64;DanielShemesh</sub> | **107** | 3 | <sub>Israel</sub> |
-| 246 | [Adam Klein](https://github.com/adamkleingit) <sub>&#64;adamkleingit</sub> | **106** | 68 | <sub>Tel Aviv</sub> |
-| 247 | [Lior Boord](https://github.com/liorboord) <sub>&#64;liorboord</sub> | **106** | 46 | <sub>Israel</sub> |
+| 240 | [Yaron Shahrabani](https://github.com/yarons) <sub>&#64;yarons</sub> | **109** | 122 | <sub>Israel</sub> |
+| 241 | [Anatoliy](https://github.com/TheQmaks) <sub>&#64;TheQmaks</sub> | **109** | 50 | <sub>Israel</sub> |
+| 242 | [Lior Boord](https://github.com/liorboord) <sub>&#64;liorboord</sub> | **109** | 46 | <sub>Israel</sub> |
+| 243 | [Rami Yushuvaev](https://github.com/ramiy) <sub>&#64;ramiy</sub> | **108** | 160 | <sub>Israel</sub> |
+| 244 | [Alexey Korolev](https://github.com/Pulimet) <sub>&#64;Pulimet</sub> | **108** | 77 | <sub>Israel</sub> |
+| 245 | [Matanya](https://github.com/matfish2) <sub>&#64;matfish2</sub> | **107** | 37 | <sub>Israel</sub> |
+| 246 | [Daniel Shemesh](https://github.com/DanielShemesh) <sub>&#64;DanielShemesh</sub> | **107** | 3 | <sub>Israel</sub> |
+| 247 | [Adam Klein](https://github.com/adamkleingit) <sub>&#64;adamkleingit</sub> | **106** | 68 | <sub>Tel Aviv</sub> |
 | 248 | [Daniel Wroblewski](https://github.com/thecodester) <sub>&#64;thecodester</sub> | **106** | 44 | <sub>Raanana, Israel</sub> |
 | 249 | [Kobi Shasha](https://github.com/KobiShashs) <sub>&#64;KobiShashs</sub> | **105** | 155 | <sub>Tel Aviv</sub> |
 | 250 | [Maor Friedman](https://github.com/maorfr) <sub>&#64;maorfr</sub> | **105** | 122 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,007 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,034 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

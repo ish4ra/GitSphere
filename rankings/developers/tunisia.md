@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 404</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -768,7 +768,7 @@
 | 134 | [Mohamed Arbi](https://github.com/Goodnight77) <sub>&#64;Goodnight77</sub> | **109** | 119 | <sub>Tunisia</sub> |
 | 135 | [Oumeima IbnElfekih](https://github.com/Oumeima-IbnElfekih) <sub>&#64;Oumeima-IbnElfekih</sub> | **109** | 50 | <sub>Tunisia</sub> |
 | 136 | [mamy](https://github.com/themamy) <sub>&#64;themamy</sub> | **108** | 8 | <sub>Tataouine</sub> |
-| 137 | [Chedli Ben Yaghlane](https://github.com/medchedli) <sub>&#64;medchedli</sub> | **108** | 4 | <sub>Tunisia</sub> |
+| 137 | [Chedli Ben Yaghlane](https://github.com/medchedli) <sub>&#64;medchedli</sub> | **107** | 4 | <sub>Tunisia</sub> |
 | 138 | [lamisChebbi](https://github.com/lamisChebbi) <sub>&#64;lamisChebbi</sub> | **106** | 11 | <sub>Tunisia</sub> |
 | 139 | [Adem Baccara](https://github.com/Adembc) <sub>&#64;Adembc</sub> | **105** | 56 | <sub>Tunisia</sub> |
 | 140 | [Ibrahim El Othmani](https://github.com/ibrahimelothmani) <sub>&#64;ibrahimelothmani</sub> | **105** | 25 | <sub>Tunisia</sub> |
@@ -1578,7 +1578,7 @@
 | 920 | [Med Achref Ghozlene](https://github.com/ghozlene) <sub>&#64;ghozlene</sub> | **16** | 78 | <sub>tunisia</sub> |
 | 921 | [sarahhsoltani](https://github.com/sarahhsoltani) <sub>&#64;sarahhsoltani</sub> | **16** | 60 | <sub>Tunisia</sub> |
 | 922 | [Meriem BADER](https://github.com/meriembader) <sub>&#64;meriembader</sub> | **16** | 59 | <sub>Sers , Kef , Tunisia</sub> |
-| 923 | [Ghassen Faidi](https://github.com/elfaidi-ghassen) <sub>&#64;elfaidi-ghassen</sub> | **16** | 54 | <sub>Tunisia</sub> |
+| 923 | [Ghassen Faidi](https://github.com/elfaidi-ghassen) <sub>&#64;elfaidi-ghassen</sub> | **16** | 55 | <sub>Tunisia</sub> |
 | 924 | [Khaled Ben Yahya](https://github.com/kingmathers92) <sub>&#64;kingmathers92</sub> | **16** | 51 | <sub>Tunisia</sub> |
 | 925 | [Wajdi](https://github.com/WajdiGridha) <sub>&#64;WajdiGridha</sub> | **16** | 51 | <sub>Tunis,Tunisia</sub> |
 | 926 | [Naim Bouallagui](https://github.com/naimbouallagui) <sub>&#64;naimbouallagui</sub> | **16** | 44 | <sub>Tunis, Tunisia</sub> |

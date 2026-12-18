@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 498</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟢 222</sub></a> |
+| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 498</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟢 223</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -868,14 +868,14 @@
 | 234 | [marklauf](https://github.com/mark-laufentac) <sub>&#64;mark-laufentac</sub> | **1** | 0 | <sub>Andorra la Vella, Andorra</sub> |
 | 235 | [Marc Foix](https://github.com/mfoix) <sub>&#64;mfoix</sub> | **1** | 0 | <sub>Andorra</sub> |
 | 236 | [Alex Terrats Terrats](https://github.com/securepeak) <sub>&#64;securepeak</sub> | **1** | 0 | <sub>Andorra</sub> |
-| 237 | [Kamil Skowron](https://github.com/Cinderella-Man) <sub>&#64;Cinderella-Man</sub> | **0** | 128 | <sub>Andorra</sub> |
+| 237 | [Kamil Skowron](https://github.com/Cinderella-Man) <sub>&#64;Cinderella-Man</sub> | **0** | 140 | <sub>Andorra</sub> |
 | 238 | [SB](https://github.com/zhmailikvadim) <sub>&#64;zhmailikvadim</sub> | **0** | 34 | <sub>Andorra</sub> |
 | 239 | [guillesrl](https://github.com/guillesrl) <sub>&#64;guillesrl</sub> | **0** | 18 | <sub>Andorra</sub> |
 | 240 | [MarekPrim](https://github.com/MarekPrim) <sub>&#64;MarekPrim</sub> | **0** | 16 | <sub>Andorra, La Massana</sub> |
 | 241 | [J4Vi](https://github.com/lmfaogotdeleted) <sub>&#64;lmfaogotdeleted</sub> | **0** | 15 | <sub>Andorra</sub> |
 | 242 | [Olivier](https://github.com/Kannen) <sub>&#64;Kannen</sub> | **0** | 14 | <sub>Andorra</sub> |
-| 243 | [Malísima](https://github.com/malisima) <sub>&#64;malisima</sub> | **0** | 12 | <sub>Andorra La Vella</sub> |
-| 244 | [SPCLOUD HOSTING](https://github.com/SPCL0UD) <sub>&#64;SPCL0UD</sub> | **0** | 12 | <sub>Andorra</sub> |
+| 243 | [SPCLOUD HOSTING](https://github.com/SPCL0UD) <sub>&#64;SPCL0UD</sub> | **0** | 13 | <sub>Andorra</sub> |
+| 244 | [Malísima](https://github.com/malisima) <sub>&#64;malisima</sub> | **0** | 12 | <sub>Andorra La Vella</sub> |
 | 245 | [DiegoValentini](https://github.com/diegovalentini) <sub>&#64;diegovalentini</sub> | **0** | 10 | <sub>Andorra</sub> |
 | 246 | [kenopk](https://github.com/kenopk) <sub>&#64;kenopk</sub> | **0** | 10 | <sub>Andorra</sub> |
 | 247 | [Lloyd Ganal](https://github.com/lloydganal) <sub>&#64;lloydganal</sub> | **0** | 10 | <sub>Andorra</sub> |

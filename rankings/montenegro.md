@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 348</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 351</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -500,226 +500,226 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/zakazaka95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakazaka95/technocore-node-helper"><b>zakazaka95/technocore-node-helper</b></a><br><sub>Zero-dependency Node.js helper for encrypted Technocore did:key identities and signed messages</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">8</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/livingcreative.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/livingcreative/kcanvas"><b>livingcreative/kcanvas</b></a><br><sub>Yet another 2D API abstraction</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">13</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/therustmonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therustmonk/tsng2"><b>therustmonk/tsng2</b></a><br><sub>Minimal TypeScript + Angular 2 (RC4) + Electron (optional) Project</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/perisicnikola37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perisicnikola37/laravel-inertiajs-vuejs-single-page-application"><b>perisicnikola37/laravel-inertiajs-vuejs-single-page-application</b></a><br><sub>Laravel + Vue.js + Inertia.js single-page application with Jetstream, automated tests, Docker and Dependabot</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">18</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/semashkinvg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semashkinvg/Bitmex.NET"><b>semashkinvg/Bitmex.NET</b></a><br><sub>Wrapper for BitMEX.com REST &amp; WebSocket API</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">24</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/RobertSkalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertSkalko/Age-of-Exile"><b>RobertSkalko/Age-of-Exile</b></a><br><sub>Diablo in Minecraft!</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">21</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/therustmonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therustmonk/rust-app-engine"><b>therustmonk/rust-app-engine</b></a><br><sub>App Engine Rust boilerplate</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/maffi44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maffi44/slice-4d-shooter"><b>maffi44/slice-4d-shooter</b></a><br><sub>Slice: 4D Shooter - the first multiplayer action shooter set in four-dimensional space</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/olegos76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olegos76/nimble_kbdhid_example"><b>olegos76/nimble&#95;kbdhid&#95;example</b></a><br><sub>Bluetooth Low Energy (BLE) HID keyboard and mouse example for ESP32 using Apache NimBLE stack on ESP-IDF framework.</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">14</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/vis_avs_dx"><b>Const-me/vis&#95;avs&#95;dx</b></a><br><sub>Direct3D 11 port of Advanced Visualization Studio, a music visualization plugin for Winamp.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">12</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/masksshow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/masksshow/Thinkpad-E14-15-AMD-Gen-2-FIX"><b>masksshow/Thinkpad-E14-15-AMD-Gen-2-FIX</b></a><br><sub>Fn-keys not working - Thinkpad E14-15 AMD Gen 2</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">8</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/aparshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aparshin/leaflet-GIBS"><b>aparshin/leaflet-GIBS</b></a><br><sub>Leaflet plugin for NASA GIBS Imagery integration</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/codingo-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingo-me/dropzoner"><b>codingo-me/dropzoner</b></a> <sub>archived</sub><br><sub>Laravel package for image upload using DropzoneJS</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">15</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/StevanCakic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevanCakic/js-hard-parts"><b>StevanCakic/js-hard-parts</b></a><br><sub>Completed Exercises from http://csbin.io - JS hard parts (frontendmasters)</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/cblp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cblp/crdt"><b>cblp/crdt</b></a></td>
 <td align="right"><b>44</b></td>
 <td align="right">5</td>
 <td>Haskell</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/lockie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lockie/racket-sdl2"><b>lockie/racket-sdl2</b></a><br><sub>Racket language bindings to the Simple DirectMedia Layer 2 library: the full package.</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">4</td>
 <td>Racket</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/cblp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cblp/funlangs"><b>cblp/funlangs</b></a><br><sub>Functional languages index</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">3</td>
 <td>Haskell</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/kostafey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kostafey/organic-green-theme"><b>kostafey/organic-green-theme</b></a><br><sub>Bright green color theme for Emacs.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">5</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/RobertSkalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertSkalko/Old-Mine-and-Slash"><b>RobertSkalko/Old-Mine-and-Slash</b></a><br><sub>Repo for my minecraft mod</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">30</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/pyblake2"><b>dchest/pyblake2</b></a> <sub>archived</sub><br><sub>Python extension module implementing BLAKE2 hash function</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/nacl-stream-js"><b>dchest/nacl-stream-js</b></a><br><sub>Streaming encryption based on TweetNaCl.js</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Ivamic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivamic/immich-steward"><b>Ivamic/immich-steward</b></a><br><sub>Self-hosted companion for Immich that finds where photos without GPS were taken. Suggestions from photos taken close in…</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/lockie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lockie/cookiecutter-lisp-game"><b>lockie/cookiecutter-lisp-game</b></a><br><sub>A cookiecutter template for Common Lisp videogame projects</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">1</td>
 <td>Common Lisp</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/perisicnikola37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perisicnikola37/dev-to-rater"><b>perisicnikola37/dev-to-rater</b></a><br><sub>Dev.to blog post analyzer: readability, SEO and engagement scoring for your articles. Built with React, TypeScript and…</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/RobertSkalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertSkalko/Mine-And-Slash-Rework"><b>RobertSkalko/Mine-And-Slash-Rework</b></a><br><sub>Mine and Slash Minecraft Mod</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">54</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/scrypt"><b>dchest/scrypt</b></a><br><sub>Go package scrypt implements the scrypt key derivation function as defined in Colin Percival&#39;s paper &quot;Stronger Key Deri…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/arikon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikon/npm2debian"><b>arikon/npm2debian</b></a> <sub>archived</sub><br><sub>Utility to convert npm packages to Debian packages</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Skyggedans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Skyggedans/SonicMaster"><b>Skyggedans/SonicMaster</b></a><br><sub>Preset editor, NAM and IR importer for Sonicake Pocket Master/Smart Box</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Cipher"><b>oykos-development-hub/Cipher</b></a><br><sub>Roblox executor &#124; Level 7 · sUNC 98% · Auto-inject &#124; Windows 10/11</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Krnl-loader"><b>oykos-development-hub/Krnl-loader</b></a><br><sub>Roblox executor &#124; Level 7 · sUNC 98% · UNC 100% &#124; Windows 10/11</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Vertex-executor"><b>oykos-development-hub/Vertex-executor</b></a><br><sub>Roblox executor &#124; Level 7 · HWID lock · Level 8 &#124; Windows 10/11</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/arikon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikon/mocha-istanbul"><b>arikon/mocha-istanbul</b></a> <sub>archived</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">39</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/therustmonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therustmonk/elm-ace"><b>therustmonk/elm-ace</b></a><br><sub>Ace Editor component for Elm</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 </tbody>
@@ -745,7 +745,7 @@
 | Rust | 3 | █▎ | 279 | #23 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
 | C# | 3 | █▎ | 236 | #35 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
 | Kotlin | 2 | ▊ | 269 | #21 <a href="https://github.com/mladenrakonjac/ModernAndroidApp">mladenrakonjac/ModernAndroidApp</a> |
-| Haskell | 2 | ▊ | 86 | #82 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |
+| Haskell | 2 | ▊ | 86 | #83 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |
 | Clojure | 1 | ▍ | 322 | #14 <a href="https://github.com/kostafey/ejc-sql">kostafey/ejc-sql</a> |
 | HTML | 1 | ▍ | 229 | #19 <a href="https://github.com/vladignatyev/crx-extractor">vladignatyev/crx-extractor</a> |
 | Swift | 1 | ▍ | 149 | #27 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
@@ -753,10 +753,10 @@
 | MQL5 | 1 | ▍ | 100 | #44 <a href="https://github.com/mikha-dev/mt5-rest">mikha-dev/mt5-rest</a> |
 | Objective-C | 1 | ▍ | 70 | #54 <a href="https://github.com/dchest/ellipticlicense">dchest/ellipticlicense</a> |
 | Rebol | 1 | ▍ | 53 | #68 <a href="https://github.com/dockimbel/cheyenne">dockimbel/cheyenne</a> |
-| Racket | 1 | ▍ | 43 | #83 <a href="https://github.com/lockie/racket-sdl2">lockie/racket-sdl2</a> |
-| Emacs Lisp | 1 | ▍ | 41 | #85 <a href="https://github.com/kostafey/organic-green-theme">kostafey/organic-green-theme</a> |
-| Common Lisp | 1 | ▍ | 37 | #90 <a href="https://github.com/lockie/cookiecutter-lisp-game">lockie/cookiecutter-lisp-game</a> |
-| Dart | 1 | ▍ | 32 | #95 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
+| Racket | 1 | ▍ | 43 | #84 <a href="https://github.com/lockie/racket-sdl2">lockie/racket-sdl2</a> |
+| Emacs Lisp | 1 | ▍ | 41 | #86 <a href="https://github.com/kostafey/organic-green-theme">kostafey/organic-green-theme</a> |
+| Common Lisp | 1 | ▍ | 37 | #91 <a href="https://github.com/lockie/cookiecutter-lisp-game">lockie/cookiecutter-lisp-game</a> |
+| Dart | 1 | ▍ | 32 | #96 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
 
 </details>
 

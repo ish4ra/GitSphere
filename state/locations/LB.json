@@ -6,9 +6,9 @@
 "terms": {"count":61,"fingerprint":"61:676a4599"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Lebanon","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T18:22:09Z","2022-02-09T03:33:12Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:22:08Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:44:16.626Z","stats":{"splits":31,"leaves":30,"pages":119}},
+"active": {"term":"Lebanon","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T18:22:09Z","2022-02-09T03:33:12Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:22:08Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:44:16.626Z","stats":{"splits":31,"leaves":30,"pages":125}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":150,"pages":119,"accounts":4722},
+"stats": {"requests":156,"pages":125,"accounts":5022},
 "updatedAt": "2026-11-23T12:44:16.626Z"
 }

@@ -5,7 +5,7 @@
 "country": {"code":"JE","name":"Jersey","slug":"jersey"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":17,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":83,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":17,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDY1NjAzMg==","name":"java","nameWithOwner":"structurizr/java","url":"https://github.com/structurizr/java","description":"Structurizr for Java","stars":1135,"forks":320,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-06-09T17:44:57Z","pushedAt":"2026-02-01T14:29:40Z","archived":true,"owner":{"login":"structurizr","name":"Structurizr","type":"Organization","url":"https://github.com/structurizr","location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOWKbWJw","name":"atlas","nameWithOwner":"papapitufo/atlas","url":"https://github.com/papapitufo/atlas","description":"Claude Code plugin: see a codebase as nested boxes, and what changed","stars":910,"forks":70,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2026-12-07T16:42:54Z","pushedAt":"2026-12-18T01:09:00Z","archived":false,"owner":{"login":"papapitufo","name":"Roberto Moller","type":"User","url":"https://github.com/papapitufo","location":"North Jersey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMTg1MzQ2MjE=","name":"steam-roi","nameWithOwner":"dgautsch/steam-roi","url":"https://github.com/dgautsch/steam-roi","description":"An app to find out a steam game's ROI","stars":3,"forks":2,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2018-01-23T00:35:05Z","pushedAt":"2022-12-07T12:18:12Z","archived":false,"owner":{"login":"dgautsch","name":"Dan Gautsch","type":"User","url":"https://github.com/dgautsch","location":"South Jersey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMjU2Mjkx","name":"hackmelbournecnc","nameWithOwner":"timkrins/hackmelbournecnc","url":"https://github.com/timkrins/hackmelbournecnc","description":"Firmware for the HackMelbourne CNC","stars":3,"forks":2,"primaryLanguage":"C","license":{"spdxId":"LGPL-3.0"},"createdAt":"2011-01-14T23:15:20Z","pushedAt":"2011-11-29T10:43:26Z","archived":true,"owner":{"login":"timkrins","name":"Tim Krins","type":"User","url":"https://github.com/timkrins","location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "45cb063e1986412b",
-"updatedAt": "2026-12-18T16:52:05.349Z",
+"contentHash": "a3365847ce80ece2",
+"updatedAt": "2026-12-18T18:54:46.858Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-18T16:52:05.349Z"
+"generatedAt": "2026-12-18T18:54:46.858Z"
 }

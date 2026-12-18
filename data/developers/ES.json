@@ -34,7 +34,7 @@
   {"rank":25,"id":"MDQ6VXNlcjEyNTcwMQ==","login":"pwntester","name":"Alvaro Muñoz","url":"https://github.com/pwntester","avatarUrl":"https://avatars.githubusercontent.com/u/125701?s=80&v=4","followers":2413,"publicRepos":216,"location":"Madrid, Spain","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":26,"id":"MDQ6VXNlcjY5MzUyNDA=","login":"Alan-TheGentleman","name":"Alan Buscaglia","url":"https://github.com/Alan-TheGentleman","avatarUrl":"https://avatars.githubusercontent.com/u/6935240?s=80&v=4","followers":2341,"publicRepos":49,"location":"Spain, Barcelona","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":27,"id":"MDQ6VXNlcjExNDk3NDIz","login":"imranhsayed","name":"Imran Sayed","url":"https://github.com/imranhsayed","avatarUrl":"https://avatars.githubusercontent.com/u/11497423?s=80&v=4","followers":2321,"publicRepos":203,"location":"Spain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
-  {"rank":28,"id":"MDQ6VXNlcjQyNDM2MDE=","login":"woliveiras","name":"William Oliveira","url":"https://github.com/woliveiras","avatarUrl":"https://avatars.githubusercontent.com/u/4243601?s=80&v=4","followers":2109,"publicRepos":132,"location":"Spain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
+  {"rank":28,"id":"MDQ6VXNlcjQyNDM2MDE=","login":"woliveiras","name":"William Oliveira","url":"https://github.com/woliveiras","avatarUrl":"https://avatars.githubusercontent.com/u/4243601?s=80&v=4","followers":2108,"publicRepos":132,"location":"Spain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":29,"id":"MDQ6VXNlcjEwODEwNw==","login":"hhariri","name":"Hadi Hariri","url":"https://github.com/hhariri","avatarUrl":"https://avatars.githubusercontent.com/u/108107?s=80&v=4","followers":2078,"publicRepos":107,"location":"Spain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":30,"id":"MDQ6VXNlcjgxODEyNDA=","login":"1995parham","name":"Parham Alvani","url":"https://github.com/1995parham","avatarUrl":"https://avatars.githubusercontent.com/u/8181240?s=80&v=4","followers":2075,"publicRepos":101,"location":"Barcelona, Spain 🇪🇸","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":31,"id":"MDQ6VXNlcjQyNzkz","login":"vmg","name":"Vicent Martí","url":"https://github.com/vmg","avatarUrl":"https://avatars.githubusercontent.com/u/42793?s=80&v=4","followers":2065,"publicRepos":115,"location":"Madrid","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjM1MDI4MDA=","login":"jmagrippis","name":"Johnny Magrippis","url":"https://github.com/jmagrippis","avatarUrl":"https://avatars.githubusercontent.com/u/3502800?s=80&v=4","followers":126,"publicRepos":114,"location":"Barcelona, Spain","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjEyNzgwMw==","login":"jatorre","name":"Javier de la Torre","url":"https://github.com/jatorre","avatarUrl":"https://avatars.githubusercontent.com/u/127803?s=80&v=4","followers":126,"publicRepos":104,"location":"Madrid","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "7261907e35040c79",
-"updatedAt": "2026-12-18T18:14:08.499Z",
+"contentHash": "2ebdd8cf8f7e17ab",
+"updatedAt": "2026-12-18T18:54:46.858Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-18T18:14:08.499Z"
+"generatedAt": "2026-12-18T18:54:46.858Z"
 }
