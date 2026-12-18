@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:08:05.145Z",
 "terms": {"count":43,"fingerprint":"43:68def7c0"},
-"termIndex": 0,
+"termIndex": 1,
 "specIndex": 1,
-"active": {"term":"Qatar","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T22:43:12.714Z","stats":{"pages":4}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":126,"pages":96,"accounts":3591},
-"updatedAt": "2026-12-17T22:43:12.713Z"
+"stats": {"requests":132,"pages":102,"accounts":3816},
+"updatedAt": "2026-12-18T04:31:23.333Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 384</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 391</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/meshcollider"><img src="https://avatars.githubusercontent.com/u/3211283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meshcollider"><b>Samuel Dobson</b></a><br><sub>&#64;meshcollider</sub></td>
-<td align="right"><b>506</b></td>
+<td align="right"><b>505</b></td>
 <td align="right">24</td>
 <td><sub>Aotearoa &#124; New Zealand</sub></td>
 </tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/AmirulAndalib"><img src="https://avatars.githubusercontent.com/u/86344856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirulAndalib"><b>M Amirul</b></a><br><sub>&#64;AmirulAndalib</sub></td>
 <td align="right"><b>467</b></td>
-<td align="right">5,255</td>
+<td align="right">5,270</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>
@@ -1213,13 +1213,13 @@
 | 563 | [Heath L Campbell](https://github.com/HeathLoganCampbell) <sub>&#64;HeathLoganCampbell</sub> | **59** | 120 | <sub>New Zealand</sub> |
 | 564 | [Walter Rumsby](https://github.com/wrumsby) <sub>&#64;wrumsby</sub> | **59** | 118 | <sub>Auckland, New Zealand</sub> |
 | 565 | [Bryn Lewis](https://github.com/KiwiBryn) <sub>&#64;KiwiBryn</sub> | **59** | 110 | <sub>Christchurch, New Zealand</sub> |
-| 566 | [Ron Amosa](https://github.com/ronamosa) <sub>&#64;ronamosa</sub> | **59** | 70 | <sub>Auckland, New Zealand</sub> |
-| 567 | [Karsten Sperling](https://github.com/ksperling) <sub>&#64;ksperling</sub> | **59** | 29 | <sub>New Zealand</sub> |
-| 568 | [Harry](https://github.com/HarryLudemann) <sub>&#64;HarryLudemann</sub> | **59** | 15 | <sub>New Zealand</sub> |
-| 569 | [Andrew Brehaut](https://github.com/brehaut) <sub>&#64;brehaut</sub> | **59** | 8 | <sub>Hamilton, New Zealand</sub> |
-| 570 | [Charles Horn](https://github.com/hornc) <sub>&#64;hornc</sub> | **58** | 116 | <sub>Wellington, New Zealand</sub> |
-| 571 | [Daniel Fone](https://github.com/danielfone) <sub>&#64;danielfone</sub> | **58** | 105 | <sub>Christchurch, New Zealand</sub> |
-| 572 | [Fred Cooke](https://github.com/fredcooke) <sub>&#64;fredcooke</sub> | **58** | 102 | <sub>Auckland, New Zealand</sub> |
+| 566 | [Fred Cooke](https://github.com/fredcooke) <sub>&#64;fredcooke</sub> | **59** | 102 | <sub>Auckland, New Zealand</sub> |
+| 567 | [Ron Amosa](https://github.com/ronamosa) <sub>&#64;ronamosa</sub> | **59** | 70 | <sub>Auckland, New Zealand</sub> |
+| 568 | [Karsten Sperling](https://github.com/ksperling) <sub>&#64;ksperling</sub> | **59** | 29 | <sub>New Zealand</sub> |
+| 569 | [Harry](https://github.com/HarryLudemann) <sub>&#64;HarryLudemann</sub> | **59** | 15 | <sub>New Zealand</sub> |
+| 570 | [Andrew Brehaut](https://github.com/brehaut) <sub>&#64;brehaut</sub> | **59** | 8 | <sub>Hamilton, New Zealand</sub> |
+| 571 | [Charles Horn](https://github.com/hornc) <sub>&#64;hornc</sub> | **58** | 116 | <sub>Wellington, New Zealand</sub> |
+| 572 | [Daniel Fone](https://github.com/danielfone) <sub>&#64;danielfone</sub> | **58** | 105 | <sub>Christchurch, New Zealand</sub> |
 | 573 | [Raghuvir Kasturi](https://github.com/d4ncer) <sub>&#64;d4ncer</sub> | **58** | 83 | <sub>Auckland, New Zealand</sub> |
 | 574 | [Jeremy Yeo](https://github.com/jeremyyeo) <sub>&#64;jeremyyeo</sub> | **58** | 81 | <sub>Wellington, New Zealand</sub> |
 | 575 | [Mathew](https://github.com/matt-auckland) <sub>&#64;matt-auckland</sub> | **58** | 60 | <sub>Auckland, New Zealand</sub> |

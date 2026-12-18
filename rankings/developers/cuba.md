@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 395</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -465,31 +465,31 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/nikofabelo"><img src="https://avatars.githubusercontent.com/u/91634882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikofabelo"><b>Yoel N. Fabelo González</b></a><br><sub>&#64;nikofabelo</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">14</td>
-<td><sub>Los Palacios, Pinar del Río, Cuba.</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/pfrito"><img src="https://avatars.githubusercontent.com/u/109175632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pfrito"><b>Carlos Morell</b></a><br><sub>&#64;pfrito</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">13</td>
 <td><sub>Santa Clara, Villa Clara, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Chichimokers"><img src="https://avatars.githubusercontent.com/u/87203631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chichimokers"><b>Ernesto Rodriguez Castillo</b></a><br><sub>&#64;Chichimokers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">83</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/towelie-towel"><img src="https://avatars.githubusercontent.com/u/100803609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/towelie-towel"><b>Julio López</b></a><br><sub>&#64;towelie-towel</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">51</td>
 <td><sub>La Habana, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/nikofabelo"><img src="https://avatars.githubusercontent.com/u/91634882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikofabelo"><b>Yoel N. Fabelo González</b></a><br><sub>&#64;nikofabelo</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">14</td>
+<td><sub>Los Palacios, Pinar del Río, Cuba.</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -528,17 +528,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/wizzeart"><img src="https://avatars.githubusercontent.com/u/90879777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizzeart"><b>Pedro Manduley</b></a><br><sub>&#64;wizzeart</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">14</td>
+<td><sub>La Habana, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/arielgg46"><img src="https://avatars.githubusercontent.com/u/113463836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arielgg46"><b>Ariel González Gómez</b></a><br><sub>&#64;arielgg46</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">26</td>
 <td><sub>Havana, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/wizzeart"><img src="https://avatars.githubusercontent.com/u/90879777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizzeart"><b>Pedro Manduley</b></a><br><sub>&#64;wizzeart</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">14</td>
-<td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>

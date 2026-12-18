@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 373</sub></a> |
+| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 381</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/w181496"><img src="https://avatars.githubusercontent.com/u/6523871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w181496"><b>Kaibro</b></a><br><sub>&#64;w181496</sub></td>
-<td align="right"><b>505</b></td>
+<td align="right"><b>503</b></td>
 <td align="right">31</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -741,8 +741,8 @@
 | 107 | [Hu Kai-Hsiang](https://github.com/Maxhu787) <sub>&#64;Maxhu787</sub> | **434** | 28 | <sub>Taiwan</sub> |
 | 108 | [CHUNG-HAO](https://github.com/CHUNG-HAO) <sub>&#64;CHUNG-HAO</sub> | **429** | 18 | <sub>Taiwan</sub> |
 | 109 | [Maxence Charriere](https://github.com/maxence-charriere) <sub>&#64;maxence-charriere</sub> | **425** | 21 | <sub>Taipei</sub> |
-| 110 | [Hsieh-Ting Lin (林協霆)](https://github.com/htlin222) <sub>&#64;htlin222</sub> | **424** | 210 | <sub>Taiwan</sub> |
-| 111 | [hydai](https://github.com/hydai) <sub>&#64;hydai</sub> | **423** | 248 | <sub>Taiwan</sub> |
+| 110 | [hydai](https://github.com/hydai) <sub>&#64;hydai</sub> | **424** | 248 | <sub>Taiwan</sub> |
+| 111 | [Hsieh-Ting Lin (林協霆)](https://github.com/htlin222) <sub>&#64;htlin222</sub> | **424** | 211 | <sub>Taiwan</sub> |
 | 112 | [Pei-Chen Lee (Dennis Lee) &#124; 李沛宸](https://github.com/dennislee928) <sub>&#64;dennislee928</sub> | **419** | 216 | <sub>taipei</sub> |
 | 113 | [Md Sadman Sakib](https://github.com/Sadman007) <sub>&#64;Sadman007</sub> | **419** | 19 | <sub>Taiwan</sub> |
 | 114 | [Tzerjen Wei](https://github.com/tjwei) <sub>&#64;tjwei</sub> | **418** | 100 | <sub>Taipei, Taiwan</sub> |
@@ -755,8 +755,8 @@
 | 121 | [Shengyou Fan](https://github.com/shengyou) <sub>&#64;shengyou</sub> | **404** | 134 | <sub>Taipei, Taiwan</sub> |
 | 122 | [Larry Lu](https://github.com/LarryLuTW) <sub>&#64;LarryLuTW</sub> | **404** | 48 | <sub>Taiwan</sub> |
 | 123 | [Chu-Siang Lai](https://github.com/chusiang) <sub>&#64;chusiang</sub> | **402** | 198 | <sub>Hsinchu County, Taiwan</sub> |
-| 124 | [kiang](https://github.com/kiang) <sub>&#64;kiang</sub> | **400** | 398 | <sub>Taiwan</sub> |
-| 125 | [SerKo](https://github.com/serkodev) <sub>&#64;serkodev</sub> | **400** | 86 | <sub>Taiwan</sub> |
+| 124 | [SerKo](https://github.com/serkodev) <sub>&#64;serkodev</sub> | **401** | 86 | <sub>Taiwan</sub> |
+| 125 | [kiang](https://github.com/kiang) <sub>&#64;kiang</sub> | **400** | 398 | <sub>Taiwan</sub> |
 | 126 | [MichaelO](https://github.com/cout-m6o) <sub>&#64;cout-m6o</sub> | **394** | 205 | <sub>Taichung and Taipei, Taiwan</sub> |
 | 127 | [建國老師](https://github.com/brucetsao) <sub>&#64;brucetsao</sub> | **393** | 1,035 | <sub>Taichung,Taiwan, R.O.C.</sub> |
 | 128 | [蒼時弦也](https://github.com/elct9620) <sub>&#64;elct9620</sub> | **393** | 344 | <sub>Taipei City,Taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,904 attributed developers are tracked; the cutoff is 69 followers.
+- Organizations are excluded. 1,937 attributed developers are tracked; the cutoff is 69 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

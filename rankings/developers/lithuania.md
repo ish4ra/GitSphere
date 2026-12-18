@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/laimonas2g"><img src="https://avatars.githubusercontent.com/u/210674735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laimonas2g"><b>Laimonas</b></a><br><sub>&#64;laimonas2g</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">8</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
@@ -798,9 +798,9 @@
 | 164 | [Titas Gailius](https://github.com/TitasGailius) <sub>&#64;TitasGailius</sub> | **48** | 20 | <sub>Vilnius, Lithuania</sub> |
 | 165 | [Simonas G](https://github.com/SlowLogicBoy) <sub>&#64;SlowLogicBoy</sub> | **48** | 7 | <sub>Lithuania</sub> |
 | 166 | [Danielius Visockas](https://github.com/dvisockas) <sub>&#64;dvisockas</sub> | **47** | 117 | <sub>Vilnius, Lithuania</sub> |
-| 167 | [Paulius Šukys](https://github.com/psukys) <sub>&#64;psukys</sub> | **47** | 44 | <sub>Lithuania</sub> |
-| 168 | [Dovydas Navickas](https://github.com/DovydasNavickas) <sub>&#64;DovydasNavickas</sub> | **46** | 71 | <sub>Kaunas, Lithuania</sub> |
-| 169 | [Ernestas Kvedaras](https://github.com/ekvedaras) <sub>&#64;ekvedaras</sub> | **46** | 55 | <sub>Lithuania</sub> |
+| 167 | [Dovydas Navickas](https://github.com/DovydasNavickas) <sub>&#64;DovydasNavickas</sub> | **46** | 71 | <sub>Kaunas, Lithuania</sub> |
+| 168 | [Ernestas Kvedaras](https://github.com/ekvedaras) <sub>&#64;ekvedaras</sub> | **46** | 55 | <sub>Lithuania</sub> |
+| 169 | [Paulius Šukys](https://github.com/psukys) <sub>&#64;psukys</sub> | **46** | 44 | <sub>Lithuania</sub> |
 | 170 | [Simonas Šerlinskas](https://github.com/saimaz) <sub>&#64;saimaz</sub> | **46** | 12 | <sub>Kaunas, Lithuania</sub> |
 | 171 | [Aidis Stukas](https://github.com/aidiss) <sub>&#64;aidiss</sub> | **45** | 99 | <sub>Lithuania</sub> |
 | 172 | [Kostas Ereksonas](https://github.com/KostasEreksonas) <sub>&#64;KostasEreksonas</sub> | **45** | 96 | <sub>Lithuania</sub> |

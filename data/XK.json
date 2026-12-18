@@ -5,7 +5,7 @@
 "country": {"code":"XK","name":"Kosovo","slug":"kosovo"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":13,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":97,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":54,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":13,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":97,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":22,"terms":54,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzODMwODY3OTY=","name":"awesome-list-rpc-nodes-providers","nameWithOwner":"arddluma/awesome-list-rpc-nodes-providers","url":"https://github.com/arddluma/awesome-list-rpc-nodes-providers","description":"A curated list of awesome Node providers and public RPC endpoints for Ethereum, BSC, Gnosis (xDAI), Fantom, Avalanche, KuCoin, Fuse, Harmony, Tezos, IoTeX, Arb…","stars":917,"forks":246,"primaryLanguage":null,"license":null,"createdAt":"2021-07-05T09:33:49Z","pushedAt":"2025-08-28T14:42:04Z","archived":false,"owner":{"login":"arddluma","name":"AArdian","type":"User","url":"https://github.com/arddluma","location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDQwNjk2NzU=","name":"kit","nameWithOwner":"kujtimiihoxha/kit","url":"https://github.com/kujtimiihoxha/kit","description":"GoKit CLI","stars":724,"forks":155,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2017-09-19T12:04:52Z","pushedAt":"2025-12-05T02:29:56Z","archived":false,"owner":{"login":"kujtimiihoxha","name":"Kujtim Hoxha","type":"User","url":"https://github.com/kujtimiihoxha","location":"Prishtina, Kosovo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxOTAyMjU0NDg=","name":"Bloom-clock","nameWithOwner":"arberiii/Bloom-clock","url":"https://github.com/arberiii/Bloom-clock","description":null,"stars":13,"forks":3,"primaryLanguage":"Go","license":null,"createdAt":"2019-06-04T15:11:10Z","pushedAt":"2020-10-26T13:51:24Z","archived":false,"owner":{"login":"arberiii","name":"Arber","type":"User","url":"https://github.com/arberiii","location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOVSdH7A","name":"POO-26-27","nameWithOwner":"BlendArifaj/POO-26-27","url":"https://github.com/BlendArifaj/POO-26-27","description":null,"stars":13,"forks":3,"primaryLanguage":"Java","license":{"spdxId":"MIT"},"createdAt":"2026-10-21T16:21:40Z","pushedAt":"2026-12-03T16:05:54Z","archived":false,"owner":{"login":"BlendArifaj","name":"Blend Arifaj","type":"User","url":"https://github.com/BlendArifaj","location":"Prishtinë, Republika e Kosovës","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "f4f0187429e1748c",
-"updatedAt": "2026-12-17T23:09:12.961Z",
+"contentHash": "56167aeb11f4e584",
+"updatedAt": "2026-12-18T04:53:44.474Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T23:09:12.961Z"
+"generatedAt": "2026-12-18T04:53:44.474Z"
 }

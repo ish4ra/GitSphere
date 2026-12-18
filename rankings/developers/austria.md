@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 478</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/HazAT"><img src="https://avatars.githubusercontent.com/u/363802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HazAT"><b>Daniel Griesser</b></a><br><sub>&#64;HazAT</sub></td>
+<td align="right"><b>489</b></td>
+<td align="right">82</td>
+<td><sub>Vienna</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/christophstrobl"><img src="https://avatars.githubusercontent.com/u/2317257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christophstrobl"><b>Christoph Strobl</b></a><br><sub>&#64;christophstrobl</sub></td>
 <td align="right"><b>489</b></td>
 <td align="right">34</td>
 <td><sub>Pregarten, Austria</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/HazAT"><img src="https://avatars.githubusercontent.com/u/363802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HazAT"><b>Daniel Griesser</b></a><br><sub>&#64;HazAT</sub></td>
-<td align="right"><b>488</b></td>
-<td align="right">82</td>
-<td><sub>Vienna</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -543,23 +543,23 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/akoeplinger"><img src="https://avatars.githubusercontent.com/u/1376924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akoeplinger"><b>Alexander Köplinger</b></a><br><sub>&#64;akoeplinger</sub></td>
-<td align="right"><b>445</b></td>
-<td align="right">199</td>
+<td align="right"><b>446</b></td>
+<td align="right">200</td>
 <td><sub>Austria</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/six7"><img src="https://avatars.githubusercontent.com/u/4548309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/six7"><b>Jan Six</b></a><br><sub>&#64;six7</sub></td>
+<td align="right"><b>439</b></td>
+<td align="right">39</td>
+<td><sub>Salzburg, Austria</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/danielkhan"><img src="https://avatars.githubusercontent.com/u/2722161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkhan"><b>Daniel Khan</b></a><br><sub>&#64;danielkhan</sub></td>
 <td align="right"><b>438</b></td>
 <td align="right">102</td>
 <td><sub>Linz / Austria</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/six7"><img src="https://avatars.githubusercontent.com/u/4548309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/six7"><b>Jan Six</b></a><br><sub>&#64;six7</sub></td>
-<td align="right"><b>438</b></td>
-<td align="right">39</td>
-<td><sub>Salzburg, Austria</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -1223,11 +1223,11 @@
 | 573 | [Christian Langreiter](https://github.com/chl) <sub>&#64;chl</sub> | **93** | 7 | <sub>Austria</sub> |
 | 574 | [Chris Smith](https://github.com/chrisroadmap) <sub>&#64;chrisroadmap</sub> | **92** | 117 | <sub>Vienna, Austria</sub> |
 | 575 | [Klemens Gordon](https://github.com/k9ordon) <sub>&#64;k9ordon</sub> | **92** | 102 | <sub>Linz, Austria</sub> |
-| 576 | [Mohi Us Sunnat](https://github.com/sunnat629) <sub>&#64;sunnat629</sub> | **92** | 71 | <sub>Salzburg, Austria</sub> |
-| 577 | [Riccardo Busetti](https://github.com/iambriccardo) <sub>&#64;iambriccardo</sub> | **92** | 43 | <sub>Vienna, Austria</sub> |
-| 578 | [Thomas Zoechling](https://github.com/weichsel) <sub>&#64;weichsel</sub> | **92** | 1 | <sub>Vienna, Austria</sub> |
-| 579 | [Klaus Schliep](https://github.com/KlausVigo) <sub>&#64;KlausVigo</sub> | **91** | 93 | <sub>Graz, Austria</sub> |
-| 580 | [Amir Hassan](https://github.com/kallaballa) <sub>&#64;kallaballa</sub> | **91** | 89 | <sub>Vienna</sub> |
+| 576 | [Riccardo Busetti](https://github.com/iambriccardo) <sub>&#64;iambriccardo</sub> | **92** | 43 | <sub>Vienna, Austria</sub> |
+| 577 | [Thomas Zoechling](https://github.com/weichsel) <sub>&#64;weichsel</sub> | **92** | 1 | <sub>Vienna, Austria</sub> |
+| 578 | [Klaus Schliep](https://github.com/KlausVigo) <sub>&#64;KlausVigo</sub> | **91** | 93 | <sub>Graz, Austria</sub> |
+| 579 | [Amir Hassan](https://github.com/kallaballa) <sub>&#64;kallaballa</sub> | **91** | 89 | <sub>Vienna</sub> |
+| 580 | [Mohi Us Sunnat](https://github.com/sunnat629) <sub>&#64;sunnat629</sub> | **91** | 71 | <sub>Salzburg, Austria</sub> |
 | 581 | [Esad Hajdarevic](https://github.com/esad) <sub>&#64;esad</sub> | **91** | 39 | <sub>Vienna, Austria</sub> |
 | 582 | [Matthias](https://github.com/NuclearPhoenixx) <sub>&#64;NuclearPhoenixx</sub> | **91** | 38 | <sub>Austria</sub> |
 | 583 | [Lukas Winkler](https://github.com/Findus23) <sub>&#64;Findus23</sub> | **90** | 211 | <sub>Vienna, Austria</sub> |
@@ -1669,7 +1669,7 @@
 | Vienna | 440 | ████████ | #2 <a href="https://github.com/NeuralNine">&#64;NeuralNine</a> |
 | Graz | 56 | █ | #8 <a href="https://github.com/manfredsteyer">&#64;manfredsteyer</a> |
 | Linz | 42 | ▊ | #3 <a href="https://github.com/mikepenz">&#64;mikepenz</a> |
-| Salzburg | 25 | ▌ | #77 <a href="https://github.com/six7">&#64;six7</a> |
+| Salzburg | 25 | ▌ | #76 <a href="https://github.com/six7">&#64;six7</a> |
 | Innsbruck | 24 | ▍ | #28 <a href="https://github.com/ammaralkhatib">&#64;ammaralkhatib</a> |
 | Tyrol | 4 | ▏ | #119 <a href="https://github.com/DavidRutten">&#64;DavidRutten</a> |
 | Wien | 4 | ▏ | #167 <a href="https://github.com/themanoftalent">&#64;themanoftalent</a> |

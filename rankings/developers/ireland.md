@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 401</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/hmikihth"><img src="https://avatars.githubusercontent.com/u/79752640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmikihth"><b>Miklos Horvath</b></a><br><sub>&#64;hmikihth</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">243</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/i1idan"><img src="https://avatars.githubusercontent.com/u/61593022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i1idan"><b>Maryam Saeedi</b></a><br><sub>&#64;i1idan</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>454</b></td>
 <td align="right">86</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -736,7 +736,7 @@
 | 102 | [Göksel Köksal](https://github.com/gokselkoksal) <sub>&#64;gokselkoksal</sub> | **299** | 21 | <sub>Dublin, Ireland</sub> |
 | 103 | [Anton Gerdelan](https://github.com/capnramses) <sub>&#64;capnramses</sub> | **296** | 21 | <sub>Dublin, Ireland</sub> |
 | 104 | [Ricardo Bánffy](https://github.com/rbanffy) <sub>&#64;rbanffy</sub> | **295** | 114 | <sub>Dublin, Ireland</sub> |
-| 105 | [Simone ☞ /^syx.&#42;$/](https://github.com/syxanash) <sub>&#64;syxanash</sub> | **287** | 32 | <sub>Dublin, Ireland</sub> |
+| 105 | [Simone ☞ /^syx.&#42;$/](https://github.com/syxanash) <sub>&#64;syxanash</sub> | **286** | 32 | <sub>Dublin, Ireland</sub> |
 | 106 | [Utkarsh Gupta](https://github.com/gupta-utkarsh) <sub>&#64;gupta-utkarsh</sub> | **283** | 21 | <sub>Dublin, Ireland</sub> |
 | 107 | [Ian McLoughlin](https://github.com/ianmcloughlin) <sub>&#64;ianmcloughlin</sub> | **282** | 8 | <sub>Galway, Ireland</sub> |
 | 108 | [Jason Storey](https://github.com/jason-storey) <sub>&#64;jason-storey</sub> | **280** | 2 | <sub>Cork</sub> |

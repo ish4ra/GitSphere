@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 401</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 410</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sdushantha"><img src="https://avatars.githubusercontent.com/u/27065646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdushantha"><b>Siddharth Dushantha</b></a><br><sub>&#64;sdushantha</sub></td>
-<td align="right"><b>2,700</b></td>
+<td align="right"><b>2,701</b></td>
 <td align="right">40</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mifi"><img src="https://avatars.githubusercontent.com/u/402547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mifi"><b>Mikael Finstad</b></a><br><sub>&#64;mifi</sub></td>
-<td align="right"><b>2,111</b></td>
+<td align="right"><b>2,112</b></td>
 <td align="right">199</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/eonist"><img src="https://avatars.githubusercontent.com/u/11816788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eonist"><b>André J</b></a><br><sub>&#64;eonist</sub></td>
 <td align="right"><b>500</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><sub>Norway, Oslo</sub></td>
 </tr>
 <tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/comradekingu"><img src="https://avatars.githubusercontent.com/u/13802408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/comradekingu"><b>Allan Nordhøy</b></a><br><sub>&#64;comradekingu</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>436</b></td>
 <td align="right">765</td>
 <td><sub>Trondheim, Norway</sub></td>
 </tr>
@@ -1267,7 +1267,7 @@
 | 617 | [Johannes H. Jensen](https://github.com/joh) <sub>&#64;joh</sub> | **69** | 34 | <sub>Trondheim</sub> |
 | 618 | [Stefan A. Brannfjell](https://github.com/Znote) <sub>&#64;Znote</sub> | **69** | 21 | <sub>Norway</sub> |
 | 619 | [Kristoffer Eide](https://github.com/ChrisBit) <sub>&#64;ChrisBit</sub> | **69** | 14 | <sub>Bergen, Norway</sub> |
-| 620 | [Jan Høydahl](https://github.com/janhoy) <sub>&#64;janhoy</sub> | **68** | 86 | <sub>Drammen, Norway</sub> |
+| 620 | [Jan Høydahl](https://github.com/janhoy) <sub>&#64;janhoy</sub> | **68** | 87 | <sub>Drammen, Norway</sub> |
 | 621 | [Asbjørn Alexander Fellinghaug](https://github.com/asbjorn) <sub>&#64;asbjorn</sub> | **68** | 60 | <sub>Trondheim, Norway</sub> |
 | 622 | [Sebastian Lyng Winther](https://github.com/seblyng) <sub>&#64;seblyng</sub> | **68** | 56 | <sub>Oslo</sub> |
 | 623 | [Trond Arne Bråthen](https://github.com/tabrath) <sub>&#64;tabrath</sub> | **68** | 55 | <sub>Norway</sub> |

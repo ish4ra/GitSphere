@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 313</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/isaka-james"><img src="https://avatars.githubusercontent.com/u/76619967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaka-james"><b>masterplan</b></a><br><sub>&#64;isaka-james</sub></td>
-<td align="right"><b>553</b></td>
+<td align="right"><b>552</b></td>
 <td align="right">15</td>
 <td><sub>Dodoma, Tanzania</sub></td>
 </tr>
@@ -1077,7 +1077,7 @@
 | 435 | [Rasuli Omari](https://github.com/rasuliomari) <sub>&#64;rasuliomari</sub> | **17** | 51 | <sub>Dodoma, Tanzania</sub> |
 | 436 | [Norman Leonard kita](https://github.com/Normankita) <sub>&#64;Normankita</sub> | **17** | 50 | <sub>Tanzania</sub> |
 | 437 | [Elisha Stanley](https://github.com/elishastanley) <sub>&#64;elishastanley</sub> | **17** | 48 | <sub>Tanzania</sub> |
-| 438 | [Nehemia Kaaya](https://github.com/Heracraft) <sub>&#64;Heracraft</sub> | **17** | 47 | <sub>Tanzania</sub> |
+| 438 | [Nehemia Kaaya](https://github.com/Heracraft) <sub>&#64;Heracraft</sub> | **17** | 48 | <sub>Tanzania</sub> |
 | 439 | [David Anderson Ndaga](https://github.com/brainArt16) <sub>&#64;brainArt16</sub> | **17** | 46 | <sub>Tanzania</sub> |
 | 440 | [Saroni Saitoria](https://github.com/Saitoria) <sub>&#64;Saitoria</sub> | **17** | 43 | <sub>Tanzania</sub> |
 | 441 | [Lucas Mgana](https://github.com/lucasmgana) <sub>&#64;lucasmgana</sub> | **17** | 36 | <sub>Tanzania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,674 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 1,690 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

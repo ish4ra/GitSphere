@@ -5,7 +5,7 @@
 "country": {"code":"TD","name":"Chad","slug":"chad"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":337,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":59,"terms":74,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":337,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":62,"terms":74,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCaSUDw","login":"Helionux","name":"Deoule-Allah Madjitoloum Heliodore","url":"https://github.com/Helionux","avatarUrl":"https://avatars.githubusercontent.com/u/161780751?s=80&v=4","followers":219,"publicRepos":62,"location":"Tchad","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"U_kgDOCeCj9g","login":"Abdelkerim516","name":"ABDEL_ABBO","url":"https://github.com/Abdelkerim516","avatarUrl":"https://avatars.githubusercontent.com/u/165716982?s=80&v=4","followers":114,"publicRepos":51,"location":"N'djamena","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
@@ -345,8 +345,8 @@
   {"rank":336,"id":"U_kgDOCx1EJA","login":"Youssoufsalehyoussouf","name":"Youssouf Saleh Youssouf","url":"https://github.com/Youssoufsalehyoussouf","avatarUrl":"https://avatars.githubusercontent.com/u/186467364?s=80&v=4","followers":0,"publicRepos":0,"location":"Guinebor, Ndjamena - Tchad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":337,"id":"U_kgDOCppc1g","login":"ZaraZsa","name":"Zara_Saleh","url":"https://github.com/ZaraZsa","avatarUrl":"https://avatars.githubusercontent.com/u/177888470?s=80&v=4","followers":0,"publicRepos":0,"location":"Ndjamena, Tchad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "39b19e49a26aec9a",
-"updatedAt": "2026-12-18T03:37:05.906Z",
+"contentHash": "4b7d78cd6b1222a7",
+"updatedAt": "2026-12-18T04:53:44.474Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-18T03:37:05.906Z"
+"generatedAt": "2026-12-18T04:53:44.474Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../singapore.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/singapore.md">🔥<br><sub>Contributors</sub><br><sub>🟡 384</sub></a> |
+| <a href="../singapore.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/singapore.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -807,8 +807,8 @@
 | 173 | [yueliu1999](https://github.com/yueliu1999) <sub>&#64;yueliu1999</sub> | **450** | 67 | <sub>Singapore</sub> |
 | 174 | [Duc Mai](https://github.com/maitrungduc1410) <sub>&#64;maitrungduc1410</sub> | **446** | 119 | <sub>Singapore</sub> |
 | 175 | [Hedric3248](https://github.com/Hedric3248) <sub>&#64;Hedric3248</sub> | **444** | 6 | <sub>Singapore</sub> |
-| 176 | [Vrijraj Singh](https://github.com/vrijraj) <sub>&#64;vrijraj</sub> | **442** | 178 | <sub>Singapore</sub> |
-| 177 | [Ziqi Huang](https://github.com/ziqihuangg) <sub>&#64;ziqihuangg</sub> | **441** | 8 | <sub>Singapore</sub> |
+| 176 | [Ziqi Huang](https://github.com/ziqihuangg) <sub>&#64;ziqihuangg</sub> | **441** | 8 | <sub>Singapore</sub> |
+| 177 | [Vrijraj Singh](https://github.com/vrijraj) <sub>&#64;vrijraj</sub> | **440** | 178 | <sub>Singapore</sub> |
 | 178 | [Kevin Moe Myint Myat](https://github.com/m3yevn) <sub>&#64;m3yevn</sub> | **439** | 29 | <sub>Singapore</sub> |
 | 179 | [Archer](https://github.com/qddegtya) <sub>&#64;qddegtya</sub> | **433** | 87 | <sub>Singapore / Shanghai</sub> |
 | 180 | [Zangwei Zheng](https://github.com/zhengzangw) <sub>&#64;zhengzangw</sub> | **430** | 36 | <sub>Singapore</sub> |
@@ -1664,7 +1664,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,988 attributed developers are tracked; the cutoff is 89 followers.
+- Organizations are excluded. 2,022 attributed developers are tracked; the cutoff is 89 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

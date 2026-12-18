@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 360</sub></a> |
+| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 367</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/Kerminator1973"><img src="https://avatars.githubusercontent.com/u/32524563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kerminator1973"><b>Maksim Rozhkov</b></a><br><sub>&#64;Kerminator1973</sub></td>
-<td align="right"><b>548</b></td>
+<td align="right"><b>547</b></td>
 <td align="right">18</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/adw0rd"><img src="https://avatars.githubusercontent.com/u/546889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adw0rd"><b>Mikhail Andreev</b></a><br><sub>&#64;adw0rd</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">78</td>
 <td><sub>Russian, Saint-Petersburg</sub></td>
 </tr>
@@ -620,14 +620,14 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/chip-red-pill"><img src="https://avatars.githubusercontent.com/u/65568749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chip-red-pill"><b>uCode Research Team</b></a><br><sub>&#64;chip-red-pill</sub></td>
-<td align="right"><b>465</b></td>
+<td align="right"><b>466</b></td>
 <td align="right">9</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/bdemeshev"><img src="https://avatars.githubusercontent.com/u/1075773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bdemeshev"><b>Boris Demeshev</b></a><br><sub>&#64;bdemeshev</sub></td>
-<td align="right"><b>464</b></td>
+<td align="right"><b>463</b></td>
 <td align="right">191</td>
 <td><sub>Moscow</sub></td>
 </tr>
@@ -662,23 +662,23 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/Ra1nz0r"><img src="https://avatars.githubusercontent.com/u/140400459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ra1nz0r"><b>Artem Rylskii &#124; Go Backend Developer</b></a><br><sub>&#64;Ra1nz0r</sub></td>
-<td align="right"><b>434</b></td>
+<td align="right"><b>433</b></td>
 <td align="right">21</td>
 <td><sub>Nizhniy Novgorod</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/VladimirNagibin"><img src="https://avatars.githubusercontent.com/u/154306836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladimirNagibin"><b>Vladimir Nagibin</b></a><br><sub>&#64;VladimirNagibin</sub></td>
-<td align="right"><b>429</b></td>
-<td align="right">28</td>
-<td><sub>Novosibirsk</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/ktaranov"><img src="https://avatars.githubusercontent.com/u/6460726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ktaranov"><b>Konstantin Taranov</b></a><br><sub>&#64;ktaranov</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">866</td>
 <td><sub>Moscow</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/VladimirNagibin"><img src="https://avatars.githubusercontent.com/u/154306836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladimirNagibin"><b>Vladimir Nagibin</b></a><br><sub>&#64;VladimirNagibin</sub></td>
+<td align="right"><b>428</b></td>
+<td align="right">28</td>
+<td><sub>Novosibirsk</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -998,9 +998,9 @@
 | 356 | [Vasiliy Usov](https://github.com/DobbyWanKenoby) <sub>&#64;DobbyWanKenoby</sub> | **167** | 21 | <sub>Moscow</sub> |
 | 357 | [Ruslan Prokhorov](https://github.com/GnuriaN) <sub>&#64;GnuriaN</sub> | **166** | 15 | <sub>Russia, Nizhniy Novgorod</sub> |
 | 358 | [Максим Понамарев](https://github.com/Bafomet666) <sub>&#64;Bafomet666</sub> | **166** | 6 | <sub>Москва</sub> |
-| 359 | [Ilya Petrash](https://github.com/gil9red) <sub>&#64;gil9red</sub> | **165** | 180 | <sub>Russia</sub> |
-| 360 | [Stanislav Sorochenko](https://github.com/Staks-sor) <sub>&#64;Staks-sor</sub> | **165** | 52 | <sub>мурманск</sub> |
-| 361 | [Denis Trunov](https://github.com/TDenisM) <sub>&#64;TDenisM</sub> | **165** | 18 | <sub>Moscow, Russia</sub> |
+| 359 | [Stanislav Sorochenko](https://github.com/Staks-sor) <sub>&#64;Staks-sor</sub> | **165** | 52 | <sub>мурманск</sub> |
+| 360 | [Denis Trunov](https://github.com/TDenisM) <sub>&#64;TDenisM</sub> | **165** | 18 | <sub>Moscow, Russia</sub> |
+| 361 | [Ilya Petrash](https://github.com/gil9red) <sub>&#64;gil9red</sub> | **164** | 180 | <sub>Russia</sub> |
 | 362 | [Igor Starikov](https://github.com/idlesign) <sub>&#64;idlesign</sub> | **164** | 88 | <sub>Russia</sub> |
 | 363 | [Victor Karpov](https://github.com/Hemenguelbindi) <sub>&#64;Hemenguelbindi</sub> | **164** | 47 | <sub>Ufa</sub> |
 | 364 | [Ivan Arkhipov](https://github.com/IvanArkhipov1999) <sub>&#64;IvanArkhipov1999</sub> | **164** | 33 | <sub>St. Petersburg, Russia</sub> |
@@ -1670,7 +1670,7 @@
 | Saint-Petersburg | 43 | █▍ | #5 <a href="https://github.com/vladilenm">&#64;vladilenm</a> |
 | Saint Petersburg | 39 | █▎ | #26 <a href="https://github.com/grishka">&#64;grishka</a> |
 | St. Petersburg | 22 | ▋ | #31 <a href="https://github.com/GlitchFisher">&#64;GlitchFisher</a> |
-| Novosibirsk | 12 | ▍ | #93 <a href="https://github.com/VladimirNagibin">&#64;VladimirNagibin</a> |
+| Novosibirsk | 12 | ▍ | #94 <a href="https://github.com/VladimirNagibin">&#64;VladimirNagibin</a> |
 | Yekaterinburg | 10 | ▎ | #39 <a href="https://github.com/nsf">&#64;nsf</a> |
 | Kazan | 9 | ▎ | #34 <a href="https://github.com/NeilAlishev">&#64;NeilAlishev</a> |
 | Krasnodar | 8 | ▎ | #64 <a href="https://github.com/Kamil665">&#64;Kamil665</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,047 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,086 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

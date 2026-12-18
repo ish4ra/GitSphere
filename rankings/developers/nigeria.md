@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
+| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 403</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/adelowo"><img src="https://avatars.githubusercontent.com/u/12677701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adelowo"><b>Lanre Adelowo</b></a><br><sub>&#64;adelowo</sub></td>
 <td align="right"><b>556</b></td>
-<td align="right">494</td>
+<td align="right">499</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/adenekan41"><img src="https://avatars.githubusercontent.com/u/25548490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adenekan41"><b>Adenekan Wonderful</b></a><br><sub>&#64;adenekan41</sub></td>
-<td align="right"><b>512</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">37</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/codetesla51"><img src="https://avatars.githubusercontent.com/u/149274873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codetesla51"><b>OLADELE Usman</b></a><br><sub>&#64;codetesla51</sub></td>
-<td align="right"><b>457</b></td>
+<td align="right"><b>456</b></td>
 <td align="right">84</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/ammezie"><img src="https://avatars.githubusercontent.com/u/6279134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ammezie"><b>Chimezie Enyinnaya</b></a><br><sub>&#64;ammezie</sub></td>
 <td align="right"><b>426</b></td>
-<td align="right">153</td>
+<td align="right">154</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>

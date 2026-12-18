@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 319</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 326</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -871,17 +871,17 @@
 | 237 | [Muna Said Alfarqani](https://github.com/munasalf) <sub>&#64;munasalf</sub> | **9** | 22 | <sub>Oman-Muscat</sub> |
 | 238 | [Reem Al-Sharji](https://github.com/ReemAlSharji) <sub>&#64;ReemAlSharji</sub> | **9** | 21 | <sub>Oman</sub> |
 | 239 | [Shaheen Hussain Al-Amri](https://github.com/MrSn001) <sub>&#64;MrSn001</sub> | **9** | 20 | <sub>Oman, Muscat, Galah</sub> |
-| 240 | [Saif Al Mahrouqi](https://github.com/SAIFMOHSIN8) <sub>&#64;SAIFMOHSIN8</sub> | **9** | 11 | <sub>Muscat, Oman</sub> |
-| 241 | [Anwaar Al&#95;Hosni](https://github.com/alhosnicascode) <sub>&#64;alhosnicascode</sub> | **9** | 9 | <sub>Oman</sub> |
-| 242 | [Ejas Muhammed](https://github.com/ejasmuhamed) <sub>&#64;ejasmuhamed</sub> | **9** | 9 | <sub>Muscat, Oman</sub> |
-| 243 | [Reza Eghbal](https://github.com/Mreghbal) <sub>&#64;Mreghbal</sub> | **9** | 4 | <sub>Muscat, Oman</sub> |
-| 244 | [Waseemiqbal kayani](https://github.com/wi1082294-art) <sub>&#64;wi1082294-art</sub> | **9** | 4 | <sub>Oman</sub> |
-| 245 | [Said Alriyami](https://github.com/alriyami) <sub>&#64;alriyami</sub> | **9** | 3 | <sub>Oman</sub> |
-| 246 | [FAISAL SARWAR](https://github.com/faisalsarwar) <sub>&#64;faisalsarwar</sub> | **9** | 3 | <sub>Muscat, Oman</sub> |
-| 247 | [Reem AL Adawi](https://github.com/Reemkhalifa2) <sub>&#64;Reemkhalifa2</sub> | **8** | 71 | <sub>Oman</sub> |
-| 248 | [Ahmed Hassan](https://github.com/ahah43) <sub>&#64;ahah43</sub> | **8** | 39 | <sub>Muscat, Oman</sub> |
-| 249 | [Taha](https://github.com/Taha-0697) <sub>&#64;Taha-0697</sub> | **8** | 38 | <sub>Muscat , Oman</sub> |
-| 250 | [Mohd Saif Ali](https://github.com/mohammedsaifali) <sub>&#64;mohammedsaifali</sub> | **8** | 37 | <sub>Oman</sub> |
+| 240 | [Omar Al-Kindi](https://github.com/omdezo) <sub>&#64;omdezo</sub> | **9** | 20 | <sub>Oman / Muscat</sub> |
+| 241 | [Saif Al Mahrouqi](https://github.com/SAIFMOHSIN8) <sub>&#64;SAIFMOHSIN8</sub> | **9** | 11 | <sub>Muscat, Oman</sub> |
+| 242 | [Anwaar Al&#95;Hosni](https://github.com/alhosnicascode) <sub>&#64;alhosnicascode</sub> | **9** | 9 | <sub>Oman</sub> |
+| 243 | [Ejas Muhammed](https://github.com/ejasmuhamed) <sub>&#64;ejasmuhamed</sub> | **9** | 9 | <sub>Muscat, Oman</sub> |
+| 244 | [Reza Eghbal](https://github.com/Mreghbal) <sub>&#64;Mreghbal</sub> | **9** | 4 | <sub>Muscat, Oman</sub> |
+| 245 | [Waseemiqbal kayani](https://github.com/wi1082294-art) <sub>&#64;wi1082294-art</sub> | **9** | 4 | <sub>Oman</sub> |
+| 246 | [Said Alriyami](https://github.com/alriyami) <sub>&#64;alriyami</sub> | **9** | 3 | <sub>Oman</sub> |
+| 247 | [FAISAL SARWAR](https://github.com/faisalsarwar) <sub>&#64;faisalsarwar</sub> | **9** | 3 | <sub>Muscat, Oman</sub> |
+| 248 | [Reem AL Adawi](https://github.com/Reemkhalifa2) <sub>&#64;Reemkhalifa2</sub> | **8** | 71 | <sub>Oman</sub> |
+| 249 | [Ahmed Hassan](https://github.com/ahah43) <sub>&#64;ahah43</sub> | **8** | 39 | <sub>Muscat, Oman</sub> |
+| 250 | [Taha](https://github.com/Taha-0697) <sub>&#64;Taha-0697</sub> | **8** | 38 | <sub>Muscat , Oman</sub> |
 
 </details>
 
@@ -890,14 +890,14 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Ahmed Abdullah](https://github.com/lqji) <sub>&#64;lqji</sub> | **8** | 36 | <sub>Oman</sub> |
-| 252 | [IntesarAljabri](https://github.com/IntesarAljabri) <sub>&#64;IntesarAljabri</sub> | **8** | 35 | <sub>Oman,Muscat</sub> |
-| 253 | [Anwar Al Jahwari](https://github.com/anwar-al-jahwari) <sub>&#64;anwar-al-jahwari</sub> | **8** | 34 | <sub>Oman</sub> |
-| 254 | [Tariq AL Harrasi](https://github.com/0xT4riq) <sub>&#64;0xT4riq</sub> | **8** | 25 | <sub>Oman</sub> |
-| 255 | [Laurrencia O. Francis Joseph](https://github.com/Laurrencia) <sub>&#64;Laurrencia</sub> | **8** | 25 | <sub>OMAN</sub> |
-| 256 | [Kauthar alhashmi](https://github.com/kautharalhashmi) <sub>&#64;kautharalhashmi</sub> | **8** | 24 | <sub>Oman Muscat</sub> |
-| 257 | [Sausan Al Suti](https://github.com/SausanAlsuti) <sub>&#64;SausanAlsuti</sub> | **8** | 22 | <sub>Oman</sub> |
-| 258 | [Omar Al-Kindi](https://github.com/omdezo) <sub>&#64;omdezo</sub> | **8** | 19 | <sub>Oman / Muscat</sub> |
+| 251 | [Mohd Saif Ali](https://github.com/mohammedsaifali) <sub>&#64;mohammedsaifali</sub> | **8** | 37 | <sub>Oman</sub> |
+| 252 | [Ahmed Abdullah](https://github.com/lqji) <sub>&#64;lqji</sub> | **8** | 36 | <sub>Oman</sub> |
+| 253 | [IntesarAljabri](https://github.com/IntesarAljabri) <sub>&#64;IntesarAljabri</sub> | **8** | 35 | <sub>Oman,Muscat</sub> |
+| 254 | [Anwar Al Jahwari](https://github.com/anwar-al-jahwari) <sub>&#64;anwar-al-jahwari</sub> | **8** | 34 | <sub>Oman</sub> |
+| 255 | [Tariq AL Harrasi](https://github.com/0xT4riq) <sub>&#64;0xT4riq</sub> | **8** | 25 | <sub>Oman</sub> |
+| 256 | [Laurrencia O. Francis Joseph](https://github.com/Laurrencia) <sub>&#64;Laurrencia</sub> | **8** | 25 | <sub>OMAN</sub> |
+| 257 | [Kauthar alhashmi](https://github.com/kautharalhashmi) <sub>&#64;kautharalhashmi</sub> | **8** | 24 | <sub>Oman Muscat</sub> |
+| 258 | [Sausan Al Suti](https://github.com/SausanAlsuti) <sub>&#64;SausanAlsuti</sub> | **8** | 22 | <sub>Oman</sub> |
 | 259 | [Nima Estakhri](https://github.com/estakhri) <sub>&#64;estakhri</sub> | **8** | 18 | <sub>Oman</sub> |
 | 260 | [Hebah Al shammakhi](https://github.com/Hebah9886) <sub>&#64;Hebah9886</sub> | **8** | 18 | <sub>Oman</sub> |
 | 261 | [Mohamed izeldeen](https://github.com/Mohamedizeldeen) <sub>&#64;Mohamedizeldeen</sub> | **8** | 17 | <sub>Muscat - Oman</sub> |

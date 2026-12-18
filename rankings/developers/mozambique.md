@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 297</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 304</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1531,9 +1531,9 @@
 | 873 | [Anselmo Cossa](https://github.com/anselmocossa) <sub>&#64;anselmocossa</sub> | **1** | 17 | <sub>Maputo, Moçambique</sub> |
 | 874 | [Germano Kazembe](https://github.com/jerryjohny) <sub>&#64;jerryjohny</sub> | **1** | 17 | <sub>Mozambique</sub> |
 | 875 | [Francisco Jamo Junior](https://github.com/JuniorJamo12) <sub>&#64;JuniorJamo12</sub> | **1** | 17 | <sub>mozambique , maputo</sub> |
-| 876 | [Alberto Afonso Júnior](https://github.com/albertoafonsojunior) <sub>&#64;albertoafonsojunior</sub> | **1** | 16 | <sub>Mozambique</sub> |
-| 877 | [David Mandlate](https://github.com/Davydmanjate) <sub>&#64;Davydmanjate</sub> | **1** | 16 | <sub>Mozambique</sub> |
-| 878 | [Samuel Eugénio Sumbane](https://github.com/samuelsumbane) <sub>&#64;samuelsumbane</sub> | **1** | 16 | <sub>Chongoene, Gaza, Mozambique</sub> |
+| 876 | [Samuel Eugénio Sumbane](https://github.com/samuelsumbane) <sub>&#64;samuelsumbane</sub> | **1** | 17 | <sub>Chongoene, Gaza, Mozambique</sub> |
+| 877 | [Alberto Afonso Júnior](https://github.com/albertoafonsojunior) <sub>&#64;albertoafonsojunior</sub> | **1** | 16 | <sub>Mozambique</sub> |
+| 878 | [David Mandlate](https://github.com/Davydmanjate) <sub>&#64;Davydmanjate</sub> | **1** | 16 | <sub>Mozambique</sub> |
 | 879 | [Gerson Alsinar](https://github.com/Alsinar) <sub>&#64;Alsinar</sub> | **1** | 15 | <sub>Maputo, Mozambique</sub> |
 | 880 | [Caetano da Roda](https://github.com/caetanodaroda) <sub>&#64;caetanodaroda</sub> | **1** | 15 | <sub>Mozambique</sub> |
 | 881 | [Eliseu Botelho](https://github.com/Eliseuplugin) <sub>&#64;Eliseuplugin</sub> | **1** | 15 | <sub>Maputo - Mozambique</sub> |

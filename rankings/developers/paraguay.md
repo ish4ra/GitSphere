@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 337</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 344</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -788,13 +788,13 @@
 | 154 | [David Hofmann](https://github.com/hofmanndavid) <sub>&#64;hofmanndavid</sub> | **32** | 4 | <sub>Asuncion, Paraguay</sub> |
 | 155 | [Leonardo Benitez](https://github.com/ldbenitez) <sub>&#64;ldbenitez</sub> | **32** | 3 | <sub>Paraguay</sub> |
 | 156 | [Saúl Zalimben](https://github.com/Zalimben) <sub>&#64;Zalimben</sub> | **31** | 34 | <sub>Paraguay</sub> |
-| 157 | [Juan Andres Escobar Vega](https://github.com/juanesscobar) <sub>&#64;juanesscobar</sub> | **31** | 31 | <sub>Paraguay</sub> |
-| 158 | [Carlos Laspina](https://github.com/claspina) <sub>&#64;claspina</sub> | **31** | 23 | <sub>Asunción, Paraguay</sub> |
-| 159 | [Edgar Vega](https://github.com/da21nny) <sub>&#64;da21nny</sub> | **31** | 19 | <sub>Paraguay</sub> |
-| 160 | [Victor Corvalan](https://github.com/pescode) <sub>&#64;pescode</sub> | **31** | 7 | <sub>Asuncion, Paraguay</sub> |
-| 161 | [Rodrigo Villalba Zayas](https://github.com/rodrigovz) <sub>&#64;rodrigovz</sub> | **31** | 0 | <sub>Paraguay</sub> |
-| 162 | [Daniel Bernal](https://github.com/bernaldani) <sub>&#64;bernaldani</sub> | **30** | 76 | <sub>Paraguay</sub> |
-| 163 | [Jesús Oviedo Riquelme](https://github.com/jesusoviedo) <sub>&#64;jesusoviedo</sub> | **30** | 59 | <sub>Paraguay</sub> |
+| 157 | [Carlos Laspina](https://github.com/claspina) <sub>&#64;claspina</sub> | **31** | 23 | <sub>Asunción, Paraguay</sub> |
+| 158 | [Edgar Vega](https://github.com/da21nny) <sub>&#64;da21nny</sub> | **31** | 19 | <sub>Paraguay</sub> |
+| 159 | [Victor Corvalan](https://github.com/pescode) <sub>&#64;pescode</sub> | **31** | 7 | <sub>Asuncion, Paraguay</sub> |
+| 160 | [Rodrigo Villalba Zayas](https://github.com/rodrigovz) <sub>&#64;rodrigovz</sub> | **31** | 0 | <sub>Paraguay</sub> |
+| 161 | [Daniel Bernal](https://github.com/bernaldani) <sub>&#64;bernaldani</sub> | **30** | 76 | <sub>Paraguay</sub> |
+| 162 | [Jesús Oviedo Riquelme](https://github.com/jesusoviedo) <sub>&#64;jesusoviedo</sub> | **30** | 59 | <sub>Paraguay</sub> |
+| 163 | [Juan Andres Escobar Vega](https://github.com/juanesscobar) <sub>&#64;juanesscobar</sub> | **30** | 31 | <sub>Paraguay</sub> |
 | 164 | [Gustavo Vera Scuderi](https://github.com/gvescu) <sub>&#64;gvescu</sub> | **30** | 17 | <sub>Ñemby, Paraguay</sub> |
 | 165 | [Cerecita](https://github.com/The-DiosBot-MD) <sub>&#64;The-DiosBot-MD</sub> | **30** | 17 | <sub>Paraguay -Carapegua</sub> |
 | 166 | [Mauricio Medina](https://github.com/mauri-medina) <sub>&#64;mauri-medina</sub> | **30** | 14 | <sub>Asuncion - Paraguay</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,688 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,710 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

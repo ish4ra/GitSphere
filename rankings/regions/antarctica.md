@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <b>🧊 Antarctica</b></sub>
 
-| <a href="./antarctica.md#-top-repositories-in-antarctica">⭐<br><sub>Repositories</sub><br><sub>406 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-developers-in-antarctica">👥<br><sub>Developers</sub><br><sub>1,063 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-contributors-in-antarctica">🔥<br><sub>Contributors</sub><br><sub>338 ranked · 5 countries</sub></a> |
+| <a href="./antarctica.md#-top-repositories-in-antarctica">⭐<br><sub>Repositories</sub><br><sub>406 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-developers-in-antarctica">👥<br><sub>Developers</sub><br><sub>1,063 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-contributors-in-antarctica">🔥<br><sub>Contributors</sub><br><sub>343 ranked · 5 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -70,7 +70,7 @@ Every country of Antarctica side by side. Select a count to open that ranking; t
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇦🇶 <a href="../antarctica.md">Antarctica</a> | 🟢 <a href="../antarctica.md">100</a> | 93k | 🟡 <a href="../developers/antarctica.md">1,000</a> | 🟡 <a href="../contributors/antarctica.md">318</a> |
+| 🇦🇶 <a href="../antarctica.md">Antarctica</a> | 🟢 <a href="../antarctica.md">100</a> | 93k | 🟡 <a href="../developers/antarctica.md">1,000</a> | 🟡 <a href="../contributors/antarctica.md">323</a> |
 | 🇬🇸 <a href="../south-georgia-south-sandwich-islands.md">South Georgia &amp; South Sandwich Islands</a> | 🟢 <a href="../south-georgia-south-sandwich-islands.md">97</a> | 1.1k | 🟢 <a href="../developers/south-georgia-south-sandwich-islands.md">15</a> | 🟢 <a href="../contributors/south-georgia-south-sandwich-islands.md">3</a> |
 | 🇭🇲 <a href="../heard-mcdonald-islands.md">Heard &amp; McDonald Islands</a> | 🟢 <a href="../heard-mcdonald-islands.md">88</a> | 293 | 🟢 <a href="../developers/heard-mcdonald-islands.md">13</a> | 🟢 <a href="../contributors/heard-mcdonald-islands.md">8</a> |
 | 🇧🇻 <a href="../bouvet-island.md">Bouvet Island</a> | 🟢 <a href="../bouvet-island.md">73</a> | 159 | 🟢 <a href="../developers/bouvet-island.md">18</a> | 🟢 <a href="../contributors/bouvet-island.md">5</a> |

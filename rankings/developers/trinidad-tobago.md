@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 854</sub> | <a href="../contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 213</sub></a> |
+| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 854</sub> | <a href="../contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>854</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>854</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TT.json">JSON</a>
 
 </div>
 
@@ -1101,34 +1101,34 @@
 | 459 | [Emile Jobity](https://github.com/ejobity) <sub>&#64;ejobity</sub> | **0** | 4 | <sub>Trinidad &amp; Tobago</sub> |
 | 460 | [Gianluc Mikai Robinson](https://github.com/GianlucMikai) <sub>&#64;GianlucMikai</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
 | 461 | [Akil Harrington](https://github.com/harrington-net) <sub>&#64;harrington-net</sub> | **0** | 4 | <sub>Trinidad &amp; Tobago</sub> |
-| 462 | [Indu Singh](https://github.com/indupsingh) <sub>&#64;indupsingh</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
-| 463 | [Johnathan](https://github.com/JDMXIII) <sub>&#64;JDMXIII</sub> | **0** | 4 | <sub>Trinidad &amp; Tobago</sub> |
-| 464 | [Dase Tech](https://github.com/JiltedMistro) <sub>&#64;JiltedMistro</sub> | **0** | 4 | <sub>Trinidad &amp; Tobago</sub> |
-| 465 | [Kathrin Julien](https://github.com/KaMarie868) <sub>&#64;KaMarie868</sub> | **0** | 4 | <sub>Trinidad &amp; Tobago</sub> |
-| 466 | [kedon greenidge](https://github.com/Kedon1986) <sub>&#64;Kedon1986</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
-| 467 | [Rikaad Laloo](https://github.com/Kerulli) <sub>&#64;Kerulli</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
-| 468 | [Kevnical](https://github.com/KevonGarcia) <sub>&#64;KevonGarcia</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
-| 469 | [Laurel Jackson](https://github.com/laurij95) <sub>&#64;laurij95</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
-| 470 | [marshmrmarmok](https://github.com/marshmrmarmok) <sub>&#64;marshmrmarmok</sub> | **0** | 4 | <sub>Trinidad en Tobago (TT)</sub> |
-| 471 | [Paschal Belgrave](https://github.com/PaschalBelgrave) <sub>&#64;PaschalBelgrave</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
-| 472 | [Aldo Moreau](https://github.com/pharaoh-868) <sub>&#64;pharaoh-868</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
-| 473 | [retariatus](https://github.com/retariatus) <sub>&#64;retariatus</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
-| 474 | [shiva boodoo](https://github.com/shivaboodoo) <sub>&#64;shivaboodoo</sub> | **0** | 4 | <sub>Trinidad &amp; Tobago</sub> |
-| 475 | [M.Stapleton](https://github.com/stape100) <sub>&#64;stape100</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
-| 476 | [Shaquille Daniel](https://github.com/That1GuyShaq) <sub>&#64;That1GuyShaq</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
-| 477 | [Adam Ihsan Mohammed](https://github.com/0DeCleaner0) <sub>&#64;0DeCleaner0</sub> | **0** | 3 | <sub>Trinidad and Tobago</sub> |
-| 478 | [Adam Reyes](https://github.com/adamreyesjp7) <sub>&#64;adamreyesjp7</sub> | **0** | 3 | <sub>Trinidad and Tobago</sub> |
-| 479 | [AhadPhantom](https://github.com/AhadPhantom) <sub>&#64;AhadPhantom</sub> | **0** | 3 | <sub>Trinidad &amp; Tobago</sub> |
-| 480 | [Andrew Vasquez](https://github.com/AndrewDVasquez) <sub>&#64;AndrewDVasquez</sub> | **0** | 3 | <sub>Trinidad &amp; Tobago</sub> |
-| 481 | [Bones](https://github.com/Ants2016) <sub>&#64;Ants2016</sub> | **0** | 3 | <sub>Trinidad and Tobago</sub> |
-| 482 | [Davidson Alexander](https://github.com/authentikit) <sub>&#64;authentikit</sub> | **0** | 3 | <sub>Trinidad &amp; Tobago</sub> |
-| 483 | [RAI2023](https://github.com/CastaraAgroEconomy) <sub>&#64;CastaraAgroEconomy</sub> | **0** | 3 | <sub>Trinidad &amp; Tobago</sub> |
-| 484 | [chanuajohnson](https://github.com/chanuajohnson) <sub>&#64;chanuajohnson</sub> | **0** | 3 | <sub>Trinidad and Tobago</sub> |
-| 485 | [Christian](https://github.com/christiandelamothe-Cyber) <sub>&#64;christiandelamothe-Cyber</sub> | **0** | 3 | <sub>Trinidad and Tobago</sub> |
-| 486 | [codingbabysix](https://github.com/codingbabysix) <sub>&#64;codingbabysix</sub> | **0** | 3 | <sub>Tobago</sub> |
-| 487 | [George J. Moo](https://github.com/cyberstein-tech) <sub>&#64;cyberstein-tech</sub> | **0** | 3 | <sub>Trinidad &amp; Tobago</sub> |
-| 488 | [DevDynastyTT](https://github.com/DevDynastyTT) <sub>&#64;DevDynastyTT</sub> | **0** | 3 | <sub>Trinidad and Tobago</sub> |
-| 489 | [Syam Nath](https://github.com/hatchlinguist) <sub>&#64;hatchlinguist</sub> | **0** | 3 | <sub>Port of Spain, Trinidad and Tob…</sub> |
+| 462 | [Syam Nath](https://github.com/hatchlinguist) <sub>&#64;hatchlinguist</sub> | **0** | 4 | <sub>Port of Spain, Trinidad and Tob…</sub> |
+| 463 | [Indu Singh](https://github.com/indupsingh) <sub>&#64;indupsingh</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
+| 464 | [Johnathan](https://github.com/JDMXIII) <sub>&#64;JDMXIII</sub> | **0** | 4 | <sub>Trinidad &amp; Tobago</sub> |
+| 465 | [Dase Tech](https://github.com/JiltedMistro) <sub>&#64;JiltedMistro</sub> | **0** | 4 | <sub>Trinidad &amp; Tobago</sub> |
+| 466 | [Kathrin Julien](https://github.com/KaMarie868) <sub>&#64;KaMarie868</sub> | **0** | 4 | <sub>Trinidad &amp; Tobago</sub> |
+| 467 | [kedon greenidge](https://github.com/Kedon1986) <sub>&#64;Kedon1986</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
+| 468 | [Rikaad Laloo](https://github.com/Kerulli) <sub>&#64;Kerulli</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
+| 469 | [Kevnical](https://github.com/KevonGarcia) <sub>&#64;KevonGarcia</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
+| 470 | [Laurel Jackson](https://github.com/laurij95) <sub>&#64;laurij95</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
+| 471 | [marshmrmarmok](https://github.com/marshmrmarmok) <sub>&#64;marshmrmarmok</sub> | **0** | 4 | <sub>Trinidad en Tobago (TT)</sub> |
+| 472 | [Paschal Belgrave](https://github.com/PaschalBelgrave) <sub>&#64;PaschalBelgrave</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
+| 473 | [Aldo Moreau](https://github.com/pharaoh-868) <sub>&#64;pharaoh-868</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
+| 474 | [retariatus](https://github.com/retariatus) <sub>&#64;retariatus</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
+| 475 | [shiva boodoo](https://github.com/shivaboodoo) <sub>&#64;shivaboodoo</sub> | **0** | 4 | <sub>Trinidad &amp; Tobago</sub> |
+| 476 | [M.Stapleton](https://github.com/stape100) <sub>&#64;stape100</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
+| 477 | [Shaquille Daniel](https://github.com/That1GuyShaq) <sub>&#64;That1GuyShaq</sub> | **0** | 4 | <sub>Trinidad and Tobago</sub> |
+| 478 | [Adam Ihsan Mohammed](https://github.com/0DeCleaner0) <sub>&#64;0DeCleaner0</sub> | **0** | 3 | <sub>Trinidad and Tobago</sub> |
+| 479 | [Adam Reyes](https://github.com/adamreyesjp7) <sub>&#64;adamreyesjp7</sub> | **0** | 3 | <sub>Trinidad and Tobago</sub> |
+| 480 | [AhadPhantom](https://github.com/AhadPhantom) <sub>&#64;AhadPhantom</sub> | **0** | 3 | <sub>Trinidad &amp; Tobago</sub> |
+| 481 | [Andrew Vasquez](https://github.com/AndrewDVasquez) <sub>&#64;AndrewDVasquez</sub> | **0** | 3 | <sub>Trinidad &amp; Tobago</sub> |
+| 482 | [Bones](https://github.com/Ants2016) <sub>&#64;Ants2016</sub> | **0** | 3 | <sub>Trinidad and Tobago</sub> |
+| 483 | [Davidson Alexander](https://github.com/authentikit) <sub>&#64;authentikit</sub> | **0** | 3 | <sub>Trinidad &amp; Tobago</sub> |
+| 484 | [RAI2023](https://github.com/CastaraAgroEconomy) <sub>&#64;CastaraAgroEconomy</sub> | **0** | 3 | <sub>Trinidad &amp; Tobago</sub> |
+| 485 | [chanuajohnson](https://github.com/chanuajohnson) <sub>&#64;chanuajohnson</sub> | **0** | 3 | <sub>Trinidad and Tobago</sub> |
+| 486 | [Christian](https://github.com/christiandelamothe-Cyber) <sub>&#64;christiandelamothe-Cyber</sub> | **0** | 3 | <sub>Trinidad and Tobago</sub> |
+| 487 | [codingbabysix](https://github.com/codingbabysix) <sub>&#64;codingbabysix</sub> | **0** | 3 | <sub>Tobago</sub> |
+| 488 | [George J. Moo](https://github.com/cyberstein-tech) <sub>&#64;cyberstein-tech</sub> | **0** | 3 | <sub>Trinidad &amp; Tobago</sub> |
+| 489 | [DevDynastyTT](https://github.com/DevDynastyTT) <sub>&#64;DevDynastyTT</sub> | **0** | 3 | <sub>Trinidad and Tobago</sub> |
 | 490 | [Isiah Emmanuel](https://github.com/isiah-emmanuel) <sub>&#64;isiah-emmanuel</sub> | **0** | 3 | <sub>Trinidad &amp; Tobago</sub> |
 | 491 | [Jada Alexander](https://github.com/jada-alexander) <sub>&#64;jada-alexander</sub> | **0** | 3 | <sub>Trinidad &amp; Tobago</sub> |
 | 492 | [John Boyd](https://github.com/jboyd79) <sub>&#64;jboyd79</sub> | **0** | 3 | <sub>Trinidad and Tobago</sub> |
@@ -1539,10 +1539,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
 - Organizations are excluded. 854 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 45 of 46 in round 1.
+- **Location discovery:** round completed 18 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

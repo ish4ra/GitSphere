@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 345</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -810,13 +810,13 @@
 | 176 | [Rangel Petrov](https://github.com/me-madness) <sub>&#64;me-madness</sub> | **34** | 91 | <sub>Echternach, Luxembourg</sub> |
 | 177 | [Jordan Samhi](https://github.com/JordanSamhi) <sub>&#64;JordanSamhi</sub> | **34** | 57 | <sub>Luxembourg</sub> |
 | 178 | [Michaël Karpe](https://github.com/MichaelKarpe) <sub>&#64;MichaelKarpe</sub> | **34** | 26 | <sub>Luxembourg, Luxembourg</sub> |
-| 179 | [Lorenzo Mainetti](https://github.com/LorenzoMainetti) <sub>&#64;LorenzoMainetti</sub> | **34** | 9 | <sub>Luxembourg</sub> |
-| 180 | [Ayoub](https://github.com/ayoubkochbati) <sub>&#64;ayoubkochbati</sub> | **33** | 181 | <sub>Luxembourg</sub> |
-| 181 | [Artur Carvalho](https://github.com/arturcarvalho) <sub>&#64;arturcarvalho</sub> | **33** | 79 | <sub>Luxembourg</sub> |
-| 182 | [Laurent Heirendt](https://github.com/laurentheirendt) <sub>&#64;laurentheirendt</sub> | **33** | 28 | <sub>Luxembourg</sub> |
-| 183 | [Hatice Sireci](https://github.com/severHatice) <sub>&#64;severHatice</sub> | **33** | 27 | <sub>Luxembourg</sub> |
-| 184 | [Kalpesh Singh](https://github.com/kalpeshsingh) <sub>&#64;kalpeshsingh</sub> | **33** | 25 | <sub>Luxembourg</sub> |
-| 185 | [Grima04](https://github.com/Grima04) <sub>&#64;Grima04</sub> | **33** | 18 | <sub>Luxembourg</sub> |
+| 179 | [Grima04](https://github.com/Grima04) <sub>&#64;Grima04</sub> | **34** | 18 | <sub>Luxembourg</sub> |
+| 180 | [Lorenzo Mainetti](https://github.com/LorenzoMainetti) <sub>&#64;LorenzoMainetti</sub> | **34** | 9 | <sub>Luxembourg</sub> |
+| 181 | [Ayoub](https://github.com/ayoubkochbati) <sub>&#64;ayoubkochbati</sub> | **33** | 181 | <sub>Luxembourg</sub> |
+| 182 | [Artur Carvalho](https://github.com/arturcarvalho) <sub>&#64;arturcarvalho</sub> | **33** | 79 | <sub>Luxembourg</sub> |
+| 183 | [Laurent Heirendt](https://github.com/laurentheirendt) <sub>&#64;laurentheirendt</sub> | **33** | 28 | <sub>Luxembourg</sub> |
+| 184 | [Hatice Sireci](https://github.com/severHatice) <sub>&#64;severHatice</sub> | **33** | 27 | <sub>Luxembourg</sub> |
+| 185 | [Kalpesh Singh](https://github.com/kalpeshsingh) <sub>&#64;kalpeshsingh</sub> | **33** | 25 | <sub>Luxembourg</sub> |
 | 186 | [seryuroot](https://github.com/Seryu-Ub) <sub>&#64;Seryu-Ub</sub> | **33** | 5 | <sub>Luxembourg</sub> |
 | 187 | [Bernard Sadaka](https://github.com/SDKAAA) <sub>&#64;SDKAAA</sub> | **32** | 148 | <sub>Luxembourg</sub> |
 | 188 | [Andrey Gerasimov](https://github.com/geri4) <sub>&#64;geri4</sub> | **32** | 62 | <sub>Luxembourg</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 313</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 320</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -626,17 +626,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/ahmedalrifai"><img src="https://avatars.githubusercontent.com/u/16868240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedalrifai"><b>Ahmed Alrifai</b></a><br><sub>&#64;ahmedalrifai</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">10</td>
+<td><sub>Libya</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/AldeabAhmed"><img src="https://avatars.githubusercontent.com/u/24783545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AldeabAhmed"><b>Ahmed Aldeab</b></a><br><sub>&#64;AldeabAhmed</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">9</td>
 <td><sub>Libya, Bani Walid</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/ahmedalrifai"><img src="https://avatars.githubusercontent.com/u/16868240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedalrifai"><b>Ahmed Alrifai</b></a><br><sub>&#64;ahmedalrifai</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">7</td>
-<td><sub>Libya</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -736,17 +736,17 @@
 | 102 | [Yousef Obeida](https://github.com/yousef-obeida) <sub>&#64;yousef-obeida</sub> | **22** | 16 | <sub>Benghazi, Libya</sub> |
 | 103 | [Mahmod AlgeRiany](https://github.com/AlgeRiany01) <sub>&#64;AlgeRiany01</sub> | **22** | 15 | <sub>Libya</sub> |
 | 104 | [Walid Alshebani](https://github.com/Walid-Fahig) <sub>&#64;Walid-Fahig</sub> | **22** | 13 | <sub>Libya-Tripoli</sub> |
-| 105 | [Menat Allah Ahmed](https://github.com/MENA626) <sub>&#64;MENA626</sub> | **22** | 7 | <sub>LIBYA / Tripoli</sub> |
-| 106 | [Sara Elselawi](https://github.com/saraelselawi) <sub>&#64;saraelselawi</sub> | **22** | 5 | <sub>Benghazi, Libya</sub> |
-| 107 | [Mohanad Saad Shilmani](https://github.com/Hinno) <sub>&#64;Hinno</sub> | **22** | 1 | <sub>Benghazi</sub> |
-| 108 | [ندى بنت يعقوب](https://github.com/nsaeooshy) <sub>&#64;nsaeooshy</sub> | **22** | 1 | <sub>Benghazi / Libya</sub> |
-| 109 | [Omar Bara](https://github.com/OmarBara) <sub>&#64;OmarBara</sub> | **21** | 58 | <sub>Libya</sub> |
-| 110 | [Nedal Abdullah](https://github.com/N3dal) <sub>&#64;N3dal</sub> | **21** | 57 | <sub>Libya</sub> |
-| 111 | [Omar Almalol](https://github.com/alma3lol) <sub>&#64;alma3lol</sub> | **21** | 39 | <sub>Tripoli, Libya</sub> |
-| 112 | [BADR-DEEV](https://github.com/BADR-DEEV) <sub>&#64;BADR-DEEV</sub> | **21** | 30 | <sub>Libya/Tripoli</sub> |
-| 113 | [AlMA PRO LEADER](https://github.com/almapro) <sub>&#64;almapro</sub> | **21** | 20 | <sub>Libya</sub> |
-| 114 | [Faraj Alhapony](https://github.com/alhaponyfaraj) <sub>&#64;alhaponyfaraj</sub> | **21** | 15 | <sub>Benghazi, Libya</sub> |
-| 115 | [Faisal Faraj](https://github.com/FaisalFaraj) <sub>&#64;FaisalFaraj</sub> | **21** | 12 | <sub>Libya</sub> |
+| 105 | [Sara Elselawi](https://github.com/saraelselawi) <sub>&#64;saraelselawi</sub> | **22** | 5 | <sub>Benghazi, Libya</sub> |
+| 106 | [Mohanad Saad Shilmani](https://github.com/Hinno) <sub>&#64;Hinno</sub> | **22** | 1 | <sub>Benghazi</sub> |
+| 107 | [ندى بنت يعقوب](https://github.com/nsaeooshy) <sub>&#64;nsaeooshy</sub> | **22** | 1 | <sub>Benghazi / Libya</sub> |
+| 108 | [Omar Bara](https://github.com/OmarBara) <sub>&#64;OmarBara</sub> | **21** | 58 | <sub>Libya</sub> |
+| 109 | [Nedal Abdullah](https://github.com/N3dal) <sub>&#64;N3dal</sub> | **21** | 57 | <sub>Libya</sub> |
+| 110 | [Omar Almalol](https://github.com/alma3lol) <sub>&#64;alma3lol</sub> | **21** | 39 | <sub>Tripoli, Libya</sub> |
+| 111 | [BADR-DEEV](https://github.com/BADR-DEEV) <sub>&#64;BADR-DEEV</sub> | **21** | 30 | <sub>Libya/Tripoli</sub> |
+| 112 | [AlMA PRO LEADER](https://github.com/almapro) <sub>&#64;almapro</sub> | **21** | 20 | <sub>Libya</sub> |
+| 113 | [Faraj Alhapony](https://github.com/alhaponyfaraj) <sub>&#64;alhaponyfaraj</sub> | **21** | 15 | <sub>Benghazi, Libya</sub> |
+| 114 | [Faisal Faraj](https://github.com/FaisalFaraj) <sub>&#64;FaisalFaraj</sub> | **21** | 12 | <sub>Libya</sub> |
+| 115 | [Menat Allah Ahmed](https://github.com/MENA626) <sub>&#64;MENA626</sub> | **21** | 7 | <sub>LIBYA / Tripoli</sub> |
 | 116 | [حسن أحمد أبومنيار](https://github.com/Hasan-AbouMinyar) <sub>&#64;Hasan-AbouMinyar</sub> | **21** | 6 | <sub>Tripoli - Libya</sub> |
 | 117 | [Mohammed Nouh](https://github.com/mNouh94) <sub>&#64;mNouh94</sub> | **21** | 2 | <sub>Libya, Tripoli</sub> |
 | 118 | [Aya Alsaity](https://github.com/AyaAlsaity) <sub>&#64;AyaAlsaity</sub> | **20** | 22 | <sub>Benghazi</sub> |

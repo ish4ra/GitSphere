@@ -6,9 +6,9 @@
 "terms": {"count":36,"fingerprint":"36:10b669c6"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Rwanda","kind":"users","queue":[{"metric":[0,0],"created":["2025-09-12T22:04:50Z","2026-11-24T01:09:08Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2024-07-02T19:00:31Z","2025-09-12T22:04:49Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T12:51:52Z","2024-07-02T19:00:30Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T00:34:35Z","2022-02-09T12:51:51Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:34:34Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:09:08.263Z","stats":{"splits":31,"leaves":27,"pages":94}},
+"active": {"term":"Rwanda","kind":"users","queue":[{"metric":[0,0],"created":["2025-09-12T22:04:50Z","2026-11-24T01:09:08Z"],"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0},{"metric":[0,0],"created":["2024-07-02T19:00:31Z","2025-09-12T22:04:49Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T12:51:52Z","2024-07-02T19:00:30Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T00:34:35Z","2022-02-09T12:51:51Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:34:34Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:09:08.263Z","stats":{"splits":31,"leaves":27,"pages":100}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":125,"pages":94,"accounts":3616},
+"stats": {"requests":131,"pages":100,"accounts":3916},
 "updatedAt": "2026-11-24T01:09:08.263Z"
 }

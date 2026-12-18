@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1176,9 +1176,9 @@
 | 526 | [Gabriel Sosa](https://github.com/GabrielSosa) <sub>&#64;GabrielSosa</sub> | **4** | 32 | <sub>Honduras</sub> |
 | 527 | [DIANA PRINCE SALINAS](https://github.com/CDianaprince) <sub>&#64;CDianaprince</sub> | **4** | 31 | <sub>Honduras</sub> |
 | 528 | [Carlos Reyniery Rubio Domínguez](https://github.com/Reyniery-Carlitos) <sub>&#64;Reyniery-Carlitos</sub> | **4** | 31 | <sub>Tegucigalpa, Honduras</sub> |
-| 529 | [Gustavo Chi Ham](https://github.com/gchiham) <sub>&#64;gchiham</sub> | **4** | 27 | <sub>Honduras</sub> |
-| 530 | [Jose Caceres](https://github.com/jcaceres85) <sub>&#64;jcaceres85</sub> | **4** | 27 | <sub>Honduras</sub> |
-| 531 | [Andonys24](https://github.com/Andonys24) <sub>&#64;Andonys24</sub> | **4** | 26 | <sub>Honduras</sub> |
+| 529 | [Andonys24](https://github.com/Andonys24) <sub>&#64;Andonys24</sub> | **4** | 27 | <sub>Honduras</sub> |
+| 530 | [Gustavo Chi Ham](https://github.com/gchiham) <sub>&#64;gchiham</sub> | **4** | 27 | <sub>Honduras</sub> |
+| 531 | [Jose Caceres](https://github.com/jcaceres85) <sub>&#64;jcaceres85</sub> | **4** | 27 | <sub>Honduras</sub> |
 | 532 | [Dany Allain Franco](https://github.com/DanyAllainFranco) <sub>&#64;DanyAllainFranco</sub> | **4** | 26 | <sub>Honduras</sub> |
 | 533 | [Elvin Javier Rueda](https://github.com/jepon26) <sub>&#64;jepon26</sub> | **4** | 26 | <sub>Honduras</sub> |
 | 534 | [Joann Murillo](https://github.com/jomudev) <sub>&#64;jomudev</sub> | **4** | 26 | <sub>La Ceiba, Honduras</sub> |

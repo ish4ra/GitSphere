@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Offensive-Panda"><img src="https://avatars.githubusercontent.com/u/76246439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Offensive-Panda"><b>Usman Sikander</b></a><br><sub>&#64;Offensive-Panda</sub></td>
-<td align="right"><b>537</b></td>
+<td align="right"><b>539</b></td>
 <td align="right">68</td>
 <td><sub>Qatar</sub></td>
 </tr>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Muhammad Saad](https://github.com/datascientist-saad) <sub>&#64;datascientist-saad</sub> | **19** | 27 | <sub>Qatar</sub> |
-| 102 | [Talhah Peerbhai](https://github.com/tvlpirb) <sub>&#64;tvlpirb</sub> | **19** | 18 | <sub>Doha, Qatar</sub> |
+| 102 | [Talhah Peerbhai](https://github.com/tvlpirb) <sub>&#64;tvlpirb</sub> | **19** | 19 | <sub>Doha, Qatar</sub> |
 | 103 | [Hasan](https://github.com/hakimjanov) <sub>&#64;hakimjanov</sub> | **19** | 17 | <sub>Doha, Qatar</sub> |
 | 104 | [dihsarjr](https://github.com/dihsarjr) <sub>&#64;dihsarjr</sub> | **18** | 110 | <sub>Qatar</sub> |
 | 105 | [Omar Al Matar](https://github.com/Bewinxed) <sub>&#64;Bewinxed</sub> | **18** | 80 | <sub>Doha, Qatar</sub> |
@@ -1686,7 +1686,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,571 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 0 of 43 in round 1.
+- **Location discovery:** term 1 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,9 +6,9 @@
 "terms": {"count":141,"fingerprint":"141:c635ec38"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Palestine","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T12:50:36Z","2024-07-02T18:59:01Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2017-04-28T00:33:44Z","2022-02-09T12:50:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:33:43Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:07:27.499Z","stats":{"splits":30,"leaves":28,"pages":96}},
+"active": {"term":"Palestine","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T12:50:36Z","2024-07-02T18:59:01Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2017-04-28T00:33:44Z","2022-02-09T12:50:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:33:43Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:07:27.499Z","stats":{"splits":30,"leaves":28,"pages":102}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":126,"pages":96,"accounts":3655},
+"stats": {"requests":132,"pages":102,"accounts":3955},
 "updatedAt": "2026-11-24T01:07:27.499Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/abc3dz"><img src="https://avatars.githubusercontent.com/u/36600317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abc3dz"><b>ABC3Dz</b></a><br><sub>&#64;abc3dz</sub></td>
+<td align="right"><b>435</b></td>
+<td align="right">11</td>
+<td><sub>Maesai, Chiangrai, Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/mrpond"><img src="https://avatars.githubusercontent.com/u/18654771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrpond"><b>Khunpon Pond</b></a><br><sub>&#64;mrpond</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">18</td>
 <td><sub>Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/abc3dz"><img src="https://avatars.githubusercontent.com/u/36600317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abc3dz"><b>ABC3Dz</b></a><br><sub>&#64;abc3dz</sub></td>
-<td align="right"><b>434</b></td>
-<td align="right">11</td>
-<td><sub>Maesai, Chiangrai, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -958,12 +958,12 @@
 | 316 | [Ada Kaminkure](https://github.com/adadesions) <sub>&#64;adadesions</sub> | **97** | 195 | <sub>Nakhon ratchasima, Thailand</sub> |
 | 317 | [Jarukit Jintanasathirakul](https://github.com/wit03) <sub>&#64;wit03</sub> | **97** | 92 | <sub>Bangkok, Thailand</sub> |
 | 318 | [Nonthakon Jitchiranant](https://github.com/nonkung51) <sub>&#64;nonkung51</sub> | **97** | 80 | <sub>Bangkok, Thailand</sub> |
-| 319 | [Kosate Limpongsa](https://github.com/neungkl) <sub>&#64;neungkl</sub> | **97** | 58 | <sub>Thailand</sub> |
-| 320 | [Menn](https://github.com/mennwebs) <sub>&#64;mennwebs</sub> | **97** | 6 | <sub>Pai, Thailand</sub> |
-| 321 | [Jack](https://github.com/JackAppZa) <sub>&#64;JackAppZa</sub> | **97** | 0 | <sub>Bangkok, Thailand</sub> |
-| 322 | [Pornpipat Popum](https://github.com/korewaChino) <sub>&#64;korewaChino</sub> | **96** | 160 | <sub>Bangkok, Thailand</sub> |
-| 323 | [Thanyapisit Buaprakhong](https://github.com/tententgc) <sub>&#64;tententgc</sub> | **96** | 106 | <sub>Bangkok, Thailand</sub> |
-| 324 | [Saran Tanpituckpong ✔️](https://github.com/gluons) <sub>&#64;gluons</sub> | **96** | 72 | <sub>Bangkok, Thailand</sub> |
+| 319 | [Menn](https://github.com/mennwebs) <sub>&#64;mennwebs</sub> | **97** | 6 | <sub>Pai, Thailand</sub> |
+| 320 | [Jack](https://github.com/JackAppZa) <sub>&#64;JackAppZa</sub> | **97** | 0 | <sub>Bangkok, Thailand</sub> |
+| 321 | [Pornpipat Popum](https://github.com/korewaChino) <sub>&#64;korewaChino</sub> | **96** | 160 | <sub>Bangkok, Thailand</sub> |
+| 322 | [Thanyapisit Buaprakhong](https://github.com/tententgc) <sub>&#64;tententgc</sub> | **96** | 106 | <sub>Bangkok, Thailand</sub> |
+| 323 | [Saran Tanpituckpong ✔️](https://github.com/gluons) <sub>&#64;gluons</sub> | **96** | 72 | <sub>Bangkok, Thailand</sub> |
+| 324 | [Kosate Limpongsa](https://github.com/neungkl) <sub>&#64;neungkl</sub> | **96** | 58 | <sub>Thailand</sub> |
 | 325 | [&#95;MadNess](https://github.com/jjentaa) <sub>&#64;jjentaa</sub> | **96** | 45 | <sub>Bangkok, Thailand</sub> |
 | 326 | [Worralop Srichainont](https://github.com/reisenx) <sub>&#64;reisenx</sub> | **96** | 32 | <sub>Nonthaburi, Thailand</sub> |
 | 327 | [Yuttakhan B.](https://github.com/badgooooor) <sub>&#64;badgooooor</sub> | **95** | 209 | <sub>Bangkok, Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,884 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 1,919 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,9 +6,9 @@
 "terms": {"count":124,"fingerprint":"124:2341c09e"},
 "termIndex": 8,
 "specIndex": 0,
-"active": {"term":"Dakar","kind":"users","queue":[{"metric":[0,24414],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T13:19:11.045Z","stats":{"splits":12,"leaves":12,"pages":12}},
+"active": {"term":"Dakar","kind":"users","queue":[{"metric":[0,3051],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T13:19:11.045Z","stats":{"splits":15,"leaves":15,"pages":15}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":126,"pages":88,"accounts":1919},
+"stats": {"requests":132,"pages":91,"accounts":1919},
 "updatedAt": "2026-12-17T08:12:02.262Z"
 }

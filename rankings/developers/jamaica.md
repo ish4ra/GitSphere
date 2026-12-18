@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 264</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 270</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ntfargo"><img src="https://avatars.githubusercontent.com/u/32229490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntfargo"><b>Nathan Fargo</b></a><br><sub>&#64;ntfargo</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>467</b></td>
 <td align="right">9</td>
 <td><sub>Silent Hill</sub></td>
 </tr>
@@ -952,10 +952,10 @@
 | 310 | [Anrkiss](https://github.com/Anrkiss) <sub>&#64;Anrkiss</sub> | **4** | 17 | <sub>Jamaica</sub> |
 | 311 | [Shemar Edwards](https://github.com/Magiccoder6) <sub>&#64;Magiccoder6</sub> | **4** | 15 | <sub>St. Andrew, Jamaica</sub> |
 | 312 | [Poyser](https://github.com/Poyser1911) <sub>&#64;Poyser1911</sub> | **4** | 15 | <sub>Jamaica</sub> |
-| 313 | [Tavoy Gordon](https://github.com/TaViiDon) <sub>&#64;TaViiDon</sub> | **4** | 14 | <sub>Jamaica</sub> |
-| 314 | [Winston Wilkins](https://github.com/willojnr77) <sub>&#64;willojnr77</sub> | **4** | 14 | <sub>Jamaica</sub> |
-| 315 | [Carla McKenzie](https://github.com/CarlaMck77) <sub>&#64;CarlaMck77</sub> | **4** | 13 | <sub>Kingston, Jamaica</sub> |
-| 316 | [K. Allen Tech Services](https://github.com/kallentechservices-ja) <sub>&#64;kallentechservices-ja</sub> | **4** | 13 | <sub>Jamaica</sub> |
+| 313 | [K. Allen Tech Services](https://github.com/kallentechservices-ja) <sub>&#64;kallentechservices-ja</sub> | **4** | 14 | <sub>Jamaica</sub> |
+| 314 | [Tavoy Gordon](https://github.com/TaViiDon) <sub>&#64;TaViiDon</sub> | **4** | 14 | <sub>Jamaica</sub> |
+| 315 | [Winston Wilkins](https://github.com/willojnr77) <sub>&#64;willojnr77</sub> | **4** | 14 | <sub>Jamaica</sub> |
+| 316 | [Carla McKenzie](https://github.com/CarlaMck77) <sub>&#64;CarlaMck77</sub> | **4** | 13 | <sub>Kingston, Jamaica</sub> |
 | 317 | [Tahjay Ulett](https://github.com/Ikarudo) <sub>&#64;Ikarudo</sub> | **4** | 12 | <sub>Jamaica</sub> |
 | 318 | [Zachary Hutton](https://github.com/zacharyahutton) <sub>&#64;zacharyahutton</sub> | **4** | 12 | <sub>Portmore, Jamaica</sub> |
 | 319 | [Doric](https://github.com/doricwhite) <sub>&#64;doricwhite</sub> | **4** | 11 | <sub>Kingston, Jamaica</sub> |

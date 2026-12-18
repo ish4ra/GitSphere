@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 326</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -976,44 +976,44 @@
 | 334 | [Mohamad AlJasem](https://github.com/m-aljasem) <sub>&#64;m-aljasem</sub> | **8** | 27 | <sub>Deir Ezzor , Syria</sub> |
 | 335 | [Mohamad Yamen AL-Mohamad](https://github.com/yamenetoo) <sub>&#64;yamenetoo</sub> | **8** | 27 | <sub>syria</sub> |
 | 336 | [LindaAldali123](https://github.com/LindaAldali123) <sub>&#64;LindaAldali123</sub> | **8** | 25 | <sub>hims-syria</sub> |
-| 337 | [Baraa Lazkani](https://github.com/BaraaLazkani) <sub>&#64;BaraaLazkani</sub> | **8** | 24 | <sub>Latakia, Syria</sub> |
-| 338 | [Mohammed Attar](https://github.com/MohammedAttar002997) <sub>&#64;MohammedAttar002997</sub> | **8** | 24 | <sub>Syria, Aleppo</sub> |
-| 339 | [mohammad khaddour](https://github.com/mohamaadkhadoor503) <sub>&#64;mohamaadkhadoor503</sub> | **8** | 23 | <sub>Syria,Damascus,Barzee</sub> |
-| 340 | [Fadi Nabeel Shouhfa](https://github.com/Fadi060703) <sub>&#64;Fadi060703</sub> | **8** | 22 | <sub>Syria</sub> |
-| 341 | [Ibrahim Hiarea](https://github.com/IbrahimHiarea) <sub>&#64;IbrahimHiarea</sub> | **8** | 21 | <sub>Damascus, Syria</sub> |
-| 342 | [Mohsen Alkadri](https://github.com/mehsen-alk) <sub>&#64;mehsen-alk</sub> | **8** | 19 | <sub>Damascus, Syria</sub> |
-| 343 | [ali ibrahim](https://github.com/Ali-H-Ibrahim) <sub>&#64;Ali-H-Ibrahim</sub> | **8** | 17 | <sub>Syria/Damascus</sub> |
-| 344 | [Aous Mohammad](https://github.com/AousMohammad) <sub>&#64;AousMohammad</sub> | **8** | 17 | <sub>Syria, Damascus</sub> |
-| 345 | [mohammad wajih mahrouseh](https://github.com/wajihMahrouseh) <sub>&#64;wajihMahrouseh</sub> | **8** | 17 | <sub>Aleppo, Syria</sub> |
-| 346 | [Wael Alhamad](https://github.com/Waelalhamad) <sub>&#64;Waelalhamad</sub> | **8** | 15 | <sub>Syria</sub> |
-| 347 | [Adnan&#95;Alnashef](https://github.com/AdnanAlnashef) <sub>&#64;AdnanAlnashef</sub> | **8** | 14 | <sub>Damascus, Syria</sub> |
-| 348 | [Fedaa Osman](https://github.com/Fedaa-Osman) <sub>&#64;Fedaa-Osman</sub> | **8** | 14 | <sub>Syria, Latakia</sub> |
-| 349 | [Yousef Ayash](https://github.com/Yousef-Ayash) <sub>&#64;Yousef-Ayash</sub> | **8** | 14 | <sub>Syria, Damascus</sub> |
-| 350 | [Hassan Ghanam](https://github.com/HASSANGHANNAM) <sub>&#64;HASSANGHANNAM</sub> | **8** | 12 | <sub>Damascus, Syria</sub> |
-| 351 | [Mouayad AlAbdullah](https://github.com/MouayadL7) <sub>&#64;MouayadL7</sub> | **8** | 12 | <sub>Damascus, Syria</sub> |
-| 352 | [Mohammad Amiri](https://github.com/MohaAmiry) <sub>&#64;MohaAmiry</sub> | **8** | 11 | <sub>Syria, Damascus</sub> |
-| 353 | [Mousa mahmood](https://github.com/Mousa-Mahmood) <sub>&#64;Mousa-Mahmood</sub> | **8** | 11 | <sub>Syria, Aleppo</sub> |
-| 354 | [Mohamad Mamo](https://github.com/MohamadMamo) <sub>&#64;MohamadMamo</sub> | **8** | 10 | <sub>Syria</sub> |
-| 355 | [Mohammad Al Mouhtaseb](https://github.com/mohammad-Al-Mouhtaseb) <sub>&#64;mohammad-Al-Mouhtaseb</sub> | **8** | 9 | <sub>Syria</sub> |
-| 356 | [SanaKorj](https://github.com/Sanako2003) <sub>&#64;Sanako2003</sub> | **8** | 6 | <sub>Syria</sub> |
-| 357 | [talal12bfk](https://github.com/talal12bfk) <sub>&#64;talal12bfk</sub> | **8** | 6 | <sub>Damascus, Syria</sub> |
-| 358 | [Danchu](https://github.com/iamutaz) <sub>&#64;iamutaz</sub> | **8** | 5 | <sub>Syria/Damascus</sub> |
-| 359 | [ABOFAHDSH](https://github.com/abofahdsh) <sub>&#64;abofahdsh</sub> | **8** | 3 | <sub>syria</sub> |
-| 360 | [MohammedAlolabe](https://github.com/Ghost0o7) <sub>&#64;Ghost0o7</sub> | **8** | 3 | <sub>Syria ,Damascus</sub> |
-| 361 | [Abdurahman Mansour](https://github.com/abdmanss) <sub>&#64;abdmanss</sub> | **8** | 1 | <sub>Syria</sub> |
-| 362 | [Abdullah Mamoun](https://github.com/Abdullah-Mamoun) <sub>&#64;Abdullah-Mamoun</sub> | **8** | 1 | <sub>Syria,Damascus</sub> |
-| 363 | [بسمه.](https://github.com/akameken) <sub>&#64;akameken</sub> | **7** | 68 | <sub>Syria</sub> |
-| 364 | [Selim Dawa](https://github.com/selimdawa) <sub>&#64;selimdawa</sub> | **7** | 65 | <sub>Syria - Homs</sub> |
-| 365 | [Abbas Satour](https://github.com/abbassatour) <sub>&#64;abbassatour</sub> | **7** | 61 | <sub>Syria</sub> |
-| 366 | [Murhaf Moussa](https://github.com/MurhafMoussa) <sub>&#64;MurhafMoussa</sub> | **7** | 45 | <sub>Syria</sub> |
-| 367 | [Abdulrahman Abdulhak](https://github.com/Abdulrahman-Abdulhak) <sub>&#64;Abdulrahman-Abdulhak</sub> | **7** | 39 | <sub>Damascus / Syria</sub> |
-| 368 | [jihad khorfan](https://github.com/spyshow) <sub>&#64;spyshow</sub> | **7** | 33 | <sub>Syria</sub> |
-| 369 | [Rama.Muhammed.Al-Ali](https://github.com/ramamalali) <sub>&#64;ramamalali</sub> | **7** | 31 | <sub>syria</sub> |
-| 370 | [ZakariaZhlat](https://github.com/ZakariaZhlat125) <sub>&#64;ZakariaZhlat125</sub> | **7** | 30 | <sub>Syria</sub> |
-| 371 | [Alex Saifo](https://github.com/AlexSaifo) <sub>&#64;AlexSaifo</sub> | **7** | 28 | <sub>Syria</sub> |
-| 372 | [Milad Jawhara](https://github.com/MiladJawhara) <sub>&#64;MiladJawhara</sub> | **7** | 27 | <sub>Tartus, Syria</sub> |
-| 373 | [Abd Allteef Chtourou](https://github.com/abdchtourou) <sub>&#64;abdchtourou</sub> | **7** | 26 | <sub>Damascus, Syria</sub> |
-| 374 | [Khaled Alahmad](https://github.com/khaled-Alahmad) <sub>&#64;khaled-Alahmad</sub> | **7** | 26 | <sub>Syria ,Idleb</sub> |
+| 337 | [Mohammed Attar](https://github.com/MohammedAttar002997) <sub>&#64;MohammedAttar002997</sub> | **8** | 24 | <sub>Syria, Aleppo</sub> |
+| 338 | [mohammad khaddour](https://github.com/mohamaadkhadoor503) <sub>&#64;mohamaadkhadoor503</sub> | **8** | 23 | <sub>Syria,Damascus,Barzee</sub> |
+| 339 | [Fadi Nabeel Shouhfa](https://github.com/Fadi060703) <sub>&#64;Fadi060703</sub> | **8** | 22 | <sub>Syria</sub> |
+| 340 | [Ibrahim Hiarea](https://github.com/IbrahimHiarea) <sub>&#64;IbrahimHiarea</sub> | **8** | 21 | <sub>Damascus, Syria</sub> |
+| 341 | [Mohsen Alkadri](https://github.com/mehsen-alk) <sub>&#64;mehsen-alk</sub> | **8** | 19 | <sub>Damascus, Syria</sub> |
+| 342 | [ali ibrahim](https://github.com/Ali-H-Ibrahim) <sub>&#64;Ali-H-Ibrahim</sub> | **8** | 17 | <sub>Syria/Damascus</sub> |
+| 343 | [Aous Mohammad](https://github.com/AousMohammad) <sub>&#64;AousMohammad</sub> | **8** | 17 | <sub>Syria, Damascus</sub> |
+| 344 | [mohammad wajih mahrouseh](https://github.com/wajihMahrouseh) <sub>&#64;wajihMahrouseh</sub> | **8** | 17 | <sub>Aleppo, Syria</sub> |
+| 345 | [Wael Alhamad](https://github.com/Waelalhamad) <sub>&#64;Waelalhamad</sub> | **8** | 15 | <sub>Syria</sub> |
+| 346 | [Adnan&#95;Alnashef](https://github.com/AdnanAlnashef) <sub>&#64;AdnanAlnashef</sub> | **8** | 14 | <sub>Damascus, Syria</sub> |
+| 347 | [Fedaa Osman](https://github.com/Fedaa-Osman) <sub>&#64;Fedaa-Osman</sub> | **8** | 14 | <sub>Syria, Latakia</sub> |
+| 348 | [Yousef Ayash](https://github.com/Yousef-Ayash) <sub>&#64;Yousef-Ayash</sub> | **8** | 14 | <sub>Syria, Damascus</sub> |
+| 349 | [Hassan Ghanam](https://github.com/HASSANGHANNAM) <sub>&#64;HASSANGHANNAM</sub> | **8** | 12 | <sub>Damascus, Syria</sub> |
+| 350 | [Mouayad AlAbdullah](https://github.com/MouayadL7) <sub>&#64;MouayadL7</sub> | **8** | 12 | <sub>Damascus, Syria</sub> |
+| 351 | [Mohammad Amiri](https://github.com/MohaAmiry) <sub>&#64;MohaAmiry</sub> | **8** | 11 | <sub>Syria, Damascus</sub> |
+| 352 | [Mousa mahmood](https://github.com/Mousa-Mahmood) <sub>&#64;Mousa-Mahmood</sub> | **8** | 11 | <sub>Syria, Aleppo</sub> |
+| 353 | [Mohamad Mamo](https://github.com/MohamadMamo) <sub>&#64;MohamadMamo</sub> | **8** | 10 | <sub>Syria</sub> |
+| 354 | [Mohammad Al Mouhtaseb](https://github.com/mohammad-Al-Mouhtaseb) <sub>&#64;mohammad-Al-Mouhtaseb</sub> | **8** | 9 | <sub>Syria</sub> |
+| 355 | [SanaKorj](https://github.com/Sanako2003) <sub>&#64;Sanako2003</sub> | **8** | 6 | <sub>Syria</sub> |
+| 356 | [talal12bfk](https://github.com/talal12bfk) <sub>&#64;talal12bfk</sub> | **8** | 6 | <sub>Damascus, Syria</sub> |
+| 357 | [Danchu](https://github.com/iamutaz) <sub>&#64;iamutaz</sub> | **8** | 5 | <sub>Syria/Damascus</sub> |
+| 358 | [ABOFAHDSH](https://github.com/abofahdsh) <sub>&#64;abofahdsh</sub> | **8** | 3 | <sub>syria</sub> |
+| 359 | [MohammedAlolabe](https://github.com/Ghost0o7) <sub>&#64;Ghost0o7</sub> | **8** | 3 | <sub>Syria ,Damascus</sub> |
+| 360 | [Abdurahman Mansour](https://github.com/abdmanss) <sub>&#64;abdmanss</sub> | **8** | 1 | <sub>Syria</sub> |
+| 361 | [Abdullah Mamoun](https://github.com/Abdullah-Mamoun) <sub>&#64;Abdullah-Mamoun</sub> | **8** | 1 | <sub>Syria,Damascus</sub> |
+| 362 | [بسمه.](https://github.com/akameken) <sub>&#64;akameken</sub> | **7** | 68 | <sub>Syria</sub> |
+| 363 | [Selim Dawa](https://github.com/selimdawa) <sub>&#64;selimdawa</sub> | **7** | 65 | <sub>Syria - Homs</sub> |
+| 364 | [Abbas Satour](https://github.com/abbassatour) <sub>&#64;abbassatour</sub> | **7** | 61 | <sub>Syria</sub> |
+| 365 | [Murhaf Moussa](https://github.com/MurhafMoussa) <sub>&#64;MurhafMoussa</sub> | **7** | 45 | <sub>Syria</sub> |
+| 366 | [Abdulrahman Abdulhak](https://github.com/Abdulrahman-Abdulhak) <sub>&#64;Abdulrahman-Abdulhak</sub> | **7** | 39 | <sub>Damascus / Syria</sub> |
+| 367 | [jihad khorfan](https://github.com/spyshow) <sub>&#64;spyshow</sub> | **7** | 33 | <sub>Syria</sub> |
+| 368 | [Rama.Muhammed.Al-Ali](https://github.com/ramamalali) <sub>&#64;ramamalali</sub> | **7** | 31 | <sub>syria</sub> |
+| 369 | [ZakariaZhlat](https://github.com/ZakariaZhlat125) <sub>&#64;ZakariaZhlat125</sub> | **7** | 30 | <sub>Syria</sub> |
+| 370 | [Alex Saifo](https://github.com/AlexSaifo) <sub>&#64;AlexSaifo</sub> | **7** | 28 | <sub>Syria</sub> |
+| 371 | [Milad Jawhara](https://github.com/MiladJawhara) <sub>&#64;MiladJawhara</sub> | **7** | 27 | <sub>Tartus, Syria</sub> |
+| 372 | [Abd Allteef Chtourou](https://github.com/abdchtourou) <sub>&#64;abdchtourou</sub> | **7** | 26 | <sub>Damascus, Syria</sub> |
+| 373 | [Khaled Alahmad](https://github.com/khaled-Alahmad) <sub>&#64;khaled-Alahmad</sub> | **7** | 26 | <sub>Syria ,Idleb</sub> |
+| 374 | [Baraa Lazkani](https://github.com/BaraaLazkani) <sub>&#64;BaraaLazkani</sub> | **7** | 24 | <sub>Latakia, Syria</sub> |
 | 375 | [omar arnous](https://github.com/omar-arnous) <sub>&#64;omar-arnous</sub> | **7** | 24 | <sub>Damascus-syria</sub> |
 | 376 | [Tasneem Fandakli](https://github.com/TasneemFand) <sub>&#64;TasneemFand</sub> | **7** | 23 | <sub>Syria, Damascus</sub> |
 | 377 | [Mahmoud Al Kowatli](https://github.com/Mahmoud-Al-Kowatli) <sub>&#64;Mahmoud-Al-Kowatli</sub> | **7** | 21 | <sub>syria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,653 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,681 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 348</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 356</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -935,19 +935,19 @@
 | 293 | [Luka Krajger](https://github.com/KLuka) <sub>&#64;KLuka</sub> | **27** | 12 | <sub>Slovenia</sub> |
 | 294 | [Dmitry Ogurtsov](https://github.com/ogurtsov) <sub>&#64;ogurtsov</sub> | **27** | 3 | <sub>Škofja Loka, Slovenia</sub> |
 | 295 | [Mark Prenar](https://github.com/Frcsty) <sub>&#64;Frcsty</sub> | **26** | 80 | <sub>Slovenia</sub> |
-| 296 | [Arda Beyazoğlu](https://github.com/ardabeyazoglu) <sub>&#64;ardabeyazoglu</sub> | **26** | 38 | <sub>Ljubljana, Slovenia</sub> |
-| 297 | [StormPacer](https://github.com/StormPacer) <sub>&#64;StormPacer</sub> | **26** | 26 | <sub>Slovenia</sub> |
-| 298 | [Sewon Park](https://github.com/park-sewon) <sub>&#64;park-sewon</sub> | **26** | 18 | <sub>Ljubljana, Slovenia</sub> |
-| 299 | [Domen Grabec](https://github.com/sparrowDom) <sub>&#64;sparrowDom</sub> | **26** | 17 | <sub>Slovenia</sub> |
-| 300 | [Miha Medven](https://github.com/aweCodeMan) <sub>&#64;aweCodeMan</sub> | **26** | 11 | <sub>Slovenia</sub> |
-| 301 | [Mickey Pearce](https://github.com/mickeypearce) <sub>&#64;mickeypearce</sub> | **26** | 10 | <sub>Ljubljana, Slovenia</sub> |
-| 302 | [Jure V.](https://github.com/jurev) <sub>&#64;jurev</sub> | **26** | 2 | <sub>Ljubljana, Slovenia</sub> |
-| 303 | [Wei Yang](https://github.com/wolfboyyang) <sub>&#64;wolfboyyang</sub> | **25** | 114 | <sub>Velenje, Slovenia</sub> |
-| 304 | [Nace Logar](https://github.com/TheCodeDestroyer) <sub>&#64;TheCodeDestroyer</sub> | **25** | 65 | <sub>Slovenia</sub> |
-| 305 | [vizo](https://github.com/vizo) <sub>&#64;vizo</sub> | **25** | 63 | <sub>Slovenia</sub> |
-| 306 | [Kamarul Adha](https://github.com/KamarulAdha) <sub>&#64;KamarulAdha</sub> | **25** | 57 | <sub>Ljubljana, Slovenia</sub> |
-| 307 | [Rok Andrée](https://github.com/Putr) <sub>&#64;Putr</sub> | **25** | 41 | <sub>Ljubljana, Slovenia</sub> |
-| 308 | [Gregor Alič](https://github.com/gregora) <sub>&#64;gregora</sub> | **25** | 40 | <sub>Ljubljana, Slovenia</sub> |
+| 296 | [StormPacer](https://github.com/StormPacer) <sub>&#64;StormPacer</sub> | **26** | 26 | <sub>Slovenia</sub> |
+| 297 | [Sewon Park](https://github.com/park-sewon) <sub>&#64;park-sewon</sub> | **26** | 18 | <sub>Ljubljana, Slovenia</sub> |
+| 298 | [Domen Grabec](https://github.com/sparrowDom) <sub>&#64;sparrowDom</sub> | **26** | 17 | <sub>Slovenia</sub> |
+| 299 | [Miha Medven](https://github.com/aweCodeMan) <sub>&#64;aweCodeMan</sub> | **26** | 11 | <sub>Slovenia</sub> |
+| 300 | [Mickey Pearce](https://github.com/mickeypearce) <sub>&#64;mickeypearce</sub> | **26** | 10 | <sub>Ljubljana, Slovenia</sub> |
+| 301 | [Jure V.](https://github.com/jurev) <sub>&#64;jurev</sub> | **26** | 2 | <sub>Ljubljana, Slovenia</sub> |
+| 302 | [Wei Yang](https://github.com/wolfboyyang) <sub>&#64;wolfboyyang</sub> | **25** | 114 | <sub>Velenje, Slovenia</sub> |
+| 303 | [Nace Logar](https://github.com/TheCodeDestroyer) <sub>&#64;TheCodeDestroyer</sub> | **25** | 65 | <sub>Slovenia</sub> |
+| 304 | [vizo](https://github.com/vizo) <sub>&#64;vizo</sub> | **25** | 63 | <sub>Slovenia</sub> |
+| 305 | [Kamarul Adha](https://github.com/KamarulAdha) <sub>&#64;KamarulAdha</sub> | **25** | 57 | <sub>Ljubljana, Slovenia</sub> |
+| 306 | [Rok Andrée](https://github.com/Putr) <sub>&#64;Putr</sub> | **25** | 41 | <sub>Ljubljana, Slovenia</sub> |
+| 307 | [Gregor Alič](https://github.com/gregora) <sub>&#64;gregora</sub> | **25** | 40 | <sub>Ljubljana, Slovenia</sub> |
+| 308 | [Arda Beyazoğlu](https://github.com/ardabeyazoglu) <sub>&#64;ardabeyazoglu</sub> | **25** | 38 | <sub>Ljubljana, Slovenia</sub> |
 | 309 | [Jakob Kordež](https://github.com/jakobkordez) <sub>&#64;jakobkordez</sub> | **25** | 32 | <sub>Slovenia</sub> |
 | 310 | [Anton Luka Šijanec](https://github.com/sijanec) <sub>&#64;sijanec</sub> | **25** | 32 | <sub>Ljubljana, Slovenia</sub> |
 | 311 | [Bojan Šernek](https://github.com/baadc0de) <sub>&#64;baadc0de</sub> | **25** | 29 | <sub>Ljubljana, Slovenia</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,700 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,717 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

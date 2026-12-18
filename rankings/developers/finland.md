@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 426</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 434</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -459,14 +459,14 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/Gekkio"><img src="https://avatars.githubusercontent.com/u/94033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gekkio"><b>Joonas Javanainen</b></a><br><sub>&#64;Gekkio</sub></td>
-<td align="right"><b>479</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">73</td>
 <td><sub>Espoo, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/eemeli"><img src="https://avatars.githubusercontent.com/u/617000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eemeli"><b>Eemeli Aro</b></a><br><sub>&#64;eemeli</sub></td>
-<td align="right"><b>471</b></td>
+<td align="right"><b>472</b></td>
 <td align="right">145</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/skvark"><img src="https://avatars.githubusercontent.com/u/695340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skvark"><b>Olli-Pekka Heinisuo</b></a><br><sub>&#64;skvark</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>449</b></td>
 <td align="right">33</td>
 <td><sub>Tampere, Finland</sub></td>
 </tr>
@@ -860,9 +860,9 @@
 | 226 | [Mikael Koli](https://github.com/Miksus) <sub>&#64;Miksus</sub> | **166** | 29 | <sub>Finland</sub> |
 | 227 | [Sami Keijonen](https://github.com/samikeijonen) <sub>&#64;samikeijonen</sub> | **165** | 144 | <sub>Finland</sub> |
 | 228 | [Jan Ekström](https://github.com/jeeb) <sub>&#64;jeeb</sub> | **165** | 88 | <sub>Finland</sub> |
-| 229 | [Bekir Kasan](https://github.com/Bskasan) <sub>&#64;Bskasan</sub> | **165** | 82 | <sub>Espoo, Finland</sub> |
-| 230 | [Francesco Iapicca](https://github.com/iapicca) <sub>&#64;iapicca</sub> | **165** | 57 | <sub>Rovaniemi</sub> |
-| 231 | [Fatih Karaca](https://github.com/Fathkrc) <sub>&#64;Fathkrc</sub> | **165** | 14 | <sub>Espoo</sub> |
+| 229 | [Francesco Iapicca](https://github.com/iapicca) <sub>&#64;iapicca</sub> | **165** | 57 | <sub>Rovaniemi</sub> |
+| 230 | [Fatih Karaca](https://github.com/Fathkrc) <sub>&#64;Fathkrc</sub> | **165** | 14 | <sub>Espoo</sub> |
+| 231 | [Bekir Kasan](https://github.com/Bskasan) <sub>&#64;Bskasan</sub> | **164** | 82 | <sub>Espoo, Finland</sub> |
 | 232 | [Trung Ngo](https://github.com/lewtds) <sub>&#64;lewtds</sub> | **164** | 52 | <sub>Helsinki, Finland</sub> |
 | 233 | [Erik Jansson](https://github.com/CaffeineViking) <sub>&#64;CaffeineViking</sub> | **164** | 18 | <sub>Espoo, Finland</sub> |
 | 234 | [Dag Ågren](https://github.com/DagAgren) <sub>&#64;DagAgren</sub> | **162** | 20 | <sub>Finland</sub> |

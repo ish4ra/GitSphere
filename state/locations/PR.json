@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:07:17.080Z",
 "terms": {"count":84,"fingerprint":"84:cef41f80"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Puerto Rico","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T19:27:28.168Z","stats":{"pages":7}},
+"termIndex": 2,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":122,"pages":93,"accounts":3408},
-"updatedAt": "2026-12-17T19:27:28.168Z"
+"stats": {"requests":128,"pages":99,"accounts":3615},
+"updatedAt": "2026-12-18T04:30:21.920Z"
 }

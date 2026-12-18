@@ -6,9 +6,9 @@
 "terms": {"count":169,"fingerprint":"169:a9a09a29"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Uganda","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T20:26:14Z","2026-11-24T11:14:57Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T05:37:29Z","2022-02-09T20:26:13Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:37:28Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:57.937Z","stats":{"splits":30,"leaves":28,"pages":91}},
+"active": {"term":"Uganda","kind":"users","queue":[{"metric":[0,0],"created":["2026-04-19T21:23:53Z","2026-11-24T11:14:57Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2025-09-13T07:32:47Z","2026-04-19T21:23:52Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-03T03:50:36Z","2025-09-13T07:32:46Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T20:26:14Z","2024-07-03T03:50:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T05:37:29Z","2022-02-09T20:26:13Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:37:28Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:57.937Z","stats":{"splits":33,"leaves":28,"pages":94}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":121,"pages":91,"accounts":3430},
+"stats": {"requests":127,"pages":94,"accounts":3580},
 "updatedAt": "2026-11-24T11:14:57.937Z"
 }

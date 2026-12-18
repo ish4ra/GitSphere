@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 389</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -832,7 +832,7 @@
 | 198 | [BlackKhm](https://github.com/BlackKhm) <sub>&#64;BlackKhm</sub> | **21** | 3 | <sub>Cambodia</sub> |
 | 199 | [Pitou](https://github.com/pitoukhmer) <sub>&#64;pitoukhmer</sub> | **20** | 119 | <sub>Cambodia</sub> |
 | 200 | [Ikhode Technology](https://github.com/ikhode-technology) <sub>&#64;ikhode-technology</sub> | **20** | 103 | <sub>Cambodia</sub> |
-| 201 | [Layhok Leng](https://github.com/Layhok14) <sub>&#64;Layhok14</sub> | **20** | 53 | <sub>Cambodia</sub> |
+| 201 | [Layhok Leng](https://github.com/Layhok14) <sub>&#64;Layhok14</sub> | **20** | 54 | <sub>Cambodia</sub> |
 | 202 | [Lyden CHAI](https://github.com/lydenchai) <sub>&#64;lydenchai</sub> | **20** | 43 | <sub>Phnom Penh, Cambodia</sub> |
 | 203 | [Sopheap Thea](https://github.com/sopheaptech) <sub>&#64;sopheaptech</sub> | **20** | 33 | <sub>Cambodia</sub> |
 | 204 | [Tou](https://github.com/Touexe) <sub>&#64;Touexe</sub> | **20** | 32 | <sub>Phnom Penh, Cambodia</sub> |

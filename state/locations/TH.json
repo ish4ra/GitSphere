@@ -6,9 +6,9 @@
 "terms": {"count":185,"fingerprint":"185:f9fccee2"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Thailand","kind":"users","queue":[{"metric":[6,7],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:12:14.383Z","stats":{"splits":27,"leaves":26,"pages":99}},
+"active": {"term":"Thailand","kind":"users","queue":[{"metric":[7,7],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[6,6],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:12:14.383Z","stats":{"splits":28,"leaves":26,"pages":104}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":126,"pages":99,"accounts":3920},
+"stats": {"requests":132,"pages":104,"accounts":4170},
 "updatedAt": "2026-11-24T11:12:14.383Z"
 }
