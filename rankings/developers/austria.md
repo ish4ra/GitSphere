@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 596</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/kevinpapst"><img src="https://avatars.githubusercontent.com/u/533162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinpapst"><b>Kevin Papst</b></a><br><sub>&#64;kevinpapst</sub></td>
-<td align="right"><b>705</b></td>
+<td align="right"><b>706</b></td>
 <td align="right">39</td>
 <td><sub>Austria, Vienna</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/mrothauer"><img src="https://avatars.githubusercontent.com/u/527787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrothauer"><b>Mario Rothauer</b></a><br><sub>&#64;mrothauer</sub></td>
-<td align="right"><b>681</b></td>
+<td align="right"><b>680</b></td>
 <td align="right">16</td>
 <td><sub>Scharnstein, Austria</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/maxboeck"><img src="https://avatars.githubusercontent.com/u/3185993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxboeck"><b>Max Böck</b></a><br><sub>&#64;maxboeck</sub></td>
-<td align="right"><b>614</b></td>
+<td align="right"><b>615</b></td>
 <td align="right">46</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/m1k1o"><img src="https://avatars.githubusercontent.com/u/7534274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m1k1o"><b>Miroslav Šedivý</b></a><br><sub>&#64;m1k1o</sub></td>
+<td align="right"><b>589</b></td>
+<td align="right">42</td>
+<td><sub>Vienna, Austria</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/adokhugi"><img src="https://avatars.githubusercontent.com/u/49327712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adokhugi"><b>Claus Volko</b></a><br><sub>&#64;adokhugi</sub></td>
 <td align="right"><b>589</b></td>
 <td align="right">21</td>
 <td><sub>Vienna, Austria, Europe</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/m1k1o"><img src="https://avatars.githubusercontent.com/u/7534274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m1k1o"><b>Miroslav Šedivý</b></a><br><sub>&#64;m1k1o</sub></td>
-<td align="right"><b>588</b></td>
-<td align="right">42</td>
-<td><sub>Vienna, Austria</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/rooootdev"><img src="https://avatars.githubusercontent.com/u/103732419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rooootdev"><b>roooot</b></a><br><sub>&#64;rooootdev</sub></td>
-<td align="right"><b>575</b></td>
+<td align="right"><b>576</b></td>
 <td align="right">20</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -824,7 +824,7 @@
 | 190 | [Alex Kirk](https://github.com/akirk) <sub>&#64;akirk</sub> | **229** | 244 | <sub>Vienna, Austria</sub> |
 | 191 | [rfjakob](https://github.com/rfjakob) <sub>&#64;rfjakob</sub> | **229** | 62 | <sub>Vienna, Austria</sub> |
 | 192 | [Sergey Alexandrov](https://github.com/taketwo) <sub>&#64;taketwo</sub> | **229** | 52 | <sub>Vienna, Austria</sub> |
-| 193 | [Alex Gavrilescu](https://github.com/MrLesk) <sub>&#64;MrLesk</sub> | **226** | 21 | <sub>Vienna</sub> |
+| 193 | [Alex Gavrilescu](https://github.com/MrLesk) <sub>&#64;MrLesk</sub> | **228** | 21 | <sub>Vienna</sub> |
 | 194 | [Alexander Schuch](https://github.com/aschuch) <sub>&#64;aschuch</sub> | **226** | 19 | <sub>Vienna, Austria</sub> |
 | 195 | [Sylvester Keil](https://github.com/inukshuk) <sub>&#64;inukshuk</sub> | **224** | 102 | <sub>Vienna, Austria</sub> |
 | 196 | [Andiweli](https://github.com/Andiweli) <sub>&#64;Andiweli</sub> | **224** | 39 | <sub>Austria</sub> |
@@ -898,9 +898,9 @@
 | 256 | [Sofiya](https://github.com/kulchankas) <sub>&#64;kulchankas</sub> | **180** | 12 | <sub>Vienna</sub> |
 | 257 | [David Mann](https://github.com/davidmann4) <sub>&#64;davidmann4</sub> | **179** | 58 | <sub>Vienna</sub> |
 | 258 | [Christoph Oberhofer](https://github.com/serratus) <sub>&#64;serratus</sub> | **179** | 19 | <sub>Vienna, Austria</sub> |
-| 259 | [Mario Ranftl](https://github.com/majodev) <sub>&#64;majodev</sub> | **178** | 48 | <sub>Austria</sub> |
-| 260 | [Daniel Blanco](https://github.com/danielblanco96) <sub>&#64;danielblanco96</sub> | **178** | 11 | <sub>Vienna, Austria</sub> |
-| 261 | [Sebastian Falbesoner](https://github.com/theStack) <sub>&#64;theStack</sub> | **177** | 109 | <sub>Austria</sub> |
+| 259 | [Daniel Blanco](https://github.com/danielblanco96) <sub>&#64;danielblanco96</sub> | **178** | 11 | <sub>Vienna, Austria</sub> |
+| 260 | [Sebastian Falbesoner](https://github.com/theStack) <sub>&#64;theStack</sub> | **177** | 109 | <sub>Austria</sub> |
+| 261 | [Mario Ranftl](https://github.com/majodev) <sub>&#64;majodev</sub> | **177** | 48 | <sub>Austria</sub> |
 | 262 | [Stefan Pölz](https://github.com/Flash0ver) <sub>&#64;Flash0ver</sub> | **177** | 36 | <sub>Vienna, Austria</sub> |
 | 263 | [Mihai Bujanca](https://github.com/mihaibujanca) <sub>&#64;mihaibujanca</sub> | **176** | 111 | <sub>Salzburg, Austria</sub> |
 | 264 | [Gerhard Brueckl](https://github.com/gbrueckl) <sub>&#64;gbrueckl</sub> | **176** | 38 | <sub>Austria</sub> |

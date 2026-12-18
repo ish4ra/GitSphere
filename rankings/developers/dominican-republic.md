@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 461</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 466</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1397,7 +1397,7 @@
 | 747 | [David Medina Mena](https://github.com/imdavmena) <sub>&#64;imdavmena</sub> | **9** | 36 | <sub>Dominican Republic</sub> |
 | 748 | [Micol Peralta](https://github.com/MicolPA) <sub>&#64;MicolPA</sub> | **9** | 36 | <sub>Dominican Republic</sub> |
 | 749 | [Yunior Miguel](https://github.com/yuniorlaureano) <sub>&#64;yuniorlaureano</sub> | **9** | 36 | <sub>Dominican Republic</sub> |
-| 750 | [Said De Oleo](https://github.com/saidabel26) <sub>&#64;saidabel26</sub> | **9** | 34 | <sub>Dominican Republic, Santo Domin…</sub> |
+| 750 | [Said De Oleo](https://github.com/saidabel26) <sub>&#64;saidabel26</sub> | **9** | 35 | <sub>Dominican Republic, Santo Domin…</sub> |
 
 </details>
 

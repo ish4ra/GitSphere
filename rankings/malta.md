@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/free-for-dev"><b>ripienaar/free-for-dev</b></a><br><sub>A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev</sub></td>
-<td align="right"><b>145,817</b></td>
-<td align="right">15,855</td>
+<td align="right"><b>145,926</b></td>
+<td align="right">15,881</td>
 <td>HTML</td>
 </tr>
 <tr>

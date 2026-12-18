@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 296</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -598,44 +598,44 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/aleherse"><img src="https://avatars.githubusercontent.com/u/2232890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleherse"><b>Alejandro Hernandez</b></a><br><sub>&#64;aleherse</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">13</td>
-<td><sub>Granada</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/imorlxs"><img src="https://avatars.githubusercontent.com/u/102816007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imorlxs"><b>Isaac</b></a><br><sub>&#64;imorlxs</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">12</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/AnabelGRios"><img src="https://avatars.githubusercontent.com/u/8157671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnabelGRios"><b>Anabel</b></a><br><sub>&#64;AnabelGRios</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">9</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Solano96"><img src="https://avatars.githubusercontent.com/u/22355833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Solano96"><b>Francisco Solano</b></a><br><sub>&#64;Solano96</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">27</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/al-latte"><img src="https://avatars.githubusercontent.com/u/90575629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al-latte"><b>Karlisha Roberts</b></a><br><sub>&#64;al-latte</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">19</td>
 <td><sub>Grenada</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/arturo-olvrs"><img src="https://avatars.githubusercontent.com/u/60974004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arturo-olvrs"><b>Arturo Olivares Martos</b></a><br><sub>&#64;arturo-olvrs</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">18</td>
+<td><sub>Granada</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/aleherse"><img src="https://avatars.githubusercontent.com/u/2232890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleherse"><b>Alejandro Hernandez</b></a><br><sub>&#64;aleherse</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">13</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>

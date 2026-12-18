@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
+| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 519</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/samglish"><img src="https://avatars.githubusercontent.com/u/77502731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samglish"><b>BEIDI DINA SAMUEL</b></a><br><sub>&#64;samglish</sub></td>
-<td align="right"><b>745</b></td>
+<td align="right"><b>744</b></td>
 <td align="right">108</td>
 <td><sub>Nigeria, Yola</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/danmaster01"><img src="https://avatars.githubusercontent.com/u/137842870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danmaster01"><b>horlar</b></a><br><sub>&#64;danmaster01</sub></td>
-<td align="right"><b>685</b></td>
+<td align="right"><b>684</b></td>
 <td align="right">16</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/abdulboyprogramming-arch"><img src="https://avatars.githubusercontent.com/u/227305340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulboyprogramming-arch"><b>Abdulrahman Adeeyo</b></a><br><sub>&#64;abdulboyprogramming-arch</sub></td>
-<td align="right"><b>637</b></td>
+<td align="right"><b>636</b></td>
 <td align="right">12</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/hardope"><img src="https://avatars.githubusercontent.com/u/76790341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hardope"><b>Opeoluwa Adeyeri</b></a><br><sub>&#64;hardope</sub></td>
-<td align="right"><b>635</b></td>
+<td align="right"><b>634</b></td>
 <td align="right">112</td>
 <td><sub>Lagos Nigeria</sub></td>
 </tr>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/Ayoola-tech2024"><img src="https://avatars.githubusercontent.com/u/184630698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoola-tech2024"><b>Ayoola Damisile Ayooluwa</b></a><br><sub>&#64;Ayoola-tech2024</sub></td>
-<td align="right"><b>610</b></td>
-<td align="right">83</td>
+<td align="right"><b>611</b></td>
+<td align="right">84</td>
 <td><sub>Ondo, Nigeria.</sub></td>
 </tr>
 <tr>
@@ -626,17 +626,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/libracoder"><img src="https://avatars.githubusercontent.com/u/32944039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/libracoder"><b>Precious Okwu</b></a><br><sub>&#64;libracoder</sub></td>
+<td align="right"><b>345</b></td>
+<td align="right">57</td>
+<td><sub>Abuja, Nigeria</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/Adeyinka-hub"><img src="https://avatars.githubusercontent.com/u/55559465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adeyinka-hub"><b>Adeyinka Michael Sotunde</b></a><br><sub>&#64;Adeyinka-hub</sub></td>
 <td align="right"><b>344</b></td>
 <td align="right">371</td>
 <td><sub>LAGOS, NIGERIA.</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/libracoder"><img src="https://avatars.githubusercontent.com/u/32944039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/libracoder"><b>Precious Okwu</b></a><br><sub>&#64;libracoder</sub></td>
-<td align="right"><b>344</b></td>
-<td align="right">57</td>
-<td><sub>Abuja, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>

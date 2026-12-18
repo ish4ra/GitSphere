@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 465</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 471</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -767,12 +767,12 @@
 | 133 | [Oreste Abizera](https://github.com/oreste-abizera) <sub>&#64;oreste-abizera</sub> | **70** | 140 | <sub>Kigali, Rwanda</sub> |
 | 134 | [UWASE UTUJE Sandrine](https://github.com/utujesandrine456) <sub>&#64;utujesandrine456</sub> | **70** | 45 | <sub>Musanze, Rwanda</sub> |
 | 135 | [NKUSI KEVIN](https://github.com/nkusikevin) <sub>&#64;nkusikevin</sub> | **69** | 128 | <sub>Rwanda,Kigali</sub> |
-| 136 | [Niyonzima Nshuti Fabrice](https://github.com/nshutifabrice09) <sub>&#64;nshutifabrice09</sub> | **69** | 69 | <sub>Kigali, Rwanda</sub> |
-| 137 | [Cedric Izabayo](https://github.com/izabayo7) <sub>&#64;izabayo7</sub> | **69** | 63 | <sub>Rwanda</sub> |
-| 138 | [Jean Luc Abayo](https://github.com/abayo-luc) <sub>&#64;abayo-luc</sub> | **68** | 152 | <sub>Kigali Rwanda</sub> |
-| 139 | [Asiati Magana](https://github.com/MaganaAsiati) <sub>&#64;MaganaAsiati</sub> | **68** | 98 | <sub>Rwanda/kigali/Gisozi</sub> |
-| 140 | [Abdi Bekele](https://github.com/Lul-Abdifan) <sub>&#64;Lul-Abdifan</sub> | **68** | 78 | <sub>kigali,Rwanda</sub> |
-| 141 | [MBARUSHIMANA Fabrice](https://github.com/MbarushimanaFabrice) <sub>&#64;MbarushimanaFabrice</sub> | **68** | 35 | <sub>Rwanda</sub> |
+| 136 | [Cedric Izabayo](https://github.com/izabayo7) <sub>&#64;izabayo7</sub> | **69** | 63 | <sub>Rwanda</sub> |
+| 137 | [Jean Luc Abayo](https://github.com/abayo-luc) <sub>&#64;abayo-luc</sub> | **68** | 152 | <sub>Kigali Rwanda</sub> |
+| 138 | [Asiati Magana](https://github.com/MaganaAsiati) <sub>&#64;MaganaAsiati</sub> | **68** | 98 | <sub>Rwanda/kigali/Gisozi</sub> |
+| 139 | [Abdi Bekele](https://github.com/Lul-Abdifan) <sub>&#64;Lul-Abdifan</sub> | **68** | 78 | <sub>kigali,Rwanda</sub> |
+| 140 | [MBARUSHIMANA Fabrice](https://github.com/MbarushimanaFabrice) <sub>&#64;MbarushimanaFabrice</sub> | **68** | 35 | <sub>Rwanda</sub> |
+| 141 | [Niyonzima Nshuti Fabrice](https://github.com/nshutifabrice09) <sub>&#64;nshutifabrice09</sub> | **67** | 69 | <sub>Kigali, Rwanda</sub> |
 | 142 | [U. Leslie](https://github.com/u-leslie) <sub>&#64;u-leslie</sub> | **67** | 14 | <sub>Kigali - Rwanda</sub> |
 | 143 | [Christian Biringanine](https://github.com/christianbiring1) <sub>&#64;christianbiring1</sub> | **66** | 72 | <sub>Rwanda, Kigali</sub> |
 | 144 | [NIYOMUGABO Dan Christian](https://github.com/danchristian2) <sub>&#64;danchristian2</sub> | **66** | 30 | <sub>Kigali-Rwanda</sub> |
@@ -1415,7 +1415,7 @@
 | 757 | [UMUBYEYI Alice](https://github.com/UAlice1) <sub>&#64;UAlice1</sub> | **14** | 101 | <sub>Kigali,Rwanda</sub> |
 | 758 | [Sir. Ernest Nkunzimana](https://github.com/ernestonkunzimana) <sub>&#64;ernestonkunzimana</sub> | **14** | 95 | <sub>Rwanda</sub> |
 | 759 | [frankhn](https://github.com/frankhn) <sub>&#64;frankhn</sub> | **14** | 88 | <sub>Masaka, Kigali, Rwanda</sub> |
-| 760 | [Latifah](https://github.com/Latiah) <sub>&#64;Latiah</sub> | **14** | 69 | <sub>Kigal, Rwanda</sub> |
+| 760 | [Latifah](https://github.com/Latiah) <sub>&#64;Latiah</sub> | **14** | 71 | <sub>Kigal, Rwanda</sub> |
 | 761 | [Cedrick Byishimo](https://github.com/Kingcedru) <sub>&#64;Kingcedru</sub> | **14** | 66 | <sub>Kigali/Rwanda</sub> |
 | 762 | [Barnabas Tumuhairwe](https://github.com/BarnaTB) <sub>&#64;BarnaTB</sub> | **14** | 64 | <sub>Rwanda</sub> |
 | 763 | [Odile Uwimpuhwe](https://github.com/Odile078) <sub>&#64;Odile078</sub> | **14** | 64 | <sub>Kigali, Rwanda</sub> |

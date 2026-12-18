@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/russia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/russia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 471</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;389k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;390k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RU.json">JSON</a>
 
 </div>
 
@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ValdikSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ValdikSS/GoodbyeDPI"><b>ValdikSS/GoodbyeDPI</b></a><br><sub>GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows)</sub></td>
-<td align="right"><b>28,926</b></td>
+<td align="right"><b>28,928</b></td>
 <td align="right">2,278</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/stascorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stascorp/rdpwrap"><b>stascorp/rdpwrap</b></a><br><sub>RDP Wrapper Library</sub></td>
-<td align="right"><b>17,075</b></td>
+<td align="right"><b>17,077</b></td>
 <td align="right">4,073</td>
 <td>Pascal</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/T8RIN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/T8RIN/ImageToolbox"><b>T8RIN/ImageToolbox</b></a><br><sub>🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools lik…</sub></td>
-<td align="right"><b>16,113</b></td>
-<td align="right">717</td>
+<td align="right"><b>16,130</b></td>
+<td align="right">718</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/yandexdataschool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandexdataschool/nlp_course"><b>yandexdataschool/nlp&#95;course</b></a><br><sub>YSDA course in Natural Language Processing</sub></td>
-<td align="right"><b>10,824</b></td>
-<td align="right">2,792</td>
+<td align="right"><b>10,826</b></td>
+<td align="right">2,791</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lorien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lorien/awesome-web-scraping"><b>lorien/awesome-web-scraping</b></a><br><sub>List of libraries, tools and APIs for web scraping and data processing.</sub></td>
-<td align="right"><b>8,281</b></td>
+<td align="right"><b>8,283</b></td>
 <td align="right">999</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ilyhalight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilyhalight/voice-over-translation"><b>ilyhalight/voice-over-translation</b></a><br><sub>Смотрите видео на другом языке с закадровым переводом и субтитрами в любом браузере</sub></td>
-<td align="right"><b>7,860</b></td>
+<td align="right"><b>7,870</b></td>
 <td align="right">470</td>
 <td>TypeScript</td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/yandexdataschool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandexdataschool/Practical_RL"><b>yandexdataschool/Practical&#95;RL</b></a><br><sub>A course in reinforcement learning in the wild</sub></td>
-<td align="right"><b>6,634</b></td>
+<td align="right"><b>6,635</b></td>
 <td align="right">1,807</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -96,13 +96,13 @@
 <td align="right">11</td>
 <td><img src="https://github.com/grishka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grishka/NearDrop"><b>grishka/NearDrop</b></a><br><sub>An unofficial Google Nearby Share/Quick Share app for macOS</sub></td>
 <td align="right"><b>6,379</b></td>
-<td align="right">250</td>
+<td align="right">251</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/enhorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enhorse/java-interview"><b>enhorse/java-interview</b></a><br><sub>Вопросы и ответы к интервью Java разработчика</sub></td>
-<td align="right"><b>6,235</b></td>
+<td align="right"><b>6,236</b></td>
 <td align="right">2,037</td>
 <td>Batchfile</td>
 </tr>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/vk-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vk-com/kphp-kdb"><b>vk-com/kphp-kdb</b></a><br><sub>VK-KittenPHP/DB/Engine suite</sub></td>
-<td align="right"><b>6,053</b></td>
-<td align="right">212</td>
+<td align="right"><b>6,052</b></td>
+<td align="right">211</td>
 <td>C</td>
 </tr>
 <tr>
@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/disintegration.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintegration/imaging"><b>disintegration/imaging</b></a><br><sub>Imaging is a simple image processing package for Go</sub></td>
-<td align="right"><b>5,768</b></td>
-<td align="right">487</td>
+<td align="right"><b>5,769</b></td>
+<td align="right">488</td>
 <td>Go</td>
 </tr>
 <tr>

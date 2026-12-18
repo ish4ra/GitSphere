@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 500</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/skuza-oss"><img src="https://avatars.githubusercontent.com/u/343916803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skuza-oss"><b>SKUZA</b></a><br><sub>&#64;skuza-oss</sub></td>
-<td align="right"><b>867</b></td>
+<td align="right"><b>869</b></td>
 <td align="right">5</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/mssm199996"><img src="https://avatars.githubusercontent.com/u/50867911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mssm199996"><b>MOULEY SLIMANE Sidi Mohamed</b></a><br><sub>&#64;mssm199996</sub></td>
-<td align="right"><b>768</b></td>
+<td align="right"><b>769</b></td>
 <td align="right">39</td>
 <td><sub>Algeria, Tlemcen</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Hamza5"><img src="https://avatars.githubusercontent.com/u/7011111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamza5"><b>Hamza Abbad</b></a><br><sub>&#64;Hamza5</sub></td>
-<td align="right"><b>736</b></td>
+<td align="right"><b>737</b></td>
 <td align="right">42</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/joker25000"><img src="https://avatars.githubusercontent.com/u/16679753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joker25000"><b>Joker-Security</b></a><br><sub>&#64;joker25000</sub></td>
-<td align="right"><b>597</b></td>
+<td align="right"><b>598</b></td>
 <td align="right">11</td>
 <td><sub>DZ</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/n4ss1m"><img src="https://avatars.githubusercontent.com/u/1750845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n4ss1m"><b>Nassim</b></a><br><sub>&#64;n4ss1m</sub></td>
-<td align="right"><b>576</b></td>
+<td align="right"><b>577</b></td>
 <td align="right">13</td>
 <td><sub>Algeria , Blida</sub></td>
 </tr>
@@ -1387,7 +1387,7 @@
 | 737 | [Salem Raouf](https://github.com/Salem-Abderaouf) <sub>&#64;Salem-Abderaouf</sub> | **25** | 51 | <sub>Djelfa, Algeria</sub> |
 | 738 | [Oussama](https://github.com/khzouroussama) <sub>&#64;khzouroussama</sub> | **25** | 48 | <sub>Algeria</sub> |
 | 739 | [Darbeida Abdelhak](https://github.com/abdelhak002) <sub>&#64;abdelhak002</sub> | **25** | 46 | <sub>Chlef, Algeria</sub> |
-| 740 | [Imad Eddine CHACHOUA](https://github.com/nof1eld) <sub>&#64;nof1eld</sub> | **25** | 43 | <sub>Algeria</sub> |
+| 740 | [Imad Eddine CHACHOUA](https://github.com/nof1eld) <sub>&#64;nof1eld</sub> | **25** | 44 | <sub>Algeria</sub> |
 | 741 | [AMINA MOUDJAR](https://github.com/AminaMOUDJAR) <sub>&#64;AminaMOUDJAR</sub> | **25** | 40 | <sub>Algeria , Ain Defla state , Khe…</sub> |
 | 742 | [Marwane](https://github.com/MarwaneQ) <sub>&#64;MarwaneQ</sub> | **25** | 40 | <sub>constantine, algeria</sub> |
 | 743 | [H](https://github.com/Hamziss) <sub>&#64;Hamziss</sub> | **25** | 38 | <sub>Algeria, Algiers</sub> |

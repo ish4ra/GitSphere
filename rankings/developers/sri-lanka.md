@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 490</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,29 +150,29 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/hirushavinushka99"><img src="https://avatars.githubusercontent.com/u/169069562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hirushavinushka99"><b>Hirusha De Silva</b></a><br><sub>&#64;hirushavinushka99</sub></td>
-<td align="right"><b>750</b></td>
-<td align="right">9</td>
-<td><sub>Negambo, Sri lanka</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/chamodshehanka"><img src="https://avatars.githubusercontent.com/u/19349315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chamodshehanka"><b>Chamod Shehanka Perera</b></a><br><sub>&#64;chamodshehanka</sub></td>
 <td align="right"><b>749</b></td>
 <td align="right">239</td>
 <td><sub>Horana, Sri Lanka</sub></td>
 </tr>
 <tr>
+<td align="right">20</td>
+<td><a href="https://github.com/hirushavinushka99"><img src="https://avatars.githubusercontent.com/u/169069562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hirushavinushka99"><b>Hirusha De Silva</b></a><br><sub>&#64;hirushavinushka99</sub></td>
+<td align="right"><b>749</b></td>
+<td align="right">9</td>
+<td><sub>Negambo, Sri lanka</sub></td>
+</tr>
+<tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Dilshan-Kumarasingha"><img src="https://avatars.githubusercontent.com/u/106438829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dilshan-Kumarasingha"><b>Dilshan Kumarasingha</b></a><br><sub>&#64;Dilshan-Kumarasingha</sub></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>738</b></td>
 <td align="right">4</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/shenald-dev"><img src="https://avatars.githubusercontent.com/u/245350826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shenald-dev"><b>Shenal Diluksha</b></a><br><sub>&#64;shenald-dev</sub></td>
-<td align="right"><b>727</b></td>
+<td align="right"><b>726</b></td>
 <td align="right">21</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Ihsas01"><img src="https://avatars.githubusercontent.com/u/161559652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ihsas01"><b>Mohamed Ihsas</b></a><br><sub>&#64;Ihsas01</sub></td>
-<td align="right"><b>636</b></td>
+<td align="right"><b>635</b></td>
 <td align="right">31</td>
 <td><sub>Colombo , Srilanka</sub></td>
 </tr>
@@ -1675,7 +1675,7 @@
 | Kurunegala | 7 | ▎ | #93 <a href="https://github.com/darkalphaxteam">&#64;darkalphaxteam</a> |
 | Kalutara | 6 | ▎ | #81 <a href="https://github.com/chamithgithub">&#64;chamithgithub</a> |
 | Panadura | 6 | ▎ | #169 <a href="https://github.com/hiranthaPeiris">&#64;hiranthaPeiris</a> |
-| Horana | 5 | ▏ | #20 <a href="https://github.com/chamodshehanka">&#64;chamodshehanka</a> |
+| Horana | 5 | ▏ | #19 <a href="https://github.com/chamodshehanka">&#64;chamodshehanka</a> |
 | Negombo | 5 | ▏ | #263 <a href="https://github.com/HarshaG2005">&#64;HarshaG2005</a> |
 | Kegalle | 5 | ▏ | #276 <a href="https://github.com/Randula98">&#64;Randula98</a> |
 | Moratuwa | 5 | ▏ | #324 <a href="https://github.com/kushanb">&#64;kushanb</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,065 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,090 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

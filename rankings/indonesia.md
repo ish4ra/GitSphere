@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,35 +25,35 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HunxByts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HunxByts/GhostTrack"><b>HunxByts/GhostTrack</b></a> <sub>archived</sub><br><sub>Useful tool to track location or mobile number</sub></td>
-<td align="right"><b>21,163</b></td>
-<td align="right">2,875</td>
+<td align="right"><b>21,172</b></td>
+<td align="right">2,877</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/OpenWA"><b>rmyndharis/OpenWA</b></a><br><sub>Free, Open Source, Self-Hosted WhatsApp API Gateway</sub></td>
-<td align="right"><b>17,902</b></td>
+<td align="right"><b>17,925</b></td>
 <td align="right">4,182</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/miqdadbadjuber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miqdadbadjuber/anti-slop"><b>miqdadbadjuber/anti-slop</b></a><br><sub>Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.</sub></td>
-<td align="right"><b>11,570</b></td>
-<td align="right">763</td>
+<td align="right"><b>11,620</b></td>
+<td align="right">764</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Kristories.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kristories/awesome-guidelines"><b>Kristories/awesome-guidelines</b></a><br><sub>Programming style, best practices, and coding conventions.</sub></td>
-<td align="right"><b>11,336</b></td>
-<td align="right">616</td>
+<td align="right"><b>11,341</b></td>
+<td align="right">617</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/infosecn1nja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecn1nja/Red-Teaming-Toolkit"><b>infosecn1nja/Red-Teaming-Toolkit</b></a><br><sub>This repository contains cutting-edge open-source security tools (OST) for a red teamer and threat hunter.</sub></td>
-<td align="right"><b>10,957</b></td>
+<td align="right"><b>10,960</b></td>
 <td align="right">2,404</td>
 <td>—</td>
 </tr>
@@ -81,15 +81,15 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/daffainfo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daffainfo/AllAboutBugBounty"><b>daffainfo/AllAboutBugBounty</b></a><br><sub>All about bug bounty (bypasses, payloads, and etc)</sub></td>
-<td align="right"><b>7,127</b></td>
-<td align="right">1,295</td>
+<td align="right"><b>7,134</b></td>
+<td align="right">1,293</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/apkleaks"><b>dwisiswant0/apkleaks</b></a><br><sub>Scanning APK file for URIs, endpoints &amp; secrets.</sub></td>
-<td align="right"><b>6,421</b></td>
-<td align="right">610</td>
+<td align="right"><b>6,424</b></td>
+<td align="right">609</td>
 <td>Python</td>
 </tr>
 <tr>

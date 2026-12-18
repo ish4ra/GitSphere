@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 555</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 561</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/aseprite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aseprite/aseprite"><b>aseprite/aseprite</b></a><br><sub>Animated sprite editor &amp; pixel art tool (Windows, macOS, Linux)</sub></td>
-<td align="right"><b>41,623</b></td>
-<td align="right">9,752</td>
+<td align="right"><b>41,662</b></td>
+<td align="right">9,759</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/maurosoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maurosoria/dirsearch"><b>maurosoria/dirsearch</b></a><br><sub>Web path scanner</sub></td>
-<td align="right"><b>15,179</b></td>
-<td align="right">2,467</td>
+<td align="right"><b>15,185</b></td>
+<td align="right">2,466</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/guarinogabriel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guarinogabriel/Mac-CLI"><b>guarinogabriel/Mac-CLI</b></a><br><sub> macOS command line tool for developers – The ultimate tool to manage your Mac. It provides a huge set of command line…</sub></td>
-<td align="right"><b>9,136</b></td>
+<td align="right"><b>9,137</b></td>
 <td align="right">327</td>
 <td>Shell</td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/anaibol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anaibol/awesome-serverless"><b>anaibol/awesome-serverless</b></a><br><sub>:cloud: A curated list of awesome services, solutions and resources for serverless / nobackend applications.</sub></td>
-<td align="right"><b>7,584</b></td>
+<td align="right"><b>7,585</b></td>
 <td align="right">759</td>
 <td>—</td>
 </tr>
@@ -68,13 +68,13 @@
 <td align="right">7</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/software-papers"><b>facundoolano/software-papers</b></a><br><sub>📚 A curated list of papers for Software Engineers</sub></td>
 <td align="right"><b>6,642</b></td>
-<td align="right">340</td>
+<td align="right">341</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/devlooped.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlooped/moq"><b>devlooped/moq</b></a><br><sub>The most popular and friendly mocking framework for .NET</sub></td>
-<td align="right"><b>6,406</b></td>
+<td align="right"><b>6,407</b></td>
 <td align="right">828</td>
 <td>C#</td>
 </tr>
@@ -88,21 +88,21 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/gerardog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardog/gsudo"><b>gerardog/gsudo</b></a><br><sub>Sudo for Windows</sub></td>
-<td align="right"><b>6,097</b></td>
+<td align="right"><b>6,095</b></td>
 <td align="right">165</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/sammwyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sammwyy/MikuMikuBeam"><b>sammwyy/MikuMikuBeam</b></a><br><sub>An open-source network stresser tool but it&#39;s Hatsune Miku</sub></td>
-<td align="right"><b>5,885</b></td>
+<td align="right"><b>5,886</b></td>
 <td align="right">532</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/andmarti1424.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andmarti1424/sc-im"><b>andmarti1424/sc-im</b></a><br><sub>sc-im - Spreadsheet Calculator Improvised -- An ncurses spreadsheet program for terminal</sub></td>
-<td align="right"><b>5,731</b></td>
+<td align="right"><b>5,732</b></td>
 <td align="right">237</td>
 <td>C</td>
 </tr>

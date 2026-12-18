@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | <a href="./contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | <a href="./contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 201</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/EwingYangs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EwingYangs/awesome-open-gpt"><b>EwingYangs/awesome-open-gpt</b></a><br><sub>Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥</sub></td>
-<td align="right"><b>6,076</b></td>
+<td align="right"><b>6,077</b></td>
 <td align="right">542</td>
 <td>Python</td>
 </tr>
@@ -768,7 +768,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
-- **Location discovery:** term 70 of 130 in round 1.
+- **Location discovery:** term 73 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

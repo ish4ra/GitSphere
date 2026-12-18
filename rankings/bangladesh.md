@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 569</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 577</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/zphisher"><b>htr-tech/zphisher</b></a><br><sub>An automated phishing tool with 30+ templates. This Tool is made for educational purpose only ! Author will not be resp…</sub></td>
-<td align="right"><b>17,555</b></td>
+<td align="right"><b>17,562</b></td>
 <td align="right">6,506</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/codewithsadee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codewithsadee/vcard-personal-portfolio"><b>codewithsadee/vcard-personal-portfolio</b></a><br><sub>vCard is a fully responsive personal portfolio website, responsive for all devices.</sub></td>
-<td align="right"><b>8,192</b></td>
-<td align="right">4,507</td>
+<td align="right"><b>8,194</b></td>
+<td align="right">4,506</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/KnockOutEZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KnockOutEZ/wigolo"><b>KnockOutEZ/wigolo</b></a><br><sub>The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $…</sub></td>
-<td align="right"><b>5,662</b></td>
-<td align="right">488</td>
+<td align="right"><b>5,718</b></td>
+<td align="right">493</td>
 <td>TypeScript</td>
 </tr>
 <tr>

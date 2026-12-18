@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 490</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 497</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,42 +25,42 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/florinpop17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florinpop17/app-ideas"><b>florinpop17/app-ideas</b></a><br><sub>A Collection of application ideas which can be used to improve your coding skills.</sub></td>
-<td align="right"><b>98,941</b></td>
-<td align="right">10,666</td>
+<td align="right"><b>98,950</b></td>
+<td align="right">10,665</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/react-bits"><b>DavidHDev/react-bits</b></a><br><sub>The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building stan…</sub></td>
-<td align="right"><b>54,434</b></td>
-<td align="right">2,786</td>
+<td align="right"><b>54,501</b></td>
+<td align="right">2,796</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/eugenp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eugenp/tutorials"><b>eugenp/tutorials</b></a><br><sub>Getting Started with Spring Boot 3:</sub></td>
 <td align="right"><b>37,295</b></td>
-<td align="right">52,930</td>
+<td align="right">52,926</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/valinet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valinet/ExplorerPatcher"><b>valinet/ExplorerPatcher</b></a><br><sub>This project aims to enhance the working environment on Windows</sub></td>
-<td align="right"><b>34,582</b></td>
+<td align="right"><b>34,586</b></td>
 <td align="right">1,406</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ntdevlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntdevlabs/tiny11builder"><b>ntdevlabs/tiny11builder</b></a><br><sub>WinUI app for building smaller, customized Windows 11 images.</sub></td>
-<td align="right"><b>23,049</b></td>
-<td align="right">1,739</td>
+<td align="right"><b>23,061</b></td>
+<td align="right">1,741</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/kleampa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kleampa/not-paid"><b>kleampa/not-paid</b></a><br><sub>Client did not pay? Add opacity to the body tag and decrease it every day until their site completely fades away</sub></td>
-<td align="right"><b>15,692</b></td>
+<td align="right"><b>15,693</b></td>
 <td align="right">1,028</td>
 <td>JavaScript</td>
 </tr>
@@ -74,15 +74,15 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/serbanghita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serbanghita/Mobile-Detect"><b>serbanghita/Mobile-Detect</b></a><br><sub>Mobile&#95;Detect is a lightweight PHP class for detecting mobile devices (including tablets). It uses the User-Agent strin…</sub></td>
-<td align="right"><b>10,679</b></td>
-<td align="right">2,577</td>
+<td align="right"><b>10,680</b></td>
+<td align="right">2,576</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ionuttbara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionuttbara/windows-defender-remover"><b>ionuttbara/windows-defender-remover</b></a><br><sub>A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11.</sub></td>
-<td align="right"><b>8,879</b></td>
-<td align="right">553</td>
+<td align="right"><b>8,883</b></td>
+<td align="right">554</td>
 <td>Batchfile</td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/canvas-ui"><b>DavidHDev/canvas-ui</b></a><br><sub>A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.</sub></td>
-<td align="right"><b>5,963</b></td>
+<td align="right"><b>5,975</b></td>
 <td align="right">298</td>
 <td>TypeScript</td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/soketi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soketi/soketi"><b>soketi/soketi</b></a><br><sub>Next-gen, Pusher-compatible, open-source WebSockets server. Simple, fast, and resilient. 📣</sub></td>
-<td align="right"><b>5,638</b></td>
+<td align="right"><b>5,637</b></td>
 <td align="right">362</td>
 <td>TypeScript</td>
 </tr>

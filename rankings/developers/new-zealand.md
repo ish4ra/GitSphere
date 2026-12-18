@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 494</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 502</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Mooophy"><img src="https://avatars.githubusercontent.com/u/5942966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mooophy"><b>Yue Wang</b></a><br><sub>&#64;Mooophy</sub></td>
-<td align="right"><b>837</b></td>
+<td align="right"><b>836</b></td>
 <td align="right">65</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/oieduardorabelo"><img src="https://avatars.githubusercontent.com/u/829902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oieduardorabelo"><b>Eduardo Rabelo</b></a><br><sub>&#64;oieduardorabelo</sub></td>
-<td align="right"><b>683</b></td>
+<td align="right"><b>684</b></td>
 <td align="right">188</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/ryanbr"><img src="https://avatars.githubusercontent.com/u/1659004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryanbr"><b>Fanboynz</b></a><br><sub>&#64;ryanbr</sub></td>
-<td align="right"><b>577</b></td>
+<td align="right"><b>580</b></td>
 <td align="right">43</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -1294,17 +1294,17 @@
 | 644 | [Navjot Singh](https://github.com/stoic1979) <sub>&#64;stoic1979</sub> | **52** | 160 | <sub>Hamilton, New Zealand</sub> |
 | 645 | [Hazel Fidecaro](https://github.com/hipsterjazzbo) <sub>&#64;hipsterjazzbo</sub> | **52** | 125 | <sub>Auckland, New Zealand</sub> |
 | 646 | [Armand Surbakti](https://github.com/ArmandFS) <sub>&#64;ArmandFS</sub> | **52** | 81 | <sub>Wellington, New Zealand</sub> |
-| 647 | [Hidenari Nozaki](https://github.com/ghiden) <sub>&#64;ghiden</sub> | **52** | 75 | <sub>Auckland, New Zealand</sub> |
-| 648 | [Dr Ben Denham](https://github.com/ben-denham) <sub>&#64;ben-denham</sub> | **52** | 73 | <sub>Auckland, New Zealand</sub> |
-| 649 | [Rodrigo Marcolino de oliveira](https://github.com/rodrigo-marcolino) <sub>&#64;rodrigo-marcolino</sub> | **52** | 59 | <sub>Auckland, New Zealand</sub> |
-| 650 | [Richard Law](https://github.com/alpha-beta-soup) <sub>&#64;alpha-beta-soup</sub> | **52** | 50 | <sub>Tararua District, New Zealand</sub> |
-| 651 | [Jeremy Stott](https://github.com/stoggi) <sub>&#64;stoggi</sub> | **52** | 47 | <sub>New Zealand</sub> |
-| 652 | [Albert Zhu](https://github.com/albertgh) <sub>&#64;albertgh</sub> | **52** | 31 | <sub>New Zealand</sub> |
-| 653 | [Leah Kemp](https://github.com/leahkemp) <sub>&#64;leahkemp</sub> | **52** | 9 | <sub>Taranaki, New Zealand</sub> |
-| 654 | [Tim Bates](https://github.com/tbates) <sub>&#64;tbates</sub> | **52** | 0 | <sub>Auckland</sub> |
-| 655 | [Arindam Bose](https://github.com/arinbasu) <sub>&#64;arinbasu</sub> | **51** | 476 | <sub>New Zealand</sub> |
-| 656 | [Roxanne](https://github.com/RoxanneSHS) <sub>&#64;RoxanneSHS</sub> | **51** | 88 | <sub>Auckland, New Zealand</sub> |
-| 657 | [Ben Campbell](https://github.com/bcampbell) <sub>&#64;bcampbell</sub> | **51** | 87 | <sub>New Zealand</sub> |
+| 647 | [Dr Ben Denham](https://github.com/ben-denham) <sub>&#64;ben-denham</sub> | **52** | 73 | <sub>Auckland, New Zealand</sub> |
+| 648 | [Rodrigo Marcolino de oliveira](https://github.com/rodrigo-marcolino) <sub>&#64;rodrigo-marcolino</sub> | **52** | 59 | <sub>Auckland, New Zealand</sub> |
+| 649 | [Richard Law](https://github.com/alpha-beta-soup) <sub>&#64;alpha-beta-soup</sub> | **52** | 50 | <sub>Tararua District, New Zealand</sub> |
+| 650 | [Jeremy Stott](https://github.com/stoggi) <sub>&#64;stoggi</sub> | **52** | 47 | <sub>New Zealand</sub> |
+| 651 | [Albert Zhu](https://github.com/albertgh) <sub>&#64;albertgh</sub> | **52** | 31 | <sub>New Zealand</sub> |
+| 652 | [Leah Kemp](https://github.com/leahkemp) <sub>&#64;leahkemp</sub> | **52** | 9 | <sub>Taranaki, New Zealand</sub> |
+| 653 | [Tim Bates](https://github.com/tbates) <sub>&#64;tbates</sub> | **52** | 0 | <sub>Auckland</sub> |
+| 654 | [Arindam Bose](https://github.com/arinbasu) <sub>&#64;arinbasu</sub> | **51** | 476 | <sub>New Zealand</sub> |
+| 655 | [Roxanne](https://github.com/RoxanneSHS) <sub>&#64;RoxanneSHS</sub> | **51** | 88 | <sub>Auckland, New Zealand</sub> |
+| 656 | [Ben Campbell](https://github.com/bcampbell) <sub>&#64;bcampbell</sub> | **51** | 87 | <sub>New Zealand</sub> |
+| 657 | [Hidenari Nozaki](https://github.com/ghiden) <sub>&#64;ghiden</sub> | **51** | 75 | <sub>Auckland, New Zealand</sub> |
 | 658 | [Gleb Niner](https://github.com/SovGVD) <sub>&#64;SovGVD</sub> | **51** | 52 | <sub>New Zealand, Auckland</sub> |
 | 659 | [James Sleeman](https://github.com/sleemanj) <sub>&#64;sleemanj</sub> | **51** | 45 | <sub>Christchurch, New Zealand</sub> |
 | 660 | [Andrew Concepcion](https://github.com/ac-opensource) <sub>&#64;ac-opensource</sub> | **51** | 39 | <sub>New Zealand</sub> |

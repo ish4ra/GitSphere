@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 472</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 480</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/maltrail"><b>stamparm/maltrail</b></a><br><sub>Malicious traffic detection system</sub></td>
-<td align="right"><b>8,691</b></td>
+<td align="right"><b>8,692</b></td>
 <td align="right">1,277</td>
 <td>Python</td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/ivpusic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpusic/react-native-image-crop-picker"><b>ivpusic/react-native-image-crop-picker</b></a><br><sub>iOS/Android image picker with support for camera, video, configurable compression, multiple images and cropping</sub></td>
-<td align="right"><b>6,343</b></td>
+<td align="right"><b>6,342</b></td>
 <td align="right">1,608</td>
 <td>Objective-C</td>
 </tr>

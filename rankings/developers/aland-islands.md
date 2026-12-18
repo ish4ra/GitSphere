@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/rahulwagh"><img src="https://avatars.githubusercontent.com/u/6808425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahulwagh"><b>Rahul Wagh</b></a><br><sub>&#64;rahulwagh</sub></td>
 <td align="right"><b>633</b></td>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><sub>Mariehamn, Åland</sub></td>
 </tr>
 <tr>

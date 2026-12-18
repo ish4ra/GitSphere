@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 485</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 492</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;391k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;392k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PK.json">JSON</a>
 
 </div>
 
@@ -25,84 +25,84 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/claude-code-best-practice"><b>shanraisshan/claude-code-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes claude perfect</sub></td>
-<td align="right"><b>72,276</b></td>
-<td align="right">7,092</td>
+<td align="right"><b>73,422</b></td>
+<td align="right">7,137</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/farhanashrafdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farhanashrafdev/90DaysOfCyberSecurity"><b>farhanashrafdev/90DaysOfCyberSecurity</b></a><br><sub>This repository contains a 90-day cybersecurity study plan, along with resources and materials for learning various cyb…</sub></td>
-<td align="right"><b>22,233</b></td>
-<td align="right">2,682</td>
+<td align="right"><b>22,251</b></td>
+<td align="right">2,686</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/streetwriters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/streetwriters/notesnook"><b>streetwriters/notesnook</b></a><br><sub>A fully open source &amp; end-to-end encrypted note taking alternative to Evernote.</sub></td>
-<td align="right"><b>15,076</b></td>
-<td align="right">1,061</td>
+<td align="right"><b>15,086</b></td>
+<td align="right">1,063</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/train-llm-from-scratch"><b>FareedKhan-dev/train-llm-from-scratch</b></a><br><sub>A straightforward method for training your LLM, from downloading data to generating text.</sub></td>
-<td align="right"><b>13,450</b></td>
+<td align="right"><b>13,455</b></td>
 <td align="right">1,860</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c"><b>FareedKhan-dev/kimi-k3-in-c</b></a><br><sub>A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framew…</sub></td>
-<td align="right"><b>13,332</b></td>
-<td align="right">2,071</td>
+<td align="right"><b>13,349</b></td>
+<td align="right">2,072</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Turnitout-Humanizer"><b>AhmadHassan-BTed/Turnitout-Humanizer</b></a><br><sub>FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover &amp; Similarity Evader. Bypass Turnitin, iThenticate…</sub></td>
-<td align="right"><b>13,165</b></td>
-<td align="right">389</td>
+<td align="right"><b>13,178</b></td>
+<td align="right">392</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Fractal-Compute-Orchestrations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace"><b>Fractal-Compute-Orchestrations/FractalWorkspace</b></a><br><sub>A unified ecosystem and workspace for large-scale federated learning of Large Models &amp; LLMS. Store compute as Wifi</sub></td>
-<td align="right"><b>9,117</b></td>
+<td align="right"><b>9,112</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Jantt"><b>AhmadHassan-BTed/Jantt</b></a><br><sub>Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencie…</sub></td>
-<td align="right"><b>6,229</b></td>
-<td align="right">34</td>
+<td align="right"><b>6,227</b></td>
+<td align="right">35</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/NaSuno-SongHumanizer"><b>AhmadHassan-BTed/NaSuno-SongHumanizer</b></a><br><sub>AI audio watermark removal &amp; forensic anti-attribution toolkit. Neutralizes Suno, Udio, and neural fingerprints with IS…</sub></td>
-<td align="right"><b>5,929</b></td>
+<td align="right"><b>5,925</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/OpenHeart"><b>AhmadHassan-BTed/OpenHeart</b></a><br><sub>Succinct Compositional Program Graph (SCPG) static analysis engine &amp; 14-diagram UML generator in Rust.</sub></td>
-<td align="right"><b>5,885</b></td>
+<td align="right"><b>5,881</b></td>
 <td align="right">5</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/Coldimail"><b>byted-technologies/Coldimail</b></a><br><sub>Intelligent faculty outreach and research matching for prospective graduate applicants</sub></td>
-<td align="right"><b>5,874</b></td>
+<td align="right"><b>5,872</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/SilentSniffer"><b>AhmadHassan-BTed/SilentSniffer</b></a><br><sub>A professional, high-fidelity de-anonymization and vulnerability diagnostic framework. Features a zero-coupling modular…</sub></td>
-<td align="right"><b>5,809</b></td>
+<td align="right"><b>5,808</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
@@ -741,7 +741,7 @@
 | Jupyter Notebook | 5 | █▌ | 12k | #20 <a href="https://github.com/FareedKhan-dev/all-agentic-architectures">FareedKhan-dev/all-agentic-architectures</a> |
 | PHP | 4 | █▎ | 6.9k | #36 <a href="https://github.com/AhmadHassan-BTed/Attendify">AhmadHassan-BTed/Attendify</a> |
 | Swift | 4 | █▎ | 3.6k | #68 <a href="https://github.com/mzeeshanid/MZDownloadManager">mzeeshanid/MZDownloadManager</a> |
-| HTML | 3 | ▉ | 87k | #1 <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> |
+| HTML | 3 | ▉ | 88k | #1 <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> |
 | Java | 3 | ▉ | 2.9k | #61 <a href="https://github.com/wajahatkarim3/EasyFlipView">wajahatkarim3/EasyFlipView</a> |
 | C | 2 | ▋ | 14k | #5 <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c">FareedKhan-dev/kimi-k3-in-c</a> |
 | CSS | 2 | ▋ | 4.8k | #37 <a href="https://github.com/AhmadHassan-BTed/PortfolioWebsite">AhmadHassan-BTed/PortfolioWebsite</a> |

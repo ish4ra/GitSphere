@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 565</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 572</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -271,13 +271,13 @@
 <td align="right">36</td>
 <td><a href="https://github.com/JoviDeCroock"><img src="https://avatars.githubusercontent.com/u/17125876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoviDeCroock"><b>Jovi De Croock</b></a><br><sub>&#64;JoviDeCroock</sub></td>
 <td align="right"><b>782</b></td>
-<td align="right">305</td>
+<td align="right">307</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/burtenshaw"><img src="https://avatars.githubusercontent.com/u/19620375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burtenshaw"><b>burtenshaw</b></a><br><sub>&#64;burtenshaw</sub></td>
-<td align="right"><b>725</b></td>
+<td align="right"><b>727</b></td>
 <td align="right">96</td>
 <td><sub>Brussels</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/tomkerkhove"><img src="https://avatars.githubusercontent.com/u/4345663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomkerkhove"><b>Tom Kerkhove</b></a><br><sub>&#64;tomkerkhove</sub></td>
-<td align="right"><b>654</b></td>
+<td align="right"><b>653</b></td>
 <td align="right">202</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><a href="https://github.com/estruyf"><img src="https://avatars.githubusercontent.com/u/2900833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/estruyf"><b>Elio Struyf</b></a><br><sub>&#64;estruyf</sub></td>
 <td align="right"><b>602</b></td>
-<td align="right">265</td>
+<td align="right">266</td>
 <td><sub>Antwerp, Belgium</sub></td>
 </tr>
 <tr>
@@ -915,7 +915,7 @@
 | 273 | [NicolasBouzin](https://github.com/NicolasBZN) <sub>&#64;NicolasBZN</sub> | **153** | 25 | <sub>Belgium</sub> |
 | 274 | [Achraf Boutat](https://github.com/achrafbou1) <sub>&#64;achrafbou1</sub> | **152** | 29 | <sub>Belgium</sub> |
 | 275 | [Ben Lauwens](https://github.com/BenLauwens) <sub>&#64;BenLauwens</sub> | **152** | 28 | <sub>Brussels</sub> |
-| 276 | [Leminos](https://github.com/mxhm11cr) <sub>&#64;mxhm11cr</sub> | **151** | 3 | <sub>Belgium</sub> |
+| 276 | [Leminos](https://github.com/mxhm11cr) <sub>&#64;mxhm11cr</sub> | **152** | 3 | <sub>Belgium</sub> |
 | 277 | [Aad Versteden](https://github.com/madnificent) <sub>&#64;madnificent</sub> | **150** | 126 | <sub>Belgium</sub> |
 | 278 | [Kinho](https://github.com/kinhosz) <sub>&#64;kinhosz</sub> | **150** | 60 | <sub>Louvain-la-Neuve Belgium</sub> |
 | 279 | [Christophe Vandeplas](https://github.com/cvandeplas) <sub>&#64;cvandeplas</sub> | **150** | 34 | <sub>Belgium</sub> |

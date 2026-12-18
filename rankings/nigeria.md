@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 519</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,35 +25,35 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/colima"><b>abiosoft/colima</b></a><br><sub>Container runtimes on macOS (and Linux) with minimal setup</sub></td>
-<td align="right"><b>32,084</b></td>
-<td align="right">663</td>
+<td align="right"><b>32,098</b></td>
+<td align="right">662</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/kiri"><b>libracoder/kiri</b></a><br><sub>Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers</sub></td>
-<td align="right"><b>18,251</b></td>
-<td align="right">911</td>
+<td align="right"><b>18,373</b></td>
+<td align="right">918</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/tennc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tennc/webshell"><b>tennc/webshell</b></a><br><sub>This is a webshell open source project</sub></td>
 <td align="right"><b>10,815</b></td>
-<td align="right">5,529</td>
+<td align="right">5,528</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/appcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appcypher/awesome-mcp-servers"><b>appcypher/awesome-mcp-servers</b></a> <sub>archived</sub><br><sub>Awesome MCP Servers - A curated list of Model Context Protocol servers</sub></td>
-<td align="right"><b>5,861</b></td>
-<td align="right">3,344</td>
+<td align="right"><b>5,862</b></td>
+<td align="right">3,373</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/cgzirim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cgzirim/seek-tune"><b>cgzirim/seek-tune</b></a><br><sub>An implementation of Shazam&#39;s song recognition algorithm.</sub></td>
-<td align="right"><b>5,604</b></td>
+<td align="right"><b>5,603</b></td>
 <td align="right">606</td>
 <td>Go</td>
 </tr>

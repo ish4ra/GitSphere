@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 473</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 480</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia"><b>AvaloniaUI/Avalonia</b></a><br><sub>Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI</sub></td>
-<td align="right"><b>31,952</b></td>
-<td align="right">2,942</td>
+<td align="right"><b>31,959</b></td>
+<td align="right">2,943</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/phonebox"><b>ersinkoc/phonebox</b></a><br><sub>Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 3…</sub></td>
+<td align="right"><b>18,133</b></td>
+<td align="right">1,795</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/nodemailer"><b>nodemailer/nodemailer</b></a><br><sub>✉️ Send e-mails with Node.JS – easy as cake!</sub></td>
-<td align="right"><b>17,720</b></td>
+<td align="right"><b>17,721</b></td>
 <td align="right">1,467</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
-<td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/phonebox"><b>ersinkoc/phonebox</b></a><br><sub>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widge…</sub></td>
-<td align="right"><b>17,628</b></td>
-<td align="right">1,753</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">4</td>
 <td><img src="https://github.com/organicmaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/organicmaps/organicmaps"><b>organicmaps/organicmaps</b></a><br><sub>🍃 Organic Maps is a free Android &amp; iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. I…</sub></td>
-<td align="right"><b>16,361</b></td>
-<td align="right">1,799</td>
+<td align="right"><b>16,368</b></td>
+<td align="right">1,802</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/joe-bell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joe-bell/cva"><b>joe-bell/cva</b></a><br><sub>Class Variance Authority</sub></td>
-<td align="right"><b>6,930</b></td>
+<td align="right"><b>6,931</b></td>
 <td align="right">144</td>
 <td>TypeScript</td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Wolg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wolg/awesome-swift"><b>Wolg/awesome-swift</b></a><br><sub>A curated list of awesome Swift frameworks, libraries and software.</sub></td>
-<td align="right"><b>5,913</b></td>
+<td align="right"><b>5,915</b></td>
 <td align="right">541</td>
 <td>—</td>
 </tr>
@@ -732,8 +732,8 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 20 | ████████ | 54k | #2 <a href="https://github.com/nodemailer/nodemailer">nodemailer/nodemailer</a> |
-| JavaScript | 15 | ██████ | 35k | #3 <a href="https://github.com/ersinkoc/phonebox">ersinkoc/phonebox</a> |
+| TypeScript | 20 | ████████ | 54k | #3 <a href="https://github.com/nodemailer/nodemailer">nodemailer/nodemailer</a> |
+| JavaScript | 15 | ██████ | 35k | #2 <a href="https://github.com/ersinkoc/phonebox">ersinkoc/phonebox</a> |
 | Java | 9 | ███▋ | 11k | #10 <a href="https://github.com/s4kibs4mi/java-developer-roadmap">s4kibs4mi/java-developer-roadmap</a> |
 | Go | 8 | ███▎ | 23k | #5 <a href="https://github.com/bxcodec/go-clean-arch">bxcodec/go-clean-arch</a> |
 | C# | 7 | ██▊ | 37k | #1 <a href="https://github.com/AvaloniaUI/Avalonia">AvaloniaUI/Avalonia</a> |

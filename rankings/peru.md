@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 438</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/alainm23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm23/planify"><b>alainm23/planify</b></a><br><sub>Task manager with Todoist, Nextcloud &amp; CalDAV support designed for GNOME</sub></td>
-<td align="right"><b>5,861</b></td>
-<td align="right">357</td>
+<td align="right"><b>5,860</b></td>
+<td align="right">355</td>
 <td>Vala</td>
 </tr>
 <tr>

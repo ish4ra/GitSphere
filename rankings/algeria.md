@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 500</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;66k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;67k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
 
 </div>
 
@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/skuza-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skuza-oss/vodka"><b>skuza-oss/vodka</b></a><br><sub>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:…</sub></td>
-<td align="right"><b>12,995</b></td>
-<td align="right">1,484</td>
+<td align="right"><b>14,003</b></td>
+<td align="right">1,648</td>
 <td>HLSL</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Manisso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manisso/fsociety"><b>Manisso/fsociety</b></a><br><sub>fsociety Hacking Tools Pack – A Penetration Testing Framework</sub></td>
-<td align="right"><b>12,487</b></td>
-<td align="right">2,101</td>
+<td align="right"><b>12,515</b></td>
+<td align="right">2,105</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -746,7 +746,7 @@
 | Vue | 2 | ▋ | 855 | #17 <a href="https://github.com/yaminncco/vue-sidebar-menu">yaminncco/vue-sidebar-menu</a> |
 | Swift | 2 | ▋ | 663 | #22 <a href="https://github.com/aimen08/noty">aimen08/noty</a> |
 | Batchfile | 2 | ▋ | 286 | #73 <a href="https://github.com/haithamaouati/BW11">haithamaouati/BW11</a> |
-| HLSL | 1 | ▎ | 13k | #1 <a href="https://github.com/skuza-oss/vodka">skuza-oss/vodka</a> |
+| HLSL | 1 | ▎ | 14k | #1 <a href="https://github.com/skuza-oss/vodka">skuza-oss/vodka</a> |
 | Go | 1 | ▎ | 400 | #30 <a href="https://github.com/edaywalid/undo">edaywalid/undo</a> |
 | GDScript | 1 | ▎ | 368 | #32 <a href="https://github.com/OBKF/Godot-Trail-System">OBKF/Godot-Trail-System</a> |
 | Pascal | 1 | ▎ | 319 | #36 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |

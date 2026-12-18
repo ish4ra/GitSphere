@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 553</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 561</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,35 +25,35 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/ml-agents"><b>Unity-Technologies/ml-agents</b></a><br><sub>The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to s…</sub></td>
-<td align="right"><b>19,951</b></td>
-<td align="right">4,524</td>
+<td align="right"><b>19,956</b></td>
+<td align="right">4,525</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/SubtitleEdit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SubtitleEdit/subtitleedit"><b>SubtitleEdit/subtitleedit</b></a><br><sub>the subtitle editor :)</sub></td>
-<td align="right"><b>15,366</b></td>
-<td align="right">1,441</td>
+<td align="right"><b>15,380</b></td>
+<td align="right">1,442</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/UnityCsReference"><b>Unity-Technologies/UnityCsReference</b></a><br><sub>Unity C# reference source code.</sub></td>
-<td align="right"><b>13,105</b></td>
-<td align="right">2,541</td>
+<td align="right"><b>13,108</b></td>
+<td align="right">2,540</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/hadolint.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadolint/hadolint"><b>hadolint/hadolint</b></a><br><sub>Dockerfile linter, validate inline bash, written in Haskell</sub></td>
-<td align="right"><b>12,581</b></td>
-<td align="right">524</td>
+<td align="right"><b>12,588</b></td>
+<td align="right">523</td>
 <td>Haskell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/porsager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/porsager/postgres"><b>porsager/postgres</b></a><br><sub>Postgres.js - The Fastest full featured PostgreSQL client</sub></td>
-<td align="right"><b>8,774</b></td>
+<td align="right"><b>8,776</b></td>
 <td align="right">421</td>
 <td>JavaScript</td>
 </tr>
@@ -67,21 +67,21 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ilyamiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilyamiro/serpantinum"><b>ilyamiro/serpantinum</b></a><br><sub>A shell for wayland compositors</sub></td>
-<td align="right"><b>8,070</b></td>
-<td align="right">404</td>
+<td align="right"><b>8,074</b></td>
+<td align="right">405</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/elm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elm/compiler"><b>elm/compiler</b></a><br><sub>Compiler for Elm, a functional language for reliable webapps.</sub></td>
 <td align="right"><b>7,965</b></td>
-<td align="right">690</td>
+<td align="right">692</td>
 <td>Haskell</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/larsenwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/larsenwork/monoid"><b>larsenwork/monoid</b></a><br><sub>Customisable coding font with alternates, ligatures and contextual positioning. Crazy crisp at 12px/9pt. http://larsenw…</sub></td>
-<td align="right"><b>7,953</b></td>
+<td align="right"><b>7,952</b></td>
 <td align="right">166</td>
 <td>Python</td>
 </tr>
@@ -95,36 +95,36 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/webhooksite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webhooksite/webhook.site"><b>webhooksite/webhook.site</b></a><br><sub>⚓️ Easily test HTTP webhooks with this handy tool that displays requests instantly.</sub></td>
-<td align="right"><b>6,833</b></td>
+<td align="right"><b>6,836</b></td>
 <td align="right">543</td>
-<td>JavaScript</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/adamgiebl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamgiebl/neumorphism"><b>adamgiebl/neumorphism</b></a><br><sub>🎉 Generate CSS for your Neumorphism designs</sub></td>
-<td align="right"><b>6,195</b></td>
+<td align="right"><b>6,197</b></td>
 <td align="right">325</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/michenriksen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michenriksen/gitrob"><b>michenriksen/gitrob</b></a> <sub>archived</sub><br><sub>Reconnaissance tool for GitHub organizations</sub></td>
-<td align="right"><b>6,194</b></td>
+<td align="right"><b>6,193</b></td>
 <td align="right">838</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/michenriksen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michenriksen/aquatone"><b>michenriksen/aquatone</b></a> <sub>archived</sub><br><sub>A Tool for Domain Flyovers</sub></td>
-<td align="right"><b>5,957</b></td>
+<td align="right"><b>5,956</b></td>
 <td align="right">900</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/klauspost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klauspost/compress"><b>klauspost/compress</b></a><br><sub>Optimized Go Compression Packages</sub></td>
-<td align="right"><b>5,758</b></td>
-<td align="right">460</td>
+<td align="right"><b>5,760</b></td>
+<td align="right">462</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -728,12 +728,12 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by C# (30 repositories)</summary>
+<summary><b>22 languages</b> — led by C# (30 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | C# | 30 | ████████ | 134k | #1 <a href="https://github.com/Unity-Technologies/ml-agents">Unity-Technologies/ml-agents</a> |
-| JavaScript | 14 | ███▊ | 61k | #5 <a href="https://github.com/porsager/postgres">porsager/postgres</a> |
+| JavaScript | 13 | ███▌ | 54k | #5 <a href="https://github.com/porsager/postgres">porsager/postgres</a> |
 | Python | 11 | ██▉ | 41k | #9 <a href="https://github.com/larsenwork/monoid">larsenwork/monoid</a> |
 | Go | 6 | █▋ | 24k | #13 <a href="https://github.com/michenriksen/gitrob">michenriksen/gitrob</a> |
 | C++ | 5 | █▍ | 14k | #37 <a href="https://github.com/mortennobel/cpp-cheatsheet">mortennobel/cpp-cheatsheet</a> |
@@ -748,6 +748,7 @@
 | HTML | 2 | ▌ | 4.1k | #73 <a href="https://github.com/MarcSkovMadsen/awesome-streamlit">MarcSkovMadsen/awesome-streamlit</a> |
 | Shell | 2 | ▌ | 4.1k | #76 <a href="https://github.com/andsens/homeshick">andsens/homeshick</a> |
 | QML | 1 | ▎ | 8.1k | #7 <a href="https://github.com/ilyamiro/serpantinum">ilyamiro/serpantinum</a> |
+| PHP | 1 | ▎ | 6.8k | #11 <a href="https://github.com/webhooksite/webhook.site">webhooksite/webhook.site</a> |
 | GDScript | 1 | ▎ | 3.7k | #34 <a href="https://github.com/ramokz/phantom-camera">ramokz/phantom-camera</a> |
 | SCSS | 1 | ▎ | 3.6k | #36 <a href="https://github.com/emilbaehr/automatic-app-landing-page">emilbaehr/automatic-app-landing-page</a> |
 | Assembly | 1 | ▎ | 2.1k | #84 <a href="https://github.com/klauspost/reedsolomon">klauspost/reedsolomon</a> |

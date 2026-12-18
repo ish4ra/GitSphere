@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/tashfeenahmed"><img src="https://avatars.githubusercontent.com/u/9307356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tashfeenahmed"><b>Tashfeen</b></a><br><sub>&#64;tashfeenahmed</sub></td>
-<td align="right"><b>2,705</b></td>
+<td align="right"><b>2,707</b></td>
 <td align="right">44</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/moetayuko"><img src="https://avatars.githubusercontent.com/u/5774651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moetayuko"><b>moetayuko</b></a><br><sub>&#64;moetayuko</sub></td>
-<td align="right"><b>777</b></td>
-<td align="right">119</td>
+<td align="right"><b>776</b></td>
+<td align="right">120</td>
 <td><sub>Dublin</sub></td>
 </tr>
 <tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/conorheffron"><img src="https://avatars.githubusercontent.com/u/8218626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conorheffron"><b>Conor Heffron</b></a><br><sub>&#64;conorheffron</sub></td>
-<td align="right"><b>592</b></td>
+<td align="right"><b>591</b></td>
 <td align="right">64</td>
 <td><sub>Kilcock, Co. Kildare, Ireland</sub></td>
 </tr>
@@ -1598,7 +1598,7 @@
 | 940 | [Craig Brookes](https://github.com/maleck13) <sub>&#64;maleck13</sub> | **45** | 195 | <sub>Ireland</sub> |
 | 941 | [Pádraic Ó Muiris](https://github.com/Padraic-O-Mhuiris) <sub>&#64;Padraic-O-Mhuiris</sub> | **45** | 84 | <sub>Ireland</sub> |
 | 942 | [Evan McGrane](https://github.com/mcgraneder) <sub>&#64;mcgraneder</sub> | **45** | 79 | <sub>County Dublin Ireland</sub> |
-| 943 | [Jack Boylan](https://github.com/jackboyla) <sub>&#64;jackboyla</sub> | **45** | 75 | <sub>Ireland</sub> |
+| 943 | [Jack Boylan](https://github.com/jackboyla) <sub>&#64;jackboyla</sub> | **45** | 76 | <sub>Ireland</sub> |
 | 944 | [Gary Munnelly](https://github.com/munnellg) <sub>&#64;munnellg</sub> | **45** | 62 | <sub>Dublin, Ireland</sub> |
 | 945 | [Cinthia Fontoura](https://github.com/cinthiafontoura) <sub>&#64;cinthiafontoura</sub> | **45** | 60 | <sub>Dublin, Ireland</sub> |
 | 946 | [Peter Edwards](https://github.com/peadar) <sub>&#64;peadar</sub> | **45** | 59 | <sub>Dublin, Ireland</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,059 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,089 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

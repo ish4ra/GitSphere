@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 563</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 570</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/agent0ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agent0ai/agent-zero"><b>agent0ai/agent-zero</b></a><br><sub>Agent Zero AI framework</sub></td>
-<td align="right"><b>20,166</b></td>
+<td align="right"><b>20,181</b></td>
 <td align="right">3,929</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/JosefNemec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JosefNemec/Playnite"><b>JosefNemec/Playnite</b></a><br><sub>Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one…</sub></td>
-<td align="right"><b>14,763</b></td>
+<td align="right"><b>14,776</b></td>
 <td align="right">728</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/phpstan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpstan/phpstan"><b>phpstan/phpstan</b></a><br><sub>PHP Static Analysis Tool - discover bugs in your code without running it!</sub></td>
-<td align="right"><b>14,182</b></td>
+<td align="right"><b>14,180</b></td>
 <td align="right">976</td>
 <td>PHP</td>
 </tr>
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/prusa3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prusa3d/PrusaSlicer"><b>prusa3d/PrusaSlicer</b></a><br><sub>G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.)</sub></td>
-<td align="right"><b>9,570</b></td>
-<td align="right">2,423</td>
+<td align="right"><b>9,573</b></td>
+<td align="right">2,426</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/vrana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vrana/adminer"><b>vrana/adminer</b></a><br><sub>Database management in a single PHP file</sub></td>
-<td align="right"><b>7,991</b></td>
-<td align="right">1,188</td>
+<td align="right"><b>7,993</b></td>
+<td align="right">1,186</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/jose"><b>panva/jose</b></a><br><sub>JWA, JWS, JWE, JWT, JWK, JWKS for Node.js, Browser, Cloudflare Workers, Deno, Bun, and other Web-interoperable runtimes</sub></td>
-<td align="right"><b>7,928</b></td>
+<td align="right"><b>7,929</b></td>
 <td align="right">392</td>
 <td>TypeScript</td>
 </tr>
@@ -109,36 +109,36 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/dbgate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbgate/dbgate"><b>dbgate/dbgate</b></a><br><sub>Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others. Runs under Windows, Linux, Mac or as we…</sub></td>
-<td align="right"><b>7,423</b></td>
-<td align="right">509</td>
+<td align="right"><b>7,424</b></td>
+<td align="right">512</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/sottlmarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sottlmarek/DevSecOps"><b>sottlmarek/DevSecOps</b></a><br><sub>Ultimate DevSecOps library</sub></td>
-<td align="right"><b>6,989</b></td>
-<td align="right">1,251</td>
+<td align="right"><b>6,990</b></td>
+<td align="right">1,252</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/vavkamil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vavkamil/awesome-bugbounty-tools"><b>vavkamil/awesome-bugbounty-tools</b></a><br><sub>A curated list of various bug bounty tools</sub></td>
-<td align="right"><b>6,541</b></td>
+<td align="right"><b>6,544</b></td>
 <td align="right">1,052</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/dundee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dundee/gdu"><b>dundee/gdu</b></a><br><sub>Fast disk usage analyzer with console and web interface written in Go</sub></td>
-<td align="right"><b>6,287</b></td>
-<td align="right">285</td>
+<td align="right"><b>6,292</b></td>
+<td align="right">284</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/WeblateOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeblateOrg/weblate"><b>WeblateOrg/weblate</b></a><br><sub>Web based localization tool with tight version control integration.</sub></td>
-<td align="right"><b>6,210</b></td>
-<td align="right">1,407</td>
+<td align="right"><b>6,213</b></td>
+<td align="right">1,409</td>
 <td>Python</td>
 </tr>
 <tr>

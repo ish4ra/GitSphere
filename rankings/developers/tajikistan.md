@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 370</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 374</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -811,26 +811,26 @@
 | 177 | [Muhammad](https://github.com/dvmuhammad) <sub>&#64;dvmuhammad</sub> | **12** | 11 | <sub>Tajikistan</sub> |
 | 178 | [Muhammad](https://github.com/MahmudovMZ) <sub>&#64;MahmudovMZ</sub> | **12** | 10 | <sub>Dushanbe, Tajikistan</sub> |
 | 179 | [Nosiri Khusrav](https://github.com/khusravkhon) <sub>&#64;khusravkhon</sub> | **12** | 8 | <sub>Tadjikistan, Khujand</sub> |
-| 180 | [Jamoliddin](https://github.com/JamolHojahon) <sub>&#64;JamolHojahon</sub> | **12** | 5 | <sub>Tajikistan, Dushanbe</sub> |
-| 181 | [Umed](https://github.com/umedqws) <sub>&#64;umedqws</sub> | **12** | 5 | <sub>Dushanbe</sub> |
-| 182 | [Komil](https://github.com/tajik-dev) <sub>&#64;tajik-dev</sub> | **12** | 4 | <sub>Tajikistan</sub> |
-| 183 | [Abdulkhayrov Shahboz](https://github.com/iamshahboz) <sub>&#64;iamshahboz</sub> | **11** | 63 | <sub>Dushanbe, Tajikistan</sub> |
-| 184 | [شاه دیدار](https://github.com/Shohdidor) <sub>&#64;Shohdidor</sub> | **11** | 63 | <sub>Dushanbe, Tajikistan</sub> |
-| 185 | [Abubakr](https://github.com/siddikmeo7) <sub>&#64;siddikmeo7</sub> | **11** | 45 | <sub>Tajikistan / Dushanbe</sub> |
-| 186 | [Nekruzi Hikmatullo](https://github.com/nekruz08) <sub>&#64;nekruz08</sub> | **11** | 40 | <sub>Dushanbe, Tajikistan</sub> |
-| 187 | [Khusrav Ashurzoda](https://github.com/khusrav2000) <sub>&#64;khusrav2000</sub> | **11** | 34 | <sub>Dushanbe</sub> |
-| 188 | [Behruz](https://github.com/heartzilla) <sub>&#64;heartzilla</sub> | **11** | 23 | <sub>Tajikistan, Dushanbe</sub> |
-| 189 | [Ulugbek Alimov](https://github.com/UlugbekAlimov) <sub>&#64;UlugbekAlimov</sub> | **11** | 23 | <sub>Tajikistan</sub> |
-| 190 | [mc0der](https://github.com/Muhammadjon01) <sub>&#64;Muhammadjon01</sub> | **11** | 18 | <sub>Tajikistan, Dushanbe</sub> |
-| 191 | [Fakhriddin](https://github.com/Fakhriddin3040) <sub>&#64;Fakhriddin3040</sub> | **11** | 17 | <sub>Tajikistan, Gafurov</sub> |
-| 192 | [Amirkhon Abdunabiev](https://github.com/itsamirkhon) <sub>&#64;itsamirkhon</sub> | **11** | 15 | <sub>Khujand, Tajikistan</sub> |
-| 193 | [Hasan](https://github.com/istamqulov) <sub>&#64;istamqulov</sub> | **11** | 14 | <sub>Tajikistan</sub> |
-| 194 | [Islom Makhsudov](https://github.com/IslomMakhsudov) <sub>&#64;IslomMakhsudov</sub> | **11** | 12 | <sub>Tajikistan, Khujand</sub> |
-| 195 | [Nazarov Bahodur](https://github.com/bahodurnazarov) <sub>&#64;bahodurnazarov</sub> | **11** | 10 | <sub>Tajikistan</sub> |
-| 196 | [Sulaymon Hakimi](https://github.com/Sulaymon-dev) <sub>&#64;Sulaymon-dev</sub> | **11** | 9 | <sub>Tajikistan</sub> |
-| 197 | [Hamidov Siyovush](https://github.com/siyovushchik1414) <sub>&#64;siyovushchik1414</sub> | **11** | 8 | <sub>Dushanbe, Tajikistan</sub> |
-| 198 | [Sino](https://github.com/ssharifzoda) <sub>&#64;ssharifzoda</sub> | **11** | 7 | <sub>Tajikistan/Dushanbe</sub> |
-| 199 | [Zafarjon Makhsudov](https://github.com/Z4f4r) <sub>&#64;Z4f4r</sub> | **11** | 7 | <sub>Tajikistan</sub> |
+| 180 | [Zafarjon Makhsudov](https://github.com/Z4f4r) <sub>&#64;Z4f4r</sub> | **12** | 7 | <sub>Tajikistan</sub> |
+| 181 | [Jamoliddin](https://github.com/JamolHojahon) <sub>&#64;JamolHojahon</sub> | **12** | 5 | <sub>Tajikistan, Dushanbe</sub> |
+| 182 | [Umed](https://github.com/umedqws) <sub>&#64;umedqws</sub> | **12** | 5 | <sub>Dushanbe</sub> |
+| 183 | [Komil](https://github.com/tajik-dev) <sub>&#64;tajik-dev</sub> | **12** | 4 | <sub>Tajikistan</sub> |
+| 184 | [Abdulkhayrov Shahboz](https://github.com/iamshahboz) <sub>&#64;iamshahboz</sub> | **11** | 63 | <sub>Dushanbe, Tajikistan</sub> |
+| 185 | [شاه دیدار](https://github.com/Shohdidor) <sub>&#64;Shohdidor</sub> | **11** | 63 | <sub>Dushanbe, Tajikistan</sub> |
+| 186 | [Abubakr](https://github.com/siddikmeo7) <sub>&#64;siddikmeo7</sub> | **11** | 45 | <sub>Tajikistan / Dushanbe</sub> |
+| 187 | [Nekruzi Hikmatullo](https://github.com/nekruz08) <sub>&#64;nekruz08</sub> | **11** | 40 | <sub>Dushanbe, Tajikistan</sub> |
+| 188 | [Khusrav Ashurzoda](https://github.com/khusrav2000) <sub>&#64;khusrav2000</sub> | **11** | 34 | <sub>Dushanbe</sub> |
+| 189 | [Behruz](https://github.com/heartzilla) <sub>&#64;heartzilla</sub> | **11** | 23 | <sub>Tajikistan, Dushanbe</sub> |
+| 190 | [Ulugbek Alimov](https://github.com/UlugbekAlimov) <sub>&#64;UlugbekAlimov</sub> | **11** | 23 | <sub>Tajikistan</sub> |
+| 191 | [mc0der](https://github.com/Muhammadjon01) <sub>&#64;Muhammadjon01</sub> | **11** | 18 | <sub>Tajikistan, Dushanbe</sub> |
+| 192 | [Fakhriddin](https://github.com/Fakhriddin3040) <sub>&#64;Fakhriddin3040</sub> | **11** | 17 | <sub>Tajikistan, Gafurov</sub> |
+| 193 | [Amirkhon Abdunabiev](https://github.com/itsamirkhon) <sub>&#64;itsamirkhon</sub> | **11** | 15 | <sub>Khujand, Tajikistan</sub> |
+| 194 | [Hasan](https://github.com/istamqulov) <sub>&#64;istamqulov</sub> | **11** | 14 | <sub>Tajikistan</sub> |
+| 195 | [Islom Makhsudov](https://github.com/IslomMakhsudov) <sub>&#64;IslomMakhsudov</sub> | **11** | 12 | <sub>Tajikistan, Khujand</sub> |
+| 196 | [Nazarov Bahodur](https://github.com/bahodurnazarov) <sub>&#64;bahodurnazarov</sub> | **11** | 10 | <sub>Tajikistan</sub> |
+| 197 | [Sulaymon Hakimi](https://github.com/Sulaymon-dev) <sub>&#64;Sulaymon-dev</sub> | **11** | 9 | <sub>Tajikistan</sub> |
+| 198 | [Hamidov Siyovush](https://github.com/siyovushchik1414) <sub>&#64;siyovushchik1414</sub> | **11** | 8 | <sub>Dushanbe, Tajikistan</sub> |
+| 199 | [Sino](https://github.com/ssharifzoda) <sub>&#64;ssharifzoda</sub> | **11** | 7 | <sub>Tajikistan/Dushanbe</sub> |
 | 200 | [Rebustj](https://github.com/rebustj) <sub>&#64;rebustj</sub> | **11** | 4 | <sub>Dushanbe, Tajikistan</sub> |
 | 201 | [AzizBobokhujaev](https://github.com/AzizBobokhujaev) <sub>&#64;AzizBobokhujaev</sub> | **11** | 2 | <sub>Tajikistan</sub> |
 | 202 | [iO](https://github.com/ioyandasoz) <sub>&#64;ioyandasoz</sub> | **11** | 2 | <sub>Tajikistan</sub> |

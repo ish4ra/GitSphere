@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 792</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 336</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 792</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/BayCo"><img src="https://avatars.githubusercontent.com/u/2808949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BayCo"><b>Bayram Muhiyev</b></a><br><sub>&#64;BayCo</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">1</td>
-<td><sub>Ashgabat</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/krahmanov"><img src="https://avatars.githubusercontent.com/u/70893861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krahmanov"><b>Kerim Rahmanov</b></a><br><sub>&#64;krahmanov</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">1</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/BayCo"><img src="https://avatars.githubusercontent.com/u/2808949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BayCo"><b>Bayram Muhiyev</b></a><br><sub>&#64;BayCo</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">1</td>
+<td><sub>Ashgabat</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>

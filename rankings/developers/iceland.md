@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 417</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/craigcitro"><img src="https://avatars.githubusercontent.com/u/468559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craigcitro"><b>Craig Citro</b></a><br><sub>&#64;craigcitro</sub></td>
-<td align="right"><b>789</b></td>
+<td align="right"><b>790</b></td>
 <td align="right">82</td>
 <td><sub>Lopez Island, WA</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/AmysBakingShow"><img src="https://avatars.githubusercontent.com/u/194652051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmysBakingShow"><b>★ Amy Rose 🩷</b></a><br><sub>&#64;AmysBakingShow</sub></td>
-<td align="right"><b>405</b></td>
+<td align="right"><b>404</b></td>
 <td align="right">4</td>
 <td><sub>Usually at The STH, SMB, PKMN, FNAF, Sprunki, M…</sub></td>
 </tr>

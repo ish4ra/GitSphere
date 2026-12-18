@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 417</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/asgeirtj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asgeirtj/system_prompts_leaks"><b>asgeirtj/system&#95;prompts&#95;leaks</b></a><br><sub>Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full,…</sub></td>
-<td align="right"><b>74,810</b></td>
-<td align="right">12,202</td>
+<td align="right"><b>74,873</b></td>
+<td align="right">12,211</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/technomancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technomancy/leiningen"><b>technomancy/leiningen</b></a><br><sub>Moved to Codeberg; this is a temporary convenience mirror</sub></td>
-<td align="right"><b>7,289</b></td>
-<td align="right">1,551</td>
+<td align="right"><b>7,288</b></td>
+<td align="right">1,550</td>
 <td>Clojure</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 18 | ████████ | 83k | #1 <a href="https://github.com/asgeirtj/system_prompts_leaks">asgeirtj/system&#95;prompts&#95;leaks</a> |
+| JavaScript | 18 | ████████ | 84k | #1 <a href="https://github.com/asgeirtj/system_prompts_leaks">asgeirtj/system&#95;prompts&#95;leaks</a> |
 | TypeScript | 15 | ██████▋ | 11k | #9 <a href="https://github.com/jeremybarbet/react-native-modalize">jeremybarbet/react-native-modalize</a> |
 | Python | 10 | ████▌ | 6.8k | #7 <a href="https://github.com/imbue-bit/AlphaGPT">imbue-bit/AlphaGPT</a> |
 | Go | 7 | ███▏ | 9.9k | #4 <a href="https://github.com/unidoc/unioffice">unidoc/unioffice</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 192 stars; 150 attributed candidates are tracked.
-- 113 multi-repository owners are queued for expansion.
+- 112 multi-repository owners are queued for expansion.
 - **Location discovery:** term 2 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../kenya.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
+| <a href="../kenya.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 474</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/Derrick-Mulwa"><img src="https://avatars.githubusercontent.com/u/97895894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Derrick-Mulwa"><b>Derrick Mulwa</b></a><br><sub>&#64;Derrick-Mulwa</sub></td>
-<td align="right"><b>836</b></td>
+<td align="right"><b>837</b></td>
 <td align="right">54</td>
 <td><sub>Nairobi</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/devjohnsonmwangi"><img src="https://avatars.githubusercontent.com/u/191533411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devjohnsonmwangi"><b>johnson mwangi</b></a><br><sub>&#64;devjohnsonmwangi</sub></td>
-<td align="right"><b>819</b></td>
+<td align="right"><b>820</b></td>
 <td align="right">37</td>
 <td><sub>kutus kirinyaga kenya</sub></td>
 </tr>
@@ -305,21 +305,21 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/dennisnderitu254"><img src="https://avatars.githubusercontent.com/u/12510899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennisnderitu254"><b>Dennis Nderitu Kinyanjui</b></a><br><sub>&#64;dennisnderitu254</sub></td>
-<td align="right"><b>765</b></td>
+<td align="right"><b>766</b></td>
 <td align="right">353</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/SpenceLabs"><img src="https://avatars.githubusercontent.com/u/173307172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpenceLabs"><b>Spence Labs International</b></a><br><sub>&#64;SpenceLabs</sub></td>
-<td align="right"><b>760</b></td>
+<td align="right"><b>759</b></td>
 <td align="right">12</td>
 <td><sub>Nairobi,Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/Gidayi-dev"><img src="https://avatars.githubusercontent.com/u/172958492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gidayi-dev"><b>Gidayi Millyannah</b></a><br><sub>&#64;Gidayi-dev</sub></td>
-<td align="right"><b>755</b></td>
+<td align="right"><b>753</b></td>
 <td align="right">79</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/mwakidenis1"><img src="https://avatars.githubusercontent.com/u/248523423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwakidenis1"><b>mwakidenis1</b></a><br><sub>&#64;mwakidenis1</sub></td>
+<td align="right"><b>677</b></td>
+<td align="right">6</td>
+<td><sub>Kenya</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/wangerekaharun"><img src="https://avatars.githubusercontent.com/u/15122455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wangerekaharun"><b>Harun Wangereka</b></a><br><sub>&#64;wangerekaharun</sub></td>
 <td align="right"><b>667</b></td>
 <td align="right">123</td>
 <td><sub>Nairobi,Kenya</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/mwakidenis1"><img src="https://avatars.githubusercontent.com/u/248523423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwakidenis1"><b>mwakidenis1</b></a><br><sub>&#64;mwakidenis1</sub></td>
-<td align="right"><b>651</b></td>
-<td align="right">5</td>
-<td><sub>Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -410,14 +410,14 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/profnandaa"><img src="https://avatars.githubusercontent.com/u/261265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/profnandaa"><b>Anthony Nandaa</b></a><br><sub>&#64;profnandaa</sub></td>
-<td align="right"><b>593</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">383</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/gateremark"><img src="https://avatars.githubusercontent.com/u/91592218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gateremark"><b>Mark Gatere</b></a><br><sub>&#64;gateremark</sub></td>
-<td align="right"><b>584</b></td>
+<td align="right"><b>585</b></td>
 <td align="right">110</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/kn9ts"><img src="https://avatars.githubusercontent.com/u/1999708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kn9ts"><b>Eugene Mutai</b></a><br><sub>&#64;kn9ts</sub></td>
-<td align="right"><b>566</b></td>
+<td align="right"><b>565</b></td>
 <td align="right">41</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/maxwellito"><img src="https://avatars.githubusercontent.com/u/1097232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxwellito"><b>maxwellito</b></a><br><sub>&#64;maxwellito</sub></td>
-<td align="right"><b>493</b></td>
+<td align="right"><b>492</b></td>
 <td align="right">45</td>
 <td><sub>Kuku Lama</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,217 attributed developers are tracked; the cutoff is 76 followers.
+- Organizations are excluded. 2,244 attributed developers are tracked; the cutoff is 76 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

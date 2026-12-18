@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/MohamedKhattat"><img src="https://avatars.githubusercontent.com/u/76012233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedKhattat"><b>Mohamed Habib Khattat - DarwinX</b></a><br><sub>&#64;MohamedKhattat</sub></td>
-<td align="right"><b>681</b></td>
+<td align="right"><b>680</b></td>
 <td align="right">76</td>
 <td><sub>Kairouan</sub></td>
 </tr>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/ShaheenJawadi"><img src="https://avatars.githubusercontent.com/u/25234311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShaheenJawadi"><b>Shaheen Jawadi</b></a><br><sub>&#64;ShaheenJawadi</sub></td>
-<td align="right"><b>637</b></td>
+<td align="right"><b>636</b></td>
 <td align="right">60</td>
 <td><sub>Ariana, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/jassercherif"><img src="https://avatars.githubusercontent.com/u/147918952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jassercherif"><b>jasser cherif</b></a><br><sub>&#64;jassercherif</sub></td>
-<td align="right"><b>610</b></td>
+<td align="right"><b>612</b></td>
 <td align="right">22</td>
 <td><sub>Kelibia, Nabeul, Tunisia</sub></td>
 </tr>
@@ -806,9 +806,9 @@
 | 172 | [NourKaroui](https://github.com/nour-karoui) <sub>&#64;nour-karoui</sub> | **82** | 47 | <sub>Tunisia</sub> |
 | 173 | [Imen Benamar](https://github.com/ImenBenAmar) <sub>&#64;ImenBenAmar</sub> | **82** | 28 | <sub>Tunisia</sub> |
 | 174 | [Oussema Sahbeni](https://github.com/Oussemasahbeni) <sub>&#64;Oussemasahbeni</sub> | **81** | 73 | <sub>Tunis, Tunisia</sub> |
-| 175 | [Ghassen Naouar](https://github.com/ghassenov) <sub>&#64;ghassenov</sub> | **80** | 52 | <sub>Tunisia</sub> |
-| 176 | [Fedi Abdouli](https://github.com/cs-fedy) <sub>&#64;cs-fedy</sub> | **80** | 38 | <sub>Tunisia</sub> |
-| 177 | [Oussema Aroua](https://github.com/oussemaAr) <sub>&#64;oussemaAr</sub> | **79** | 75 | <sub>Tunisia</sub> |
+| 175 | [Fedi Abdouli](https://github.com/cs-fedy) <sub>&#64;cs-fedy</sub> | **80** | 38 | <sub>Tunisia</sub> |
+| 176 | [Oussema Aroua](https://github.com/oussemaAr) <sub>&#64;oussemaAr</sub> | **79** | 75 | <sub>Tunisia</sub> |
+| 177 | [Ghassen Naouar](https://github.com/ghassenov) <sub>&#64;ghassenov</sub> | **79** | 52 | <sub>Tunisia</sub> |
 | 178 | [Mohamed Aymen](https://github.com/kernel64) <sub>&#64;kernel64</sub> | **78** | 50 | <sub>Tunisia</sub> |
 | 179 | [Majdi Mokhtar](https://github.com/majdimokhtar) <sub>&#64;majdimokhtar</sub> | **77** | 298 | <sub>Tunisia</sub> |
 | 180 | [amine harrabi](https://github.com/Amineharrabi) <sub>&#64;Amineharrabi</sub> | **77** | 48 | <sub>tunisia , sfax</sub> |

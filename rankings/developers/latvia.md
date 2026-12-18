@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 432</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 440</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/lauris"><img src="https://avatars.githubusercontent.com/u/625264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauris"><b>Lauris Dzilums</b></a><br><sub>&#64;lauris</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">37</td>
-<td><sub>Latvia</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/atiselsts"><img src="https://avatars.githubusercontent.com/u/3797089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atiselsts"><b>Atis Elsts</b></a><br><sub>&#64;atiselsts</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">49</td>
 <td><sub>Riga, Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/lauris"><img src="https://avatars.githubusercontent.com/u/625264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauris"><b>Lauris Dzilums</b></a><br><sub>&#64;lauris</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">37</td>
+<td><sub>Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -859,7 +859,7 @@
 | 225 | [Romans S.](https://github.com/romans583) <sub>&#64;romans583</sub> | **28** | 1 | <sub>Latvia</sub> |
 | 226 | [Dmitry Seryogin](https://github.com/Dolnor) <sub>&#64;Dolnor</sub> | **28** | 0 | <sub>Riga</sub> |
 | 227 | [Vitālijs Korabeļņikovs](https://github.com/vitalymusic) <sub>&#64;vitalymusic</sub> | **27** | 105 | <sub>Latvia, Riga</sub> |
-| 228 | [Anrijs](https://github.com/Anrijs) <sub>&#64;Anrijs</sub> | **27** | 30 | <sub>Latvia</sub> |
+| 228 | [Anrijs](https://github.com/Anrijs) <sub>&#64;Anrijs</sub> | **27** | 31 | <sub>Latvia</sub> |
 | 229 | [Mārtiņš Liberts](https://github.com/djhurio) <sub>&#64;djhurio</sub> | **27** | 28 | <sub>Latvia</sub> |
 | 230 | [Octobus Octovlav](https://github.com/NCPUser) <sub>&#64;NCPUser</sub> | **27** | 22 | <sub>Latvia</sub> |
 | 231 | [Alberts S](https://github.com/alberts-s) <sub>&#64;alberts-s</sub> | **27** | 21 | <sub>Riga, Latvia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,872 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,893 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

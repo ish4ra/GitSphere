@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 258</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 261</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/echo"><b>labstack/echo</b></a><br><sub>High performance, minimalist Go web framework</sub></td>
-<td align="right"><b>32,924</b></td>
-<td align="right">2,541</td>
+<td align="right"><b>32,925</b></td>
+<td align="right">2,542</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/toniblyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools"><b>toniblyx/my-arsenal-of-aws-security-tools</b></a><br><sub>List of open source tools for AWS security: defensive, offensive, auditing, DFIR, etc.</sub></td>
-<td align="right"><b>9,545</b></td>
+<td align="right"><b>9,547</b></td>
 <td align="right">1,584</td>
 <td>Shell</td>
 </tr>

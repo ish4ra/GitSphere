@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 444</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 450</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;258k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;259k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AE.json">JSON</a>
 
 </div>
 
@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/vxcontrol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vxcontrol/pentagi"><b>vxcontrol/pentagi</b></a><br><sub>Fully autonomous AI Agents system capable of performing complex penetration testing tasks</sub></td>
-<td align="right"><b>36,409</b></td>
-<td align="right">6,011</td>
+<td align="right"><b>36,518</b></td>
+<td align="right">6,031</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/anefzaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anefzaoui/misterdownloadmanager"><b>anefzaoui/misterdownloadmanager</b></a><br><sub>misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Wind…</sub></td>
-<td align="right"><b>25,339</b></td>
-<td align="right">2,100</td>
+<td align="right"><b>25,676</b></td>
+<td align="right">2,117</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/0x4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4m4/hexstrike-ai"><b>0x4m4/hexstrike-ai</b></a><br><sub>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150…</sub></td>
-<td align="right"><b>14,557</b></td>
-<td align="right">3,071</td>
+<td align="right"><b>15,272</b></td>
+<td align="right">3,211</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -53,15 +53,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Gaurav-Gosain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gaurav-Gosain/tuios"><b>Gaurav-Gosain/tuios</b></a><br><sub>A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restar…</sub></td>
-<td align="right"><b>6,995</b></td>
-<td align="right">361</td>
+<td align="right"><b>7,000</b></td>
+<td align="right">362</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/swisspol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swisspol/GCDWebServer"><b>swisspol/GCDWebServer</b></a> <sub>archived</sub><br><sub>The #1 HTTP server for iOS, macOS &amp; tvOS (also includes web based uploader &amp; WebDAV server)</sub></td>
 <td align="right"><b>6,620</b></td>
-<td align="right">1,317</td>
+<td align="right">1,318</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/jpuri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpuri/react-draft-wysiwyg"><b>jpuri/react-draft-wysiwyg</b></a><br><sub>A Wysiwyg editor build on top of ReactJS and DraftJS. https://jpuri.github.io/react-draft-wysiwyg</sub></td>
-<td align="right"><b>6,442</b></td>
+<td align="right"><b>6,441</b></td>
 <td align="right">1,140</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ombharatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ombharatiya/FAANG-Coding-Interview-Questions"><b>ombharatiya/FAANG-Coding-Interview-Questions</b></a><br><sub>A curated List of Coding Questions Asked in FAANG Interviews</sub></td>
-<td align="right"><b>6,218</b></td>
+<td align="right"><b>6,222</b></td>
 <td align="right">1,471</td>
 <td>—</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 21 | ████████ | 40k | #3 <a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a> |
+| Python | 21 | ████████ | 41k | #3 <a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a> |
 | JavaScript | 12 | ████▋ | 29k | #4 <a href="https://github.com/arasatasaygin/is.js">arasatasaygin/is.js</a> |
 | No language detected | 12 | ████▋ | 24k | #9 <a href="https://github.com/ombharatiya/FAANG-Coding-Interview-Questions">ombharatiya/FAANG-Coding-Interview-Ques…</a> |
 | PHP | 11 | ████▎ | 14k | #23 <a href="https://github.com/saleem-hadad/larecipe">saleem-hadad/larecipe</a> |
@@ -741,7 +741,7 @@
 | TypeScript | 5 | █▉ | 16k | #7 <a href="https://github.com/builderz-labs/mission-control">builderz-labs/mission-control</a> |
 | Shell | 4 | █▌ | 10k | #15 <a href="https://github.com/Gictorbit/photoshopCClinux">Gictorbit/photoshopCClinux</a> |
 | C# | 3 | █▏ | 3.1k | #48 <a href="https://github.com/leap71/PicoGK">leap71/PicoGK</a> |
-| Rust | 2 | ▊ | 27k | #2 <a href="https://github.com/anefzaoui/misterdownloadmanager">anefzaoui/misterdownloadmanager</a> |
+| Rust | 2 | ▊ | 28k | #2 <a href="https://github.com/anefzaoui/misterdownloadmanager">anefzaoui/misterdownloadmanager</a> |
 | Objective-C | 2 | ▊ | 7.6k | #6 <a href="https://github.com/swisspol/GCDWebServer">swisspol/GCDWebServer</a> |
 | C++ | 2 | ▊ | 1.9k | #55 <a href="https://github.com/d35ha/CallObfuscator">d35ha/CallObfuscator</a> |
 | Java | 2 | ▊ | 1.7k | #65 <a href="https://github.com/hieuvp/react-native-fingerprint-scanner">hieuvp/react-native-fingerprint-scanner</a> |

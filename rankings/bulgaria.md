@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 521</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/bobeff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobeff/open-source-games"><b>bobeff/open-source-games</b></a><br><sub>A list of open source games.</sub></td>
-<td align="right"><b>19,115</b></td>
-<td align="right">1,927</td>
+<td align="right"><b>19,127</b></td>
+<td align="right">1,930</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/kbd-audio"><b>ggerganov/kbd-audio</b></a><br><sub>🎤⌨️ Acoustic keyboard eavesdropping</sub></td>
-<td align="right"><b>9,080</b></td>
+<td align="right"><b>9,083</b></td>
 <td align="right">606</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/ggwave"><b>ggerganov/ggwave</b></a><br><sub>Tiny data-over-sound library</sub></td>
-<td align="right"><b>7,985</b></td>
+<td align="right"><b>7,986</b></td>
 <td align="right">491</td>
 <td>C++</td>
 </tr>
@@ -61,20 +61,20 @@
 <td align="right">6</td>
 <td><img src="https://github.com/spantaleev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spantaleev/matrix-docker-ansible-deploy"><b>spantaleev/matrix-docker-ansible-deploy</b></a><br><sub>🐳 Matrix (An open network for secure, decentralized communication) server setup using Ansible and Docker</sub></td>
 <td align="right"><b>6,542</b></td>
-<td align="right">1,173</td>
+<td align="right">1,170</td>
 <td>Jinja</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/petyosi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petyosi/react-virtuoso"><b>petyosi/react-virtuoso</b></a><br><sub>The most powerful virtual list component for React</sub></td>
 <td align="right"><b>6,492</b></td>
-<td align="right">381</td>
+<td align="right">382</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/introduction-to-bash-scripting"><b>bobbyiliev/introduction-to-bash-scripting</b></a><br><sub>Free Introduction to Bash Scripting eBook</sub></td>
-<td align="right"><b>6,413</b></td>
+<td align="right"><b>6,415</b></td>
 <td align="right">676</td>
 <td>HTML</td>
 </tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belgium.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 565</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belgium.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 572</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;513k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;514k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BE.json">JSON</a>
 
 </div>
 
@@ -25,43 +25,43 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/CorentinJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CorentinJ/Real-Time-Voice-Cloning"><b>CorentinJ/Real-Time-Voice-Cloning</b></a><br><sub>Clone a voice in 5 seconds to generate arbitrary speech in real-time</sub></td>
-<td align="right"><b>60,283</b></td>
-<td align="right">9,341</td>
+<td align="right"><b>60,280</b></td>
+<td align="right">9,342</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/odoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/odoo/odoo"><b>odoo/odoo</b></a><br><sub>Odoo. Open Source Apps To Grow Your Business.</sub></td>
-<td align="right"><b>56,550</b></td>
-<td align="right">34,584</td>
+<td align="right"><b>56,567</b></td>
+<td align="right">34,587</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/JanDeDobbeleer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JanDeDobbeleer/oh-my-posh"><b>JanDeDobbeleer/oh-my-posh</b></a><br><sub>The most customisable and low-latency cross platform/shell prompt renderer</sub></td>
-<td align="right"><b>23,886</b></td>
+<td align="right"><b>23,891</b></td>
 <td align="right">2,812</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/lazy.nvim"><b>folke/lazy.nvim</b></a><br><sub>💤 A modern plugin manager for Neovim</sub></td>
-<td align="right"><b>21,881</b></td>
-<td align="right">678</td>
+<td align="right"><b>21,882</b></td>
+<td align="right">679</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-permission"><b>spatie/laravel-permission</b></a><br><sub>Associate users with roles and permissions</sub></td>
 <td align="right"><b>12,989</b></td>
-<td align="right">1,822</td>
+<td align="right">1,821</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/NielsRogge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NielsRogge/Transformers-Tutorials"><b>NielsRogge/Transformers-Tutorials</b></a><br><sub>This repository contains demos I made with the Transformers library by HuggingFace.</sub></td>
 <td align="right"><b>11,798</b></td>
-<td align="right">1,726</td>
+<td align="right">1,727</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -74,42 +74,42 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/tokyonight.nvim"><b>folke/tokyonight.nvim</b></a><br><sub>🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional…</sub></td>
-<td align="right"><b>8,359</b></td>
+<td align="right"><b>8,358</b></td>
 <td align="right">560</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/snacks.nvim"><b>folke/snacks.nvim</b></a><br><sub>🍿 A collection of QoL plugins for Neovim</sub></td>
-<td align="right"><b>8,279</b></td>
+<td align="right"><b>8,280</b></td>
 <td align="right">539</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/mxhm11cr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxhm11cr/WSM"><b>mxhm11cr/WSM</b></a><br><sub>Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is ex…</sub></td>
-<td align="right"><b>7,634</b></td>
-<td align="right">496</td>
+<td align="right"><b>7,876</b></td>
+<td align="right">505</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/which-key.nvim"><b>folke/which-key.nvim</b></a><br><sub>💥 Create key bindings that stick. WhichKey helps you remember your Neovim keymaps, by showing available keybindings in…</sub></td>
-<td align="right"><b>7,444</b></td>
-<td align="right">280</td>
+<td align="right"><b>7,446</b></td>
+<td align="right">279</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/trouble.nvim"><b>folke/trouble.nvim</b></a><br><sub>🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble yo…</sub></td>
-<td align="right"><b>7,001</b></td>
+<td align="right"><b>7,003</b></td>
 <td align="right">222</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/RobinHerbots.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobinHerbots/Inputmask"><b>RobinHerbots/Inputmask</b></a><br><sub>Input Mask plugin</sub></td>
-<td align="right"><b>6,444</b></td>
+<td align="right"><b>6,443</b></td>
 <td align="right">2,091</td>
 <td>JavaScript</td>
 </tr>
@@ -131,14 +131,14 @@
 <td align="right">16</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-medialibrary"><b>spatie/laravel-medialibrary</b></a><br><sub>Associate files with Eloquent models</sub></td>
 <td align="right"><b>6,168</b></td>
-<td align="right">1,093</td>
+<td align="right">1,094</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-backup"><b>spatie/laravel-backup</b></a><br><sub>A package to backup your Laravel app</sub></td>
 <td align="right"><b>6,033</b></td>
-<td align="right">789</td>
+<td align="right">790</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -151,21 +151,21 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-activitylog"><b>spatie/laravel-activitylog</b></a><br><sub>Log activity inside your Laravel app</sub></td>
-<td align="right"><b>5,916</b></td>
-<td align="right">750</td>
+<td align="right"><b>5,915</b></td>
+<td align="right">749</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/noice.nvim"><b>folke/noice.nvim</b></a><br><sub>💥 Highly experimental plugin that completely replaces the UI for messages, cmdline and the popupmenu.</sub></td>
-<td align="right"><b>5,835</b></td>
+<td align="right"><b>5,836</b></td>
 <td align="right">186</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/useplunk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/useplunk/plunk"><b>useplunk/plunk</b></a><br><sub>The Open-Source Email Platform</sub></td>
-<td align="right"><b>5,677</b></td>
+<td align="right"><b>5,679</b></td>
 <td align="right">449</td>
 <td>TypeScript</td>
 </tr>
@@ -742,7 +742,7 @@
 | No language detected | 3 | ▉ | 17k | #7 <a href="https://github.com/bendc/frontend-guidelines">bendc/frontend-guidelines</a> |
 | Shell | 3 | ▉ | 12k | #24 <a href="https://github.com/MichielDerhaeg/build-linux">MichielDerhaeg/build-linux</a> |
 | C# | 3 | ▉ | 7.7k | #50 <a href="https://github.com/IgnaceMaes/MaterialSkin">IgnaceMaes/MaterialSkin</a> |
-| C++ | 2 | ▋ | 11k | #10 <a href="https://github.com/mxhm11cr/WSM">mxhm11cr/WSM</a> |
+| C++ | 2 | ▋ | 12k | #10 <a href="https://github.com/mxhm11cr/WSM">mxhm11cr/WSM</a> |
 | Swift | 2 | ▋ | 5.8k | #45 <a href="https://github.com/nicoverbruggen/phpmon">nicoverbruggen/phpmon</a> |
 | C | 2 | ▋ | 3.7k | #94 <a href="https://github.com/emweb/wt">emweb/wt</a> |
 | Jupyter Notebook | 1 | ▎ | 12k | #6 <a href="https://github.com/NielsRogge/Transformers-Tutorials">NielsRogge/Transformers-Tutorials</a> |

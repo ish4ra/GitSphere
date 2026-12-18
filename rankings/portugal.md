@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 498</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/complete-javascript-course"><b>jonasschmedtmann/complete-javascript-course</b></a><br><sub>Starter files, final projects, and FAQ for my Complete JavaScript course</sub></td>
-<td align="right"><b>17,290</b></td>
+<td align="right"><b>17,289</b></td>
 <td align="right">17,376</td>
 <td>JavaScript</td>
 </tr>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/english-words"><b>dwyl/english-words</b></a><br><sub>:memo: A text file containing 479k English words for all your dictionary/word-based projects e.g: auto-completion / aut…</sub></td>
-<td align="right"><b>12,364</b></td>
+<td align="right"><b>12,367</b></td>
 <td align="right">2,008</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/mxssl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxssl/sre-interview-prep-guide"><b>mxssl/sre-interview-prep-guide</b></a><br><sub>Site Reliability Engineer Interview Preparation Guide</sub></td>
-<td align="right"><b>9,293</b></td>
+<td align="right"><b>9,296</b></td>
 <td align="right">2,349</td>
 <td>—</td>
 </tr>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/3d-force-graph"><b>vasturiano/3d-force-graph</b></a><br><sub>3D force-directed graph component using ThreeJS/WebGL</sub></td>
-<td align="right"><b>6,663</b></td>
-<td align="right">1,043</td>
+<td align="right"><b>6,667</b></td>
+<td align="right">1,044</td>
 <td>HTML</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 434</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/RunaCapital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunaCapital/awesome-oss-alternatives"><b>RunaCapital/awesome-oss-alternatives</b></a><br><sub>Awesome list of open-source startup alternatives to well-known SaaS products 🚀</sub></td>
-<td align="right"><b>19,959</b></td>
-<td align="right">1,138</td>
+<td align="right"><b>19,962</b></td>
+<td align="right">1,139</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/255kb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/255kb/stack-on-a-budget"><b>255kb/stack-on-a-budget</b></a><br><sub>A collection of services with great free tiers for developers on a budget. Sponsored by Mockoon, the best mock API tool…</sub></td>
 <td align="right"><b>12,504</b></td>
-<td align="right">649</td>
+<td align="right">652</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/jesse"><b>jesse-ai/jesse</b></a><br><sub>An advanced trading bot written in Python</sub></td>
-<td align="right"><b>8,917</b></td>
+<td align="right"><b>8,921</b></td>
 <td align="right">1,301</td>
 <td>Python</td>
 </tr>

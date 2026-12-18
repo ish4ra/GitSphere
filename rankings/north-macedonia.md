@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 389</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/usekaneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usekaneo/kaneo"><b>usekaneo/kaneo</b></a><br><sub>⚡ Project management that doesn&#39;t become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use…</sub></td>
-<td align="right"><b>10,101</b></td>
-<td align="right">1,045</td>
+<td align="right"><b>10,104</b></td>
+<td align="right">1,046</td>
 <td>TypeScript</td>
 </tr>
 <tr>

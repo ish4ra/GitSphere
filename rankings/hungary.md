@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,42 +25,42 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HelloZeroNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HelloZeroNet/ZeroNet"><b>HelloZeroNet/ZeroNet</b></a><br><sub>ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network</sub></td>
-<td align="right"><b>18,765</b></td>
-<td align="right">2,278</td>
+<td align="right"><b>18,766</b></td>
+<td align="right">2,277</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/wuzz"><b>asciimoo/wuzz</b></a><br><sub>Interactive cli tool for HTTP inspection</sub></td>
-<td align="right"><b>10,770</b></td>
+<td align="right"><b>10,771</b></td>
 <td align="right">410</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/pqoqubbw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pqoqubbw/icons"><b>pqoqubbw/icons</b></a><br><sub>beautifully crafted animated icons</sub></td>
-<td align="right"><b>8,378</b></td>
+<td align="right"><b>8,383</b></td>
 <td align="right">299</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/milanvarady.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanvarady/Applite"><b>milanvarady/Applite</b></a><br><sub>A native macOS app store for software that isn&#39;t on the App Store, backed by Homebrew Cask</sub></td>
-<td align="right"><b>7,199</b></td>
+<td align="right"><b>7,200</b></td>
 <td align="right">191</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/nogon"><b>asciimoo/nogon</b></a><br><sub>Your own search engine</sub></td>
-<td align="right"><b>6,453</b></td>
+<td align="right"><b>6,456</b></td>
 <td align="right">295</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AppPear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AppPear/ChartView"><b>AppPear/ChartView</b></a><br><sub>ChartView made in SwiftUI</sub></td>
-<td align="right"><b>5,649</b></td>
+<td align="right"><b>5,650</b></td>
 <td align="right">631</td>
 <td>Swift</td>
 </tr>

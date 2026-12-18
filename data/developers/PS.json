@@ -8,8 +8,8 @@
 "coverage": {"basis":"partial","cutoffFollowers":7,"candidates":1832,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjgwMzg2NTk=","login":"shadeed","name":"Ahmad Shadeed","url":"https://github.com/shadeed","avatarUrl":"https://avatars.githubusercontent.com/u/8038659?s=80&v=4","followers":1861,"publicRepos":24,"location":"Tulkarm, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
-  {"rank":2,"id":"MDQ6VXNlcjY1MTUxNzAx","login":"sondosaabed","name":"Sondos Ahmad Aabed","url":"https://github.com/sondosaabed","avatarUrl":"https://avatars.githubusercontent.com/u/65151701?s=80&v=4","followers":814,"publicRepos":127,"location":"Code for Palestine, Al-Bireh","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
-  {"rank":3,"id":"U_kgDOCcETMg","login":"heba-mustafa59","name":"Heba Jalil ☆","url":"https://github.com/heba-mustafa59","avatarUrl":"https://avatars.githubusercontent.com/u/163648306?s=80&v=4","followers":636,"publicRepos":59,"location":"𝐒𝐚𝐥𝐟𝐢𝐭_𝐏𝐚𝐥𝐞𝐬𝐭𝐢𝐧𝐞","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
+  {"rank":2,"id":"MDQ6VXNlcjY1MTUxNzAx","login":"sondosaabed","name":"Sondos Ahmad Aabed","url":"https://github.com/sondosaabed","avatarUrl":"https://avatars.githubusercontent.com/u/65151701?s=80&v=4","followers":813,"publicRepos":127,"location":"Code for Palestine, Al-Bireh","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
+  {"rank":3,"id":"U_kgDOCcETMg","login":"heba-mustafa59","name":"Heba Jalil ☆","url":"https://github.com/heba-mustafa59","avatarUrl":"https://avatars.githubusercontent.com/u/163648306?s=80&v=4","followers":635,"publicRepos":59,"location":"𝐒𝐚𝐥𝐟𝐢𝐭_𝐏𝐚𝐥𝐞𝐬𝐭𝐢𝐧𝐞","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":4,"id":"MDQ6VXNlcjMwMTcwNw==","login":"msafadi","name":"Mohammed Safadi","url":"https://github.com/msafadi","avatarUrl":"https://avatars.githubusercontent.com/u/301707?s=80&v=4","followers":494,"publicRepos":43,"location":"Gaza, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":5,"id":"MDQ6VXNlcjU5ODI4MDgy","login":"izadoesdev","name":"iza","url":"https://github.com/izadoesdev","avatarUrl":"https://avatars.githubusercontent.com/u/59828082?s=80&v=4","followers":275,"publicRepos":87,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":6,"id":"U_kgDOCzWOiQ","login":"Hadi-Badran","name":"Hadi Badran","url":"https://github.com/Hadi-Badran","avatarUrl":"https://avatars.githubusercontent.com/u/188059273?s=80&v=4","followers":271,"publicRepos":11,"location":"Palestine-Tulkarm","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB6q4Sw","login":"brighith","name":"Yousef brighith","url":"https://github.com/brighith","avatarUrl":"https://avatars.githubusercontent.com/u/128628811?s=80&v=4","followers":7,"publicRepos":16,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"U_kgDOBgmnFg","login":"khaled-samy","name":"Khaled Samy Al-Khuday","url":"https://github.com/khaled-samy","avatarUrl":"https://avatars.githubusercontent.com/u/101295894?s=80&v=4","followers":7,"publicRepos":16,"location":"Palestine/Gaza","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "888581674efb327a",
-"updatedAt": "2026-12-18T20:58:37.139Z",
+"contentHash": "5ff6bc95dcd54a79",
+"updatedAt": "2026-12-18T21:46:34.039Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T20:58:37.139Z"
+"generatedAt": "2026-12-18T21:46:34.039Z"
 }

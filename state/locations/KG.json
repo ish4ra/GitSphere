@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T03:03:50.083Z",
 "terms": {"count":89,"fingerprint":"89:d0dbd442"},
-"termIndex": 18,
-"specIndex": 1,
-"active": null,
+"termIndex": 19,
+"specIndex": 0,
+"active": {"term":"Bishkek","kind":"users","queue":[{"metric":[12500001,25000000],"created":null,"cursor":null,"page":1},{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T21:27:08.657Z","stats":{"splits":3,"leaves":2,"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":156,"pages":127,"accounts":3438},
-"updatedAt": "2026-12-18T18:35:57.709Z"
+"stats": {"requests":162,"pages":130,"accounts":3438},
+"updatedAt": "2026-12-18T21:27:08.657Z"
 }

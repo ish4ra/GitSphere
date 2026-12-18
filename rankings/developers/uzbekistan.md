@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 415</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/the-coder-o"><img src="https://avatars.githubusercontent.com/u/115723431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-coder-o"><b>The Coder 🧑🏼💻</b></a><br><sub>&#64;the-coder-o</sub></td>
-<td align="right"><b>819</b></td>
+<td align="right"><b>820</b></td>
 <td align="right">59</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
@@ -798,8 +798,8 @@
 | 164 | [Samandar Asiydinov](https://github.com/samandar-me) <sub>&#64;samandar-me</sub> | **80** | 0 | <sub>Tashkent</sub> |
 | 165 | [Ulugbek Umaraliyev](https://github.com/ulugbek101) <sub>&#64;ulugbek101</sub> | **79** | 41 | <sub>Tashkent, Uzbekistan</sub> |
 | 166 | [Jamshid Maruf](https://github.com/JamshidMaruf) <sub>&#64;JamshidMaruf</sub> | **78** | 11 | <sub>Uzbekistan</sub> |
-| 167 | [Dr. Otajonov](https://github.com/otajonogli) <sub>&#64;otajonogli</sub> | **77** | 68 | <sub>Fergana, Uzbekistan</sub> |
-| 168 | [Nurmuhammad](https://github.com/mukhammadyn) <sub>&#64;mukhammadyn</sub> | **77** | 12 | <sub>Tashken,Uzbekistan</sub> |
+| 167 | [Nurmuhammad](https://github.com/mukhammadyn) <sub>&#64;mukhammadyn</sub> | **77** | 12 | <sub>Tashken,Uzbekistan</sub> |
+| 168 | [Dr. Otajonov](https://github.com/otajonogli) <sub>&#64;otajonogli</sub> | **76** | 68 | <sub>Fergana, Uzbekistan</sub> |
 | 169 | [CodeX SKY](https://github.com/CodeX-SKY) <sub>&#64;CodeX-SKY</sub> | **76** | 42 | <sub>Termiz, Uzbekistan</sub> |
 | 170 | [jamikdev](https://github.com/jamikdev) <sub>&#64;jamikdev</sub> | **76** | 11 | <sub>Uzbekistan</sub> |
 | 171 | [Dilshod Temirkhodja](https://github.com/dilshod) <sub>&#64;dilshod</sub> | **75** | 28 | <sub>Tashkent, Uzbekistan</sub> |

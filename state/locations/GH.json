@@ -6,9 +6,9 @@
 "terms": {"count":108,"fingerprint":"108:7de98d05"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Ghana","kind":"users","queue":[{"metric":[5,5],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[3,4],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T02:51:48.881Z","stats":{"splits":27,"leaves":25,"pages":83}},
+"active": {"term":"Ghana","kind":"users","queue":[{"metric":[3,4],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T02:51:48.881Z","stats":{"splits":27,"leaves":26,"pages":89}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":110,"pages":83,"accounts":3053},
+"stats": {"requests":116,"pages":89,"accounts":3342},
 "updatedAt": "2026-12-12T02:51:48.881Z"
 }

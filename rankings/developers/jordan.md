@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -806,7 +806,7 @@
 | 172 | [Majd Alkilany](https://github.com/majdalkilany) <sub>&#64;majdalkilany</sub> | **41** | 94 | <sub>Amman, Jordan</sub> |
 | 173 | [Shaker AbuDrais](https://github.com/shakerAbuDrais) <sub>&#64;shakerAbuDrais</sub> | **41** | 52 | <sub>Jordan - Amman</sub> |
 | 174 | [Ahmad Aldabouqi²](https://github.com/ahmadaldabouqii) <sub>&#64;ahmadaldabouqii</sub> | **41** | 47 | <sub>Amman, Jordan</sub> |
-| 175 | [Maher](https://github.com/abaza738) <sub>&#64;abaza738</sub> | **41** | 45 | <sub>Amman, Jordan</sub> |
+| 175 | [Maher](https://github.com/abaza738) <sub>&#64;abaza738</sub> | **41** | 46 | <sub>Amman, Jordan</sub> |
 | 176 | [khattab fayyad](https://github.com/khatab1324) <sub>&#64;khatab1324</sub> | **41** | 42 | <sub>jordan</sub> |
 | 177 | [Osama Alawna](https://github.com/hyprtrop) <sub>&#64;hyprtrop</sub> | **41** | 1 | <sub>Jordan</sub> |
 | 178 | [Osama Abdallah Essa Haikal](https://github.com/OsamaHaikal) <sub>&#64;OsamaHaikal</sub> | **40** | 49 | <sub>Amman, Jordan</sub> |
@@ -1441,7 +1441,7 @@
 | 783 | [Basma Nizar Mohammed Eid](https://github.com/Basma23) <sub>&#64;Basma23</sub> | **11** | 53 | <sub>Amman, Jordan</sub> |
 | 784 | [Mohammad jaradat](https://github.com/morjaradat) <sub>&#64;morjaradat</sub> | **11** | 51 | <sub>jordan - irbid</sub> |
 | 785 | [awwadsaeed](https://github.com/awwadsaeed) <sub>&#64;awwadsaeed</sub> | **11** | 50 | <sub>jordan</sub> |
-| 786 | [ghosheh33](https://github.com/ghosheh33) <sub>&#64;ghosheh33</sub> | **11** | 45 | <sub>Jordan</sub> |
+| 786 | [Mahmoud Ghosheh](https://github.com/ghosheh33) <sub>&#64;ghosheh33</sub> | **11** | 46 | <sub>Amman, Jordan</sub> |
 | 787 | [Tareq Zoubii](https://github.com/tareqzoubii) <sub>&#64;tareqzoubii</sub> | **11** | 45 | <sub>Amman - Jordan</sub> |
 | 788 | [Abbas Aleinzy &#124; عباس العنزي](https://github.com/almgro7al3nzy) <sub>&#64;almgro7al3nzy</sub> | **11** | 40 | <sub>Jordan</sub> |
 | 789 | [khair shkokany](https://github.com/khairshkokany) <sub>&#64;khairshkokany</sub> | **11** | 39 | <sub>amman,jordan</sub> |
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Amman | 337 | ████████ | #1 <a href="https://github.com/waelodeh98">&#64;waelodeh98</a> |
+| Amman | 338 | ████████ | #1 <a href="https://github.com/waelodeh98">&#64;waelodeh98</a> |
 | Amman-Jordan | 55 | █▎ | #14 <a href="https://github.com/afaneh92">&#64;afaneh92</a> |
 | Amman - Jordan | 47 | █▏ | #3 <a href="https://github.com/Adel-Nasim">&#64;Adel-Nasim</a> |
 | Jordan-Amman | 16 | ▍ | #4 <a href="https://github.com/tjoudeh">&#64;tjoudeh</a> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,855 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,859 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
