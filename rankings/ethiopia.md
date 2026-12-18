@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -458,38 +458,38 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/khalidabdifetah9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khalidabdifetah9/Velmore"><b>khalidabdifetah9/Velmore</b></a></td>
+<td align="right"><b>69</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/php-multi-user-role-based-login-system"><b>codingWithElias/php-multi-user-role-based-login-system</b></a><br><sub>How to Make Multi User Role Based Login Form in PHP and MySQL</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">32</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/abebewo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abebewo/Haiku-OS-Doc"><b>abebewo/Haiku-OS-Doc</b></a></td>
 <td align="right"><b>68</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/minyamir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minyamir/Chrome-OS-"><b>minyamir/Chrome-OS-</b></a></td>
 <td align="right"><b>68</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/abmusi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abmusi/Knoppix_OS_Project"><b>abmusi/Knoppix&#95;OS&#95;Project</b></a><br><sub>Academic project covering Knoppix OS installation in a virtual machine and system call implementation.</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">0</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/khalidabdifetah9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khalidabdifetah9/Velmore"><b>khalidabdifetah9/Velmore</b></a></td>
-<td align="right"><b>67</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -740,7 +740,7 @@
 | No language detected | 8 | ████ | 743 | #14 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | Rust | 6 | ███ | 5.2k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | C++ | 6 | ███ | 370 | #73 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
-| JavaScript | 4 | ██ | 361 | #19 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
+| JavaScript | 4 | ██ | 363 | #19 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █ | 942 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █ | 192 | #33 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Go | 2 | █ | 148 | #40 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 436</sub> | <a href="../contributors/reunion.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 436</sub> | <a href="../contributors/reunion.md">🔥<br><sub>Contributors</sub><br><sub>🟢 186</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -839,8 +839,8 @@
 | 205 | [Johan Louise](https://github.com/Johan-glitch) <sub>&#64;Johan-glitch</sub> | **0** | 21 | <sub>Réunion</sub> |
 | 206 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **0** | 20 | <sub>Réunion</sub> |
 | 207 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **0** | 19 | <sub>La Réunion</sub> |
-| 208 | [RPSebb](https://github.com/RPSebb) <sub>&#64;RPSebb</sub> | **0** | 18 | <sub>Réunion</sub> |
-| 209 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **0** | 17 | <sub>Saint-Benoît, La Réunion</sub> |
+| 208 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **0** | 18 | <sub>Saint-Benoît, La Réunion</sub> |
+| 209 | [RPSebb](https://github.com/RPSebb) <sub>&#64;RPSebb</sub> | **0** | 18 | <sub>Réunion</sub> |
 | 210 | [Soham](https://github.com/SohamHUG) <sub>&#64;SohamHUG</sub> | **0** | 16 | <sub>Réunion</sub> |
 | 211 | [Matthias Hoarau](https://github.com/h-matthias) <sub>&#64;h-matthias</sub> | **0** | 14 | <sub>Île de la Réunion</sub> |
 | 212 | [Grondin Roch](https://github.com/GrondinRoch) <sub>&#64;GrondinRoch</sub> | **0** | 12 | <sub>Le Tampon</sub> |

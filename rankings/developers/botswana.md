@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
+| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 319</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -860,9 +860,9 @@
 | 226 | [SADC Climate Services Centre](https://github.com/sadccsc) <sub>&#64;sadccsc</sub> | **4** | 6 | <sub>Gaborone, Botswana</sub> |
 | 227 | [Tshepiso Setsiba](https://github.com/tsetsiba) <sub>&#64;tsetsiba</sub> | **4** | 6 | <sub>Botswana, Gaborone</sub> |
 | 228 | [Gala](https://github.com/gala-m) <sub>&#64;gala-m</sub> | **4** | 4 | <sub>Gaborone</sub> |
-| 229 | [Ofentse Nglazi](https://github.com/prosperincode) <sub>&#64;prosperincode</sub> | **4** | 4 | <sub>Botswana</sub> |
-| 230 | [Aubrey Olefile](https://github.com/AubreyOlefile) <sub>&#64;AubreyOlefile</sub> | **4** | 3 | <sub>Botswana</sub> |
-| 231 | [Kgotso Paulo](https://github.com/programmer-kgotso) <sub>&#64;programmer-kgotso</sub> | **4** | 3 | <sub>Gaborone, Botswana</sub> |
+| 229 | [Aubrey Olefile](https://github.com/AubreyOlefile) <sub>&#64;AubreyOlefile</sub> | **4** | 3 | <sub>Botswana</sub> |
+| 230 | [Kgotso Paulo](https://github.com/programmer-kgotso) <sub>&#64;programmer-kgotso</sub> | **4** | 3 | <sub>Gaborone, Botswana</sub> |
+| 231 | [Ofentse Nglazi](https://github.com/prosperincode) <sub>&#64;prosperincode</sub> | **4** | 3 | <sub>Botswana</sub> |
 | 232 | [Ones and Zeros](https://github.com/Boago-1s0s) <sub>&#64;Boago-1s0s</sub> | **4** | 2 | <sub>Botswana</sub> |
 | 233 | [Dylan Viegas](https://github.com/VIEGAS101) <sub>&#64;VIEGAS101</sub> | **4** | 2 | <sub>Gaborone, Botswana</sub> |
 | 234 | [Boitumelo Selelo](https://github.com/Elkhushi) <sub>&#64;Elkhushi</sub> | **4** | 1 | <sub>Gaborone</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/MuhamadCheaito"><img src="https://avatars.githubusercontent.com/u/19533834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhamadCheaito"><b>Muhamad Cheaito</b></a><br><sub>&#64;MuhamadCheaito</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">41</td>
 <td><sub>Beirut,Lebanon</sub></td>
 </tr>
@@ -1284,8 +1284,8 @@
 | 634 | [MakWigglz](https://github.com/MakWigglz) <sub>&#64;MakWigglz</sub> | **7** | 33 | <sub>Lebanon</sub> |
 | 635 | [Ramy Rouhana](https://github.com/rami3rouhana) <sub>&#64;rami3rouhana</sub> | **7** | 33 | <sub>Lebanon</sub> |
 | 636 | [Firas El Moussa](https://github.com/firaselmoussa) <sub>&#64;firaselmoussa</sub> | **7** | 32 | <sub>Lebanon</sub> |
-| 637 | [Moatasem Yakhni](https://github.com/moatasemyakhni) <sub>&#64;moatasemyakhni</sub> | **7** | 30 | <sub>Tripoli, Lebanon</sub> |
-| 638 | [Mohamad Shoumar](https://github.com/mohamad-shoumar) <sub>&#64;mohamad-shoumar</sub> | **7** | 30 | <sub>Lebanon / Beirut</sub> |
+| 637 | [Mohamad Shoumar](https://github.com/mohamad-shoumar) <sub>&#64;mohamad-shoumar</sub> | **7** | 31 | <sub>Lebanon / Beirut</sub> |
+| 638 | [Moatasem Yakhni](https://github.com/moatasemyakhni) <sub>&#64;moatasemyakhni</sub> | **7** | 30 | <sub>Tripoli, Lebanon</sub> |
 | 639 | [Karim Merhi](https://github.com/Merhii) <sub>&#64;Merhii</sub> | **7** | 29 | <sub>Lebanon</sub> |
 | 640 | [Khalil El Kaaki](https://github.com/kaaek) <sub>&#64;kaaek</sub> | **7** | 28 | <sub>Beirut, Lebanon</sub> |
 | 641 | [Hady Awayda](https://github.com/hady-awayda) <sub>&#64;hady-awayda</sub> | **7** | 26 | <sub>Beirut, Lebanon</sub> |

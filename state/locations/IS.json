@@ -6,9 +6,9 @@
 "terms": {"count":107,"fingerprint":"107:727d5b93"},
 "termIndex": 2,
 "specIndex": 0,
-"active": {"term":"Island","kind":"users","queue":[{"metric":[6250001,12500000],"created":null,"cursor":null,"page":1},{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T21:28:35.594Z","stats":{"splits":4,"leaves":3,"pages":3}},
+"active": {"term":"Island","kind":"users","queue":[{"metric":[781251,1562500],"created":null,"cursor":null,"page":1},{"metric":[0,781250],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T21:28:35.594Z","stats":{"splits":7,"leaves":6,"pages":6}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":132,"pages":100,"accounts":3566},
+"stats": {"requests":138,"pages":103,"accounts":3566},
 "updatedAt": "2026-12-17T21:28:35.594Z"
 }

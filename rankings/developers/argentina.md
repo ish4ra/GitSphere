@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 457</sub></a> |
+| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 465</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -747,11 +747,11 @@
 | 113 | [Adriano Tisera](https://github.com/Axenide) <sub>&#64;Axenide</sub> | **321** | 45 | <sub>Mendoza, Argentina.</sub> |
 | 114 | [.ᐟ.ᐟ 𝓀𝒾𝓁𝓁𝒷𝓇𝒾𝒸𝓀𝓈/ 𝒿𝒶𝓈𝓅𝑒𝓇](https://github.com/killbrickedd) <sub>&#64;killbrickedd</sub> | **319** | 1 | <sub>Argentina // pt: near bakery or…</sub> |
 | 115 | [Agustina Rojas](https://github.com/agusrnfr) <sub>&#64;agusrnfr</sub> | **317** | 29 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
-| 116 | [Martín Gaitán](https://github.com/mgaitan) <sub>&#64;mgaitan</sub> | **315** | 371 | <sub>Córdoba, Argentina</sub> |
+| 116 | [Martín Gaitán](https://github.com/mgaitan) <sub>&#64;mgaitan</sub> | **315** | 373 | <sub>Córdoba, Argentina</sub> |
 | 117 | [Julia Medina](https://github.com/curita) <sub>&#64;curita</sub> | **315** | 10 | <sub>Córdoba, Argentina</sub> |
-| 118 | [Belu Camandone](https://github.com/bcamandone) <sub>&#64;bcamandone</sub> | **313** | 13 | <sub>Santa fe, Argentina</sub> |
-| 119 | [Camilo Manuel Cangaro](https://github.com/Ccangaro747) <sub>&#64;Ccangaro747</sub> | **312** | 14 | <sub>Buenos Aires (AR)</sub> |
-| 120 | [vexislinki57](https://github.com/leandrogallo-dev) <sub>&#64;leandrogallo-dev</sub> | **310** | 10 | <sub>Argentina</sub> |
+| 118 | [Camilo Manuel Cangaro](https://github.com/Ccangaro747) <sub>&#64;Ccangaro747</sub> | **312** | 14 | <sub>Buenos Aires (AR)</sub> |
+| 119 | [Belu Camandone](https://github.com/bcamandone) <sub>&#64;bcamandone</sub> | **311** | 13 | <sub>Santa fe, Argentina</sub> |
+| 120 | [vexislinki57](https://github.com/leandrogallo-dev) <sub>&#64;leandrogallo-dev</sub> | **310** | 11 | <sub>Argentina</sub> |
 | 121 | [Omnibus-Type](https://github.com/Omnibus-Type) <sub>&#64;Omnibus-Type</sub> | **305** | 29 | <sub>Buenos Aires</sub> |
 | 122 | [Mathias Gatti](https://github.com/mathigatti) <sub>&#64;mathigatti</sub> | **292** | 101 | <sub>Buenos Aires, Argentina</sub> |
 | 123 | [Juan Manuel Landa](https://github.com/jlandaa) <sub>&#64;jlandaa</sub> | **291** | 16 | <sub>Quilmes, Buenos Aires, Argentina</sub> |
@@ -1673,7 +1673,7 @@
 | Mendoza | 16 | ▍ | #3 <a href="https://github.com/pablokbs">&#64;pablokbs</a> |
 | Buenos Aires - Argentina | 14 | ▍ | #38 <a href="https://github.com/galva-dev">&#64;galva-dev</a> |
 | Cordoba | 11 | ▎ | #77 <a href="https://github.com/alanrios21">&#64;alanrios21</a> |
-| Santa Fe | 9 | ▎ | #118 <a href="https://github.com/bcamandone">&#64;bcamandone</a> |
+| Santa Fe | 9 | ▎ | #119 <a href="https://github.com/bcamandone">&#64;bcamandone</a> |
 | Ciudad Autónoma de Buenos Aires | 9 | ▎ | #227 <a href="https://github.com/G4sp4rCS">&#64;G4sp4rCS</a> |
 | Buenos Aires Argentina | 8 | ▎ | #150 <a href="https://github.com/JoseAlz">&#64;JoseAlz</a> |
 | Mar del Plata | 7 | ▏ | #128 <a href="https://github.com/cgldev">&#64;cgldev</a> |

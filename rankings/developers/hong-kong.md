@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 412</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><a href="https://github.com/nelsonlaidev"><img src="https://avatars.githubusercontent.com/u/75498339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonlaidev"><b>Nelson Lai</b></a><br><sub>&#64;nelsonlaidev</sub></td>
 <td align="right"><b>339</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
@@ -789,7 +789,7 @@
 | 155 | [SouthWolf](https://github.com/southwolf) <sub>&#64;southwolf</sub> | **239** | 469 | <sub>Hong Kong</sub> |
 | 156 | [Connie Leung](https://github.com/railsstudent) <sub>&#64;railsstudent</sub> | **238** | 392 | <sub>Hong Kong</sub> |
 | 157 | [Joseph Cheng](https://github.com/indiejoseph) <sub>&#64;indiejoseph</sub> | **238** | 143 | <sub>Hong Kong</sub> |
-| 158 | [Harry Ng](https://github.com/harryworld) <sub>&#64;harryworld</sub> | **237** | 196 | <sub>Hong Kong</sub> |
+| 158 | [Harry Ng](https://github.com/harryworld) <sub>&#64;harryworld</sub> | **236** | 196 | <sub>Hong Kong</sub> |
 | 159 | [Odin Zhang](https://github.com/OdinZhang) <sub>&#64;OdinZhang</sub> | **236** | 57 | <sub>Hong Kong</sub> |
 | 160 | [Teng Wang](https://github.com/ttengwang) <sub>&#64;ttengwang</sub> | **236** | 34 | <sub>Hong Kong</sub> |
 | 161 | [Keith Yeung](https://github.com/KiChjang) <sub>&#64;KiChjang</sub> | **234** | 122 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,980 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,014 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

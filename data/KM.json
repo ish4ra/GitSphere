@@ -5,7 +5,7 @@
 "country": {"code":"KM","name":"Comoros","slug":"comoros"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":65,"terms":88,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":68,"terms":88,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOS_tdDg","name":"MonQuizKivy","nameWithOwner":"fazad-colab/MonQuizKivy","url":"https://github.com/fazad-colab/MonQuizKivy","description":"Application éducative Android (Kivy/Python) de quiz mathématiques. Backend Flask, rendu formel via KaTeX, assistant IA (Gemini) et modes multijoueurs. Projet O…","stars":9,"forks":3,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-06-19T21:41:37Z","pushedAt":"2026-12-14T23:05:09Z","archived":false,"owner":{"login":"fazad-colab","name":"Fazad Nassur","type":"User","url":"https://github.com/fazad-colab","location":"Miringoni Moheli Comores","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOGjOrcA","name":"footup","nameWithOwner":"faustfizz/footup","url":"https://github.com/faustfizz/footup","description":"A Rich Featured Mini PHP MVC Framework","stars":9,"forks":1,"primaryLanguage":"PHP","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2021-12-18T11:07:39Z","pushedAt":"2026-11-08T09:03:23Z","archived":false,"owner":{"login":"faustfizz","name":"Youssouf Mbaé AS","type":"User","url":"https://github.com/faustfizz","location":"Comoros","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOOzJMag","name":"listbook","nameWithOwner":"linkhousni/listbook","url":"https://github.com/linkhousni/listbook","description":null,"stars":0,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-05-30T09:56:34Z","pushedAt":"2025-05-30T10:21:31Z","archived":false,"owner":{"login":"linkhousni","name":"Housni Issouffa","type":"User","url":"https://github.com/linkhousni","location":"Moroni - Comoros","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk4NzYzMTI0Ng==","name":"scorevb","nameWithOwner":"linkhousni/scorevb","url":"https://github.com/linkhousni/scorevb","description":"Gestion du score sur le jeu de questions","stars":0,"forks":0,"primaryLanguage":"Visual Basic","license":null,"createdAt":"2017-04-08T12:09:28Z","pushedAt":"2017-04-08T13:01:37Z","archived":false,"owner":{"login":"linkhousni","name":"Housni Issouffa","type":"User","url":"https://github.com/linkhousni","location":"Moroni - Comoros","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "9b6cff882c038ffd",
-"updatedAt": "2026-12-18T03:37:05.906Z",
+"contentHash": "7670a84e0286d07c",
+"updatedAt": "2026-12-18T06:14:27.638Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-18T03:37:05.906Z"
+"generatedAt": "2026-12-18T06:14:27.638Z"
 }

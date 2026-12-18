@@ -6,9 +6,9 @@
 "terms": {"count":162,"fingerprint":"162:95875d37"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Japan","kind":"users","queue":[{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:23.319Z","stats":{"splits":24,"leaves":24,"pages":108}},
+"active": {"term":"Japan","kind":"users","queue":[{"metric":[42,47],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[36,41],"created":null,"cursor":null,"page":1},{"metric":[24,35],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:23.319Z","stats":{"splits":27,"leaves":24,"pages":111}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":132,"pages":108,"accounts":4426},
+"stats": {"requests":138,"pages":111,"accounts":4576},
 "updatedAt": "2026-11-23T03:03:23.319Z"
 }

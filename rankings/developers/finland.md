@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 443</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 450</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/brylie"><img src="https://avatars.githubusercontent.com/u/17307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brylie"><b>Brylie</b></a><br><sub>&#64;brylie</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">178</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -682,16 +682,16 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/farskid"><img src="https://avatars.githubusercontent.com/u/8332043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farskid"><b>Farzad Yousefzadeh</b></a><br><sub>&#64;farskid</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">182</td>
+<td><a href="https://github.com/varya"><img src="https://avatars.githubusercontent.com/u/27215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/varya"><b>Varya Stepanova</b></a><br><sub>&#64;varya</sub></td>
+<td align="right"><b>320</b></td>
+<td align="right">276</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/varya"><img src="https://avatars.githubusercontent.com/u/27215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/varya"><b>Varya Stepanova</b></a><br><sub>&#64;varya</sub></td>
+<td><a href="https://github.com/farskid"><img src="https://avatars.githubusercontent.com/u/8332043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farskid"><b>Farzad Yousefzadeh</b></a><br><sub>&#64;farskid</sub></td>
 <td align="right"><b>320</b></td>
-<td align="right">276</td>
+<td align="right">182</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/SomeoneToIgnore"><img src="https://avatars.githubusercontent.com/u/2690773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SomeoneToIgnore"><b>Kirill Bulatov</b></a><br><sub>&#64;SomeoneToIgnore</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>319</b></td>
 <td align="right">15</td>
 <td><sub>Turku, Finland</sub></td>
 </tr>
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,955 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 1,989 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

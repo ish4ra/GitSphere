@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -749,7 +749,7 @@
 | 115 | [Android轮子哥](https://github.com/getActivity) <sub>&#64;getActivity</sub> | **4,609** | 34 | <sub>Guangzhou,China</sub> |
 | 116 | [Lei Xiaohua](https://github.com/leixiaohua1020) <sub>&#64;leixiaohua1020</sub> | **4,564** | 30 | <sub>China</sub> |
 | 117 | [Terry.Mao](https://github.com/Terry-Mao) <sub>&#64;Terry-Mao</sub> | **4,484** | 36 | <sub>China, ShangHai</sub> |
-| 118 | [hustcc](https://github.com/hustcc) <sub>&#64;hustcc</sub> | **4,447** | 99 | <sub>HangZhou, China</sub> |
+| 118 | [hustcc](https://github.com/hustcc) <sub>&#64;hustcc</sub> | **4,448** | 99 | <sub>HangZhou, China</sub> |
 | 119 | [chyyuu](https://github.com/chyyuu) <sub>&#64;chyyuu</sub> | **4,411** | 402 | <sub>Beijing, China</sub> |
 | 120 | [染陌同学](https://github.com/answershuto) <sub>&#64;answershuto</sub> | **4,394** | 30 | <sub>HangZhou, China</sub> |
 | 121 | [Yiyu He](https://github.com/dead-horse) <sub>&#64;dead-horse</sub> | **4,385** | 126 | <sub>Hangzhou, China</sub> |
@@ -930,7 +930,7 @@
 | 288 | [DefTruth](https://github.com/DefTruth) <sub>&#64;DefTruth</sub> | **2,155** | 597 | <sub>Guangzhou, China</sub> |
 | 289 | [LEI Zongmin](https://github.com/leizongmin) <sub>&#64;leizongmin</sub> | **2,141** | 231 | <sub>Canton, China</sub> |
 | 290 | [Ivan Grokhotkov](https://github.com/igrr) <sub>&#64;igrr</sub> | **2,138** | 82 | <sub>Shanghai, CN</sub> |
-| 291 | [FishROS](https://github.com/fishros) <sub>&#64;fishros</sub> | **2,122** | 91 | <sub>China.ShenZhen</sub> |
+| 291 | [FishROS](https://github.com/fishros) <sub>&#64;fishros</sub> | **2,123** | 91 | <sub>China.ShenZhen</sub> |
 | 292 | [Hui Chen](https://github.com/huichen) <sub>&#64;huichen</sub> | **2,115** | 56 | <sub>Hangzhou</sub> |
 | 293 | [D](https://github.com/88250) <sub>&#64;88250</sub> | **2,109** | 61 | <sub>Kunming, China</sub> |
 | 294 | [shwenzhang](https://github.com/shwenzhang) <sub>&#64;shwenzhang</sub> | **2,108** | 17 | <sub>GuangZhou</sub> |
@@ -1154,7 +1154,7 @@
 | 504 | [SixOne](https://github.com/MustangYM) <sub>&#64;MustangYM</sub> | **1,390** | 45 | <sub>GuiYang, China(广告位招租)</sub> |
 | 505 | [寒小阳](https://github.com/HanXiaoyang) <sub>&#64;HanXiaoyang</sub> | **1,385** | 28 | <sub>Beijing, China</sub> |
 | 506 | [music-video-guide](https://github.com/zhanxiaokai) <sub>&#64;zhanxiaokai</sub> | **1,385** | 22 | <sub>Beijing China</sub> |
-| 507 | [netxfly](https://github.com/netxfly) <sub>&#64;netxfly</sub> | **1,381** | 25 | <sub>beijing</sub> |
+| 507 | [netxfly](https://github.com/netxfly) <sub>&#64;netxfly</sub> | **1,382** | 25 | <sub>beijing</sub> |
 | 508 | [EspressifApp](https://github.com/EspressifApp) <sub>&#64;EspressifApp</sub> | **1,379** | 24 | <sub>Shanghai, China</sub> |
 | 509 | [Conners Hua](https://github.com/ConnersHua) <sub>&#64;ConnersHua</sub> | **1,377** | 9 | <sub>China</sub> |
 | 510 | [visiky](https://github.com/visiky) <sub>&#64;visiky</sub> | **1,374** | 71 | <sub>Hangzhou(杭州) -&gt; Shenzhen (深圳)</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,394 attributed developers are tracked; the cutoff is 773 followers.
+- Organizations are excluded. 2,401 attributed developers are tracked; the cutoff is 773 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"GB","name":"United Kingdom","slug":"united-kingdom"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":386,"candidates":2162,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":192,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":386,"candidates":2167,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":192,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI4MjkzMzY1","login":"mattpocock","name":"Matt Pocock","url":"https://github.com/mattpocock","avatarUrl":"https://avatars.githubusercontent.com/u/28293365?s=80&v=4","followers":60518,"publicRepos":228,"location":"Oxfordshire","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjQ5MjExODM=","login":"nilbuild","name":"Kamran Ahmed","url":"https://github.com/nilbuild","avatarUrl":"https://avatars.githubusercontent.com/u/4921183?s=80&v=4","followers":41666,"publicRepos":124,"location":"United Kingdom","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE2MTMwODE2","login":"sambhav","name":"Sambhav Kothari","url":"https://github.com/sambhav","avatarUrl":"https://avatars.githubusercontent.com/u/16130816?s=80&v=4","followers":386,"publicRepos":191,"location":"London, UK","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjUzNA==","login":"ericallam","name":"Eric Allam","url":"https://github.com/ericallam","avatarUrl":"https://avatars.githubusercontent.com/u/534?s=80&v=4","followers":386,"publicRepos":187,"location":"London, UK","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "ed2d35639841eb2f",
-"updatedAt": "2026-12-18T05:33:09.040Z",
+"contentHash": "bd411cde7b116c1f",
+"updatedAt": "2026-12-18T06:14:27.638Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-18T05:33:09.040Z"
+"generatedAt": "2026-12-18T06:14:27.638Z"
 }

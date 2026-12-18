@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 319</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 325</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -809,10 +809,10 @@
 | 175 | [David Brito](https://github.com/davbrito) <sub>&#64;davbrito</sub> | **43** | 34 | <sub>Puerto Ordaz, Venezuela</sub> |
 | 176 | [Clemir Rondón](https://github.com/clemir) <sub>&#64;clemir</sub> | **43** | 31 | <sub>Venezuela</sub> |
 | 177 | [Jesus Rodolfo Gil farias](https://github.com/Jrgil20) <sub>&#64;Jrgil20</sub> | **42** | 158 | <sub>Caracas Venezuela</sub> |
-| 178 | [Fran](https://github.com/FranLMSP) <sub>&#64;FranLMSP</sub> | **42** | 61 | <sub>Venezuela</sub> |
-| 179 | [Adolfo Jimenez](https://github.com/adolfojmnz) <sub>&#64;adolfojmnz</sub> | **42** | 31 | <sub>Venezuela</sub> |
-| 180 | [Juan Villa](https://github.com/juanevillam) <sub>&#64;juanevillam</sub> | **42** | 14 | <sub>Venezuela</sub> |
-| 181 | [Wonder Diaz](https://github.com/MetalSyntax) <sub>&#64;MetalSyntax</sub> | **41** | 120 | <sub>Venezuela</sub> |
+| 178 | [Adolfo Jimenez](https://github.com/adolfojmnz) <sub>&#64;adolfojmnz</sub> | **42** | 31 | <sub>Venezuela</sub> |
+| 179 | [Juan Villa](https://github.com/juanevillam) <sub>&#64;juanevillam</sub> | **42** | 14 | <sub>Venezuela</sub> |
+| 180 | [Wonder Diaz](https://github.com/MetalSyntax) <sub>&#64;MetalSyntax</sub> | **41** | 120 | <sub>Venezuela</sub> |
+| 181 | [Fran](https://github.com/FranLMSP) <sub>&#64;FranLMSP</sub> | **41** | 61 | <sub>Venezuela</sub> |
 | 182 | [Zedmous](https://github.com/Zedmous) <sub>&#64;Zedmous</sub> | **41** | 59 | <sub>Barquisimeto, Venezuela</sub> |
 | 183 | [Anthony Dugarte](https://github.com/AnthonyDugarte) <sub>&#64;AnthonyDugarte</sub> | **41** | 50 | <sub>Venezuela</sub> |
 | 184 | [Javier Díaz](https://github.com/javierd79) <sub>&#64;javierd79</sub> | **41** | 48 | <sub>Venezuela</sub> |

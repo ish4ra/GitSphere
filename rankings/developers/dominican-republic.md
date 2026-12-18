@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 386</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Topdev1234"><img src="https://avatars.githubusercontent.com/u/171462020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Topdev1234"><b>Topdev</b></a><br><sub>&#64;Topdev1234</sub></td>
-<td align="right"><b>306</b></td>
+<td align="right"><b>307</b></td>
 <td align="right">3</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
@@ -1642,9 +1642,9 @@
 | 984 | [Ismael Vasquez](https://github.com/leamsixthacoder) <sub>&#64;leamsixthacoder</sub> | **6** | 44 | <sub>Dominican Republic</sub> |
 | 985 | [Natanael Ureña Fernandez](https://github.com/NatanaelUF17) <sub>&#64;NatanaelUF17</sub> | **6** | 43 | <sub>San Francisco de Macoris, Domin…</sub> |
 | 986 | [Emilio Escaño](https://github.com/eescano-dev) <sub>&#64;eescano-dev</sub> | **6** | 42 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 987 | [Hernan Demorizi Ureña](https://github.com/hernanreiq) <sub>&#64;hernanreiq</sub> | **6** | 42 | <sub>Dominican Republic</sub> |
-| 988 | [CRISTIAN](https://github.com/p0lquer) <sub>&#64;p0lquer</sub> | **6** | 42 | <sub>Dominican Republic</sub> |
-| 989 | [Fernando R. Figuereo Roa](https://github.com/fernando-pcg) <sub>&#64;fernando-pcg</sub> | **6** | 41 | <sub>Dominican Republic</sub> |
+| 987 | [Fernando R. Figuereo Roa](https://github.com/fernando-pcg) <sub>&#64;fernando-pcg</sub> | **6** | 42 | <sub>Dominican Republic</sub> |
+| 988 | [Hernan Demorizi Ureña](https://github.com/hernanreiq) <sub>&#64;hernanreiq</sub> | **6** | 42 | <sub>Dominican Republic</sub> |
+| 989 | [CRISTIAN](https://github.com/p0lquer) <sub>&#64;p0lquer</sub> | **6** | 42 | <sub>Dominican Republic</sub> |
 | 990 | [Wander Jerez Roque](https://github.com/WanderJ08) <sub>&#64;WanderJ08</sub> | **6** | 41 | <sub>Dominican Republic</sub> |
 | 991 | [Gregory Sánchez](https://github.com/nathuralloper) <sub>&#64;nathuralloper</sub> | **6** | 40 | <sub>Dominican Republic</sub> |
 | 992 | [Abraham Rosa Vargas](https://github.com/rmaharba) <sub>&#64;rmaharba</sub> | **6** | 40 | <sub>Santo Domingo East, Dominican R…</sub> |

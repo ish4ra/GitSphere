@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -778,8 +778,8 @@
 | 144 | [Mobin Ghorbani](https://github.com/mobin-ux) <sub>&#64;mobin-ux</sub> | **14** | 30 | <sub>Oman</sub> |
 | 145 | [Fatma Alzadjali](https://github.com/Fatmaazadjali) <sub>&#64;Fatmaazadjali</sub> | **14** | 28 | <sub>Oman</sub> |
 | 146 | [Mojtaba Arvin](https://github.com/mojtaba-arvin) <sub>&#64;mojtaba-arvin</sub> | **14** | 28 | <sub>Muscat, Oman</sub> |
-| 147 | [Munther Abu Abedallah](https://github.com/Monther-Abu-Abedalla) <sub>&#64;Monther-Abu-Abedalla</sub> | **14** | 18 | <sub>Sohar, Oman</sub> |
-| 148 | [Mehdi Rizvandi](https://github.com/mRizvandi) <sub>&#64;mRizvandi</sub> | **14** | 18 | <sub>Oman</sub> |
+| 147 | [Mehdi Rizvandi](https://github.com/mRizvandi) <sub>&#64;mRizvandi</sub> | **14** | 19 | <sub>Oman</sub> |
+| 148 | [Munther Abu Abedallah](https://github.com/Monther-Abu-Abedalla) <sub>&#64;Monther-Abu-Abedalla</sub> | **14** | 18 | <sub>Sohar, Oman</sub> |
 | 149 | [Mohammed Al Abri](https://github.com/Mohammed-Alabri) <sub>&#64;Mohammed-Alabri</sub> | **14** | 13 | <sub>Oman</sub> |
 | 150 | [Zuhair Al Shell](https://github.com/zuhairSh) <sub>&#64;zuhairSh</sub> | **14** | 13 | <sub>Oman</sub> |
 | 151 | [Fatima jsDeveloper](https://github.com/fkazemi5236) <sub>&#64;fkazemi5236</sub> | **14** | 12 | <sub>Oman</sub> |
@@ -1671,7 +1671,7 @@
 | Muscat Oman | 10 | ▍ | #23 <a href="https://github.com/byteab">&#64;byteab</a> |
 | Muscat - Oman | 10 | ▍ | #109 <a href="https://github.com/Raqiya-AlMoqbali">&#64;Raqiya-AlMoqbali</a> |
 | Oman Muscat | 8 | ▎ | #103 <a href="https://github.com/SultanMuqimi">&#64;SultanMuqimi</a> |
-| Sohar | 6 | ▎ | #147 <a href="https://github.com/Monther-Abu-Abedalla">&#64;Monther-Abu-Abedalla</a> |
+| Sohar | 6 | ▎ | #148 <a href="https://github.com/Monther-Abu-Abedalla">&#64;Monther-Abu-Abedalla</a> |
 | Oman - Muscat | 6 | ▎ | #458 <a href="https://github.com/manpowerinnovations">&#64;manpowerinnovations</a> |
 | Salalah | 5 | ▏ | #21 <a href="https://github.com/Fahad-Al-Maashani">&#64;Fahad-Al-Maashani</a> |
 | Muscat-Oman | 3 | ▏ | #140 <a href="https://github.com/ferial29">&#64;ferial29</a> |

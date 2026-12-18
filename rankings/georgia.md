@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 518</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 666</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 247</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/databasus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/databasus/databasus"><b>databasus/databasus</b></a><br><sub>PostgreSQL backup tool with Point-In-Time-Recovery and restore verification</sub></td>
-<td align="right"><b>9,449</b></td>
+<td align="right"><b>9,454</b></td>
 <td align="right">633</td>
 <td>Go</td>
 </tr>
@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/watscho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watscho/express-mongodb-rest-api-boilerplate"><b>watscho/express-mongodb-rest-api-boilerplate</b></a><br><sub>A boilerplate for Node.js apps / Rest API / Authentication from scratch - express, mongodb (mongoose). Typescript</sub></td>
-<td align="right"><b>650</b></td>
-<td align="right">87</td>
+<td align="right"><b>649</b></td>
+<td align="right">86</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/leodevbro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leodevbro/vscode-blockman"><b>leodevbro/vscode-blockman</b></a><br><sub>VSCode extension to highlight nested code blocks</sub></td>
-<td align="right"><b>514</b></td>
+<td align="right"><b>515</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
 </tr>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/asmyshlyaev177.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmyshlyaev177/state-in-url"><b>asmyshlyaev177/state-in-url</b></a><br><sub>Store any user state in query parameters; imagine JSON in a browser URL, while keeping types and structure of data, e.g…</sub></td>
 <td align="right"><b>421</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/dakenf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dakenf/diffusers.js"><b>dakenf/diffusers.js</b></a><br><sub>diffusers implementation for node.js and browser</sub></td>
+<td align="right"><b>355</b></td>
+<td align="right">43</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/sokomishalov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokomishalov/skraper"><b>sokomishalov/skraper</b></a><br><sub>Kotlin/Java library and cli tool for scraping posts and media from various sources with neither authorization nor full…</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">49</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/dakenf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dakenf/diffusers.js"><b>dakenf/diffusers.js</b></a><br><sub>diffusers implementation for node.js and browser</sub></td>
-<td align="right"><b>352</b></td>
-<td align="right">43</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/m-burst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-burst/flake8-pytest-style"><b>m-burst/flake8-pytest-style</b></a><br><sub>A flake8 plugin checking common style issues or inconsistencies with pytest-based tests.</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 187 stars; 150 attributed candidates are tracked.
-- 124 multi-repository owners are queued for expansion.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 25 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

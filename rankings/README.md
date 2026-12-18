@@ -139,7 +139,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 20 | 🇲🇾 [Malaysia](./malaysia.md) | 🟢 100 | 110k | <sub>MoonTechLab/LunaTV · ★ 11k</sub> |
 | 21 | 🇦🇲 [Armenia](./armenia.md) | 🟢 100 | 93k | <sub>nopSolutions/nopCommerce · ★ 10k</sub> |
 | 22 | 🇱🇰 [Sri Lanka](./sri-lanka.md) | 🟢 100 | 89k | <sub>neutralinojs/neutralinojs · ★ 8.7k</sub> |
-| 23 | 🇬🇪 [Georgia](./georgia.md) | 🟢 100 | 76k | <sub>databasus/databasus · ★ 9.4k</sub> |
+| 23 | 🇬🇪 [Georgia](./georgia.md) | 🟢 100 | 76k | <sub>databasus/databasus · ★ 9.5k</sub> |
 | 24 | 🇳🇵 [Nepal](./nepal.md) | 🟢 100 | 59k | <sub>lohanidamodar/flutter&#95;ui&#95;challenges · ★ 4.7k</sub> |
 | 25 | 🇸🇦 [Saudi Arabia](./saudi-arabia.md) | 🟢 100 | 43k | <sub>orangci/walls-catppuccin-mocha · ★ 3.0k</sub> |
 | 26 | 🇺🇿 [Uzbekistan](./uzbekistan.md) | 🟢 100 | 33k | <sub>keylase/nvidia-patch · ★ 4.9k</sub> |

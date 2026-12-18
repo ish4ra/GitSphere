@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 374</sub></a> |
+| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 381</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/alexey-goloburdin"><img src="https://avatars.githubusercontent.com/u/1895747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexey-goloburdin"><b>Alexey Goloburdin</b></a><br><sub>&#64;alexey-goloburdin</sub></td>
-<td align="right"><b>2,343</b></td>
+<td align="right"><b>2,344</b></td>
 <td align="right">37</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>

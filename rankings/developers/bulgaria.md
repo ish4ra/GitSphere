@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 441</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/lanastasov"><img src="https://avatars.githubusercontent.com/u/385682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lanastasov"><b>Lubomir Anastasov</b></a><br><sub>&#64;lanastasov</sub></td>
-<td align="right"><b>340</b></td>
+<td align="right"><b>339</b></td>
 <td align="right">219</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/profjordanov"><img src="https://avatars.githubusercontent.com/u/17942836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/profjordanov"><b>Dr. Jordan Jordanov</b></a><br><sub>&#64;profjordanov</sub></td>
-<td align="right"><b>301</b></td>
+<td align="right"><b>303</b></td>
 <td align="right">53</td>
 <td><sub>Varna, Bulgaria</sub></td>
 </tr>
@@ -1324,7 +1324,7 @@
 | 674 | [Aleksandar N. Kostadinov](https://github.com/akostadinov) <sub>&#64;akostadinov</sub> | **34** | 129 | <sub>Bulgaria</sub> |
 | 675 | [Yoandy Rodriguez Martinez](https://github.com/yorodm) <sub>&#64;yorodm</sub> | **34** | 89 | <sub>Sofia, Bulgaria</sub> |
 | 676 | [Alex](https://github.com/aon4o) <sub>&#64;aon4o</sub> | **34** | 56 | <sub>Bulgaria</sub> |
-| 677 | [Mykhailo Bobrovskyi](https://github.com/mbobrovskyi) <sub>&#64;mbobrovskyi</sub> | **34** | 53 | <sub>Bulgaria, Sandanski</sub> |
+| 677 | [Mykhailo Bobrovskyi](https://github.com/mbobrovskyi) <sub>&#64;mbobrovskyi</sub> | **34** | 54 | <sub>Bulgaria, Sandanski</sub> |
 | 678 | [Petur Subev](https://github.com/subev) <sub>&#64;subev</sub> | **34** | 52 | <sub>Sofia, Bulgaria</sub> |
 | 679 | [Mihail Bozhilov](https://github.com/asynchroza) <sub>&#64;asynchroza</sub> | **34** | 48 | <sub>Bulgaria</sub> |
 | 680 | [deso](https://github.com/d3k4z) <sub>&#64;d3k4z</sub> | **34** | 40 | <sub>Bulgaria</sub> |

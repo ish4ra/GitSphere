@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -739,9 +739,9 @@
 | 105 | [Husam Al-Miyah](https://github.com/Husam-Almiyah) <sub>&#64;Husam-Almiyah</sub> | **34** | 44 | <sub>Yemen</sub> |
 | 106 | [Ayman Al-Qadhi](https://github.com/aymanalqadhi) <sub>&#64;aymanalqadhi</sub> | **34** | 27 | <sub>Sana&#39;a, Yemen</sub> |
 | 107 | [Mohammed Alsaloul](https://github.com/al-saloul) <sub>&#64;al-saloul</sub> | **34** | 23 | <sub>Yemen</sub> |
-| 108 | [Mohammed Alkebsi](https://github.com/Alkebsi) <sub>&#64;Alkebsi</sub> | **34** | 22 | <sub>Yemen</sub> |
-| 109 | [Asma Kolaib](https://github.com/AsmaKolaib) <sub>&#64;AsmaKolaib</sub> | **33** | 153 | <sub>Yemen</sub> |
-| 110 | [Abdulrahman Bahyan](https://github.com/d7mi-b) <sub>&#64;d7mi-b</sub> | **33** | 35 | <sub>Yemen, Mukalla</sub> |
+| 108 | [Asma Kolaib](https://github.com/AsmaKolaib) <sub>&#64;AsmaKolaib</sub> | **33** | 153 | <sub>Yemen</sub> |
+| 109 | [Abdulrahman Bahyan](https://github.com/d7mi-b) <sub>&#64;d7mi-b</sub> | **33** | 35 | <sub>Yemen, Mukalla</sub> |
+| 110 | [Mohammed Alkebsi](https://github.com/Alkebsi) <sub>&#64;Alkebsi</sub> | **33** | 22 | <sub>Yemen</sub> |
 | 111 | [Zaher Thaifani](https://github.com/thaifanisalla) <sub>&#64;thaifanisalla</sub> | **33** | 8 | <sub>Yemen</sub> |
 | 112 | [Rawan Salem](https://github.com/rrawann) <sub>&#64;rrawann</sub> | **32** | 130 | <sub>Hadhramout - Yemen</sub> |
 | 113 | [Abdullah Almsaodi](https://github.com/abdullahalmsaodi) <sub>&#64;abdullahalmsaodi</sub> | **32** | 11 | <sub>Yemen - Sana&#39;a</sub> |
@@ -790,7 +790,7 @@
 | 156 | [SomiahAldouis](https://github.com/SomiahAldouis) <sub>&#64;SomiahAldouis</sub> | **24** | 45 | <sub>Sana&#39;a - yemen</sub> |
 | 157 | [Hakim Alabbasi](https://github.com/HakimAl-Abbasi) <sub>&#64;HakimAl-Abbasi</sub> | **24** | 43 | <sub>Yemen,Sana&#39;a</sub> |
 | 158 | [BASEL AHMED](https://github.com/basel-th) <sub>&#64;basel-th</sub> | **24** | 25 | <sub>ADEN - YEMEN</sub> |
-| 159 | [المبرمج اسامة فاضل](https://github.com/HACKSOSS) <sub>&#64;HACKSOSS</sub> | **24** | 22 | <sub>Yemen</sub> |
+| 159 | [المبرمج اسامة فاضل](https://github.com/HACKSOSS) <sub>&#64;HACKSOSS</sub> | **24** | 23 | <sub>Yemen</sub> |
 | 160 | [Khawla Mohammed](https://github.com/khawla-Moh) <sub>&#64;khawla-Moh</sub> | **24** | 22 | <sub>Yemen ,Sana&#39;a</sub> |
 | 161 | [Al-aqua](https://github.com/Al-aqua) <sub>&#64;Al-aqua</sub> | **24** | 19 | <sub>Yemen, Sana&#39;a</sub> |
 | 162 | [Mohammed Al-jaberi](https://github.com/MohammedALjaberi) <sub>&#64;MohammedALjaberi</sub> | **23** | 122 | <sub>Yemen</sub> |

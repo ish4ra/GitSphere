@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -234,16 +234,16 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/CryceTruly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CryceTruly/bookmarker-api"><b>CryceTruly/bookmarker-api</b></a><br><sub>Flask REST API Tutorial</sub></td>
+<td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/mizani"><b>has2k1/mizani</b></a><br><sub>A scales package for python</sub></td>
 <td align="right"><b>71</b></td>
-<td align="right">59</td>
+<td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/mizani"><b>has2k1/mizani</b></a><br><sub>A scales package for python</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">21</td>
+<td><img src="https://github.com/CryceTruly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CryceTruly/bookmarker-api"><b>CryceTruly/bookmarker-api</b></a><br><sub>Flask REST API Tutorial</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>

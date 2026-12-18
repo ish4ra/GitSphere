@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 319</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 323</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1076,11 +1076,11 @@
 | 434 | [Abdirizak Abdullahi](https://github.com/Abdirsak) <sub>&#64;Abdirsak</sub> | **4** | 20 | <sub>Mogadishu , Somalia</sub> |
 | 435 | [Imran Ahmed](https://github.com/imranDv1) <sub>&#64;imranDv1</sub> | **4** | 18 | <sub>somalia</sub> |
 | 436 | [Bashiir Awdiini](https://github.com/Awdiini) <sub>&#64;Awdiini</sub> | **4** | 17 | <sub>Mogadishu Somalia</sub> |
-| 437 | [Sacad Mohamed](https://github.com/Sacadmohamed) <sub>&#64;Sacadmohamed</sub> | **4** | 17 | <sub>Somalia</sub> |
-| 438 | [Sara](https://github.com/saruuja) <sub>&#64;saruuja</sub> | **4** | 17 | <sub>Somalia</sub> |
-| 439 | [Eng Abdirahman Dahir](https://github.com/Abdirahman-git) <sub>&#64;Abdirahman-git</sub> | **4** | 16 | <sub>Bakaaro, Banadir, Mogadishu, So…</sub> |
-| 440 | [Aoub Ak](https://github.com/aoubak) <sub>&#64;aoubak</sub> | **4** | 16 | <sub>SOMALIA</sub> |
-| 441 | [Mohamed Dahir Osman](https://github.com/mohameddahir57) <sub>&#64;mohameddahir57</sub> | **4** | 16 | <sub>Somalia,Mogadishu</sub> |
+| 437 | [Mohamed Dahir Osman](https://github.com/mohameddahir57) <sub>&#64;mohameddahir57</sub> | **4** | 17 | <sub>Somalia,Mogadishu</sub> |
+| 438 | [Sacad Mohamed](https://github.com/Sacadmohamed) <sub>&#64;Sacadmohamed</sub> | **4** | 17 | <sub>Somalia</sub> |
+| 439 | [Sara](https://github.com/saruuja) <sub>&#64;saruuja</sub> | **4** | 17 | <sub>Somalia</sub> |
+| 440 | [Eng Abdirahman Dahir](https://github.com/Abdirahman-git) <sub>&#64;Abdirahman-git</sub> | **4** | 16 | <sub>Bakaaro, Banadir, Mogadishu, So…</sub> |
+| 441 | [Aoub Ak](https://github.com/aoubak) <sub>&#64;aoubak</sub> | **4** | 16 | <sub>SOMALIA</sub> |
 | 442 | [Abdirahim Ali Salad](https://github.com/abdirhinali8) <sub>&#64;abdirhinali8</sub> | **4** | 15 | <sub>Mogadishu,Somalia</sub> |
 | 443 | [mohamed abdullahi kasim](https://github.com/AmiinBoss) <sub>&#64;AmiinBoss</sub> | **4** | 15 | <sub>Somalia</sub> |
 | 444 | [Ali Mohamed](https://github.com/amohamed31) <sub>&#64;amohamed31</sub> | **4** | 15 | <sub>Mogadishu, Somalia</sub> |

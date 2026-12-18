@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/tinabyte"><img src="https://avatars.githubusercontent.com/u/96496840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinabyte"><b>Tina Chi</b></a><br><sub>&#64;tinabyte · 624 followers</sub></td>
+<td><a href="https://github.com/tinabyte"><img src="https://avatars.githubusercontent.com/u/96496840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinabyte"><b>Tina Chi</b></a><br><sub>&#64;tinabyte · 625 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">25</td>
 <td align="right">3</td>

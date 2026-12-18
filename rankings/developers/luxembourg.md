@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 351</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 359</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qdm12"><b>Quentin McGaw</b></a><br><sub>&#64;qdm12</sub></td>
-<td align="right"><b>859</b></td>
+<td align="right"><b>860</b></td>
 <td align="right">72</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmind"><b>Médéric Hurier (Fmind)</b></a><br><sub>&#64;fmind</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>313</b></td>
 <td align="right">175</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -863,9 +863,9 @@
 | 229 | [Mir Tanvir](https://github.com/mirtanvirislam) <sub>&#64;mirtanvirislam</sub> | **28** | 2 | <sub>Luxembourg, Luxembourg</sub> |
 | 230 | [Emir Ayar](https://github.com/eercanayar) <sub>&#64;eercanayar</sub> | **27** | 47 | <sub>Luxembourg</sub> |
 | 231 | [Benoît Durand](https://github.com/duranbe) <sub>&#64;duranbe</sub> | **27** | 41 | <sub>Luxembourg</sub> |
-| 232 | [Alex Nesovic](https://github.com/alexnesov) <sub>&#64;alexnesov</sub> | **27** | 32 | <sub>Luxembourg</sub> |
-| 233 | [Christophe Trefois](https://github.com/Trefex) <sub>&#64;Trefex</sub> | **27** | 32 | <sub>Luxembourg</sub> |
-| 234 | [Pierre PACI](https://github.com/PPACI) <sub>&#64;PPACI</sub> | **27** | 31 | <sub>Luxembourg</sub> |
+| 232 | [Pierre PACI](https://github.com/PPACI) <sub>&#64;PPACI</sub> | **27** | 33 | <sub>Luxembourg</sub> |
+| 233 | [Alex Nesovic](https://github.com/alexnesov) <sub>&#64;alexnesov</sub> | **27** | 32 | <sub>Luxembourg</sub> |
+| 234 | [Christophe Trefois](https://github.com/Trefex) <sub>&#64;Trefex</sub> | **27** | 32 | <sub>Luxembourg</sub> |
 | 235 | [Johan CHOUQUET](https://github.com/johanchouquet) <sub>&#64;johanchouquet</sub> | **27** | 24 | <sub>Luxembourg</sub> |
 | 236 | [Dr. Wazen Shbair](https://github.com/wshbair) <sub>&#64;wshbair</sub> | **27** | 21 | <sub>Luxembourg</sub> |
 | 237 | [Aleksandr Beliakov](https://github.com/bsanchezb) <sub>&#64;bsanchezb</sub> | **27** | 11 | <sub>Luxembourg</sub> |

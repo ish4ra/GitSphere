@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -598,128 +598,128 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/FutureVS"><img src="https://avatars.githubusercontent.com/u/276253415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FutureVS"><b>FutureVS</b></a><br><sub>&#64;FutureVS</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">2</td>
+<td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/zbrandt"><img src="https://avatars.githubusercontent.com/u/40130046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zbrandt"><b>Zachary Brandt</b></a><br><sub>&#64;zbrandt</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">16</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Angus-C-git"><img src="https://avatars.githubusercontent.com/u/44337835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angus-C-git"><b>Angus</b></a><br><sub>&#64;Angus-C-git</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">30</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/PicasoTheDeal"><img src="https://avatars.githubusercontent.com/u/85729145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PicasoTheDeal"><b>Tetstack</b></a><br><sub>&#64;PicasoTheDeal</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">25</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/f1u77y"><img src="https://avatars.githubusercontent.com/u/11313125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f1u77y"><b>Bogdan Sinitsyn</b></a><br><sub>&#64;f1u77y</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">16</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/LaplacianSpell"><img src="https://avatars.githubusercontent.com/u/81501144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaplacianSpell"><b>Pan Di</b></a><br><sub>&#64;LaplacianSpell</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">16</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/dedifferentiator"><img src="https://avatars.githubusercontent.com/u/32426842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dedifferentiator"><b>413x</b></a><br><sub>&#64;dedifferentiator</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">7</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/El-Vim55"><img src="https://avatars.githubusercontent.com/u/54971953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/El-Vim55"><b>gnoblin</b></a><br><sub>&#64;El-Vim55</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">6</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/jp4x4n72"><img src="https://avatars.githubusercontent.com/u/54542165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jp4x4n72"><b>JZ</b></a><br><sub>&#64;jp4x4n72</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">6</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/kiwitwo"><img src="https://avatars.githubusercontent.com/u/111437961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiwitwo"><b>kiwi</b></a><br><sub>&#64;kiwitwo</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/pevensey"><img src="https://avatars.githubusercontent.com/u/33005311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pevensey"><b>Yulianto P</b></a><br><sub>&#64;pevensey</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">24</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/vysciera"><img src="https://avatars.githubusercontent.com/u/77761679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vysciera"><b>jam</b></a><br><sub>&#64;vysciera</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">23</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/lukeanthony007"><img src="https://avatars.githubusercontent.com/u/111171675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukeanthony007"><b>Lucas</b></a><br><sub>&#64;lukeanthony007</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">85</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/healingdrawing"><img src="https://avatars.githubusercontent.com/u/39751647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/healingdrawing"><b>Healing Drawing</b></a><br><sub>&#64;healingdrawing</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">47</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Allysht"><img src="https://avatars.githubusercontent.com/u/81968946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allysht"><b>Allysht</b></a><br><sub>&#64;Allysht</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">45</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/littlepriceonu"><img src="https://avatars.githubusercontent.com/u/63677850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/littlepriceonu"><b>Little</b></a><br><sub>&#64;littlepriceonu</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">26</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/mar-wir"><img src="https://avatars.githubusercontent.com/u/17495526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mar-wir"><b>Marco Wirthlin</b></a><br><sub>&#64;mar-wir</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">21</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/P-nguin"><img src="https://avatars.githubusercontent.com/u/67513371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/P-nguin"><b>Daniel Zhao</b></a><br><sub>&#64;P-nguin</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">20</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/king-siong"><img src="https://avatars.githubusercontent.com/u/102788505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/king-siong"><b>King-Siong Si</b></a><br><sub>&#64;king-siong</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">16</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 </tbody>
@@ -732,22 +732,22 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Dooley&#95;labs](https://github.com/elderlabs) <sub>&#64;elderlabs</sub> | **13** | 13 | <sub>Antarctica</sub> |
-| 102 | [Ozan Yücel](https://github.com/ozan-yucel) <sub>&#64;ozan-yucel</sub> | **13** | 12 | <sub>Antarctica</sub> |
-| 103 | [Alex](https://github.com/Wang-sx0103) <sub>&#64;Wang-sx0103</sub> | **13** | 9 | <sub>Antarctica</sub> |
-| 104 | [Vorapol Rinsatitnon](https://github.com/thongtech) <sub>&#64;thongtech</sub> | **13** | 5 | <sub>Antarctica</sub> |
-| 105 | [Xuwei Li](https://github.com/XL19860214) <sub>&#64;XL19860214</sub> | **12** | 43 | <sub>Antarctica</sub> |
-| 106 | [Penguin](https://github.com/PenguinNexus) <sub>&#64;PenguinNexus</sub> | **12** | 30 | <sub>Antarctica</sub> |
-| 107 | [Bran](https://github.com/wubran) <sub>&#64;wubran</sub> | **12** | 25 | <sub>antarctica</sub> |
-| 108 | [K](https://github.com/blipk) <sub>&#64;blipk</sub> | **12** | 24 | <sub>Antarctica</sub> |
-| 109 | [253153](https://github.com/253153) <sub>&#64;253153</sub> | **12** | 8 | <sub>Antarctica</sub> |
-| 110 | [CodexSec](https://github.com/CodexTech0X) <sub>&#64;CodexTech0X</sub> | **11** | 52 | <sub>antarctica</sub> |
-| 111 | [phanijsp](https://github.com/phanijsp) <sub>&#64;phanijsp</sub> | **11** | 48 | <sub>Antarctica</sub> |
-| 112 | [hazel](https://github.com/sentiensilencx) <sub>&#64;sentiensilencx</sub> | **11** | 35 | <sub>Earth, Antarctica</sub> |
-| 113 | [Maximilian David Eipper](https://github.com/meipp) <sub>&#64;meipp</sub> | **11** | 19 | <sub>Antarctica</sub> |
-| 114 | [Qi Zhang](https://github.com/Vermillion-de) <sub>&#64;Vermillion-de</sub> | **11** | 8 | <sub>Antarctica</sub> |
-| 115 | [FOLLOW ME ON GITHUB LUL](https://github.com/yolo360swagscope) <sub>&#64;yolo360swagscope</sub> | **11** | 3 | <sub>Penguin Village, Antarctica</sub> |
-| 116 | [FutureVS](https://github.com/FutureVS) <sub>&#64;FutureVS</sub> | **11** | 2 | <sub>Antarctica</sub> |
+| 101 | [King-Siong Si](https://github.com/king-siong) <sub>&#64;king-siong</sub> | **13** | 16 | <sub>Antarctica</sub> |
+| 102 | [Dooley&#95;labs](https://github.com/elderlabs) <sub>&#64;elderlabs</sub> | **13** | 13 | <sub>Antarctica</sub> |
+| 103 | [Ozan Yücel](https://github.com/ozan-yucel) <sub>&#64;ozan-yucel</sub> | **13** | 12 | <sub>Antarctica</sub> |
+| 104 | [Alex](https://github.com/Wang-sx0103) <sub>&#64;Wang-sx0103</sub> | **13** | 9 | <sub>Antarctica</sub> |
+| 105 | [Vorapol Rinsatitnon](https://github.com/thongtech) <sub>&#64;thongtech</sub> | **13** | 5 | <sub>Antarctica</sub> |
+| 106 | [Xuwei Li](https://github.com/XL19860214) <sub>&#64;XL19860214</sub> | **12** | 43 | <sub>Antarctica</sub> |
+| 107 | [Penguin](https://github.com/PenguinNexus) <sub>&#64;PenguinNexus</sub> | **12** | 30 | <sub>Antarctica</sub> |
+| 108 | [Bran](https://github.com/wubran) <sub>&#64;wubran</sub> | **12** | 25 | <sub>antarctica</sub> |
+| 109 | [K](https://github.com/blipk) <sub>&#64;blipk</sub> | **12** | 24 | <sub>Antarctica</sub> |
+| 110 | [253153](https://github.com/253153) <sub>&#64;253153</sub> | **12** | 8 | <sub>Antarctica</sub> |
+| 111 | [CodexSec](https://github.com/CodexTech0X) <sub>&#64;CodexTech0X</sub> | **11** | 52 | <sub>antarctica</sub> |
+| 112 | [phanijsp](https://github.com/phanijsp) <sub>&#64;phanijsp</sub> | **11** | 48 | <sub>Antarctica</sub> |
+| 113 | [hazel](https://github.com/sentiensilencx) <sub>&#64;sentiensilencx</sub> | **11** | 35 | <sub>Earth, Antarctica</sub> |
+| 114 | [Maximilian David Eipper](https://github.com/meipp) <sub>&#64;meipp</sub> | **11** | 19 | <sub>Antarctica</sub> |
+| 115 | [Qi Zhang](https://github.com/Vermillion-de) <sub>&#64;Vermillion-de</sub> | **11** | 8 | <sub>Antarctica</sub> |
+| 116 | [FOLLOW ME ON GITHUB LUL](https://github.com/yolo360swagscope) <sub>&#64;yolo360swagscope</sub> | **11** | 3 | <sub>Penguin Village, Antarctica</sub> |
 | 117 | [v0g3lSec](https://github.com/v0g3lSec) <sub>&#64;v0g3lSec</sub> | **11** | 1 | <sub>Antarctica</sub> |
 | 118 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **10** | 38 | <sub>Antarctica</sub> |
 | 119 | [Zerogoki00](https://github.com/Zerogoki00) <sub>&#64;Zerogoki00</sub> | **10** | 17 | <sub>Antarctica</sub> |

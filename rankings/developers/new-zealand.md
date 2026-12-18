@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 398</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,17 +556,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/iiiyu"><img src="https://avatars.githubusercontent.com/u/1130144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiiyu"><b>Ewan Xiao</b></a><br><sub>&#64;iiiyu</sub></td>
-<td align="right"><b>327</b></td>
-<td align="right">135</td>
-<td><sub>New Zealand</sub></td>
+<td><a href="https://github.com/mosajjal"><img src="https://avatars.githubusercontent.com/u/10158936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mosajjal"><b>Ali</b></a><br><sub>&#64;mosajjal</sub></td>
+<td align="right"><b>329</b></td>
+<td align="right">82</td>
+<td><sub>Auckland, Aotearoa</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/mosajjal"><img src="https://avatars.githubusercontent.com/u/10158936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mosajjal"><b>Ali</b></a><br><sub>&#64;mosajjal</sub></td>
+<td><a href="https://github.com/iiiyu"><img src="https://avatars.githubusercontent.com/u/1130144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiiyu"><b>Ewan Xiao</b></a><br><sub>&#64;iiiyu</sub></td>
 <td align="right"><b>327</b></td>
-<td align="right">82</td>
-<td><sub>Auckland, Aotearoa</sub></td>
+<td align="right">136</td>
+<td><sub>New Zealand</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/blitz-research"><img src="https://avatars.githubusercontent.com/u/3487554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blitz-research"><b>Mark Sibly</b></a><br><sub>&#64;blitz-research</sub></td>
+<td align="right"><b>307</b></td>
+<td align="right">61</td>
+<td><sub>New Zealand</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/Widdershin"><img src="https://avatars.githubusercontent.com/u/398365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Widdershin"><b>Nick Johnstone</b></a><br><sub>&#64;Widdershin</sub></td>
 <td align="right"><b>306</b></td>
 <td align="right">247</td>
 <td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/blitz-research"><img src="https://avatars.githubusercontent.com/u/3487554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blitz-research"><b>Mark Sibly</b></a><br><sub>&#64;blitz-research</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">61</td>
-<td><sub>New Zealand</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>

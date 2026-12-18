@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 351</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 357</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/sunny250984"><img src="https://avatars.githubusercontent.com/u/113693244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunny250984"><b>Sunny</b></a><br><sub>&#64;sunny250984</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>319</b></td>
 <td align="right">30</td>
 <td><sub>Latvia</sub></td>
 </tr>
@@ -992,19 +992,19 @@
 | 350 | [zemzale](https://github.com/zemzale) <sub>&#64;zemzale</sub> | **18** | 47 | <sub>Latvia</sub> |
 | 351 | [Didzis Gosko](https://github.com/didzis) <sub>&#64;didzis</sub> | **18** | 42 | <sub>Latvia</sub> |
 | 352 | [Aivis](https://github.com/aabele) <sub>&#64;aabele</sub> | **18** | 34 | <sub>Riga, Latvia</sub> |
-| 353 | [olegel](https://github.com/olegel) <sub>&#64;olegel</sub> | **18** | 28 | <sub>Latvia</sub> |
-| 354 | [Rai](https://github.com/sillyrai) <sub>&#64;sillyrai</sub> | **18** | 28 | <sub>Latvia</sub> |
-| 355 | [Diamondtroller](https://github.com/Diamondtroller) <sub>&#64;Diamondtroller</sub> | **18** | 14 | <sub>Latvia</sub> |
-| 356 | [Francesco Mussi](https://github.com/FrancescoMussi) <sub>&#64;FrancescoMussi</sub> | **18** | 14 | <sub>Riga, Latvia</sub> |
-| 357 | [Martins Pilsetnieks](https://github.com/pilsetnieks) <sub>&#64;pilsetnieks</sub> | **18** | 8 | <sub>Riga, Latvia</sub> |
-| 358 | [Anton Kozachenko](https://github.com/kazak600) <sub>&#64;kazak600</sub> | **18** | 6 | <sub>Latvia</sub> |
-| 359 | [Renars Liepins](https://github.com/renarl) <sub>&#64;renarl</sub> | **18** | 4 | <sub>Latvia</sub> |
-| 360 | [Seva Mihailov](https://github.com/cheelahim) <sub>&#64;cheelahim</sub> | **18** | 0 | <sub>Latvia</sub> |
-| 361 | [Krišjānis Veinbahs](https://github.com/kshaa) <sub>&#64;kshaa</sub> | **17** | 68 | <sub>Riga, Latvia</sub> |
-| 362 | [Ismet Okatar](https://github.com/okatarismet) <sub>&#64;okatarismet</sub> | **17** | 54 | <sub>Riga, Latvia</sub> |
-| 363 | [Davis Namsons](https://github.com/dnamsons) <sub>&#64;dnamsons</sub> | **17** | 40 | <sub>Riga, Latvia</sub> |
-| 364 | [Edgars Košovojs](https://github.com/kosovojs) <sub>&#64;kosovojs</sub> | **17** | 31 | <sub>Riga, Latvia</sub> |
-| 365 | [Viesturs Kavacs](https://github.com/kavacky) <sub>&#64;kavacky</sub> | **17** | 29 | <sub>Latvia</sub> |
+| 353 | [Rai](https://github.com/sillyrai) <sub>&#64;sillyrai</sub> | **18** | 28 | <sub>Latvia</sub> |
+| 354 | [Diamondtroller](https://github.com/Diamondtroller) <sub>&#64;Diamondtroller</sub> | **18** | 14 | <sub>Latvia</sub> |
+| 355 | [Francesco Mussi](https://github.com/FrancescoMussi) <sub>&#64;FrancescoMussi</sub> | **18** | 14 | <sub>Riga, Latvia</sub> |
+| 356 | [Martins Pilsetnieks](https://github.com/pilsetnieks) <sub>&#64;pilsetnieks</sub> | **18** | 8 | <sub>Riga, Latvia</sub> |
+| 357 | [Anton Kozachenko](https://github.com/kazak600) <sub>&#64;kazak600</sub> | **18** | 6 | <sub>Latvia</sub> |
+| 358 | [Renars Liepins](https://github.com/renarl) <sub>&#64;renarl</sub> | **18** | 4 | <sub>Latvia</sub> |
+| 359 | [Seva Mihailov](https://github.com/cheelahim) <sub>&#64;cheelahim</sub> | **18** | 0 | <sub>Latvia</sub> |
+| 360 | [Krišjānis Veinbahs](https://github.com/kshaa) <sub>&#64;kshaa</sub> | **17** | 68 | <sub>Riga, Latvia</sub> |
+| 361 | [Ismet Okatar](https://github.com/okatarismet) <sub>&#64;okatarismet</sub> | **17** | 54 | <sub>Riga, Latvia</sub> |
+| 362 | [Davis Namsons](https://github.com/dnamsons) <sub>&#64;dnamsons</sub> | **17** | 40 | <sub>Riga, Latvia</sub> |
+| 363 | [Edgars Košovojs](https://github.com/kosovojs) <sub>&#64;kosovojs</sub> | **17** | 31 | <sub>Riga, Latvia</sub> |
+| 364 | [Viesturs Kavacs](https://github.com/kavacky) <sub>&#64;kavacky</sub> | **17** | 29 | <sub>Latvia</sub> |
+| 365 | [olegel](https://github.com/olegel) <sub>&#64;olegel</sub> | **17** | 28 | <sub>Latvia</sub> |
 | 366 | [harcenkom954](https://github.com/harcenkom954) <sub>&#64;harcenkom954</sub> | **17** | 18 | <sub>Latvia</sub> |
 | 367 | [A V I X I T Y](https://github.com/avixityyt) <sub>&#64;avixityyt</sub> | **17** | 16 | <sub>Latvia</sub> |
 | 368 | [Edgars Jekabsons](https://github.com/edgarsj) <sub>&#64;edgarsj</sub> | **17** | 16 | <sub>Riga, Latvia</sub> |

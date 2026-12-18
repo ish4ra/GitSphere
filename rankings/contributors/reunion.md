@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 436</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 185</sub> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 436</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 186</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>185</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>186</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -80,6 +80,15 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/Ingeniir"><img src="https://avatars.githubusercontent.com/u/60319664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ingeniir"><b>Hoareau Cédric</b></a><br><sub>&#64;Ingeniir · 0 followers</sub></td>
+<td align="right"><b>984</b></td>
+<td align="right">827</td>
+<td align="right">139</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/MichelDM974"><img src="https://avatars.githubusercontent.com/u/145096134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichelDM974"><b>Michel Delhomme</b></a><br><sub>&#64;MichelDM974 · 0 followers</sub></td>
 <td align="right"><b>940</b></td>
 <td align="right">937</td>
@@ -88,20 +97,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
-<td><a href="https://github.com/Popwers"><img src="https://avatars.githubusercontent.com/u/57935732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Popwers"><b>Lionel Bataille</b></a><br><sub>&#64;Popwers · 4 followers</sub></td>
-<td align="right"><b>852</b></td>
-<td align="right">667</td>
-<td align="right">183</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">9</td>
-<td><a href="https://github.com/Ingeniir"><img src="https://avatars.githubusercontent.com/u/60319664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ingeniir"><b>Hoareau Cédric</b></a><br><sub>&#64;Ingeniir · 0 followers</sub></td>
-<td align="right"><b>726</b></td>
-<td align="right">603</td>
-<td align="right">106</td>
+<td><a href="https://github.com/Popwers"><img src="https://avatars.githubusercontent.com/u/57935732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Popwers"><b>Lionel Bataille</b></a><br><sub>&#64;Popwers · 4 followers</sub></td>
+<td align="right"><b>853</b></td>
+<td align="right">668</td>
+<td align="right">183</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -207,11 +207,11 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/John361"><img src="https://avatars.githubusercontent.com/u/20155208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/John361"><b>John</b></a><br><sub>&#64;John361 · 4 followers</sub></td>
-<td align="right"><b>343</b></td>
-<td align="right">261</td>
-<td align="right">49</td>
+<td align="right"><b>357</b></td>
+<td align="right">269</td>
+<td align="right">53</td>
 <td align="right">0</td>
-<td align="right">29</td>
+<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/ju-lit-hein"><img src="https://avatars.githubusercontent.com/u/84654883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ju-lit-hein"><b>Julien Ferdinand</b></a><br><sub>&#64;ju-lit-hein · 12 followers</sub></td>
+<td align="right"><b>319</b></td>
+<td align="right">110</td>
+<td align="right">71</td>
+<td align="right">115</td>
+<td align="right">22</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/Jonathan97480"><img src="https://avatars.githubusercontent.com/u/59934702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jonathan97480"><b>Gauvin jonathan</b></a><br><sub>&#64;Jonathan97480 · 0 followers</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">282</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/jonathan-pyt"><img src="https://avatars.githubusercontent.com/u/10241192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathan-pyt"><b>Payet Jonathan</b></a><br><sub>&#64;jonathan-pyt · 4 followers</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">286</td>
@@ -241,7 +250,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/arthur-girardin-calbe"><img src="https://avatars.githubusercontent.com/u/159119425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthur-girardin-calbe"><b>Arthur Girardin--Calbe</b></a><br><sub>&#64;arthur-girardin-calbe · 4 followers</sub></td>
 <td align="right"><b>289</b></td>
 <td align="right">222</td>
@@ -250,22 +259,13 @@
 <td align="right">37</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/pjsebastien"><img src="https://avatars.githubusercontent.com/u/77431104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjsebastien"><b>sebastien PIERREJEAN</b></a><br><sub>&#64;pjsebastien · 1 followers</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">260</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/ju-lit-hein"><img src="https://avatars.githubusercontent.com/u/84654883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ju-lit-hein"><b>Julien Ferdinand</b></a><br><sub>&#64;ju-lit-hein · 12 followers</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">85</td>
-<td align="right">43</td>
-<td align="right">113</td>
-<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–185
+### Ranks 101–186
 
 <details>
-<summary><b>Ranks 101–185</b></summary>
+<summary><b>Ranks 101–186</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1019,6 +1019,7 @@
 | 183 | [Stockage-Reunion](https://github.com/stockage-reunion) <sub>&#64;stockage-reunion</sub> | **1** | 0 | 0 | 0 | 0 |
 | 184 | [M. TELISMART JEROME](https://github.com/TELISMART) <sub>&#64;TELISMART</sub> | **1** | 0 | 0 | 0 | 0 |
 | 185 | [Un P’tit Tuk en Plus](https://github.com/unptittukenplus) <sub>&#64;unptittukenplus</sub> | **1** | 0 | 0 | 0 | 0 |
+| 186 | [TheYab974](https://github.com/zhobbitone-hue) <sub>&#64;zhobbitone-hue</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1033,10 +1034,10 @@
 | 🥈 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **533** | #1 |
 | 🥉 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **266** | #2 |
 | 4 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **188** | #11 |
-| 5 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **183** | #8 |
-| 6 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **127** | #20 |
-| 7 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **120** | #5 |
-| 8 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **106** | #9 |
+| 5 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **183** | #9 |
+| 6 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **139** | #7 |
+| 7 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **127** | #20 |
+| 8 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **120** | #5 |
 | 9 | [Alwyn974](https://github.com/alwyn974) <sub>&#64;alwyn974</sub> | **76** | #4 |
 | 10 | [Marc-André Lureau](https://github.com/elmarco) <sub>&#64;elmarco</sub> | **72** | #6 |
 
@@ -1048,7 +1049,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **272** | #11 |
-| 🥈 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **113** | #27 |
+| 🥈 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **115** | #23 |
 | 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **48** | #19 |
 | 4 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **40** | #1 |
 | 5 | [Yochann](https://github.com/YFPM) <sub>&#64;YFPM</sub> | **28** | #42 |
@@ -1070,19 +1071,19 @@
 | 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **183** | #19 |
 | 4 | [Lucien Rivière](https://github.com/Say-Goodbi) <sub>&#64;Say-Goodbi</sub> | **66** | #34 |
 | 5 | [Théo Futol](https://github.com/theo-futol) <sub>&#64;theo-futol</sub> | **39** | #56 |
-| 6 | [Arthur Girardin--Calbe](https://github.com/arthur-girardin-calbe) <sub>&#64;arthur-girardin-calbe</sub> | **37** | #25 |
+| 6 | [Arthur Girardin--Calbe](https://github.com/arthur-girardin-calbe) <sub>&#64;arthur-girardin-calbe</sub> | **37** | #26 |
 | 7 | [Gaël EDMOND](https://github.com/GryphusOneSeven) <sub>&#64;GryphusOneSeven</sub> | **33** | #32 |
-| 8 | [v2f806](https://github.com/vincelhx) <sub>&#64;vincelhx</sub> | **30** | #39 |
-| 9 | [John](https://github.com/John361) <sub>&#64;John361</sub> | **29** | #21 |
-| 10 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **22** | #27 |
+| 8 | [John](https://github.com/John361) <sub>&#64;John361</sub> | **31** | #21 |
+| 9 | [v2f806](https://github.com/vincelhx) <sub>&#64;vincelhx</sub> | **30** | #39 |
+| 10 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **22** | #23 |
 
 </details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 434 of 436 discovered developers (2 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 436 of 436 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

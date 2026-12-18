@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 441</sub> | <a href="../contributors/gambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
+| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/gambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>441</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>442</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GM.json">JSON</a>
 
 </div>
 
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><a href="https://github.com/turkbull"><img src="https://avatars.githubusercontent.com/u/217206167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turkbull"><b>RingoTheBeatle</b></a><br><sub>&#64;turkbull</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–441
+### Ranks 101–442
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -886,7 +886,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–441</b></summary>
+<summary><b>Ranks 251–442</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -1078,9 +1078,10 @@
 | 436 | [Alh Abubacarr Joof](https://github.com/tayloraj259) <sub>&#64;tayloraj259</sub> | **0** | 0 | <sub>The Gambia, Brikama Nyambai</sub> |
 | 437 | [Tida Janneh](https://github.com/TidaJanneh) <sub>&#64;TidaJanneh</sub> | **0** | 0 | <sub>Kololi</sub> |
 | 438 | [Leopold Tientcheu](https://github.com/tientcheuleo) <sub>&#64;tientcheuleo</sub> | **0** | 0 | <sub>The Gambia</sub> |
-| 439 | [Information Technology Communication As…](https://github.com/utg-itca) <sub>&#64;utg-itca</sub> | **0** | 0 | <sub>The Gambia</sub> |
-| 440 | [Yama](https://github.com/yamzi88) <sub>&#64;yamzi88</sub> | **0** | 0 | <sub>Gambia</sub> |
-| 441 | [Yusuf Yatabarry](https://github.com/YYatabarry) <sub>&#64;YYatabarry</sub> | **0** | 0 | <sub>Gambia</sub> |
+| 439 | [TrueHydara Foundation](https://github.com/truehydara1) <sub>&#64;truehydara1</sub> | **0** | 0 | <sub>Kerewan</sub> |
+| 440 | [Information Technology Communication As…](https://github.com/utg-itca) <sub>&#64;utg-itca</sub> | **0** | 0 | <sub>The Gambia</sub> |
+| 441 | [Yama](https://github.com/yamzi88) <sub>&#64;yamzi88</sub> | **0** | 0 | <sub>Gambia</sub> |
+| 442 | [Yusuf Yatabarry](https://github.com/YYatabarry) <sub>&#64;YYatabarry</sub> | **0** | 0 | <sub>Gambia</sub> |
 
 </details>
 
@@ -1116,8 +1117,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 441 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 61 of 108 in round 1.
+- Organizations are excluded. 442 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 64 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

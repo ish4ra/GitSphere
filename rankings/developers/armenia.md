@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -791,14 +791,14 @@
 | 157 | [Dima Paloskin](https://github.com/dimapaloskin) <sub>&#64;dimapaloskin</sub> | **47** | 140 | <sub>Armenia</sub> |
 | 158 | [Karen](https://github.com/nerdyslacker) <sub>&#64;nerdyslacker</sub> | **47** | 42 | <sub>Hadrut, Armenia</sub> |
 | 159 | [Semyon Moroz](https://github.com/donbarbos) <sub>&#64;donbarbos</sub> | **47** | 17 | <sub>Yerevan, Armenia</sub> |
-| 160 | [Vlad Starkovsky](https://github.com/starkovsky) <sub>&#64;starkovsky</sub> | **47** | 4 | <sub>Yerevan, Armenia</sub> |
-| 161 | [amir valizadeh](https://github.com/amir-valizadeh) <sub>&#64;amir-valizadeh</sub> | **46** | 27 | <sub>Yerevan, Armenia</sub> |
-| 162 | [Tina DiPierro](https://github.com/adipierro) <sub>&#64;adipierro</sub> | **46** | 25 | <sub>Yerevan, Armenia</sub> |
-| 163 | [Aghasi Lorsabyan](https://github.com/lorsabyan) <sub>&#64;lorsabyan</sub> | **46** | 22 | <sub>Yerevan, Armenia</sub> |
-| 164 | [Daniil Shatukhin](https://github.com/daniilshat) <sub>&#64;daniilshat</sub> | **46** | 21 | <sub>Armenia, Yerevan</sub> |
-| 165 | [Valery Asiryan](https://github.com/asiryan) <sub>&#64;asiryan</sub> | **46** | 15 | <sub>Armenia, Yerevan</sub> |
-| 166 | [Robert](https://github.com/iamrobertgrigoryan) <sub>&#64;iamrobertgrigoryan</sub> | **46** | 12 | <sub>Yerevan, Armenia</sub> |
-| 167 | [Dmitriy Kulagin](https://github.com/DmitriyKulagin) <sub>&#64;DmitriyKulagin</sub> | **46** | 6 | <sub>Armenia</sub> |
+| 160 | [amir valizadeh](https://github.com/amir-valizadeh) <sub>&#64;amir-valizadeh</sub> | **46** | 27 | <sub>Yerevan, Armenia</sub> |
+| 161 | [Tina DiPierro](https://github.com/adipierro) <sub>&#64;adipierro</sub> | **46** | 25 | <sub>Yerevan, Armenia</sub> |
+| 162 | [Aghasi Lorsabyan](https://github.com/lorsabyan) <sub>&#64;lorsabyan</sub> | **46** | 22 | <sub>Yerevan, Armenia</sub> |
+| 163 | [Daniil Shatukhin](https://github.com/daniilshat) <sub>&#64;daniilshat</sub> | **46** | 21 | <sub>Armenia, Yerevan</sub> |
+| 164 | [Valery Asiryan](https://github.com/asiryan) <sub>&#64;asiryan</sub> | **46** | 15 | <sub>Armenia, Yerevan</sub> |
+| 165 | [Robert](https://github.com/iamrobertgrigoryan) <sub>&#64;iamrobertgrigoryan</sub> | **46** | 12 | <sub>Yerevan, Armenia</sub> |
+| 166 | [Dmitriy Kulagin](https://github.com/DmitriyKulagin) <sub>&#64;DmitriyKulagin</sub> | **46** | 6 | <sub>Armenia</sub> |
+| 167 | [Vlad Starkovsky](https://github.com/starkovsky) <sub>&#64;starkovsky</sub> | **46** | 4 | <sub>Yerevan, Armenia</sub> |
 | 168 | [Ivan Fateev](https://github.com/PoisonousJohn) <sub>&#64;PoisonousJohn</sub> | **45** | 94 | <sub>Armenia, Yerevan</sub> |
 | 169 | [Denis Ryabov](https://github.com/dryabov) <sub>&#64;dryabov</sub> | **45** | 47 | <sub>Armenia</sub> |
 | 170 | [Farshad Noravesh](https://github.com/farshad-nsh) <sub>&#64;farshad-nsh</sub> | **45** | 27 | <sub>Armenia</sub> |

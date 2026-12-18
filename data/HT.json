@@ -5,7 +5,7 @@
 "country": {"code":"HT","name":"Haiti","slug":"haiti"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":113,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":57,"terms":92,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":113,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":60,"terms":92,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk4NDE4MzAy","name":"icheck","nameWithOwner":"drgullin/icheck","url":"https://github.com/drgullin/icheck","description":"Highly customizable checkboxes and radio buttons (jQuery & Zepto)","stars":7271,"forks":1569,"primaryLanguage":"CSS","license":null,"createdAt":"2013-02-25T21:09:25Z","pushedAt":"2020-12-19T03:59:54Z","archived":false,"owner":{"login":"drgullin","name":"Damir Gubaidullin","type":"User","url":"https://github.com/drgullin","location":"Source","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOJGGQ8A","name":"use-whisper","nameWithOwner":"chengsokdara/use-whisper","url":"https://github.com/chengsokdara/use-whisper","description":"React hook for OpenAI Whisper with speech recorder, real-time transcription, and silence removal built-in","stars":784,"forks":139,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2023-03-06T16:37:33Z","pushedAt":"2024-04-30T12:12:27Z","archived":false,"owner":{"login":"chengsokdara","name":"Sokdara Cheng","type":"User","url":"https://github.com/chengsokdara","location":"Source","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOMZBH3w","name":"FAMOUS-XD","nameWithOwner":"Famous-Tech/FAMOUS-XD","url":"https://github.com/Famous-Tech/FAMOUS-XD","description":null,"stars":3,"forks":1,"primaryLanguage":"JavaScript","license":null,"createdAt":"2024-07-20T21:27:35Z","pushedAt":"2024-07-31T20:37:19Z","archived":false,"owner":{"login":"Famous-Tech","name":"FAMOUS-TECH","type":"User","url":"https://github.com/Famous-Tech","location":"Port-au-Prince, Haiti","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOIrdJKw","name":"first_test","nameWithOwner":"fredo509/first_test","url":"https://github.com/fredo509/first_test","description":"Microverse trials","stars":3,"forks":1,"primaryLanguage":"HTML","license":null,"createdAt":"2022-12-26T20:43:25Z","pushedAt":"2022-12-26T20:51:42Z","archived":false,"owner":{"login":"fredo509","name":"Fredo St Fleur","type":"User","url":"https://github.com/fredo509","location":"Haiti","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "c63f954988798f10",
-"updatedAt": "2026-12-18T03:37:05.906Z",
+"contentHash": "1db2cde97b341665",
+"updatedAt": "2026-12-18T06:14:27.638Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-18T03:37:05.906Z"
+"generatedAt": "2026-12-18T06:14:27.638Z"
 }

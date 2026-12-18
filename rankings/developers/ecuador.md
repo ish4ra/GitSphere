@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -797,12 +797,12 @@
 | 163 | [Roberto Esteves](https://github.com/restevesd) <sub>&#64;restevesd</sub> | **38** | 836 | <sub>Ecuador</sub> |
 | 164 | [saulfabreg Wii VC Project](https://github.com/saulfabregwiivc) <sub>&#64;saulfabregwiivc</sub> | **38** | 98 | <sub>Ecuador</sub> |
 | 165 | [Carlos V.](https://github.com/po5i) <sub>&#64;po5i</sub> | **38** | 61 | <sub>Ecuador</sub> |
-| 166 | [Juan Pablo Cadena Aguilar](https://github.com/jpcadena) <sub>&#64;jpcadena</sub> | **38** | 60 | <sub>Guayaquil, Ecuador</sub> |
-| 167 | [Marcelo Argotti Gómez](https://github.com/margottig) <sub>&#64;margottig</sub> | **38** | 55 | <sub>Quito, Ecuador</sub> |
-| 168 | [Agustin Camino](https://github.com/acamino) <sub>&#64;acamino</sub> | **38** | 22 | <sub>Quito, Ecuador</sub> |
-| 169 | [Oscar Bernal](https://github.com/obernal) <sub>&#64;obernal</sub> | **38** | 19 | <sub>Ecuador</sub> |
-| 170 | [dverap](https://github.com/danielvera69) <sub>&#64;danielvera69</sub> | **37** | 50 | <sub>Ecuador</sub> |
-| 171 | [Bryan Aguilar](https://github.com/baguilar6174) <sub>&#64;baguilar6174</sub> | **36** | 64 | <sub>Riobamba, Ecuador</sub> |
+| 166 | [Marcelo Argotti Gómez](https://github.com/margottig) <sub>&#64;margottig</sub> | **38** | 55 | <sub>Quito, Ecuador</sub> |
+| 167 | [Agustin Camino](https://github.com/acamino) <sub>&#64;acamino</sub> | **38** | 22 | <sub>Quito, Ecuador</sub> |
+| 168 | [Oscar Bernal](https://github.com/obernal) <sub>&#64;obernal</sub> | **38** | 19 | <sub>Ecuador</sub> |
+| 169 | [dverap](https://github.com/danielvera69) <sub>&#64;danielvera69</sub> | **37** | 50 | <sub>Ecuador</sub> |
+| 170 | [Bryan Aguilar](https://github.com/baguilar6174) <sub>&#64;baguilar6174</sub> | **36** | 64 | <sub>Riobamba, Ecuador</sub> |
+| 171 | [Juan Pablo Cadena Aguilar](https://github.com/jpcadena) <sub>&#64;jpcadena</sub> | **36** | 60 | <sub>Guayaquil, Ecuador</sub> |
 | 172 | [SantiagoM](https://github.com/smunoz1988) <sub>&#64;smunoz1988</sub> | **36** | 49 | <sub>Ecuador</sub> |
 | 173 | [Jonathan García Alvarez](https://github.com/ElPitagoras14) <sub>&#64;ElPitagoras14</sub> | **36** | 45 | <sub>Guayaquil, Ecuador</sub> |
 | 174 | [David Lucero Sigcho](https://github.com/DavidLuceroSigcho) <sub>&#64;DavidLuceroSigcho</sub> | **36** | 34 | <sub>Quito, Ecuador</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,929 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,949 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

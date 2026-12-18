@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 352</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -773,11 +773,11 @@
 | 139 | [Edison Neza](https://github.com/edisonneza) <sub>&#64;edisonneza</sub> | **18** | 16 | <sub>Durres, Albania</sub> |
 | 140 | [Çlirim Furriku](https://github.com/clirimfurriku) <sub>&#64;clirimfurriku</sub> | **18** | 14 | <sub>Albania</sub> |
 | 141 | [Eugen](https://github.com/geni94) <sub>&#64;geni94</sub> | **18** | 13 | <sub>Tirana, Albania</sub> |
-| 142 | [grt107](https://github.com/grt107) <sub>&#64;grt107</sub> | **18** | 5 | <sub>Albania</sub> |
-| 143 | [Naun Telo](https://github.com/NuniTelo) <sub>&#64;NuniTelo</sub> | **17** | 128 | <sub>Albania</sub> |
-| 144 | [Jozefin B.](https://github.com/jozefini) <sub>&#64;jozefini</sub> | **17** | 36 | <sub>Albania</sub> |
-| 145 | [Joni Baboci](https://github.com/dbaboci) <sub>&#64;dbaboci</sub> | **17** | 30 | <sub>Tirana, Albania</sub> |
-| 146 | [Algent Albrahimi](https://github.com/algent-al) <sub>&#64;algent-al</sub> | **17** | 11 | <sub>Durres, Albania</sub> |
+| 142 | [Algent Albrahimi](https://github.com/algent-al) <sub>&#64;algent-al</sub> | **18** | 11 | <sub>Durres, Albania</sub> |
+| 143 | [grt107](https://github.com/grt107) <sub>&#64;grt107</sub> | **18** | 5 | <sub>Albania</sub> |
+| 144 | [Naun Telo](https://github.com/NuniTelo) <sub>&#64;NuniTelo</sub> | **17** | 128 | <sub>Albania</sub> |
+| 145 | [Jozefin B.](https://github.com/jozefini) <sub>&#64;jozefini</sub> | **17** | 36 | <sub>Albania</sub> |
+| 146 | [Joni Baboci](https://github.com/dbaboci) <sub>&#64;dbaboci</sub> | **17** | 30 | <sub>Tirana, Albania</sub> |
 | 147 | [Enkel Dervishi](https://github.com/enkelll1) <sub>&#64;enkelll1</sub> | **17** | 10 | <sub>Albania</sub> |
 | 148 | [Mariglen Doda](https://github.com/Mariglendoda) <sub>&#64;Mariglendoda</sub> | **17** | 8 | <sub>Tirana, Albania</sub> |
 | 149 | [dr1be](https://github.com/dribehub) <sub>&#64;dribehub</sub> | **17** | 6 | <sub>Tirana, Albania</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
+| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 385</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/aliBenhenia"><img src="https://avatars.githubusercontent.com/u/95689141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliBenhenia"><b>Ali ben hnia</b></a><br><sub>&#64;aliBenhenia</sub></td>
-<td align="right"><b>320</b></td>
+<td align="right"><b>319</b></td>
 <td align="right">31</td>
 <td><sub>el jadida</sub></td>
 </tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/ezakariaa"><img src="https://avatars.githubusercontent.com/u/135072807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezakariaa"><b>Zakaria ELORCHE</b></a><br><sub>&#64;ezakariaa</sub></td>
 <td align="right"><b>307</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><sub>Casablanca, Morocco</sub></td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/bashichda"><img src="https://avatars.githubusercontent.com/u/96314125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashichda"><b>Youssef Ichda</b></a><br><sub>&#64;bashichda</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">21</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/salahmanaa"><img src="https://avatars.githubusercontent.com/u/168567916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahmanaa"><b>salaheddine manaa</b></a><br><sub>&#64;salahmanaa</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">19</td>
 <td><sub>tanger , morocco</sub></td>
 </tr>
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><a href="https://github.com/Akramz"><img src="https://avatars.githubusercontent.com/u/11509740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akramz"><b>Akram Zaytar</b></a><br><sub>&#64;Akramz</sub></td>
 <td align="right"><b>290</b></td>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><sub>Tangier, Morocco</sub></td>
 </tr>
 <tr>
@@ -620,14 +620,14 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/madanimkhitar22-beep"><img src="https://avatars.githubusercontent.com/u/228516289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madanimkhitar22-beep"><b>El Madani El mkhitar (madani004)</b></a><br><sub>&#64;madanimkhitar22-beep</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">12</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/khalidrika"><img src="https://avatars.githubusercontent.com/u/162338977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalidrika"><b>Khalid Trichine</b></a><br><sub>&#64;khalidrika</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">56</td>
 <td><sub>fes</sub></td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/devops2626"><img src="https://avatars.githubusercontent.com/u/286506320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devops2626"><b>Barki Mustapha</b></a><br><sub>&#64;devops2626</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">261</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -1406,14 +1406,14 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Shakir El Amrani](https://github.com/AmraniCh) <sub>&#64;AmraniCh</sub> | **55** | 57 | <sub>Rabat, Morocco</sub> |
-| 752 | [Imad IDALI OUALI](https://github.com/ImadIdaliouali) <sub>&#64;ImadIdaliouali</sub> | **55** | 48 | <sub>Essaouira, Morocco</sub> |
-| 753 | [El Amraoui Khalil](https://github.com/khalilelamraoui) <sub>&#64;khalilelamraoui</sub> | **55** | 41 | <sub>Meknès, Morocco</sub> |
-| 754 | [Yassir Acharki](https://github.com/yassiracharki) <sub>&#64;yassiracharki</sub> | **55** | 31 | <sub>Tangier, Morocco</sub> |
-| 755 | [achraf sabbar](https://github.com/a-sabbar) <sub>&#64;a-sabbar</sub> | **55** | 24 | <sub>Morocco</sub> |
-| 756 | [Moussa Zoungrana](https://github.com/moussazoungrana) <sub>&#64;moussazoungrana</sub> | **55** | 14 | <sub>Casablanca/Morocco</sub> |
-| 757 | [Aiman Errajiy](https://github.com/wis-aerrajiy) <sub>&#64;wis-aerrajiy</sub> | **54** | 77 | <sub>Ben guerir - Morocco</sub> |
-| 758 | [Zakaria Kasmi](https://github.com/sFinOe) <sub>&#64;sFinOe</sub> | **54** | 59 | <sub>Casablanca, Morocco</sub> |
+| 751 | [Imad IDALI OUALI](https://github.com/ImadIdaliouali) <sub>&#64;ImadIdaliouali</sub> | **55** | 48 | <sub>Essaouira, Morocco</sub> |
+| 752 | [El Amraoui Khalil](https://github.com/khalilelamraoui) <sub>&#64;khalilelamraoui</sub> | **55** | 41 | <sub>Meknès, Morocco</sub> |
+| 753 | [Yassir Acharki](https://github.com/yassiracharki) <sub>&#64;yassiracharki</sub> | **55** | 31 | <sub>Tangier, Morocco</sub> |
+| 754 | [achraf sabbar](https://github.com/a-sabbar) <sub>&#64;a-sabbar</sub> | **55** | 24 | <sub>Morocco</sub> |
+| 755 | [Moussa Zoungrana](https://github.com/moussazoungrana) <sub>&#64;moussazoungrana</sub> | **55** | 14 | <sub>Casablanca/Morocco</sub> |
+| 756 | [Aiman Errajiy](https://github.com/wis-aerrajiy) <sub>&#64;wis-aerrajiy</sub> | **54** | 77 | <sub>Ben guerir - Morocco</sub> |
+| 757 | [Zakaria Kasmi](https://github.com/sFinOe) <sub>&#64;sFinOe</sub> | **54** | 59 | <sub>Casablanca, Morocco</sub> |
+| 758 | [Shakir El Amrani](https://github.com/AmraniCh) <sub>&#64;AmraniCh</sub> | **54** | 57 | <sub>Rabat, Morocco</sub> |
 | 759 | [Mouad Bennani](https://github.com/GunDalf101) <sub>&#64;GunDalf101</sub> | **54** | 49 | <sub>Morocco</sub> |
 | 760 | [Yassin BENNKHAY](https://github.com/yassine-bennkhay) <sub>&#64;yassine-bennkhay</sub> | **54** | 44 | <sub>Fez, Morocco</sub> |
 | 761 | [abdellatif outegnit](https://github.com/abdellatif-outegnit) <sub>&#64;abdellatif-outegnit</sub> | **54** | 43 | <sub>Morocco/Casablanca</sub> |
@@ -1480,22 +1480,22 @@
 | 822 | [Ilyas Benhssine](https://github.com/IlyasDiker) <sub>&#64;IlyasDiker</sub> | **49** | 99 | <sub>Rabat, Morocco</sub> |
 | 823 | [Haitam Elgharras](https://github.com/Haitam-Elgharras) <sub>&#64;Haitam-Elgharras</sub> | **49** | 88 | <sub>Morocco</sub> |
 | 824 | [Ayoub Mabrouk](https://github.com/Ayoub-Mabrouk) <sub>&#64;Ayoub-Mabrouk</sub> | **49** | 76 | <sub>Morocco</sub> |
-| 825 | [soufiane bouanani](https://github.com/bouanani-soufiane) <sub>&#64;bouanani-soufiane</sub> | **49** | 64 | <sub>Morocco</sub> |
-| 826 | [Abdelhalim El Ouardy](https://github.com/1337fury) <sub>&#64;1337fury</sub> | **49** | 50 | <sub>Morocco/Tetouan</sub> |
-| 827 | [Reda Ganoutre](https://github.com/Reda-Ganoutre01) <sub>&#64;Reda-Ganoutre01</sub> | **49** | 43 | <sub>Morocco</sub> |
-| 828 | [younes meskafe](https://github.com/senyoudev) <sub>&#64;senyoudev</sub> | **49** | 38 | <sub>Morocco</sub> |
-| 829 | [lait-zet](https://github.com/Lhcenzetta) <sub>&#64;Lhcenzetta</sub> | **49** | 31 | <sub>Agadir, Morocco</sub> |
-| 830 | [El. Id.](https://github.com/imedly) <sub>&#64;imedly</sub> | **49** | 24 | <sub>Morocco</sub> |
-| 831 | [Salah Eddine Zemmouri](https://github.com/salaheddine-zemmouri) <sub>&#64;salaheddine-zemmouri</sub> | **49** | 24 | <sub>Morocco</sub> |
-| 832 | [SOUMIA&#95;23](https://github.com/SouaOui) <sub>&#64;SouaOui</sub> | **49** | 21 | <sub>Morocco</sub> |
-| 833 | [Badreddine MOUHASSINE](https://github.com/MOUHASSINE-badreddine) <sub>&#64;MOUHASSINE-badreddine</sub> | **49** | 18 | <sub>Rabat, Morocco</sub> |
-| 834 | [Aymane Benaissa](https://github.com/Pinkyboi) <sub>&#64;Pinkyboi</sub> | **49** | 14 | <sub>khouribga, Morocco</sub> |
-| 835 | [saphya](https://github.com/Sofia888u) <sub>&#64;Sofia888u</sub> | **49** | 6 | <sub>MOROCCO</sub> |
-| 836 | [&#64;aqwaqw12](https://github.com/Aqwaqw12) <sub>&#64;Aqwaqw12</sub> | **49** | 2 | <sub>morocco</sub> |
-| 837 | [Mohammed Bounaga](https://github.com/medbounaga) <sub>&#64;medbounaga</sub> | **49** | 1 | <sub>Morocco</sub> |
-| 838 | [Fadel Ellah ERRAMI // ⴼⴰⴷⴻⵍ ⴻⵍⵍⴰⵃ ⴻⵔⵔⴰⵎⵉ](https://github.com/FADELELLAHerrami) <sub>&#64;FADELELLAHerrami</sub> | **48** | 81 | <sub>Morocco,casablanca</sub> |
-| 839 | [Youssef Lagtab](https://github.com/YoussefLagtab) <sub>&#64;YoussefLagtab</sub> | **48** | 70 | <sub>Morocco</sub> |
-| 840 | [Said](https://github.com/sboukiou) <sub>&#64;sboukiou</sub> | **48** | 69 | <sub>Benguerir-Morocco</sub> |
+| 825 | [Said](https://github.com/sboukiou) <sub>&#64;sboukiou</sub> | **49** | 70 | <sub>Benguerir-Morocco</sub> |
+| 826 | [soufiane bouanani](https://github.com/bouanani-soufiane) <sub>&#64;bouanani-soufiane</sub> | **49** | 64 | <sub>Morocco</sub> |
+| 827 | [Abdelhalim El Ouardy](https://github.com/1337fury) <sub>&#64;1337fury</sub> | **49** | 50 | <sub>Morocco/Tetouan</sub> |
+| 828 | [Reda Ganoutre](https://github.com/Reda-Ganoutre01) <sub>&#64;Reda-Ganoutre01</sub> | **49** | 43 | <sub>Morocco</sub> |
+| 829 | [younes meskafe](https://github.com/senyoudev) <sub>&#64;senyoudev</sub> | **49** | 38 | <sub>Morocco</sub> |
+| 830 | [lait-zet](https://github.com/Lhcenzetta) <sub>&#64;Lhcenzetta</sub> | **49** | 31 | <sub>Agadir, Morocco</sub> |
+| 831 | [El. Id.](https://github.com/imedly) <sub>&#64;imedly</sub> | **49** | 24 | <sub>Morocco</sub> |
+| 832 | [Salah Eddine Zemmouri](https://github.com/salaheddine-zemmouri) <sub>&#64;salaheddine-zemmouri</sub> | **49** | 24 | <sub>Morocco</sub> |
+| 833 | [SOUMIA&#95;23](https://github.com/SouaOui) <sub>&#64;SouaOui</sub> | **49** | 21 | <sub>Morocco</sub> |
+| 834 | [Badreddine MOUHASSINE](https://github.com/MOUHASSINE-badreddine) <sub>&#64;MOUHASSINE-badreddine</sub> | **49** | 18 | <sub>Rabat, Morocco</sub> |
+| 835 | [Aymane Benaissa](https://github.com/Pinkyboi) <sub>&#64;Pinkyboi</sub> | **49** | 14 | <sub>khouribga, Morocco</sub> |
+| 836 | [saphya](https://github.com/Sofia888u) <sub>&#64;Sofia888u</sub> | **49** | 6 | <sub>MOROCCO</sub> |
+| 837 | [&#64;aqwaqw12](https://github.com/Aqwaqw12) <sub>&#64;Aqwaqw12</sub> | **49** | 2 | <sub>morocco</sub> |
+| 838 | [Mohammed Bounaga](https://github.com/medbounaga) <sub>&#64;medbounaga</sub> | **49** | 1 | <sub>Morocco</sub> |
+| 839 | [Fadel Ellah ERRAMI // ⴼⴰⴷⴻⵍ ⴻⵍⵍⴰⵃ ⴻⵔⵔⴰⵎⵉ](https://github.com/FADELELLAHerrami) <sub>&#64;FADELELLAHerrami</sub> | **48** | 81 | <sub>Morocco,casablanca</sub> |
+| 840 | [Youssef Lagtab](https://github.com/YoussefLagtab) <sub>&#64;YoussefLagtab</sub> | **48** | 70 | <sub>Morocco</sub> |
 | 841 | [Naim](https://github.com/mininaim) <sub>&#64;mininaim</sub> | **48** | 65 | <sub>Morocco</sub> |
 | 842 | [Othmane N.](https://github.com/iietmoon) <sub>&#64;iietmoon</sub> | **48** | 58 | <sub>Casablanca, Morocco</sub> |
 | 843 | [Brahim Afassy](https://github.com/BrahimAfa) <sub>&#64;BrahimAfa</sub> | **48** | 52 | <sub>Morocco</sub> |

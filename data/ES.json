@@ -5,7 +5,7 @@
 "country": {"code":"ES","name":"Spain","slug":"spain"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":3200,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":102,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":125,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":3200,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":125,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOODsgVw","name":"system-prompts-and-models-of-ai-tools","nameWithOwner":"x1xhlol/system-prompts-and-models-of-ai-tools","url":"https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools","description":"FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qod…","stars":145213,"forks":34559,"primaryLanguage":null,"license":{"spdxId":"GPL-3.0"},"createdAt":"2025-03-05T16:38:29Z","pushedAt":"2026-10-12T15:19:01Z","archived":false,"owner":{"login":"x1xhlol","name":"Lucas Valbuena","type":"User","url":"https://github.com/x1xhlol","location":"Spain","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOR50T8g","name":"career-ops","nameWithOwner":"career-ops-hq/career-ops","url":"https://github.com/career-ops-hq/career-ops","description":"Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job…","stars":89119,"forks":16177,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2026-04-04T18:21:18Z","pushedAt":"2026-12-16T22:17:48Z","archived":false,"owner":{"login":"career-ops-hq","name":"career-ops","type":"Organization","url":"https://github.com/career-ops-hq","location":"Spain","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOHKKVmw","name":"WEF","nameWithOwner":"D3Ext/WEF","url":"https://github.com/D3Ext/WEF","description":"Wi-Fi Exploitation Framework","stars":3248,"forks":317,"primaryLanguage":"Shell","license":{"spdxId":"MIT"},"createdAt":"2022-04-11T14:30:22Z","pushedAt":"2025-09-24T21:56:35Z","archived":false,"owner":{"login":"D3Ext","name":"D3Ext","type":"User","url":"https://github.com/D3Ext","location":"Spain","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMTY3OTIyMzM=","name":"PyFlow","nameWithOwner":"pedroCabrera/PyFlow","url":"https://github.com/pedroCabrera/PyFlow","description":"Visual scripting framework for python","stars":3200,"forks":387,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2018-01-09T09:05:27Z","pushedAt":"2025-09-02T11:08:15Z","archived":false,"owner":{"login":"pedroCabrera","name":"Pedrito","type":"User","url":"https://github.com/pedroCabrera","location":"Spain","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "f4a1859b52397897",
-"updatedAt": "2026-12-17T17:03:26.355Z",
+"contentHash": "60992fff72b5731d",
+"updatedAt": "2026-12-18T06:14:27.638Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-17T17:03:26.355Z"
+"generatedAt": "2026-12-18T06:14:27.638Z"
 }

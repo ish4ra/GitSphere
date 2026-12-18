@@ -5,7 +5,7 @@
 "country": {"code":"JM","name":"Jamaica","slug":"jamaica"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":34,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":124,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":70,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":34,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":124,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":70,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOIe3OzA","name":"Harden-Windows-Security","nameWithOwner":"HotCakeX/Harden-Windows-Security","url":"https://github.com/HotCakeX/Harden-Windows-Security","description":"Harden Windows Safely, Securely using Official Supported Microsoft methods and proper explanation | Always up-to-date and works with the latest build of Window…","stars":4913,"forks":351,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2022-11-22T11:26:53Z","pushedAt":"2026-12-17T05:35:59Z","archived":false,"owner":{"login":"HotCakeX","name":"Violet Hansen","type":"User","url":"https://github.com/HotCakeX","location":"Silent Hill","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOUfTRnA","name":"Relapse-Exploit","nameWithOwner":"ntfargo/Relapse-Exploit","url":"https://github.com/ntfargo/Relapse-Exploit","description":"Exploit chain for PS5 7.00 - 13.60","stars":2761,"forks":660,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2026-09-17T19:45:13Z","pushedAt":"2026-09-30T19:28:05Z","archived":false,"owner":{"login":"ntfargo","name":"Nathan Fargo","type":"User","url":"https://github.com/ntfargo","location":"Silent Hill","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMzMyNjY1MzY=","name":"Godot-Ocean-Demo","nameWithOwner":"SIsilicon/Godot-Ocean-Demo","url":"https://github.com/SIsilicon/Godot-Ocean-Demo","description":"An ocean demo in Godot 3.0.","stars":34,"forks":8,"primaryLanguage":"GDScript","license":{"spdxId":"MIT"},"createdAt":"2018-05-13T19:09:23Z","pushedAt":"2020-11-19T17:30:34Z","archived":true,"owner":{"login":"SIsilicon","name":"Roujel Williams","type":"User","url":"https://github.com/SIsilicon","location":"St. Ann, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-16"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk4MTk5Mzc1Mg==","name":"UIKit-VSCode","nameWithOwner":"dons20/UIKit-VSCode","url":"https://github.com/dons20/UIKit-VSCode","description":"Snippets for UIkit 3.0 in Visual Studio Code","stars":34,"forks":4,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2017-02-14T22:04:23Z","pushedAt":"2025-04-17T18:39:42Z","archived":false,"owner":{"login":"dons20","name":"Keno C","type":"User","url":"https://github.com/dons20","location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "fd31819ade88a97b",
-"updatedAt": "2026-12-18T03:37:05.906Z",
+"contentHash": "bd60db609430a6e4",
+"updatedAt": "2026-12-18T06:14:27.638Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-18T03:37:05.906Z"
+"generatedAt": "2026-12-18T06:14:27.638Z"
 }
