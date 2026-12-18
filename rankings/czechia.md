@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 531</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 538</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/photopea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/photopea/photopea"><b>photopea/photopea</b></a><br><sub>Photopea is online image editor</sub></td>
-<td align="right"><b>8,562</b></td>
+<td align="right"><b>8,563</b></td>
 <td align="right">335</td>
 <td>—</td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/jose"><b>panva/jose</b></a><br><sub>JWA, JWS, JWE, JWT, JWK, JWKS for Node.js, Browser, Cloudflare Workers, Deno, Bun, and other Web-interoperable runtimes</sub></td>
-<td align="right"><b>7,924</b></td>
+<td align="right"><b>7,928</b></td>
 <td align="right">392</td>
 <td>TypeScript</td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/mosra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mosra/magnum"><b>mosra/magnum</b></a><br><sub>Lightweight and modular C++11 graphics middleware for games and data visualization</sub></td>
-<td align="right"><b>5,243</b></td>
+<td align="right"><b>5,242</b></td>
 <td align="right">465</td>
 <td>C++</td>
 </tr>
@@ -242,15 +242,15 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/hanickadot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hanickadot/compile-time-regular-expressions"><b>hanickadot/compile-time-regular-expressions</b></a><br><sub>Compile Time Regular Expression in C++</sub></td>
-<td align="right"><b>3,896</b></td>
+<td align="right"><b>3,895</b></td>
 <td align="right">209</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/node-oidc-provider"><b>panva/node-oidc-provider</b></a><br><sub>OpenID Certified™ OAuth 2.0 Authorization Server implementation for Node.js</sub></td>
-<td align="right"><b>3,876</b></td>
-<td align="right">798</td>
+<td align="right"><b>3,878</b></td>
+<td align="right">797</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Kobzol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kobzol/hardware-effects"><b>Kobzol/hardware-effects</b></a><br><sub>Demonstration of various hardware effects.</sub></td>
-<td align="right"><b>3,021</b></td>
+<td align="right"><b>3,022</b></td>
 <td align="right">166</td>
 <td>C++</td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/openid-client"><b>panva/openid-client</b></a><br><sub>OAuth 2 / OpenID Connect Client API for JavaScript Runtimes</sub></td>
-<td align="right"><b>2,457</b></td>
+<td align="right"><b>2,459</b></td>
 <td align="right">408</td>
 <td>TypeScript</td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/photopea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/photopea/UPNG.js"><b>photopea/UPNG.js</b></a><br><sub>Fast and advanced PNG (APNG) decoder and encoder (lossy / lossless)</sub></td>
-<td align="right"><b>2,229</b></td>
+<td align="right"><b>2,230</b></td>
 <td align="right">261</td>
 <td>JavaScript</td>
 </tr>
@@ -768,7 +768,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,480 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 137 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

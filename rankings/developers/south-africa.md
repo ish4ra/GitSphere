@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 437</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -820,9 +820,9 @@
 | 186 | [Martin Kruger](https://github.com/martink-rsa) <sub>&#64;martink-rsa</sub> | **117** | 107 | <sub>Cape Town, South Africa</sub> |
 | 187 | [Dirk Brand](https://github.com/dirkbrnd) <sub>&#64;dirkbrnd</sub> | **117** | 7 | <sub>Stellenbosch, South Africa</sub> |
 | 188 | [Matthew Baas](https://github.com/RF5) <sub>&#64;RF5</sub> | **116** | 22 | <sub>Western Cape, South Africa</sub> |
-| 189 | [Rehan van der Merwe](https://github.com/rehanvdm) <sub>&#64;rehanvdm</sub> | **114** | 63 | <sub>South Africa</sub> |
-| 190 | [Johann Kellerman](https://github.com/kellerza) <sub>&#64;kellerza</sub> | **114** | 43 | <sub>South Africa</sub> |
-| 191 | [Marco Carreira](https://github.com/MarcoVCarreira) <sub>&#64;MarcoVCarreira</sub> | **114** | 13 | <sub>Cape Town South Africa</sub> |
+| 189 | [Marco Carreira](https://github.com/MarcoVCarreira) <sub>&#64;MarcoVCarreira</sub> | **115** | 13 | <sub>Cape Town South Africa</sub> |
+| 190 | [Rehan van der Merwe](https://github.com/rehanvdm) <sub>&#64;rehanvdm</sub> | **114** | 64 | <sub>South Africa</sub> |
+| 191 | [Johann Kellerman](https://github.com/kellerza) <sub>&#64;kellerza</sub> | **114** | 43 | <sub>South Africa</sub> |
 | 192 | [Thabang Mposula](https://github.com/iarxii) <sub>&#64;iarxii</sub> | **113** | 115 | <sub>Johannesburg, South Africa</sub> |
 | 193 | [Michael E.](https://github.com/okmich) <sub>&#64;okmich</sub> | **113** | 52 | <sub>Johannesburg, South Africa</sub> |
 | 194 | [ordnmash](https://github.com/Ordnmash) <sub>&#64;Ordnmash</sub> | **113** | 19 | <sub>South Africa, Mpumalanga, Mkhuh…</sub> |
@@ -1674,7 +1674,7 @@
 | Western Cape | 8 | ▎ | #17 <a href="https://github.com/mortolian">&#64;mortolian</a> |
 | Midrand | 6 | ▎ | #74 <a href="https://github.com/GregSithole">&#64;GregSithole</a> |
 | Stellenbosch | 6 | ▎ | #128 <a href="https://github.com/DawievLill">&#64;DawievLill</a> |
-| Cape Town South Africa | 4 | ▏ | #191 <a href="https://github.com/MarcoVCarreira">&#64;MarcoVCarreira</a> |
+| Cape Town South Africa | 4 | ▏ | #189 <a href="https://github.com/MarcoVCarreira">&#64;MarcoVCarreira</a> |
 | Sandton | 4 | ▏ | #253 <a href="https://github.com/gtchakama">&#64;gtchakama</a> |
 | Remote | 3 | ▏ | #34 <a href="https://github.com/mrackwitz">&#64;mrackwitz</a> |
 | Port Elizabeth | 3 | ▏ | #54 <a href="https://github.com/ChappyInnova">&#64;ChappyInnova</a> |

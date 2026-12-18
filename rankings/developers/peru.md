@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 403</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 410</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1041,24 +1041,24 @@
 | 399 | [Angel Crispin](https://github.com/FaureGalliard) <sub>&#64;FaureGalliard</sub> | **29** | 9 | <sub>Peru</sub> |
 | 400 | [Carlos Santander](https://github.com/Gilgammesh) <sub>&#64;Gilgammesh</sub> | **28** | 135 | <sub>Peru</sub> |
 | 401 | [Jose Jan Pierre Sánchez Manosalva](https://github.com/gamunax) <sub>&#64;gamunax</sub> | **28** | 96 | <sub>Lima - Peru</sub> |
-| 402 | [Erick Escriba Arango](https://github.com/Aireck2) <sub>&#64;Aireck2</sub> | **28** | 64 | <sub>Lima, Peru</sub> |
-| 403 | [Renzo Avila](https://github.com/renzo-blockchain) <sub>&#64;renzo-blockchain</sub> | **28** | 63 | <sub>Peru</sub> |
-| 404 | [Carlos Becerra Rodriguez](https://github.com/carlosCharz) <sub>&#64;carlosCharz</sub> | **28** | 41 | <sub>Lima, Perú</sub> |
-| 405 | [Steve Ildefonso Santos](https://github.com/stiffis) <sub>&#64;stiffis</sub> | **28** | 34 | <sub>Peru</sub> |
-| 406 | [Julio Ruiz](https://github.com/JulioRuizdev) <sub>&#64;JulioRuizdev</sub> | **28** | 33 | <sub>Lima, Peru.</sub> |
-| 407 | [Gabriel Francisco Ventura Moreno](https://github.com/gabsss1) <sub>&#64;gabsss1</sub> | **28** | 28 | <sub>Peru</sub> |
-| 408 | [Maycol Quispe](https://github.com/Maycol-Knight) <sub>&#64;Maycol-Knight</sub> | **28** | 25 | <sub>Lima, Peru</sub> |
-| 409 | [Michael Suárez](https://github.com/MichaelSuarez0) <sub>&#64;MichaelSuarez0</sub> | **28** | 23 | <sub>Lima, Peru</sub> |
-| 410 | [Luis Alonso](https://github.com/AlonsoCN) <sub>&#64;AlonsoCN</sub> | **28** | 22 | <sub>Peru</sub> |
-| 411 | [Eduardo Paucar](https://github.com/EduDev06) <sub>&#64;EduDev06</sub> | **28** | 22 | <sub>Peru</sub> |
-| 412 | [Lucio Yen](https://github.com/LucioY250) <sub>&#64;LucioY250</sub> | **28** | 11 | <sub>Peru</sub> |
-| 413 | [Renzo Franco](https://github.com/MCss-18) <sub>&#64;MCss-18</sub> | **28** | 9 | <sub>Lima, Peru</sub> |
-| 414 | [Claudia Márquez](https://github.com/claudiamp) <sub>&#64;claudiamp</sub> | **28** | 5 | <sub>Lima, Peru</sub> |
-| 415 | [Herman Marin](https://github.com/coloradomarin) <sub>&#64;coloradomarin</sub> | **28** | 0 | <sub>Lima, Peru</sub> |
-| 416 | [Kalos Lazo](https://github.com/kaloslazo) <sub>&#64;kaloslazo</sub> | **28** | 0 | <sub>Lima, Perú</sub> |
-| 417 | [Cristian Lazo Quispe](https://github.com/CristianLazoQuispe) <sub>&#64;CristianLazoQuispe</sub> | **27** | 134 | <sub>Lima - Peru</sub> |
-| 418 | [Sebastian Bimbi](https://github.com/sebasbimbi) <sub>&#64;sebasbimbi</sub> | **27** | 67 | <sub>Peru</sub> |
-| 419 | [Carlos](https://github.com/carloshs92) <sub>&#64;carloshs92</sub> | **27** | 66 | <sub>Lima, Peru</sub> |
+| 402 | [Renzo Avila](https://github.com/renzo-blockchain) <sub>&#64;renzo-blockchain</sub> | **28** | 63 | <sub>Peru</sub> |
+| 403 | [Carlos Becerra Rodriguez](https://github.com/carlosCharz) <sub>&#64;carlosCharz</sub> | **28** | 41 | <sub>Lima, Perú</sub> |
+| 404 | [Steve Ildefonso Santos](https://github.com/stiffis) <sub>&#64;stiffis</sub> | **28** | 34 | <sub>Peru</sub> |
+| 405 | [Julio Ruiz](https://github.com/JulioRuizdev) <sub>&#64;JulioRuizdev</sub> | **28** | 33 | <sub>Lima, Peru.</sub> |
+| 406 | [Gabriel Francisco Ventura Moreno](https://github.com/gabsss1) <sub>&#64;gabsss1</sub> | **28** | 28 | <sub>Peru</sub> |
+| 407 | [Maycol Quispe](https://github.com/Maycol-Knight) <sub>&#64;Maycol-Knight</sub> | **28** | 25 | <sub>Lima, Peru</sub> |
+| 408 | [Michael Suárez](https://github.com/MichaelSuarez0) <sub>&#64;MichaelSuarez0</sub> | **28** | 23 | <sub>Lima, Peru</sub> |
+| 409 | [Luis Alonso](https://github.com/AlonsoCN) <sub>&#64;AlonsoCN</sub> | **28** | 22 | <sub>Peru</sub> |
+| 410 | [Eduardo Paucar](https://github.com/EduDev06) <sub>&#64;EduDev06</sub> | **28** | 22 | <sub>Peru</sub> |
+| 411 | [Lucio Yen](https://github.com/LucioY250) <sub>&#64;LucioY250</sub> | **28** | 11 | <sub>Peru</sub> |
+| 412 | [Renzo Franco](https://github.com/MCss-18) <sub>&#64;MCss-18</sub> | **28** | 9 | <sub>Lima, Peru</sub> |
+| 413 | [Claudia Márquez](https://github.com/claudiamp) <sub>&#64;claudiamp</sub> | **28** | 5 | <sub>Lima, Peru</sub> |
+| 414 | [Herman Marin](https://github.com/coloradomarin) <sub>&#64;coloradomarin</sub> | **28** | 0 | <sub>Lima, Peru</sub> |
+| 415 | [Kalos Lazo](https://github.com/kaloslazo) <sub>&#64;kaloslazo</sub> | **28** | 0 | <sub>Lima, Perú</sub> |
+| 416 | [Cristian Lazo Quispe](https://github.com/CristianLazoQuispe) <sub>&#64;CristianLazoQuispe</sub> | **27** | 134 | <sub>Lima - Peru</sub> |
+| 417 | [Sebastian Bimbi](https://github.com/sebasbimbi) <sub>&#64;sebasbimbi</sub> | **27** | 67 | <sub>Peru</sub> |
+| 418 | [Carlos](https://github.com/carloshs92) <sub>&#64;carloshs92</sub> | **27** | 66 | <sub>Lima, Peru</sub> |
+| 419 | [Erick Escriba Arango](https://github.com/Aireck2) <sub>&#64;Aireck2</sub> | **27** | 64 | <sub>Lima, Peru</sub> |
 | 420 | [Joshu.Dev](https://github.com/JosueP0721) <sub>&#64;JosueP0721</sub> | **27** | 50 | <sub>Trujillo, Peru</sub> |
 | 421 | [Ivo](https://github.com/ivoscc) <sub>&#64;ivoscc</sub> | **27** | 39 | <sub>Peru</sub> |
 | 422 | [Daniel Sanchez](https://github.com/daneelsan) <sub>&#64;daneelsan</sub> | **27** | 38 | <sub>Lima, Peru</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 432</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -826,18 +826,18 @@
 | 192 | [Fernando Miño](https://github.com/fernandor777) <sub>&#64;fernandor777</sub> | **33** | 293 | <sub>Ecuador</sub> |
 | 193 | [Cristhian David Recalde](https://github.com/crycodex) <sub>&#64;crycodex</sub> | **33** | 151 | <sub>Ecuador</sub> |
 | 194 | [Ricardo Arguello](https://github.com/rarguello) <sub>&#64;rarguello</sub> | **33** | 131 | <sub>Quito, Ecuador</sub> |
-| 195 | [Oscar Montero](https://github.com/XaviMontero) <sub>&#64;XaviMontero</sub> | **33** | 56 | <sub>Cuenca Ecuador</sub> |
-| 196 | [Jorge Andrés Padilla](https://github.com/jorgeandrespadilla) <sub>&#64;jorgeandrespadilla</sub> | **33** | 45 | <sub>Quito, Ecuador</sub> |
-| 197 | [Juan Pablo Zaldumbide](https://github.com/jzaldumbide) <sub>&#64;jzaldumbide</sub> | **33** | 44 | <sub>Quito, Ecuador</sub> |
-| 198 | [Tomás Pozo](https://github.com/tomaspozo) <sub>&#64;tomaspozo</sub> | **33** | 41 | <sub>Ecuador</sub> |
-| 199 | [Édgar Sánchez Gordón](https://github.com/edgarsanchez) <sub>&#64;edgarsanchez</sub> | **33** | 35 | <sub>Quito, Ecuador</sub> |
-| 200 | [Artificial Intelligence Group from UTPL](https://github.com/VAUTPL) <sub>&#64;VAUTPL</sub> | **33** | 27 | <sub>Loja, Ecuador</sub> |
-| 201 | [Pedro Palau](https://github.com/pedropalau) <sub>&#64;pedropalau</sub> | **33** | 21 | <sub>Quito, Ecuador</sub> |
-| 202 | [EDISON MENESES](https://github.com/EMENESES86) <sub>&#64;EMENESES86</sub> | **33** | 18 | <sub>ECUADOR</sub> |
-| 203 | [Washington Yandún Morales](https://github.com/WashingtonYandun) <sub>&#64;WashingtonYandun</sub> | **33** | 13 | <sub>Quito, Ecuador</sub> |
-| 204 | [Carlos David Taipe](https://github.com/CarlosTaipe) <sub>&#64;CarlosTaipe</sub> | **33** | 8 | <sub>From Quito - Ecuador</sub> |
-| 205 | [Vinicio Borja](https://github.com/Vinici0) <sub>&#64;Vinici0</sub> | **32** | 132 | <sub>Ecuador</sub> |
-| 206 | [Said Ruíz](https://github.com/JunLovin) <sub>&#64;JunLovin</sub> | **32** | 69 | <sub>Ecuador</sub> |
+| 195 | [Jorge Andrés Padilla](https://github.com/jorgeandrespadilla) <sub>&#64;jorgeandrespadilla</sub> | **33** | 45 | <sub>Quito, Ecuador</sub> |
+| 196 | [Juan Pablo Zaldumbide](https://github.com/jzaldumbide) <sub>&#64;jzaldumbide</sub> | **33** | 44 | <sub>Quito, Ecuador</sub> |
+| 197 | [Tomás Pozo](https://github.com/tomaspozo) <sub>&#64;tomaspozo</sub> | **33** | 41 | <sub>Ecuador</sub> |
+| 198 | [Édgar Sánchez Gordón](https://github.com/edgarsanchez) <sub>&#64;edgarsanchez</sub> | **33** | 35 | <sub>Quito, Ecuador</sub> |
+| 199 | [Artificial Intelligence Group from UTPL](https://github.com/VAUTPL) <sub>&#64;VAUTPL</sub> | **33** | 27 | <sub>Loja, Ecuador</sub> |
+| 200 | [Pedro Palau](https://github.com/pedropalau) <sub>&#64;pedropalau</sub> | **33** | 21 | <sub>Quito, Ecuador</sub> |
+| 201 | [EDISON MENESES](https://github.com/EMENESES86) <sub>&#64;EMENESES86</sub> | **33** | 18 | <sub>ECUADOR</sub> |
+| 202 | [Washington Yandún Morales](https://github.com/WashingtonYandun) <sub>&#64;WashingtonYandun</sub> | **33** | 13 | <sub>Quito, Ecuador</sub> |
+| 203 | [Carlos David Taipe](https://github.com/CarlosTaipe) <sub>&#64;CarlosTaipe</sub> | **33** | 8 | <sub>From Quito - Ecuador</sub> |
+| 204 | [Vinicio Borja](https://github.com/Vinici0) <sub>&#64;Vinici0</sub> | **32** | 132 | <sub>Ecuador</sub> |
+| 205 | [Said Ruíz](https://github.com/JunLovin) <sub>&#64;JunLovin</sub> | **32** | 69 | <sub>Ecuador</sub> |
+| 206 | [Oscar Montero](https://github.com/XaviMontero) <sub>&#64;XaviMontero</sub> | **32** | 56 | <sub>Cuenca Ecuador</sub> |
 | 207 | [Luis Abarca](https://github.com/TheLuisAbarca) <sub>&#64;TheLuisAbarca</sub> | **32** | 51 | <sub>Guayaquil, Ecuador</sub> |
 | 208 | [Marco Zambrano](https://github.com/marco-zambrano) <sub>&#64;marco-zambrano</sub> | **32** | 38 | <sub>Ecuador</sub> |
 | 209 | [wanb](https://github.com/bram70) <sub>&#64;bram70</sub> | **32** | 35 | <sub>Ecuador</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,018 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,050 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

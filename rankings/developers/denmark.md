@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 528</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebLague"><b>Sebastian Lague</b></a><br><sub>&#64;SebLague</sub></td>
-<td align="right"><b>24,669</b></td>
+<td align="right"><b>24,670</b></td>
 <td align="right">93</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -1283,15 +1283,15 @@
 | 633 | [Robin Madsen](https://github.com/superrob) <sub>&#64;superrob</sub> | **66** | 31 | <sub>Denmark</sub> |
 | 634 | [Tom Hvitved](https://github.com/hvitved) <sub>&#64;hvitved</sub> | **66** | 12 | <sub>Copenhagen, Denmark</sub> |
 | 635 | [Michael Vivet](https://github.com/vivet) <sub>&#64;vivet</sub> | **66** | 7 | <sub>Copenhagen</sub> |
-| 636 | [Dennis Iversen](https://github.com/diversen) <sub>&#64;diversen</sub> | **66** | 0 | <sub>Horsens</sub> |
-| 637 | [Nicolai Søborg](https://github.com/NicolaiSoeborg) <sub>&#64;NicolaiSoeborg</sub> | **65** | 82 | <sub>Denmark</sub> |
-| 638 | [Xazin](https://github.com/Xazin) <sub>&#64;Xazin</sub> | **65** | 53 | <sub>Denmark</sub> |
-| 639 | [Ludvig Renbo Olsen](https://github.com/LudvigOlsen) <sub>&#64;LudvigOlsen</sub> | **65** | 46 | <sub>Aarhus, Denmark</sub> |
-| 640 | [Harrison Bo Hua Zhu](https://github.com/harrisonzhu508) <sub>&#64;harrisonzhu508</sub> | **65** | 39 | <sub>Denmark</sub> |
-| 641 | [Anders Brander](https://github.com/abrander) <sub>&#64;abrander</sub> | **65** | 37 | <sub>Aalborg, Denmark</sub> |
-| 642 | [Jonas Schwartz](https://github.com/joscdk) <sub>&#64;joscdk</sub> | **65** | 18 | <sub>Copenhagen, Denmark</sub> |
-| 643 | [Rasmus R. Paulsen](https://github.com/RasmusRPaulsen) <sub>&#64;RasmusRPaulsen</sub> | **65** | 16 | <sub>Kgs. Lyngby</sub> |
-| 644 | [J. J. Knudsen](https://github.com/iskedk) <sub>&#64;iskedk</sub> | **65** | 10 | <sub>Tønder, Denmark</sub> |
+| 636 | [Nicolai Søborg](https://github.com/NicolaiSoeborg) <sub>&#64;NicolaiSoeborg</sub> | **65** | 82 | <sub>Denmark</sub> |
+| 637 | [Xazin](https://github.com/Xazin) <sub>&#64;Xazin</sub> | **65** | 53 | <sub>Denmark</sub> |
+| 638 | [Ludvig Renbo Olsen](https://github.com/LudvigOlsen) <sub>&#64;LudvigOlsen</sub> | **65** | 46 | <sub>Aarhus, Denmark</sub> |
+| 639 | [Harrison Bo Hua Zhu](https://github.com/harrisonzhu508) <sub>&#64;harrisonzhu508</sub> | **65** | 39 | <sub>Denmark</sub> |
+| 640 | [Anders Brander](https://github.com/abrander) <sub>&#64;abrander</sub> | **65** | 37 | <sub>Aalborg, Denmark</sub> |
+| 641 | [Jonas Schwartz](https://github.com/joscdk) <sub>&#64;joscdk</sub> | **65** | 18 | <sub>Copenhagen, Denmark</sub> |
+| 642 | [Rasmus R. Paulsen](https://github.com/RasmusRPaulsen) <sub>&#64;RasmusRPaulsen</sub> | **65** | 16 | <sub>Kgs. Lyngby</sub> |
+| 643 | [J. J. Knudsen](https://github.com/iskedk) <sub>&#64;iskedk</sub> | **65** | 10 | <sub>Tønder, Denmark</sub> |
+| 644 | [Dennis Iversen](https://github.com/diversen) <sub>&#64;diversen</sub> | **65** | 0 | <sub>Horsens</sub> |
 | 645 | [Peter Hoeg](https://github.com/peterhoeg) <sub>&#64;peterhoeg</sub> | **64** | 153 | <sub>Copenhagen, Denmark</sub> |
 | 646 | [Bence A. Tóth](https://github.com/bence-toth) <sub>&#64;bence-toth</sub> | **64** | 109 | <sub>Copenhagen, Denmark</sub> |
 | 647 | [Niels G. W. Serup](https://github.com/nqpz) <sub>&#64;nqpz</sub> | **64** | 98 | <sub>Copenhagen, Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,059 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,088 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

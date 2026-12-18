@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -864,7 +864,7 @@
 | 230 | [Valence Fredrick](https://github.com/valence-fred) <sub>&#64;valence-fred</sub> | **33** | 4 | <sub>Dar es Salaam, Tanzania</sub> |
 | 231 | [Kelvin Pius](https://github.com/mgs007) <sub>&#64;mgs007</sub> | **33** | 3 | <sub>Tanzania</sub> |
 | 232 | [BlessNathan](https://github.com/blessnathan01) <sub>&#64;blessnathan01</sub> | **32** | 95 | <sub>Dar es Salaam, Tanzania</sub> |
-| 233 | [Akil Khatri](https://github.com/AK1239) <sub>&#64;AK1239</sub> | **32** | 39 | <sub>Dar es Salaam, Tanzania</sub> |
+| 233 | [Akil Khatri](https://github.com/AK1239) <sub>&#64;AK1239</sub> | **32** | 40 | <sub>Dar es Salaam, Tanzania</sub> |
 | 234 | [Kevin James](https://github.com/iam-kevin) <sub>&#64;iam-kevin</sub> | **32** | 35 | <sub>Dar es Salaam, Tanzania</sub> |
 | 235 | [Ernest Mwinchumu](https://github.com/ernestmalcolm) <sub>&#64;ernestmalcolm</sub> | **32** | 30 | <sub>Dar es salaam, Tanzania</sub> |
 | 236 | [Gwakisa Mwangomo](https://github.com/gmwangomo) <sub>&#64;gmwangomo</sub> | **32** | 30 | <sub>mbeya-tanzania</sub> |

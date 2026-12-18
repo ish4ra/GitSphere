@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 484</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 491</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -774,7 +774,7 @@
 | 140 | [Eliseo Ávila](https://github.com/Cheosphere) <sub>&#64;Cheosphere</sub> | **117** | 57 | <sub>Santiago, Chile</sub> |
 | 141 | [Alejandro Exequiel Hernández Lara](https://github.com/Alejandrehl) <sub>&#64;Alejandrehl</sub> | **116** | 196 | <sub>Santiago, Chile</sub> |
 | 142 | [José Daniel Conejeros](https://github.com/JDConejeros) <sub>&#64;JDConejeros</sub> | **116** | 129 | <sub>Santiago, Chile</sub> |
-| 143 | [Mauricio Villa](https://github.com/heismauri) <sub>&#64;heismauri</sub> | **115** | 16 | <sub>Chile</sub> |
+| 143 | [Mauricio Villa](https://github.com/heismauri) <sub>&#64;heismauri</sub> | **115** | 17 | <sub>Chile</sub> |
 | 144 | [Fabián](https://github.com/Fabianko) <sub>&#64;Fabianko</sub> | **114** | 39 | <sub>Santiago, Chile</sub> |
 | 145 | [Eduardo Díaz](https://github.com/lnds) <sub>&#64;lnds</sub> | **113** | 204 | <sub>Santiago, Chile</sub> |
 | 146 | [Felipe Esteban Alejandro Kessi Bustos](https://github.com/Kessillox) <sub>&#64;Kessillox</sub> | **113** | 70 | <sub>Talcahuano, Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,095 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,132 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

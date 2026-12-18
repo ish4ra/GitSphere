@@ -793,8 +793,8 @@
   {"rank":784,"id":"MDQ6VXNlcjYxNTY1NTEw","login":"K503","name":"Kennedy Nkhata","url":"https://github.com/K503","avatarUrl":"https://avatars.githubusercontent.com/u/61565510?s=80&v=4","followers":1,"publicRepos":9,"location":"Lilongwe, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":785,"id":"U_kgDOCH4y8A","login":"RedsonNgwira","name":"Redson Ngwira","url":"https://github.com/RedsonNgwira","avatarUrl":"https://avatars.githubusercontent.com/u/142488304?s=80&v=4","followers":1,"publicRepos":9,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":786,"id":"U_kgDOEHTQOg","login":"Rodart265","name":"Rodrick Kabango","url":"https://github.com/Rodart265","avatarUrl":"https://avatars.githubusercontent.com/u/276090938?s=80&v=4","followers":1,"publicRepos":9,"location":"Lilongwe, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
-  {"rank":787,"id":"U_kgDOBtZkZw","login":"Samxxxi","name":"Samuel Kanjira","url":"https://github.com/Samxxxi","avatarUrl":"https://avatars.githubusercontent.com/u/114713703?s=80&v=4","followers":1,"publicRepos":9,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
-  {"rank":788,"id":"MDQ6VXNlcjUyNDkxNjQ0","login":"Zweli96","name":"Zweli Carmichael Golowa","url":"https://github.com/Zweli96","avatarUrl":"https://avatars.githubusercontent.com/u/52491644?s=80&v=4","followers":1,"publicRepos":9,"location":"Blantyre, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
+  {"rank":787,"id":"U_kgDOBtZkZw","login":"Samxxxi","name":"Samuel Kanjira","url":"https://github.com/Samxxxi","avatarUrl":"https://avatars.githubusercontent.com/u/114713703?s=80&v=4","followers":1,"publicRepos":9,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
+  {"rank":788,"id":"MDQ6VXNlcjUyNDkxNjQ0","login":"Zweli96","name":"Zweli Carmichael Golowa","url":"https://github.com/Zweli96","avatarUrl":"https://avatars.githubusercontent.com/u/52491644?s=80&v=4","followers":1,"publicRepos":9,"location":"Blantyre, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":789,"id":"U_kgDOCgrR8w","login":"Brighttroops","name":"Bright Fungula","url":"https://github.com/Brighttroops","avatarUrl":"https://avatars.githubusercontent.com/u/168481267?s=80&v=4","followers":1,"publicRepos":8,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":790,"id":"MDQ6VXNlcjQ5NDE4MzY1","login":"chagz13","name":"Bright Chagara","url":"https://github.com/chagz13","avatarUrl":"https://avatars.githubusercontent.com/u/49418365?s=80&v=4","followers":1,"publicRepos":8,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":791,"id":"MDQ6VXNlcjkxMTQ5OTQ4","login":"jmdumuka","name":"Joseph M","url":"https://github.com/jmdumuka","avatarUrl":"https://avatars.githubusercontent.com/u/91149948?s=80&v=4","followers":1,"publicRepos":8,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBsAESQ","login":"tonymphomilanzi","name":"Tony Milanzi","url":"https://github.com/tonymphomilanzi","avatarUrl":"https://avatars.githubusercontent.com/u/113247305?s=80&v=4","followers":0,"publicRepos":35,"location":"Blantyre,Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":1000,"id":"U_kgDOB30fsw","login":"Gideon-Phiri","name":"Gideon Phiri","url":"https://github.com/Gideon-Phiri","avatarUrl":"https://avatars.githubusercontent.com/u/125640627?s=80&v=4","followers":0,"publicRepos":29,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "cebafc4e0c7b7687",
-"updatedAt": "2026-12-18T17:33:16.018Z",
+"contentHash": "56e4c96e3b78fd49",
+"updatedAt": "2026-12-18T18:14:08.499Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-18T17:33:16.018Z"
+"generatedAt": "2026-12-18T18:14:08.499Z"
 }

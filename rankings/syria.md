@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 400</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/Yassin522.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yassin522/SchoolMate-App"><b>Yassin522/SchoolMate-App</b></a><br><sub>School Management System, The project is an Flutter application for the student, teacher and parents and also admin pan…</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">34</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><img src="https://github.com/AbdulrahmanNahhas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdulrahmanNahhas/nahhas-lms"><b>AbdulrahmanNahhas/nahhas-lms</b></a> <sub>archived</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/Yassin522.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yassin522/SchoolMate-App"><b>Yassin522/SchoolMate-App</b></a><br><sub>School Management System, The project is an Flutter application for the student, teacher and parents and also admin pan…</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">34</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -737,7 +737,7 @@
 | No language detected | 12 | █████ | 1.3k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
 | TypeScript | 8 | ███▍ | 589 | #16 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
 | HTML | 8 | ███▍ | 394 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
-| Dart | 7 | ███ | 380 | #15 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
+| Dart | 7 | ███ | 379 | #15 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
 | Blade | 6 | ██▌ | 201 | #51 <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise">Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;dia…</a> |
 | C++ | 5 | ██▏ | 300 | #27 <a href="https://github.com/YamanQD/AntWare">YamanQD/AntWare</a> |
 | PHP | 5 | ██▏ | 154 | #49 <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-ERP-private">Eng-Hasan-Hajjar/gg-repository-ERP-priv…</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 386</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 392</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1610,11 +1610,11 @@
 | 952 | [KALENGA MUMA](https://github.com/kalengamuma) <sub>&#64;kalengamuma</sub> | **1** | 22 | <sub>LUSAKA, ZAMBIA</sub> |
 | 953 | [Emmanuel Siamoonga](https://github.com/Emmanuel-cpp) <sub>&#64;Emmanuel-cpp</sub> | **1** | 21 | <sub>Livingstone, Zambia</sub> |
 | 954 | [Limpo Mwenya Musonda](https://github.com/hugoblade) <sub>&#64;hugoblade</sub> | **1** | 21 | <sub>Zambia</sub> |
-| 955 | [snawiti](https://github.com/snawiti) <sub>&#64;snawiti</sub> | **1** | 21 | <sub>Lusaka, Zambia</sub> |
-| 956 | [Frank Nyambe](https://github.com/BoNyambe-sudo) <sub>&#64;BoNyambe-sudo</sub> | **1** | 20 | <sub>Monze, Zambia</sub> |
-| 957 | [🚀 Siame:#&gt;](https://github.com/chriftech) <sub>&#64;chriftech</sub> | **1** | 20 | <sub>Lusaka, Zambia</sub> |
-| 958 | [Jae](https://github.com/RedcodeInk) <sub>&#64;RedcodeInk</sub> | **1** | 20 | <sub>Zambia</sub> |
-| 959 | [Joseph Sichula](https://github.com/JosephSich) <sub>&#64;JosephSich</sub> | **1** | 19 | <sub>Zambia</sub> |
+| 955 | [Joseph Sichula](https://github.com/JosephSich) <sub>&#64;JosephSich</sub> | **1** | 21 | <sub>Zambia</sub> |
+| 956 | [snawiti](https://github.com/snawiti) <sub>&#64;snawiti</sub> | **1** | 21 | <sub>Lusaka, Zambia</sub> |
+| 957 | [Frank Nyambe](https://github.com/BoNyambe-sudo) <sub>&#64;BoNyambe-sudo</sub> | **1** | 20 | <sub>Monze, Zambia</sub> |
+| 958 | [🚀 Siame:#&gt;](https://github.com/chriftech) <sub>&#64;chriftech</sub> | **1** | 20 | <sub>Lusaka, Zambia</sub> |
+| 959 | [Jae](https://github.com/RedcodeInk) <sub>&#64;RedcodeInk</sub> | **1** | 20 | <sub>Zambia</sub> |
 | 960 | [Mwenge Mulenga](https://github.com/diskava) <sub>&#64;diskava</sub> | **1** | 18 | <sub>Zambia</sub> |
 | 961 | [KangwaPhillip21](https://github.com/KangwaPhillip21) <sub>&#64;KangwaPhillip21</sub> | **1** | 18 | <sub>LUSAKA,ZAMBIA</sub> |
 | 962 | [KITENDWE MWANGE ELIE](https://github.com/KITEndwe) <sub>&#64;KITEndwe</sub> | **1** | 18 | <sub>Lusaka Zambia</sub> |

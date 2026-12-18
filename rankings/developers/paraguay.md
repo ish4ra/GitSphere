@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 406</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 412</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/leodufer"><img src="https://avatars.githubusercontent.com/u/1529986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leodufer"><b>Oscar Duarte</b></a><br><sub>&#64;leodufer</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">360</td>
 <td><sub>Ciudad del Este, Paraguay</sub></td>
 </tr>
@@ -975,7 +975,7 @@
 | 333 | [Martin Serratti](https://github.com/msvzero) <sub>&#64;msvzero</sub> | **18** | 88 | <sub>Paraguay</sub> |
 | 334 | [Adán Alvarez](https://github.com/geroxima) <sub>&#64;geroxima</sub> | **18** | 48 | <sub>Paraguay</sub> |
 | 335 | [Carlos Barbiero](https://github.com/carlosbrb) <sub>&#64;carlosbrb</sub> | **18** | 29 | <sub>Asunción, Paraguay</sub> |
-| 336 | [Cristobal Barreto](https://github.com/epeat96) <sub>&#64;epeat96</sub> | **18** | 27 | <sub>Paraguay</sub> |
+| 336 | [Cristobal Barreto](https://github.com/epeat96) <sub>&#64;epeat96</sub> | **18** | 28 | <sub>Paraguay</sub> |
 | 337 | [Pablo Espinoza](https://github.com/lambdaily) <sub>&#64;lambdaily</sub> | **18** | 24 | <sub>Paraguay</sub> |
 | 338 | [Zadkiel Troche](https://github.com/zadkiel-troche) <sub>&#64;zadkiel-troche</sub> | **18** | 24 | <sub>Encarnación - Paraguay</sub> |
 | 339 | [Irene Lamarr](https://github.com/irgalamarr) <sub>&#64;irgalamarr</sub> | **18** | 21 | <sub>Asuncion, Paraguay</sub> |

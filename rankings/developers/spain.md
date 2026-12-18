@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 462</sub></a> |
+| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 470</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -934,7 +934,7 @@
 | 292 | [Cesare de Cal](https://github.com/csr) <sub>&#64;csr</sub> | **350** | 112 | <sub>Málaga, Spain</sub> |
 | 293 | [Joe Gibson](https://github.com/gibsjose) <sub>&#64;gibsjose</sub> | **349** | 112 | <sub>València, Spain</sub> |
 | 294 | [José Pereda](https://github.com/jperedadnr) <sub>&#64;jperedadnr</sub> | **348** | 119 | <sub>Valladolid, Spain</sub> |
-| 295 | [danigb](https://github.com/danigb) <sub>&#64;danigb</sub> | **347** | 258 | <sub>Seville, spain</sub> |
+| 295 | [danigb](https://github.com/danigb) <sub>&#64;danigb</sub> | **346** | 258 | <sub>Seville, spain</sub> |
 | 296 | [Alan Sastre](https://github.com/alansastre) <sub>&#64;alansastre</sub> | **346** | 67 | <sub>Madrid, Spain</sub> |
 | 297 | [ldrovira](https://github.com/luisDanielRoviraContreras) <sub>&#64;luisDanielRoviraContreras</sub> | **345** | 115 | <sub>Spain</sub> |
 | 298 | [Leonardo Lemos](https://github.com/mrlemoos) <sub>&#64;mrlemoos</sub> | **345** | 62 | <sub>Madrid 🇪🇸</sub> |
@@ -1118,10 +1118,10 @@
 | 476 | [Javier Pérez Pacheco](https://github.com/javipacheco) <sub>&#64;javipacheco</sub> | **240** | 24 | <sub>Cádiz, Spain</sub> |
 | 477 | [Elias](https://github.com/elrumo) <sub>&#64;elrumo</sub> | **239** | 50 | <sub>Madrid</sub> |
 | 478 | [Vitaliy Kukharik](https://github.com/vitabaks) <sub>&#64;vitabaks</sub> | **237** | 11 | <sub>Malaga, Spain</sub> |
-| 479 | [Damián Pumar](https://github.com/damianpumar) <sub>&#64;damianpumar</sub> | **236** | 175 | <sub>Galicia, Spain</sub> |
-| 480 | [Katherine Giron Pe](https://github.com/kathgironpe) <sub>&#64;kathgironpe</sub> | **236** | 89 | <sub>SEA</sub> |
-| 481 | [Alberto Basalo](https://github.com/AlbertoBasalo) <sub>&#64;AlbertoBasalo</sub> | **236** | 76 | <sub>Spain</sub> |
-| 482 | [lab52.io](https://github.com/lab52io) <sub>&#64;lab52io</sub> | **236** | 6 | <sub>Spain</sub> |
+| 479 | [lab52.io](https://github.com/lab52io) <sub>&#64;lab52io</sub> | **237** | 6 | <sub>Spain</sub> |
+| 480 | [Damián Pumar](https://github.com/damianpumar) <sub>&#64;damianpumar</sub> | **236** | 175 | <sub>Galicia, Spain</sub> |
+| 481 | [Katherine Giron Pe](https://github.com/kathgironpe) <sub>&#64;kathgironpe</sub> | **236** | 89 | <sub>SEA</sub> |
+| 482 | [Alberto Basalo](https://github.com/AlbertoBasalo) <sub>&#64;AlbertoBasalo</sub> | **236** | 76 | <sub>Spain</sub> |
 | 483 | [Alejandro Vázquez Vázquez](https://github.com/TheMalwareGuardian) <sub>&#64;TheMalwareGuardian</sub> | **235** | 80 | <sub>Madrid</sub> |
 | 484 | [Alexandra Kononenko](https://github.com/AlexandraKon) <sub>&#64;AlexandraKon</sub> | **235** | 33 | <sub>Barcelona, Spain</sub> |
 | 485 | [Miguel Ángel González Santamarta](https://github.com/mgonzs13) <sub>&#64;mgonzs13</sub> | **234** | 65 | <sub>León, Spain</sub> |
@@ -1190,9 +1190,9 @@
 | 540 | [Andreea Florescu](https://github.com/andreeaflorescu) <sub>&#64;andreeaflorescu</sub> | **212** | 70 | <sub>Spain</sub> |
 | 541 | [Val](https://github.com/Valexx55) <sub>&#64;Valexx55</sub> | **211** | 164 | <sub>Madrid</sub> |
 | 542 | [Pau Fernández](https://github.com/pauek) <sub>&#64;pauek</sub> | **211** | 152 | <sub>Barcelona, Spain</sub> |
-| 543 | [developez](https://github.com/d3v3l0p3z) <sub>&#64;d3v3l0p3z</sub> | **211** | 124 | <sub>Madrid</sub> |
-| 544 | [&#64;Bubulazi](https://github.com/catharygr) <sub>&#64;catharygr</sub> | **211** | 104 | <sub>Spain</sub> |
-| 545 | [Aditya Singh](https://github.com/rootkit-io) <sub>&#64;rootkit-io</sub> | **211** | 50 | <sub>Spain</sub> |
+| 543 | [&#64;Bubulazi](https://github.com/catharygr) <sub>&#64;catharygr</sub> | **211** | 104 | <sub>Spain</sub> |
+| 544 | [Aditya Singh](https://github.com/rootkit-io) <sub>&#64;rootkit-io</sub> | **211** | 50 | <sub>Spain</sub> |
+| 545 | [developez](https://github.com/d3v3l0p3z) <sub>&#64;d3v3l0p3z</sub> | **210** | 124 | <sub>Madrid</sub> |
 | 546 | [Alejandro Lopez](https://github.com/Kra1o5) <sub>&#64;Kra1o5</sub> | **210** | 68 | <sub>Spain</sub> |
 | 547 | [Jimena Bermúdez](https://github.com/JimenaEB) <sub>&#64;JimenaEB</sub> | **210** | 41 | <sub>Madrid</sub> |
 | 548 | [Antonio Vazquez](https://github.com/antoniovazquezblanco) <sub>&#64;antoniovazquezblanco</sub> | **209** | 197 | <sub>Spain</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,090 attributed developers are tracked; the cutoff is 126 followers.
+- Organizations are excluded. 2,112 attributed developers are tracked; the cutoff is 126 followers.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 434</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 441</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -837,18 +837,18 @@
 | 203 | [Reconfort Daniel](https://github.com/Reconfort) <sub>&#64;Reconfort</sub> | **49** | 19 | <sub>Kigali- Rwanda</sub> |
 | 204 | [Igor IHIMBAZWE](https://github.com/igorihimbazwe) <sub>&#64;igorihimbazwe</sub> | **49** | 12 | <sub>Rwanda</sub> |
 | 205 | [Nancy Adelice Umutoniwase](https://github.com/Adelice) <sub>&#64;Adelice</sub> | **48** | 262 | <sub>Rwanda, Kigali</sub> |
-| 206 | [Chael](https://github.com/Chael250) <sub>&#64;Chael250</sub> | **48** | 42 | <sub>RWANDA</sub> |
-| 207 | [Mamane Bello](https://github.com/mamane19) <sub>&#64;mamane19</sub> | **47** | 112 | <sub>Kigali, Rwanda</sub> |
-| 208 | [Franck sefu](https://github.com/francksefu) <sub>&#64;francksefu</sub> | **47** | 87 | <sub>Rwanda/Gisenyi</sub> |
-| 209 | [GASOMINALI Olivier](https://github.com/GOlivierNation) <sub>&#64;GOlivierNation</sub> | **47** | 82 | <sub>Kigali rwanda</sub> |
-| 210 | [Terence Faid JABO](https://github.com/faid-terence) <sub>&#64;faid-terence</sub> | **47** | 78 | <sub>Kigali ,Rwanda</sub> |
-| 211 | [Kandi Peter Kamuntu](https://github.com/Kandy-Peter) <sub>&#64;Kandy-Peter</sub> | **47** | 77 | <sub>Rwanda-Kigali</sub> |
-| 212 | [Noble](https://github.com/IGITANGAZA23) <sub>&#64;IGITANGAZA23</sub> | **47** | 65 | <sub>Rwanda</sub> |
-| 213 | [Gaël HIRWA](https://github.com/HGaelW) <sub>&#64;HGaelW</sub> | **47** | 28 | <sub>Kigali, Rwanda</sub> |
-| 214 | [Derrick &#91;Nuby&#93; Iradukunda](https://github.com/derrick-nuby) <sub>&#64;derrick-nuby</sub> | **46** | 129 | <sub>Kigali-Rwanda</sub> |
-| 215 | [Emmanuel HAKORIMANA](https://github.com/hakoemmy) <sub>&#64;hakoemmy</sub> | **46** | 92 | <sub>Kigali, Rwanda</sub> |
-| 216 | [Gasangwa Thomas](https://github.com/gasangw) <sub>&#64;gasangw</sub> | **46** | 85 | <sub>Rwanda</sub> |
-| 217 | [Samuel Mbabhazi](https://github.com/samuelmbabhazi) <sub>&#64;samuelmbabhazi</sub> | **46** | 71 | <sub>Rwanda</sub> |
+| 206 | [Samuel Mbabhazi](https://github.com/samuelmbabhazi) <sub>&#64;samuelmbabhazi</sub> | **48** | 73 | <sub>Rwanda</sub> |
+| 207 | [Chael](https://github.com/Chael250) <sub>&#64;Chael250</sub> | **48** | 42 | <sub>RWANDA</sub> |
+| 208 | [Mamane Bello](https://github.com/mamane19) <sub>&#64;mamane19</sub> | **47** | 112 | <sub>Kigali, Rwanda</sub> |
+| 209 | [Franck sefu](https://github.com/francksefu) <sub>&#64;francksefu</sub> | **47** | 87 | <sub>Rwanda/Gisenyi</sub> |
+| 210 | [GASOMINALI Olivier](https://github.com/GOlivierNation) <sub>&#64;GOlivierNation</sub> | **47** | 82 | <sub>Kigali rwanda</sub> |
+| 211 | [Terence Faid JABO](https://github.com/faid-terence) <sub>&#64;faid-terence</sub> | **47** | 78 | <sub>Kigali ,Rwanda</sub> |
+| 212 | [Kandi Peter Kamuntu](https://github.com/Kandy-Peter) <sub>&#64;Kandy-Peter</sub> | **47** | 77 | <sub>Rwanda-Kigali</sub> |
+| 213 | [Noble](https://github.com/IGITANGAZA23) <sub>&#64;IGITANGAZA23</sub> | **47** | 65 | <sub>Rwanda</sub> |
+| 214 | [Gaël HIRWA](https://github.com/HGaelW) <sub>&#64;HGaelW</sub> | **47** | 28 | <sub>Kigali, Rwanda</sub> |
+| 215 | [Derrick &#91;Nuby&#93; Iradukunda](https://github.com/derrick-nuby) <sub>&#64;derrick-nuby</sub> | **46** | 129 | <sub>Kigali-Rwanda</sub> |
+| 216 | [Emmanuel HAKORIMANA](https://github.com/hakoemmy) <sub>&#64;hakoemmy</sub> | **46** | 92 | <sub>Kigali, Rwanda</sub> |
+| 217 | [Gasangwa Thomas](https://github.com/gasangw) <sub>&#64;gasangw</sub> | **46** | 85 | <sub>Rwanda</sub> |
 | 218 | [A&#95;Bruce](https://github.com/RUTAGENGWA-ASANTE-BRUCE) <sub>&#64;RUTAGENGWA-ASANTE-BRUCE</sub> | **46** | 66 | <sub>Kigali Rwanda</sub> |
 | 219 | [EUNICE ADEWUSI (CLIMIRADI)](https://github.com/eadewusic) <sub>&#64;eadewusic</sub> | **46** | 61 | <sub>Kigali, Rwanda</sub> |
 | 220 | [thomas nignan](https://github.com/nignanthomas) <sub>&#64;nignanthomas</sub> | **46** | 55 | <sub>Kigali, Rwanda</sub> |

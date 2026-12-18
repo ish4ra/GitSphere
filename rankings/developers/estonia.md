@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 448</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 453</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/rebane2001"><img src="https://avatars.githubusercontent.com/u/6316541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebane2001"><b>Lyra Rebane</b></a><br><sub>&#64;rebane2001</sub></td>
-<td align="right"><b>896</b></td>
+<td align="right"><b>897</b></td>
 <td align="right">82</td>
 <td><sub>Estonia</sub></td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/moll"><img src="https://avatars.githubusercontent.com/u/156837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moll"><b>Andri Möll</b></a><br><sub>&#64;moll</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">78</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -578,36 +578,36 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/alvarlaigna"><img src="https://avatars.githubusercontent.com/u/216535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarlaigna"><b>Alvar Laigna</b></a><br><sub>&#64;alvarlaigna</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">2,091</td>
+<td align="right"><b>116</b></td>
+<td align="right">2,092</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/pongstr"><img src="https://avatars.githubusercontent.com/u/962502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pongstr"><b>pongstr</b></a><br><sub>&#64;pongstr</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">70</td>
-<td><sub>Tallinn, Estonia</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/tmtmtmtm"><img src="https://avatars.githubusercontent.com/u/57483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmtmtmtm"><b>Tony Bowden</b></a><br><sub>&#64;tmtmtmtm</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">238</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/simonoff"><img src="https://avatars.githubusercontent.com/u/14304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonoff"><b>Oleksandr Simonov</b></a><br><sub>&#64;simonoff</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">166</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/stefanoamorelli"><img src="https://avatars.githubusercontent.com/u/10986064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanoamorelli"><b>Stefano Amorelli</b></a><br><sub>&#64;stefanoamorelli</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">162</td>
+<td><sub>Tallinn, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/pongstr"><img src="https://avatars.githubusercontent.com/u/962502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pongstr"><b>pongstr</b></a><br><sub>&#64;pongstr</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">70</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -917,10 +917,10 @@
 | 275 | [Martin Sidorov](https://github.com/Matrix278) <sub>&#64;Matrix278</sub> | **45** | 63 | <sub>Estonia, Tallinn</sub> |
 | 276 | [Isaac Chung](https://github.com/isaac-chung) <sub>&#64;isaac-chung</sub> | **45** | 53 | <sub>Tallinn, Estonia</sub> |
 | 277 | [chaos](https://github.com/qtchaos) <sub>&#64;qtchaos</sub> | **45** | 47 | <sub>Tallinn, Estonia</sub> |
-| 278 | [Oleg Deynega](https://github.com/YoshiokaHaruki) <sub>&#64;YoshiokaHaruki</sub> | **45** | 19 | <sub>Estonia, Tallinn</sub> |
-| 279 | [Joosep Alviste](https://github.com/JoosepAlviste) <sub>&#64;JoosepAlviste</sub> | **45** | 0 | <sub>Tallinn</sub> |
-| 280 | [Indrek Ardel](https://github.com/Ingramz) <sub>&#64;Ingramz</sub> | **44** | 102 | <sub>Viljandi, Estonia</sub> |
-| 281 | [Maksim Litvinov](https://github.com/metalim) <sub>&#64;metalim</sub> | **44** | 45 | <sub>Estonia</sub> |
+| 278 | [Maksim Litvinov](https://github.com/metalim) <sub>&#64;metalim</sub> | **45** | 45 | <sub>Estonia</sub> |
+| 279 | [Oleg Deynega](https://github.com/YoshiokaHaruki) <sub>&#64;YoshiokaHaruki</sub> | **45** | 19 | <sub>Estonia, Tallinn</sub> |
+| 280 | [Joosep Alviste](https://github.com/JoosepAlviste) <sub>&#64;JoosepAlviste</sub> | **45** | 0 | <sub>Tallinn</sub> |
+| 281 | [Indrek Ardel](https://github.com/Ingramz) <sub>&#64;Ingramz</sub> | **44** | 102 | <sub>Viljandi, Estonia</sub> |
 | 282 | [lafin](https://github.com/lafin) <sub>&#64;lafin</sub> | **44** | 35 | <sub>Tallinn, Estonia</sub> |
 | 283 | [Joann Mõndresku](https://github.com/cernodile) <sub>&#64;cernodile</sub> | **44** | 24 | <sub>Estonia</sub> |
 | 284 | [Zouhair AMAZZAL](https://github.com/zamazzal) <sub>&#64;zamazzal</sub> | **44** | 24 | <sub>Estonia</sub> |
@@ -1086,8 +1086,8 @@
 | 444 | [Olena Stoliarova](https://github.com/olena-stoliarova) <sub>&#64;olena-stoliarova</sub> | **27** | 59 | <sub>Tallinn, Estonia</sub> |
 | 445 | [Adebola Gbiri](https://github.com/De-Bola) <sub>&#64;De-Bola</sub> | **27** | 49 | <sub>Tallinn, Estonia.</sub> |
 | 446 | [Simon Idoko](https://github.com/cisimon7) <sub>&#64;cisimon7</sub> | **27** | 47 | <sub>Tartu, Estonia</sub> |
-| 447 | [Daniel Shotonwa](https://github.com/Danielshow) <sub>&#64;Danielshow</sub> | **27** | 45 | <sub>Tallinn, Estonia</sub> |
-| 448 | [Roland Tepp](https://github.com/luolong) <sub>&#64;luolong</sub> | **27** | 45 | <sub>Tallinn, Estonia</sub> |
+| 447 | [Roland Tepp](https://github.com/luolong) <sub>&#64;luolong</sub> | **27** | 46 | <sub>Tallinn, Estonia</sub> |
+| 448 | [Daniel Shotonwa](https://github.com/Danielshow) <sub>&#64;Danielshow</sub> | **27** | 45 | <sub>Tallinn, Estonia</sub> |
 | 449 | [Erki Esken](https://github.com/erkiesken) <sub>&#64;erkiesken</sub> | **27** | 43 | <sub>Tallinn, Estonia</sub> |
 | 450 | [Brandon Autrey](https://github.com/bautrey37) <sub>&#64;bautrey37</sub> | **27** | 41 | <sub>Estonia</sub> |
 | 451 | [Oisin Coveney](https://github.com/oisincoveney) <sub>&#64;oisincoveney</sub> | **27** | 31 | <sub>Tallinn, Estonia</sub> |
@@ -1671,7 +1671,7 @@
 | Tallinn - Estonia | 4 | ▏ | #26 <a href="https://github.com/eddieoz">&#64;eddieoz</a> |
 | Tallin | 4 | ▏ | #48 <a href="https://github.com/elvintaghizade14">&#64;elvintaghizade14</a> |
 | Tallinn Estonia | 4 | ▏ | #497 <a href="https://github.com/Ndeta100">&#64;Ndeta100</a> |
-| Viljandi | 3 | ▏ | #280 <a href="https://github.com/Ingramz">&#64;Ingramz</a> |
+| Viljandi | 3 | ▏ | #281 <a href="https://github.com/Ingramz">&#64;Ingramz</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,854 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 1,862 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

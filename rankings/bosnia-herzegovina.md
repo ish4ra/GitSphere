@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 368</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 370</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/dsanel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsanel/mongoose-delete"><b>dsanel/mongoose-delete</b></a><br><sub>Mongoose Soft Delete Plugin</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">109</td>
 <td>JavaScript</td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/jasminb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasminb/jsonapi-converter"><b>jasminb/jsonapi-converter</b></a><br><sub>JSONAPI-Converter is a Java/Android library that provides support for working with JSONAPI spec</sub></td>
-<td align="right"><b>281</b></td>
+<td align="right"><b>280</b></td>
 <td align="right">88</td>
 <td>Java</td>
 </tr>

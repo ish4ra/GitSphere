@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 344</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 348</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1319,10 +1319,10 @@
 | 669 | [Sergei Pestov](https://github.com/seregap) <sub>&#64;seregap</sub> | **1** | 10 | <sub>Montenegro</sub> |
 | 670 | [Sergey Belyakov](https://github.com/serg-it) <sub>&#64;serg-it</sub> | **1** | 10 | <sub>Montenegro</sub> |
 | 671 | [skefir](https://github.com/skefir) <sub>&#64;skefir</sub> | **1** | 10 | <sub>Montenegro</sub> |
-| 672 | [Ilya Kotelnikov](https://github.com/ikotelnikov) <sub>&#64;ikotelnikov</sub> | **1** | 9 | <sub>Montenegro</sub> |
-| 673 | [Miloš Jaredić](https://github.com/jare25) <sub>&#64;jare25</sub> | **1** | 9 | <sub>Podgorica, Montenegro</sub> |
-| 674 | [Enis Kraja](https://github.com/NissiKraja) <sub>&#64;NissiKraja</sub> | **1** | 9 | <sub>Ulcinj, Montenegro</sub> |
-| 675 | [TheAkiChan](https://github.com/TheAkiChan) <sub>&#64;TheAkiChan</sub> | **1** | 9 | <sub>Podgorica, Montenegro</sub> |
+| 672 | [TheAkiChan](https://github.com/TheAkiChan) <sub>&#64;TheAkiChan</sub> | **1** | 10 | <sub>Podgorica, Montenegro</sub> |
+| 673 | [Ilya Kotelnikov](https://github.com/ikotelnikov) <sub>&#64;ikotelnikov</sub> | **1** | 9 | <sub>Montenegro</sub> |
+| 674 | [Miloš Jaredić](https://github.com/jare25) <sub>&#64;jare25</sub> | **1** | 9 | <sub>Podgorica, Montenegro</sub> |
+| 675 | [Enis Kraja](https://github.com/NissiKraja) <sub>&#64;NissiKraja</sub> | **1** | 9 | <sub>Ulcinj, Montenegro</sub> |
 | 676 | [Uroš Keković](https://github.com/urkeke) <sub>&#64;urkeke</sub> | **1** | 9 | <sub>Podgorica, Montenegro</sub> |
 | 677 | [Xhivo](https://github.com/xhivo97) <sub>&#64;xhivo97</sub> | **1** | 9 | <sub>Montenegro</sub> |
 | 678 | [Spasoje](https://github.com/AmentS) <sub>&#64;AmentS</sub> | **1** | 8 | <sub>Herceg-Novi, Montenegro</sub> |
@@ -1572,12 +1572,12 @@
 | 914 | [Vladimir Dombrovskiy](https://github.com/vdombr) <sub>&#64;vdombr</sub> | **0** | 11 | <sub>Budva, MNE</sub> |
 | 915 | [Yaroslav](https://github.com/Yarosl35) <sub>&#64;Yarosl35</sub> | **0** | 11 | <sub>Montenegro</sub> |
 | 916 | [Aleksandr](https://github.com/aleksandr-shcherbakov) <sub>&#64;aleksandr-shcherbakov</sub> | **0** | 10 | <sub>Bar, Montenegro</sub> |
-| 917 | [Kseniya](https://github.com/Fentezi3) <sub>&#64;Fentezi3</sub> | **0** | 10 | <sub>Montenegro</sub> |
-| 918 | [Milos Lekovic](https://github.com/Mil05h) <sub>&#64;Mil05h</sub> | **0** | 10 | <sub>Podgorica, Montenegro</sub> |
-| 919 | [Sergey](https://github.com/SeregaBB) <sub>&#64;SeregaBB</sub> | **0** | 10 | <sub>Montenegro</sub> |
-| 920 | [Maxim Shevchenko](https://github.com/shev3599) <sub>&#64;shev3599</sub> | **0** | 10 | <sub>Montenegro</sub> |
-| 921 | [Petr Rostokin](https://github.com/SubLieDie) <sub>&#64;SubLieDie</sub> | **0** | 10 | <sub>Montenegro</sub> |
-| 922 | [Rafael Lima](https://github.com/Anamolia) <sub>&#64;Anamolia</sub> | **0** | 9 | <sub>Montenegro</sub> |
+| 917 | [Rafael Lima](https://github.com/Anamolia) <sub>&#64;Anamolia</sub> | **0** | 10 | <sub>Montenegro</sub> |
+| 918 | [Kseniya](https://github.com/Fentezi3) <sub>&#64;Fentezi3</sub> | **0** | 10 | <sub>Montenegro</sub> |
+| 919 | [Milos Lekovic](https://github.com/Mil05h) <sub>&#64;Mil05h</sub> | **0** | 10 | <sub>Podgorica, Montenegro</sub> |
+| 920 | [Sergey](https://github.com/SeregaBB) <sub>&#64;SeregaBB</sub> | **0** | 10 | <sub>Montenegro</sub> |
+| 921 | [Maxim Shevchenko](https://github.com/shev3599) <sub>&#64;shev3599</sub> | **0** | 10 | <sub>Montenegro</sub> |
+| 922 | [Petr Rostokin](https://github.com/SubLieDie) <sub>&#64;SubLieDie</sub> | **0** | 10 | <sub>Montenegro</sub> |
 | 923 | [Andrey Yarov](https://github.com/AndreyYarov) <sub>&#64;AndreyYarov</sub> | **0** | 9 | <sub>Montenegro</sub> |
 | 924 | [Anna](https://github.com/annet-is-2) <sub>&#64;annet-is-2</sub> | **0** | 9 | <sub>Montenegro</sub> |
 | 925 | [Caleb](https://github.com/CalicoSquid) <sub>&#64;CalicoSquid</sub> | **0** | 9 | <sub>Montenegro</sub> |

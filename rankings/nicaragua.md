@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 403</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 410</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Omar-Obando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omar-Obando/qwen-orchestrator"><b>Omar-Obando/qwen-orchestrator</b></a><br><sub>🚀 Multi-agent orchestration for Qwen Code CLI. 24 specialized AI agents and 82+ skills working as a professional dev d…</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 17 | ████████ | 1.5k | #1 <a href="https://github.com/miaru3d/FacebookBot">miaru3d/FacebookBot</a> |
 | JavaScript | 11 | █████▏ | 287 | #11 <a href="https://github.com/paulomcnally/youtube-node">paulomcnally/youtube-node</a> |
-| TypeScript | 9 | ████▎ | 540 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
+| TypeScript | 9 | ████▎ | 541 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
 | GDScript | 7 | ███▎ | 379 | #7 <a href="https://github.com/dannygaray60/toziuha-night-oota">dannygaray60/toziuha-night-oota</a> |
 | No language detected | 7 | ███▎ | 121 | #19 <a href="https://github.com/Izanami1618/AdultChannels">Izanami1618/AdultChannels</a> |
 | Dart | 5 | ██▍ | 154 | #20 <a href="https://github.com/NoScopeDevs/flutter_jokes">NoScopeDevs/flutter&#95;jokes</a> |

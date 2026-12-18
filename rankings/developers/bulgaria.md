@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 495</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 500</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -809,9 +809,9 @@
 | 175 | [Georgi Terziev](https://github.com/GeorgiTerziev02) <sub>&#64;GeorgiTerziev02</sub> | **117** | 28 | <sub>Sofia, Bulgaria</sub> |
 | 176 | [Diyan Apostolov](https://github.com/DiyanApostolov) <sub>&#64;DiyanApostolov</sub> | **116** | 33 | <sub>Varna, Bulgaria</sub> |
 | 177 | [Kliment Petrov](https://github.com/KleoPetroff) <sub>&#64;KleoPetroff</sub> | **114** | 47 | <sub>Sofia, Bulgaria</sub> |
-| 178 | [Kaloyan Ivanov](https://github.com/kaloyan-dev) <sub>&#64;kaloyan-dev</sub> | **114** | 19 | <sub>Varna, Bulgaria</sub> |
-| 179 | [Itay Grudev](https://github.com/itay-grudev) <sub>&#64;itay-grudev</sub> | **113** | 79 | <sub>Sofia, Bulgaria</sub> |
-| 180 | [Tuscann](https://github.com/Tuscann) <sub>&#64;Tuscann</sub> | **113** | 49 | <sub>Bulgaria</sub> |
+| 178 | [Itay Grudev](https://github.com/itay-grudev) <sub>&#64;itay-grudev</sub> | **113** | 79 | <sub>Sofia, Bulgaria</sub> |
+| 179 | [Tuscann](https://github.com/Tuscann) <sub>&#64;Tuscann</sub> | **113** | 49 | <sub>Bulgaria</sub> |
+| 180 | [Kaloyan Ivanov](https://github.com/kaloyan-dev) <sub>&#64;kaloyan-dev</sub> | **113** | 19 | <sub>Varna, Bulgaria</sub> |
 | 181 | [Мартин Симеонов](https://github.com/martinsimeonov) <sub>&#64;martinsimeonov</sub> | **113** | 4 | <sub>София, България</sub> |
 | 182 | [Atanas Vasilev](https://github.com/NaskoIT) <sub>&#64;NaskoIT</sub> | **112** | 79 | <sub>Sofia, Bulgaria</sub> |
 | 183 | [Dimitar](https://github.com/bulgariamitko) <sub>&#64;bulgariamitko</sub> | **112** | 41 | <sub>Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,063 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,095 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

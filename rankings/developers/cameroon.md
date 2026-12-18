@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 475</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1632,10 +1632,10 @@
 | 974 | [KEVIN DEFFO](https://github.com/kevindeffo) <sub>&#64;kevindeffo</sub> | **3** | 49 | <sub>Douala Cameroon, Bonamoussadi</sub> |
 | 975 | [JORAN FRED](https://github.com/Fred120-code) <sub>&#64;Fred120-code</sub> | **3** | 48 | <sub>Cameroon/Yaoundé</sub> |
 | 976 | [NGUINABE JOSUE](https://github.com/Nguinabe3) <sub>&#64;Nguinabe3</sub> | **3** | 47 | <sub>Ngaoundere, Cameroon</sub> |
-| 977 | [Blaise Tayou 🇨🇲](https://github.com/gnopor) <sub>&#64;gnopor</sub> | **3** | 45 | <sub>Cameroon</sub> |
-| 978 | [Jonathan GuiGui](https://github.com/GuiGui2401) <sub>&#64;GuiGui2401</sub> | **3** | 45 | <sub>Yaoundé, Cameroon</sub> |
-| 979 | [SAAH BRICE](https://github.com/SaahBrice) <sub>&#64;SaahBrice</sub> | **3** | 45 | <sub>Buea Cameroon</sub> |
-| 980 | [Kano Dekou Billy Brown](https://github.com/BillyBrown237) <sub>&#64;BillyBrown237</sub> | **3** | 44 | <sub>Cameroon , Littoral Douala</sub> |
+| 977 | [Kano Dekou Billy Brown](https://github.com/BillyBrown237) <sub>&#64;BillyBrown237</sub> | **3** | 45 | <sub>Cameroon , Littoral Douala</sub> |
+| 978 | [Blaise Tayou 🇨🇲](https://github.com/gnopor) <sub>&#64;gnopor</sub> | **3** | 45 | <sub>Cameroon</sub> |
+| 979 | [Jonathan GuiGui](https://github.com/GuiGui2401) <sub>&#64;GuiGui2401</sub> | **3** | 45 | <sub>Yaoundé, Cameroon</sub> |
+| 980 | [SAAH BRICE](https://github.com/SaahBrice) <sub>&#64;SaahBrice</sub> | **3** | 45 | <sub>Buea Cameroon</sub> |
 | 981 | [Marc Nkouly](https://github.com/mcstean) <sub>&#64;mcstean</sub> | **3** | 44 | <sub>Douala Cameroon</sub> |
 | 982 | [Tchuya Payong Adrien](https://github.com/adrienpayong) <sub>&#64;adrienpayong</sub> | **3** | 39 | <sub>Cameroon</sub> |
 | 983 | [Akah Mandela](https://github.com/ios-x) <sub>&#64;ios-x</sub> | **3** | 38 | <sub>Douala, Cameroon</sub> |

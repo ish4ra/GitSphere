@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 376</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -846,8 +846,8 @@
 | 212 | [Omar](https://github.com/omarjson) <sub>&#64;omarjson</sub> | **11** | 14 | <sub>Libya</sub> |
 | 213 | [Musab Benjadi](https://github.com/Musab-BenJadi) <sub>&#64;Musab-BenJadi</sub> | **11** | 12 | <sub>Tripoli-Libya</sub> |
 | 214 | [Tasneem](https://github.com/tasneemaldernawi-oss) <sub>&#64;tasneemaldernawi-oss</sub> | **11** | 7 | <sub>Benghazi</sub> |
-| 215 | [Omar](https://github.com/Dev0mar) <sub>&#64;Dev0mar</sub> | **11** | 6 | <sub>Libya</sub> |
-| 216 | [Mohammed Barq AL Layl](https://github.com/barq-al-layl) <sub>&#64;barq-al-layl</sub> | **11** | 5 | <sub>Misurata, Libya</sub> |
+| 215 | [Mohammed Barq AL Layl](https://github.com/barq-al-layl) <sub>&#64;barq-al-layl</sub> | **11** | 6 | <sub>Misurata, Libya</sub> |
+| 216 | [Omar](https://github.com/Dev0mar) <sub>&#64;Dev0mar</sub> | **11** | 6 | <sub>Libya</sub> |
 | 217 | [Mohamed](https://github.com/MOASH1) <sub>&#64;MOASH1</sub> | **11** | 5 | <sub>libya</sub> |
 | 218 | [Salim Alsaeh](https://github.com/Salim-Alsaeh) <sub>&#64;Salim-Alsaeh</sub> | **10** | 41 | <sub>Libya</sub> |
 | 219 | [Abdulrahman Abusnena](https://github.com/AbdulrahmanAbusnena) <sub>&#64;AbdulrahmanAbusnena</sub> | **10** | 31 | <sub>Tripoli, Libya</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 363</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 370</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1085,9 +1085,9 @@
 | 443 | [mohamed abdullahi kasim](https://github.com/AmiinBoss) <sub>&#64;AmiinBoss</sub> | **4** | 15 | <sub>Somalia</sub> |
 | 444 | [Ali Mohamed](https://github.com/amohamed31) <sub>&#64;amohamed31</sub> | **4** | 15 | <sub>Mogadishu, Somalia</sub> |
 | 445 | [Ayanle Abdulkadir Nor](https://github.com/AyanleAbdulkadirNor) <sub>&#64;AyanleAbdulkadirNor</sub> | **4** | 15 | <sub>Mogadishu Somalia</sub> |
-| 446 | [A’nor shuaip](https://github.com/Dave-notch) <sub>&#64;Dave-notch</sub> | **4** | 14 | <sub>Muqdisho-somalia</sub> |
-| 447 | [Yonis Elmi Nur](https://github.com/YonisElmi) <sub>&#64;YonisElmi</sub> | **4** | 14 | <sub>Mogadishu,somalia</sub> |
-| 448 | [Aisha mahamad Muhumad](https://github.com/Aisha-mohamed-m) <sub>&#64;Aisha-mohamed-m</sub> | **4** | 13 | <sub>Somalia</sub> |
+| 446 | [Aisha mahamad Muhumad](https://github.com/Aisha-mohamed-m) <sub>&#64;Aisha-mohamed-m</sub> | **4** | 14 | <sub>Somalia</sub> |
+| 447 | [A’nor shuaip](https://github.com/Dave-notch) <sub>&#64;Dave-notch</sub> | **4** | 14 | <sub>Muqdisho-somalia</sub> |
+| 448 | [Yonis Elmi Nur](https://github.com/YonisElmi) <sub>&#64;YonisElmi</sub> | **4** | 14 | <sub>Mogadishu,somalia</sub> |
 | 449 | [Abdullahi Mohamed](https://github.com/CabdalleM) <sub>&#64;CabdalleM</sub> | **4** | 13 | <sub>Mogadishu, Somalia</sub> |
 | 450 | [Abdullahi Ali Abdullahi](https://github.com/AbdallahAlii) <sub>&#64;AbdallahAlii</sub> | **4** | 12 | <sub>Somalia - Mogadishu</sub> |
 | 451 | [Abdirahman Hassan Mohamed](https://github.com/Abdirahmaan-Hassan) <sub>&#64;Abdirahmaan-Hassan</sub> | **4** | 12 | <sub>Mogadishu,Somalia</sub> |

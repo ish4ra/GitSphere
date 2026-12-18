@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 792</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 792</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 330</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1132,14 +1132,14 @@
 | 490 | [Gadam Meredov](https://github.com/meredovgadam) <sub>&#64;meredovgadam</sub> | **1** | 3 | <sub>Turkmenistan</sub> |
 | 491 | [Ruslan](https://github.com/RuslanHojatov) <sub>&#64;RuslanHojatov</sub> | **1** | 3 | <sub>Turkmenistan</sub> |
 | 492 | [Seyitnazar Arabov](https://github.com/seyitnazar-said) <sub>&#64;seyitnazar-said</sub> | **1** | 3 | <sub>Ashgabat, Turkmenistan</sub> |
-| 493 | [Yarangeldi Geldiyev](https://github.com/unik998) <sub>&#64;unik998</sub> | **1** | 3 | <sub>Turkmenistan, Ashgabat</sub> |
-| 494 | [Agabek N.](https://github.com/agabek01n) <sub>&#64;agabek01n</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
-| 495 | [Tim](https://github.com/aimtimtimtim) <sub>&#64;aimtimtimtim</sub> | **1** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
-| 496 | [Akmammet Hojayew](https://github.com/akmammethojayew) <sub>&#64;akmammethojayew</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
-| 497 | [Azat Hydyrow](https://github.com/Amanweli) <sub>&#64;Amanweli</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
-| 498 | [Atoshison](https://github.com/Atoshison) <sub>&#64;Atoshison</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
-| 499 | [Bayram](https://github.com/BayramKuliyew) <sub>&#64;BayramKuliyew</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
-| 500 | [exemptedd](https://github.com/exemptedd) <sub>&#64;exemptedd</sub> | **1** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
+| 493 | [Alex Mirz](https://github.com/suncudo) <sub>&#64;suncudo</sub> | **1** | 3 | <sub>Turkmenistan</sub> |
+| 494 | [Yarangeldi Geldiyev](https://github.com/unik998) <sub>&#64;unik998</sub> | **1** | 3 | <sub>Turkmenistan, Ashgabat</sub> |
+| 495 | [Agabek N.](https://github.com/agabek01n) <sub>&#64;agabek01n</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
+| 496 | [Tim](https://github.com/aimtimtimtim) <sub>&#64;aimtimtimtim</sub> | **1** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
+| 497 | [Akmammet Hojayew](https://github.com/akmammethojayew) <sub>&#64;akmammethojayew</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
+| 498 | [Azat Hydyrow](https://github.com/Amanweli) <sub>&#64;Amanweli</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
+| 499 | [Atoshison](https://github.com/Atoshison) <sub>&#64;Atoshison</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
+| 500 | [Bayram](https://github.com/BayramKuliyew) <sub>&#64;BayramKuliyew</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
 
 </details>
 
@@ -1148,14 +1148,14 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Ayjahan Gurbanmyradova](https://github.com/ijahan02) <sub>&#64;ijahan02</sub> | **1** | 2 | <sub>Ashgabat,Turkmenistan</sub> |
-| 502 | [Jennet](https://github.com/jennetxvr) <sub>&#64;jennetxvr</sub> | **1** | 2 | <sub>Ashgabat</sub> |
-| 503 | [Levon Pogosyan](https://github.com/levonpogosyan1114) <sub>&#64;levonpogosyan1114</sub> | **1** | 2 | <sub>Ashgabat</sub> |
-| 504 | [Merdan](https://github.com/merdan2v) <sub>&#64;merdan2v</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
-| 505 | [Emir Merdanov](https://github.com/Merdanov11) <sub>&#64;Merdanov11</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
-| 506 | [Suleiman Kerimow](https://github.com/Sarmaad-03) <sub>&#64;Sarmaad-03</sub> | **1** | 2 | <sub>Turkmenistan, Ashgabat</sub> |
-| 507 | [Sevinch](https://github.com/sevinchaliyeva2212-ctrl) <sub>&#64;sevinchaliyeva2212-ctrl</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
-| 508 | [Alex Mirz](https://github.com/suncudo) <sub>&#64;suncudo</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
+| 501 | [exemptedd](https://github.com/exemptedd) <sub>&#64;exemptedd</sub> | **1** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
+| 502 | [Ayjahan Gurbanmyradova](https://github.com/ijahan02) <sub>&#64;ijahan02</sub> | **1** | 2 | <sub>Ashgabat,Turkmenistan</sub> |
+| 503 | [Jennet](https://github.com/jennetxvr) <sub>&#64;jennetxvr</sub> | **1** | 2 | <sub>Ashgabat</sub> |
+| 504 | [Levon Pogosyan](https://github.com/levonpogosyan1114) <sub>&#64;levonpogosyan1114</sub> | **1** | 2 | <sub>Ashgabat</sub> |
+| 505 | [Merdan](https://github.com/merdan2v) <sub>&#64;merdan2v</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
+| 506 | [Emir Merdanov](https://github.com/Merdanov11) <sub>&#64;Merdanov11</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
+| 507 | [Suleiman Kerimow](https://github.com/Sarmaad-03) <sub>&#64;Sarmaad-03</sub> | **1** | 2 | <sub>Turkmenistan, Ashgabat</sub> |
+| 508 | [Sevinch](https://github.com/sevinchaliyeva2212-ctrl) <sub>&#64;sevinchaliyeva2212-ctrl</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
 | 509 | [Tachmyrat](https://github.com/tachmyratsaparmyradov) <sub>&#64;tachmyratsaparmyradov</sub> | **1** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
 | 510 | [TurkmenCodeLab](https://github.com/TurkmenCodeLab) <sub>&#64;TurkmenCodeLab</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
 | 511 | [studyDev](https://github.com/Abdylkadyr) <sub>&#64;Abdylkadyr</sub> | **1** | 1 | <sub>Turkmenistan</sub> |

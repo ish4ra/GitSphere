@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 394</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -820,13 +820,13 @@
 | 186 | [Bessem Hmdi &#64;BessemHmidi](https://github.com/bessemHmidi) <sub>&#64;bessemHmidi</sub> | **76** | 19 | <sub>Tunisia</sub> |
 | 187 | [Atef Najar](https://github.com/ATF19) <sub>&#64;ATF19</sub> | **76** | 16 | <sub>Tunis, Tunisia</sub> |
 | 188 | [Anas Mnasri](https://github.com/anasmnasri2023) <sub>&#64;anasmnasri2023</sub> | **75** | 74 | <sub>Tunisia,Gafsa</sub> |
-| 189 | [Mohamed Talbi](https://github.com/m-talbi) <sub>&#64;m-talbi</sub> | **75** | 54 | <sub>Tunisia</sub> |
-| 190 | [Houssem Lahmer](https://github.com/HoussemLahmar) <sub>&#64;HoussemLahmar</sub> | **75** | 53 | <sub>Tunis, Tunisia</sub> |
-| 191 | [Manita](https://github.com/jassem-manita) <sub>&#64;jassem-manita</sub> | **75** | 39 | <sub>Tunisia</sub> |
-| 192 | [Khalil Hammami](https://github.com/khammami) <sub>&#64;khammami</sub> | **74** | 115 | <sub>Tunisia</sub> |
-| 193 | [El Acheche ANIS](https://github.com/elacheche) <sub>&#64;elacheche</sub> | **74** | 34 | <sub>Tunisia</sub> |
-| 194 | [Steve](https://github.com/mb-xrl) <sub>&#64;mb-xrl</sub> | **74** | 8 | <sub>Tunisia</sub> |
-| 195 | [Firas Kahlaoui](https://github.com/FirasKahlaoui) <sub>&#64;FirasKahlaoui</sub> | **73** | 76 | <sub>Tunisia</sub> |
+| 189 | [Houssem Lahmer](https://github.com/HoussemLahmar) <sub>&#64;HoussemLahmar</sub> | **75** | 53 | <sub>Tunis, Tunisia</sub> |
+| 190 | [Manita](https://github.com/jassem-manita) <sub>&#64;jassem-manita</sub> | **75** | 39 | <sub>Tunisia</sub> |
+| 191 | [Khalil Hammami](https://github.com/khammami) <sub>&#64;khammami</sub> | **74** | 115 | <sub>Tunisia</sub> |
+| 192 | [El Acheche ANIS](https://github.com/elacheche) <sub>&#64;elacheche</sub> | **74** | 34 | <sub>Tunisia</sub> |
+| 193 | [Steve](https://github.com/mb-xrl) <sub>&#64;mb-xrl</sub> | **74** | 8 | <sub>Tunisia</sub> |
+| 194 | [Firas Kahlaoui](https://github.com/FirasKahlaoui) <sub>&#64;FirasKahlaoui</sub> | **73** | 76 | <sub>Tunisia</sub> |
+| 195 | [Mohamed Talbi](https://github.com/m-talbi) <sub>&#64;m-talbi</sub> | **73** | 54 | <sub>Tunisia</sub> |
 | 196 | [Rami Zouari](https://github.com/ramizouari) <sub>&#64;ramizouari</sub> | **73** | 35 | <sub>Tunisia</sub> |
 | 197 | [Bassem Ben Hamed](https://github.com/bassambhamed) <sub>&#64;bassambhamed</sub> | **73** | 23 | <sub>Tunisia</sub> |
 | 198 | [Sarra Guesmi](https://github.com/sara-Guesmi) <sub>&#64;sara-Guesmi</sub> | **72** | 113 | <sub>Tunisia</sub> |

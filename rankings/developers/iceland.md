@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 395</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/pagekite"><img src="https://avatars.githubusercontent.com/u/450431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pagekite"><b>The Beanstalks Project</b></a><br><sub>&#64;pagekite</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">23</td>
 <td><sub>Reykjavik, Iceland</sub></td>
 </tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><a href="https://github.com/gunnargestsson"><img src="https://avatars.githubusercontent.com/u/23558797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gunnargestsson"><b>Gunnar Thor Gestsson</b></a><br><sub>&#64;gunnargestsson</sub></td>
 <td align="right"><b>112</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>
@@ -911,15 +911,15 @@
 | 269 | [Yossi Rozantsev](https://github.com/Apakottur) <sub>&#64;Apakottur</sub> | **21** | 30 | <sub>Reykjavík, Iceland</sub> |
 | 270 | [Bjarki Gudlaugsson](https://github.com/codehugger) <sub>&#64;codehugger</sub> | **21** | 26 | <sub>Iceland</sub> |
 | 271 | [Hrafn Eiríksson](https://github.com/krummi) <sub>&#64;krummi</sub> | **21** | 15 | <sub>Reykjavik, Iceland</sub> |
-| 272 | [Tom Winder](https://github.com/TomWinder) <sub>&#64;TomWinder</sub> | **21** | 5 | <sub>Reykjavík, Iceland</sub> |
-| 273 | [Bæring Gunnar Steinþórsson](https://github.com/baering) <sub>&#64;baering</sub> | **21** | 4 | <sub>Iceland</sub> |
-| 274 | [soida](https://github.com/soidaken) <sub>&#64;soidaken</sub> | **21** | 0 | <sub>Nemo Island</sub> |
-| 275 | [bomb-on](https://github.com/bomb-on) <sub>&#64;bomb-on</sub> | **20** | 56 | <sub>Reykjavík, Iceland</sub> |
-| 276 | [Benjamín Reynir Jóhannsson](https://github.com/Reynirjr) <sub>&#64;Reynirjr</sub> | **20** | 32 | <sub>Iceland</sub> |
-| 277 | [Eirikur S. Hrafnsson](https://github.com/sputnick) <sub>&#64;sputnick</sub> | **20** | 19 | <sub>Iceland</sub> |
-| 278 | [Eysteinn Örn Jónsson](https://github.com/Eysteinn-Orn) <sub>&#64;Eysteinn-Orn</sub> | **20** | 12 | <sub>Iceland</sub> |
-| 279 | [Atli Jasonarson](https://github.com/atlijas) <sub>&#64;atlijas</sub> | **20** | 11 | <sub>Iceland</sub> |
-| 280 | [Daniel Sig](https://github.com/danielsig) <sub>&#64;danielsig</sub> | **20** | 9 | <sub>Iceland</sub> |
+| 272 | [Daniel Sig](https://github.com/danielsig) <sub>&#64;danielsig</sub> | **21** | 9 | <sub>Iceland</sub> |
+| 273 | [Tom Winder](https://github.com/TomWinder) <sub>&#64;TomWinder</sub> | **21** | 5 | <sub>Reykjavík, Iceland</sub> |
+| 274 | [Bæring Gunnar Steinþórsson](https://github.com/baering) <sub>&#64;baering</sub> | **21** | 4 | <sub>Iceland</sub> |
+| 275 | [soida](https://github.com/soidaken) <sub>&#64;soidaken</sub> | **21** | 0 | <sub>Nemo Island</sub> |
+| 276 | [bomb-on](https://github.com/bomb-on) <sub>&#64;bomb-on</sub> | **20** | 56 | <sub>Reykjavík, Iceland</sub> |
+| 277 | [Benjamín Reynir Jóhannsson](https://github.com/Reynirjr) <sub>&#64;Reynirjr</sub> | **20** | 32 | <sub>Iceland</sub> |
+| 278 | [Eirikur S. Hrafnsson](https://github.com/sputnick) <sub>&#64;sputnick</sub> | **20** | 19 | <sub>Iceland</sub> |
+| 279 | [Eysteinn Örn Jónsson](https://github.com/Eysteinn-Orn) <sub>&#64;Eysteinn-Orn</sub> | **20** | 12 | <sub>Iceland</sub> |
+| 280 | [Atli Jasonarson](https://github.com/atlijas) <sub>&#64;atlijas</sub> | **20** | 11 | <sub>Iceland</sub> |
 | 281 | [LSRetail](https://github.com/lsretailomni) <sub>&#64;lsretailomni</sub> | **20** | 3 | <sub>Iceland</sub> |
 | 282 | [Debra](https://github.com/ddebora13) <sub>&#64;ddebora13</sub> | **20** | 1 | <sub>Akureyri, Iceland</sub> |
 | 283 | [Tran Xen](https://github.com/glucauze) <sub>&#64;glucauze</sub> | **20** | 0 | <sub>Pig Island</sub> |

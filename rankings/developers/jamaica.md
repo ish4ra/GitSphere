@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 306</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 308</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ntfargo"><img src="https://avatars.githubusercontent.com/u/32229490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntfargo"><b>Nathan Fargo</b></a><br><sub>&#64;ntfargo</sub></td>
-<td align="right"><b>467</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">9</td>
 <td><sub>Silent Hill</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/stefanocudini"><img src="https://avatars.githubusercontent.com/u/47107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanocudini"><b>Stefano Cudini</b></a><br><sub>&#64;stefanocudini</sub></td>
-<td align="right"><b>335</b></td>
+<td align="right"><b>334</b></td>
 <td align="right">168</td>
 <td><sub>Alps</sub></td>
 </tr>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/romanstephenson"><img src="https://avatars.githubusercontent.com/u/38020743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romanstephenson"><b>Roman Stephenson</b></a><br><sub>&#64;romanstephenson</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">9</td>
-<td><sub>Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/rdwayne876"><img src="https://avatars.githubusercontent.com/u/63379431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rdwayne876"><b>Dwayne Robinson</b></a><br><sub>&#64;rdwayne876</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">46</td>
 <td><sub>Kingston, Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/romanstephenson"><img src="https://avatars.githubusercontent.com/u/38020743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romanstephenson"><b>Roman Stephenson</b></a><br><sub>&#64;romanstephenson</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">9</td>
+<td><sub>Jamaica</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -451,24 +451,24 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/paradoxxjm"><img src="https://avatars.githubusercontent.com/u/406181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paradoxxjm"><b>Matthew McNaughton</b></a><br><sub>&#64;paradoxxjm</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">9</td>
-<td><sub>Kingston, Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/michaeldehaney94"><img src="https://avatars.githubusercontent.com/u/42852447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeldehaney94"><b>Michael Dehaney</b></a><br><sub>&#64;michaeldehaney94</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">59</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/b3h1ndy0u"><img src="https://avatars.githubusercontent.com/u/111340893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b3h1ndy0u"><b>BehindYou™</b></a><br><sub>&#64;b3h1ndy0u</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">48</td>
 <td><sub>Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/paradoxxjm"><img src="https://avatars.githubusercontent.com/u/406181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paradoxxjm"><b>Matthew McNaughton</b></a><br><sub>&#64;paradoxxjm</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">9</td>
+<td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
