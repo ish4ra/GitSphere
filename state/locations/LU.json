@@ -6,9 +6,9 @@
 "terms": {"count":144,"fingerprint":"144:9b3d1235"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Luxembourg","kind":"organizations","queue":[{"metric":[6250001,12500000],"created":null,"cursor":null,"page":1},{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T11:49:42.097Z","stats":{"splits":4,"leaves":3,"pages":3}},
+"active": {"term":"Luxembourg","kind":"organizations","queue":[{"metric":[781251,1562500],"created":null,"cursor":null,"page":1},{"metric":[0,781250],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T11:49:42.097Z","stats":{"splits":7,"leaves":6,"pages":6}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":150,"pages":117,"accounts":4557},
+"stats": {"requests":156,"pages":120,"accounts":4557},
 "updatedAt": "2026-12-18T11:49:42.097Z"
 }

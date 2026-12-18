@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 449</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 458</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1283,7 +1283,7 @@
 | 633 | [Jakub Guštafik](https://github.com/kubgus) <sub>&#64;kubgus</sub> | **13** | 52 | <sub>Slovakia</sub> |
 | 634 | [Marko](https://github.com/NotMaki) <sub>&#64;NotMaki</sub> | **13** | 50 | <sub>Slovakia</sub> |
 | 635 | [Adam Močkoř](https://github.com/adammockor) <sub>&#64;adammockor</sub> | **13** | 40 | <sub>Slovakia</sub> |
-| 636 | [Šimon Mikuda](https://github.com/AdUki) <sub>&#64;AdUki</sub> | **13** | 36 | <sub>Slovakia</sub> |
+| 636 | [Šimon Mikuda](https://github.com/AdUki) <sub>&#64;AdUki</sub> | **13** | 38 | <sub>Slovakia</sub> |
 | 637 | [Peter Bačinský](https://github.com/bacinsky) <sub>&#64;bacinsky</sub> | **13** | 31 | <sub>Slovakia</sub> |
 | 638 | [Daniel Kraic](https://github.com/danielkraic) <sub>&#64;danielkraic</sub> | **13** | 30 | <sub>Slovakia</sub> |
 | 639 | [Ondrej Baranovič](https://github.com/nulano) <sub>&#64;nulano</sub> | **13** | 29 | <sub>Bratislava, Slovakia</sub> |

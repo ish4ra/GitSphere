@@ -5,7 +5,7 @@
 "country": {"code":"PR","name":"Puerto Rico","slug":"puerto-rico"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":49,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":117,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":84,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":49,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":117,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":84,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNDE3MzE3Ng==","name":"kryo","nameWithOwner":"EsotericSoftware/kryo","url":"https://github.com/EsotericSoftware/kryo","description":"Java binary serialization and cloning: fast, efficient, automatic","stars":6551,"forks":848,"primaryLanguage":"HTML","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2013-11-06T13:24:03Z","pushedAt":"2026-12-15T13:53:40Z","archived":false,"owner":{"login":"EsotericSoftware","name":"Esoteric Software","type":"Organization","url":"https://github.com/EsotericSoftware","location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk4MzAyMTgx","name":"spine-runtimes","nameWithOwner":"EsotericSoftware/spine-runtimes","url":"https://github.com/EsotericSoftware/spine-runtimes","description":"2D skeletal animation runtimes for Spine.","stars":5402,"forks":3165,"primaryLanguage":"C++","license":{"spdxId":"NOASSERTION"},"createdAt":"2013-02-19T23:49:37Z","pushedAt":"2026-12-16T16:49:08Z","archived":false,"owner":{"login":"EsotericSoftware","name":"Esoteric Software","type":"Organization","url":"https://github.com/EsotericSoftware","location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOQ9zZ_A","name":"Carto","nameWithOwner":"derek-diaz/Carto","url":"https://github.com/derek-diaz/Carto","description":"Carto is a lightweight inspector for exploring, publishing, and observing Zenoh data streams.","stars":51,"forks":1,"primaryLanguage":"TypeScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-01-20T20:16:24Z","pushedAt":"2026-09-07T23:52:28Z","archived":false,"owner":{"login":"derek-diaz","name":"Derek Diaz Correa","type":"User","url":"https://github.com/derek-diaz","location":"Caguas, PR","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOJcH9qA","name":"CHOCO-DUCKY-Software-Installation-with-Chocolatey","nameWithOwner":"ooovenenoso/CHOCO-DUCKY-Software-Installation-with-Chocolatey","url":"https://github.com/ooovenenoso/CHOCO-DUCKY-Software-Installation-with-Chocolatey","description":"Automate software installation on Windows using Ducky Scripts with Chocolatey. These scripts leverage Ducky Script language and are compatible with USB Rubber…","stars":49,"forks":3,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2023-04-27T15:08:27Z","pushedAt":"2023-08-25T18:51:20Z","archived":false,"owner":{"login":"ooovenenoso","name":null,"type":"User","url":"https://github.com/ooovenenoso","location":"PUERTO RICO","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "f91f4d6ded195244",
-"updatedAt": "2026-12-18T16:52:05.349Z",
+"contentHash": "cf4c68c991a03096",
+"updatedAt": "2026-12-18T19:33:21.242Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-18T16:52:05.349Z"
+"generatedAt": "2026-12-18T19:33:21.242Z"
 }

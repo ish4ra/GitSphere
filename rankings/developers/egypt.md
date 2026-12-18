@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 509</sub></a> |
+| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 516</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1325,7 +1325,7 @@
 | 675 | [Youssef Morad](https://github.com/YoussefMorad1) <sub>&#64;YoussefMorad1</sub> | **106** | 32 | <sub>Egypt</sub> |
 | 676 | [Abdelrahman Mohamed](https://github.com/Abdelrahman-Mhmed) <sub>&#64;Abdelrahman-Mhmed</sub> | **106** | 5 | <sub>Egypt, Alexandria</sub> |
 | 677 | [Mohamed Ali](https://github.com/mohamed351) <sub>&#64;mohamed351</sub> | **105** | 133 | <sub>Egypt/Alexandria</sub> |
-| 678 | [Ziad](https://github.com/Zierax) <sub>&#64;Zierax</sub> | **105** | 132 | <sub>Egypt</sub> |
+| 678 | [Ziad](https://github.com/Zierax) <sub>&#64;Zierax</sub> | **105** | 131 | <sub>Egypt</sub> |
 | 679 | [Mohamed Shebl](https://github.com/Adosh74) <sub>&#64;Adosh74</sub> | **105** | 60 | <sub>Cairo, Egypt</sub> |
 | 680 | [Sara Moawad](https://github.com/Saramoawad) <sub>&#64;Saramoawad</sub> | **105** | 42 | <sub>Egypt</sub> |
 | 681 | [Mohaned Yossry](https://github.com/mohanedy) <sub>&#64;mohanedy</sub> | **105** | 35 | <sub>Egypt \ Cairo</sub> |
@@ -1334,13 +1334,13 @@
 | 684 | [Omar Adel](https://github.com/OMar-Adelll) <sub>&#64;OMar-Adelll</sub> | **105** | 23 | <sub>Ismailia, Egypt</sub> |
 | 685 | [Omar](https://github.com/Omar-Muhammadd) <sub>&#64;Omar-Muhammadd</sub> | **105** | 22 | <sub>Egypt - Cairo</sub> |
 | 686 | [Safifi](https://github.com/SamehAfifi) <sub>&#64;SamehAfifi</sub> | **105** | 12 | <sub>Cairo-Egypt</sub> |
-| 687 | [Ahmed Hani Ibrahim](https://github.com/AhmedHani) <sub>&#64;AhmedHani</sub> | **104** | 106 | <sub>Egypt</sub> |
-| 688 | [Amir Kedis](https://github.com/amir-kedis) <sub>&#64;amir-kedis</sub> | **104** | 85 | <sub>Giza, Egypt</sub> |
-| 689 | [Mennatallah Ahmed](https://github.com/Menna-Ahmed7) <sub>&#64;Menna-Ahmed7</sub> | **104** | 43 | <sub>Cairo ,Egypt</sub> |
-| 690 | [Ahmed Hashem](https://github.com/AhmedvHashem) <sub>&#64;AhmedvHashem</sub> | **104** | 28 | <sub>Egypt</sub> |
-| 691 | [Ahmed Eid](https://github.com/ahmedeid6842) <sub>&#64;ahmedeid6842</sub> | **104** | 25 | <sub>Ismailia, Egypt</sub> |
-| 692 | [Ahmed Yousry](https://github.com/akayiz) <sub>&#64;akayiz</sub> | **104** | 24 | <sub>Egypt</sub> |
-| 693 | [Gernata](https://github.com/Gernata) <sub>&#64;Gernata</sub> | **104** | 2 | <sub>Alexandria, Egypt</sub> |
+| 687 | [Gernata](https://github.com/Gernata) <sub>&#64;Gernata</sub> | **105** | 2 | <sub>Alexandria, Egypt</sub> |
+| 688 | [Ahmed Hani Ibrahim](https://github.com/AhmedHani) <sub>&#64;AhmedHani</sub> | **104** | 106 | <sub>Egypt</sub> |
+| 689 | [Amir Kedis](https://github.com/amir-kedis) <sub>&#64;amir-kedis</sub> | **104** | 85 | <sub>Giza, Egypt</sub> |
+| 690 | [Mennatallah Ahmed](https://github.com/Menna-Ahmed7) <sub>&#64;Menna-Ahmed7</sub> | **104** | 43 | <sub>Cairo ,Egypt</sub> |
+| 691 | [Ahmed Hashem](https://github.com/AhmedvHashem) <sub>&#64;AhmedvHashem</sub> | **104** | 28 | <sub>Egypt</sub> |
+| 692 | [Ahmed Eid](https://github.com/ahmedeid6842) <sub>&#64;ahmedeid6842</sub> | **104** | 25 | <sub>Ismailia, Egypt</sub> |
+| 693 | [Ahmed Yousry](https://github.com/akayiz) <sub>&#64;akayiz</sub> | **104** | 24 | <sub>Egypt</sub> |
 | 694 | [Ahmed EL Bagory](https://github.com/ahmedelbagory332) <sub>&#64;ahmedelbagory332</sub> | **103** | 78 | <sub>Egypt</sub> |
 | 695 | [Nourhan](https://github.com/nourhan031) <sub>&#64;nourhan031</sub> | **103** | 21 | <sub>Egypt</sub> |
 | 696 | [Muhammad](https://github.com/Muhammadyoussef) <sub>&#64;Muhammadyoussef</sub> | **103** | 16 | <sub>Egypt</sub> |

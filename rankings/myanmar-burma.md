@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 386</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/tharhtetsan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tharhtetsan/ML-in-Prod-batch-1"><b>tharhtetsan/ML-in-Prod-batch-1</b></a></td>
+<td align="right"><b>52</b></td>
+<td align="right">31</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/winhtut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/winhtut/National_Institute_of_Science_and_Technology-Myanmar"><b>winhtut/National&#95;Institute&#95;of&#95;Science&#95;and&#95;Technology-Myanmar</b></a><br><sub>မြန်မာ့ IT လောကအတွက် တစ်ဖက်တစ်လမ်းမှ အကူအညီ ရစေရန် National Institute of Science and Technology(Myanmar) မှ .....</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">7</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/tharhtetsan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tharhtetsan/ML-in-Prod-batch-1"><b>tharhtetsan/ML-in-Prod-batch-1</b></a></td>
-<td align="right"><b>51</b></td>
-<td align="right">31</td>
-<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -745,7 +745,7 @@
 | Shell | 3 | █▋ | 185 | #37 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
 | Dart | 3 | █▋ | 184 | #28 <a href="https://github.com/ko-htut/yoyo-player">ko-htut/yoyo-player</a> |
 | PowerShell | 2 | █▏ | 306 | #18 <a href="https://github.com/sailay1996/cve-2020-1337-poc">sailay1996/cve-2020-1337-poc</a> |
-| Jupyter Notebook | 2 | █▏ | 105 | #54 <a href="https://github.com/Wathon/data_engineering_with_python-track-datacamp">Wathon/data&#95;engineering&#95;with&#95;python-tra…</a> |
+| Jupyter Notebook | 2 | █▏ | 106 | #54 <a href="https://github.com/Wathon/data_engineering_with_python-track-datacamp">Wathon/data&#95;engineering&#95;with&#95;python-tra…</a> |
 | Go | 1 | ▌ | 902 | #2 <a href="https://github.com/netgoat-xyz/netgoat">netgoat-xyz/netgoat</a> |
 | VBScript | 1 | ▌ | 604 | #5 <a href="https://github.com/sailay1996/awesome_windows_logical_bugs">sailay1996/awesome&#95;windows&#95;logical&#95;bugs</a> |
 | Clojure | 1 | ▌ | 65 | #47 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |

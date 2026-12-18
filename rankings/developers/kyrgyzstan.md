@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 331</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashu"><b>Basil Sh.</b></a><br><sub>&#64;bashu</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
@@ -895,8 +895,8 @@
 | 253 | [Andrey Romashin](https://github.com/abd2561024) <sub>&#64;abd2561024</sub> | **14** | 32 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 254 | [ilgiz](https://github.com/ikasymov) <sub>&#64;ikasymov</sub> | **14** | 30 | <sub>kyrgyzstan bishkek</sub> |
 | 255 | [Naruse Kuga](https://github.com/orenvadi) <sub>&#64;orenvadi</sub> | **14** | 29 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 256 | [Baktybek Toktobekov](https://github.com/Baktybek0312) <sub>&#64;Baktybek0312</sub> | **14** | 27 | <sub>Kyrgyzstan</sub> |
-| 257 | [Nurbek Sozoev](https://github.com/nurbek-sozoev) <sub>&#64;nurbek-sozoev</sub> | **14** | 27 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 256 | [Nurbek Sozoev](https://github.com/nurbek-sozoev) <sub>&#64;nurbek-sozoev</sub> | **14** | 28 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 257 | [Baktybek Toktobekov](https://github.com/Baktybek0312) <sub>&#64;Baktybek0312</sub> | **14** | 27 | <sub>Kyrgyzstan</sub> |
 | 258 | [NikZhukov2505](https://github.com/NikZhukov2505) <sub>&#64;NikZhukov2505</sub> | **14** | 26 | <sub>Kyrgyzstan</sub> |
 | 259 | [Nurlan-Abdullaev](https://github.com/Nurlan-Abdullaev) <sub>&#64;Nurlan-Abdullaev</sub> | **14** | 23 | <sub>Kyrgyzstan Bishkek</sub> |
 | 260 | [Sanchos](https://github.com/DSanchos) <sub>&#64;DSanchos</sub> | **14** | 18 | <sub>Kyrgyzstan</sub> |

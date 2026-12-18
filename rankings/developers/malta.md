@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 366</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 372</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,17 +402,17 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/GabrielGil"><img src="https://avatars.githubusercontent.com/u/961534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GabrielGil"><b>Gabriel</b></a><br><sub>&#64;GabrielGil</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">22</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/alfaproject"><img src="https://avatars.githubusercontent.com/u/60164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfaproject"><b>João Dias</b></a><br><sub>&#64;alfaproject</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">35</td>
 <td><sub>San Ġiljan, Malta</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/GabrielGil"><img src="https://avatars.githubusercontent.com/u/961534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GabrielGil"><b>Gabriel</b></a><br><sub>&#64;GabrielGil</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">22</td>
+<td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -1225,9 +1225,9 @@
 | 575 | [dave](https://github.com/daavexyz) <sub>&#64;daavexyz</sub> | **4** | 15 | <sub>Malta</sub> |
 | 576 | [Ilias Fylaktos](https://github.com/hellfull) <sub>&#64;hellfull</sub> | **4** | 15 | <sub>Malta</sub> |
 | 577 | [Cristina Cutajar](https://github.com/Cristina0702) <sub>&#64;Cristina0702</sub> | **4** | 14 | <sub>Malta</sub> |
-| 578 | [tawsif](https://github.com/sleeping4cat) <sub>&#64;sleeping4cat</sub> | **4** | 14 | <sub>Malta</sub> |
-| 579 | [Joseph Bonello](https://github.com/bonej079) <sub>&#64;bonej079</sub> | **4** | 13 | <sub>Malta</sub> |
-| 580 | [Mehmetasker](https://github.com/mehmetAsk3r) <sub>&#64;mehmetAsk3r</sub> | **4** | 13 | <sub>malta</sub> |
+| 578 | [Mehmetasker](https://github.com/mehmetAsk3r) <sub>&#64;mehmetAsk3r</sub> | **4** | 14 | <sub>malta</sub> |
+| 579 | [tawsif](https://github.com/sleeping4cat) <sub>&#64;sleeping4cat</sub> | **4** | 14 | <sub>Malta</sub> |
+| 580 | [Joseph Bonello](https://github.com/bonej079) <sub>&#64;bonej079</sub> | **4** | 13 | <sub>Malta</sub> |
 | 581 | [Dimensional Space](https://github.com/DimensionalSpace) <sub>&#64;DimensionalSpace</sub> | **4** | 12 | <sub>Malta</sub> |
 | 582 | [Sebastian](https://github.com/sebaslog) <sub>&#64;sebaslog</sub> | **4** | 12 | <sub>Malta</sub> |
 | 583 | [Nikos Sfikas](https://github.com/widowM) <sub>&#64;widowM</sub> | **4** | 11 | <sub>Msida, Malta</sub> |
@@ -1685,7 +1685,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,651 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 12 of 104 in round 1.
+- **Location discovery:** term 15 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

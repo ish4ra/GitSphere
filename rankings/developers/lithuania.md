@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 404</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -810,18 +810,18 @@
 | 176 | [Viktoras](https://github.com/vkuznecovas) <sub>&#64;vkuznecovas</sub> | **45** | 23 | <sub>Vilnius, Lithuania</sub> |
 | 177 | [Justas Medeišis](https://github.com/justasm) <sub>&#64;justasm</sub> | **45** | 13 | <sub>Vilnius, Lithuania</sub> |
 | 178 | [Gytis Repečka](https://github.com/gytisrepecka) <sub>&#64;gytisrepecka</sub> | **45** | 9 | <sub>Vilnius, Lithuania</sub> |
-| 179 | [Donatas Stundys](https://github.com/dostu) <sub>&#64;dostu</sub> | **45** | 0 | <sub>Vilnius</sub> |
-| 180 | [M](https://github.com/blinkinglight) <sub>&#64;blinkinglight</sub> | **44** | 298 | <sub>Lithuania</sub> |
-| 181 | [Andrius Chamentauskas](https://github.com/andriusch) <sub>&#64;andriusch</sub> | **44** | 33 | <sub>Vilnius, Lithuania</sub> |
-| 182 | [Vilmantas Gegzna](https://github.com/GegznaV) <sub>&#64;GegznaV</sub> | **44** | 16 | <sub>Lithuania</sub> |
-| 183 | [Tadas Krivickas](https://github.com/tadaskay) <sub>&#64;tadaskay</sub> | **44** | 13 | <sub>Vilnius, Lithuania</sub> |
-| 184 | [Justinas L.](https://github.com/mid) <sub>&#64;mid</sub> | **44** | 2 | <sub>Lithuania</sub> |
-| 185 | [Edvinas Kručas](https://github.com/edvinaskrucas) <sub>&#64;edvinaskrucas</sub> | **44** | 0 | <sub>LTU</sub> |
-| 186 | [Ugnius Malūkas](https://github.com/ugnelis) <sub>&#64;ugnelis</sub> | **43** | 29 | <sub>Kaunas, Lithuania</sub> |
-| 187 | [Vytautas](https://github.com/vmizg) <sub>&#64;vmizg</sub> | **43** | 26 | <sub>Vilnius, Lithuania</sub> |
-| 188 | [Edgar Žigis](https://github.com/edgar-zigis) <sub>&#64;edgar-zigis</sub> | **43** | 22 | <sub>Vilnius, Lithuania</sub> |
-| 189 | [KK Matt](https://github.com/kkMatt) <sub>&#64;kkMatt</sub> | **43** | 19 | <sub>Vilnius, Lithuania</sub> |
-| 190 | [Modestas Vaitkevičius](https://github.com/ModestasV) <sub>&#64;ModestasV</sub> | **43** | 6 | <sub>Lithuania</sub> |
+| 179 | [M](https://github.com/blinkinglight) <sub>&#64;blinkinglight</sub> | **44** | 298 | <sub>Lithuania</sub> |
+| 180 | [Andrius Chamentauskas](https://github.com/andriusch) <sub>&#64;andriusch</sub> | **44** | 33 | <sub>Vilnius, Lithuania</sub> |
+| 181 | [Vilmantas Gegzna](https://github.com/GegznaV) <sub>&#64;GegznaV</sub> | **44** | 16 | <sub>Lithuania</sub> |
+| 182 | [Tadas Krivickas](https://github.com/tadaskay) <sub>&#64;tadaskay</sub> | **44** | 13 | <sub>Vilnius, Lithuania</sub> |
+| 183 | [Justinas L.](https://github.com/mid) <sub>&#64;mid</sub> | **44** | 2 | <sub>Lithuania</sub> |
+| 184 | [Edvinas Kručas](https://github.com/edvinaskrucas) <sub>&#64;edvinaskrucas</sub> | **44** | 0 | <sub>LTU</sub> |
+| 185 | [Ugnius Malūkas](https://github.com/ugnelis) <sub>&#64;ugnelis</sub> | **43** | 29 | <sub>Kaunas, Lithuania</sub> |
+| 186 | [Vytautas](https://github.com/vmizg) <sub>&#64;vmizg</sub> | **43** | 26 | <sub>Vilnius, Lithuania</sub> |
+| 187 | [Edgar Žigis](https://github.com/edgar-zigis) <sub>&#64;edgar-zigis</sub> | **43** | 22 | <sub>Vilnius, Lithuania</sub> |
+| 188 | [KK Matt](https://github.com/kkMatt) <sub>&#64;kkMatt</sub> | **43** | 19 | <sub>Vilnius, Lithuania</sub> |
+| 189 | [Modestas Vaitkevičius](https://github.com/ModestasV) <sub>&#64;ModestasV</sub> | **43** | 6 | <sub>Lithuania</sub> |
+| 190 | [Donatas Stundys](https://github.com/dostu) <sub>&#64;dostu</sub> | **43** | 0 | <sub>Vilnius</sub> |
 | 191 | [Zorca Orcinus](https://github.com/zorca) <sub>&#64;zorca</sub> | **42** | 276 | <sub>Lithuania</sub> |
 | 192 | [Julius Lungys](https://github.com/voidpumpkin) <sub>&#64;voidpumpkin</sub> | **42** | 64 | <sub>Vilnius, Lithuania</sub> |
 | 193 | [Tomas Dabašinskas](https://github.com/tdabasinskas) <sub>&#64;tdabasinskas</sub> | **42** | 48 | <sub>Kaunas, Lithuania</sub> |

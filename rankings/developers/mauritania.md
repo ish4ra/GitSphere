@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mauritania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 473</sub> | <a href="../contributors/mauritania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 260</sub></a> |
+| <a href="../mauritania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 473</sub> | <a href="../contributors/mauritania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 261</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><a href="https://github.com/SheikhElMoctarG"><img src="https://avatars.githubusercontent.com/u/80722891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SheikhElMoctarG"><b>Sheikh El-Moctar</b></a><br><sub>&#64;SheikhElMoctarG</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
@@ -1145,7 +1145,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 473 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 68 of 104 in round 1.
+- **Location discovery:** term 71 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

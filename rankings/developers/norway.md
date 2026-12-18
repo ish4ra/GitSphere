@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 493</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 502</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/yohanesnuwara"><img src="https://avatars.githubusercontent.com/u/51282928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yohanesnuwara"><b>yohanesnuwara</b></a><br><sub>&#64;yohanesnuwara</sub></td>
-<td align="right"><b>1,275</b></td>
+<td align="right"><b>1,276</b></td>
 <td align="right">141</td>
 <td><sub>Trondheim, Norway</sub></td>
 </tr>
@@ -1046,10 +1046,10 @@
 | 404 | [B.E. Henriksen](https://github.com/jiku) <sub>&#64;jiku</sub> | **106** | 70 | <sub>Bergen, Norway</sub> |
 | 405 | [Hein Andre Grønnestad](https://github.com/hagronnestad) <sub>&#64;hagronnestad</sub> | **106** | 46 | <sub>Norway</sub> |
 | 406 | [Muhammed Kocaoglu](https://github.com/muhammedkocaoglu) <sub>&#64;muhammedkocaoglu</sub> | **106** | 19 | <sub>Oslo</sub> |
-| 407 | [Leif Olsen](https://github.com/leifoolsen) <sub>&#64;leifoolsen</sub> | **106** | 4 | <sub>Norway</sub> |
-| 408 | [Nikolai Røed Kristiansen](https://github.com/nikolaik) <sub>&#64;nikolaik</sub> | **105** | 142 | <sub>Oslo, Norway</sub> |
-| 409 | [Flávio Oliveira](https://github.com/wisespace-io) <sub>&#64;wisespace-io</sub> | **105** | 23 | <sub>Norway</sub> |
-| 410 | [Håvar Aambø Fosstveit](https://github.com/havfo) <sub>&#64;havfo</sub> | **105** | 18 | <sub>Trondheim</sub> |
+| 407 | [Nikolai Røed Kristiansen](https://github.com/nikolaik) <sub>&#64;nikolaik</sub> | **105** | 142 | <sub>Oslo, Norway</sub> |
+| 408 | [Flávio Oliveira](https://github.com/wisespace-io) <sub>&#64;wisespace-io</sub> | **105** | 23 | <sub>Norway</sub> |
+| 409 | [Håvar Aambø Fosstveit](https://github.com/havfo) <sub>&#64;havfo</sub> | **105** | 18 | <sub>Trondheim</sub> |
+| 410 | [Leif Olsen](https://github.com/leifoolsen) <sub>&#64;leifoolsen</sub> | **105** | 4 | <sub>Norway</sub> |
 | 411 | [Svenn-Arne Dragly](https://github.com/dragly) <sub>&#64;dragly</sub> | **104** | 126 | <sub>Oslo, Norway</sub> |
 | 412 | [Matteo Iervasi](https://github.com/JackHack96) <sub>&#64;JackHack96</sub> | **104** | 31 | <sub>Stavanger, Norway</sub> |
 | 413 | [Francesco Frassinelli](https://github.com/frafra) <sub>&#64;frafra</sub> | **103** | 147 | <sub>Trondheim, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,973 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 1,996 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

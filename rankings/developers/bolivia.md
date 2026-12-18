@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 461</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -740,7 +740,7 @@
 | 106 | [Roy Ruddy Paz Demiquel](https://github.com/ruddypazd) <sub>&#64;ruddypazd</sub> | **30** | 17 | <sub>Santa Cruz - Bolivia</sub> |
 | 107 | [Cristian Mamani](https://github.com/xjkwak) <sub>&#64;xjkwak</sub> | **29** | 95 | <sub>Cochabamba Bolivia</sub> |
 | 108 | [Nahim Terrazas Parada](https://github.com/nahimdhaney) <sub>&#64;nahimdhaney</sub> | **29** | 52 | <sub>Bolivia</sub> |
-| 109 | [Luis Carlos Cruz Carballo](https://github.com/carlitux) <sub>&#64;carlitux</sub> | **29** | 42 | <sub>Cochabamba - Bolivia</sub> |
+| 109 | [Luis Carlos Cruz Carballo](https://github.com/carlitux) <sub>&#64;carlitux</sub> | **29** | 43 | <sub>Cochabamba - Bolivia</sub> |
 | 110 | [Antonio Mamani](https://github.com/tonny) <sub>&#64;tonny</sub> | **29** | 28 | <sub>Cochabamba-Bolivia</sub> |
 | 111 | [William Humberto Callao Lopez](https://github.com/WilliamCallao) <sub>&#64;WilliamCallao</sub> | **29** | 24 | <sub>Bolivia</sub> |
 | 112 | [Jassiel Ovando](https://github.com/jassielof) <sub>&#64;jassielof</sub> | **29** | 0 | <sub>Santa Cruz de la Sierra</sub> |

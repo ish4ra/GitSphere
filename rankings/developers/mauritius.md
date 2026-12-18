@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 350</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 355</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -828,17 +828,17 @@
 | 194 | [Abhijeet Pitumbur](https://github.com/Abhijeet-Pitumbur) <sub>&#64;Abhijeet-Pitumbur</sub> | **10** | 9 | <sub>Mauritius</sub> |
 | 195 | [REBEKAH ADJOAH MENSAH](https://github.com/adjoahdev) <sub>&#64;adjoahdev</sub> | **10** | 8 | <sub>Mauritius</sub> |
 | 196 | [Ashley G Ramdass](https://github.com/agramdass) <sub>&#64;agramdass</sub> | **10** | 8 | <sub>Mauritius</sub> |
-| 197 | [Yudish Beeharry](https://github.com/yudishbeeharry) <sub>&#64;yudishbeeharry</sub> | **10** | 8 | <sub>Mauritius</sub> |
-| 198 | [Yogesh Mohall](https://github.com/Yogeshm1699) <sub>&#64;Yogeshm1699</sub> | **10** | 3 | <sub>Grand Bois, Savanne, Mauritius</sub> |
-| 199 | [Nilesh Parwan](https://github.com/nileshparwan) <sub>&#64;nileshparwan</sub> | **9** | 48 | <sub>Mauritius</sub> |
-| 200 | [Suyash Fowdar](https://github.com/SuyashFowdar) <sub>&#64;SuyashFowdar</sub> | **9** | 42 | <sub>Mauritius</sub> |
-| 201 | [Sergei Aleshin](https://github.com/s-aleshin) <sub>&#64;s-aleshin</sub> | **9** | 27 | <sub>Mauritius</sub> |
-| 202 | [William How](https://github.com/KoalaaDev) <sub>&#64;KoalaaDev</sub> | **9** | 22 | <sub>Mauritius</sub> |
-| 203 | [Benjamin Le Du](https://github.com/ledubenjamin) <sub>&#64;ledubenjamin</sub> | **9** | 21 | <sub>Mauritius</sub> |
-| 204 | [Loic Fred.C](https://github.com/loicfred) <sub>&#64;loicfred</sub> | **9** | 15 | <sub>Mauritius</sub> |
-| 205 | [Ingrid Mgeni](https://github.com/mgeni02) <sub>&#64;mgeni02</sub> | **9** | 14 | <sub>Mauritius</sub> |
-| 206 | [Tavish Bhikea](https://github.com/vivek00007) <sub>&#64;vivek00007</sub> | **9** | 12 | <sub>Mauritius</sub> |
-| 207 | [Andry Mandresy RAMAHALEOHANITRARIVO](https://github.com/AndryMandresyRAM) <sub>&#64;AndryMandresyRAM</sub> | **9** | 10 | <sub>Mauritius</sub> |
+| 197 | [Yogesh Mohall](https://github.com/Yogeshm1699) <sub>&#64;Yogeshm1699</sub> | **10** | 3 | <sub>Grand Bois, Savanne, Mauritius</sub> |
+| 198 | [Nilesh Parwan](https://github.com/nileshparwan) <sub>&#64;nileshparwan</sub> | **9** | 48 | <sub>Mauritius</sub> |
+| 199 | [Suyash Fowdar](https://github.com/SuyashFowdar) <sub>&#64;SuyashFowdar</sub> | **9** | 42 | <sub>Mauritius</sub> |
+| 200 | [Sergei Aleshin](https://github.com/s-aleshin) <sub>&#64;s-aleshin</sub> | **9** | 27 | <sub>Mauritius</sub> |
+| 201 | [William How](https://github.com/KoalaaDev) <sub>&#64;KoalaaDev</sub> | **9** | 22 | <sub>Mauritius</sub> |
+| 202 | [Benjamin Le Du](https://github.com/ledubenjamin) <sub>&#64;ledubenjamin</sub> | **9** | 21 | <sub>Mauritius</sub> |
+| 203 | [Loic Fred.C](https://github.com/loicfred) <sub>&#64;loicfred</sub> | **9** | 15 | <sub>Mauritius</sub> |
+| 204 | [Ingrid Mgeni](https://github.com/mgeni02) <sub>&#64;mgeni02</sub> | **9** | 14 | <sub>Mauritius</sub> |
+| 205 | [Tavish Bhikea](https://github.com/vivek00007) <sub>&#64;vivek00007</sub> | **9** | 12 | <sub>Mauritius</sub> |
+| 206 | [Andry Mandresy RAMAHALEOHANITRARIVO](https://github.com/AndryMandresyRAM) <sub>&#64;AndryMandresyRAM</sub> | **9** | 10 | <sub>Mauritius</sub> |
+| 207 | [Yudish Beeharry](https://github.com/yudishbeeharry) <sub>&#64;yudishbeeharry</sub> | **9** | 8 | <sub>Mauritius</sub> |
 | 208 | [Hevin Raghoonundun](https://github.com/hevin-raghoonundun) <sub>&#64;hevin-raghoonundun</sub> | **9** | 6 | <sub>Mauritius</sub> |
 | 209 | [Tasneem Noor Mohamed](https://github.com/tasneemnoor) <sub>&#64;tasneemnoor</sub> | **9** | 4 | <sub>Mauritius</sub> |
 | 210 | [Benson Okafor](https://github.com/BenOkafor) <sub>&#64;BenOkafor</sub> | **9** | 1 | <sub>Mauritius</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,331 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 27 of 94 in round 1.
+- Organizations are excluded. 1,334 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 30 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

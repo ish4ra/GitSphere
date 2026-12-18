@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 382</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/layanbuirat"><img src="https://avatars.githubusercontent.com/u/175045435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/layanbuirat"><b>Leyan Buirat</b></a><br><sub>&#64;layanbuirat</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><sub>Ramallah, Palestine</sub></td>
 </tr>
 <tr>
@@ -794,15 +794,15 @@
 | 160 | [Ibrahim](https://github.com/IbrahimSahhar) <sub>&#64;IbrahimSahhar</sub> | **39** | 40 | <sub>palestine-gaza</sub> |
 | 161 | [Rivan jaradat](https://github.com/Rivanjaradat) <sub>&#64;Rivanjaradat</sub> | **39** | 38 | <sub>palestine</sub> |
 | 162 | [Salah Tawafsha](https://github.com/SalahTawafsha) <sub>&#64;SalahTawafsha</sub> | **39** | 37 | <sub>Palestine</sub> |
-| 163 | [Tariq Odeh](https://github.com/tariqodeh0) <sub>&#64;tariqodeh0</sub> | **39** | 34 | <sub>Ramallah, Palestine.</sub> |
-| 164 | [Waed Sammar](https://github.com/WaedSammar) <sub>&#64;WaedSammar</sub> | **39** | 25 | <sub>Palestine - Jenin</sub> |
-| 165 | [Ayat AbuAllan](https://github.com/ayatallan) <sub>&#64;ayatallan</sub> | **39** | 21 | <sub>Palestine</sub> |
-| 166 | [Tala Alswaitti](https://github.com/talaalsweiti) <sub>&#64;talaalsweiti</sub> | **39** | 21 | <sub>Palestine</sub> |
-| 167 | [Ammar Ali](https://github.com/ammar) <sub>&#64;ammar</sub> | **39** | 5 | <sub>Ramallah, Palestine</sub> |
-| 168 | [Menna Bdair](https://github.com/MennaBdair) <sub>&#64;MennaBdair</sub> | **39** | 1 | <sub>Tulkarem-palestine</sub> |
-| 169 | [Zayn Assaf](https://github.com/zain661) <sub>&#64;zain661</sub> | **38** | 61 | <sub>Palestine</sub> |
-| 170 | [Abdelrhman Yaseen](https://github.com/AbedrahmanYassen) <sub>&#64;AbedrahmanYassen</sub> | **38** | 43 | <sub>Palestine Gaza</sub> |
-| 171 | [yazan AbuAloun](https://github.com/yazan6546) <sub>&#64;yazan6546</sub> | **38** | 40 | <sub>Palestine</sub> |
+| 163 | [Waed Sammar](https://github.com/WaedSammar) <sub>&#64;WaedSammar</sub> | **39** | 25 | <sub>Palestine - Jenin</sub> |
+| 164 | [Ayat AbuAllan](https://github.com/ayatallan) <sub>&#64;ayatallan</sub> | **39** | 21 | <sub>Palestine</sub> |
+| 165 | [Tala Alswaitti](https://github.com/talaalsweiti) <sub>&#64;talaalsweiti</sub> | **39** | 21 | <sub>Palestine</sub> |
+| 166 | [Ammar Ali](https://github.com/ammar) <sub>&#64;ammar</sub> | **39** | 5 | <sub>Ramallah, Palestine</sub> |
+| 167 | [Menna Bdair](https://github.com/MennaBdair) <sub>&#64;MennaBdair</sub> | **39** | 1 | <sub>Tulkarem-palestine</sub> |
+| 168 | [Zayn Assaf](https://github.com/zain661) <sub>&#64;zain661</sub> | **38** | 61 | <sub>Palestine</sub> |
+| 169 | [Abdelrhman Yaseen](https://github.com/AbedrahmanYassen) <sub>&#64;AbedrahmanYassen</sub> | **38** | 43 | <sub>Palestine Gaza</sub> |
+| 170 | [yazan AbuAloun](https://github.com/yazan6546) <sub>&#64;yazan6546</sub> | **38** | 40 | <sub>Palestine</sub> |
+| 171 | [Tariq Odeh](https://github.com/tariqodeh0) <sub>&#64;tariqodeh0</sub> | **38** | 35 | <sub>Ramallah, Palestine.</sub> |
 | 172 | [Bara Al-Sedih](https://github.com/baraalsedih) <sub>&#64;baraalsedih</sub> | **38** | 32 | <sub>Palestine, Ramallah</sub> |
 | 173 | [Farah](https://github.com/FarahZaqout) <sub>&#64;FarahZaqout</sub> | **38** | 28 | <sub>Gaza, Palestine</sub> |
 | 174 | [Anas A Taleeb](https://github.com/AnasATaleeb) <sub>&#64;AnasATaleeb</sub> | **38** | 26 | <sub>Ramallah, Palestine</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,828 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,832 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

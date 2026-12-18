@@ -5,7 +5,7 @@
 "country": {"code":"LS","name":"Lesotho","slug":"lesotho"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":567,"measuredAccounts":540,"measurementBacklog":27,"window":{"from":"2025-12-13T22:00:00Z","to":"2026-12-13T22:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":47,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":567,"measuredAccounts":549,"measurementBacklog":18,"window":{"from":"2025-12-13T22:00:00Z","to":"2026-12-13T22:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":47,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOB3-WdA","login":"PhiLouGii","name":"Philippa Louise Giibwa","url":"https://github.com/PhiLouGii","avatarUrl":"https://avatars.githubusercontent.com/u/125802100?s=80&v=4","followers":10,"publicRepos":45,"location":"Maseru, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14","contributions":{"public":437,"commits":435,"pullRequests":0,"reviews":0,"issues":0,"repositories":2,"windowFrom":"2025-12-13T22:00:00Z","windowTo":"2026-12-13T22:00:00Z","measuredOn":"2026-12-13"}},
   {"rank":2,"id":"U_kgDODtUevA","login":"mmgcgeneraltrading","name":"MMGC-General-Trading","url":"https://github.com/mmgcgeneraltrading","avatarUrl":"https://avatars.githubusercontent.com/u/248848060?s=80&v=4","followers":0,"publicRepos":1,"location":"Maseru, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17","contributions":{"public":434,"commits":431,"pullRequests":2,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T20:00:00Z","windowTo":"2026-12-17T20:00:00Z","measuredOn":"2026-12-17"}},
@@ -237,8 +237,8 @@
   {"rank":228,"id":"U_kgDOFb7bJQ","login":"pmosala115-alt","name":"football-edge-intelligence","url":"https://github.com/pmosala115-alt","avatarUrl":"https://avatars.githubusercontent.com/u/364829477?s=80&v=4","followers":0,"publicRepos":0,"location":"Maseru","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-18T18:00:00Z","windowTo":"2026-12-18T18:00:00Z","measuredOn":"2026-12-18"}},
   {"rank":229,"id":"U_kgDOBwTJgA","login":"snkheloane","name":"Sebolai Nkheloane","url":"https://github.com/snkheloane","avatarUrl":"https://avatars.githubusercontent.com/u/117754240?s=80&v=4","followers":0,"publicRepos":1,"location":"Lesotho","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-18T03:00:00Z","windowTo":"2026-12-18T03:00:00Z","measuredOn":"2026-12-18"}}
 ],
-"contentHash": "5ec6fb20a4e64073",
-"updatedAt": "2026-12-18T18:54:46.858Z",
+"contentHash": "050e34bbccd30581",
+"updatedAt": "2026-12-18T19:33:21.242Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-18T18:54:46.858Z"
+"generatedAt": "2026-12-18T19:33:21.242Z"
 }

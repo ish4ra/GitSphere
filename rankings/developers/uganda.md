@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 389</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 398</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Roy Ntaate](https://github.com/RNtaate) <sub>&#64;RNtaate</sub> | **69** | 61 | <sub>Kampala, Uganda</sub> |
-| 102 | [Joash Joshua Ayo](https://github.com/josh45-source) <sub>&#64;josh45-source</sub> | **67** | 64 | <sub>Kampala, Uganda</sub> |
+| 102 | [Joash Joshua Ayo](https://github.com/josh45-source) <sub>&#64;josh45-source</sub> | **68** | 64 | <sub>Kampala, Uganda</sub> |
 | 103 | [TAMUKEDDE JACOB](https://github.com/Tamujacob) <sub>&#64;Tamujacob</sub> | **67** | 13 | <sub>Kampala Uganda</sub> |
 | 104 | [Timothy D Meadows II](https://github.com/TimothyMeadows) <sub>&#64;TimothyMeadows</sub> | **67** | 0 | <sub>a Tree</sub> |
 | 105 | [Dhieu David](https://github.com/Dhie-boop) <sub>&#64;Dhie-boop</sub> | **66** | 71 | <sub>Kampala, Uganda</sub> |

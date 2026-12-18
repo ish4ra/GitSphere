@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 403</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1078,7 +1078,7 @@
 | 436 | [Lumas](https://github.com/lumastech) <sub>&#64;lumastech</sub> | **6** | 22 | <sub>Lusaka, Zambia</sub> |
 | 437 | [Kango Chipaila](https://github.com/KangoChipaila) <sub>&#64;KangoChipaila</sub> | **6** | 21 | <sub>Zambia</sub> |
 | 438 | [mukoma mpashi](https://github.com/mukoma-mpashi) <sub>&#64;mukoma-mpashi</sub> | **6** | 21 | <sub>Kitwe , Zambia</sub> |
-| 439 | [Richard Meja](https://github.com/ReejayMeja) <sub>&#64;ReejayMeja</sub> | **6** | 18 | <sub>Lusaka, Zambia</sub> |
+| 439 | [Richard Meja](https://github.com/ReejayMeja) <sub>&#64;ReejayMeja</sub> | **6** | 19 | <sub>Lusaka, Zambia</sub> |
 | 440 | [Jevis Bwalya](https://github.com/JevisBwalya) <sub>&#64;JevisBwalya</sub> | **6** | 17 | <sub>Zambia</sub> |
 | 441 | [Joel Musonda](https://github.com/joel-musonda) <sub>&#64;joel-musonda</sub> | **6** | 17 | <sub>Kitwe, Zambia</sub> |
 | 442 | [jabulani sinkala](https://github.com/jabu325) <sub>&#64;jabu325</sub> | **6** | 16 | <sub>lusaka,zambia</sub> |
@@ -1305,9 +1305,9 @@
 | 655 | [Miyanda Hakooma](https://github.com/mhakooma) <sub>&#64;mhakooma</sub> | **3** | 21 | <sub>Ndola, Zambia</sub> |
 | 656 | [Ackson Mutuma](https://github.com/Ackson94) <sub>&#64;Ackson94</sub> | **3** | 20 | <sub>Lusaka, Zambia</sub> |
 | 657 | [Jacob Chikwanda](https://github.com/ChikwandaJacob) <sub>&#64;ChikwandaJacob</sub> | **3** | 19 | <sub>Zambia</sub> |
-| 658 | [Ignatius-Musonda](https://github.com/Ignatius-Musonda) <sub>&#64;Ignatius-Musonda</sub> | **3** | 19 | <sub>zambia</sub> |
-| 659 | [Praise-Mulenga](https://github.com/Praise-Mulenga) <sub>&#64;Praise-Mulenga</sub> | **3** | 19 | <sub>Lusaka - Zambia</sub> |
-| 660 | [christopher mulenga](https://github.com/christopher-mulenga) <sub>&#64;christopher-mulenga</sub> | **3** | 18 | <sub>Lusaka, Zambia</sub> |
+| 658 | [christopher mulenga](https://github.com/christopher-mulenga) <sub>&#64;christopher-mulenga</sub> | **3** | 19 | <sub>Lusaka, Zambia</sub> |
+| 659 | [Ignatius-Musonda](https://github.com/Ignatius-Musonda) <sub>&#64;Ignatius-Musonda</sub> | **3** | 19 | <sub>zambia</sub> |
+| 660 | [Praise-Mulenga](https://github.com/Praise-Mulenga) <sub>&#64;Praise-Mulenga</sub> | **3** | 19 | <sub>Lusaka - Zambia</sub> |
 | 661 | [David Mwelwa](https://github.com/davidjrphp) <sub>&#64;davidjrphp</sub> | **3** | 16 | <sub>Lusaka, Zambia</sub> |
 | 662 | [David Chimzizi](https://github.com/dcchi3) <sub>&#64;dcchi3</sub> | **3** | 16 | <sub>Lusaka, Zambia. Lilongwe,Mwalawi</sub> |
 | 663 | [Elton chiwala](https://github.com/Slade-creator) <sub>&#64;Slade-creator</sub> | **3** | 15 | <sub>lusaka, Zambia</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"TR","name":"Türkiye","slug":"turkiye"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":166,"candidates":2033,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":169,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":166,"candidates":2041,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":169,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBo3kmA","login":"metatimeofficial","name":"Metatime","url":"https://github.com/metatimeofficial","avatarUrl":"https://avatars.githubusercontent.com/u/109962392?s=80&v=4","followers":17851,"publicRepos":2,"location":"İstanbul, Turkey","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjc4NjU2MDAz","login":"helallao","name":"Ali Yaşar","url":"https://github.com/helallao","avatarUrl":"https://avatars.githubusercontent.com/u/78656003?s=80&v=4","followers":17353,"publicRepos":4,"location":"Adana, Turkey","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBegk6A","login":"atakankizilyuce","name":"Atakan Kızılyüce","url":"https://github.com/atakankizilyuce","avatarUrl":"https://avatars.githubusercontent.com/u/99099880?s=80&v=4","followers":166,"publicRepos":32,"location":"Turkey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjEwMzMwNDA2","login":"sinanbozkus","name":"Sinan BOZKUŞ","url":"https://github.com/sinanbozkus","avatarUrl":"https://avatars.githubusercontent.com/u/10330406?s=80&v=4","followers":166,"publicRepos":32,"location":"Ankara, Turkey","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "e308bde35e6e0c1e",
-"updatedAt": "2026-12-18T18:54:46.858Z",
+"contentHash": "e83181e405dacd65",
+"updatedAt": "2026-12-18T19:33:21.242Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-18T18:54:46.858Z"
+"generatedAt": "2026-12-18T19:33:21.242Z"
 }

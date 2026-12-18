@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 550</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 558</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/folke"><img src="https://avatars.githubusercontent.com/u/292349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/folke"><b>Folke Lemaitre</b></a><br><sub>&#64;folke</sub></td>
-<td align="right"><b>10,668</b></td>
+<td align="right"><b>10,667</b></td>
 <td align="right">134</td>
 <td><sub>Ghent, Belgium</sub></td>
 </tr>
@@ -1058,9 +1058,9 @@
 | 416 | [AneryCoft](https://github.com/AneryCoft) <sub>&#64;AneryCoft</sub> | **106** | 18 | <sub>Brussels, Belgium</sub> |
 | 417 | [Jeroen Gardeyn](https://github.com/JeroenGar) <sub>&#64;JeroenGar</sub> | **106** | 16 | <sub>Gent, Belgium</sub> |
 | 418 | [FaziletKosure](https://github.com/FaziletKosure) <sub>&#64;FaziletKosure</sub> | **105** | 147 | <sub>Belgium</sub> |
-| 419 | [Stephen Abbott Pugh](https://github.com/StephenAbbott) <sub>&#64;StephenAbbott</sub> | **105** | 86 | <sub>Brussels, Belgium</sub> |
-| 420 | [Egon Geerardyn](https://github.com/egeerardyn) <sub>&#64;egeerardyn</sub> | **105** | 43 | <sub>Brussels, Belgium</sub> |
-| 421 | [Lionh34rt](https://github.com/Lionh34rt) <sub>&#64;Lionh34rt</sub> | **105** | 11 | <sub>Belgium</sub> |
+| 419 | [Egon Geerardyn](https://github.com/egeerardyn) <sub>&#64;egeerardyn</sub> | **105** | 43 | <sub>Brussels, Belgium</sub> |
+| 420 | [Lionh34rt](https://github.com/Lionh34rt) <sub>&#64;Lionh34rt</sub> | **105** | 11 | <sub>Belgium</sub> |
+| 421 | [Stephen Abbott Pugh](https://github.com/StephenAbbott) <sub>&#64;StephenAbbott</sub> | **104** | 86 | <sub>Brussels, Belgium</sub> |
 | 422 | [Youri Mouton](https://github.com/nbyouri) <sub>&#64;nbyouri</sub> | **104** | 45 | <sub>Belgium</sub> |
 | 423 | [Jelle Druyts](https://github.com/jelledruyts) <sub>&#64;jelledruyts</sub> | **104** | 35 | <sub>Belgium</sub> |
 | 424 | [Elif Nur TÜRK](https://github.com/elifnurturk) <sub>&#64;elifnurturk</sub> | **104** | 32 | <sub>Brussels, Belgium</sub> |

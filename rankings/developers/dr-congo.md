@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -846,19 +846,19 @@
 | 212 | [Trigo](https://github.com/TrigoYodila) <sub>&#64;TrigoYodila</sub> | **11** | 47 | <sub>Kinshasa</sub> |
 | 213 | [Daniel RUBANGO](https://github.com/danielrubango) <sub>&#64;danielrubango</sub> | **11** | 43 | <sub>Kinshasa</sub> |
 | 214 | [Lane](https://github.com/jeremylanes) <sub>&#64;jeremylanes</sub> | **11** | 40 | <sub>Kinshasa</sub> |
-| 215 | [Theodor Bellash](https://github.com/bellash13) <sub>&#64;bellash13</sub> | **11** | 27 | <sub>Kinshasa</sub> |
-| 216 | [Seraphin Sk](https://github.com/Seraphin-Sk) <sub>&#64;Seraphin-Sk</sub> | **11** | 26 | <sub>RD Congo /kinshasa</sub> |
-| 217 | [Beryith Katanga](https://github.com/Beryith) <sub>&#64;Beryith</sub> | **11** | 24 | <sub>Kinshasa, DRC</sub> |
-| 218 | [EDOUARD MILABYO](https://github.com/EDMILABYO) <sub>&#64;EDMILABYO</sub> | **11** | 22 | <sub>DR CONGO, GOMA</sub> |
-| 219 | [donmbelembe](https://github.com/donmbelembe) <sub>&#64;donmbelembe</sub> | **11** | 20 | <sub>Kinshasa, DRC</sub> |
-| 220 | [Alain Cis](https://github.com/AlainCis) <sub>&#64;AlainCis</sub> | **11** | 18 | <sub>DRC/Bukavu</sub> |
-| 221 | [Marie-Reine Bigabwa](https://github.com/mariereine22) <sub>&#64;mariereine22</sub> | **11** | 7 | <sub>Bukavu</sub> |
-| 222 | [Stéphane KIKONI](https://github.com/StephaneCash) <sub>&#64;StephaneCash</sub> | **10** | 80 | <sub>Kinshasa</sub> |
-| 223 | [Jospin Ndagano](https://github.com/Jospin6) <sub>&#64;Jospin6</sub> | **10** | 66 | <sub>Bukavu</sub> |
-| 224 | [Emman Mlmb](https://github.com/EJM0101) <sub>&#64;EJM0101</sub> | **10** | 48 | <sub>DRC Kinshasa</sub> |
-| 225 | [Olivier rishi M.](https://github.com/Olivierrishimatabaro) <sub>&#64;Olivierrishimatabaro</sub> | **10** | 36 | <sub>DRC</sub> |
-| 226 | [jean-christophe wizamo](https://github.com/Christophe4514) <sub>&#64;Christophe4514</sub> | **10** | 30 | <sub>Kinshasa</sub> |
-| 227 | [Daniel Kiyiki](https://github.com/quantdev01) <sub>&#64;quantdev01</sub> | **10** | 29 | <sub>DRC</sub> |
+| 215 | [Seraphin Sk](https://github.com/Seraphin-Sk) <sub>&#64;Seraphin-Sk</sub> | **11** | 26 | <sub>RD Congo /kinshasa</sub> |
+| 216 | [Beryith Katanga](https://github.com/Beryith) <sub>&#64;Beryith</sub> | **11** | 24 | <sub>Kinshasa, DRC</sub> |
+| 217 | [EDOUARD MILABYO](https://github.com/EDMILABYO) <sub>&#64;EDMILABYO</sub> | **11** | 22 | <sub>DR CONGO, GOMA</sub> |
+| 218 | [donmbelembe](https://github.com/donmbelembe) <sub>&#64;donmbelembe</sub> | **11** | 20 | <sub>Kinshasa, DRC</sub> |
+| 219 | [Alain Cis](https://github.com/AlainCis) <sub>&#64;AlainCis</sub> | **11** | 18 | <sub>DRC/Bukavu</sub> |
+| 220 | [Marie-Reine Bigabwa](https://github.com/mariereine22) <sub>&#64;mariereine22</sub> | **11** | 7 | <sub>Bukavu</sub> |
+| 221 | [Stéphane KIKONI](https://github.com/StephaneCash) <sub>&#64;StephaneCash</sub> | **10** | 80 | <sub>Kinshasa</sub> |
+| 222 | [Jospin Ndagano](https://github.com/Jospin6) <sub>&#64;Jospin6</sub> | **10** | 66 | <sub>Bukavu</sub> |
+| 223 | [Emman Mlmb](https://github.com/EJM0101) <sub>&#64;EJM0101</sub> | **10** | 48 | <sub>DRC Kinshasa</sub> |
+| 224 | [Olivier rishi M.](https://github.com/Olivierrishimatabaro) <sub>&#64;Olivierrishimatabaro</sub> | **10** | 36 | <sub>DRC</sub> |
+| 225 | [jean-christophe wizamo](https://github.com/Christophe4514) <sub>&#64;Christophe4514</sub> | **10** | 30 | <sub>Kinshasa</sub> |
+| 226 | [Daniel Kiyiki](https://github.com/quantdev01) <sub>&#64;quantdev01</sub> | **10** | 29 | <sub>DRC</sub> |
+| 227 | [Theodor Bellash](https://github.com/bellash13) <sub>&#64;bellash13</sub> | **10** | 27 | <sub>Kinshasa</sub> |
 | 228 | [Landry Bitege](https://github.com/land-bit) <sub>&#64;land-bit</sub> | **10** | 27 | <sub>Goma, N-K, DRC</sub> |
 | 229 | [r-caleb](https://github.com/r-caleb) <sub>&#64;r-caleb</sub> | **10** | 26 | <sub>RD Congo</sub> |
 | 230 | [Arsy](https://github.com/arslene-kabinda) <sub>&#64;arslene-kabinda</sub> | **10** | 22 | <sub>KInshasa</sub> |

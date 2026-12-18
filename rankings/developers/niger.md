@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../niger.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 527</sub> | <a href="../contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟡 232</sub></a> |
+| <a href="../niger.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 527</sub> | <a href="../contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟢 232</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>527</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>527</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NE.json">JSON</a>
 
 </div>
 
@@ -778,85 +778,85 @@
 | 144 | [Adamou Halidou](https://github.com/ahs2) <sub>&#64;ahs2</sub> | **1** | 10 | <sub>Niger</sub> |
 | 145 | [Yacine Bachir](https://github.com/YBMS4) <sub>&#64;YBMS4</sub> | **1** | 10 | <sub>Niger, Niamey</sub> |
 | 146 | [ISSA IBRAHIM Moubarak](https://github.com/Astuces-ops) <sub>&#64;Astuces-ops</sub> | **1** | 9 | <sub>Niamey, Niger</sub> |
-| 147 | [Adarka](https://github.com/ismaeladarka) <sub>&#64;ismaeladarka</sub> | **1** | 8 | <sub>Niamey</sub> |
-| 148 | [Nura jibrin](https://github.com/jibzmx1) <sub>&#64;jibzmx1</sub> | **1** | 8 | <sub>Niger</sub> |
-| 149 | [Junior Full-Stack Developer &#124; React &#124; N…](https://github.com/tahirou-hama) <sub>&#64;tahirou-hama</sub> | **1** | 8 | <sub>Niamey/Niger</sub> |
-| 150 | [Badou](https://github.com/trankilito) <sub>&#64;trankilito</sub> | **1** | 8 | <sub>Niamey</sub> |
-| 151 | [Boubacar Chamsoudine](https://github.com/Chamhasi50) <sub>&#64;Chamhasi50</sub> | **1** | 7 | <sub>Niger</sub> |
-| 152 | [NIGER actually](https://github.com/sphinx69752) <sub>&#64;sphinx69752</sub> | **1** | 7 | <sub>Niger</sub> |
-| 153 | [AbdoulRachid-Mz](https://github.com/AbdoulRachid-Mz) <sub>&#64;AbdoulRachid-Mz</sub> | **1** | 6 | <sub>Niger</sub> |
-| 154 | [Baban-Guida](https://github.com/abusadick) <sub>&#64;abusadick</sub> | **1** | 6 | <sub>Niger</sub> |
-| 155 | [diallo beidi](https://github.com/diallobeidi) <sub>&#64;diallobeidi</sub> | **1** | 6 | <sub>Niamey Niger</sub> |
-| 156 | [Luc Nicod](https://github.com/lucnicod) <sub>&#64;lucnicod</sub> | **1** | 6 | <sub>Niamey, Niger</sub> |
-| 157 | [Mohamed](https://github.com/Moudysolutions) <sub>&#64;Moudysolutions</sub> | **1** | 6 | <sub>Niamey</sub> |
-| 158 | [DevNas](https://github.com/Rootman-hub) <sub>&#64;Rootman-hub</sub> | **1** | 6 | <sub>Niamey</sub> |
-| 159 | [Dodzi AHNERT](https://github.com/dodziahnert) <sub>&#64;dodziahnert</sub> | **1** | 5 | <sub>Maradi</sub> |
-| 160 | [Zaneidou Liman Abdoul Razak](https://github.com/Danliman12) <sub>&#64;Danliman12</sub> | **1** | 4 | <sub>niger</sub> |
-| 161 | [Ibrahim Adamou](https://github.com/ibradam) <sub>&#64;ibradam</sub> | **1** | 4 | <sub>Maradi, NIGER</sub> |
-| 162 | [lebnene Agali](https://github.com/Lebnene2001) <sub>&#64;Lebnene2001</sub> | **1** | 4 | <sub>Niger</sub> |
-| 163 | [Yacouba Karimou](https://github.com/yaco89) <sub>&#64;yaco89</sub> | **1** | 4 | <sub>Niger</sub> |
-| 164 | [Adamou](https://github.com/adamou-daouda) <sub>&#64;adamou-daouda</sub> | **1** | 3 | <sub>Niger</sub> |
-| 165 | [Ibrahim Ahmad](https://github.com/ibrahmadpro18) <sub>&#64;ibrahmadpro18</sub> | **1** | 3 | <sub>Niamey</sub> |
-| 166 | [MAHAMANE MOUSTAPHA Lawali](https://github.com/MAHAMANEMOUSTAPHA) <sub>&#64;MAHAMANEMOUSTAPHA</sub> | **1** | 3 | <sub>Gaya-Dosso, Niger</sub> |
-| 167 | [RASHWRIGHT OFFICE](https://github.com/abdoulrachidmz) <sub>&#64;abdoulrachidmz</sub> | **1** | 2 | <sub>Tahoua-Niger</sub> |
-| 168 | [Alhataab Digital](https://github.com/Alhataab-Digital) <sub>&#64;Alhataab-Digital</sub> | **1** | 2 | <sub>Niamey-Niger</sub> |
-| 169 | [Gayi](https://github.com/aliibrahim996996-boop) <sub>&#64;aliibrahim996996-boop</sub> | **1** | 2 | <sub>Zinder</sub> |
-| 170 | [Yacouba Salé Badamassi](https://github.com/Bad227) <sub>&#64;Bad227</sub> | **1** | 2 | <sub>Niger</sub> |
-| 171 | [Brah Bassim](https://github.com/brahbassim) <sub>&#64;brahbassim</sub> | **1** | 2 | <sub>Niamey-Niger</sub> |
-| 172 | [Ismail](https://github.com/ishmo007) <sub>&#64;ishmo007</sub> | **1** | 2 | <sub>Niger</sub> |
-| 173 | [Soumana Kailou Soumailou](https://github.com/kailousoumana) <sub>&#64;kailousoumana</sub> | **1** | 2 | <sub>Niamey Niger</sub> |
-| 174 | [Mahamadou](https://github.com/mahamadououmarou) <sub>&#64;mahamadououmarou</sub> | **1** | 2 | <sub>Niamey Niger</sub> |
-| 175 | [paymax1337](https://github.com/paymax1337) <sub>&#64;paymax1337</sub> | **1** | 2 | <sub>Niger</sub> |
-| 176 | [AD Niamey 2000](https://github.com/adniamey2000) <sub>&#64;adniamey2000</sub> | **1** | 1 | <sub>Niamey 2000/Niger</sub> |
-| 177 | [Belle House](https://github.com/BelleHouse) <sub>&#64;BelleHouse</sub> | **1** | 1 | <sub>Niger</sub> |
-| 178 | [BlackLover69](https://github.com/BlackLover69) <sub>&#64;BlackLover69</sub> | **1** | 1 | <sub>Niger</sub> |
-| 179 | [NigerCertify-offensive-lab](https://github.com/certify227) <sub>&#64;certify227</sub> | **1** | 1 | <sub>Niamey</sub> |
-| 180 | [EgaGG](https://github.com/EgaGG) <sub>&#64;EgaGG</sub> | **1** | 1 | <sub>Niger</sub> |
-| 181 | [Ibrahim Yacouba](https://github.com/ibrahim-p75) <sub>&#64;ibrahim-p75</sub> | **1** | 1 | <sub>Niamey, Niger</sub> |
-| 182 | [Siradji](https://github.com/ibrahimsiradgi-byte) <sub>&#64;ibrahimsiradgi-byte</sub> | **1** | 1 | <sub>Tahoua Niger</sub> |
-| 183 | [lewdk](https://github.com/lewdkeqing) <sub>&#64;lewdkeqing</sub> | **1** | 1 | <sub>Niger</sub> |
-| 184 | [NasensprayMasenspray](https://github.com/LuisNasenspray) <sub>&#64;LuisNasenspray</sub> | **1** | 1 | <sub>Niger</sub> |
-| 185 | [Michał](https://github.com/M1chuu) <sub>&#64;M1chuu</sub> | **1** | 1 | <sub>Niger</sub> |
-| 186 | [MIKIA TEAM](https://github.com/mikiagroupe) <sub>&#64;mikiagroupe</sub> | **1** | 1 | <sub>Niger</sub> |
-| 187 | [nafi mouza](https://github.com/Nafi-MOUZA) <sub>&#64;Nafi-MOUZA</sub> | **1** | 1 | <sub>Niamey</sub> |
-| 188 | [Zou](https://github.com/nirinaherizo) <sub>&#64;nirinaherizo</sub> | **1** | 1 | <sub>Niger</sub> |
-| 189 | [Soli Tassiou](https://github.com/soli-bot) <sub>&#64;soli-bot</sub> | **1** | 1 | <sub>Niamey/Niger</sub> |
-| 190 | [VisoXDRetard](https://github.com/VisoXDRetard) <sub>&#64;VisoXDRetard</sub> | **1** | 1 | <sub>Niger</sub> |
-| 191 | [Issoufou](https://github.com/yssoufou) <sub>&#64;yssoufou</sub> | **1** | 1 | <sub>Niamey</sub> |
-| 192 | [Amara Bouna Sacko](https://github.com/amarabounasacko) <sub>&#64;amarabounasacko</sub> | **1** | 0 | <sub>Niamey/Niger</sub> |
-| 193 | [djmalamdangazaouatech-hub](https://github.com/djmalamdangazaouatech-hub) <sub>&#64;djmalamdangazaouatech-hub</sub> | **1** | 0 | <sub>Agadez,tabelot,tazizilat</sub> |
-| 194 | [INDIVIDUSH23](https://github.com/dominuss2) <sub>&#64;dominuss2</sub> | **1** | 0 | <sub>Niamey,Niger</sub> |
-| 195 | [DuKa2](https://github.com/DuKa2) <sub>&#64;DuKa2</sub> | **1** | 0 | <sub>Niger</sub> |
-| 196 | [Issa Djami Lankoandé Daouda](https://github.com/GhostHacker227) <sub>&#64;GhostHacker227</sub> | **1** | 0 | <sub>Niger</sub> |
-| 197 | [Habib Daoura](https://github.com/hvbibdaoura) <sub>&#64;hvbibdaoura</sub> | **1** | 0 | <sub>Niamey</sub> |
-| 198 | [Mahamadou Ibrahim](https://github.com/mahamadougit) <sub>&#64;mahamadougit</sub> | **1** | 0 | <sub>Niger</sub> |
-| 199 | [Analgabi](https://github.com/MommyGabriela) <sub>&#64;MommyGabriela</sub> | **1** | 0 | <sub>Niger</sub> |
-| 200 | [Alkassoum](https://github.com/nabilalkassoum) <sub>&#64;nabilalkassoum</sub> | **1** | 0 | <sub>NIAMEY</sub> |
-| 201 | [RABIOU MOHAMED Moussa](https://github.com/softcomp227) <sub>&#64;softcomp227</sub> | **1** | 0 | <sub>NIGER</sub> |
-| 202 | [Wiktorbolek](https://github.com/Wiktorbolek) <sub>&#64;Wiktorbolek</sub> | **1** | 0 | <sub>Niger</sub> |
-| 203 | [Epiphane Nicoue Omar](https://github.com/Epiphane-code) <sub>&#64;Epiphane-code</sub> | **0** | 67 | <sub>Niamey</sub> |
-| 204 | [Khalid Ag Mohamed Aly](https://github.com/khalidagmohamedaly) <sub>&#64;khalidagmohamedaly</sub> | **0** | 44 | <sub>Niamey / Niger</sub> |
-| 205 | [GigaNiggua23](https://github.com/Giganiggua23) <sub>&#64;Giganiggua23</sub> | **0** | 40 | <sub>Niger</sub> |
-| 206 | [Harouna Yerima Mamane Aminou](https://github.com/Imayeer) <sub>&#64;Imayeer</sub> | **0** | 25 | <sub>Niamey, Niger</sub> |
-| 207 | [Moulaye Omar](https://github.com/moulaye-omar) <sub>&#64;moulaye-omar</sub> | **0** | 23 | <sub>Niamey-Niger</sub> |
-| 208 | [Harouna Amadou](https://github.com/Kountche) <sub>&#64;Kountche</sub> | **0** | 22 | <sub>Niger</sub> |
-| 209 | [victor](https://github.com/vkuun) <sub>&#64;vkuun</sub> | **0** | 17 | <sub>Niger</sub> |
-| 210 | [zifdigital](https://github.com/zifane-digital) <sub>&#64;zifane-digital</sub> | **0** | 16 | <sub>MARADI NIGER</sub> |
-| 211 | [SOUMANA BETTO BOUBACAR](https://github.com/boubacarbetto) <sub>&#64;boubacarbetto</sub> | **0** | 15 | <sub>Niamey, Niger</sub> |
-| 212 | [DataBulance](https://github.com/databulance) <sub>&#64;databulance</sub> | **0** | 15 | <sub>Niger</sub> |
-| 213 | [Peace FED](https://github.com/Peacefed) <sub>&#64;Peacefed</sub> | **0** | 15 | <sub>Niger</sub> |
-| 214 | [Mansour Abdoulaye](https://github.com/mansourab) <sub>&#64;mansourab</sub> | **0** | 14 | <sub>Niamey/Niger</sub> |
-| 215 | [Abdoul Razak Moubarak](https://github.com/Mounba-j) <sub>&#64;Mounba-j</sub> | **0** | 13 | <sub>Niamey/ Niger</sub> |
-| 216 | [Adamou Soumana](https://github.com/userad254) <sub>&#64;userad254</sub> | **0** | 13 | <sub>Niger</sub> |
-| 217 | [Mr.Goy](https://github.com/MrGoyHoy) <sub>&#64;MrGoyHoy</sub> | **0** | 12 | <sub>Dosso, Dosso, Niger</sub> |
-| 218 | [Ramatou MOUSSALE MAHAMANE](https://github.com/ramatou-moussale) <sub>&#64;ramatou-moussale</sub> | **0** | 12 | <sub>Niamey</sub> |
-| 219 | [kmasta](https://github.com/NERTL) <sub>&#64;NERTL</sub> | **0** | 11 | <sub>Niger</sub> |
-| 220 | [Abdoul-Latif Hamadou Ali](https://github.com/funsoftwareafrica) <sub>&#64;funsoftwareafrica</sub> | **0** | 10 | <sub>Niamey, Niger</sub> |
-| 221 | [Ralph Sommer](https://github.com/HighAxolotol) <sub>&#64;HighAxolotol</sub> | **0** | 10 | <sub>Niger Tchirozérine</sub> |
-| 222 | [Mounkaila Abdoulaye](https://github.com/jmasto-dev) <sub>&#64;jmasto-dev</sub> | **0** | 10 | <sub>Cite du progres, Kalley Plateau…</sub> |
-| 223 | [Anicet Web](https://github.com/succesanicet-star) <sub>&#64;succesanicet-star</sub> | **0** | 10 | <sub>Niamey, Niger</sub> |
-| 224 | [JibrilTech.Dev](https://github.com/Webtecc) <sub>&#64;Webtecc</sub> | **0** | 10 | <sub>Niger</sub> |
-| 225 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **0** | 9 | <sub>Niamey, Niger</sub> |
+| 147 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **1** | 9 | <sub>Niamey, Niger</sub> |
+| 148 | [Adarka](https://github.com/ismaeladarka) <sub>&#64;ismaeladarka</sub> | **1** | 8 | <sub>Niamey</sub> |
+| 149 | [Nura jibrin](https://github.com/jibzmx1) <sub>&#64;jibzmx1</sub> | **1** | 8 | <sub>Niger</sub> |
+| 150 | [Junior Full-Stack Developer &#124; React &#124; N…](https://github.com/tahirou-hama) <sub>&#64;tahirou-hama</sub> | **1** | 8 | <sub>Niamey/Niger</sub> |
+| 151 | [Badou](https://github.com/trankilito) <sub>&#64;trankilito</sub> | **1** | 8 | <sub>Niamey</sub> |
+| 152 | [Boubacar Chamsoudine](https://github.com/Chamhasi50) <sub>&#64;Chamhasi50</sub> | **1** | 7 | <sub>Niger</sub> |
+| 153 | [NIGER actually](https://github.com/sphinx69752) <sub>&#64;sphinx69752</sub> | **1** | 7 | <sub>Niger</sub> |
+| 154 | [AbdoulRachid-Mz](https://github.com/AbdoulRachid-Mz) <sub>&#64;AbdoulRachid-Mz</sub> | **1** | 6 | <sub>Niger</sub> |
+| 155 | [Baban-Guida](https://github.com/abusadick) <sub>&#64;abusadick</sub> | **1** | 6 | <sub>Niger</sub> |
+| 156 | [diallo beidi](https://github.com/diallobeidi) <sub>&#64;diallobeidi</sub> | **1** | 6 | <sub>Niamey Niger</sub> |
+| 157 | [Luc Nicod](https://github.com/lucnicod) <sub>&#64;lucnicod</sub> | **1** | 6 | <sub>Niamey, Niger</sub> |
+| 158 | [Mohamed](https://github.com/Moudysolutions) <sub>&#64;Moudysolutions</sub> | **1** | 6 | <sub>Niamey</sub> |
+| 159 | [DevNas](https://github.com/Rootman-hub) <sub>&#64;Rootman-hub</sub> | **1** | 6 | <sub>Niamey</sub> |
+| 160 | [Dodzi AHNERT](https://github.com/dodziahnert) <sub>&#64;dodziahnert</sub> | **1** | 5 | <sub>Maradi</sub> |
+| 161 | [Zaneidou Liman Abdoul Razak](https://github.com/Danliman12) <sub>&#64;Danliman12</sub> | **1** | 4 | <sub>niger</sub> |
+| 162 | [Ibrahim Adamou](https://github.com/ibradam) <sub>&#64;ibradam</sub> | **1** | 4 | <sub>Maradi, NIGER</sub> |
+| 163 | [lebnene Agali](https://github.com/Lebnene2001) <sub>&#64;Lebnene2001</sub> | **1** | 4 | <sub>Niger</sub> |
+| 164 | [Yacouba Karimou](https://github.com/yaco89) <sub>&#64;yaco89</sub> | **1** | 4 | <sub>Niger</sub> |
+| 165 | [Adamou](https://github.com/adamou-daouda) <sub>&#64;adamou-daouda</sub> | **1** | 3 | <sub>Niger</sub> |
+| 166 | [Ibrahim Ahmad](https://github.com/ibrahmadpro18) <sub>&#64;ibrahmadpro18</sub> | **1** | 3 | <sub>Niamey</sub> |
+| 167 | [MAHAMANE MOUSTAPHA Lawali](https://github.com/MAHAMANEMOUSTAPHA) <sub>&#64;MAHAMANEMOUSTAPHA</sub> | **1** | 3 | <sub>Gaya-Dosso, Niger</sub> |
+| 168 | [RASHWRIGHT OFFICE](https://github.com/abdoulrachidmz) <sub>&#64;abdoulrachidmz</sub> | **1** | 2 | <sub>Tahoua-Niger</sub> |
+| 169 | [Alhataab Digital](https://github.com/Alhataab-Digital) <sub>&#64;Alhataab-Digital</sub> | **1** | 2 | <sub>Niamey-Niger</sub> |
+| 170 | [Gayi](https://github.com/aliibrahim996996-boop) <sub>&#64;aliibrahim996996-boop</sub> | **1** | 2 | <sub>Zinder</sub> |
+| 171 | [Yacouba Salé Badamassi](https://github.com/Bad227) <sub>&#64;Bad227</sub> | **1** | 2 | <sub>Niger</sub> |
+| 172 | [Brah Bassim](https://github.com/brahbassim) <sub>&#64;brahbassim</sub> | **1** | 2 | <sub>Niamey-Niger</sub> |
+| 173 | [Ismail](https://github.com/ishmo007) <sub>&#64;ishmo007</sub> | **1** | 2 | <sub>Niger</sub> |
+| 174 | [Soumana Kailou Soumailou](https://github.com/kailousoumana) <sub>&#64;kailousoumana</sub> | **1** | 2 | <sub>Niamey Niger</sub> |
+| 175 | [Mahamadou](https://github.com/mahamadououmarou) <sub>&#64;mahamadououmarou</sub> | **1** | 2 | <sub>Niamey Niger</sub> |
+| 176 | [paymax1337](https://github.com/paymax1337) <sub>&#64;paymax1337</sub> | **1** | 2 | <sub>Niger</sub> |
+| 177 | [AD Niamey 2000](https://github.com/adniamey2000) <sub>&#64;adniamey2000</sub> | **1** | 1 | <sub>Niamey 2000/Niger</sub> |
+| 178 | [Belle House](https://github.com/BelleHouse) <sub>&#64;BelleHouse</sub> | **1** | 1 | <sub>Niger</sub> |
+| 179 | [BlackLover69](https://github.com/BlackLover69) <sub>&#64;BlackLover69</sub> | **1** | 1 | <sub>Niger</sub> |
+| 180 | [NigerCertify-offensive-lab](https://github.com/certify227) <sub>&#64;certify227</sub> | **1** | 1 | <sub>Niamey</sub> |
+| 181 | [EgaGG](https://github.com/EgaGG) <sub>&#64;EgaGG</sub> | **1** | 1 | <sub>Niger</sub> |
+| 182 | [Ibrahim Yacouba](https://github.com/ibrahim-p75) <sub>&#64;ibrahim-p75</sub> | **1** | 1 | <sub>Niamey, Niger</sub> |
+| 183 | [Siradji](https://github.com/ibrahimsiradgi-byte) <sub>&#64;ibrahimsiradgi-byte</sub> | **1** | 1 | <sub>Tahoua Niger</sub> |
+| 184 | [lewdk](https://github.com/lewdkeqing) <sub>&#64;lewdkeqing</sub> | **1** | 1 | <sub>Niger</sub> |
+| 185 | [NasensprayMasenspray](https://github.com/LuisNasenspray) <sub>&#64;LuisNasenspray</sub> | **1** | 1 | <sub>Niger</sub> |
+| 186 | [Michał](https://github.com/M1chuu) <sub>&#64;M1chuu</sub> | **1** | 1 | <sub>Niger</sub> |
+| 187 | [MIKIA TEAM](https://github.com/mikiagroupe) <sub>&#64;mikiagroupe</sub> | **1** | 1 | <sub>Niger</sub> |
+| 188 | [nafi mouza](https://github.com/Nafi-MOUZA) <sub>&#64;Nafi-MOUZA</sub> | **1** | 1 | <sub>Niamey</sub> |
+| 189 | [Zou](https://github.com/nirinaherizo) <sub>&#64;nirinaherizo</sub> | **1** | 1 | <sub>Niger</sub> |
+| 190 | [Soli Tassiou](https://github.com/soli-bot) <sub>&#64;soli-bot</sub> | **1** | 1 | <sub>Niamey/Niger</sub> |
+| 191 | [VisoXDRetard](https://github.com/VisoXDRetard) <sub>&#64;VisoXDRetard</sub> | **1** | 1 | <sub>Niger</sub> |
+| 192 | [Issoufou](https://github.com/yssoufou) <sub>&#64;yssoufou</sub> | **1** | 1 | <sub>Niamey</sub> |
+| 193 | [Amara Bouna Sacko](https://github.com/amarabounasacko) <sub>&#64;amarabounasacko</sub> | **1** | 0 | <sub>Niamey/Niger</sub> |
+| 194 | [djmalamdangazaouatech-hub](https://github.com/djmalamdangazaouatech-hub) <sub>&#64;djmalamdangazaouatech-hub</sub> | **1** | 0 | <sub>Agadez,tabelot,tazizilat</sub> |
+| 195 | [INDIVIDUSH23](https://github.com/dominuss2) <sub>&#64;dominuss2</sub> | **1** | 0 | <sub>Niamey,Niger</sub> |
+| 196 | [DuKa2](https://github.com/DuKa2) <sub>&#64;DuKa2</sub> | **1** | 0 | <sub>Niger</sub> |
+| 197 | [Issa Djami Lankoandé Daouda](https://github.com/GhostHacker227) <sub>&#64;GhostHacker227</sub> | **1** | 0 | <sub>Niger</sub> |
+| 198 | [Habib Daoura](https://github.com/hvbibdaoura) <sub>&#64;hvbibdaoura</sub> | **1** | 0 | <sub>Niamey</sub> |
+| 199 | [Mahamadou Ibrahim](https://github.com/mahamadougit) <sub>&#64;mahamadougit</sub> | **1** | 0 | <sub>Niger</sub> |
+| 200 | [Analgabi](https://github.com/MommyGabriela) <sub>&#64;MommyGabriela</sub> | **1** | 0 | <sub>Niger</sub> |
+| 201 | [Alkassoum](https://github.com/nabilalkassoum) <sub>&#64;nabilalkassoum</sub> | **1** | 0 | <sub>NIAMEY</sub> |
+| 202 | [RABIOU MOHAMED Moussa](https://github.com/softcomp227) <sub>&#64;softcomp227</sub> | **1** | 0 | <sub>NIGER</sub> |
+| 203 | [Wiktorbolek](https://github.com/Wiktorbolek) <sub>&#64;Wiktorbolek</sub> | **1** | 0 | <sub>Niger</sub> |
+| 204 | [Epiphane Nicoue Omar](https://github.com/Epiphane-code) <sub>&#64;Epiphane-code</sub> | **0** | 67 | <sub>Niamey</sub> |
+| 205 | [Khalid Ag Mohamed Aly](https://github.com/khalidagmohamedaly) <sub>&#64;khalidagmohamedaly</sub> | **0** | 44 | <sub>Niamey / Niger</sub> |
+| 206 | [GigaNiggua23](https://github.com/Giganiggua23) <sub>&#64;Giganiggua23</sub> | **0** | 40 | <sub>Niger</sub> |
+| 207 | [Harouna Yerima Mamane Aminou](https://github.com/Imayeer) <sub>&#64;Imayeer</sub> | **0** | 25 | <sub>Niamey, Niger</sub> |
+| 208 | [Moulaye Omar](https://github.com/moulaye-omar) <sub>&#64;moulaye-omar</sub> | **0** | 23 | <sub>Niamey-Niger</sub> |
+| 209 | [Harouna Amadou](https://github.com/Kountche) <sub>&#64;Kountche</sub> | **0** | 22 | <sub>Niger</sub> |
+| 210 | [victor](https://github.com/vkuun) <sub>&#64;vkuun</sub> | **0** | 17 | <sub>Niger</sub> |
+| 211 | [zifdigital](https://github.com/zifane-digital) <sub>&#64;zifane-digital</sub> | **0** | 16 | <sub>MARADI NIGER</sub> |
+| 212 | [SOUMANA BETTO BOUBACAR](https://github.com/boubacarbetto) <sub>&#64;boubacarbetto</sub> | **0** | 15 | <sub>Niamey, Niger</sub> |
+| 213 | [DataBulance](https://github.com/databulance) <sub>&#64;databulance</sub> | **0** | 15 | <sub>Niger</sub> |
+| 214 | [Peace FED](https://github.com/Peacefed) <sub>&#64;Peacefed</sub> | **0** | 15 | <sub>Niger</sub> |
+| 215 | [Mansour Abdoulaye](https://github.com/mansourab) <sub>&#64;mansourab</sub> | **0** | 14 | <sub>Niamey/Niger</sub> |
+| 216 | [Abdoul Razak Moubarak](https://github.com/Mounba-j) <sub>&#64;Mounba-j</sub> | **0** | 13 | <sub>Niamey/ Niger</sub> |
+| 217 | [Adamou Soumana](https://github.com/userad254) <sub>&#64;userad254</sub> | **0** | 13 | <sub>Niger</sub> |
+| 218 | [Mr.Goy](https://github.com/MrGoyHoy) <sub>&#64;MrGoyHoy</sub> | **0** | 12 | <sub>Dosso, Dosso, Niger</sub> |
+| 219 | [Ramatou MOUSSALE MAHAMANE](https://github.com/ramatou-moussale) <sub>&#64;ramatou-moussale</sub> | **0** | 12 | <sub>Niamey</sub> |
+| 220 | [kmasta](https://github.com/NERTL) <sub>&#64;NERTL</sub> | **0** | 11 | <sub>Niger</sub> |
+| 221 | [Abdoul-Latif Hamadou Ali](https://github.com/funsoftwareafrica) <sub>&#64;funsoftwareafrica</sub> | **0** | 10 | <sub>Niamey, Niger</sub> |
+| 222 | [Ralph Sommer](https://github.com/HighAxolotol) <sub>&#64;HighAxolotol</sub> | **0** | 10 | <sub>Niger Tchirozérine</sub> |
+| 223 | [Mounkaila Abdoulaye](https://github.com/jmasto-dev) <sub>&#64;jmasto-dev</sub> | **0** | 10 | <sub>Cite du progres, Kalley Plateau…</sub> |
+| 224 | [Anicet Web](https://github.com/succesanicet-star) <sub>&#64;succesanicet-star</sub> | **0** | 10 | <sub>Niamey, Niger</sub> |
+| 225 | [JibrilTech.Dev](https://github.com/Webtecc) <sub>&#64;Webtecc</sub> | **0** | 10 | <sub>Niger</sub> |
 | 226 | [Usman Aliyu](https://github.com/Aleeyou01) <sub>&#64;Aleeyou01</sub> | **0** | 8 | <sub>niger</sub> |
 | 227 | [IDE HALIDOU Mouhamadoul-kairou](https://github.com/irikoyesaabi) <sub>&#64;irikoyesaabi</sub> | **0** | 8 | <sub>Niamey</sub> |
 | 228 | [Master](https://github.com/master-perfect) <sub>&#64;master-perfect</sub> | **0** | 8 | <sub>Maradi</sub> |
@@ -1203,10 +1203,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
 - Organizations are excluded. 527 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 65 of 65 in round 1.
+- **Location discovery:** round completed 18 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

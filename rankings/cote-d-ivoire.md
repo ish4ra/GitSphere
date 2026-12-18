@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 416</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 421</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/luuuc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luuuc/sense"><b>luuuc/sense</b></a><br><sub>MCP server for AI coding agents - gives Claude Code, OpenCode, Cursor, and Codex CLI structural understanding of your c…</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">5</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/ismaeltoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismaeltoe/flowlayout"><b>ismaeltoe/flowlayout</b></a><br><sub>Android custom Layout which works like a multiline View</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">9</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/luuuc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luuuc/sense"><b>luuuc/sense</b></a><br><sub>MCP server for AI coding agents - gives Claude Code, OpenCode, Cursor, and Codex CLI structural understanding of your c…</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">5</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -740,7 +740,7 @@
 | CSS | 7 | ██▋ | 134 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
 | Java | 5 | █▉ | 560 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
 | HTML | 5 | █▉ | 38 | #46 <a href="https://github.com/lordkkjmix/parse-server-starter-ts">lordkkjmix/parse-server-starter-ts</a> |
-| Go | 4 | █▌ | 76 | #16 <a href="https://github.com/luuuc/sense">luuuc/sense</a> |
+| Go | 4 | █▌ | 77 | #15 <a href="https://github.com/luuuc/sense">luuuc/sense</a> |
 | Dart | 3 | █▏ | 33 | #27 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
 | V | 3 | █▏ | 29 | #28 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
 | Vue | 2 | ▊ | 280 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |

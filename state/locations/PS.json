@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-24T01:07:27.499Z",
 "terms": {"count":141,"fingerprint":"141:c635ec38"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Palestine","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:33:43Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:07:27.499Z","stats":{"splits":30,"leaves":30,"pages":120}},
+"specIndex": 1,
+"active": {"term":"Palestine","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T19:15:02.113Z","stats":{"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":150,"pages":120,"accounts":4834},
-"updatedAt": "2026-11-24T01:07:27.499Z"
+"stats": {"requests":156,"pages":126,"accounts":5099},
+"updatedAt": "2026-12-18T19:15:02.113Z"
 }

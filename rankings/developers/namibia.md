@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 325</sub></a> |
+| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 329</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1094,52 +1094,52 @@
 | 452 | [Beresford Groenewaldt](https://github.com/BeresfordG) <sub>&#64;BeresfordG</sub> | **1** | 2 | <sub>Namibia</sub> |
 | 453 | [charles theodore pescha titus](https://github.com/Charles-bot-cmd) <sub>&#64;Charles-bot-cmd</sub> | **1** | 2 | <sub>Namibia</sub> |
 | 454 | [StateZero](https://github.com/CRA44ORD) <sub>&#64;CRA44ORD</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 455 | [Daniel Paulo Viegas](https://github.com/DannyViegas) <sub>&#64;DannyViegas</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 456 | [Dewaldt van Rensburg](https://github.com/DewaldtVR) <sub>&#64;DewaldtVR</sub> | **1** | 2 | <sub>Windhoek</sub> |
-| 457 | [Dustin Washburn](https://github.com/dustinwa) <sub>&#64;dustinwa</sub> | **1** | 2 | <sub>Windhoek</sub> |
-| 458 | [Elao Aipanda](https://github.com/eaipanda) <sub>&#64;eaipanda</sub> | **1** | 2 | <sub>Windhoek</sub> |
-| 459 | [Given Sangwali](https://github.com/Gigz39) <sub>&#64;Gigz39</sub> | **1** | 2 | <sub>Windhoek, Namibia</sub> |
-| 460 | [Hertzog](https://github.com/Hertzog1987) <sub>&#64;Hertzog1987</sub> | **1** | 2 | <sub>Windhoek Namibia</sub> |
-| 461 | [Donovan Nauiseb](https://github.com/iconic101creator) <sub>&#64;iconic101creator</sub> | **1** | 2 | <sub>Windhoek, Namibia</sub> |
-| 462 | [jerryndugs](https://github.com/jerryndugs) <sub>&#64;jerryndugs</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 463 | [Lee Lenga](https://github.com/leedezins) <sub>&#64;leedezins</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 464 | [Mukuve Erastus](https://github.com/Mukuve-Erastus) <sub>&#64;Mukuve-Erastus</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 465 | [Oiva Nekwaya](https://github.com/OivaNekwaya) <sub>&#64;OivaNekwaya</sub> | **1** | 2 | <sub>windhoek, Namibia</sub> |
-| 466 | [Faizel Garoeb](https://github.com/piccojs) <sub>&#64;piccojs</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 467 | [Sidadi Gonteb](https://github.com/S-Gonteb) <sub>&#64;S-Gonteb</sub> | **1** | 2 | <sub>Windhoek</sub> |
-| 468 | [TAte-Ati Iigonda](https://github.com/Targis47) <sub>&#64;Targis47</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 469 | [Taskex](https://github.com/taskex) <sub>&#64;taskex</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 470 | [Wilka Igulu](https://github.com/wilkaigulu) <sub>&#64;wilkaigulu</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 471 | [Veikko Ushona](https://github.com/226038017Ushona) <sub>&#64;226038017Ushona</sub> | **1** | 1 | <sub>Namibia Windhoek</sub> |
-| 472 | [mario](https://github.com/ainubisco-alt) <sub>&#64;ainubisco-alt</sub> | **1** | 1 | <sub>windhoek</sub> |
-| 473 | [Peter Links](https://github.com/AlgorithmExtraordinaire) <sub>&#64;AlgorithmExtraordinaire</sub> | **1** | 1 | <sub>Swakopmund, Namibia</sub> |
-| 474 | [Carthbert Mufahore](https://github.com/Carthbert) <sub>&#64;Carthbert</sub> | **1** | 1 | <sub>Namibia</sub> |
-| 475 | [Marthinus Koekemoer](https://github.com/crYpto-bits) <sub>&#64;crYpto-bits</sub> | **1** | 1 | <sub>Okahanjda, Namibia</sub> |
-| 476 | [franco](https://github.com/francoleff) <sub>&#64;francoleff</sub> | **1** | 1 | <sub>Namibia</sub> |
-| 477 | [Tashinga Ryan Manunure](https://github.com/garandnounours) <sub>&#64;garandnounours</sub> | **1** | 1 | <sub>Windhoek Namibia</sub> |
-| 478 | [Geraldo Kandonga Fillipus](https://github.com/geraldomindsinaction) <sub>&#64;geraldomindsinaction</sub> | **1** | 1 | <sub>Windhoek, Namibia</sub> |
-| 479 | [Paula](https://github.com/Haitamba) <sub>&#64;Haitamba</sub> | **1** | 1 | <sub>Windhoek</sub> |
-| 480 | [Hafeni Tulongeni Hamukoto](https://github.com/HHafeni) <sub>&#64;HHafeni</sub> | **1** | 1 | <sub>Windhoek, Namibia</sub> |
-| 481 | [Esko Illo Mumbala](https://github.com/imeks94) <sub>&#64;imeks94</sub> | **1** | 1 | <sub>Windhoek, Namibia</sub> |
-| 482 | [Jeandre Groenewald](https://github.com/Jeandre-Groenewald) <sub>&#64;Jeandre-Groenewald</sub> | **1** | 1 | <sub>Namibia</sub> |
-| 483 | [Mr phisher](https://github.com/Jomaer16) <sub>&#64;Jomaer16</sub> | **1** | 1 | <sub>Namibia, windhoek</sub> |
-| 484 | [Kristine Naikaku](https://github.com/Lesheni25) <sub>&#64;Lesheni25</sub> | **1** | 1 | <sub>Namibia</sub> |
-| 485 | [NBII Mobile Lab](https://github.com/nbiimobilab) <sub>&#64;nbiimobilab</sub> | **1** | 1 | <sub>Namibia</sub> |
-| 486 | [Teckie Katulo](https://github.com/Paladin272) <sub>&#64;Paladin272</sub> | **1** | 1 | <sub>Windhoek, Namibia</sub> |
-| 487 | [Primeking47](https://github.com/primeking47) <sub>&#64;primeking47</sub> | **1** | 1 | <sub>Windhoek, Namibia</sub> |
-| 488 | [Rebekka-K4](https://github.com/Rebekka-K4) <sub>&#64;Rebekka-K4</sub> | **1** | 1 | <sub>Namibia</sub> |
-| 489 | [Salaty-hub](https://github.com/salaty-hub) <sub>&#64;salaty-hub</sub> | **1** | 1 | <sub>Namibia</sub> |
-| 490 | [Fredrick Shikolalye](https://github.com/Shikolalye) <sub>&#64;Shikolalye</sub> | **1** | 1 | <sub>Windhoek</sub> |
-| 491 | [Pieter Wiesner](https://github.com/Spartanforever1) <sub>&#64;Spartanforever1</sub> | **1** | 1 | <sub>Windhoek</sub> |
-| 492 | [Georg](https://github.com/streetgeorge) <sub>&#64;streetgeorge</sub> | **1** | 1 | <sub>Namibia</sub> |
-| 493 | [Leonard Tuyakula Stefanus](https://github.com/Tuyakula626) <sub>&#64;Tuyakula626</sub> | **1** | 1 | <sub>Namibia, Windhoek</sub> |
-| 494 | [Lahja Whitney Shingenge](https://github.com/Whitney-s-pro) <sub>&#64;Whitney-s-pro</sub> | **1** | 1 | <sub>Windhoek, Namibia</sub> |
-| 495 | [Katwala](https://github.com/Xeoun) <sub>&#64;Xeoun</sub> | **1** | 1 | <sub>Namibia,South west Africa</sub> |
-| 496 | [Addis faul](https://github.com/Afaul1973) <sub>&#64;Afaul1973</sub> | **1** | 0 | <sub>Windhoek</sub> |
-| 497 | [Attlee M Gamundani](https://github.com/amgamundani) <sub>&#64;amgamundani</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
-| 498 | [Donnevan Basson](https://github.com/bass01donn) <sub>&#64;bass01donn</sub> | **1** | 0 | <sub>Rehoboth, Namibia</sub> |
-| 499 | [Benaja Shikesho](https://github.com/Benaja5991) <sub>&#64;Benaja5991</sub> | **1** | 0 | <sub>Namibia</sub> |
-| 500 | [David Sezuni](https://github.com/dalyose) <sub>&#64;dalyose</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
+| 455 | [Tuayambekua Natangwe Uaandja](https://github.com/D0MINVS98) <sub>&#64;D0MINVS98</sub> | **1** | 2 | <sub>Ongwediva</sub> |
+| 456 | [Daniel Paulo Viegas](https://github.com/DannyViegas) <sub>&#64;DannyViegas</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 457 | [Dewaldt van Rensburg](https://github.com/DewaldtVR) <sub>&#64;DewaldtVR</sub> | **1** | 2 | <sub>Windhoek</sub> |
+| 458 | [Dustin Washburn](https://github.com/dustinwa) <sub>&#64;dustinwa</sub> | **1** | 2 | <sub>Windhoek</sub> |
+| 459 | [Elao Aipanda](https://github.com/eaipanda) <sub>&#64;eaipanda</sub> | **1** | 2 | <sub>Windhoek</sub> |
+| 460 | [Given Sangwali](https://github.com/Gigz39) <sub>&#64;Gigz39</sub> | **1** | 2 | <sub>Windhoek, Namibia</sub> |
+| 461 | [Hertzog](https://github.com/Hertzog1987) <sub>&#64;Hertzog1987</sub> | **1** | 2 | <sub>Windhoek Namibia</sub> |
+| 462 | [Donovan Nauiseb](https://github.com/iconic101creator) <sub>&#64;iconic101creator</sub> | **1** | 2 | <sub>Windhoek, Namibia</sub> |
+| 463 | [jerryndugs](https://github.com/jerryndugs) <sub>&#64;jerryndugs</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 464 | [Lee Lenga](https://github.com/leedezins) <sub>&#64;leedezins</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 465 | [Meinold Muyenga](https://github.com/meinold-m3) <sub>&#64;meinold-m3</sub> | **1** | 2 | <sub>Grootfontein</sub> |
+| 466 | [Mukuve Erastus](https://github.com/Mukuve-Erastus) <sub>&#64;Mukuve-Erastus</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 467 | [Oiva Nekwaya](https://github.com/OivaNekwaya) <sub>&#64;OivaNekwaya</sub> | **1** | 2 | <sub>windhoek, Namibia</sub> |
+| 468 | [Faizel Garoeb](https://github.com/piccojs) <sub>&#64;piccojs</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 469 | [Sidadi Gonteb](https://github.com/S-Gonteb) <sub>&#64;S-Gonteb</sub> | **1** | 2 | <sub>Windhoek</sub> |
+| 470 | [TAte-Ati Iigonda](https://github.com/Targis47) <sub>&#64;Targis47</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 471 | [Taskex](https://github.com/taskex) <sub>&#64;taskex</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 472 | [Wilka Igulu](https://github.com/wilkaigulu) <sub>&#64;wilkaigulu</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 473 | [Veikko Ushona](https://github.com/226038017Ushona) <sub>&#64;226038017Ushona</sub> | **1** | 1 | <sub>Namibia Windhoek</sub> |
+| 474 | [mario](https://github.com/ainubisco-alt) <sub>&#64;ainubisco-alt</sub> | **1** | 1 | <sub>windhoek</sub> |
+| 475 | [Peter Links](https://github.com/AlgorithmExtraordinaire) <sub>&#64;AlgorithmExtraordinaire</sub> | **1** | 1 | <sub>Swakopmund, Namibia</sub> |
+| 476 | [Carthbert Mufahore](https://github.com/Carthbert) <sub>&#64;Carthbert</sub> | **1** | 1 | <sub>Namibia</sub> |
+| 477 | [Marthinus Koekemoer](https://github.com/crYpto-bits) <sub>&#64;crYpto-bits</sub> | **1** | 1 | <sub>Okahanjda, Namibia</sub> |
+| 478 | [franco](https://github.com/francoleff) <sub>&#64;francoleff</sub> | **1** | 1 | <sub>Namibia</sub> |
+| 479 | [Tashinga Ryan Manunure](https://github.com/garandnounours) <sub>&#64;garandnounours</sub> | **1** | 1 | <sub>Windhoek Namibia</sub> |
+| 480 | [Geraldo Kandonga Fillipus](https://github.com/geraldomindsinaction) <sub>&#64;geraldomindsinaction</sub> | **1** | 1 | <sub>Windhoek, Namibia</sub> |
+| 481 | [Paula](https://github.com/Haitamba) <sub>&#64;Haitamba</sub> | **1** | 1 | <sub>Windhoek</sub> |
+| 482 | [Hafeni Tulongeni Hamukoto](https://github.com/HHafeni) <sub>&#64;HHafeni</sub> | **1** | 1 | <sub>Windhoek, Namibia</sub> |
+| 483 | [Esko Illo Mumbala](https://github.com/imeks94) <sub>&#64;imeks94</sub> | **1** | 1 | <sub>Windhoek, Namibia</sub> |
+| 484 | [Jeandre Groenewald](https://github.com/Jeandre-Groenewald) <sub>&#64;Jeandre-Groenewald</sub> | **1** | 1 | <sub>Namibia</sub> |
+| 485 | [Mr phisher](https://github.com/Jomaer16) <sub>&#64;Jomaer16</sub> | **1** | 1 | <sub>Namibia, windhoek</sub> |
+| 486 | [Kristine Naikaku](https://github.com/Lesheni25) <sub>&#64;Lesheni25</sub> | **1** | 1 | <sub>Namibia</sub> |
+| 487 | [George Links](https://github.com/Links99) <sub>&#64;Links99</sub> | **1** | 1 | <sub>Ongwediva</sub> |
+| 488 | [NBII Mobile Lab](https://github.com/nbiimobilab) <sub>&#64;nbiimobilab</sub> | **1** | 1 | <sub>Namibia</sub> |
+| 489 | [Teckie Katulo](https://github.com/Paladin272) <sub>&#64;Paladin272</sub> | **1** | 1 | <sub>Windhoek, Namibia</sub> |
+| 490 | [Primeking47](https://github.com/primeking47) <sub>&#64;primeking47</sub> | **1** | 1 | <sub>Windhoek, Namibia</sub> |
+| 491 | [Rebekka-K4](https://github.com/Rebekka-K4) <sub>&#64;Rebekka-K4</sub> | **1** | 1 | <sub>Namibia</sub> |
+| 492 | [Salaty-hub](https://github.com/salaty-hub) <sub>&#64;salaty-hub</sub> | **1** | 1 | <sub>Namibia</sub> |
+| 493 | [Fredrick Shikolalye](https://github.com/Shikolalye) <sub>&#64;Shikolalye</sub> | **1** | 1 | <sub>Windhoek</sub> |
+| 494 | [Pieter Wiesner](https://github.com/Spartanforever1) <sub>&#64;Spartanforever1</sub> | **1** | 1 | <sub>Windhoek</sub> |
+| 495 | [Georg](https://github.com/streetgeorge) <sub>&#64;streetgeorge</sub> | **1** | 1 | <sub>Namibia</sub> |
+| 496 | [Leonard Tuyakula Stefanus](https://github.com/Tuyakula626) <sub>&#64;Tuyakula626</sub> | **1** | 1 | <sub>Namibia, Windhoek</sub> |
+| 497 | [Lahja Whitney Shingenge](https://github.com/Whitney-s-pro) <sub>&#64;Whitney-s-pro</sub> | **1** | 1 | <sub>Windhoek, Namibia</sub> |
+| 498 | [Katwala](https://github.com/Xeoun) <sub>&#64;Xeoun</sub> | **1** | 1 | <sub>Namibia,South west Africa</sub> |
+| 499 | [Addis faul](https://github.com/Afaul1973) <sub>&#64;Afaul1973</sub> | **1** | 0 | <sub>Windhoek</sub> |
+| 500 | [Attlee M Gamundani](https://github.com/amgamundani) <sub>&#64;amgamundani</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
 
 </details>
 
@@ -1148,256 +1148,256 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Douglas](https://github.com/douglasadaire) <sub>&#64;douglasadaire</sub> | **1** | 0 | <sub>Windhoek</sub> |
-| 502 | [Ekz2k](https://github.com/Ekz2k) <sub>&#64;Ekz2k</sub> | **1** | 0 | <sub>Kolmanskop, Namibia, Afrika</sub> |
-| 503 | [Ronaldo Tjikundurura](https://github.com/GavinLDubois) <sub>&#64;GavinLDubois</sub> | **1** | 0 | <sub>Walvis Bay</sub> |
-| 504 | [Ntesa Jojo](https://github.com/ghost1507) <sub>&#64;ghost1507</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
-| 505 | [iOS Developer Community Namibia](https://github.com/iosdcn) <sub>&#64;iosdcn</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
-| 506 | [Joseph Munyongi](https://github.com/Jozeph) <sub>&#64;Jozeph</sub> | **1** | 0 | <sub>Windhoek</sub> |
-| 507 | [Klaxen](https://github.com/klaxen) <sub>&#64;klaxen</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
-| 508 | [Lam II](https://github.com/lamlg00) <sub>&#64;lamlg00</sub> | **1** | 0 | <sub>Windhoek</sub> |
-| 509 | [Lashca](https://github.com/Lashca-Rombot) <sub>&#64;Lashca-Rombot</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
-| 510 | [Peter Nangolo](https://github.com/master-coder) <sub>&#64;master-coder</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
-| 511 | [Heinrich Naatwilwe Aluvilu](https://github.com/mastermind64222) <sub>&#64;mastermind64222</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
-| 512 | [Emilia](https://github.com/Meisie123) <sub>&#64;Meisie123</sub> | **1** | 0 | <sub>Windhoek</sub> |
-| 513 | [Namibia Statistics Agency](https://github.com/NamibiaStatisticsAgency) <sub>&#64;NamibiaStatisticsAgency</sub> | **1** | 0 | <sub>Windhoek</sub> |
-| 514 | [Nanobrand&#95;T](https://github.com/nanobrandtechnologies-star) <sub>&#64;nanobrandtechnologies-star</sub> | **1** | 0 | <sub>Namibia</sub> |
-| 515 | [Ndinelago T Nashandi](https://github.com/Nashandi) <sub>&#64;Nashandi</sub> | **1** | 0 | <sub>Windhoek Namibia</sub> |
-| 516 | [Josephine Angula](https://github.com/nashilongojose) <sub>&#64;nashilongojose</sub> | **1** | 0 | <sub>Windhoek</sub> |
-| 517 | [Ndeuky Amunyela](https://github.com/ndeu1) <sub>&#64;ndeu1</sub> | **1** | 0 | <sub>Namibia</sub> |
-| 518 | [Troubleshooting Guy](https://github.com/Negumbo) <sub>&#64;Negumbo</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
-| 519 | [Daniella Mouton](https://github.com/Nella94) <sub>&#64;Nella94</sub> | **1** | 0 | <sub>Namibia</sub> |
-| 520 | [Paratus Namibia](https://github.com/paratus-nam) <sub>&#64;paratus-nam</sub> | **1** | 0 | <sub>Namibia</sub> |
-| 521 | [Kae](https://github.com/pkaelela) <sub>&#64;pkaelela</sub> | **1** | 0 | <sub>Windhoek Namibia</sub> |
-| 522 | [Senny](https://github.com/Senny21st) <sub>&#64;Senny21st</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
-| 523 | [Stephan](https://github.com/shoffend) <sub>&#64;shoffend</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
-| 524 | [Theleson Daniel](https://github.com/Theleson) <sub>&#64;Theleson</sub> | **1** | 0 | <sub>Namibia</sub> |
-| 525 | [SomeKididfkmane](https://github.com/TrmxSchoolar) <sub>&#64;TrmxSchoolar</sub> | **1** | 0 | <sub>Nunya,Namibia</sub> |
-| 526 | [Tulesheni](https://github.com/Tulesheni) <sub>&#64;Tulesheni</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
-| 527 | [MANDELA UMUNAVI KANUAMEVA](https://github.com/umunaviumunavi-crypto) <sub>&#64;umunaviumunavi-crypto</sub> | **1** | 0 | <sub>Namibia</sub> |
-| 528 | [Zac Moore](https://github.com/ZacMoore) <sub>&#64;ZacMoore</sub> | **1** | 0 | <sub>Namibia</sub> |
-| 529 | [Frans S Shafuda](https://github.com/franskafula) <sub>&#64;franskafula</sub> | **0** | 67 | <sub>Ongwediva, NAMIBIA</sub> |
-| 530 | [Andrew Zulu](https://github.com/andeleya) <sub>&#64;andeleya</sub> | **0** | 36 | <sub>Windhoek</sub> |
-| 531 | [Ian Matengu](https://github.com/IanMatengu) <sub>&#64;IanMatengu</sub> | **0** | 31 | <sub>Windhoek</sub> |
-| 532 | [Melkisedek Hamakali](https://github.com/melkisedek) <sub>&#64;melkisedek</sub> | **0** | 30 | <sub>Namibia</sub> |
-| 533 | [Perinai Kamundu](https://github.com/perinai) <sub>&#64;perinai</sub> | **0** | 29 | <sub>Namibia</sub> |
-| 534 | [Jeremiya Fekayamla](https://github.com/myaroot) <sub>&#64;myaroot</sub> | **0** | 28 | <sub>Namibia, Windhoek</sub> |
-| 535 | [Godfrey Tarry Gaoseb](https://github.com/dracoignis-000) <sub>&#64;dracoignis-000</sub> | **0** | 26 | <sub>Windhoek Namibia</sub> |
-| 536 | [Roline](https://github.com/Rolinevdm) <sub>&#64;Rolinevdm</sub> | **0** | 26 | <sub>Namibia</sub> |
-| 537 | [Ernst Kandombo](https://github.com/Ernstkandombo) <sub>&#64;Ernstkandombo</sub> | **0** | 23 | <sub>Windhoek</sub> |
-| 538 | [Nicolai Swanepoel](https://github.com/Nicolai-Swanepoel) <sub>&#64;Nicolai-Swanepoel</sub> | **0** | 23 | <sub>namibia</sub> |
-| 539 | [Sarafina Weyulu](https://github.com/Sara-ndeshi) <sub>&#64;Sara-ndeshi</sub> | **0** | 23 | <sub>Namibia</sub> |
-| 540 | [Justin Strauss](https://github.com/swartkatnam) <sub>&#64;swartkatnam</sub> | **0** | 21 | <sub>Windhoek, Namibia</sub> |
-| 541 | [Carlo Grossmann](https://github.com/cgrossmann81) <sub>&#64;cgrossmann81</sub> | **0** | 20 | <sub>Namibia</sub> |
-| 542 | [Janku Ayanami](https://github.com/Ayanami251379) <sub>&#64;Ayanami251379</sub> | **0** | 19 | <sub>Namibia</sub> |
-| 543 | [Salem Chirau](https://github.com/schirau26) <sub>&#64;schirau26</sub> | **0** | 19 | <sub>Namibia , Otjiwarongo</sub> |
-| 544 | [David David](https://github.com/intellectualtech) <sub>&#64;intellectualtech</sub> | **0** | 18 | <sub>Windhoek</sub> |
-| 545 | [Daniel !Gao-!gaseb](https://github.com/Agabe-gaogaseb07) <sub>&#64;Agabe-gaogaseb07</sub> | **0** | 17 | <sub>Outjo, Namibia</sub> |
-| 546 | [Roberto Smith](https://github.com/roberto-smith785) <sub>&#64;roberto-smith785</sub> | **0** | 17 | <sub>Windhoek,Namibia</sub> |
-| 547 | [ronald/](https://github.com/ronalds95) <sub>&#64;ronalds95</sub> | **0** | 17 | <sub>Namibia</sub> |
-| 548 | [JesajaGANgula](https://github.com/JesajaG) <sub>&#64;JesajaG</sub> | **0** | 16 | <sub>Namibia</sub> |
-| 549 | [Dr Kim Giovanni Nanuseb](https://github.com/kimnanuseb) <sub>&#64;kimnanuseb</sub> | **0** | 16 | <sub>Namibia</sub> |
-| 550 | [Mikhael Fourie](https://github.com/mikhael-fourie) <sub>&#64;mikhael-fourie</sub> | **0** | 16 | <sub>Walvis Bay</sub> |
-| 551 | [ELLI N SHITUNA](https://github.com/ellin72) <sub>&#64;ellin72</sub> | **0** | 15 | <sub>erf 0635, Lipumbu Shilongo Stre…</sub> |
-| 552 | [Lorean De Vries](https://github.com/ldev22) <sub>&#64;ldev22</sub> | **0** | 15 | <sub>Windhoek, Namibia</sub> |
-| 553 | [Benjamin Shefika](https://github.com/ShefikaBenjaminH) <sub>&#64;ShefikaBenjaminH</sub> | **0** | 15 | <sub>Windhoek</sub> |
-| 554 | [Fredy Embashu](https://github.com/FredyEmbashu) <sub>&#64;FredyEmbashu</sub> | **0** | 14 | <sub>Namibia</sub> |
-| 555 | [Philip Kantewa](https://github.com/Phil2001na) <sub>&#64;Phil2001na</sub> | **0** | 14 | <sub>Namibia, windhoek</sub> |
-| 556 | [Carmelino-Neto](https://github.com/carmelin-neto) <sub>&#64;carmelin-neto</sub> | **0** | 13 | <sub>Windhoek, Namibia</sub> |
-| 557 | [Emily Batubaja](https://github.com/EmilyWangah) <sub>&#64;EmilyWangah</sub> | **0** | 13 | <sub>Windhoek</sub> |
-| 558 | [Erastus Matheus](https://github.com/ErastusM) <sub>&#64;ErastusM</sub> | **0** | 13 | <sub>Windhoek, Namibia</sub> |
-| 559 | [Visa Namibia](https://github.com/PriceListNamibia) <sub>&#64;PriceListNamibia</sub> | **0** | 13 | <sub>Namibia</sub> |
-| 560 | [Elifas Kahanda](https://github.com/elifas-starboy) <sub>&#64;elifas-starboy</sub> | **0** | 12 | <sub>Namibia, Windhoek</sub> |
-| 561 | [typeKibwika&#95;io](https://github.com/typeKibwikaIo) <sub>&#64;typeKibwikaIo</sub> | **0** | 12 | <sub>Windhoek, Namibia</sub> |
-| 562 | [Brave Wilson Kahweka](https://github.com/Wilson-Brave) <sub>&#64;Wilson-Brave</sub> | **0** | 12 | <sub>Namibia, Windhoek</sub> |
-| 563 | [Mwedihanga Abel](https://github.com/abelMwedihanga) <sub>&#64;abelMwedihanga</sub> | **0** | 11 | <sub>Windhoek</sub> |
-| 564 | [Alfonso Nakale](https://github.com/AlfonsoNakale) <sub>&#64;AlfonsoNakale</sub> | **0** | 11 | <sub>Namibia</sub> |
-| 565 | [Ayden Herbst](https://github.com/Ayden-Herbst) <sub>&#64;Ayden-Herbst</sub> | **0** | 11 | <sub>Namibia</sub> |
-| 566 | [Christoph T Tuahuku](https://github.com/Christoph-Tuahuku) <sub>&#64;Christoph-Tuahuku</sub> | **0** | 11 | <sub>Windhoek</sub> |
-| 567 | [dankies262-gif](https://github.com/dankies262-gif) <sub>&#64;dankies262-gif</sub> | **0** | 11 | <sub>Windhoek-Namibia</sub> |
-| 568 | [erastusiilonga](https://github.com/erastus909) <sub>&#64;erastus909</sub> | **0** | 11 | <sub>Windhoek, Namibia</sub> |
-| 569 | [Marlin Pedro van der Merwe](https://github.com/marlin222) <sub>&#64;marlin222</sub> | **0** | 11 | <sub>Swakopmund, Namibia</sub> |
-| 570 | [Paulus Mapumba](https://github.com/pmapumba) <sub>&#64;pmapumba</sub> | **0** | 11 | <sub>Windhoek, Namibia</sub> |
-| 571 | [Toivo Toivo](https://github.com/shambekela) <sub>&#64;shambekela</sub> | **0** | 11 | <sub>Namibia</sub> |
-| 572 | [Sommo](https://github.com/xbensommo) <sub>&#64;xbensommo</sub> | **0** | 11 | <sub>Rundu, Namibia</sub> |
-| 573 | [Benjamin Akinmoyeje](https://github.com/Akinnaija) <sub>&#64;Akinnaija</sub> | **0** | 10 | <sub>Windhoek</sub> |
-| 574 | [PaulusH](https://github.com/FoxLenga) <sub>&#64;FoxLenga</sub> | **0** | 10 | <sub>Namibia</sub> |
-| 575 | [Fynecode](https://github.com/Fynecode) <sub>&#64;Fynecode</sub> | **0** | 10 | <sub>Tsumeb/Namibia</sub> |
-| 576 | [G Baumeister](https://github.com/gbaumeister) <sub>&#64;gbaumeister</sub> | **0** | 10 | <sub>Windhoek</sub> |
-| 577 | [Peter Ndumba](https://github.com/iampeterndumba) <sub>&#64;iampeterndumba</sub> | **0** | 10 | <sub>Namibia</sub> |
-| 578 | [Ruben Matias](https://github.com/rubenmatias8222-hub) <sub>&#64;rubenmatias8222-hub</sub> | **0** | 10 | <sub>Windhoek, Namibia</sub> |
-| 579 | [Amon Peter](https://github.com/AmonPeter) <sub>&#64;AmonPeter</sub> | **0** | 9 | <sub>Namibia</sub> |
-| 580 | [Arantxa Cloete](https://github.com/Arantxa460) <sub>&#64;Arantxa460</sub> | **0** | 9 | <sub>Windhoek Namibia</sub> |
-| 581 | [Lurenzo William Heinricgh](https://github.com/ASlwebdevelopment) <sub>&#64;ASlwebdevelopment</sub> | **0** | 9 | <sub>Namibia</sub> |
-| 582 | [Daniel Aleixo](https://github.com/Camuling) <sub>&#64;Camuling</sub> | **0** | 9 | <sub>Namibia/Windhoek</sub> |
-| 583 | [Gustavo JrNdatipo](https://github.com/Decastro95) <sub>&#64;Decastro95</sub> | **0** | 9 | <sub>Namibia</sub> |
-| 584 | [Ervin Kahorere](https://github.com/ErvinKahorere) <sub>&#64;ErvinKahorere</sub> | **0** | 9 | <sub>Windhoek, Namibia</sub> |
-| 585 | [Nestor](https://github.com/Festusnestory) <sub>&#64;Festusnestory</sub> | **0** | 9 | <sub>Windhoek, Namibia</sub> |
-| 586 | [Kennedy Nadipite Hauwanga](https://github.com/kennedyhauwanga-dot) <sub>&#64;kennedyhauwanga-dot</sub> | **0** | 9 | <sub>Windhoek</sub> |
-| 587 | [Dakaza Tech](https://github.com/Nenoflux) <sub>&#64;Nenoflux</sub> | **0** | 9 | <sub>Namibia</sub> |
-| 588 | [Partna](https://github.com/PartnerFVN) <sub>&#64;PartnerFVN</sub> | **0** | 9 | <sub>Walvis Bay, Namibia</sub> |
-| 589 | [Wesley Makunike](https://github.com/PixelForgeStudios777) <sub>&#64;PixelForgeStudios777</sub> | **0** | 9 | <sub>Windhoek, Namibia</sub> |
-| 590 | [Wesley](https://github.com/007Wesley007) <sub>&#64;007Wesley007</sub> | **0** | 8 | <sub>Namibia, Windhoek</sub> |
-| 591 | [Michael Kanime](https://github.com/19950808M) <sub>&#64;19950808M</sub> | **0** | 8 | <sub>Namibia</sub> |
-| 592 | [Theophilus Amwaalwa](https://github.com/Amwaalwa) <sub>&#64;Amwaalwa</sub> | **0** | 8 | <sub>Namibia, Windhoek</sub> |
-| 593 | [ERASTUS TOMAS](https://github.com/Cybercash-100) <sub>&#64;Cybercash-100</sub> | **0** | 8 | <sub>namibia</sub> |
-| 594 | [Maria Ausiku](https://github.com/mausiku) <sub>&#64;mausiku</sub> | **0** | 8 | <sub>Windhoek, Namibia</sub> |
-| 595 | [MUHAMMAD GARBA](https://github.com/Muhammad2220) <sub>&#64;Muhammad2220</sub> | **0** | 8 | <sub>Namibia Windhoek</sub> |
-| 596 | [Tangeni-S](https://github.com/Tangeni-S) <sub>&#64;Tangeni-S</sub> | **0** | 8 | <sub>Windhoek , Namibia</sub> |
-| 597 | [Celestial Technologies](https://github.com/CelestineIT) <sub>&#64;CelestineIT</sub> | **0** | 7 | <sub>Namibia</sub> |
-| 598 | [Cornelius Dev](https://github.com/devcornel) <sub>&#64;devcornel</sub> | **0** | 7 | <sub>WindHoek, Namibia</sub> |
-| 599 | [Geovanio007](https://github.com/Geovanio007) <sub>&#64;Geovanio007</sub> | **0** | 7 | <sub>Namibia</sub> |
-| 600 | [Gerson Hishono](https://github.com/gersonHishono) <sub>&#64;gersonHishono</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
-| 601 | [Hyn](https://github.com/hennyseibeb1-svg) <sub>&#64;hennyseibeb1-svg</sub> | **0** | 7 | <sub>namibia</sub> |
-| 602 | [Hyrum Heber Noble](https://github.com/hyrumnoble) <sub>&#64;hyrumnoble</sub> | **0** | 7 | <sub>Swakopmund</sub> |
-| 603 | [Joy Rita Nduulinawa Hamukwaya](https://github.com/joyhamukwaya) <sub>&#64;joyhamukwaya</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
-| 604 | [Jan Steenkamp](https://github.com/JPS-747) <sub>&#64;JPS-747</sub> | **0** | 7 | <sub>Namibia</sub> |
-| 605 | [Lahya Haidula](https://github.com/LahyaH) <sub>&#64;LahyaH</sub> | **0** | 7 | <sub>Windhoek</sub> |
-| 606 | [Jade Rickerts](https://github.com/Lakendary) <sub>&#64;Lakendary</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
-| 607 | [Erastus Shalimba](https://github.com/LimitlessXOD) <sub>&#64;LimitlessXOD</sub> | **0** | 7 | <sub>Namibia</sub> |
-| 608 | [Martins Nyembo](https://github.com/Martins0895) <sub>&#64;Martins0895</sub> | **0** | 7 | <sub>Windhoek</sub> |
-| 609 | [Matheus PN Matheus](https://github.com/Matheus-PN-Matheus) <sub>&#64;Matheus-PN-Matheus</sub> | **0** | 7 | <sub>Windhoek</sub> |
-| 610 | [BROWN NIMI MBONGO](https://github.com/MBONGO2026) <sub>&#64;MBONGO2026</sub> | **0** | 7 | <sub>NAMIBIA</sub> |
-| 611 | [Mulanduleni Niilungu](https://github.com/Mulanduleni) <sub>&#64;Mulanduleni</sub> | **0** | 7 | <sub>Windhoek</sub> |
-| 612 | [Nixon\D3v](https://github.com/NixonD3v) <sub>&#64;NixonD3v</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
-| 613 | [Penny K](https://github.com/pennyyyy05) <sub>&#64;pennyyyy05</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
-| 614 | [Ranta Nehoya](https://github.com/RantaNehoya) <sub>&#64;RantaNehoya</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
-| 615 | [Sam O&#39;neal Haufiku](https://github.com/SamHaufiku) <sub>&#64;SamHaufiku</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
-| 616 | [SG](https://github.com/sgnamibia2026) <sub>&#64;sgnamibia2026</sub> | **0** | 7 | <sub>Namibia Windhoek</sub> |
-| 617 | [Simeon Shileka](https://github.com/SimeonShileka) <sub>&#64;SimeonShileka</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
-| 618 | [Ihemba Simonn](https://github.com/sird3n) <sub>&#64;sird3n</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
-| 619 | [Jacobina P Nuuyoma](https://github.com/225003058-JACOBINA) <sub>&#64;225003058-JACOBINA</sub> | **0** | 6 | <sub>Windhoek, Namibia</sub> |
-| 620 | [David H. Haindongo](https://github.com/david-haindongo) <sub>&#64;david-haindongo</sub> | **0** | 6 | <sub>Namibia</sub> |
-| 621 | [Thomas Dax](https://github.com/daxido) <sub>&#64;daxido</sub> | **0** | 6 | <sub>Windhoek Namibia</sub> |
-| 622 | [Goku.X](https://github.com/drcjeo) <sub>&#64;drcjeo</sub> | **0** | 6 | <sub>Windhoek, Namibia</sub> |
-| 623 | [Enaoseb](https://github.com/enaoseb12) <sub>&#64;enaoseb12</sub> | **0** | 6 | <sub>Namibia</sub> |
-| 624 | [JACOB POMBILI NGHAAMWA](https://github.com/JacobPombiliNghaamwa) <sub>&#64;JacobPombiliNghaamwa</sub> | **0** | 6 | <sub>Windhoek, Namibia</sub> |
-| 625 | [Joseph NM Tobias](https://github.com/Joseph3545) <sub>&#64;Joseph3545</sub> | **0** | 6 | <sub>Namibia</sub> |
-| 626 | [Helena Shikongo](https://github.com/Kagwedha) <sub>&#64;Kagwedha</sub> | **0** | 6 | <sub>Windhoek, Namibia</sub> |
-| 627 | [Leon](https://github.com/Leon2332) <sub>&#64;Leon2332</sub> | **0** | 6 | <sub>Namibia</sub> |
-| 628 | [malandouglascodenam](https://github.com/malandouglas-maker) <sub>&#64;malandouglas-maker</sub> | **0** | 6 | <sub>Keeetmanshoop, Namibia</sub> |
-| 629 | [Mirjam Kayavala](https://github.com/Mirjamkayavala) <sub>&#64;Mirjamkayavala</sub> | **0** | 6 | <sub>Windhoek</sub> |
-| 630 | [Melchizedek](https://github.com/OMNIvs) <sub>&#64;OMNIvs</sub> | **0** | 6 | <sub>Namibia, Windhoek</sub> |
-| 631 | [Panduleni Paulus](https://github.com/PanduOseven) <sub>&#64;PanduOseven</sub> | **0** | 6 | <sub>Namibia</sub> |
-| 632 | [Phill210](https://github.com/Phill210) <sub>&#64;Phill210</sub> | **0** | 6 | <sub>Dorado, Windhoek, Namibia</sub> |
-| 633 | [Rehito srs](https://github.com/Rehitosrs) <sub>&#64;Rehitosrs</sub> | **0** | 6 | <sub>Namibia</sub> |
-| 634 | [Roweida February](https://github.com/rowrtf) <sub>&#64;rowrtf</sub> | **0** | 6 | <sub>Windhoek</sub> |
-| 635 | [Sam Ithete](https://github.com/samithete) <sub>&#64;samithete</sub> | **0** | 6 | <sub>Windhoek, Namibia</sub> |
-| 636 | [Setson Neumbo](https://github.com/SetsonTheDevGuy-03) <sub>&#64;SetsonTheDevGuy-03</sub> | **0** | 6 | <sub>Namibia</sub> |
-| 637 | [Lenton Losper](https://github.com/shadoey) <sub>&#64;shadoey</sub> | **0** | 6 | <sub>Namibia, Windhoek</sub> |
-| 638 | [Stanislaus Muetuinda](https://github.com/smuetuinda) <sub>&#64;smuetuinda</sub> | **0** | 6 | <sub>Opuwo, Namibia</sub> |
-| 639 | [Desmond P van Heerden](https://github.com/TheDollarDes) <sub>&#64;TheDollarDes</sub> | **0** | 6 | <sub>Windhoek, Namibia</sub> |
-| 640 | [wise](https://github.com/wise10000) <sub>&#64;wise10000</sub> | **0** | 6 | <sub>Windhoek</sub> |
-| 641 | [Anna Ambata](https://github.com/annambata) <sub>&#64;annambata</sub> | **0** | 5 | <sub>Namibia</sub> |
-| 642 | [Anna Shingo](https://github.com/AnnaShingo) <sub>&#64;AnnaShingo</sub> | **0** | 5 | <sub>Windhoek</sub> |
-| 643 | [Donavan Rooi](https://github.com/astrooinaut) <sub>&#64;astrooinaut</sub> | **0** | 5 | <sub>Windhoek</sub> |
-| 644 | [Panashe Brandon Mushaninga](https://github.com/BrandonMushaz) <sub>&#64;BrandonMushaz</sub> | **0** | 5 | <sub>Windhoek</sub> |
-| 645 | [Casey Muluti](https://github.com/CasCodess) <sub>&#64;CasCodess</sub> | **0** | 5 | <sub>Windhoek, Namibia</sub> |
-| 646 | [Twalacore Dev Team](https://github.com/DevOptionss) <sub>&#64;DevOptionss</sub> | **0** | 5 | <sub>Namibia</sub> |
-| 647 | [Esther Ananias](https://github.com/Esther-rub) <sub>&#64;Esther-rub</sub> | **0** | 5 | <sub>Windhoek</sub> |
-| 648 | [Felisia Hafenanye](https://github.com/Felicia-44) <sub>&#64;Felicia-44</sub> | **0** | 5 | <sub>Namibia</sub> |
-| 649 | [Fredyman100](https://github.com/Fredyman100) <sub>&#64;Fredyman100</sub> | **0** | 5 | <sub>Namibia</sub> |
-| 650 | [Fritz Nanab](https://github.com/FritzNanab) <sub>&#64;FritzNanab</sub> | **0** | 5 | <sub>Namibia</sub> |
-| 651 | [Jade Rickerts](https://github.com/JadeRickerts) <sub>&#64;JadeRickerts</sub> | **0** | 5 | <sub>Windhoek, Namibia</sub> |
-| 652 | [Jafet Nandjembo](https://github.com/jxfet) <sub>&#64;jxfet</sub> | **0** | 5 | <sub>Windhoek Namibia</sub> |
-| 653 | [Tafadzwa Mhuriyengwe](https://github.com/KeishaSmark) <sub>&#64;KeishaSmark</sub> | **0** | 5 | <sub>Namibia</sub> |
-| 654 | [l0rdc0d3rm0r7](https://github.com/l0rdc0d3rm0r7) <sub>&#64;l0rdc0d3rm0r7</sub> | **0** | 5 | <sub>Windhoek, Namibia</sub> |
-| 655 | [Jordan Indongo](https://github.com/leonardjkindongo) <sub>&#64;leonardjkindongo</sub> | **0** | 5 | <sub>Windhoek, Namibia</sub> |
-| 656 | [&#95;Matias&#95;.na](https://github.com/MatiasNova) <sub>&#64;MatiasNova</sub> | **0** | 5 | <sub>namibia</sub> |
-| 657 | [Mulatiwa Mwambwa](https://github.com/mulatiwa) <sub>&#64;mulatiwa</sub> | **0** | 5 | <sub>Africa/Namibia</sub> |
-| 658 | [Elviro Steves Kakuva](https://github.com/steveselviro-droid) <sub>&#64;steveselviro-droid</sub> | **0** | 5 | <sub>Windhoek, Namibia</sub> |
-| 659 | [Tambak7](https://github.com/tambak7) <sub>&#64;tambak7</sub> | **0** | 5 | <sub>Namibia</sub> |
-| 660 | [Grace Liezl Thomas](https://github.com/Thomas1804) <sub>&#64;Thomas1804</sub> | **0** | 5 | <sub>Windhoek, Namibia</sub> |
-| 661 | [Tielman van Lill](https://github.com/Zorthuun) <sub>&#64;Zorthuun</sub> | **0** | 5 | <sub>Namibia</sub> |
-| 662 | [Tjeripo Alicia Rukoro](https://github.com/01alicia03) <sub>&#64;01alicia03</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 663 | [Angel Princess Nheweyembwa](https://github.com/AngeltheDataAnalyst) <sub>&#64;AngeltheDataAnalyst</sub> | **0** | 4 | <sub>khomas Namibia</sub> |
-| 664 | [Liandro](https://github.com/Arrrosec) <sub>&#64;Arrrosec</sub> | **0** | 4 | <sub>Windheok,Khomas,Namibia</sub> |
-| 665 | [Hacker&#95;03](https://github.com/clone0100) <sub>&#64;clone0100</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 666 | [Dylan Diergaardt](https://github.com/dylanDA23) <sub>&#64;dylanDA23</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 667 | [Erastus](https://github.com/Echo-Erastusvoidx) <sub>&#64;Echo-Erastusvoidx</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 668 | [katataHelmat](https://github.com/foddyhelmut) <sub>&#64;foddyhelmut</sub> | **0** | 4 | <sub>Windhoek</sub> |
-| 669 | [Fritz](https://github.com/fritzshilongo) <sub>&#64;fritzshilongo</sub> | **0** | 4 | <sub>Windhoek Namibia</sub> |
-| 670 | [Gabriel Peelo Iipinge](https://github.com/gapes8004) <sub>&#64;gapes8004</sub> | **0** | 4 | <sub>Windhoek</sub> |
-| 671 | [Geo](https://github.com/Geomxn) <sub>&#64;Geomxn</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 672 | [Haroldt Urib](https://github.com/gombada) <sub>&#64;gombada</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 673 | [Baribal Tech Biz](https://github.com/goonbaribal) <sub>&#64;goonbaribal</sub> | **0** | 4 | <sub>Windhoek, Namibia</sub> |
-| 674 | [Hendrik Alberts](https://github.com/hendrikalberts) <sub>&#64;hendrikalberts</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 675 | [Mike Tjindunda](https://github.com/holy-mafia) <sub>&#64;holy-mafia</sub> | **0** | 4 | <sub>Windhoek</sub> |
-| 676 | [hplaatjies](https://github.com/hplaatjies) <sub>&#64;hplaatjies</sub> | **0** | 4 | <sub>Namibia, Rehoboth</sub> |
-| 677 | [Jason Du Plessis](https://github.com/iamjasonduplessis) <sub>&#64;iamjasonduplessis</sub> | **0** | 4 | <sub>Windhoek, Namibia</sub> |
-| 678 | [Israel](https://github.com/III-Hub) <sub>&#64;III-Hub</sub> | **0** | 4 | <sub>Windhoek</sub> |
-| 679 | [Bishop](https://github.com/Ismael-Ndumbu) <sub>&#64;Ismael-Ndumbu</sub> | **0** | 4 | <sub>Windhoek, Namibia</sub> |
-| 680 | [Shayne Doëseb](https://github.com/Ivernation) <sub>&#64;Ivernation</sub> | **0** | 4 | <sub>Swakopmund, Namibia</sub> |
-| 681 | [Jafeth Iiyambo](https://github.com/jeffrey-in) <sub>&#64;jeffrey-in</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 682 | [Haita Joseph](https://github.com/joseph-haita) <sub>&#64;joseph-haita</sub> | **0** | 4 | <sub>Windhoek, Namibia</sub> |
-| 683 | [jsilaa](https://github.com/jsilaa) <sub>&#64;jsilaa</sub> | **0** | 4 | <sub>Windhoek</sub> |
-| 684 | [Bethuel](https://github.com/Kamberipa) <sub>&#64;Kamberipa</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 685 | [Mavis D](https://github.com/Kareltjie) <sub>&#64;Kareltjie</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 686 | [Morlack C](https://github.com/Krose990) <sub>&#64;Krose990</sub> | **0** | 4 | <sub>NAMIBIA/KHOMAS/WINDHOEK</sub> |
-| 687 | [Kautondokwa immanuel](https://github.com/lcs00191336it) <sub>&#64;lcs00191336it</sub> | **0** | 4 | <sub>Windhoek</sub> |
-| 688 | [samuel](https://github.com/leumaswin) <sub>&#64;leumaswin</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 689 | [Lindrowsqy Katjimune](https://github.com/lindrowsqy) <sub>&#64;lindrowsqy</sub> | **0** | 4 | <sub>Windhoek</sub> |
-| 690 | [Kela Kaulinge](https://github.com/lkaulinge) <sub>&#64;lkaulinge</sub> | **0** | 4 | <sub>Windhoek, Namibia</sub> |
-| 691 | [Marshall Ndashiva](https://github.com/MarshallChicha) <sub>&#64;MarshallChicha</sub> | **0** | 4 | <sub>Windhoek</sub> |
-| 692 | [Nangolo Angula](https://github.com/nikanor910129) <sub>&#64;nikanor910129</sub> | **0** | 4 | <sub>Windhoek</sub> |
-| 693 | [Tristan Van Lill](https://github.com/qahnaarin-LTH) <sub>&#64;qahnaarin-LTH</sub> | **0** | 4 | <sub>Windhoek / Namibia</sub> |
-| 694 | [r3joiceAngula](https://github.com/r3joiceAngula) <sub>&#64;r3joiceAngula</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 695 | [Rikuvera Ronald](https://github.com/rikuverahe) <sub>&#64;rikuverahe</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 696 | [Robbins Jefferson Kariseb](https://github.com/ROK862G) <sub>&#64;ROK862G</sub> | **0** | 4 | <sub>Windhoek, Namibia</sub> |
-| 697 | [Spybitech Namibia](https://github.com/spybitech) <sub>&#64;spybitech</sub> | **0** | 4 | <sub>C/O Dr. Frans Indongo &amp; John Me…</sub> |
-| 698 | [Monika Nawinda](https://github.com/techbabeee) <sub>&#64;techbabeee</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 699 | [Uendjipa Patuuomasa](https://github.com/Uendjipa) <sub>&#64;Uendjipa</sub> | **0** | 4 | <sub>Namibia</sub> |
-| 700 | [Markus David Pendukeni](https://github.com/224032909) <sub>&#64;224032909</sub> | **0** | 3 | <sub>Walvis Bay</sub> |
-| 701 | [Karoline Nkandi](https://github.com/225141361-nkandi) <sub>&#64;225141361-nkandi</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 702 | [Anel De Waal](https://github.com/adewaal02) <sub>&#64;adewaal02</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 703 | [Allen Andreas](https://github.com/allenandreas10) <sub>&#64;allenandreas10</sub> | **0** | 3 | <sub>Windhoek,Namibia</sub> |
-| 704 | [Naftal Katangolo](https://github.com/apollonotapolo) <sub>&#64;apollonotapolo</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 705 | [CHRONICヅ](https://github.com/Dacoharmse) <sub>&#64;Dacoharmse</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 706 | [Darius Burger](https://github.com/dariusburger) <sub>&#64;dariusburger</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 707 | [Dimnaka Gabriel Adigwe](https://github.com/DgAdigwe) <sub>&#64;DgAdigwe</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 708 | [Derick Kwandu](https://github.com/dkwandu-star) <sub>&#64;dkwandu-star</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 709 | [Dominique Kanyik](https://github.com/Dominiquejabu) <sub>&#64;Dominiquejabu</sub> | **0** | 3 | <sub>Windhoek</sub> |
-| 710 | [Andrew Lord](https://github.com/Drogarian) <sub>&#64;Drogarian</sub> | **0** | 3 | <sub>Henties Bay, Namibia</sub> |
-| 711 | [Emil-Jung](https://github.com/Emil-Jung) <sub>&#64;Emil-Jung</sub> | **0** | 3 | <sub>Grootfontein, Namibia</sub> |
-| 712 | [Epafras Nehoya](https://github.com/Epafras22) <sub>&#64;Epafras22</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 713 | [ESTER PEYOMUNHU MEISSY SHITULENI](https://github.com/Eshly592) <sub>&#64;Eshly592</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 714 | [forshaw](https://github.com/forshaw) <sub>&#64;forshaw</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 715 | [Gideon Kalyenge](https://github.com/GideonKalyenge) <sub>&#64;GideonKalyenge</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 716 | [Mike Gongo](https://github.com/GongoMike) <sub>&#64;GongoMike</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 717 | [Ndina Eriki](https://github.com/honeypot-ui) <sub>&#64;honeypot-ui</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 718 | [Traughod T T Iindongo](https://github.com/iTeeNotTech) <sub>&#64;iTeeNotTech</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 719 | [October 15&#64;10/15](https://github.com/Jacksondesign-ally) <sub>&#64;Jacksondesign-ally</sub> | **0** | 3 | <sub>Windhoek</sub> |
-| 720 | [Likubangwa Jay-z Nyeliso](https://github.com/Jay-sysadmin) <sub>&#64;Jay-sysadmin</sub> | **0** | 3 | <sub>Windhoek,Namibia</sub> |
-| 721 | [Joachim Shilongo](https://github.com/joachim-shilongo-apps) <sub>&#64;joachim-shilongo-apps</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 722 | [johannesnikanor](https://github.com/johannesnikanor) <sub>&#64;johannesnikanor</sub> | **0** | 3 | <sub>Ondangwa Namibia</sub> |
-| 723 | [Jossy Uapingene](https://github.com/JossyTheBomb) <sub>&#64;JossyTheBomb</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 724 | [Julian Mentzel](https://github.com/julianmentzel) <sub>&#64;julianmentzel</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 725 | [Kachibonwa](https://github.com/KingDafie) <sub>&#64;KingDafie</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 726 | [Kudumo Kupembona](https://github.com/Kkudumo) <sub>&#64;Kkudumo</sub> | **0** | 3 | <sub>Rundu, Namibia</sub> |
-| 727 | [Arthur Kolofu](https://github.com/Kolofu) <sub>&#64;Kolofu</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 728 | [Ktzpringles2010](https://github.com/Ktzpringles2010) <sub>&#64;Ktzpringles2010</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 729 | [Levern](https://github.com/LevernJansen) <sub>&#64;LevernJansen</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 730 | [Mario Dumba](https://github.com/MarioHUBB) <sub>&#64;MarioHUBB</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 731 | [Mias Hendrikse](https://github.com/MiasJHendrikse) <sub>&#64;MiasJHendrikse</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 732 | [Michael Ndiiwda Henok](https://github.com/michaelnd698-collab) <sub>&#64;michaelnd698-collab</sub> | **0** | 3 | <sub>Windhoek Namibia</sub> |
-| 733 | [Moses Shinana](https://github.com/MoShinana) <sub>&#64;MoShinana</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 734 | [NataliaNNH](https://github.com/Natalianat) <sub>&#64;Natalianat</sub> | **0** | 3 | <sub>Windhoek</sub> |
-| 735 | [Amalia Numbala](https://github.com/Numbalaa) <sub>&#64;Numbalaa</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 736 | [Oliver Simushi Mate](https://github.com/Oliver8SQL) <sub>&#64;Oliver8SQL</sub> | **0** | 3 | <sub>Windhoek</sub> |
-| 737 | [Paulus Ndafyaalako](https://github.com/Pauluspogba) <sub>&#64;Pauluspogba</sub> | **0** | 3 | <sub>Windhoek</sub> |
-| 738 | [Marshe-lee Van Wyk](https://github.com/phoenixm119) <sub>&#64;phoenixm119</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 739 | [Phillip Cronje](https://github.com/pjgcronje) <sub>&#64;pjgcronje</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 740 | [jobstaar&#42;](https://github.com/ProdicalSon923) <sub>&#64;ProdicalSon923</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 741 | [Phillipus Kamati](https://github.com/profkamati) <sub>&#64;profkamati</sub> | **0** | 3 | <sub>NAMIBIA</sub> |
-| 742 | [Cyril Pascoe](https://github.com/Rainexn0b) <sub>&#64;Rainexn0b</sub> | **0** | 3 | <sub>Swakopmund, Namibia</sub> |
-| 743 | [Sacky](https://github.com/SackyS) <sub>&#64;SackyS</sub> | **0** | 3 | <sub>Windhoek</sub> |
-| 744 | [shadowmoonmayhem](https://github.com/shadowmoonmayhem) <sub>&#64;shadowmoonmayhem</sub> | **0** | 3 | <sub>Namibia (NA)</sub> |
-| 745 | [shakiramukirae](https://github.com/shakiramukirae) <sub>&#64;shakiramukirae</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 746 | [Shimwoshili Asser](https://github.com/Shimwoshili) <sub>&#64;Shimwoshili</sub> | **0** | 3 | <sub>Windhoek Namibia</sub> |
-| 747 | [Rabbitman](https://github.com/ShowBizz95) <sub>&#64;ShowBizz95</sub> | **0** | 3 | <sub>Namibia, Windhoek</sub> |
-| 748 | [Mwilima Cliff](https://github.com/Siyanga777) <sub>&#64;Siyanga777</sub> | **0** | 3 | <sub>Namibia, Windhoek</sub> |
-| 749 | [stevencmd008](https://github.com/stevencmd008) <sub>&#64;stevencmd008</sub> | **0** | 3 | <sub>Windhoek</sub> |
-| 750 | [Tangeni Andima](https://github.com/tangeni45) <sub>&#64;tangeni45</sub> | **0** | 3 | <sub>13 Jackson Kaujeua Street, Wind…</sub> |
+| 501 | [Donnevan Basson](https://github.com/bass01donn) <sub>&#64;bass01donn</sub> | **1** | 0 | <sub>Rehoboth, Namibia</sub> |
+| 502 | [Benaja Shikesho](https://github.com/Benaja5991) <sub>&#64;Benaja5991</sub> | **1** | 0 | <sub>Namibia</sub> |
+| 503 | [David Sezuni](https://github.com/dalyose) <sub>&#64;dalyose</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
+| 504 | [Douglas](https://github.com/douglasadaire) <sub>&#64;douglasadaire</sub> | **1** | 0 | <sub>Windhoek</sub> |
+| 505 | [Ekz2k](https://github.com/Ekz2k) <sub>&#64;Ekz2k</sub> | **1** | 0 | <sub>Kolmanskop, Namibia, Afrika</sub> |
+| 506 | [Ronaldo Tjikundurura](https://github.com/GavinLDubois) <sub>&#64;GavinLDubois</sub> | **1** | 0 | <sub>Walvis Bay</sub> |
+| 507 | [Ntesa Jojo](https://github.com/ghost1507) <sub>&#64;ghost1507</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
+| 508 | [iOS Developer Community Namibia](https://github.com/iosdcn) <sub>&#64;iosdcn</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
+| 509 | [Joseph Munyongi](https://github.com/Jozeph) <sub>&#64;Jozeph</sub> | **1** | 0 | <sub>Windhoek</sub> |
+| 510 | [Klaxen](https://github.com/klaxen) <sub>&#64;klaxen</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
+| 511 | [Lam II](https://github.com/lamlg00) <sub>&#64;lamlg00</sub> | **1** | 0 | <sub>Windhoek</sub> |
+| 512 | [Lashca](https://github.com/Lashca-Rombot) <sub>&#64;Lashca-Rombot</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
+| 513 | [Peter Nangolo](https://github.com/master-coder) <sub>&#64;master-coder</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
+| 514 | [Heinrich Naatwilwe Aluvilu](https://github.com/mastermind64222) <sub>&#64;mastermind64222</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
+| 515 | [Emilia](https://github.com/Meisie123) <sub>&#64;Meisie123</sub> | **1** | 0 | <sub>Windhoek</sub> |
+| 516 | [Namibia Statistics Agency](https://github.com/NamibiaStatisticsAgency) <sub>&#64;NamibiaStatisticsAgency</sub> | **1** | 0 | <sub>Windhoek</sub> |
+| 517 | [Nanobrand&#95;T](https://github.com/nanobrandtechnologies-star) <sub>&#64;nanobrandtechnologies-star</sub> | **1** | 0 | <sub>Namibia</sub> |
+| 518 | [Ndinelago T Nashandi](https://github.com/Nashandi) <sub>&#64;Nashandi</sub> | **1** | 0 | <sub>Windhoek Namibia</sub> |
+| 519 | [Josephine Angula](https://github.com/nashilongojose) <sub>&#64;nashilongojose</sub> | **1** | 0 | <sub>Windhoek</sub> |
+| 520 | [Ndeuky Amunyela](https://github.com/ndeu1) <sub>&#64;ndeu1</sub> | **1** | 0 | <sub>Namibia</sub> |
+| 521 | [Troubleshooting Guy](https://github.com/Negumbo) <sub>&#64;Negumbo</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
+| 522 | [Daniella Mouton](https://github.com/Nella94) <sub>&#64;Nella94</sub> | **1** | 0 | <sub>Namibia</sub> |
+| 523 | [Paratus Namibia](https://github.com/paratus-nam) <sub>&#64;paratus-nam</sub> | **1** | 0 | <sub>Namibia</sub> |
+| 524 | [Kae](https://github.com/pkaelela) <sub>&#64;pkaelela</sub> | **1** | 0 | <sub>Windhoek Namibia</sub> |
+| 525 | [Senny](https://github.com/Senny21st) <sub>&#64;Senny21st</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
+| 526 | [Stephan](https://github.com/shoffend) <sub>&#64;shoffend</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
+| 527 | [Theleson Daniel](https://github.com/Theleson) <sub>&#64;Theleson</sub> | **1** | 0 | <sub>Namibia</sub> |
+| 528 | [SomeKididfkmane](https://github.com/TrmxSchoolar) <sub>&#64;TrmxSchoolar</sub> | **1** | 0 | <sub>Nunya,Namibia</sub> |
+| 529 | [Tulesheni](https://github.com/Tulesheni) <sub>&#64;Tulesheni</sub> | **1** | 0 | <sub>Windhoek, Namibia</sub> |
+| 530 | [MANDELA UMUNAVI KANUAMEVA](https://github.com/umunaviumunavi-crypto) <sub>&#64;umunaviumunavi-crypto</sub> | **1** | 0 | <sub>Namibia</sub> |
+| 531 | [Zac Moore](https://github.com/ZacMoore) <sub>&#64;ZacMoore</sub> | **1** | 0 | <sub>Namibia</sub> |
+| 532 | [Frans S Shafuda](https://github.com/franskafula) <sub>&#64;franskafula</sub> | **0** | 67 | <sub>Ongwediva, NAMIBIA</sub> |
+| 533 | [Andrew Zulu](https://github.com/andeleya) <sub>&#64;andeleya</sub> | **0** | 36 | <sub>Windhoek</sub> |
+| 534 | [Ian Matengu](https://github.com/IanMatengu) <sub>&#64;IanMatengu</sub> | **0** | 31 | <sub>Windhoek</sub> |
+| 535 | [Melkisedek Hamakali](https://github.com/melkisedek) <sub>&#64;melkisedek</sub> | **0** | 30 | <sub>Namibia</sub> |
+| 536 | [Perinai Kamundu](https://github.com/perinai) <sub>&#64;perinai</sub> | **0** | 29 | <sub>Namibia</sub> |
+| 537 | [Jeremiya Fekayamla](https://github.com/myaroot) <sub>&#64;myaroot</sub> | **0** | 28 | <sub>Namibia, Windhoek</sub> |
+| 538 | [Godfrey Tarry Gaoseb](https://github.com/dracoignis-000) <sub>&#64;dracoignis-000</sub> | **0** | 26 | <sub>Windhoek Namibia</sub> |
+| 539 | [Roline](https://github.com/Rolinevdm) <sub>&#64;Rolinevdm</sub> | **0** | 26 | <sub>Namibia</sub> |
+| 540 | [Ernst Kandombo](https://github.com/Ernstkandombo) <sub>&#64;Ernstkandombo</sub> | **0** | 23 | <sub>Windhoek</sub> |
+| 541 | [Nicolai Swanepoel](https://github.com/Nicolai-Swanepoel) <sub>&#64;Nicolai-Swanepoel</sub> | **0** | 23 | <sub>namibia</sub> |
+| 542 | [Sarafina Weyulu](https://github.com/Sara-ndeshi) <sub>&#64;Sara-ndeshi</sub> | **0** | 23 | <sub>Namibia</sub> |
+| 543 | [Justin Strauss](https://github.com/swartkatnam) <sub>&#64;swartkatnam</sub> | **0** | 21 | <sub>Windhoek, Namibia</sub> |
+| 544 | [Carlo Grossmann](https://github.com/cgrossmann81) <sub>&#64;cgrossmann81</sub> | **0** | 20 | <sub>Namibia</sub> |
+| 545 | [Janku Ayanami](https://github.com/Ayanami251379) <sub>&#64;Ayanami251379</sub> | **0** | 19 | <sub>Namibia</sub> |
+| 546 | [Salem Chirau](https://github.com/schirau26) <sub>&#64;schirau26</sub> | **0** | 19 | <sub>Namibia , Otjiwarongo</sub> |
+| 547 | [David David](https://github.com/intellectualtech) <sub>&#64;intellectualtech</sub> | **0** | 18 | <sub>Windhoek</sub> |
+| 548 | [Daniel !Gao-!gaseb](https://github.com/Agabe-gaogaseb07) <sub>&#64;Agabe-gaogaseb07</sub> | **0** | 17 | <sub>Outjo, Namibia</sub> |
+| 549 | [Roberto Smith](https://github.com/roberto-smith785) <sub>&#64;roberto-smith785</sub> | **0** | 17 | <sub>Windhoek,Namibia</sub> |
+| 550 | [ronald/](https://github.com/ronalds95) <sub>&#64;ronalds95</sub> | **0** | 17 | <sub>Namibia</sub> |
+| 551 | [JesajaGANgula](https://github.com/JesajaG) <sub>&#64;JesajaG</sub> | **0** | 16 | <sub>Namibia</sub> |
+| 552 | [Dr Kim Giovanni Nanuseb](https://github.com/kimnanuseb) <sub>&#64;kimnanuseb</sub> | **0** | 16 | <sub>Namibia</sub> |
+| 553 | [Mikhael Fourie](https://github.com/mikhael-fourie) <sub>&#64;mikhael-fourie</sub> | **0** | 16 | <sub>Walvis Bay</sub> |
+| 554 | [ELLI N SHITUNA](https://github.com/ellin72) <sub>&#64;ellin72</sub> | **0** | 15 | <sub>erf 0635, Lipumbu Shilongo Stre…</sub> |
+| 555 | [Lorean De Vries](https://github.com/ldev22) <sub>&#64;ldev22</sub> | **0** | 15 | <sub>Windhoek, Namibia</sub> |
+| 556 | [Benjamin Shefika](https://github.com/ShefikaBenjaminH) <sub>&#64;ShefikaBenjaminH</sub> | **0** | 15 | <sub>Windhoek</sub> |
+| 557 | [Fredy Embashu](https://github.com/FredyEmbashu) <sub>&#64;FredyEmbashu</sub> | **0** | 14 | <sub>Namibia</sub> |
+| 558 | [Philip Kantewa](https://github.com/Phil2001na) <sub>&#64;Phil2001na</sub> | **0** | 14 | <sub>Namibia, windhoek</sub> |
+| 559 | [Carmelino-Neto](https://github.com/carmelin-neto) <sub>&#64;carmelin-neto</sub> | **0** | 13 | <sub>Windhoek, Namibia</sub> |
+| 560 | [Emily Batubaja](https://github.com/EmilyWangah) <sub>&#64;EmilyWangah</sub> | **0** | 13 | <sub>Windhoek</sub> |
+| 561 | [Erastus Matheus](https://github.com/ErastusM) <sub>&#64;ErastusM</sub> | **0** | 13 | <sub>Windhoek, Namibia</sub> |
+| 562 | [Visa Namibia](https://github.com/PriceListNamibia) <sub>&#64;PriceListNamibia</sub> | **0** | 13 | <sub>Namibia</sub> |
+| 563 | [Elifas Kahanda](https://github.com/elifas-starboy) <sub>&#64;elifas-starboy</sub> | **0** | 12 | <sub>Namibia, Windhoek</sub> |
+| 564 | [typeKibwika&#95;io](https://github.com/typeKibwikaIo) <sub>&#64;typeKibwikaIo</sub> | **0** | 12 | <sub>Windhoek, Namibia</sub> |
+| 565 | [Brave Wilson Kahweka](https://github.com/Wilson-Brave) <sub>&#64;Wilson-Brave</sub> | **0** | 12 | <sub>Namibia, Windhoek</sub> |
+| 566 | [Mwedihanga Abel](https://github.com/abelMwedihanga) <sub>&#64;abelMwedihanga</sub> | **0** | 11 | <sub>Windhoek</sub> |
+| 567 | [Alfonso Nakale](https://github.com/AlfonsoNakale) <sub>&#64;AlfonsoNakale</sub> | **0** | 11 | <sub>Namibia</sub> |
+| 568 | [Ayden Herbst](https://github.com/Ayden-Herbst) <sub>&#64;Ayden-Herbst</sub> | **0** | 11 | <sub>Namibia</sub> |
+| 569 | [Christoph T Tuahuku](https://github.com/Christoph-Tuahuku) <sub>&#64;Christoph-Tuahuku</sub> | **0** | 11 | <sub>Windhoek</sub> |
+| 570 | [dankies262-gif](https://github.com/dankies262-gif) <sub>&#64;dankies262-gif</sub> | **0** | 11 | <sub>Windhoek-Namibia</sub> |
+| 571 | [erastusiilonga](https://github.com/erastus909) <sub>&#64;erastus909</sub> | **0** | 11 | <sub>Windhoek, Namibia</sub> |
+| 572 | [Marlin Pedro van der Merwe](https://github.com/marlin222) <sub>&#64;marlin222</sub> | **0** | 11 | <sub>Swakopmund, Namibia</sub> |
+| 573 | [Paulus Mapumba](https://github.com/pmapumba) <sub>&#64;pmapumba</sub> | **0** | 11 | <sub>Windhoek, Namibia</sub> |
+| 574 | [Toivo Toivo](https://github.com/shambekela) <sub>&#64;shambekela</sub> | **0** | 11 | <sub>Namibia</sub> |
+| 575 | [Sommo](https://github.com/xbensommo) <sub>&#64;xbensommo</sub> | **0** | 11 | <sub>Rundu, Namibia</sub> |
+| 576 | [Benjamin Akinmoyeje](https://github.com/Akinnaija) <sub>&#64;Akinnaija</sub> | **0** | 10 | <sub>Windhoek</sub> |
+| 577 | [PaulusH](https://github.com/FoxLenga) <sub>&#64;FoxLenga</sub> | **0** | 10 | <sub>Namibia</sub> |
+| 578 | [Fynecode](https://github.com/Fynecode) <sub>&#64;Fynecode</sub> | **0** | 10 | <sub>Tsumeb/Namibia</sub> |
+| 579 | [G Baumeister](https://github.com/gbaumeister) <sub>&#64;gbaumeister</sub> | **0** | 10 | <sub>Windhoek</sub> |
+| 580 | [Peter Ndumba](https://github.com/iampeterndumba) <sub>&#64;iampeterndumba</sub> | **0** | 10 | <sub>Namibia</sub> |
+| 581 | [Ruben Matias](https://github.com/rubenmatias8222-hub) <sub>&#64;rubenmatias8222-hub</sub> | **0** | 10 | <sub>Windhoek, Namibia</sub> |
+| 582 | [Amon Peter](https://github.com/AmonPeter) <sub>&#64;AmonPeter</sub> | **0** | 9 | <sub>Namibia</sub> |
+| 583 | [Arantxa Cloete](https://github.com/Arantxa460) <sub>&#64;Arantxa460</sub> | **0** | 9 | <sub>Windhoek Namibia</sub> |
+| 584 | [Lurenzo William Heinricgh](https://github.com/ASlwebdevelopment) <sub>&#64;ASlwebdevelopment</sub> | **0** | 9 | <sub>Namibia</sub> |
+| 585 | [Daniel Aleixo](https://github.com/Camuling) <sub>&#64;Camuling</sub> | **0** | 9 | <sub>Namibia/Windhoek</sub> |
+| 586 | [Gustavo JrNdatipo](https://github.com/Decastro95) <sub>&#64;Decastro95</sub> | **0** | 9 | <sub>Namibia</sub> |
+| 587 | [Ervin Kahorere](https://github.com/ErvinKahorere) <sub>&#64;ErvinKahorere</sub> | **0** | 9 | <sub>Windhoek, Namibia</sub> |
+| 588 | [Nestor](https://github.com/Festusnestory) <sub>&#64;Festusnestory</sub> | **0** | 9 | <sub>Windhoek, Namibia</sub> |
+| 589 | [Kennedy Nadipite Hauwanga](https://github.com/kennedyhauwanga-dot) <sub>&#64;kennedyhauwanga-dot</sub> | **0** | 9 | <sub>Windhoek</sub> |
+| 590 | [Dakaza Tech](https://github.com/Nenoflux) <sub>&#64;Nenoflux</sub> | **0** | 9 | <sub>Namibia</sub> |
+| 591 | [Partna](https://github.com/PartnerFVN) <sub>&#64;PartnerFVN</sub> | **0** | 9 | <sub>Walvis Bay, Namibia</sub> |
+| 592 | [Wesley Makunike](https://github.com/PixelForgeStudios777) <sub>&#64;PixelForgeStudios777</sub> | **0** | 9 | <sub>Windhoek, Namibia</sub> |
+| 593 | [Wesley](https://github.com/007Wesley007) <sub>&#64;007Wesley007</sub> | **0** | 8 | <sub>Namibia, Windhoek</sub> |
+| 594 | [Michael Kanime](https://github.com/19950808M) <sub>&#64;19950808M</sub> | **0** | 8 | <sub>Namibia</sub> |
+| 595 | [Theophilus Amwaalwa](https://github.com/Amwaalwa) <sub>&#64;Amwaalwa</sub> | **0** | 8 | <sub>Namibia, Windhoek</sub> |
+| 596 | [ERASTUS TOMAS](https://github.com/Cybercash-100) <sub>&#64;Cybercash-100</sub> | **0** | 8 | <sub>namibia</sub> |
+| 597 | [Maria Ausiku](https://github.com/mausiku) <sub>&#64;mausiku</sub> | **0** | 8 | <sub>Windhoek, Namibia</sub> |
+| 598 | [MUHAMMAD GARBA](https://github.com/Muhammad2220) <sub>&#64;Muhammad2220</sub> | **0** | 8 | <sub>Namibia Windhoek</sub> |
+| 599 | [Tangeni-S](https://github.com/Tangeni-S) <sub>&#64;Tangeni-S</sub> | **0** | 8 | <sub>Windhoek , Namibia</sub> |
+| 600 | [Celestial Technologies](https://github.com/CelestineIT) <sub>&#64;CelestineIT</sub> | **0** | 7 | <sub>Namibia</sub> |
+| 601 | [Cornelius Dev](https://github.com/devcornel) <sub>&#64;devcornel</sub> | **0** | 7 | <sub>WindHoek, Namibia</sub> |
+| 602 | [Geovanio007](https://github.com/Geovanio007) <sub>&#64;Geovanio007</sub> | **0** | 7 | <sub>Namibia</sub> |
+| 603 | [Gerson Hishono](https://github.com/gersonHishono) <sub>&#64;gersonHishono</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
+| 604 | [Hyn](https://github.com/hennyseibeb1-svg) <sub>&#64;hennyseibeb1-svg</sub> | **0** | 7 | <sub>namibia</sub> |
+| 605 | [Hyrum Heber Noble](https://github.com/hyrumnoble) <sub>&#64;hyrumnoble</sub> | **0** | 7 | <sub>Swakopmund</sub> |
+| 606 | [Joy Rita Nduulinawa Hamukwaya](https://github.com/joyhamukwaya) <sub>&#64;joyhamukwaya</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
+| 607 | [Jan Steenkamp](https://github.com/JPS-747) <sub>&#64;JPS-747</sub> | **0** | 7 | <sub>Namibia</sub> |
+| 608 | [Lahya Haidula](https://github.com/LahyaH) <sub>&#64;LahyaH</sub> | **0** | 7 | <sub>Windhoek</sub> |
+| 609 | [Jade Rickerts](https://github.com/Lakendary) <sub>&#64;Lakendary</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
+| 610 | [Erastus Shalimba](https://github.com/LimitlessXOD) <sub>&#64;LimitlessXOD</sub> | **0** | 7 | <sub>Namibia</sub> |
+| 611 | [Martins Nyembo](https://github.com/Martins0895) <sub>&#64;Martins0895</sub> | **0** | 7 | <sub>Windhoek</sub> |
+| 612 | [Matheus PN Matheus](https://github.com/Matheus-PN-Matheus) <sub>&#64;Matheus-PN-Matheus</sub> | **0** | 7 | <sub>Windhoek</sub> |
+| 613 | [BROWN NIMI MBONGO](https://github.com/MBONGO2026) <sub>&#64;MBONGO2026</sub> | **0** | 7 | <sub>NAMIBIA</sub> |
+| 614 | [Mulanduleni Niilungu](https://github.com/Mulanduleni) <sub>&#64;Mulanduleni</sub> | **0** | 7 | <sub>Windhoek</sub> |
+| 615 | [Nixon\D3v](https://github.com/NixonD3v) <sub>&#64;NixonD3v</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
+| 616 | [Penny K](https://github.com/pennyyyy05) <sub>&#64;pennyyyy05</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
+| 617 | [Ranta Nehoya](https://github.com/RantaNehoya) <sub>&#64;RantaNehoya</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
+| 618 | [Sam O&#39;neal Haufiku](https://github.com/SamHaufiku) <sub>&#64;SamHaufiku</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
+| 619 | [SG](https://github.com/sgnamibia2026) <sub>&#64;sgnamibia2026</sub> | **0** | 7 | <sub>Namibia Windhoek</sub> |
+| 620 | [Simeon Shileka](https://github.com/SimeonShileka) <sub>&#64;SimeonShileka</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
+| 621 | [Ihemba Simonn](https://github.com/sird3n) <sub>&#64;sird3n</sub> | **0** | 7 | <sub>Windhoek, Namibia</sub> |
+| 622 | [Jacobina P Nuuyoma](https://github.com/225003058-JACOBINA) <sub>&#64;225003058-JACOBINA</sub> | **0** | 6 | <sub>Windhoek, Namibia</sub> |
+| 623 | [David H. Haindongo](https://github.com/david-haindongo) <sub>&#64;david-haindongo</sub> | **0** | 6 | <sub>Namibia</sub> |
+| 624 | [Thomas Dax](https://github.com/daxido) <sub>&#64;daxido</sub> | **0** | 6 | <sub>Windhoek Namibia</sub> |
+| 625 | [Goku.X](https://github.com/drcjeo) <sub>&#64;drcjeo</sub> | **0** | 6 | <sub>Windhoek, Namibia</sub> |
+| 626 | [Enaoseb](https://github.com/enaoseb12) <sub>&#64;enaoseb12</sub> | **0** | 6 | <sub>Namibia</sub> |
+| 627 | [JACOB POMBILI NGHAAMWA](https://github.com/JacobPombiliNghaamwa) <sub>&#64;JacobPombiliNghaamwa</sub> | **0** | 6 | <sub>Windhoek, Namibia</sub> |
+| 628 | [Joseph NM Tobias](https://github.com/Joseph3545) <sub>&#64;Joseph3545</sub> | **0** | 6 | <sub>Namibia</sub> |
+| 629 | [Helena Shikongo](https://github.com/Kagwedha) <sub>&#64;Kagwedha</sub> | **0** | 6 | <sub>Windhoek, Namibia</sub> |
+| 630 | [Leon](https://github.com/Leon2332) <sub>&#64;Leon2332</sub> | **0** | 6 | <sub>Namibia</sub> |
+| 631 | [malandouglascodenam](https://github.com/malandouglas-maker) <sub>&#64;malandouglas-maker</sub> | **0** | 6 | <sub>Keeetmanshoop, Namibia</sub> |
+| 632 | [Mirjam Kayavala](https://github.com/Mirjamkayavala) <sub>&#64;Mirjamkayavala</sub> | **0** | 6 | <sub>Windhoek</sub> |
+| 633 | [Melchizedek](https://github.com/OMNIvs) <sub>&#64;OMNIvs</sub> | **0** | 6 | <sub>Namibia, Windhoek</sub> |
+| 634 | [Panduleni Paulus](https://github.com/PanduOseven) <sub>&#64;PanduOseven</sub> | **0** | 6 | <sub>Namibia</sub> |
+| 635 | [Phill210](https://github.com/Phill210) <sub>&#64;Phill210</sub> | **0** | 6 | <sub>Dorado, Windhoek, Namibia</sub> |
+| 636 | [Rehito srs](https://github.com/Rehitosrs) <sub>&#64;Rehitosrs</sub> | **0** | 6 | <sub>Namibia</sub> |
+| 637 | [Roweida February](https://github.com/rowrtf) <sub>&#64;rowrtf</sub> | **0** | 6 | <sub>Windhoek</sub> |
+| 638 | [Sam Ithete](https://github.com/samithete) <sub>&#64;samithete</sub> | **0** | 6 | <sub>Windhoek, Namibia</sub> |
+| 639 | [Setson Neumbo](https://github.com/SetsonTheDevGuy-03) <sub>&#64;SetsonTheDevGuy-03</sub> | **0** | 6 | <sub>Namibia</sub> |
+| 640 | [Lenton Losper](https://github.com/shadoey) <sub>&#64;shadoey</sub> | **0** | 6 | <sub>Namibia, Windhoek</sub> |
+| 641 | [Stanislaus Muetuinda](https://github.com/smuetuinda) <sub>&#64;smuetuinda</sub> | **0** | 6 | <sub>Opuwo, Namibia</sub> |
+| 642 | [Desmond P van Heerden](https://github.com/TheDollarDes) <sub>&#64;TheDollarDes</sub> | **0** | 6 | <sub>Windhoek, Namibia</sub> |
+| 643 | [wise](https://github.com/wise10000) <sub>&#64;wise10000</sub> | **0** | 6 | <sub>Windhoek</sub> |
+| 644 | [Anna Ambata](https://github.com/annambata) <sub>&#64;annambata</sub> | **0** | 5 | <sub>Namibia</sub> |
+| 645 | [Anna Shingo](https://github.com/AnnaShingo) <sub>&#64;AnnaShingo</sub> | **0** | 5 | <sub>Windhoek</sub> |
+| 646 | [Donavan Rooi](https://github.com/astrooinaut) <sub>&#64;astrooinaut</sub> | **0** | 5 | <sub>Windhoek</sub> |
+| 647 | [Panashe Brandon Mushaninga](https://github.com/BrandonMushaz) <sub>&#64;BrandonMushaz</sub> | **0** | 5 | <sub>Windhoek</sub> |
+| 648 | [Casey Muluti](https://github.com/CasCodess) <sub>&#64;CasCodess</sub> | **0** | 5 | <sub>Windhoek, Namibia</sub> |
+| 649 | [Twalacore Dev Team](https://github.com/DevOptionss) <sub>&#64;DevOptionss</sub> | **0** | 5 | <sub>Namibia</sub> |
+| 650 | [Esther Ananias](https://github.com/Esther-rub) <sub>&#64;Esther-rub</sub> | **0** | 5 | <sub>Windhoek</sub> |
+| 651 | [Felisia Hafenanye](https://github.com/Felicia-44) <sub>&#64;Felicia-44</sub> | **0** | 5 | <sub>Namibia</sub> |
+| 652 | [Fredyman100](https://github.com/Fredyman100) <sub>&#64;Fredyman100</sub> | **0** | 5 | <sub>Namibia</sub> |
+| 653 | [Fritz Nanab](https://github.com/FritzNanab) <sub>&#64;FritzNanab</sub> | **0** | 5 | <sub>Namibia</sub> |
+| 654 | [Jade Rickerts](https://github.com/JadeRickerts) <sub>&#64;JadeRickerts</sub> | **0** | 5 | <sub>Windhoek, Namibia</sub> |
+| 655 | [Jafet Nandjembo](https://github.com/jxfet) <sub>&#64;jxfet</sub> | **0** | 5 | <sub>Windhoek Namibia</sub> |
+| 656 | [Tafadzwa Mhuriyengwe](https://github.com/KeishaSmark) <sub>&#64;KeishaSmark</sub> | **0** | 5 | <sub>Namibia</sub> |
+| 657 | [l0rdc0d3rm0r7](https://github.com/l0rdc0d3rm0r7) <sub>&#64;l0rdc0d3rm0r7</sub> | **0** | 5 | <sub>Windhoek, Namibia</sub> |
+| 658 | [Jordan Indongo](https://github.com/leonardjkindongo) <sub>&#64;leonardjkindongo</sub> | **0** | 5 | <sub>Windhoek, Namibia</sub> |
+| 659 | [Martha Heita](https://github.com/marthandilimengungo-dotcom) <sub>&#64;marthandilimengungo-dotcom</sub> | **0** | 5 | <sub>Ongwediva</sub> |
+| 660 | [&#95;Matias&#95;.na](https://github.com/MatiasNova) <sub>&#64;MatiasNova</sub> | **0** | 5 | <sub>namibia</sub> |
+| 661 | [Mulatiwa Mwambwa](https://github.com/mulatiwa) <sub>&#64;mulatiwa</sub> | **0** | 5 | <sub>Africa/Namibia</sub> |
+| 662 | [Elviro Steves Kakuva](https://github.com/steveselviro-droid) <sub>&#64;steveselviro-droid</sub> | **0** | 5 | <sub>Windhoek, Namibia</sub> |
+| 663 | [Tambak7](https://github.com/tambak7) <sub>&#64;tambak7</sub> | **0** | 5 | <sub>Namibia</sub> |
+| 664 | [Grace Liezl Thomas](https://github.com/Thomas1804) <sub>&#64;Thomas1804</sub> | **0** | 5 | <sub>Windhoek, Namibia</sub> |
+| 665 | [Tielman van Lill](https://github.com/Zorthuun) <sub>&#64;Zorthuun</sub> | **0** | 5 | <sub>Namibia</sub> |
+| 666 | [Tjeripo Alicia Rukoro](https://github.com/01alicia03) <sub>&#64;01alicia03</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 667 | [Alpha06-r](https://github.com/Alpha06-r) <sub>&#64;Alpha06-r</sub> | **0** | 4 | <sub>ONGWEDIVA</sub> |
+| 668 | [Angel Princess Nheweyembwa](https://github.com/AngeltheDataAnalyst) <sub>&#64;AngeltheDataAnalyst</sub> | **0** | 4 | <sub>khomas Namibia</sub> |
+| 669 | [Liandro](https://github.com/Arrrosec) <sub>&#64;Arrrosec</sub> | **0** | 4 | <sub>Windheok,Khomas,Namibia</sub> |
+| 670 | [Hacker&#95;03](https://github.com/clone0100) <sub>&#64;clone0100</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 671 | [Dylan Diergaardt](https://github.com/dylanDA23) <sub>&#64;dylanDA23</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 672 | [Erastus](https://github.com/Echo-Erastusvoidx) <sub>&#64;Echo-Erastusvoidx</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 673 | [katataHelmat](https://github.com/foddyhelmut) <sub>&#64;foddyhelmut</sub> | **0** | 4 | <sub>Windhoek</sub> |
+| 674 | [Fritz](https://github.com/fritzshilongo) <sub>&#64;fritzshilongo</sub> | **0** | 4 | <sub>Windhoek Namibia</sub> |
+| 675 | [Gabriel Peelo Iipinge](https://github.com/gapes8004) <sub>&#64;gapes8004</sub> | **0** | 4 | <sub>Windhoek</sub> |
+| 676 | [Geo](https://github.com/Geomxn) <sub>&#64;Geomxn</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 677 | [Haroldt Urib](https://github.com/gombada) <sub>&#64;gombada</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 678 | [Baribal Tech Biz](https://github.com/goonbaribal) <sub>&#64;goonbaribal</sub> | **0** | 4 | <sub>Windhoek, Namibia</sub> |
+| 679 | [Hendrik Alberts](https://github.com/hendrikalberts) <sub>&#64;hendrikalberts</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 680 | [Mike Tjindunda](https://github.com/holy-mafia) <sub>&#64;holy-mafia</sub> | **0** | 4 | <sub>Windhoek</sub> |
+| 681 | [hplaatjies](https://github.com/hplaatjies) <sub>&#64;hplaatjies</sub> | **0** | 4 | <sub>Namibia, Rehoboth</sub> |
+| 682 | [Jason Du Plessis](https://github.com/iamjasonduplessis) <sub>&#64;iamjasonduplessis</sub> | **0** | 4 | <sub>Windhoek, Namibia</sub> |
+| 683 | [Israel](https://github.com/III-Hub) <sub>&#64;III-Hub</sub> | **0** | 4 | <sub>Windhoek</sub> |
+| 684 | [Bishop](https://github.com/Ismael-Ndumbu) <sub>&#64;Ismael-Ndumbu</sub> | **0** | 4 | <sub>Windhoek, Namibia</sub> |
+| 685 | [Shayne Doëseb](https://github.com/Ivernation) <sub>&#64;Ivernation</sub> | **0** | 4 | <sub>Swakopmund, Namibia</sub> |
+| 686 | [Jafeth Iiyambo](https://github.com/jeffrey-in) <sub>&#64;jeffrey-in</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 687 | [Haita Joseph](https://github.com/joseph-haita) <sub>&#64;joseph-haita</sub> | **0** | 4 | <sub>Windhoek, Namibia</sub> |
+| 688 | [jsilaa](https://github.com/jsilaa) <sub>&#64;jsilaa</sub> | **0** | 4 | <sub>Windhoek</sub> |
+| 689 | [Bethuel](https://github.com/Kamberipa) <sub>&#64;Kamberipa</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 690 | [Mavis D](https://github.com/Kareltjie) <sub>&#64;Kareltjie</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 691 | [Morlack C](https://github.com/Krose990) <sub>&#64;Krose990</sub> | **0** | 4 | <sub>NAMIBIA/KHOMAS/WINDHOEK</sub> |
+| 692 | [Kautondokwa immanuel](https://github.com/lcs00191336it) <sub>&#64;lcs00191336it</sub> | **0** | 4 | <sub>Windhoek</sub> |
+| 693 | [samuel](https://github.com/leumaswin) <sub>&#64;leumaswin</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 694 | [Lindrowsqy Katjimune](https://github.com/lindrowsqy) <sub>&#64;lindrowsqy</sub> | **0** | 4 | <sub>Windhoek</sub> |
+| 695 | [Kela Kaulinge](https://github.com/lkaulinge) <sub>&#64;lkaulinge</sub> | **0** | 4 | <sub>Windhoek, Namibia</sub> |
+| 696 | [Marshall Ndashiva](https://github.com/MarshallChicha) <sub>&#64;MarshallChicha</sub> | **0** | 4 | <sub>Windhoek</sub> |
+| 697 | [Nangolo Angula](https://github.com/nikanor910129) <sub>&#64;nikanor910129</sub> | **0** | 4 | <sub>Windhoek</sub> |
+| 698 | [Tristan Van Lill](https://github.com/qahnaarin-LTH) <sub>&#64;qahnaarin-LTH</sub> | **0** | 4 | <sub>Windhoek / Namibia</sub> |
+| 699 | [r3joiceAngula](https://github.com/r3joiceAngula) <sub>&#64;r3joiceAngula</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 700 | [Rikuvera Ronald](https://github.com/rikuverahe) <sub>&#64;rikuverahe</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 701 | [Robbins Jefferson Kariseb](https://github.com/ROK862G) <sub>&#64;ROK862G</sub> | **0** | 4 | <sub>Windhoek, Namibia</sub> |
+| 702 | [Hofni Gideon](https://github.com/searchforhofni) <sub>&#64;searchforhofni</sub> | **0** | 4 | <sub>Ongwediva</sub> |
+| 703 | [Spybitech Namibia](https://github.com/spybitech) <sub>&#64;spybitech</sub> | **0** | 4 | <sub>C/O Dr. Frans Indongo &amp; John Me…</sub> |
+| 704 | [Monika Nawinda](https://github.com/techbabeee) <sub>&#64;techbabeee</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 705 | [Uendjipa Patuuomasa](https://github.com/Uendjipa) <sub>&#64;Uendjipa</sub> | **0** | 4 | <sub>Namibia</sub> |
+| 706 | [Markus David Pendukeni](https://github.com/224032909) <sub>&#64;224032909</sub> | **0** | 3 | <sub>Walvis Bay</sub> |
+| 707 | [Karoline Nkandi](https://github.com/225141361-nkandi) <sub>&#64;225141361-nkandi</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 708 | [Anel De Waal](https://github.com/adewaal02) <sub>&#64;adewaal02</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 709 | [Allen Andreas](https://github.com/allenandreas10) <sub>&#64;allenandreas10</sub> | **0** | 3 | <sub>Windhoek,Namibia</sub> |
+| 710 | [Naftal Katangolo](https://github.com/apollonotapolo) <sub>&#64;apollonotapolo</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 711 | [CHRONICヅ](https://github.com/Dacoharmse) <sub>&#64;Dacoharmse</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 712 | [Darius Burger](https://github.com/dariusburger) <sub>&#64;dariusburger</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 713 | [Dimnaka Gabriel Adigwe](https://github.com/DgAdigwe) <sub>&#64;DgAdigwe</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 714 | [Derick Kwandu](https://github.com/dkwandu-star) <sub>&#64;dkwandu-star</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 715 | [Dominique Kanyik](https://github.com/Dominiquejabu) <sub>&#64;Dominiquejabu</sub> | **0** | 3 | <sub>Windhoek</sub> |
+| 716 | [Andrew Lord](https://github.com/Drogarian) <sub>&#64;Drogarian</sub> | **0** | 3 | <sub>Henties Bay, Namibia</sub> |
+| 717 | [Emil-Jung](https://github.com/Emil-Jung) <sub>&#64;Emil-Jung</sub> | **0** | 3 | <sub>Grootfontein, Namibia</sub> |
+| 718 | [Epafras Nehoya](https://github.com/Epafras22) <sub>&#64;Epafras22</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 719 | [ESTER PEYOMUNHU MEISSY SHITULENI](https://github.com/Eshly592) <sub>&#64;Eshly592</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 720 | [forshaw](https://github.com/forshaw) <sub>&#64;forshaw</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 721 | [Gideon Kalyenge](https://github.com/GideonKalyenge) <sub>&#64;GideonKalyenge</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 722 | [Mike Gongo](https://github.com/GongoMike) <sub>&#64;GongoMike</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 723 | [Ndina Eriki](https://github.com/honeypot-ui) <sub>&#64;honeypot-ui</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 724 | [Traughod T T Iindongo](https://github.com/iTeeNotTech) <sub>&#64;iTeeNotTech</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 725 | [October 15&#64;10/15](https://github.com/Jacksondesign-ally) <sub>&#64;Jacksondesign-ally</sub> | **0** | 3 | <sub>Windhoek</sub> |
+| 726 | [Likubangwa Jay-z Nyeliso](https://github.com/Jay-sysadmin) <sub>&#64;Jay-sysadmin</sub> | **0** | 3 | <sub>Windhoek,Namibia</sub> |
+| 727 | [Joachim Shilongo](https://github.com/joachim-shilongo-apps) <sub>&#64;joachim-shilongo-apps</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 728 | [johannesnikanor](https://github.com/johannesnikanor) <sub>&#64;johannesnikanor</sub> | **0** | 3 | <sub>Ondangwa Namibia</sub> |
+| 729 | [Jossy Uapingene](https://github.com/JossyTheBomb) <sub>&#64;JossyTheBomb</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 730 | [Julian Mentzel](https://github.com/julianmentzel) <sub>&#64;julianmentzel</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 731 | [Kachibonwa](https://github.com/KingDafie) <sub>&#64;KingDafie</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 732 | [Kudumo Kupembona](https://github.com/Kkudumo) <sub>&#64;Kkudumo</sub> | **0** | 3 | <sub>Rundu, Namibia</sub> |
+| 733 | [Arthur Kolofu](https://github.com/Kolofu) <sub>&#64;Kolofu</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 734 | [Ktzpringles2010](https://github.com/Ktzpringles2010) <sub>&#64;Ktzpringles2010</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 735 | [Levern](https://github.com/LevernJansen) <sub>&#64;LevernJansen</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 736 | [Mario Dumba](https://github.com/MarioHUBB) <sub>&#64;MarioHUBB</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 737 | [Mias Hendrikse](https://github.com/MiasJHendrikse) <sub>&#64;MiasJHendrikse</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 738 | [Michael Ndiiwda Henok](https://github.com/michaelnd698-collab) <sub>&#64;michaelnd698-collab</sub> | **0** | 3 | <sub>Windhoek Namibia</sub> |
+| 739 | [Moses Shinana](https://github.com/MoShinana) <sub>&#64;MoShinana</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 740 | [NataliaNNH](https://github.com/Natalianat) <sub>&#64;Natalianat</sub> | **0** | 3 | <sub>Windhoek</sub> |
+| 741 | [Amalia Numbala](https://github.com/Numbalaa) <sub>&#64;Numbalaa</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 742 | [Oliver Simushi Mate](https://github.com/Oliver8SQL) <sub>&#64;Oliver8SQL</sub> | **0** | 3 | <sub>Windhoek</sub> |
+| 743 | [Paulus Ndafyaalako](https://github.com/Pauluspogba) <sub>&#64;Pauluspogba</sub> | **0** | 3 | <sub>Windhoek</sub> |
+| 744 | [Marshe-lee Van Wyk](https://github.com/phoenixm119) <sub>&#64;phoenixm119</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 745 | [Phillip Cronje](https://github.com/pjgcronje) <sub>&#64;pjgcronje</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 746 | [jobstaar&#42;](https://github.com/ProdicalSon923) <sub>&#64;ProdicalSon923</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 747 | [Phillipus Kamati](https://github.com/profkamati) <sub>&#64;profkamati</sub> | **0** | 3 | <sub>NAMIBIA</sub> |
+| 748 | [Cyril Pascoe](https://github.com/Rainexn0b) <sub>&#64;Rainexn0b</sub> | **0** | 3 | <sub>Swakopmund, Namibia</sub> |
+| 749 | [Sacky](https://github.com/SackyS) <sub>&#64;SackyS</sub> | **0** | 3 | <sub>Windhoek</sub> |
+| 750 | [shadowmoonmayhem](https://github.com/shadowmoonmayhem) <sub>&#64;shadowmoonmayhem</sub> | **0** | 3 | <sub>Namibia (NA)</sub> |
 
 </details>
 
@@ -1406,256 +1406,256 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Bro Tobie Shipangah](https://github.com/Tobieshipangah) <sub>&#64;Tobieshipangah</sub> | **0** | 3 | <sub>Windhoek Namibia</sub> |
-| 752 | [TK](https://github.com/toivok) <sub>&#64;toivok</sub> | **0** | 3 | <sub>Namibia, Windhoek</sub> |
-| 753 | [Tonny Musialela Muluti](https://github.com/TonnyMuluti) <sub>&#64;TonnyMuluti</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 754 | [Tukumbavi Tjivinda](https://github.com/TukumbaviTjivinda) <sub>&#64;TukumbaviTjivinda</sub> | **0** | 3 | <sub>Windhoek</sub> |
-| 755 | [Tuliameni](https://github.com/Tuliameni) <sub>&#64;Tuliameni</sub> | **0** | 3 | <sub>Windhoek ,Namibia</sub> |
-| 756 | [ucramer](https://github.com/ucramer) <sub>&#64;ucramer</sub> | **0** | 3 | <sub>Namibia</sub> |
-| 757 | [Umar](https://github.com/Umar-Sabano) <sub>&#64;Umar-Sabano</sub> | **0** | 3 | <sub>Windhoek</sub> |
-| 758 | [Mielie](https://github.com/vanniekerkcf-star) <sub>&#64;vanniekerkcf-star</sub> | **0** | 3 | <sub>Windhoek</sub> |
-| 759 | [DigiTech](https://github.com/viriitjakaurua-eng) <sub>&#64;viriitjakaurua-eng</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 760 | [Stephen](https://github.com/yangtrewq) <sub>&#64;yangtrewq</sub> | **0** | 3 | <sub>Windhoek</sub> |
-| 761 | [Yemisi O.](https://github.com/yemsoloo) <sub>&#64;yemsoloo</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
-| 762 | [219063516](https://github.com/219063516) <sub>&#64;219063516</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 763 | [WesternJ](https://github.com/222020520) <sub>&#64;222020520</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 764 | [Thomas Muxinga](https://github.com/4thenite11-gif) <sub>&#64;4thenite11-gif</sub> | **0** | 2 | <sub>Namibia, Walvis Bay</sub> |
-| 765 | [Addores Pambasange](https://github.com/Addores) <sub>&#64;Addores</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 766 | [AGRIPPINE L TOBIAS](https://github.com/agripp-tobias) <sub>&#64;agripp-tobias</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 767 | [Hosea Jason](https://github.com/AIG2017) <sub>&#64;AIG2017</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
-| 768 | [Andre Klynsmith](https://github.com/Aklynsmith) <sub>&#64;Aklynsmith</sub> | **0** | 2 | <sub>Walvis Bay, Namibia</sub> |
-| 769 | [Selma Nangombe Iipinge](https://github.com/amushanga81) <sub>&#64;amushanga81</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 770 | [Andrias Nuunyango](https://github.com/andrias-nuunyango) <sub>&#64;andrias-nuunyango</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 771 | [Edward Terro Sisingi](https://github.com/Atomicx034-X) <sub>&#64;Atomicx034-X</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 772 | [Bidding Insight](https://github.com/BiddingInsight) <sub>&#64;BiddingInsight</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 773 | [Blake Nghishekwa](https://github.com/BlakeNghishekwa) <sub>&#64;BlakeNghishekwa</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 774 | [Brian Matomola](https://github.com/brianmatoxisbrian) <sub>&#64;brianmatoxisbrian</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 775 | [Cal](https://github.com/CalvinFrancasudo) <sub>&#64;CalvinFrancasudo</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 776 | [Carlos](https://github.com/CarlosBrian2) <sub>&#64;CarlosBrian2</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 777 | [Charles](https://github.com/CharlesGibbsNam) <sub>&#64;CharlesGibbsNam</sub> | **0** | 2 | <sub>Windhoek/Namibia</sub> |
-| 778 | [Christophine](https://github.com/christophine) <sub>&#64;christophine</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
-| 779 | [Kristine Makili](https://github.com/Crisma3976) <sub>&#64;Crisma3976</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 780 | [Dana Muta](https://github.com/danamut) <sub>&#64;danamut</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 781 | [Michael Namundjebo](https://github.com/dankiebotswana) <sub>&#64;dankiebotswana</sub> | **0** | 2 | <sub>Africa,Namibia , ohangwena ,zom…</sub> |
-| 782 | [Dar Ko](https://github.com/Dar-Ko) <sub>&#64;Dar-Ko</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 783 | [Davian Beukes](https://github.com/Davincii05) <sub>&#64;Davincii05</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 784 | [Dewaldt van Rensburg](https://github.com/Dewies12) <sub>&#64;Dewies12</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 785 | [EDUCAF](https://github.com/educaf) <sub>&#64;educaf</sub> | **0** | 2 | <sub>10 Mozart Street, Windhoek Nami…</sub> |
-| 786 | [Sevelen](https://github.com/egumbo) <sub>&#64;egumbo</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 787 | [Eila kambonde](https://github.com/Eila-kambonde) <sub>&#64;Eila-kambonde</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 788 | [eleomi engelbrecht](https://github.com/elifasisthegoat) <sub>&#64;elifasisthegoat</sub> | **0** | 2 | <sub>namibia</sub> |
-| 789 | [era-haindongo](https://github.com/era-haindongo) <sub>&#64;era-haindongo</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 790 | [Erastus S Kandjimi](https://github.com/Eshete-amg) <sub>&#64;Eshete-amg</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 791 | [estherniita](https://github.com/estherniita) <sub>&#64;estherniita</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 792 | [France Breezy](https://github.com/fbreezy) <sub>&#64;fbreezy</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 793 | [Gabriella Paulus](https://github.com/Gabriella10) <sub>&#64;Gabriella10</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 794 | [Gedis Nov](https://github.com/Gedis-Nov) <sub>&#64;Gedis-Nov</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 795 | [Dantago Goseb](https://github.com/generalgoseb) <sub>&#64;generalgoseb</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 796 | [Gerard Jensen](https://github.com/gjwalvis) <sub>&#64;gjwalvis</sub> | **0** | 2 | <sub>Walvis Bay, Namibia</sub> |
-| 797 | [Gloves Warrior](https://github.com/gloveswarrior) <sub>&#64;gloveswarrior</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
-| 798 | [Hirupanda](https://github.com/Hirupanda) <sub>&#64;Hirupanda</sub> | **0** | 2 | <sub>Namibia,Windhoek</sub> |
-| 799 | [Charlizo](https://github.com/hoeseb1) <sub>&#64;hoeseb1</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 800 | [Inekela Ihalwa](https://github.com/inekela) <sub>&#64;inekela</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 801 | [Ite.Will](https://github.com/ite-will) <sub>&#64;ite-will</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 802 | [John Mutesi](https://github.com/jkmutesi) <sub>&#64;jkmutesi</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 803 | [Jose Junior](https://github.com/joseakjunior) <sub>&#64;joseakjunior</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 804 | [Joseph K](https://github.com/JosephK-N) <sub>&#64;JosephK-N</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
-| 805 | [Jovan Gibbs](https://github.com/jovangibbs) <sub>&#64;jovangibbs</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 806 | [Juntoz](https://github.com/Juntoz-1) <sub>&#64;Juntoz-1</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 807 | [Juanita Almirall](https://github.com/justme-404) <sub>&#64;justme-404</sub> | **0** | 2 | <sub>Windhoek,Namibia</sub> |
-| 808 | [Jacques Viviers](https://github.com/jviviers) <sub>&#64;jviviers</sub> | **0** | 2 | <sub>Namibia, Southern Africa</sub> |
-| 809 | [Silas Ndeshipanda](https://github.com/KAMANA1548) <sub>&#64;KAMANA1548</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 810 | [Juliu Kamuhamba](https://github.com/kamuhamb) <sub>&#64;kamuhamb</sub> | **0** | 2 | <sub>WIndhoek</sub> |
-| 811 | [Tangeni Kashihakumwa](https://github.com/Kashihakumwa-Tangeni) <sub>&#64;Kashihakumwa-Tangeni</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 812 | [Thomas Gideon](https://github.com/kathi-Iita) <sub>&#64;kathi-Iita</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 813 | [Frank Kazadi](https://github.com/kazadifrank) <sub>&#64;kazadifrank</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
-| 814 | [Kieran Pretorius](https://github.com/kieranpretorius) <sub>&#64;kieranpretorius</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 815 | [KingMonker10](https://github.com/KingMonker10) <sub>&#64;KingMonker10</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 816 | [Linus Moses](https://github.com/linusmossy) <sub>&#64;linusmossy</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 817 | [Luther Mostert](https://github.com/LutherMostert) <sub>&#64;LutherMostert</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 818 | [Maureen Mkhulisi](https://github.com/maureenmkhulisi) <sub>&#64;maureenmkhulisi</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 819 | [Williamson Goeiemann](https://github.com/mawilla) <sub>&#64;mawilla</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 820 | [Mercy K. Shaumbwa](https://github.com/mercy260106372) <sub>&#64;mercy260106372</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 821 | [Yohan Japal](https://github.com/MiSeRy-RBDEV) <sub>&#64;MiSeRy-RBDEV</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 822 | [Simanga Lisho](https://github.com/MrLisho) <sub>&#64;MrLisho</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 823 | [Mukoya Likuwa](https://github.com/mukoyalikuwa83-star) <sub>&#64;mukoyalikuwa83-star</sub> | **0** | 2 | <sub>windhoek</sub> |
-| 824 | [Mark](https://github.com/mvd2390) <sub>&#64;mvd2390</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 825 | [Naomi Ndjamba](https://github.com/naomi-ndjamba) <sub>&#64;naomi-ndjamba</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 826 | [Ndemupa](https://github.com/Ndemupa) <sub>&#64;Ndemupa</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 827 | [Nunnie Stadler](https://github.com/Nunnie) <sub>&#64;Nunnie</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 828 | [obstractionstaticx](https://github.com/obstractionstaticx) <sub>&#64;obstractionstaticx</sub> | **0** | 2 | <sub>Namibia (NA)</sub> |
-| 829 | [Ómar](https://github.com/Omar-art) <sub>&#64;Omar-art</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 830 | [omize designer](https://github.com/omizedesign) <sub>&#64;omizedesign</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
-| 831 | [maano](https://github.com/OSH-IT003-2025) <sub>&#64;OSH-IT003-2025</sub> | **0** | 2 | <sub>windhoek</sub> |
-| 832 | [Oskar Matheus](https://github.com/oskarmathew) <sub>&#64;oskarmathew</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 833 | [Paulus Indongo](https://github.com/paulindongo) <sub>&#64;paulindongo</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 834 | [Pauly Halweendo](https://github.com/PaulyHalweendo) <sub>&#64;PaulyHalweendo</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 835 | [Pieyer](https://github.com/pieterdippenaarmostert-cloud) <sub>&#64;pieterdippenaarmostert-cloud</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 836 | [Precious Chif](https://github.com/PreciousChif) <sub>&#64;PreciousChif</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 837 | [The Surge](https://github.com/Professy92) <sub>&#64;Professy92</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 838 | [Dawid Somseb](https://github.com/prosomsebcodes) <sub>&#64;prosomsebcodes</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 839 | [Luiz N. Ndala](https://github.com/QuiversIndustries) <sub>&#64;QuiversIndustries</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 840 | [Rainer Rusch](https://github.com/rainerrusch) <sub>&#64;rainerrusch</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 841 | [Regan Pretorius](https://github.com/ReganPret) <sub>&#64;ReganPret</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
-| 842 | [Maria Amwaalwa](https://github.com/riafreed) <sub>&#64;riafreed</sub> | **0** | 2 | <sub>Windhoek- Namibia</sub> |
-| 843 | [Rowan](https://github.com/row1e-na) <sub>&#64;row1e-na</sub> | **0** | 2 | <sub>Namibia, Africa</sub> |
-| 844 | [Salema Mtuleni](https://github.com/Salema467) <sub>&#64;Salema467</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 845 | [Sam&#95;Shingenge](https://github.com/Samshingenge1978) <sub>&#64;Samshingenge1978</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 846 | [saviitarr](https://github.com/Saviitarr) <sub>&#64;Saviitarr</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 847 | [Dr. Srinu Sesham](https://github.com/SESHAM83) <sub>&#64;SESHAM83</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 848 | [Shane Swartz](https://github.com/ShaneSwartz) <sub>&#64;ShaneSwartz</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 849 | [Shane Swartz](https://github.com/ShaneSwartz1991) <sub>&#64;ShaneSwartz1991</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 850 | [Pandeni Katonyala](https://github.com/Sheku-Katonyala) <sub>&#64;Sheku-Katonyala</sub> | **0** | 2 | <sub>Namibia, Windhoek</sub> |
-| 851 | [Sigberth Mbote](https://github.com/Sigberth-MK) <sub>&#64;Sigberth-MK</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 852 | [Silas57](https://github.com/Silas57) <sub>&#64;Silas57</sub> | **0** | 2 | <sub>Windhoek,na</sub> |
-| 853 | [Dr Simon Idris Beshir](https://github.com/SimonB353) <sub>&#64;SimonB353</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 854 | [SimsonM](https://github.com/SimsonM) <sub>&#64;SimsonM</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 855 | [Tiro Hoeb](https://github.com/Sir-Tiro) <sub>&#64;Sir-Tiro</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 856 | [Johan Badenhorst](https://github.com/skeelkat) <sub>&#64;skeelkat</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 857 | [Kanana Salmon](https://github.com/solomonofficial7521-ux) <sub>&#64;solomonofficial7521-ux</sub> | **0** | 2 | <sub>Oshakati</sub> |
-| 858 | [Soun](https://github.com/Soun44) <sub>&#64;Soun44</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 859 | [Suoma Panduleni Nuunyango](https://github.com/SuomaNuunyango) <sub>&#64;SuomaNuunyango</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 860 | [Symon F Nyalugwe](https://github.com/SymonNyalugwe2017) <sub>&#64;SymonNyalugwe2017</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 861 | [Tresia Shiweva Ndinelago](https://github.com/tnsbsnss-prog) <sub>&#64;tnsbsnss-prog</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 862 | [Ricardo Avelinos](https://github.com/trojanomaly) <sub>&#64;trojanomaly</sub> | **0** | 2 | <sub>Walvis bay</sub> |
-| 863 | [Hanganee Hamunyela](https://github.com/UchihaMadala) <sub>&#64;UchihaMadala</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
-| 864 | [Umar Sabano](https://github.com/Umar-nust) <sub>&#64;Umar-nust</sub> | **0** | 2 | <sub>Windhoek</sub> |
-| 865 | [Norbert](https://github.com/vanwykstransfersandtours-hash) <sub>&#64;vanwykstransfersandtours-hash</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 866 | [Vaino Eshumba](https://github.com/veshumba) <sub>&#64;veshumba</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 867 | [Emilia Inman](https://github.com/wellness-by-emilia) <sub>&#64;wellness-by-emilia</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 868 | [Werneline](https://github.com/WernelineDev) <sub>&#64;WernelineDev</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 869 | [Yeoman Hamilton](https://github.com/Yeoman-Hamilton) <sub>&#64;Yeoman-Hamilton</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 870 | [Zadie Monroe](https://github.com/zadiemonroe) <sub>&#64;zadiemonroe</sub> | **0** | 2 | <sub>Namibia</sub> |
-| 871 | [Zinildo Da Cruz](https://github.com/Zinildo-1803) <sub>&#64;Zinildo-1803</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
-| 872 | [HOSEA IIPINGE](https://github.com/0812621200) <sub>&#64;0812621200</sub> | **0** | 1 | <sub>windhoek</sub> |
-| 873 | [Sal3000](https://github.com/081Vernon) <sub>&#64;081Vernon</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 874 | [ANDREAS ANGULA ABNER](https://github.com/202114287) <sub>&#64;202114287</sub> | **0** | 1 | <sub>Walvis bay</sub> |
-| 875 | [217075843](https://github.com/217075843) <sub>&#64;217075843</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 876 | [Alastair Ellitson](https://github.com/218124112) <sub>&#64;218124112</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 877 | [Daniel Isethe 220071004](https://github.com/220071004-Daniel-Isethe) <sub>&#64;220071004-Daniel-Isethe</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 878 | [Palivamwe M Ndeevelo](https://github.com/221092) <sub>&#64;221092</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 879 | [Kleopas Andima](https://github.com/223064211-Andima) <sub>&#64;223064211-Andima</sub> | **0** | 1 | <sub>13 Jackson Kaujeua Street, Wind…</sub> |
-| 880 | [&#91;email&#93;](https://github.com/224086960-Antonio) <sub>&#64;224086960-Antonio</sub> | **0** | 1 | <sub>Namibia, windhoek</sub> |
-| 881 | [Mimoso.M.Antonio](https://github.com/224086960Antonio) <sub>&#64;224086960Antonio</sub> | **0** | 1 | <sub>Namibia, Windhoek</sub> |
-| 882 | [Hero](https://github.com/225043629-Hamutumbangela) <sub>&#64;225043629-Hamutumbangela</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 883 | [Beatrice Tashiya](https://github.com/225183056-Tashiya) <sub>&#64;225183056-Tashiya</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 884 | [Mengela L.N.willem](https://github.com/226031934mengela-willem) <sub>&#64;226031934mengela-willem</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 885 | [JOEL N. ABNEL](https://github.com/260143456) <sub>&#64;260143456</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 886 | [Festus Daniel](https://github.com/ACRYLIC8292) <sub>&#64;ACRYLIC8292</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 887 | [Nepeti](https://github.com/albert1256) <sub>&#64;albert1256</sub> | **0** | 1 | <sub>windhoek</sub> |
-| 888 | [Hilma Negodhi](https://github.com/Alexandria-dev444) <sub>&#64;Alexandria-dev444</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 889 | [aluminus bronze](https://github.com/Alu-crl) <sub>&#64;Alu-crl</sub> | **0** | 1 | <sub>namibia</sub> |
-| 890 | [Amadix](https://github.com/AmadhilaTobias) <sub>&#64;AmadhilaTobias</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 891 | [Andy P.](https://github.com/apavey1) <sub>&#64;apavey1</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 892 | [Asap Black](https://github.com/asapblackyn) <sub>&#64;asapblackyn</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 893 | [Beatha Shilongo](https://github.com/beatha) <sub>&#64;beatha</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 894 | [Beaven](https://github.com/beaven91) <sub>&#64;beaven91</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 895 | [Betwin](https://github.com/betwingame) <sub>&#64;betwingame</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 896 | [John David](https://github.com/bitter-beast6) <sub>&#64;bitter-beast6</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 897 | [Sneeu Storm](https://github.com/boeran) <sub>&#64;boeran</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 898 | [BrainyMonkey](https://github.com/BrainyMonkeyTuts) <sub>&#64;BrainyMonkeyTuts</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 899 | [Urvine Landsberg](https://github.com/BraViza) <sub>&#64;BraViza</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 900 | [Simeon](https://github.com/c2Simeon) <sub>&#64;c2Simeon</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 901 | [Christian Botha](https://github.com/cbd-web) <sub>&#64;cbd-web</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 902 | [Cecilia12](https://github.com/ceciliauusiku) <sub>&#64;ceciliauusiku</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 903 | [cgr-rekenaar](https://github.com/cgr-rekenaar) <sub>&#64;cgr-rekenaar</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 904 | [Tunelao Haindobo](https://github.com/Classio08) <sub>&#64;Classio08</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 905 | [Leonard T Cornelius](https://github.com/corneliusLeo7) <sub>&#64;corneliusLeo7</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 906 | [Cornkamwi Paragon Technologies cc](https://github.com/Cornkamwi) <sub>&#64;Cornkamwi</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 907 | [Takumi](https://github.com/Cryptorianx) <sub>&#64;Cryptorianx</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 908 | [Curiosity Corner](https://github.com/CuriosityCornerCC) <sub>&#64;CuriosityCornerCC</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 909 | [Sammy &quot;CyberNinja&quot; Senzii](https://github.com/cyberninjablack) <sub>&#64;cyberninjablack</sub> | **0** | 1 | <sub>Walvis Bay, Namibia</sub> |
-| 910 | [Daan&#95;Likkewaan](https://github.com/DaanLikkewaan) <sub>&#64;DaanLikkewaan</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 911 | [Dawid Kellerman](https://github.com/dawidkellerman-zz) <sub>&#64;dawidkellerman-zz</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 912 | [Daylite Digital PayPal AI Hackathon](https://github.com/DaylitePayPal) <sub>&#64;DaylitePayPal</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 913 | [Barnabas Amakali](https://github.com/deMoivre8) <sub>&#64;deMoivre8</sub> | **0** | 1 | <sub>Ongwediva, Namibia</sub> |
-| 914 | [Deusecsmachina](https://github.com/Deusecsmachina) <sub>&#64;Deusecsmachina</sub> | **0** | 1 | <sub>ongwediva, Namibia</sub> |
-| 915 | [DJ-Khama](https://github.com/DJ-Khama) <sub>&#64;DJ-Khama</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 916 | [Dominique Kanyik Tesh](https://github.com/dominiquektesh) <sub>&#64;dominiquektesh</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 917 | [dougnation](https://github.com/dougnation) <sub>&#64;dougnation</sub> | **0** | 1 | <sub>namibia,windhoek</sub> |
-| 918 | [Michael D Venter](https://github.com/DRMDV) <sub>&#64;DRMDV</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 919 | [Flaviano José](https://github.com/dunbloodor) <sub>&#64;dunbloodor</sub> | **0** | 1 | <sub>Windhoek-Namibia</sub> |
-| 920 | [Edwardo Meyer](https://github.com/EdwardoMeyer) <sub>&#64;EdwardoMeyer</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 921 | [OMWENE PSYCHE DAMIAN NEKUNYA](https://github.com/enzofx327) <sub>&#64;enzofx327</sub> | **0** | 1 | <sub>Windhoek Namibia</sub> |
-| 922 | [Emmanuel Simon Nkuoh](https://github.com/esnkuoh) <sub>&#64;esnkuoh</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 923 | [ndeshi&#95;the&#95;agent](https://github.com/EsterNdeshi) <sub>&#64;EsterNdeshi</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 924 | [Etoo Mbari](https://github.com/etoombari06-ship-it) <sub>&#64;etoombari06-ship-it</sub> | **0** | 1 | <sub>Namibia, Windhoek</sub> |
-| 925 | [Finias Mukoya](https://github.com/finias-gift) <sub>&#64;finias-gift</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 926 | [Fillemon Kornelius](https://github.com/fkornelius) <sub>&#64;fkornelius</sub> | **0** | 1 | <sub>Windhoek,Namibia</sub> |
-| 927 | [Gabriel Nashixwa](https://github.com/Gabriel-Nashixwa) <sub>&#64;Gabriel-Nashixwa</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 928 | [reGINA](https://github.com/Gina90210) <sub>&#64;Gina90210</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 929 | [Jean-Pierre Bottazzoli](https://github.com/Gitbotta) <sub>&#64;Gitbotta</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 930 | [Peter Strauss](https://github.com/Grany-codes) <sub>&#64;Grany-codes</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 931 | [Gabes](https://github.com/GShithub) <sub>&#64;GShithub</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 932 | [Wilmer Gillandro Beukes](https://github.com/gwilmer9-svg) <sub>&#64;gwilmer9-svg</sub> | **0** | 1 | <sub>Namibia, Windhoek,</sub> |
-| 933 | [Justina Haiduwa](https://github.com/haiduwajustina96-droid) <sub>&#64;haiduwajustina96-droid</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 934 | [Joseph Nantuluka Haikali](https://github.com/Haikali678) <sub>&#64;Haikali678</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 935 | [Hambe](https://github.com/hambeleleni1991) <sub>&#64;hambeleleni1991</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 936 | [Hannes van der Walt](https://github.com/HannesvdW) <sub>&#64;HannesvdW</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 937 | [Hermann Kuschke](https://github.com/hermannkuschke) <sub>&#64;hermannkuschke</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 938 | [Hesky Edward](https://github.com/heskyted) <sub>&#64;heskyted</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 939 | [Holoog](https://github.com/holoogdeveloper) <sub>&#64;holoogdeveloper</sub> | **0** | 1 | <sub>windhoek, Namibia</sub> |
-| 940 | [Jacky Pop](https://github.com/iamjackypop) <sub>&#64;iamjackypop</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 941 | [Don Vieira](https://github.com/iantonius) <sub>&#64;iantonius</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 942 | [Elijah Jones](https://github.com/IconicStarboy) <sub>&#64;IconicStarboy</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 943 | [iivilho](https://github.com/iivilho) <sub>&#64;iivilho</sub> | **0** | 1 | <sub>Windhoek Namibia</sub> |
-| 944 | [IOGRAPHICS](https://github.com/iographics51) <sub>&#64;iographics51</sub> | **0** | 1 | <sub>NAMIBIA</sub> |
-| 945 | [Ivony Sakaria](https://github.com/Ivony0) <sub>&#64;Ivony0</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 946 | [jiksy69](https://github.com/jiksy69) <sub>&#64;jiksy69</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 947 | [JJ&#39;s Creations](https://github.com/jjscreations) <sub>&#64;jjscreations</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 948 | [J S Ndumba](https://github.com/jndumba933-code) <sub>&#64;jndumba933-code</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 949 | [Joe-Laizer Shilongo](https://github.com/Joe-Laizer) <sub>&#64;Joe-Laizer</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 950 | [Johannes Kambukwe](https://github.com/Johanneskam) <sub>&#64;Johanneskam</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 951 | [Jordan Hills](https://github.com/JordanHills) <sub>&#64;JordanHills</sub> | **0** | 1 | <sub>Windhoek,Namibia</sub> |
-| 952 | [Awakitts management](https://github.com/josephkavetho-wq) <sub>&#64;josephkavetho-wq</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 953 | [Joseph Mafo Muhepa](https://github.com/Josephmafomuhepa) <sub>&#64;Josephmafomuhepa</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 954 | [Juuno](https://github.com/Juuno2001) <sub>&#64;Juuno2001</sub> | **0** | 1 | <sub>NAMIBIA</sub> |
-| 955 | [k-bozzaz](https://github.com/k-bozzaz) <sub>&#64;k-bozzaz</sub> | **0** | 1 | <sub>namibia</sub> |
-| 956 | [Kabalo Clarett Kakena](https://github.com/KabaloKakena) <sub>&#64;KabaloKakena</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 957 | [vanelopy217](https://github.com/kaekamcdonald217-star) <sub>&#64;kaekamcdonald217-star</sub> | **0** | 1 | <sub>windhoek academia</sub> |
-| 958 | [kagasheka](https://github.com/kagasheka) <sub>&#64;kagasheka</sub> | **0** | 1 | <sub>Windhoek Namibia</sub> |
-| 959 | [KAHARE LUKAS](https://github.com/kah038) <sub>&#64;kah038</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 960 | [kalengaalicia](https://github.com/kalengaalicia) <sub>&#64;kalengaalicia</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 961 | [Petrus Kandowa](https://github.com/kandowa) <sub>&#64;kandowa</sub> | **0** | 1 | <sub>Namibia, Walvis Bay Erongo Regi…</sub> |
-| 962 | [Mr. Dion Elago Namwandi(DEN)](https://github.com/KasiProdigy) <sub>&#64;KasiProdigy</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 963 | [Munroe Sankasi Simasiku](https://github.com/katopiconstruction-gif) <sub>&#64;katopiconstruction-gif</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 964 | [Kittysworldclothingco kitty witness hae…](https://github.com/kittywitnesshaeseb) <sub>&#64;kittywitnesshaeseb</sub> | **0** | 1 | <sub>Namibia khorixas</sub> |
-| 965 | [Haitha klemens](https://github.com/Klemens09) <sub>&#64;Klemens09</sub> | **0** | 1 | <sub>Rundu, Namibia</sub> |
-| 966 | [Markus](https://github.com/KLMarkus) <sub>&#64;KLMarkus</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 967 | [Zian Rittmann](https://github.com/Knight-Industries3000) <sub>&#64;Knight-Industries3000</sub> | **0** | 1 | <sub>Windhoek,Namibia</sub> |
-| 968 | [Kondjeree](https://github.com/Kondjeree) <sub>&#64;Kondjeree</sub> | **0** | 1 | <sub>Walvis Bay, Namibia</sub> |
-| 969 | [Rotrickco Ngaringombe](https://github.com/Kota-exclusive) <sub>&#64;Kota-exclusive</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 970 | [Kuludare](https://github.com/Kuludare) <sub>&#64;Kuludare</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 971 | [lamek ndjaba](https://github.com/lamekN) <sub>&#64;lamekN</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 972 | [Lasarus](https://github.com/Lasarus10) <sub>&#64;Lasarus10</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 973 | [Jonathan Skini](https://github.com/Leviathan95) <sub>&#64;Leviathan95</sub> | **0** | 1 | <sub>Namibia, Omaruru</sub> |
-| 974 | [Likius Ndishishi](https://github.com/Likius123) <sub>&#64;Likius123</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 975 | [Limisesimanga11](https://github.com/Limisesimanga11) <sub>&#64;Limisesimanga11</sub> | **0** | 1 | <sub>Windhoek Namibia</sub> |
-| 976 | [litinformationtech](https://github.com/litinformationtech) <sub>&#64;litinformationtech</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 977 | [Lusia Kotokeni](https://github.com/Lkotokeni-dev) <sub>&#64;Lkotokeni-dev</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 978 | [lovy](https://github.com/lovymaria) <sub>&#64;lovymaria</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 979 | [Geeks4you](https://github.com/lucian-johr) <sub>&#64;lucian-johr</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 980 | [Luciano Frans Haingura](https://github.com/lucianofrans) <sub>&#64;lucianofrans</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 981 | [Luciano](https://github.com/LucianoMorkel) <sub>&#64;LucianoMorkel</sub> | **0** | 1 | <sub>Rehoboth Namibia</sub> |
-| 982 | [Lucy](https://github.com/Lucy-code-lab) <sub>&#64;Lucy-code-lab</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 983 | [RXGAMER3](https://github.com/LuteroJ) <sub>&#64;LuteroJ</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 984 | [Michaela Vahongaifa](https://github.com/m-vahongaifa25) <sub>&#64;m-vahongaifa25</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 985 | [Macon Campbell](https://github.com/maconSTUFF-Hub) <sub>&#64;maconSTUFF-Hub</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 986 | [Alex Madjarov](https://github.com/madjarov42) <sub>&#64;madjarov42</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 987 | [Juan Coetzee](https://github.com/MadmaxRMX) <sub>&#64;MadmaxRMX</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 988 | [Maria P Haidula](https://github.com/maria-haidula) <sub>&#64;maria-haidula</sub> | **0** | 1 | <sub>Windhoek</sub> |
-| 989 | [Tembisa](https://github.com/mathew7ate9) <sub>&#64;mathew7ate9</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 990 | [Max Johnson](https://github.com/Max-Johnson-19) <sub>&#64;Max-Johnson-19</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 991 | [Maya Nyati](https://github.com/MayaNyathi) <sub>&#64;MayaNyathi</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 992 | [Mbitjita Kurija](https://github.com/Mbitjita) <sub>&#64;Mbitjita</sub> | **0** | 1 | <sub>Walvis Bay, Namibia</sub> |
-| 993 | [MDVenter](https://github.com/MDVenter) <sub>&#64;MDVenter</sub> | **0** | 1 | <sub>Swakopmund, Namibia</sub> |
-| 994 | [Media Factory](https://github.com/mediafactorye) <sub>&#64;mediafactorye</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 995 | [KOSME KOUSENGE JUNIOR NGUURU](https://github.com/mesko197) <sub>&#64;mesko197</sub> | **0** | 1 | <sub>Namibia</sub> |
-| 996 | [Metusalem Egumbo](https://github.com/metusalem-egumbo) <sub>&#64;metusalem-egumbo</sub> | **0** | 1 | <sub>NAMIBIA</sub> |
-| 997 | [Michael Petrus-The Rockets](https://github.com/Michael-PNgh) <sub>&#64;Michael-PNgh</sub> | **0** | 1 | <sub>Windhoek-Namibia</sub> |
-| 998 | [Michael Pena Shikemeni](https://github.com/Michael-Shikemeni) <sub>&#64;Michael-Shikemeni</sub> | **0** | 1 | <sub>Windhoek Namibia</sub> |
-| 999 | [Michelle Venter](https://github.com/MichEng07) <sub>&#64;MichEng07</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
-| 1000 | [Mike](https://github.com/Mike-Muchingami) <sub>&#64;Mike-Muchingami</sub> | **0** | 1 | <sub>Windhoek,Namibia</sub> |
+| 751 | [shakiramukirae](https://github.com/shakiramukirae) <sub>&#64;shakiramukirae</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 752 | [Shimwoshili Asser](https://github.com/Shimwoshili) <sub>&#64;Shimwoshili</sub> | **0** | 3 | <sub>Windhoek Namibia</sub> |
+| 753 | [Rabbitman](https://github.com/ShowBizz95) <sub>&#64;ShowBizz95</sub> | **0** | 3 | <sub>Namibia, Windhoek</sub> |
+| 754 | [Mwilima Cliff](https://github.com/Siyanga777) <sub>&#64;Siyanga777</sub> | **0** | 3 | <sub>Namibia, Windhoek</sub> |
+| 755 | [stevencmd008](https://github.com/stevencmd008) <sub>&#64;stevencmd008</sub> | **0** | 3 | <sub>Windhoek</sub> |
+| 756 | [Tangeni Andima](https://github.com/tangeni45) <sub>&#64;tangeni45</sub> | **0** | 3 | <sub>13 Jackson Kaujeua Street, Wind…</sub> |
+| 757 | [Bro Tobie Shipangah](https://github.com/Tobieshipangah) <sub>&#64;Tobieshipangah</sub> | **0** | 3 | <sub>Windhoek Namibia</sub> |
+| 758 | [TK](https://github.com/toivok) <sub>&#64;toivok</sub> | **0** | 3 | <sub>Namibia, Windhoek</sub> |
+| 759 | [Tonny Musialela Muluti](https://github.com/TonnyMuluti) <sub>&#64;TonnyMuluti</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 760 | [Tukumbavi Tjivinda](https://github.com/TukumbaviTjivinda) <sub>&#64;TukumbaviTjivinda</sub> | **0** | 3 | <sub>Windhoek</sub> |
+| 761 | [Tuliameni](https://github.com/Tuliameni) <sub>&#64;Tuliameni</sub> | **0** | 3 | <sub>Windhoek ,Namibia</sub> |
+| 762 | [ucramer](https://github.com/ucramer) <sub>&#64;ucramer</sub> | **0** | 3 | <sub>Namibia</sub> |
+| 763 | [Umar](https://github.com/Umar-Sabano) <sub>&#64;Umar-Sabano</sub> | **0** | 3 | <sub>Windhoek</sub> |
+| 764 | [Mielie](https://github.com/vanniekerkcf-star) <sub>&#64;vanniekerkcf-star</sub> | **0** | 3 | <sub>Windhoek</sub> |
+| 765 | [DigiTech](https://github.com/viriitjakaurua-eng) <sub>&#64;viriitjakaurua-eng</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 766 | [Stephen](https://github.com/yangtrewq) <sub>&#64;yangtrewq</sub> | **0** | 3 | <sub>Windhoek</sub> |
+| 767 | [Yemisi O.](https://github.com/yemsoloo) <sub>&#64;yemsoloo</sub> | **0** | 3 | <sub>Windhoek, Namibia</sub> |
+| 768 | [219063516](https://github.com/219063516) <sub>&#64;219063516</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 769 | [WesternJ](https://github.com/222020520) <sub>&#64;222020520</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 770 | [Thomas Muxinga](https://github.com/4thenite11-gif) <sub>&#64;4thenite11-gif</sub> | **0** | 2 | <sub>Namibia, Walvis Bay</sub> |
+| 771 | [Addores Pambasange](https://github.com/Addores) <sub>&#64;Addores</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 772 | [AGRIPPINE L TOBIAS](https://github.com/agripp-tobias) <sub>&#64;agripp-tobias</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 773 | [Hosea Jason](https://github.com/AIG2017) <sub>&#64;AIG2017</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
+| 774 | [Andre Klynsmith](https://github.com/Aklynsmith) <sub>&#64;Aklynsmith</sub> | **0** | 2 | <sub>Walvis Bay, Namibia</sub> |
+| 775 | [Selma Nangombe Iipinge](https://github.com/amushanga81) <sub>&#64;amushanga81</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 776 | [Andrias Nuunyango](https://github.com/andrias-nuunyango) <sub>&#64;andrias-nuunyango</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 777 | [Edward Terro Sisingi](https://github.com/Atomicx034-X) <sub>&#64;Atomicx034-X</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 778 | [Bidding Insight](https://github.com/BiddingInsight) <sub>&#64;BiddingInsight</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 779 | [Blake Nghishekwa](https://github.com/BlakeNghishekwa) <sub>&#64;BlakeNghishekwa</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 780 | [Brian Matomola](https://github.com/brianmatoxisbrian) <sub>&#64;brianmatoxisbrian</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 781 | [Cal](https://github.com/CalvinFrancasudo) <sub>&#64;CalvinFrancasudo</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 782 | [Carlos](https://github.com/CarlosBrian2) <sub>&#64;CarlosBrian2</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 783 | [Charles](https://github.com/CharlesGibbsNam) <sub>&#64;CharlesGibbsNam</sub> | **0** | 2 | <sub>Windhoek/Namibia</sub> |
+| 784 | [Christophine](https://github.com/christophine) <sub>&#64;christophine</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
+| 785 | [Kristine Makili](https://github.com/Crisma3976) <sub>&#64;Crisma3976</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 786 | [Dana Muta](https://github.com/danamut) <sub>&#64;danamut</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 787 | [Michael Namundjebo](https://github.com/dankiebotswana) <sub>&#64;dankiebotswana</sub> | **0** | 2 | <sub>Africa,Namibia , ohangwena ,zom…</sub> |
+| 788 | [Dar Ko](https://github.com/Dar-Ko) <sub>&#64;Dar-Ko</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 789 | [Davian Beukes](https://github.com/Davincii05) <sub>&#64;Davincii05</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 790 | [Dewaldt van Rensburg](https://github.com/Dewies12) <sub>&#64;Dewies12</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 791 | [EDUCAF](https://github.com/educaf) <sub>&#64;educaf</sub> | **0** | 2 | <sub>10 Mozart Street, Windhoek Nami…</sub> |
+| 792 | [Sevelen](https://github.com/egumbo) <sub>&#64;egumbo</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 793 | [Eila kambonde](https://github.com/Eila-kambonde) <sub>&#64;Eila-kambonde</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 794 | [eleomi engelbrecht](https://github.com/elifasisthegoat) <sub>&#64;elifasisthegoat</sub> | **0** | 2 | <sub>namibia</sub> |
+| 795 | [era-haindongo](https://github.com/era-haindongo) <sub>&#64;era-haindongo</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 796 | [Erastus S Kandjimi](https://github.com/Eshete-amg) <sub>&#64;Eshete-amg</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 797 | [estherniita](https://github.com/estherniita) <sub>&#64;estherniita</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 798 | [France Breezy](https://github.com/fbreezy) <sub>&#64;fbreezy</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 799 | [Gabriella Paulus](https://github.com/Gabriella10) <sub>&#64;Gabriella10</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 800 | [Gedis Nov](https://github.com/Gedis-Nov) <sub>&#64;Gedis-Nov</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 801 | [Dantago Goseb](https://github.com/generalgoseb) <sub>&#64;generalgoseb</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 802 | [Gerard Jensen](https://github.com/gjwalvis) <sub>&#64;gjwalvis</sub> | **0** | 2 | <sub>Walvis Bay, Namibia</sub> |
+| 803 | [Gloves Warrior](https://github.com/gloveswarrior) <sub>&#64;gloveswarrior</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
+| 804 | [Hirupanda](https://github.com/Hirupanda) <sub>&#64;Hirupanda</sub> | **0** | 2 | <sub>Namibia,Windhoek</sub> |
+| 805 | [Charlizo](https://github.com/hoeseb1) <sub>&#64;hoeseb1</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 806 | [Inekela Ihalwa](https://github.com/inekela) <sub>&#64;inekela</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 807 | [Ite.Will](https://github.com/ite-will) <sub>&#64;ite-will</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 808 | [John Mutesi](https://github.com/jkmutesi) <sub>&#64;jkmutesi</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 809 | [Jose Junior](https://github.com/joseakjunior) <sub>&#64;joseakjunior</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 810 | [Joseph K](https://github.com/JosephK-N) <sub>&#64;JosephK-N</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
+| 811 | [Jovan Gibbs](https://github.com/jovangibbs) <sub>&#64;jovangibbs</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 812 | [Juntoz](https://github.com/Juntoz-1) <sub>&#64;Juntoz-1</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 813 | [Juanita Almirall](https://github.com/justme-404) <sub>&#64;justme-404</sub> | **0** | 2 | <sub>Windhoek,Namibia</sub> |
+| 814 | [Jacques Viviers](https://github.com/jviviers) <sub>&#64;jviviers</sub> | **0** | 2 | <sub>Namibia, Southern Africa</sub> |
+| 815 | [Silas Ndeshipanda](https://github.com/KAMANA1548) <sub>&#64;KAMANA1548</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 816 | [Juliu Kamuhamba](https://github.com/kamuhamb) <sub>&#64;kamuhamb</sub> | **0** | 2 | <sub>WIndhoek</sub> |
+| 817 | [Tangeni Kashihakumwa](https://github.com/Kashihakumwa-Tangeni) <sub>&#64;Kashihakumwa-Tangeni</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 818 | [Thomas Gideon](https://github.com/kathi-Iita) <sub>&#64;kathi-Iita</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 819 | [Frank Kazadi](https://github.com/kazadifrank) <sub>&#64;kazadifrank</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
+| 820 | [Kieran Pretorius](https://github.com/kieranpretorius) <sub>&#64;kieranpretorius</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 821 | [KingMonker10](https://github.com/KingMonker10) <sub>&#64;KingMonker10</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 822 | [Linus Moses](https://github.com/linusmossy) <sub>&#64;linusmossy</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 823 | [Luther Mostert](https://github.com/LutherMostert) <sub>&#64;LutherMostert</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 824 | [Maureen Mkhulisi](https://github.com/maureenmkhulisi) <sub>&#64;maureenmkhulisi</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 825 | [Williamson Goeiemann](https://github.com/mawilla) <sub>&#64;mawilla</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 826 | [Mercy K. Shaumbwa](https://github.com/mercy260106372) <sub>&#64;mercy260106372</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 827 | [Yohan Japal](https://github.com/MiSeRy-RBDEV) <sub>&#64;MiSeRy-RBDEV</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 828 | [Simanga Lisho](https://github.com/MrLisho) <sub>&#64;MrLisho</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 829 | [Mukoya Likuwa](https://github.com/mukoyalikuwa83-star) <sub>&#64;mukoyalikuwa83-star</sub> | **0** | 2 | <sub>windhoek</sub> |
+| 830 | [Mark](https://github.com/mvd2390) <sub>&#64;mvd2390</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 831 | [Naomi Ndjamba](https://github.com/naomi-ndjamba) <sub>&#64;naomi-ndjamba</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 832 | [Ndemupa](https://github.com/Ndemupa) <sub>&#64;Ndemupa</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 833 | [Nunnie Stadler](https://github.com/Nunnie) <sub>&#64;Nunnie</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 834 | [obstractionstaticx](https://github.com/obstractionstaticx) <sub>&#64;obstractionstaticx</sub> | **0** | 2 | <sub>Namibia (NA)</sub> |
+| 835 | [Ómar](https://github.com/Omar-art) <sub>&#64;Omar-art</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 836 | [omize designer](https://github.com/omizedesign) <sub>&#64;omizedesign</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
+| 837 | [maano](https://github.com/OSH-IT003-2025) <sub>&#64;OSH-IT003-2025</sub> | **0** | 2 | <sub>windhoek</sub> |
+| 838 | [Oskar Matheus](https://github.com/oskarmathew) <sub>&#64;oskarmathew</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 839 | [Paulus Indongo](https://github.com/paulindongo) <sub>&#64;paulindongo</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 840 | [Pauly Halweendo](https://github.com/PaulyHalweendo) <sub>&#64;PaulyHalweendo</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 841 | [Pieyer](https://github.com/pieterdippenaarmostert-cloud) <sub>&#64;pieterdippenaarmostert-cloud</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 842 | [Precious Chif](https://github.com/PreciousChif) <sub>&#64;PreciousChif</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 843 | [The Surge](https://github.com/Professy92) <sub>&#64;Professy92</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 844 | [Dawid Somseb](https://github.com/prosomsebcodes) <sub>&#64;prosomsebcodes</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 845 | [Luiz N. Ndala](https://github.com/QuiversIndustries) <sub>&#64;QuiversIndustries</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 846 | [Rainer Rusch](https://github.com/rainerrusch) <sub>&#64;rainerrusch</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 847 | [Regan Pretorius](https://github.com/ReganPret) <sub>&#64;ReganPret</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
+| 848 | [Maria Amwaalwa](https://github.com/riafreed) <sub>&#64;riafreed</sub> | **0** | 2 | <sub>Windhoek- Namibia</sub> |
+| 849 | [Rowan](https://github.com/row1e-na) <sub>&#64;row1e-na</sub> | **0** | 2 | <sub>Namibia, Africa</sub> |
+| 850 | [Salema Mtuleni](https://github.com/Salema467) <sub>&#64;Salema467</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 851 | [Sam&#95;Shingenge](https://github.com/Samshingenge1978) <sub>&#64;Samshingenge1978</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 852 | [saviitarr](https://github.com/Saviitarr) <sub>&#64;Saviitarr</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 853 | [Dr. Srinu Sesham](https://github.com/SESHAM83) <sub>&#64;SESHAM83</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 854 | [Shane Swartz](https://github.com/ShaneSwartz) <sub>&#64;ShaneSwartz</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 855 | [Shane Swartz](https://github.com/ShaneSwartz1991) <sub>&#64;ShaneSwartz1991</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 856 | [Pandeni Katonyala](https://github.com/Sheku-Katonyala) <sub>&#64;Sheku-Katonyala</sub> | **0** | 2 | <sub>Namibia, Windhoek</sub> |
+| 857 | [Sigberth Mbote](https://github.com/Sigberth-MK) <sub>&#64;Sigberth-MK</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 858 | [Silas57](https://github.com/Silas57) <sub>&#64;Silas57</sub> | **0** | 2 | <sub>Windhoek,na</sub> |
+| 859 | [Dr Simon Idris Beshir](https://github.com/SimonB353) <sub>&#64;SimonB353</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 860 | [SimsonM](https://github.com/SimsonM) <sub>&#64;SimsonM</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 861 | [Tiro Hoeb](https://github.com/Sir-Tiro) <sub>&#64;Sir-Tiro</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 862 | [Johan Badenhorst](https://github.com/skeelkat) <sub>&#64;skeelkat</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 863 | [Kanana Salmon](https://github.com/solomonofficial7521-ux) <sub>&#64;solomonofficial7521-ux</sub> | **0** | 2 | <sub>Oshakati</sub> |
+| 864 | [Soun](https://github.com/Soun44) <sub>&#64;Soun44</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 865 | [Suoma Panduleni Nuunyango](https://github.com/SuomaNuunyango) <sub>&#64;SuomaNuunyango</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 866 | [Symon F Nyalugwe](https://github.com/SymonNyalugwe2017) <sub>&#64;SymonNyalugwe2017</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 867 | [Tangi Haule](https://github.com/Tangy77) <sub>&#64;Tangy77</sub> | **0** | 2 | <sub>Ongwediva</sub> |
+| 868 | [Tresia Shiweva Ndinelago](https://github.com/tnsbsnss-prog) <sub>&#64;tnsbsnss-prog</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 869 | [Ricardo Avelinos](https://github.com/trojanomaly) <sub>&#64;trojanomaly</sub> | **0** | 2 | <sub>Walvis bay</sub> |
+| 870 | [Hanganee Hamunyela](https://github.com/UchihaMadala) <sub>&#64;UchihaMadala</sub> | **0** | 2 | <sub>Windhoek Namibia</sub> |
+| 871 | [Umar Sabano](https://github.com/Umar-nust) <sub>&#64;Umar-nust</sub> | **0** | 2 | <sub>Windhoek</sub> |
+| 872 | [Norbert](https://github.com/vanwykstransfersandtours-hash) <sub>&#64;vanwykstransfersandtours-hash</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 873 | [Vaino Eshumba](https://github.com/veshumba) <sub>&#64;veshumba</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 874 | [Emilia Inman](https://github.com/wellness-by-emilia) <sub>&#64;wellness-by-emilia</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 875 | [Werneline](https://github.com/WernelineDev) <sub>&#64;WernelineDev</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 876 | [Yeoman Hamilton](https://github.com/Yeoman-Hamilton) <sub>&#64;Yeoman-Hamilton</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 877 | [Zadie Monroe](https://github.com/zadiemonroe) <sub>&#64;zadiemonroe</sub> | **0** | 2 | <sub>Namibia</sub> |
+| 878 | [Zinildo Da Cruz](https://github.com/Zinildo-1803) <sub>&#64;Zinildo-1803</sub> | **0** | 2 | <sub>Windhoek, Namibia</sub> |
+| 879 | [HOSEA IIPINGE](https://github.com/0812621200) <sub>&#64;0812621200</sub> | **0** | 1 | <sub>windhoek</sub> |
+| 880 | [Sal3000](https://github.com/081Vernon) <sub>&#64;081Vernon</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 881 | [ANDREAS ANGULA ABNER](https://github.com/202114287) <sub>&#64;202114287</sub> | **0** | 1 | <sub>Walvis bay</sub> |
+| 882 | [217075843](https://github.com/217075843) <sub>&#64;217075843</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 883 | [Alastair Ellitson](https://github.com/218124112) <sub>&#64;218124112</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 884 | [Daniel Isethe 220071004](https://github.com/220071004-Daniel-Isethe) <sub>&#64;220071004-Daniel-Isethe</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 885 | [Palivamwe M Ndeevelo](https://github.com/221092) <sub>&#64;221092</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 886 | [Kleopas Andima](https://github.com/223064211-Andima) <sub>&#64;223064211-Andima</sub> | **0** | 1 | <sub>13 Jackson Kaujeua Street, Wind…</sub> |
+| 887 | [&#91;email&#93;](https://github.com/224086960-Antonio) <sub>&#64;224086960-Antonio</sub> | **0** | 1 | <sub>Namibia, windhoek</sub> |
+| 888 | [Mimoso.M.Antonio](https://github.com/224086960Antonio) <sub>&#64;224086960Antonio</sub> | **0** | 1 | <sub>Namibia, Windhoek</sub> |
+| 889 | [Hero](https://github.com/225043629-Hamutumbangela) <sub>&#64;225043629-Hamutumbangela</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 890 | [Beatrice Tashiya](https://github.com/225183056-Tashiya) <sub>&#64;225183056-Tashiya</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 891 | [Mengela L.N.willem](https://github.com/226031934mengela-willem) <sub>&#64;226031934mengela-willem</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 892 | [JOEL N. ABNEL](https://github.com/260143456) <sub>&#64;260143456</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 893 | [Festus Daniel](https://github.com/ACRYLIC8292) <sub>&#64;ACRYLIC8292</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 894 | [Nepeti](https://github.com/albert1256) <sub>&#64;albert1256</sub> | **0** | 1 | <sub>windhoek</sub> |
+| 895 | [Hilma Negodhi](https://github.com/Alexandria-dev444) <sub>&#64;Alexandria-dev444</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 896 | [aluminus bronze](https://github.com/Alu-crl) <sub>&#64;Alu-crl</sub> | **0** | 1 | <sub>namibia</sub> |
+| 897 | [Amadix](https://github.com/AmadhilaTobias) <sub>&#64;AmadhilaTobias</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 898 | [Andy P.](https://github.com/apavey1) <sub>&#64;apavey1</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 899 | [Asap Black](https://github.com/asapblackyn) <sub>&#64;asapblackyn</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 900 | [Beatha Shilongo](https://github.com/beatha) <sub>&#64;beatha</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 901 | [Beaven](https://github.com/beaven91) <sub>&#64;beaven91</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 902 | [Betwin](https://github.com/betwingame) <sub>&#64;betwingame</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 903 | [John David](https://github.com/bitter-beast6) <sub>&#64;bitter-beast6</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 904 | [Sneeu Storm](https://github.com/boeran) <sub>&#64;boeran</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 905 | [BrainyMonkey](https://github.com/BrainyMonkeyTuts) <sub>&#64;BrainyMonkeyTuts</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 906 | [Urvine Landsberg](https://github.com/BraViza) <sub>&#64;BraViza</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 907 | [Simeon](https://github.com/c2Simeon) <sub>&#64;c2Simeon</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 908 | [Christian Botha](https://github.com/cbd-web) <sub>&#64;cbd-web</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 909 | [Cecilia12](https://github.com/ceciliauusiku) <sub>&#64;ceciliauusiku</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 910 | [cgr-rekenaar](https://github.com/cgr-rekenaar) <sub>&#64;cgr-rekenaar</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 911 | [Tunelao Haindobo](https://github.com/Classio08) <sub>&#64;Classio08</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 912 | [Leonard T Cornelius](https://github.com/corneliusLeo7) <sub>&#64;corneliusLeo7</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 913 | [Cornkamwi Paragon Technologies cc](https://github.com/Cornkamwi) <sub>&#64;Cornkamwi</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 914 | [Takumi](https://github.com/Cryptorianx) <sub>&#64;Cryptorianx</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 915 | [Curiosity Corner](https://github.com/CuriosityCornerCC) <sub>&#64;CuriosityCornerCC</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 916 | [Sammy &quot;CyberNinja&quot; Senzii](https://github.com/cyberninjablack) <sub>&#64;cyberninjablack</sub> | **0** | 1 | <sub>Walvis Bay, Namibia</sub> |
+| 917 | [Daan&#95;Likkewaan](https://github.com/DaanLikkewaan) <sub>&#64;DaanLikkewaan</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 918 | [Dawid Kellerman](https://github.com/dawidkellerman-zz) <sub>&#64;dawidkellerman-zz</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 919 | [Daylite Digital PayPal AI Hackathon](https://github.com/DaylitePayPal) <sub>&#64;DaylitePayPal</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 920 | [Barnabas Amakali](https://github.com/deMoivre8) <sub>&#64;deMoivre8</sub> | **0** | 1 | <sub>Ongwediva, Namibia</sub> |
+| 921 | [Deusecsmachina](https://github.com/Deusecsmachina) <sub>&#64;Deusecsmachina</sub> | **0** | 1 | <sub>ongwediva, Namibia</sub> |
+| 922 | [DJ-Khama](https://github.com/DJ-Khama) <sub>&#64;DJ-Khama</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 923 | [Dominique Kanyik Tesh](https://github.com/dominiquektesh) <sub>&#64;dominiquektesh</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 924 | [dougnation](https://github.com/dougnation) <sub>&#64;dougnation</sub> | **0** | 1 | <sub>namibia,windhoek</sub> |
+| 925 | [Michael D Venter](https://github.com/DRMDV) <sub>&#64;DRMDV</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 926 | [Flaviano José](https://github.com/dunbloodor) <sub>&#64;dunbloodor</sub> | **0** | 1 | <sub>Windhoek-Namibia</sub> |
+| 927 | [Edwardo Meyer](https://github.com/EdwardoMeyer) <sub>&#64;EdwardoMeyer</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 928 | [OMWENE PSYCHE DAMIAN NEKUNYA](https://github.com/enzofx327) <sub>&#64;enzofx327</sub> | **0** | 1 | <sub>Windhoek Namibia</sub> |
+| 929 | [Emmanuel Simon Nkuoh](https://github.com/esnkuoh) <sub>&#64;esnkuoh</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 930 | [ndeshi&#95;the&#95;agent](https://github.com/EsterNdeshi) <sub>&#64;EsterNdeshi</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 931 | [Etoo Mbari](https://github.com/etoombari06-ship-it) <sub>&#64;etoombari06-ship-it</sub> | **0** | 1 | <sub>Namibia, Windhoek</sub> |
+| 932 | [Finias Mukoya](https://github.com/finias-gift) <sub>&#64;finias-gift</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 933 | [Fillemon Kornelius](https://github.com/fkornelius) <sub>&#64;fkornelius</sub> | **0** | 1 | <sub>Windhoek,Namibia</sub> |
+| 934 | [Gabriel Nashixwa](https://github.com/Gabriel-Nashixwa) <sub>&#64;Gabriel-Nashixwa</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 935 | [reGINA](https://github.com/Gina90210) <sub>&#64;Gina90210</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 936 | [Jean-Pierre Bottazzoli](https://github.com/Gitbotta) <sub>&#64;Gitbotta</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 937 | [Peter Strauss](https://github.com/Grany-codes) <sub>&#64;Grany-codes</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 938 | [Gabes](https://github.com/GShithub) <sub>&#64;GShithub</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 939 | [Wilmer Gillandro Beukes](https://github.com/gwilmer9-svg) <sub>&#64;gwilmer9-svg</sub> | **0** | 1 | <sub>Namibia, Windhoek,</sub> |
+| 940 | [Justina Haiduwa](https://github.com/haiduwajustina96-droid) <sub>&#64;haiduwajustina96-droid</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 941 | [Joseph Nantuluka Haikali](https://github.com/Haikali678) <sub>&#64;Haikali678</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 942 | [Hambe](https://github.com/hambeleleni1991) <sub>&#64;hambeleleni1991</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 943 | [Hannes van der Walt](https://github.com/HannesvdW) <sub>&#64;HannesvdW</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 944 | [Hermann Kuschke](https://github.com/hermannkuschke) <sub>&#64;hermannkuschke</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 945 | [Hesky Edward](https://github.com/heskyted) <sub>&#64;heskyted</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 946 | [Holoog](https://github.com/holoogdeveloper) <sub>&#64;holoogdeveloper</sub> | **0** | 1 | <sub>windhoek, Namibia</sub> |
+| 947 | [Jacky Pop](https://github.com/iamjackypop) <sub>&#64;iamjackypop</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 948 | [Don Vieira](https://github.com/iantonius) <sub>&#64;iantonius</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 949 | [Elijah Jones](https://github.com/IconicStarboy) <sub>&#64;IconicStarboy</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 950 | [iivilho](https://github.com/iivilho) <sub>&#64;iivilho</sub> | **0** | 1 | <sub>Windhoek Namibia</sub> |
+| 951 | [IOGRAPHICS](https://github.com/iographics51) <sub>&#64;iographics51</sub> | **0** | 1 | <sub>NAMIBIA</sub> |
+| 952 | [Ivony Sakaria](https://github.com/Ivony0) <sub>&#64;Ivony0</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 953 | [jiksy69](https://github.com/jiksy69) <sub>&#64;jiksy69</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 954 | [JJ&#39;s Creations](https://github.com/jjscreations) <sub>&#64;jjscreations</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 955 | [J S Ndumba](https://github.com/jndumba933-code) <sub>&#64;jndumba933-code</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 956 | [Joe-Laizer Shilongo](https://github.com/Joe-Laizer) <sub>&#64;Joe-Laizer</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 957 | [Johannes Kambukwe](https://github.com/Johanneskam) <sub>&#64;Johanneskam</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 958 | [Jordan Hills](https://github.com/JordanHills) <sub>&#64;JordanHills</sub> | **0** | 1 | <sub>Windhoek,Namibia</sub> |
+| 959 | [Awakitts management](https://github.com/josephkavetho-wq) <sub>&#64;josephkavetho-wq</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 960 | [Joseph Mafo Muhepa](https://github.com/Josephmafomuhepa) <sub>&#64;Josephmafomuhepa</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 961 | [Juuno](https://github.com/Juuno2001) <sub>&#64;Juuno2001</sub> | **0** | 1 | <sub>NAMIBIA</sub> |
+| 962 | [k-bozzaz](https://github.com/k-bozzaz) <sub>&#64;k-bozzaz</sub> | **0** | 1 | <sub>namibia</sub> |
+| 963 | [Kabalo Clarett Kakena](https://github.com/KabaloKakena) <sub>&#64;KabaloKakena</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 964 | [vanelopy217](https://github.com/kaekamcdonald217-star) <sub>&#64;kaekamcdonald217-star</sub> | **0** | 1 | <sub>windhoek academia</sub> |
+| 965 | [kagasheka](https://github.com/kagasheka) <sub>&#64;kagasheka</sub> | **0** | 1 | <sub>Windhoek Namibia</sub> |
+| 966 | [KAHARE LUKAS](https://github.com/kah038) <sub>&#64;kah038</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 967 | [kalengaalicia](https://github.com/kalengaalicia) <sub>&#64;kalengaalicia</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 968 | [Petrus Kandowa](https://github.com/kandowa) <sub>&#64;kandowa</sub> | **0** | 1 | <sub>Namibia, Walvis Bay Erongo Regi…</sub> |
+| 969 | [Mr. Dion Elago Namwandi(DEN)](https://github.com/KasiProdigy) <sub>&#64;KasiProdigy</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 970 | [Munroe Sankasi Simasiku](https://github.com/katopiconstruction-gif) <sub>&#64;katopiconstruction-gif</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 971 | [Kittysworldclothingco kitty witness hae…](https://github.com/kittywitnesshaeseb) <sub>&#64;kittywitnesshaeseb</sub> | **0** | 1 | <sub>Namibia khorixas</sub> |
+| 972 | [Haitha klemens](https://github.com/Klemens09) <sub>&#64;Klemens09</sub> | **0** | 1 | <sub>Rundu, Namibia</sub> |
+| 973 | [Markus](https://github.com/KLMarkus) <sub>&#64;KLMarkus</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 974 | [Zian Rittmann](https://github.com/Knight-Industries3000) <sub>&#64;Knight-Industries3000</sub> | **0** | 1 | <sub>Windhoek,Namibia</sub> |
+| 975 | [Kondjeree](https://github.com/Kondjeree) <sub>&#64;Kondjeree</sub> | **0** | 1 | <sub>Walvis Bay, Namibia</sub> |
+| 976 | [Rotrickco Ngaringombe](https://github.com/Kota-exclusive) <sub>&#64;Kota-exclusive</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 977 | [Kuludare](https://github.com/Kuludare) <sub>&#64;Kuludare</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 978 | [lamek ndjaba](https://github.com/lamekN) <sub>&#64;lamekN</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 979 | [Lasarus](https://github.com/Lasarus10) <sub>&#64;Lasarus10</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 980 | [Jonathan Skini](https://github.com/Leviathan95) <sub>&#64;Leviathan95</sub> | **0** | 1 | <sub>Namibia, Omaruru</sub> |
+| 981 | [Likius Ndishishi](https://github.com/Likius123) <sub>&#64;Likius123</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 982 | [Limisesimanga11](https://github.com/Limisesimanga11) <sub>&#64;Limisesimanga11</sub> | **0** | 1 | <sub>Windhoek Namibia</sub> |
+| 983 | [litinformationtech](https://github.com/litinformationtech) <sub>&#64;litinformationtech</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 984 | [Lusia Kotokeni](https://github.com/Lkotokeni-dev) <sub>&#64;Lkotokeni-dev</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 985 | [lovy](https://github.com/lovymaria) <sub>&#64;lovymaria</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 986 | [Geeks4you](https://github.com/lucian-johr) <sub>&#64;lucian-johr</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 987 | [Luciano Frans Haingura](https://github.com/lucianofrans) <sub>&#64;lucianofrans</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 988 | [Luciano](https://github.com/LucianoMorkel) <sub>&#64;LucianoMorkel</sub> | **0** | 1 | <sub>Rehoboth Namibia</sub> |
+| 989 | [Lucy](https://github.com/Lucy-code-lab) <sub>&#64;Lucy-code-lab</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 990 | [RXGAMER3](https://github.com/LuteroJ) <sub>&#64;LuteroJ</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 991 | [Michaela Vahongaifa](https://github.com/m-vahongaifa25) <sub>&#64;m-vahongaifa25</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 992 | [Macon Campbell](https://github.com/maconSTUFF-Hub) <sub>&#64;maconSTUFF-Hub</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 993 | [Alex Madjarov](https://github.com/madjarov42) <sub>&#64;madjarov42</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 994 | [Juan Coetzee](https://github.com/MadmaxRMX) <sub>&#64;MadmaxRMX</sub> | **0** | 1 | <sub>Namibia</sub> |
+| 995 | [Maria P Haidula](https://github.com/maria-haidula) <sub>&#64;maria-haidula</sub> | **0** | 1 | <sub>Windhoek</sub> |
+| 996 | [Tembisa](https://github.com/mathew7ate9) <sub>&#64;mathew7ate9</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 997 | [Max Johnson](https://github.com/Max-Johnson-19) <sub>&#64;Max-Johnson-19</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 998 | [Maya Nyati](https://github.com/MayaNyathi) <sub>&#64;MayaNyathi</sub> | **0** | 1 | <sub>Windhoek, Namibia</sub> |
+| 999 | [Mbitjita Kurija](https://github.com/Mbitjita) <sub>&#64;Mbitjita</sub> | **0** | 1 | <sub>Walvis Bay, Namibia</sub> |
+| 1000 | [MDVenter](https://github.com/MDVenter) <sub>&#64;MDVenter</sub> | **0** | 1 | <sub>Swakopmund, Namibia</sub> |
 
 </details>
 
@@ -1666,16 +1666,16 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Windhoek | 481 | ████████ | #2 <a href="https://github.com/Justin-sketch">&#64;Justin-sketch</a> |
-| Windhoek Namibia | 34 | ▋ | #64 <a href="https://github.com/rhapsodic-numrod">&#64;rhapsodic-numrod</a> |
+| Windhoek | 478 | ████████ | #2 <a href="https://github.com/Justin-sketch">&#64;Justin-sketch</a> |
+| Windhoek Namibia | 33 | ▌ | #64 <a href="https://github.com/rhapsodic-numrod">&#64;rhapsodic-numrod</a> |
 | Walvis Bay | 18 | ▎ | #5 <a href="https://github.com/Lucas-Erkana">&#64;Lucas-Erkana</a> |
 | Swakopmund | 13 | ▎ | #39 <a href="https://github.com/rolandihms">&#64;rolandihms</a> |
+| Ongwediva | 9 | ▏ | #455 <a href="https://github.com/D0MINVS98">&#64;D0MINVS98</a> |
 | Namibia Windhoek | 6 | ▏ | #143 <a href="https://github.com/antonlungameni">&#64;antonlungameni</a> |
 | Rundu | 4 | ▏ | #35 <a href="https://github.com/Brendon45">&#64;Brendon45</a> |
-| Windhoek-Namibia | 4 | ▏ | #267 <a href="https://github.com/shadowasahel42">&#64;shadowasahel42</a> |
 | Windhoek - Namibia | 3 | ▏ | #26 <a href="https://github.com/i-amolo">&#64;i-amolo</a> |
 | Africa | 3 | ▏ | #243 <a href="https://github.com/Vantage-0066">&#64;Vantage-0066</a> |
-| Ongwediva | 3 | ▏ | #529 <a href="https://github.com/franskafula">&#64;franskafula</a> |
+| Windhoek-Namibia | 3 | ▏ | #267 <a href="https://github.com/shadowasahel42">&#64;shadowasahel42</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,372 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 32 of 91 in round 1.
+- Organizations are excluded. 1,383 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 35 of 91 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

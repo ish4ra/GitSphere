@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 389</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 394</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/baskeboler"><img src="https://avatars.githubusercontent.com/u/2041346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baskeboler"><b>Victor Gil</b></a><br><sub>&#64;baskeboler</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">216</td>
-<td><sub>Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/gianfrancopapa"><img src="https://avatars.githubusercontent.com/u/63058517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gianfrancopapa"><b>Gianfranco Papa</b></a><br><sub>&#64;gianfrancopapa</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">17</td>
 <td><sub>Montevideo, Uruguay.</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/baskeboler"><img src="https://avatars.githubusercontent.com/u/2041346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baskeboler"><b>Victor Gil</b></a><br><sub>&#64;baskeboler</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">216</td>
+<td><sub>Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/RodrigoEspinosa"><img src="https://avatars.githubusercontent.com/u/1685621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodrigoEspinosa"><b>rec</b></a><br><sub>&#64;RodrigoEspinosa</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">81</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>

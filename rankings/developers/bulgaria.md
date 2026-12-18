@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 507</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 513</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -830,7 +830,7 @@
 | 196 | [Ivan Paunov](https://github.com/ivan9paunov) <sub>&#64;ivan9paunov</sub> | **105** | 7 | <sub>Hisarya, Bulgaria</sub> |
 | 197 | [rob thijssen](https://github.com/grenade) <sub>&#64;grenade</sub> | **104** | 162 | <sub>bansko, bulgaria</sub> |
 | 198 | [Kaloyan Kosev](https://github.com/superKalo) <sub>&#64;superKalo</sub> | **104** | 27 | <sub>Bulgaria</sub> |
-| 199 | [Vassil Kalkov](https://github.com/kalkov) <sub>&#64;kalkov</sub> | **104** | 17 | <sub>Bulgaria</sub> |
+| 199 | [Vassil Kalkov](https://github.com/kalkov) <sub>&#64;kalkov</sub> | **103** | 17 | <sub>Bulgaria</sub> |
 | 200 | [Vlad Sabev](https://github.com/vdsabev) <sub>&#64;vdsabev</sub> | **102** | 42 | <sub>Bulgaria</sub> |
 | 201 | [Simeon Chifligarov](https://github.com/SimeonChifligarov) <sub>&#64;SimeonChifligarov</sub> | **102** | 32 | <sub>Sofia, Bulgaria</sub> |
 | 202 | [Ivanka Todorova](https://github.com/fakeheal) <sub>&#64;fakeheal</sub> | **102** | 27 | <sub>Sofia, Bulgaria</sub> |
