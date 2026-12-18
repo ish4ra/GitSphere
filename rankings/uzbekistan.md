@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 428</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -45,29 +45,29 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/arsLan4k1390.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arsLan4k1390/Cherrygram"><b>arsLan4k1390/Cherrygram</b></a></td>
-<td align="right"><b>1,552</b></td>
-<td align="right">119</td>
-<td>Java</td>
+<td><img src="https://github.com/abdiraimov-otabek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill"><b>abdiraimov-otabek/dashboard-design-skill</b></a><br><sub>A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and…</sub></td>
+<td align="right"><b>1,568</b></td>
+<td align="right">120</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
+<td><img src="https://github.com/arsLan4k1390.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arsLan4k1390/Cherrygram"><b>arsLan4k1390/Cherrygram</b></a></td>
+<td align="right"><b>1,552</b></td>
+<td align="right">120</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/pohuy"><b>smixs/pohuy</b></a><br><sub>Режим идиоматического русского мата для AI-агентов. Короче, душевнее, эффективнее. 18+</sub></td>
-<td align="right"><b>1,514</b></td>
+<td align="right"><b>1,516</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">6</td>
-<td><img src="https://github.com/abdiraimov-otabek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill"><b>abdiraimov-otabek/dashboard-design-skill</b></a><br><sub>A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and…</sub></td>
-<td align="right"><b>1,506</b></td>
-<td align="right">111</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">7</td>
 <td><img src="https://github.com/AHEKOT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHEKOT/ComfyUI_VNCCS_Utils"><b>AHEKOT/ComfyUI&#95;VNCCS&#95;Utils</b></a><br><sub>A collection of utility nodes from the VNCCS project that are useful not only for the project&#39;s primary goals but also…</sub></td>
-<td align="right"><b>1,257</b></td>
+<td align="right"><b>1,259</b></td>
 <td align="right">94</td>
 <td>JavaScript</td>
 </tr>
@@ -734,16 +734,16 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 29 | ████████ | 13k | #1 <a href="https://github.com/keylase/nvidia-patch">keylase/nvidia-patch</a> |
 | JavaScript | 7 | █▉ | 4.4k | #2 <a href="https://github.com/AHEKOT/ComfyUI_VNCCS">AHEKOT/ComfyUI&#95;VNCCS</a> |
-| TypeScript | 7 | █▉ | 2.7k | #5 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
+| TypeScript | 7 | █▉ | 2.7k | #6 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
 | No language detected | 7 | █▉ | 1.4k | #11 <a href="https://github.com/ramziddin/solid-skills">ramziddin/solid-skills</a> |
 | Kotlin | 6 | █▋ | 988 | #26 <a href="https://github.com/getspherelabs/anypass-kmp">getspherelabs/anypass-kmp</a> |
-| Java | 5 | █▍ | 2.5k | #4 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
+| Java | 5 | █▍ | 2.5k | #5 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
 | CSS | 4 | █▏ | 443 | #52 <a href="https://github.com/anvarnarz/anvarnarz.github.io">anvarnarz/anvarnarz.github.io</a> |
 | Nix | 3 | ▉ | 798 | #19 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
 | PHP | 3 | ▉ | 402 | #30 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | Rust | 3 | ▉ | 345 | #49 <a href="https://github.com/kozalosev/DickGrowerBot">kozalosev/DickGrowerBot</a> |
 | HTML | 3 | ▉ | 273 | #58 <a href="https://github.com/aislam23/links">aislam23/links</a> |
-| Shell | 2 | ▌ | 1.7k | #6 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
+| Shell | 2 | ▌ | 1.7k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
 | C++ | 2 | ▌ | 975 | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
 | Go | 2 | ▌ | 581 | #15 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
 | Vue | 2 | ▌ | 529 | #17 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |

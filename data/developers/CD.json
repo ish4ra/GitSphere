@@ -5,7 +5,7 @@
 "country": {"code":"CD","name":"DR Congo","slug":"dr-congo"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1562,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1594,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":112,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOC4utpQ","login":"Mardo-k12","name":"Mardo","url":"https://github.com/Mardo-k12","avatarUrl":"https://avatars.githubusercontent.com/u/193703333?s=80&v=4","followers":699,"publicRepos":10,"location":"kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"U_kgDOEQXD-A","login":"geniruphin-junior","name":"Ruphin Developer","url":"https://github.com/geniruphin-junior","avatarUrl":"https://avatars.githubusercontent.com/u/285590520?s=80&v=4","followers":504,"publicRepos":22,"location":"DRC,goma","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1004,12 +1004,12 @@
   {"rank":995,"id":"MDQ6VXNlcjQwODcxMzMy","login":"weloLLDD","name":"JOHN","url":"https://github.com/weloLLDD","avatarUrl":"https://avatars.githubusercontent.com/u/40871332?s=80&v=4","followers":0,"publicRepos":78,"location":"KINSHASA/RDC","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":996,"id":"U_kgDOBc13oQ","login":"kevinmassongo","name":"Kevin MASSONGO","url":"https://github.com/kevinmassongo","avatarUrl":"https://avatars.githubusercontent.com/u/97351585?s=80&v=4","followers":0,"publicRepos":69,"location":"Kinshasa DRC","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":997,"id":"MDQ6VXNlcjE3MTQ0MzY0","login":"Mabinlabs","name":"Jonathan DONDA","url":"https://github.com/Mabinlabs","avatarUrl":"https://avatars.githubusercontent.com/u/17144364?s=80&v=4","followers":0,"publicRepos":48,"location":"Kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
-  {"rank":998,"id":"U_kgDOCHToUA","login":"allegriakinzola","name":"Allegria kinzola","url":"https://github.com/allegriakinzola","avatarUrl":"https://avatars.githubusercontent.com/u/141879376?s=80&v=4","followers":0,"publicRepos":41,"location":"Congo Kinshasa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
-  {"rank":999,"id":"U_kgDOCKeUhA","login":"MauriceMumbere","name":"Maurice Mumbere","url":"https://github.com/MauriceMumbere","avatarUrl":"https://avatars.githubusercontent.com/u/145200260?s=80&v=4","followers":0,"publicRepos":41,"location":"Kinshasa DRC","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
+  {"rank":998,"id":"U_kgDOCKeUhA","login":"MauriceMumbere","name":"Maurice Mumbere","url":"https://github.com/MauriceMumbere","avatarUrl":"https://avatars.githubusercontent.com/u/145200260?s=80&v=4","followers":0,"publicRepos":42,"location":"Kinshasa DRC","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
+  {"rank":999,"id":"U_kgDOCHToUA","login":"allegriakinzola","name":"Allegria kinzola","url":"https://github.com/allegriakinzola","avatarUrl":"https://avatars.githubusercontent.com/u/141879376?s=80&v=4","followers":0,"publicRepos":41,"location":"Congo Kinshasa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjU1OTgzMjY2","login":"lucdotdev","name":"Luc Mwansa","url":"https://github.com/lucdotdev","avatarUrl":"https://avatars.githubusercontent.com/u/55983266?s=80&v=4","followers":0,"publicRepos":35,"location":"lubumbashi, DR CONGO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "8d1c258672a6ec45",
-"updatedAt": "2026-12-18T21:46:34.039Z",
+"contentHash": "f1d1c7ffbf85f4a2",
+"updatedAt": "2026-12-18T23:48:46.485Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T21:46:34.039Z"
+"generatedAt": "2026-12-18T23:48:46.485Z"
 }

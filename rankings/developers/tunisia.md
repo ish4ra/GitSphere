@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 436</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 442</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -255,50 +255,50 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/Ghofrane7469"><img src="https://avatars.githubusercontent.com/u/174385578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghofrane7469"><b>Ghofrane Lamouchi</b></a><br><sub>&#64;Ghofrane7469</sub></td>
-<td align="right"><b>310</b></td>
-<td align="right">6</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/mosh-agent"><img src="https://avatars.githubusercontent.com/u/309249434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mosh-agent"><b>mosh</b></a><br><sub>&#64;mosh-agent</sub></td>
 <td align="right"><b>310</b></td>
 <td align="right">0</td>
 <td><sub>tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
-<td><a href="https://github.com/ennnaftchi-pixel"><img src="https://avatars.githubusercontent.com/u/233833727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ennnaftchi-pixel"><b>Ennnaftchi</b></a><br><sub>&#64;ennnaftchi-pixel</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">11</td>
-<td><sub>Tunis, Tunisia</sub></td>
+<td align="right">35</td>
+<td><a href="https://github.com/Ghofrane7469"><img src="https://avatars.githubusercontent.com/u/174385578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghofrane7469"><b>Ghofrane Lamouchi</b></a><br><sub>&#64;Ghofrane7469</sub></td>
+<td align="right"><b>309</b></td>
+<td align="right">6</td>
+<td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Younes-ch"><img src="https://avatars.githubusercontent.com/u/56512077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Younes-ch"><b>Younes Chouikh</b></a><br><sub>&#64;Younes-ch</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>307</b></td>
 <td align="right">32</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
+<td align="right">37</td>
+<td><a href="https://github.com/ennnaftchi-pixel"><img src="https://avatars.githubusercontent.com/u/233833727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ennnaftchi-pixel"><b>Ennnaftchi</b></a><br><sub>&#64;ennnaftchi-pixel</sub></td>
+<td align="right"><b>305</b></td>
+<td align="right">11</td>
+<td><sub>Tunis, Tunisia</sub></td>
+</tr>
+<tr>
 <td align="right">38</td>
 <td><a href="https://github.com/sadekmehri"><img src="https://avatars.githubusercontent.com/u/40317942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadekmehri"><b>Sadok Mehri</b></a><br><sub>&#64;sadekmehri</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">29</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Ayoub0Bn"><img src="https://avatars.githubusercontent.com/u/122807620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoub0Bn"><b>Ayoub Banani</b></a><br><sub>&#64;Ayoub0Bn</sub></td>
-<td align="right"><b>302</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">5</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/amineleghouil"><img src="https://avatars.githubusercontent.com/u/184314359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amineleghouil"><b>amine leghouil</b></a><br><sub>&#64;amineleghouil</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">1</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -926,7 +926,7 @@
 | 284 | [Omayma Mahjoub](https://github.com/OmaymaMahjoub) <sub>&#64;OmaymaMahjoub</sub> | **52** | 107 | <sub>Tunis, Tunisia</sub> |
 | 285 | [Hamza Bouajila](https://github.com/BouajilaHamza) <sub>&#64;BouajilaHamza</sub> | **52** | 103 | <sub>Tunisia</sub> |
 | 286 | [Ibrahim Ben Salah](https://github.com/barhouum7) <sub>&#64;barhouum7</sub> | **52** | 81 | <sub>Tunisia</sub> |
-| 287 | [Dhia Eddine Thabet](https://github.com/diya-thabet) <sub>&#64;diya-thabet</sub> | **52** | 51 | <sub>tunis, tunisia</sub> |
+| 287 | [Dhia Eddine Thabet](https://github.com/diya-thabet) <sub>&#64;diya-thabet</sub> | **52** | 53 | <sub>tunis, tunisia</sub> |
 | 288 | [Mohamed Hichem ZAYANI](https://github.com/MHZDeveloper) <sub>&#64;MHZDeveloper</sub> | **52** | 39 | <sub>Tunisia</sub> |
 | 289 | [omar thamri](https://github.com/omarthamri) <sub>&#64;omarthamri</sub> | **52** | 34 | <sub>Tunisia</sub> |
 | 290 | [Ghassen Gharsseloui](https://github.com/ghassendev) <sub>&#64;ghassendev</sub> | **52** | 1 | <sub>Tunisia</sub> |

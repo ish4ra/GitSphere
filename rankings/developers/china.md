@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 550</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 555</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone</sub></td>
-<td align="right"><b>11,977</b></td>
+<td align="right"><b>11,978</b></td>
 <td align="right">642</td>
 <td><sub>China</sub></td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/overtrue"><img src="https://avatars.githubusercontent.com/u/1472352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/overtrue"><b>Chris An</b></a><br><sub>&#64;overtrue</sub></td>
-<td align="right"><b>7,261</b></td>
+<td align="right"><b>7,262</b></td>
 <td align="right">129</td>
 <td><sub>Shenzhen,China</sub></td>
 </tr>
@@ -1080,9 +1080,9 @@
 | 438 | [Diu](https://github.com/ddiu8081) <sub>&#64;ddiu8081</sub> | **1,540** | 38 | <sub>Beijing, China</sub> |
 | 439 | [Alibaba OSS](https://github.com/alibaba-oss) <sub>&#64;alibaba-oss</sub> | **1,536** | 5 | <sub>China,Hangzhou</sub> |
 | 440 | [Manna Liang](https://github.com/mannaandpoem) <sub>&#64;mannaandpoem</sub> | **1,533** | 47 | <sub>ShenZhen China</sub> |
-| 441 | [Tualatrix Chou](https://github.com/tualatrix) <sub>&#64;tualatrix</sub> | **1,531** | 113 | <sub>Hangzhou, China</sub> |
-| 442 | [Shaoqing Ren](https://github.com/ShaoqingRen) <sub>&#64;ShaoqingRen</sub> | **1,531** | 12 | <sub>China</sub> |
-| 443 | [白宦成](https://github.com/bestony) <sub>&#64;bestony</sub> | **1,530** | 196 | <sub>Tianjin，China</sub> |
+| 441 | [白宦成](https://github.com/bestony) <sub>&#64;bestony</sub> | **1,531** | 196 | <sub>Tianjin，China</sub> |
+| 442 | [Tualatrix Chou](https://github.com/tualatrix) <sub>&#64;tualatrix</sub> | **1,531** | 113 | <sub>Hangzhou, China</sub> |
+| 443 | [Shaoqing Ren](https://github.com/ShaoqingRen) <sub>&#64;ShaoqingRen</sub> | **1,531** | 12 | <sub>China</sub> |
 | 444 | [maiyang](https://github.com/yangwenmai) <sub>&#64;yangwenmai</sub> | **1,525** | 206 | <sub>Shenzhen, China</sub> |
 | 445 | [Chen](https://github.com/jiegec) <sub>&#64;jiegec</sub> | **1,523** | 357 | <sub>Beijing, China</sub> |
 | 446 | [伊撒尔](https://github.com/yisar) <sub>&#64;yisar</sub> | **1,519** | 274 | <sub>Shanghai</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -326,21 +326,21 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/gasmask"><b>twelvesec/gasmask</b></a><br><sub>Information gathering tool - OSINT</sub></td>
-<td align="right"><b>1,536</b></td>
+<td align="right"><b>1,537</b></td>
 <td align="right">178</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/XhmikosR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XhmikosR/notepad2-mod"><b>XhmikosR/notepad2-mod</b></a> <sub>archived</sub><br><sub>LOOKING FOR DEVELOPERS - Notepad2-mod, a Notepad2 fork, a fast and light-weight Notepad-like text editor with syntax hi…</sub></td>
-<td align="right"><b>1,464</b></td>
+<td align="right"><b>1,463</b></td>
 <td align="right">274</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/bitloops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda"><b>bitloops/ddd-hexagonal-cqrs-es-eda</b></a><br><sub>Complete working example of using Domain Driven Design (DDD), Hexagonal Architecture, CQRS, Event Sourcing (ES), Event…</sub></td>
-<td align="right"><b>1,454</b></td>
+<td align="right"><b>1,455</b></td>
 <td align="right">126</td>
 <td>TypeScript</td>
 </tr>

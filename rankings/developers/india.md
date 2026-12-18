@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 535</sub></a> |
+| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 543</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -793,8 +793,8 @@
 | 159 | [MADHAV BAHL](https://github.com/MadhavBahl) <sub>&#64;MadhavBahl</sub> | **1,590** | 140 | <sub>Hyderabad, India</sub> |
 | 160 | [Sameer Naik](https://github.com/sameersbn) <sub>&#64;sameersbn</sub> | **1,589** | 78 | <sub>Goa, India</sub> |
 | 161 | [Hema Kalyan Murapaka](https://github.com/KalyanM45) <sub>&#64;KalyanM45</sub> | **1,576** | 83 | <sub>Andhra Pradesh, India</sub> |
-| 162 | [Amar kumar](https://github.com/amark720) <sub>&#64;amark720</sub> | **1,574** | 33 | <sub>Kolkata, India</sub> |
-| 163 | [Kushal Vijay](https://github.com/KushalVijay) <sub>&#64;KushalVijay</sub> | **1,573** | 60 | <sub>India</sub> |
+| 162 | [Kushal Vijay](https://github.com/KushalVijay) <sub>&#64;KushalVijay</sub> | **1,574** | 60 | <sub>India</sub> |
+| 163 | [Amar kumar](https://github.com/amark720) <sub>&#64;amark720</sub> | **1,574** | 33 | <sub>Kolkata, India</sub> |
 | 164 | [Ali Khan](https://github.com/ali-khan-025) <sub>&#64;ali-khan-025</sub> | **1,560** | 8 | <sub>India, Bhopal</sub> |
 | 165 | [Pinaki](https://github.com/0xInfection) <sub>&#64;0xInfection</sub> | **1,558** | 12 | <sub>Kolkata, India</sub> |
 | 166 | [Aman Kharwal](https://github.com/amankharwal) <sub>&#64;amankharwal</sub> | **1,542** | 38 | <sub>India</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,356 attributed developers are tracked; the cutoff is 404 followers.
+- Organizations are excluded. 2,368 attributed developers are tracked; the cutoff is 404 followers.
 - **Location discovery:** term 0 of 184 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

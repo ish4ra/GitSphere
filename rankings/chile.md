@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 536</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/alexeyw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyw/lot-map"><b>alexeyw/lot-map</b></a><br><sub>Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks,…</sub></td>
-<td align="right"><b>1,302</b></td>
-<td align="right">140</td>
+<td align="right"><b>1,304</b></td>
+<td align="right">141</td>
 <td>TypeScript</td>
 </tr>
 <tr>

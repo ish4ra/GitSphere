@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 392</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -346,37 +346,37 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/ap-tech"><img src="https://avatars.githubusercontent.com/u/8796500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ap-tech"><b>Anthony Pirotta</b></a><br><sub>&#64;ap-tech</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">11</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/thomasl"><img src="https://avatars.githubusercontent.com/u/25970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasl"><b>Thomas Lindgren</b></a><br><sub>&#64;thomasl</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">25</td>
 <td><sub>Malta+</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/josefeg"><img src="https://avatars.githubusercontent.com/u/2032603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josefeg"><b>Josef Galea</b></a><br><sub>&#64;josefeg</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">14</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/ozgeonec"><img src="https://avatars.githubusercontent.com/u/53258721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozgeonec"><b>Özge Öneç-Erkmen</b></a><br><sub>&#64;ozgeonec</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">55</td>
 <td><sub>St.Julians, Malta</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/diegudeveloper"><img src="https://avatars.githubusercontent.com/u/62949966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegudeveloper"><b>Diego Gutiérrez</b></a><br><sub>&#64;diegudeveloper</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">31</td>
+<td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/ap-tech"><img src="https://avatars.githubusercontent.com/u/8796500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ap-tech"><b>Anthony Pirotta</b></a><br><sub>&#64;ap-tech</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">11</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>

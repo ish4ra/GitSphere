@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 338</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1232,10 +1232,10 @@
 | 582 | [AldwinPagan](https://github.com/AldwinPagan) <sub>&#64;AldwinPagan</sub> | **3** | 14 | <sub>Puerto Rico</sub> |
 | 583 | [Raymond](https://github.com/legoraystudios) <sub>&#64;legoraystudios</sub> | **3** | 14 | <sub>Puerto Rico</sub> |
 | 584 | [niruxxdaboi](https://github.com/niruxx) <sub>&#64;niruxx</sub> | **3** | 14 | <sub>Carolina, Puerto Rico</sub> |
-| 585 | [Steven A. Matias Perez](https://github.com/abdiel44) <sub>&#64;abdiel44</sub> | **3** | 13 | <sub>Bayamon, Puerto Rico</sub> |
-| 586 | [Jesiniel](https://github.com/jesipr) <sub>&#64;jesipr</sub> | **3** | 13 | <sub>Puerto Rico</sub> |
-| 587 | [Gabriel Martínez](https://github.com/Nuaboc) <sub>&#64;Nuaboc</sub> | **3** | 13 | <sub>Puerto Rico</sub> |
-| 588 | [Rikion](https://github.com/Trukitro) <sub>&#64;Trukitro</sub> | **3** | 13 | <sub>Puerto Rico</sub> |
+| 585 | [Rikion](https://github.com/Trukitro) <sub>&#64;Trukitro</sub> | **3** | 14 | <sub>Puerto Rico</sub> |
+| 586 | [Steven A. Matias Perez](https://github.com/abdiel44) <sub>&#64;abdiel44</sub> | **3** | 13 | <sub>Bayamon, Puerto Rico</sub> |
+| 587 | [Jesiniel](https://github.com/jesipr) <sub>&#64;jesipr</sub> | **3** | 13 | <sub>Puerto Rico</sub> |
+| 588 | [Gabriel Martínez](https://github.com/Nuaboc) <sub>&#64;Nuaboc</sub> | **3** | 13 | <sub>Puerto Rico</sub> |
 | 589 | [Andres Lugo](https://github.com/andy01pr) <sub>&#64;andy01pr</sub> | **3** | 12 | <sub>Puerto Rico</sub> |
 | 590 | [Mario Estrada](https://github.com/armio) <sub>&#64;armio</sub> | **3** | 12 | <sub>Puerto Rico</sub> |
 | 591 | [David Morales](https://github.com/d-morales2889) <sub>&#64;d-morales2889</sub> | **3** | 12 | <sub>Puerto Rico</sub> |

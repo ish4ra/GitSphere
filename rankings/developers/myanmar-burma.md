@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1266,7 +1266,7 @@
 | 616 | [Jaw Gum Hkawng](https://github.com/jawgumhkawng) <sub>&#64;jawgumhkawng</sub> | **8** | 37 | <sub>yangon,myanmar</sub> |
 | 617 | [Yin Nyein Aye](https://github.com/Yin-Nyein-Aye) <sub>&#64;Yin-Nyein-Aye</sub> | **8** | 34 | <sub>Myanmar</sub> |
 | 618 | [Moe Thant Oo](https://github.com/kaythararama) <sub>&#64;kaythararama</sub> | **8** | 33 | <sub>Myanmar</sub> |
-| 619 | [Pyae Sone](https://github.com/KoPyae455) <sub>&#64;KoPyae455</sub> | **8** | 32 | <sub>Myanmar</sub> |
+| 619 | [Pyae Sone](https://github.com/KoPyae455) <sub>&#64;KoPyae455</sub> | **8** | 33 | <sub>Myanmar</sub> |
 | 620 | [Win Aung Cho](https://github.com/winaungcho) <sub>&#64;winaungcho</sub> | **8** | 31 | <sub>Myanmar</sub> |
 | 621 | [Way Yan Tun](https://github.com/Wayyan) <sub>&#64;Wayyan</sub> | **8** | 27 | <sub>Myanmar</sub> |
 | 622 | [Zaw Naing Oo](https://github.com/zaw9oo) <sub>&#64;zaw9oo</sub> | **8** | 26 | <sub>Myanmar</sub> |

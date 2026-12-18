@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/jackmoore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackmoore/zoom"><b>jackmoore/zoom</b></a> <sub>archived</sub><br><sub>jQuery plugin for zooming images on mouseover.</sub></td>
-<td align="right"><b>1,534</b></td>
+<td align="right"><b>1,533</b></td>
 <td align="right">445</td>
 <td>JavaScript</td>
 </tr>

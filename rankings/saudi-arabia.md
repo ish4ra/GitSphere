@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ialhashim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ialhashim/DenseDepth"><b>ialhashim/DenseDepth</b></a><br><sub>High Quality Monocular Depth Estimation via Transfer Learning</sub></td>
-<td align="right"><b>1,608</b></td>
+<td align="right"><b>1,607</b></td>
 <td align="right">345</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -736,7 +736,7 @@
 | No language detected | 9 | ████▎ | 5.7k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
 | JavaScript | 9 | ████▎ | 2.5k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
 | TypeScript | 8 | ███▊ | 2.9k | #8 <a href="https://github.com/REVENGE977/stremio-enhanced">REVENGE977/stremio-enhanced</a> |
-| Jupyter Notebook | 7 | ███▎ | 3.4k | #4 <a href="https://github.com/ialhashim/DenseDepth">ialhashim/DenseDepth</a> |
+| Jupyter Notebook | 7 | ███▎ | 3.3k | #4 <a href="https://github.com/ialhashim/DenseDepth">ialhashim/DenseDepth</a> |
 | Kotlin | 6 | ██▉ | 3.0k | #5 <a href="https://github.com/SEAbdulbasit/MusicApp-KMP">SEAbdulbasit/MusicApp-KMP</a> |
 | HTML | 5 | ██▍ | 818 | #91 <a href="https://github.com/HossamGouda/company-website">HossamGouda/company-website</a> |
 | PHP | 4 | █▉ | 2.4k | #6 <a href="https://github.com/awssat/tailwindo">awssat/tailwindo</a> |

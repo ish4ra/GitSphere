@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 591</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/faahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faahim/happy-birthday"><b>faahim/happy-birthday</b></a><br><sub>Wish your friend/loved-ones happy birthday in a nerdy way.</sub></td>
-<td align="right"><b>1,566</b></td>
-<td align="right">2,423</td>
+<td align="right"><b>1,567</b></td>
+<td align="right">2,425</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/diptomondal007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diptomondal007/GoLangBooks"><b>diptomondal007/GoLangBooks</b></a><br><sub>A Curated Collection of Go Programming Books</sub></td>
-<td align="right"><b>1,470</b></td>
+<td align="right"><b>1,469</b></td>
 <td align="right">54</td>
 <td>—</td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/fhsinchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fhsinchy/docker-handbook-projects"><b>fhsinchy/docker-handbook-projects</b></a><br><sub>Project codes used in &quot;The Docker Handbook&quot;</sub></td>
-<td align="right"><b>1,399</b></td>
+<td align="right"><b>1,400</b></td>
 <td align="right">330</td>
 <td>JavaScript</td>
 </tr>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/wmkeyboard"><b>wasi-master/wmkeyboard</b></a><br><sub>A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.</sub></td>
-<td align="right"><b>1,327</b></td>
-<td align="right">94</td>
+<td align="right"><b>1,334</b></td>
+<td align="right">96</td>
 <td>Kotlin</td>
 </tr>
 <tr>

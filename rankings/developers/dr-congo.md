@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 485</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 492</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1653,8 +1653,8 @@
 | 995 | [JOHN](https://github.com/weloLLDD) <sub>&#64;weloLLDD</sub> | **0** | 78 | <sub>KINSHASA/RDC</sub> |
 | 996 | [Kevin MASSONGO](https://github.com/kevinmassongo) <sub>&#64;kevinmassongo</sub> | **0** | 69 | <sub>Kinshasa DRC</sub> |
 | 997 | [Jonathan DONDA](https://github.com/Mabinlabs) <sub>&#64;Mabinlabs</sub> | **0** | 48 | <sub>Kinshasa</sub> |
-| 998 | [Allegria kinzola](https://github.com/allegriakinzola) <sub>&#64;allegriakinzola</sub> | **0** | 41 | <sub>Congo Kinshasa</sub> |
-| 999 | [Maurice Mumbere](https://github.com/MauriceMumbere) <sub>&#64;MauriceMumbere</sub> | **0** | 41 | <sub>Kinshasa DRC</sub> |
+| 998 | [Maurice Mumbere](https://github.com/MauriceMumbere) <sub>&#64;MauriceMumbere</sub> | **0** | 42 | <sub>Kinshasa DRC</sub> |
+| 999 | [Allegria kinzola](https://github.com/allegriakinzola) <sub>&#64;allegriakinzola</sub> | **0** | 41 | <sub>Congo Kinshasa</sub> |
 | 1000 | [Luc Mwansa](https://github.com/lucdotdev) <sub>&#64;lucdotdev</sub> | **0** | 35 | <sub>lubumbashi, DR CONGO</sub> |
 
 </details>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,562 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,594 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 28 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

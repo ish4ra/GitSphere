@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 472</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 479</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/NearHuscarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NearHuscarl/flutter_login"><b>NearHuscarl/flutter&#95;login</b></a><br><sub>Provides login screen with login/signup functionalities to help speed up development</sub></td>
 <td align="right"><b>1,587</b></td>
-<td align="right">802</td>
+<td align="right">803</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -459,21 +459,21 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/nduckmink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nduckmink/arkon"><b>nduckmink/arkon</b></a><br><sub>Arkon: Enterprise AI Knowledge Hub &amp; MCP Server. Self-hosted knowledge base for teams to manage RAG contexts, access po…</sub></td>
-<td align="right"><b>1,542</b></td>
+<td align="right"><b>1,543</b></td>
 <td align="right">307</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/serwist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serwist/serwist"><b>serwist/serwist</b></a><br><sub>A Swiss Army knife for service workers.</sub></td>
-<td align="right"><b>1,514</b></td>
+<td align="right"><b>1,515</b></td>
 <td align="right">40</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/aiko-chan-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiko-chan-ai/DiscordBotClient"><b>aiko-chan-ai/DiscordBotClient</b></a><br><sub>A patched version of Discord, with bot login &amp; Vencord support</sub></td>
-<td align="right"><b>1,512</b></td>
+<td align="right"><b>1,513</b></td>
 <td align="right">119</td>
 <td>TypeScript</td>
 </tr>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/thinh-vu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thinh-vu/vnstock"><b>thinh-vu/vnstock</b></a><br><sub>A beginner-friendly yet powerful Python toolkit for financial analysis and automation — built to make modern investing…</sub></td>
-<td align="right"><b>1,426</b></td>
-<td align="right">294</td>
-<td>—</td>
+<td><img src="https://github.com/ChatbotXIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChatbotXIO/ChatbotX"><b>ChatbotXIO/ChatbotX</b></a><br><sub>Open-source ManyChat alternative, built for AI. Omnichannel marketing across WhatsApp, TikTok, Facebook, Instagram, Tel…</sub></td>
+<td align="right"><b>1,428</b></td>
+<td align="right">455</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/ChatbotXIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChatbotXIO/ChatbotX"><b>ChatbotXIO/ChatbotX</b></a><br><sub>Open-source ManyChat alternative, built for AI. Omnichannel marketing across WhatsApp, TikTok, Facebook, Instagram, Tel…</sub></td>
-<td align="right"><b>1,424</b></td>
-<td align="right">454</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/thinh-vu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thinh-vu/vnstock"><b>thinh-vu/vnstock</b></a><br><sub>A beginner-friendly yet powerful Python toolkit for financial analysis and automation — built to make modern investing…</sub></td>
+<td align="right"><b>1,427</b></td>
+<td align="right">294</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -515,8 +515,8 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/thangchung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thangchung/clean-architecture-dotnet"><b>thangchung/clean-architecture-dotnet</b></a><br><sub>🕸 Yet Another .NET Clean Architecture, but for Microservices project. It uses Minimal Clean Architecture with DDD-lite…</sub></td>
-<td align="right"><b>1,363</b></td>
-<td align="right">288</td>
+<td align="right"><b>1,364</b></td>
+<td align="right">289</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -528,16 +528,16 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/maudzung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maudzung/Complex-YOLOv4-Pytorch"><b>maudzung/Complex-YOLOv4-Pytorch</b></a><br><sub>The PyTorch Implementation based on YOLOv4 of the paper: &quot;Complex-YOLO: Real-time 3D Object Detection on Point Clouds&quot;</sub></td>
-<td align="right"><b>1,334</b></td>
-<td align="right">265</td>
+<td><img src="https://github.com/hoangsvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoangsvit/google-ai"><b>hoangsvit/google-ai</b></a><br><sub>A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. T…</sub></td>
+<td align="right"><b>1,338</b></td>
+<td align="right">294</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/hoangsvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoangsvit/google-ai"><b>hoangsvit/google-ai</b></a><br><sub>A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. T…</sub></td>
+<td><img src="https://github.com/maudzung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maudzung/Complex-YOLOv4-Pytorch"><b>maudzung/Complex-YOLOv4-Pytorch</b></a><br><sub>The PyTorch Implementation based on YOLOv4 of the paper: &quot;Complex-YOLO: Real-time 3D Object Detection on Point Clouds&quot;</sub></td>
 <td align="right"><b>1,333</b></td>
-<td align="right">292</td>
+<td align="right">265</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -570,31 +570,31 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/codepawl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codepawl/crucible"><b>codepawl/crucible</b></a><br><sub>An open optimized 3D engine you run in your own pages, with an MCP server so AI agents can build scenes.</sub></td>
+<td align="right"><b>1,220</b></td>
+<td align="right">125</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/KhoaSuperman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhoaSuperman/findseat"><b>KhoaSuperman/findseat</b></a><br><sub>A Completed Functional Flutter App - FindSeat (BLoC + Json API + Unit Test + Firebase Auth)</sub></td>
 <td align="right"><b>1,211</b></td>
 <td align="right">354</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/vechai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vechai/vechaiui"><b>vechai/vechaiui</b></a> <sub>archived</sub><br><sub>A set of high-quality accessible React UI components with the built-in dark mode using Tailwind CSS. Pre-designed headl…</sub></td>
 <td align="right"><b>1,207</b></td>
 <td align="right">64</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/heyhuynhgiabuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyhuynhgiabuu/proxypal"><b>heyhuynhgiabuu/proxypal</b></a><br><sub>A desktop app that lets you use your AI subscriptions (Claude, ChatGPT, Gemini, GitHub Copilot) with any coding tool. W…</sub></td>
 <td align="right"><b>1,202</b></td>
 <td align="right">222</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/codepawl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codepawl/crucible"><b>codepawl/crucible</b></a><br><sub>Open engine for 3D and 2D video that agents drive</sub></td>
-<td align="right"><b>1,198</b></td>
-<td align="right">122</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">83</td>

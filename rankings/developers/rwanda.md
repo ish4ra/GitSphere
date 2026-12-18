@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 489</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,14 +165,14 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Manzi-Elvis"><img src="https://avatars.githubusercontent.com/u/141098290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manzi-Elvis"><b>Elvis Manzi Rurangirwa</b></a><br><sub>&#64;Manzi-Elvis</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">100</td>
 <td><sub>Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/NTAGOZERAKevin"><img src="https://avatars.githubusercontent.com/u/186942371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NTAGOZERAKevin"><b>NTAGOZERA Kevin</b></a><br><sub>&#64;NTAGOZERAKevin</sub></td>
-<td align="right"><b>290</b></td>
+<td align="right"><b>289</b></td>
 <td align="right">36</td>
 <td><sub>Kigali ,Rwanda</sub></td>
 </tr>
@@ -1150,7 +1150,7 @@
 | --: | :-- | --: | --: | :-- |
 | 501 | [Kingsley B. Boafo](https://github.com/kayc0des) <sub>&#64;kayc0des</sub> | **22** | 99 | <sub>Kigali, Rwanda</sub> |
 | 502 | [Marie Pauline Ishimwe](https://github.com/pauline12ish34) <sub>&#64;pauline12ish34</sub> | **22** | 90 | <sub>Rwanda</sub> |
-| 503 | [aime Loic](https://github.com/AIME-LOIC) <sub>&#64;AIME-LOIC</sub> | **22** | 67 | <sub>kigali/RWANDA</sub> |
+| 503 | [aime Loic](https://github.com/AIME-LOIC) <sub>&#64;AIME-LOIC</sub> | **22** | 68 | <sub>kigali/RWANDA</sub> |
 | 504 | [Christophe Kwizera](https://github.com/kabundege) <sub>&#64;kabundege</sub> | **22** | 66 | <sub>Kigali, Rwanda</sub> |
 | 505 | [Tomisin Akinfemiwa](https://github.com/Prime-Cave) <sub>&#64;Prime-Cave</sub> | **22** | 65 | <sub>Kigali, Rwanda</sub> |
 | 506 | [Mboh Bless Pearl](https://github.com/MbohBless) <sub>&#64;MbohBless</sub> | **22** | 64 | <sub>Kigali, Rwanda</sub> |

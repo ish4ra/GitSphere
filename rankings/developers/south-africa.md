@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 473</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -382,14 +382,14 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/Nkosinathi-dev1"><img src="https://avatars.githubusercontent.com/u/69791210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkosinathi-dev1"><b>Nkosinathi Ngele</b></a><br><sub>&#64;Nkosinathi-dev1</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>313</b></td>
 <td align="right">52</td>
 <td><sub>South Africa, Gauteng, Johannesburg, Midrand</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/abhi18av"><img src="https://avatars.githubusercontent.com/u/12799326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abhi18av"><b>Abhinav Sharma</b></a><br><sub>&#64;abhi18av</sub></td>
-<td align="right"><b>310</b></td>
+<td align="right"><b>309</b></td>
 <td align="right">394</td>
 <td><sub>Cape Town, South Africa</sub></td>
 </tr>
@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/Asjas"><img src="https://avatars.githubusercontent.com/u/3828967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asjas"><b>A-J Roos</b></a><br><sub>&#64;Asjas</sub></td>
-<td align="right"><b>290</b></td>
-<td align="right">23</td>
-<td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/tiaanduplessis"><img src="https://avatars.githubusercontent.com/u/18066992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiaanduplessis"><b>Tiaan</b></a><br><sub>&#64;tiaanduplessis</sub></td>
 <td align="right"><b>289</b></td>
 <td align="right">324</td>
 <td><sub>Cape Town, South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/Asjas"><img src="https://avatars.githubusercontent.com/u/3828967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asjas"><b>A-J Roos</b></a><br><sub>&#64;Asjas</sub></td>
+<td align="right"><b>289</b></td>
+<td align="right">23</td>
+<td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>

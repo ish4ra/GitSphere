@@ -665,18 +665,18 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/leaooana"><img src="https://avatars.githubusercontent.com/u/49292439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leaooana"><b>leaooana</b></a><br><sub>&#64;leaooana · 0 followers</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">22</td>
+<td><a href="https://github.com/Thesele27"><img src="https://avatars.githubusercontent.com/u/163364269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thesele27"><b>Thesele Kabelo Csmajor</b></a><br><sub>&#64;Thesele27 · 4 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">31</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/Thesele27"><img src="https://avatars.githubusercontent.com/u/163364269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thesele27"><b>Thesele Kabelo Csmajor</b></a><br><sub>&#64;Thesele27 · 4 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">31</td>
+<td><a href="https://github.com/leaooana"><img src="https://avatars.githubusercontent.com/u/49292439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leaooana"><b>leaooana</b></a><br><sub>&#64;leaooana · 0 followers</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -710,6 +710,15 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/monaheng101"><img src="https://avatars.githubusercontent.com/u/37023401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monaheng101"><b>Monaheng</b></a><br><sub>&#64;monaheng101 · 2 followers</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">24</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/Khuli-Khuli"><img src="https://avatars.githubusercontent.com/u/187420834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khuli-Khuli"><b>SOLOMON PHASUMANE</b></a><br><sub>&#64;Khuli-Khuli · 0 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">23</td>
@@ -718,8 +727,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><a href="https://github.com/MissPurrple"><img src="https://avatars.githubusercontent.com/u/116587666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MissPurrple"><b>Miss Purple</b></a><br><sub>&#64;MissPurrple · 6 followers</sub></td>
+<td align="right">79</td>
+<td><a href="https://github.com/MissPurrple"><img src="https://avatars.githubusercontent.com/u/116587666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MissPurrple"><b>Miss Purple</b></a><br><sub>&#64;MissPurrple · 8 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">15</td>
 <td align="right">4</td>
@@ -727,7 +736,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
+<td><a href="https://github.com/sydmosh"><img src="https://avatars.githubusercontent.com/u/11230505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sydmosh"><b>Moshoeshoe Koali</b></a><br><sub>&#64;sydmosh · 0 followers</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">13</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/Boleloa"><img src="https://avatars.githubusercontent.com/u/142815648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boleloa"><b>Boleloa shoene</b></a><br><sub>&#64;Boleloa · 0 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">24</td>
@@ -736,29 +754,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><a href="https://github.com/SechabaL"><img src="https://avatars.githubusercontent.com/u/283827539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SechabaL"><b>Sechaba-L-Mohale Networks</b></a><br><sub>&#64;SechabaL · 0 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">22</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/sydmosh"><img src="https://avatars.githubusercontent.com/u/11230505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sydmosh"><b>Moshoeshoe Koali</b></a><br><sub>&#64;sydmosh · 0 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/monaheng101"><img src="https://avatars.githubusercontent.com/u/37023401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monaheng101"><b>Monaheng</b></a><br><sub>&#64;monaheng101 · 2 followers</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">22</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

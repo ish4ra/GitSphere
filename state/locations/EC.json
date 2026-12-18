@@ -6,9 +6,9 @@
 "terms": {"count":117,"fingerprint":"117:4d58728e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Ecuador","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-08T16:32:45Z","2026-11-22T22:03:38Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:01:50Z","2022-02-08T16:32:44Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:49Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:38.478Z","stats":{"splits":32,"leaves":30,"pages":130}},
+"active": {"term":"Ecuador","kind":"users","queue":[{"metric":[0,0],"created":["2026-04-18T09:22:18Z","2026-11-22T22:03:38Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2025-09-11T20:40:56Z","2026-04-18T09:22:17Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-01T19:18:12Z","2025-09-11T20:40:55Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T16:32:45Z","2024-07-01T19:18:11Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:01:50Z","2022-02-08T16:32:44Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:49Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:38.478Z","stats":{"splits":35,"leaves":30,"pages":133}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":162,"pages":130,"accounts":5347},
+"stats": {"requests":168,"pages":133,"accounts":5497},
 "updatedAt": "2026-11-22T22:03:38.478Z"
 }

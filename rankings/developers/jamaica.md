@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 337</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/erskingardner"><img src="https://avatars.githubusercontent.com/u/202880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erskingardner"><b>JeffG</b></a><br><sub>&#64;erskingardner</sub></td>
 <td align="right"><b>289</b></td>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><sub>The alps</sub></td>
 </tr>
 <tr>
@@ -1251,11 +1251,11 @@
 | 601 | [Raheem Glaze](https://github.com/theeglaze) <sub>&#64;theeglaze</sub> | **1** | 10 | <sub>Montego Bay - Jamaica</sub> |
 | 602 | [Che-Andre Gordon](https://github.com/876zencode) <sub>&#64;876zencode</sub> | **1** | 9 | <sub>Jamaica</sub> |
 | 603 | [Christopher Thomas](https://github.com/cobekington) <sub>&#64;cobekington</sub> | **1** | 9 | <sub>Kingston, Jamaica</sub> |
-| 604 | [Antonio Kerr](https://github.com/Don-Antonio18) <sub>&#64;Don-Antonio18</sub> | **1** | 9 | <sub>Jamaica</sub> |
-| 605 | [entity](https://github.com/noxiddd) <sub>&#64;noxiddd</sub> | **1** | 9 | <sub>Jamaica</sub> |
-| 606 | [Rojre Byfield](https://github.com/Rolo88) <sub>&#64;Rolo88</sub> | **1** | 9 | <sub>Jamaica</sub> |
-| 607 | [Mikarlo Francis](https://github.com/Arcanesky21) <sub>&#64;Arcanesky21</sub> | **1** | 8 | <sub>Jamaica</sub> |
-| 608 | [Bostonking](https://github.com/cpu-gpu-ram) <sub>&#64;cpu-gpu-ram</sub> | **1** | 8 | <sub>Jamaica</sub> |
+| 604 | [Bostonking](https://github.com/cpu-gpu-ram) <sub>&#64;cpu-gpu-ram</sub> | **1** | 9 | <sub>Jamaica</sub> |
+| 605 | [Antonio Kerr](https://github.com/Don-Antonio18) <sub>&#64;Don-Antonio18</sub> | **1** | 9 | <sub>Jamaica</sub> |
+| 606 | [entity](https://github.com/noxiddd) <sub>&#64;noxiddd</sub> | **1** | 9 | <sub>Jamaica</sub> |
+| 607 | [Rojre Byfield](https://github.com/Rolo88) <sub>&#64;Rolo88</sub> | **1** | 9 | <sub>Jamaica</sub> |
+| 608 | [Mikarlo Francis](https://github.com/Arcanesky21) <sub>&#64;Arcanesky21</sub> | **1** | 8 | <sub>Jamaica</sub> |
 | 609 | [damien-harris](https://github.com/damien-harris) <sub>&#64;damien-harris</sub> | **1** | 8 | <sub>Kingston, Jamaica</sub> |
 | 610 | [Kfe404](https://github.com/KadhiaPryce) <sub>&#64;KadhiaPryce</sub> | **1** | 8 | <sub>Jamaica</sub> |
 | 611 | [Michael Atkinson](https://github.com/michaeljoel) <sub>&#64;michaeljoel</sub> | **1** | 8 | <sub>Jamaica</sub> |

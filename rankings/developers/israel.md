@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 526</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 533</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/ormizj"><img src="https://avatars.githubusercontent.com/u/81110074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ormizj"><b>Or Mizrahi</b></a><br><sub>&#64;ormizj</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">49</td>
-<td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/ealush"><img src="https://avatars.githubusercontent.com/u/11255103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ealush"><b>Evyatar Alush</b></a><br><sub>&#64;ealush</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">77</td>
 <td><sub>Tel Aviv</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/ormizj"><img src="https://avatars.githubusercontent.com/u/81110074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ormizj"><b>Or Mizrahi</b></a><br><sub>&#64;ormizj</sub></td>
+<td align="right"><b>322</b></td>
+<td align="right">49</td>
+<td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -911,9 +911,9 @@
 | 269 | [Moshe Atlow](https://github.com/MoLow) <sub>&#64;MoLow</sub> | **101** | 70 | <sub>Israel</sub> |
 | 270 | [Boaz Benmoshe](https://github.com/benmoshe) <sub>&#64;benmoshe</sub> | **101** | 17 | <sub>Israel</sub> |
 | 271 | [Avi](https://github.com/avi12) <sub>&#64;avi12</sub> | **100** | 64 | <sub>Israel</sub> |
-| 272 | [Yosi Taguri](https://github.com/yosit) <sub>&#64;yosit</sub> | **100** | 64 | <sub>Israel</sub> |
-| 273 | [Guy Levy](https://github.com/guyltech) <sub>&#64;guyltech</sub> | **100** | 4 | <sub>Tel Aviv</sub> |
-| 274 | [Yonatan Goldschmidt](https://github.com/Jongy) <sub>&#64;Jongy</sub> | **99** | 73 | <sub>Tel Aviv, Israel</sub> |
+| 272 | [Guy Levy](https://github.com/guyltech) <sub>&#64;guyltech</sub> | **100** | 4 | <sub>Tel Aviv</sub> |
+| 273 | [Yonatan Goldschmidt](https://github.com/Jongy) <sub>&#64;Jongy</sub> | **99** | 73 | <sub>Tel Aviv, Israel</sub> |
+| 274 | [Yosi Taguri](https://github.com/yosit) <sub>&#64;yosit</sub> | **99** | 64 | <sub>Israel</sub> |
 | 275 | [Yair Halberstadt](https://github.com/YairHalberstadt) <sub>&#64;YairHalberstadt</sub> | **99** | 52 | <sub>Israel</sub> |
 | 276 | [Elad Shaham](https://github.com/eshaham) <sub>&#64;eshaham</sub> | **99** | 18 | <sub>Israel</sub> |
 | 277 | [Yam Mesicka](https://github.com/yammesicka) <sub>&#64;yammesicka</sub> | **97** | 33 | <sub>Tel Aviv, Israel</sub> |

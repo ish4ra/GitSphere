@@ -3,9 +3,9 @@
 "mode": "developers",
 "methodologyVersion": "1.0.0",
 "country": {"code":"GD","name":"Grenada","slug":"grenada"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1449,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":15,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1449,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":15,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQzNzUyMDk=","login":"bukosabino","name":"Darío López Padial","url":"https://github.com/bukosabino","avatarUrl":"https://avatars.githubusercontent.com/u/4375209?s=80&v=4","followers":678,"publicRepos":53,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjI4NzQzNTI=","login":"rubenlagus","name":"Ruben Bermudez","url":"https://github.com/rubenlagus","avatarUrl":"https://avatars.githubusercontent.com/u/2874352?s=80&v=4","followers":668,"publicRepos":25,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
@@ -890,9 +890,9 @@
   {"rank":881,"id":"MDQ6VXNlcjQ1MjY4MTYz","login":"QuinnFortesque","name":"Joaquín Rodríguez","url":"https://github.com/QuinnFortesque","avatarUrl":"https://avatars.githubusercontent.com/u/45268163?s=80&v=4","followers":1,"publicRepos":14,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
   {"rank":882,"id":"MDQ6VXNlcjIwMDg3NjM0","login":"DeividHermin","name":"David Hernández Mingorance","url":"https://github.com/DeividHermin","avatarUrl":"https://avatars.githubusercontent.com/u/20087634?s=80&v=4","followers":1,"publicRepos":13,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
   {"rank":883,"id":"MDQ6VXNlcjM0Nzc1MjUz","login":"magalhaes27","name":"Jose A Pilartes Magalhães","url":"https://github.com/magalhaes27","avatarUrl":"https://avatars.githubusercontent.com/u/34775253?s=80&v=4","followers":1,"publicRepos":13,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
-  {"rank":884,"id":"U_kgDODrQlmA","login":"MarcosAragon","name":"Marcos Aragón","url":"https://github.com/MarcosAragon","avatarUrl":"https://avatars.githubusercontent.com/u/246687128?s=80&v=4","followers":1,"publicRepos":13,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
-  {"rank":885,"id":"MDQ6VXNlcjg4MjA2MTY2","login":"saiihara","name":"SofiaKhud","url":"https://github.com/saiihara","avatarUrl":"https://avatars.githubusercontent.com/u/88206166?s=80&v=4","followers":1,"publicRepos":13,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-16"},
-  {"rank":886,"id":"U_kgDODCQSTA","login":"Samuel-Cantarero","name":"Samuel Cantarero","url":"https://github.com/Samuel-Cantarero","avatarUrl":"https://avatars.githubusercontent.com/u/203690572?s=80&v=4","followers":1,"publicRepos":13,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-16"},
+  {"rank":884,"id":"U_kgDODrQlmA","login":"MarcosAragon","name":"Marcos Aragón","url":"https://github.com/MarcosAragon","avatarUrl":"https://avatars.githubusercontent.com/u/246687128?s=80&v=4","followers":1,"publicRepos":13,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
+  {"rank":885,"id":"MDQ6VXNlcjg4MjA2MTY2","login":"saiihara","name":"SofiaKhud","url":"https://github.com/saiihara","avatarUrl":"https://avatars.githubusercontent.com/u/88206166?s=80&v=4","followers":1,"publicRepos":13,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
+  {"rank":886,"id":"U_kgDODCQSTA","login":"Samuel-Cantarero","name":"Samuel Cantarero","url":"https://github.com/Samuel-Cantarero","avatarUrl":"https://avatars.githubusercontent.com/u/203690572?s=80&v=4","followers":1,"publicRepos":13,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
   {"rank":887,"id":"U_kgDOCx-25A","login":"AngelMorExpo04","name":"Ángel Moreno Expósito","url":"https://github.com/AngelMorExpo04","avatarUrl":"https://avatars.githubusercontent.com/u/186627812?s=80&v=4","followers":1,"publicRepos":12,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
   {"rank":888,"id":"MDQ6VXNlcjEyMjEyNjk4","login":"FJ007","name":"Javier Fernández","url":"https://github.com/FJ007","avatarUrl":"https://avatars.githubusercontent.com/u/12212698?s=80&v=4","followers":1,"publicRepos":12,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-16"},
   {"rank":889,"id":"MDQ6VXNlcjM3NTQwNzA1","login":"josemip98","name":"Jose Miguel Pelegrina","url":"https://github.com/josemip98","avatarUrl":"https://avatars.githubusercontent.com/u/37540705?s=80&v=4","followers":1,"publicRepos":12,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-16"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDODgNX0Q","login":"elenapl55","name":"Elena Pérez Lechado","url":"https://github.com/elenapl55","avatarUrl":"https://avatars.githubusercontent.com/u/235100113?s=80&v=4","followers":1,"publicRepos":3,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"U_kgDOB5NZRQ","login":"enger2003","name":"Alejandro Ruiz","url":"https://github.com/enger2003","avatarUrl":"https://avatars.githubusercontent.com/u/127097157?s=80&v=4","followers":1,"publicRepos":3,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "3fe4dd767a69f755",
-"updatedAt": "2026-12-18T23:06:51.963Z",
+"contentHash": "4afb5a46f62591f8",
+"updatedAt": "2026-12-18T23:48:46.485Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T23:06:51.963Z"
+"generatedAt": "2026-12-18T23:48:46.485Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 523</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -571,8 +571,8 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/Sharkord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sharkord/sharkord"><b>Sharkord/sharkord</b></a><br><sub>Lightweight, self-hosted, open-source chat server with voice, video, text, and screen sharing. Built for small groups w…</sub></td>
-<td align="right"><b>1,635</b></td>
-<td align="right">167</td>
+<td align="right"><b>1,636</b></td>
+<td align="right">169</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -585,142 +585,142 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/m1guelpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1guelpf/plz-cli"><b>m1guelpf/plz-cli</b></a><br><sub>Copilot for your terminal</sub></td>
-<td align="right"><b>1,588</b></td>
+<td align="right"><b>1,587</b></td>
 <td align="right">81</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/TubeLabHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TubeLabHQ/youtube-research-skills"><b>TubeLabHQ/youtube-research-skills</b></a><br><sub>AI agent skills for YouTube research. Outlier videos, niche finding &amp; validation, competitor research, comment mining,…</sub></td>
+<td align="right"><b>1,569</b></td>
+<td align="right">189</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/dvgodoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvgodoy/dl-visuals"><b>dvgodoy/dl-visuals</b></a><br><sub>Over 200 figures and diagrams of the most popular deep learning architectures and layers FREE TO USE in your blog posts…</sub></td>
 <td align="right"><b>1,566</b></td>
 <td align="right">131</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/cakeslice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cakeslice/Outline-Effect"><b>cakeslice/Outline-Effect</b></a><br><sub>Outline Image Effect for Unity</sub></td>
 <td align="right"><b>1,557</b></td>
-<td align="right">202</td>
+<td align="right">200</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/Animocons"><b>codrops/Animocons</b></a><br><sub>Animated icons powered by the motion graphics library mo.js by Oleg Solomka. Inspiration comes from the Dribbble shot &#91;…</sub></td>
 <td align="right"><b>1,548</b></td>
 <td align="right">170</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/anfreire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anfreire/updateMe-Mobile"><b>anfreire/updateMe-Mobile</b></a> <sub>archived</sub></td>
 <td align="right"><b>1,548</b></td>
 <td align="right">71</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/marmelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmelo/tech-companies-in-portugal"><b>marmelo/tech-companies-in-portugal</b></a><br><sub>:portugal: List of technology companies in Portugal.</sub></td>
 <td align="right"><b>1,534</b></td>
 <td align="right">218</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
+<td><img src="https://github.com/voxivoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voxivoid/recipe-lab-sony-pmca"><b>voxivoid/recipe-lab-sony-pmca</b></a></td>
+<td align="right"><b>1,533</b></td>
+<td align="right">100</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/sandroasp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandroasp/Microsoft-Integration-and-Azure-Stencils-Pack-for-Visio"><b>sandroasp/Microsoft-Integration-and-Azure-Stencils-Pack-for-Visio</b></a><br><sub>Microsoft Integration, Azure, Power Platform, Office 365 and much more Stencils Pack it’s a Visio package that contains…</sub></td>
 <td align="right"><b>1,532</b></td>
 <td align="right">439</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/voxivoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voxivoid/recipe-lab-sony-pmca"><b>voxivoid/recipe-lab-sony-pmca</b></a></td>
-<td align="right"><b>1,529</b></td>
-<td align="right">98</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/brocaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brocaar/chirpstack-network-server"><b>brocaar/chirpstack-network-server</b></a> <sub>archived</sub><br><sub>ChirpStack Network Server is an open-source LoRaWAN network-server.</sub></td>
-<td align="right"><b>1,510</b></td>
+<td align="right"><b>1,509</b></td>
 <td align="right">542</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/dvgodoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvgodoy/PyTorchStepByStep"><b>dvgodoy/PyTorchStepByStep</b></a><br><sub>Official repository of my book: &quot;Deep Learning with PyTorch Step-by-Step: A Beginner&#39;s Guide&quot;</sub></td>
 <td align="right"><b>1,507</b></td>
 <td align="right">523</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/pires.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pires/kubernetes-elasticsearch-cluster"><b>pires/kubernetes-elasticsearch-cluster</b></a> <sub>archived</sub><br><sub>Elasticsearch cluster on top of Kubernetes made easy.</sub></td>
 <td align="right"><b>1,503</b></td>
 <td align="right">660</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ruimarinho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruimarinho/google-libphonenumber"><b>ruimarinho/google-libphonenumber</b></a><br><sub>The up-to-date and reliable Google&#39;s libphonenumber package for node.js.</sub></td>
-<td align="right"><b>1,489</b></td>
+<td align="right"><b>1,490</b></td>
 <td align="right">153</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/0x00-0x00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x00-0x00/ShellPop"><b>0x00-0x00/ShellPop</b></a><br><sub>Pop shells like a master.</sub></td>
 <td align="right"><b>1,486</b></td>
 <td align="right">231</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/react-globe.gl"><b>vasturiano/react-globe.gl</b></a><br><sub>React component for Globe Data Visualization using ThreeJS/WebGL</sub></td>
 <td align="right"><b>1,469</b></td>
 <td align="right">194</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/sly"><b>joaotavora/sly</b></a><br><sub>Sylvester the Cat&#39;s Common Lisp IDE</sub></td>
 <td align="right"><b>1,458</b></td>
 <td align="right">161</td>
 <td>Common Lisp</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/m1guelpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1guelpf/yt-whisper"><b>m1guelpf/yt-whisper</b></a><br><sub>Using OpenAI&#39;s Whisper to automatically generate YouTube subtitles</sub></td>
 <td align="right"><b>1,440</b></td>
 <td align="right">144</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/lavary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lavary/crunz"><b>lavary/crunz</b></a><br><sub>A PHP-based job scheduler</sub></td>
 <td align="right"><b>1,410</b></td>
 <td align="right">133</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/0xacb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xacb/recollapse"><b>0xacb/recollapse</b></a><br><sub>REcollapse is a helper tool for black-box regex fuzzing to bypass validations and discover normalizations in web applic…</sub></td>
 <td align="right"><b>1,393</b></td>
 <td align="right">151</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/imaginary-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imaginary-cloud/CameraManager"><b>imaginary-cloud/CameraManager</b></a><br><sub>Simple Swift class to provide all the configurations you need to create custom camera view in your app</sub></td>
 <td align="right"><b>1,390</b></td>
 <td align="right">319</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Suzie1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes"><b>Suzie1/ComfyUI&#95;Comfyroll&#95;CustomNodes</b></a><br><sub>Custom nodes for SDXL and SD1.5 including Multi-ControlNet, LoRA, Aspect Ratio, Process Switches, and many more nodes.</sub></td>
-<td align="right"><b>1,362</b></td>
-<td align="right">180</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,22 +728,22 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by JavaScript (20 repositories)</summary>
+<summary><b>21 languages</b> — led by JavaScript (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 20 | ████████ | 74k | #1 <a href="https://github.com/jonasschmedtmann/complete-javascript-course">jonasschmedtmann/complete-javascript-co…</a> |
-| No language detected | 10 | ████ | 31k | #4 <a href="https://github.com/mxssl/sre-interview-prep-guide">mxssl/sre-interview-prep-guide</a> |
-| TypeScript | 10 | ████ | 23k | #27 <a href="https://github.com/alixaxel/chrome-aws-lambda">alixaxel/chrome-aws-lambda</a> |
-| Python | 9 | ███▋ | 30k | #3 <a href="https://github.com/dwyl/english-words">dwyl/english-words</a> |
-| HTML | 8 | ███▎ | 27k | #7 <a href="https://github.com/vasturiano/3d-force-graph">vasturiano/3d-force-graph</a> |
-| PHP | 6 | ██▍ | 30k | #2 <a href="https://github.com/filp/whoops">filp/whoops</a> |
-| CSS | 5 | ██ | 12k | #14 <a href="https://github.com/jonasschmedtmann/advanced-css-course">jonasschmedtmann/advanced-css-course</a> |
-| Emacs Lisp | 5 | ██ | 12k | #33 <a href="https://github.com/joaotavora/yasnippet">joaotavora/yasnippet</a> |
-| Go | 4 | █▋ | 13k | #8 <a href="https://github.com/filhodanuvem/gitql">filhodanuvem/gitql</a> |
-| Swift | 3 | █▎ | 9.5k | #10 <a href="https://github.com/pedrommcarrasco/Brooklyn">pedrommcarrasco/Brooklyn</a> |
-| Java | 3 | █▎ | 6.6k | #24 <a href="https://github.com/andremion/Music-Player">andremion/Music-Player</a> |
-| C# | 3 | █▎ | 4.9k | #74 <a href="https://github.com/sn4k3/UVtools">sn4k3/UVtools</a> |
+| JavaScript | 21 | ████████ | 75k | #1 <a href="https://github.com/jonasschmedtmann/complete-javascript-course">jonasschmedtmann/complete-javascript-co…</a> |
+| No language detected | 10 | ███▊ | 31k | #4 <a href="https://github.com/mxssl/sre-interview-prep-guide">mxssl/sre-interview-prep-guide</a> |
+| TypeScript | 10 | ███▊ | 23k | #27 <a href="https://github.com/alixaxel/chrome-aws-lambda">alixaxel/chrome-aws-lambda</a> |
+| Python | 8 | ███ | 28k | #3 <a href="https://github.com/dwyl/english-words">dwyl/english-words</a> |
+| HTML | 8 | ███ | 27k | #7 <a href="https://github.com/vasturiano/3d-force-graph">vasturiano/3d-force-graph</a> |
+| PHP | 6 | ██▎ | 30k | #2 <a href="https://github.com/filp/whoops">filp/whoops</a> |
+| CSS | 5 | █▉ | 12k | #14 <a href="https://github.com/jonasschmedtmann/advanced-css-course">jonasschmedtmann/advanced-css-course</a> |
+| Emacs Lisp | 5 | █▉ | 12k | #33 <a href="https://github.com/joaotavora/yasnippet">joaotavora/yasnippet</a> |
+| Go | 4 | █▌ | 13k | #8 <a href="https://github.com/filhodanuvem/gitql">filhodanuvem/gitql</a> |
+| Swift | 3 | █▏ | 9.5k | #10 <a href="https://github.com/pedrommcarrasco/Brooklyn">pedrommcarrasco/Brooklyn</a> |
+| Java | 3 | █▏ | 6.6k | #24 <a href="https://github.com/andremion/Music-Player">andremion/Music-Player</a> |
+| C# | 3 | █▏ | 4.9k | #74 <a href="https://github.com/sn4k3/UVtools">sn4k3/UVtools</a> |
 | Shell | 2 | ▊ | 6.7k | #13 <a href="https://github.com/rawfilejson/awesome-osint-arsenal">rawfilejson/awesome-osint-arsenal</a> |
 | Kotlin | 2 | ▊ | 5.2k | #26 <a href="https://github.com/raamcosta/compose-destinations">raamcosta/compose-destinations</a> |
 | Rust | 2 | ▊ | 5.2k | #22 <a href="https://github.com/maciejhirsz/logos">maciejhirsz/logos</a> |
@@ -751,8 +751,8 @@
 | Jupyter Notebook | 2 | ▊ | 3.4k | #60 <a href="https://github.com/INESCTEC/yake">INESCTEC/yake</a> |
 | Astro | 1 | ▍ | 7.4k | #5 <a href="https://github.com/andrew--r/frontend-case-studies">andrew--r/frontend-case-studies</a> |
 | Elixir | 1 | ▍ | 1.7k | #72 <a href="https://github.com/dwyl/learn-elixir">dwyl/learn-elixir</a> |
-| PowerShell | 1 | ▍ | 1.5k | #87 <a href="https://github.com/sandroasp/Microsoft-Integration-and-Azure-Stencils-Pack-for-Visio">sandroasp/Microsoft-Integration-and-Azu…</a> |
-| Common Lisp | 1 | ▍ | 1.5k | #95 <a href="https://github.com/joaotavora/sly">joaotavora/sly</a> |
+| PowerShell | 1 | ▍ | 1.5k | #89 <a href="https://github.com/sandroasp/Microsoft-Integration-and-Azure-Stencils-Pack-for-Visio">sandroasp/Microsoft-Integration-and-Azu…</a> |
+| Common Lisp | 1 | ▍ | 1.5k | #96 <a href="https://github.com/joaotavora/sly">joaotavora/sly</a> |
 
 </details>
 
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,362 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,390 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

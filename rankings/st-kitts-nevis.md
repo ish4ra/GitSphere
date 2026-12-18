@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/bittensor"><b>RaoFoundation/bittensor</b></a> <sub>archived</sub><br><sub>Internet-scale Neural Networks</sub></td>
-<td align="right"><b>1,467</b></td>
+<td align="right"><b>1,466</b></td>
 <td align="right">468</td>
 <td>Python</td>
 </tr>

@@ -227,93 +227,93 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/MissPurrple"><img src="https://avatars.githubusercontent.com/u/116587666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MissPurrple"><b>Miss Purple</b></a><br><sub>&#64;MissPurrple</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">11</td>
+<td><sub>Lesotho</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/LNkholise"><img src="https://avatars.githubusercontent.com/u/98850226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LNkholise"><b>Leonard Nkholise</b></a><br><sub>&#64;LNkholise</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Nghalu"><img src="https://avatars.githubusercontent.com/u/202954655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nghalu"><b>Makhala Lehloenya</b></a><br><sub>&#64;Nghalu</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">176</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/maele"><img src="https://avatars.githubusercontent.com/u/13750110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maele"><b>maele</b></a><br><sub>&#64;maele</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">39</td>
 <td><sub>Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/wydmav"><img src="https://avatars.githubusercontent.com/u/58219036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wydmav"><b>Raphooko Phooko</b></a><br><sub>&#64;wydmav</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td><sub>Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/MaqhobelaKao"><img src="https://avatars.githubusercontent.com/u/111080777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaqhobelaKao"><b>Maqhobela Justins Kao</b></a><br><sub>&#64;MaqhobelaKao</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">18</td>
 <td><sub>Maseru Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/MoalosiLiteboho"><img src="https://avatars.githubusercontent.com/u/112495633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoalosiLiteboho"><b>Moalosi James Liteboho</b></a><br><sub>&#64;MoalosiLiteboho</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">18</td>
 <td><sub>Lesotho Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Thato-Motseki"><img src="https://avatars.githubusercontent.com/u/222898877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thato-Motseki"><b>Thato Motseki</b></a><br><sub>&#64;Thato-Motseki</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">15</td>
 <td><sub>Lesotho, Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/DevLereko"><img src="https://avatars.githubusercontent.com/u/84933354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevLereko"><b>Lereko Foloko</b></a><br><sub>&#64;DevLereko</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">14</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/n4p000-q"><img src="https://avatars.githubusercontent.com/u/102874931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n4p000-q"><b>N311Q .jpg</b></a><br><sub>&#64;n4p000-q</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">13</td>
 <td><sub>Lesotho, Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Stledy"><img src="https://avatars.githubusercontent.com/u/152036434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stledy"><b>Tlelima Hlalele</b></a><br><sub>&#64;Stledy</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">10</td>
 <td><sub>Maseru Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Rorisang-Molapo"><img src="https://avatars.githubusercontent.com/u/226728477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rorisang-Molapo"><b>Isaac</b></a><br><sub>&#64;Rorisang-Molapo</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Maseru Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/1923k"><img src="https://avatars.githubusercontent.com/u/104436218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1923k"><b>Kefuoe Sole</b></a><br><sub>&#64;1923k</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">36</td>
-<td><sub>Lesotho</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/MissPurrple"><img src="https://avatars.githubusercontent.com/u/116587666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MissPurrple"><b>Miss Purple</b></a><br><sub>&#64;MissPurrple</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">11</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
@@ -1226,8 +1226,8 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Maseru | 228 | ████████ | #2 <a href="https://github.com/LomNtetha">&#64;LomNtetha</a> |
-| Maseru Lesotho | 35 | █▎ | #34 <a href="https://github.com/MaqhobelaKao">&#64;MaqhobelaKao</a> |
-| Lesotho Maseru | 9 | ▍ | #35 <a href="https://github.com/MoalosiLiteboho">&#64;MoalosiLiteboho</a> |
+| Maseru Lesotho | 35 | █▎ | #35 <a href="https://github.com/MaqhobelaKao">&#64;MaqhobelaKao</a> |
+| Lesotho Maseru | 9 | ▍ | #36 <a href="https://github.com/MoalosiLiteboho">&#64;MoalosiLiteboho</a> |
 | Mohale&#39;s Hoek | 5 | ▏ | #168 <a href="https://github.com/KhosiMampuru">&#64;KhosiMampuru</a> |
 | Lesotho (LS) | 3 | ▏ | #280 <a href="https://github.com/titchvivaphase">&#64;titchvivaphase</a> |
 

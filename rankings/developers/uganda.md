@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 424</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Fresh-Teacher"><img src="https://avatars.githubusercontent.com/u/98003374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fresh-Teacher"><b>Fresh Teacher</b></a><br><sub>&#64;Fresh-Teacher</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">640</td>
+<td align="right"><b>318</b></td>
+<td align="right">641</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/kidde60"><img src="https://avatars.githubusercontent.com/u/95461386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidde60"><b>GEORGE WILLIAM KIDDE</b></a><br><sub>&#64;kidde60</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">73</td>
 <td><sub>KAMPALA, UGANDA</sub></td>
 </tr>
@@ -1651,8 +1651,8 @@
 | 993 | [Paul-SSOZI](https://github.com/LadPaule) <sub>&#64;LadPaule</sub> | **8** | 80 | <sub>Kampala Uganda</sub> |
 | 994 | [sebunya](https://github.com/sebunya) <sub>&#64;sebunya</sub> | **8** | 69 | <sub>Uganda</sub> |
 | 995 | [Mwesigwa Joshua Mudde](https://github.com/Muddejosh) <sub>&#64;Muddejosh</sub> | **8** | 62 | <sub>Uganda</sub> |
-| 996 | [Tusingwire Martin](https://github.com/Palnetguy) <sub>&#64;Palnetguy</sub> | **8** | 61 | <sub>Mbarara, Uganda</sub> |
-| 997 | [OLARA Moses](https://github.com/WodPachua) <sub>&#64;WodPachua</sub> | **8** | 61 | <sub>Uganda</sub> |
+| 996 | [OLARA Moses](https://github.com/WodPachua) <sub>&#64;WodPachua</sub> | **8** | 62 | <sub>Uganda</sub> |
+| 997 | [Tusingwire Martin](https://github.com/Palnetguy) <sub>&#64;Palnetguy</sub> | **8** | 61 | <sub>Mbarara, Uganda</sub> |
 | 998 | [Gabriel Ekodo](https://github.com/gabrielekodo) <sub>&#64;gabrielekodo</sub> | **8** | 60 | <sub>Kampala, Uganda</sub> |
 | 999 | [Agumya Nyson](https://github.com/Nysonn) <sub>&#64;Nysonn</sub> | **8** | 60 | <sub>Uganda</sub> |
 | 1000 | [Kagumire Sulaiman](https://github.com/sulaiman-kagumire) <sub>&#64;sulaiman-kagumire</sub> | **8** | 60 | <sub>Kampala, Uganda</sub> |

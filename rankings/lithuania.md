@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 429</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 434</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rkkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rkkr/simple-keyboard"><b>rkkr/simple-keyboard</b></a></td>
-<td align="right"><b>1,635</b></td>
-<td align="right">377</td>
+<td align="right"><b>1,637</b></td>
+<td align="right">378</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Almantask.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Almantask/CSharp-From-Zero-To-Hero"><b>Almantask/CSharp-From-Zero-To-Hero</b></a><br><sub>C# boot camp</sub></td>
-<td align="right"><b>1,572</b></td>
+<td align="right"><b>1,571</b></td>
 <td align="right">558</td>
 <td>C#</td>
 </tr>
@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Decodo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Decodo/Decodo"><b>Decodo/Decodo</b></a><br><sub>HTTP(S)/SOCKS5 rotating residential proxies - code examples &amp; general information.</sub></td>
-<td align="right"><b>1,279</b></td>
+<td align="right"><b>1,278</b></td>
 <td align="right">60</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/ClangBuildAnalyzer"><b>aras-p/ClangBuildAnalyzer</b></a><br><sub>Clang build analysis tool using -ftime-trace</sub></td>
-<td align="right"><b>1,264</b></td>
+<td align="right"><b>1,262</b></td>
 <td align="right">78</td>
 <td>C++</td>
 </tr>

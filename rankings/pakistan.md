@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 512</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -396,21 +396,21 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/MTK911.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MTK911/Attiny85"><b>MTK911/Attiny85</b></a><br><sub>RubberDucky like payloads for DigiSpark Attiny85</sub></td>
-<td align="right"><b>1,654</b></td>
+<td align="right"><b>1,653</b></td>
 <td align="right">406</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/RainGen-RainGenerator"><b>AhmadHassan-BTed/RainGen-RainGenerator</b></a><br><sub>This repository will be used to develop a rain generator, actually it use white noises to simulate wind and have an int…</sub></td>
-<td align="right"><b>1,638</b></td>
+<td align="right"><b>1,639</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/skyw4tch3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyw4tch3r/RootKits-List-Download"><b>skyw4tch3r/RootKits-List-Download</b></a><br><sub>This is the list of all rootkits found so far on github and other sites.</sub></td>
-<td align="right"><b>1,488</b></td>
+<td align="right"><b>1,489</b></td>
 <td align="right">390</td>
 <td>—</td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/Fractal-PrivacyPolicy"><b>byted-technologies/Fractal-PrivacyPolicy</b></a></td>
-<td align="right"><b>1,412</b></td>
+<td align="right"><b>1,411</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
@@ -437,10 +437,10 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/fractalgithubreadme"><b>byted-technologies/fractalgithubreadme</b></a></td>
+<td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/MyAgentIsSchizophrenic"><b>AhmadHassan-BTed/MyAgentIsSchizophrenic</b></a><br><sub>Therapy for AI agents that forget your rules, invent functions and fake &#39;all tests pass&#39;. A Claude Code skill built on…</sub></td>
 <td align="right"><b>1,389</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -459,8 +459,8 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/ossamamehmood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ossamamehmood/Hacktoberfest"><b>ossamamehmood/Hacktoberfest</b></a><br><sub>Hacktoberfest OPEN FIRST Pull Request 🎉</sub></td>
-<td align="right"><b>1,344</b></td>
-<td align="right">4,941</td>
+<td align="right"><b>1,343</b></td>
+<td align="right">4,940</td>
 <td>—</td>
 </tr>
 <tr>
@@ -728,19 +728,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by Python (26 repositories)</summary>
+<summary><b>21 languages</b> — led by Python (27 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 26 | ████████ | 82k | #4 <a href="https://github.com/FareedKhan-dev/train-llm-from-scratch">FareedKhan-dev/train-llm-from-scratch</a> |
-| TypeScript | 14 | ████▎ | 52k | #3 <a href="https://github.com/streetwriters/notesnook">streetwriters/notesnook</a> |
-| No language detected | 10 | ███▏ | 44k | #2 <a href="https://github.com/farhanashrafdev/90DaysOfCyberSecurity">farhanashrafdev/90DaysOfCyberSecurity</a> |
+| Python | 27 | ████████ | 84k | #4 <a href="https://github.com/FareedKhan-dev/train-llm-from-scratch">FareedKhan-dev/train-llm-from-scratch</a> |
+| TypeScript | 14 | ████▏ | 52k | #3 <a href="https://github.com/streetwriters/notesnook">streetwriters/notesnook</a> |
+| No language detected | 9 | ██▋ | 43k | #2 <a href="https://github.com/farhanashrafdev/90DaysOfCyberSecurity">farhanashrafdev/90DaysOfCyberSecurity</a> |
 | JavaScript | 7 | ██▏ | 26k | #12 <a href="https://github.com/AhmadHassan-BTed/SilentSniffer">AhmadHassan-BTed/SilentSniffer</a> |
-| Kotlin | 6 | █▉ | 19k | #17 <a href="https://github.com/AhmadHassan-BTed/AhSilence">AhmadHassan-BTed/AhSilence</a> |
+| Kotlin | 6 | █▊ | 19k | #17 <a href="https://github.com/AhmadHassan-BTed/AhSilence">AhmadHassan-BTed/AhSilence</a> |
 | C++ | 5 | █▌ | 14k | #18 <a href="https://github.com/AhmadHassan-BTed/CursedTomorrow">AhmadHassan-BTed/CursedTomorrow</a> |
 | Jupyter Notebook | 5 | █▌ | 12k | #20 <a href="https://github.com/FareedKhan-dev/all-agentic-architectures">FareedKhan-dev/all-agentic-architectures</a> |
-| PHP | 4 | █▎ | 6.9k | #36 <a href="https://github.com/AhmadHassan-BTed/Attendify">AhmadHassan-BTed/Attendify</a> |
-| Swift | 4 | █▎ | 3.6k | #68 <a href="https://github.com/mzeeshanid/MZDownloadManager">mzeeshanid/MZDownloadManager</a> |
+| PHP | 4 | █▏ | 6.9k | #36 <a href="https://github.com/AhmadHassan-BTed/Attendify">AhmadHassan-BTed/Attendify</a> |
+| Swift | 4 | █▏ | 3.6k | #68 <a href="https://github.com/mzeeshanid/MZDownloadManager">mzeeshanid/MZDownloadManager</a> |
 | HTML | 3 | ▉ | 88k | #1 <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> |
 | Java | 3 | ▉ | 2.9k | #61 <a href="https://github.com/wajahatkarim3/EasyFlipView">wajahatkarim3/EasyFlipView</a> |
 | C | 2 | ▋ | 14k | #5 <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c">FareedKhan-dev/kimi-k3-in-c</a> |

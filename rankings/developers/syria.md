@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 447</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 452</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,21 +46,21 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SedrAlex"><img src="https://avatars.githubusercontent.com/u/145951659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SedrAlex"><b>Sedra Mhanna</b></a><br><sub>&#64;SedrAlex</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">49</td>
 <td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Rakwan007"><img src="https://avatars.githubusercontent.com/u/118732869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rakwan007"><b>Rakwan</b></a><br><sub>&#64;Rakwan007</sub></td>
-<td align="right"><b>308</b></td>
+<td align="right"><b>307</b></td>
 <td align="right">3</td>
 <td><sub>syria</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Loay-zeid"><img src="https://avatars.githubusercontent.com/u/157035301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Loay-zeid"><b>Loay zeid</b></a><br><sub>&#64;Loay-zeid</sub></td>
-<td align="right"><b>277</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">16</td>
 <td><sub>Aleppo</sub></td>
 </tr>
@@ -430,16 +430,16 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/RedWn"><img src="https://avatars.githubusercontent.com/u/53904716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedWn"><b>Redwan Alloush</b></a><br><sub>&#64;RedWn</sub></td>
+<td><a href="https://github.com/Ahmadjarad47"><img src="https://avatars.githubusercontent.com/u/101003861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadjarad47"><b>Ahmad Jarad</b></a><br><sub>&#64;Ahmadjarad47</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">20</td>
 <td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/Ahmadjarad47"><img src="https://avatars.githubusercontent.com/u/101003861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadjarad47"><b>Ahmad Jarad</b></a><br><sub>&#64;Ahmadjarad47</sub></td>
+<td><a href="https://github.com/RedWn"><img src="https://avatars.githubusercontent.com/u/53904716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedWn"><b>Redwan Alloush</b></a><br><sub>&#64;RedWn</sub></td>
 <td align="right"><b>40</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>

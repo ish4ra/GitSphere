@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/msanft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msanft/CVE-2025-55182"><b>msanft/CVE-2025-55182</b></a><br><sub>Explanation and full RCE PoC for CVE-2025-55182</sub></td>
-<td align="right"><b>1,437</b></td>
+<td align="right"><b>1,438</b></td>
 <td align="right">197</td>
 <td>Python</td>
 </tr>

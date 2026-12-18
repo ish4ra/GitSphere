@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../niger.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 526</sub> | <a href="../contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟢 230</sub></a> |
+| <a href="../niger.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 526</sub> | <a href="../contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟢 232</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,38 +206,38 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/yayeousmane"><img src="https://avatars.githubusercontent.com/u/58568687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yayeousmane"><b>Ousmane Soumaila Yaye</b></a><br><sub>&#64;yayeousmane</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">8</td>
-<td><sub>Niger Niamey</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/Alts-Dev"><img src="https://avatars.githubusercontent.com/u/70664201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alts-Dev"><b>de fat hum</b></a><br><sub>&#64;Alts-Dev</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/ibrahimcheik"><img src="https://avatars.githubusercontent.com/u/13889016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimcheik"><b>Amadou Moussa Ibrahim</b></a><br><sub>&#64;ibrahimcheik</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">341</td>
 <td><sub>Niamey</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/mocy111"><img src="https://avatars.githubusercontent.com/u/57912421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mocy111"><b>Moctar Yonli</b></a><br><sub>&#64;mocy111</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">62</td>
 <td><sub>Niamey</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Transega"><img src="https://avatars.githubusercontent.com/u/66330859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Transega"><b>Collins Asega Amadala</b></a><br><sub>&#64;Transega</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">22</td>
 <td><sub>Niamey Niger</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/yayeousmane"><img src="https://avatars.githubusercontent.com/u/58568687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yayeousmane"><b>Ousmane Soumaila Yaye</b></a><br><sub>&#64;yayeousmane</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">8</td>
+<td><sub>Niger Niamey</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -1186,7 +1186,7 @@
 | :-- | --: | :-- | :-- |
 | Niamey | 178 | ████████ | #2 <a href="https://github.com/kodjodevf">&#64;kodjodevf</a> |
 | Niamey-Niger | 25 | █▏ | #13 <a href="https://github.com/MLMD93">&#64;MLMD93</a> |
-| Niamey Niger | 17 | ▊ | #31 <a href="https://github.com/Transega">&#64;Transega</a> |
+| Niamey Niger | 17 | ▊ | #30 <a href="https://github.com/Transega">&#64;Transega</a> |
 | Zinder | 10 | ▌ | #53 <a href="https://github.com/F3T1W">&#64;F3T1W</a> |
 | Tahoua | 8 | ▍ | #65 <a href="https://github.com/AbdoulRDaddy">&#64;AbdoulRDaddy</a> |
 | Maradi | 5 | ▎ | #4 <a href="https://github.com/sabiou">&#64;sabiou</a> |

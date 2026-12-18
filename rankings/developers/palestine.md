@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 403</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/izadoesdev"><img src="https://avatars.githubusercontent.com/u/59828082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izadoesdev"><b>iza</b></a><br><sub>&#64;izadoesdev</sub></td>
 <td align="right"><b>275</b></td>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
@@ -1310,7 +1310,7 @@
 | 660 | [AbdAlmjed Skaik](https://github.com/abdalmjeds2000) <sub>&#64;abdalmjeds2000</sub> | **11** | 36 | <sub>Gaza-Palestine</sub> |
 | 661 | [Anas Alyan](https://github.com/AnasAlyan) <sub>&#64;AnasAlyan</sub> | **11** | 36 | <sub>Palestine</sub> |
 | 662 | [Amro Eid](https://github.com/AmroEid77) <sub>&#64;AmroEid77</sub> | **11** | 34 | <sub>Palestine</sub> |
-| 663 | [Motasem Anwar](https://github.com/Motasem20007204978) <sub>&#64;Motasem20007204978</sub> | **11** | 33 | <sub>Palestine-Gaza</sub> |
+| 663 | [Motasem Anwar](https://github.com/Motasem20007204978) <sub>&#64;Motasem20007204978</sub> | **11** | 34 | <sub>Palestine-Gaza</sub> |
 | 664 | [Mohamed salem](https://github.com/mohamedshanty) <sub>&#64;mohamedshanty</sub> | **11** | 32 | <sub>Gaza,Palestine</sub> |
 | 665 | [Yasmeen Abu Kwaik](https://github.com/YasmeenTak) <sub>&#64;YasmeenTak</sub> | **11** | 32 | <sub>Gaza, Palestine</sub> |
 | 666 | [Jamaloo](https://github.com/Jamal-SaadEddin) <sub>&#64;Jamal-SaadEddin</sub> | **11** | 31 | <sub>Nablus, Palestine</sub> |

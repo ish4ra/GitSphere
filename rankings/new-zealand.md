@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/new-zealand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/new-zealand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 523</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,22 +486,22 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/awesome-fantasy"><b>RichardLitt/awesome-fantasy</b></a><br><sub>:european&#95;castle: Fantasy literature worth reading</sub></td>
+<td align="right"><b>1,648</b></td>
+<td align="right">165</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/avkonst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avkonst/hookstate"><b>avkonst/hookstate</b></a><br><sub>The simple but very powerful and incredibly fast state management for React that is based on hooks</sub></td>
 <td align="right"><b>1,648</b></td>
 <td align="right">108</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/awesome-fantasy"><b>RichardLitt/awesome-fantasy</b></a><br><sub>:european&#95;castle: Fantasy literature worth reading</sub></td>
-<td align="right"><b>1,647</b></td>
-<td align="right">164</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">69</td>
 <td><img src="https://github.com/hardbyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardbyte/python-can"><b>hardbyte/python-can</b></a><br><sub>The can package provides controller area network support for Python developers</sub></td>
-<td align="right"><b>1,635</b></td>
+<td align="right"><b>1,637</b></td>
 <td align="right">736</td>
 <td>Python</td>
 </tr>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu"><b>ChenYilong/CollectionViewClassifyMenu</b></a><br><sub>CollectionView做的两级菜单，可以折叠第二级菜单。应用场景：taglist、弹幕、搜索备选框、联系人tag. A cross-platform library (iOS, Android, Flutter, React Nat…</sub></td>
+<td align="right"><b>1,528</b></td>
+<td align="right">358</td>
+<td>ArkTS</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/SmileyChris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmileyChris/django-countries"><b>SmileyChris/django-countries</b></a><br><sub>A Django application that provides country choices for use with forms, flag icons static files, and a country field for…</sub></td>
 <td align="right"><b>1,528</b></td>
 <td align="right">297</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu"><b>ChenYilong/CollectionViewClassifyMenu</b></a><br><sub>CollectionView做的两级菜单，可以折叠第二级菜单。应用场景：taglist、弹幕、搜索备选框、联系人tag</sub></td>
-<td align="right"><b>1,527</b></td>
-<td align="right">358</td>
-<td>ArkTS</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -558,13 +558,13 @@
 <td align="right">77</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/username-anarchy"><b>urbanadventurer/username-anarchy</b></a><br><sub>Username tools for penetration testing</sub></td>
 <td align="right"><b>1,520</b></td>
-<td align="right">165</td>
+<td align="right">164</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/meganz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meganz/sdk"><b>meganz/sdk</b></a><br><sub>MEGA C++ SDK</sub></td>
-<td align="right"><b>1,480</b></td>
+<td align="right"><b>1,479</b></td>
 <td align="right">601</td>
 <td>C++</td>
 </tr>
@@ -572,27 +572,27 @@
 <td align="right">79</td>
 <td><img src="https://github.com/denandz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denandz/sourcemapper"><b>denandz/sourcemapper</b></a><br><sub>Extract JavaScript source trees from Sourcemap files</sub></td>
 <td align="right"><b>1,477</b></td>
-<td align="right">146</td>
+<td align="right">147</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/ElementZoom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElementZoom/Material-Design-3-Dynamic-Mobile-Dashboard"><b>ElementZoom/Material-Design-3-Dynamic-Mobile-Dashboard</b></a> <sub>archived</sub><br><sub>Dynamic, adaptive Material Design 3 dashboard for Home Assistant with a transparent, modern aesthetic</sub></td>
-<td align="right"><b>1,460</b></td>
-<td align="right">46</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><img src="https://github.com/SamJoan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamJoan/droopescan"><b>SamJoan/droopescan</b></a><br><sub>A plugin-based scanner that aids security researchers in identifying issues with several CMSs, mainly Drupal &amp; Silverst…</sub></td>
-<td align="right"><b>1,459</b></td>
+<td align="right"><b>1,460</b></td>
 <td align="right">268</td>
 <td>HTML</td>
 </tr>
 <tr>
+<td align="right">81</td>
+<td><img src="https://github.com/ElementZoom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElementZoom/Material-Design-3-Dynamic-Mobile-Dashboard"><b>ElementZoom/Material-Design-3-Dynamic-Mobile-Dashboard</b></a> <sub>archived</sub><br><sub>Dynamic, adaptive Material Design 3 dashboard for Home Assistant with a transparent, modern aesthetic</sub></td>
+<td align="right"><b>1,459</b></td>
+<td align="right">46</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">82</td>
 <td><img src="https://github.com/scottmckendry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scottmckendry/cyberdream.nvim"><b>scottmckendry/cyberdream.nvim</b></a><br><sub>🤖💤 High-contrast, Futuristic &amp; Vibrant Neovim Colorscheme</sub></td>
-<td align="right"><b>1,446</b></td>
+<td align="right"><b>1,448</b></td>
 <td align="right">61</td>
 <td>Lua</td>
 </tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/midarrlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/midarrlabs/midarr-server"><b>midarrlabs/midarr-server</b></a><br><sub>🔥Midarr, the minimal lightweight media server.</sub></td>
-<td align="right"><b>1,404</b></td>
+<td align="right"><b>1,403</b></td>
 <td align="right">40</td>
 <td>Elixir</td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/jaedb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaedb/Iris"><b>jaedb/Iris</b></a><br><sub>Discover, explore and manage your music library across multiple sources with this beautiful web-based interface. Iris i…</sub></td>
-<td align="right"><b>1,242</b></td>
+<td align="right"><b>1,241</b></td>
 <td align="right">156</td>
 <td>JavaScript</td>
 </tr>
@@ -683,8 +683,8 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/yo-WASSUP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yo-WASSUP/Good-Badminton"><b>yo-WASSUP/Good-Badminton</b></a><br><sub>🏸 AI Badminton Hawk-Eye System</sub></td>
-<td align="right"><b>1,220</b></td>
-<td align="right">310</td>
+<td align="right"><b>1,222</b></td>
+<td align="right">311</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -752,7 +752,7 @@
 | Kotlin | 1 | ▋ | 1.9k | #54 <a href="https://github.com/meganz/android">meganz/android</a> |
 | PowerShell | 1 | ▋ | 1.7k | #63 <a href="https://github.com/Windos/BurntToast">Windos/BurntToast</a> |
 | Makefile | 1 | ▋ | 1.6k | #70 <a href="https://github.com/thenickdude/wacom-driver-fix">thenickdude/wacom-driver-fix</a> |
-| ArkTS | 1 | ▋ | 1.5k | #75 <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu">ChenYilong/CollectionViewClassifyMenu</a> |
+| ArkTS | 1 | ▋ | 1.5k | #74 <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu">ChenYilong/CollectionViewClassifyMenu</a> |
 | Lua | 1 | ▋ | 1.4k | #82 <a href="https://github.com/scottmckendry/cyberdream.nvim">scottmckendry/cyberdream.nvim</a> |
 | Java | 1 | ▋ | 1.2k | #96 <a href="https://github.com/aizhimou/pigeon-pod">aizhimou/pigeon-pod</a> |
 | Solidity | 1 | ▋ | 1.2k | #100 <a href="https://github.com/Arachnid/solidity-stringutils">Arachnid/solidity-stringutils</a> |

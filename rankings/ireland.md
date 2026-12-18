@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 529</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 537</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/cliphist"><b>sentriz/cliphist</b></a><br><sub>Wayland clipboard manager with support for multimedia</sub></td>
-<td align="right"><b>1,590</b></td>
+<td align="right"><b>1,591</b></td>
 <td align="right">47</td>
 <td>Go</td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/WeebLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeebLabs/DSPi"><b>WeebLabs/DSPi</b></a><br><sub>A fully featured audio DSP firmware for the Raspberry Pi Pico (RP2040) and Pico 2 (RP2350). Official Discord: https://d…</sub></td>
-<td align="right"><b>1,483</b></td>
+<td align="right"><b>1,484</b></td>
 <td align="right">111</td>
 <td>C</td>
 </tr>
@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><img src="https://github.com/fermoya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fermoya/SwiftUIPager"><b>fermoya/SwiftUIPager</b></a><br><sub>Native Pager in SwiftUI</sub></td>
 <td align="right"><b>1,471</b></td>
-<td align="right">196</td>
+<td align="right">195</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -634,23 +634,23 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/0xnobody.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xnobody/vmpdump"><b>0xnobody/vmpdump</b></a><br><sub>A dynamic VMP dumper and import fixer, powered by VTIL.</sub></td>
-<td align="right"><b>1,455</b></td>
+<td align="right"><b>1,454</b></td>
 <td align="right">232</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/fandreuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fandreuz/TUI-ConsoleLauncher"><b>fandreuz/TUI-ConsoleLauncher</b></a><br><sub>Linux CLI Launcher for Android</sub></td>
+<td align="right"><b>1,450</b></td>
+<td align="right">336</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/v7"><b>cesanta/v7</b></a><br><sub>Embedded JavaScript engine for C/C++</sub></td>
 <td align="right"><b>1,450</b></td>
 <td align="right">180</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/fandreuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fandreuz/TUI-ConsoleLauncher"><b>fandreuz/TUI-ConsoleLauncher</b></a><br><sub>Linux CLI Launcher for Android</sub></td>
-<td align="right"><b>1,448</b></td>
-<td align="right">333</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -704,14 +704,14 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/conorluddy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/conorluddy/ios-simulator-skill"><b>conorluddy/ios-simulator-skill</b></a><br><sub>XCode CLI &amp; Simulator Skill. Progressive disclosure of output. Minimises context &amp; token use. Lets AI agents build, run…</sub></td>
-<td align="right"><b>1,365</b></td>
+<td align="right"><b>1,367</b></td>
 <td align="right">107</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/Arnklit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arnklit/Waterways"><b>Arnklit/Waterways</b></a><br><sub>A tool to generate river meshes with flow and foam maps based on bezier curves.</sub></td>
-<td align="right"><b>1,361</b></td>
+<td align="right"><b>1,363</b></td>
 <td align="right">95</td>
 <td>GDScript</td>
 </tr>

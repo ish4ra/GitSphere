@@ -5,7 +5,7 @@
 "country": {"code":"GE","name":"Georgia","slug":"georgia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":9,"candidates":1608,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":25,"terms":166,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":9,"candidates":1732,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":25,"terms":166,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ2Mjc5MjI=","login":"thecodeholic","name":"TheCodeholic","url":"https://github.com/thecodeholic","avatarUrl":"https://avatars.githubusercontent.com/u/4627922?s=80&v=4","followers":3771,"publicRepos":122,"location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjY4Nzc3Mzc=","login":"riseansmal","name":"Ri Sean Smal","url":"https://github.com/riseansmal","avatarUrl":"https://avatars.githubusercontent.com/u/6877737?s=80&v=4","followers":2618,"publicRepos":370,"location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"},
@@ -28,7 +28,7 @@
   {"rank":19,"id":"MDQ6VXNlcjI0NTg1MTYw","login":"tornikegomareli","name":"Tornike Gomareli","url":"https://github.com/tornikegomareli","avatarUrl":"https://avatars.githubusercontent.com/u/24585160?s=80&v=4","followers":338,"publicRepos":162,"location":"Tbilisi","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":20,"id":"MDQ6VXNlcjE2NDk1Mjcy","login":"anarh1st47","name":"Dmitry","url":"https://github.com/anarh1st47","avatarUrl":"https://avatars.githubusercontent.com/u/16495272?s=80&v=4","followers":319,"publicRepos":35,"location":"Georgia, Tbilisi","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"},
   {"rank":21,"id":"MDQ6VXNlcjUzNjQ=","login":"andreyvit","name":"Andrey Tarantsov","url":"https://github.com/andreyvit","avatarUrl":"https://avatars.githubusercontent.com/u/5364?s=80&v=4","followers":298,"publicRepos":253,"location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"},
-  {"rank":22,"id":"MDQ6VXNlcjg4NzE2MTU=","login":"DimiMikadze","name":"Dimi Mikadze","url":"https://github.com/DimiMikadze","avatarUrl":"https://avatars.githubusercontent.com/u/8871615?s=80&v=4","followers":279,"publicRepos":24,"location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"},
+  {"rank":22,"id":"MDQ6VXNlcjg4NzE2MTU=","login":"DimiMikadze","name":"Dimi Mikadze","url":"https://github.com/DimiMikadze","avatarUrl":"https://avatars.githubusercontent.com/u/8871615?s=80&v=4","followers":278,"publicRepos":24,"location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"},
   {"rank":23,"id":"MDQ6VXNlcjEyODg2NjQw","login":"glitchcore","name":"coreglitch","url":"https://github.com/glitchcore","avatarUrl":"https://avatars.githubusercontent.com/u/12886640?s=80&v=4","followers":272,"publicRepos":69,"location":"Tbilisi","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":24,"id":"MDQ6VXNlcjExMzkwNTA=","login":"Stichoza","name":"Levan Velijanashvili","url":"https://github.com/Stichoza","avatarUrl":"https://avatars.githubusercontent.com/u/1139050?s=80&v=4","followers":263,"publicRepos":46,"location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"},
   {"rank":25,"id":"MDQ6VXNlcjU5Mzg4OTM=","login":"tatocaster","name":"Merab Tato Kutalia","url":"https://github.com/tatocaster","avatarUrl":"https://avatars.githubusercontent.com/u/5938893?s=80&v=4","followers":262,"publicRepos":56,"location":"Tbilisi","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjc2NzA0NDUz","login":"Bricks666","name":"Kirill Tsygankov","url":"https://github.com/Bricks666","avatarUrl":"https://avatars.githubusercontent.com/u/76704453?s=80&v=4","followers":9,"publicRepos":57,"location":"Georgia, Tbilisi","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjU3Mzg5Nzk2","login":"giorgikh93","name":"Giorgi Khatiashvili","url":"https://github.com/giorgikh93","avatarUrl":"https://avatars.githubusercontent.com/u/57389796?s=80&v=4","followers":9,"publicRepos":53,"location":"Georgia, Tbilisi","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "bf0aa3b94d685124",
-"updatedAt": "2026-12-18T23:06:51.963Z",
+"contentHash": "5037e291ce82ed23",
+"updatedAt": "2026-12-18T23:48:46.485Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-18T23:06:51.963Z"
+"generatedAt": "2026-12-18T23:48:46.485Z"
 }

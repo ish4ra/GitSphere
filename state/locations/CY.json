@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T22:02:09.817Z",
 "terms": {"count":105,"fingerprint":"105:a2074f74"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Cyprus","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:04Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:09.817Z","stats":{"splits":30,"leaves":30,"pages":132}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":162,"pages":132,"accounts":5403},
-"updatedAt": "2026-11-22T22:02:09.817Z"
+"stats": {"requests":168,"pages":138,"accounts":5699},
+"updatedAt": "2026-12-18T23:24:57.452Z"
 }

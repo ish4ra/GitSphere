@@ -17,7 +17,7 @@
   {"rank":8,"id":"MDQ6VXNlcjkwMDc4Mzg=","login":"Vedenin","name":"Slava Vedenin","url":"https://github.com/Vedenin","avatarUrl":"https://avatars.githubusercontent.com/u/9007838?s=80&v=4","followers":378,"publicRepos":33,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
   {"rank":9,"id":"MDQ6VXNlcjM5OTc0Mzk=","login":"kmkz","name":"Bourbon Jean-Marie","url":"https://github.com/kmkz","avatarUrl":"https://avatars.githubusercontent.com/u/3997439?s=80&v=4","followers":374,"publicRepos":18,"location":"Ëlwen (LU)","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"},
   {"rank":10,"id":"MDQ6VXNlcjYxNTk0Mzc=","login":"MathisHammel","name":"Mathis HAMMEL","url":"https://github.com/MathisHammel","avatarUrl":"https://avatars.githubusercontent.com/u/6159437?s=80&v=4","followers":373,"publicRepos":32,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
-  {"rank":11,"id":"MDQ6VXNlcjM5Mjk0Mzg=","login":"fmind","name":"Médéric Hurier (Fmind)","url":"https://github.com/fmind","avatarUrl":"https://avatars.githubusercontent.com/u/3929438?s=80&v=4","followers":313,"publicRepos":175,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
+  {"rank":11,"id":"MDQ6VXNlcjM5Mjk0Mzg=","login":"fmind","name":"Médéric Hurier (Fmind)","url":"https://github.com/fmind","avatarUrl":"https://avatars.githubusercontent.com/u/3929438?s=80&v=4","followers":313,"publicRepos":176,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
   {"rank":12,"id":"MDQ6VXNlcjg0NjIw","login":"SvenGDK","name":"SvenGDK","url":"https://github.com/SvenGDK","avatarUrl":"https://avatars.githubusercontent.com/u/84620?s=80&v=4","followers":312,"publicRepos":16,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
   {"rank":13,"id":"MDQ6VXNlcjIyMjE5OA==","login":"morteza","name":"Morteza Ansarinia","url":"https://github.com/morteza","avatarUrl":"https://avatars.githubusercontent.com/u/222198?s=80&v=4","followers":301,"publicRepos":65,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
   {"rank":14,"id":"MDQ6VXNlcjEwMzIxNTY=","login":"andreafabrizi","name":"Andrea Fabrizi","url":"https://github.com/andreafabrizi","avatarUrl":"https://avatars.githubusercontent.com/u/1032156?s=80&v=4","followers":289,"publicRepos":14,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOC604zQ","login":"TheAlchemistCode","name":"Chris Lyon","url":"https://github.com/TheAlchemistCode","avatarUrl":"https://avatars.githubusercontent.com/u/195901645?s=80&v=4","followers":5,"publicRepos":7,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjMwMjk3MTYz","login":"wearindesigna","name":"Ricardo","url":"https://github.com/wearindesigna","avatarUrl":"https://avatars.githubusercontent.com/u/30297163?s=80&v=4","followers":5,"publicRepos":7,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "9e72cd63cb5dfe1c",
-"updatedAt": "2026-12-18T23:06:51.963Z",
+"contentHash": "c6051d600c5ef20a",
+"updatedAt": "2026-12-18T23:48:46.485Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T23:06:51.963Z"
+"generatedAt": "2026-12-18T23:48:46.485Z"
 }

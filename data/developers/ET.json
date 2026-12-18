@@ -5,7 +5,7 @@
 "country": {"code":"ET","name":"Ethiopia","slug":"ethiopia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":17,"candidates":1996,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":142,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":17,"candidates":2029,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":142,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBwV64g","login":"Ambesawi","name":"Aman Brhane","url":"https://github.com/Ambesawi","avatarUrl":"https://avatars.githubusercontent.com/u/117799650?s=80&v=4","followers":3609,"publicRepos":62,"location":"Addis Ababa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"U_kgDOC7tGwA","login":"yonana-sahile","name":"Yonas Sahile Weldetsadik","url":"https://github.com/yonana-sahile","avatarUrl":"https://avatars.githubusercontent.com/u/196822720?s=80&v=4","followers":3459,"publicRepos":15,"location":"Addis Ababa, Ethiopia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCAtK1g","login":"Leta-Asefa","name":"Leta Asefa","url":"https://github.com/Leta-Asefa","avatarUrl":"https://avatars.githubusercontent.com/u/134957782?s=80&v=4","followers":17,"publicRepos":44,"location":"Ethiopia - Addis Ababa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjYxNTQ2MzA0","login":"AtoBrightSide","name":"Abel Mesele","url":"https://github.com/AtoBrightSide","avatarUrl":"https://avatars.githubusercontent.com/u/61546304?s=80&v=4","followers":17,"publicRepos":41,"location":"Addis Ababa, Ethiopia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "cb3e51a0db0965a8",
-"updatedAt": "2026-12-18T23:06:51.963Z",
+"contentHash": "5e6871ebcd97b1a4",
+"updatedAt": "2026-12-18T23:48:46.485Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T23:06:51.963Z"
+"generatedAt": "2026-12-18T23:48:46.485Z"
 }

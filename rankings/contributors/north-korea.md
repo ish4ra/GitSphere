@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 204</sub> |
+| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 205</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>204</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>205</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
 
 </div>
 
@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/PookiePepelsss"><img src="https://avatars.githubusercontent.com/u/125786325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PookiePepelsss"><b>Pookie</b></a><br><sub>&#64;PookiePepelsss · 6 followers</sub></td>
-<td align="right"><b>377</b></td>
-<td align="right">373</td>
-<td align="right">0</td>
+<td align="right"><b>381</b></td>
+<td align="right">374</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -260,15 +260,6 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Pigatronee"><img src="https://avatars.githubusercontent.com/u/201951740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pigatronee"><b>PigObsessedGameDev</b></a><br><sub>&#64;Pigatronee · 1 followers</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">120</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/youcodecowboy"><img src="https://avatars.githubusercontent.com/u/189040547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youcodecowboy"><b>cowboy</b></a><br><sub>&#64;youcodecowboy · 0 followers</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">98</td>
@@ -277,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Meresye"><img src="https://avatars.githubusercontent.com/u/121928773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meresye"><b>Meresye</b></a><br><sub>&#64;Meresye · 5 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">81</td>
@@ -286,7 +277,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/EwingYangs"><img src="https://avatars.githubusercontent.com/u/24787600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EwingYangs"><b>Ewing</b></a><br><sub>&#64;EwingYangs · 95 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">91</td>
@@ -295,7 +286,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/RefrigerationUnit"><img src="https://avatars.githubusercontent.com/u/167022004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RefrigerationUnit"><b>Julio Viejo</b></a><br><sub>&#64;RefrigerationUnit · 1 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">105</td>
@@ -304,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/mokz99"><img src="https://avatars.githubusercontent.com/u/276644444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mokz99"><b>Simon Mokz</b></a><br><sub>&#64;mokz99 · 0 followers</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">102</td>
@@ -313,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/chr-asdfgh"><img src="https://avatars.githubusercontent.com/u/54096724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chr-asdfgh"><b>Christian</b></a><br><sub>&#64;chr-asdfgh · 1 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">93</td>
@@ -322,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/uferis"><img src="https://avatars.githubusercontent.com/u/129547584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uferis"><b>Emka</b></a><br><sub>&#64;uferis · 0 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">60</td>
@@ -331,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/kjj07dev"><img src="https://avatars.githubusercontent.com/u/268797198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kjj07dev"><b>kjj07dev</b></a><br><sub>&#64;kjj07dev · 0 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">81</td>
@@ -340,13 +331,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/1zumiSagiri"><img src="https://avatars.githubusercontent.com/u/120144270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1zumiSagiri"><b>1zumiSagiri</b></a><br><sub>&#64;1zumiSagiri · 7 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">59</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/Pigatronee"><img src="https://avatars.githubusercontent.com/u/201951740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pigatronee"><b>PigObsessedGameDev</b></a><br><sub>&#64;Pigatronee · 1 followers</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">81</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–204
+### Ranks 101–205
 
 <details>
-<summary><b>Ranks 101–204</b></summary>
+<summary><b>Ranks 101–205</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1038,6 +1038,7 @@
 | 202 | [vrKnight-Denise-1999](https://github.com/vrKnight-Denise-1999) <sub>&#64;vrKnight-Denise-1999</sub> | **1** | 0 | 0 | 0 | 0 |
 | 203 | [Ankhi](https://github.com/xnkhi) <sub>&#64;xnkhi</sub> | **1** | 0 | 0 | 0 | 0 |
 | 204 | [xqFeliciaGallegos1992](https://github.com/xqFeliciaGallegos1992) <sub>&#64;xqFeliciaGallegos1992</sub> | **1** | 0 | 0 | 0 | 0 |
+| 205 | [Florr.io](https://github.com/zorrpro) <sub>&#64;zorrpro</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1055,8 +1056,8 @@
 | 5 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **30** | #24 |
 | 6 | [ℙ𝕒𝕣𝕜 𝕁𝕚𝕟 ℍ𝕪𝕠𝕜 🥷 (景星勳章).](https://github.com/parkjin-hyok) <sub>&#64;parkjin-hyok</sub> | **26** | #18 |
 | 7 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **23** | #21 |
-| 8 | [cowboy](https://github.com/youcodecowboy) <sub>&#64;youcodecowboy</sub> | **16** | #28 |
-| 9 | [1zumiSagiri](https://github.com/1zumiSagiri) <sub>&#64;1zumiSagiri</sub> | **16** | #36 |
+| 8 | [cowboy](https://github.com/youcodecowboy) <sub>&#64;youcodecowboy</sub> | **16** | #27 |
+| 9 | [1zumiSagiri](https://github.com/1zumiSagiri) <sub>&#64;1zumiSagiri</sub> | **16** | #35 |
 | 10 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **15** | #54 |
 
 </details>
@@ -1085,9 +1086,9 @@
 | 🥈 | [BlurryRect](https://github.com/blurryrect) <sub>&#64;blurryrect</sub> | **9** | #22 |
 | 🥉 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #54 |
 | 4 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **7** | #77 |
-| 5 | [Ewing](https://github.com/EwingYangs) <sub>&#64;EwingYangs</sub> | **6** | #30 |
+| 5 | [Ewing](https://github.com/EwingYangs) <sub>&#64;EwingYangs</sub> | **6** | #29 |
 | 6 | [Lurben Flurbenstein](https://github.com/mdlsvensson) <sub>&#64;mdlsvensson</sub> | **4** | #1 |
-| 7 | [1zumiSagiri](https://github.com/1zumiSagiri) <sub>&#64;1zumiSagiri</sub> | **4** | #36 |
+| 7 | [1zumiSagiri](https://github.com/1zumiSagiri) <sub>&#64;1zumiSagiri</sub> | **4** | #35 |
 | 8 | [Radless0](https://github.com/Radless0) <sub>&#64;Radless0</sub> | **3** | #41 |
 | 9 | [lijiaxing1997](https://github.com/lijiaxing1997) <sub>&#64;lijiaxing1997</sub> | **3** | #44 |
 | 10 | [JOHNXTOPS](https://github.com/johnxedge) <sub>&#64;johnxedge</sub> | **3** | #89 |
@@ -1098,7 +1099,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 562 of 565 discovered developers (3 awaiting measurement).
+- **Measured:** 565 of 565 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 73 of 130 in round 1.

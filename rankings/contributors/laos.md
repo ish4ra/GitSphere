@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟡 696</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 259</sub> |
+| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟡 696</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 263</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>259</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>263</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–259
+### Ranks 101–263
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1077,30 +1077,34 @@
 | 241 | [Lemthong](https://github.com/lemthong) <sub>&#64;lemthong</sub> | **1** | 0 | 0 | 0 | 0 |
 | 242 | [Yu Moua](https://github.com/ucoder80) <sub>&#64;ucoder80</sub> | **1** | 0 | 0 | 0 | 0 |
 | 243 | [MrVR](https://github.com/vr-techcsl) <sub>&#64;vr-techcsl</sub> | **1** | 0 | 0 | 1 | 0 |
-| 244 | [Tita](https://github.com/ayongta-oss) <sub>&#64;ayongta-oss</sub> | **1** | 0 | 0 | 0 | 0 |
-| 245 | [bilake](https://github.com/bilake) <sub>&#64;bilake</sub> | **1** | 0 | 0 | 0 | 1 |
-| 246 | [Bobo Bouahom](https://github.com/bouahth2018) <sub>&#64;bouahth2018</sub> | **1** | 0 | 0 | 0 | 0 |
-| 247 | [ClashDarZar](https://github.com/ClashDarzar) <sub>&#64;ClashDarzar</sub> | **1** | 0 | 0 | 0 | 0 |
-| 248 | [keo](https://github.com/keo12) <sub>&#64;keo12</sub> | **1** | 0 | 0 | 0 | 0 |
-| 249 | [MTonz-2](https://github.com/MTonz-2) <sub>&#64;MTonz-2</sub> | **1** | 0 | 0 | 0 | 0 |
-| 250 | [Broken](https://github.com/pheangphxnwili445-code) <sub>&#64;pheangphxnwili445-code</sub> | **1** | 0 | 0 | 0 | 0 |
+| 244 | [Adam Eve](https://github.com/avaradam2020) <sub>&#64;avaradam2020</sub> | **1** | 0 | 0 | 0 | 0 |
+| 245 | [Tita](https://github.com/ayongta-oss) <sub>&#64;ayongta-oss</sub> | **1** | 0 | 0 | 0 | 0 |
+| 246 | [bilake](https://github.com/bilake) <sub>&#64;bilake</sub> | **1** | 0 | 0 | 0 | 1 |
+| 247 | [Bobo Bouahom](https://github.com/bouahth2018) <sub>&#64;bouahth2018</sub> | **1** | 0 | 0 | 0 | 0 |
+| 248 | [ClashDarZar](https://github.com/ClashDarzar) <sub>&#64;ClashDarzar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 249 | [keo](https://github.com/keo12) <sub>&#64;keo12</sub> | **1** | 0 | 0 | 0 | 0 |
+| 250 | [MTonz-2](https://github.com/MTonz-2) <sub>&#64;MTonz-2</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
 <details>
-<summary><b>Ranks 251–259</b></summary>
+<summary><b>Ranks 251–263</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [SourceDev-Lab](https://github.com/SourceDev-Lab) <sub>&#64;SourceDev-Lab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 252 | [Xaykham INTHAVONG](https://github.com/xaykham) <sub>&#64;xaykham</sub> | **1** | 0 | 0 | 0 | 0 |
-| 253 | [PNST97687484](https://github.com/02097687484) <sub>&#64;02097687484</sub> | **1** | 0 | 0 | 0 | 0 |
-| 254 | [AIF Teams](https://github.com/aifitsoftware-cyber) <sub>&#64;aifitsoftware-cyber</sub> | **1** | 0 | 0 | 0 | 0 |
-| 255 | [ailatech solutions](https://github.com/ailatech-solutions) <sub>&#64;ailatech-solutions</sub> | **1** | 0 | 0 | 0 | 0 |
-| 256 | [thai nguyen](https://github.com/aiyviengsport-byte) <sub>&#64;aiyviengsport-byte</sub> | **1** | 0 | 0 | 0 | 0 |
-| 257 | [ArchiBo](https://github.com/ArchiB0) <sub>&#64;ArchiB0</sub> | **1** | 0 | 0 | 0 | 0 |
-| 258 | [Nanthigna Phissamay](https://github.com/Nanthigna) <sub>&#64;Nanthigna</sub> | **1** | 0 | 0 | 0 | 1 |
-| 259 | [Dueo](https://github.com/Taithong) <sub>&#64;Taithong</sub> | **1** | 0 | 0 | 0 | 0 |
+| 251 | [Broken](https://github.com/pheangphxnwili445-code) <sub>&#64;pheangphxnwili445-code</sub> | **1** | 0 | 0 | 0 | 0 |
+| 252 | [SourceDev-Lab](https://github.com/SourceDev-Lab) <sub>&#64;SourceDev-Lab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 253 | [Xaykham INTHAVONG](https://github.com/xaykham) <sub>&#64;xaykham</sub> | **1** | 0 | 0 | 0 | 0 |
+| 254 | [PNST97687484](https://github.com/02097687484) <sub>&#64;02097687484</sub> | **1** | 0 | 0 | 0 | 0 |
+| 255 | [AIF Teams](https://github.com/aifitsoftware-cyber) <sub>&#64;aifitsoftware-cyber</sub> | **1** | 0 | 0 | 0 | 0 |
+| 256 | [ailatech solutions](https://github.com/ailatech-solutions) <sub>&#64;ailatech-solutions</sub> | **1** | 0 | 0 | 0 | 0 |
+| 257 | [thai nguyen](https://github.com/aiyviengsport-byte) <sub>&#64;aiyviengsport-byte</sub> | **1** | 0 | 0 | 0 | 0 |
+| 258 | [ArchiBo](https://github.com/ArchiB0) <sub>&#64;ArchiB0</sub> | **1** | 0 | 0 | 0 | 0 |
+| 259 | [Daophasith Southummavong](https://github.com/besttimetotraveltolaos) <sub>&#64;besttimetotraveltolaos</sub> | **1** | 0 | 0 | 0 | 0 |
+| 260 | [Boonpon Kaewkhamphiw](https://github.com/bounponedt2-eng) <sub>&#64;bounponedt2-eng</sub> | **1** | 0 | 0 | 0 | 0 |
+| 261 | [Chanthavisap](https://github.com/chanthavisapsisamouth) <sub>&#64;chanthavisapsisamouth</sub> | **1** | 0 | 0 | 0 | 0 |
+| 262 | [Nanthigna Phissamay](https://github.com/Nanthigna) <sub>&#64;Nanthigna</sub> | **1** | 0 | 0 | 0 | 1 |
+| 263 | [Dueo](https://github.com/Taithong) <sub>&#64;Taithong</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1164,7 +1168,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 583 of 696 discovered developers (113 awaiting measurement).
+- **Measured:** 590 of 696 discovered developers (106 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 71 of 112 in round 1.
