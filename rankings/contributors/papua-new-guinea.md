@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟢 753</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 266</sub> |
+| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟢 753</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 268</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>266</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>268</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–266
+### Ranks 101–268
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–266</b></summary>
+<summary><b>Ranks 251–268</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1104,10 +1104,12 @@
 | 260 | [Rami maxon](https://github.com/ramimaxon1234-code) <sub>&#64;ramimaxon1234-code</sub> | **1** | 0 | 0 | 0 | 0 |
 | 261 | [Dahan Timinai](https://github.com/202412232-pixel) <sub>&#64;202412232-pixel</sub> | **1** | 0 | 0 | 0 | 0 |
 | 262 | [Warakum Stap long HAGEN](https://github.com/a1nn3) <sub>&#64;a1nn3</sub> | **1** | 0 | 0 | 0 | 0 |
-| 263 | [Enoch WIMBERA](https://github.com/enochwimbera) <sub>&#64;enochwimbera</sub> | **1** | 0 | 0 | 0 | 0 |
-| 264 | [Sandro Kave](https://github.com/kavesaohm9-cmd) <sub>&#64;kavesaohm9-cmd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 265 | [Roland&#95;V](https://github.com/rvara) <sub>&#64;rvara</sub> | **1** | 0 | 0 | 0 | 0 |
-| 266 | [Von](https://github.com/Walizopa) <sub>&#64;Walizopa</sub> | **1** | 0 | 0 | 0 | 0 |
+| 263 | [Adde Kalu](https://github.com/addekalu) <sub>&#64;addekalu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 264 | [Andrew Arnold](https://github.com/andrew-arnold-omhl) <sub>&#64;andrew-arnold-omhl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 265 | [Enoch WIMBERA](https://github.com/enochwimbera) <sub>&#64;enochwimbera</sub> | **1** | 0 | 0 | 0 | 0 |
+| 266 | [Sandro Kave](https://github.com/kavesaohm9-cmd) <sub>&#64;kavesaohm9-cmd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 267 | [Roland&#95;V](https://github.com/rvara) <sub>&#64;rvara</sub> | **1** | 0 | 0 | 0 | 0 |
+| 268 | [Von](https://github.com/Walizopa) <sub>&#64;Walizopa</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1168,7 +1170,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 602 of 753 discovered developers (151 awaiting measurement).
+- **Measured:** 611 of 753 discovered developers (142 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

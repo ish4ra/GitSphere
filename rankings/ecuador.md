@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 507</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;51k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;52k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EC.json">JSON</a>
 
 </div>
 
@@ -171,556 +171,556 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/GuptaAminata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuptaAminata/cartoon-animator-5-pipeline"><b>GuptaAminata/cartoon-animator-5-pipeline</b></a><br><sub>Reallusion&#39;s Cartoon Animator 5 Pipeline packages the studio&#39;s 2D animation suite for Windows production workflows, wit…</sub></td>
+<td align="right"><b>363</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/shirley-fisher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirley-fisher/autodesk-autocad-map-3d-2026"><b>shirley-fisher/autodesk-autocad-map-3d-2026</b></a><br><sub>Autodesk AutoCAD Map 3D 2026 is Autodesk&#39;s GIS-focused CAD platform for Windows, combining map data with drafting tools…</sub></td>
+<td align="right"><b>362</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/Jain-naledi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jain-naledi/world-machine-basic"><b>Jain-naledi/world-machine-basic</b></a><br><sub>World Machine Basic; procedural terrain generation for Windows desktop; node-based erosion, fractal noise layering and…</sub></td>
+<td align="right"><b>361</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/dmgk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmgk/faker"><b>dmgk/faker</b></a><br><sub>A library for generating fake data such as names, addresses, and phone numbers.</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">37</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">26</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-status-board"><b>asantibanez/livewire-status-board</b></a><br><sub>Livewire component to show records according to their current status</sub></td>
 <td align="right"><b>339</b></td>
 <td align="right">87</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/cyberspy"><b>Darkmux/cyberspy</b></a><br><sub>Plugin for Termux in order to extend its functions.</sub></td>
 <td align="right"><b>337</b></td>
 <td align="right">16</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">28</td>
 <td><img src="https://github.com/darwin-morocho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwin-morocho/OneCalendarView"><b>darwin-morocho/OneCalendarView</b></a><br><sub>CalendarView Personalizado para desarrolladores android</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">40</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">29</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBotLite-MD"><b>GataNina-Li/GataBotLite-MD</b></a><br><sub>𝗕𝗶𝗲𝗻𝘃𝗲𝗻𝗶𝗱𝗼(𝗮)!! 𝗘𝘅𝗽𝗹𝗼𝗿𝗮 𝗲𝘀𝘁𝗲 𝗿𝗲𝗽𝗼𝘀𝗶𝘁𝗼𝗿𝗶𝗼, 𝗚𝗮𝘁𝗮𝗕𝗼𝘁𝗟𝗶𝘁𝗲-𝗠𝗗 🌸 𝗲𝘀 𝘂𝗻 𝗕�…</sub></td>
 <td align="right"><b>296</b></td>
 <td align="right">659</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">30</td>
 <td><img src="https://github.com/shoniisrael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shoniisrael/Platzi-Tests"><b>shoniisrael/Platzi-Tests</b></a><br><sub>Evaluación de cuestionarios de habilidades en Platzi, respuestas y preguntas.</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">158</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">31</td>
 <td><img src="https://github.com/TaurusOmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaurusOmar/psobf"><b>TaurusOmar/psobf</b></a><br><sub>PowerShell Obfuscator</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">37</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">32</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">12</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">33</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/sssnake"><b>AngelJumbo/sssnake</b></a><br><sub>cli snake game that plays itself</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">17</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">34</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-resource-time-grid"><b>asantibanez/livewire-resource-time-grid</b></a><br><sub>Laravel Livewire component to show Events by time and resource in a good looking grid</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">46</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">35</td>
 <td><img src="https://github.com/CondorCoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CondorCoders/github-readme-profile"><b>CondorCoders/github-readme-profile</b></a></td>
 <td align="right"><b>229</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">36</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/DarkSMS"><b>Darkmux/DarkSMS</b></a><br><sub>DarkSMS es un script que utiliza la API del sitio web (https://textbelt.com) para enviar un mensaje de texto personaliz…</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">15</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">37</td>
 <td><img src="https://github.com/pedropalau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedropalau/react-bnb-gallery"><b>pedropalau/react-bnb-gallery</b></a><br><sub>Accessible React lightbox and photo gallery component inspired by Airbnb’s image gallery.</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">84</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Andiveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andiveli/wptui"><b>Andiveli/wptui</b></a><br><sub>Keyboard-driven WhatsApp client for the terminal (Rust/Ratatui + Go/whatsmeow)</sub></td>
 <td align="right"><b>210</b></td>
-<td align="right">9</td>
+<td align="right">7</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">39</td>
 <td><img src="https://github.com/darwin-morocho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwin-morocho/flutter-facebook-auth"><b>darwin-morocho/flutter-facebook-auth</b></a><br><sub>A flutter plugin to add login with facebook in your flutter app</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">221</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">40</td>
 <td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/fzf-checkout.vim"><b>stsewd/fzf-checkout.vim</b></a><br><sub>Manage branches and tags with fzf</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">17</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">41</td>
 <td><img src="https://github.com/olabini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olabini/paipr"><b>olabini/paipr</b></a><br><sub>Paradigms of Artificial Intelligence Programming (in Ruby)</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">19</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">42</td>
 <td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/react-native-update-apk"><b>mikehardy/react-native-update-apk</b></a><br><sub>Update apk from non-play store servers, and update ios from app store in React Native.</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">65</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/SysO-Termux"><b>Darkmux/SysO-Termux</b></a><br><sub>System Operating Termux</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">19</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">44</td>
 <td><img src="https://github.com/RGJorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RGJorge/ContainerFlow"><b>RGJorge/ContainerFlow</b></a><br><sub>Real-time Docker architecture visualizer with monitoring, alerts and best-practice recommendations</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">45</td>
 <td><img src="https://github.com/enmanuelmag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enmanuelmag/agent-harness-kit"><b>enmanuelmag/agent-harness-kit</b></a><br><sub>A provider-agnostic scaffolding kit for running structured multi-agent workflows in your codebase.</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">46</td>
 <td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/rnfbdemo"><b>mikehardy/rnfbdemo</b></a><br><sub>Demonstrator App for react-native-firebase</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">135</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">47</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBotV2"><b>GataNina-Li/GataBotV2</b></a><br><sub>¡Hola! 😸 este es el repositorio ✅ Oficial de Gata Dios, aquí se hace actualizaciones ⚡️ sobre GataBot ❤️</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">657</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">48</td>
 <td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/tree-sitter-comment"><b>stsewd/tree-sitter-comment</b></a><br><sub>Tree-sitter grammar for comment tags like TODO, FIXME(user).</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">21</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">49</td>
 <td><img src="https://github.com/GabySol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GabySol/OmesTutorials2020"><b>GabySol/OmesTutorials2020</b></a><br><sub>Programas realizados en el canal de youtube OMES.</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">162</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">50</td>
 <td><img src="https://github.com/bayasdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bayasdev/nvidia-gpu-off"><b>bayasdev/nvidia-gpu-off</b></a> <sub>archived</sub><br><sub>The definitive guide to completely turn off your Nvidia dedicated GPU on Optimus laptops running Linux</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Kusumaajay1985.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kusumaajay1985/dmitry-sches-tantra-2"><b>Kusumaajay1985/dmitry-sches-tantra-2</b></a><br><sub>Modulates multistage envelope and LFO shapes for rhythmic gating and panning in the Windows plugin Tantra 2.</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">52</td>
 <td><img src="https://github.com/olabini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olabini/ioke"><b>olabini/ioke</b></a><br><sub>ioke is a new language for the JVM, based on Io and other languages.</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">22</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">53</td>
 <td><img src="https://github.com/anil-lopez35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anil-lopez35/httpie-desktop"><b>anil-lopez35/httpie-desktop</b></a><br><sub>Composes and sends HTTP, GraphQL and REST requests with environment variables and response inspection in HTTPie Desktop.</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">54</td>
 <td><img src="https://github.com/mrluc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrluc/mex"><b>mrluc/mex</b></a><br><sub>Readable, side-by-side macro-expansion display for Elixir&#39;s interactive shell.</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">1</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">55</td>
 <td><img src="https://github.com/JErazo7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JErazo7/flutter-crypto-wallet"><b>JErazo7/flutter-crypto-wallet</b></a><br><sub>A multiplatform (Android, iOS, Web and macOS) crypto-wallet example created with Flutter and CoinGecko API.</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">58</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">56</td>
 <td><img src="https://github.com/AngeloBarzolaVillamar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloBarzolaVillamar/open-api-facturacion-sri"><b>AngeloBarzolaVillamar/open-api-facturacion-sri</b></a><br><sub>API REST open source NestJS para facturacion electronica Ecuador SRI. Facturas, NC, ND, Retenciones, Guias de Remision.…</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">77</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Yomalex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yomalex/MuEmu"><b>Yomalex/MuEmu</b></a><br><sub>C# MuOnline Server Implementation for support multiple client version now aims to Season 16 Kor</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">82</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/DoxWeb"><b>Darkmux/DoxWeb</b></a><br><sub>Herramienta de Doxing que utiliza varios sitios web.</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">24</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">59</td>
 <td><img src="https://github.com/duzhi5368.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duzhi5368/AwesomeAllInOne"><b>duzhi5368/AwesomeAllInOne</b></a><br><sub>Sort.</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">49</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">60</td>
 <td><img src="https://github.com/johnbalvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnbalvin/pyairbnb"><b>johnbalvin/pyairbnb</b></a><br><sub>Airbnb scraper made in Python</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">49</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">61</td>
 <td><img src="https://github.com/moonstar-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonstar-x/discord-music-24-7"><b>moonstar-x/discord-music-24-7</b></a> <sub>archived</sub><br><sub>A 24/7 music bot for Discord that pauses when nobody is listening.</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">118</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">62</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/laravel-subscribable-notifications"><b>asantibanez/laravel-subscribable-notifications</b></a><br><sub>Laravel Subscribable Notifications</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">63</td>
 <td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/ieee-pandoc-template"><b>stsewd/ieee-pandoc-template</b></a><br><sub>IEEE paper template for pandoc</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">49</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">64</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBot-MD1"><b>GataNina-Li/GataBot-MD1</b></a><br><sub>¡𝙃𝙤𝙡𝙖! 😸 𝙏𝙚 𝙥𝙧𝙚𝙨𝙚𝙣𝙩𝙤 𝙚𝙡 𝙧𝙚𝙥𝙤𝙨𝙞𝙩𝙤𝙧𝙞𝙤 ✅ 𝙊𝙛𝙞𝙘𝙞𝙖𝙡 𝙙𝙚 𝙂𝙖𝙩𝙖𝘽𝙤𝙩-𝙈𝘿 💖 𝙖𝙦𝙪𝙞 �…</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">237</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">65</td>
 <td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/buildcache-action"><b>mikehardy/buildcache-action</b></a> <sub>archived</sub><br><sub>GitHub Action to install and configure buildcache for faster compilation</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">18</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">66</td>
 <td><img src="https://github.com/jreyesr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jreyesr/n8n-nodes-tesseractjs"><b>jreyesr/n8n-nodes-tesseractjs</b></a><br><sub>A N8N node that exposes the Tesseract OCR engine for converting images to text</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">67</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite-ground-control"><b>jxlarrea/kiosk-satellite-ground-control</b></a><br><sub>Ground Control is a companion service for Kiosk Satellite. It runs on a computer or server in your home and handles the…</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">68</td>
 <td><img src="https://github.com/allient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allient/create-fastapi-project"><b>allient/create-fastapi-project</b></a><br><sub>CLI to create Fastapi projects easily.</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/NgrokTH"><b>Darkmux/NgrokTH</b></a><br><sub>Instalación Correcta de Ngrok en Termux.</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">19</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">70</td>
 <td><img src="https://github.com/LuisReinoso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisReinoso/git-history-browser-extension"><b>LuisReinoso/git-history-browser-extension</b></a><br><sub>Agrega un botón a la interfáz de archivos de github para ver su historial / Add a button to the github file interface t…</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">71</td>
 <td><img src="https://github.com/TaurusOmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaurusOmar/reconbulk"><b>TaurusOmar/reconbulk</b></a><br><sub>Automated Subdomain Enumeration and Scanning Tool</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">19</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">72</td>
 <td><img src="https://github.com/devsebastian44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devsebastian44/Conocimiento"><b>devsebastian44/Conocimiento</b></a><br><sub>Recopilación de apuntes en Obsidian sobre tecnología</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">73</td>
 <td><img src="https://github.com/johnbalvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnbalvin/pyzill"><b>johnbalvin/pyzill</b></a><br><sub>Zillow scraper made in Python</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">74</td>
 <td><img src="https://github.com/br-programmer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/br-programmer/flutter-samples"><b>br-programmer/flutter-samples</b></a><br><sub>Flutter Samples</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">44</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">75</td>
 <td><img src="https://github.com/mat1520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mat1520/telegram-bot-cc-checker-"><b>mat1520/telegram-bot-cc-checker-</b></a><br><sub>Bot de Telegram diseñado con fines educativos para validar medeiante gateways números de tarjetas generadas medainte el…</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">77</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">76</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/Patio"><b>asantibanez/Patio</b></a><br><sub>A minimalistic Android view widget for selecting multiple images</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">18</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/moonstar-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonstar-x/discord-tts-bot"><b>moonstar-x/discord-tts-bot</b></a><br><sub>A Text-to-Speech bot for Discord.</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">91</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Magody.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Magody/Umaplay"><b>Magody/Umaplay</b></a> <sub>archived</sub><br><sub>Umamusume bot that auto trains any uma. You can use it either in Steam or Android through scrcpy.exe (undetectable chea…</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">35</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Bryan-Herrera-DEV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bryan-Herrera-DEV/Python-Mp3Mp4-Downloader"><b>Bryan-Herrera-DEV/Python-Mp3Mp4-Downloader</b></a><br><sub>Music and video downloader, Made with love by Bryan Herrera</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/baguilar6174.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baguilar6174/node-template-server"><b>baguilar6174/node-template-server</b></a><br><sub>Boilerplate Node projects with Express, Typescript and Clean Architecture</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">22</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/wyoming-voice-match"><b>jxlarrea/wyoming-voice-match</b></a><br><sub>A Wyoming protocol ASR proxy that verifies speaker identity and isolates voice commands from background noise before fo…</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/Darkmux"><b>Darkmux/Darkmux</b></a></td>
 <td align="right"><b>100</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/NicolasWebDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NicolasWebDev/reinstall-magisk-on-lineageos"><b>NicolasWebDev/reinstall-magisk-on-lineageos</b></a><br><sub>Small bash script to reinstall magisk after each LineageOS update</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">18</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/ha-bt-proximity"><b>jxlarrea/ha-bt-proximity</b></a><br><sub>Distributed Bluetooth Room Presence Sensor for Home Assistant</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Eddycrack864.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eddycrack864/UVR5-NO-UI"><b>Eddycrack864/UVR5-NO-UI</b></a><br><sub>Ultimate Vocal Remover CLI type for Google Colab</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">16</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-show-camera"><b>jxlarrea/lineageos-echo-show-camera</b></a> <sub>archived</sub><br><sub>Full camera and bluetooth enablement for LineageOS 18.1 on the Amazon Echo Show 5 (1st/2nd gen) and Echo Show 8 (1st ge…</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">5</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/YartexBot-MD"><b>GataNina-Li/YartexBot-MD</b></a><br><sub>✨️YartexBot-MD, Bot hecho por fans para fans.</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">166</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/josevladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josevladimir/bible-json"><b>josevladimir/bible-json</b></a><br><sub>Biblia Reina Valera 1960, organizada cada capítulo en un archivo de JavaScript que exporta por defecto un arreglo de ar…</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">38</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/JosephASG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JosephASG/codrops-cinematic-scroll-animations"><b>JosephASG/codrops-cinematic-scroll-animations</b></a><br><sub>Cinematic 3D Scroll Experiences with GSAP</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">33</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/TheLeoP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheLeoP/powershell.nvim"><b>TheLeoP/powershell.nvim</b></a><br><sub>First class powershell editor integration into Neovim</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">6</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/BlassGO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlassGO/Android-FlagSecure-Disabler"><b>BlassGO/Android-FlagSecure-Disabler</b></a><br><sub>Magisk - KSU module to disable FLAG&#95;SECURE and Screenshot Observer of any Android device</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">14</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/voice-satellite-card-llm-tools"><b>jxlarrea/voice-satellite-card-llm-tools</b></a><br><sub>LLM tools for Home Assistant that extends Voice Satellite with weather, financial, image and video search capabilities.…</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/BlassGO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlassGO/AppManager-GUI"><b>BlassGO/AppManager-GUI</b></a><br><sub>A multiplatform tool using ADB to effortlessly manage Android apps: extract icons, view app info, debloat, reinstall, a…</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/wachin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wachin/wps-office-all-mui-win-language"><b>wachin/wps-office-all-mui-win-language</b></a><br><sub>MUI (Multilingual User Interface) &amp; Dict (Spell Check Dictionary) WPS Office Linux</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">20</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/alx741.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alx741/vim_cheat_ball"><b>alx741/vim&#95;cheat&#95;ball</b></a><br><sub>Vim commands cheat ball</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">1</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/123-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/123-code/Apple-Neural-Engine"><b>123-code/Apple-Neural-Engine</b></a><br><sub>replicating the apple neural engine on a tang nano 20k FPGA</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Jaywrkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaywrkr/SparkAR"><b>Jaywrkr/SparkAR</b></a><br><sub>Information about SparkAR</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/DentallApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DentallApp/back-end"><b>DentallApp/back-end</b></a><br><sub>A web application that manages appointment scheduling, reminders and cancellation of appointments</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">23</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/alexarevalo9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexarevalo9/ticktick-mcp-server"><b>alexarevalo9/ticktick-mcp-server</b></a><br><sub>A Model Context Protocol (MCP) server designed to integrate with the TickTick task management platform, enabling intell…</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/santiyounger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/santiyounger/Wasp-Obsidian-Theme"><b>santiyounger/Wasp-Obsidian-Theme</b></a><br><sub>Obsidian.md Theme</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">12</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/sphinx.nvim"><b>stsewd/sphinx.nvim</b></a><br><sub>Sphinx integrations for Neovim</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">4</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/dmtgtk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmtgtk/repub"><b>dmtgtk/repub</b></a><br><sub>Simple HTML to ePub converter.</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">3</td>
-<td>Ruby</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by Python (14 repositories)</summary>
+<summary><b>21 languages</b> — led by Python (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 14 | ████████ | 6.1k | #4 <a href="https://github.com/bayasdev/envycontrol">bayasdev/envycontrol</a> |
-| Shell | 13 | ███████▍ | 5.1k | #5 <a href="https://github.com/AngelJumbo/gruvbox-wallpapers">AngelJumbo/gruvbox-wallpapers</a> |
-| JavaScript | 12 | ██████▉ | 3.0k | #9 <a href="https://github.com/jxlarrea/voice-satellite-card-integration">jxlarrea/voice-satellite-card-integrati…</a> |
-| PHP | 9 | █████▏ | 4.2k | #8 <a href="https://github.com/asantibanez/livewire-calendar">asantibanez/livewire-calendar</a> |
-| TypeScript | 9 | █████▏ | 1.3k | #34 <a href="https://github.com/pedropalau/react-bnb-gallery">pedropalau/react-bnb-gallery</a> |
-| No language detected | 7 | ████ | 1.1k | #27 <a href="https://github.com/shoniisrael/Platzi-Tests">shoniisrael/Platzi-Tests</a> |
-| C | 6 | ███▍ | 1.5k | #14 <a href="https://github.com/AngelJumbo/lavat">AngelJumbo/lavat</a> |
-| Rust | 4 | ██▎ | 20k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |
-| Dart | 4 | ██▎ | 3.8k | #2 <a href="https://github.com/jxlarrea/kiosk-satellite">jxlarrea/kiosk-satellite</a> |
-| Java | 4 | ██▎ | 781 | #25 <a href="https://github.com/darwin-morocho/OneCalendarView">darwin-morocho/OneCalendarView</a> |
-| C# | 3 | █▊ | 2.4k | #3 <a href="https://github.com/Carlos487/awesome-wpf">Carlos487/awesome-wpf</a> |
-| Go | 3 | █▊ | 730 | #22 <a href="https://github.com/dmgk/faker">dmgk/faker</a> |
-| Elixir | 2 | █▏ | 556 | #21 <a href="https://github.com/mrluc/peerage">mrluc/peerage</a> |
-| Ruby | 2 | █▏ | 281 | #38 <a href="https://github.com/olabini/paipr">olabini/paipr</a> |
-| Jupyter Notebook | 2 | █▏ | 192 | #75 <a href="https://github.com/Magody/Umaplay">Magody/Umaplay</a> |
-| Objective-C | 1 | ▋ | 209 | #36 <a href="https://github.com/darwin-morocho/flutter-facebook-auth">darwin-morocho/flutter-facebook-auth</a> |
-| Vim Script | 1 | ▋ | 209 | #37 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
-| TeX | 1 | ▋ | 140 | #60 <a href="https://github.com/stsewd/ieee-pandoc-template">stsewd/ieee-pandoc-template</a> |
-| Lua | 1 | ▋ | 87 | #88 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
-| HTML | 1 | ▋ | 80 | #92 <a href="https://github.com/wachin/wps-office-all-mui-win-language">wachin/wps-office-all-mui-win-language</a> |
-| Makefile | 1 | ▋ | 77 | #93 <a href="https://github.com/alx741/vim_cheat_ball">alx741/vim&#95;cheat&#95;ball</a> |
+| Python | 13 | ████████ | 6.1k | #4 <a href="https://github.com/bayasdev/envycontrol">bayasdev/envycontrol</a> |
+| Shell | 13 | ████████ | 5.1k | #5 <a href="https://github.com/AngelJumbo/gruvbox-wallpapers">AngelJumbo/gruvbox-wallpapers</a> |
+| JavaScript | 11 | ██████▊ | 2.9k | #9 <a href="https://github.com/jxlarrea/voice-satellite-card-integration">jxlarrea/voice-satellite-card-integrati…</a> |
+| PHP | 9 | █████▌ | 4.2k | #8 <a href="https://github.com/asantibanez/livewire-calendar">asantibanez/livewire-calendar</a> |
+| TypeScript | 9 | █████▌ | 1.3k | #37 <a href="https://github.com/pedropalau/react-bnb-gallery">pedropalau/react-bnb-gallery</a> |
+| Rust | 7 | ████▎ | 21k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |
+| No language detected | 7 | ████▎ | 1.1k | #30 <a href="https://github.com/shoniisrael/Platzi-Tests">shoniisrael/Platzi-Tests</a> |
+| C | 6 | ███▊ | 1.5k | #14 <a href="https://github.com/AngelJumbo/lavat">AngelJumbo/lavat</a> |
+| Dart | 4 | ██▌ | 3.8k | #2 <a href="https://github.com/jxlarrea/kiosk-satellite">jxlarrea/kiosk-satellite</a> |
+| Java | 4 | ██▌ | 781 | #28 <a href="https://github.com/darwin-morocho/OneCalendarView">darwin-morocho/OneCalendarView</a> |
+| C# | 3 | █▉ | 2.4k | #3 <a href="https://github.com/Carlos487/awesome-wpf">Carlos487/awesome-wpf</a> |
+| Go | 3 | █▉ | 730 | #25 <a href="https://github.com/dmgk/faker">dmgk/faker</a> |
+| Elixir | 2 | █▎ | 556 | #21 <a href="https://github.com/mrluc/peerage">mrluc/peerage</a> |
+| Jupyter Notebook | 2 | █▎ | 192 | #78 <a href="https://github.com/Magody/Umaplay">Magody/Umaplay</a> |
+| Objective-C | 1 | ▋ | 209 | #39 <a href="https://github.com/darwin-morocho/flutter-facebook-auth">darwin-morocho/flutter-facebook-auth</a> |
+| Vim Script | 1 | ▋ | 209 | #40 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
+| Ruby | 1 | ▋ | 208 | #41 <a href="https://github.com/olabini/paipr">olabini/paipr</a> |
+| TeX | 1 | ▋ | 140 | #63 <a href="https://github.com/stsewd/ieee-pandoc-template">stsewd/ieee-pandoc-template</a> |
+| Lua | 1 | ▋ | 87 | #91 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
+| HTML | 1 | ▋ | 80 | #95 <a href="https://github.com/wachin/wps-office-all-mui-win-language">wachin/wps-office-all-mui-win-language</a> |
+| Makefile | 1 | ▋ | 77 | #96 <a href="https://github.com/alx741/vim_cheat_ball">alx741/vim&#95;cheat&#95;ball</a> |
 
 </details>
 

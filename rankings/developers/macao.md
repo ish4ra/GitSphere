@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 442</sub></a> |
+| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 444</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/QingbiaoLi"><img src="https://avatars.githubusercontent.com/u/10966548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QingbiaoLi"><b>Qingbiao Li</b></a><br><sub>&#64;QingbiaoLi</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">31</td>
 <td><sub>Macau</sub></td>
 </tr>

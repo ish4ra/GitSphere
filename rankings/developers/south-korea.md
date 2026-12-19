@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 546</sub></a> |
+| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 553</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/ring04h"><img src="https://avatars.githubusercontent.com/u/92474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ring04h"><b>ring04h</b></a><br><sub>&#64;ring04h</sub></td>
-<td align="right"><b>4,122</b></td>
+<td align="right"><b>4,123</b></td>
 <td align="right">44</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -737,7 +737,7 @@
 | 103 | [Minjoon Seo](https://github.com/seominjoon) <sub>&#64;seominjoon</sub> | **631** | 30 | <sub>Seoul, Republic of Korea</sub> |
 | 104 | [Sung Jeon](https://github.com/BasixKOR) <sub>&#64;BasixKOR</sub> | **622** | 313 | <sub>Seoul, Republic of Korea</sub> |
 | 105 | [Woohyeon](https://github.com/rohjs) <sub>&#64;rohjs</sub> | **622** | 55 | <sub>Seoul, Korea</sub> |
-| 106 | [Pyo](https://github.com/robotpilot) <sub>&#64;robotpilot</sub> | **609** | 57 | <sub>Seoul, KOREA</sub> |
+| 106 | [Pyo](https://github.com/robotpilot) <sub>&#64;robotpilot</sub> | **608** | 57 | <sub>Seoul, KOREA</sub> |
 | 107 | [yceffort](https://github.com/yceffort) <sub>&#64;yceffort</sub> | **595** | 58 | <sub>Korea</sub> |
 | 108 | [Ulrich Drepper](https://github.com/drepper) <sub>&#64;drepper</sub> | **590** | 64 | <sub>Third Rock, Sol</sub> |
 | 109 | [romee](https://github.com/fivetop) <sub>&#64;fivetop</sub> | **588** | 123 | <sub>Seoul</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,161 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 2,162 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

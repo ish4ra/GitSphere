@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 449</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -847,15 +847,15 @@
 | 213 | [Yasin Musa Ayami](https://github.com/ayamlearning) <sub>&#64;ayamlearning</sub> | **16** | 23 | <sub>Lusaka, Zambia</sub> |
 | 214 | [glitch21-dev](https://github.com/glitch21-dev) <sub>&#64;glitch21-dev</sub> | **16** | 21 | <sub>Lusaka/Zambia</sub> |
 | 215 | [Geoffrey Kasuba Sichali](https://github.com/kasuba97) <sub>&#64;kasuba97</sub> | **16** | 21 | <sub>Zambia</sub> |
-| 216 | [Ack-Mawé 🐥](https://github.com/ackmawe) <sub>&#64;ackmawe</sub> | **16** | 14 | <sub>Zambia, Africa</sub> |
-| 217 | [Luis Roy Zulu](https://github.com/LuisRoyZulu06) <sub>&#64;LuisRoyZulu06</sub> | **16** | 8 | <sub>Lusaka, Zambia</sub> |
-| 218 | [Thompson Manda](https://github.com/thompsonmanda08) <sub>&#64;thompsonmanda08</sub> | **15** | 46 | <sub>Zambia</sub> |
-| 219 | [Samson Kwizela](https://github.com/SamsonKwizela) <sub>&#64;SamsonKwizela</sub> | **15** | 33 | <sub>Lusaka, Zambia</sub> |
-| 220 | [Patrick Sikalinda](https://github.com/Patrick1Rhode) <sub>&#64;Patrick1Rhode</sub> | **15** | 24 | <sub>Lusaka,Zambia</sub> |
-| 221 | [Ndame Sepete](https://github.com/Keep27) <sub>&#64;Keep27</sub> | **15** | 22 | <sub>Zambia</sub> |
-| 222 | [Enala Kwenda](https://github.com/nalakwenda) <sub>&#64;nalakwenda</sub> | **15** | 19 | <sub>Lusaka, Zambia</sub> |
-| 223 | [Raph049](https://github.com/Raph049) <sub>&#64;Raph049</sub> | **15** | 19 | <sub>Zambia</sub> |
-| 224 | [Elias Phiri](https://github.com/Elias504) <sub>&#64;Elias504</sub> | **15** | 15 | <sub>Lusaka, Zambia</sub> |
+| 216 | [Luis Roy Zulu](https://github.com/LuisRoyZulu06) <sub>&#64;LuisRoyZulu06</sub> | **16** | 8 | <sub>Lusaka, Zambia</sub> |
+| 217 | [Thompson Manda](https://github.com/thompsonmanda08) <sub>&#64;thompsonmanda08</sub> | **15** | 46 | <sub>Zambia</sub> |
+| 218 | [Samson Kwizela](https://github.com/SamsonKwizela) <sub>&#64;SamsonKwizela</sub> | **15** | 33 | <sub>Lusaka, Zambia</sub> |
+| 219 | [Patrick Sikalinda](https://github.com/Patrick1Rhode) <sub>&#64;Patrick1Rhode</sub> | **15** | 24 | <sub>Lusaka,Zambia</sub> |
+| 220 | [Ndame Sepete](https://github.com/Keep27) <sub>&#64;Keep27</sub> | **15** | 22 | <sub>Zambia</sub> |
+| 221 | [Enala Kwenda](https://github.com/nalakwenda) <sub>&#64;nalakwenda</sub> | **15** | 19 | <sub>Lusaka, Zambia</sub> |
+| 222 | [Raph049](https://github.com/Raph049) <sub>&#64;Raph049</sub> | **15** | 19 | <sub>Zambia</sub> |
+| 223 | [Elias Phiri](https://github.com/Elias504) <sub>&#64;Elias504</sub> | **15** | 15 | <sub>Lusaka, Zambia</sub> |
+| 224 | [Ack-Mawé 🐥](https://github.com/ackmawe) <sub>&#64;ackmawe</sub> | **15** | 14 | <sub>Zambia, Africa</sub> |
 | 225 | [sosten](https://github.com/sosten303) <sub>&#64;sosten303</sub> | **15** | 14 | <sub>Lusaka,Zambia</sub> |
 | 226 | [Hellen Zulu](https://github.com/hellen004) <sub>&#64;hellen004</sub> | **15** | 13 | <sub>Lusaka, Zambia</sub> |
 | 227 | [Zwelithini Mphanza](https://github.com/ZwelithiniMphanza) <sub>&#64;ZwelithiniMphanza</sub> | **15** | 12 | <sub>Lusaka Zambia</sub> |

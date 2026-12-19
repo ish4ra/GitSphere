@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 563</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 571</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/XhmikosR"><img src="https://avatars.githubusercontent.com/u/349621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XhmikosR"><b>XhmikosR</b></a><br><sub>&#64;XhmikosR</sub></td>
-<td align="right"><b>3,476</b></td>
+<td align="right"><b>3,477</b></td>
 <td align="right">39</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -815,14 +815,14 @@
 | 181 | [brightio](https://github.com/brightio) <sub>&#64;brightio</sub> | **131** | 6 | <sub>Greece</sub> |
 | 182 | [Angelos Tzotsos](https://github.com/kalxas) <sub>&#64;kalxas</sub> | **128** | 105 | <sub>Athens, Greece</sub> |
 | 183 | [Roi Peker](https://github.com/roipeker) <sub>&#64;roipeker</sub> | **128** | 63 | <sub>Buenos Aires &amp; Athens, Greece</sub> |
-| 184 | [Dimitris](https://github.com/Cranot) <sub>&#64;Cranot</sub> | **128** | 49 | <sub>Greece</sub> |
+| 184 | [Dimitris](https://github.com/Cranot) <sub>&#64;Cranot</sub> | **128** | 50 | <sub>Greece</sub> |
 | 185 | [kava4](https://github.com/Kava4) <sub>&#64;Kava4</sub> | **127** | 12 | <sub>f = open(&#39;/Greece/Thessaloniki&#39;)</sub> |
 | 186 | [Grigoris&#95;Dimitroulakos](https://github.com/GDimitroulakos) <sub>&#64;GDimitroulakos</sub> | **127** | 11 | <sub>Tripoli, Arkadia, Greece</sub> |
-| 187 | [Andreas Loupasakis](https://github.com/alup) <sub>&#64;alup</sub> | **126** | 40 | <sub>Athens, Greece</sub> |
+| 187 | [Theodore Tsirpanis](https://github.com/teo-tsirpanis) <sub>&#64;teo-tsirpanis</sub> | **125** | 162 | <sub>Greece</sub> |
 | 188 | [Alexander Papageorgiou](https://github.com/alex-ppg) <sub>&#64;alex-ppg</sub> | **125** | 47 | <sub>Athens, Greece</sub> |
-| 189 | [Theodore Tsirpanis](https://github.com/teo-tsirpanis) <sub>&#64;teo-tsirpanis</sub> | **124** | 162 | <sub>Greece</sub> |
-| 190 | [Salih Emin](https://github.com/cerebrux) <sub>&#64;cerebrux</sub> | **124** | 50 | <sub>Greece</sub> |
-| 191 | [Giorgos Laliotis](https://github.com/g-laliotis) <sub>&#64;g-laliotis</sub> | **124** | 10 | <sub>Chalcis, Greece</sub> |
+| 189 | [Andreas Loupasakis](https://github.com/alup) <sub>&#64;alup</sub> | **125** | 40 | <sub>Athens, Greece</sub> |
+| 190 | [Giorgos Laliotis](https://github.com/g-laliotis) <sub>&#64;g-laliotis</sub> | **125** | 10 | <sub>Chalcis, Greece</sub> |
+| 191 | [Salih Emin](https://github.com/cerebrux) <sub>&#64;cerebrux</sub> | **124** | 50 | <sub>Greece</sub> |
 | 192 | [Markos Gogoulos](https://github.com/mgogoulos) <sub>&#64;mgogoulos</sub> | **123** | 62 | <sub>Athens, Greece</sub> |
 | 193 | [George Delaportas (ViR4X)](https://github.com/g0d) <sub>&#64;g0d</sub> | **123** | 50 | <sub>Greece</sub> |
 | 194 | [chrispetrou](https://github.com/chrispetrou) <sub>&#64;chrispetrou</sub> | **123** | 28 | <sub>Greece</sub> |
@@ -1576,7 +1576,7 @@
 | 918 | [Christos Sotiriou](https://github.com/csotiriou) <sub>&#64;csotiriou</sub> | **32** | 67 | <sub>Athens,Greece</sub> |
 | 919 | [Heathcliff](https://github.com/fbozas) <sub>&#64;fbozas</sub> | **32** | 50 | <sub>Athens, Greece</sub> |
 | 920 | [Sergio Kagiema- Fay](https://github.com/sergiokag) <sub>&#64;sergiokag</sub> | **32** | 49 | <sub>Athens, Greece</sub> |
-| 921 | [Aris Zagakos](https://github.com/zagaris) <sub>&#64;zagaris</sub> | **32** | 44 | <sub>Greece</sub> |
+| 921 | [Aris Zagakos](https://github.com/zagaris) <sub>&#64;zagaris</sub> | **32** | 45 | <sub>Greece</sub> |
 | 922 | [harris2310](https://github.com/harris2310) <sub>&#64;harris2310</sub> | **32** | 42 | <sub>Greece</sub> |
 | 923 | [Spiros Maggioros](https://github.com/spirosmaggioros) <sub>&#64;spirosmaggioros</sub> | **32** | 33 | <sub>Athens, Greece</sub> |
 | 924 | [Zisis Flokas](https://github.com/ZisisFl) <sub>&#64;ZisisFl</sub> | **32** | 31 | <sub>Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,126 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,146 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

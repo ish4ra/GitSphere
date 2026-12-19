@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 391</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/zmievsa"><img src="https://avatars.githubusercontent.com/u/17561586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zmievsa"><b>Stanislav Zmiev</b></a><br><sub>&#64;zmievsa</sub></td>
 <td align="right"><b>130</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
 <tr>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><a href="https://github.com/valeri879"><img src="https://avatars.githubusercontent.com/u/6426966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valeri879"><b>Val Do</b></a><br><sub>&#64;valeri879</sub></td>
 <td align="right"><b>127</b></td>
-<td align="right">7</td>
+<td align="right">5</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
 <tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/georgegognadze"><img src="https://avatars.githubusercontent.com/u/5657445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgegognadze"><b>George Gognadze</b></a><br><sub>&#64;georgegognadze</sub></td>
-<td align="right"><b>99</b></td>
+<td align="right"><b>98</b></td>
 <td align="right">23</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -783,10 +783,10 @@
 | 149 | [Mois Ilya](https://github.com/mois-ilya) <sub>&#64;mois-ilya</sub> | **60** | 29 | <sub>Tbilisi</sub> |
 | 150 | [Ani Avazneli](https://github.com/AniAvazneli) <sub>&#64;AniAvazneli</sub> | **59** | 57 | <sub>Tbilisi, Georgia</sub> |
 | 151 | [kote khomeriki](https://github.com/KhomerikiK) <sub>&#64;KhomerikiK</sub> | **59** | 13 | <sub>Tbilisi</sub> |
-| 152 | [Max Barinov](https://github.com/mbarinov) <sub>&#64;mbarinov</sub> | **58** | 34 | <sub>Tbilisi, Georgia</sub> |
-| 153 | [Drew Smirnoff](https://github.com/andrinoff) <sub>&#64;andrinoff</sub> | **57** | 120 | <sub>Tbilisi</sub> |
-| 154 | [Sviatoslav Bulbakha](https://github.com/ssbb) <sub>&#64;ssbb</sub> | **57** | 117 | <sub>Batumi, Georgia</sub> |
-| 155 | [Andrey Tatarinov](https://github.com/elephantum) <sub>&#64;elephantum</sub> | **57** | 74 | <sub>Tbilisi, Georgia</sub> |
+| 152 | [Drew Smirnoff](https://github.com/andrinoff) <sub>&#64;andrinoff</sub> | **57** | 120 | <sub>Tbilisi</sub> |
+| 153 | [Sviatoslav Bulbakha](https://github.com/ssbb) <sub>&#64;ssbb</sub> | **57** | 117 | <sub>Batumi, Georgia</sub> |
+| 154 | [Andrey Tatarinov](https://github.com/elephantum) <sub>&#64;elephantum</sub> | **57** | 74 | <sub>Tbilisi, Georgia</sub> |
+| 155 | [Max Barinov](https://github.com/mbarinov) <sub>&#64;mbarinov</sub> | **57** | 34 | <sub>Tbilisi, Georgia</sub> |
 | 156 | [Denis Davidyuk](https://github.com/davidyuk) <sub>&#64;davidyuk</sub> | **56** | 41 | <sub>Georgia, Tbilisi</sub> |
 | 157 | [Aslan Dukaev](https://github.com/dukaev) <sub>&#64;dukaev</sub> | **56** | 30 | <sub>Tbilisi, Georgia</sub> |
 | 158 | [Ruslan Korneev](https://github.com/ruslan-korneev) <sub>&#64;ruslan-korneev</sub> | **55** | 91 | <sub>Tbilisi, Georgia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,840 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,923 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 25 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

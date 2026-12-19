@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 477</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 484</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1131,10 +1131,10 @@
 | 489 | [Yawo Boris Dometi](https://github.com/BorisDometi) <sub>&#64;BorisDometi</sub> | **2** | 11 | <sub>Tsévié</sub> |
 | 490 | [nyakiwe SEMOU](https://github.com/NyakiweSEMOU) <sub>&#64;NyakiweSEMOU</sub> | **2** | 11 | <sub>Lome, Togo</sub> |
 | 491 | [Kplolali (Kokou) AGEBNONWOSSI](https://github.com/Vianology) <sub>&#64;Vianology</sub> | **2** | 11 | <sub>Togo</sub> |
-| 492 | [KodjoDesire](https://github.com/ErdisKodjo) <sub>&#64;ErdisKodjo</sub> | **2** | 9 | <sub>Togo</sub> |
-| 493 | [NABATOU ROC](https://github.com/Ericbad7) <sub>&#64;Ericbad7</sub> | **2** | 9 | <sub>lome togo</sub> |
-| 494 | [SOUKOU Hovon](https://github.com/HovonSoukou) <sub>&#64;HovonSoukou</sub> | **2** | 9 | <sub>Lomé-TOGO</sub> |
-| 495 | [Dev Rich](https://github.com/le64) <sub>&#64;le64</sub> | **2** | 9 | <sub>Togo</sub> |
+| 492 | [Dev Rich](https://github.com/le64) <sub>&#64;le64</sub> | **2** | 10 | <sub>Togo</sub> |
+| 493 | [KodjoDesire](https://github.com/ErdisKodjo) <sub>&#64;ErdisKodjo</sub> | **2** | 9 | <sub>Togo</sub> |
+| 494 | [NABATOU ROC](https://github.com/Ericbad7) <sub>&#64;Ericbad7</sub> | **2** | 9 | <sub>lome togo</sub> |
+| 495 | [SOUKOU Hovon](https://github.com/HovonSoukou) <sub>&#64;HovonSoukou</sub> | **2** | 9 | <sub>Lomé-TOGO</sub> |
 | 496 | [Kodjo Gilles GNAMAVO](https://github.com/w4lk17) <sub>&#64;w4lk17</sub> | **2** | 9 | <sub>lomé, togo</sub> |
 | 497 | [yakoubou](https://github.com/yazeyna) <sub>&#64;yazeyna</sub> | **2** | 9 | <sub>Sokode-TOGO</sub> |
 | 498 | [Wona York Jean-Fabre](https://github.com/Yorkay11) <sub>&#64;Yorkay11</sub> | **2** | 9 | <sub>Lomé</sub> |

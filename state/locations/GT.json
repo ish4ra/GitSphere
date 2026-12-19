@@ -6,9 +6,9 @@
 "terms": {"count":115,"fingerprint":"115:cd3195a0"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Guatemala","kind":"users","queue":[{"metric":[0,0],"created":["2019-09-18T16:51:56Z","2022-02-08T20:14:18Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T13:29:33Z","2019-09-18T16:51:55Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:29:32Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:59:04.702Z","stats":{"splits":34,"leaves":32,"pages":140}},
+"active": {"term":"Guatemala","kind":"users","queue":[{"metric":[0,0],"created":["2020-11-28T18:33:08Z","2022-02-08T20:14:18Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,0],"created":["2019-09-18T16:51:56Z","2020-11-28T18:33:07Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T13:29:33Z","2019-09-18T16:51:55Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:29:32Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:59:04.702Z","stats":{"splits":35,"leaves":32,"pages":145}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":174,"pages":140,"accounts":5688},
+"stats": {"requests":180,"pages":145,"accounts":5938},
 "updatedAt": "2026-11-23T02:59:04.702Z"
 }

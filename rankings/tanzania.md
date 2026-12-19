@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 446</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 453</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/NuruProgramming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NuruProgramming/Nuru"><b>NuruProgramming/Nuru</b></a><br><sub>A Swahili Programming Language built from the ground up</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">39</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/cybermsouth-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cybermsouth-oss/nova-tv-config"><b>cybermsouth-oss/nova-tv-config</b></a><br><sub>Dial in video quality, subtitles, and playback preferences before streaming with Nova TV Config.</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">0</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><img src="https://github.com/NuruProgramming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NuruProgramming/Nuru"><b>NuruProgramming/Nuru</b></a><br><sub>A Swahili Programming Language built from the ground up</sub></td>
-<td align="right"><b>220</b></td>
-<td align="right">39</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -738,7 +738,7 @@
 | Java | 5 | █▌ | 305 | #36 <a href="https://github.com/NASA-AMMOS/plandev">NASA-AMMOS/plandev</a> |
 | Kotlin | 4 | █▏ | 306 | #45 <a href="https://github.com/ApimorLabs/Reluct">ApimorLabs/Reluct</a> |
 | PHP | 3 | ▉ | 664 | #9 <a href="https://github.com/ringlesoft/laravel-process-approval">ringlesoft/laravel-process-approval</a> |
-| HTML | 3 | ▉ | 348 | #22 <a href="https://github.com/cybermsouth-oss/nova-tv-config">cybermsouth-oss/nova-tv-config</a> |
+| HTML | 3 | ▉ | 348 | #23 <a href="https://github.com/cybermsouth-oss/nova-tv-config">cybermsouth-oss/nova-tv-config</a> |
 | No language detected | 2 | ▋ | 1.0k | #6 <a href="https://github.com/spidersuite/SpiderSuite">spidersuite/SpiderSuite</a> |
 | C | 2 | ▋ | 640 | #8 <a href="https://github.com/3nock/OTE">3nock/OTE</a> |
 | MQL5 | 2 | ▋ | 391 | #17 <a href="https://github.com/MegaJoctan/ML5">MegaJoctan/ML5</a> |

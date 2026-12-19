@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 531</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/jk1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jk1/Gradle-License-Report"><b>jk1/Gradle-License-Report</b></a><br><sub>A plugin for generating reports about the licenses of third party software using Gradle</sub></td>
 <td align="right"><b>385</b></td>
-<td align="right">110</td>
+<td align="right">111</td>
 <td>Groovy</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 657</sub></a> |
+| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 666</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/codingo"><img src="https://avatars.githubusercontent.com/u/886344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codingo"><b>Michael Skelton</b></a><br><sub>&#64;codingo</sub></td>
-<td align="right"><b>3,556</b></td>
+<td align="right"><b>3,557</b></td>
 <td align="right">165</td>
 <td><sub>Brisbane, Australia</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/tonybaloney"><img src="https://avatars.githubusercontent.com/u/1532417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonybaloney"><b>Anthony Shaw</b></a><br><sub>&#64;tonybaloney</sub></td>
-<td align="right"><b>2,360</b></td>
+<td align="right"><b>2,361</b></td>
 <td align="right">393</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/jarrodwatts"><img src="https://avatars.githubusercontent.com/u/35651410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarrodwatts"><b>Jarrod Watts</b></a><br><sub>&#64;jarrodwatts</sub></td>
-<td align="right"><b>1,553</b></td>
+<td align="right"><b>1,548</b></td>
 <td align="right">153</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/nnethercote"><img src="https://avatars.githubusercontent.com/u/1940286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nnethercote"><b>Nicholas Nethercote</b></a><br><sub>&#64;nnethercote</sub></td>
-<td align="right"><b>1,103</b></td>
+<td align="right"><b>1,104</b></td>
 <td align="right">87</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
@@ -760,7 +760,7 @@
 | 126 | [Michael Hart](https://github.com/mhart) <sub>&#64;mhart</sub> | **831** | 75 | <sub>Melbourne</sub> |
 | 127 | [Lea Anthony](https://github.com/leaanthony) <sub>&#64;leaanthony</sub> | **830** | 201 | <sub>Sydney, Australia</sub> |
 | 128 | [Wilson Chen](https://github.com/unruledboy) <sub>&#64;unruledboy</sub> | **829** | 19 | <sub>Sydney, Australia</sub> |
-| 129 | [milord.eth earthangel.eth &quot;wakethefucku…](https://github.com/bokkypoobah) <sub>&#64;bokkypoobah</sub> | **825** | 222 | <sub>Sydney, Australia</sub> |
+| 129 | [milord.eth earthangel.eth &quot;wakethefucku…](https://github.com/bokkypoobah) <sub>&#64;bokkypoobah</sub> | **824** | 222 | <sub>Sydney, Australia</sub> |
 | 130 | [Damien George](https://github.com/dpgeorge) <sub>&#64;dpgeorge</sub> | **824** | 24 | <sub>Melbourne, AU</sub> |
 | 131 | [Mark Harris](https://github.com/harrism) <sub>&#64;harrism</sub> | **810** | 58 | <sub>Larnook, NSW Australia</sub> |
 | 132 | [Sam McHardy](https://github.com/sammchardy) <sub>&#64;sammchardy</sub> | **795** | 15 | <sub>Australia</sub> |
@@ -969,8 +969,8 @@
 | 327 | [Krutie Patel](https://github.com/Krutie) <sub>&#64;Krutie</sub> | **397** | 39 | <sub>Australia</sub> |
 | 328 | [Michael Sproul](https://github.com/michaelsproul) <sub>&#64;michaelsproul</sub> | **396** | 250 | <sub>Sydney, Australia</sub> |
 | 329 | [Erik de Castro Lopo](https://github.com/erikd) <sub>&#64;erikd</sub> | **395** | 268 | <sub>Australia</sub> |
-| 330 | [rayx](https://github.com/ray-x) <sub>&#64;ray-x</sub> | **395** | 56 | <sub>Sydney</sub> |
-| 331 | [Hari](https://github.com/1hakr) <sub>&#64;1hakr</sub> | **395** | 20 | <sub>Sydney</sub> |
+| 330 | [Hari](https://github.com/1hakr) <sub>&#64;1hakr</sub> | **395** | 20 | <sub>Sydney</sub> |
+| 331 | [rayx](https://github.com/ray-x) <sub>&#64;ray-x</sub> | **394** | 56 | <sub>Sydney</sub> |
 | 332 | [Justin Steven](https://github.com/justinsteven) <sub>&#64;justinsteven</sub> | **394** | 33 | <sub>Melbourne, Australia</sub> |
 | 333 | [Nick Gammon](https://github.com/nickgammon) <sub>&#64;nickgammon</sub> | **394** | 25 | <sub>Melbourne, Australia</sub> |
 | 334 | [Michael Bryan](https://github.com/Michael-F-Bryan) <sub>&#64;Michael-F-Bryan</sub> | **393** | 240 | <sub>Western Australia</sub> |
@@ -1028,8 +1028,8 @@
 | 386 | [Tom](https://github.com/tomanagle) <sub>&#64;tomanagle</sub> | **357** | 54 | <sub>Australia</sub> |
 | 387 | [Manoj Kumar](https://github.com/manoj9788) <sub>&#64;manoj9788</sub> | **355** | 93 | <sub>Sydney, Australia</sub> |
 | 388 | [Mark](https://github.com/mvandermeulen) <sub>&#64;mvandermeulen</sub> | **352** | 5,737 | <sub>Sydney, Australia</sub> |
-| 389 | [RichardScottOZ](https://github.com/RichardScottOZ) <sub>&#64;RichardScottOZ</sub> | **352** | 828 | <sub>Australia</sub> |
-| 390 | [Friendica](https://github.com/friendica) <sub>&#64;friendica</sub> | **352** | 30 | <sub>Australia</sub> |
+| 389 | [Friendica](https://github.com/friendica) <sub>&#64;friendica</sub> | **352** | 30 | <sub>Australia</sub> |
+| 390 | [RichardScottOZ](https://github.com/RichardScottOZ) <sub>&#64;RichardScottOZ</sub> | **351** | 828 | <sub>Australia</sub> |
 | 391 | [Daniel Del Core](https://github.com/danieldelcore) <sub>&#64;danieldelcore</sub> | **351** | 51 | <sub>Sydney, Australia</sub> |
 | 392 | [Justin French](https://github.com/justinfrench) <sub>&#64;justinfrench</sub> | **349** | 4 | <sub>Melbourne, Australia</sub> |
 | 393 | [Stanisław Pitucha](https://github.com/viraptor) <sub>&#64;viraptor</sub> | **348** | 185 | <sub>Australia</sub> |

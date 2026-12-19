@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 414</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,30 +556,30 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/kevinfarrugia"><img src="https://avatars.githubusercontent.com/u/8075326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinfarrugia"><b>Kevin Farrugia</b></a><br><sub>&#64;kevinfarrugia</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">152</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/arizzogithub"><img src="https://avatars.githubusercontent.com/u/55031920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arizzogithub"><b>Anastasia Rizzo</b></a><br><sub>&#64;arizzogithub</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">45</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/emircokdogan"><img src="https://avatars.githubusercontent.com/u/5866487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emircokdogan"><b>Emir Cokdogan</b></a><br><sub>&#64;emircokdogan</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">16</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/devcovato"><img src="https://avatars.githubusercontent.com/u/847975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devcovato"><b>Davide Covato</b></a><br><sub>&#64;devcovato</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">8</td>
+<td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/kevinfarrugia"><img src="https://avatars.githubusercontent.com/u/8075326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinfarrugia"><b>Kevin Farrugia</b></a><br><sub>&#64;kevinfarrugia</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">152</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
@@ -845,7 +845,7 @@
 | 211 | [Berkay Mattéo Aykose](https://github.com/Berkay-Aykose) <sub>&#64;Berkay-Aykose</sub> | **15** | 19 | <sub>Malta</sub> |
 | 212 | [Timothy Soladoye](https://github.com/timoye) <sub>&#64;timoye</sub> | **15** | 15 | <sub>Malta</sub> |
 | 213 | [Nicholas Mamo](https://github.com/NicholasMamo) <sub>&#64;NicholasMamo</sub> | **15** | 14 | <sub>Malta</sub> |
-| 214 | [Johan Furelid](https://github.com/furelid) <sub>&#64;furelid</sub> | **15** | 10 | <sub>Malta</sub> |
+| 214 | [Johan Furelid](https://github.com/furelid) <sub>&#64;furelid</sub> | **15** | 9 | <sub>Malta</sub> |
 | 215 | [Christian Colombo](https://github.com/ccol002) <sub>&#64;ccol002</sub> | **15** | 6 | <sub>Malta</sub> |
 | 216 | [Zholudev Timur](https://github.com/timurzholudev) <sub>&#64;timurzholudev</sub> | **15** | 6 | <sub>Malta</sub> |
 | 217 | [Nils Koppelmann](https://github.com/nilskoppelmann) <sub>&#64;nilskoppelmann</sub> | **15** | 3 | <sub>Malta</sub> |

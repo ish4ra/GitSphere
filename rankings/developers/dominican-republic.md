@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 512</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1323,9 +1323,9 @@
 | 673 | [Miguel Angel Liriano](https://github.com/migueliriano) <sub>&#64;migueliriano</sub> | **10** | 33 | <sub>Santiago, Dominican Republic</sub> |
 | 674 | [Roberto Meran](https://github.com/romedu) <sub>&#64;romedu</sub> | **10** | 33 | <sub>Dominican Republic</sub> |
 | 675 | [Christh Peralta](https://github.com/christhperalta) <sub>&#64;christhperalta</sub> | **10** | 32 | <sub>Dominican Republic</sub> |
-| 676 | [Santiago Díaz](https://github.com/santidr) <sub>&#64;santidr</sub> | **10** | 32 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 677 | [Wilson Garcia](https://github.com/wgarcia4190) <sub>&#64;wgarcia4190</sub> | **10** | 32 | <sub>Dominican Republic</sub> |
-| 678 | [Jhael Rodriguez](https://github.com/jhael07) <sub>&#64;jhael07</sub> | **10** | 31 | <sub>Dominican Republic</sub> |
+| 676 | [Jhael Rodriguez](https://github.com/jhael07) <sub>&#64;jhael07</sub> | **10** | 32 | <sub>Dominican Republic</sub> |
+| 677 | [Santiago Díaz](https://github.com/santidr) <sub>&#64;santidr</sub> | **10** | 32 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 678 | [Wilson Garcia](https://github.com/wgarcia4190) <sub>&#64;wgarcia4190</sub> | **10** | 32 | <sub>Dominican Republic</sub> |
 | 679 | [Douglas Saldaña De la Rosa](https://github.com/zhakid) <sub>&#64;zhakid</sub> | **10** | 31 | <sub>Dominican Republic, Santo Domin…</sub> |
 | 680 | [Jafet Benítez](https://github.com/jafetbntz) <sub>&#64;jafetbntz</sub> | **10** | 30 | <sub>Dominican Republic</sub> |
 | 681 | [Jose Saint Hilaire](https://github.com/jsainthilaire) <sub>&#64;jsainthilaire</sub> | **10** | 30 | <sub>Dominican Republic</sub> |

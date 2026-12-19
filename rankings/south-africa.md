@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 494</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 500</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,108 +619,108 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/Teamcode96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teamcode96/autodesk-docs"><b>Teamcode96/autodesk-docs</b></a><br><sub>Autodesk Docs; cloud document management for construction teams; drawing sets, version control and review workflows. Pr…</sub></td>
+<td align="right"><b>369</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/Restioson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Restioson/xtra"><b>Restioson/xtra</b></a><br><sub>🎭 A tiny actor framework</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">41</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/arriemeijer-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arriemeijer-creator/AeroJAX"><b>arriemeijer-creator/AeroJAX</b></a><br><sub>AeroJAX: A differentiable, structure-preserving framework for real-time flow simulation, control, and inverse design. A…</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">38</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Asjas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asjas/prisma-redis-middleware"><b>Asjas/prisma-redis-middleware</b></a> <sub>archived</sub><br><sub>Prisma Middleware for caching queries in Redis</sub></td>
-<td align="right"><b>360</b></td>
+<td align="right"><b>359</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/hfjooste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hfjooste/UltimateStarterKit"><b>hfjooste/UltimateStarterKit</b></a><br><sub>The Ultimate Starter Kit plugin to speed up development of Unreal Engine games</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">31</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
+<td><img src="https://github.com/Igorwu06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Igorwu06/ujam-virtual-drummer-solid-2"><b>Igorwu06/ujam-virtual-drummer-solid-2</b></a><br><sub>Ujam Virtual Drummer Solid 2 is a drum instrument plugin for Windows DAWs. Includes 5 drum kits, 138 styles and built-i…</sub></td>
+<td align="right"><b>358</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/David-vz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/David-vz/MonsterHunterPortable3rdHDRemake"><b>David-vz/MonsterHunterPortable3rdHDRemake</b></a><br><sub>Repo for a texture upscaling project for PSP&#39;s Monster Hunter Portable 3rd HD</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">286</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/tiaanduplessis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiaanduplessis/awesome-react-native-talks"><b>tiaanduplessis/awesome-react-native-talks</b></a><br><sub>:sunglasses: A curated list of talks about React Native or topics related to React Native</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/nqcm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nqcm/learning-blockchain"><b>nqcm/learning-blockchain</b></a><br><sub>Path to become a blockchain developer through self-education.</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">55</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/kloon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kloon/WooCommerce-REST-API-Client-Library"><b>kloon/WooCommerce-REST-API-Client-Library</b></a><br><sub>A PHP wrapper for the WooCommerce REST API</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">163</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mchall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mchall/HiddenWatermark"><b>mchall/HiddenWatermark</b></a><br><sub>Embeds a hidden watermark in an image using a blind DWT-DCT approach</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">57</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/akserg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akserg/ng2-slim-loading-bar"><b>akserg/ng2-slim-loading-bar</b></a><br><sub>Angular 2 component shows slim loading bar at the top of the page.</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">88</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/kellerza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kellerza/sunsynk"><b>kellerza/sunsynk</b></a><br><sub>Deye/Sunsynk Inverter Python library and Home Assistant OS Addon</sub></td>
 <td align="right"><b>343</b></td>
 <td align="right">164</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/LukeRenton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukeRenton/explore-claude-code"><b>LukeRenton/explore-claude-code</b></a><br><sub>Learn Claude Code by exploring it as it was designed - interactive IDE-style docs for commands, MCP, skills, CLAUDE.md…</sub></td>
 <td align="right"><b>341</b></td>
 <td align="right">36</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/schalkburger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schalkburger/ExplorerF11Fix"><b>schalkburger/ExplorerF11Fix</b></a><br><sub>An AutoHotkey script that opens File Explorer and switches in and out of fullscreen mode (F11)</sub></td>
 <td align="right"><b>340</b></td>
 <td align="right">7</td>
 <td>AutoHotkey</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/malcolmkmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malcolmkmd/NetworkLayer"><b>malcolmkmd/NetworkLayer</b></a><br><sub>Network Layer in Swift: Protocol-Oriented Approach</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">71</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/iftheshoefritz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iftheshoefritz/solargraph-rails"><b>iftheshoefritz/solargraph-rails</b></a><br><sub>Solargraph plugin to add awareness of Rails-specific code</sub></td>
-<td align="right"><b>338</b></td>
-<td align="right">33</td>
-<td>Ruby</td>
 </tr>
 </tbody>
 </table>
@@ -735,8 +735,8 @@
 | Python | 23 | ████████ | 15k | #14 <a href="https://github.com/alexmojaki/heartrate">alexmojaki/heartrate</a> |
 | JavaScript | 9 | ███▏ | 22k | #2 <a href="https://github.com/olivernn/lunr.js">olivernn/lunr.js</a> |
 | No language detected | 9 | ███▏ | 13k | #3 <a href="https://github.com/limbopro/Paolujichang">limbopro/Paolujichang</a> |
+| Rust | 9 | ███▏ | 6.1k | #16 <a href="https://github.com/rossmacarthur/sheldon">rossmacarthur/sheldon</a> |
 | TypeScript | 7 | ██▍ | 16k | #1 <a href="https://github.com/cobusgreyling/loop-engineering">cobusgreyling/loop-engineering</a> |
-| Rust | 7 | ██▍ | 5.4k | #16 <a href="https://github.com/rossmacarthur/sheldon">rossmacarthur/sheldon</a> |
 | Dart | 5 | █▊ | 7.2k | #6 <a href="https://github.com/FilledStacks/flutter-tutorials">FilledStacks/flutter-tutorials</a> |
 | Java | 5 | █▊ | 5.1k | #10 <a href="https://github.com/sannies/mp4parser">sannies/mp4parser</a> |
 | Shell | 4 | █▍ | 8.7k | #5 <a href="https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker">mitchellkrogza/nginx-ultimate-bad-bot-b…</a> |
@@ -747,16 +747,16 @@
 | C++ | 2 | ▊ | 7.2k | #4 <a href="https://github.com/rizonesoft/Notepad3">rizonesoft/Notepad3</a> |
 | C | 2 | ▊ | 1.8k | #25 <a href="https://github.com/mitchellkrogza/apache-ultimate-bad-bot-blocker">mitchellkrogza/apache-ultimate-bad-bot-…</a> |
 | CSS | 2 | ▊ | 1.6k | #33 <a href="https://github.com/micah5/PSone.css">micah5/PSone.css</a> |
-| Swift | 2 | ▊ | 1.1k | #34 <a href="https://github.com/fluffypony/yojam">fluffypony/yojam</a> |
 | Elixir | 2 | ▊ | 1.0k | #63 <a href="https://github.com/redrabbit/git.limo">redrabbit/git.limo</a> |
-| Ruby | 2 | ▊ | 874 | #57 <a href="https://github.com/danini-the-panini/mittsu">danini-the-panini/mittsu</a> |
 | Objective-C | 1 | ▍ | 2.5k | #11 <a href="https://github.com/mrackwitz/MRProgress">mrackwitz/MRProgress</a> |
 | Lua | 1 | ▍ | 1.1k | #20 <a href="https://github.com/AlexvZyl/nordic.nvim">AlexvZyl/nordic.nvim</a> |
+| Swift | 1 | ▍ | 799 | #34 <a href="https://github.com/fluffypony/yojam">fluffypony/yojam</a> |
 | Scala | 1 | ▍ | 670 | #47 <a href="https://github.com/AbsaOSS/spline">AbsaOSS/spline</a> |
+| Ruby | 1 | ▍ | 536 | #57 <a href="https://github.com/danini-the-panini/mittsu">danini-the-panini/mittsu</a> |
 | Vue | 1 | ▍ | 523 | #60 <a href="https://github.com/ThaumRystra/DiceCloud">ThaumRystra/DiceCloud</a> |
 | Kotlin | 1 | ▍ | 433 | #75 <a href="https://github.com/ricknout/android-mdc-theming">ricknout/android-mdc-theming</a> |
 | Pascal | 1 | ▍ | 373 | #85 <a href="https://github.com/Razor12911/xtool">Razor12911/xtool</a> |
-| AutoHotkey | 1 | ▍ | 340 | #98 <a href="https://github.com/schalkburger/ExplorerF11Fix">schalkburger/ExplorerF11Fix</a> |
+| AutoHotkey | 1 | ▍ | 340 | #100 <a href="https://github.com/schalkburger/ExplorerF11Fix">schalkburger/ExplorerF11Fix</a> |
 
 </details>
 
@@ -765,7 +765,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 338 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 340 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

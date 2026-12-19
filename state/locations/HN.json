@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T03:00:01.493Z",
 "terms": {"count":111,"fingerprint":"111:70343189"},
-"termIndex": 16,
+"termIndex": 19,
 "specIndex": 0,
-"active": {"term":"San Pedro Sula","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T23:30:00.000Z","stats":{"pages":8}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":174,"pages":145,"accounts":4708},
-"updatedAt": "2026-12-18T23:30:00.000Z"
+"stats": {"requests":180,"pages":151,"accounts":4749},
+"updatedAt": "2026-12-19T17:17:08.358Z"
 }

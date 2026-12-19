@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 541</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 550</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/AnimMouse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnimMouse/ffmpeg-autobuild"><b>AnimMouse/ffmpeg-autobuild</b></a><br><sub>Automated nonfree builds of FFmpeg for Windows using GitHub Actions</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">27</td>
 <td>—</td>
 </tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/jayehernandez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jayehernandez/letra-extension"><b>jayehernandez/letra-extension</b></a><br><sub>Passively learn a new language every time you open a new tab</sub></td>
-<td align="right"><b>363</b></td>
-<td align="right">265</td>
-<td>SCSS</td>
+<td><img src="https://github.com/martinjohn08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinjohn08/adobe-photoshop-elements-2026"><b>martinjohn08/adobe-photoshop-elements-2026</b></a><br><sub>Adobe Photoshop Elements 2026 is consumer photo editing software that organizes, retouches, and shares images from a si…</sub></td>
+<td align="right"><b>366</b></td>
+<td align="right">0</td>
+<td>Rust</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>27 languages</b> — led by JavaScript (18 repositories)</summary>
+<summary><b>26 languages</b> — led by JavaScript (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -736,7 +736,7 @@
 | TypeScript | 14 | ██████▎ | 12k | #14 <a href="https://github.com/lodev09/react-native-true-sheet">lodev09/react-native-true-sheet</a> |
 | PHP | 11 | ████▉ | 12k | #3 <a href="https://github.com/yajra/laravel-datatables">yajra/laravel-datatables</a> |
 | No language detected | 10 | ████▌ | 18k | #1 <a href="https://github.com/audreyfeldroy/favicon-cheat-sheet">audreyfeldroy/favicon-cheat-sheet</a> |
-| Rust | 6 | ██▋ | 12k | #5 <a href="https://github.com/ivanceras/svgbob">ivanceras/svgbob</a> |
+| Rust | 7 | ███▏ | 12k | #5 <a href="https://github.com/ivanceras/svgbob">ivanceras/svgbob</a> |
 | Python | 5 | ██▎ | 7.2k | #4 <a href="https://github.com/audreyfeldroy/cookiecutter-pypackage">audreyfeldroy/cookiecutter-pypackage</a> |
 | C# | 4 | █▊ | 2.1k | #63 <a href="https://github.com/accntech/shad-ui">accntech/shad-ui</a> |
 | HTML | 3 | █▍ | 3.4k | #17 <a href="https://github.com/AeolusUX/ArkOS-R3XS">AeolusUX/ArkOS-R3XS</a> |
@@ -758,7 +758,6 @@
 | Typst | 1 | ▌ | 519 | #69 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
 | Verilog | 1 | ▌ | 498 | #74 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
 | Go Template | 1 | ▌ | 368 | #99 <a href="https://github.com/guerzon/vaultwarden">guerzon/vaultwarden</a> |
-| SCSS | 1 | ▌ | 363 | #100 <a href="https://github.com/jayehernandez/letra-extension">jayehernandez/letra-extension</a> |
 
 </details>
 
@@ -767,7 +766,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 363 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 366 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
