@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 429</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -549,16 +549,16 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/gusgard"><img src="https://avatars.githubusercontent.com/u/2577356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gusgard"><b>Gustavo Gard</b></a><br><sub>&#64;gusgard</sub></td>
+<td><a href="https://github.com/ralexrivero"><img src="https://avatars.githubusercontent.com/u/85240358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ralexrivero"><b>Ronald Alexander</b></a><br><sub>&#64;ralexrivero</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">83</td>
+<td align="right">73</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/ralexrivero"><img src="https://avatars.githubusercontent.com/u/85240358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ralexrivero"><b>Ronald Alexander</b></a><br><sub>&#64;ralexrivero</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">73</td>
+<td><a href="https://github.com/gusgard"><img src="https://avatars.githubusercontent.com/u/2577356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gusgard"><b>Gustavo Gard</b></a><br><sub>&#64;gusgard</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">83</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>

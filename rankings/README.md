@@ -77,8 +77,8 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 24 | 🇳🇦 [Namibia](./namibia.md) | 🟡 100 | 4.3k | <sub>dolotech/ebook · ★ 2.1k</sub> |
 | 25 | 🇸🇴 [Somalia](./somalia.md) | 🟡 100 | 3.6k | <sub>Cabdulahi/pish · ★ 263</sub> |
 | 26 | 🇱🇾 [Libya](./libya.md) | 🟡 100 | 3.6k | <sub>mohn93/AdvancedPageControl · ★ 667</sub> |
-| 27 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟡 100 | 3.5k | <sub>Yonaba/Jumper · ★ 655</sub> |
-| 28 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 100 | 3.4k | <sub>finlandhl/kali-ios · ★ 493</sub> |
+| 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 100 | 3.5k | <sub>finlandhl/kali-ios · ★ 493</sub> |
+| 28 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟡 100 | 3.5k | <sub>Yonaba/Jumper · ★ 655</sub> |
 | 29 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟡 100 | 3.4k | <sub>foocker/deeplearningtheory · ★ 279</sub> |
 | 30 | 🇸🇩 [Sudan](./sudan.md) | 🟡 100 | 2.9k | <sub>wadgamaraldeen/My-Hunting-Methodolo… · ★ 457</sub> |
 | 31 | 🇷🇪 [Réunion](./reunion.md) | 🟡 100 | 2.7k | <sub>edouard-claude/snip · ★ 491</sub> |
@@ -93,7 +93,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟡 100 | 1.0k | <sub>Ziyadsk/scc · ★ 123</sub> |
 | 41 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟡 100 | 891 | <sub>gokoururi/homepage · ★ 132</sub> |
 | 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 757 | <sub>kodjodevf/d4rt · ★ 77</sub> |
-| 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 666 | <sub>ntu-aris/MMAUD · ★ 300</sub> |
+| 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 668 | <sub>ntu-aris/MMAUD · ★ 302</sub> |
 | 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 625 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
 | 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 510 | <sub>alidi-hassani/IMEI-Tracker · ★ 15</sub> |
@@ -257,7 +257,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 21 | 🇧🇧 [Barbados](./barbados.md) | 🟡 100 | 3.2k | <sub>kaku2015/ColorfulNews · ★ 1.3k</sub> |
 | 22 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟡 100 | 2.8k | <sub>justmoon/node-bignum · ★ 417</sub> |
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟡 100 | 2.3k | <sub>iamcryptoki/snowden-archive · ★ 1.4k</sub> |
-| 24 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 952 | <sub>blazux/qwen3.8-Flash-DGX · ★ 565</sub> |
+| 24 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 951 | <sub>blazux/qwen3.8-Flash-DGX · ★ 564</sub> |
 | 25 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 929 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
 | 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 100 | 816 | <sub>saveourtool/diktat · ★ 571</sub> |
 | 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 810 | <sub>XileHUD/poe&#95;overlay · ★ 153</sub> |

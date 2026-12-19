@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 466</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1069,7 +1069,7 @@
 | 427 | [Ilya Arzhannikov](https://github.com/xandox) <sub>&#64;xandox</sub> | **15** | 30 | <sub>Luxembourg</sub> |
 | 428 | [Norias1011](https://github.com/Norias1011) <sub>&#64;Norias1011</sub> | **15** | 26 | <sub>Luxembourg</sub> |
 | 429 | [Tom Pillot](https://github.com/ozon2) <sub>&#64;ozon2</sub> | **15** | 26 | <sub>Luxembourg</sub> |
-| 430 | [Julius Caesar](https://github.com/jul6art) <sub>&#64;jul6art</sub> | **15** | 24 | <sub>Luxembourg</sub> |
+| 430 | [Julius Caesar](https://github.com/jul6art) <sub>&#64;jul6art</sub> | **15** | 22 | <sub>Luxembourg</sub> |
 | 431 | [Renan Rocha](https://github.com/renan-brasilio) <sub>&#64;renan-brasilio</sub> | **15** | 18 | <sub>Luxembourg</sub> |
 | 432 | [Yekaterina Abileva](https://github.com/kabileva) <sub>&#64;kabileva</sub> | **15** | 16 | <sub>Luxembourg</sub> |
 | 433 | [Thiago Klein Reque](https://github.com/tkreque) <sub>&#64;tkreque</sub> | **15** | 15 | <sub>Luxembourg</sub> |

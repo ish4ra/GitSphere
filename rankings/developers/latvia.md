@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 472</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -860,7 +860,7 @@
 | 226 | [Dmitry Seryogin](https://github.com/Dolnor) <sub>&#64;Dolnor</sub> | **28** | 0 | <sub>Riga</sub> |
 | 227 | [Vitālijs Korabeļņikovs](https://github.com/vitalymusic) <sub>&#64;vitalymusic</sub> | **27** | 105 | <sub>Latvia, Riga</sub> |
 | 228 | [Anrijs](https://github.com/Anrijs) <sub>&#64;Anrijs</sub> | **27** | 31 | <sub>Latvia</sub> |
-| 229 | [Mārtiņš Liberts](https://github.com/djhurio) <sub>&#64;djhurio</sub> | **27** | 28 | <sub>Latvia</sub> |
+| 229 | [Mārtiņš Liberts](https://github.com/djhurio) <sub>&#64;djhurio</sub> | **27** | 29 | <sub>Latvia</sub> |
 | 230 | [Octobus Octovlav](https://github.com/NCPUser) <sub>&#64;NCPUser</sub> | **27** | 22 | <sub>Latvia</sub> |
 | 231 | [Alberts S](https://github.com/alberts-s) <sub>&#64;alberts-s</sub> | **27** | 21 | <sub>Riga, Latvia</sub> |
 | 232 | [Vasilij](https://github.com/Xopoc) <sub>&#64;Xopoc</sub> | **27** | 17 | <sub>Riga, Latvia</sub> |

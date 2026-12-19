@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 448</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;107k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;107k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LT.json">JSON</a>
 
 </div>
 
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/remrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/remrc/Self-Balancing-Cube"><b>remrc/Self-Balancing-Cube</b></a></td>
-<td align="right"><b>563</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">101</td>
 <td>C++</td>
 </tr>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/walmis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walmis/blackmagic-espidf"><b>walmis/blackmagic-espidf</b></a><br><sub>Blackmagic Wireless SWD Debug probe hosted on esp-idf SDK (for ESP8266) with UART on Telnet port and HTTP using xterm.js</sub></td>
-<td align="right"><b>301</b></td>
-<td align="right">61</td>
-<td>C</td>
+<td><img src="https://github.com/ntacamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntacamp/404.notrollsallowed.com"><b>ntacamp/404.notrollsallowed.com</b></a><br><sub>404 Event Not Found</sub></td>
+<td align="right"><b>302</b></td>
+<td align="right">146</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/walmis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walmis/blackmagic-espidf"><b>walmis/blackmagic-espidf</b></a><br><sub>Blackmagic Wireless SWD Debug probe hosted on esp-idf SDK (for ESP8266) with UART on Telnet port and HTTP using xterm.js</sub></td>
+<td align="right"><b>301</b></td>
+<td align="right">62</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/viliusle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viliusle/Hermite-resize"><b>viliusle/Hermite-resize</b></a><br><sub>Canvas image resize/resample using Hermite filter with JavaScript.</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">45</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/qgindi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qgindi/LibreAutomate"><b>qgindi/LibreAutomate</b></a><br><sub>C# script editor and automation library for Windows</sub></td>
-<td align="right"><b>296</b></td>
-<td align="right">36</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -741,13 +741,13 @@
 | JavaScript | 6 | ███▍ | 5.2k | #6 <a href="https://github.com/viliusle/miniPaint">viliusle/miniPaint</a> |
 | No language detected | 5 | ██▉ | 2.1k | #40 <a href="https://github.com/podo/awesome-framer">podo/awesome-framer</a> |
 | Vue | 4 | ██▎ | 19k | #1 <a href="https://github.com/epicmaxco/vuestic-admin">epicmaxco/vuestic-admin</a> |
-| C# | 4 | ██▎ | 5.8k | #7 <a href="https://github.com/aras-p/UnityGaussianSplatting">aras-p/UnityGaussianSplatting</a> |
+| C# | 3 | █▊ | 5.5k | #7 <a href="https://github.com/aras-p/UnityGaussianSplatting">aras-p/UnityGaussianSplatting</a> |
 | C | 3 | █▊ | 2.9k | #14 <a href="https://github.com/aras-p/glsl-optimizer">aras-p/glsl-optimizer</a> |
+| HTML | 3 | █▊ | 1.5k | #33 <a href="https://github.com/CreativeIT/material-dashboard-lite">CreativeIT/material-dashboard-lite</a> |
 | Nix | 3 | █▊ | 1.3k | #50 <a href="https://github.com/gytis-ivaskevicius/flake-utils-plus">gytis-ivaskevicius/flake-utils-plus</a> |
 | Rust | 3 | █▊ | 1.1k | #71 <a href="https://github.com/Nercury/rust-and-opengl-lessons">Nercury/rust-and-opengl-lessons</a> |
 | Dart | 2 | █▏ | 2.4k | #13 <a href="https://github.com/mkobuolys/flutter-design-patterns">mkobuolys/flutter-design-patterns</a> |
 | Swift | 2 | █▏ | 2.3k | #12 <a href="https://github.com/sauliusgrigaitis/Swifton">sauliusgrigaitis/Swifton</a> |
-| HTML | 2 | █▏ | 1.2k | #33 <a href="https://github.com/CreativeIT/material-dashboard-lite">CreativeIT/material-dashboard-lite</a> |
 | Lua | 2 | █▏ | 1.1k | #39 <a href="https://github.com/Insality/druid">Insality/druid</a> |
 | Ruby | 2 | █▏ | 728 | #66 <a href="https://github.com/Nedomas/zapata">Nedomas/zapata</a> |
 | F# | 1 | ▋ | 1.0k | #28 <a href="https://github.com/razzmatazz/csharp-language-server">razzmatazz/csharp-language-server</a> |
@@ -766,7 +766,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 296 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 297 stars; 150 attributed candidates are tracked.
 - 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

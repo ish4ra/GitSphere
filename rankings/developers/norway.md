@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 552</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 558</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sdushantha"><img src="https://avatars.githubusercontent.com/u/27065646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdushantha"><b>Siddharth Dushantha</b></a><br><sub>&#64;sdushantha</sub></td>
-<td align="right"><b>2,700</b></td>
+<td align="right"><b>2,701</b></td>
 <td align="right">40</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -851,8 +851,8 @@
 | 217 | [Håvard Fossli](https://github.com/hfossli) <sub>&#64;hfossli</sub> | **180** | 102 | <sub>Oslo, Norway</sub> |
 | 218 | [Robin Heggelund Hansen](https://github.com/robinheghan) <sub>&#64;robinheghan</sub> | **180** | 32 | <sub>Norway</sub> |
 | 219 | [Alexander Alemayhu](https://github.com/aalemayhu) <sub>&#64;aalemayhu</sub> | **179** | 164 | <sub>Oslo, Norway</sub> |
-| 220 | [Asbjorn Enge](https://github.com/asbjornenge) <sub>&#64;asbjornenge</sub> | **177** | 268 | <sub>Norway</sub> |
-| 221 | [Jan Egil Ring](https://github.com/janegilring) <sub>&#64;janegilring</sub> | **177** | 122 | <sub>Norway</sub> |
+| 220 | [Jan Egil Ring](https://github.com/janegilring) <sub>&#64;janegilring</sub> | **177** | 122 | <sub>Norway</sub> |
+| 221 | [Asbjorn Enge](https://github.com/asbjornenge) <sub>&#64;asbjornenge</sub> | **176** | 268 | <sub>Norway</sub> |
 | 222 | [Tor Arne Vestbø](https://github.com/torarnv) <sub>&#64;torarnv</sub> | **176** | 98 | <sub>Oslo, Norway</sub> |
 | 223 | [Suyog Jadhav](https://github.com/IAmSuyogJadhav) <sub>&#64;IAmSuyogJadhav</sub> | **176** | 86 | <sub>Tromsø, Norway</sub> |
 | 224 | [Marius](https://github.com/ExpDev07) <sub>&#64;ExpDev07</sub> | **176** | 50 | <sub>Norway</sub> |

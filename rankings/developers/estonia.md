@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 513</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1088,21 +1088,21 @@
 | 446 | [Simon Idoko](https://github.com/cisimon7) <sub>&#64;cisimon7</sub> | **27** | 47 | <sub>Tartu, Estonia</sub> |
 | 447 | [Roland Tepp](https://github.com/luolong) <sub>&#64;luolong</sub> | **27** | 46 | <sub>Tallinn, Estonia</sub> |
 | 448 | [Daniel Shotonwa](https://github.com/Danielshow) <sub>&#64;Danielshow</sub> | **27** | 45 | <sub>Tallinn, Estonia</sub> |
-| 449 | [Brandon Autrey](https://github.com/bautrey37) <sub>&#64;bautrey37</sub> | **27** | 41 | <sub>Estonia</sub> |
-| 450 | [Oisin Coveney](https://github.com/oisincoveney) <sub>&#64;oisincoveney</sub> | **27** | 31 | <sub>Tallinn, Estonia</sub> |
-| 451 | [Lauri Välja](https://github.com/OFFLlNE) <sub>&#64;OFFLlNE</sub> | **27** | 21 | <sub>Estonia</sub> |
-| 452 | [Aleksei Ustinov](https://github.com/akshlu) <sub>&#64;akshlu</sub> | **27** | 20 | <sub>Tallinn, Estonia</sub> |
-| 453 | [Kevin Akkermann](https://github.com/Kev4kk) <sub>&#64;Kev4kk</sub> | **27** | 12 | <sub>Tartu, Estonia</sub> |
-| 454 | [Aleksei Tepljakov](https://github.com/extall) <sub>&#64;extall</sub> | **27** | 11 | <sub>Tallinn, Estonia</sub> |
-| 455 | [Zi9](https://github.com/Zi9) <sub>&#64;Zi9</sub> | **27** | 10 | <sub>Estonia</sub> |
-| 456 | [Ksenia Niglas](https://github.com/ksenianiglas) <sub>&#64;ksenianiglas</sub> | **27** | 8 | <sub>Tallinn, Estonia</sub> |
-| 457 | [Ander Punnar](https://github.com/4nd3r) <sub>&#64;4nd3r</sub> | **27** | 1 | <sub>Tartu, Estonia</sub> |
-| 458 | [code.market](https://github.com/code-market-software) <sub>&#64;code-market-software</sub> | **27** | 1 | <sub>Estonia, Tallinn</sub> |
-| 459 | [Luigi De Matteis](https://github.com/luigidematteis) <sub>&#64;luigidematteis</sub> | **26** | 330 | <sub>Estonia</sub> |
-| 460 | [Sten Feldman](https://github.com/exsilium) <sub>&#64;exsilium</sub> | **26** | 73 | <sub>Estonia</sub> |
-| 461 | [Karel](https://github.com/karelnagel) <sub>&#64;karelnagel</sub> | **26** | 67 | <sub>Estonia</sub> |
-| 462 | [G](https://github.com/genert) <sub>&#64;genert</sub> | **26** | 59 | <sub>Estonia</sub> |
-| 463 | [Erki Esken](https://github.com/erkiesken) <sub>&#64;erkiesken</sub> | **26** | 43 | <sub>Tallinn, Estonia</sub> |
+| 449 | [Oisin Coveney](https://github.com/oisincoveney) <sub>&#64;oisincoveney</sub> | **27** | 31 | <sub>Tallinn, Estonia</sub> |
+| 450 | [Lauri Välja](https://github.com/OFFLlNE) <sub>&#64;OFFLlNE</sub> | **27** | 21 | <sub>Estonia</sub> |
+| 451 | [Aleksei Ustinov](https://github.com/akshlu) <sub>&#64;akshlu</sub> | **27** | 20 | <sub>Tallinn, Estonia</sub> |
+| 452 | [Kevin Akkermann](https://github.com/Kev4kk) <sub>&#64;Kev4kk</sub> | **27** | 12 | <sub>Tartu, Estonia</sub> |
+| 453 | [Aleksei Tepljakov](https://github.com/extall) <sub>&#64;extall</sub> | **27** | 11 | <sub>Tallinn, Estonia</sub> |
+| 454 | [Zi9](https://github.com/Zi9) <sub>&#64;Zi9</sub> | **27** | 10 | <sub>Estonia</sub> |
+| 455 | [Ksenia Niglas](https://github.com/ksenianiglas) <sub>&#64;ksenianiglas</sub> | **27** | 8 | <sub>Tallinn, Estonia</sub> |
+| 456 | [Ander Punnar](https://github.com/4nd3r) <sub>&#64;4nd3r</sub> | **27** | 1 | <sub>Tartu, Estonia</sub> |
+| 457 | [code.market](https://github.com/code-market-software) <sub>&#64;code-market-software</sub> | **27** | 1 | <sub>Estonia, Tallinn</sub> |
+| 458 | [Luigi De Matteis](https://github.com/luigidematteis) <sub>&#64;luigidematteis</sub> | **26** | 330 | <sub>Estonia</sub> |
+| 459 | [Sten Feldman](https://github.com/exsilium) <sub>&#64;exsilium</sub> | **26** | 73 | <sub>Estonia</sub> |
+| 460 | [Karel](https://github.com/karelnagel) <sub>&#64;karelnagel</sub> | **26** | 67 | <sub>Estonia</sub> |
+| 461 | [G](https://github.com/genert) <sub>&#64;genert</sub> | **26** | 59 | <sub>Estonia</sub> |
+| 462 | [Erki Esken](https://github.com/erkiesken) <sub>&#64;erkiesken</sub> | **26** | 43 | <sub>Tallinn, Estonia</sub> |
+| 463 | [Brandon Autrey](https://github.com/bautrey37) <sub>&#64;bautrey37</sub> | **26** | 41 | <sub>Estonia</sub> |
 | 464 | [Evert Prants](https://github.com/LunaSquee) <sub>&#64;LunaSquee</sub> | **26** | 41 | <sub>Estonia</sub> |
 | 465 | [Leivo Sepp](https://github.com/LeivoSepp) <sub>&#64;LeivoSepp</sub> | **26** | 28 | <sub>Estonia</sub> |
 | 466 | [Andrew Galavan](https://github.com/Navalag) <sub>&#64;Navalag</sub> | **26** | 28 | <sub>Tallin, Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,893 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 1,900 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

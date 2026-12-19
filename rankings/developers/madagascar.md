@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 509</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 513</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1590,11 +1590,11 @@
 | 932 | [Anja Manuellah](https://github.com/Anjamanuellah) <sub>&#64;Anjamanuellah</sub> | **3** | 23 | <sub>Madagascar</sub> |
 | 933 | [IAnjy](https://github.com/IAnjy) <sub>&#64;IAnjy</sub> | **3** | 23 | <sub>Madagascar</sub> |
 | 934 | [mandaniainarandriambinintsoa](https://github.com/mandaniainarandriambinintsoa) <sub>&#64;mandaniainarandriambinintsoa</sub> | **3** | 23 | <sub>Antananarivo, Madagascar</sub> |
-| 935 | [Andry25say](https://github.com/Andry25say) <sub>&#64;Andry25say</sub> | **3** | 22 | <sub>Madagascar</sub> |
-| 936 | [Fanilo Ny Avo RABEMANANTSOA](https://github.com/Lebrow20) <sub>&#64;Lebrow20</sub> | **3** | 22 | <sub>Madagascar</sub> |
-| 937 | [MANAMPISOA Mamitiana Landry](https://github.com/Manampisoalandry) <sub>&#64;Manampisoalandry</sub> | **3** | 22 | <sub>Fianarantsoa, Madagascar</sub> |
-| 938 | [Nasoavina](https://github.com/nassoa) <sub>&#64;nassoa</sub> | **3** | 22 | <sub>Tananarive - Madagascar</sub> |
-| 939 | [Valeria Nambinintsoa](https://github.com/valerianam05) <sub>&#64;valerianam05</sub> | **3** | 22 | <sub>Madagascar</sub> |
+| 935 | [Valeria Nambinintsoa](https://github.com/valerianam05) <sub>&#64;valerianam05</sub> | **3** | 23 | <sub>Madagascar</sub> |
+| 936 | [Andry25say](https://github.com/Andry25say) <sub>&#64;Andry25say</sub> | **3** | 22 | <sub>Madagascar</sub> |
+| 937 | [Fanilo Ny Avo RABEMANANTSOA](https://github.com/Lebrow20) <sub>&#64;Lebrow20</sub> | **3** | 22 | <sub>Madagascar</sub> |
+| 938 | [MANAMPISOA Mamitiana Landry](https://github.com/Manampisoalandry) <sub>&#64;Manampisoalandry</sub> | **3** | 22 | <sub>Fianarantsoa, Madagascar</sub> |
+| 939 | [Nasoavina](https://github.com/nassoa) <sub>&#64;nassoa</sub> | **3** | 22 | <sub>Tananarive - Madagascar</sub> |
 | 940 | [Francis RANDRIANARIVONY](https://github.com/codeline401) <sub>&#64;codeline401</sub> | **3** | 21 | <sub>Madagascar</sub> |
 | 941 | [Horacio Soldman](https://github.com/HoracioSoldman) <sub>&#64;HoracioSoldman</sub> | **3** | 21 | <sub>Antananarivo, Madagascar</sub> |
 | 942 | [Judicaël Rakotoarisedy](https://github.com/JudiToks) <sub>&#64;JudiToks</sub> | **3** | 21 | <sub>Antananarivo, Madagascar</sub> |

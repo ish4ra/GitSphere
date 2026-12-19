@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/kaku2015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaku2015/Docs"><b>kaku2015/Docs</b></a></td>
 <td align="right"><b>10</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td>—</td>
 </tr>
 <tr>
@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/kaku2015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaku2015/PrivacyCalculatorDocs"><b>kaku2015/PrivacyCalculatorDocs</b></a></td>
+<td align="right"><b>6</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/fibini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fibini/Gaming_Convention"><b>fibini/Gaming&#95;Convention</b></a><br><sub>A fake website for a Gaming convention, built using HTML, CSS and JavaScript</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/kaku2015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaku2015/PrivacyCalculatorDocs"><b>kaku2015/PrivacyCalculatorDocs</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">45</td>

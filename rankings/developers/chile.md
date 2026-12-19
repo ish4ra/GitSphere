@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 556</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/IHATEFW"><img src="https://avatars.githubusercontent.com/u/120272906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IHATEFW"><b>IHATEFW/Bruno Marín Espinoza</b></a><br><sub>&#64;IHATEFW</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">4</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
@@ -577,24 +577,24 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/Moriort"><img src="https://avatars.githubusercontent.com/u/23667884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moriort"><b>Moriort</b></a><br><sub>&#64;Moriort</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">16</td>
+<td><sub>Antofagasta</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/paulovillarroel"><img src="https://avatars.githubusercontent.com/u/52899164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulovillarroel"><b>Paulo Villarroel</b></a><br><sub>&#64;paulovillarroel</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">101</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/GrinGraz"><img src="https://avatars.githubusercontent.com/u/6061374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GrinGraz"><b>Christopher Ruz</b></a><br><sub>&#64;GrinGraz</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">40</td>
 <td><sub>Santiago, Chile</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/Moriort"><img src="https://avatars.githubusercontent.com/u/23667884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moriort"><b>Moriort</b></a><br><sub>&#64;Moriort</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">16</td>
-<td><sub>Antofagasta</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/gfrubi"><img src="https://avatars.githubusercontent.com/u/5168698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gfrubi"><b>Guillermo Rubilar</b></a><br><sub>&#64;gfrubi</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">36</td>
 <td><sub>Concepción, Chile</sub></td>
 </tr>
@@ -966,12 +966,12 @@
 | 324 | [Juan Latorre](https://github.com/juanlatorre) <sub>&#64;juanlatorre</sub> | **64** | 98 | <sub>Valdivia, Chile</sub> |
 | 325 | [Fabian Ramirez](https://github.com/dokshor) <sub>&#64;dokshor</sub> | **64** | 73 | <sub>Temuco, Chile</sub> |
 | 326 | [Diego Alvarez S.](https://github.com/dialvarezs) <sub>&#64;dialvarezs</sub> | **64** | 51 | <sub>Punta Arenas, Chile</sub> |
-| 327 | [Marcelo Fuentes](https://github.com/mfuentesg) <sub>&#64;mfuentesg</sub> | **64** | 46 | <sub>Chile</sub> |
-| 328 | [Juan Cristobal Pazos](https://github.com/jCrip) <sub>&#64;jCrip</sub> | **64** | 38 | <sub>Santiago, Chile</sub> |
-| 329 | [Blaz Korecic](https://github.com/bkorecic) <sub>&#64;bkorecic</sub> | **64** | 20 | <sub>Chile</sub> |
-| 330 | [Jorge Palacios](https://github.com/pctroll) <sub>&#64;pctroll</sub> | **64** | 20 | <sub>Santiago, Chile</sub> |
-| 331 | [Diego C](https://github.com/dcortesio) <sub>&#64;dcortesio</sub> | **63** | 107 | <sub>Santiago, Chile</sub> |
-| 332 | [Barbarita](https://github.com/BarbaraCarvajal) <sub>&#64;BarbaraCarvajal</sub> | **63** | 84 | <sub>chile</sub> |
+| 327 | [Juan Cristobal Pazos](https://github.com/jCrip) <sub>&#64;jCrip</sub> | **64** | 38 | <sub>Santiago, Chile</sub> |
+| 328 | [Blaz Korecic](https://github.com/bkorecic) <sub>&#64;bkorecic</sub> | **64** | 20 | <sub>Chile</sub> |
+| 329 | [Jorge Palacios](https://github.com/pctroll) <sub>&#64;pctroll</sub> | **64** | 20 | <sub>Santiago, Chile</sub> |
+| 330 | [Diego C](https://github.com/dcortesio) <sub>&#64;dcortesio</sub> | **63** | 107 | <sub>Santiago, Chile</sub> |
+| 331 | [Barbarita](https://github.com/BarbaraCarvajal) <sub>&#64;BarbaraCarvajal</sub> | **63** | 84 | <sub>chile</sub> |
+| 332 | [Marcelo Fuentes](https://github.com/mfuentesg) <sub>&#64;mfuentesg</sub> | **63** | 46 | <sub>Chile</sub> |
 | 333 | [dplastico](https://github.com/dplastico) <sub>&#64;dplastico</sub> | **63** | 32 | <sub>Chile</sub> |
 | 334 | [lux](https://github.com/wiredsis) <sub>&#64;wiredsis</sub> | **63** | 30 | <sub>Santiago, Chile</sub> |
 | 335 | [Lark](https://github.com/stratolark) <sub>&#64;stratolark</sub> | **63** | 23 | <sub>Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,191 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,216 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

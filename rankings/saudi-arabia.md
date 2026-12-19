@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 444</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 448</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,8 +340,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Mosaibah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mosaibah/oreilly-ingest"><b>Mosaibah/oreilly-ingest</b></a><br><sub>Oreilly Downloader (PDF, EPUB, Markdown, JSON, Text)</sub></td>
-<td align="right"><b>302</b></td>
-<td align="right">72</td>
+<td align="right"><b>303</b></td>
+<td align="right">74</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/AzizAK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzizAK/react-native-detector"><b>AzizAK/react-native-detector</b></a><br><sub>a screenshot detector for react native</sub></td>
-<td align="right"><b>292</b></td>
+<td align="right"><b>291</b></td>
 <td align="right">40</td>
 <td>TypeScript</td>
 </tr>

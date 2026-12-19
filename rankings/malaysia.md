@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 518</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;110k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;110k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MY.json">JSON</a>
 
 </div>
 
@@ -319,8 +319,8 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/AnLinux-Adfree"><b>EXALAB/AnLinux-Adfree</b></a><br><sub>AnLinux, Ad free version.</sub></td>
-<td align="right"><b>636</b></td>
-<td align="right">61</td>
+<td align="right"><b>638</b></td>
+<td align="right">62</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -339,24 +339,24 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
+<td align="right"><b>596</b></td>
+<td align="right">67</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/heiswayi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heiswayi/thinkspace"><b>heiswayi/thinkspace</b></a><br><sub>Just another minimalist Jekyll theme which designed for technical writing blog.</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">341</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/shiburagi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shiburagi/Drawer-Behavior"><b>shiburagi/Drawer-Behavior</b></a><br><sub>Drawer behavior is a library that provide an extra behavior on drawer, such as, move view or scaling view&#39;s height whil…</sub></td>
 <td align="right"><b>589</b></td>
 <td align="right">102</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">67</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/json-server-vercel"><b>kitloong/json-server-vercel</b></a><br><sub>Deploy JSON Server to Vercel</sub></td>
-<td align="right"><b>301</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">767</td>
 <td>JavaScript</td>
 </tr>
@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/zernonia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zernonia/madewithsupabase"><b>zernonia/madewithsupabase</b></a><br><sub>A collection of projects made with Supabase – Websites, Mobile Apps, SaaS, Plugins and more!</sub></td>
 <td align="right"><b>284</b></td>
-<td align="right">29</td>
+<td align="right">28</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | Jupyter Notebook | 7 | █████▋ | 14k | #2 <a href="https://github.com/huseinzol05/Stock-Prediction-Models">huseinzol05/Stock-Prediction-Models</a> |
 | Java | 7 | █████▋ | 7.1k | #10 <a href="https://github.com/EXALAB/AnLinux-App">EXALAB/AnLinux-App</a> |
 | JavaScript | 5 | ████ | 3.7k | #13 <a href="https://github.com/shadany7824/playgta5">shadany7824/playgta5</a> |
-| Kotlin | 5 | ████ | 2.4k | #47 <a href="https://github.com/shiburagi/Drawer-Behavior">shiburagi/Drawer-Behavior</a> |
+| Kotlin | 5 | ████ | 2.4k | #48 <a href="https://github.com/shiburagi/Drawer-Behavior">shiburagi/Drawer-Behavior</a> |
 | Shell | 4 | ███▎ | 2.4k | #20 <a href="https://github.com/EXALAB/Anlinux-Resources">EXALAB/Anlinux-Resources</a> |
 | HTML | 4 | ███▎ | 2.1k | #40 <a href="https://github.com/yccheok/jstock">yccheok/jstock</a> |
 | Swift | 4 | ███▎ | 1.8k | #32 <a href="https://github.com/fahidattique55/FAPanels">fahidattique55/FAPanels</a> |

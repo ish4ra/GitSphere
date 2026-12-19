@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 553</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 557</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -735,8 +735,8 @@
 | 101 | [Jonatan Kaiser](https://github.com/Yxonyx) <sub>&#64;Yxonyx</sub> | **126** | 12 | <sub>Budapest</sub> |
 | 102 | [Siddharth Joshi](https://github.com/dr34mhacks) <sub>&#64;dr34mhacks</sub> | **125** | 47 | <sub>Desk</sub> |
 | 103 | [Denilson Tavares](https://github.com/Denilson-Semedo) <sub>&#64;Denilson-Semedo</sub> | **125** | 31 | <sub>Budapest, Hungary</sub> |
-| 104 | [István Ujj-Mészáros](https://github.com/istvan-ujjmeszaros) <sub>&#64;istvan-ujjmeszaros</sub> | **125** | 26 | <sub>Hungary</sub> |
-| 105 | [Mark Vincze](https://github.com/markvincze) <sub>&#64;markvincze</sub> | **124** | 108 | <sub>Budapest</sub> |
+| 104 | [Mark Vincze](https://github.com/markvincze) <sub>&#64;markvincze</sub> | **124** | 108 | <sub>Budapest</sub> |
+| 105 | [István Ujj-Mészáros](https://github.com/istvan-ujjmeszaros) <sub>&#64;istvan-ujjmeszaros</sub> | **124** | 26 | <sub>Hungary</sub> |
 | 106 | [Sipos Miklos](https://github.com/siposm) <sub>&#64;siposm</sub> | **123** | 59 | <sub>Budapest, Hungary</sub> |
 | 107 | [Lajos Papp](https://github.com/lalyos) <sub>&#64;lalyos</sub> | **122** | 510 | <sub>Budapest</sub> |
 | 108 | [Viktor Benei](https://github.com/viktorbenei) <sub>&#64;viktorbenei</sub> | **122** | 185 | <sub>Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,040 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,077 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

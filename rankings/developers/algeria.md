@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 537</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 542</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -101,16 +101,16 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/h4x0r-dz"><img src="https://avatars.githubusercontent.com/u/26070859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h4x0r-dz"><b>h4x0r&#95;dz</b></a><br><sub>&#64;h4x0r-dz</sub></td>
-<td align="right"><b>881</b></td>
-<td align="right">24</td>
+<td><a href="https://github.com/skuza-oss"><img src="https://avatars.githubusercontent.com/u/343916803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skuza-oss"><b>SKUZA</b></a><br><sub>&#64;skuza-oss</sub></td>
+<td align="right"><b>882</b></td>
+<td align="right">5</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/skuza-oss"><img src="https://avatars.githubusercontent.com/u/343916803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skuza-oss"><b>SKUZA</b></a><br><sub>&#64;skuza-oss</sub></td>
-<td align="right"><b>869</b></td>
-<td align="right">5</td>
+<td><a href="https://github.com/h4x0r-dz"><img src="https://avatars.githubusercontent.com/u/26070859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h4x0r-dz"><b>h4x0r&#95;dz</b></a><br><sub>&#64;h4x0r-dz</sub></td>
+<td align="right"><b>881</b></td>
+<td align="right">24</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/Noufel-sf"><img src="https://avatars.githubusercontent.com/u/202407807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noufel-sf"><b>Noufel seif el islam</b></a><br><sub>&#64;Noufel-sf</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">43</td>
-<td><sub>Algeria (mila)</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/wailbentafat"><img src="https://avatars.githubusercontent.com/u/150479778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wailbentafat"><b>bentafat wail</b></a><br><sub>&#64;wailbentafat</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">82</td>
 <td><sub>algeria</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/Noufel-sf"><img src="https://avatars.githubusercontent.com/u/202407807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noufel-sf"><b>Noufel seif el islam</b></a><br><sub>&#64;Noufel-sf</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">43</td>
+<td><sub>Algeria (mila)</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/Zinoujoker"><img src="https://avatars.githubusercontent.com/u/96150190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zinoujoker"><b>Zine Eddine</b></a><br><sub>&#64;Zinoujoker</sub></td>
 <td align="right"><b>173</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Algerie</sub></td>
 </tr>
 <tr>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><a href="https://github.com/aymendn"><img src="https://avatars.githubusercontent.com/u/64363186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymendn"><b>Aymen Denoub</b></a><br><sub>&#64;aymendn</sub></td>
 <td align="right"><b>171</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Mila, Algeria</sub></td>
 </tr>
 <tr>
@@ -849,11 +849,11 @@
 | 215 | [BENDJELLOUL&#95;Anes](https://github.com/anes-bendjelloul) <sub>&#64;anes-bendjelloul</sub> | **80** | 3 | <sub>El Harrach, Algiers, Algeria</sub> |
 | 216 | [Mohamed Qamar Eddine Bakhouche](https://github.com/qamro) <sub>&#64;qamro</sub> | **79** | 41 | <sub>Algiers, Algeria</sub> |
 | 217 | [ZEMMOURI FAYSSAL](https://github.com/FaycalZM) <sub>&#64;FaycalZM</sub> | **79** | 24 | <sub>Algiers - Algeria</sub> |
-| 218 | [Mostefa Terbeche](https://github.com/Terbeche) <sub>&#64;Terbeche</sub> | **78** | 75 | <sub>Ghazaouet - Tlemcen -Algeria</sub> |
-| 219 | [AMINE ADJOU](https://github.com/AMINE-ADJ) <sub>&#64;AMINE-ADJ</sub> | **78** | 56 | <sub>Algiers - Algeria</sub> |
-| 220 | [Mounir Ouadi](https://github.com/mounirouadi) <sub>&#64;mounirouadi</sub> | **78** | 17 | <sub>Algiers, Algeria</sub> |
-| 221 | [Mohamed Elkebir](https://github.com/elkebirmed) <sub>&#64;elkebirmed</sub> | **78** | 6 | <sub>El-Affroun, Blida,, Algeria</sub> |
-| 222 | [Nadjib Ferhat](https://github.com/nferhat) <sub>&#64;nferhat</sub> | **78** | 0 | <sub>Africa, Algiers.</sub> |
+| 218 | [Nadjib Ferhat](https://github.com/nferhat) <sub>&#64;nferhat</sub> | **79** | 0 | <sub>Africa, Algiers.</sub> |
+| 219 | [Mostefa Terbeche](https://github.com/Terbeche) <sub>&#64;Terbeche</sub> | **78** | 75 | <sub>Ghazaouet - Tlemcen -Algeria</sub> |
+| 220 | [AMINE ADJOU](https://github.com/AMINE-ADJ) <sub>&#64;AMINE-ADJ</sub> | **78** | 56 | <sub>Algiers - Algeria</sub> |
+| 221 | [Mounir Ouadi](https://github.com/mounirouadi) <sub>&#64;mounirouadi</sub> | **78** | 17 | <sub>Algiers, Algeria</sub> |
+| 222 | [Mohamed Elkebir](https://github.com/elkebirmed) <sub>&#64;elkebirmed</sub> | **78** | 6 | <sub>El-Affroun, Blida,, Algeria</sub> |
 | 223 | [Imad eddine Fillali](https://github.com/imadeddineF) <sub>&#64;imadeddineF</sub> | **77** | 55 | <sub>Algeria</sub> |
 | 224 | [Merah Soheyb](https://github.com/splimter) <sub>&#64;splimter</sub> | **77** | 51 | <sub>Chlef, Algeria</sub> |
 | 225 | [Ryan](https://github.com/bry1ni) <sub>&#64;bry1ni</sub> | **77** | 36 | <sub>Algiers, Algeria.</sub> |
@@ -987,17 +987,17 @@
 | 345 | [Moussa Omrane](https://github.com/0xWerz) <sub>&#64;0xWerz</sub> | **52** | 72 | <sub>Algeria</sub> |
 | 346 | [Laoumir Mustapha Abdelkader](https://github.com/mostefa-laoumir) <sub>&#64;mostefa-laoumir</sub> | **52** | 60 | <sub>Tiaret, Algeria</sub> |
 | 347 | [Adel](https://github.com/chemiadel) <sub>&#64;chemiadel</sub> | **52** | 59 | <sub>Chlef, Algeria</sub> |
-| 348 | [Abderrahmane BOUKHEZAR](https://github.com/abderrahmane-18) <sub>&#64;abderrahmane-18</sub> | **52** | 33 | <sub>Algiers, Algeria</sub> |
-| 349 | [Gattal abderrraouf](https://github.com/Gattalraouf) <sub>&#64;Gattalraouf</sub> | **52** | 33 | <sub>Algiers, Algeria</sub> |
-| 350 | [Faycal Amrouche](https://github.com/Faycall1l) <sub>&#64;Faycall1l</sub> | **52** | 27 | <sub>Algeria</sub> |
-| 351 | [Khalil Nouar](https://github.com/khalilnouar87) <sub>&#64;khalilnouar87</sub> | **52** | 13 | <sub>Algeria</sub> |
-| 352 | [Mohammed FLITI](https://github.com/MOHAMMEDFLITI) <sub>&#64;MOHAMMEDFLITI</sub> | **52** | 13 | <sub>Algeria</sub> |
-| 353 | [Mohammed-Said Belaid](https://github.com/msbelaid) <sub>&#64;msbelaid</sub> | **52** | 6 | <sub>Oran, Algeria</sub> |
-| 354 | [Tarek Berkane](https://github.com/tarek-berkane) <sub>&#64;tarek-berkane</sub> | **51** | 64 | <sub>Algeria</sub> |
-| 355 | [Reda Bouchaala](https://github.com/breda) <sub>&#64;breda</sub> | **51** | 52 | <sub>Algiers, Algeria</sub> |
-| 356 | [Riad Hallouch](https://github.com/GaziRiad) <sub>&#64;GaziRiad</sub> | **51** | 52 | <sub>Algeria</sub> |
-| 357 | [Abadli Badreddine](https://github.com/Abadli-Badro) <sub>&#64;Abadli-Badro</sub> | **51** | 49 | <sub>Algeria</sub> |
-| 358 | [Ayad seghiri](https://github.com/ayadseghairi) <sub>&#64;ayadseghairi</sub> | **51** | 39 | <sub>khenchela ,Algeria</sub> |
+| 348 | [Ayad seghiri](https://github.com/ayadseghairi) <sub>&#64;ayadseghairi</sub> | **52** | 39 | <sub>khenchela ,Algeria</sub> |
+| 349 | [Abderrahmane BOUKHEZAR](https://github.com/abderrahmane-18) <sub>&#64;abderrahmane-18</sub> | **52** | 33 | <sub>Algiers, Algeria</sub> |
+| 350 | [Gattal abderrraouf](https://github.com/Gattalraouf) <sub>&#64;Gattalraouf</sub> | **52** | 33 | <sub>Algiers, Algeria</sub> |
+| 351 | [Faycal Amrouche](https://github.com/Faycall1l) <sub>&#64;Faycall1l</sub> | **52** | 27 | <sub>Algeria</sub> |
+| 352 | [Khalil Nouar](https://github.com/khalilnouar87) <sub>&#64;khalilnouar87</sub> | **52** | 13 | <sub>Algeria</sub> |
+| 353 | [Mohammed FLITI](https://github.com/MOHAMMEDFLITI) <sub>&#64;MOHAMMEDFLITI</sub> | **52** | 13 | <sub>Algeria</sub> |
+| 354 | [Mohammed-Said Belaid](https://github.com/msbelaid) <sub>&#64;msbelaid</sub> | **52** | 6 | <sub>Oran, Algeria</sub> |
+| 355 | [Tarek Berkane](https://github.com/tarek-berkane) <sub>&#64;tarek-berkane</sub> | **51** | 64 | <sub>Algeria</sub> |
+| 356 | [Reda Bouchaala](https://github.com/breda) <sub>&#64;breda</sub> | **51** | 52 | <sub>Algiers, Algeria</sub> |
+| 357 | [Riad Hallouch](https://github.com/GaziRiad) <sub>&#64;GaziRiad</sub> | **51** | 52 | <sub>Algeria</sub> |
+| 358 | [Abadli Badreddine](https://github.com/Abadli-Badro) <sub>&#64;Abadli-Badro</sub> | **51** | 49 | <sub>Algeria</sub> |
 | 359 | [Ilyes GUERAOUI](https://github.com/migueraoui) <sub>&#64;migueraoui</sub> | **51** | 36 | <sub>Algeria</sub> |
 | 360 | [cherchali mohamed walid](https://github.com/walidozich) <sub>&#64;walidozich</sub> | **51** | 36 | <sub>Algeria</sub> |
 | 361 | [RAHMANI AbdElKader Seif El Islem](https://github.com/RAHAMNIabdelkaderseifelislem) <sub>&#64;RAHAMNIabdelkaderseifelislem</sub> | **51** | 35 | <sub>Saida,Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,999 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,023 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

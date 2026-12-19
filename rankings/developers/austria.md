@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 630</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 636</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1632,23 +1632,23 @@
 | 974 | [Tom Hatzer](https://github.com/tomhatzer) <sub>&#64;tomhatzer</sub> | **51** | 76 | <sub>Bregenz, Austria</sub> |
 | 975 | [Andreas Rottmann](https://github.com/rotty) <sub>&#64;rotty</sub> | **51** | 57 | <sub>Austria</sub> |
 | 976 | [Hannah Fluch](https://github.com/hannahfluch) <sub>&#64;hannahfluch</sub> | **51** | 55 | <sub>Vienna, Austria</sub> |
-| 977 | [Andreas Hochsteger](https://github.com/ahochsteger) <sub>&#64;ahochsteger</sub> | **51** | 41 | <sub>Vienna, Austria</sub> |
-| 978 | [www.software.tirol](https://github.com/softwaretirol) <sub>&#64;softwaretirol</sub> | **51** | 31 | <sub>Austria - Tyrol</sub> |
-| 979 | [Peter Schüller](https://github.com/peschue) <sub>&#64;peschue</sub> | **51** | 27 | <sub>Austria</sub> |
-| 980 | [Simon Heß](https://github.com/simonheb) <sub>&#64;simonheb</sub> | **51** | 24 | <sub>austria</sub> |
-| 981 | [Joshua Winkler](https://github.com/bemoty) <sub>&#64;bemoty</sub> | **51** | 11 | <sub>Innsbruck, Austria</sub> |
-| 982 | [Octavian A. Damiean](https://github.com/mainerror) <sub>&#64;mainerror</sub> | **51** | 7 | <sub>Austria, Graz</sub> |
-| 983 | [Shiva Varkiani](https://github.com/ShivaVarkiani) <sub>&#64;ShivaVarkiani</sub> | **51** | 6 | <sub>Vienna austria</sub> |
-| 984 | [Johannes Gerstmayr](https://github.com/jgerstmayr) <sub>&#64;jgerstmayr</sub> | **51** | 5 | <sub>Innsbruck, Austria</sub> |
-| 985 | [Marek Marecki](https://github.com/marekjm) <sub>&#64;marekjm</sub> | **51** | 0 | <sub>Kärnten, Österreich</sub> |
-| 986 | [Tobias Neumann](https://github.com/t-neumann) <sub>&#64;t-neumann</sub> | **51** | 0 | <sub>Vienna</sub> |
-| 987 | [Dennis Addo](https://github.com/seekaddo) <sub>&#64;seekaddo</sub> | **50** | 149 | <sub>Vienna,Austria</sub> |
-| 988 | [Marc Dietrichstein](https://github.com/mdietrichstein) <sub>&#64;mdietrichstein</sub> | **50** | 82 | <sub>Vienna, Austria</sub> |
-| 989 | [Thomas Widhalm](https://github.com/widhalmt) <sub>&#64;widhalmt</sub> | **50** | 58 | <sub>Salzburg, Austria</sub> |
-| 990 | [Ahmet](https://github.com/elahmo) <sub>&#64;elahmo</sub> | **50** | 49 | <sub>Vienna, Austria</sub> |
-| 991 | [Matheus Cunha Reis](https://github.com/matheuscr30) <sub>&#64;matheuscr30</sub> | **50** | 45 | <sub>Austria</sub> |
-| 992 | [alex](https://github.com/Creative-Difficulty) <sub>&#64;Creative-Difficulty</sub> | **50** | 43 | <sub>Austria</sub> |
-| 993 | [Stefan Jaindl](https://github.com/sjaindl) <sub>&#64;sjaindl</sub> | **50** | 43 | <sub>Graz, Austria</sub> |
+| 977 | [www.software.tirol](https://github.com/softwaretirol) <sub>&#64;softwaretirol</sub> | **51** | 31 | <sub>Austria - Tyrol</sub> |
+| 978 | [Peter Schüller](https://github.com/peschue) <sub>&#64;peschue</sub> | **51** | 27 | <sub>Austria</sub> |
+| 979 | [Simon Heß](https://github.com/simonheb) <sub>&#64;simonheb</sub> | **51** | 24 | <sub>austria</sub> |
+| 980 | [Joshua Winkler](https://github.com/bemoty) <sub>&#64;bemoty</sub> | **51** | 11 | <sub>Innsbruck, Austria</sub> |
+| 981 | [Octavian A. Damiean](https://github.com/mainerror) <sub>&#64;mainerror</sub> | **51** | 7 | <sub>Austria, Graz</sub> |
+| 982 | [Shiva Varkiani](https://github.com/ShivaVarkiani) <sub>&#64;ShivaVarkiani</sub> | **51** | 6 | <sub>Vienna austria</sub> |
+| 983 | [Johannes Gerstmayr](https://github.com/jgerstmayr) <sub>&#64;jgerstmayr</sub> | **51** | 5 | <sub>Innsbruck, Austria</sub> |
+| 984 | [Marek Marecki](https://github.com/marekjm) <sub>&#64;marekjm</sub> | **51** | 0 | <sub>Kärnten, Österreich</sub> |
+| 985 | [Tobias Neumann](https://github.com/t-neumann) <sub>&#64;t-neumann</sub> | **51** | 0 | <sub>Vienna</sub> |
+| 986 | [Dennis Addo](https://github.com/seekaddo) <sub>&#64;seekaddo</sub> | **50** | 149 | <sub>Vienna,Austria</sub> |
+| 987 | [Marc Dietrichstein](https://github.com/mdietrichstein) <sub>&#64;mdietrichstein</sub> | **50** | 82 | <sub>Vienna, Austria</sub> |
+| 988 | [Thomas Widhalm](https://github.com/widhalmt) <sub>&#64;widhalmt</sub> | **50** | 58 | <sub>Salzburg, Austria</sub> |
+| 989 | [Ahmet](https://github.com/elahmo) <sub>&#64;elahmo</sub> | **50** | 49 | <sub>Vienna, Austria</sub> |
+| 990 | [Matheus Cunha Reis](https://github.com/matheuscr30) <sub>&#64;matheuscr30</sub> | **50** | 45 | <sub>Austria</sub> |
+| 991 | [alex](https://github.com/Creative-Difficulty) <sub>&#64;Creative-Difficulty</sub> | **50** | 43 | <sub>Austria</sub> |
+| 992 | [Stefan Jaindl](https://github.com/sjaindl) <sub>&#64;sjaindl</sub> | **50** | 43 | <sub>Graz, Austria</sub> |
+| 993 | [Andreas Hochsteger](https://github.com/ahochsteger) <sub>&#64;ahochsteger</sub> | **50** | 41 | <sub>Vienna, Austria</sub> |
 | 994 | [Can Duyar](https://github.com/CanDuyar) <sub>&#64;CanDuyar</sub> | **50** | 36 | <sub>Vienna, Austria</sub> |
 | 995 | [Srimukh Sripada](https://github.com/postmalloc) <sub>&#64;postmalloc</sub> | **50** | 33 | <sub>Austria</sub> |
 | 996 | [Christian Haas](https://github.com/dertseha) <sub>&#64;dertseha</sub> | **50** | 23 | <sub>Vienna, Austria, Europe, Earth,…</sub> |

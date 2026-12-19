@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 345</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/tiannaparris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiannaparris/Data-Analysis-Portfolio"><b>tiannaparris/Data-Analysis-Portfolio</b></a><br><sub>This is a repository that I have created to showcase skills, share projects and track my progress in Data Analytics / D…</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">97</td>
+<td align="right">98</td>
 <td>—</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 448</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/mmozuras"><img src="https://avatars.githubusercontent.com/u/54526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmozuras"><b>Mindaugas Mozūras</b></a><br><sub>&#64;mmozuras</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">60</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
@@ -759,7 +759,7 @@
 | 125 | [Saulius Menkevičius](https://github.com/razzmatazz) <sub>&#64;razzmatazz</sub> | **62** | 60 | <sub>Vilnius, Lithuania</sub> |
 | 126 | [Tomas Čerkasas](https://github.com/toinbis) <sub>&#64;toinbis</sub> | **62** | 11 | <sub>Vilnius, Lithuania</sub> |
 | 127 | [Ignas Bernotas](https://github.com/iberflow) <sub>&#64;iberflow</sub> | **61** | 31 | <sub>Vilnius</sub> |
-| 128 | [Giedrius Jaloveckas](https://github.com/podo) <sub>&#64;podo</sub> | **61** | 17 | <sub>Vilnius, Lithuania</sub> |
+| 128 | [Giedrius Jaloveckas](https://github.com/podo) <sub>&#64;podo</sub> | **60** | 17 | <sub>Vilnius, Lithuania</sub> |
 | 129 | [Gintautas Miselis](https://github.com/Naktibalda) <sub>&#64;Naktibalda</sub> | **59** | 62 | <sub>Vilnius, Lithuania</sub> |
 | 130 | [Žygimantas Medelis](https://github.com/zmedelis) <sub>&#64;zmedelis</sub> | **58** | 32 | <sub>Vilnius, Lithuania</sub> |
 | 131 | [Maryia Krauchanka](https://github.com/mariakravchenko) <sub>&#64;mariakravchenko</sub> | **58** | 9 | <sub>Vilnius, Lithuania</sub> |

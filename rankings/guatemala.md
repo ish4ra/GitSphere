@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 450</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/ArielMejiaDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArielMejiaDev/larapex-charts"><b>ArielMejiaDev/larapex-charts</b></a><br><sub>A Laravel wrapper for apex charts</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">86</td>
+<td align="right">87</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -682,31 +682,31 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/melody"><b>josejuanqm/melody</b></a><br><sub>A declarative UI framework that interprets YAML configuration and Lua scripting into fully native SwiftUI and Jetpack C…</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/Wilsmac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wilsmac/Fenix-Bot-CD"><b>Wilsmac/Fenix-Bot-CD</b></a><br><sub>𝐻𝑂𝐿𝐴, 𝐺𝑅𝐴𝐶𝐼𝐴𝑆 𝑃𝑂𝑅 𝑉𝐼𝑆𝐼𝑇𝐴𝑅 𝐸𝐿 𝑅𝐸𝑃𝑂𝑆𝐼𝑇𝑂𝑅𝐼𝑂. 𝐸𝐿 𝐵𝑂𝑇 𝐴𝑈𝑁 𝐸𝑆𝑇𝐴 𝐶𝑂𝑁 𝐴𝐶𝑇𝑈…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/oschrenk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oschrenk/scripts"><b>oschrenk/scripts</b></a><br><sub>Collection of scripts</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">5</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/pywal-extra"><b>eylles/pywal-extra</b></a><br><sub>templates, one liners and other complements to pywal that don&#39;t merit their own repo</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">1</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/melody"><b>josejuanqm/melody</b></a><br><sub>A declarative UI framework that interprets YAML configuration and Lua scripting into fully native SwiftUI and Jetpack C…</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">0</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -760,8 +760,8 @@
 | Dockerfile | 1 | ▋ | 39 | #58 <a href="https://github.com/sergioarmgpl/taller-docker">sergioarmgpl/taller-docker</a> |
 | Elixir | 1 | ▋ | 36 | #64 <a href="https://github.com/sagastume/boltx">sagastume/boltx</a> |
 | MDX | 1 | ▋ | 27 | #86 <a href="https://github.com/albizures/ThisWeekInGodot">albizures/ThisWeekInGodot</a> |
-| C | 1 | ▋ | 23 | #98 <a href="https://github.com/josejuanqm/melody">josejuanqm/melody</a> |
-| Perl | 1 | ▋ | 23 | #96 <a href="https://github.com/oschrenk/scripts">oschrenk/scripts</a> |
+| C | 1 | ▋ | 24 | #95 <a href="https://github.com/josejuanqm/melody">josejuanqm/melody</a> |
+| Perl | 1 | ▋ | 23 | #97 <a href="https://github.com/oschrenk/scripts">oschrenk/scripts</a> |
 
 </details>
 

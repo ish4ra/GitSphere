@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 472</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -536,14 +536,14 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/CristianOlivera1"><img src="https://avatars.githubusercontent.com/u/171596250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CristianOlivera1"><b>Cristian Olivera Chávez</b></a><br><sub>&#64;CristianOlivera1</sub></td>
-<td align="right"><b>179</b></td>
+<td align="right"><b>180</b></td>
 <td align="right">39</td>
 <td><sub>Peru</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/jmcastagnetto"><img src="https://avatars.githubusercontent.com/u/364668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmcastagnetto"><b>Jesus M. Castagnetto</b></a><br><sub>&#64;jmcastagnetto</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">110</td>
 <td><sub>Peru</sub></td>
 </tr>
@@ -858,9 +858,9 @@
 | 224 | [Olenka Vargas Lazarte](https://github.com/OVarLaz) <sub>&#64;OVarLaz</sub> | **60** | 39 | <sub>Peru</sub> |
 | 225 | [Edwin Gonzales](https://github.com/edwinpgm) <sub>&#64;edwinpgm</sub> | **60** | 13 | <sub>Trujillo, Peru</sub> |
 | 226 | [Elizabeth Alcalá](https://github.com/elisealcala) <sub>&#64;elisealcala</sub> | **60** | 0 | <sub>Lima</sub> |
-| 227 | [Diego Jara](https://github.com/saintplay) <sub>&#64;saintplay</sub> | **60** | 0 | <sub>Lima, Perú</sub> |
-| 228 | [juliocesardw](https://github.com/juliocesardw) <sub>&#64;juliocesardw</sub> | **59** | 17 | <sub>Peru</sub> |
-| 229 | [Alexandre Devilliers](https://github.com/elbereth) <sub>&#64;elbereth</sub> | **59** | 15 | <sub>Peru</sub> |
+| 227 | [juliocesardw](https://github.com/juliocesardw) <sub>&#64;juliocesardw</sub> | **59** | 17 | <sub>Peru</sub> |
+| 228 | [Alexandre Devilliers](https://github.com/elbereth) <sub>&#64;elbereth</sub> | **59** | 15 | <sub>Peru</sub> |
+| 229 | [Diego Jara](https://github.com/saintplay) <sub>&#64;saintplay</sub> | **59** | 0 | <sub>Lima, Perú</sub> |
 | 230 | [Yonatan Tarazona Coronel](https://github.com/ytarazona) <sub>&#64;ytarazona</sub> | **58** | 21 | <sub>Lima, Peru</sub> |
 | 231 | [Ruth Abigail Salvador Zorrilla](https://github.com/RuthSalvador) <sub>&#64;RuthSalvador</sub> | **57** | 97 | <sub>Peru</sub> |
 | 232 | [Dr. Erick A. Chacón Montalván](https://github.com/ErickChacon) <sub>&#64;ErickChacon</sub> | **57** | 82 | <sub>Lima, Peru</sub> |

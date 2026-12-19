@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Nikita-Filonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nikita-Filonov/ai-review"><b>Nikita-Filonov/ai-review</b></a><br><sub>🚀 AI-powered code review tool for GitHub, GitLab, Bitbucket Cloud, Bitbucket Server, Azure DevOps and Gitea — built wi…</sub></td>
-<td align="right"><b>623</b></td>
+<td align="right"><b>622</b></td>
 <td align="right">108</td>
 <td>Python</td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-server"><b>h-mdm/hmdm-server</b></a><br><sub>Mobile Device Management System for Android: web control panel. Manage Android devices, install and update apps, get de…</sub></td>
-<td align="right"><b>577</b></td>
+<td align="right"><b>581</b></td>
 <td align="right">274</td>
 <td>Java</td>
 </tr>
@@ -741,7 +741,7 @@
 | Shell | 3 | █▎ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
 | HTML | 3 | █▎ | 1.8k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
 | Go | 2 | ▉ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
-| Java | 2 | ▉ | 960 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
+| Java | 2 | ▉ | 964 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
 | Swift | 2 | ▉ | 908 | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
 | Objective-C | 2 | ▉ | 809 | #34 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
 | CSS | 2 | ▉ | 479 | #78 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |

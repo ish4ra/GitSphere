@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 600</sub></a> |
+| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 604</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/elder-plinius"><img src="https://avatars.githubusercontent.com/u/133052465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elder-plinius"><b>pliny</b></a><br><sub>&#64;elder-plinius</sub></td>
-<td align="right"><b>25,719</b></td>
+<td align="right"><b>25,728</b></td>
 <td align="right">49</td>
 <td><sub>France</sub></td>
 </tr>
@@ -943,8 +943,8 @@
 | 301 | [Jean Cvllr](https://github.com/CJ42) <sub>&#64;CJ42</sub> | **593** | 89 | <sub>France</sub> |
 | 302 | [David Gohel](https://github.com/davidgohel) <sub>&#64;davidgohel</sub> | **593** | 39 | <sub>Paris</sub> |
 | 303 | [Ezéchiel Amen AGBLA](https://github.com/amilamen) <sub>&#64;amilamen</sub> | **585** | 92 | <sub>France</sub> |
-| 304 | [Aymen El Amri](https://github.com/eon01) <sub>&#64;eon01</sub> | **583** | 169 | <sub>Paris</sub> |
-| 305 | [Norze](https://github.com/N0rz3) <sub>&#64;N0rz3</sub> | **583** | 13 | <sub>France</sub> |
+| 304 | [Norze](https://github.com/N0rz3) <sub>&#64;N0rz3</sub> | **584** | 13 | <sub>France</sub> |
+| 305 | [Aymen El Amri](https://github.com/eon01) <sub>&#64;eon01</sub> | **583** | 169 | <sub>Paris</sub> |
 | 306 | [Amine KOUIS](https://github.com/KOUISAmine) <sub>&#64;KOUISAmine</sub> | **582** | 456 | <sub>Paris</sub> |
 | 307 | [Asami](https://github.com/d0iasm) <sub>&#64;d0iasm</sub> | **581** | 95 | <sub>Paris, France</sub> |
 | 308 | [Mathieu Tarral](https://github.com/Wenzel) <sub>&#64;Wenzel</sub> | **580** | 145 | <sub>Paris, France</sub> |
@@ -1310,10 +1310,10 @@
 | 660 | [Nicolas DUBIEN](https://github.com/dubzzz) <sub>&#64;dubzzz</sub> | **314** | 201 | <sub>Remote, France</sub> |
 | 661 | [Jérémie Laval](https://github.com/garuma) <sub>&#64;garuma</sub> | **314** | 91 | <sub>France</sub> |
 | 662 | [Félix Gaudé](https://github.com/felhix) <sub>&#64;felhix</sub> | **313** | 52 | <sub>Paris, France</sub> |
-| 663 | [Eric Bottard](https://github.com/ericbottard) <sub>&#64;ericbottard</sub> | **312** | 232 | <sub>Paris</sub> |
-| 664 | [Pierre-Marie Dartus](https://github.com/pmdartus) <sub>&#64;pmdartus</sub> | **312** | 125 | <sub>Paris, France</sub> |
-| 665 | [Adrien Grand](https://github.com/jpountz) <sub>&#64;jpountz</sub> | **312** | 31 | <sub>Caen, France</sub> |
-| 666 | [Jean-Luc PONS](https://github.com/JeanLucPons) <sub>&#64;JeanLucPons</sub> | **312** | 7 | <sub>Grenoble</sub> |
+| 663 | [Jean-Luc PONS](https://github.com/JeanLucPons) <sub>&#64;JeanLucPons</sub> | **313** | 7 | <sub>Grenoble</sub> |
+| 664 | [Eric Bottard](https://github.com/ericbottard) <sub>&#64;ericbottard</sub> | **312** | 232 | <sub>Paris</sub> |
+| 665 | [Pierre-Marie Dartus](https://github.com/pmdartus) <sub>&#64;pmdartus</sub> | **312** | 125 | <sub>Paris, France</sub> |
+| 666 | [Adrien Grand](https://github.com/jpountz) <sub>&#64;jpountz</sub> | **312** | 31 | <sub>Caen, France</sub> |
 | 667 | [Fares Chehidi](https://github.com/FCHEHIDI) <sub>&#64;FCHEHIDI</sub> | **311** | 107 | <sub>France</sub> |
 | 668 | [Amélie Heinrich](https://github.com/AmelieHeinrich) <sub>&#64;AmelieHeinrich</sub> | **311** | 36 | <sub>Paris, France</sub> |
 | 669 | [Timothée Giraud](https://github.com/rCarto) <sub>&#64;rCarto</sub> | **310** | 69 | <sub>Paris, France</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,288 attributed developers are tracked; the cutoff is 218 followers.
+- Organizations are excluded. 2,315 attributed developers are tracked; the cutoff is 218 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

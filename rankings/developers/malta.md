@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 403</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 408</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/waynebonc"><img src="https://avatars.githubusercontent.com/u/24826299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waynebonc"><b>Wayne Bonnici</b></a><br><sub>&#64;waynebonc</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">8</td>
 <td><sub>Malta</sub></td>
 </tr>
@@ -605,21 +605,21 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/stevedotmt"><img src="https://avatars.githubusercontent.com/u/9993446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevedotmt"><b>Steve Xuereb</b></a><br><sub>&#64;stevedotmt</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/cloudmark"><img src="https://avatars.githubusercontent.com/u/1745830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cloudmark"><b>Mark Galea</b></a><br><sub>&#64;cloudmark</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">66</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/iferrant"><img src="https://avatars.githubusercontent.com/u/579796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iferrant"><b>Iván Ferrant</b></a><br><sub>&#64;iferrant</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">8</td>
+<td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/stevedotmt"><img src="https://avatars.githubusercontent.com/u/9993446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevedotmt"><b>Steve Xuereb</b></a><br><sub>&#64;stevedotmt</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">8</td>
 <td><sub>Malta</sub></td>
@@ -1611,11 +1611,11 @@
 | 953 | [Robert Circota](https://github.com/waterpepene) <sub>&#64;waterpepene</sub> | **1** | 14 | <sub>Malta</sub> |
 | 954 | [Christian Curmi](https://github.com/curmichris) <sub>&#64;curmichris</sub> | **1** | 12 | <sub>Malta</sub> |
 | 955 | [lukemusu16](https://github.com/lukemusu16) <sub>&#64;lukemusu16</sub> | **1** | 12 | <sub>Malta</sub> |
-| 956 | [roomem](https://github.com/roomem) <sub>&#64;roomem</sub> | **1** | 12 | <sub>Malta</sub> |
-| 957 | [Isaacthebomb360](https://github.com/Isaacthebomb360) <sub>&#64;Isaacthebomb360</sub> | **1** | 11 | <sub>Malta</sub> |
-| 958 | [Marlon A. Peron Generoso](https://github.com/marlonbsi) <sub>&#64;marlonbsi</sub> | **1** | 11 | <sub>Malta</sub> |
-| 959 | [Pashaqwe](https://github.com/Pashaqwe) <sub>&#64;Pashaqwe</sub> | **1** | 11 | <sub>malta</sub> |
-| 960 | [Pietro L. Carotenuto](https://github.com/pietrolc) <sub>&#64;pietrolc</sub> | **1** | 11 | <sub>Naxxar, Malta</sub> |
+| 956 | [Pietro L. Carotenuto](https://github.com/pietrolc) <sub>&#64;pietrolc</sub> | **1** | 12 | <sub>Naxxar, Malta</sub> |
+| 957 | [roomem](https://github.com/roomem) <sub>&#64;roomem</sub> | **1** | 12 | <sub>Malta</sub> |
+| 958 | [Isaacthebomb360](https://github.com/Isaacthebomb360) <sub>&#64;Isaacthebomb360</sub> | **1** | 11 | <sub>Malta</sub> |
+| 959 | [Marlon A. Peron Generoso](https://github.com/marlonbsi) <sub>&#64;marlonbsi</sub> | **1** | 11 | <sub>Malta</sub> |
+| 960 | [Pashaqwe](https://github.com/Pashaqwe) <sub>&#64;Pashaqwe</sub> | **1** | 11 | <sub>malta</sub> |
 | 961 | [Sajad Safari](https://github.com/dr-sajad-safari) <sub>&#64;dr-sajad-safari</sub> | **1** | 10 | <sub>Malta</sub> |
 | 962 | [Muhammad Farhan Akram](https://github.com/FarhanMehran) <sub>&#64;FarhanMehran</sub> | **1** | 10 | <sub>Mosta, Malta</sub> |
 | 963 | [Kelvin Dsouza](https://github.com/keludso) <sub>&#64;keludso</sub> | **1** | 10 | <sub>Malta, NY</sub> |

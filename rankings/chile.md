@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 556</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/darkxex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkxex/ProsperoStore"><b>darkxex/ProsperoStore</b></a><br><sub>Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B</sub></td>
-<td align="right"><b>638</b></td>
+<td align="right"><b>640</b></td>
 <td align="right">35</td>
 <td>C++</td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/iiroak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iiroak/Kindle-Filler-Disk"><b>iiroak/Kindle-Filler-Disk</b></a></td>
-<td align="right"><b>572</b></td>
+<td align="right"><b>575</b></td>
 <td align="right">41</td>
 <td>PowerShell</td>
 </tr>
@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/GNSB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"><b>GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS</b></a><br><sub>EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer</sub></td>
 <td align="right"><b>285</b></td>
-<td align="right">65</td>
+<td align="right">66</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | HTML | 2 | █▏ | 621 | #67 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
 | GDScript | 1 | ▋ | 993 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
 | R | 1 | ▋ | 742 | #30 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |
-| PowerShell | 1 | ▋ | 572 | #43 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
+| PowerShell | 1 | ▋ | 575 | #43 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
 | CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
 | Lua | 1 | ▋ | 353 | #68 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
 | Dart | 1 | ▋ | 344 | #72 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |

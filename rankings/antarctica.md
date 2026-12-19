@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 400</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/TerraFirmaGreg-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern"><b>TerraFirmaGreg-Team/Modpack-Modern</b></a><br><sub>An innovative modpack that contains GregTech and TerraFirmaCraft on 1.20.x.</sub></td>
-<td align="right"><b>572</b></td>
-<td align="right">268</td>
+<td align="right"><b>573</b></td>
+<td align="right">269</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -306,13 +306,13 @@
 <td align="right">41</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/ghidra-nativeaot"><b>Washi1337/ghidra-nativeaot</b></a><br><sub>Ghidra .NET Native AOT Analyzer Plugin</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/BlueMystical.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlueMystical/EDHM_UI"><b>BlueMystical/EDHM&#95;UI</b></a><br><sub>User Interface for EDHM mod (Elite Dangerous)</sub></td>
-<td align="right"><b>289</b></td>
+<td align="right"><b>290</b></td>
 <td align="right">25</td>
 <td>C#</td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/thongtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thongtech/go-legacy-win7"><b>thongtech/go-legacy-win7</b></a><br><sub>Go programming language with Windows 7/8/8.1, early Windows 10 and Server 2008 R2/2012/2012 R2/2016/2019 support, plus…</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">32</td>
 <td>Go</td>
 </tr>

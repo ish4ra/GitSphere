@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/unicorn.js"><b>AlexAltea/unicorn.js</b></a><br><sub>Unicorn CPU emulator framework port for JavaScript</sub></td>
-<td align="right"><b>607</b></td>
+<td align="right"><b>608</b></td>
 <td align="right">45</td>
 <td>JavaScript</td>
 </tr>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/jorge07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorge07/ddd-playground"><b>jorge07/ddd-playground</b></a><br><sub>Domain-Driven Design in a PHP project using Symfony</sub></td>
 <td align="right"><b>588</b></td>
-<td align="right">83</td>
+<td align="right">82</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus"><b>Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus</b></a><br><sub>Notes on enabling GPU-to-GPU (p2p) data exchange</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>307</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>

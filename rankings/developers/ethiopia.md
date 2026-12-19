@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 538</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 543</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -507,17 +507,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/Bushra-KB"><img src="https://avatars.githubusercontent.com/u/29249243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bushra-KB"><b>Bushra Kidanemariam</b></a><br><sub>&#64;Bushra-KB</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">44</td>
+<td><sub>Debre Berhan, Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/lijnati"><img src="https://avatars.githubusercontent.com/u/80381617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lijnati"><b>yegetaneh firew</b></a><br><sub>&#64;lijnati</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">105</td>
 <td><sub>Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/Bushra-KB"><img src="https://avatars.githubusercontent.com/u/29249243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bushra-KB"><b>Bushra Kidanemariam</b></a><br><sub>&#64;Bushra-KB</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">44</td>
-<td><sub>Debre Berhan, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1672,7 +1672,7 @@
 | Bahir Dar | 12 | ▎ | #106 <a href="https://github.com/jenberu">&#64;jenberu</a> |
 | Addis Ababa Ethiopia | 9 | ▏ | #9 <a href="https://github.com/bayisagit">&#64;bayisagit</a> |
 | Jimma | 6 | ▏ | #67 <a href="https://github.com/bonatolasa">&#64;bonatolasa</a> |
-| Debre Berhan | 5 | ▏ | #71 <a href="https://github.com/Bushra-KB">&#64;Bushra-KB</a> |
+| Debre Berhan | 5 | ▏ | #70 <a href="https://github.com/Bushra-KB">&#64;Bushra-KB</a> |
 | Dire Dawa | 5 | ▏ | #262 <a href="https://github.com/zdnahom">&#64;zdnahom</a> |
 | Addis Abeba Ethiopia | 3 | ▏ | #32 <a href="https://github.com/biruk1122">&#64;biruk1122</a> |
 | Mekelle | 3 | ▏ | #126 <a href="https://github.com/agmesele">&#64;agmesele</a> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,029 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,066 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

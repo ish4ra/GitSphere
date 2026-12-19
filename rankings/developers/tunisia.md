@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 452</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/oussemamansouri"><img src="https://avatars.githubusercontent.com/u/99543574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oussemamansouri"><b>Oussema Mansouri</b></a><br><sub>&#64;oussemamansouri</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">30</td>
+<td><sub>Tunis, Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/Mino260806"><img src="https://avatars.githubusercontent.com/u/53614199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mino260806"><b>Mino</b></a><br><sub>&#64;Mino260806</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">28</td>
 <td><sub>Tunis</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/oussemamansouri"><img src="https://avatars.githubusercontent.com/u/99543574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oussemamansouri"><b>Oussema Mansouri</b></a><br><sub>&#64;oussemamansouri</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">30</td>
-<td><sub>Tunis, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -564,14 +564,14 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/Ahmed-Tombari"><img src="https://avatars.githubusercontent.com/u/108124844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed-Tombari"><b>Ahmed TOMBARI</b></a><br><sub>&#64;Ahmed-Tombari</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">27</td>
+<td align="right"><b>175</b></td>
+<td align="right">28</td>
 <td><sub>Ariana Ville, Gouvernorat Ariana, Tunisie</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/AzyzHm"><img src="https://avatars.githubusercontent.com/u/128410730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzyzHm"><b>Mohammed Aziz Hammemi</b></a><br><sub>&#64;AzyzHm</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">50</td>
 <td><sub>Tunisia</sub></td>
 </tr>

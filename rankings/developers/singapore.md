@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../singapore.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/singapore.md">🔥<br><sub>Contributors</sub><br><sub>🟡 536</sub></a> |
+| <a href="../singapore.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/singapore.md">🔥<br><sub>Contributors</sub><br><sub>🟡 541</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1108,10 +1108,10 @@
 | 466 | [Akshaay Kaldev](https://github.com/AkshaayDev) <sub>&#64;AkshaayDev</sub> | **186** | 5 | <sub>Singapore</sub> |
 | 467 | [Abbas Khan](https://github.com/Abbas-Khann) <sub>&#64;Abbas-Khann</sub> | **185** | 39 | <sub>Singapore</sub> |
 | 468 | [xieydd](https://github.com/xieydd) <sub>&#64;xieydd</sub> | **184** | 324 | <sub>singapore</sub> |
-| 469 | [Terry Yin](https://github.com/terryyin) <sub>&#64;terryyin</sub> | **184** | 79 | <sub>Singapore</sub> |
-| 470 | [Alex Xiong](https://github.com/alxiong) <sub>&#64;alxiong</sub> | **184** | 48 | <sub>Singapore</sub> |
-| 471 | [Alaister Young](https://github.com/alaister) <sub>&#64;alaister</sub> | **184** | 27 | <sub>Singapore</sub> |
-| 472 | [Aung Myo Kyaw](https://github.com/AungMyoKyaw) <sub>&#64;AungMyoKyaw</sub> | **183** | 143 | <sub>Singapore</sub> |
+| 469 | [Aung Myo Kyaw](https://github.com/AungMyoKyaw) <sub>&#64;AungMyoKyaw</sub> | **184** | 143 | <sub>Singapore</sub> |
+| 470 | [Terry Yin](https://github.com/terryyin) <sub>&#64;terryyin</sub> | **184** | 79 | <sub>Singapore</sub> |
+| 471 | [Alex Xiong](https://github.com/alxiong) <sub>&#64;alxiong</sub> | **184** | 48 | <sub>Singapore</sub> |
+| 472 | [Alaister Young](https://github.com/alaister) <sub>&#64;alaister</sub> | **184** | 27 | <sub>Singapore</sub> |
 | 473 | [Archit Date](https://github.com/architdate) <sub>&#64;architdate</sub> | **183** | 63 | <sub>Singapore</sub> |
 | 474 | [Shramee Srivastav](https://github.com/shramee) <sub>&#64;shramee</sub> | **182** | 307 | <sub>Singapore</sub> |
 | 475 | [Booboo](https://github.com/BoobooWei) <sub>&#64;BoobooWei</sub> | **182** | 141 | <sub>Singapore, Shanghai</sub> |
@@ -1132,11 +1132,11 @@
 | 490 | [tongyu](https://github.com/bucketfish) <sub>&#64;bucketfish</sub> | **176** | 71 | <sub>Singapore</sub> |
 | 491 | [Phillip Stevens](https://github.com/feilipu) <sub>&#64;feilipu</sub> | **176** | 54 | <sub>Singapore</sub> |
 | 492 | [Nishant Das](https://github.com/nisdas) <sub>&#64;nisdas</sub> | **176** | 44 | <sub>Singapore</sub> |
-| 493 | [Yutong XIA](https://github.com/yutong-xia) <sub>&#64;yutong-xia</sub> | **176** | 14 | <sub>Singapore</sub> |
-| 494 | [Na-Z](https://github.com/Na-Z) <sub>&#64;Na-Z</sub> | **176** | 11 | <sub>Singapore</sub> |
-| 495 | [Bryan Lim](https://github.com/ytbryan) <sub>&#64;ytbryan</sub> | **175** | 229 | <sub>Singapore</sub> |
-| 496 | [Xiaogang He](https://github.com/XiaogangHe) <sub>&#64;XiaogangHe</sub> | **175** | 74 | <sub>Singapore</sub> |
-| 497 | [Xinyuan Tong](https://github.com/JustinTong0323) <sub>&#64;JustinTong0323</sub> | **175** | 38 | <sub>Singapore</sub> |
+| 493 | [Xinyuan Tong](https://github.com/JustinTong0323) <sub>&#64;JustinTong0323</sub> | **176** | 38 | <sub>Singapore</sub> |
+| 494 | [Yutong XIA](https://github.com/yutong-xia) <sub>&#64;yutong-xia</sub> | **176** | 14 | <sub>Singapore</sub> |
+| 495 | [Na-Z](https://github.com/Na-Z) <sub>&#64;Na-Z</sub> | **176** | 11 | <sub>Singapore</sub> |
+| 496 | [Bryan Lim](https://github.com/ytbryan) <sub>&#64;ytbryan</sub> | **175** | 229 | <sub>Singapore</sub> |
+| 497 | [Xiaogang He](https://github.com/XiaogangHe) <sub>&#64;XiaogangHe</sub> | **175** | 74 | <sub>Singapore</sub> |
 | 498 | [Hwee-Boon Yar](https://github.com/hboon) <sub>&#64;hboon</sub> | **174** | 361 | <sub>Singapore</sub> |
 | 499 | [Albert](https://github.com/corollari) <sub>&#64;corollari</sub> | **174** | 218 | <sub>Singapore</sub> |
 | 500 | [Ravern Koh](https://github.com/ravern) <sub>&#64;ravern</sub> | **174** | 100 | <sub>Singapore</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 529</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 535</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -756,8 +756,8 @@
 | 122 | [Elian Doran](https://github.com/eliandoran) <sub>&#64;eliandoran</sub> | **179** | 73 | <sub>Sibiu, Romania</sub> |
 | 123 | [Adrian Voicu](https://github.com/avenirer) <sub>&#64;avenirer</sub> | **179** | 58 | <sub>Romania</sub> |
 | 124 | [Theodora Cristea](https://github.com/Theodora-11) <sub>&#64;Theodora-11</sub> | **179** | 18 | <sub>Romania</sub> |
-| 125 | [Raiber Cristian](https://github.com/cristianraiber) <sub>&#64;cristianraiber</sub> | **178** | 3 | <sub>Bucharest, Romania</sub> |
-| 126 | [Simon Catalin](https://github.com/kTz1) <sub>&#64;kTz1</sub> | **176** | 72 | <sub>Romania</sub> |
+| 125 | [Simon Catalin](https://github.com/kTz1) <sub>&#64;kTz1</sub> | **178** | 72 | <sub>Romania</sub> |
+| 126 | [Raiber Cristian](https://github.com/cristianraiber) <sub>&#64;cristianraiber</sub> | **178** | 3 | <sub>Bucharest, Romania</sub> |
 | 127 | [AMIQ Consulting](https://github.com/amiq-consulting) <sub>&#64;amiq-consulting</sub> | **173** | 33 | <sub>Bucharest, Romania</sub> |
 | 128 | [Adrian Istrate](https://github.com/aistrate) <sub>&#64;aistrate</sub> | **171** | 39 | <sub>Romania</sub> |
 | 129 | [TIMIS ALIN](https://github.com/timisalin01) <sub>&#64;timisalin01</sub> | **171** | 10 | <sub>ROMANIA</sub> |

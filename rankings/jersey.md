@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/structurizr"><b>structurizr/structurizr</b></a><br><sub>Structurizr is a &quot;models as code&quot; tool designed for the C4 model.</sub></td>
-<td align="right"><b>616</b></td>
+<td align="right"><b>620</b></td>
 <td align="right">87</td>
 <td>Java</td>
 </tr>

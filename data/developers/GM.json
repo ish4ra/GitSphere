@@ -5,7 +5,7 @@
 "country": {"code":"GM","name":"Gambia","slug":"gambia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":442,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":79,"terms":108,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":442,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":82,"terms":108,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCoDGMw","login":"tamsirdev","name":"Tamsir Njie","url":"https://github.com/tamsirdev","avatarUrl":"https://avatars.githubusercontent.com/u/176211507?s=80&v=4","followers":83,"publicRepos":12,"location":"The Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":2,"id":"MDQ6VXNlcjgyMzIxMzcz","login":"mbaldeh1","name":"Muhammed Baldeh","url":"https://github.com/mbaldeh1","avatarUrl":"https://avatars.githubusercontent.com/u/82321373?s=80&v=4","followers":57,"publicRepos":49,"location":"The Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -450,8 +450,8 @@
   {"rank":441,"id":"U_kgDOB0xejA","login":"yamzi88","name":"Yama","url":"https://github.com/yamzi88","avatarUrl":"https://avatars.githubusercontent.com/u/122445452?s=80&v=4","followers":0,"publicRepos":0,"location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":442,"id":"U_kgDODKUFWg","login":"YYatabarry","name":"Yusuf Yatabarry","url":"https://github.com/YYatabarry","avatarUrl":"https://avatars.githubusercontent.com/u/212141402?s=80&v=4","followers":0,"publicRepos":0,"location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "ebabdbef4d1dc58d",
-"updatedAt": "2026-12-19T06:52:26.124Z",
+"contentHash": "4b5dc32246258e8c",
+"updatedAt": "2026-12-19T08:18:45.705Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-19T06:52:26.124Z"
+"generatedAt": "2026-12-19T08:18:45.705Z"
 }

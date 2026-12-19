@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 500</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/seuros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seuros/capistrano-puma"><b>seuros/capistrano-puma</b></a><br><sub>Puma integration for Capistrano</sub></td>
 <td align="right"><b>622</b></td>
-<td align="right">297</td>
+<td align="right">296</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/unkwsr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unkwsr/open-aim"><b>unkwsr/open-aim</b></a><br><sub>VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.</sub></td>
+<td align="right"><b>600</b></td>
+<td align="right">130</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>An advanced centralized platform for fetching and managing applications requiring core permissions.</sub></td>
 <td align="right"><b>597</b></td>
 <td align="right">11</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/unkwsr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unkwsr/open-aim"><b>unkwsr/open-aim</b></a><br><sub>VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.</sub></td>
-<td align="right"><b>570</b></td>
-<td align="right">120</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/zakaria-chahboun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakaria-chahboun/cute"><b>zakaria-chahboun/cute</b></a><br><sub>a minimalist beautiful Go print (fmt alternative)</sub></td>
-<td align="right"><b>296</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">11</td>
 <td>Go</td>
 </tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/MrMugiwara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrMugiwara/CTF-Tools"><b>MrMugiwara/CTF-Tools</b></a><br><sub>Useful CTF Tools</sub></td>
 <td align="right"><b>292</b></td>
-<td align="right">53</td>
+<td align="right">52</td>
 <td>—</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | Dart | 2 | █▏ | 975 | #31 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
 | C | 2 | █▏ | 693 | #42 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
 | PLSQL | 1 | ▋ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
-| Kotlin | 1 | ▋ | 597 | #34 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
+| Kotlin | 1 | ▋ | 597 | #35 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
 | C# | 1 | ▋ | 510 | #37 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
 | Swift | 1 | ▋ | 380 | #53 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
 | R | 1 | ▋ | 363 | #59 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |

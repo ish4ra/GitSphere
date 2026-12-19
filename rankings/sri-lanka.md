@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 523</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 529</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;88k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;88k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
 
 </div>
 
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/JavatoDev-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices"><b>JavatoDev-com/internet-banking-concept-microservices</b></a><br><sub>Internet Banking Concept Microservices</sub></td>
-<td align="right"><b>590</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">307</td>
 <td>Java</td>
 </tr>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-android"><b>sameerasw/airsync-android</b></a><br><sub>Android app for AirSync - Bring the forbidden mac continuity to Android</sub></td>
 <td align="right"><b>303</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/shakee93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shakee93/fonoapi"><b>shakee93/fonoapi</b></a> <sub>archived</sub><br><sub>:telephone: FonoApi - Mobile Device Description API</sub></td>
 <td align="right"><b>294</b></td>
-<td align="right">60</td>
+<td align="right">59</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -585,8 +585,8 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/awesome-telegram"><b>kalanakt/awesome-telegram</b></a><br><sub>A curated list of awesome telegram groups, channels, bots, open source projects And Libraries</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">167</td>
+<td align="right"><b>287</b></td>
+<td align="right">179</td>
 <td>—</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | Swift | 3 | ▉ | 2.0k | #19 <a href="https://github.com/sameerasw/airsync-mac">sameerasw/airsync-mac</a> |
 | PHP | 3 | ▉ | 1.2k | #50 <a href="https://github.com/Thavarshan/fetch-php">Thavarshan/fetch-php</a> |
 | Go | 2 | ▋ | 907 | #37 <a href="https://github.com/kasvith/simplelb">kasvith/simplelb</a> |
-| Java | 2 | ▋ | 857 | #35 <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices">JavatoDev-com/internet-banking-concept-…</a> |
+| Java | 2 | ▋ | 856 | #35 <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices">JavatoDev-com/internet-banking-concept-…</a> |
 | Lua | 2 | ▋ | 770 | #47 <a href="https://github.com/s1n7ax/nvim-window-picker">s1n7ax/nvim-window-picker</a> |
 | HTML | 2 | ▋ | 570 | #69 <a href="https://github.com/team-watchdog/colombo-skylines">team-watchdog/colombo-skylines</a> |
 | Jupyter Notebook | 2 | ▋ | 551 | #78 <a href="https://github.com/menukaonline/Mega-to-Google-Drive">menukaonline/Mega-to-Google-Drive</a> |

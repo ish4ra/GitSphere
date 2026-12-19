@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 474</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 479</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/vshymanskyy"><img src="https://avatars.githubusercontent.com/u/1506708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vshymanskyy"><b>Volodymyr Shymanskyy</b></a><br><sub>&#64;vshymanskyy</sub></td>
-<td align="right"><b>1,224</b></td>
+<td align="right"><b>1,223</b></td>
 <td align="right">112</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
@@ -864,12 +864,12 @@
 | 230 | [Bohdan Ivashko](https://github.com/arriven) <sub>&#64;arriven</sub> | **185** | 38 | <sub>Kyiv, Ukraine</sub> |
 | 231 | [Anatoliy Guskov](https://github.com/retspen) <sub>&#64;retspen</sub> | **185** | 26 | <sub>Ukraine</sub> |
 | 232 | [Andrey Koryagin (Avislab)](https://github.com/avislab) <sub>&#64;avislab</sub> | **185** | 8 | <sub>Ukraine</sub> |
-| 233 | [Maksym Dombrov](https://github.com/mdombrov-33) <sub>&#64;mdombrov-33</sub> | **184** | 83 | <sub>Odesa, Ukraine</sub> |
+| 233 | [Maksym Dombrov](https://github.com/mdombrov-33) <sub>&#64;mdombrov-33</sub> | **184** | 84 | <sub>Odesa, Ukraine</sub> |
 | 234 | [Yurii Karabas](https://github.com/uriyyo) <sub>&#64;uriyyo</sub> | **184** | 69 | <sub>Ukraine</sub> |
 | 235 | [Dmytro Kryvoruchko](https://github.com/dkrivoruchko) <sub>&#64;dkrivoruchko</sub> | **184** | 3 | <sub>Kyiv</sub> |
 | 236 | [Dmytro Nechai](https://github.com/nechaido) <sub>&#64;nechaido</sub> | **183** | 16 | <sub>Kyiv, Ukraine</sub> |
-| 237 | [ItGid.info](https://github.com/itgidinfo) <sub>&#64;itgidinfo</sub> | **182** | 20 | <sub>Ukraine, Kyiv</sub> |
-| 238 | [Maksym](https://github.com/Y-Maxym) <sub>&#64;Y-Maxym</sub> | **181** | 38 | <sub>Ukraine</sub> |
+| 237 | [Maksym](https://github.com/Y-Maxym) <sub>&#64;Y-Maxym</sub> | **182** | 38 | <sub>Ukraine</sub> |
+| 238 | [ItGid.info](https://github.com/itgidinfo) <sub>&#64;itgidinfo</sub> | **182** | 20 | <sub>Ukraine, Kyiv</sub> |
 | 239 | [Dmitri Chernysh](https://github.com/dmitriy-chernysh) <sub>&#64;dmitriy-chernysh</sub> | **180** | 23 | <sub>Ukraine, Dnipro</sub> |
 | 240 | [Misha Hrynko](https://github.com/mgrinko) <sub>&#64;mgrinko</sub> | **178** | 181 | <sub>Kharkov, Ukraine</sub> |
 | 241 | [Yevhen Bobrov](https://github.com/yevhen) <sub>&#64;yevhen</sub> | **178** | 105 | <sub>Kiev, Ukraine</sub> |
@@ -890,9 +890,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Artem Denysov](https://github.com/denar90) <sub>&#64;denar90</sub> | **172** | 179 | <sub>Ukraine</sub> |
-| 252 | [Dmitriy Mozgovoy](https://github.com/DigitalBrainJS) <sub>&#64;DigitalBrainJS</sub> | **172** | 27 | <sub>Kyiv, Ukraine</sub> |
-| 253 | [Andy Karpov](https://github.com/andykarpov) <sub>&#64;andykarpov</sub> | **170** | 199 | <sub>Ukraine</sub> |
+| 251 | [Dmitriy Mozgovoy](https://github.com/DigitalBrainJS) <sub>&#64;DigitalBrainJS</sub> | **172** | 27 | <sub>Kyiv, Ukraine</sub> |
+| 252 | [Artem Denysov](https://github.com/denar90) <sub>&#64;denar90</sub> | **171** | 179 | <sub>Ukraine</sub> |
+| 253 | [Andy Karpov](https://github.com/andykarpov) <sub>&#64;andykarpov</sub> | **170** | 200 | <sub>Ukraine</sub> |
 | 254 | [Slava](https://github.com/bacher09) <sub>&#64;bacher09</sub> | **169** | 53 | <sub>Ukraine</sub> |
 | 255 | [Volodymyr Serbulenko](https://github.com/vvv-sss) <sub>&#64;vvv-sss</sub> | **168** | 14 | <sub>Odesa, Ukraine</sub> |
 | 256 | [Vse Mozhe Buty](https://github.com/vsemozhetbyt) <sub>&#64;vsemozhetbyt</sub> | **168** | 7 | <sub>Kyiv, Ukraine</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 488</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 492</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1615,7 +1615,7 @@
 | 957 | [Peter Stegnar](https://github.com/PeterStegnar) <sub>&#64;PeterStegnar</sub> | **7** | 33 | <sub>Slovenia</sub> |
 | 958 | [BostjanSt](https://github.com/bostjans) <sub>&#64;bostjans</sub> | **7** | 32 | <sub>Slovenia</sub> |
 | 959 | [axkralj990](https://github.com/axkralj990) <sub>&#64;axkralj990</sub> | **7** | 31 | <sub>Ljubljana, Slovenia</sub> |
-| 960 | [Erik Radovicevic](https://github.com/radov02) <sub>&#64;radov02</sub> | **7** | 30 | <sub>Slovenia</sub> |
+| 960 | [Erik Radovicevic](https://github.com/radov02) <sub>&#64;radov02</sub> | **7** | 31 | <sub>Slovenia</sub> |
 | 961 | [Ales Hotko](https://github.com/ahotko) <sub>&#64;ahotko</sub> | **7** | 29 | <sub>Slovenia</sub> |
 | 962 | [Matic Lukežič](https://github.com/mlukee) <sub>&#64;mlukee</sub> | **7** | 28 | <sub>Ptuj/Maribor, Slovenia</sub> |
 | 963 | [Ana Poklukar](https://github.com/anapoklukar) <sub>&#64;anapoklukar</sub> | **7** | 27 | <sub>slovenia</sub> |

@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/btwallet"><b>RaoFoundation/btwallet</b></a> <sub>archived</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">30</td>
+<td align="right">29</td>
 <td>Rust</td>
 </tr>
 <tr>

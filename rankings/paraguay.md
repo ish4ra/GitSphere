@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 473</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PY.json">JSON</a>
 
 </div>
 
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/vito-go.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vito-go/mywords"><b>vito-go/mywords</b></a><br><sub>通过在线浏览或手动输入网址，自动提取网页中的单词及其上下文。软件会对单词进行去重、统计，并筛选出陌生的单词。作为一款开源字典工具，它将成为您英语学习的得力助手。</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">34</td>
 <td>Dart</td>
 </tr>
@@ -744,7 +744,7 @@
 | Rust | 3 | █▍ | 264 | #17 <a href="https://github.com/nemesiscodex/actix-todo">nemesiscodex/actix-todo</a> |
 | Shell | 3 | █▍ | 230 | #24 <a href="https://github.com/NodesBlocks/Haqq-Network">NodesBlocks/Haqq-Network</a> |
 | Kotlin | 3 | █▍ | 208 | #32 <a href="https://github.com/pwh-pwh/fuck_shake">pwh-pwh/fuck&#95;shake</a> |
-| Dart | 2 | █ | 307 | #12 <a href="https://github.com/vito-go/mywords">vito-go/mywords</a> |
+| Dart | 2 | █ | 308 | #12 <a href="https://github.com/vito-go/mywords">vito-go/mywords</a> |
 | Swift | 2 | █ | 159 | #23 <a href="https://github.com/AppsBoulevard/ABVideoRangeSlider">AppsBoulevard/ABVideoRangeSlider</a> |
 | Lua | 2 | █ | 136 | #29 <a href="https://github.com/olrtg/nvim-emmet">olrtg/nvim-emmet</a> |
 | No language detected | 2 | █ | 119 | #40 <a href="https://github.com/NodesBlocks/NodesBlocks">NodesBlocks/NodesBlocks</a> |

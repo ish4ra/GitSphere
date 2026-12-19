@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 442</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/cabrerahector.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cabrerahector/wordpress-popular-posts"><b>cabrerahector/wordpress-popular-posts</b></a><br><sub>WP Popular Posts - A highly customizable WordPress widget that displays your most popular posts.</sub></td>
 <td align="right"><b>282</b></td>
-<td align="right">81</td>
+<td align="right">80</td>
 <td>PHP</td>
 </tr>
 <tr>

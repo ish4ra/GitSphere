@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 544</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 549</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/thisisnabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thisisnabi/Blogger"><b>thisisnabi/Blogger</b></a><br><sub>Clean Architecture, CQRS, and DDD Implementation by ASP.NET Core Blog problem domain.</sub></td>
 <td align="right"><b>633</b></td>
-<td align="right">153</td>
+<td align="right">152</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/AminMGMT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AminMGMT/BackPack"><b>AminMGMT/BackPack</b></a><br><sub>BackPack is a high-performance tunnel engine for connecting Iran ⇄ abroad (kharej) servers</sub></td>
-<td align="right"><b>588</b></td>
-<td align="right">125</td>
+<td align="right"><b>590</b></td>
+<td align="right">127</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | PHP | 9 | ████▊ | 5.0k | #21 <a href="https://github.com/shetabit/payment">shetabit/payment</a> |
 | No language detected | 8 | ████▎ | 19k | #3 <a href="https://github.com/rzashakeri/beautify-github-profile">rzashakeri/beautify-github-profile</a> |
 | HTML | 6 | ███▎ | 9.5k | #4 <a href="https://github.com/ultrasecurity/Storm-Breaker">ultrasecurity/Storm-Breaker</a> |
-| Go | 6 | ███▎ | 3.5k | #26 <a href="https://github.com/IRNova/Nova-Proxy-App">IRNova/Nova-Proxy-App</a> |
+| Go | 6 | ███▎ | 3.6k | #26 <a href="https://github.com/IRNova/Nova-Proxy-App">IRNova/Nova-Proxy-App</a> |
 | Shell | 6 | ███▎ | 3.3k | #16 <a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller">HirbodBehnam/MTProtoProxyInstaller</a> |
 | Kotlin | 5 | ██▋ | 23k | #1 <a href="https://github.com/amir1376/ab-download-manager">amir1376/ab-download-manager</a> |
 | Java | 3 | █▋ | 3.3k | #7 <a href="https://github.com/The404Hacking/AndroRAT">The404Hacking/AndroRAT</a> |

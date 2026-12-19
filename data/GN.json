@@ -5,7 +5,7 @@
 "country": {"code":"GN","name":"Guinea","slug":"guinea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":114,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":49,"terms":76,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":114,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":52,"terms":76,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNTQwNDA0MDA=","name":"Taluxi-Open-Source","nameWithOwner":"sitatec/Taluxi-Open-Source","url":"https://github.com/sitatec/Taluxi-Open-Source","description":"Open source uber-like apps (passenger/driver) built with Flutter","stars":100,"forks":49,"primaryLanguage":"Dart","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-04-02T14:18:38Z","pushedAt":"2024-06-16T20:10:00Z","archived":false,"owner":{"login":"sitatec","name":"Sita Bérété","type":"User","url":"https://github.com/sitatec","location":"Conakry, Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzODA5MjAyNDI=","name":"GameRes","nameWithOwner":"sitatec/GameRes","url":"https://github.com/sitatec/GameRes","description":"A Native Android app built with jetpack compose that provides various information about video games.","stars":41,"forks":6,"primaryLanguage":"Kotlin","license":null,"createdAt":"2021-06-28T05:52:01Z","pushedAt":"2022-02-15T15:50:35Z","archived":false,"owner":{"login":"sitatec","name":"Sita Bérété","type":"User","url":"https://github.com/sitatec","location":"Conakry, Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJu53Gw","name":"todo-list-review","nameWithOwner":"aradradev/todo-list-review","url":"https://github.com/aradradev/todo-list-review","description":null,"stars":2,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-06-13T14:15:00Z","pushedAt":"2023-06-13T15:59:07Z","archived":false,"owner":{"login":"aradradev","name":"Abdourahmane Jalloh","type":"User","url":"https://github.com/aradradev","location":"Conakry","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOJr8LCQ","name":"Webpack-boiler","nameWithOwner":"aradradev/Webpack-boiler","url":"https://github.com/aradradev/Webpack-boiler","description":null,"stars":2,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-06-06T08:33:00Z","pushedAt":"2023-06-06T10:36:34Z","archived":false,"owner":{"login":"aradradev","name":"Abdourahmane Jalloh","type":"User","url":"https://github.com/aradradev","location":"Conakry","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "208481ae1a6ba7fe",
-"updatedAt": "2026-12-18T23:48:46.485Z",
+"contentHash": "50d829991cebb510",
+"updatedAt": "2026-12-19T08:18:45.705Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-18T23:48:46.485Z"
+"generatedAt": "2026-12-19T08:18:45.705Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 792</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 792</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 350</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1051,24 +1051,24 @@
 | 409 | [ruthless](https://github.com/WelmyratDev) <sub>&#64;WelmyratDev</sub> | **2** | 3 | <sub>Ashgabat</sub> |
 | 410 | [juniper-scent](https://github.com/juniper-scent) <sub>&#64;juniper-scent</sub> | **2** | 2 | <sub>Ashgabat</sub> |
 | 411 | [Nurgozel Ovezova](https://github.com/Nurgozel005) <sub>&#64;Nurgozel005</sub> | **2** | 2 | <sub>Turkmenistan</sub> |
-| 412 | [Roman Ursulov](https://github.com/roman-ur) <sub>&#64;roman-ur</sub> | **2** | 2 | <sub>Turkmenistan</sub> |
-| 413 | [Saparmat Myradov](https://github.com/saparmat) <sub>&#64;saparmat</sub> | **2** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
-| 414 | [sn1kw](https://github.com/ylhamshadyew) <sub>&#64;ylhamshadyew</sub> | **2** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
-| 415 | [Pälwan Akmyradow](https://github.com/AkmyradoffSoft) <sub>&#64;AkmyradoffSoft</sub> | **2** | 1 | <sub>Turkmenistan, Hojambaz</sub> |
-| 416 | [azathan](https://github.com/azathan) <sub>&#64;azathan</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
-| 417 | [Myrat](https://github.com/baris891) <sub>&#64;baris891</sub> | **2** | 1 | <sub>Turkmenistan, Ashgabat</sub> |
-| 418 | [Baýrammyrat Hojamgulyýew](https://github.com/BayramDeveloper) <sub>&#64;BayramDeveloper</sub> | **2** | 1 | <sub>Tejen city, Ahal region, Turkme…</sub> |
-| 419 | [Dennis](https://github.com/dc-dpalvanov) <sub>&#64;dc-dpalvanov</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
-| 420 | [Dennis](https://github.com/dennispalwanow) <sub>&#64;dennispalwanow</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
-| 421 | [Didar Lalakov](https://github.com/DidarL) <sub>&#64;DidarL</sub> | **2** | 1 | <sub>Turkmenistan, Dashoguz</sub> |
-| 422 | [Esen Meredow](https://github.com/Esca6585dev) <sub>&#64;Esca6585dev</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
-| 423 | [Kerim](https://github.com/Kerim009) <sub>&#64;Kerim009</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
-| 424 | [Mekan S.](https://github.com/Mekan02) <sub>&#64;Mekan02</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
-| 425 | [Merdan Gochmuradov](https://github.com/merdan) <sub>&#64;merdan</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
-| 426 | [Dowlet Aydogdyyew](https://github.com/Morrena) <sub>&#64;Morrena</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
-| 427 | [Murad](https://github.com/Muradiso) <sub>&#64;Muradiso</sub> | **2** | 1 | <sub>Ashgabat</sub> |
-| 428 | [Musa](https://github.com/Myradoww) <sub>&#64;Myradoww</sub> | **2** | 1 | <sub>Ashgabat</sub> |
-| 429 | [Orazgeldiyew](https://github.com/Orazgeldiyew) <sub>&#64;Orazgeldiyew</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
+| 412 | [Orazgeldiyew](https://github.com/Orazgeldiyew) <sub>&#64;Orazgeldiyew</sub> | **2** | 2 | <sub>Turkmenistan</sub> |
+| 413 | [Roman Ursulov](https://github.com/roman-ur) <sub>&#64;roman-ur</sub> | **2** | 2 | <sub>Turkmenistan</sub> |
+| 414 | [Saparmat Myradov](https://github.com/saparmat) <sub>&#64;saparmat</sub> | **2** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
+| 415 | [sn1kw](https://github.com/ylhamshadyew) <sub>&#64;ylhamshadyew</sub> | **2** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
+| 416 | [Pälwan Akmyradow](https://github.com/AkmyradoffSoft) <sub>&#64;AkmyradoffSoft</sub> | **2** | 1 | <sub>Turkmenistan, Hojambaz</sub> |
+| 417 | [azathan](https://github.com/azathan) <sub>&#64;azathan</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
+| 418 | [Myrat](https://github.com/baris891) <sub>&#64;baris891</sub> | **2** | 1 | <sub>Turkmenistan, Ashgabat</sub> |
+| 419 | [Baýrammyrat Hojamgulyýew](https://github.com/BayramDeveloper) <sub>&#64;BayramDeveloper</sub> | **2** | 1 | <sub>Tejen city, Ahal region, Turkme…</sub> |
+| 420 | [Dennis](https://github.com/dc-dpalvanov) <sub>&#64;dc-dpalvanov</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
+| 421 | [Dennis](https://github.com/dennispalwanow) <sub>&#64;dennispalwanow</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
+| 422 | [Didar Lalakov](https://github.com/DidarL) <sub>&#64;DidarL</sub> | **2** | 1 | <sub>Turkmenistan, Dashoguz</sub> |
+| 423 | [Esen Meredow](https://github.com/Esca6585dev) <sub>&#64;Esca6585dev</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
+| 424 | [Kerim](https://github.com/Kerim009) <sub>&#64;Kerim009</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
+| 425 | [Mekan S.](https://github.com/Mekan02) <sub>&#64;Mekan02</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
+| 426 | [Merdan Gochmuradov](https://github.com/merdan) <sub>&#64;merdan</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
+| 427 | [Dowlet Aydogdyyew](https://github.com/Morrena) <sub>&#64;Morrena</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
+| 428 | [Murad](https://github.com/Muradiso) <sub>&#64;Muradiso</sub> | **2** | 1 | <sub>Ashgabat</sub> |
+| 429 | [Musa](https://github.com/Myradoww) <sub>&#64;Myradoww</sub> | **2** | 1 | <sub>Ashgabat</sub> |
 | 430 | [Siri](https://github.com/SirinBayramowa) <sub>&#64;SirinBayramowa</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
 | 431 | [Suleyman](https://github.com/Suleyman-developer) <sub>&#64;Suleyman-developer</sub> | **2** | 1 | <sub>Turkmenistan</sub> |
 | 432 | [Yusup2001](https://github.com/Yusup2001) <sub>&#64;Yusup2001</sub> | **2** | 1 | <sub>Turkmenistan/Ashgabat</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 441</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -444,16 +444,16 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/Abduep53"><img src="https://avatars.githubusercontent.com/u/188174699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abduep53"><b>Yusufbek Abdurakhimov</b></a><br><sub>&#64;Abduep53</sub></td>
+<td><a href="https://github.com/unbrokencivilization"><img src="https://avatars.githubusercontent.com/u/51368522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unbrokencivilization"><b>Ibrohim</b></a><br><sub>&#64;unbrokencivilization</sub></td>
 <td align="right"><b>176</b></td>
-<td align="right">22</td>
+<td align="right">50</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/unbrokencivilization"><img src="https://avatars.githubusercontent.com/u/51368522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unbrokencivilization"><b>Ibrohim</b></a><br><sub>&#64;unbrokencivilization</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">50</td>
+<td><a href="https://github.com/Abduep53"><img src="https://avatars.githubusercontent.com/u/188174699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abduep53"><b>Yusufbek Abdurakhimov</b></a><br><sub>&#64;Abduep53</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">22</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
@@ -812,12 +812,12 @@
 | 178 | [Adham](https://github.com/Adkhambek) <sub>&#64;Adkhambek</sub> | **72** | 111 | <sub>Tashkent, Uzbekistan</sub> |
 | 179 | [Raximboy Ibrohimov](https://github.com/Raximboy7) <sub>&#64;Raximboy7</sub> | **72** | 73 | <sub>Tashkent, Uzbekistan</sub> |
 | 180 | [Mekhroj Akhatkulov](https://github.com/akhatkulov) <sub>&#64;akhatkulov</sub> | **71** | 91 | <sub>Uzbekistan,Samarkand</sub> |
-| 181 | [Nick Kugaevsky](https://github.com/kugaevsky) <sub>&#64;kugaevsky</sub> | **70** | 78 | <sub>Tashkent, Uzbekistan</sub> |
-| 182 | [Shukurulloh](https://github.com/Eshukurullohdev) <sub>&#64;Eshukurullohdev</sub> | **70** | 70 | <sub>Uzbekistan</sub> |
-| 183 | [Atabekov Farrukh](https://github.com/augini) <sub>&#64;augini</sub> | **70** | 33 | <sub>Tashkent, Uzbekistan</sub> |
-| 184 | [Mirsolih Mirzaahmad](https://github.com/mirrrjr) <sub>&#64;mirrrjr</sub> | **70** | 28 | <sub>Fergana, Uzbekistan</sub> |
-| 185 | [Sultonbek Murodbekovich Rakhimov](https://github.com/sulton-max) <sub>&#64;sulton-max</sub> | **69** | 96 | <sub>Uzbekistan, Tashkent</sub> |
-| 186 | [Olim Saidov](https://github.com/olimsaidov) <sub>&#64;olimsaidov</sub> | **69** | 79 | <sub>Tashkent, Uzbekistan</sub> |
+| 181 | [Shukurulloh](https://github.com/Eshukurullohdev) <sub>&#64;Eshukurullohdev</sub> | **70** | 70 | <sub>Uzbekistan</sub> |
+| 182 | [Atabekov Farrukh](https://github.com/augini) <sub>&#64;augini</sub> | **70** | 33 | <sub>Tashkent, Uzbekistan</sub> |
+| 183 | [Mirsolih Mirzaahmad](https://github.com/mirrrjr) <sub>&#64;mirrrjr</sub> | **70** | 28 | <sub>Fergana, Uzbekistan</sub> |
+| 184 | [Sultonbek Murodbekovich Rakhimov](https://github.com/sulton-max) <sub>&#64;sulton-max</sub> | **69** | 96 | <sub>Uzbekistan, Tashkent</sub> |
+| 185 | [Olim Saidov](https://github.com/olimsaidov) <sub>&#64;olimsaidov</sub> | **69** | 79 | <sub>Tashkent, Uzbekistan</sub> |
+| 186 | [Nick Kugaevsky](https://github.com/kugaevsky) <sub>&#64;kugaevsky</sub> | **69** | 78 | <sub>Tashkent, Uzbekistan</sub> |
 | 187 | [Makhmood Sodikov](https://github.com/MakhmoodSodikov) <sub>&#64;MakhmoodSodikov</sub> | **69** | 57 | <sub>Uzbekistan, Tashkent</sub> |
 | 188 | [Behzod Halil](https://github.com/behzodhalil) <sub>&#64;behzodhalil</sub> | **68** | 31 | <sub>Uzbekistan</sub> |
 | 189 | [SardorCoder](https://github.com/SardorbekCoder07) <sub>&#64;SardorbekCoder07</sub> | **68** | 20 | <sub>Uzbekistan Karshi</sub> |

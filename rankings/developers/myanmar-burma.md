@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Zai-52"><img src="https://avatars.githubusercontent.com/u/77395208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zai-52"><b>Zaw Ye Htet</b></a><br><sub>&#64;Zai-52</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">10</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -1496,8 +1496,8 @@
 | 838 | [Soe Thein](https://github.com/KoSoe-52) <sub>&#64;KoSoe-52</sub> | **5** | 32 | <sub>Thazi Myanmar</sub> |
 | 839 | [Zin Min Htet](https://github.com/Zakerxa) <sub>&#64;Zakerxa</sub> | **5** | 32 | <sub>Myanmar,Yangon</sub> |
 | 840 | [0xsecurity](https://github.com/0xsecurity21) <sub>&#64;0xsecurity21</sub> | **5** | 31 | <sub>myanmar</sub> |
-| 841 | [Kaung Sike](https://github.com/kaungsike) <sub>&#64;kaungsike</sub> | **5** | 31 | <sub>Myanmar</sub> |
-| 842 | [Ank Maw Khon](https://github.com/Nick4833) <sub>&#64;Nick4833</sub> | **5** | 31 | <sub>Myanmar</sub> |
+| 841 | [Ank Maw Khon](https://github.com/Nick4833) <sub>&#64;Nick4833</sub> | **5** | 31 | <sub>Myanmar</sub> |
+| 842 | [Kaung Sike](https://github.com/kaungsike) <sub>&#64;kaungsike</sub> | **5** | 30 | <sub>Myanmar</sub> |
 | 843 | [Robert](https://github.com/MINTHANTKYAW790) <sub>&#64;MINTHANTKYAW790</sub> | **5** | 30 | <sub>Yangon, Myanmar</sub> |
 | 844 | [DevroDev](https://github.com/DevroDev) <sub>&#64;DevroDev</sub> | **5** | 29 | <sub>myanmar</sub> |
 | 845 | [MgArKr](https://github.com/MgArKr) <sub>&#64;MgArKr</sub> | **5** | 28 | <sub>Myanmar</sub> |

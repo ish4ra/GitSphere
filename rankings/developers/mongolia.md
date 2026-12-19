@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 398</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -772,12 +772,12 @@
 | 138 | [Sura Kh](https://github.com/sura0111) <sub>&#64;sura0111</sub> | **13** | 18 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 139 | [Usukhbaatar Dotgonvanchig](https://github.com/usukhbaatar) <sub>&#64;usukhbaatar</sub> | **13** | 18 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 140 | [Bilguun](https://github.com/bilguun-mn) <sub>&#64;bilguun-mn</sub> | **13** | 7 | <sub>Mongolia</sub> |
-| 141 | [Ariunbold G](https://github.com/g-ariunbold) <sub>&#64;g-ariunbold</sub> | **13** | 7 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 142 | [Nuugii](https://github.com/Nuugii) <sub>&#64;Nuugii</sub> | **13** | 3 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 143 | [Bolortoli Munkhsaikhan](https://github.com/Bolortoli) <sub>&#64;Bolortoli</sub> | **13** | 0 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 144 | [Jawhaa](https://github.com/jakIT-ops) <sub>&#64;jakIT-ops</sub> | **12** | 44 | <sub>Mongolia</sub> |
-| 145 | [Muba](https://github.com/munkhbayarbr) <sub>&#64;munkhbayarbr</sub> | **12** | 12 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 146 | [kyore](https://github.com/kyore) <sub>&#64;kyore</sub> | **12** | 9 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 141 | [Nuugii](https://github.com/Nuugii) <sub>&#64;Nuugii</sub> | **13** | 3 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 142 | [Bolortoli Munkhsaikhan](https://github.com/Bolortoli) <sub>&#64;Bolortoli</sub> | **13** | 0 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 143 | [Jawhaa](https://github.com/jakIT-ops) <sub>&#64;jakIT-ops</sub> | **12** | 44 | <sub>Mongolia</sub> |
+| 144 | [Muba](https://github.com/munkhbayarbr) <sub>&#64;munkhbayarbr</sub> | **12** | 12 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 145 | [kyore](https://github.com/kyore) <sub>&#64;kyore</sub> | **12** | 9 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 146 | [Ariunbold G](https://github.com/g-ariunbold) <sub>&#64;g-ariunbold</sub> | **12** | 7 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 147 | [Gereltod](https://github.com/gereltod-g) <sub>&#64;gereltod-g</sub> | **12** | 6 | <sub>Mongolia</sub> |
 | 148 | [Khatanbuuvei Bold](https://github.com/khatna) <sub>&#64;khatna</sub> | **12** | 5 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 149 | [itgelG](https://github.com/iwalker7) <sub>&#64;iwalker7</sub> | **11** | 45 | <sub>Ulaanbaatar, Mongolia</sub> |

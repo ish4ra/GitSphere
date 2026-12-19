@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 792</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 792</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 350</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -157,24 +157,24 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/ykjam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ykjam/bpchack"><b>ykjam/bpchack</b></a><br><sub>Hack for crappy BPC eCommerce module used in local banks</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">4</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/orazchollaev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orazchollaev/nuxt-feature-starter"><b>orazchollaev/nuxt-feature-starter</b></a><br><sub>Simple and organized Nuxt starter template with feature-based architecture.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/kakajansh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kakajansh/security"><b>kakajansh/security</b></a><br><sub>BİLGİSAYAR SİSTEMLERİNE YAPILAN SALDIRILAR VE TÜRLERİ: BİR İNCELEME</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">8</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/ykjam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ykjam/bpchack"><b>ykjam/bpchack</b></a><br><sub>Hack for crappy BPC eCommerce module used in local banks</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">4</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -742,7 +742,7 @@
 | HTML | 4 | ██▌ | 31 | #39 <a href="https://github.com/Atamyrat2005/Atamyrat2005.github.io">Atamyrat2005/Atamyrat2005.github.io</a> |
 | Swift | 4 | ██▌ | 29 | #43 <a href="https://github.com/azamattajiyev/weather-swiftui-app">azamattajiyev/weather-swiftui-app</a> |
 | CSS | 3 | █▉ | 32 | #19 <a href="https://github.com/kakajansh/meteor-famous-leaderboard">kakajansh/meteor-famous-leaderboard</a> |
-| Vue | 2 | █▎ | 28 | #20 <a href="https://github.com/orazchollaev/nuxt-feature-starter">orazchollaev/nuxt-feature-starter</a> |
+| Vue | 2 | █▎ | 28 | #21 <a href="https://github.com/orazchollaev/nuxt-feature-starter">orazchollaev/nuxt-feature-starter</a> |
 | Rust | 2 | █▎ | 23 | #29 <a href="https://github.com/vbauerster/kamp">vbauerster/kamp</a> |
 | Shell | 2 | █▎ | 18 | #27 <a href="https://github.com/c10udburst-discord/discord-rn-patcher">c10udburst-discord/discord-rn-patcher</a> |
 | Kotlin | 1 | ▋ | 26 | #14 <a href="https://github.com/c10udburst-discord/aliucord-plugins">c10udburst-discord/aliucord-plugins</a> |
