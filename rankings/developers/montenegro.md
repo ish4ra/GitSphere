@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/M1ck0"><img src="https://avatars.githubusercontent.com/u/19279947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M1ck0"><b>Mileta Dulović</b></a><br><sub>&#64;M1ck0</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">29</td>
+<td align="right">32</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
@@ -1687,8 +1687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,349 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 37 of 44 in round 1.
+- Organizations are excluded. 1,350 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 40 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

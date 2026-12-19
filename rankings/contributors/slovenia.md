@@ -908,21 +908,21 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><a href="https://github.com/zbejas"><img src="https://avatars.githubusercontent.com/u/5880434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zbejas"><b>Anže Mavrič</b></a><br><sub>&#64;zbejas · 3,008 followers</sub></td>
+<td align="right"><b>390</b></td>
+<td align="right">270</td>
+<td align="right">111</td>
+<td align="right">2</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><a href="https://github.com/tthuma1"><img src="https://avatars.githubusercontent.com/u/30806431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tthuma1"><b>Tim Thuma</b></a><br><sub>&#64;tthuma1 · 36 followers</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">369</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Lenart12"><img src="https://avatars.githubusercontent.com/u/39205323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lenart12"><b>Lenart Kos</b></a><br><sub>&#64;Lenart12 · 29 followers</sub></td>
-<td align="right"><b>387</b></td>
-<td align="right">351</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">17</td>
 </tr>
 </tbody>
 </table>
@@ -934,10 +934,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Jernej Kos](https://github.com/kostko) <sub>&#64;kostko</sub> | **385** | 85 | 36 | 257 | 7 |
-| 102 | [Sebastijan Kelnerič](https://github.com/s3bba) <sub>&#64;s3bba</sub> | **368** | 342 | 11 | 0 | 3 |
-| 103 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **367** | 268 | 70 | 15 | 5 |
-| 104 | [Anže Mavrič](https://github.com/zbejas) <sub>&#64;zbejas</sub> | **364** | 253 | 103 | 1 | 2 |
+| 101 | [Lenart Kos](https://github.com/Lenart12) <sub>&#64;Lenart12</sub> | **387** | 351 | 10 | 0 | 17 |
+| 102 | [Jernej Kos](https://github.com/kostko) <sub>&#64;kostko</sub> | **385** | 85 | 36 | 257 | 7 |
+| 103 | [Sebastijan Kelnerič](https://github.com/s3bba) <sub>&#64;s3bba</sub> | **368** | 342 | 11 | 0 | 3 |
+| 104 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **367** | 268 | 70 | 15 | 5 |
 | 105 | [Pavlin Poličar](https://github.com/pavlin-policar) <sub>&#64;pavlin-policar</sub> | **363** | 310 | 44 | 3 | 2 |
 | 106 | [Mitko Nikov](https://github.com/mitkonikov) <sub>&#64;mitkonikov</sub> | **361** | 350 | 4 | 0 | 0 |
 | 107 | [Denis Ekart](https://github.com/denisekart) <sub>&#64;denisekart</sub> | **360** | 351 | 1 | 0 | 0 |
@@ -1043,8 +1043,8 @@
 | 207 | [Tim Kmecl](https://github.com/timkmecl) <sub>&#64;timkmecl</sub> | **121** | 108 | 1 | 0 | 1 |
 | 208 | [Primož Hadalin](https://github.com/hadalin) <sub>&#64;hadalin</sub> | **120** | 108 | 4 | 0 | 4 |
 | 209 | [SkyBeamProject](https://github.com/SkyBeamProject) <sub>&#64;SkyBeamProject</sub> | **119** | 47 | 54 | 1 | 0 |
-| 210 | [Jan Likar](https://github.com/JanLikar) <sub>&#64;JanLikar</sub> | **118** | 61 | 33 | 18 | 3 |
-| 211 | [Mark](https://github.com/Mark-Prog238) <sub>&#64;Mark-Prog238</sub> | **117** | 112 | 0 | 0 | 0 |
+| 210 | [Mark](https://github.com/Mark-Prog238) <sub>&#64;Mark-Prog238</sub> | **118** | 113 | 0 | 0 | 0 |
+| 211 | [Jan Likar](https://github.com/JanLikar) <sub>&#64;JanLikar</sub> | **118** | 61 | 33 | 18 | 3 |
 | 212 | [Lan Vukušič](https://github.com/LanVukusic) <sub>&#64;LanVukusic</sub> | **117** | 108 | 1 | 0 | 2 |
 | 213 | [Srđan Prodanović](https://github.com/some1else) <sub>&#64;some1else</sub> | **117** | 91 | 19 | 1 | 1 |
 | 214 | [Zoran Bošnjak](https://github.com/zoranbosnjak) <sub>&#64;zoranbosnjak</sub> | **114** | 100 | 3 | 0 | 2 |
@@ -1370,7 +1370,7 @@
 | 6 | [Din Mušić](https://github.com/MusicDin) <sub>&#64;MusicDin</sub> | **366** | #26 |
 | 7 | [Matjaž Horvat](https://github.com/mathjazz) <sub>&#64;mathjazz</sub> | **357** | #66 |
 | 8 | [Daniel Šori (Hawton)](https://github.com/dhawton) <sub>&#64;dhawton</sub> | **349** | #55 |
-| 9 | [Jernej Kos](https://github.com/kostko) <sub>&#64;kostko</sub> | **257** | #101 |
+| 9 | [Jernej Kos](https://github.com/kostko) <sub>&#64;kostko</sub> | **257** | #102 |
 | 10 | [Ales Stimec](https://github.com/alesstimec) <sub>&#64;alesstimec</sub> | **229** | #77 |
 
 </details>

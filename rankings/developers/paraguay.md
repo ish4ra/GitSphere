@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Karlheinzniebuhr"><img src="https://avatars.githubusercontent.com/u/5278928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karlheinzniebuhr"><b>Karl</b></a><br><sub>&#64;Karlheinzniebuhr</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">65</td>
 <td><sub>Paraguay</sub></td>
 </tr>

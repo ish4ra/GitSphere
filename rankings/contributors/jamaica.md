@@ -854,15 +854,6 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/Rickodesea"><img src="https://avatars.githubusercontent.com/u/23009333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rickodesea"><b>Alrick Grandison (Algodal)</b></a><br><sub>&#64;Rickodesea · 9 followers</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">95</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/StillOnMyWay"><img src="https://avatars.githubusercontent.com/u/8432037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StillOnMyWay"><b>Christopher Derrell</b></a><br><sub>&#64;StillOnMyWay · 8 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">94</td>
@@ -871,11 +862,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/madebyjackson"><img src="https://avatars.githubusercontent.com/u/206458684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madebyjackson"><b>Johnathan Jackson</b></a><br><sub>&#64;madebyjackson · 2 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">83</td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/Rickodesea"><img src="https://avatars.githubusercontent.com/u/23009333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rickodesea"><b>Alrick Grandison (Algodal)</b></a><br><sub>&#64;Rickodesea · 9 followers</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">89</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -962,8 +962,8 @@
 | 126 | [Wycliffe Peart](https://github.com/wycliffepeart) <sub>&#64;wycliffepeart</sub> | **66** | 65 | 0 | 0 | 0 |
 | 127 | [Oshane Bailey](https://github.com/b4oshany) <sub>&#64;b4oshany</sub> | **66** | 42 | 22 | 0 | 1 |
 | 128 | [Hubert Graham](https://github.com/Kode4Hue) <sub>&#64;Kode4Hue</sub> | **65** | 54 | 8 | 1 | 0 |
-| 129 | [Shanoy Sinclair](https://github.com/shanoysinc) <sub>&#64;shanoysinc</sub> | **63** | 47 | 11 | 2 | 0 |
-| 130 | [Keno C](https://github.com/dons20) <sub>&#64;dons20</sub> | **61** | 44 | 11 | 1 | 0 |
+| 129 | [Keno C](https://github.com/dons20) <sub>&#64;dons20</sub> | **64** | 46 | 12 | 1 | 0 |
+| 130 | [Shanoy Sinclair](https://github.com/shanoysinc) <sub>&#64;shanoysinc</sub> | **63** | 47 | 11 | 2 | 0 |
 | 131 | [Daena Crosby](https://github.com/Daena-Crosby) <sub>&#64;Daena-Crosby</sub> | **61** | 44 | 10 | 0 | 0 |
 | 132 | [Apion](https://github.com/apionjm) <sub>&#64;apionjm</sub> | **60** | 54 | 0 | 0 | 0 |
 | 133 | [Rheese-Ashley Roman](https://github.com/Rheese-R) <sub>&#64;Rheese-R</sub> | **59** | 51 | 0 | 0 | 0 |
@@ -1257,7 +1257,7 @@
 - **Measured:** 614 of 1,329 discovered developers (715 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 36 of 70 in round 1.
+- **Location discovery:** term 39 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

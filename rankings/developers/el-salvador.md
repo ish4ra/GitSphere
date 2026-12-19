@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 484</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 485</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,15 +228,15 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/oicrruf"><img src="https://avatars.githubusercontent.com/u/15336350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oicrruf"><b>Víctor M. Reyes</b></a><br><sub>&#64;oicrruf</sub></td>
-<td align="right"><b>164</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">84</td>
 <td><sub>San Salvador, El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/chepecarlos"><img src="https://avatars.githubusercontent.com/u/1410988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chepecarlos"><b>Jose Carlos Garcia Diaz</b></a><br><sub>&#64;chepecarlos</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">78</td>
+<td align="right"><b>155</b></td>
+<td align="right">79</td>
 <td><sub>San Miguel, El Salvador</sub></td>
 </tr>
 <tr>

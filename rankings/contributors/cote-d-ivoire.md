@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/codescooper"><img src="https://avatars.githubusercontent.com/u/63173572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codescooper"><b>Code Scooper</b></a><br><sub>&#64;codescooper · 19 followers</sub></td>
-<td align="right"><b>1,127</b></td>
-<td align="right">941</td>
-<td align="right">132</td>
-<td align="right">1</td>
-<td align="right">34</td>
+<td align="right"><b>1,173</b></td>
+<td align="right">960</td>
+<td align="right">140</td>
+<td align="right">2</td>
+<td align="right">50</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1216,36 +1216,36 @@
 | 372 | [Evariste Kouadio](https://github.com/kevariste225) <sub>&#64;kevariste225</sub> | **7** | 0 | 5 | 0 | 0 |
 | 373 | [Christopher DATO](https://github.com/Chris000888) <sub>&#64;Chris000888</sub> | **6** | 6 | 0 | 0 | 0 |
 | 374 | [Arouna SIDIBE](https://github.com/mansasidibe) <sub>&#64;mansasidibe</sub> | **6** | 5 | 0 | 0 | 0 |
-| 375 | [Othniel Gnimassou](https://github.com/cheznousdevgroup) <sub>&#64;cheznousdevgroup</sub> | **6** | 5 | 1 | 0 | 0 |
-| 376 | [Fees](https://github.com/Fees-Inc) <sub>&#64;Fees-Inc</sub> | **6** | 5 | 0 | 0 | 0 |
-| 377 | [Ismael Toé](https://github.com/ismaeltoe) <sub>&#64;ismaeltoe</sub> | **6** | 4 | 1 | 0 | 0 |
-| 378 | [Hermes trading IA Company](https://github.com/hermes-bot2008) <sub>&#64;hermes-bot2008</sub> | **6** | 1 | 0 | 0 | 0 |
-| 379 | [Olivier Yao](https://github.com/yjolivier) <sub>&#64;yjolivier</sub> | **5** | 4 | 0 | 0 | 0 |
-| 380 | [Juste KOUASSI](https://github.com/justekouassi) <sub>&#64;justekouassi</sub> | **5** | 4 | 0 | 0 | 0 |
-| 381 | [Kouassi Aouman](https://github.com/aouman) <sub>&#64;aouman</sub> | **5** | 4 | 0 | 0 | 0 |
-| 382 | [Toukea Jephte](https://github.com/toukea) <sub>&#64;toukea</sub> | **5** | 3 | 0 | 0 | 0 |
-| 383 | [ZIGOLI GAHIE CLEMENT](https://github.com/zigoli) <sub>&#64;zigoli</sub> | **5** | 3 | 0 | 0 | 0 |
-| 384 | [L&#39;empereur18🧑💻🥷](https://github.com/18serge45) <sub>&#64;18serge45</sub> | **5** | 3 | 0 | 0 | 0 |
-| 385 | [Toureseydou1](https://github.com/Toureseydou1) <sub>&#64;Toureseydou1</sub> | **5** | 3 | 0 | 0 | 0 |
-| 386 | [mind2codes](https://github.com/mind2code) <sub>&#64;mind2code</sub> | **5** | 2 | 0 | 0 | 0 |
-| 387 | [Pierre Alain Kouakou](https://github.com/PierreAlainKouakou) <sub>&#64;PierreAlainKouakou</sub> | **5** | 0 | 1 | 0 | 0 |
-| 388 | [Hassane Dao](https://github.com/daohassane) <sub>&#64;daohassane</sub> | **4** | 3 | 0 | 0 | 1 |
-| 389 | [OUATTARA](https://github.com/Mikitchin) <sub>&#64;Mikitchin</sub> | **4** | 3 | 0 | 0 | 0 |
-| 390 | [Vali Diomandé](https://github.com/validiom) <sub>&#64;validiom</sub> | **4** | 3 | 1 | 0 | 0 |
-| 391 | [Alan K](https://github.com/alankouakou) <sub>&#64;alankouakou</sub> | **4** | 3 | 0 | 0 | 0 |
-| 392 | [CEDRIC EMMANUEL GBELE](https://github.com/gbelecedric) <sub>&#64;gbelecedric</sub> | **4** | 2 | 1 | 0 | 0 |
-| 393 | [Mariko Oudou](https://github.com/MarikoOudou) <sub>&#64;MarikoOudou</sub> | **4** | 2 | 1 | 0 | 0 |
-| 394 | [Melik](https://github.com/mkolgesiz) <sub>&#64;mkolgesiz</sub> | **4** | 2 | 0 | 0 | 1 |
-| 395 | [WOLLE JR](https://github.com/ArnaudJunior) <sub>&#64;ArnaudJunior</sub> | **4** | 2 | 0 | 0 | 0 |
-| 396 | [Angora Loïc](https://github.com/loic04) <sub>&#64;loic04</sub> | **4** | 2 | 1 | 0 | 0 |
-| 397 | [ADOUJEAN](https://github.com/ADOUJEAN) <sub>&#64;ADOUJEAN</sub> | **4** | 2 | 0 | 0 | 1 |
-| 398 | [GAEL AMBEU](https://github.com/gaelambeu) <sub>&#64;gaelambeu</sub> | **4** | 2 | 0 | 0 | 0 |
-| 399 | [Harvey Konan](https://github.com/desireKonan) <sub>&#64;desireKonan</sub> | **4** | 1 | 0 | 0 | 0 |
-| 400 | [ABEU KPIDI FREDERIC](https://github.com/abeudev) <sub>&#64;abeudev</sub> | **4** | 1 | 0 | 0 | 0 |
-| 401 | [AndOs-03](https://github.com/AndOs-03) <sub>&#64;AndOs-03</sub> | **4** | 1 | 1 | 0 | 0 |
-| 402 | [sidik slims](https://github.com/k111ra) <sub>&#64;k111ra</sub> | **4** | 0 | 0 | 0 | 0 |
-| 403 | [Moussa Doumbia](https://github.com/moussaDoumbia9219) <sub>&#64;moussaDoumbia9219</sub> | **4** | 0 | 0 | 0 | 0 |
-| 404 | [Marc BAH](https://github.com/cheickmarc) <sub>&#64;cheickmarc</sub> | **4** | 0 | 0 | 0 | 0 |
+| 375 | [Fees](https://github.com/Fees-Inc) <sub>&#64;Fees-Inc</sub> | **6** | 5 | 0 | 0 | 0 |
+| 376 | [Ismael Toé](https://github.com/ismaeltoe) <sub>&#64;ismaeltoe</sub> | **6** | 4 | 1 | 0 | 0 |
+| 377 | [Hermes trading IA Company](https://github.com/hermes-bot2008) <sub>&#64;hermes-bot2008</sub> | **6** | 1 | 0 | 0 | 0 |
+| 378 | [Olivier Yao](https://github.com/yjolivier) <sub>&#64;yjolivier</sub> | **5** | 4 | 0 | 0 | 0 |
+| 379 | [Juste KOUASSI](https://github.com/justekouassi) <sub>&#64;justekouassi</sub> | **5** | 4 | 0 | 0 | 0 |
+| 380 | [Kouassi Aouman](https://github.com/aouman) <sub>&#64;aouman</sub> | **5** | 4 | 0 | 0 | 0 |
+| 381 | [Toukea Jephte](https://github.com/toukea) <sub>&#64;toukea</sub> | **5** | 3 | 0 | 0 | 0 |
+| 382 | [ZIGOLI GAHIE CLEMENT](https://github.com/zigoli) <sub>&#64;zigoli</sub> | **5** | 3 | 0 | 0 | 0 |
+| 383 | [L&#39;empereur18🧑💻🥷](https://github.com/18serge45) <sub>&#64;18serge45</sub> | **5** | 3 | 0 | 0 | 0 |
+| 384 | [Toureseydou1](https://github.com/Toureseydou1) <sub>&#64;Toureseydou1</sub> | **5** | 3 | 0 | 0 | 0 |
+| 385 | [mind2codes](https://github.com/mind2code) <sub>&#64;mind2code</sub> | **5** | 2 | 0 | 0 | 0 |
+| 386 | [Pierre Alain Kouakou](https://github.com/PierreAlainKouakou) <sub>&#64;PierreAlainKouakou</sub> | **5** | 0 | 1 | 0 | 0 |
+| 387 | [Hassane Dao](https://github.com/daohassane) <sub>&#64;daohassane</sub> | **4** | 3 | 0 | 0 | 1 |
+| 388 | [OUATTARA](https://github.com/Mikitchin) <sub>&#64;Mikitchin</sub> | **4** | 3 | 0 | 0 | 0 |
+| 389 | [Vali Diomandé](https://github.com/validiom) <sub>&#64;validiom</sub> | **4** | 3 | 1 | 0 | 0 |
+| 390 | [Alan K](https://github.com/alankouakou) <sub>&#64;alankouakou</sub> | **4** | 3 | 0 | 0 | 0 |
+| 391 | [CEDRIC EMMANUEL GBELE](https://github.com/gbelecedric) <sub>&#64;gbelecedric</sub> | **4** | 2 | 1 | 0 | 0 |
+| 392 | [Mariko Oudou](https://github.com/MarikoOudou) <sub>&#64;MarikoOudou</sub> | **4** | 2 | 1 | 0 | 0 |
+| 393 | [Melik](https://github.com/mkolgesiz) <sub>&#64;mkolgesiz</sub> | **4** | 2 | 0 | 0 | 1 |
+| 394 | [WOLLE JR](https://github.com/ArnaudJunior) <sub>&#64;ArnaudJunior</sub> | **4** | 2 | 0 | 0 | 0 |
+| 395 | [Angora Loïc](https://github.com/loic04) <sub>&#64;loic04</sub> | **4** | 2 | 1 | 0 | 0 |
+| 396 | [ADOUJEAN](https://github.com/ADOUJEAN) <sub>&#64;ADOUJEAN</sub> | **4** | 2 | 0 | 0 | 1 |
+| 397 | [GAEL AMBEU](https://github.com/gaelambeu) <sub>&#64;gaelambeu</sub> | **4** | 2 | 0 | 0 | 0 |
+| 398 | [Harvey Konan](https://github.com/desireKonan) <sub>&#64;desireKonan</sub> | **4** | 1 | 0 | 0 | 0 |
+| 399 | [ABEU KPIDI FREDERIC](https://github.com/abeudev) <sub>&#64;abeudev</sub> | **4** | 1 | 0 | 0 | 0 |
+| 400 | [AndOs-03](https://github.com/AndOs-03) <sub>&#64;AndOs-03</sub> | **4** | 1 | 1 | 0 | 0 |
+| 401 | [sidik slims](https://github.com/k111ra) <sub>&#64;k111ra</sub> | **4** | 0 | 0 | 0 | 0 |
+| 402 | [Moussa Doumbia](https://github.com/moussaDoumbia9219) <sub>&#64;moussaDoumbia9219</sub> | **4** | 0 | 0 | 0 | 0 |
+| 403 | [Marc BAH](https://github.com/cheickmarc) <sub>&#64;cheickmarc</sub> | **4** | 0 | 0 | 0 | 0 |
+| 404 | [Othniel Gnimassou](https://github.com/cheznousdevgroup) <sub>&#64;cheznousdevgroup</sub> | **3** | 3 | 0 | 0 | 0 |
 | 405 | [Linda Yesso](https://github.com/LinYesso) <sub>&#64;LinYesso</sub> | **3** | 3 | 0 | 0 | 0 |
 | 406 | [Rodrigue Assohou](https://github.com/RodrigueAk47) <sub>&#64;RodrigueAk47</sub> | **3** | 2 | 0 | 0 | 0 |
 | 407 | [Passere Inoussa](https://github.com/inouss24-dev) <sub>&#64;inouss24-dev</sub> | **3** | 2 | 0 | 0 | 0 |
@@ -1315,7 +1315,7 @@
 | 6 | [Komoe Komoe Emile](https://github.com/Komoe-ctrl) <sub>&#64;Komoe-ctrl</sub> | **215** | #14 |
 | 7 | [Franck DAKIA](https://github.com/papac) <sub>&#64;papac</sub> | **186** | #12 |
 | 8 | [Flavien HUGS](https://github.com/flavien-hugs) <sub>&#64;flavien-hugs</sub> | **150** | #19 |
-| 9 | [Code Scooper](https://github.com/codescooper) <sub>&#64;codescooper</sub> | **132** | #9 |
+| 9 | [Code Scooper](https://github.com/codescooper) <sub>&#64;codescooper</sub> | **140** | #9 |
 | 10 | [Elsa Zougouri](https://github.com/Elsa224) <sub>&#64;Elsa224</sub> | **130** | #108 |
 
 </details>
@@ -1346,9 +1346,9 @@
 | 🥇 | [Flavien HUGS](https://github.com/flavien-hugs) <sub>&#64;flavien-hugs</sub> | **126** | #19 |
 | 🥈 | [Sana Yasfp](https://github.com/sanayasfp) <sub>&#64;sanayasfp</sub> | **79** | #60 |
 | 🥉 | [LDs Groups](https://github.com/ldsgroups225) <sub>&#64;ldsgroups225</sub> | **73** | #93 |
-| 4 | [Kam kara](https://github.com/Kamkara007) <sub>&#64;Kamkara007</sub> | **42** | #5 |
-| 5 | [Dan](https://github.com/Diby-dev) <sub>&#64;Diby-dev</sub> | **38** | #46 |
-| 6 | [Code Scooper](https://github.com/codescooper) <sub>&#64;codescooper</sub> | **34** | #9 |
+| 4 | [Code Scooper](https://github.com/codescooper) <sub>&#64;codescooper</sub> | **50** | #9 |
+| 5 | [Kam kara](https://github.com/Kamkara007) <sub>&#64;Kamkara007</sub> | **42** | #5 |
+| 6 | [Dan](https://github.com/Diby-dev) <sub>&#64;Diby-dev</sub> | **38** | #46 |
 | 7 | [Aboubakar Camara](https://github.com/Bigabou007-dev) <sub>&#64;Bigabou007-dev</sub> | **29** | #44 |
 | 8 | [Christian Guei](https://github.com/yalatif0210) <sub>&#64;yalatif0210</sub> | **26** | #63 |
 | 9 | [Marketing digital et Web design](https://github.com/KOUASSI91) <sub>&#64;KOUASSI91</sub> | **19** | #269 |
@@ -1360,7 +1360,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 650 of 1,393 discovered developers (743 awaiting measurement).
+- **Measured:** 651 of 1,393 discovered developers (742 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 18 of 151 in round 1.

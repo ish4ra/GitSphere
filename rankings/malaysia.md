@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;110k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;110k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MY.json">JSON</a>
 
 </div>
 
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Cat-zaizai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cat-zaizai/ZaiZaiCat-Checkin"><b>Cat-zaizai/ZaiZaiCat-Checkin</b></a><br><sub>每日签到脚本(多账号),青龙脚本,签到脚本,签到列表: 🚚 顺丰速运 &#124; 恩山论坛 &#124; 看雪论坛 &#124; 上海杨浦 &#124; 华润通 &#124; 鸿星尔克 &#124; WPS签到 &#124; 什么值得买</sub></td>
-<td align="right"><b>548</b></td>
+<td align="right"><b>551</b></td>
 <td align="right">85</td>
 <td>Python</td>
 </tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/hecongqing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hecongqing/TensorFlow2.0-Notes"><b>hecongqing/TensorFlow2.0-Notes</b></a><br><sub>Tensorflow 2.0 Notes 提供了TF2.0案例实战以及TF2.0基础实战，目标是帮助那些希望和使用Tensorflow 2.0进行深度学习开发和研究的朋友快速入门，其中包含的Tensorflow 2.0教程基本通过测试保证…</sub></td>
-<td align="right"><b>270</b></td>
-<td align="right">64</td>
-<td>Jupyter Notebook</td>
+<td><img src="https://github.com/l33tdawg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l33tdawg/sage"><b>l33tdawg/sage</b></a><br><sub>(S)AGE - (Sovereign) Agent Governed Experience</sub></td>
+<td align="right"><b>271</b></td>
+<td align="right">30</td>
+<td>Go</td>
 </tr>
 </tbody>
 </table>
@@ -736,8 +736,8 @@
 | PHP | 9 | ███████▎ | 8.2k | #7 <a href="https://github.com/kitloong/laravel-migrations-generator">kitloong/laravel-migrations-generator</a> |
 | TypeScript | 8 | ██████▍ | 20k | #1 <a href="https://github.com/MoonTechLab/LunaTV">MoonTechLab/LunaTV</a> |
 | Python | 8 | ██████▍ | 14k | #3 <a href="https://github.com/awarexone/Agentic-Bug-Hunter">awarexone/Agentic-Bug-Hunter</a> |
-| Jupyter Notebook | 7 | █████▋ | 14k | #2 <a href="https://github.com/huseinzol05/Stock-Prediction-Models">huseinzol05/Stock-Prediction-Models</a> |
 | Java | 7 | █████▋ | 7.1k | #10 <a href="https://github.com/EXALAB/AnLinux-App">EXALAB/AnLinux-App</a> |
+| Jupyter Notebook | 6 | ████▊ | 14k | #2 <a href="https://github.com/huseinzol05/Stock-Prediction-Models">huseinzol05/Stock-Prediction-Models</a> |
 | JavaScript | 5 | ████ | 3.7k | #13 <a href="https://github.com/shadany7824/playgta5">shadany7824/playgta5</a> |
 | Kotlin | 5 | ████ | 2.4k | #48 <a href="https://github.com/shiburagi/Drawer-Behavior">shiburagi/Drawer-Behavior</a> |
 | Shell | 4 | ███▎ | 2.4k | #20 <a href="https://github.com/EXALAB/Anlinux-Resources">EXALAB/Anlinux-Resources</a> |
@@ -750,11 +750,11 @@
 | C# | 3 | ██▍ | 1.6k | #34 <a href="https://github.com/pearlxcore/PS4PKGTool">pearlxcore/PS4PKGTool</a> |
 | MATLAB | 2 | █▋ | 1.4k | #39 <a href="https://github.com/cs-chan/Total-Text-Dataset">cs-chan/Total-Text-Dataset</a> |
 | Objective-C | 2 | █▋ | 1.4k | #26 <a href="https://github.com/jefferyleo/f.lux">jefferyleo/f.lux</a> |
+| Go | 2 | █▋ | 1.1k | #30 <a href="https://github.com/kha7iq/pingme">kha7iq/pingme</a> |
 | Ruby | 2 | █▋ | 1.1k | #36 <a href="https://github.com/mkhairi/materialize-sass">mkhairi/materialize-sass</a> |
 | C | 2 | █▋ | 836 | #53 <a href="https://github.com/kaiserfarrell/malware">kaiserfarrell/malware</a> |
 | Lua | 2 | █▋ | 713 | #70 <a href="https://github.com/Blacksuan19/init.nvim">Blacksuan19/init.nvim</a> |
 | Odin | 1 | ▊ | 3.1k | #6 <a href="https://github.com/pluk-inc/markdown-preview">pluk-inc/markdown-preview</a> |
-| Go | 1 | ▊ | 874 | #30 <a href="https://github.com/kha7iq/pingme">kha7iq/pingme</a> |
 | Rust | 1 | ▊ | 589 | #49 <a href="https://github.com/Amjad50/plastic">Amjad50/plastic</a> |
 | SCSS | 1 | ▊ | 527 | #56 <a href="https://github.com/heiswayi/the-plain">heiswayi/the-plain</a> |
 
@@ -765,7 +765,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 270 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 271 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

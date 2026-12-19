@@ -865,7 +865,7 @@
 | 231 | [Ibrahima](https://github.com/oneibrah) <sub>&#64;oneibrah</sub> | **1** | 30 | <sub>Mali/Bamako</sub> |
 | 232 | [Mamadou A Maiga](https://github.com/M2AML) <sub>&#64;M2AML</sub> | **1** | 27 | <sub>Mali, Bamako</sub> |
 | 233 | [Mamoutou Yalcouyé](https://github.com/MoutouBoys) <sub>&#64;MoutouBoys</sub> | **1** | 25 | <sub>Mali, Bamako, kalaban coura ACI</sub> |
-| 234 | [SKYPPER](https://github.com/skypper109) <sub>&#64;skypper109</sub> | **1** | 22 | <sub>Mali</sub> |
+| 234 | [SKYPPER](https://github.com/skypper109) <sub>&#64;skypper109</sub> | **1** | 21 | <sub>Mali</sub> |
 | 235 | [Malet Sidibe](https://github.com/sidibemallet8-sudo) <sub>&#64;sidibemallet8-sudo</sub> | **1** | 20 | <sub>MALI</sub> |
 | 236 | [Coulibaly](https://github.com/ckabah) <sub>&#64;ckabah</sub> | **1** | 19 | <sub>Mali</sub> |
 | 237 | [Noumouténè Traoré](https://github.com/Noum684) <sub>&#64;Noum684</sub> | **1** | 18 | <sub>Mali</sub> |
@@ -1466,7 +1466,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 778 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 72 of 80 in round 1.
+- **Location discovery:** term 75 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/NarimanN2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarimanN2/ollama-playground"><b>NarimanN2/ollama-playground</b></a><br><sub>Interesting LLM projects that I created for my YouTube channel using Ollama&#39;s open-source models.</sub></td>
+<td align="right"><b>546</b></td>
+<td align="right">190</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/B3hnamR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B3hnamR/PsiphonOverMITM"><b>B3hnamR/PsiphonOverMITM</b></a></td>
 <td align="right"><b>546</b></td>
 <td align="right">75</td>
 <td>PowerShell</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/NarimanN2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarimanN2/ollama-playground"><b>NarimanN2/ollama-playground</b></a><br><sub>Interesting LLM projects that I created for my YouTube channel using Ollama&#39;s open-source models.</sub></td>
-<td align="right"><b>545</b></td>
-<td align="right">190</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/tconfig"><b>ircfspace/tconfig</b></a><br><sub>Free V2RAY Proxy List</sub></td>
-<td align="right"><b>541</b></td>
+<td align="right"><b>542</b></td>
 <td align="right">155</td>
 <td>JavaScript</td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/AhmadRafiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadRafiee/DevOps_Certification"><b>AhmadRafiee/DevOps&#95;Certification</b></a><br><sub>A comprehensive repository for mastering DevOps skills and tools. Explore topics like Docker, Kubernetes, Ansible, Terr…</sub></td>
-<td align="right"><b>529</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">138</td>
 <td>Shell</td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/majidh1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majidh1/iranianNationalCode"><b>majidh1/iranianNationalCode</b></a><br><sub>NationalCode - CodeMelli Generator &amp; Validator</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
@@ -745,7 +745,7 @@
 | Java | 3 | █▋ | 3.3k | #7 <a href="https://github.com/The404Hacking/AndroRAT">The404Hacking/AndroRAT</a> |
 | Jupyter Notebook | 2 | █▏ | 1.1k | #42 <a href="https://github.com/irbigdata/data-dockerfiles">irbigdata/data-dockerfiles</a> |
 | Dart | 2 | █▏ | 980 | #52 <a href="https://github.com/Ali-Azmoud/flutter_xlider">Ali-Azmoud/flutter&#95;xlider</a> |
-| PowerShell | 2 | █▏ | 960 | #46 <a href="https://github.com/B3hnamR/PsiphonOverMITM">B3hnamR/PsiphonOverMITM</a> |
+| PowerShell | 2 | █▏ | 960 | #47 <a href="https://github.com/B3hnamR/PsiphonOverMITM">B3hnamR/PsiphonOverMITM</a> |
 | C | 1 | ▌ | 1.3k | #15 <a href="https://github.com/KaisenAmin/c_std">KaisenAmin/c&#95;std</a> |
 | Lua | 1 | ▌ | 905 | #24 <a href="https://github.com/artart222/CodeArt">artart222/CodeArt</a> |
 | Rust | 1 | ▌ | 486 | #59 <a href="https://github.com/hkalbasi/zngur">hkalbasi/zngur</a> |

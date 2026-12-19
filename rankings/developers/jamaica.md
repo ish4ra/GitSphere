@@ -743,7 +743,7 @@
 | 109 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **15** | 50 | <sub>Jamaica</sub> |
 | 110 | [Alex Stewart](https://github.com/alexstewartja) <sub>&#64;alexstewartja</sub> | **15** | 44 | <sub>Jamaica</sub> |
 | 111 | [Cosmos Bennett](https://github.com/iCosmosNeuroverse) <sub>&#64;iCosmosNeuroverse</sub> | **15** | 41 | <sub>Jamaica</sub> |
-| 112 | [Keno C](https://github.com/dons20) <sub>&#64;dons20</sub> | **15** | 39 | <sub>Jamaica</sub> |
+| 112 | [Keno C](https://github.com/dons20) <sub>&#64;dons20</sub> | **15** | 38 | <sub>Jamaica</sub> |
 | 113 | [Simon Maxwell](https://github.com/SDevM) <sub>&#64;SDevM</sub> | **15** | 21 | <sub>Jamaica</sub> |
 | 114 | [Kyle Howard](https://github.com/howkyle) <sub>&#64;howkyle</sub> | **15** | 20 | <sub>Jamaica</sub> |
 | 115 | [Justin Brown](https://github.com/JayDbb) <sub>&#64;JayDbb</sub> | **15** | 13 | <sub>Jamaica</sub> |
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,329 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 36 of 70 in round 1.
+- **Location discovery:** term 39 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56</sub></td>
-<td align="right"><b>2,071</b></td>
+<td align="right"><b>2,075</b></td>
 <td align="right">131</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>

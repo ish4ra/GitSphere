@@ -620,15 +620,15 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/proffesor-for-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proffesor-for-testing/agentic-qe"><b>proffesor-for-testing/agentic-qe</b></a><br><sub>Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best with Claud…</sub></td>
-<td align="right"><b>549</b></td>
-<td align="right">108</td>
+<td align="right"><b>550</b></td>
+<td align="right">109</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/WildChlamydia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WildChlamydia/MiVOLO"><b>WildChlamydia/MiVOLO</b></a><br><sub>MiVOLO age &amp; gender transformer neural network</sub></td>
-<td align="right"><b>549</b></td>
-<td align="right">99</td>
+<td align="right"><b>550</b></td>
+<td align="right">100</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/mr-fatalyst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-fatalyst/fastopenapi"><b>mr-fatalyst/fastopenapi</b></a><br><sub>FastOpenAPI is a library for generating and integrating OpenAPI schemas using Pydantic v2 and various frameworks (AioHt…</sub></td>
 <td align="right"><b>508</b></td>
-<td align="right">21</td>
+<td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>

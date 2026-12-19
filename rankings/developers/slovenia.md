@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/refaktor"><img src="https://avatars.githubusercontent.com/u/1375005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refaktor"><b>Refaktor</b></a><br><sub>&#64;refaktor</sub></td>
 <td align="right"><b>163</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
@@ -696,16 +696,16 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/maslick"><img src="https://avatars.githubusercontent.com/u/5644706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maslick"><b>Paul Maslov</b></a><br><sub>&#64;maslick</sub></td>
+<td><a href="https://github.com/romunov"><img src="https://avatars.githubusercontent.com/u/544571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romunov"><b>Roman Luštrik</b></a><br><sub>&#64;romunov</sub></td>
 <td align="right"><b>67</b></td>
-<td align="right">146</td>
+<td align="right">62</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/romunov"><img src="https://avatars.githubusercontent.com/u/544571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romunov"><b>Roman Luštrik</b></a><br><sub>&#64;romunov</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">62</td>
+<td><a href="https://github.com/maslick"><img src="https://avatars.githubusercontent.com/u/5644706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maslick"><b>Paul Maslov</b></a><br><sub>&#64;maslick</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">146</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
 <tr>

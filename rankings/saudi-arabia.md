@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/rn0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rn0x/altaqwaa-desktop"><b>rn0x/altaqwaa-desktop</b></a><br><sub>التقوى &#124; تطبيق إسلامي لسطح المكتب يعمل على انظمة التشغيل ويندوز ولينكس</sub></td>
-<td align="right"><b>279</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">35</td>
 <td>JavaScript</td>
 </tr>
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/Dream1Works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dream1Works/Re-TeleVIP"><b>Dream1Works/Re-TeleVIP</b></a><br><sub>Revived: TeleVIP. Module that adds Premium and Ad-Blocking features to Telegram. Educational.</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">5</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><img src="https://github.com/alhazmy13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alhazmy13/Synology-NAS-monitoring"><b>alhazmy13/Synology-NAS-monitoring</b></a><br><sub>influxDB, Grafana, snmp and telegraf</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">29</td>
 <td>Shell</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/Dream1Works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dream1Works/Re-TeleVIP"><b>Dream1Works/Re-TeleVIP</b></a><br><sub>Revived: TeleVIP. Module that adds Premium and Ad-Blocking features to Telegram. Educational.</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">5</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/bun"><b>uptrace/bun</b></a><br><sub>SQL-first Golang ORM</sub></td>
-<td align="right"><b>5,022</b></td>
-<td align="right">327</td>
+<td align="right"><b>5,021</b></td>
+<td align="right">328</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/lyntr"><b>face-hh/lyntr</b></a> <sub>archived</sub><br><sub>Micro-blogging social media - with an IQ test. https://lyntr.com</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">63</td>
 <td>Svelte</td>
 </tr>
@@ -752,7 +752,7 @@
 | Perl | 1 | ▌ | 1.3k | #9 <a href="https://github.com/sighook/pixload">sighook/pixload</a> |
 | GDScript | 1 | ▌ | 295 | #21 <a href="https://github.com/face-hh/wattesigma">face-hh/wattesigma</a> |
 | Dockerfile | 1 | ▌ | 292 | #23 <a href="https://github.com/dimmg/dockselpy">dimmg/dockselpy</a> |
-| Svelte | 1 | ▌ | 251 | #31 <a href="https://github.com/face-hh/lyntr">face-hh/lyntr</a> |
+| Svelte | 1 | ▌ | 250 | #31 <a href="https://github.com/face-hh/lyntr">face-hh/lyntr</a> |
 | Astro | 1 | ▌ | 168 | #43 <a href="https://github.com/wanoo21/tailwind-astro-starting-blog">wanoo21/tailwind-astro-starting-blog</a> |
 | Emacs Lisp | 1 | ▌ | 153 | #49 <a href="https://github.com/CyberShadow/term-keys">CyberShadow/term-keys</a> |
 | Kotlin | 1 | ▌ | 130 | #54 <a href="https://github.com/vgaidarji/ci-matters">vgaidarji/ci-matters</a> |
@@ -769,7 +769,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 60 stars; 150 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

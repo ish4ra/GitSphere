@@ -512,15 +512,6 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/timolson"><img src="https://avatars.githubusercontent.com/u/1697115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timolson"><b>Tim Olson</b></a><br><sub>&#64;timolson · 51 followers</sub></td>
-<td align="right"><b>333</b></td>
-<td align="right">314</td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">5</td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/vanni2249"><img src="https://avatars.githubusercontent.com/u/29931200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanni2249"><b>Geovanni Colón Barrios</b></a><br><sub>&#64;vanni2249 · 0 followers</sub></td>
 <td align="right"><b>332</b></td>
 <td align="right">331</td>
@@ -529,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/majinmarco"><img src="https://avatars.githubusercontent.com/u/28734811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majinmarco"><b>Marco Nardone Guerra</b></a><br><sub>&#64;majinmarco · 5 followers</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">273</td>
@@ -538,13 +529,22 @@
 <td align="right">31</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/EduardoTorresAlamo"><img src="https://avatars.githubusercontent.com/u/74425015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EduardoTorresAlamo"><b>Eduardo R. Torres Alamo</b></a><br><sub>&#64;EduardoTorresAlamo · 7 followers</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">287</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/timolson"><img src="https://avatars.githubusercontent.com/u/1697115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timolson"><b>Tim Olson</b></a><br><sub>&#64;timolson · 51 followers</sub></td>
+<td align="right"><b>316</b></td>
+<td align="right">301</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">59</td>

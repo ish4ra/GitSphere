@@ -440,15 +440,6 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/YaqoobAnsari"><img src="https://avatars.githubusercontent.com/u/54997939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaqoobAnsari"><b>Yaqoob Ansari</b></a><br><sub>&#64;YaqoobAnsari · 3 followers</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">373</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/O96a"><img src="https://avatars.githubusercontent.com/u/30368648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/O96a"><b>Aamer Mihaysi</b></a><br><sub>&#64;O96a · 8 followers</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">183</td>
@@ -457,11 +448,20 @@
 <td align="right">183</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/mghalix"><img src="https://avatars.githubusercontent.com/u/74559094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mghalix"><b>Mohanad Ghali</b></a><br><sub>&#64;mghalix · 12 followers</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">281</td>
 <td align="right">88</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/YaqoobAnsari"><img src="https://avatars.githubusercontent.com/u/54997939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaqoobAnsari"><b>Yaqoob Ansari</b></a><br><sub>&#64;YaqoobAnsari · 3 followers</sub></td>
+<td align="right"><b>367</b></td>
+<td align="right">358</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1321,7 +1321,7 @@
 | 🥇 | [M.F.M Fazrin](https://github.com/nirzaf) <sub>&#64;nirzaf</sub> | **398** | #1 |
 | 🥈 | [Rafat A. Al Khashan](https://github.com/rafatahmed) <sub>&#64;rafatahmed</sub> | **359** | #8 |
 | 🥉 | [Rana Aurangzaib](https://github.com/aurangzaib048) <sub>&#64;aurangzaib048</sub> | **244** | #5 |
-| 4 | [Aamer Mihaysi](https://github.com/O96a) <sub>&#64;O96a</sub> | **183** | #48 |
+| 4 | [Aamer Mihaysi](https://github.com/O96a) <sub>&#64;O96a</sub> | **183** | #47 |
 | 5 | [Erastus Kirui](https://github.com/Engineersticity) <sub>&#64;Engineersticity</sub> | **178** | #16 |
 | 6 | [Omar Al Matar](https://github.com/Bewinxed) <sub>&#64;Bewinxed</sub> | **93** | #2 |
 | 7 | [Ahmed Alghali](https://github.com/A7med7x7) <sub>&#64;A7med7x7</sub> | **54** | #13 |

@@ -503,18 +503,18 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/ashiuo"><img src="https://avatars.githubusercontent.com/u/83915808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashiuo"><b>Belizaire Kemy Fed</b></a><br><sub>&#64;ashiuo · 2 followers</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">82</td>
+<td><a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbob9"><b>Jean Baptiste Berlensky O.</b></a><br><sub>&#64;jbob9 · 14 followers</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">80</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbob9"><b>Jean Baptiste Berlensky O.</b></a><br><sub>&#64;jbob9 · 14 followers</sub></td>
+<td><a href="https://github.com/ashiuo"><img src="https://avatars.githubusercontent.com/u/83915808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashiuo"><b>Belizaire Kemy Fed</b></a><br><sub>&#64;ashiuo · 2 followers</sub></td>
 <td align="right"><b>84</b></td>
-<td align="right">80</td>
+<td align="right">82</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -917,9 +917,9 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Idy509"><img src="https://avatars.githubusercontent.com/u/132080229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Idy509"><b>Idens Méranvil</b></a><br><sub>&#64;Idy509 · 1 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">27</td>
+<td><a href="https://github.com/alcindorlosthelven"><img src="https://avatars.githubusercontent.com/u/30092169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alcindorlosthelven"><b>alcindor losthelven</b></a><br><sub>&#64;alcindorlosthelven · 6 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -934,14 +934,14 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Samuel JULES](https://github.com/samyy121104) <sub>&#64;samyy121104</sub> | **29** | 26 | 0 | 0 | 0 |
-| 102 | [Jean Walner Alexis](https://github.com/AlexisJW) <sub>&#64;AlexisJW</sub> | **29** | 20 | 8 | 0 | 0 |
-| 103 | [Kouzen](https://github.com/kouzen-sikse) <sub>&#64;kouzen-sikse</sub> | **28** | 26 | 0 | 0 | 0 |
-| 104 | [Christine Ceant](https://github.com/Christinecdev) <sub>&#64;Christinecdev</sub> | **28** | 24 | 0 | 0 | 0 |
-| 105 | [Abdiel AZEMAR](https://github.com/Jackal-glitch) <sub>&#64;Jackal-glitch</sub> | **27** | 20 | 0 | 0 | 0 |
-| 106 | [Rudmyr François](https://github.com/rudmyrfrancois525-blip) <sub>&#64;rudmyrfrancois525-blip</sub> | **27** | 15 | 0 | 0 | 0 |
-| 107 | [David Kernizan](https://github.com/daknizan) <sub>&#64;daknizan</sub> | **27** | 13 | 0 | 0 | 0 |
-| 108 | [alcindor losthelven](https://github.com/alcindorlosthelven) <sub>&#64;alcindorlosthelven</sub> | **26** | 25 | 0 | 0 | 0 |
+| 101 | [Idens Méranvil](https://github.com/Idy509) <sub>&#64;Idy509</sub> | **29** | 27 | 0 | 0 | 0 |
+| 102 | [Samuel JULES](https://github.com/samyy121104) <sub>&#64;samyy121104</sub> | **29** | 26 | 0 | 0 | 0 |
+| 103 | [Jean Walner Alexis](https://github.com/AlexisJW) <sub>&#64;AlexisJW</sub> | **29** | 20 | 8 | 0 | 0 |
+| 104 | [Kouzen](https://github.com/kouzen-sikse) <sub>&#64;kouzen-sikse</sub> | **28** | 26 | 0 | 0 | 0 |
+| 105 | [Christine Ceant](https://github.com/Christinecdev) <sub>&#64;Christinecdev</sub> | **28** | 24 | 0 | 0 | 0 |
+| 106 | [Abdiel AZEMAR](https://github.com/Jackal-glitch) <sub>&#64;Jackal-glitch</sub> | **27** | 20 | 0 | 0 | 0 |
+| 107 | [Rudmyr François](https://github.com/rudmyrfrancois525-blip) <sub>&#64;rudmyrfrancois525-blip</sub> | **27** | 15 | 0 | 0 | 0 |
+| 108 | [David Kernizan](https://github.com/daknizan) <sub>&#64;daknizan</sub> | **27** | 13 | 0 | 0 | 0 |
 | 109 | [Venslee Schmei Ludovic Merilan](https://github.com/vensleemerilan) <sub>&#64;vensleemerilan</sub> | **26** | 22 | 0 | 0 | 0 |
 | 110 | [Joas Sanon](https://github.com/joassanon) <sub>&#64;joassanon</sub> | **26** | 19 | 3 | 0 | 0 |
 | 111 | [Stephane Etienne](https://github.com/Stephen707) <sub>&#64;Stephen707</sub> | **24** | 17 | 0 | 0 | 0 |
@@ -1194,7 +1194,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 625 of 778 discovered developers (153 awaiting measurement).
+- **Measured:** 626 of 778 discovered developers (152 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 78 of 92 in round 1.

@@ -304,45 +304,45 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/TheJustRun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheJustRun/PiraChest"><b>TheJustRun/PiraChest</b></a><br><sub>An all-in-one desktop app for discovering, downloading, and managing games, ROMs, music, anime, books, TV, YouTube vide…</sub></td>
+<td align="right"><b>278</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/Androspy"><b>Cyb0r9/Androspy</b></a><br><sub>Androspy framework is a Backdoor Crypter &amp; Creator with Automatic IP Poisener</sub></td>
-<td align="right"><b>271</b></td>
+<td align="right"><b>272</b></td>
 <td align="right">68</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Hmzbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision"><b>Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision</b></a></td>
-<td align="right"><b>264</b></td>
-<td align="right">73</td>
+<td align="right"><b>265</b></td>
+<td align="right">74</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/bessemHmidi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bessemHmidi/AngularBeans"><b>bessemHmidi/AngularBeans</b></a></td>
 <td align="right"><b>250</b></td>
 <td align="right">85</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/ispy"><b>Cyb0r9/ispy</b></a><br><sub>ispy V1.0 - Eternalblue(ms17-010)/Bluekeep(CVE-2019-0708) Scanner and exploit ( Metasploit automation )</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Afif13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Afif13/CSS-Pattern"><b>Afif13/CSS-Pattern</b></a><br><sub>A collection of background patterns powered by CSS gradients</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">8</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/TheJustRun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheJustRun/PiraChest"><b>TheJustRun/PiraChest</b></a><br><sub>An all-in-one desktop app for discovering, downloading, and managing games, ROMs, music, anime, books, TV, YouTube vide…</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">7</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/hamedbaatour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamedbaatour/angularfire-lite"><b>hamedbaatour/angularfire-lite</b></a><br><sub>:zap: Lightweight library to use Firebase API with Angular</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">39</td>
 <td>TypeScript</td>
 </tr>
@@ -742,7 +742,7 @@
 | PHP | 6 | ███▍ | 1.6k | #28 <a href="https://github.com/miled/wordpress-social-login">miled/wordpress-social-login</a> |
 | Rust | 5 | ██▉ | 5.1k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
 | No language detected | 4 | ██▎ | 1.2k | #14 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
-| Jupyter Notebook | 3 | █▊ | 540 | #42 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
+| Jupyter Notebook | 3 | █▊ | 541 | #43 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
 | Clojure | 3 | █▊ | 429 | #71 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |
 | C# | 2 | █▏ | 5.8k | #1 <a href="https://github.com/rayenghanmi/RyTuneX">rayenghanmi/RyTuneX</a> |
 | HTML | 2 | █▏ | 869 | #17 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |

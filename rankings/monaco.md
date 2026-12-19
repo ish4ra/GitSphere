@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MC.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/flowkeeper-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowkeeper-org/fk-desktop"><b>flowkeeper-org/fk-desktop</b></a><br><sub>Flowkeeper desktop application</sub></td>
-<td align="right"><b>274</b></td>
+<td align="right"><b>275</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 22 | ████████ | 347 | #8 <a href="https://github.com/openrasta/openrasta">openrasta/openrasta</a> |
-| Python | 11 | ████ | 538 | #1 <a href="https://github.com/flowkeeper-org/fk-desktop">flowkeeper-org/fk-desktop</a> |
+| Python | 11 | ████ | 539 | #1 <a href="https://github.com/flowkeeper-org/fk-desktop">flowkeeper-org/fk-desktop</a> |
 | JavaScript | 8 | ██▉ | 293 | #5 <a href="https://github.com/Orion98MC/node_rrd">Orion98MC/node&#95;rrd</a> |
 | Lua | 8 | ██▉ | 186 | #11 <a href="https://github.com/iho-ohi/S-101_Portrayal-Catalogue">iho-ohi/S-101&#95;Portrayal-Catalogue</a> |
 | HTML | 7 | ██▌ | 82 | #19 <a href="https://github.com/iho-ohi/S100Resources">iho-ohi/S100Resources</a> |

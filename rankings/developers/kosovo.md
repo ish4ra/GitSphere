@@ -1148,9 +1148,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Ardit Vezaj](https://github.com/arditvezaj) <sub>&#64;arditvezaj</sub> | **3** | 18 | <sub>Kosovo</sub> |
-| 502 | [Marigone Musliu](https://github.com/MarigoneMusliu) <sub>&#64;MarigoneMusliu</sub> | **3** | 17 | <sub>Gjilan</sub> |
-| 503 | [Arbias](https://github.com/ArbiasShahini) <sub>&#64;ArbiasShahini</sub> | **3** | 16 | <sub>Kosove, Ferizaj</sub> |
+| 501 | [Marigone Musliu](https://github.com/MarigoneMusliu) <sub>&#64;MarigoneMusliu</sub> | **3** | 17 | <sub>Gjilan</sub> |
+| 502 | [Arbias](https://github.com/ArbiasShahini) <sub>&#64;ArbiasShahini</sub> | **3** | 16 | <sub>Kosove, Ferizaj</sub> |
+| 503 | [Ardit Vezaj](https://github.com/arditvezaj) <sub>&#64;arditvezaj</sub> | **3** | 16 | <sub>Kosovo</sub> |
 | 504 | [Shqipdon Drenica](https://github.com/ShqipdonDrenica) <sub>&#64;ShqipdonDrenica</sub> | **3** | 16 | <sub>Kosovo</sub> |
 | 505 | [Granit Bunjaku](https://github.com/granitbunjaku) <sub>&#64;granitbunjaku</sub> | **3** | 15 | <sub>Kosova</sub> |
 | 506 | [Taulant Haxhiu](https://github.com/T-h07) <sub>&#64;T-h07</sub> | **3** | 15 | <sub>Kosovo</sub> |

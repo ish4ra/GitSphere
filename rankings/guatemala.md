@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/SHAdd0WTAka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHAdd0WTAka/Zen-Ai-Pentest"><b>SHAdd0WTAka/Zen-Ai-Pentest</b></a><br><sub>🛡⚔️AI-Powered Penetration Testing Framework with automated vulnerability scanning, multi-agent system, and compliance…</sub></td>
-<td align="right"><b>548</b></td>
+<td align="right"><b>549</b></td>
 <td align="right">94</td>
 <td>Python</td>
 </tr>

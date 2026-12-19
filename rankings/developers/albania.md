@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/AnXh3L0"><img src="https://avatars.githubusercontent.com/u/25004151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnXh3L0"><b>Anxhelo Lushka</b></a><br><sub>&#64;AnXh3L0</sub></td>
 <td align="right"><b>163</b></td>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>

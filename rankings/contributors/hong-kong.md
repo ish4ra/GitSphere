@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/HELPMEEADICE"><img src="https://avatars.githubusercontent.com/u/58381646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HELPMEEADICE"><b>HELPMEEADICE</b></a><br><sub>&#64;HELPMEEADICE · 46 followers</sub></td>
+<td><a href="https://github.com/HELPMEEADICE"><img src="https://avatars.githubusercontent.com/u/58381646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HELPMEEADICE"><b>HELPMEEADICE</b></a><br><sub>&#64;HELPMEEADICE · 47 followers</sub></td>
 <td align="right"><b>2,729</b></td>
 <td align="right">2,584</td>
 <td align="right">55</td>
@@ -323,15 +323,6 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/neosun100"><img src="https://avatars.githubusercontent.com/u/13846998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neosun100"><b>Neo 孫</b></a><br><sub>&#64;neosun100 · 61 followers</sub></td>
-<td align="right"><b>1,990</b></td>
-<td align="right">1,753</td>
-<td align="right">187</td>
-<td align="right">0</td>
-<td align="right">40</td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/krisstern"><img src="https://avatars.githubusercontent.com/u/88480540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krisstern"><b>Kris Stern</b></a><br><sub>&#64;krisstern · 178 followers</sub></td>
 <td align="right"><b>1,986</b></td>
 <td align="right">660</td>
@@ -340,13 +331,22 @@
 <td align="right">66</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/mr-kelly"><img src="https://avatars.githubusercontent.com/u/520852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mr-kelly"><b>Kelly Peilin Chan</b></a><br><sub>&#64;mr-kelly · 452 followers</sub></td>
-<td align="right"><b>1,911</b></td>
-<td align="right">1,422</td>
-<td align="right">448</td>
+<td align="right"><b>1,976</b></td>
+<td align="right">1,470</td>
+<td align="right">465</td>
 <td align="right">8</td>
 <td align="right">9</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/neosun100"><img src="https://avatars.githubusercontent.com/u/13846998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neosun100"><b>Neo 孫</b></a><br><sub>&#64;neosun100 · 60 followers</sub></td>
+<td align="right"><b>1,955</b></td>
+<td align="right">1,701</td>
+<td align="right">203</td>
+<td align="right">0</td>
+<td align="right">41</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -954,11 +954,11 @@
 | 118 | [Peter](https://github.com/quantrpeter) <sub>&#64;quantrpeter</sub> | **708** | 606 | 0 | 0 | 27 |
 | 119 | [Mohamed Sobhy](https://github.com/mohamedsobhi777) <sub>&#64;mohamedsobhi777</sub> | **687** | 621 | 39 | 0 | 4 |
 | 120 | [Eric](https://github.com/Ectsang) <sub>&#64;Ectsang</sub> | **681** | 594 | 57 | 2 | 9 |
-| 121 | [Mijian Xu](https://github.com/xumi1993) <sub>&#64;xumi1993</sub> | **675** | 549 | 72 | 28 | 12 |
-| 122 | [Matthew Kwong](https://github.com/mwskwong) <sub>&#64;mwskwong</sub> | **653** | 485 | 155 | 0 | 9 |
-| 123 | [sourcetf](https://github.com/sourcetf) <sub>&#64;sourcetf</sub> | **647** | 546 | 41 | 0 | 9 |
-| 124 | [Ilmari Heikkinen](https://github.com/kig) <sub>&#64;kig</sub> | **638** | 615 | 8 | 2 | 8 |
-| 125 | [Arca Lunaire](https://github.com/ArcaLunar) <sub>&#64;ArcaLunar</sub> | **636** | 547 | 19 | 0 | 0 |
+| 121 | [Matthew Kwong](https://github.com/mwskwong) <sub>&#64;mwskwong</sub> | **653** | 485 | 155 | 0 | 9 |
+| 122 | [sourcetf](https://github.com/sourcetf) <sub>&#64;sourcetf</sub> | **647** | 546 | 41 | 0 | 9 |
+| 123 | [Ilmari Heikkinen](https://github.com/kig) <sub>&#64;kig</sub> | **638** | 615 | 8 | 2 | 8 |
+| 124 | [Arca Lunaire](https://github.com/ArcaLunar) <sub>&#64;ArcaLunar</sub> | **636** | 547 | 19 | 0 | 0 |
+| 125 | [Mijian Xu](https://github.com/xumi1993) <sub>&#64;xumi1993</sub> | **633** | 514 | 69 | 26 | 11 |
 | 126 | [Ziqi (Adam) CHEN](https://github.com/ChenziqiAdam) <sub>&#64;ChenziqiAdam</sub> | **630** | 497 | 17 | 0 | 74 |
 | 127 | [Jeremy Lam aka. Vistanz](https://github.com/JLChnToZ) <sub>&#64;JLChnToZ</sub> | **614** | 600 | 1 | 1 | 8 |
 | 128 | [cloudgen](https://github.com/cloudgen) <sub>&#64;cloudgen</sub> | **591** | 532 | 0 | 0 | 0 |
@@ -1429,7 +1429,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Kris Stern](https://github.com/krisstern) <sub>&#64;krisstern</sub> | **1,084** | #35 |
+| 🥇 | [Kris Stern](https://github.com/krisstern) <sub>&#64;krisstern</sub> | **1,084** | #34 |
 | 🥈 | [PikachuEXE](https://github.com/PikachuEXE) <sub>&#64;PikachuEXE</sub> | **893** | #54 |
 | 🥉 | [Luke Lau](https://github.com/lukel97) <sub>&#64;lukel97</sub> | **853** | #46 |
 | 4 | [Edmund Hung](https://github.com/edmundhung) <sub>&#64;edmundhung</sub> | **530** | #61 |

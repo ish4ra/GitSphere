@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/ru-local-communities"><b>Hexlet/ru-local-communities</b></a><br><sub>Список русскоязычных it-комьюнити по городам</sub></td>
-<td align="right"><b>546</b></td>
+<td align="right"><b>545</b></td>
 <td align="right">174</td>
 <td>—</td>
 </tr>
@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/artemnovichkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovichkov/xcode-27-system-prompts"><b>artemnovichkov/xcode-27-system-prompts</b></a><br><sub>Xcode 27 system prompts and internal documentation</sub></td>
+<td><img src="https://github.com/shinovon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shinovon/KEmulator"><b>shinovon/KEmulator</b></a><br><sub>KEmulator nnmod</sub></td>
 <td align="right"><b>530</b></td>
-<td align="right">29</td>
-<td>Python</td>
+<td align="right">52</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/shinovon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shinovon/KEmulator"><b>shinovon/KEmulator</b></a><br><sub>KEmulator nnmod</sub></td>
+<td><img src="https://github.com/artemnovichkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovichkov/xcode-27-system-prompts"><b>artemnovichkov/xcode-27-system-prompts</b></a><br><sub>Xcode 27 system prompts and internal documentation</sub></td>
 <td align="right"><b>529</b></td>
-<td align="right">52</td>
-<td>Java</td>
+<td align="right">29</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -430,114 +430,114 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS"><b>QazSmartVision-AI/FaceSDK-Android-iOS</b></a><br><sub>Face recognition SDK for Android, iOS, Flutter, React-Native, MAUI, Ionic Cordova. NIST FRTE top-ranked. On-device and…</sub></td>
+<td align="right"><b>330</b></td>
+<td align="right">323</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/ncanode-kz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncanode-kz/NCANode"><b>ncanode-kz/NCANode</b></a><br><sub>⭐ Приложение-сервер для работы с Электронно Цифровой Подписью (ЭЦП) РК</sub></td>
 <td align="right"><b>330</b></td>
 <td align="right">107</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/kolesa-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolesa-team/go-webp"><b>kolesa-team/go-webp</b></a><br><sub>Native Go WebP encoder and decoder: pure Go, no cgo, no libwebp. Lossy, lossless and alpha, with SIMD on amd64 and arm6…</sub></td>
 <td align="right"><b>330</b></td>
 <td align="right">37</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/sidigi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidigi/bitrix-info"><b>sidigi/bitrix-info</b></a> <sub>archived</sub><br><sub>Информация о системе</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">88</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/errorlookup"><b>henrypp/errorlookup</b></a><br><sub>Simple tool for retrieving information about Windows errors codes.</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">54</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/artemnovichkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovichkov/Swift-For-Scripting"><b>artemnovichkov/Swift-For-Scripting</b></a><br><sub>📋A hand-curated collection of useful and informative Swift Scripting materials.</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/dKosarevsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dKosarevsky/AI-Talks"><b>dKosarevsky/AI-Talks</b></a><br><sub>AI Talks - ChatGPT Assistant via Streamlit</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">126</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Yevgenium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yevgenium/weather-chart-card"><b>Yevgenium/weather-chart-card</b></a> <sub>archived</sub><br><sub>Custom weather card with charts</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">71</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/itsezlife.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsezlife/flutter-instagram-offline-first-clone"><b>itsezlife/flutter-instagram-offline-first-clone</b></a><br><sub>Production-ready Flutter Instagram clone with complete offline-first architecture using PowerSync &amp; Supabase. Features…</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">101</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/vi-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vi-k/bubble"><b>vi-k/bubble</b></a><br><sub>Speech bubble for Flutter</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">58</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/sultan99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sultan99/react-on-lambda"><b>sultan99/react-on-lambda</b></a><br><sub>A JavaScript library for building React applications in more functional way. Alternative to JSX.</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">54</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/AGGIB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AGGIB/Stroq"><b>AGGIB/Stroq</b></a><br><sub>Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local ho…</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/talgautb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/talgautb/frontenders"><b>talgautb/frontenders</b></a><br><sub>List of awesome frontenders</sub></td>
 <td align="right"><b>260</b></td>
 <td align="right">37</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/libs.kmp.icerock.dev"><b>icerockdev/libs.kmp.icerock.dev</b></a><br><sub>Kotlin Multiplatform libraries list with info auto-fetch</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Aldeshov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aldeshov/ADBFileExplorer"><b>Aldeshov/ADBFileExplorer</b></a><br><sub>File Explorer for Android devices</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
-<td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Mobile"><b>QazSmartVision-AI/FaceSDK-Mobile</b></a><br><sub>Face recognition SDK for Android and iOS: 1:1 verification and 1:N identification, passive face liveness detection (ant…</sub></td>
-<td align="right"><b>253</b></td>
-<td align="right">249</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">74</td>
 <td><img src="https://github.com/hexlet-components.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hexlet-components/ru-my-first-pullrequest"><b>hexlet-components/ru-my-first-pullrequest</b></a><br><sub>Репозиторий, который автоматически мержит пулреквесты. Создан для тренировки в курсе по git</sub></td>
 <td align="right"><b>252</b></td>
-<td align="right">4,054</td>
+<td align="right">4,055</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/matrix"><b>henrypp/matrix</b></a><br><sub>Small, fast and elegant Windows screensaver of the green &quot;Matrix&quot; cypher-code seen in the films.</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">42</td>
-<td>C</td>
+<td><img src="https://github.com/tensorforger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tensorforger/ComfyUI-Steppe"><b>tensorforger/ComfyUI-Steppe</b></a><br><sub>Generative latent upscaler for ComfyUI: 2×/4× image and video upscaling and 2× frame rate in Wan 2.1 / Qwen-Image laten…</sub></td>
+<td align="right"><b>229</b></td>
+<td align="right">19</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/tensorforger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tensorforger/ComfyUI-Steppe"><b>tensorforger/ComfyUI-Steppe</b></a><br><sub>Generative latent upscaler for ComfyUI: 2×/4× image and video upscaling and 2× frame rate in Wan 2.1 / Qwen-Image laten…</sub></td>
+<td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/matrix"><b>henrypp/matrix</b></a><br><sub>Small, fast and elegant Windows screensaver of the green &quot;Matrix&quot; cypher-code seen in the films.</sub></td>
 <td align="right"><b>225</b></td>
-<td align="right">19</td>
-<td>Python</td>
+<td align="right">43</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -733,19 +733,19 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 16 | ████████ | 42k | #1 <a href="https://github.com/0xAX/linux-insides">0xAX/linux-insides</a> |
-| No language detected | 13 | ██████▌ | 9.0k | #5 <a href="https://github.com/adilkhash/Data-Engineering-HowTo">adilkhash/Data-Engineering-HowTo</a> |
+| No language detected | 13 | ██████▌ | 9.1k | #5 <a href="https://github.com/adilkhash/Data-Engineering-HowTo">adilkhash/Data-Engineering-HowTo</a> |
 | Kotlin | 11 | █████▌ | 7.6k | #9 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
 | JavaScript | 11 | █████▌ | 6.2k | #14 <a href="https://github.com/raindropio/app">raindropio/app</a> |
 | C | 6 | ███ | 23k | #2 <a href="https://github.com/henrypp/memreduct">henrypp/memreduct</a> |
 | Shell | 6 | ███ | 8.1k | #6 <a href="https://github.com/0xAX/asm">0xAX/asm</a> |
 | Swift | 5 | ██▌ | 4.5k | #7 <a href="https://github.com/artemnovichkov/iOS-11-by-Examples">artemnovichkov/iOS-11-by-Examples</a> |
 | Go | 4 | ██ | 2.9k | #10 <a href="https://github.com/0xAX/go-algorithms">0xAX/go-algorithms</a> |
-| Java | 4 | ██ | 1.6k | #37 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
+| Java | 4 | ██ | 1.6k | #36 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
 | PHP | 4 | ██ | 1.1k | #45 <a href="https://github.com/franzose/ClosureTable">franzose/ClosureTable</a> |
 | C++ | 3 | █▌ | 5.0k | #8 <a href="https://github.com/fnc12/sqlite_orm">fnc12/sqlite&#95;orm</a> |
 | TypeScript | 3 | █▌ | 1.7k | #17 <a href="https://github.com/millida/launcher">millida/launcher</a> |
 | C# | 3 | █▌ | 1.6k | #25 <a href="https://github.com/Sh3lldon/FullBypass">Sh3lldon/FullBypass</a> |
-| Dart | 3 | █▌ | 869 | #58 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
+| Dart | 3 | █▌ | 870 | #58 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
 | Rust | 2 | █ | 1.4k | #22 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
 | Rich Text Format | 1 | ▌ | 6.8k | #4 <a href="https://github.com/Hexlet/ru-test-assignments">Hexlet/ru-test-assignments</a> |
 | SCSS | 1 | ▌ | 437 | #49 <a href="https://github.com/Hexlet/hexletguides.github.io">Hexlet/hexletguides.github.io</a> |

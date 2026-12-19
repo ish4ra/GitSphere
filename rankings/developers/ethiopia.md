@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/jossym17"><img src="https://avatars.githubusercontent.com/u/161704496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jossym17"><b>Yosef Mulugeta</b></a><br><sub>&#64;jossym17</sub></td>
-<td align="right"><b>1,101</b></td>
+<td align="right"><b>1,100</b></td>
 <td align="right">19</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/sitiabdulaziz11"><img src="https://avatars.githubusercontent.com/u/113891119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitiabdulaziz11"><b>siti abdulaziz</b></a><br><sub>&#64;sitiabdulaziz11</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">44</td>
 <td><sub>Ethiopia, Addis Ababa</sub></td>
 </tr>
@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vernu"><b>vernu</b></a><br><sub>&#64;vernu</sub></td>
 <td align="right"><b>156</b></td>
-<td align="right">26</td>
+<td align="right">28</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>

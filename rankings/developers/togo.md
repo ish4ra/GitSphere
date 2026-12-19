@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/ica1010"><img src="https://avatars.githubusercontent.com/u/112101582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ica1010"><b>Ghislin</b></a><br><sub>&#64;ica1010</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">51</td>
 <td><sub>Lomé , Togo</sub></td>
 </tr>
@@ -759,7 +759,7 @@
 | 125 | [Sammuel Kodzogan LEKPOR](https://github.com/Samuellekpor) <sub>&#64;Samuellekpor</sub> | **13** | 70 | <sub>Lomé, TOGO</sub> |
 | 126 | [ADZOHONOU K. Apelete](https://github.com/apelete21) <sub>&#64;apelete21</sub> | **13** | 68 | <sub>Lomé-TOGO</sub> |
 | 127 | [KOUTSAVA Epiphane](https://github.com/kkepiphane) <sub>&#64;kkepiphane</sub> | **13** | 54 | <sub>Lomé, Togo</sub> |
-| 128 | [ALADE Kodjo Bernard Trésor](https://github.com/TresorAlad) <sub>&#64;TresorAlad</sub> | **13** | 49 | <sub>TOGO, Lome</sub> |
+| 128 | [ALADE Kodjo Bernard Trésor](https://github.com/TresorAlad) <sub>&#64;TresorAlad</sub> | **13** | 50 | <sub>TOGO, Lome</sub> |
 | 129 | [IDRISSOU Djabir](https://github.com/djabiridrissou) <sub>&#64;djabiridrissou</sub> | **13** | 34 | <sub>Togo</sub> |
 | 130 | [David KALIPE](https://github.com/davidkalipe) <sub>&#64;davidkalipe</sub> | **13** | 30 | <sub>Togo, Lomé</sub> |
 | 131 | [Ekoue LOGOSU-TEKO](https://github.com/patricetg) <sub>&#64;patricetg</sub> | **13** | 25 | <sub>Lome - TOGO - West Africa</sub> |

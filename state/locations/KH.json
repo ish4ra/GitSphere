@@ -6,9 +6,9 @@
 "terms": {"count":174,"fingerprint":"174:3acc9df8"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Cambodia","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-23T13:46:14Z","2024-07-19T04:03:55Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2017-05-07T09:10:49Z","2022-02-23T13:46:13Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-07T09:10:48Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T18:21:37.692Z","stats":{"splits":30,"leaves":28,"pages":96}},
+"active": {"term":"Cambodia","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-07T09:10:49Z","2022-02-23T13:46:13Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-07T09:10:48Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T18:21:37.692Z","stats":{"splits":30,"leaves":29,"pages":102}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":126,"pages":96,"accounts":3585},
+"stats": {"requests":132,"pages":102,"accounts":3859},
 "updatedAt": "2026-12-12T18:21:37.692Z"
 }

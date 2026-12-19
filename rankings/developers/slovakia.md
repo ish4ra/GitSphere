@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/ondrajz"><img src="https://avatars.githubusercontent.com/u/1229233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ondrajz"><b>Ondrej Fabry</b></a><br><sub>&#64;ondrajz</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">57</td>
-<td><sub>Bratislava, Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/vikiluk"><img src="https://avatars.githubusercontent.com/u/86417627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikiluk"><b>𝒱𝒾𝓀𝒾</b></a><br><sub>&#64;vikiluk</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">7</td>
 <td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/ondrajz"><img src="https://avatars.githubusercontent.com/u/1229233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ondrajz"><b>Ondrej Fabry</b></a><br><sub>&#64;ondrajz</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">57</td>
+<td><sub>Bratislava, Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -353,16 +353,16 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/deathbeam"><img src="https://avatars.githubusercontent.com/u/5115805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deathbeam"><b>Tomas Slusny</b></a><br><sub>&#64;deathbeam</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">109</td>
+<td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">0</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
+<td><a href="https://github.com/deathbeam"><img src="https://avatars.githubusercontent.com/u/5115805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deathbeam"><b>Tomas Slusny</b></a><br><sub>&#64;deathbeam</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">0</td>
+<td align="right">109</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/JurajNyiri"><img src="https://avatars.githubusercontent.com/u/5785999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JurajNyiri"><b>Juraj Nyíri</b></a><br><sub>&#64;JurajNyiri</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">56</td>
 <td><sub>Slovakia</sub></td>
 </tr>

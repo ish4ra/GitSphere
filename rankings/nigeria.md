@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/Xor-el.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xor-el/HashLib4Pascal"><b>Xor-el/HashLib4Pascal</b></a><br><sub>Hashing for Modern Object Pascal</sub></td>
 <td align="right"><b>275</b></td>
-<td align="right">93</td>
+<td align="right">92</td>
 <td>Assembly</td>
 </tr>
 <tr>
@@ -515,14 +515,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/omnirexflora-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnirexflora-labs/omnicoreagent"><b>omnirexflora-labs/omnicoreagent</b></a><br><sub>The Python runtime for unattended, governed agents—policy-checked before every action, idempotency-safe across crashes,…</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/bolorundurowb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolorundurowb/shortid"><b>bolorundurowb/shortid</b></a><br><sub>🆔 A csharp library to generate short id&#39;s. they can be used as primary keys or unique identifiers</sub></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>251</b></td>
 <td align="right">37</td>
 <td>C#</td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/dharmelolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dharmelolar/technical-writing-resources"><b>dharmelolar/technical-writing-resources</b></a><br><sub>A compilation of technical writing resources</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">59</td>
 <td>—</td>
 </tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;105k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;105k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LU.json">JSON</a>
 
 </div>
 
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/nmrr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nmrr/flipperzero-geigercounter"><b>nmrr/flipperzero-geigercounter</b></a><br><sub>☢☢ A geiger counter application for the Flipper Zero ☢☢</sub></td>
-<td align="right"><b>259</b></td>
+<td align="right"><b>260</b></td>
 <td align="right">6</td>
 <td>C</td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/deunhealth"><b>qdm12/deunhealth</b></a><br><sub>Binary program to restart unhealthy Docker containers</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">10</td>
 <td>Go</td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/kmkz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmkz/Exploits"><b>kmkz/Exploits</b></a><br><sub>Exploits and advisories</sub></td>
-<td align="right"><b>228</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
@@ -507,30 +507,30 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/Deadlyelder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Deadlyelder/Tools-for-Cryptanalysis"><b>Deadlyelder/Tools-for-Cryptanalysis</b></a><br><sub>A repository that aims to provide tools for cryptography and cryptanalysis</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">51</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><img src="https://github.com/zhiqiangzhongddu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiqiangzhongddu/Data-Science-Interview-Questions-and-Answers-General-"><b>zhiqiangzhongddu/Data-Science-Interview-Questions-and-Answers-General-</b></a><br><sub>Data Science Questions and Answers (General) for beginner</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">92</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/space_robotics_bench"><b>AndrejOrsula/space&#95;robotics&#95;bench</b></a><br><sub>Robot Learning Beyond Earth</sub></td>
+<td align="right">71</td>
+<td><img src="https://github.com/Deadlyelder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Deadlyelder/Tools-for-Cryptanalysis"><b>Deadlyelder/Tools-for-Cryptanalysis</b></a><br><sub>A repository that aims to provide tools for cryptography and cryptanalysis</sub></td>
 <td align="right"><b>223</b></td>
-<td align="right">31</td>
+<td align="right">51</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/BESSER-PEARL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BESSER-PEARL/BESSER"><b>BESSER-PEARL/BESSER</b></a><br><sub>Reliable agentic development combining low-code and AI. Built with Python. Create your UML models or describe your app.…</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/BESSER-PEARL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BESSER-PEARL/BESSER"><b>BESSER-PEARL/BESSER</b></a><br><sub>Reliable agentic development combining low-code and AI. Built with Python. Create your UML models or describe your app.…</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">46</td>
+<td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/space_robotics_bench"><b>AndrejOrsula/space&#95;robotics&#95;bench</b></a><br><sub>Robot Learning Beyond Earth</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -743,7 +743,7 @@
 | C# | 4 | █▌ | 1.9k | #19 <a href="https://github.com/paillave/Etl.Net">paillave/Etl.Net</a> |
 | C | 4 | █▌ | 1.2k | #27 <a href="https://github.com/andreafabrizi/prism">andreafabrizi/prism</a> |
 | Swift | 3 | █▏ | 2.8k | #8 <a href="https://github.com/keepassium/KeePassium">keepassium/KeePassium</a> |
-| HTML | 3 | █▏ | 651 | #59 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
+| HTML | 3 | █▏ | 650 | #59 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
 | Shell | 2 | ▊ | 7.6k | #5 <a href="https://github.com/andreafabrizi/Dropbox-Uploader">andreafabrizi/Dropbox-Uploader</a> |
 | CSS | 2 | ▊ | 1.3k | #17 <a href="https://github.com/morteza/bootstrap-rtl">morteza/bootstrap-rtl</a> |
 | Rust | 2 | ▊ | 1.3k | #15 <a href="https://github.com/kunai-project/kunai">kunai-project/kunai</a> |

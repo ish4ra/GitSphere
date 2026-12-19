@@ -179,19 +179,19 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/FitzgeraldChallar"><img src="https://avatars.githubusercontent.com/u/67168506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FitzgeraldChallar"><b>Fitzgerald Challar</b></a><br><sub>&#64;FitzgeraldChallar · 1 followers</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">214</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Karam-0-Jasper"><img src="https://avatars.githubusercontent.com/u/241026211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karam-0-Jasper"><b>Karamba Zelany</b></a><br><sub>&#64;Karam-0-Jasper · 0 followers</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">139</td>
+<td align="right">95</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Karam-0-Jasper"><img src="https://avatars.githubusercontent.com/u/241026211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karam-0-Jasper"><b>Karamba Zelany</b></a><br><sub>&#64;Karam-0-Jasper · 0 followers</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">132</td>
-<td align="right">84</td>
+<td><a href="https://github.com/FitzgeraldChallar"><img src="https://avatars.githubusercontent.com/u/67168506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FitzgeraldChallar"><b>Fitzgerald Challar</b></a><br><sub>&#64;FitzgeraldChallar · 1 followers</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">214</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1165,7 +1165,7 @@
 | 🥈 | [Emmanuel N. Nyanforh](https://github.com/eNyanforh) <sub>&#64;eNyanforh</sub> | **187** | #4 |
 | 🥉 | [John Dalton Gibson](https://github.com/jdaltonll02) <sub>&#64;jdaltonll02</sub> | **107** | #5 |
 | 4 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **99** | #11 |
-| 5 | [Karamba Zelany](https://github.com/Karam-0-Jasper) <sub>&#64;Karam-0-Jasper</sub> | **84** | #19 |
+| 5 | [Karamba Zelany](https://github.com/Karam-0-Jasper) <sub>&#64;Karam-0-Jasper</sub> | **95** | #18 |
 | 6 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **65** | #6 |
 | 7 | [Carlos Talavera](https://github.com/Carlostala04) <sub>&#64;Carlostala04</sub> | **52** | #2 |
 | 8 | [Armando José Solís Villegas](https://github.com/armandosolisvillegas-max) <sub>&#64;armandosolisvillegas-max</sub> | **41** | #21 |

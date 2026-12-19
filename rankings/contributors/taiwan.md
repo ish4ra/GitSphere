@@ -152,21 +152,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/recca0120"><img src="https://avatars.githubusercontent.com/u/1390554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/recca0120"><b>Recca Tsai</b></a><br><sub>&#64;recca0120 · 416 followers</sub></td>
+<td align="right"><b>8,366</b></td>
+<td align="right">7,927</td>
+<td align="right">379</td>
+<td align="right">0</td>
+<td align="right">37</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/barracuda156"><img src="https://avatars.githubusercontent.com/u/92015510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barracuda156"><b>Sergey Fedorov</b></a><br><sub>&#64;barracuda156 · 107 followers</sub></td>
 <td align="right"><b>8,357</b></td>
 <td align="right">7,012</td>
 <td align="right">120</td>
 <td align="right">471</td>
 <td align="right">662</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/recca0120"><img src="https://avatars.githubusercontent.com/u/1390554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/recca0120"><b>Recca Tsai</b></a><br><sub>&#64;recca0120 · 416 followers</sub></td>
-<td align="right"><b>8,355</b></td>
-<td align="right">7,915</td>
-<td align="right">380</td>
-<td align="right">0</td>
-<td align="right">37</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jserv"><b>Jim Huang</b></a><br><sub>&#64;jserv · 4,511 followers</sub></td>
+<td><a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jserv"><b>Jim Huang</b></a><br><sub>&#64;jserv · 4,512 followers</sub></td>
 <td align="right"><b>7,797</b></td>
 <td align="right">5,837</td>
 <td align="right">1,055</td>
@@ -1056,7 +1056,7 @@
 | 220 | [Ray Lu](https://github.com/yingray) <sub>&#64;yingray</sub> | **490** | 425 | 49 | 3 | 1 |
 | 221 | [Ting-Hsiang Hsu](https://github.com/HsuTing) <sub>&#64;HsuTing</sub> | **485** | 259 | 223 | 0 | 3 |
 | 222 | [Reco Fu](https://github.com/RecoFu) <sub>&#64;RecoFu</sub> | **461** | 378 | 0 | 0 | 1 |
-| 223 | [Chang Wei](https://github.com/cw1997) <sub>&#64;cw1997</sub> | **456** | 428 | 5 | 1 | 1 |
+| 223 | [Chang Wei](https://github.com/cw1997) <sub>&#64;cw1997</sub> | **451** | 424 | 5 | 1 | 1 |
 | 224 | [Mason](https://github.com/mason276752) <sub>&#64;mason276752</sub> | **451** | 417 | 3 | 0 | 1 |
 | 225 | [mmis1000](https://github.com/mmis1000) <sub>&#64;mmis1000</sub> | **441** | 418 | 4 | 0 | 6 |
 | 226 | [Shane Lin](https://github.com/x86driver) <sub>&#64;x86driver</sub> | **438** | 436 | 0 | 0 | 0 |
@@ -1177,13 +1177,13 @@
 | 333 | [Kevin Chia](https://github.com/mhchia) <sub>&#64;mhchia</sub> | **128** | 125 | 1 | 0 | 0 |
 | 334 | [Jeffrey Lee](https://github.com/darkthread) <sub>&#64;darkthread</sub> | **126** | 89 | 1 | 0 | 0 |
 | 335 | [maple](https://github.com/maple3142) <sub>&#64;maple3142</sub> | **123** | 111 | 1 | 0 | 7 |
-| 336 | [Randy](https://github.com/randylien) <sub>&#64;randylien</sub> | **122** | 78 | 12 | 2 | 4 |
+| 336 | [Randy](https://github.com/randylien) <sub>&#64;randylien</sub> | **123** | 79 | 12 | 2 | 4 |
 | 337 | [Lin Jen-Shin (godfat)](https://github.com/godfat) <sub>&#64;godfat</sub> | **120** | 114 | 1 | 0 | 4 |
 | 338 | [Checko](https://github.com/checko) <sub>&#64;checko</sub> | **120** | 101 | 0 | 0 | 1 |
 | 339 | [Johnson](https://github.com/johnson86tw) <sub>&#64;johnson86tw</sub> | **120** | 97 | 10 | 3 | 4 |
 | 340 | [x213212](https://github.com/x213212) <sub>&#64;x213212</sub> | **120** | 96 | 1 | 0 | 0 |
-| 341 | [PastLeo](https://github.com/pastleo) <sub>&#64;pastleo</sub> | **119** | 105 | 4 | 0 | 0 |
-| 342 | [Cuda Chen](https://github.com/Cuda-Chen) <sub>&#64;Cuda-Chen</sub> | **119** | 86 | 20 | 3 | 2 |
+| 341 | [Cuda Chen](https://github.com/Cuda-Chen) <sub>&#64;Cuda-Chen</sub> | **120** | 90 | 16 | 3 | 2 |
+| 342 | [PastLeo](https://github.com/pastleo) <sub>&#64;pastleo</sub> | **119** | 105 | 4 | 0 | 0 |
 | 343 | [charlychiu](https://github.com/charlychiu) <sub>&#64;charlychiu</sub> | **117** | 58 | 30 | 0 | 5 |
 | 344 | [Justin Chun-ting Ho](https://github.com/justinchuntingho) <sub>&#64;justinchuntingho</sub> | **114** | 103 | 3 | 0 | 0 |
 | 345 | [Chiun Hau You](https://github.com/chiunhau) <sub>&#64;chiunhau</sub> | **114** | 99 | 5 | 0 | 0 |
@@ -1427,7 +1427,7 @@
 | 4 | [Yi-Jyun Pan](https://github.com/pan93412) <sub>&#64;pan93412</sub> | **1,519** | #18 |
 | 5 | [秀吉](https://github.com/thc1006) <sub>&#64;thc1006</sub> | **1,234** | #6 |
 | 6 | [suzuke](https://github.com/suzuke) <sub>&#64;suzuke</sub> | **843** | #14 |
-| 7 | [Sergey Fedorov](https://github.com/barracuda156) <sub>&#64;barracuda156</sub> | **662** | #15 |
+| 7 | [Sergey Fedorov](https://github.com/barracuda156) <sub>&#64;barracuda156</sub> | **662** | #16 |
 | 8 | [Bestian Tang](https://github.com/bestian) <sub>&#64;bestian</sub> | **655** | #49 |
 | 9 | [Ｍandy](https://github.com/singyichen) <sub>&#64;singyichen</sub> | **532** | #28 |
 | 10 | [Simon Asika](https://github.com/asika32764) <sub>&#64;asika32764</sub> | **507** | #62 |

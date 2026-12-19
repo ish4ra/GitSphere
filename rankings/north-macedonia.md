@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/kjanko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kjanko/python-fingerprint-recognition"><b>kjanko/python-fingerprint-recognition</b></a><br><sub>Fingerprint recognition with OpenCV</sub></td>
 <td align="right"><b>239</b></td>
-<td align="right">115</td>
+<td align="right">114</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/losisin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/losisin/helm-values-schema-json"><b>losisin/helm-values-schema-json</b></a><br><sub>Helm plugin for generating values.schema.json from multiple values files</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">33</td>
 <td>Go</td>
 </tr>
@@ -742,7 +742,7 @@
 | OCaml | 4 | ██▎ | 337 | #17 <a href="https://github.com/Risto-Stevcev/bastet">Risto-Stevcev/bastet</a> |
 | No language detected | 4 | ██▎ | 208 | #39 <a href="https://github.com/bor0/gidti">bor0/gidti</a> |
 | HTML | 3 | █▊ | 892 | #8 <a href="https://github.com/AdaptiveScale/lxdui">AdaptiveScale/lxdui</a> |
-| Go | 3 | █▊ | 311 | #16 <a href="https://github.com/losisin/helm-values-schema-json">losisin/helm-values-schema-json</a> |
+| Go | 3 | █▊ | 312 | #16 <a href="https://github.com/losisin/helm-values-schema-json">losisin/helm-values-schema-json</a> |
 | C# | 3 | █▊ | 135 | #42 <a href="https://github.com/EmitKnowledge/Signals">EmitKnowledge/Signals</a> |
 | Jupyter Notebook | 2 | █▏ | 1.5k | #4 <a href="https://github.com/ZoranPandovski/al-go-rithms">ZoranPandovski/al-go-rithms</a> |
 | CSS | 2 | █▏ | 427 | #12 <a href="https://github.com/ZoranPandovski/awesome-testing-tools">ZoranPandovski/awesome-testing-tools</a> |
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
 - 71 multi-repository owners are queued for expansion.
-- **Location discovery:** term 13 of 142 in round 1.
+- **Location discovery:** term 16 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

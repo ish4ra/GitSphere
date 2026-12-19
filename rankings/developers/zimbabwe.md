@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/kudak3"><img src="https://avatars.githubusercontent.com/u/52527906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kudak3"><b>Kudakwashe Kuzvindiwana</b></a><br><sub>&#64;kudak3</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">25</td>
 <td><sub>Harare,Zimbabwe</sub></td>
 </tr>
@@ -263,8 +263,8 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/thando544"><img src="https://avatars.githubusercontent.com/u/208626936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thando544"><b>thando mpofu</b></a><br><sub>&#64;thando544</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">18</td>
+<td align="right"><b>82</b></td>
+<td align="right">20</td>
 <td><sub>victoria falls zimbabwe</sub></td>
 </tr>
 <tr>

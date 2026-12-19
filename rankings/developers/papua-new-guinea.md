@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/Sethsam675"><img src="https://avatars.githubusercontent.com/u/104307838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sethsam675"><b>Seth Sam</b></a><br><sub>&#64;Sethsam675</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">6</td>
+<td><sub>Port Moresby, Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/Amesi"><img src="https://avatars.githubusercontent.com/u/51464486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amesi"><b>Victor Temokang</b></a><br><sub>&#64;Amesi</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/Sethsam675"><img src="https://avatars.githubusercontent.com/u/104307838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sethsam675"><b>Seth Sam</b></a><br><sub>&#64;Sethsam675</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">5</td>
-<td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>

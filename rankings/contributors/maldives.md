@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>329</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>329</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MV.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>05 Dec 2025</b> to <b>05 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>19 Dec 2025</b> to <b>19 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/MohammedAliSharafuddin"><img src="https://avatars.githubusercontent.com/u/50414472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedAliSharafuddin"><b>Mohammed Ali Sharafuddin</b></a><br><sub>&#64;MohammedAliSharafuddin · 3 followers</sub></td>
-<td align="right"><b>3,045</b></td>
-<td align="right">3,016</td>
-<td align="right">7</td>
+<td align="right"><b>3,337</b></td>
+<td align="right">3,301</td>
+<td align="right">10</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -161,12 +161,12 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Ghoul4500"><img src="https://avatars.githubusercontent.com/u/93819845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghoul4500"><b>Ahmed Yaseen</b></a><br><sub>&#64;Ghoul4500 · 23 followers</sub></td>
-<td align="right"><b>524</b></td>
-<td align="right">316</td>
-<td align="right">52</td>
-<td align="right">122</td>
-<td align="right">17</td>
+<td><a href="https://github.com/Ghoul4500"><img src="https://avatars.githubusercontent.com/u/93819845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghoul4500"><b>Ahmed Yaseen</b></a><br><sub>&#64;Ghoul4500 · 22 followers</sub></td>
+<td align="right"><b>553</b></td>
+<td align="right">369</td>
+<td align="right">39</td>
+<td align="right">124</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -458,21 +458,21 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/mismaah"><img src="https://avatars.githubusercontent.com/u/48324626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mismaah"><b>mismaah</b></a><br><sub>&#64;mismaah · 26 followers</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">124</td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/hicka"><img src="https://avatars.githubusercontent.com/u/19439535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hicka"><b>F. Ahmed</b></a><br><sub>&#64;hicka · 11 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">106</td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/mismaah"><img src="https://avatars.githubusercontent.com/u/48324626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mismaah"><b>mismaah</b></a><br><sub>&#64;mismaah · 26 followers</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">123</td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -1030,20 +1030,20 @@
 | 194 | [Mohamed Afzal](https://github.com/pixelatedpic) <sub>&#64;pixelatedpic</sub> | **12** | 0 | 0 | 0 | 1 |
 | 195 | [Sham Naseer](https://github.com/ShamR9) <sub>&#64;ShamR9</sub> | **11** | 10 | 0 | 0 | 0 |
 | 196 | [NaWa](https://github.com/nawaamv) <sub>&#64;nawaamv</sub> | **11** | 9 | 0 | 0 | 0 |
-| 197 | [ZedoX](https://github.com/Z3d0X) <sub>&#64;Z3d0X</sub> | **11** | 7 | 0 | 0 | 1 |
-| 198 | [Auf](https://github.com/UnkindledAshy) <sub>&#64;UnkindledAshy</sub> | **11** | 7 | 0 | 0 | 0 |
-| 199 | [Mohamed Amir](https://github.com/modemir00) <sub>&#64;modemir00</sub> | **11** | 6 | 0 | 0 | 0 |
-| 200 | [Hussain Sadheedh](https://github.com/Sadheedh) <sub>&#64;Sadheedh</sub> | **10** | 9 | 0 | 0 | 0 |
-| 201 | [Mohamed Iyadh](https://github.com/MohamedIyadh) <sub>&#64;MohamedIyadh</sub> | **10** | 9 | 0 | 0 | 0 |
-| 202 | [Ihmas Abdul Salaam](https://github.com/rezorn) <sub>&#64;rezorn</sub> | **10** | 8 | 0 | 0 | 0 |
-| 203 | [Mohamed Shadhaan](https://github.com/byytelope) <sub>&#64;byytelope</sub> | **10** | 7 | 1 | 0 | 0 |
-| 204 | [Arun V Vijayan](https://github.com/arunvvijayan) <sub>&#64;arunvvijayan</sub> | **10** | 7 | 2 | 0 | 0 |
-| 205 | [Ishaag Rasheed](https://github.com/Isaag1982) <sub>&#64;Isaag1982</sub> | **10** | 7 | 0 | 0 | 0 |
-| 206 | [Samaah Mukhthar](https://github.com/samaahmukhthar) <sub>&#64;samaahmukhthar</sub> | **10** | 6 | 0 | 0 | 0 |
-| 207 | [Mohamed Sibaaq Ali Saleem](https://github.com/MohamedSibaaq) <sub>&#64;MohamedSibaaq</sub> | **10** | 5 | 3 | 0 | 1 |
-| 208 | [Tatsiana](https://github.com/tatsiana1982) <sub>&#64;tatsiana1982</sub> | **10** | 5 | 0 | 0 | 0 |
-| 209 | [Muawwaz](https://github.com/muawwaz) <sub>&#64;muawwaz</sub> | **10** | 0 | 0 | 0 | 0 |
-| 210 | [Hussain Abeer](https://github.com/hussainabeer) <sub>&#64;hussainabeer</sub> | **9** | 9 | 0 | 0 | 0 |
+| 197 | [Auf](https://github.com/UnkindledAshy) <sub>&#64;UnkindledAshy</sub> | **11** | 7 | 0 | 0 | 0 |
+| 198 | [Mohamed Amir](https://github.com/modemir00) <sub>&#64;modemir00</sub> | **11** | 6 | 0 | 0 | 0 |
+| 199 | [Hussain Sadheedh](https://github.com/Sadheedh) <sub>&#64;Sadheedh</sub> | **10** | 9 | 0 | 0 | 0 |
+| 200 | [Mohamed Iyadh](https://github.com/MohamedIyadh) <sub>&#64;MohamedIyadh</sub> | **10** | 9 | 0 | 0 | 0 |
+| 201 | [Ihmas Abdul Salaam](https://github.com/rezorn) <sub>&#64;rezorn</sub> | **10** | 8 | 0 | 0 | 0 |
+| 202 | [Mohamed Shadhaan](https://github.com/byytelope) <sub>&#64;byytelope</sub> | **10** | 7 | 1 | 0 | 0 |
+| 203 | [Arun V Vijayan](https://github.com/arunvvijayan) <sub>&#64;arunvvijayan</sub> | **10** | 7 | 2 | 0 | 0 |
+| 204 | [Ishaag Rasheed](https://github.com/Isaag1982) <sub>&#64;Isaag1982</sub> | **10** | 7 | 0 | 0 | 0 |
+| 205 | [Samaah Mukhthar](https://github.com/samaahmukhthar) <sub>&#64;samaahmukhthar</sub> | **10** | 6 | 0 | 0 | 0 |
+| 206 | [Mohamed Sibaaq Ali Saleem](https://github.com/MohamedSibaaq) <sub>&#64;MohamedSibaaq</sub> | **10** | 5 | 3 | 0 | 1 |
+| 207 | [Tatsiana](https://github.com/tatsiana1982) <sub>&#64;tatsiana1982</sub> | **10** | 5 | 0 | 0 | 0 |
+| 208 | [Muawwaz](https://github.com/muawwaz) <sub>&#64;muawwaz</sub> | **10** | 0 | 0 | 0 | 0 |
+| 209 | [Hussain Abeer](https://github.com/hussainabeer) <sub>&#64;hussainabeer</sub> | **9** | 9 | 0 | 0 | 0 |
+| 210 | [ZedoX](https://github.com/Z3d0X) <sub>&#64;Z3d0X</sub> | **9** | 7 | 0 | 0 | 0 |
 | 211 | [Hussain Shah Jaufar](https://github.com/shahjaufar) <sub>&#64;shahjaufar</sub> | **9** | 6 | 1 | 0 | 0 |
 | 212 | [Mohammad Forhad Reza](https://github.com/mdforhadreza-bd) <sub>&#64;mdforhadreza-bd</sub> | **9** | 6 | 0 | 0 | 0 |
 | 213 | [Shaffan](https://github.com/shaffan09) <sub>&#64;shaffan09</sub> | **9** | 5 | 1 | 0 | 0 |
@@ -1190,7 +1190,7 @@
 | 7 | [Asadh Shujau](https://github.com/asadhshujau) <sub>&#64;asadhshujau</sub> | **73** | #29 |
 | 8 | [Ahmed Zahir](https://github.com/xahiru) <sub>&#64;xahiru</sub> | **62** | #32 |
 | 9 | [72](https://github.com/72sevenzy2) <sub>&#64;72sevenzy2</sub> | **53** | #4 |
-| 10 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **52** | #16 |
+| 10 | [Nattu Adnan](https://github.com/reallynattu) <sub>&#64;reallynattu</sub> | **47** | #76 |
 
 </details>
 
@@ -1201,7 +1201,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **285** | #11 |
 | 🥈 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **202** | #15 |
-| 🥉 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **122** | #16 |
+| 🥉 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **124** | #16 |
 | 4 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **43** | #23 |
 | 5 | [Sam Crooz](https://github.com/Samcrooz-007) <sub>&#64;Samcrooz-007</sub> | **6** | #122 |
 | 6 | [Athfan Khaleel](https://github.com/athphane) <sub>&#64;athphane</sub> | **5** | #25 |
@@ -1223,10 +1223,10 @@
 | 4 | [Iyadh Ali](https://github.com/iyadhali) <sub>&#64;iyadhali</sub> | **40** | #98 |
 | 5 | [fISHIE](https://github.com/WhoIsFishie) <sub>&#64;WhoIsFishie</sub> | **30** | #30 |
 | 6 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **21** | #28 |
-| 7 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **17** | #16 |
-| 8 | [Ameer Dawood](https://github.com/ameer1234567890) <sub>&#64;ameer1234567890</sub> | **17** | #27 |
-| 9 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **15** | #3 |
-| 10 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **13** | #11 |
+| 7 | [Ameer Dawood](https://github.com/ameer1234567890) <sub>&#64;ameer1234567890</sub> | **17** | #27 |
+| 8 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **15** | #3 |
+| 9 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **13** | #11 |
+| 10 | [dhihacker](https://github.com/dhihacker) <sub>&#64;dhihacker</sub> | **8** | #36 |
 
 </details>
 

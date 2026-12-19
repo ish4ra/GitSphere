@@ -850,10 +850,10 @@
 | 216 | [NdangiKanime](https://github.com/NdangiKanime) <sub>&#64;NdangiKanime</sub> | **3** | 23 | <sub>Windhoek</sub> |
 | 217 | [Jedidja Kakuva](https://github.com/jedidja-cto) <sub>&#64;jedidja-cto</sub> | **3** | 22 | <sub>Windhoek, Namibia</sub> |
 | 218 | [Hosea Noabeb Chris](https://github.com/Hozei) <sub>&#64;Hozei</sub> | **3** | 21 | <sub>Windhoek, Namibia</sub> |
-| 219 | [Eli Kasai](https://github.com/kunwijik) <sub>&#64;kunwijik</sub> | **3** | 19 | <sub>Windhoek, Namibia</sub> |
-| 220 | [Asser Naikuti](https://github.com/Manyoo10) <sub>&#64;Manyoo10</sub> | **3** | 19 | <sub>Namibia</sub> |
-| 221 | [Fredricka David](https://github.com/Fredricka23) <sub>&#64;Fredricka23</sub> | **3** | 18 | <sub>Namibia</sub> |
-| 222 | [Panduleni Dionisius](https://github.com/Aron4557) <sub>&#64;Aron4557</sub> | **3** | 17 | <sub>Namibia</sub> |
+| 219 | [Panduleni Dionisius](https://github.com/Aron4557) <sub>&#64;Aron4557</sub> | **3** | 19 | <sub>Namibia</sub> |
+| 220 | [Eli Kasai](https://github.com/kunwijik) <sub>&#64;kunwijik</sub> | **3** | 19 | <sub>Windhoek, Namibia</sub> |
+| 221 | [Asser Naikuti](https://github.com/Manyoo10) <sub>&#64;Manyoo10</sub> | **3** | 19 | <sub>Namibia</sub> |
+| 222 | [Fredricka David](https://github.com/Fredricka23) <sub>&#64;Fredricka23</sub> | **3** | 18 | <sub>Namibia</sub> |
 | 223 | [Tomas Dee](https://github.com/Nghiwanwa) <sub>&#64;Nghiwanwa</sub> | **3** | 16 | <sub>Windhoek</sub> |
 | 224 | [Willem](https://github.com/wkapenda) <sub>&#64;wkapenda</sub> | **3** | 16 | <sub>Windhoek</sub> |
 | 225 | [Martha Taukuheke Nambahu](https://github.com/MarthaTN) <sub>&#64;MarthaTN</sub> | **3** | 13 | <sub>Windhoek</sub> |
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,386 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 41 of 91 in round 1.
+- **Location discovery:** term 44 of 91 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

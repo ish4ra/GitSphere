@@ -283,24 +283,24 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/AhmadKharfan"><img src="https://avatars.githubusercontent.com/u/181328636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadKharfan"><b>Ahmad Kharfan</b></a><br><sub>&#64;AhmadKharfan</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">15</td>
-<td><sub>Syria, Damascus</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/Abdalqader27"><img src="https://avatars.githubusercontent.com/u/46373332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdalqader27"><b>Abd Alqader Alnajjar</b></a><br><sub>&#64;Abdalqader27</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">90</td>
 <td><sub>Dubai - Syria</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/YaraGh22-engs"><img src="https://avatars.githubusercontent.com/u/50365379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaraGh22-engs"><b>Yara M Esmaiel</b></a><br><sub>&#64;YaraGh22-engs</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">49</td>
 <td><sub>Syria</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/AhmadKharfan"><img src="https://avatars.githubusercontent.com/u/181328636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadKharfan"><b>Ahmad Kharfan</b></a><br><sub>&#64;AhmadKharfan</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">15</td>
+<td><sub>Syria, Damascus</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>

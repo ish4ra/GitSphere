@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/matthuisman"><img src="https://avatars.githubusercontent.com/u/6225961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matthuisman"><b>Matt Huisman</b></a><br><sub>&#64;matthuisman</sub></td>
-<td align="right"><b>853</b></td>
+<td align="right"><b>854</b></td>
 <td align="right">25</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -801,29 +801,29 @@
 | 167 | [Greg Hewgill](https://github.com/ghewgill) <sub>&#64;ghewgill</sub> | **169** | 84 | <sub>Ōtautahi, Aotearoa</sub> |
 | 168 | [Christopher Crouzet](https://github.com/christophercrouzet) <sub>&#64;christophercrouzet</sub> | **168** | 19 | <sub>Wellington, New Zealand</sub> |
 | 169 | [Andrew Munro](https://github.com/amdrew) <sub>&#64;amdrew</sub> | **167** | 25 | <sub>New Zealand</sub> |
-| 170 | [Scott Mansell](https://github.com/phire) <sub>&#64;phire</sub> | **166** | 81 | <sub>New Zealand</sub> |
+| 170 | [Scott Mansell](https://github.com/phire) <sub>&#64;phire</sub> | **166** | 83 | <sub>New Zealand</sub> |
 | 171 | [David Pearce](https://github.com/DavePearce) <sub>&#64;DavePearce</sub> | **166** | 78 | <sub>New Zealand</sub> |
-| 172 | [Farley Farley (yes, really)](https://github.com/AndrewFarley) <sub>&#64;AndrewFarley</sub> | **165** | 105 | <sub>New Plymouth, New Zealand</sub> |
+| 172 | [Farley Farley (yes, really)](https://github.com/AndrewFarley) <sub>&#64;AndrewFarley</sub> | **164** | 105 | <sub>New Plymouth, New Zealand</sub> |
 | 173 | [Spike Don](https://github.com/yo-WASSUP) <sub>&#64;yo-WASSUP</sub> | **164** | 24 | <sub>New Zealand</sub> |
 | 174 | [Ameer&#95;105](https://github.com/AmeerBamigbayan) <sub>&#64;AmeerBamigbayan</sub> | **163** | 62 | <sub>New Zealand</sub> |
 | 175 | [Johnny Chan](https://github.com/jchanvfx) <sub>&#64;jchanvfx</sub> | **163** | 9 | <sub>Wellington, New Zealand</sub> |
 | 176 | [MinChanSike](https://github.com/MinChanSike) <sub>&#64;MinChanSike</sub> | **162** | 43 | <sub>Auckland</sub> |
-| 177 | [Michael Robinson](https://github.com/faceleg) <sub>&#64;faceleg</sub> | **161** | 249 | <sub>Auckland, New Zealand</sub> |
-| 178 | [baptiste](https://github.com/baptiste) <sub>&#64;baptiste</sub> | **161** | 109 | <sub>Wellington, New Zealand</sub> |
+| 177 | [baptiste](https://github.com/baptiste) <sub>&#64;baptiste</sub> | **161** | 109 | <sub>Wellington, New Zealand</sub> |
+| 178 | [Michael Robinson](https://github.com/faceleg) <sub>&#64;faceleg</sub> | **160** | 249 | <sub>Auckland, New Zealand</sub> |
 | 179 | [Utku Demir](https://github.com/utdemir) <sub>&#64;utdemir</sub> | **160** | 103 | <sub>Auckland</sub> |
 | 180 | [Phoenix](https://github.com/todofixthis) <sub>&#64;todofixthis</sub> | **159** | 31 | <sub>Auckland, New Zealand</sub> |
 | 181 | [Matt Bentley](https://github.com/mattreecebentley) <sub>&#64;mattreecebentley</sub> | **158** | 17 | <sub>New Zealand</sub> |
 | 182 | [ENDESGA](https://github.com/ENDESGA) <sub>&#64;ENDESGA</sub> | **158** | 5 | <sub>New Zealand</sub> |
-| 183 | [Ted Feng](https://github.com/artisdom) <sub>&#64;artisdom</sub> | **157** | 2,538 | <sub>Auckland</sub> |
+| 183 | [Ted Feng](https://github.com/artisdom) <sub>&#64;artisdom</sub> | **157** | 2,543 | <sub>Auckland</sub> |
 | 184 | [Xiaodi Yan](https://github.com/yanxiaodi) <sub>&#64;yanxiaodi</sub> | **157** | 94 | <sub>Wellington, New Zealand</sub> |
 | 185 | [Jared Taylor](https://github.com/Vaei) <sub>&#64;Vaei</sub> | **157** | 81 | <sub>Orewa, Auckland, New Zealand</sub> |
 | 186 | [Kaylyn](https://github.com/imsoroban) <sub>&#64;imsoroban</sub> | **157** | 16 | <sub>New Zealand</sub> |
 | 187 | [Dan Marsden](https://github.com/danmarsden) <sub>&#64;danmarsden</sub> | **156** | 102 | <sub>Christchurch, New Zealand</sub> |
 | 188 | [Jeff Decena](https://github.com/jsdecena) <sub>&#64;jsdecena</sub> | **155** | 107 | <sub>New Zealand</sub> |
 | 189 | [Miles](https://github.com/sirselim) <sub>&#64;sirselim</sub> | **155** | 57 | <sub>Taranaki, New Zealand</sub> |
-| 190 | [Mal Curtis](https://github.com/snikch) <sub>&#64;snikch</sub> | **154** | 165 | <sub>Auckland, New Zealand</sub> |
-| 191 | [Ingo Schommer](https://github.com/chillu) <sub>&#64;chillu</sub> | **154** | 45 | <sub>Wellington, New Zealand</sub> |
-| 192 | [RedCMD](https://github.com/RedCMD) <sub>&#64;RedCMD</sub> | **154** | 37 | <sub>NZ</sub> |
+| 190 | [RedCMD](https://github.com/RedCMD) <sub>&#64;RedCMD</sub> | **155** | 37 | <sub>NZ</sub> |
+| 191 | [Mal Curtis](https://github.com/snikch) <sub>&#64;snikch</sub> | **154** | 165 | <sub>Auckland, New Zealand</sub> |
+| 192 | [Ingo Schommer](https://github.com/chillu) <sub>&#64;chillu</sub> | **154** | 45 | <sub>Wellington, New Zealand</sub> |
 | 193 | [Sam Minnée](https://github.com/sminnee) <sub>&#64;sminnee</sub> | **152** | 165 | <sub>Wellington, New Zealand</sub> |
 | 194 | [Kristofer Koishigawa](https://github.com/scissorsneedfoodtoo) <sub>&#64;scissorsneedfoodtoo</sub> | **152** | 145 | <sub>Auckland, New Zealand</sub> |
 | 195 | [John Marshall](https://github.com/jmarshall) <sub>&#64;jmarshall</sub> | **152** | 65 | <sub>Wānaka, New Zealand</sub> |
@@ -1671,7 +1671,7 @@
 | Christchurch | 53 | █▍ | #9 <a href="https://github.com/Arachnid">&#64;Arachnid</a> |
 | Dunedin | 18 | ▌ | #21 <a href="https://github.com/cortesi">&#64;cortesi</a> |
 | Hamilton | 16 | ▍ | #37 <a href="https://github.com/Tyler-Barham">&#64;Tyler-Barham</a> |
-| NZ | 7 | ▎ | #192 <a href="https://github.com/RedCMD">&#64;RedCMD</a> |
+| NZ | 7 | ▎ | #190 <a href="https://github.com/RedCMD">&#64;RedCMD</a> |
 | Tauranga | 6 | ▏ | #22 <a href="https://github.com/tim-smart">&#64;tim-smart</a> |
 | Palmerston North | 6 | ▏ | #135 <a href="https://github.com/chilts">&#64;chilts</a> |
 | Aotearoa | 5 | ▏ | #42 <a href="https://github.com/meshcollider">&#64;meshcollider</a> |

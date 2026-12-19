@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 310</sub></a> | <a href="./contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 135</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 324</sub></a> | <a href="./contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 135</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,24 +150,24 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/frankieramirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frankieramirez/comicarr"><b>frankieramirez/comicarr</b></a><br><sub>Automated comic book and manga downloader and library manager with a modern React UI</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/digitalbuddha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalbuddha/Dispatcher"><b>digitalbuddha/Dispatcher</b></a></td>
 <td align="right"><b>46</b></td>
 <td align="right">6</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/aievolutionpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aievolutionpl/step-beyond"><b>aievolutionpl/step-beyond</b></a><br><sub>STEP BEYOND SKILL is a behavioral skill for AI agents. Don’t just answer. Step beyond the request. That means the agent…</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/frankieramirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frankieramirez/comicarr"><b>frankieramirez/comicarr</b></a><br><sub>Automated comic book and manga downloader and library manager with a modern React UI</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">11</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -734,12 +734,12 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 16 | ████████ | 1.3k | #2 <a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> |
 | Java | 15 | ███████▌ | 3.1k | #1 <a href="https://github.com/structurizr/java">structurizr/java</a> |
-| Python | 14 | ███████ | 364 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
+| Python | 14 | ███████ | 365 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
 | TypeScript | 7 | ███▌ | 207 | #11 <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot">TafadzwaD/artistaa-whatsapp-chatbot</a> |
 | No language detected | 7 | ███▌ | 132 | #18 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |
 | PHP | 7 | ███▌ | 61 | #39 <a href="https://github.com/PhilETaylor/Joomla3.10.999">PhilETaylor/Joomla3.10.999</a> |
 | HTML | 5 | ██▌ | 234 | #8 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
-| Kotlin | 5 | ██▌ | 189 | #19 <a href="https://github.com/digitalbuddha/Dispatcher">digitalbuddha/Dispatcher</a> |
+| Kotlin | 5 | ██▌ | 189 | #20 <a href="https://github.com/digitalbuddha/Dispatcher">digitalbuddha/Dispatcher</a> |
 | Rust | 3 | █▌ | 202 | #10 <a href="https://github.com/rhoopr/kei">rhoopr/kei</a> |
 | Go | 3 | █▌ | 104 | #13 <a href="https://github.com/brianmoran/mockify">brianmoran/mockify</a> |
 | Swift | 3 | █▌ | 14 | #75 <a href="https://github.com/martinblampied/DropShadows">martinblampied/DropShadows</a> |
@@ -764,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 83 multi-repository owners are queued for expansion.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 17 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

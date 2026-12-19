@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/pygame-web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pygame-web/pygbag"><b>pygame-web/pygbag</b></a><br><sub>python and pygame wasm for everyone ( packager + test server + simulator )</sub></td>
 <td align="right"><b>528</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/boxkit"><b>ublue-os/boxkit</b></a><br><sub>Build your own custom OCI distrobox container</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">107</td>
 <td>Shell</td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/mesqme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesqme/infinite-terrain"><b>mesqme/infinite-terrain</b></a><br><sub>Infinite golf field</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">46</td>
 <td>JavaScript</td>
 </tr>

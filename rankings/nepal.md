@@ -416,38 +416,38 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/rajendra7169.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajendra7169/blazify"><b>rajendra7169/blazify</b></a><br><sub>Blazify. A free, open-source music player and YouTube Music client for Android: millions of songs, offline downloads, w…</sub></td>
+<td align="right"><b>283</b></td>
+<td align="right">20</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/anaida07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anaida07/MEVN-boilerplate"><b>anaida07/MEVN-boilerplate</b></a><br><sub>A fullstack boilerplate with Mongo, ExpressJS, VueJS and NodeJS.</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">110</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/vijaythapa333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaythapa333/web-design-course-restaurant"><b>vijaythapa333/web-design-course-restaurant</b></a><br><sub>This is a Restaurant Theme Website Template, designed using html and css.</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">199</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/l3lackcurtains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l3lackcurtains/flutter-for-wordpress-app"><b>l3lackcurtains/flutter-for-wordpress-app</b></a><br><sub>:jack&#95;o&#95;lantern: Cross-platform wordpress news app built with Flutter and WP REST API.</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">120</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/vijaydwivedi75.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaydwivedi75/gnn-lspe"><b>vijaydwivedi75/gnn-lspe</b></a><br><sub>Source code for GNN-LSPE (Graph Neural Networks with Learnable Structural and Positional Representations), ICLR 2022</sub></td>
 <td align="right"><b>266</b></td>
 <td align="right">37</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/rajendra7169.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajendra7169/blazify"><b>rajendra7169/blazify</b></a><br><sub>Blazify. A free, open-source music player and YouTube Music client for Android: millions of songs, offline downloads, w…</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">18</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/neplextech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplextech/vectorizer"><b>neplextech/vectorizer</b></a><br><sub>Fast JavaScript library to convert and optimize raster images to svg using vtracer</sub></td>
-<td align="right"><b>228</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">13</td>
 <td>Rust</td>
 </tr>

@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/trinib"><b>trinib/trinib</b></a><br><sub>Don&#39;t just be a forker🔱...Hit that 🅂🆃🄰🆁⭐...........( ͡° ͜ʖ ͡°)-︻デ┳═ー - - - - - - - - - -💥¦̵̱ ̵̱ ̵̱ ̵̱ ̵̱(̢ ̡͇̅└͇̅…</sub></td>
 <td align="right"><b>520</b></td>
-<td align="right">122</td>
+<td align="right">121</td>
 <td>Markdown</td>
 </tr>
 <tr>

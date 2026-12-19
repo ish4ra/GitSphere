@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/XK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/XK.json">JSON</a>
 
 </div>
 
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/godd0t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godd0t/django-docker-quickstart"><b>godd0t/django-docker-quickstart</b></a><br><sub>Your all-in-one Django-Docker starter kit. Pre-configured services including PostgreSQL, Redis, Celery, with Nginx and…</sub></td>
 <td align="right"><b>247</b></td>
-<td align="right">37</td>
+<td align="right">35</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/biantsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biantsh/mesa"><b>biantsh/mesa</b></a><br><sub>Local semantic file search. Find documents, images, audio and videos by meaning.</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>239</b></td>
 <td align="right">16</td>
 <td>Rust</td>
 </tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/kutia-software-company.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutia-software-company/express-typescript-starter"><b>kutia-software-company/express-typescript-starter</b></a><br><sub>👍 Build APIs You Won&#39;t Hate In Node Js. ✍️ Developed by Gentrit Abazi.</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">61</td>
+<td align="right"><b>230</b></td>
+<td align="right">62</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 1.3k | #5 <a href="https://github.com/godd0t/django-docker-quickstart">godd0t/django-docker-quickstart</a> |
-| TypeScript | 11 | ████▋ | 584 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
+| TypeScript | 11 | ████▋ | 583 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
 | PHP | 9 | ███▊ | 1.0k | #3 <a href="https://github.com/kutia-software-company/larafirebase">kutia-software-company/larafirebase</a> |
 | JavaScript | 8 | ███▍ | 478 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
 | C# | 7 | ███ | 283 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
@@ -748,7 +748,7 @@
 | Dart | 2 | ▉ | 39 | #65 <a href="https://github.com/majlindavdylaj/lindi_sticker_widget">majlindavdylaj/lindi&#95;sticker&#95;widget</a> |
 | C | 2 | ▉ | 36 | #71 <a href="https://github.com/hylianfin/Aliro-homekey">hylianfin/Aliro-homekey</a> |
 | Lua | 2 | ▉ | 36 | #69 <a href="https://github.com/grapefizz/dotfiles">grapefizz/dotfiles</a> |
-| Rust | 1 | ▍ | 237 | #7 <a href="https://github.com/biantsh/mesa">biantsh/mesa</a> |
+| Rust | 1 | ▍ | 239 | #7 <a href="https://github.com/biantsh/mesa">biantsh/mesa</a> |
 | Verilog | 1 | ▍ | 23 | #59 <a href="https://github.com/lorentsinani/16bitCPU-Verilog">lorentsinani/16bitCPU-Verilog</a> |
 | Shell | 1 | ▍ | 22 | #64 <a href="https://github.com/dionmulaj/EnumVolcano">dionmulaj/EnumVolcano</a> |
 | PLpgSQL | 1 | ▍ | 17 | #80 <a href="https://github.com/Donard97/vet-clinic-database">Donard97/vet-clinic-database</a> |

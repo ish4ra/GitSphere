@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Baitinq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Baitinq/nixos-config"><b>Baitinq/nixos-config</b></a><br><sub>My Personal Nix/NixOS Configuration.</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">11</td>
 <td>Nix</td>
 </tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/theringsofsaturn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theringsofsaturn/3D-art-gallery-threejs"><b>theringsofsaturn/3D-art-gallery-threejs</b></a><br><sub>This is an interactive 3D art gallery made with Three.js, perfect for artists or designers to exhibit their portfolio o…</sub></td>
 <td align="right"><b>224</b></td>
-<td align="right">67</td>
+<td align="right">68</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | Makefile | 2 | ▉ | 79 | #60 <a href="https://github.com/redispade/device_xiaomi_grus-twrp">redispade/device&#95;xiaomi&#95;grus-twrp</a> |
 | Kotlin | 1 | ▌ | 12k | #1 <a href="https://github.com/deniscerri/ytdlnis">deniscerri/ytdlnis</a> |
 | Elixir | 1 | ▌ | 424 | #13 <a href="https://github.com/Zatvobor/tirexs">Zatvobor/tirexs</a> |
-| Nix | 1 | ▌ | 230 | #20 <a href="https://github.com/Baitinq/nixos-config">Baitinq/nixos-config</a> |
+| Nix | 1 | ▌ | 227 | #20 <a href="https://github.com/Baitinq/nixos-config">Baitinq/nixos-config</a> |
 | Zig | 1 | ▌ | 105 | #31 <a href="https://github.com/timfayz/pretty">timfayz/pretty</a> |
 | Common Lisp | 1 | ▌ | 62 | #47 <a href="https://github.com/adlai/scalpl">adlai/scalpl</a> |
 | HCL | 1 | ▌ | 38 | #76 <a href="https://github.com/zeroabsolute/Terraform-AWS-ECS">zeroabsolute/Terraform-AWS-ECS</a> |

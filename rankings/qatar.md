@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Abrar74774.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abrar74774/FossFLOW"><b>Abrar74774/FossFLOW</b></a><br><sub>Make beautiful isometric infrastructure diagrams. (A continuation of stan-smith/FossFLOW)</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>239</b></td>
 <td align="right">55</td>
 <td>TypeScript</td>
 </tr>

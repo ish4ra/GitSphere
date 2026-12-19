@@ -521,24 +521,24 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/zhiqiangzhongddu"><img src="https://avatars.githubusercontent.com/u/17181332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhiqiangzhongddu"><b>Zhiqiang ZHONG</b></a><br><sub>&#64;zhiqiangzhongddu</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">26</td>
-<td><sub>Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/c-darwin"><img src="https://avatars.githubusercontent.com/u/7119525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c-darwin"><b>Oleg Strelenko</b></a><br><sub>&#64;c-darwin</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">21</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/schymane"><img src="https://avatars.githubusercontent.com/u/4070141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schymane"><b>Emma Schymanski</b></a><br><sub>&#64;schymane</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">21</td>
 <td><sub>Belval, Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/zhiqiangzhongddu"><img src="https://avatars.githubusercontent.com/u/17181332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhiqiangzhongddu"><b>Zhiqiang ZHONG</b></a><br><sub>&#64;zhiqiangzhongddu</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">26</td>
+<td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Esch-sur-Alzette | 14 | ████████ | #120 <a href="https://github.com/kwisatz">&#64;kwisatz</a> |
-| Belval | 7 | ████ | #74 <a href="https://github.com/schymane">&#64;schymane</a> |
+| Belval | 7 | ████ | #73 <a href="https://github.com/schymane">&#64;schymane</a> |
 | Luxemburg | 4 | ██▎ | #4 <a href="https://github.com/righettod">&#64;righettod</a> |
 | Luxembourg City | 3 | █▊ | #48 <a href="https://github.com/qjerome">&#64;qjerome</a> |
 

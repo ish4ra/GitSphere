@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb</sub></td>
-<td align="right"><b>28,906</b></td>
+<td align="right"><b>28,918</b></td>
 <td align="right">43</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/burakovski"><img src="https://avatars.githubusercontent.com/u/70508132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burakovski"><b>Siarhei Burakouski</b></a><br><sub>&#64;burakovski</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">6</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -388,16 +388,16 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/basiliscos"><img src="https://avatars.githubusercontent.com/u/3630048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/basiliscos"><b>Ivan Baidakou</b></a><br><sub>&#64;basiliscos</sub></td>
+<td><a href="https://github.com/artwopen"><img src="https://avatars.githubusercontent.com/u/282143386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artwopen"><b>Kar Avagyan</b></a><br><sub>&#64;artwopen</sub></td>
 <td align="right"><b>89</b></td>
-<td align="right">123</td>
+<td align="right">1</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/artwopen"><img src="https://avatars.githubusercontent.com/u/282143386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artwopen"><b>Kar Avagyan</b></a><br><sub>&#64;artwopen</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">1</td>
+<td><a href="https://github.com/basiliscos"><img src="https://avatars.githubusercontent.com/u/3630048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/basiliscos"><b>Ivan Baidakou</b></a><br><sub>&#64;basiliscos</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">123</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>

@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-e-commerce-app-example"><b>afgprogrammer/Flutter-e-commerce-app-example</b></a><br><sub>Flutter e-commerce Application Example - Day 34</sub></td>
-<td align="right"><b>232</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">73</td>
 <td>Dart</td>
 </tr>

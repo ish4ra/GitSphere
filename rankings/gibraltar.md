@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GI.json">JSON</a>
 
 </div>
 
@@ -60,9 +60,9 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/android-app"><b>ivpn/android-app</b></a><br><sub>Official IVPN Android app</sub></td>
-<td align="right"><b>516</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">80</td>
-<td>C</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/dex-zksnarks"><b>gnosis/dex-zksnarks</b></a><br><sub>Code to generate snark proofs for batch auction result validation of the Gnosis d.exchange</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">7</td>
+<td align="right">6</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by JavaScript (26 repositories)</summary>
+<summary><b>24 languages</b> — led by JavaScript (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -739,12 +739,13 @@
 | Vue | 6 | █▉ | 315 | #16 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
 | Go | 4 | █▎ | 740 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |
 | Solidity | 4 | █▎ | 600 | #8 <a href="https://github.com/gnosis/conditional-tokens-contracts">gnosis/conditional-tokens-contracts</a> |
-| C | 3 | ▉ | 949 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |
 | Swift | 3 | ▉ | 679 | #3 <a href="https://github.com/ivpn/ios-app">ivpn/ios-app</a> |
 | Shell | 3 | ▉ | 417 | #9 <a href="https://github.com/miohtama/ztanesh">miohtama/ztanesh</a> |
 | CSS | 3 | ▉ | 157 | #35 <a href="https://github.com/TokenMarketNet/ethereum-smart-contract-transaction-demo">TokenMarketNet/ethereum-smart-contract-…</a> |
 | C# | 2 | ▋ | 591 | #4 <a href="https://github.com/PeterKottas/DotNetCore.WindowsService">PeterKottas/DotNetCore.WindowsService</a> |
+| C | 2 | ▋ | 433 | #7 <a href="https://github.com/miohtama/python-Levenshtein">miohtama/python-Levenshtein</a> |
 | No language detected | 2 | ▋ | 162 | #19 <a href="https://github.com/gnosis/GECO">gnosis/GECO</a> |
+| Kotlin | 1 | ▎ | 517 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |
 | Jupyter Notebook | 1 | ▎ | 91 | #31 <a href="https://github.com/gnosis/prediction-market-agent">gnosis/prediction-market-agent</a> |
 | TeX | 1 | ▎ | 91 | #32 <a href="https://github.com/gnosis/dex-research">gnosis/dex-research</a> |
 | Dart | 1 | ▎ | 77 | #34 <a href="https://github.com/cdharris/flutter_duration_picker">cdharris/flutter&#95;duration&#95;picker</a> |

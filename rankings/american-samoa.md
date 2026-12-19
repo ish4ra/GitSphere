@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;41k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;41k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AS.json">JSON</a>
 
 </div>
 
@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-yaml"><b>neoclide/coc-yaml</b></a><br><sub>Yaml language server extension for coc.nvim</sub></td>
 <td align="right"><b>245</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/VPay"><b>Vpay-Collection/VPay</b></a><br><sub>个人第四方收款方案</sub></td>
 <td align="right"><b>228</b></td>
-<td align="right">73</td>
+<td align="right">72</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/knowforge"><b>devlive-community/knowforge</b></a><br><sub>An open-source, self-hosted platform for knowledge management and collaborative documentation</sub></td>
-<td align="right"><b>29</b></td>
+<td align="right"><b>30</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
@@ -737,7 +737,7 @@
 | Python | 10 | ██▎ | 155 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
 | JavaScript | 8 | █▉ | 644 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
 | No language detected | 8 | █▉ | 48 | #53 <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support">EchoAPI-Team/echoapi-for-vscode-support</a> |
-| Go | 4 | ▉ | 879 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
+| Go | 4 | ▉ | 880 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
 | Rust | 4 | ▉ | 79 | #47 <a href="https://github.com/devlive-community/bucketforge">devlive-community/bucketforge</a> |
 | C | 3 | ▋ | 16 | #61 <a href="https://github.com/zhuhai-and/LV9AndroidWatch">zhuhai-and/LV9AndroidWatch</a> |
 | PHP | 3 | ▋ | 11 | #66 <a href="https://github.com/Clean-PHP/CleanPHP">Clean-PHP/CleanPHP</a> |

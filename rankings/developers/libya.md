@@ -809,19 +809,19 @@
 | 175 | [yousefalagel](https://github.com/yousefalagel) <sub>&#64;yousefalagel</sub> | **14** | 0 | <sub>libya</sub> |
 | 176 | [Salah Elabbar](https://github.com/Elshaden) <sub>&#64;Elshaden</sub> | **13** | 47 | <sub>Libya</sub> |
 | 177 | [MohamedKhX](https://github.com/MohamedKhX) <sub>&#64;MohamedKhX</sub> | **13** | 30 | <sub>Tripoli - Libya</sub> |
-| 178 | [Feras Ariabi](https://github.com/ferastajuore) <sub>&#64;ferastajuore</sub> | **13** | 23 | <sub>libya</sub> |
-| 179 | [Abdullah Al-jehani](https://github.com/Abdullah-Jehani) <sub>&#64;Abdullah-Jehani</sub> | **13** | 21 | <sub>Benghazi Libya</sub> |
-| 180 | [Ghassan Aljaafri](https://github.com/Ghassan-Aljaafri) <sub>&#64;Ghassan-Aljaafri</sub> | **13** | 14 | <sub>Tripoli, Libya</sub> |
-| 181 | [Abdullah Naseeb](https://github.com/dfangys) <sub>&#64;dfangys</sub> | **13** | 13 | <sub>Libya</sub> |
-| 182 | [Ahmed Rhuma](https://github.com/ahmedrhuma) <sub>&#64;ahmedrhuma</sub> | **13** | 10 | <sub>Tripoli, Libya</sub> |
-| 183 | [Ali Edkymish](https://github.com/aedkymish) <sub>&#64;aedkymish</sub> | **13** | 9 | <sub>Tripoli, Libya</sub> |
-| 184 | [Mohey Asluz](https://github.com/3sluz) <sub>&#64;3sluz</sub> | **13** | 5 | <sub>Tripoli - Libya</sub> |
-| 185 | [A.Mahidwei](https://github.com/Flat-Duck) <sub>&#64;Flat-Duck</sub> | **12** | 66 | <sub>Libya</sub> |
-| 186 | [Ali Saud](https://github.com/Ali-Saud) <sub>&#64;Ali-Saud</sub> | **12** | 48 | <sub>Tripoli, Libya</sub> |
-| 187 | [Aeshah Qalmouz](https://github.com/AshGalm) <sub>&#64;AshGalm</sub> | **12** | 35 | <sub>Libya</sub> |
-| 188 | [Mohamed El-Forgani](https://github.com/elforgaani) <sub>&#64;elforgaani</sub> | **12** | 31 | <sub>Tripoli, Libya</sub> |
-| 189 | [Eslam Hussein](https://github.com/Eslam-Hussein-2027) <sub>&#64;Eslam-Hussein-2027</sub> | **12** | 24 | <sub>Benghazi, Libya</sub> |
-| 190 | [Hamed Nuri Goma](https://github.com/HAMEDNGOMA) <sub>&#64;HAMEDNGOMA</sub> | **12** | 24 | <sub>libya</sub> |
+| 178 | [Hamed Nuri Goma](https://github.com/HAMEDNGOMA) <sub>&#64;HAMEDNGOMA</sub> | **13** | 24 | <sub>libya</sub> |
+| 179 | [Feras Ariabi](https://github.com/ferastajuore) <sub>&#64;ferastajuore</sub> | **13** | 23 | <sub>libya</sub> |
+| 180 | [Abdullah Al-jehani](https://github.com/Abdullah-Jehani) <sub>&#64;Abdullah-Jehani</sub> | **13** | 21 | <sub>Benghazi Libya</sub> |
+| 181 | [Ghassan Aljaafri](https://github.com/Ghassan-Aljaafri) <sub>&#64;Ghassan-Aljaafri</sub> | **13** | 14 | <sub>Tripoli, Libya</sub> |
+| 182 | [Abdullah Naseeb](https://github.com/dfangys) <sub>&#64;dfangys</sub> | **13** | 13 | <sub>Libya</sub> |
+| 183 | [Ahmed Rhuma](https://github.com/ahmedrhuma) <sub>&#64;ahmedrhuma</sub> | **13** | 10 | <sub>Tripoli, Libya</sub> |
+| 184 | [Ali Edkymish](https://github.com/aedkymish) <sub>&#64;aedkymish</sub> | **13** | 9 | <sub>Tripoli, Libya</sub> |
+| 185 | [Mohey Asluz](https://github.com/3sluz) <sub>&#64;3sluz</sub> | **13** | 5 | <sub>Tripoli - Libya</sub> |
+| 186 | [A.Mahidwei](https://github.com/Flat-Duck) <sub>&#64;Flat-Duck</sub> | **12** | 66 | <sub>Libya</sub> |
+| 187 | [Ali Saud](https://github.com/Ali-Saud) <sub>&#64;Ali-Saud</sub> | **12** | 48 | <sub>Tripoli, Libya</sub> |
+| 188 | [Aeshah Qalmouz](https://github.com/AshGalm) <sub>&#64;AshGalm</sub> | **12** | 35 | <sub>Libya</sub> |
+| 189 | [Mohamed El-Forgani](https://github.com/elforgaani) <sub>&#64;elforgaani</sub> | **12** | 31 | <sub>Tripoli, Libya</sub> |
+| 190 | [Eslam Hussein](https://github.com/Eslam-Hussein-2027) <sub>&#64;Eslam-Hussein-2027</sub> | **12** | 24 | <sub>Benghazi, Libya</sub> |
 | 191 | [Faysil Alshareef](https://github.com/FaysilAlshareef) <sub>&#64;FaysilAlshareef</sub> | **12** | 22 | <sub>Tripoli, Libya</sub> |
 | 192 | [Mohammed Almazouzi](https://github.com/MoeAlm) <sub>&#64;MoeAlm</sub> | **12** | 21 | <sub>Libya/Zliten</sub> |
 | 193 | [Abdulmlik ben ali](https://github.com/abdulmlik) <sub>&#64;abdulmlik</sub> | **12** | 20 | <sub>Tripoli, Libya</sub> |
@@ -1128,7 +1128,7 @@
 | 486 | [Mansour Omran](https://github.com/elmandodge) <sub>&#64;elmandodge</sub> | **2** | 34 | <sub>Tripoli - Libya</sub> |
 | 487 | [Mohammed Hamza](https://github.com/mohammedhamza123) <sub>&#64;mohammedhamza123</sub> | **2** | 29 | <sub>Libya</sub> |
 | 488 | [Muetaz-balllah](https://github.com/Muetaz-Balllah) <sub>&#64;Muetaz-Balllah</sub> | **2** | 29 | <sub>Libya</sub> |
-| 489 | [ahmed alhrary](https://github.com/alhraryahmed) <sub>&#64;alhraryahmed</sub> | **2** | 25 | <sub>Libya</sub> |
+| 489 | [ahmed alhrary](https://github.com/alhraryahmed) <sub>&#64;alhraryahmed</sub> | **2** | 26 | <sub>Libya</sub> |
 | 490 | [samurai.dev-&#95;-](https://github.com/samurai-dev-pokemon) <sub>&#64;samurai-dev-pokemon</sub> | **2** | 25 | <sub>Tripoli, Libya</sub> |
 | 491 | [Dante.24](https://github.com/Mohamed-Ly) <sub>&#64;Mohamed-Ly</sub> | **2** | 22 | <sub>Libya</sub> |
 | 492 | [هاشم محمد](https://github.com/hashmmohmed466-wq) <sub>&#64;hashmmohmed466-wq</sub> | **2** | 21 | <sub>Libia</sub> |
@@ -1680,7 +1680,7 @@
 | ليبيا | 5 | ▎ | #821 <a href="https://github.com/abdofull">&#64;abdofull</a> |
 | Benghazi - Libya | 4 | ▏ | #31 <a href="https://github.com/hamedelasma">&#64;hamedelasma</a> |
 | libya-benghazi | 4 | ▏ | #144 <a href="https://github.com/alzubair-alojali">&#64;alzubair-alojali</a> |
-| Benghazi Libya | 4 | ▏ | #179 <a href="https://github.com/Abdullah-Jehani">&#64;Abdullah-Jehani</a> |
+| Benghazi Libya | 4 | ▏ | #180 <a href="https://github.com/Abdullah-Jehani">&#64;Abdullah-Jehani</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,348 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 39 of 108 in round 1.
+- **Location discovery:** term 42 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

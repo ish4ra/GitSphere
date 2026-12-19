@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TM.json">JSON</a>
 
 </div>
 
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Shatlyk1011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shatlyk1011/my-best-resources"><b>Shatlyk1011/my-best-resources</b></a><br><sub>A curated set of design resources, component libraries, stock images, and tools to simplify workflows for frontend deve…</sub></td>
-<td align="right"><b>228</b></td>
-<td align="right">40</td>
+<td align="right"><b>229</b></td>
+<td align="right">44</td>
 <td>—</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | Python | 13 | ████████ | 202 | #7 <a href="https://github.com/zeenode/selfbot">zeenode/selfbot</a> |
 | Go | 12 | ███████▍ | 2.8k | #1 <a href="https://github.com/vbauerster/mpb">vbauerster/mpb</a> |
 | JavaScript | 12 | ███████▍ | 159 | #6 <a href="https://github.com/nyansterowo/MongoDB-bot">nyansterowo/MongoDB-bot</a> |
-| No language detected | 10 | ██████▏ | 321 | #2 <a href="https://github.com/Shatlyk1011/my-best-resources">Shatlyk1011/my-best-resources</a> |
+| No language detected | 10 | ██████▏ | 322 | #2 <a href="https://github.com/Shatlyk1011/my-best-resources">Shatlyk1011/my-best-resources</a> |
 | Dart | 10 | ██████▏ | 176 | #5 <a href="https://github.com/kakajansh/echo">kakajansh/echo</a> |
 | PHP | 6 | ███▊ | 64 | #15 <a href="https://github.com/Atamyrat2005/Estate-agency">Atamyrat2005/Estate-agency</a> |
 | HTML | 4 | ██▌ | 31 | #39 <a href="https://github.com/Atamyrat2005/Atamyrat2005.github.io">Atamyrat2005/Atamyrat2005.github.io</a> |

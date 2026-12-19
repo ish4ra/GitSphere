@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/redcell"><b>martian56/redcell</b></a><br><sub>AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the rep…</sub></td>
-<td align="right"><b>525</b></td>
-<td align="right">126</td>
+<td align="right"><b>528</b></td>
+<td align="right">127</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/AfigAliyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AfigAliyev/Cinemax"><b>AfigAliyev/Cinemax</b></a><br><sub>Cinemax is a Movies &amp; TV Shows application for Android.</sub></td>
 <td align="right"><b>264</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td>Kotlin</td>
 </tr>
 <tr>

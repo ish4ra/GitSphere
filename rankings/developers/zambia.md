@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/kalumwe"><img src="https://avatars.githubusercontent.com/u/113726686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalumwe"><b>Kalumba Mweshi</b></a><br><sub>&#64;kalumwe</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">14</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>

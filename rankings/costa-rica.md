@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 484</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;22k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;22k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CR.json">JSON</a>
 
 </div>
 
@@ -60,23 +60,23 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/cafali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cafali/SnapKey"><b>cafali/SnapKey</b></a><br><sub>SnapKey provides a user-friendly Razer Snap Tap/Wooting SOCD alternative, making it accessible across all keyboards!</sub></td>
-<td align="right"><b>516</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">31</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
+<td><img src="https://github.com/r0r0x-xx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity"><b>r0r0x-xx/AeroSpace-Cybersecurity</b></a></td>
+<td align="right"><b>492</b></td>
+<td align="right">48</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/darkguy2008.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkguy2008/parallelshell"><b>darkguy2008/parallelshell</b></a><br><sub>Run multiple shell commands in parallel</sub></td>
 <td align="right"><b>492</b></td>
 <td align="right">45</td>
 <td>CoffeeScript</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><img src="https://github.com/r0r0x-xx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity"><b>r0r0x-xx/AeroSpace-Cybersecurity</b></a></td>
-<td align="right"><b>491</b></td>
-<td align="right">48</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/skylartaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skylartaylor/gbos-vm"><b>skylartaylor/gbos-vm</b></a><br><sub>Run Googlebook OS in a GPU-accelerated VM on Apple Silicon Macs</sub></td>
-<td align="right"><b>278</b></td>
+<td align="right"><b>280</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
@@ -733,14 +733,14 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 20 | ████████ | 4.3k | #2 <a href="https://github.com/Jeffser/Alpaca">Jeffser/Alpaca</a> |
-| No language detected | 17 | ██████▊ | 2.6k | #8 <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity">r0r0x-xx/AeroSpace-Cybersecurity</a> |
+| No language detected | 17 | ██████▊ | 2.6k | #7 <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity">r0r0x-xx/AeroSpace-Cybersecurity</a> |
 | TypeScript | 12 | ████▊ | 4.5k | #1 <a href="https://github.com/glittercowboy/taches-cc-resources">glittercowboy/taches-cc-resources</a> |
 | JavaScript | 8 | ███▎ | 1.7k | #4 <a href="https://github.com/Klerith/mas-talento">Klerith/mas-talento</a> |
 | Java | 5 | ██ | 1.9k | #5 <a href="https://github.com/labexp/osmtracker-android">labexp/osmtracker-android</a> |
 | Dart | 5 | ██ | 907 | #17 <a href="https://github.com/Klerith/animate_do_package">Klerith/animate&#95;do&#95;package</a> |
 | HTML | 5 | ██ | 717 | #27 <a href="https://github.com/glittercowboy/plugin-freedom-system">glittercowboy/plugin-freedom-system</a> |
 | Shell | 4 | █▋ | 1.0k | #11 <a href="https://github.com/Klerith/fernando-skills">Klerith/fernando-skills</a> |
-| C++ | 3 | █▎ | 739 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
+| C++ | 3 | █▎ | 740 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
 | PHP | 3 | █▎ | 730 | #15 <a href="https://github.com/Orphail/laravel-ddd">Orphail/laravel-ddd</a> |
 | Ruby | 3 | █▎ | 563 | #20 <a href="https://github.com/apokalipto/devise_saml_authenticatable">apokalipto/devise&#95;saml&#95;authenticatable</a> |
 | Jupyter Notebook | 2 | ▊ | 545 | #12 <a href="https://github.com/improbabilidades/PyX">improbabilidades/PyX</a> |
@@ -748,7 +748,7 @@
 | CSS | 2 | ▊ | 387 | #23 <a href="https://github.com/Klerith/curso-VSCode">Klerith/curso-VSCode</a> |
 | Lua | 2 | ▊ | 290 | #33 <a href="https://github.com/datwaft/bubbly.nvim">datwaft/bubbly.nvim</a> |
 | Vue | 2 | ▊ | 179 | #85 <a href="https://github.com/simovilab/infobus-web">simovilab/infobus-web</a> |
-| CoffeeScript | 1 | ▍ | 492 | #7 <a href="https://github.com/darkguy2008/parallelshell">darkguy2008/parallelshell</a> |
+| CoffeeScript | 1 | ▍ | 492 | #8 <a href="https://github.com/darkguy2008/parallelshell">darkguy2008/parallelshell</a> |
 | Rust | 1 | ▍ | 139 | #41 <a href="https://github.com/ixpantia/faucet">ixpantia/faucet</a> |
 | C# | 1 | ▍ | 96 | #75 <a href="https://github.com/ElNinjaGaiden/Dapper.DataRepositories">ElNinjaGaiden/Dapper.DataRepositories</a> |
 | Zig | 1 | ▍ | 93 | #80 <a href="https://github.com/gruebite/zzz">gruebite/zzz</a> |

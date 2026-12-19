@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/xusenlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xusenlin/marewood"><b>xusenlin/marewood</b></a><br><sub>🌻marewood is an open source automatic packaging deployment tool for front-end</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 38 | ████████ | 1 | #21 <a href="https://github.com/josuehdasse/Rdata_analysis">josuehdasse/Rdata&#95;analysis</a> |
 | PHP | 29 | ██████▏ | 37 | #11 <a href="https://github.com/platine-php/docx-template">platine-php/docx-template</a> |
-| TypeScript | 10 | ██▏ | 339 | #2 <a href="https://github.com/xusenlin/marewood">xusenlin/marewood</a> |
+| TypeScript | 10 | ██▏ | 338 | #2 <a href="https://github.com/xusenlin/marewood">xusenlin/marewood</a> |
 | JavaScript | 8 | █▋ | 116 | #5 <a href="https://github.com/xusenlin/vue-multiple-pages">xusenlin/vue-multiple-pages</a> |
 | Vue | 3 | ▋ | 475 | #1 <a href="https://github.com/xusenlin/vue-element-ui-admin">xusenlin/vue-element-ui-admin</a> |
 | Jinja | 3 | ▋ | 369 | #3 <a href="https://github.com/Oefenweb/ansible-postfix">Oefenweb/ansible-postfix</a> |

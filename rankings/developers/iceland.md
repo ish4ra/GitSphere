@@ -762,7 +762,7 @@
 | 128 | [🐾](https://github.com/RANDOMLEEUH) <sub>&#64;RANDOMLEEUH</sub> | **80** | 4 | <sub>roblox spot, near bakery / lake…</sub> |
 | 129 | [⸝⸝ GUEST 666](https://github.com/666s-World) <sub>&#64;666s-World</sub> | **80** | 0 | <sub>forsaken area , if not there ei…</sub> |
 | 130 | [Cherishao](https://github.com/Cherishao) <sub>&#64;Cherishao</sub> | **78** | 0 | <sub>Ísland</sub> |
-| 131 | [Ragnar Þór Valgeirsson](https://github.com/rthor) <sub>&#64;rthor</sub> | **77** | 83 | <sub>Reykjavik, Iceland</sub> |
+| 131 | [Ragnar Þór Valgeirsson](https://github.com/rthor) <sub>&#64;rthor</sub> | **76** | 83 | <sub>Reykjavik, Iceland</sub> |
 | 132 | [arnorhs](https://github.com/arnorhs) <sub>&#64;arnorhs</sub> | **76** | 82 | <sub>Iceland</sub> |
 | 133 | [Sverrir Sigmundarson](https://github.com/sverrirs) <sub>&#64;sverrirs</sub> | **76** | 31 | <sub>Reykjavík, Iceland</sub> |
 | 134 | [Regina Ragnarsdottir](https://github.com/rragnarsd) <sub>&#64;rragnarsd</sub> | **75** | 36 | <sub>Iceland</sub> |

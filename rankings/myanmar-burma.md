@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MM.json">JSON</a>
 
 </div>
 
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/MrZXN777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrZXN777/WormGPT-"><b>MrZXN777/WormGPT-</b></a><br><sub>🔥 The WormGPT Ollama UI is complete with: • All 70+ features implemented • 3 revolutionary features (Context Visualize…</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">68</td>
+<td align="right"><b>245</b></td>
+<td align="right">67</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/channyeintun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/channyeintun/next-editor"><b>channyeintun/next-editor</b></a><br><sub>Coding tutorials you can pause, edit, and run. Record a real project as you build it; learners replay it inside a live…</sub></td>
-<td align="right"><b>233</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
@@ -472,24 +472,24 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/ScamsungFonts"><b>KhunHtetzNaing/ScamsungFonts</b></a> <sub>archived</sub><br><sub>Font manager for Samsung Galaxy (OneUI) via System shell or Root.</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">2</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/CVE-2025-53772"><b>sailay1996/CVE-2025-53772</b></a><br><sub>poc for cve-2025-53772</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/sannlynnhtun-coding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannlynnhtun-coding/csharp-course"><b>sannlynnhtun-coding/csharp-course</b></a><br><sub>C# .NET 8 ASP.NET Core Developer</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">6</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/ScamsungFonts"><b>KhunHtetzNaing/ScamsungFonts</b></a> <sub>archived</sub><br><sub>Font manager for Samsung Galaxy (OneUI) via System shell or Root.</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">2</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -740,7 +740,7 @@
 | PHP | 6 | ███▎ | 695 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
 | Java | 5 | ██▋ | 1.3k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
 | C++ | 5 | ██▋ | 712 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
-| Kotlin | 3 | █▋ | 242 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
+| Kotlin | 3 | █▋ | 244 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
 | HTML | 3 | █▋ | 216 | #31 <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook">lwinmoepaing/html-and-css-beginner-to-s…</a> |
 | Shell | 3 | █▋ | 185 | #37 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
 | Dart | 3 | █▋ | 184 | #28 <a href="https://github.com/ko-htut/yoyo-player">ko-htut/yoyo-player</a> |

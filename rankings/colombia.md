@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 563</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 564</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;78k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;78k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CO.json">JSON</a>
 
 </div>
 
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/bancolombia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bancolombia/scaffold-clean-architecture"><b>bancolombia/scaffold-clean-architecture</b></a><br><sub>Gradle plugin to create a clean application in Java that already works, It follows our best practices!</sub></td>
-<td align="right"><b>532</b></td>
+<td align="right"><b>531</b></td>
 <td align="right">198</td>
 <td>Java</td>
 </tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/Gothsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gothsec/dark-minimal"><b>Gothsec/dark-minimal</b></a><br><sub>Official Astro theme portfolio template built with React, TypeScript &amp; Tailwind CSS. Handcrafted with Figma.</sub></td>
-<td align="right"><b>279</b></td>
+<td align="right"><b>280</b></td>
 <td align="right">154</td>
 <td>Astro</td>
 </tr>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/fugazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fugazi/test-automation-skills-agents"><b>fugazi/test-automation-skills-agents</b></a><br><sub>A practical library of agents, instructions, and skills designed specifically for QA Automation Engineers, focusing on…</sub></td>
 <td align="right"><b>279</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -754,7 +754,7 @@
 | Erlang | 1 | ▋ | 299 | #90 <a href="https://github.com/cabol/shards">cabol/shards</a> |
 | Swift | 1 | ▋ | 293 | #92 <a href="https://github.com/andresilvagomez/Localize">andresilvagomez/Localize</a> |
 | CSS | 1 | ▋ | 281 | #95 <a href="https://github.com/teffcode/sass-workshop">teffcode/sass-workshop</a> |
-| Astro | 1 | ▋ | 279 | #96 <a href="https://github.com/Gothsec/dark-minimal">Gothsec/dark-minimal</a> |
+| Astro | 1 | ▋ | 280 | #96 <a href="https://github.com/Gothsec/dark-minimal">Gothsec/dark-minimal</a> |
 
 </details>
 

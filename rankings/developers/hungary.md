@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/akarnokd"><img src="https://avatars.githubusercontent.com/u/1269832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akarnokd"><b>David Karnok</b></a><br><sub>&#64;akarnokd</sub></td>
-<td align="right"><b>1,401</b></td>
+<td align="right"><b>1,402</b></td>
 <td align="right">124</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/tevelee"><img src="https://avatars.githubusercontent.com/u/443078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tevelee"><b>Laszlo Teveli</b></a><br><sub>&#64;tevelee</sub></td>
 <td align="right"><b>157</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>

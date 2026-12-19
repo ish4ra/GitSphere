@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbob9"><b>Jean Baptiste Berlensky O.</b></a><br><sub>&#64;jbob9</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>

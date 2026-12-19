@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/andru255"><img src="https://avatars.githubusercontent.com/u/729789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andru255"><b>Andrés Muñoz</b></a><br><sub>&#64;andru255</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>165</b></td>
 <td align="right">171</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>

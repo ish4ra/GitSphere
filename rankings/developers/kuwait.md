@@ -94,17 +94,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/ayeshakhanh"><img src="https://avatars.githubusercontent.com/u/325342835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayeshakhanh"><b>Ahmad Alzain</b></a><br><sub>&#64;ayeshakhanh</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">15</td>
+<td><sub>Kuwait City, Kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/omsi96"><img src="https://avatars.githubusercontent.com/u/8784343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omsi96"><b>Omar</b></a><br><sub>&#64;omsi96</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">101</td>
 <td><sub>Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/ayeshakhanh"><img src="https://avatars.githubusercontent.com/u/325342835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayeshakhanh"><b>Ahmad Alzain</b></a><br><sub>&#64;ayeshakhanh</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">15</td>
-<td><sub>Kuwait City, Kuwait</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Kuwait City | 48 | ████████ | #12 <a href="https://github.com/ayeshakhanh">&#64;ayeshakhanh</a> |
+| Kuwait City | 48 | ████████ | #11 <a href="https://github.com/ayeshakhanh">&#64;ayeshakhanh</a> |
 | Salmiya | 8 | █▍ | #74 <a href="https://github.com/okhayat">&#64;okhayat</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1679,7 +1679,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,444 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 24 of 32 in round 1.
+- **Location discovery:** term 27 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

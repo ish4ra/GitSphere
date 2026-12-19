@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/ESP32Time"><b>fbiego/ESP32Time</b></a><br><sub>An Arduino library for setting and retrieving internal RTC time on ESP32 boards</sub></td>
 <td align="right"><b>270</b></td>
-<td align="right">47</td>
+<td align="right">46</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -474,20 +474,20 @@
 <td align="right">65</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX-Ultra"><b>Dark-Xploit/CypherX-Ultra</b></a><br><sub>Mini Version of CypherX which is very lightweight and has multi-session support</sub></td>
 <td align="right"><b>256</b></td>
-<td align="right">940</td>
+<td align="right">943</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/xhclintohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhclintohn/Toxic-MD"><b>xhclintohn/Toxic-MD</b></a><br><sub>Simple, Fast Lightweight Baileys Powerd WhatsApp bot multidevice</sub></td>
 <td align="right"><b>245</b></td>
-<td align="right">1,741</td>
+<td align="right">1,748</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/nextjs-dashboard"><b>JohnMwendwa/nextjs-dashboard</b></a><br><sub>An admin dashboard built with Next.js and Tailwind css</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
 </tr>
@@ -528,17 +528,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/s4ntrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s4ntrx/Cybersecurity-Threats-Guide"><b>s4ntrx/Cybersecurity-Threats-Guide</b></a><br><sub>Cybersecurity Threats &amp; Vulnerabilities Guide is a comprehensive educational resource that provides detailed documentat…</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">25</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/jama5262.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jama5262/CarouselView"><b>jama5262/CarouselView</b></a> <sub>archived</sub><br><sub>An android carousel library for RecyclerView</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">49</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/s4ntrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s4ntrx/Cybersecurity-Threats-Guide"><b>s4ntrx/Cybersecurity-Threats-Guide</b></a><br><sub>Cybersecurity Threats &amp; Vulnerabilities Guide is a comprehensive educational resource that provides detailed documentat…</sub></td>
-<td align="right"><b>229</b></td>
-<td align="right">25</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -754,7 +754,7 @@
 | C | 1 | ▋ | 564 | #24 <a href="https://github.com/fbiego/esp32-c3-mini">fbiego/esp32-c3-mini</a> |
 | AutoIt | 1 | ▋ | 449 | #29 <a href="https://github.com/V1V1/OffensiveAutoIt">V1V1/OffensiveAutoIt</a> |
 | Go | 1 | ▋ | 273 | #60 <a href="https://github.com/TralahM/blackhat-go">TralahM/blackhat-go</a> |
-| Java | 1 | ▋ | 230 | #73 <a href="https://github.com/jama5262/CarouselView">jama5262/CarouselView</a> |
+| Java | 1 | ▋ | 230 | #74 <a href="https://github.com/jama5262/CarouselView">jama5262/CarouselView</a> |
 | Blade | 1 | ▋ | 210 | #83 <a href="https://github.com/sammymwangangi/TALL-Dashboard">sammymwangangi/TALL-Dashboard</a> |
 
 </details>

@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/xusenlin"><img src="https://avatars.githubusercontent.com/u/14531906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xusenlin"><b>Selwyn</b></a><br><sub>&#64;xusenlin · 130 followers</sub></td>
+<td><a href="https://github.com/xusenlin"><img src="https://avatars.githubusercontent.com/u/14531906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xusenlin"><b>Selwyn</b></a><br><sub>&#64;xusenlin · 129 followers</sub></td>
 <td align="right"><b>613</b></td>
 <td align="right">571</td>
 <td align="right">2</td>

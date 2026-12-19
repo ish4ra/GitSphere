@@ -6,9 +6,9 @@
 "terms": {"count":126,"fingerprint":"126:363186cc"},
 "termIndex": 0,
 "specIndex": 1,
-"active": null,
+"active": {"term":"Moldova","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-19T12:17:33.669Z","stats":{"pages":6}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":126,"pages":97,"accounts":3586},
+"stats": {"requests":132,"pages":103,"accounts":3886},
 "updatedAt": "2026-12-19T00:09:38.122Z"
 }

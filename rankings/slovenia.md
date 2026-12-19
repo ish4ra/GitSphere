@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
 
 </div>
 
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/Jackysi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jackysi/advancedtomato"><b>Jackysi/advancedtomato</b></a><br><sub>AdvancedTomato firmware repository (Tomato by Shibby fork)</sub></td>
-<td align="right"><b>279</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">69</td>
 <td>—</td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/Vaskivskyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vaskivskyi/ha-asusrouter"><b>Vaskivskyi/ha-asusrouter</b></a><br><sub>Monitor and control your AsusWRT-powered router from Home Assistant</sub></td>
-<td align="right"><b>269</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">32</td>
 <td>Python</td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/IRNAS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNAS/ppk2-api-python"><b>IRNAS/ppk2-api-python</b></a><br><sub>Power Profiling Kit 2 unofficial python api.</sub></td>
-<td align="right"><b>261</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">71</td>
 <td>Python</td>
 </tr>
@@ -628,15 +628,15 @@
 <td align="right">87</td>
 <td><img src="https://github.com/damogranlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damogranlabs/classy_blocks"><b>damogranlabs/classy&#95;blocks</b></a><br><sub>Python classes for easier creation of OpenFOAM&#39;s blockMesh dictionaries.</sub></td>
 <td align="right"><b>240</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/titpetric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titpetric/netdata"><b>titpetric/netdata</b></a> <sub>archived</sub><br><sub>Dockerfile for building netdata</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">77</td>
-<td>Shell</td>
+<td><img src="https://github.com/tfourj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfourj/Palladium"><b>tfourj/Palladium</b></a><br><sub>iOS Media downloader app based on YT-DLP</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">12</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -647,24 +647,24 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/tadejmagajna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tadejmagajna/HereIsWally"><b>tadejmagajna/HereIsWally</b></a><br><sub>Deep learning project that solves Where&#39;s Wally puzzles by finding Wally in an image</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">49</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><img src="https://github.com/cufarvid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cufarvid/lazy-idea"><b>cufarvid/lazy-idea</b></a><br><sub>LazyVim key mappings for JetBrains IDEs. Making IdeaVim feel like home.</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">30</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/tfourj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfourj/Palladium"><b>tfourj/Palladium</b></a><br><sub>iOS Media downloader app based on YT-DLP</sub></td>
+<td align="right">91</td>
+<td><img src="https://github.com/titpetric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titpetric/netdata"><b>titpetric/netdata</b></a> <sub>archived</sub><br><sub>Dockerfile for building netdata</sub></td>
 <td align="right"><b>237</b></td>
-<td align="right">12</td>
-<td>Swift</td>
+<td align="right">76</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/tadejmagajna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tadejmagajna/HereIsWally"><b>tadejmagajna/HereIsWally</b></a><br><sub>Deep learning project that solves Where&#39;s Wally puzzles by finding Wally in an image</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">49</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/zbejas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zbejas/portarius"><b>zbejas/portarius</b></a> <sub>archived</sub><br><sub>Portarius is a free, open-source, cross-platform mobile app that allows you to manage your Portainer sessions.</sub></td>
-<td align="right"><b>229</b></td>
-<td align="right">22</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><img src="https://github.com/blazsolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazsolar/HorizontalPicker"><b>blazsolar/HorizontalPicker</b></a><br><sub>Android widget allowing user to select one item from set of them by swiping left and right.</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">79</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/zbejas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zbejas/portarius"><b>zbejas/portarius</b></a> <sub>archived</sub><br><sub>Portarius is a free, open-source, cross-platform mobile app that allows you to manage your Portainer sessions.</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">22</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -753,9 +753,9 @@
 | Pascal | 1 | ▍ | 515 | #49 <a href="https://github.com/gabr42/OmniThreadLibrary">gabr42/OmniThreadLibrary</a> |
 | TeX | 1 | ▍ | 317 | #66 <a href="https://github.com/andrejbauer/homotopy-type-theory-course">andrejbauer/homotopy-type-theory-course</a> |
 | Nix | 1 | ▍ | 295 | #71 <a href="https://github.com/xtruder/kubenix">xtruder/kubenix</a> |
-| Vim Script | 1 | ▍ | 237 | #91 <a href="https://github.com/cufarvid/lazy-idea">cufarvid/lazy-idea</a> |
+| Vim Script | 1 | ▍ | 238 | #90 <a href="https://github.com/cufarvid/lazy-idea">cufarvid/lazy-idea</a> |
 | HTML | 1 | ▍ | 232 | #95 <a href="https://github.com/litera/jquery-scrollintoview">litera/jquery-scrollintoview</a> |
-| Dart | 1 | ▍ | 229 | #98 <a href="https://github.com/zbejas/portarius">zbejas/portarius</a> |
+| Dart | 1 | ▍ | 228 | #99 <a href="https://github.com/zbejas/portarius">zbejas/portarius</a> |
 
 </details>
 

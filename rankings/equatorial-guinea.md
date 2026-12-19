@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;668 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;669 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GQ.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ntu-aris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntu-aris/ntu_viral_dataset"><b>ntu-aris/ntu&#95;viral&#95;dataset</b></a></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">19</td>
 <td>SCSS</td>
 </tr>
@@ -740,7 +740,7 @@
 | PHP | 7 | ███▏ | 7 | #5 <a href="https://github.com/alexis-ngoyi/hisoka-orm">alexis-ngoyi/hisoka-orm</a> |
 | Dart | 5 | ██▎ | 4 | #14 <a href="https://github.com/alexis-ngoyi/ERP-CLINIC">alexis-ngoyi/ERP-CLINIC</a> |
 | Vue | 4 | █▊ | 4 | #15 <a href="https://github.com/alexis-ngoyi/HBM">alexis-ngoyi/HBM</a> |
-| SCSS | 3 | █▍ | 543 | #1 <a href="https://github.com/ntu-aris/MMAUD">ntu-aris/MMAUD</a> |
+| SCSS | 3 | █▍ | 544 | #1 <a href="https://github.com/ntu-aris/MMAUD">ntu-aris/MMAUD</a> |
 | CSS | 3 | █▍ | 1 | #12 <a href="https://github.com/alexis-ngoyi/dropdown.css">alexis-ngoyi/dropdown.css</a> |
 | Java | 3 | █▍ | 1 | #43 <a href="https://github.com/melitonio/unge-poo">melitonio/unge-poo</a> |
 | Batchfile | 1 | ▌ | 70 | #3 <a href="https://github.com/MinhHuyNTU/windows-activation">MinhHuyNTU/windows-activation</a> |

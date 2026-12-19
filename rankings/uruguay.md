@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/zevarito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zevarito/mixpanel"><b>zevarito/mixpanel</b></a><br><sub>Simple lib to track events in Mixpanel service. It can be used in any rack based framework.</sub></td>
 <td align="right"><b>275</b></td>
-<td align="right">82</td>
+<td align="right">81</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/atarallo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atarallo/TECMINT_MONITOR"><b>atarallo/TECMINT&#95;MONITOR</b></a><br><sub>A Shell Script to Monitor Network, Disk Usage, Uptime, Load Average and RAM Usage in Linux. Originally published on htt…</sub></td>
 <td align="right"><b>252</b></td>
-<td align="right">147</td>
+<td align="right">146</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/RodrigoEspinosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RodrigoEspinosa/gitter-cli"><b>RodrigoEspinosa/gitter-cli</b></a><br><sub>An extremely simple Gitter client for your terminal</sub></td>
-<td align="right"><b>234</b></td>
+<td align="right"><b>235</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/carlosplanchon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlosplanchon/spidercreator"><b>carlosplanchon/spidercreator</b></a><br><sub>Automated web scraping spider generation using Browser Use and LLMs. Streamline the creation of Playwright-based spider…</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>

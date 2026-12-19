@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LV.json">JSON</a>
 
 </div>
 
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/server"><b>ONLYOFFICE/server</b></a><br><sub>The backend server software layer which is the part of ONLYOFFICE Document Server and is the base for all other compone…</sub></td>
 <td align="right"><b>278</b></td>
-<td align="right">374</td>
+<td align="right">375</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -670,29 +670,29 @@
 <td align="right">93</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice.github.io"><b>ONLYOFFICE/onlyoffice.github.io</b></a><br><sub>ONLYOFFICE plugins. Code, resources, and styling for the Plugin Marketplace and Plugins Manager.</sub></td>
 <td align="right"><b>271</b></td>
-<td align="right">517</td>
+<td align="right">518</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/gsamat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamat/amanu"><b>gsamat/amanu</b></a><br><sub>Records and transcribes online meetings. Automatically</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">54</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/ruzrobert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruzrobert/ShowDesktopOneMonitor"><b>ruzrobert/ShowDesktopOneMonitor</b></a><br><sub>Win + D for One Monitor (Show Desktop only for One Monitor)</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">27</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><img src="https://github.com/skibish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skibish/ddns"><b>skibish/ddns</b></a><br><sub>Personal DDNS client with Digital Ocean Networking DNS as backend.</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">24</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/ruzrobert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruzrobert/ShowDesktopOneMonitor"><b>ruzrobert/ShowDesktopOneMonitor</b></a><br><sub>Win + D for One Monitor (Show Desktop only for One Monitor)</sub></td>
+<td align="right"><b>266</b></td>
+<td align="right">27</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -705,7 +705,7 @@
 <td align="right">98</td>
 <td><img src="https://github.com/kj89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kj89/testnet_manuals"><b>kj89/testnet&#95;manuals</b></a></td>
 <td align="right"><b>261</b></td>
-<td align="right">521</td>
+<td align="right">520</td>
 <td>Shell</td>
 </tr>
 <tr>

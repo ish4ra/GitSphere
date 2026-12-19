@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/berachain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berachain/bera-reth"><b>berachain/bera-reth</b></a><br><sub>🐻⛓️ Bera-Reth. A high performance Rust Execution Client for Berachain built on Reth SDK 🐻⛓️</sub></td>
 <td align="right"><b>37</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td>Rust</td>
 </tr>
 <tr>

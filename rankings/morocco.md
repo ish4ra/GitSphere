@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;119k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;119k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MA.json">JSON</a>
 
 </div>
 
@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/AmineSoukara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmineSoukara/amazon-music"><b>AmineSoukara/amazon-music</b></a><br><sub>Amazon Music API, offering metadata, playback, search, and lookups for tracks, albums, artists, playlists, and podcasts…</sub></td>
+<td align="right"><b>506</b></td>
+<td align="right">39</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/yelouafi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yelouafi/petit-dom"><b>yelouafi/petit-dom</b></a><br><sub>minimalist virtual dom library</sub></td>
 <td align="right"><b>506</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/AmineSoukara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmineSoukara/amazon-music"><b>AmineSoukara/amazon-music</b></a><br><sub>Amazon Music API, offering metadata, playback, search, and lookups for tracks, albums, artists, playlists, and podcasts…</sub></td>
-<td align="right"><b>503</b></td>
-<td align="right">39</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/eddami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eddami/nuxt-material-admin"><b>eddami/nuxt-material-admin</b></a><br><sub>Vue-CLI Boilerplate based on Nuxt and vue-material-admin template.</sub></td>
-<td align="right"><b>408</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">146</td>
 <td>Vue</td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/ai-template"><b>yezz123/ai-template</b></a><br><sub>Multi-tenant SaaS boilerplate built on FastAPI &amp; Authx :sparkles:</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/akiyamaSM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akiyamaSM/larapoll"><b>akiyamaSM/larapoll</b></a><br><sub>A Laravel package to manage your polls</sub></td>
 <td align="right"><b>253</b></td>
-<td align="right">58</td>
+<td align="right">57</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/medbounaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medbounaga/deftERP"><b>medbounaga/deftERP</b></a><br><sub>deftERP - Jakarta EE Web Profile (Java EE 7 : JSF, JPA, EJB, CDI, Bean Validation)</sub></td>
-<td align="right"><b>234</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">121</td>
 <td>HTML</td>
 </tr>
@@ -757,7 +757,7 @@
 | Blade | 1 | ▋ | 307 | #72 <a href="https://github.com/sheafui/components">sheafui/components</a> |
 | Astro | 1 | ▋ | 297 | #75 <a href="https://github.com/geeksblabla/geeksblabla.community">geeksblabla/geeksblabla.community</a> |
 | CSS | 1 | ▋ | 244 | #91 <a href="https://github.com/Forstman1/inception-42">Forstman1/inception-42</a> |
-| HTML | 1 | ▋ | 234 | #95 <a href="https://github.com/medbounaga/deftERP">medbounaga/deftERP</a> |
+| HTML | 1 | ▋ | 232 | #95 <a href="https://github.com/medbounaga/deftERP">medbounaga/deftERP</a> |
 
 </details>
 

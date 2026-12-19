@@ -5,7 +5,7 @@
 "country": {"code":"MW","name":"Malawi","slug":"malawi"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":9,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":102,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":46,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":9,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":102,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":46,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNDcyMzg2MDI=","name":"anigrab","nameWithOwner":"ngomile/anigrab","url":"https://github.com/ngomile/anigrab","description":"Anime downloader that is fast and efficient","stars":135,"forks":24,"primaryLanguage":"JavaScript","license":{"spdxId":"Unlicense"},"createdAt":"2020-03-14T08:21:05Z","pushedAt":"2025-02-17T07:08:16Z","archived":false,"owner":{"login":"ngomile","name":"Noel Gomile","type":"User","url":"https://github.com/ngomile","location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTI2MjgzODg=","name":"zerocell","nameWithOwner":"creditdatamw/zerocell","url":"https://github.com/creditdatamw/zerocell","description":"Simple, efficient Excel to POJO library for Java","stars":83,"forks":26,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-11-30T15:35:00Z","pushedAt":"2024-12-12T12:31:05Z","archived":false,"owner":{"login":"creditdatamw","name":"Credit Data CRB","type":"Organization","url":"https://github.com/creditdatamw","location":"Blantyre, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzMTE1ODgwMjM=","name":"Hikvision-fingerprint-webservice","nameWithOwner":"andie23/Hikvision-fingerprint-webservice","url":"https://github.com/andie23/Hikvision-fingerprint-webservice","description":"Program for detecting and capturing fingerprint images from fingerprint recorders","stars":9,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2020-11-10T08:08:05Z","pushedAt":"2021-02-18T14:28:19Z","archived":false,"owner":{"login":"andie23","name":"Andre Mfune","type":"User","url":"https://github.com/andie23","location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOU07G-g","name":"StudyFlow","nameWithOwner":"lawreay/StudyFlow","url":"https://github.com/lawreay/StudyFlow","description":"StudyFlow is an interactive learning platform that transforms studying into a game experience. Students answer educational questions, earn experience points (X…","stars":9,"forks":0,"primaryLanguage":"PHP","license":null,"createdAt":"2026-09-30T11:06:01Z","pushedAt":"2026-10-08T14:18:07Z","archived":false,"owner":{"login":"lawreay","name":"LAWRENCE PHUKA CHIKAPA","type":"User","url":"https://github.com/lawreay","location":"Ntcheu Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "dca07e5100f29929",
-"updatedAt": "2026-12-19T06:52:26.124Z",
+"contentHash": "6f7cb3d27bd75602",
+"updatedAt": "2026-12-19T12:42:21.523Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-19T06:52:26.124Z"
+"generatedAt": "2026-12-19T12:42:21.523Z"
 }

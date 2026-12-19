@@ -304,24 +304,24 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/BhashkarFulara369"><img src="https://avatars.githubusercontent.com/u/89032019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BhashkarFulara369"><b>Bhashkar Fulara</b></a><br><sub>&#64;BhashkarFulara369</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">32</td>
-<td><sub>Terra</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/Ege-Deniz"><img src="https://avatars.githubusercontent.com/u/91334450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ege-Deniz"><b>Ege</b></a><br><sub>&#64;Ege-Deniz</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">9</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/ScriptHUBofficial"><img src="https://avatars.githubusercontent.com/u/106864876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScriptHUBofficial"><b>Script HUB</b></a><br><sub>&#64;ScriptHUBofficial</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">53</td>
 <td><sub>Cyprus , Limassol</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/BhashkarFulara369"><img src="https://avatars.githubusercontent.com/u/89032019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BhashkarFulara369"><b>Bhashkar Fulara</b></a><br><sub>&#64;BhashkarFulara369</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">32</td>
+<td><sub>Terra</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>

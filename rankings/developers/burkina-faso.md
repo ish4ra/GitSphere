@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Heathclifffs"><img src="https://avatars.githubusercontent.com/u/105719415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heathclifffs"><b>Yipene Harold BASSOLE</b></a><br><sub>&#64;Heathclifffs</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">25</td>
 <td><sub>BURKINA FASO</sub></td>
 </tr>
@@ -777,7 +777,7 @@
 | 143 | [DERRA Abdoul Rachide](https://github.com/RachDerra) <sub>&#64;RachDerra</sub> | **5** | 28 | <sub>Ouagadougou</sub> |
 | 144 | [Ezechiel TIBIRI](https://github.com/Ezechiel-Tibiri) <sub>&#64;Ezechiel-Tibiri</sub> | **5** | 26 | <sub>Ouagadougou</sub> |
 | 145 | [Ouedraogo Issaka](https://github.com/ouedraogoissaka00956) <sub>&#64;ouedraogoissaka00956</sub> | **5** | 20 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 146 | [Wendtoin Filomène Tania ZABRE](https://github.com/TaniaW777) <sub>&#64;TaniaW777</sub> | **5** | 18 | <sub>Burkina Faso</sub> |
+| 146 | [Wendtoin Filomène Tania ZABRE](https://github.com/TaniaW777) <sub>&#64;TaniaW777</sub> | **5** | 19 | <sub>Burkina Faso</sub> |
 | 147 | [Tadashi&#95;Hamada](https://github.com/SergeAlain96) <sub>&#64;SergeAlain96</sub> | **5** | 17 | <sub>Bobo-Dioulasso</sub> |
 | 148 | [MANLY Thomas](https://github.com/Thomslionel) <sub>&#64;Thomslionel</sub> | **5** | 17 | <sub>Burkina-Faso</sub> |
 | 149 | [GANGO Siméon](https://github.com/gangosimeon) <sub>&#64;gangosimeon</sub> | **5** | 16 | <sub>Ouagadougou</sub> |

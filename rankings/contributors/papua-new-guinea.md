@@ -116,6 +116,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/Sethsam675"><img src="https://avatars.githubusercontent.com/u/104307838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sethsam675"><b>Seth Sam</b></a><br><sub>&#64;Sethsam675 · 3 followers</sub></td>
+<td align="right"><b>261</b></td>
+<td align="right">201</td>
+<td align="right">56</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/hoiregeno"><img src="https://avatars.githubusercontent.com/u/177592884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoiregeno"><b>Geno Hoire</b></a><br><sub>&#64;hoiregeno · 5 followers</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">236</td>
@@ -124,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/digi4arch424"><img src="https://avatars.githubusercontent.com/u/159387328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digi4arch424"><b>DigiArch 424</b></a><br><sub>&#64;digi4arch424 · 3 followers</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">229</td>
@@ -133,7 +142,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Graham-Boko"><img src="https://avatars.githubusercontent.com/u/132313108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Graham-Boko"><b>Graham-Boko</b></a><br><sub>&#64;Graham-Boko · 0 followers</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">231</td>
@@ -142,7 +151,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Thafundraiser007"><img src="https://avatars.githubusercontent.com/u/164267146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thafundraiser007"><b>Jamill Naipao</b></a><br><sub>&#64;Thafundraiser007 · 1 followers</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">176</td>
@@ -151,7 +160,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/EzraMulaga"><img src="https://avatars.githubusercontent.com/u/140321627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EzraMulaga"><b>Ezra Mulaga</b></a><br><sub>&#64;EzraMulaga · 3 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">169</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/projekt-kombil"><img src="https://avatars.githubusercontent.com/u/65207283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/projekt-kombil"><b>Alefay Kombil</b></a><br><sub>&#64;projekt-kombil · 5 followers</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">213</td>
@@ -169,20 +178,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/ronnisnai-frog"><img src="https://avatars.githubusercontent.com/u/292002763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronnisnai-frog"><b>Ronnis Nai</b></a><br><sub>&#64;ronnisnai-frog · 0 followers</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">192</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/Sethsam675"><img src="https://avatars.githubusercontent.com/u/104307838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sethsam675"><b>Seth Sam</b></a><br><sub>&#64;Sethsam675 · 3 followers</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">154</td>
-<td align="right">41</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1120,8 +1120,8 @@
 | 🥇 | [Neo Malesa](https://github.com/n30dyn4m1c) <sub>&#64;n30dyn4m1c</sub> | **255** | #3 |
 | 🥈 | [PowerX](https://github.com/Learnx-Admin) <sub>&#64;Learnx-Admin</sub> | **134** | #8 |
 | 🥉 | [Jimmy Moses](https://github.com/jm0535) <sub>&#64;jm0535</sub> | **61** | #4 |
-| 4 | [Melky Warinak](https://github.com/myitsolutionspg) <sub>&#64;myitsolutionspg</sub> | **45** | #2 |
-| 5 | [Seth Sam](https://github.com/Sethsam675) <sub>&#64;Sethsam675</sub> | **41** | #18 |
+| 4 | [Seth Sam](https://github.com/Sethsam675) <sub>&#64;Sethsam675</sub> | **56** | #11 |
+| 5 | [Melky Warinak](https://github.com/myitsolutionspg) <sub>&#64;myitsolutionspg</sub> | **45** | #2 |
 | 6 | [John J. Moyor](https://github.com/JMoyorDev) <sub>&#64;JMoyorDev</sub> | **27** | #46 |
 | 7 | [stk-tech](https://github.com/ml-stk) <sub>&#64;ml-stk</sub> | **19** | #9 |
 | 8 | [UPNG Science Research &amp; Innovation Soci…](https://github.com/upngsris) <sub>&#64;upngsris</sub> | **18** | #99 |
@@ -1135,7 +1135,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ezra Mulaga](https://github.com/EzraMulaga) <sub>&#64;EzraMulaga</sub> | **24** | #15 |
+| 🥇 | [Ezra Mulaga](https://github.com/EzraMulaga) <sub>&#64;EzraMulaga</sub> | **24** | #16 |
 | 🥈 | [Melky Warinak](https://github.com/myitsolutionspg) <sub>&#64;myitsolutionspg</sub> | **19** | #2 |
 | 🥉 | [Kyle turnquist](https://github.com/TheQuist1994) <sub>&#64;TheQuist1994</sub> | **6** | #129 |
 | 4 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **4** | #20 |
@@ -1156,8 +1156,8 @@
 | 4 | [Angalbeth Haea](https://github.com/angalbethhaea-pixel) <sub>&#64;angalbethhaea-pixel</sub> | **10** | #108 |
 | 5 | [Neo Malesa](https://github.com/n30dyn4m1c) <sub>&#64;n30dyn4m1c</sub> | **9** | #3 |
 | 6 | [Lock](https://github.com/NotMageLock) <sub>&#64;NotMageLock</sub> | **3** | #51 |
-| 7 | [DigiArch 424](https://github.com/digi4arch424) <sub>&#64;digi4arch424</sub> | **2** | #12 |
-| 8 | [Jamill Naipao](https://github.com/Thafundraiser007) <sub>&#64;Thafundraiser007</sub> | **2** | #14 |
+| 7 | [DigiArch 424](https://github.com/digi4arch424) <sub>&#64;digi4arch424</sub> | **2** | #13 |
+| 8 | [Jamill Naipao](https://github.com/Thafundraiser007) <sub>&#64;Thafundraiser007</sub> | **2** | #15 |
 | 9 | [Christian Augustyn](https://github.com/chrisaugu) <sub>&#64;chrisaugu</sub> | **2** | #26 |
 | 10 | [Emmanuel Jnr Asa](https://github.com/maimaexpress-max) <sub>&#64;maimaexpress-max</sub> | **2** | #124 |
 

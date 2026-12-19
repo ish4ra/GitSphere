@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;88k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;88k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
 
 </div>
 
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/All-Url-Uploader"><b>kalanakt/All-Url-Uploader</b></a><br><sub>A simple telegram Bot, Upload Media File&#124; video To telegram using the direct download link. (youtube, Mediafire, google…</sub></td>
 <td align="right"><b>540</b></td>
-<td align="right">1,094</td>
+<td align="right">1,093</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -305,23 +305,23 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/rockz5555.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockz5555/NFG-Multi-Crack"><b>rockz5555/NFG-Multi-Crack</b></a><br><sub>Ultimate Android Toolkit</sub></td>
-<td align="right"><b>505</b></td>
+<td align="right"><b>504</b></td>
 <td align="right">32</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/my-internet"><b>sameerasw/my-internet</b></a><br><sub>Custom CSS to make the web transparent, beautiful and zen. Main style repo for the Zen Internet add-on</sub></td>
+<td align="right"><b>494</b></td>
+<td align="right">140</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/menukaonline.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/menukaonline/goindex-extended"><b>menukaonline/goindex-extended</b></a><br><sub>A Google Drive Index, which has a lot of extra features, running on Cloudflare Workers.</sub></td>
 <td align="right"><b>493</b></td>
 <td align="right">259</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/my-internet"><b>sameerasw/my-internet</b></a><br><sub>Custom CSS to make the web transparent, beautiful and zen. Main style repo for the Zen Internet add-on</sub></td>
-<td align="right"><b>491</b></td>
-<td align="right">140</td>
-<td>CSS</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -599,36 +599,36 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/miyurudassanayake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miyurudassanayake/sni-injector"><b>miyurudassanayake/sni-injector</b></a><br><sub>SNI Injecting tool for free internet (HTTP Injector)</sub></td>
-<td align="right"><b>278</b></td>
-<td align="right">91</td>
+<td align="right"><b>279</b></td>
+<td align="right">92</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/NavodPeiris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NavodPeiris/speechlib"><b>NavodPeiris/speechlib</b></a><br><sub>Speechlib is a library that unifies speaker diarization, transcription and speaker recognition in a single pipeline to…</sub></td>
+<td align="right"><b>268</b></td>
+<td align="right">26</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/heshanera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heshanera/HealthPlus"><b>heshanera/HealthPlus</b></a><br><sub>A Management System for a Health Care Facility. The system includes Registration of patients, Making appointments, Stor…</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">138</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><img src="https://github.com/NavodPeiris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NavodPeiris/speechlib"><b>NavodPeiris/speechlib</b></a><br><sub>Speechlib is a library that unifies speaker diarization, transcription and speaker recognition in a single pipeline to…</sub></td>
-<td align="right"><b>267</b></td>
-<td align="right">25</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">86</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/url-shortener-app"><b>poorna-soysa/url-shortener-app</b></a><br><sub>This repository contains a n URL Shortener sample application built with .NET 10 , NET Aspire, PostgreSQL</sub></td>
-<td align="right"><b>263</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">98</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/upekshaip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/upekshaip/tg-ytdlp-bot"><b>upekshaip/tg-ytdlp-bot</b></a><br><sub>This is a telegram deployable bot for downloading any private video files from any site (Intergrated with yt-dlp). Also…</sub></td>
-<td align="right"><b>261</b></td>
-<td align="right">129</td>
+<td align="right"><b>260</b></td>
+<td align="right">128</td>
 <td>Python</td>
 </tr>
 <tr>
