@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 440</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 441</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/phunterlau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phunterlau/wangfeng-rnn"><b>phunterlau/wangfeng-rnn</b></a><br><sub>Multi-layer RNN building Wang Feng style lyric</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">81</td>
 <td>Shell</td>
 </tr>
@@ -753,7 +753,7 @@
 | Vue | 1 | ▌ | 410 | #46 <a href="https://github.com/penguin-statistics/frontend-v2">penguin-statistics/frontend-v2</a> |
 | Mathematica | 1 | ▌ | 403 | #48 <a href="https://github.com/szhorvat/MaTeX">szhorvat/MaTeX</a> |
 | C# | 1 | ▌ | 371 | #50 <a href="https://github.com/ncatlin/rgat">ncatlin/rgat</a> |
-| Shell | 1 | ▌ | 330 | #55 <a href="https://github.com/phunterlau/wangfeng-rnn">phunterlau/wangfeng-rnn</a> |
+| Shell | 1 | ▌ | 331 | #55 <a href="https://github.com/phunterlau/wangfeng-rnn">phunterlau/wangfeng-rnn</a> |
 | Solidity | 1 | ▌ | 243 | #76 <a href="https://github.com/imbue-bit/no_JIT">imbue-bit/no&#95;JIT</a> |
 | Jupyter Notebook | 1 | ▌ | 223 | #82 <a href="https://github.com/DahnJ/H3-Pandas">DahnJ/H3-Pandas</a> |
 | OCaml | 1 | ▌ | 215 | #88 <a href="https://github.com/technomancy/grenchman">technomancy/grenchman</a> |

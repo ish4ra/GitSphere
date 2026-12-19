@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 86</sub> | <a href="./developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | <a href="./contributors/u-s-virgin-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 14</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 86</sub> | <a href="./developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 42</sub></a> | <a href="./contributors/u-s-virgin-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 13</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

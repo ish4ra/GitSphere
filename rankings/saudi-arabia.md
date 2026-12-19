@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 438</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 444</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/BDROID"><b>BotolMehedi/BDROID</b></a><br><sub>ANDROID BOTNET &#124; ANDROID RAT &#124; EASY TO USE &#124; EASY TO CONTROL &#124; WITHOUT ROOT &#124; REMOTELY CONTROL ANDROID 2022</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">110</td>
 <td>Python</td>
 </tr>

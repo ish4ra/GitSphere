@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 554</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 560</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/vladislav-karamfilov"><img src="https://avatars.githubusercontent.com/u/3604949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladislav-karamfilov"><b>Vladislav Karamfilov</b></a><br><sub>&#64;vladislav-karamfilov</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">22</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
@@ -775,8 +775,8 @@
 | 141 | [BuddyBoyVilla](https://github.com/BuddyNotFound) <sub>&#64;BuddyNotFound</sub> | **138** | 64 | <sub>Bulgaria</sub> |
 | 142 | [Evlogi](https://github.com/evlogihr) <sub>&#64;evlogihr</sub> | **137** | 20 | <sub>Sofia, Bulgaria</sub> |
 | 143 | [Yordan](https://github.com/ysanatomic) <sub>&#64;ysanatomic</sub> | **137** | 15 | <sub>Bulgaria</sub> |
-| 144 | [Atanas Korchev](https://github.com/akorchev) <sub>&#64;akorchev</sub> | **136** | 7 | <sub>Sofia, Bulgaria</sub> |
-| 145 | [Ivan Rusanov](https://github.com/irusanov) <sub>&#64;irusanov</sub> | **135** | 47 | <sub>Sofia, Bulgaria</sub> |
+| 144 | [Ivan Rusanov](https://github.com/irusanov) <sub>&#64;irusanov</sub> | **136** | 47 | <sub>Sofia, Bulgaria</sub> |
+| 145 | [Atanas Korchev](https://github.com/akorchev) <sub>&#64;akorchev</sub> | **136** | 7 | <sub>Sofia, Bulgaria</sub> |
 | 146 | [Vasil Arnaudov](https://github.com/npocmaka) <sub>&#64;npocmaka</sub> | **135** | 11 | <sub>Sofia,Bulgaria</sub> |
 | 147 | [Tsvetilian Yankov](https://github.com/tsvetilian-ty) <sub>&#64;tsvetilian-ty</sub> | **134** | 24 | <sub>Sofia, Bulgaria</sub> |
 | 148 | [Yanko Rashkov](https://github.com/qceka88) <sub>&#64;qceka88</sub> | **133** | 36 | <sub>Varna, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,148 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,172 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

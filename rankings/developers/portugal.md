@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 528</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -828,8 +828,8 @@
 | 194 | [Alexandre Pinto](https://github.com/alexpnt) <sub>&#64;alexpnt</sub> | **210** | 50 | <sub>Portugal</sub> |
 | 195 | [Erez Rokah](https://github.com/erezrokah) <sub>&#64;erezrokah</sub> | **209** | 163 | <sub>Portugal</sub> |
 | 196 | [Mariane Neiva](https://github.com/marianeneiva) <sub>&#64;marianeneiva</sub> | **209** | 24 | <sub>Aveiro, Portugal</sub> |
-| 197 | [Nuno Cruces](https://github.com/ncruces) <sub>&#64;ncruces</sub> | **207** | 53 | <sub>Lisboa, Portugal</sub> |
-| 198 | [Rodrigo Constanzo](https://github.com/rconstanzo) <sub>&#64;rconstanzo</sub> | **207** | 14 | <sub>Porto, Portugal</sub> |
+| 197 | [Rodrigo Constanzo](https://github.com/rconstanzo) <sub>&#64;rconstanzo</sub> | **207** | 14 | <sub>Porto, Portugal</sub> |
+| 198 | [Nuno Cruces](https://github.com/ncruces) <sub>&#64;ncruces</sub> | **206** | 53 | <sub>Lisboa, Portugal</sub> |
 | 199 | [Juliane Marubayashi](https://github.com/Jumaruba) <sub>&#64;Jumaruba</sub> | **206** | 43 | <sub>Portugal - Porto</sub> |
 | 200 | [António Pedro](https://github.com/antonio-pedro99) <sub>&#64;antonio-pedro99</sub> | **204** | 92 | <sub>Porto, Portugal</sub> |
 | 201 | [Nuno Jesus](https://github.com/Nuno-Jesus) <sub>&#64;Nuno-Jesus</sub> | **204** | 38 | <sub>Porto, Portugal</sub> |
@@ -837,8 +837,8 @@
 | 203 | [ASCorreia](https://github.com/ASCorreia) <sub>&#64;ASCorreia</sub> | **203** | 125 | <sub>Portugal</sub> |
 | 204 | [João Correia](https://github.com/correia-joao) <sub>&#64;correia-joao</sub> | **203** | 8 | <sub>Portugal</sub> |
 | 205 | [Diego Ramos](https://github.com/rdiego26) <sub>&#64;rdiego26</sub> | **202** | 161 | <sub>Braga, Portugal</sub> |
-| 206 | [Duarte Duarte](https://github.com/DDuarte) <sub>&#64;DDuarte</sub> | **201** | 93 | <sub>Portugal</sub> |
-| 207 | [Helder Burato Berto](https://github.com/helderberto) <sub>&#64;helderberto</sub> | **200** | 157 | <sub>Portugal</sub> |
+| 206 | [Helder Burato Berto](https://github.com/helderberto) <sub>&#64;helderberto</sub> | **200** | 158 | <sub>Portugal</sub> |
+| 207 | [Duarte Duarte](https://github.com/DDuarte) <sub>&#64;DDuarte</sub> | **200** | 93 | <sub>Portugal</sub> |
 | 208 | [Gonçalo Silva](https://github.com/goncalossilva) <sub>&#64;goncalossilva</sub> | **199** | 98 | <sub>Porto, Portugal</sub> |
 | 209 | [Lara Simmer](https://github.com/larasimmer) <sub>&#64;larasimmer</sub> | **199** | 29 | <sub>Braga, Portugal</sub> |
 | 210 | [Umberto Griffo](https://github.com/umbertogriffo) <sub>&#64;umbertogriffo</sub> | **199** | 29 | <sub>Lisbon, Portugal</sub> |
@@ -852,9 +852,9 @@
 | 218 | [João Paulo Leite Nascimento](https://github.com/joaopaulolndev) <sub>&#64;joaopaulolndev</sub> | **189** | 37 | <sub>Lisbon - Portugal</sub> |
 | 219 | [DaOfficialWizard](https://github.com/ZanzyTHEbar) <sub>&#64;ZanzyTHEbar</sub> | **188** | 223 | <sub>Portugal</sub> |
 | 220 | [Luís Ferreira](https://github.com/ljmf00) <sub>&#64;ljmf00</sub> | **188** | 182 | <sub>Leiria, Portugal</sub> |
-| 221 | [Daniel Gomes](https://github.com/dcsg) <sub>&#64;dcsg</sub> | **188** | 103 | <sub>Lisbon, Portugal</sub> |
+| 221 | [Luís Bastião Silva](https://github.com/bastiao) <sub>&#64;bastiao</sub> | **188** | 76 | <sub>Aveiro, Portugal</sub> |
 | 222 | [Tiago Conceição](https://github.com/sn4k3) <sub>&#64;sn4k3</sub> | **188** | 54 | <sub>Portugal</sub> |
-| 223 | [Luís Bastião Silva](https://github.com/bastiao) <sub>&#64;bastiao</sub> | **187** | 76 | <sub>Aveiro, Portugal</sub> |
+| 223 | [Daniel Gomes](https://github.com/dcsg) <sub>&#64;dcsg</sub> | **187** | 103 | <sub>Lisbon, Portugal</sub> |
 | 224 | [Fernando Braz](https://github.com/feremabraz) <sub>&#64;feremabraz</sub> | **187** | 30 | <sub>Portugal</sub> |
 | 225 | [Diogo Resende](https://github.com/dresende) <sub>&#64;dresende</sub> | **186** | 91 | <sub>Aveiro, PT</sub> |
 | 226 | [Lucas Vilas-Bôas](https://github.com/lucoiso) <sub>&#64;lucoiso</sub> | **186** | 32 | <sub>Porto, Portugal</sub> |
@@ -944,11 +944,11 @@
 | 302 | [Sandro Machado](https://github.com/SandroMachado) <sub>&#64;SandroMachado</sub> | **147** | 67 | <sub>Braga, Portugal</sub> |
 | 303 | [Roberto Carlos Medina](https://github.com/robertocarlosmedina) <sub>&#64;robertocarlosmedina</sub> | **147** | 47 | <sub>Lisbon, Portugal</sub> |
 | 304 | [Efraim Luís Marcelino](https://github.com/EfraimDeveloper) <sub>&#64;EfraimDeveloper</sub> | **147** | 42 | <sub>Portugal</sub> |
-| 305 | [João Magalhães](https://github.com/joamag) <sub>&#64;joamag</sub> | **146** | 58 | <sub>Porto, Portugal</sub> |
-| 306 | [Jaime Bernardo](https://github.com/jaimecbernardo) <sub>&#64;jaimecbernardo</sub> | **146** | 34 | <sub>Portugal</sub> |
-| 307 | [Thiago Dantas](https://github.com/tdantas) <sub>&#64;tdantas</sub> | **145** | 66 | <sub>Lisbon, Portugal</sub> |
-| 308 | [Vadim Lopatin](https://github.com/buggins) <sub>&#64;buggins</sub> | **145** | 61 | <sub>Porto, Portugal</sub> |
-| 309 | [Ricardo Peres](https://github.com/rjperes) <sub>&#64;rjperes</sub> | **145** | 60 | <sub>Coimbra, Portugal</sub> |
+| 305 | [Jaime Bernardo](https://github.com/jaimecbernardo) <sub>&#64;jaimecbernardo</sub> | **146** | 34 | <sub>Portugal</sub> |
+| 306 | [Thiago Dantas](https://github.com/tdantas) <sub>&#64;tdantas</sub> | **145** | 66 | <sub>Lisbon, Portugal</sub> |
+| 307 | [Vadim Lopatin](https://github.com/buggins) <sub>&#64;buggins</sub> | **145** | 61 | <sub>Porto, Portugal</sub> |
+| 308 | [Ricardo Peres](https://github.com/rjperes) <sub>&#64;rjperes</sub> | **145** | 60 | <sub>Coimbra, Portugal</sub> |
+| 309 | [João Magalhães](https://github.com/joamag) <sub>&#64;joamag</sub> | **145** | 58 | <sub>Porto, Portugal</sub> |
 | 310 | [André Clérigo](https://github.com/andreclerigo) <sub>&#64;andreclerigo</sub> | **145** | 35 | <sub>Leiria, Portugal</sub> |
 | 311 | [Miguel Andrade](https://github.com/miguelcobain) <sub>&#64;miguelcobain</sub> | **144** | 211 | <sub>Portugal</sub> |
 | 312 | [Fabrizio Rinaldi](https://github.com/linuz90) <sub>&#64;linuz90</sub> | **144** | 23 | <sub>Lisbon, Portugal</sub> |
@@ -978,9 +978,9 @@
 | 336 | [Geo Carncross](https://github.com/geocar) <sub>&#64;geocar</sub> | **137** | 73 | <sub>Portugal</sub> |
 | 337 | [Ana Paula Carneiro](https://github.com/anacsv) <sub>&#64;anacsv</sub> | **137** | 24 | <sub>Oporto - Portugal</sub> |
 | 338 | [Telmo Goncalves](https://github.com/0xtelmo) <sub>&#64;0xtelmo</sub> | **137** | 18 | <sub>Portugal</sub> |
-| 339 | [Lucio Paiva](https://github.com/luciopaiva) <sub>&#64;luciopaiva</sub> | **136** | 176 | <sub>Lisbon, Portugal</sub> |
-| 340 | [José Duarte](https://github.com/jmg-duarte) <sub>&#64;jmg-duarte</sub> | **136** | 75 | <sub>Portugal</sub> |
-| 341 | [Rafael Nunes Verger](https://github.com/rafaelverger) <sub>&#64;rafaelverger</sub> | **136** | 23 | <sub>Porto, Portugal</sub> |
+| 339 | [José Duarte](https://github.com/jmg-duarte) <sub>&#64;jmg-duarte</sub> | **136** | 75 | <sub>Portugal</sub> |
+| 340 | [Rafael Nunes Verger](https://github.com/rafaelverger) <sub>&#64;rafaelverger</sub> | **136** | 23 | <sub>Porto, Portugal</sub> |
+| 341 | [Lucio Paiva](https://github.com/luciopaiva) <sub>&#64;luciopaiva</sub> | **135** | 176 | <sub>Lisbon, Portugal</sub> |
 | 342 | [Gonçalo L. Fernandes](https://github.com/ltarkker) <sub>&#64;ltarkker</sub> | **135** | 72 | <sub>Porto, Portugal</sub> |
 | 343 | [Nico Flaig](https://github.com/nflaig) <sub>&#64;nflaig</sub> | **134** | 114 | <sub>Portugal</sub> |
 | 344 | [Alexey Zakhlestin](https://github.com/indeyets) <sub>&#64;indeyets</sub> | **134** | 90 | <sub>Lisbon, Portugal</sub> |
@@ -1303,37 +1303,37 @@
 | 653 | [Viacheslav Pleshkov](https://github.com/viacheslavpleshkov) <sub>&#64;viacheslavpleshkov</sub> | **84** | 13 | <sub>Lisbon, Portugal</sub> |
 | 654 | [Caio Ragazzi](https://github.com/CaioRagazzi) <sub>&#64;CaioRagazzi</sub> | **83** | 173 | <sub>Porto, Portugal</sub> |
 | 655 | [Almeida](https://github.com/almeidx) <sub>&#64;almeidx</sub> | **83** | 123 | <sub>Portugal</sub> |
-| 656 | [inkeliz](https://github.com/inkeliz) <sub>&#64;inkeliz</sub> | **83** | 100 | <sub>Portugal</sub> |
-| 657 | [André Freitas](https://github.com/andrefreitas) <sub>&#64;andrefreitas</sub> | **83** | 80 | <sub>Porto and Madeira, Portugal</sub> |
-| 658 | [João Freitas](https://github.com/joaomagfreitas) <sub>&#64;joaomagfreitas</sub> | **83** | 79 | <sub>Porto, Portugal</sub> |
-| 659 | [Alexandre Ferreira](https://github.com/alexjorgef) <sub>&#64;alexjorgef</sub> | **83** | 67 | <sub>Portugal</sub> |
-| 660 | [Harry](https://github.com/HarryVasanth) <sub>&#64;HarryVasanth</sub> | **83** | 64 | <sub>Portugal</sub> |
-| 661 | [Nathan Carrilho](https://github.com/nathancarrilho) <sub>&#64;nathancarrilho</sub> | **83** | 60 | <sub>Lisbon - Portugal</sub> |
-| 662 | [Ruben Branco](https://github.com/RubenBranco) <sub>&#64;RubenBranco</sub> | **83** | 47 | <sub>Lisbon, Portugal</sub> |
-| 663 | [Luís Pereira](https://github.com/lumafepe) <sub>&#64;lumafepe</sub> | **83** | 45 | <sub>Portugal</sub> |
-| 664 | [Ricardo Esteves](https://github.com/RicardoGEsteves) <sub>&#64;RicardoGEsteves</sub> | **83** | 43 | <sub>Lisbon, PT</sub> |
-| 665 | [Ivo Pereira](https://github.com/IvoPereira) <sub>&#64;IvoPereira</sub> | **83** | 39 | <sub>Portugal</sub> |
-| 666 | [Raziel Rodrigues](https://github.com/RazielRodrigues) <sub>&#64;RazielRodrigues</sub> | **83** | 38 | <sub>Lisbon, Portugal</sub> |
-| 667 | [Andy](https://github.com/AndyAiCardputer) <sub>&#64;AndyAiCardputer</sub> | **83** | 14 | <sub>Portugal</sub> |
-| 668 | [Diogo Rebelo](https://github.com/purp172) <sub>&#64;purp172</sub> | **83** | 9 | <sub>Braga, Portugal</sub> |
-| 669 | [Bruno França](https://github.com/brunoffranca) <sub>&#64;brunoffranca</sub> | **83** | 0 | <sub>Portugal</sub> |
-| 670 | [José Pedro Dias](https://github.com/JosePedroDias) <sub>&#64;JosePedroDias</sub> | **82** | 203 | <sub>Lisbon, Portugal</sub> |
-| 671 | [Bruno Ferreira](https://github.com/bmbferreira) <sub>&#64;bmbferreira</sub> | **82** | 156 | <sub>Lisbon, Portugal</sub> |
-| 672 | [GigaHierz](https://github.com/GigaHierz) <sub>&#64;GigaHierz</sub> | **82** | 85 | <sub>Lisbon, Portugal</sub> |
-| 673 | [Miguel Coquet](https://github.com/mcoquet) <sub>&#64;mcoquet</sub> | **82** | 64 | <sub>Faro, Portugal</sub> |
-| 674 | [Renata Maçãs](https://github.com/macasrenata) <sub>&#64;macasrenata</sub> | **82** | 61 | <sub>Portugal</sub> |
-| 675 | [João Vilaça](https://github.com/machadovilaca) <sub>&#64;machadovilaca</sub> | **82** | 50 | <sub>Portugal</sub> |
-| 676 | [Rafael Ferreira](https://github.com/rafaelferreirapt) <sub>&#64;rafaelferreirapt</sub> | **82** | 49 | <sub>Portugal</sub> |
-| 677 | [Gonçalo Marantes](https://github.com/Marantesss) <sub>&#64;Marantesss</sub> | **82** | 40 | <sub>Porto, Portugal</sub> |
-| 678 | [Simão Belchior](https://github.com/simaob) <sub>&#64;simaob</sub> | **82** | 40 | <sub>Porto, Portugal</sub> |
-| 679 | [Arthur Dimas](https://github.com/victor4rthur) <sub>&#64;victor4rthur</sub> | **82** | 39 | <sub>Portugal</sub> |
-| 680 | [Nelson Neves](https://github.com/nneves) <sub>&#64;nneves</sub> | **82** | 28 | <sub>Faro, Algarve, Portugal</sub> |
-| 681 | [Anatólio](https://github.com/AshParker19) <sub>&#64;AshParker19</sub> | **82** | 15 | <sub>Lisbon, Portugal</sub> |
-| 682 | [ivopbernardo](https://github.com/ivopbernardo) <sub>&#64;ivopbernardo</sub> | **82** | 13 | <sub>Lisbon, Portugal</sub> |
-| 683 | [João Miguel franco da silva](https://github.com/Joao7-w7) <sub>&#64;Joao7-w7</sub> | **82** | 11 | <sub>Portugal</sub> |
-| 684 | [Stephane Daury](https://github.com/stephdau) <sub>&#64;stephdau</sub> | **82** | 4 | <sub>Ericeira, Portugal</sub> |
-| 685 | [Michel Melo](https://github.com/michelmelo) <sub>&#64;michelmelo</sub> | **81** | 278 | <sub>Portugal</sub> |
-| 686 | [Joel Calado](https://github.com/jcalado) <sub>&#64;jcalado</sub> | **81** | 143 | <sub>Portugal</sub> |
+| 656 | [André Freitas](https://github.com/andrefreitas) <sub>&#64;andrefreitas</sub> | **83** | 80 | <sub>Porto and Madeira, Portugal</sub> |
+| 657 | [João Freitas](https://github.com/joaomagfreitas) <sub>&#64;joaomagfreitas</sub> | **83** | 79 | <sub>Porto, Portugal</sub> |
+| 658 | [Alexandre Ferreira](https://github.com/alexjorgef) <sub>&#64;alexjorgef</sub> | **83** | 67 | <sub>Portugal</sub> |
+| 659 | [Harry](https://github.com/HarryVasanth) <sub>&#64;HarryVasanth</sub> | **83** | 64 | <sub>Portugal</sub> |
+| 660 | [Nathan Carrilho](https://github.com/nathancarrilho) <sub>&#64;nathancarrilho</sub> | **83** | 60 | <sub>Lisbon - Portugal</sub> |
+| 661 | [Ruben Branco](https://github.com/RubenBranco) <sub>&#64;RubenBranco</sub> | **83** | 47 | <sub>Lisbon, Portugal</sub> |
+| 662 | [Luís Pereira](https://github.com/lumafepe) <sub>&#64;lumafepe</sub> | **83** | 45 | <sub>Portugal</sub> |
+| 663 | [Ricardo Esteves](https://github.com/RicardoGEsteves) <sub>&#64;RicardoGEsteves</sub> | **83** | 43 | <sub>Lisbon, PT</sub> |
+| 664 | [Ivo Pereira](https://github.com/IvoPereira) <sub>&#64;IvoPereira</sub> | **83** | 39 | <sub>Portugal</sub> |
+| 665 | [Raziel Rodrigues](https://github.com/RazielRodrigues) <sub>&#64;RazielRodrigues</sub> | **83** | 38 | <sub>Lisbon, Portugal</sub> |
+| 666 | [Andy](https://github.com/AndyAiCardputer) <sub>&#64;AndyAiCardputer</sub> | **83** | 14 | <sub>Portugal</sub> |
+| 667 | [Diogo Rebelo](https://github.com/purp172) <sub>&#64;purp172</sub> | **83** | 9 | <sub>Braga, Portugal</sub> |
+| 668 | [Bruno França](https://github.com/brunoffranca) <sub>&#64;brunoffranca</sub> | **83** | 0 | <sub>Portugal</sub> |
+| 669 | [José Pedro Dias](https://github.com/JosePedroDias) <sub>&#64;JosePedroDias</sub> | **82** | 203 | <sub>Lisbon, Portugal</sub> |
+| 670 | [Bruno Ferreira](https://github.com/bmbferreira) <sub>&#64;bmbferreira</sub> | **82** | 156 | <sub>Lisbon, Portugal</sub> |
+| 671 | [GigaHierz](https://github.com/GigaHierz) <sub>&#64;GigaHierz</sub> | **82** | 85 | <sub>Lisbon, Portugal</sub> |
+| 672 | [Miguel Coquet](https://github.com/mcoquet) <sub>&#64;mcoquet</sub> | **82** | 64 | <sub>Faro, Portugal</sub> |
+| 673 | [Renata Maçãs](https://github.com/macasrenata) <sub>&#64;macasrenata</sub> | **82** | 61 | <sub>Portugal</sub> |
+| 674 | [João Vilaça](https://github.com/machadovilaca) <sub>&#64;machadovilaca</sub> | **82** | 50 | <sub>Portugal</sub> |
+| 675 | [Rafael Ferreira](https://github.com/rafaelferreirapt) <sub>&#64;rafaelferreirapt</sub> | **82** | 49 | <sub>Portugal</sub> |
+| 676 | [Gonçalo Marantes](https://github.com/Marantesss) <sub>&#64;Marantesss</sub> | **82** | 40 | <sub>Porto, Portugal</sub> |
+| 677 | [Simão Belchior](https://github.com/simaob) <sub>&#64;simaob</sub> | **82** | 40 | <sub>Porto, Portugal</sub> |
+| 678 | [Arthur Dimas](https://github.com/victor4rthur) <sub>&#64;victor4rthur</sub> | **82** | 39 | <sub>Portugal</sub> |
+| 679 | [Nelson Neves](https://github.com/nneves) <sub>&#64;nneves</sub> | **82** | 28 | <sub>Faro, Algarve, Portugal</sub> |
+| 680 | [Anatólio](https://github.com/AshParker19) <sub>&#64;AshParker19</sub> | **82** | 15 | <sub>Lisbon, Portugal</sub> |
+| 681 | [ivopbernardo](https://github.com/ivopbernardo) <sub>&#64;ivopbernardo</sub> | **82** | 13 | <sub>Lisbon, Portugal</sub> |
+| 682 | [João Miguel franco da silva](https://github.com/Joao7-w7) <sub>&#64;Joao7-w7</sub> | **82** | 11 | <sub>Portugal</sub> |
+| 683 | [Stephane Daury](https://github.com/stephdau) <sub>&#64;stephdau</sub> | **82** | 4 | <sub>Ericeira, Portugal</sub> |
+| 684 | [Michel Melo](https://github.com/michelmelo) <sub>&#64;michelmelo</sub> | **81** | 278 | <sub>Portugal</sub> |
+| 685 | [Joel Calado](https://github.com/jcalado) <sub>&#64;jcalado</sub> | **81** | 143 | <sub>Portugal</sub> |
+| 686 | [inkeliz](https://github.com/inkeliz) <sub>&#64;inkeliz</sub> | **81** | 100 | <sub>Portugal</sub> |
 | 687 | [Thiago Brezinski](https://github.com/thiagobrez) <sub>&#64;thiagobrez</sub> | **81** | 97 | <sub>Porto, Portugal</sub> |
 | 688 | [Matheus Cruz Rocha](https://github.com/matheusrocha89) <sub>&#64;matheusrocha89</sub> | **81** | 76 | <sub>Porto, Portugal.</sub> |
 | 689 | [António Almeida](https://github.com/promatik) <sub>&#64;promatik</sub> | **81** | 61 | <sub>Porto, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,118 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,117 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

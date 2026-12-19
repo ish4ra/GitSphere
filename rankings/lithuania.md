@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/rokups.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokups/hello-vue-django"><b>rokups/hello-vue-django</b></a> <sub>archived</sub><br><sub>vuejs and Django integration with hot code reload. Dont use this, use https://github.com/NdagiStanley/vue-django or htt…</sub></td>
 <td align="right"><b>329</b></td>
-<td align="right">92</td>
+<td align="right">90</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/bring-shrubbery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bring-shrubbery/squircle-js"><b>bring-shrubbery/squircle-js</b></a><br><sub>A squircle element for your favourite frontend framework!</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">17</td>
 <td>MDX</td>
 </tr>
@@ -757,7 +757,7 @@
 | CoffeeScript | 1 | ▋ | 447 | #63 <a href="https://github.com/Nedomas/databound">Nedomas/databound</a> |
 | Clojure | 1 | ▋ | 377 | #74 <a href="https://github.com/zmedelis/bosquet">zmedelis/bosquet</a> |
 | Jupyter Notebook | 1 | ▋ | 368 | #79 <a href="https://github.com/Miceuz/PlantWateringAlarm">Miceuz/PlantWateringAlarm</a> |
-| MDX | 1 | ▋ | 325 | #91 <a href="https://github.com/bring-shrubbery/squircle-js">bring-shrubbery/squircle-js</a> |
+| MDX | 1 | ▋ | 326 | #91 <a href="https://github.com/bring-shrubbery/squircle-js">bring-shrubbery/squircle-js</a> |
 
 </details>
 

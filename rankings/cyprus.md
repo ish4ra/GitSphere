@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 510</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;196k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;196k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
 
 </div>
 
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/blitzarx1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blitzarx1/egui_graphs"><b>blitzarx1/egui&#95;graphs</b></a><br><sub>Interactive graph visualization widget for rust powered by egui and petgraph</sub></td>
-<td align="right"><b>718</b></td>
+<td align="right"><b>720</b></td>
 <td align="right">76</td>
 <td>Rust</td>
 </tr>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/v4rl-ucy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/v4rl-ucy/ccm_slam"><b>v4rl-ucy/ccm&#95;slam</b></a><br><sub>CCM-SLAM: Robust and Efficient Centralized Collaborative Monocular SLAM for Robotic Teams</sub></td>
 <td align="right"><b>647</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -689,31 +689,31 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/nival.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nival/Blitzkrieg"><b>nival/Blitzkrieg</b></a><br><sub>Blitzkrieg is a 2003 real-time tactics video game based on the events of World War II and the first title in the Blitzk…</sub></td>
+<td align="right"><b>336</b></td>
+<td align="right">63</td>
+<td>Rich Text Format</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/vadimpronin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vadimpronin/guacamole-lite"><b>vadimpronin/guacamole-lite</b></a><br><sub>Node.js library for creating Guacamole-compatible servers. Guacamole is a RDP/VNC/SSH/Telnet client for HTML5 browsers.</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">94</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/nival.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nival/Blitzkrieg"><b>nival/Blitzkrieg</b></a><br><sub>Blitzkrieg is a 2003 real-time tactics video game based on the events of World War II and the first title in the Blitzk…</sub></td>
-<td align="right"><b>335</b></td>
-<td align="right">62</td>
-<td>Rich Text Format</td>
+<td align="right">98</td>
+<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForMac"><b>AdguardTeam/AdguardForMac</b></a><br><sub>Open bug tracker for Mac version of AdGuard</sub></td>
+<td align="right"><b>334</b></td>
+<td align="right">18</td>
+<td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/blackhatethicalhacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackhatethicalhacking/TerminatorZ"><b>blackhatethicalhacking/TerminatorZ</b></a><br><sub>TerminatorZ is a highly sophisticated and efficient Offensive CVE Exploitation Framework that scans for top potential v…</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">45</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForMac"><b>AdguardTeam/AdguardForMac</b></a><br><sub>Open bug tracker for Mac version of AdGuard</sub></td>
-<td align="right"><b>333</b></td>
-<td align="right">18</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -753,7 +753,7 @@
 | SCSS | 1 | ▋ | 578 | #51 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
 | Lua | 1 | ▋ | 473 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |
 | Groovy | 1 | ▋ | 385 | #80 <a href="https://github.com/jk1/Gradle-License-Report">jk1/Gradle-License-Report</a> |
-| Rich Text Format | 1 | ▋ | 335 | #97 <a href="https://github.com/nival/Blitzkrieg">nival/Blitzkrieg</a> |
+| Rich Text Format | 1 | ▋ | 336 | #96 <a href="https://github.com/nival/Blitzkrieg">nival/Blitzkrieg</a> |
 | CSS | 1 | ▋ | 331 | #100 <a href="https://github.com/arturpanteleev/backendinterview">arturpanteleev/backendinterview</a> |
 
 </details>

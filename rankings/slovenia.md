@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 481</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 488</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
 
 </div>
 
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/OpenHabitTracker"><b>Jinjinov/OpenHabitTracker</b></a><br><sub>Free, open source habit tracker with notes and tasks, for Web, Windows, Linux, Android, iOS, macOS and self-hosted. Bui…</sub></td>
+<td align="right"><b>317</b></td>
+<td align="right">30</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/andrejbauer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrejbauer/homotopy-type-theory-course"><b>andrejbauer/homotopy-type-theory-course</b></a><br><sub>A course on homotopy theory and type theory, taught jointly with Jaka Smrekar</sub></td>
 <td align="right"><b>317</b></td>
 <td align="right">8</td>
 <td>TeX</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/OpenHabitTracker"><b>Jinjinov/OpenHabitTracker</b></a><br><sub>Free, open source habit tracker with notes and tasks, for Web, Windows, Linux, Android, iOS, macOS and self-hosted. Bui…</sub></td>
-<td align="right"><b>315</b></td>
-<td align="right">29</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -751,7 +751,7 @@
 | Cuda | 1 | ▍ | 729 | #34 <a href="https://github.com/jzbontar/mc-cnn">jzbontar/mc-cnn</a> |
 | CoffeeScript | 1 | ▍ | 712 | #38 <a href="https://github.com/alekseykulikov/backbone-offline">alekseykulikov/backbone-offline</a> |
 | Pascal | 1 | ▍ | 515 | #49 <a href="https://github.com/gabr42/OmniThreadLibrary">gabr42/OmniThreadLibrary</a> |
-| TeX | 1 | ▍ | 317 | #65 <a href="https://github.com/andrejbauer/homotopy-type-theory-course">andrejbauer/homotopy-type-theory-course</a> |
+| TeX | 1 | ▍ | 317 | #66 <a href="https://github.com/andrejbauer/homotopy-type-theory-course">andrejbauer/homotopy-type-theory-course</a> |
 | Nix | 1 | ▍ | 295 | #71 <a href="https://github.com/xtruder/kubenix">xtruder/kubenix</a> |
 | Vim Script | 1 | ▍ | 237 | #91 <a href="https://github.com/cufarvid/lazy-idea">cufarvid/lazy-idea</a> |
 | HTML | 1 | ▍ | 232 | #95 <a href="https://github.com/litera/jquery-scrollintoview">litera/jquery-scrollintoview</a> |

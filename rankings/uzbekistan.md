@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 437</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 441</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/iva-agent"><b>smixs/iva-agent</b></a><br><sub>AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">78</td>
+<td align="right"><b>325</b></td>
+<td align="right">80</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 437</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 442</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/jlcarrascof"><img src="https://avatars.githubusercontent.com/u/86327867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlcarrascof"><b>Javier Jesus Martínez Fariñas</b></a><br><sub>&#64;jlcarrascof</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>186</b></td>
 <td align="right">272</td>
 <td><sub>Venezuela.</sub></td>
 </tr>
@@ -985,19 +985,19 @@
 | 343 | [Luis Ochoa](https://github.com/xiul) <sub>&#64;xiul</sub> | **26** | 20 | <sub>Venezuela</sub> |
 | 344 | [NightmareFox](https://github.com/NightmareFox12) <sub>&#64;NightmareFox12</sub> | **26** | 19 | <sub>Venezuela</sub> |
 | 345 | [Juancarlo Añez](https://github.com/apalala) <sub>&#64;apalala</sub> | **26** | 18 | <sub>Venezuela</sub> |
-| 346 | [Joseph Quevedo](https://github.com/dewstend) <sub>&#64;dewstend</sub> | **26** | 10 | <sub>Venezuela</sub> |
-| 347 | [Luis Enrique Rodríguez Cheng](https://github.com/luuissroodri) <sub>&#64;luuissroodri</sub> | **26** | 4 | <sub>Venezuela</sub> |
-| 348 | [Víctor Díaz](https://github.com/diazvictor) <sub>&#64;diazvictor</sub> | **25** | 60 | <sub>Venezuela</sub> |
-| 349 | [oswaldo jose anzola gutierrez](https://github.com/rapanuti) <sub>&#64;rapanuti</sub> | **25** | 57 | <sub>Venezuela</sub> |
-| 350 | [Gregori Yepez](https://github.com/greghades) <sub>&#64;greghades</sub> | **25** | 53 | <sub>Yaritagua Yaracuy, Venezuela.</sub> |
-| 351 | [Orlando Curieles](https://github.com/ocurieles) <sub>&#64;ocurieles</sub> | **25** | 52 | <sub>Venezuela</sub> |
-| 352 | [Rafael Delgado](https://github.com/rafael1delgado) <sub>&#64;rafael1delgado</sub> | **25** | 47 | <sub>Venezuela</sub> |
-| 353 | [Jose Latines](https://github.com/joselatines) <sub>&#64;joselatines</sub> | **25** | 33 | <sub>Venezuela</sub> |
-| 354 | [Hermes Sanchez](https://github.com/Levitaxl) <sub>&#64;Levitaxl</sub> | **25** | 33 | <sub>Venezuela</sub> |
-| 355 | [Emilio Ochoa](https://github.com/emilioaor) <sub>&#64;emilioaor</sub> | **25** | 31 | <sub>Venezuela</sub> |
-| 356 | [EDBC&#95;REPO](https://github.com/EDBCREPO) <sub>&#64;EDBCREPO</sub> | **25** | 24 | <sub>Caracas - Venezuela</sub> |
-| 357 | [Leonardo Lopez](https://github.com/lpzzlnrd) <sub>&#64;lpzzlnrd</sub> | **25** | 23 | <sub>Venezuela</sub> |
-| 358 | [Engelbert Vizcaya](https://github.com/engeldlgado) <sub>&#64;engeldlgado</sub> | **25** | 17 | <sub>Venezuela</sub> |
+| 346 | [Engelbert Vizcaya](https://github.com/engeldlgado) <sub>&#64;engeldlgado</sub> | **26** | 17 | <sub>Venezuela</sub> |
+| 347 | [Joseph Quevedo](https://github.com/dewstend) <sub>&#64;dewstend</sub> | **26** | 10 | <sub>Venezuela</sub> |
+| 348 | [Luis Enrique Rodríguez Cheng](https://github.com/luuissroodri) <sub>&#64;luuissroodri</sub> | **26** | 4 | <sub>Venezuela</sub> |
+| 349 | [Víctor Díaz](https://github.com/diazvictor) <sub>&#64;diazvictor</sub> | **25** | 60 | <sub>Venezuela</sub> |
+| 350 | [oswaldo jose anzola gutierrez](https://github.com/rapanuti) <sub>&#64;rapanuti</sub> | **25** | 57 | <sub>Venezuela</sub> |
+| 351 | [Gregori Yepez](https://github.com/greghades) <sub>&#64;greghades</sub> | **25** | 53 | <sub>Yaritagua Yaracuy, Venezuela.</sub> |
+| 352 | [Orlando Curieles](https://github.com/ocurieles) <sub>&#64;ocurieles</sub> | **25** | 52 | <sub>Venezuela</sub> |
+| 353 | [Rafael Delgado](https://github.com/rafael1delgado) <sub>&#64;rafael1delgado</sub> | **25** | 47 | <sub>Venezuela</sub> |
+| 354 | [Jose Latines](https://github.com/joselatines) <sub>&#64;joselatines</sub> | **25** | 33 | <sub>Venezuela</sub> |
+| 355 | [Hermes Sanchez](https://github.com/Levitaxl) <sub>&#64;Levitaxl</sub> | **25** | 33 | <sub>Venezuela</sub> |
+| 356 | [Emilio Ochoa](https://github.com/emilioaor) <sub>&#64;emilioaor</sub> | **25** | 31 | <sub>Venezuela</sub> |
+| 357 | [EDBC&#95;REPO](https://github.com/EDBCREPO) <sub>&#64;EDBCREPO</sub> | **25** | 24 | <sub>Caracas - Venezuela</sub> |
+| 358 | [Leonardo Lopez](https://github.com/lpzzlnrd) <sub>&#64;lpzzlnrd</sub> | **25** | 23 | <sub>Venezuela</sub> |
 | 359 | [Manuel Henriquez](https://github.com/manuelhm1993) <sub>&#64;manuelhm1993</sub> | **25** | 14 | <sub>Maracaibo. Venezuela</sub> |
 | 360 | [Anthony Barrios](https://github.com/anthxnyR) <sub>&#64;anthxnyR</sub> | **25** | 7 | <sub>Venezuela</sub> |
 | 361 | [Elias Martinez](https://github.com/EdmonGraft) <sub>&#64;EdmonGraft</sub> | **25** | 4 | <sub>Venezuela</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,066 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,079 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

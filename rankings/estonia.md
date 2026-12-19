@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/zone-eu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zone-eu/zone-mta"><b>zone-eu/zone-mta</b></a><br><sub>📤 Modern outbound MTA cross platform and extendable server application</sub></td>
 <td align="right"><b>677</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -556,24 +556,24 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
+<td align="right"><b>653</b></td>
+<td align="right">35</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/ukupat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ukupat/trolol"><b>ukupat/trolol</b></a><br><sub>Troll your friends with simple commands AS QUICKLY AS POSSIBLE</sub></td>
 <td align="right"><b>653</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/daniilrobnikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daniilrobnikov/vits2"><b>daniilrobnikov/vits2</b></a><br><sub>VITS2: Improving Quality and Efficiency of Single-Stage Text-to-Speech with Adversarial Learning and Architecture Design</sub></td>
 <td align="right"><b>644</b></td>
 <td align="right">74</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
-<td align="right"><b>644</b></td>
-<td align="right">35</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -745,7 +745,7 @@
 | Shell | 2 | ▊ | 2.2k | #31 <a href="https://github.com/dockovpn/dockovpn">dockovpn/dockovpn</a> |
 | Dart | 2 | ▊ | 2.1k | #29 <a href="https://github.com/tomialagbe/flutter_ui_challenges">tomialagbe/flutter&#95;ui&#95;challenges</a> |
 | Ruby | 2 | ▊ | 1.4k | #61 <a href="https://github.com/moll/vim-node">moll/vim-node</a> |
-| Jupyter Notebook | 2 | ▊ | 1.2k | #78 <a href="https://github.com/daniilrobnikov/vits2">daniilrobnikov/vits2</a> |
+| Jupyter Notebook | 2 | ▊ | 1.2k | #79 <a href="https://github.com/daniilrobnikov/vits2">daniilrobnikov/vits2</a> |
 | Objective-C | 1 | ▍ | 3.9k | #11 <a href="https://github.com/2ndalpha/gasmask">2ndalpha/gasmask</a> |
 | PHP | 1 | ▍ | 2.2k | #19 <a href="https://github.com/rebing/graphql-laravel">rebing/graphql-laravel</a> |
 | Kotlin | 1 | ▍ | 1.9k | #24 <a href="https://github.com/carlrobertoh/ProxyAI">carlrobertoh/ProxyAI</a> |

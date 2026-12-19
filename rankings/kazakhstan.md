@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 459</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 466</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Madi-S.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Madi-S/Lead-Generation"><b>Madi-S/Lead-Generation</b></a><br><sub>Python script, which empowers people with no programming background to generate robust leads on a mass scale. This repo…</sub></td>
-<td align="right"><b>701</b></td>
-<td align="right">113</td>
+<td align="right"><b>702</b></td>
+<td align="right">114</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -431,14 +431,14 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ncanode-kz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncanode-kz/NCANode"><b>ncanode-kz/NCANode</b></a><br><sub>⭐ Приложение-сервер для работы с Электронно Цифровой Подписью (ЭЦП) РК</sub></td>
-<td align="right"><b>329</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">107</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/kolesa-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolesa-team/go-webp"><b>kolesa-team/go-webp</b></a><br><sub>Native Go WebP encoder and decoder: pure Go, no cgo, no libwebp. Lossy, lossless and alpha, with SIMD on amd64 and arm6…</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">37</td>
 <td>Go</td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/artemnovichkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovichkov/Swift-For-Scripting"><b>artemnovichkov/Swift-For-Scripting</b></a><br><sub>📋A hand-curated collection of useful and informative Swift Scripting materials.</sub></td>
-<td align="right"><b>310</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>

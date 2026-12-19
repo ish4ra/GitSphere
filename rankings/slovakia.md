@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 493</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 499</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/lalinsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lalinsky/zio"><b>lalinsky/zio</b></a><br><sub>Async I/O framework for Zig</sub></td>
-<td align="right"><b>719</b></td>
+<td align="right"><b>720</b></td>
 <td align="right">57</td>
 <td>Zig</td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/NightMean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightMean/OlliteRT"><b>NightMean/OlliteRT</b></a><br><sub>Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source</sub></td>
-<td align="right"><b>683</b></td>
+<td align="right"><b>686</b></td>
 <td align="right">105</td>
 <td>Kotlin</td>
 </tr>
@@ -749,7 +749,7 @@
 | CSS | 2 | ▊ | 808 | #85 <a href="https://github.com/itsgoingd/clockwork-chrome">itsgoingd/clockwork-chrome</a> |
 | Lua | 1 | ▍ | 3.6k | #9 <a href="https://github.com/tomasklaen/uosc">tomasklaen/uosc</a> |
 | Ruby | 1 | ▍ | 1.6k | #16 <a href="https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver">adrianmihalko/ch340g-ch34g-ch34x-mac-os…</a> |
-| Zig | 1 | ▍ | 719 | #40 <a href="https://github.com/lalinsky/zio">lalinsky/zio</a> |
+| Zig | 1 | ▍ | 720 | #40 <a href="https://github.com/lalinsky/zio">lalinsky/zio</a> |
 | Shell | 1 | ▍ | 553 | #55 <a href="https://github.com/bielikb/xcframeworks">bielikb/xcframeworks</a> |
 | Assembly | 1 | ▍ | 475 | #71 <a href="https://github.com/z00m128/sjasmplus">z00m128/sjasmplus</a> |
 | Objective-C | 1 | ▍ | 396 | #88 <a href="https://github.com/peterpaulis/StaticDataTableViewController">peterpaulis/StaticDataTableViewControll…</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 488</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 494</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/gen2brain"><img src="https://avatars.githubusercontent.com/u/17418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gen2brain"><b>Milan Nikolic</b></a><br><sub>&#64;gen2brain</sub></td>
-<td align="right"><b>439</b></td>
+<td align="right"><b>437</b></td>
 <td align="right">75</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
@@ -486,16 +486,16 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/marko-jankovic"><img src="https://avatars.githubusercontent.com/u/908092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marko-jankovic"><b>Marko Jankovic</b></a><br><sub>&#64;marko-jankovic</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">8</td>
+<td><a href="https://github.com/LukeWasTakenn"><img src="https://avatars.githubusercontent.com/u/39926192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LukeWasTakenn"><b>Luke</b></a><br><sub>&#64;LukeWasTakenn</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">24</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/LukeWasTakenn"><img src="https://avatars.githubusercontent.com/u/39926192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LukeWasTakenn"><b>Luke</b></a><br><sub>&#64;LukeWasTakenn</sub></td>
+<td><a href="https://github.com/marko-jankovic"><img src="https://avatars.githubusercontent.com/u/908092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marko-jankovic"><b>Marko Jankovic</b></a><br><sub>&#64;marko-jankovic</sub></td>
 <td align="right"><b>192</b></td>
-<td align="right">24</td>
+<td align="right">8</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
@@ -835,10 +835,10 @@
 | 201 | [Nemanja Milosevic](https://github.com/nmilosev) <sub>&#64;nmilosev</sub> | **85** | 60 | <sub>Novi Sad, Serbia</sub> |
 | 202 | [Momcilo Popov](https://github.com/Momciloo) <sub>&#64;Momciloo</sub> | **85** | 25 | <sub>Serbia</sub> |
 | 203 | [Boris Zivkovic](https://github.com/boriszv) <sub>&#64;boriszv</sub> | **85** | 8 | <sub>Serbia</sub> |
-| 204 | [Alexander Gomzyakov](https://github.com/gomzyakov) <sub>&#64;gomzyakov</sub> | **84** | 15 | <sub>Belgrade, Serbia</sub> |
-| 205 | [Nemanja Rogic](https://github.com/nemanjarogic) <sub>&#64;nemanjarogic</sub> | **84** | 13 | <sub>Serbia</sub> |
-| 206 | [Marko Kaznovac](https://github.com/kaznovac) <sub>&#64;kaznovac</sub> | **83** | 104 | <sub>Belgrade, Serbia</sub> |
-| 207 | [Dimitrije Randjelovic](https://github.com/M1z23R) <sub>&#64;M1z23R</sub> | **83** | 31 | <sub>Nis, Serbia</sub> |
+| 204 | [Dimitrije Randjelovic](https://github.com/M1z23R) <sub>&#64;M1z23R</sub> | **84** | 31 | <sub>Nis, Serbia</sub> |
+| 205 | [Alexander Gomzyakov](https://github.com/gomzyakov) <sub>&#64;gomzyakov</sub> | **84** | 15 | <sub>Belgrade, Serbia</sub> |
+| 206 | [Nemanja Rogic](https://github.com/nemanjarogic) <sub>&#64;nemanjarogic</sub> | **84** | 13 | <sub>Serbia</sub> |
+| 207 | [Marko Kaznovac](https://github.com/kaznovac) <sub>&#64;kaznovac</sub> | **83** | 104 | <sub>Belgrade, Serbia</sub> |
 | 208 | [Aleksandar Markovic](https://github.com/markovic-aleksandar) <sub>&#64;markovic-aleksandar</sub> | **83** | 18 | <sub>Kragujevac, Republic of Serbia</sub> |
 | 209 | [Vojin Pavlovic](https://github.com/vojinpavlovic) <sub>&#64;vojinpavlovic</sub> | **83** | 9 | <sub>Serbia</sub> |
 | 210 | [Nikola Ristić](https://github.com/rista404) <sub>&#64;rista404</sub> | **82** | 71 | <sub>Belgrade, Serbia</sub> |

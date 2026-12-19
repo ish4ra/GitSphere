@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 429</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc"><b>shihabal3amri/tekken-tag-tournament-2-pc</b></a><br><sub>Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data…</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">32</td>
+<td align="right"><b>323</b></td>
+<td align="right">33</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -318,45 +318,45 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/asad-albadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asad-albadi/PixelCraft"><b>asad-albadi/PixelCraft</b></a><br><sub>Pixel art, sprites and animation, in a standalone desktop editor.</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">4</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/sweelam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sweelam/msweelam-portfolio"><b>sweelam/msweelam-portfolio</b></a><br><sub>Mentorship Program Details</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
+<td><img src="https://github.com/samyakrajbayar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samyakrajbayar/FormulaGuess"><b>samyakrajbayar/FormulaGuess</b></a><br><sub>A terminal-based Formula 1 Wordle-inspired guessing game built entirely in Python.</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/AhmedBafkir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedBafkir/Localizable"><b>AhmedBafkir/Localizable</b></a><br><sub>Support Languages For DLEasy Tweak.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Astroa7m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Astroa7m/collapsible-app-bar"><b>Astroa7m/collapsible-app-bar</b></a><br><sub>Collapsible App bar made with Jetpack Compose &amp; Motion Compose</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><img src="https://github.com/samyakrajbayar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samyakrajbayar/FormulaGuess"><b>samyakrajbayar/FormulaGuess</b></a><br><sub>A terminal-based Formula 1 Wordle-inspired guessing game built entirely in Python.</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/HPouyanmehr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HPouyanmehr/theBag"><b>HPouyanmehr/theBag</b></a><br><sub>Multipurpose template made by Nextjs and MUI v5.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/asad-albadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asad-albadi/PixelCraft"><b>asad-albadi/PixelCraft</b></a><br><sub>Pixel art, sprites and animation, in a standalone desktop editor.</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">4</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -744,9 +744,9 @@
 | HTML | 2 | ▋ | 67 | #40 <a href="https://github.com/HosseinShabani/pomodoro-app">HosseinShabani/pomodoro-app</a> |
 | Nim | 2 | ▋ | 65 | #39 <a href="https://github.com/foxoman/ned">foxoman/ned</a> |
 | Lua | 2 | ▋ | 52 | #56 <a href="https://github.com/zidhuss/neotest-minitest">zidhuss/neotest-minitest</a> |
+| Rust | 2 | ▋ | 52 | #43 <a href="https://github.com/asad-albadi/PixelCraft">asad-albadi/PixelCraft</a> |
 | PHP | 2 | ▋ | 50 | #41 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
-| Rust | 2 | ▋ | 50 | #48 <a href="https://github.com/asad-albadi/PixelCraft">asad-albadi/PixelCraft</a> |
-| C++ | 1 | ▍ | 320 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
+| C++ | 1 | ▍ | 323 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
 | Go | 1 | ▍ | 157 | #12 <a href="https://github.com/Zerx0r/dvenom">Zerx0r/dvenom</a> |
 | C | 1 | ▍ | 100 | #17 <a href="https://github.com/truthofmatthew/ronevis">truthofmatthew/ronevis</a> |
 | Svelte | 1 | ▍ | 76 | #21 <a href="https://github.com/HosseinShabani/svelte-checkbox">HosseinShabani/svelte-checkbox</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 448</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 452</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/WaelHammali"><img src="https://avatars.githubusercontent.com/u/281763475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelHammali"><b>Wael Hammali</b></a><br><sub>&#64;WaelHammali</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">17</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/novarva"><img src="https://avatars.githubusercontent.com/u/138613202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novarva"><b>Nova</b></a><br><sub>&#64;novarva</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">53</td>
 <td><sub>Tunis</sub></td>
 </tr>
@@ -500,17 +500,17 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/KvRae"><img src="https://avatars.githubusercontent.com/u/58667227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KvRae"><b>Karam Mannai</b></a><br><sub>&#64;KvRae</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">103</td>
+<td><sub>Tunis, Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/haythemgalelem"><img src="https://avatars.githubusercontent.com/u/26298059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haythemgalelem"><b>HAGTIC</b></a><br><sub>&#64;haythemgalelem</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">64</td>
 <td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/KvRae"><img src="https://avatars.githubusercontent.com/u/58667227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KvRae"><b>Karam Mannai</b></a><br><sub>&#64;KvRae</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">103</td>
-<td><sub>Tunis, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,968 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 1,986 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

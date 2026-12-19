@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 601</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 608</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/catalinmiron"><img src="https://avatars.githubusercontent.com/u/2805320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/catalinmiron"><b>Catalin Miron</b></a><br><sub>&#64;catalinmiron</sub></td>
-<td align="right"><b>2,860</b></td>
+<td align="right"><b>2,859</b></td>
 <td align="right">537</td>
 <td><sub>Prague, CZ</sub></td>
 </tr>
@@ -740,7 +740,7 @@
 | 106 | [Vladimír Gorej](https://github.com/char0n) <sub>&#64;char0n</sub> | **270** | 155 | <sub>Prague, Czech Republic</sub> |
 | 107 | [Ahmad Akel](https://github.com/Ahmad-Akel) <sub>&#64;Ahmad-Akel</sub> | **268** | 48 | <sub>Prague, Czech Republic</sub> |
 | 108 | [Jonathan Worthington](https://github.com/jnthn) <sub>&#64;jnthn</sub> | **268** | 13 | <sub>Prague, Czech Republic</sub> |
-| 109 | [Jakub Arnold](https://github.com/darthdeus) <sub>&#64;darthdeus</sub> | **266** | 220 | <sub>Prague, Czech Republic</sub> |
+| 109 | [Jakub Arnold](https://github.com/darthdeus) <sub>&#64;darthdeus</sub> | **264** | 220 | <sub>Prague, Czech Republic</sub> |
 | 110 | [Martin Povišer](https://github.com/povik) <sub>&#64;povik</sub> | **264** | 45 | <sub>Prague, Czechia</sub> |
 | 111 | [Jindra Petřík](https://github.com/jindrapetrik) <sub>&#64;jindrapetrik</sub> | **263** | 50 | <sub>Czech Republic</sub> |
 | 112 | [Ladislav Zezula](https://github.com/ladislav-zezula) <sub>&#64;ladislav-zezula</sub> | **263** | 9 | <sub>Czech Republic</sub> |
@@ -794,7 +794,7 @@
 | 160 | [Tomas Tomecek](https://github.com/TomasTomecek) <sub>&#64;TomasTomecek</sub> | **194** | 360 | <sub>Brno</sub> |
 | 161 | [Abner Willys](https://github.com/abnerwillys) <sub>&#64;abnerwillys</sub> | **194** | 58 | <sub>Prague - Czech Republic</sub> |
 | 162 | [Maciej Treder](https://github.com/maciejtreder) <sub>&#64;maciejtreder</sub> | **194** | 42 | <sub>Prague</sub> |
-| 163 | [David Frnoch](https://github.com/dfrnoch) <sub>&#64;dfrnoch</sub> | **192** | 56 | <sub>Czech Republic</sub> |
+| 163 | [David Frnoch](https://github.com/dfrnoch) <sub>&#64;dfrnoch</sub> | **192** | 57 | <sub>Czech Republic</sub> |
 | 164 | [Pavel Stehule](https://github.com/okbob) <sub>&#64;okbob</sub> | **192** | 41 | <sub>Benesov, Czech Republic</sub> |
 | 165 | [Martin Cohen](https://github.com/martincohen) <sub>&#64;martincohen</sub> | **192** | 13 | <sub>Prague, Czech republic</sub> |
 | 166 | [Riki Fridrich](https://github.com/fczbkk) <sub>&#64;fczbkk</sub> | **188** | 153 | <sub>Prague</sub> |

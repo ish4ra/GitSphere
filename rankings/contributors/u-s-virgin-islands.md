@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../u-s-virgin-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 86</sub></a> | <a href="../developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 14</sub> |
+| <a href="../u-s-virgin-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 86</sub></a> | <a href="../developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 42</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 13</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>14</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VI.json">JSON</a>
 
 </div>
 
@@ -116,15 +116,6 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/thesteinagen"><img src="https://avatars.githubusercontent.com/u/256230609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thesteinagen"><b>Jeffrey Epstein</b></a><br><sub>&#64;thesteinagen · 1 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/cp9p1lyzwce"><img src="https://avatars.githubusercontent.com/u/321563706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cp9p1lyzwce"><b>Brooke Burns</b></a><br><sub>&#64;cp9p1lyzwce · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -133,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/ASN219412"><img src="https://avatars.githubusercontent.com/u/302217131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASN219412"><b>AS219412</b></a><br><sub>&#64;ASN219412 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -142,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/majesticlimo"><img src="https://avatars.githubusercontent.com/u/336293356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majesticlimo"><b>Majestic Limo and Tour</b></a><br><sub>&#64;majesticlimo · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -182,7 +173,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 43 of 43 discovered developers (0 awaiting measurement).
+- **Measured:** 42 of 42 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

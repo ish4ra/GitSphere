@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GQ.json">JSON</a>
 
 </div>
 
@@ -44,6 +44,15 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/Tranquilino1"><img src="https://avatars.githubusercontent.com/u/153443361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tranquilino1"><b>Tranquilino Mba ncogo Andeme</b></a><br><sub>&#64;Tranquilino1 · 0 followers</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">106</td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/barsie"><img src="https://avatars.githubusercontent.com/u/62159229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barsie"><b>Sirineo Barila</b></a><br><sub>&#64;barsie · 0 followers</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">79</td>
@@ -52,7 +61,7 @@
 <td align="right">24</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/cdoaweb"><img src="https://avatars.githubusercontent.com/u/78503384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdoaweb"><b>Carlos Daniel Ondo Angue</b></a><br><sub>&#64;cdoaweb · 2 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">74</td>
@@ -61,7 +70,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/luisrafaeleyoma"><img src="https://avatars.githubusercontent.com/u/171175868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisrafaeleyoma"><b>Luis Rafael Eyoma</b></a><br><sub>&#64;luisrafaeleyoma · 6 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">69</td>
@@ -70,7 +79,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/INFO-LSGE"><img src="https://avatars.githubusercontent.com/u/310596583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/INFO-LSGE"><b>Asociación LSGE — Lengua de Signos de Guinea Ecuatorial</b></a><br><sub>&#64;INFO-LSGE · 0 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">51</td>
@@ -79,29 +88,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/alexis-ngoyi"><img src="https://avatars.githubusercontent.com/u/93914013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexis-ngoyi"><b>Alexis Ngoyi M.</b></a><br><sub>&#64;alexis-ngoyi · 3 followers</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">41</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/rodrigobielo"><img src="https://avatars.githubusercontent.com/u/165976001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigobielo"><b>Rodrigo Boichekú Bielo</b></a><br><sub>&#64;rodrigobielo · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">30</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/Tranquilino1"><img src="https://avatars.githubusercontent.com/u/153443361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tranquilino1"><b>Tranquilino Mba ncogo Andeme</b></a><br><sub>&#64;Tranquilino1 · 0 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">20</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -413,10 +413,10 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Lajay Faith](https://github.com/lajay-faith) <sub>&#64;lajay-faith</sub> | **91** | #1 |
-| 🥈 | [Sirineo Barila](https://github.com/barsie) <sub>&#64;barsie</sub> | **7** | #3 |
-| 🥉 | [VIcente Hugo Mba](https://github.com/vicentehmba) <sub>&#64;vicentehmba</sub> | **4** | #10 |
-| 4 | [Carlos Daniel Ondo Angue](https://github.com/cdoaweb) <sub>&#64;cdoaweb</sub> | **2** | #4 |
-| 5 | [Tranquilino Mba ncogo Andeme](https://github.com/Tranquilino1) <sub>&#64;Tranquilino1</sub> | **1** | #9 |
+| 🥈 | [Tranquilino Mba ncogo Andeme](https://github.com/Tranquilino1) <sub>&#64;Tranquilino1</sub> | **16** | #3 |
+| 🥉 | [Sirineo Barila](https://github.com/barsie) <sub>&#64;barsie</sub> | **7** | #4 |
+| 4 | [VIcente Hugo Mba](https://github.com/vicentehmba) <sub>&#64;vicentehmba</sub> | **4** | #10 |
+| 5 | [Carlos Daniel Ondo Angue](https://github.com/cdoaweb) <sub>&#64;cdoaweb</sub> | **2** | #5 |
 | 6 | [Dorac](https://github.com/belsa) <sub>&#64;belsa</sub> | **1** | #24 |
 
 </details>
@@ -435,7 +435,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Sirineo Barila](https://github.com/barsie) <sub>&#64;barsie</sub> | **24** | #3 |
+| 🥇 | [Sirineo Barila](https://github.com/barsie) <sub>&#64;barsie</sub> | **24** | #4 |
 | 🥈 | [Lajay Faith](https://github.com/lajay-faith) <sub>&#64;lajay-faith</sub> | **1** | #1 |
 | 🥉 | [Pedro Fabian Owono](https://github.com/Owono2001) <sub>&#64;Owono2001</sub> | **1** | #14 |
 | 4 | [Meliton Pablo Mangue Mañana](https://github.com/melitonio) <sub>&#64;melitonio</sub> | **1** | #33 |

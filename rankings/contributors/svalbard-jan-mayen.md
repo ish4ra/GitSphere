@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../svalbard-jan-mayen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/svalbard-jan-mayen.md">👥<br><sub>Developers</sub><br><sub>🟢 63</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 28</sub> |
+| <a href="../svalbard-jan-mayen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/svalbard-jan-mayen.md">👥<br><sub>Developers</sub><br><sub>🟢 63</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 30</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>28</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>30</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
 
 </div>
 
@@ -35,21 +35,21 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><a href="https://github.com/dankadr"><img src="https://avatars.githubusercontent.com/u/24355711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dankadr"><b>dankadr</b></a><br><sub>&#64;dankadr · 1 followers</sub></td>
+<td align="right"><b>827</b></td>
+<td align="right">624</td>
+<td align="right">193</td>
+<td align="right">5</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><a href="https://github.com/10d9e"><img src="https://avatars.githubusercontent.com/u/1556714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/10d9e"><b>lodge</b></a><br><sub>&#64;10d9e · 107 followers</sub></td>
 <td align="right"><b>797</b></td>
 <td align="right">469</td>
 <td align="right">303</td>
 <td align="right">5</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">🥉</td>
-<td><a href="https://github.com/dankadr"><img src="https://avatars.githubusercontent.com/u/24355711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dankadr"><b>dankadr</b></a><br><sub>&#64;dankadr · 1 followers</sub></td>
-<td align="right"><b>781</b></td>
-<td align="right">584</td>
-<td align="right">187</td>
-<td align="right">5</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Saatine"><img src="https://avatars.githubusercontent.com/u/186585855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saatine"><b>Satine</b></a><br><sub>&#64;Saatine · 0 followers</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">205</td>
+<td align="right"><b>258</b></td>
+<td align="right">254</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/ProfessorMando"><img src="https://avatars.githubusercontent.com/u/126934625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProfessorMando"><b>ProfessorMando</b></a><br><sub>&#64;ProfessorMando · 1 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/orderlychaos"><img src="https://avatars.githubusercontent.com/u/141222620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orderlychaos"><b>Adam Joseph Zinafrazi</b></a><br><sub>&#64;orderlychaos · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -259,7 +268,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/ragnheids"><img src="https://avatars.githubusercontent.com/u/290411516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ragnheids"><b>Ragnheid Skogseth</b></a><br><sub>&#64;ragnheids · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -268,7 +277,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
+<td><a href="https://github.com/SelectiveAC"><img src="https://avatars.githubusercontent.com/u/367074645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SelectiveAC"><b>SelectiveAC</b></a><br><sub>&#64;SelectiveAC · 1 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/codename-mute"><img src="https://avatars.githubusercontent.com/u/183728203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codename-mute"><b>Mute</b></a><br><sub>&#64;codename-mute · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -287,8 +305,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **502** | #1 |
-| 🥈 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **303** | #2 |
-| 🥉 | [dankadr](https://github.com/dankadr) <sub>&#64;dankadr</sub> | **187** | #3 |
+| 🥈 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **303** | #3 |
+| 🥉 | [dankadr](https://github.com/dankadr) <sub>&#64;dankadr</sub> | **193** | #2 |
 | 4 | [bear](https://github.com/bearavax) <sub>&#64;bearavax</sub> | **15** | #7 |
 | 5 | [encrize](https://github.com/encrize) <sub>&#64;encrize</sub> | **10** | #4 |
 | 6 | [SimplyHero-dev](https://github.com/SimplyHero-dev) <sub>&#64;SimplyHero-dev</sub> | **2** | #6 |
@@ -306,8 +324,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **46** | #1 |
 | 🥈 | [Jakub Cech](https://github.com/jakubcech) <sub>&#64;jakubcech</sub> | **8** | #16 |
-| 🥉 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **5** | #2 |
-| 4 | [dankadr](https://github.com/dankadr) <sub>&#64;dankadr</sub> | **5** | #3 |
+| 🥉 | [dankadr](https://github.com/dankadr) <sub>&#64;dankadr</sub> | **5** | #2 |
+| 4 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **5** | #3 |
 
 </details>
 
@@ -318,22 +336,22 @@
 | --: | :-- | --: | --: |
 | 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **34** | #1 |
 | 🥈 | [bear](https://github.com/bearavax) <sub>&#64;bearavax</sub> | **7** | #7 |
-| 🥉 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **2** | #2 |
+| 🥉 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **2** | #3 |
 | 4 | [encrize](https://github.com/encrize) <sub>&#64;encrize</sub> | **2** | #4 |
 | 5 | [SimplyHero-dev](https://github.com/SimplyHero-dev) <sub>&#64;SimplyHero-dev</sub> | **2** | #6 |
 | 6 | [bue8](https://github.com/bue8) <sub>&#64;bue8</sub> | **1** | #9 |
 | 7 | [Rowan Dayton-Oxland](https://github.com/r-daytonoxland) <sub>&#64;r-daytonoxland</sub> | **1** | #21 |
 | 8 | [Pavel](https://github.com/slipeer) <sub>&#64;slipeer</sub> | **1** | #22 |
-| 9 | [Adam Joseph Zinafrazi](https://github.com/orderlychaos) <sub>&#64;orderlychaos</sub> | **1** | #26 |
-| 10 | [Mute](https://github.com/codename-mute) <sub>&#64;codename-mute</sub> | **1** | #28 |
+| 9 | [Adam Joseph Zinafrazi](https://github.com/orderlychaos) <sub>&#64;orderlychaos</sub> | **1** | #27 |
+| 10 | [Mute](https://github.com/codename-mute) <sub>&#64;codename-mute</sub> | **1** | #30 |
 
 </details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 61 of 63 discovered developers (2 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 63 of 63 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 05 Dec 2026.

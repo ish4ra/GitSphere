@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/ReversalRedGarnet"><img src="https://avatars.githubusercontent.com/u/308604763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReversalRedGarnet"><b>Aziel Douglas Orihao</b></a><br><sub>&#64;ReversalRedGarnet</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>

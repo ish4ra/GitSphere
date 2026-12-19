@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 343</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 350</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/ooovenenoso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ooovenenoso/BadUSB-GPT"><b>ooovenenoso/BadUSB-GPT</b></a><br><sub>This repo houses Rubber Ducky scripts integrated with OpenAI&#39;s GPT. Designed for ethical hackers and researchers, it me…</sub></td>
-<td align="right"><b>312</b></td>
+<td align="right"><b>313</b></td>
 <td align="right">24</td>
 <td>—</td>
 </tr>

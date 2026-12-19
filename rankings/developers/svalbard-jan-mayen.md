@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../svalbard-jan-mayen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 63</sub> | <a href="../contributors/svalbard-jan-mayen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 28</sub></a> |
+| <a href="../svalbard-jan-mayen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 63</sub> | <a href="../contributors/svalbard-jan-mayen.md">🔥<br><sub>Contributors</sub><br><sub>🟢 30</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

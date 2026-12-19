@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/StefanPapp"><img src="https://avatars.githubusercontent.com/u/415264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StefanPapp"><b>Stefan Papp</b></a><br><sub>&#64;StefanPapp</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">0</td>
 <td><sub>Yerevan</sub></td>
 </tr>
@@ -775,11 +775,11 @@
 | 141 | [Hossein N.](https://github.com/hsn0najafi) <sub>&#64;hsn0najafi</sub> | **51** | 72 | <sub>Yerevan, Armenia</sub> |
 | 142 | [Arash](https://github.com/ara6i) <sub>&#64;ara6i</sub> | **51** | 60 | <sub>Yerevan , Armenia</sub> |
 | 143 | [Saneyuki Tadokoro](https://github.com/Saneyan) <sub>&#64;Saneyan</sub> | **51** | 55 | <sub>Yerevan, Armenia</sub> |
-| 144 | [Vadim Pashkov](https://github.com/vpashkov) <sub>&#64;vpashkov</sub> | **51** | 0 | <sub>Yerevan</sub> |
-| 145 | [Edgar](https://github.com/emarukyan) <sub>&#64;emarukyan</sub> | **50** | 29 | <sub>Armenia</sub> |
-| 146 | [Artak](https://github.com/artakvg) <sub>&#64;artakvg</sub> | **50** | 17 | <sub>Armenia</sub> |
-| 147 | [Anton Georgievsky](https://github.com/jespy666) <sub>&#64;jespy666</sub> | **50** | 16 | <sub>🇦🇲 Armenia</sub> |
-| 148 | [Khachatur Gevorgyan](https://github.com/gevorgyankhachatur) <sub>&#64;gevorgyankhachatur</sub> | **50** | 11 | <sub>Armenia</sub> |
+| 144 | [Edgar](https://github.com/emarukyan) <sub>&#64;emarukyan</sub> | **50** | 29 | <sub>Armenia</sub> |
+| 145 | [Artak](https://github.com/artakvg) <sub>&#64;artakvg</sub> | **50** | 17 | <sub>Armenia</sub> |
+| 146 | [Anton Georgievsky](https://github.com/jespy666) <sub>&#64;jespy666</sub> | **50** | 16 | <sub>🇦🇲 Armenia</sub> |
+| 147 | [Khachatur Gevorgyan](https://github.com/gevorgyankhachatur) <sub>&#64;gevorgyankhachatur</sub> | **50** | 11 | <sub>Armenia</sub> |
+| 148 | [Vadim Pashkov](https://github.com/vpashkov) <sub>&#64;vpashkov</sub> | **50** | 0 | <sub>Yerevan</sub> |
 | 149 | [Aaron Yordanyan](https://github.com/diazoxide) <sub>&#64;diazoxide</sub> | **49** | 49 | <sub>Armenia</sub> |
 | 150 | [Igor Shevchenko](https://github.com/igor-shevchenko) <sub>&#64;igor-shevchenko</sub> | **49** | 40 | <sub>Yerevan, Armenia</sub> |
 | 151 | [Lalvar Mnatsakanyan](https://github.com/lLalvar) <sub>&#64;lLalvar</sub> | **49** | 23 | <sub>Ijevan, Armenia</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,971 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,992 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 470</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 472</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/TuralSuleymani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture"><b>TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture</b></a><br><sub>A real-world example of a shopping basket API built with C#, showcasing Domain-Driven Design (DDD), Clean Architecture,…</sub></td>
-<td align="right"><b>329</b></td>
-<td align="right">58</td>
+<td align="right"><b>330</b></td>
+<td align="right">59</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/bunpod"><b>kamranbekirovyz/bunpod</b></a><br><sub>🎙️ Podcast player with Material 3 Expressive &amp; Flutter</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">35</td>
 <td>Dart</td>
 </tr>
@@ -735,8 +735,8 @@
 | Python | 25 | ████████ | 5.7k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
 | TypeScript | 10 | ███▎ | 7.1k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
 | No language detected | 8 | ██▌ | 871 | #16 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
-| C# | 8 | ██▌ | 845 | #12 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
-| Dart | 8 | ██▌ | 813 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
+| C# | 8 | ██▌ | 846 | #12 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
+| Dart | 8 | ██▌ | 815 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
 | JavaScript | 8 | ██▌ | 412 | #49 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
 | Swift | 6 | █▉ | 556 | #29 <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater">Nijat-Hamid/Debloatfy-Android&#95;App&#95;Deblo…</a> |
 | Go | 4 | █▎ | 990 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 406</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -66,16 +66,16 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/eltonlaice"><img src="https://avatars.githubusercontent.com/u/8969075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eltonlaice"><b>Elton</b></a><br><sub>&#64;eltonlaice</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">6</td>
+<td><a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnaldo-tomo"><b>Arnaldo tomo</b></a><br><sub>&#64;arnaldo-tomo</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">137</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnaldo-tomo"><b>Arnaldo tomo</b></a><br><sub>&#64;arnaldo-tomo</sub></td>
+<td><a href="https://github.com/eltonlaice"><img src="https://avatars.githubusercontent.com/u/8969075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eltonlaice"><b>Elton</b></a><br><sub>&#64;eltonlaice</sub></td>
 <td align="right"><b>194</b></td>
-<td align="right">137</td>
+<td align="right">6</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/jose-bone"><img src="https://avatars.githubusercontent.com/u/79787418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose-bone"><b>José Boné</b></a><br><sub>&#64;jose-bone</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">52</td>
 <td><sub>Quelimane, Mozambique</sub></td>
 </tr>
@@ -778,13 +778,13 @@
 | 144 | [Luzídio Rafael](https://github.com/Luzidio) <sub>&#64;Luzidio</sub> | **22** | 29 | <sub>Maputo, Moçambique</sub> |
 | 145 | [Gerafim Joaquim](https://github.com/gerafimjoaquim) <sub>&#64;gerafimjoaquim</sub> | **22** | 18 | <sub>Moçambique</sub> |
 | 146 | [Edson Uamusse](https://github.com/Uamusse) <sub>&#64;Uamusse</sub> | **22** | 12 | <sub>Maputo, Mozambique</sub> |
-| 147 | [António Macave](https://github.com/antonio-macave) <sub>&#64;antonio-macave</sub> | **22** | 11 | <sub>Maputo, Mozambique</sub> |
-| 148 | [Edmilton Leonel](https://github.com/Edmilton-Leonel) <sub>&#64;Edmilton-Leonel</sub> | **22** | 2 | <sub>Moçambique, Inhambane, Vilancul…</sub> |
-| 149 | [Fausto Machava](https://github.com/fausto-machava) <sub>&#64;fausto-machava</sub> | **21** | 45 | <sub>Maputo - Mozambique</sub> |
-| 150 | [Ekoko Clesh](https://github.com/Ekoko-Clesh) <sub>&#64;Ekoko-Clesh</sub> | **21** | 30 | <sub>Mozambique</sub> |
-| 151 | [Anibal Valter Muchanga](https://github.com/allen-21) <sub>&#64;allen-21</sub> | **21** | 25 | <sub>Mozambique</sub> |
-| 152 | [Milton Maleiane Júnior](https://github.com/miltonmaleiane) <sub>&#64;miltonmaleiane</sub> | **21** | 15 | <sub>Maputo, Mozambique</sub> |
-| 153 | [Mário Mutondo](https://github.com/Mario-mutondo) <sub>&#64;Mario-mutondo</sub> | **21** | 6 | <sub>Mozambique</sub> |
+| 147 | [Edmilton Leonel](https://github.com/Edmilton-Leonel) <sub>&#64;Edmilton-Leonel</sub> | **22** | 2 | <sub>Moçambique, Inhambane, Vilancul…</sub> |
+| 148 | [Fausto Machava](https://github.com/fausto-machava) <sub>&#64;fausto-machava</sub> | **21** | 45 | <sub>Maputo - Mozambique</sub> |
+| 149 | [Ekoko Clesh](https://github.com/Ekoko-Clesh) <sub>&#64;Ekoko-Clesh</sub> | **21** | 30 | <sub>Mozambique</sub> |
+| 150 | [Anibal Valter Muchanga](https://github.com/allen-21) <sub>&#64;allen-21</sub> | **21** | 25 | <sub>Mozambique</sub> |
+| 151 | [Milton Maleiane Júnior](https://github.com/miltonmaleiane) <sub>&#64;miltonmaleiane</sub> | **21** | 15 | <sub>Maputo, Mozambique</sub> |
+| 152 | [Mário Mutondo](https://github.com/Mario-mutondo) <sub>&#64;Mario-mutondo</sub> | **21** | 6 | <sub>Mozambique</sub> |
+| 153 | [António Macave](https://github.com/antonio-macave) <sub>&#64;antonio-macave</sub> | **20** | 11 | <sub>Maputo, Mozambique</sub> |
 | 154 | [Khalidy Ibraimo Safar](https://github.com/6kenji) <sub>&#64;6kenji</sub> | **20** | 9 | <sub>Maputo, Mozambique</sub> |
 | 155 | [Fernando Zucula](https://github.com/LaylowZCL) <sub>&#64;LaylowZCL</sub> | **20** | 0 | <sub>Maputo - Mozambique</sub> |
 | 156 | [Ubelloch](https://github.com/KainNhantumbo) <sub>&#64;KainNhantumbo</sub> | **19** | 48 | <sub>Mozambique, Maputo</sub> |

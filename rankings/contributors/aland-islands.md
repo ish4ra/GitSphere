@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/mareerray"><img src="https://avatars.githubusercontent.com/u/61106679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareerray"><b>Mayuree Reunsati</b></a><br><sub>&#64;mareerray · 16 followers</sub></td>
-<td align="right"><b>1,189</b></td>
-<td align="right">1,038</td>
+<td align="right"><b>1,184</b></td>
+<td align="right">1,033</td>
 <td align="right">126</td>
 <td align="right">7</td>
 <td align="right">0</td>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/hosynS"><img src="https://avatars.githubusercontent.com/u/66473521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hosynS"><b>S.Hussain</b></a><br><sub>&#64;hosynS · 14 followers</sub></td>
-<td align="right"><b>861</b></td>
-<td align="right">831</td>
+<td align="right"><b>881</b></td>
+<td align="right">852</td>
 <td align="right">2</td>
 <td align="right">2</td>
 <td align="right">0</td>

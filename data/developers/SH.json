@@ -15,7 +15,7 @@
   {"rank":6,"id":"MDQ6VXNlcjgzMzQxMzc=","login":"RipoffCoin","name":"RipoffCoin \"Devs\"","url":"https://github.com/RipoffCoin","avatarUrl":"https://avatars.githubusercontent.com/u/8334137?s=80&v=4","followers":5,"publicRepos":1,"location":"Tristan da Cunha","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":7,"id":"U_kgDOBdlmjg","login":"iuriapereira","name":"Iuri Almeida Pereira","url":"https://github.com/iuriapereira","avatarUrl":"https://avatars.githubusercontent.com/u/98133646?s=80&v=4","followers":4,"publicRepos":19,"location":"Santa Helena","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":8,"id":"U_kgDODfeQhA","login":"radshiny1992","name":"Ashley Moreno","url":"https://github.com/radshiny1992","avatarUrl":"https://avatars.githubusercontent.com/u/234328196?s=80&v=4","followers":4,"publicRepos":15,"location":"New Emilychester, Saint Helena","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
-  {"rank":9,"id":"MDQ6VXNlcjgxNDU3Nzg2","login":"fcoliveira-utfpr","name":"Fabrício de Oliveira","url":"https://github.com/fcoliveira-utfpr","avatarUrl":"https://avatars.githubusercontent.com/u/81457786?s=80&v=4","followers":3,"publicRepos":36,"location":"Prolongamento Rua Cerejeira s/n, Bairro São Luiz, Santa Helena - PR. Zip Code 85892-000","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
+  {"rank":9,"id":"MDQ6VXNlcjgxNDU3Nzg2","login":"fcoliveira-utfpr","name":"Fabrício de Oliveira","url":"https://github.com/fcoliveira-utfpr","avatarUrl":"https://avatars.githubusercontent.com/u/81457786?s=80&v=4","followers":3,"publicRepos":37,"location":"Prolongamento Rua Cerejeira s/n, Bairro São Luiz, Santa Helena - PR. Zip Code 85892-000","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":10,"id":"U_kgDOCnswNg","login":"MarioBailotelli","name":null,"url":"https://github.com/MarioBailotelli","avatarUrl":"https://avatars.githubusercontent.com/u/175845430?s=80&v=4","followers":2,"publicRepos":0,"location":"Sant'Elena","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":11,"id":"MDQ6VXNlcjU0Mjc4NTEw","login":"hendrik-j-roux-nl","name":"Hendriekus","url":"https://github.com/hendrik-j-roux-nl","avatarUrl":"https://avatars.githubusercontent.com/u/54278510?s=80&v=4","followers":1,"publicRepos":4,"location":"St Helena","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":12,"id":"U_kgDOCOEO7g","login":"GuilhermeLSchneider","name":"Guilherme Loan Schneider","url":"https://github.com/GuilhermeLSchneider","avatarUrl":"https://avatars.githubusercontent.com/u/148967150?s=80&v=4","followers":1,"publicRepos":2,"location":"Santa Helena","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -45,8 +45,8 @@
   {"rank":36,"id":"U_kgDODphd0Q","login":"sloptrack","name":"sloptrack","url":"https://github.com/sloptrack","avatarUrl":"https://avatars.githubusercontent.com/u/244866513?s=80&v=4","followers":0,"publicRepos":0,"location":"Tristan da Cunha","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-19"},
   {"rank":37,"id":"MDQ6VXNlcjQ5MzYwNzcy","login":"Syldarine","name":"Syl","url":"https://github.com/Syldarine","avatarUrl":"https://avatars.githubusercontent.com/u/49360772?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Helena, St. Helena","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "2bb10ae6032d5396",
-"updatedAt": "2026-12-19T06:52:26.124Z",
+"contentHash": "455218f700459015",
+"updatedAt": "2026-12-19T07:35:19.130Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-19T06:52:26.124Z"
+"generatedAt": "2026-12-19T07:35:19.130Z"
 }

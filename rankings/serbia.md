@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 488</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 494</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/shortlink-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shortlink-org/shortlink"><b>shortlink-org/shortlink</b></a><br><sub>Shortlink service (Microservice example) ⭐️ Star the repo if you like it!</sub></td>
-<td align="right"><b>766</b></td>
+<td align="right"><b>767</b></td>
 <td align="right">35</td>
 <td>TypeScript</td>
 </tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/ognjengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ognjengt/founder-skills"><b>ognjengt/founder-skills</b></a><br><sub>Claude skills for founders</sub></td>
 <td align="right"><b>734</b></td>
-<td align="right">106</td>
+<td align="right">107</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -515,8 +515,8 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/itechmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itechmeat/open-second-brain"><b>itechmeat/open-second-brain</b></a><br><sub>Shared memory 🧠 for your AI agents across every machine you use. A nightly 😴 dream pass turns repeated corrections in…</sub></td>
-<td align="right"><b>655</b></td>
-<td align="right">92</td>
+<td align="right"><b>656</b></td>
+<td align="right">94</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -578,8 +578,8 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/stn1slv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stn1slv/awesome-integration"><b>stn1slv/awesome-integration</b></a><br><sub>A curated list of awesome system integration software and resources.</sub></td>
-<td align="right"><b>575</b></td>
-<td align="right">98</td>
+<td align="right"><b>574</b></td>
+<td align="right">97</td>
 <td>Markdown</td>
 </tr>
 <tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/M1z23R.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1z23R/ESP8266-EvilTwin"><b>M1z23R/ESP8266-EvilTwin</b></a><br><sub>ESP8266-Evil Twin with deauth capability</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">83</td>
 <td>C++</td>
 </tr>
@@ -755,7 +755,7 @@
 | Nix | 1 | ▌ | 896 | #47 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
 | GDScript | 1 | ▌ | 850 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
 | CSS | 1 | ▌ | 706 | #65 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
-| Markdown | 1 | ▌ | 575 | #80 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |
+| Markdown | 1 | ▌ | 574 | #80 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |
 | Lua | 1 | ▌ | 475 | #98 <a href="https://github.com/saxon1964/neovim-tips">saxon1964/neovim-tips</a> |
 | ShaderLab | 1 | ▌ | 474 | #99 <a href="https://github.com/Delt06/urp-toon-shader">Delt06/urp-toon-shader</a> |
 

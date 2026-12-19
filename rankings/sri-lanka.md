@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 523</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/gamonoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gamonoid/icehrm"><b>gamonoid/icehrm</b></a><br><sub>Manage your employees easily with a robust and efficient Human Resource Management System</sub></td>
 <td align="right"><b>743</b></td>
-<td align="right">430</td>
+<td align="right">431</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/khr898.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khr898/ntfsmac"><b>khr898/ntfsmac</b></a><br><sub>NTFS read/write on Apple Silicon macOS — no kernel extension, no SIP modification.</sub></td>
-<td align="right"><b>665</b></td>
-<td align="right">23</td>
+<td align="right"><b>668</b></td>
+<td align="right">24</td>
 <td>Swift</td>
 </tr>
 <tr>

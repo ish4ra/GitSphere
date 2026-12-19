@@ -6,9 +6,9 @@
 "terms": {"count":127,"fingerprint":"127:135bd9f6"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Venezuela","kind":"users","queue":[{"metric":[1,1],"created":["2022-02-09T20:27:07Z","2026-11-24T11:16:08Z"],"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[1,1],"created":["2017-04-28T05:38:05Z","2022-02-09T20:27:06Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-28T05:38:04Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:16:08.587Z","stats":{"splits":33,"leaves":30,"pages":129}},
+"active": {"term":"Venezuela","kind":"users","queue":[{"metric":[1,1],"created":["2022-02-09T20:27:07Z","2026-11-24T11:16:08Z"],"cursor":"Y3Vyc29yOjgwMA==","page":17,"retrieved":800,"attempts":0},{"metric":[1,1],"created":["2017-04-28T05:38:05Z","2022-02-09T20:27:06Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-28T05:38:04Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:16:08.587Z","stats":{"splits":33,"leaves":30,"pages":135}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":162,"pages":129,"accounts":5269},
+"stats": {"requests":168,"pages":135,"accounts":5569},
 "updatedAt": "2026-11-24T11:16:08.587Z"
 }

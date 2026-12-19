@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 412</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -668,59 +668,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/iconic05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconic05/Space-XMD"><b>iconic05/Space-XMD</b></a><br><sub>Free Whatsapp mult device coded by iconic tech enjoy</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">35</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/terencetachiona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terencetachiona/Machine-Learning-Python-Cookbook"><b>terencetachiona/Machine-Learning-Python-Cookbook</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">14</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/alecmus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alecmus/pc_info"><b>alecmus/pc&#95;info</b></a><br><sub>View essential pc specs in a snap</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/kudzaiprichard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kudzaiprichard/spring-realestate-api"><b>kudzaiprichard/spring-realestate-api</b></a><br><sub>Real-estate restful API with java spring boot and MySQL</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/AyuGram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyuGram/.github"><b>AyuGram/.github</b></a><br><sub>👻</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Ntee-j01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ntee-j01/NTEEJ-MD"><b>Ntee-j01/NTEEJ-MD</b></a><br><sub>Revolutionize your WhatsApp interactions with Nteej&#39;s advanced bot, featuring a robust library that injects excitement…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">56</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/alistairholmes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alistairholmes/devjournal"><b>alistairholmes/devjournal</b></a><br><sub>Dev Journal is a note taking app made for the 7 days of code challenge for the first phase of the ALC with Google Schol…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-svg-editor"><b>Ju99ernaut/grapesjs-svg-editor</b></a><br><sub>Method-Draw intergration into grapesjs</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">8</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/alecmus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alecmus/lecui"><b>alecmus/lecui</b></a><br><sub>lecui user interface library, for rapid gui application development in C++ on Windows</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">6</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -728,25 +728,25 @@
 ## 🧩 By language
 
 <details>
-<summary><b>15 languages</b> — led by JavaScript (28 repositories)</summary>
+<summary><b>15 languages</b> — led by JavaScript (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 28 | ████████ | 3.3k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
-| TypeScript | 28 | ████████ | 1.1k | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
-| Python | 12 | ███▍ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
-| No language detected | 10 | ██▉ | 935 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
+| JavaScript | 29 | ████████ | 3.4k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
+| TypeScript | 28 | ███████▊ | 1.1k | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
+| Python | 12 | ███▎ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
+| No language detected | 10 | ██▊ | 935 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
 | HTML | 5 | █▍ | 216 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
 | Dart | 4 | █▏ | 164 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
 | Java | 3 | ▉ | 62 | #89 <a href="https://github.com/paynow/Paynow-Java-SDK">paynow/Paynow-Java-SDK</a> |
-| Jupyter Notebook | 2 | ▋ | 47 | #57 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
-| C++ | 2 | ▋ | 39 | #94 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |
+| Jupyter Notebook | 2 | ▌ | 47 | #57 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
 | PHP | 1 | ▎ | 210 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |
 | 1C Enterprise | 1 | ▎ | 116 | #14 <a href="https://github.com/ivanov660/TestingTool-3">ivanov660/TestingTool-3</a> |
 | Shell | 1 | ▎ | 61 | #25 <a href="https://github.com/phoscoder/uncle-spufus">phoscoder/uncle-spufus</a> |
 | C# | 1 | ▎ | 48 | #31 <a href="https://github.com/dubezOniner/Deep-QLearning-Demo-csharp">dubezOniner/Deep-QLearning-Demo-csharp</a> |
 | CSS | 1 | ▎ | 27 | #65 <a href="https://github.com/tonderaikawere/shaldeen-portfolio">tonderaikawere/shaldeen-portfolio</a> |
 | Kotlin | 1 | ▎ | 25 | #71 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
+| C++ | 1 | ▎ | 20 | #95 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |
 
 </details>
 
@@ -756,7 +756,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
-- 115 multi-repository owners are queued for expansion.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

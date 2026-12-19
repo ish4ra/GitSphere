@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 541</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/k4m4"><img src="https://avatars.githubusercontent.com/u/8945656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k4m4"><b>Nikolaos Kamarinakis</b></a><br><sub>&#64;k4m4</sub></td>
-<td align="right"><b>1,378</b></td>
+<td align="right"><b>1,379</b></td>
 <td align="right">66</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -742,8 +742,8 @@
 | 108 | [Sotirios Roussis](https://github.com/xtonousou) <sub>&#64;xtonousou</sub> | **198** | 57 | <sub>Athens, Greece</sub> |
 | 109 | [Fotis Evangelou](https://github.com/fevangelou) <sub>&#64;fevangelou</sub> | **196** | 20 | <sub>Athens, Greece</sub> |
 | 110 | [Petros Angelatos](https://github.com/petrosagg) <sub>&#64;petrosagg</sub> | **191** | 133 | <sub>Athens, Greece</sub> |
-| 111 | [Alexander Gladysh](https://github.com/agladysh) <sub>&#64;agladysh</sub> | **191** | 91 | <sub>Attica, Greece</sub> |
-| 112 | [Yiorgis Gozadinos](https://github.com/ggozad) <sub>&#64;ggozad</sub> | **191** | 44 | <sub>Athens, Greece</sub> |
+| 111 | [Yiorgis Gozadinos](https://github.com/ggozad) <sub>&#64;ggozad</sub> | **191** | 44 | <sub>Athens, Greece</sub> |
+| 112 | [Alexander Gladysh](https://github.com/agladysh) <sub>&#64;agladysh</sub> | **190** | 91 | <sub>Attica, Greece</sub> |
 | 113 | [Katerina Kouneta](https://github.com/KaterinaK06) <sub>&#64;KaterinaK06</sub> | **188** | 4 | <sub>Greece</sub> |
 | 114 | [Chariton Karamitas](https://github.com/huku-) <sub>&#64;huku-</sub> | **187** | 13 | <sub>Thessaloniki, Greece</sub> |
 | 115 | [Ioannis Kakavas](https://github.com/jkakavas) <sub>&#64;jkakavas</sub> | **186** | 50 | <sub>Athens, Greece</sub> |

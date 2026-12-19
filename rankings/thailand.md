@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 525</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/zinmyoswe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinmyoswe/Django-Ecommerce"><b>zinmyoswe/Django-Ecommerce</b></a><br><sub>Ecommerce website built with Django 2.2.3, Python 3.7.3, Stripe and AWS</sub></td>
 <td align="right"><b>738</b></td>
-<td align="right">455</td>
+<td align="right">454</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -563,17 +563,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
+<td align="right"><b>714</b></td>
+<td align="right">77</td>
+<td>Zig</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/jiangqizheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiangqizheng/vue2-MiniQQ"><b>jiangqizheng/vue2-MiniQQ</b></a><br><sub>基于vue2全家桶实现的，仿移动端QQ</sub></td>
 <td align="right"><b>713</b></td>
 <td align="right">179</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
-<td align="right"><b>706</b></td>
-<td align="right">73</td>
-<td>Zig</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -753,7 +753,7 @@
 | Game Maker Language | 1 | ▌ | 1.5k | #39 <a href="https://github.com/Ttanasart-pt/Pixel-Composer">Ttanasart-pt/Pixel-Composer</a> |
 | Elixir | 1 | ▌ | 1.3k | #43 <a href="https://github.com/riverrun/comeonin">riverrun/comeonin</a> |
 | Ruby | 1 | ▌ | 1.1k | #49 <a href="https://github.com/james2m/seedbank">james2m/seedbank</a> |
-| Zig | 1 | ▌ | 706 | #79 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
+| Zig | 1 | ▌ | 714 | #78 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
 | C | 1 | ▌ | 646 | #86 <a href="https://github.com/DevL0rd/SkyNX">DevL0rd/SkyNX</a> |
 
 </details>

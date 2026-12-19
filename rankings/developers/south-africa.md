@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 478</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -640,17 +640,17 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/naeem2000"><img src="https://avatars.githubusercontent.com/u/73929659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naeem2000"><b>Naeem Carr</b></a><br><sub>&#64;naeem2000</sub></td>
+<td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
 <td align="right"><b>198</b></td>
-<td align="right">17</td>
-<td><sub>South Africa</sub></td>
+<td align="right">18</td>
+<td><sub>Johannesburg</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">18</td>
-<td><sub>Johannesburg</sub></td>
+<td><a href="https://github.com/naeem2000"><img src="https://avatars.githubusercontent.com/u/73929659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naeem2000"><b>Naeem Carr</b></a><br><sub>&#64;naeem2000</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">17</td>
+<td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -689,31 +689,31 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/iiwiiInsider"><img src="https://avatars.githubusercontent.com/u/163913868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiwiiInsider"><b>Kyle Darrell Blackburn</b></a><br><sub>&#64;iiwiiInsider</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">25</td>
+<td><sub>Cape Town</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/akserg"><img src="https://avatars.githubusercontent.com/u/1400409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akserg"><b>akserg</b></a><br><sub>&#64;akserg</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">69</td>
 <td><sub>Cape Town, South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/micah5"><img src="https://avatars.githubusercontent.com/u/40206415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micah5"><b>micah5</b></a><br><sub>&#64;micah5</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">66</td>
 <td><sub>cape town</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/dlodeprojuicer"><img src="https://avatars.githubusercontent.com/u/2291356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dlodeprojuicer"><b>Simo Mafuxwana</b></a><br><sub>&#64;dlodeprojuicer</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">36</td>
 <td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/iiwiiInsider"><img src="https://avatars.githubusercontent.com/u/163913868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiwiiInsider"><b>Kyle Darrell Blackburn</b></a><br><sub>&#64;iiwiiInsider</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">25</td>
-<td><sub>Cape Town</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -893,11 +893,11 @@
 | 251 | [Aaliyah Jardien](https://github.com/aaliyah-jardien) <sub>&#64;aaliyah-jardien</sub> | **97** | 62 | <sub>Cape Town, South Africa</sub> |
 | 252 | [Nicholas Wiersma](https://github.com/nrwiersma) <sub>&#64;nrwiersma</sub> | **97** | 55 | <sub>Durban, South Africa</sub> |
 | 253 | [George T Chakama](https://github.com/gtchakama) <sub>&#64;gtchakama</sub> | **96** | 92 | <sub>Sandton, South Africa</sub> |
-| 254 | [Vernon Grant](https://github.com/VernonGrant) <sub>&#64;VernonGrant</sub> | **96** | 0 | <sub>Cape Town</sub> |
-| 255 | [George Hlongwane](https://github.com/V-FOR-VEND3TTA) <sub>&#64;V-FOR-VEND3TTA</sub> | **95** | 342 | <sub>Johannesburg, South Africa</sub> |
-| 256 | [Stephen](https://github.com/WeebNetsu) <sub>&#64;WeebNetsu</sub> | **95** | 93 | <sub>South Africa</sub> |
-| 257 | [Glamour](https://github.com/Glamour95) <sub>&#64;Glamour95</sub> | **95** | 32 | <sub>south africa</sub> |
-| 258 | [surfer190](https://github.com/surfer190) <sub>&#64;surfer190</sub> | **95** | 11 | <sub>South Africa</sub> |
+| 254 | [George Hlongwane](https://github.com/V-FOR-VEND3TTA) <sub>&#64;V-FOR-VEND3TTA</sub> | **95** | 342 | <sub>Johannesburg, South Africa</sub> |
+| 255 | [Stephen](https://github.com/WeebNetsu) <sub>&#64;WeebNetsu</sub> | **95** | 93 | <sub>South Africa</sub> |
+| 256 | [Glamour](https://github.com/Glamour95) <sub>&#64;Glamour95</sub> | **95** | 32 | <sub>south africa</sub> |
+| 257 | [surfer190](https://github.com/surfer190) <sub>&#64;surfer190</sub> | **95** | 11 | <sub>South Africa</sub> |
+| 258 | [Vernon Grant](https://github.com/VernonGrant) <sub>&#64;VernonGrant</sub> | **95** | 0 | <sub>Cape Town</sub> |
 | 259 | [RTT-Dev](https://github.com/NtokozoMkhwanazi) <sub>&#64;NtokozoMkhwanazi</sub> | **94** | 36 | <sub>Johannesburg, South Africa</sub> |
 | 260 | [Tertius Stander](https://github.com/OsirisXTLS) <sub>&#64;OsirisXTLS</sub> | **94** | 0 | <sub>Cape Town, South Africa</sub> |
 | 261 | [datashaman](https://github.com/datashaman) <sub>&#64;datashaman</sub> | **93** | 334 | <sub>Cape Town, South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,116 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,139 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

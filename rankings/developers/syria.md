@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 461</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1347,9 +1347,9 @@
 | 697 | [Yamen Allaf](https://github.com/yamenallaf222) <sub>&#64;yamenallaf222</sub> | **3** | 23 | <sub>Syria</sub> |
 | 698 | [Omar Mardini](https://github.com/OmarMar19) <sub>&#64;OmarMar19</sub> | **3** | 22 | <sub>Damascus, Syria</sub> |
 | 699 | [Ahmed Polat](https://github.com/ahmedpolat2002) <sub>&#64;ahmedpolat2002</sub> | **3** | 20 | <sub>Aleppo, Syria</sub> |
-| 700 | [mO3t&#64;z.J](https://github.com/mo3tazJ) <sub>&#64;mo3tazJ</sub> | **3** | 20 | <sub>Syria</sub> |
-| 701 | [Alissar Kousa](https://github.com/alissar583) <sub>&#64;alissar583</sub> | **3** | 19 | <sub>damascus-syria</sub> |
-| 702 | [Amin Haydar](https://github.com/Amuntu) <sub>&#64;Amuntu</sub> | **3** | 19 | <sub>GRF5+G8F, Latakia, Syria</sub> |
+| 700 | [Amin Haydar](https://github.com/Amuntu) <sub>&#64;Amuntu</sub> | **3** | 20 | <sub>GRF5+G8F, Latakia, Syria</sub> |
+| 701 | [mO3t&#64;z.J](https://github.com/mo3tazJ) <sub>&#64;mo3tazJ</sub> | **3** | 20 | <sub>Syria</sub> |
+| 702 | [Alissar Kousa](https://github.com/alissar583) <sub>&#64;alissar583</sub> | **3** | 19 | <sub>damascus-syria</sub> |
 | 703 | [diaa aldin drak alsebai](https://github.com/diaa07) <sub>&#64;diaa07</sub> | **3** | 18 | <sub>Homs , Syria</sub> |
 | 704 | [khder16](https://github.com/khder16) <sub>&#64;khder16</sub> | **3** | 18 | <sub>Syria</sub> |
 | 705 | [Taher halabi](https://github.com/taher123508) <sub>&#64;taher123508</sub> | **3** | 18 | <sub>Syria, Idlib</sub> |

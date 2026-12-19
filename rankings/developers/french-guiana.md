@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><a href="https://github.com/Atlas-00"><img src="https://avatars.githubusercontent.com/u/121752652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas-00"><b>Atlas-00</b></a><br><sub>&#64;Atlas-00</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Guyane Française</sub></td>
 </tr>
 <tr>

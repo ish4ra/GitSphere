@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LV.json">JSON</a>
 
 </div>
 
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice-nextcloud"><b>ONLYOFFICE/onlyoffice-nextcloud</b></a><br><sub>The app which enables the users to edit office documents from Nextcloud using ONLYOFFICE Document Server, allows multip…</sub></td>
-<td align="right"><b>762</b></td>
+<td align="right"><b>763</b></td>
 <td align="right">205</td>
 <td>PHP</td>
 </tr>
@@ -305,15 +305,15 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/yarlson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarlson/lnk"><b>yarlson/lnk</b></a><br><sub>🔗 Git-native dotfiles management that doesn&#39;t suck.</sub></td>
-<td align="right"><b>660</b></td>
+<td align="right"><b>659</b></td>
 <td align="right">17</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/SIA-IOTechnology.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIA-IOTechnology/Kittysploit-framework"><b>SIA-IOTechnology/Kittysploit-framework</b></a><br><sub>Python Exploitation Framework, V8 Engine Debugger, Proxy interceptor, marketplace, post-exploitation, backdoor generato…</sub></td>
-<td align="right"><b>647</b></td>
-<td align="right">106</td>
+<td align="right"><b>648</b></td>
+<td align="right">107</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -514,16 +514,16 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/kiaalap"><b>puikinsh/kiaalap</b></a><br><sub>Free admin dashboard template focused on education, online course and school management. Build using Bootstrap 5 and Vi…</sub></td>
+<td><img src="https://github.com/slikts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slikts/concurrency-glossary"><b>slikts/concurrency-glossary</b></a><br><sub>🦑 Informal definitions of terms used in concurrency modeling</sub></td>
 <td align="right"><b>331</b></td>
-<td align="right">242</td>
+<td align="right">15</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/slikts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slikts/concurrency-glossary"><b>slikts/concurrency-glossary</b></a><br><sub>🦑 Informal definitions of terms used in concurrency modeling</sub></td>
-<td align="right"><b>331</b></td>
-<td align="right">15</td>
+<td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/kiaalap"><b>puikinsh/kiaalap</b></a><br><sub>Free admin dashboard template focused on education, online course and school management. Build using Bootstrap 5 and Vi…</sub></td>
+<td align="right"><b>329</b></td>
+<td align="right">242</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/assistunion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assistunion/xml-stream"><b>assistunion/xml-stream</b></a><br><sub>XML stream parser based on Expat. Made for Node.</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">105</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><img src="https://github.com/aivarsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aivarsk/scruffy"><b>aivarsk/scruffy</b></a><br><sub>Makes SVG shapes look hand-drawn and creates UML diagrams using yUML (http://yuml.me) syntax</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">55</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/assistunion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assistunion/xml-stream"><b>assistunion/xml-stream</b></a><br><sub>XML stream parser based on Expat. Made for Node.</sub></td>
+<td align="right"><b>320</b></td>
+<td align="right">105</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/Maksims.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maksims/web-udp-public"><b>Maksims/web-udp-public</b></a><br><sub>Public demand for Web UDP</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>

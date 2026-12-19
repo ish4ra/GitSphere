@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 315</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 319</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/fergunet"><img src="https://avatars.githubusercontent.com/u/3056690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fergunet"><b>Pablo García Sánchez</b></a><br><sub>&#64;fergunet</sub></td>
 <td align="right"><b>184</b></td>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
@@ -997,8 +997,8 @@
 | 355 | [Francisco Ortega Velasco](https://github.com/Frorve) <sub>&#64;Frorve</sub> | **7** | 15 | <sub>Granada</sub> |
 | 356 | [Cristian Alfonso Prieto Sanchez](https://github.com/alfonsito92) <sub>&#64;alfonsito92</sub> | **7** | 14 | <sub>Granada</sub> |
 | 357 | [David Bacas Posadas](https://github.com/Leonin04) <sub>&#64;Leonin04</sub> | **7** | 14 | <sub>Granada</sub> |
-| 358 | [José Ángel Carretero Montes](https://github.com/0xjoseangel) <sub>&#64;0xjoseangel</sub> | **7** | 12 | <sub>Granada</sub> |
-| 359 | [Luis Serrano](https://github.com/luisserranopro) <sub>&#64;luisserranopro</sub> | **7** | 12 | <sub>Granada</sub> |
+| 358 | [Luis Serrano](https://github.com/luisserranopro) <sub>&#64;luisserranopro</sub> | **7** | 13 | <sub>Granada</sub> |
+| 359 | [José Ángel Carretero Montes](https://github.com/0xjoseangel) <sub>&#64;0xjoseangel</sub> | **7** | 12 | <sub>Granada</sub> |
 | 360 | [waguulop](https://github.com/waguulop) <sub>&#64;waguulop</sub> | **7** | 12 | <sub>Granada</sub> |
 | 361 | [Migadepan](https://github.com/migadepan) <sub>&#64;migadepan</sub> | **7** | 11 | <sub>Granada</sub> |
 | 362 | [DaveTheDev](https://github.com/davethedevofficial) <sub>&#64;davethedevofficial</sub> | **7** | 10 | <sub>Grenada</sub> |

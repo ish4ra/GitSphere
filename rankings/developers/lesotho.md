@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../lesotho.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 567</sub> | <a href="../contributors/lesotho.md">🔥<br><sub>Contributors</sub><br><sub>🟢 231</sub></a> |
+| <a href="../lesotho.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 567</sub> | <a href="../contributors/lesotho.md">🔥<br><sub>Contributors</sub><br><sub>🟢 230</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/entsoereng"><img src="https://avatars.githubusercontent.com/u/147482786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/entsoereng"><b>Mokonyana Ntsoereng</b></a><br><sub>&#64;entsoereng</sub></td>
-<td align="right"><b>12</b></td>
+<td align="right"><b>13</b></td>
 <td align="right">26</td>
 <td><sub>Lesotho</sub></td>
 </tr>

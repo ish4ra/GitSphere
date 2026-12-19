@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 499</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1655,7 +1655,7 @@
 | 997 | [Jonathan DONDA](https://github.com/Mabinlabs) <sub>&#64;Mabinlabs</sub> | **0** | 48 | <sub>Kinshasa</sub> |
 | 998 | [Maurice Mumbere](https://github.com/MauriceMumbere) <sub>&#64;MauriceMumbere</sub> | **0** | 42 | <sub>Kinshasa DRC</sub> |
 | 999 | [Allegria kinzola](https://github.com/allegriakinzola) <sub>&#64;allegriakinzola</sub> | **0** | 41 | <sub>Congo Kinshasa</sub> |
-| 1000 | [Luc Mwansa](https://github.com/lucdotdev) <sub>&#64;lucdotdev</sub> | **0** | 35 | <sub>lubumbashi, DR CONGO</sub> |
+| 1000 | [Néo Coolman](https://github.com/N30-Geek) <sub>&#64;N30-Geek</sub> | **0** | 39 | <sub>Kinshasa</sub> |
 
 </details>
 
@@ -1666,9 +1666,9 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Kinshasa | 463 | ████████ | #1 <a href="https://github.com/Mardo-k12">&#64;Mardo-k12</a> |
+| Kinshasa | 464 | ████████ | #1 <a href="https://github.com/Mardo-k12">&#64;Mardo-k12</a> |
 | Goma | 52 | ▉ | #33 <a href="https://github.com/GedeonTS">&#64;GedeonTS</a> |
-| Lubumbashi | 50 | ▉ | #4 <a href="https://github.com/yveskalume">&#64;yveskalume</a> |
+| Lubumbashi | 49 | ▉ | #4 <a href="https://github.com/yveskalume">&#64;yveskalume</a> |
 | Bukavu | 41 | ▊ | #16 <a href="https://github.com/marcellintacite">&#64;marcellintacite</a> |
 | République Démocratique du Congo | 25 | ▍ | #74 <a href="https://github.com/Mahi2">&#64;Mahi2</a> |
 | RD Congo | 22 | ▍ | #22 <a href="https://github.com/valamandar">&#64;valamandar</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,594 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,610 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 28 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

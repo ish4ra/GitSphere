@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 414</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/mays-najjar"><img src="https://avatars.githubusercontent.com/u/56773602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mays-najjar"><b>MaysNajjar</b></a><br><sub>&#64;mays-najjar</sub></td>
-<td align="right"><b>185</b></td>
+<td align="right"><b>186</b></td>
 <td align="right">34</td>
 <td><sub>Qalqilya</sub></td>
 </tr>
@@ -843,11 +843,11 @@
 | 209 | [Ahmed Qazzaz](https://github.com/ahmedQazzaz) <sub>&#64;ahmedQazzaz</sub> | **33** | 14 | <sub>Palestine-Gaza</sub> |
 | 210 | [Baraa RJ](https://github.com/Baraa-Rj) <sub>&#64;Baraa-Rj</sub> | **32** | 56 | <sub>Palestine</sub> |
 | 211 | [Feras A. Abu Alkomboz](https://github.com/firasabualkomboz) <sub>&#64;firasabualkomboz</sub> | **32** | 56 | <sub>Palestine</sub> |
-| 212 | [Hasan Qarmash](https://github.com/HasanQarmash) <sub>&#64;HasanQarmash</sub> | **32** | 32 | <sub>Palestine</sub> |
-| 213 | [Husain Abugosh](https://github.com/HusenAbugosh) <sub>&#64;HusenAbugosh</sub> | **32** | 32 | <sub>Palestine</sub> |
-| 214 | [Abd al-Rahman Hamdan](https://github.com/abdfahmawe) <sub>&#64;abdfahmawe</sub> | **32** | 22 | <sub>Palestine Tulkarm</sub> |
-| 215 | [Maya](https://github.com/Maya-faisal) <sub>&#64;Maya-faisal</sub> | **32** | 11 | <sub>Palestine - Ramallah</sub> |
-| 216 | [Ahmed Qeshta](https://github.com/AhmedQeshta) <sub>&#64;AhmedQeshta</sub> | **31** | 187 | <sub>Palestine &#124; Gaza Strip</sub> |
+| 212 | [Husain Abugosh](https://github.com/HusenAbugosh) <sub>&#64;HusenAbugosh</sub> | **32** | 32 | <sub>Palestine</sub> |
+| 213 | [Abd al-Rahman Hamdan](https://github.com/abdfahmawe) <sub>&#64;abdfahmawe</sub> | **32** | 22 | <sub>Palestine Tulkarm</sub> |
+| 214 | [Maya](https://github.com/Maya-faisal) <sub>&#64;Maya-faisal</sub> | **32** | 11 | <sub>Palestine - Ramallah</sub> |
+| 215 | [Ahmed Qeshta](https://github.com/AhmedQeshta) <sub>&#64;AhmedQeshta</sub> | **31** | 187 | <sub>Palestine &#124; Gaza Strip</sub> |
+| 216 | [Hasan Qarmash](https://github.com/HasanQarmash) <sub>&#64;HasanQarmash</sub> | **31** | 32 | <sub>Palestine</sub> |
 | 217 | [Lina Obaid](https://github.com/LinaYahya) <sub>&#64;LinaYahya</sub> | **31** | 26 | <sub>Gaza, Palestine</sub> |
 | 218 | [Ghada](https://github.com/mghada) <sub>&#64;mghada</sub> | **31** | 12 | <sub>Gaza - Palestine</sub> |
 | 219 | [Anam Raheem](https://github.com/rhmnm) <sub>&#64;rhmnm</sub> | **31** | 1 | <sub>Palestine</sub> |

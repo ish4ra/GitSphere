@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **167,906** developers ranked
+**250** countries and territories · **167,905** developers ranked
 
 <sub>🟢 116 published · 🟡 134 provisional</sub>
 
@@ -70,7 +70,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 17 | 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟡 1,000 | 10k | <sub>&#64;sehmaluva · 1.3k</sub> |
 | 18 | 🇸🇴 [Somalia](./somalia.md) | 🟡 1,000 | 9.7k | <sub>&#64;CanoGel · 779</sub> |
 | 19 | 🇸🇳 [Senegal](./senegal.md) | 🟡 1,000 | 9.7k | <sub>&#64;ManuSquall · 528</sub> |
-| 20 | 🇧🇯 [Benin](./benin.md) | 🟡 1,000 | 8.8k | <sub>&#64;JideGuru · 2.2k</sub> |
+| 20 | 🇧🇯 [Benin](./benin.md) | 🟡 1,000 | 9.5k | <sub>&#64;JideGuru · 2.2k</sub> |
 | 21 | 🇿🇲 [Zambia](./zambia.md) | 🟡 1,000 | 8.5k | <sub>&#64;malgamves · 437</sub> |
 | 22 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 1,000 | 8.1k | <sub>&#64;DandelionSprout · 455</sub> |
 | 23 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟡 1,000 | 7.6k | <sub>&#64;Mardo-k12 · 699</sub> |
@@ -166,7 +166,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟡 696 | 2.0k | <sub>&#64;esticrayon · 611</sub> |
 | 48 | 🇧🇹 [Bhutan](./bhutan.md) | 🟢 790 | 1.8k | <sub>&#64;kinleyrabgay · 139</sub> |
 | 49 | 🇰🇵 [North Korea](./north-korea.md) | 🟡 565 | 1.7k | <sub>&#64;lijiaxing1997 · 218</sub> |
-| 50 | 🇧🇳 [Brunei](./brunei.md) | 🟢 350 | 1.0k | <sub>&#64;notanonymouse · 186</sub> |
+| 50 | 🇧🇳 [Brunei](./brunei.md) | 🟢 350 | 1.0k | <sub>&#64;notanonymouse · 188</sub> |
 | 51 | 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟢 219 | 391 | <sub>&#64;Akokonunes · 77</sub> |
 
 ### 🌍 Europe
@@ -270,7 +270,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 34 | 🇹🇨 [Turks &amp; Caicos Islands](./turks-caicos-islands.md) | 🟢 35 | 76 | <sub>&#64;doobeh · 39</sub> |
 | 35 | 🇲🇫 [St. Martin](./st-martin.md) | 🟢 26 | 51 | <sub>&#64;Sandra97 · 21</sub> |
 | 36 | 🇲🇸 [Montserrat](./montserrat.md) | 🟢 20 | 48 | <sub>&#64;m3f157O · 17</sub> |
-| 37 | 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟢 43 | 48 | <sub>&#64;Rotgarg · 13</sub> |
+| 37 | 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟢 42 | 47 | <sub>&#64;Rotgarg · 13</sub> |
 | 38 | 🇦🇮 [Anguilla](./anguilla.md) | 🟢 25 | 32 | <sub>&#64;KleinKodes · 11</sub> |
 | 39 | 🇸🇽 [Sint Maarten](./sint-maarten.md) | 🟢 28 | 16 | <sub>&#64;SxMAbel · 9</sub> |
 | 40 | 🇧🇱 [St. Barthélemy](./st-barthelemy.md) | 🟢 15 | 9 | <sub>&#64;cadiou · 7</sub> |

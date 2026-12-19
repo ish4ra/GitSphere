@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 424</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 429</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -781,11 +781,11 @@
 | 147 | [Agustín Tornielli](https://github.com/agustints) <sub>&#64;agustints</sub> | **50** | 10 | <sub>Uruguay</sub> |
 | 148 | [Agu Rodríguez](https://github.com/agurod42) <sub>&#64;agurod42</sub> | **49** | 46 | <sub>Montevideo, Uruguay, Earth</sub> |
 | 149 | [Federico Brubacher](https://github.com/fbrubacher) <sub>&#64;fbrubacher</sub> | **49** | 39 | <sub>Montevideo, Uruguay</sub> |
-| 150 | [Roger Gonzalez](https://github.com/rogsme) <sub>&#64;rogsme</sub> | **49** | 36 | <sub>Montevideo, Uruguay</sub> |
-| 151 | [Nicolás Schmidt](https://github.com/Nicolas-Schmidt) <sub>&#64;Nicolas-Schmidt</sub> | **49** | 23 | <sub>Montevideo, Uruguay</sub> |
-| 152 | [Rafael Xavier](https://github.com/rxavier) <sub>&#64;rxavier</sub> | **49** | 22 | <sub>Montevideo, Uruguay</sub> |
-| 153 | [Leandro Ubilla Gonzalez](https://github.com/leanug) <sub>&#64;leanug</sub> | **49** | 13 | <sub>Montevideo, Uruguay</sub> |
-| 154 | [Alexander Lubovenko](https://github.com/typedev) <sub>&#64;typedev</sub> | **48** | 71 | <sub>Montevideo, Uruguay</sub> |
+| 150 | [Nicolás Schmidt](https://github.com/Nicolas-Schmidt) <sub>&#64;Nicolas-Schmidt</sub> | **49** | 23 | <sub>Montevideo, Uruguay</sub> |
+| 151 | [Rafael Xavier](https://github.com/rxavier) <sub>&#64;rxavier</sub> | **49** | 22 | <sub>Montevideo, Uruguay</sub> |
+| 152 | [Leandro Ubilla Gonzalez](https://github.com/leanug) <sub>&#64;leanug</sub> | **49** | 13 | <sub>Montevideo, Uruguay</sub> |
+| 153 | [Alexander Lubovenko](https://github.com/typedev) <sub>&#64;typedev</sub> | **48** | 71 | <sub>Montevideo, Uruguay</sub> |
+| 154 | [Roger Gonzalez](https://github.com/rogsme) <sub>&#64;rogsme</sub> | **48** | 36 | <sub>Montevideo, Uruguay</sub> |
 | 155 | [Martín](https://github.com/iSnakeBuzz) <sub>&#64;iSnakeBuzz</sub> | **48** | 34 | <sub>Uruguay</sub> |
 | 156 | [Facundo Diaz](https://github.com/facu2279) <sub>&#64;facu2279</sub> | **48** | 25 | <sub>Uruguay</sub> |
 | 157 | [rabelenda](https://github.com/rabelenda) <sub>&#64;rabelenda</sub> | **48** | 19 | <sub>Montevideo, Uruguay</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,024 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,025 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

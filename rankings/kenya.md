@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 497</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 502</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/su-sid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/su-sid/Microsoft-Office-2021"><b>su-sid/Microsoft-Office-2021</b></a><br><sub>Download and Activate Microsoft Office 2021 (Latest) for free. (Legal)</sub></td>
+<td align="right"><b>726</b></td>
+<td align="right">413</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/merlos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/merlos/iOS-Open-GPX-Tracker"><b>merlos/iOS-Open-GPX-Tracker</b></a><br><sub>GPS Tracker app for iOS + WatchOS. Log your tracks without limits and share them; Open source GPX tracker app written i…</sub></td>
 <td align="right"><b>726</b></td>
 <td align="right">162</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/su-sid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/su-sid/Microsoft-Office-2021"><b>su-sid/Microsoft-Office-2021</b></a><br><sub>Download and Activate Microsoft Office 2021 (Latest) for free. (Legal)</sub></td>
-<td align="right"><b>725</b></td>
-<td align="right">413</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -750,7 +750,7 @@
 | Jupyter Notebook | 1 | ▋ | 2.6k | #5 <a href="https://github.com/larymak/Python-project-Scripts">larymak/Python-project-Scripts</a> |
 | Assembly | 1 | ▋ | 1.2k | #11 <a href="https://github.com/alvin-tosh/Malware-Exhibit">alvin-tosh/Malware-Exhibit</a> |
 | PowerShell | 1 | ▋ | 791 | #15 <a href="https://github.com/Bananz0/GalaxyBookEnabler">Bananz0/GalaxyBookEnabler</a> |
-| Swift | 1 | ▋ | 726 | #16 <a href="https://github.com/merlos/iOS-Open-GPX-Tracker">merlos/iOS-Open-GPX-Tracker</a> |
+| Swift | 1 | ▋ | 726 | #17 <a href="https://github.com/merlos/iOS-Open-GPX-Tracker">merlos/iOS-Open-GPX-Tracker</a> |
 | C | 1 | ▋ | 564 | #24 <a href="https://github.com/fbiego/esp32-c3-mini">fbiego/esp32-c3-mini</a> |
 | AutoIt | 1 | ▋ | 449 | #29 <a href="https://github.com/V1V1/OffensiveAutoIt">V1V1/OffensiveAutoIt</a> |
 | Go | 1 | ▋ | 273 | #60 <a href="https://github.com/TralahM/blackhat-go">TralahM/blackhat-go</a> |

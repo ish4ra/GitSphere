@@ -5,7 +5,7 @@
 "country": {"code":"YE","name":"Yemen","slug":"yemen"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":131,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":131,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKBTtdw","name":"NibrasShell","nameWithOwner":"AhmedSaadi0/NibrasShell","url":"https://github.com/AhmedSaadi0/NibrasShell","description":"AI‑integrated shell.","stars":789,"forks":44,"primaryLanguage":"QML","license":{"spdxId":"MIT"},"createdAt":"2023-07-30T06:49:16Z","pushedAt":"2026-12-18T12:59:37Z","archived":false,"owner":{"login":"AhmedSaadi0","name":"Ahmed Alsaadi","type":"User","url":"https://github.com/AhmedSaadi0","location":"Sanaa, Yemen","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"R_kgDOJMbWjw","name":"filament-page-with-sidebar","nameWithOwner":"aymanalhattami/filament-page-with-sidebar","url":"https://github.com/aymanalhattami/filament-page-with-sidebar","description":"Organize pages in the sidebar in order to make navigation between pages more comfortable.","stars":273,"forks":33,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2023-03-21T14:24:48Z","pushedAt":"2026-06-22T02:32:57Z","archived":false,"owner":{"login":"aymanalhattami","name":"Ayman Alhattami","type":"User","url":"https://github.com/aymanalhattami","location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJXwr4g","name":"RLCS-event-landing-page","nameWithOwner":"Salimer/RLCS-event-landing-page","url":"https://github.com/Salimer/RLCS-event-landing-page","description":"RLCS landing page is a project to market, sell tickets and more about a hypotetical event of Rocket League. The featured teams section shows full dynamic eleme…","stars":20,"forks":0,"primaryLanguage":"CSS","license":{"spdxId":"MIT"},"createdAt":"2023-04-17T07:48:32Z","pushedAt":"2023-05-08T12:49:23Z","archived":false,"owner":{"login":"Salimer","name":"Salim Bamahfoodh","type":"User","url":"https://github.com/Salimer","location":"Mukalla, Yemen","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNjgxMDE3MjE=","name":"tikpp","nameWithOwner":"aymanalqadhi/tikpp","url":"https://github.com/aymanalqadhi/tikpp","description":"An asynchronous MikroTik RouterOS API C++17 library","stars":19,"forks":5,"primaryLanguage":"C++","license":{"spdxId":"Apache-2.0"},"createdAt":"2020-05-30T15:00:01Z","pushedAt":"2025-07-06T23:19:19Z","archived":false,"owner":{"login":"aymanalqadhi","name":"Ayman Al-Qadhi","type":"User","url":"https://github.com/aymanalqadhi","location":"Sana'a, Yemen","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "d40af1f04735fa56",
-"updatedAt": "2026-12-19T06:52:26.124Z",
+"contentHash": "328f95f6d344f5b9",
+"updatedAt": "2026-12-19T07:35:19.130Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-19T06:52:26.124Z"
+"generatedAt": "2026-12-19T07:35:19.130Z"
 }

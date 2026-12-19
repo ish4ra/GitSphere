@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;97 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;95 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MF.json">JSON</a>
 
 </div>
 
@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/BenoitHardier"><img src="https://avatars.githubusercontent.com/u/92083982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenoitHardier"><b>Benoît Hardier</b></a><br><sub>&#64;BenoitHardier · 0 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
+<td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -71,26 +71,6 @@
 </tr>
 </tbody>
 </table>
-
-## 🔀 Other views
-
-<details>
-<summary><b>Most pull requests</b></summary>
-
-| # | Developer | PRs | Overall rank |
-| --: | :-- | --: | --: |
-| 🥇 | [Benoît Hardier](https://github.com/BenoitHardier) <sub>&#64;BenoitHardier</sub> | **1** | #4 |
-
-</details>
-
-<details>
-<summary><b>Most issues opened</b></summary>
-
-| # | Developer | Issues | Overall rank |
-| --: | :-- | --: | --: |
-| 🥇 | [Benoît Hardier](https://github.com/BenoitHardier) <sub>&#64;BenoitHardier</sub> | **1** | #4 |
-
-</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>

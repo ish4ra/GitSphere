@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>12 Dec 2025</b> to <b>12 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>19 Dec 2025</b> to <b>19 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/fcoliveira-utfpr"><img src="https://avatars.githubusercontent.com/u/81457786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcoliveira-utfpr"><b>Fabrício de Oliveira</b></a><br><sub>&#64;fcoliveira-utfpr · 3 followers</sub></td>
-<td align="right"><b>1,152</b></td>
-<td align="right">1,116</td>
+<td align="right"><b>1,195</b></td>
+<td align="right">1,158</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 539</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -859,7 +859,7 @@
 | 225 | [Nde Lucien](https://github.com/dark-matter08) <sub>&#64;dark-matter08</sub> | **26** | 70 | <sub>Buea, Cameroon</sub> |
 | 226 | [K. Sundze Mustapha](https://github.com/Sundze7) <sub>&#64;Sundze7</sub> | **26** | 58 | <sub>Cameroon</sub> |
 | 227 | [Tawah Peggy](https://github.com/tawahpeggy) <sub>&#64;tawahpeggy</sub> | **26** | 47 | <sub>Buea-Cameroon</sub> |
-| 228 | [Donfack Tsopfack Yves Dylane](https://github.com/yvesdylane) <sub>&#64;yvesdylane</sub> | **26** | 38 | <sub>yaounde cameroon</sub> |
+| 228 | [Donfack Tsopfack Yves Dylane](https://github.com/yvesdylane) <sub>&#64;yvesdylane</sub> | **26** | 39 | <sub>yaounde cameroon</sub> |
 | 229 | [Tambe Tabitha Achere](https://github.com/tab1tha) <sub>&#64;tab1tha</sub> | **26** | 31 | <sub>Buea,Cameroon.</sub> |
 | 230 | [Ching Keziah](https://github.com/Chingkeziah) <sub>&#64;Chingkeziah</sub> | **26** | 23 | <sub>Cameroon</sub> |
 | 231 | [Jorel ABESSOLO](https://github.com/jorelabessolo) <sub>&#64;jorelabessolo</sub> | **26** | 21 | <sub>Cameroon</sub> |
@@ -937,18 +937,18 @@
 | 295 | [Kamdeu Yamdjeuson Neil Marshall](https://github.com/Kynmmarshall) <sub>&#64;Kynmmarshall</sub> | **20** | 58 | <sub>Cameroon</sub> |
 | 296 | [Junior Kamla](https://github.com/alkaj) <sub>&#64;alkaj</sub> | **20** | 45 | <sub>Douala Cameroon</sub> |
 | 297 | [Nchia Emmanuela Ekei](https://github.com/Nchia-Emmanuela) <sub>&#64;Nchia-Emmanuela</sub> | **20** | 41 | <sub>Buea, Cameroon</sub> |
-| 298 | [Chenwi Edna Neh](https://github.com/Edna112) <sub>&#64;Edna112</sub> | **20** | 38 | <sub>Douala-Cameroon</sub> |
-| 299 | [Neba Eric (De Duke Shape Kenzo)](https://github.com/Duke237) <sub>&#64;Duke237</sub> | **20** | 21 | <sub>Yaounde Cameroon</sub> |
-| 300 | [Mbah Precious](https://github.com/preciousmbah2005) <sub>&#64;preciousmbah2005</sub> | **20** | 9 | <sub>Yaoundé, Cameroon</sub> |
-| 301 | [Andrew Coelho](https://github.com/andrewcoelho) <sub>&#64;andrewcoelho</sub> | **20** | 0 | <sub>WEST</sub> |
-| 302 | [Ayuk Giress](https://github.com/Ayukgiress) <sub>&#64;Ayukgiress</sub> | **19** | 101 | <sub>yaounde, cameroon</sub> |
-| 303 | [Neba Emmanuel](https://github.com/Neba-Emmanuel) <sub>&#64;Neba-Emmanuel</sub> | **19** | 71 | <sub>Buea, Cameroon</sub> |
-| 304 | [Joel Nguemeta](https://github.com/joelnguemeta) <sub>&#64;joelnguemeta</sub> | **19** | 65 | <sub>cameroon</sub> |
-| 305 | [Jenniline Ebai](https://github.com/Jenniline) <sub>&#64;Jenniline</sub> | **19** | 55 | <sub>BUEA ,CAMEROON</sub> |
-| 306 | [ESUM BRANDON](https://github.com/esumbrandon) <sub>&#64;esumbrandon</sub> | **19** | 43 | <sub>buea, Cameroon</sub> |
-| 307 | [Venom](https://github.com/HanslettTheDev) <sub>&#64;HanslettTheDev</sub> | **19** | 41 | <sub>Cameroon</sub> |
-| 308 | [Awah godwin](https://github.com/agodwin12) <sub>&#64;agodwin12</sub> | **19** | 39 | <sub>Douala Cameroon</sub> |
-| 309 | [WILSAN NJI](https://github.com/Wils-FOURR-speed) <sub>&#64;Wils-FOURR-speed</sub> | **19** | 39 | <sub>Douala, Cameroon</sub> |
+| 298 | [Neba Eric (De Duke Shape Kenzo)](https://github.com/Duke237) <sub>&#64;Duke237</sub> | **20** | 21 | <sub>Yaounde Cameroon</sub> |
+| 299 | [Mbah Precious](https://github.com/preciousmbah2005) <sub>&#64;preciousmbah2005</sub> | **20** | 9 | <sub>Yaoundé, Cameroon</sub> |
+| 300 | [Andrew Coelho](https://github.com/andrewcoelho) <sub>&#64;andrewcoelho</sub> | **20** | 0 | <sub>WEST</sub> |
+| 301 | [Ayuk Giress](https://github.com/Ayukgiress) <sub>&#64;Ayukgiress</sub> | **19** | 101 | <sub>yaounde, cameroon</sub> |
+| 302 | [Neba Emmanuel](https://github.com/Neba-Emmanuel) <sub>&#64;Neba-Emmanuel</sub> | **19** | 71 | <sub>Buea, Cameroon</sub> |
+| 303 | [Joel Nguemeta](https://github.com/joelnguemeta) <sub>&#64;joelnguemeta</sub> | **19** | 65 | <sub>cameroon</sub> |
+| 304 | [Jenniline Ebai](https://github.com/Jenniline) <sub>&#64;Jenniline</sub> | **19** | 55 | <sub>BUEA ,CAMEROON</sub> |
+| 305 | [ESUM BRANDON](https://github.com/esumbrandon) <sub>&#64;esumbrandon</sub> | **19** | 43 | <sub>buea, Cameroon</sub> |
+| 306 | [Venom](https://github.com/HanslettTheDev) <sub>&#64;HanslettTheDev</sub> | **19** | 41 | <sub>Cameroon</sub> |
+| 307 | [Awah godwin](https://github.com/agodwin12) <sub>&#64;agodwin12</sub> | **19** | 39 | <sub>Douala Cameroon</sub> |
+| 308 | [WILSAN NJI](https://github.com/Wils-FOURR-speed) <sub>&#64;Wils-FOURR-speed</sub> | **19** | 39 | <sub>Douala, Cameroon</sub> |
+| 309 | [Chenwi Edna Neh](https://github.com/Edna112) <sub>&#64;Edna112</sub> | **19** | 38 | <sub>Douala-Cameroon</sub> |
 | 310 | [Saint Bassanaga](https://github.com/saintbassanaga) <sub>&#64;saintbassanaga</sub> | **19** | 33 | <sub>Douala ,Cameroon</sub> |
 | 311 | [Ningmua Bruno](https://github.com/Bfaschat) <sub>&#64;Bfaschat</sub> | **19** | 9 | <sub>Cameroon</sub> |
 | 312 | [Jean Ronald MBOUMGNI](https://github.com/jeanronald22) <sub>&#64;jeanronald22</sub> | **19** | 4 | <sub>Douala, Cameroon</sub> |
@@ -965,27 +965,27 @@
 | 323 | [Franck Binde](https://github.com/franckbinde) <sub>&#64;franckbinde</sub> | **18** | 51 | <sub>Cameroon</sub> |
 | 324 | [Tchowa Franck A.](https://github.com/franckstifler) <sub>&#64;franckstifler</sub> | **18** | 46 | <sub>Yaounde, Cameroon</sub> |
 | 325 | [Boutchouang Nathan Elija](https://github.com/BOUTCHOUANG1) <sub>&#64;BOUTCHOUANG1</sub> | **18** | 44 | <sub>Yaounde 1, Cameroon</sub> |
-| 326 | [Ebesoh Adrian](https://github.com/Ebesoh-Adrian) <sub>&#64;Ebesoh-Adrian</sub> | **18** | 38 | <sub>CAMEROON,BUEA</sub> |
-| 327 | [Ryan Sumbele](https://github.com/RYANFRANKLIN237) <sub>&#64;RYANFRANKLIN237</sub> | **18** | 38 | <sub>Buea,Cameroon</sub> |
-| 328 | [FreshDev](https://github.com/Fr3shDev) <sub>&#64;Fr3shDev</sub> | **18** | 33 | <sub>Buea, Cameroon</sub> |
-| 329 | [Chretien Rostini](https://github.com/Chret237) <sub>&#64;Chret237</sub> | **18** | 30 | <sub>Douala, Cameroon</sub> |
-| 330 | [jacksonarrey](https://github.com/jacksonarrey) <sub>&#64;jacksonarrey</sub> | **18** | 30 | <sub>Cameroon</sub> |
-| 331 | [Arthur Ndefokou](https://github.com/ndefokou) <sub>&#64;ndefokou</sub> | **18** | 29 | <sub>cameroon</sub> |
-| 332 | [Ngoe Medak Ange Destin](https://github.com/Angelo-Destin) <sub>&#64;Angelo-Destin</sub> | **18** | 24 | <sub>Yaounde Cameroon</sub> |
-| 333 | [Nathanaël Zuchuon](https://github.com/NathanaelZuchuon) <sub>&#64;NathanaelZuchuon</sub> | **18** | 17 | <sub>Yaoundé, Cameroon</sub> |
-| 334 | [Jean-Francis AHANDA](https://github.com/jeanfrancis) <sub>&#64;jeanfrancis</sub> | **17** | 224 | <sub>Douala, Cameroon</sub> |
-| 335 | [SIMO TSEBO BORIS AUBIN](https://github.com/boris2442) <sub>&#64;boris2442</sub> | **17** | 188 | <sub>Bafoussam cameroon</sub> |
-| 336 | [Olouge Eya Ekolle](https://github.com/newgenesys) <sub>&#64;newgenesys</sub> | **17** | 176 | <sub>Cameroon</sub> |
-| 337 | [Vanessa Christoper Igwe](https://github.com/Vanessa-Kris) <sub>&#64;Vanessa-Kris</sub> | **17** | 132 | <sub>Cameroon</sub> |
-| 338 | [Mofor Emmanuel](https://github.com/moforemmanuel) <sub>&#64;moforemmanuel</sub> | **17** | 91 | <sub>Bamenda, Cameroon</sub> |
-| 339 | [Ngufor emma](https://github.com/Ngufor-emmanuella) <sub>&#64;Ngufor-emmanuella</sub> | **17** | 91 | <sub>Yaounde, Cameroon</sub> |
-| 340 | [Flovet Asong](https://github.com/Flovet-stack) <sub>&#64;Flovet-stack</sub> | **17** | 67 | <sub>Douala, Cameroon</sub> |
-| 341 | [Azonkeu Ornela](https://github.com/Azonkeu) <sub>&#64;Azonkeu</sub> | **17** | 59 | <sub>Cameroon</sub> |
-| 342 | [Mufor Belmond Piannow](https://github.com/BLD237) <sub>&#64;BLD237</sub> | **17** | 58 | <sub>Cameroon</sub> |
-| 343 | [Mbianou Bradon](https://github.com/mbianou-bradon) <sub>&#64;mbianou-bradon</sub> | **17** | 56 | <sub>Buea, Cameroon</sub> |
-| 344 | [chikarl](https://github.com/chikarl) <sub>&#64;chikarl</sub> | **17** | 48 | <sub>Cameroon</sub> |
-| 345 | [Freddy Choudja](https://github.com/freddychoudja) <sub>&#64;freddychoudja</sub> | **17** | 40 | <sub>Cameroon</sub> |
-| 346 | [NWACHAN THEOPHILE](https://github.com/Theophileaseh) <sub>&#64;Theophileaseh</sub> | **17** | 39 | <sub>Cameroon</sub> |
+| 326 | [Ryan Sumbele](https://github.com/RYANFRANKLIN237) <sub>&#64;RYANFRANKLIN237</sub> | **18** | 38 | <sub>Buea,Cameroon</sub> |
+| 327 | [FreshDev](https://github.com/Fr3shDev) <sub>&#64;Fr3shDev</sub> | **18** | 33 | <sub>Buea, Cameroon</sub> |
+| 328 | [Chretien Rostini](https://github.com/Chret237) <sub>&#64;Chret237</sub> | **18** | 30 | <sub>Douala, Cameroon</sub> |
+| 329 | [jacksonarrey](https://github.com/jacksonarrey) <sub>&#64;jacksonarrey</sub> | **18** | 30 | <sub>Cameroon</sub> |
+| 330 | [Arthur Ndefokou](https://github.com/ndefokou) <sub>&#64;ndefokou</sub> | **18** | 29 | <sub>cameroon</sub> |
+| 331 | [Ngoe Medak Ange Destin](https://github.com/Angelo-Destin) <sub>&#64;Angelo-Destin</sub> | **18** | 24 | <sub>Yaounde Cameroon</sub> |
+| 332 | [Nathanaël Zuchuon](https://github.com/NathanaelZuchuon) <sub>&#64;NathanaelZuchuon</sub> | **18** | 17 | <sub>Yaoundé, Cameroon</sub> |
+| 333 | [Jean-Francis AHANDA](https://github.com/jeanfrancis) <sub>&#64;jeanfrancis</sub> | **17** | 224 | <sub>Douala, Cameroon</sub> |
+| 334 | [SIMO TSEBO BORIS AUBIN](https://github.com/boris2442) <sub>&#64;boris2442</sub> | **17** | 188 | <sub>Bafoussam cameroon</sub> |
+| 335 | [Olouge Eya Ekolle](https://github.com/newgenesys) <sub>&#64;newgenesys</sub> | **17** | 176 | <sub>Cameroon</sub> |
+| 336 | [Vanessa Christoper Igwe](https://github.com/Vanessa-Kris) <sub>&#64;Vanessa-Kris</sub> | **17** | 132 | <sub>Cameroon</sub> |
+| 337 | [Mofor Emmanuel](https://github.com/moforemmanuel) <sub>&#64;moforemmanuel</sub> | **17** | 91 | <sub>Bamenda, Cameroon</sub> |
+| 338 | [Ngufor emma](https://github.com/Ngufor-emmanuella) <sub>&#64;Ngufor-emmanuella</sub> | **17** | 91 | <sub>Yaounde, Cameroon</sub> |
+| 339 | [Flovet Asong](https://github.com/Flovet-stack) <sub>&#64;Flovet-stack</sub> | **17** | 67 | <sub>Douala, Cameroon</sub> |
+| 340 | [Azonkeu Ornela](https://github.com/Azonkeu) <sub>&#64;Azonkeu</sub> | **17** | 59 | <sub>Cameroon</sub> |
+| 341 | [Mufor Belmond Piannow](https://github.com/BLD237) <sub>&#64;BLD237</sub> | **17** | 58 | <sub>Cameroon</sub> |
+| 342 | [Mbianou Bradon](https://github.com/mbianou-bradon) <sub>&#64;mbianou-bradon</sub> | **17** | 56 | <sub>Buea, Cameroon</sub> |
+| 343 | [chikarl](https://github.com/chikarl) <sub>&#64;chikarl</sub> | **17** | 48 | <sub>Cameroon</sub> |
+| 344 | [Freddy Choudja](https://github.com/freddychoudja) <sub>&#64;freddychoudja</sub> | **17** | 40 | <sub>Cameroon</sub> |
+| 345 | [NWACHAN THEOPHILE](https://github.com/Theophileaseh) <sub>&#64;Theophileaseh</sub> | **17** | 39 | <sub>Cameroon</sub> |
+| 346 | [Ebesoh Adrian](https://github.com/Ebesoh-Adrian) <sub>&#64;Ebesoh-Adrian</sub> | **17** | 38 | <sub>CAMEROON,BUEA</sub> |
 | 347 | [Gilbert Temgoua](https://github.com/tem-ctrl) <sub>&#64;tem-ctrl</sub> | **17** | 33 | <sub>Bafoussam, Cameroon</sub> |
 | 348 | [Omer FOTSO](https://github.com/Omer-alt) <sub>&#64;Omer-alt</sub> | **17** | 30 | <sub>Cameroon</sub> |
 | 349 | [Tardzenyuy Desmond](https://github.com/t-desmond) <sub>&#64;t-desmond</sub> | **17** | 30 | <sub>Cameroon</sub> |

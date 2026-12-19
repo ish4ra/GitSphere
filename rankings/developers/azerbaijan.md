@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 470</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 472</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/huseynovvusal"><img src="https://avatars.githubusercontent.com/u/87518350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseynovvusal"><b>Vusal Huseynov</b></a><br><sub>&#64;huseynovvusal</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">60</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -739,8 +739,8 @@
 | 105 | [Nijat Namazzade](https://github.com/iamnijat) <sub>&#64;iamnijat</sub> | **75** | 35 | <sub>Baku, Azerbaijan</sub> |
 | 106 | [Mahammad Sultanov](https://github.com/MahammadSultanov) <sub>&#64;MahammadSultanov</sub> | **74** | 90 | <sub>Baku, Azerbaijan</sub> |
 | 107 | [Danis](https://github.com/Voctl) <sub>&#64;Voctl</sub> | **74** | 60 | <sub>Azerbaijan</sub> |
-| 108 | [Huseyn Ahmadov](https://github.com/huseynahmadov) <sub>&#64;huseynahmadov</sub> | **73** | 47 | <sub>Azerbaijan, Baku</sub> |
-| 109 | [Rauf Asadov](https://github.com/rasadov) <sub>&#64;rasadov</sub> | **73** | 36 | <sub>Azerbaijan, Baku</sub> |
+| 108 | [Rauf Asadov](https://github.com/rasadov) <sub>&#64;rasadov</sub> | **74** | 36 | <sub>Azerbaijan, Baku</sub> |
+| 109 | [Huseyn Ahmadov](https://github.com/huseynahmadov) <sub>&#64;huseynahmadov</sub> | **73** | 47 | <sub>Azerbaijan, Baku</sub> |
 | 110 | [Kamran Asgarov](https://github.com/tivole) <sub>&#64;tivole</sub> | **73** | 30 | <sub>Azerbaijan, Baku</sub> |
 | 111 | [Jeyhun Rzayev](https://github.com/Ceyhun1999) <sub>&#64;Ceyhun1999</sub> | **73** | 26 | <sub>Baku, Azerbaijan</sub> |
 | 112 | [Elnur](https://github.com/ElnurMustafayev) <sub>&#64;ElnurMustafayev</sub> | **73** | 15 | <sub>Baku, Azerbaijan</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,977 attributed developers are tracked; the cutoff is 13 followers.
+- Organizations are excluded. 1,995 attributed developers are tracked; the cutoff is 13 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 545</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/maria-rcks"><img src="https://avatars.githubusercontent.com/u/254055478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maria-rcks"><b>maria</b></a><br><sub>&#64;maria-rcks</sub></td>
-<td align="right"><b>896</b></td>
+<td align="right"><b>897</b></td>
 <td align="right">31</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/m3dora"><img src="https://avatars.githubusercontent.com/u/189401973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m3dora"><b>m3dora</b></a><br><sub>&#64;m3dora</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>206</b></td>
 <td align="right">4</td>
 <td><sub>Chile</sub></td>
 </tr>
@@ -451,24 +451,24 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/vicenteconejerosdelacruz"><img src="https://avatars.githubusercontent.com/u/10147674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vicenteconejerosdelacruz"><b>Vicente Conejeros de la Cruz</b></a><br><sub>&#64;vicenteconejerosdelacruz</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">10</td>
+<td><sub>Chile</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/gsanchezd"><img src="https://avatars.githubusercontent.com/u/539503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsanchezd"><b>Gonzalo Sánchez D</b></a><br><sub>&#64;gsanchezd</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">77</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/ProfeCalfun"><img src="https://avatars.githubusercontent.com/u/101536909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProfeCalfun"><b>ProfeChino</b></a><br><sub>&#64;ProfeCalfun</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">26</td>
 <td><sub>Puerto Montt, Chile</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/vicenteconejerosdelacruz"><img src="https://avatars.githubusercontent.com/u/10147674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vicenteconejerosdelacruz"><b>Vicente Conejeros de la Cruz</b></a><br><sub>&#64;vicenteconejerosdelacruz</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">10</td>
-<td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/galenzo17"><img src="https://avatars.githubusercontent.com/u/9113159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galenzo17"><b>Agustin Bereciartua Castillo</b></a><br><sub>&#64;galenzo17</sub></td>
-<td align="right"><b>186</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">101</td>
 <td><sub>Chile</sub></td>
 </tr>
@@ -897,9 +897,9 @@
 | 255 | [Alejandro Heredia](https://github.com/AleIHC) <sub>&#64;AleIHC</sub> | **77** | 19 | <sub>Santiago de Chile</sub> |
 | 256 | [David Quezada](https://github.com/DvdQzd) <sub>&#64;DvdQzd</sub> | **76** | 81 | <sub>Valparaíso, Chile.</sub> |
 | 257 | [Camilo Vera Vidales](https://github.com/caverav) <sub>&#64;caverav</sub> | **76** | 55 | <sub>Chile</sub> |
-| 258 | [Andrés Gottlieb](https://github.com/andresgottlieb) <sub>&#64;andresgottlieb</sub> | **76** | 23 | <sub>Santiago, Chile</sub> |
-| 259 | [Nebil Kawas](https://github.com/nebil) <sub>&#64;nebil</sub> | **76** | 12 | <sub>Santiago, Chile</sub> |
-| 260 | [Alejandra Díaz](https://github.com/diazalejandra) <sub>&#64;diazalejandra</sub> | **75** | 39 | <sub>Santiago, Chile</sub> |
+| 258 | [Nebil Kawas](https://github.com/nebil) <sub>&#64;nebil</sub> | **76** | 12 | <sub>Santiago, Chile</sub> |
+| 259 | [Alejandra Díaz](https://github.com/diazalejandra) <sub>&#64;diazalejandra</sub> | **75** | 39 | <sub>Santiago, Chile</sub> |
+| 260 | [Andrés Gottlieb](https://github.com/andresgottlieb) <sub>&#64;andresgottlieb</sub> | **75** | 23 | <sub>Santiago, Chile</sub> |
 | 261 | [React Chile](https://github.com/ReactChile) <sub>&#64;ReactChile</sub> | **75** | 2 | <sub>Santiago, Chile</sub> |
 | 262 | [Jesus Urrutia](https://github.com/jesusgoku) <sub>&#64;jesusgoku</sub> | **74** | 169 | <sub>Santiago, Chile</sub> |
 | 263 | [Maria Castro](https://github.com/BlackHarpy) <sub>&#64;BlackHarpy</sub> | **74** | 18 | <sub>Santiago, Chile</sub> |
@@ -1645,7 +1645,7 @@
 | 987 | [Pablo Dawson](https://github.com/pablodawson) <sub>&#64;pablodawson</sub> | **30** | 77 | <sub>Chile</sub> |
 | 988 | [Joao Nuñez](https://github.com/joaonunez) <sub>&#64;joaonunez</sub> | **30** | 76 | <sub>Santiago, Chile</sub> |
 | 989 | [Walter](https://github.com/1toe) <sub>&#64;1toe</sub> | **30** | 68 | <sub>Chile</sub> |
-| 990 | [Fabián Díaz](https://github.com/fabaindaiz) <sub>&#64;fabaindaiz</sub> | **30** | 68 | <sub>Chile</sub> |
+| 990 | [Fabián Díaz](https://github.com/fabaindaiz) <sub>&#64;fabaindaiz</sub> | **30** | 67 | <sub>Chile</sub> |
 | 991 | [Alexander Manriquez](https://github.com/AlexanderManriquez) <sub>&#64;AlexanderManriquez</sub> | **30** | 63 | <sub>Santiago, Chile</sub> |
 | 992 | [Luis Fuentes](https://github.com/luis-fuentes) <sub>&#64;luis-fuentes</sub> | **30** | 63 | <sub>Valdivia, Chile</sub> |
 | 993 | [Sebastian Barrenechea](https://github.com/barrenechea) <sub>&#64;barrenechea</sub> | **30** | 62 | <sub>Santiago, Chile</sub> |

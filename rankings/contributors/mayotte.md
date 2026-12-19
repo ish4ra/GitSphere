@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Dronego"><img src="https://avatars.githubusercontent.com/u/8832607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dronego"><b>Mathey Jerome</b></a><br><sub>&#64;Dronego · 0 followers</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">52</td>
+<td align="right"><b>62</b></td>
+<td align="right">54</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

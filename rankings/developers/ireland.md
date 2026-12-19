@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 544</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -811,7 +811,7 @@
 | 177 | [Flavien Charlon](https://github.com/Flavien) <sub>&#64;Flavien</sub> | **190** | 44 | <sub>Dublin, Ireland</sub> |
 | 178 | [Colm](https://github.com/colmtuite) <sub>&#64;colmtuite</sub> | **190** | 35 | <sub>Ireland</sub> |
 | 179 | [Ronan McGovern](https://github.com/RonanKMcGovern) <sub>&#64;RonanKMcGovern</sub> | **190** | 20 | <sub>Dublin</sub> |
-| 180 | [Esther Olatunde](https://github.com/esteedqueen) <sub>&#64;esteedqueen</sub> | **187** | 79 | <sub>Dublin, Ireland</sub> |
+| 180 | [Esther Olatunde](https://github.com/esteedqueen) <sub>&#64;esteedqueen</sub> | **186** | 79 | <sub>Dublin, Ireland</sub> |
 | 181 | [Thang-Long Nguyen-Ho](https://github.com/nhtlongcs) <sub>&#64;nhtlongcs</sub> | **185** | 107 | <sub>Dublin, Ireland</sub> |
 | 182 | [Oscar Campos](https://github.com/DamnWidget) <sub>&#64;DamnWidget</sub> | **185** | 87 | <sub>Dublin</sub> |
 | 183 | [Carlos Augusto](https://github.com/carlosfilhou) <sub>&#64;carlosfilhou</sub> | **183** | 20 | <sub>Dublin, Ireland</sub> |

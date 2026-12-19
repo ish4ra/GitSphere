@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 494</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 500</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/Amsi-Killer"><b>ZeroMemoryEx/Amsi-Killer</b></a><br><sub>Lifetime AMSI bypass</sub></td>
-<td align="right"><b>700</b></td>
+<td align="right"><b>702</b></td>
 <td align="right">91</td>
 <td>C++</td>
 </tr>
@@ -452,23 +452,23 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/APT38-0day-Stealer"><b>ZeroMemoryEx/APT38-0day-Stealer</b></a><br><sub>APT38 Tactic PoC for Stealing 0days from security researchers</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">52</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/ZOUHAIRFGRA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers"><b>ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers</b></a><br><sub>Welcome to the &quot;100 Project Ideas for Full Stack Developers&quot; repository. This project was created with the aim of provi…</sub></td>
+<td align="right"><b>333</b></td>
+<td align="right">38</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/ombhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ombhd/Cleaner_42"><b>ombhd/Cleaner&#95;42</b></a><br><sub>A cross-platform system cleaner for 42Network students that removes cache files, browser data, and temporary files to f…</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">39</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/ZOUHAIRFGRA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers"><b>ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers</b></a><br><sub>Welcome to the &quot;100 Project Ideas for Full Stack Developers&quot; repository. This project was created with the aim of provi…</sub></td>
-<td align="right"><b>330</b></td>
-<td align="right">38</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/MaherAzzouzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaherAzzouzi/CVE-2022-37706-LPE-exploit"><b>MaherAzzouzi/CVE-2022-37706-LPE-exploit</b></a><br><sub>A reliable exploit + write-up to elevate privileges to root. (Tested on Ubuntu 22.04)</sub></td>
-<td align="right"><b>321</b></td>
+<td align="right"><b>322</b></td>
 <td align="right">40</td>
 <td>Shell</td>
 </tr>

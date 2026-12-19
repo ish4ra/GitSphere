@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/RshaCuDeVidro"><img src="https://avatars.githubusercontent.com/u/68353146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RshaCuDeVidro"><b>Rsha</b></a><br><sub>&#64;RshaCuDeVidro · 61 followers</sub></td>
+<td><a href="https://github.com/RshaCuDeVidro"><img src="https://avatars.githubusercontent.com/u/68353146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RshaCuDeVidro"><b>Rsha</b></a><br><sub>&#64;RshaCuDeVidro · 62 followers</sub></td>
 <td align="right"><b>1,600</b></td>
 <td align="right">1,584</td>
 <td align="right">0</td>

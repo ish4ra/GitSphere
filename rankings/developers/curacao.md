@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/anibalojeda"><img src="https://avatars.githubusercontent.com/u/19951027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anibalojeda"><b>Anibal Ojeda</b></a><br><sub>&#64;anibalojeda</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">4</td>
+<td align="right">7</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>

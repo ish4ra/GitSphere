@@ -6,9 +6,9 @@
 "terms": {"count":66,"fingerprint":"66:9a0f41f1"},
 "termIndex": 12,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Bulawayo","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-19T07:10:16.874Z","stats":{"pages":6}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":162,"pages":132,"accounts":4302},
+"stats": {"requests":168,"pages":138,"accounts":4602},
 "updatedAt": "2026-12-18T22:44:18.793Z"
 }

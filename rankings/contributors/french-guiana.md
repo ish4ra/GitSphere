@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>32</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>32</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
 
 </div>
 
@@ -44,21 +44,21 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/fredericguiose"><img src="https://avatars.githubusercontent.com/u/277449443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredericguiose"><b>Frédéric Guiose</b></a><br><sub>&#64;fredericguiose · 1 followers</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">193</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/Shyrka973"><img src="https://avatars.githubusercontent.com/u/5006726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shyrka973"><b>Shyrka973</b></a><br><sub>&#64;Shyrka973 · 4 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">59</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">62</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/fredericguiose"><img src="https://avatars.githubusercontent.com/u/277449443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredericguiose"><b>Frédéric Guiose</b></a><br><sub>&#64;fredericguiose · 1 followers</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">130</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Atlas-00"><img src="https://avatars.githubusercontent.com/u/121752652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas-00"><b>Atlas-00</b></a><br><sub>&#64;Atlas-00 · 4 followers</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">84</td>
-<td align="right">8</td>
+<td align="right"><b>121</b></td>
+<td align="right">99</td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">8</td>
 </tr>
@@ -324,9 +324,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Alban R3nR](https://github.com/R3n1er) <sub>&#64;R3n1er</sub> | **122** | #1 |
 | 🥈 | [Hanaasagi](https://github.com/Hanaasagi) <sub>&#64;Hanaasagi</sub> | **35** | #5 |
-| 🥉 | [Shyrka973](https://github.com/Shyrka973) <sub>&#64;Shyrka973</sub> | **16** | #3 |
+| 🥉 | [Shyrka973](https://github.com/Shyrka973) <sub>&#64;Shyrka973</sub> | **16** | #4 |
 | 4 | [Enzo ATTICOT](https://github.com/Nzox973) <sub>&#64;Nzox973</sub> | **16** | #8 |
-| 5 | [Atlas-00](https://github.com/Atlas-00) <sub>&#64;Atlas-00</sub> | **8** | #6 |
+| 5 | [Atlas-00](https://github.com/Atlas-00) <sub>&#64;Atlas-00</sub> | **9** | #6 |
 | 6 | [Carlteck](https://github.com/carlteck) <sub>&#64;carlteck</sub> | **6** | #7 |
 | 7 | [drainerw](https://github.com/drainerw) <sub>&#64;drainerw</sub> | **3** | #24 |
 | 8 | [Dawn Alexander](https://github.com/highotutorn) <sub>&#64;highotutorn</sub> | **2** | #2 |
@@ -349,9 +349,9 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Shyrka973](https://github.com/Shyrka973) <sub>&#64;Shyrka973</sub> | **62** | #3 |
+| 🥇 | [Shyrka973](https://github.com/Shyrka973) <sub>&#64;Shyrka973</sub> | **62** | #4 |
 | 🥈 | [Atlas-00](https://github.com/Atlas-00) <sub>&#64;Atlas-00</sub> | **8** | #6 |
-| 🥉 | [Frédéric Guiose](https://github.com/fredericguiose) <sub>&#64;fredericguiose</sub> | **1** | #4 |
+| 🥉 | [Frédéric Guiose](https://github.com/fredericguiose) <sub>&#64;fredericguiose</sub> | **1** | #3 |
 | 4 | [Hanaasagi](https://github.com/Hanaasagi) <sub>&#64;Hanaasagi</sub> | **1** | #5 |
 | 5 | [ItzCapy](https://github.com/Itz-Capy) <sub>&#64;Itz-Capy</sub> | **1** | #18 |
 

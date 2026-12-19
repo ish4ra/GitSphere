@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
 
 </div>
 
@@ -89,21 +89,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/anibalojeda"><img src="https://avatars.githubusercontent.com/u/19951027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anibalojeda"><b>Anibal Ojeda</b></a><br><sub>&#64;anibalojeda · 2 followers</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">53</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/schroef"><img src="https://avatars.githubusercontent.com/u/6923008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schroef"><b>schroef</b></a><br><sub>&#64;schroef · 67 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">19</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">19</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/anibalojeda"><img src="https://avatars.githubusercontent.com/u/19951027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anibalojeda"><b>Anibal Ojeda</b></a><br><sub>&#64;anibalojeda · 2 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">22</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -372,7 +372,7 @@
 | 🥉 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **88** | #3 |
 | 4 | [Mauro van der Gun](https://github.com/mvdgun) <sub>&#64;mvdgun</sub> | **7** | #13 |
 | 5 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **6** | #6 |
-| 6 | [Anibal Ojeda](https://github.com/anibalojeda) <sub>&#64;anibalojeda</sub> | **5** | #9 |
+| 6 | [Anibal Ojeda](https://github.com/anibalojeda) <sub>&#64;anibalojeda</sub> | **6** | #8 |
 | 7 | [marc hoffman](https://github.com/dwarfland) <sub>&#64;dwarfland</sub> | **3** | #4 |
 | 8 | [Shaquil Maria](https://github.com/theowlsden) <sub>&#64;theowlsden</sub> | **3** | #5 |
 | 9 | [Richard Scoop](https://github.com/rscoopcur) <sub>&#64;rscoopcur</sub> | **3** | #14 |
@@ -399,7 +399,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **241** | #1 |
 | 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **79** | #2 |
-| 🥉 | [schroef](https://github.com/schroef) <sub>&#64;schroef</sub> | **19** | #8 |
+| 🥉 | [schroef](https://github.com/schroef) <sub>&#64;schroef</sub> | **19** | #9 |
 | 4 | [Dale Roger Cannegieter](https://github.com/dalecannegie-commits) <sub>&#64;dalecannegie-commits</sub> | **11** | #7 |
 | 5 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **2** | #6 |
 | 6 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **1** | #3 |
