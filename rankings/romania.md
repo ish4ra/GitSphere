@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/cosdensolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cosdensolutions/code"><b>cosdensolutions/code</b></a><br><sub>Source code for all Cosden Solutions videos</sub></td>
-<td align="right"><b>913</b></td>
+<td align="right"><b>914</b></td>
 <td align="right">438</td>
 <td>TypeScript</td>
 </tr>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/cloudbase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudbase/windows-imaging-tools"><b>cloudbase/windows-imaging-tools</b></a><br><sub>Tools to automate the creation of a Windows image for OpenStack, supporting KVM, Hyper-V, ESXi and more.</sub></td>
 <td align="right"><b>798</b></td>
-<td align="right">242</td>
+<td align="right">241</td>
 <td>PowerShell</td>
 </tr>
 <tr>

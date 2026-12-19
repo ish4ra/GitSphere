@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Tom5521"><img src="https://avatars.githubusercontent.com/u/88908582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tom5521"><b>Tom</b></a><br><sub>&#64;Tom5521</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">37</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/nemesiscodex"><img src="https://avatars.githubusercontent.com/u/3976562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nemesiscodex"><b>Julio Daniel Reyes</b></a><br><sub>&#64;nemesiscodex</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">147</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/VincentMardon"><img src="https://avatars.githubusercontent.com/u/14007483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentMardon"><b>Vincent Mardon</b></a><br><sub>&#64;VincentMardon</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">16</td>
 <td><sub>Cosmos</sub></td>
 </tr>
@@ -493,24 +493,24 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/jufrancopy"><img src="https://avatars.githubusercontent.com/u/20654197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jufrancopy"><b>Julio Franco</b></a><br><sub>&#64;jufrancopy</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">50</td>
-<td><sub>Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/mgueyraud"><img src="https://avatars.githubusercontent.com/u/9916318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgueyraud"><b>Mario Gueyraud</b></a><br><sub>&#64;mgueyraud</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">30</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/ManuelMaciel"><img src="https://avatars.githubusercontent.com/u/34004828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManuelMaciel"><b>Manuel Maciel</b></a><br><sub>&#64;ManuelMaciel</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">67</td>
 <td><sub>Asunción, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/jufrancopy"><img src="https://avatars.githubusercontent.com/u/20654197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jufrancopy"><b>Julio Franco</b></a><br><sub>&#64;jufrancopy</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">50</td>
+<td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,740 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 6 of 113 in round 1.
+- **Location discovery:** term 9 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

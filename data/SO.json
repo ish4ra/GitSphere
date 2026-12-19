@@ -5,7 +5,7 @@
 "country": {"code":"SO","name":"Somalia","slug":"somalia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":120,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":30,"terms":99,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":120,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":99,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTI5MzA3Njk=","name":"pish","nameWithOwner":"Cabdulahi/pish","url":"https://github.com/Cabdulahi/pish","description":null,"stars":263,"forks":76,"primaryLanguage":"Python","license":null,"createdAt":"2019-06-20T14:04:07Z","pushedAt":"2023-11-17T03:21:58Z","archived":false,"owner":{"login":"Cabdulahi","name":"Cabdulahi Sharif","type":"User","url":"https://github.com/Cabdulahi","location":"Mogadishu","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMzM4ODE1Nw==","name":"mage2_vagrant","nameWithOwner":"rgranadino/mage2_vagrant","url":"https://github.com/rgranadino/mage2_vagrant","description":"Simple Magento 2 Vagrant Box","stars":249,"forks":68,"primaryLanguage":"PHP","license":null,"createdAt":"2013-10-07T15:53:39Z","pushedAt":"2017-05-31T23:16:12Z","archived":false,"owner":{"login":"rgranadino","name":"beeplogic","type":"User","url":"https://github.com/rgranadino","location":"So. Cal","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-15"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOPP6T7A","name":"SomWatch","nameWithOwner":"khalidhussein957/SomWatch","url":"https://github.com/khalidhussein957/SomWatch","description":null,"stars":7,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-07-21T01:25:50Z","pushedAt":"2025-07-22T04:21:25Z","archived":false,"owner":{"login":"khalidhussein957","name":"khalid Hussein","type":"User","url":"https://github.com/khalidhussein957","location":"Mogadishu Somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOM0coMw","name":"Travel-Agency-Website","nameWithOwner":"Maryama-Mohamed/Travel-Agency-Website","url":"https://github.com/Maryama-Mohamed/Travel-Agency-Website","description":"Final Project","stars":7,"forks":0,"primaryLanguage":"CSS","license":null,"createdAt":"2024-09-20T07:25:52Z","pushedAt":"2024-10-14T08:22:14Z","archived":false,"owner":{"login":"Maryama-Mohamed","name":"Maryama Mohamed","type":"User","url":"https://github.com/Maryama-Mohamed","location":"Mogadishu-Somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "8fad04949da07cac",
-"updatedAt": "2026-12-18T23:06:51.963Z",
+"contentHash": "ca143cc16970c9b8",
+"updatedAt": "2026-12-19T06:52:26.124Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-18T23:06:51.963Z"
+"generatedAt": "2026-12-19T06:52:26.124Z"
 }

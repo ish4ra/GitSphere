@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 488</sub> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 489</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>488</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;123k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>489</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;123k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AF.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–488
+### Ranks 101–489
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–488</b></summary>
+<summary><b>Ranks 251–489</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1320,16 +1320,17 @@
 | 476 | [Marzia Jalili](https://github.com/MarziaJalili) <sub>&#64;MarziaJalili</sub> | **1** | 0 | 0 | 0 | 0 |
 | 477 | [Nazila Faizzadah](https://github.com/nazilaF2002) <sub>&#64;nazilaF2002</sub> | **1** | 0 | 0 | 1 | 0 |
 | 478 | [Ali Parsa](https://github.com/aliparsa78) <sub>&#64;aliparsa78</sub> | **1** | 0 | 0 | 0 | 0 |
-| 479 | [Sarwar Sateer](https://github.com/sarwarsateer) <sub>&#64;sarwarsateer</sub> | **1** | 0 | 0 | 0 | 0 |
-| 480 | [Shahed Ahmad](https://github.com/ShahedAhmadAhadi) <sub>&#64;ShahedAhmadAhadi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 481 | [Shafiullah Ramaki](https://github.com/shafiramaki) <sub>&#64;shafiramaki</sub> | **1** | 0 | 0 | 0 | 0 |
-| 482 | [Abdulahmad](https://github.com/Abdulahmad-Matin) <sub>&#64;Abdulahmad-Matin</sub> | **1** | 0 | 0 | 0 | 0 |
-| 483 | [Abdullah Hamidy](https://github.com/abdullah-hamidy) <sub>&#64;abdullah-hamidy</sub> | **1** | 0 | 0 | 0 | 0 |
-| 484 | [khalid](https://github.com/khalid-atayee) <sub>&#64;khalid-atayee</sub> | **1** | 0 | 0 | 0 | 0 |
-| 485 | [Masooma](https://github.com/Masomatta) <sub>&#64;Masomatta</sub> | **1** | 0 | 0 | 0 | 0 |
-| 486 | [Romal Faizyar](https://github.com/romalfaizyar) <sub>&#64;romalfaizyar</sub> | **1** | 0 | 0 | 0 | 0 |
-| 487 | [Rashid Maqsodi](https://github.com/abdulrashidmaqsodi) <sub>&#64;abdulrashidmaqsodi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 488 | [Sudais&#95;Venture](https://github.com/kalikhan234) <sub>&#64;kalikhan234</sub> | **1** | 0 | 1 | 0 | 0 |
+| 479 | [Esmatullah Hassani](https://github.com/esmatullah-hassani) <sub>&#64;esmatullah-hassani</sub> | **1** | 0 | 0 | 0 | 0 |
+| 480 | [Sarwar Sateer](https://github.com/sarwarsateer) <sub>&#64;sarwarsateer</sub> | **1** | 0 | 0 | 0 | 0 |
+| 481 | [Shahed Ahmad](https://github.com/ShahedAhmadAhadi) <sub>&#64;ShahedAhmadAhadi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 482 | [Shafiullah Ramaki](https://github.com/shafiramaki) <sub>&#64;shafiramaki</sub> | **1** | 0 | 0 | 0 | 0 |
+| 483 | [Abdulahmad](https://github.com/Abdulahmad-Matin) <sub>&#64;Abdulahmad-Matin</sub> | **1** | 0 | 0 | 0 | 0 |
+| 484 | [Abdullah Hamidy](https://github.com/abdullah-hamidy) <sub>&#64;abdullah-hamidy</sub> | **1** | 0 | 0 | 0 | 0 |
+| 485 | [khalid](https://github.com/khalid-atayee) <sub>&#64;khalid-atayee</sub> | **1** | 0 | 0 | 0 | 0 |
+| 486 | [Masooma](https://github.com/Masomatta) <sub>&#64;Masomatta</sub> | **1** | 0 | 0 | 0 | 0 |
+| 487 | [Romal Faizyar](https://github.com/romalfaizyar) <sub>&#64;romalfaizyar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 488 | [Rashid Maqsodi](https://github.com/abdulrashidmaqsodi) <sub>&#64;abdulrashidmaqsodi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 489 | [Sudais&#95;Venture](https://github.com/kalikhan234) <sub>&#64;kalikhan234</sub> | **1** | 0 | 1 | 0 | 0 |
 
 </details>
 
@@ -1393,7 +1394,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 661 of 1,759 discovered developers (1,098 awaiting measurement).
+- **Measured:** 662 of 1,759 discovered developers (1,097 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 10 of 171 in round 1.

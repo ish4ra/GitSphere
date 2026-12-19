@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/stefanpejcic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanpejcic/OpenPanel"><b>stefanpejcic/OpenPanel</b></a><br><sub>Open source web hosting control panel built around containers ✌️</sub></td>
-<td align="right"><b>796</b></td>
+<td align="right"><b>797</b></td>
 <td align="right">120</td>
 <td>Go</td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/mr-fatalyst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-fatalyst/oxyde"><b>mr-fatalyst/oxyde</b></a><br><sub>Oxyde ORM is a type-safe, Pydantic-centric asynchronous ORM with a high-performance Rust core designed for clarity, spe…</sub></td>
-<td align="right"><b>785</b></td>
+<td align="right"><b>786</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 470 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

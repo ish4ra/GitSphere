@@ -151,21 +151,21 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-mac"><b>sameerasw/airsync-mac</b></a><br><sub>AirSync macOS - Bring the forbidden macOS continuity to Android</sub></td>
-<td align="right"><b>924</b></td>
+<td align="right"><b>925</b></td>
 <td align="right">109</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/folder-icons"><b>sameerasw/folder-icons</b></a><br><sub>Folder icons I made in Windows 11 style.</sub></td>
-<td align="right"><b>917</b></td>
+<td align="right"><b>918</b></td>
 <td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Oshan96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oshan96/monkey-dl"><b>Oshan96/monkey-dl</b></a><br><sub>Bulk download your favourite anime episodes from your favourite anime websites</sub></td>
-<td align="right"><b>916</b></td>
+<td align="right"><b>915</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>
@@ -180,13 +180,13 @@
 <td align="right">23</td>
 <td><img src="https://github.com/nbbb15092.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nbbb15092/abc"><b>nbbb15092/abc</b></a></td>
 <td align="right"><b>790</b></td>
-<td align="right">4,093</td>
+<td align="right">4,092</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Android-Kernel-Tutorials"><b>ravindu644/Android-Kernel-Tutorials</b></a><br><sub>Kernel building tutorials for Any device for newbies..! 🎉</sub></td>
-<td align="right"><b>776</b></td>
+<td align="right"><b>777</b></td>
 <td align="right">143</td>
 <td>Shell</td>
 </tr>
@@ -466,8 +466,8 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralino.js"><b>neutralinojs/neutralino.js</b></a><br><sub>JavaScript API for Neutralinojs</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">136</td>
+<td align="right"><b>356</b></td>
+<td align="right">138</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/manulthanura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manulthanura/Positivus"><b>manulthanura/Positivus</b></a><br><sub>A stunning and versatile Astro theme designed for digital marketing agencies.</sub></td>
+<td align="right"><b>347</b></td>
+<td align="right">105</td>
+<td>Astro</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/evaluation"><b>neutralinojs/evaluation</b></a><br><sub>Neutralinojs vs Electron vs Nw.js</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">13</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/manulthanura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manulthanura/Positivus"><b>manulthanura/Positivus</b></a><br><sub>A stunning and versatile Astro theme designed for digital marketing agencies.</sub></td>
-<td align="right"><b>345</b></td>
-<td align="right">105</td>
-<td>Astro</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -752,7 +752,7 @@
 | Rust | 1 | ▎ | 995 | #16 <a href="https://github.com/mhdzumair/MediaFusion">mhdzumair/MediaFusion</a> |
 | Objective-C++ | 1 | ▎ | 978 | #17 <a href="https://github.com/thusvill/LiveWallpaperMacOS">thusvill/LiveWallpaperMacOS</a> |
 | Verilog | 1 | ▎ | 378 | #61 <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions">viduraakalanka/HDL-Bits-Solutions</a> |
-| Astro | 1 | ▎ | 345 | #68 <a href="https://github.com/manulthanura/Positivus">manulthanura/Positivus</a> |
+| Astro | 1 | ▎ | 347 | #67 <a href="https://github.com/manulthanura/Positivus">manulthanura/Positivus</a> |
 | Dart | 1 | ▎ | 309 | #70 <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App">Sameera-Perera/Flutter-TDD-Clean-Archit…</a> |
 | Blade | 1 | ▎ | 230 | #98 <a href="https://github.com/dasundev/livewire-dropzone">dasundev/livewire-dropzone</a> |
 

@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/singer-yang"><img src="https://avatars.githubusercontent.com/u/25293821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singer-yang"><b>Xinge Yang</b></a><br><sub>&#64;singer-yang · 328 followers</sub></td>
-<td align="right"><b>1,390</b></td>
-<td align="right">1,364</td>
-<td align="right">20</td>
-<td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/9bzero"><img src="https://avatars.githubusercontent.com/u/293614038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/9bzero"><b>s</b></a><br><sub>&#64;9bzero · 2 followers</sub></td>
 <td align="right"><b>1,378</b></td>
 <td align="right">1,294</td>
@@ -223,7 +214,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/Dramex"><img src="https://avatars.githubusercontent.com/u/14023814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dramex"><b>Dramex</b></a><br><sub>&#64;Dramex · 165 followers</sub></td>
 <td align="right"><b>1,371</b></td>
 <td align="right">1,012</td>
@@ -232,13 +223,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/SulimanAbdulrazzaq"><img src="https://avatars.githubusercontent.com/u/144490671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SulimanAbdulrazzaq"><b>Suliman Abdulrazzaq</b></a><br><sub>&#64;SulimanAbdulrazzaq · 17 followers</sub></td>
 <td align="right"><b>1,361</b></td>
 <td align="right">758</td>
 <td align="right">472</td>
 <td align="right">20</td>
 <td align="right">12</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/singer-yang"><img src="https://avatars.githubusercontent.com/u/25293821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singer-yang"><b>Xinge Yang</b></a><br><sub>&#64;singer-yang · 328 followers</sub></td>
+<td align="right"><b>1,308</b></td>
+<td align="right">1,284</td>
+<td align="right">18</td>
+<td align="right">1</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/ma7dev"><img src="https://avatars.githubusercontent.com/u/17136125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ma7dev"><b>Mazen — sa/acc</b></a><br><sub>&#64;ma7dev · 228 followers</sub></td>
+<td><a href="https://github.com/ma7dev"><img src="https://avatars.githubusercontent.com/u/17136125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ma7dev"><b>Mazen — sa/acc</b></a><br><sub>&#64;ma7dev · 226 followers</sub></td>
 <td align="right"><b>281</b></td>
 <td align="right">239</td>
 <td align="right">31</td>
@@ -1294,11 +1294,11 @@
 | 🥈 | [nn6n](https://github.com/nn6n) <sub>&#64;nn6n</sub> | **1,401** | #20 |
 | 🥉 | [FAJU85](https://github.com/FAJU85) <sub>&#64;FAJU85</sub> | **823** | #14 |
 | 4 | [Jack Wu](https://github.com/a-green-hand-jack) <sub>&#64;a-green-hand-jack</sub> | **689** | #5 |
-| 5 | [Suliman Abdulrazzaq](https://github.com/SulimanAbdulrazzaq) <sub>&#64;SulimanAbdulrazzaq</sub> | **472** | #24 |
+| 5 | [Suliman Abdulrazzaq](https://github.com/SulimanAbdulrazzaq) <sub>&#64;SulimanAbdulrazzaq</sub> | **472** | #23 |
 | 6 | [Fouad Almalki](https://github.com/Eng-Fouad) <sub>&#64;Eng-Fouad</sub> | **388** | #7 |
 | 7 | [NekoDaemon](https://github.com/Tonny-Gu) <sub>&#64;Tonny-Gu</sub> | **355** | #15 |
 | 8 | [Fahad Yousuf](https://github.com/fahadysf) <sub>&#64;fahadysf</sub> | **313** | #8 |
-| 9 | [Dramex](https://github.com/Dramex) <sub>&#64;Dramex</sub> | **290** | #23 |
+| 9 | [Dramex](https://github.com/Dramex) <sub>&#64;Dramex</sub> | **290** | #22 |
 | 10 | [MIDHAT NASHAR](https://github.com/midhatn) <sub>&#64;midhatn</sub> | **282** | #33 |
 
 </details>
@@ -1317,7 +1317,7 @@
 | 7 | [Loymdayddaud](https://github.com/TheGiraffe3) <sub>&#64;TheGiraffe3</sub> | **69** | #62 |
 | 8 | [Lisandro Dalcin](https://github.com/dalcinl) <sub>&#64;dalcinl</sub> | **32** | #41 |
 | 9 | [Jian Shi](https://github.com/shijianjian) <sub>&#64;shijianjian</sub> | **21** | #112 |
-| 10 | [Suliman Abdulrazzaq](https://github.com/SulimanAbdulrazzaq) <sub>&#64;SulimanAbdulrazzaq</sub> | **20** | #24 |
+| 10 | [Suliman Abdulrazzaq](https://github.com/SulimanAbdulrazzaq) <sub>&#64;SulimanAbdulrazzaq</sub> | **20** | #23 |
 
 </details>
 

@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/chrisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisdev/django-pandas"><b>chrisdev/django-pandas</b></a><br><sub>Tools for working with pandas in your Django projects</sub></td>
 <td align="right"><b>805</b></td>
-<td align="right">117</td>
+<td align="right">116</td>
 <td>Python</td>
 </tr>
 <tr>

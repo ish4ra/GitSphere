@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/landing-pages"><b>ln-dev7/landing-pages</b></a><br><sub>Open-source landing pages with a personality of their own.</sub></td>
+<td align="right"><b>528</b></td>
+<td align="right">79</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/yunweneric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yunweneric/flutter-open-ui"><b>yunweneric/flutter-open-ui</b></a><br><sub>Flutter open-source project that&#39;s all about pushing the boundaries of User Interfaces! 🌟✨ If you&#39;re a Flutter enthusi…</sub></td>
 <td align="right"><b>523</b></td>
 <td align="right">134</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/landing-pages"><b>ln-dev7/landing-pages</b></a><br><sub>Open-source landing pages with a personality of their own.</sub></td>
-<td align="right"><b>417</b></td>
-<td align="right">70</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 22 | ████████ | 8.4k | #1 <a href="https://github.com/ln-dev7/circle">ln-dev7/circle</a> |
+| TypeScript | 22 | ████████ | 8.5k | #1 <a href="https://github.com/ln-dev7/circle">ln-dev7/circle</a> |
 | JavaScript | 17 | ██████▏ | 1.1k | #15 <a href="https://github.com/andrewcoelho/react-text-editor">andrewcoelho/react-text-editor</a> |
 | Python | 14 | █████▏ | 1.4k | #5 <a href="https://github.com/RMPR/atbswp">RMPR/atbswp</a> |
 | Dart | 8 | ██▉ | 602 | #24 <a href="https://github.com/yunweneric/flutter-widgethub">yunweneric/flutter-widgethub</a> |
@@ -743,7 +743,7 @@
 | No language detected | 3 | █▏ | 131 | #49 <a href="https://github.com/chiche-ds/30-Day-Terraform-challenge-">chiche-ds/30-Day-Terraform-challenge-</a> |
 | Swift | 2 | ▊ | 929 | #4 <a href="https://github.com/elliottminns/blackfire">elliottminns/blackfire</a> |
 | Kotlin | 2 | ▊ | 785 | #6 <a href="https://github.com/dekusms/DekuSMS-Android">dekusms/DekuSMS-Android</a> |
-| C++ | 2 | ▊ | 549 | #7 <a href="https://github.com/yunweneric/flutter-open-ui">yunweneric/flutter-open-ui</a> |
+| C++ | 2 | ▊ | 549 | #8 <a href="https://github.com/yunweneric/flutter-open-ui">yunweneric/flutter-open-ui</a> |
 | C | 2 | ▊ | 117 | #37 <a href="https://github.com/douggilliland/Retro-Computers">douggilliland/Retro-Computers</a> |
 | CSS | 1 | ▍ | 372 | #10 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |
 | Nix | 1 | ▍ | 246 | #14 <a href="https://github.com/elliottminns/dotfiles">elliottminns/dotfiles</a> |

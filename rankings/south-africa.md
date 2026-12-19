@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;124k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;124k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZA.json">JSON</a>
 
 </div>
 
@@ -220,17 +220,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
+<td align="right"><b>841</b></td>
+<td align="right">31</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/akserg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akserg/ng2-dnd"><b>akserg/ng2-dnd</b></a><br><sub>Angular 2 Drag-and-Drop without dependencies</sub></td>
 <td align="right"><b>829</b></td>
 <td align="right">243</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
-<td align="right"><b>825</b></td>
-<td align="right">30</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/arriemeijer-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arriemeijer-creator/AeroJAX"><b>arriemeijer-creator/AeroJAX</b></a><br><sub>AeroJAX: A differentiable, structure-preserving framework for real-time flow simulation, control, and inverse design. A…</sub></td>
-<td align="right"><b>365</b></td>
-<td align="right">38</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><img src="https://github.com/Restioson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Restioson/xtra"><b>Restioson/xtra</b></a><br><sub>🎭 A tiny actor framework</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">41</td>
 <td>Rust</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/arriemeijer-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arriemeijer-creator/AeroJAX"><b>arriemeijer-creator/AeroJAX</b></a><br><sub>AeroJAX: A differentiable, structure-preserving framework for real-time flow simulation, control, and inverse design. A…</sub></td>
+<td align="right"><b>364</b></td>
+<td align="right">38</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/hfjooste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hfjooste/UltimateStarterKit"><b>hfjooste/UltimateStarterKit</b></a><br><sub>The Ultimate Starter Kit plugin to speed up development of Unreal Engine games</sub></td>
 <td align="right"><b>359</b></td>
-<td align="right">32</td>
+<td align="right">31</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/kloon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kloon/WooCommerce-REST-API-Client-Library"><b>kloon/WooCommerce-REST-API-Client-Library</b></a><br><sub>A PHP wrapper for the WooCommerce REST API</sub></td>
-<td align="right"><b>351</b></td>
-<td align="right">163</td>
-<td>PHP</td>
+<td><img src="https://github.com/nqcm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nqcm/learning-blockchain"><b>nqcm/learning-blockchain</b></a><br><sub>Path to become a blockchain developer through self-education.</sub></td>
+<td align="right"><b>352</b></td>
+<td align="right">55</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/nqcm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nqcm/learning-blockchain"><b>nqcm/learning-blockchain</b></a><br><sub>Path to become a blockchain developer through self-education.</sub></td>
-<td align="right"><b>351</b></td>
-<td align="right">55</td>
-<td>—</td>
+<td><img src="https://github.com/kloon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kloon/WooCommerce-REST-API-Client-Library"><b>kloon/WooCommerce-REST-API-Client-Library</b></a><br><sub>A PHP wrapper for the WooCommerce REST API</sub></td>
+<td align="right"><b>350</b></td>
+<td align="right">163</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -683,14 +683,14 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/kellerza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kellerza/sunsynk"><b>kellerza/sunsynk</b></a><br><sub>Deye/Sunsynk Inverter Python library and Home Assistant OS Addon</sub></td>
-<td align="right"><b>344</b></td>
+<td align="right"><b>343</b></td>
 <td align="right">164</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/LukeRenton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukeRenton/explore-claude-code"><b>LukeRenton/explore-claude-code</b></a><br><sub>Learn Claude Code by exploring it as it was designed - interactive IDE-style docs for commands, MCP, skills, CLAUDE.md…</sub></td>
-<td align="right"><b>342</b></td>
+<td align="right"><b>341</b></td>
 <td align="right">36</td>
 <td>JavaScript</td>
 </tr>

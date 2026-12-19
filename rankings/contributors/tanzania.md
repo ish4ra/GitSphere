@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/zuck30"><img src="https://avatars.githubusercontent.com/u/155255765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuck30"><b>Shadrackovsky</b></a><br><sub>&#64;zuck30 · 70 followers</sub></td>
+<td><a href="https://github.com/zuck30"><img src="https://avatars.githubusercontent.com/u/155255765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuck30"><b>Shadrackovsky</b></a><br><sub>&#64;zuck30 · 68 followers</sub></td>
 <td align="right"><b>3,467</b></td>
 <td align="right">3,220</td>
 <td align="right">171</td>
@@ -1100,19 +1100,19 @@
 | 256 | [Salym Mbisse](https://github.com/devmpemba) <sub>&#64;devmpemba</sub> | **28** | 24 | 0 | 0 | 0 |
 | 257 | [Ruslan Masinjila](https://github.com/ruslanmasinjila) <sub>&#64;ruslanmasinjila</sub> | **27** | 25 | 0 | 0 | 0 |
 | 258 | [Andersonic&#95;Programmer](https://github.com/Andersonninga) <sub>&#64;Andersonninga</sub> | **27** | 23 | 0 | 0 | 0 |
-| 259 | [Enock Samson Mushi](https://github.com/EnockMushi) <sub>&#64;EnockMushi</sub> | **27** | 19 | 0 | 0 | 0 |
-| 260 | [Amedeus Primi Lyakurwa](https://github.com/Ameprizzo) <sub>&#64;Ameprizzo</sub> | **27** | 18 | 3 | 0 | 0 |
-| 261 | [Raymond Michael Nziku](https://github.com/reanzi) <sub>&#64;reanzi</sub> | **27** | 10 | 0 | 0 | 0 |
-| 262 | [Michael Hudson Nkotagu](https://github.com/m453h) <sub>&#64;m453h</sub> | **26** | 25 | 0 | 0 | 0 |
-| 263 | [Mussa Mipawa](https://github.com/mepowerleo10) <sub>&#64;mepowerleo10</sub> | **26** | 23 | 0 | 0 | 0 |
-| 264 | [Abu&#95;msaru](https://github.com/monascotty3-ui) <sub>&#64;monascotty3-ui</sub> | **26** | 23 | 0 | 0 | 0 |
-| 265 | [Christopher Fredrick Masaka](https://github.com/masakachristopher) <sub>&#64;masakachristopher</sub> | **26** | 18 | 5 | 0 | 0 |
-| 266 | [Alkado heneliko](https://github.com/alkadoHs) <sub>&#64;alkadoHs</sub> | **26** | 15 | 1 | 0 | 0 |
-| 267 | [Deogratias Ngereza](https://github.com/deogratias-ngereza) <sub>&#64;deogratias-ngereza</sub> | **26** | 9 | 0 | 0 | 0 |
-| 268 | [LOOMONI MORWO](https://github.com/loomoni) <sub>&#64;loomoni</sub> | **25** | 24 | 0 | 0 | 0 |
-| 269 | [Salum Kilangalila](https://github.com/Serm357) <sub>&#64;Serm357</sub> | **25** | 21 | 0 | 0 | 0 |
-| 270 | [AbdulRazaq Jafar Khamis](https://github.com/abdulrazaqjafar) <sub>&#64;abdulrazaqjafar</sub> | **25** | 20 | 0 | 0 | 0 |
-| 271 | [Daud Abas](https://github.com/daudmabena) <sub>&#64;daudmabena</sub> | **25** | 19 | 0 | 0 | 0 |
+| 259 | [Amedeus Primi Lyakurwa](https://github.com/Ameprizzo) <sub>&#64;Ameprizzo</sub> | **27** | 18 | 3 | 0 | 0 |
+| 260 | [Raymond Michael Nziku](https://github.com/reanzi) <sub>&#64;reanzi</sub> | **27** | 10 | 0 | 0 | 0 |
+| 261 | [Michael Hudson Nkotagu](https://github.com/m453h) <sub>&#64;m453h</sub> | **26** | 25 | 0 | 0 | 0 |
+| 262 | [Mussa Mipawa](https://github.com/mepowerleo10) <sub>&#64;mepowerleo10</sub> | **26** | 23 | 0 | 0 | 0 |
+| 263 | [Abu&#95;msaru](https://github.com/monascotty3-ui) <sub>&#64;monascotty3-ui</sub> | **26** | 23 | 0 | 0 | 0 |
+| 264 | [Christopher Fredrick Masaka](https://github.com/masakachristopher) <sub>&#64;masakachristopher</sub> | **26** | 18 | 5 | 0 | 0 |
+| 265 | [Alkado heneliko](https://github.com/alkadoHs) <sub>&#64;alkadoHs</sub> | **26** | 15 | 1 | 0 | 0 |
+| 266 | [Deogratias Ngereza](https://github.com/deogratias-ngereza) <sub>&#64;deogratias-ngereza</sub> | **26** | 9 | 0 | 0 | 0 |
+| 267 | [LOOMONI MORWO](https://github.com/loomoni) <sub>&#64;loomoni</sub> | **25** | 24 | 0 | 0 | 0 |
+| 268 | [Salum Kilangalila](https://github.com/Serm357) <sub>&#64;Serm357</sub> | **25** | 21 | 0 | 0 | 0 |
+| 269 | [AbdulRazaq Jafar Khamis](https://github.com/abdulrazaqjafar) <sub>&#64;abdulrazaqjafar</sub> | **25** | 20 | 0 | 0 | 0 |
+| 270 | [Daud Abas](https://github.com/daudmabena) <sub>&#64;daudmabena</sub> | **25** | 19 | 0 | 0 | 0 |
+| 271 | [Enock Samson Mushi](https://github.com/EnockMushi) <sub>&#64;EnockMushi</sub> | **25** | 17 | 0 | 0 | 0 |
 | 272 | [Ruheza](https://github.com/maen08) <sub>&#64;maen08</sub> | **25** | 5 | 2 | 0 | 0 |
 | 273 | [Yusuph Kapilimka](https://github.com/UNTU1995) <sub>&#64;UNTU1995</sub> | **25** | 2 | 0 | 0 | 1 |
 | 274 | [Adam Reuben](https://github.com/adamwreuben) <sub>&#64;adamwreuben</sub> | **24** | 24 | 0 | 0 | 0 |

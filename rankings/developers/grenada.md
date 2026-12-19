@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/jpineroberbel"><img src="https://avatars.githubusercontent.com/u/8781623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpineroberbel"><b>Jose Piñero</b></a><br><sub>&#64;jpineroberbel</sub></td>
 <td align="right"><b>215</b></td>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><a href="https://github.com/AhndreWalters"><img src="https://avatars.githubusercontent.com/u/120767274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhndreWalters"><b>Ahndre Walters</b></a><br><sub>&#64;AhndreWalters</sub></td>
 <td align="right"><b>30</b></td>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><sub>Grenada, W. I.</sub></td>
 </tr>
 <tr>

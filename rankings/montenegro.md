@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/qf-studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qf-studio/pilot"><b>qf-studio/pilot</b></a><br><sub>AI that ships your tickets.</sub></td>
 <td align="right"><b>748</b></td>
-<td align="right">62</td>
+<td align="right">63</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/qf-studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qf-studio/navigator"><b>qf-studio/navigator</b></a><br><sub>Finish What You Start — Context engineering for Claude Code. Sessions last 20+ exchanges instead of crashing at 7.</sub></td>
-<td align="right"><b>358</b></td>
+<td align="right"><b>357</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>

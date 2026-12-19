@@ -806,20 +806,20 @@
 | 172 | [Mahdi Farmahini Farahani](https://github.com/aradfarahani) <sub>&#64;aradfarahani</sub> | **223** | 40 | <sub>Hong Kong</sub> |
 | 173 | [Donald Sebastian Leung](https://github.com/DonaldKellett) <sub>&#64;DonaldKellett</sub> | **222** | 200 | <sub>Hong Kong</sub> |
 | 174 | [John](https://github.com/juyongjiang) <sub>&#64;juyongjiang</sub> | **220** | 279 | <sub>Hong Kong</sub> |
-| 175 | [Guangming Sheng](https://github.com/PeterSH6) <sub>&#64;PeterSH6</sub> | **220** | 18 | <sub>Hong Kong</sub> |
-| 176 | [Tony](https://github.com/TonyRL) <sub>&#64;TonyRL</sub> | **219** | 48 | <sub>Hong Kong</sub> |
-| 177 | [Lipeng (William) Wang](https://github.com/WANG-lp) <sub>&#64;WANG-lp</sub> | **219** | 43 | <sub>Hong Kong</sub> |
-| 178 | [Qi Liu](https://github.com/leuchine) <sub>&#64;leuchine</sub> | **218** | 56 | <sub>Hong Kong</sub> |
+| 175 | [Tony](https://github.com/TonyRL) <sub>&#64;TonyRL</sub> | **220** | 48 | <sub>Hong Kong</sub> |
+| 176 | [Guangming Sheng](https://github.com/PeterSH6) <sub>&#64;PeterSH6</sub> | **220** | 18 | <sub>Hong Kong</sub> |
+| 177 | [Qi Liu](https://github.com/leuchine) <sub>&#64;leuchine</sub> | **218** | 56 | <sub>Hong Kong</sub> |
+| 178 | [Lipeng (William) Wang](https://github.com/WANG-lp) <sub>&#64;WANG-lp</sub> | **218** | 43 | <sub>Hong Kong</sub> |
 | 179 | [Mijian Xu](https://github.com/xumi1993) <sub>&#64;xumi1993</sub> | **217** | 91 | <sub>Hong Kong</sub> |
 | 180 | [David Liu](https://github.com/davidkhala) <sub>&#64;davidkhala</sub> | **215** | 207 | <sub>HongKong</sub> |
 | 181 | [Yulong Ming](https://github.com/myl7) <sub>&#64;myl7</sub> | **214** | 134 | <sub>Hong Kong</sub> |
 | 182 | [Sunriver](https://github.com/frontsunriver) <sub>&#64;frontsunriver</sub> | **214** | 112 | <sub>Hong Kong</sub> |
 | 183 | [lostleaf](https://github.com/lostleaf) <sub>&#64;lostleaf</sub> | **214** | 83 | <sub>Hong Kong</sub> |
 | 184 | [Billy Chan](https://github.com/billy1624) <sub>&#64;billy1624</sub> | **214** | 51 | <sub>Hong Kong</sub> |
-| 185 | [Kerrick Chan](https://github.com/kerrickchan) <sub>&#64;kerrickchan</sub> | **213** | 219 | <sub>Asia/Hong&#95;Kong</sub> |
-| 186 | [Jiajun Qin](https://github.com/HobbitQia) <sub>&#64;HobbitQia</sub> | **213** | 24 | <sub>Hong Kong, SAR</sub> |
+| 185 | [Jiajun Qin](https://github.com/HobbitQia) <sub>&#64;HobbitQia</sub> | **213** | 24 | <sub>Hong Kong, SAR</sub> |
+| 186 | [Kerrick Chan](https://github.com/kerrickchan) <sub>&#64;kerrickchan</sub> | **212** | 219 | <sub>Asia/Hong&#95;Kong</sub> |
 | 187 | [Dexter](https://github.com/dexterhahaha) <sub>&#64;dexterhahaha</sub> | **210** | 148 | <sub>HongKong</sub> |
-| 188 | [xindong zhang](https://github.com/xindongzhang) <sub>&#64;xindongzhang</sub> | **209** | 74 | <sub>HongKong</sub> |
+| 188 | [xindong zhang](https://github.com/xindongzhang) <sub>&#64;xindongzhang</sub> | **208** | 74 | <sub>HongKong</sub> |
 | 189 | [tngan](https://github.com/tngan) <sub>&#64;tngan</sub> | **204** | 85 | <sub>Hong Kong</sub> |
 | 190 | [Yuanyi Wang](https://github.com/wyy-code) <sub>&#64;wyy-code</sub> | **204** | 17 | <sub>Hong Kong</sub> |
 | 191 | [Ye Liu](https://github.com/yeliudev) <sub>&#64;yeliudev</sub> | **203** | 22 | <sub>Hong Kong SAR</sub> |

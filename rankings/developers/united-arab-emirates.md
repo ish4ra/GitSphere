@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;159k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;160k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AE.json">JSON</a>
 
 </div>
 
@@ -52,17 +52,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/zuhairhalawa"><img src="https://avatars.githubusercontent.com/u/71436209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuhairhalawa"><b>Zuhair Halawa</b></a><br><sub>&#64;zuhairhalawa</sub></td>
+<td align="right"><b>1,757</b></td>
+<td align="right">39</td>
+<td><sub>Dubai</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/artf"><img src="https://avatars.githubusercontent.com/u/11614725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artf"><b>Artur Arseniev</b></a><br><sub>&#64;artf</sub></td>
 <td align="right"><b>1,613</b></td>
 <td align="right">20</td>
 <td><sub>UAE</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/zuhairhalawa"><img src="https://avatars.githubusercontent.com/u/71436209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuhairhalawa"><b>Zuhair Halawa</b></a><br><sub>&#64;zuhairhalawa</sub></td>
-<td align="right"><b>1,545</b></td>
-<td align="right">39</td>
-<td><sub>Dubai</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/kelindar"><img src="https://avatars.githubusercontent.com/u/583116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelindar"><b>Roman Atachiants</b></a><br><sub>&#64;kelindar</sub></td>
-<td align="right"><b>581</b></td>
+<td align="right"><b>577</b></td>
 <td align="right">110</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
@@ -776,7 +776,7 @@
 | 142 | [Lin Kayser](https://github.com/LinKayser) <sub>&#64;LinKayser</sub> | **223** | 3 | <sub>Dubai, UAE</sub> |
 | 143 | [Kim Mintae](https://github.com/ibare) <sub>&#64;ibare</sub> | **221** | 153 | <sub>Dubai, UAE</sub> |
 | 144 | [Sajjad hassanzadeh (Sage)](https://github.com/Hassanzadeh-sd) <sub>&#64;Hassanzadeh-sd</sub> | **221** | 38 | <sub>Dubai</sub> |
-| 145 | [Ar3love](https://github.com/arelove) <sub>&#64;arelove</sub> | **217** | 19 | <sub>dubai</sub> |
+| 145 | [Ar3love](https://github.com/arelove) <sub>&#64;arelove</sub> | **218** | 19 | <sub>dubai</sub> |
 | 146 | [Ahmed Mohamed](https://github.com/devypt) <sub>&#64;devypt</sub> | **216** | 132 | <sub>Dubai</sub> |
 | 147 | [Ilya Lavrenov](https://github.com/ilya-lavrenov) <sub>&#64;ilya-lavrenov</sub> | **216** | 53 | <sub>Dubai, UAE</sub> |
 | 148 | [Kumail Hunaid](https://github.com/kumailht) <sub>&#64;kumailht</sub> | **216** | 10 | <sub>Dubai, UAE</sub> |
@@ -1056,10 +1056,10 @@
 | 414 | [Priya Sarkar](https://github.com/PriyaSarkarIITB) <sub>&#64;PriyaSarkarIITB</sub> | **81** | 21 | <sub>Dubai, UAE</sub> |
 | 415 | [Shengcai Liao](https://github.com/ShengcaiLiao) <sub>&#64;ShengcaiLiao</sub> | **81** | 6 | <sub>Al Ain, UAE</sub> |
 | 416 | [Ahmed Salem](https://github.com/Salem-1) <sub>&#64;Salem-1</sub> | **80** | 36 | <sub>United Arab Emirates</sub> |
-| 417 | [Gaurav Jassal](https://github.com/creativeaura) <sub>&#64;creativeaura</sub> | **79** | 0 | <sub>Abu Dhabi</sub> |
-| 418 | [Afvan](https://github.com/AfvanMoopen) <sub>&#64;AfvanMoopen</sub> | **78** | 299 | <sub>DUBAI, UAE</sub> |
-| 419 | [Fawaz Siddiqi](https://github.com/fawazsiddiqi) <sub>&#64;fawazsiddiqi</sub> | **78** | 89 | <sub>United Arab Emirates</sub> |
-| 420 | [Hao Zhang](https://github.com/haozhangcn) <sub>&#64;haozhangcn</sub> | **78** | 10 | <sub>Abu Dhabi</sub> |
+| 417 | [Afvan](https://github.com/AfvanMoopen) <sub>&#64;AfvanMoopen</sub> | **78** | 299 | <sub>DUBAI, UAE</sub> |
+| 418 | [Fawaz Siddiqi](https://github.com/fawazsiddiqi) <sub>&#64;fawazsiddiqi</sub> | **78** | 89 | <sub>United Arab Emirates</sub> |
+| 419 | [Hao Zhang](https://github.com/haozhangcn) <sub>&#64;haozhangcn</sub> | **78** | 10 | <sub>Abu Dhabi</sub> |
+| 420 | [Gaurav Jassal](https://github.com/creativeaura) <sub>&#64;creativeaura</sub> | **78** | 0 | <sub>Abu Dhabi</sub> |
 | 421 | [Furqan Zafar](https://github.com/furqanZafar) <sub>&#64;furqanZafar</sub> | **78** | 0 | <sub>Dubai, U.A.E</sub> |
 | 422 | [Kareem Elbahrawy](https://github.com/kareemaly) <sub>&#64;kareemaly</sub> | **77** | 132 | <sub>Dubai, United Arab Emirates</sub> |
 | 423 | [Anton Begehr](https://github.com/abegehr) <sub>&#64;abegehr</sub> | **77** | 74 | <sub>Dubai, United Arab Emirates</sub> |
@@ -1354,7 +1354,7 @@
 | 704 | [Amr Essam](https://github.com/amroessam) <sub>&#64;amroessam</sub> | **32** | 0 | <sub>Dubai, UAE</sub> |
 | 705 | [Edo](https://github.com/edo-zhou) <sub>&#64;edo-zhou</sub> | **32** | 0 | <sub>Dubai</sub> |
 | 706 | [Hafiz](https://github.com/zifahm) <sub>&#64;zifahm</sub> | **32** | 0 | <sub>Dubai</sub> |
-| 707 | [Mohamed Saleem](https://github.com/mohsalsaleem) <sub>&#64;mohsalsaleem</sub> | **31** | 224 | <sub>Dubai, United Arab Emirates</sub> |
+| 707 | [Mohamed Saleem](https://github.com/mohsalsaleem) <sub>&#64;mohsalsaleem</sub> | **31** | 225 | <sub>Dubai, United Arab Emirates</sub> |
 | 708 | [SAYED ADINAN](https://github.com/sayedadinan) <sub>&#64;sayedadinan</sub> | **31** | 49 | <sub>Dubai, United Arab Emirates</sub> |
 | 709 | [Jason Quist](https://github.com/Feel-The-AGI) <sub>&#64;Feel-The-AGI</sub> | **31** | 46 | <sub>United Arab Emirates</sub> |
 | 710 | [Muhammad Waqas](https://github.com/mwaqasbhati) <sub>&#64;mwaqasbhati</sub> | **31** | 28 | <sub>Dubai, United Arab Emirates</sub> |

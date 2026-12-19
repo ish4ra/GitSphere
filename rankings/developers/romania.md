@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/valinet"><img src="https://avatars.githubusercontent.com/u/6503598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valinet"><b>Valentin Radu</b></a><br><sub>&#64;valinet</sub></td>
-<td align="right"><b>1,706</b></td>
+<td align="right"><b>1,707</b></td>
 <td align="right">62</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/RomulusMirauta"><img src="https://avatars.githubusercontent.com/u/181910713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomulusMirauta"><b>Romulus Mirăuță</b></a><br><sub>&#64;RomulusMirauta</sub></td>
-<td align="right"><b>1,198</b></td>
+<td align="right"><b>1,199</b></td>
 <td align="right">58</td>
 <td><sub>Iasi, Romania</sub></td>
 </tr>
@@ -799,7 +799,7 @@
 | 165 | [Stefan Cosma](https://github.com/stefanbc) <sub>&#64;stefanbc</sub> | **129** | 21 | <sub>Sibiu, Romania</sub> |
 | 166 | [Alex Suhan](https://github.com/asuhan) <sub>&#64;asuhan</sub> | **128** | 18 | <sub>Bucharest</sub> |
 | 167 | [Dan Munteanu](https://github.com/danmunteanu) <sub>&#64;danmunteanu</sub> | **128** | 12 | <sub>Baia Mare, Romania</sub> |
-| 168 | [vycdev](https://github.com/vycdev) <sub>&#64;vycdev</sub> | **127** | 63 | <sub>Romania</sub> |
+| 168 | [vycdev](https://github.com/vycdev) <sub>&#64;vycdev</sub> | **127** | 64 | <sub>Romania</sub> |
 | 169 | [Costin Moise](https://github.com/necenzurat) <sub>&#64;necenzurat</sub> | **127** | 51 | <sub>Bucharest, Romania</sub> |
 | 170 | [Ajero Franklin](https://github.com/Franklindot04) <sub>&#64;Franklindot04</sub> | **127** | 33 | <sub>Bucharest</sub> |
 | 171 | [Dragoș Rotaru](https://github.com/rdragos) <sub>&#64;rdragos</sub> | **126** | 36 | <sub>Bucharest, Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,091 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,113 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

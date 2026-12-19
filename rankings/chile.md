@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 544</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 545</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/hollowstrawberry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hollowstrawberry/kohya-colab"><b>hollowstrawberry/kohya-colab</b></a><br><sub>Accessible Google Colab notebooks for Stable Diffusion Lora training, based on the work of kohya-ss and Linaqruf</sub></td>
-<td align="right"><b>822</b></td>
+<td align="right"><b>823</b></td>
 <td align="right">141</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -521,31 +521,31 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
+<td align="right"><b>344</b></td>
+<td align="right">60</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/felipeleivav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/felipeleivav/yboard"><b>felipeleivav/yboard</b></a><br><sub>Yboard is a multiplayer desktop-like workspace based on Yjs</sub></td>
 <td align="right"><b>343</b></td>
 <td align="right">15</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/warfares.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warfares/pretty-json"><b>warfares/pretty-json</b></a><br><sub>Simple library to render/format a JS obj to an HTML view.</sub></td>
 <td align="right"><b>341</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Laragear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laragear/TwoFactor"><b>Laragear/TwoFactor</b></a><br><sub>Two-Factor Authentication for all your users out-of-the-box.</sub></td>
 <td align="right"><b>340</b></td>
 <td align="right">24</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">59</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -752,8 +752,8 @@
 | PowerShell | 1 | ▋ | 572 | #43 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
 | CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
 | Lua | 1 | ▋ | 353 | #68 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
-| Vue | 1 | ▋ | 343 | #72 <a href="https://github.com/felipeleivav/yboard">felipeleivav/yboard</a> |
-| Dart | 1 | ▋ | 339 | #75 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
+| Dart | 1 | ▋ | 344 | #72 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
+| Vue | 1 | ▋ | 343 | #73 <a href="https://github.com/felipeleivav/yboard">felipeleivav/yboard</a> |
 | Shell | 1 | ▋ | 291 | #85 <a href="https://github.com/diegoulloao/ioquake3-mac-install">diegoulloao/ioquake3-mac-install</a> |
 | TeX | 1 | ▋ | 272 | #94 <a href="https://github.com/dccuchile/CC6205">dccuchile/CC6205</a> |
 

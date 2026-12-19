@@ -753,7 +753,7 @@
 | 119 | [Shirley Siu](https://github.com/ShirleyWISiu) <sub>&#64;ShirleyWISiu</sub> | **11** | 12 | <sub>Macau</sub> |
 | 120 | [zhang zhilong](https://github.com/huahai2022) <sub>&#64;huahai2022</sub> | **11** | 0 | <sub>macau</sub> |
 | 121 | [Chonwai Un, Edison](https://github.com/Chonwai) <sub>&#64;Chonwai</sub> | **10** | 107 | <sub>Macau</sub> |
-| 122 | [zayn](https://github.com/DSYZayn) <sub>&#64;DSYZayn</sub> | **10** | 33 | <sub>Macau</sub> |
+| 122 | [zayn](https://github.com/DSYZayn) <sub>&#64;DSYZayn</sub> | **10** | 34 | <sub>Macau</sub> |
 | 123 | [Dan Chen](https://github.com/chenyunda218) <sub>&#64;chenyunda218</sub> | **10** | 30 | <sub>Macau</sub> |
 | 124 | [LIU HAOCHEN](https://github.com/LHappyCureall) <sub>&#64;LHappyCureall</sub> | **10** | 21 | <sub>Macau</sub> |
 | 125 | [徐则灵](https://github.com/xuzel) <sub>&#64;xuzel</sub> | **10** | 18 | <sub>Macau</sub> |

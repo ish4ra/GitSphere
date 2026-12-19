@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;196k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;196k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
 
 </div>
 
@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><img src="https://github.com/onegray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onegray/UIViewController-BackButtonHandler"><b>onegray/UIViewController-BackButtonHandler</b></a><br><sub>The extension allows to handle UINavigationViewController&#39;s &#39;Back&#39; button action. Download sample app - https://github.…</sub></td>
 <td align="right"><b>369</b></td>
-<td align="right">67</td>
+<td align="right">66</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -641,43 +641,43 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/dotfiles"><b>protesilaos/dotfiles</b></a><br><sub>Configuration files for Emacs, tiling window managers, and related for Linux. Managed with GNU Stow.</sub></td>
-<td align="right"><b>360</b></td>
+<td align="right"><b>362</b></td>
 <td align="right">27</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/VizzleTF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VizzleTF/luci-theme-footstrap"><b>VizzleTF/luci-theme-footstrap</b></a><br><sub>A faster, better-looking LuCI. Theme for OpenWrt 24.10+ with SPA navigation and real mobile layout</sub></td>
+<td align="right"><b>352</b></td>
+<td align="right">22</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/iosevka-comfy"><b>protesilaos/iosevka-comfy</b></a> <sub>archived</sub><br><sub>Custom build of Iosevka with different style and metrics than the default.</sub></td>
 <td align="right"><b>351</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/gomitmproxy"><b>AdguardTeam/gomitmproxy</b></a><br><sub>Simple golang mitm proxy implementation</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">70</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/dgutov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgutov/mmm-mode"><b>dgutov/mmm-mode</b></a><br><sub>New official home for mmm-mode, fixed for Emacs &gt;= 23</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">35</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><img src="https://github.com/VizzleTF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VizzleTF/luci-theme-footstrap"><b>VizzleTF/luci-theme-footstrap</b></a><br><sub>A faster, better-looking LuCI. Theme for OpenWrt 24.10+ with SPA navigation and real mobile layout</sub></td>
-<td align="right"><b>349</b></td>
-<td align="right">23</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">94</td>
 <td><img src="https://github.com/yuhenobi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuhenobi/awesome-product-manager"><b>yuhenobi/awesome-product-manager</b></a><br><sub>A curated list of awesome resources for product managers to learn and grow.</sub></td>
 <td align="right"><b>342</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td>—</td>
 </tr>
 <tr>

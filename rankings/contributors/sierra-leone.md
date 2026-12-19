@@ -144,11 +144,11 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Mabel007"><img src="https://avatars.githubusercontent.com/u/55857580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mabel007"><b>Christiana Mabel Nyuma</b></a><br><sub>&#64;Mabel007 · 5 followers</sub></td>
-<td align="right"><b>538</b></td>
-<td align="right">392</td>
-<td align="right">124</td>
+<td align="right"><b>528</b></td>
+<td align="right">397</td>
+<td align="right">117</td>
 <td align="right">0</td>
-<td align="right">10</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -1192,7 +1192,7 @@
 | 4 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **218** | #6 |
 | 5 | [Hawa Kallon](https://github.com/HawaKallon) <sub>&#64;HawaKallon</sub> | **168** | #2 |
 | 6 | [Mohamed Lamin Walon Jalloh](https://github.com/walonCode) <sub>&#64;walonCode</sub> | **152** | #4 |
-| 7 | [Christiana Mabel Nyuma](https://github.com/Mabel007) <sub>&#64;Mabel007</sub> | **124** | #14 |
+| 7 | [Christiana Mabel Nyuma](https://github.com/Mabel007) <sub>&#64;Mabel007</sub> | **117** | #14 |
 | 8 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **95** | #7 |
 | 9 | [Saidu](https://github.com/saidubundukamara) <sub>&#64;saidubundukamara</sub> | **80** | #3 |
 | 10 | [UMARU SAHR BIANGO](https://github.com/SUBiango) <sub>&#64;SUBiango</sub> | **78** | #25 |
@@ -1228,10 +1228,10 @@
 | 4 | [Jinjon](https://github.com/adewoleeugene) <sub>&#64;adewoleeugene</sub> | **15** | #24 |
 | 5 | [Ben](https://github.com/bnjox) <sub>&#64;bnjox</sub> | **13** | #8 |
 | 6 | [Emmanuel Keifala](https://github.com/EmmanuelKeifala) <sub>&#64;EmmanuelKeifala</sub> | **12** | #19 |
-| 7 | [Christiana Mabel Nyuma](https://github.com/Mabel007) <sub>&#64;Mabel007</sub> | **10** | #14 |
-| 8 | [Karim Sawaneh](https://github.com/ksawaneh) <sub>&#64;ksawaneh</sub> | **7** | #107 |
-| 9 | [Ibraihim Fuhad Suma](https://github.com/Ifuhad622) <sub>&#64;Ifuhad622</sub> | **6** | #240 |
-| 10 | [MatMove](https://github.com/matmovesl-oss) <sub>&#64;matmovesl-oss</sub> | **4** | #5 |
+| 7 | [Karim Sawaneh](https://github.com/ksawaneh) <sub>&#64;ksawaneh</sub> | **7** | #107 |
+| 8 | [Ibraihim Fuhad Suma](https://github.com/Ifuhad622) <sub>&#64;Ifuhad622</sub> | **6** | #240 |
+| 9 | [MatMove](https://github.com/matmovesl-oss) <sub>&#64;matmovesl-oss</sub> | **4** | #5 |
+| 10 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **3** | #7 |
 
 </details>
 

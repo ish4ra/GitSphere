@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Kirlovon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirlovon/Tape-Operator"><b>Kirlovon/Tape-Operator</b></a><br><sub>Скрипт, превращающий IMDB, TMDB, Kinopoisk и Letterboxd в бесплатные онлайн - кинотеатры! 🎥</sub></td>
-<td align="right"><b>884</b></td>
+<td align="right"><b>883</b></td>
 <td align="right">60</td>
 <td>JavaScript</td>
 </tr>
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/sdkjs"><b>ONLYOFFICE/sdkjs</b></a><br><sub>JavaScript SDK which is a part of ONLYOFFICE Document Server and ONLYOFFICE Desktop Editors</sub></td>
 <td align="right"><b>353</b></td>
-<td align="right">339</td>
+<td align="right">340</td>
 <td>JavaScript</td>
 </tr>
 <tr>

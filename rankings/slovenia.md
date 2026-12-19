@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Blarc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blarc/ai-commits-intellij-plugin"><b>Blarc/ai-commits-intellij-plugin</b></a><br><sub>AI Commits for IntelliJ based IDEs/Android Studio.</sub></td>
-<td align="right"><b>871</b></td>
+<td align="right"><b>872</b></td>
 <td align="right">69</td>
 <td>Kotlin</td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/bokysan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bokysan/docker-postfix"><b>bokysan/docker-postfix</b></a><br><sub>Multi architecture simple SMTP server (postfix null relay) host for your Docker and Kubernetes containers. Based on Deb…</sub></td>
-<td align="right"><b>834</b></td>
+<td align="right"><b>836</b></td>
 <td align="right">177</td>
 <td>Shell</td>
 </tr>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/xtrinch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtrinch/fcm-django"><b>xtrinch/fcm-django</b></a><br><sub>FCM Django: Send push notifications via django to websites, iOS &amp; android mobile devices through FCM (Firebase Cloud Me…</sub></td>
 <td align="right"><b>797</b></td>
-<td align="right">198</td>
+<td align="right">197</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | Java | 3 | █▏ | 1.6k | #32 <a href="https://github.com/blazsolar/FlowLayout">blazsolar/FlowLayout</a> |
 | OCaml | 2 | ▊ | 1.9k | #18 <a href="https://github.com/andrejbauer/plzoo">andrejbauer/plzoo</a> |
 | Erlang | 1 | ▍ | 1.9k | #16 <a href="https://github.com/biokoda/actordb">biokoda/actordb</a> |
-| Kotlin | 1 | ▍ | 871 | #28 <a href="https://github.com/Blarc/ai-commits-intellij-plugin">Blarc/ai-commits-intellij-plugin</a> |
+| Kotlin | 1 | ▍ | 872 | #28 <a href="https://github.com/Blarc/ai-commits-intellij-plugin">Blarc/ai-commits-intellij-plugin</a> |
 | Cuda | 1 | ▍ | 729 | #34 <a href="https://github.com/jzbontar/mc-cnn">jzbontar/mc-cnn</a> |
 | CoffeeScript | 1 | ▍ | 712 | #38 <a href="https://github.com/alekseykulikov/backbone-offline">alekseykulikov/backbone-offline</a> |
 | Pascal | 1 | ▍ | 515 | #49 <a href="https://github.com/gabr42/OmniThreadLibrary">gabr42/OmniThreadLibrary</a> |

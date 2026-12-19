@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -772,7 +772,7 @@
 | 138 | [Abdullahi Adewale Olaniyan](https://github.com/kentprince13) <sub>&#64;kentprince13</sub> | **8** | 61 | <sub>Manama Bahrain</sub> |
 | 139 | [Salman Murtaza](https://github.com/SalmanMurtazaMinhas) <sub>&#64;SalmanMurtazaMinhas</sub> | **8** | 53 | <sub>Bahrain</sub> |
 | 140 | [Zainab Mohamed](https://github.com/zeemohamed7) <sub>&#64;zeemohamed7</sub> | **8** | 47 | <sub>Bahrain</sub> |
-| 141 | [Elyas Rahimi](https://github.com/elyas-code) <sub>&#64;elyas-code</sub> | **8** | 26 | <sub>Bahrain</sub> |
+| 141 | [Elyas Rahimi](https://github.com/elyas-code) <sub>&#64;elyas-code</sub> | **8** | 27 | <sub>Bahrain</sub> |
 | 142 | [Fatima Alaiwi](https://github.com/Fatima-209) <sub>&#64;Fatima-209</sub> | **8** | 21 | <sub>Bahrain</sub> |
 | 143 | [Sreya Saju](https://github.com/sreyasaju) <sub>&#64;sreyasaju</sub> | **8** | 20 | <sub>Bahrain</sub> |
 | 144 | [Manaf](https://github.com/Manaf-10) <sub>&#64;Manaf-10</sub> | **8** | 17 | <sub>Bahrain</sub> |

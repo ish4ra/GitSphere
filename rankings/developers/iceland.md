@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/samuraswife"><img src="https://avatars.githubusercontent.com/u/236795549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuraswife"><b>❤︎ 𓏼 ︶ ba ku ᣟ݂ ㅤ ㅤ ㅤ ㅤ</b></a><br><sub>&#64;samuraswife</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">1</td>
 <td><sub>docks, island, sometimes danganronpa spot</sub></td>
 </tr>
@@ -298,15 +298,15 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/iloveyuri73"><img src="https://avatars.githubusercontent.com/u/139816524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iloveyuri73"><b>yuri lover</b></a><br><sub>&#64;iloveyuri73</sub></td>
-<td align="right"><b>221</b></td>
+<td align="right"><b>222</b></td>
 <td align="right">1</td>
 <td><sub>Angel island</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/szhorvat"><img src="https://avatars.githubusercontent.com/u/1212871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szhorvat"><b>Szabolcs Horvát</b></a><br><sub>&#64;szhorvat</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">142</td>
+<td align="right"><b>217</b></td>
+<td align="right">143</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>

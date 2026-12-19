@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/BitMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitMEX/api-connectors"><b>BitMEX/api-connectors</b></a><br><sub>Libraries for connecting to the BitMEX API.</sub></td>
 <td align="right"><b>905</b></td>
-<td align="right">770</td>
+<td align="right">769</td>
 <td>C++</td>
 </tr>
 <tr>

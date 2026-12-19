@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/ZIEDSAGGUEM"><img src="https://avatars.githubusercontent.com/u/139626311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZIEDSAGGUEM"><b>ZIEDSGM</b></a><br><sub>&#64;ZIEDSAGGUEM</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">65</td>
 <td><sub>Sfax-Tunisie</sub></td>
 </tr>
@@ -839,8 +839,8 @@
 | 205 | [Wahid Bannour](https://github.com/wahidbannour) <sub>&#64;wahidbannour</sub> | **68** | 7 | <sub>Tunisia</sub> |
 | 206 | [Rayen Sbai](https://github.com/SectionTN) <sub>&#64;SectionTN</sub> | **67** | 83 | <sub>Tunisia</sub> |
 | 207 | [Hassen ben tanfous](https://github.com/HassenPy) <sub>&#64;HassenPy</sub> | **67** | 25 | <sub>Tunisia</sub> |
-| 208 | [Safouen Turki](https://github.com/Safouene1) <sub>&#64;Safouene1</sub> | **67** | 23 | <sub>Sfax,Tunisia</sub> |
-| 209 | [Layla Hmidene](https://github.com/HM-Layla) <sub>&#64;HM-Layla</sub> | **67** | 13 | <sub>Tunisia</sub> |
+| 208 | [Layla Hmidene](https://github.com/HM-Layla) <sub>&#64;HM-Layla</sub> | **67** | 13 | <sub>Tunisia</sub> |
+| 209 | [Safouen Turki](https://github.com/Safouene1) <sub>&#64;Safouene1</sub> | **66** | 23 | <sub>Sfax,Tunisia</sub> |
 | 210 | [Marouane Trabelsi](https://github.com/tmarwen) <sub>&#64;tmarwen</sub> | **65** | 179 | <sub>Tunisia</sub> |
 | 211 | [AbdelMonaam Aouini](https://github.com/Abdel-Monaam-Aouini) <sub>&#64;Abdel-Monaam-Aouini</sub> | **65** | 66 | <sub>kairouan ,tunisia</sub> |
 | 212 | [Houssemeddine Souissi](https://github.com/HoussemTN) <sub>&#64;HoussemTN</sub> | **65** | 61 | <sub>Tunisia</sub> |

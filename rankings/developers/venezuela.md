@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/thevacs"><img src="https://avatars.githubusercontent.com/u/8504550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thevacs"><b>Juan Rivas</b></a><br><sub>&#64;thevacs</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">7</td>
 <td><sub>La Guaira, Venezuela</sub></td>
 </tr>
@@ -262,16 +262,16 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/MoralesMortales"><img src="https://avatars.githubusercontent.com/u/136841984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoralesMortales"><b>Carlos Morales</b></a><br><sub>&#64;MoralesMortales</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">37</td>
+<td><a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxsteeel"><b>Max</b></a><br><sub>&#64;maxsteeel</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">31</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxsteeel"><b>Max</b></a><br><sub>&#64;maxsteeel</sub></td>
+<td><a href="https://github.com/MoralesMortales"><img src="https://avatars.githubusercontent.com/u/136841984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoralesMortales"><b>Carlos Morales</b></a><br><sub>&#64;MoralesMortales</sub></td>
 <td align="right"><b>122</b></td>
-<td align="right">31</td>
+<td align="right">37</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><a href="https://github.com/Samueru-sama"><img src="https://avatars.githubusercontent.com/u/36420837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samueru-sama"><b>Samuel</b></a><br><sub>&#64;Samueru-sama</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">223</td>
+<td align="right">228</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
@@ -654,16 +654,16 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/zerontec"><img src="https://avatars.githubusercontent.com/u/10091991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zerontec"><b>Leoberto Zeron</b></a><br><sub>&#64;zerontec</sub></td>
+<td><a href="https://github.com/marsidev"><img src="https://avatars.githubusercontent.com/u/56328053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marsidev"><b>Luis Marsiglia</b></a><br><sub>&#64;marsidev</sub></td>
 <td align="right"><b>67</b></td>
-<td align="right">140</td>
+<td align="right">63</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/marsidev"><img src="https://avatars.githubusercontent.com/u/56328053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marsidev"><b>Luis Marsiglia</b></a><br><sub>&#64;marsidev</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">63</td>
+<td><a href="https://github.com/zerontec"><img src="https://avatars.githubusercontent.com/u/10091991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zerontec"><b>Leoberto Zeron</b></a><br><sub>&#64;zerontec</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">140</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>

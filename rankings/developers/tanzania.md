@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/zuck30"><img src="https://avatars.githubusercontent.com/u/155255765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuck30"><b>Shadrackovsky</b></a><br><sub>&#64;zuck30</sub></td>
+<td><a href="https://github.com/mtangoo"><img src="https://avatars.githubusercontent.com/u/1502872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtangoo"><b>Stefano D. Mtangoo</b></a><br><sub>&#64;mtangoo</sub></td>
 <td align="right"><b>70</b></td>
-<td align="right">135</td>
-<td><sub>Tanzania</sub></td>
+<td align="right">43</td>
+<td><sub>Dar es Salaam, Tanzania</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Stefano D. Mtangoo](https://github.com/mtangoo) <sub>&#64;mtangoo</sub> | **70** | 43 | <sub>Dar es Salaam, Tanzania</sub> |
-| 102 | [Emmanuel Ng&#39;wandu](https://github.com/immanewel) <sub>&#64;immanewel</sub> | **69** | 6 | <sub>Dodoma, Tanzania</sub> |
+| 101 | [Emmanuel Ng&#39;wandu](https://github.com/immanewel) <sub>&#64;immanewel</sub> | **69** | 6 | <sub>Dodoma, Tanzania</sub> |
+| 102 | [Shadrackovsky](https://github.com/zuck30) <sub>&#64;zuck30</sub> | **68** | 139 | <sub>Tanzania</sub> |
 | 103 | [Lupyana Mbembati](https://github.com/lupyana) <sub>&#64;lupyana</sub> | **68** | 34 | <sub>Tanzania</sub> |
 | 104 | [Gilton](https://github.com/giltwizy) <sub>&#64;giltwizy</sub> | **68** | 32 | <sub>Dar es Salaam, Tanzania</sub> |
 | 105 | [Joseph Chingalo](https://github.com/chingalo) <sub>&#64;chingalo</sub> | **67** | 94 | <sub>Kimara, Dar-es-salaam Tanzania</sub> |

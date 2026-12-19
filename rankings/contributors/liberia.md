@@ -548,15 +548,6 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/varveemkamara-art"><img src="https://avatars.githubusercontent.com/u/229946938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/varveemkamara-art"><b>Varvee M. Kamara</b></a><br><sub>&#64;varveemkamara-art · 0 followers</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">58</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/amoskortub-create"><img src="https://avatars.githubusercontent.com/u/263505817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoskortub-create"><b>Amos B Kortu</b></a><br><sub>&#64;amoskortub-create · 0 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">69</td>
@@ -565,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Doumbouyah-Dev"><img src="https://avatars.githubusercontent.com/u/193141805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doumbouyah-Dev"><b>D. Solomon K. Youhn</b></a><br><sub>&#64;Doumbouyah-Dev · 0 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">62</td>
@@ -574,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/David-coder-56"><img src="https://avatars.githubusercontent.com/u/178384280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/David-coder-56"><b>David Bankole</b></a><br><sub>&#64;David-coder-56 · 1 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">62</td>
@@ -583,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/EmmanuelGbafore"><img src="https://avatars.githubusercontent.com/u/22656964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmmanuelGbafore"><b>Emmanuel Gbafore</b></a><br><sub>&#64;EmmanuelGbafore · 12 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">53</td>
@@ -592,10 +583,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Morrisicode"><img src="https://avatars.githubusercontent.com/u/199629020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morrisicode"><b>Morris B. Kamara</b></a><br><sub>&#64;Morrisicode · 2 followers</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">57</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/varveemkamara-art"><img src="https://avatars.githubusercontent.com/u/229946938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/varveemkamara-art"><b>Varvee M. Kamara</b></a><br><sub>&#64;varveemkamara-art · 0 followers</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">55</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

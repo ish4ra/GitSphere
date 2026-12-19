@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/DMikaia"><img src="https://avatars.githubusercontent.com/u/113358191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DMikaia"><b>Daniel Mikaia</b></a><br><sub>&#64;DMikaia</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">26</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><a href="https://github.com/MandaHarou"><img src="https://avatars.githubusercontent.com/u/176880586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MandaHarou"><b>Andrainiony Manda Aroniaina</b></a><br><sub>&#64;MandaHarou</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>madagascar</sub></td>
 </tr>
 <tr>

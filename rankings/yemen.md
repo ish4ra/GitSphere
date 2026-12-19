@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/AhmedSaadi0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedSaadi0/NibrasShell"><b>AhmedSaadi0/NibrasShell</b></a><br><sub>AI‑integrated shell.</sub></td>
-<td align="right"><b>790</b></td>
+<td align="right"><b>789</b></td>
 <td align="right">44</td>
 <td>QML</td>
 </tr>
@@ -744,7 +744,7 @@
 | Blade | 2 | ▋ | 89 | #23 <a href="https://github.com/YemenOpenSource/blade-realtime-input">YemenOpenSource/blade-realtime-input</a> |
 | CSS | 2 | ▋ | 53 | #54 <a href="https://github.com/Al-shwaib/OSENT-Search">Al-shwaib/OSENT-Search</a> |
 | C++ | 2 | ▋ | 51 | #58 <a href="https://github.com/tareq-alomari/ArabicCompiler">tareq-alomari/ArabicCompiler</a> |
-| QML | 1 | ▍ | 790 | #1 <a href="https://github.com/AhmedSaadi0/NibrasShell">AhmedSaadi0/NibrasShell</a> |
+| QML | 1 | ▍ | 789 | #1 <a href="https://github.com/AhmedSaadi0/NibrasShell">AhmedSaadi0/NibrasShell</a> |
 | Vue | 1 | ▍ | 141 | #5 <a href="https://github.com/hetari/portfolio">hetari/portfolio</a> |
 | Lua | 1 | ▍ | 49 | #27 <a href="https://github.com/AhmedSaadi0/MyAwesomeConfig">AhmedSaadi0/MyAwesomeConfig</a> |
 | Shell | 1 | ▍ | 39 | #42 <a href="https://github.com/hnjm/WhatsApp-Noob-Hackers-Help">hnjm/WhatsApp-Noob-Hackers-Help</a> |

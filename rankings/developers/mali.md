@@ -577,45 +577,45 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/aSEMEGA"><img src="https://avatars.githubusercontent.com/u/105459490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aSEMEGA"><b>Aliou Semega</b></a><br><sub>&#64;aSEMEGA</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">22</td>
-<td><sub>Bamako</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/jamalajay09"><img src="https://avatars.githubusercontent.com/u/110610473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamalajay09"><b>Alpha Diallo</b></a><br><sub>&#64;jamalajay09</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">11</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Zoubooy97"><img src="https://avatars.githubusercontent.com/u/72897169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zoubooy97"><b>Zoubooy97</b></a><br><sub>&#64;Zoubooy97</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td><sub>Bamako Mali</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/AmadouDiadie95"><img src="https://avatars.githubusercontent.com/u/96771479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmadouDiadie95"><b>Amadou Diadie Coulibaly</b></a><br><sub>&#64;AmadouDiadie95</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">63</td>
 <td><sub>Bamako-Mali</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/Amagarai"><img src="https://avatars.githubusercontent.com/u/88549538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amagarai"><b>Amagaraï Guindo</b></a><br><sub>&#64;Amagarai</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">48</td>
 <td><sub>Bamako,Mali</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Mooussa"><img src="https://avatars.githubusercontent.com/u/90362868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mooussa"><b>Moussa Coulibaly</b></a><br><sub>&#64;Mooussa</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">35</td>
 <td><sub>Bamako, Mali</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/aSEMEGA"><img src="https://avatars.githubusercontent.com/u/105459490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aSEMEGA"><b>Aliou Semega</b></a><br><sub>&#64;aSEMEGA</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">22</td>
+<td><sub>Bamako</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -1446,7 +1446,7 @@
 | :-- | --: | :-- | :-- |
 | Bamako | 382 | ████████ | #2 <a href="https://github.com/rgaudin">&#64;rgaudin</a> |
 | Timbuktu | 26 | ▌ | #4 <a href="https://github.com/lilpacy">&#64;lilpacy</a> |
-| Bamako Mali | 20 | ▍ | #82 <a href="https://github.com/Zoubooy97">&#64;Zoubooy97</a> |
+| Bamako Mali | 20 | ▍ | #81 <a href="https://github.com/Zoubooy97">&#64;Zoubooy97</a> |
 | Bamako-Mali | 12 | ▎ | #56 <a href="https://github.com/flyBoy667">&#64;flyBoy667</a> |
 | Bamako - Mali | 10 | ▎ | #11 <a href="https://github.com/diarisdiakite">&#64;diarisdiakite</a> |
 | Mali Bamako | 6 | ▏ | #57 <a href="https://github.com/aboubacarbane">&#64;aboubacarbane</a> |

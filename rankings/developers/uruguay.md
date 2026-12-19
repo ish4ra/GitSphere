@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/francocorreasosa"><img src="https://avatars.githubusercontent.com/u/4152942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francocorreasosa"><b>Franco Correa</b></a><br><sub>&#64;francocorreasosa</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">19</td>
 <td><sub>Punta del Este, Uruguay</sub></td>
 </tr>
@@ -549,24 +549,24 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/cristopherpds"><img src="https://avatars.githubusercontent.com/u/29117443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristopherpds"><b>Cristopher Paiva</b></a><br><sub>&#64;cristopherpds</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">116</td>
-<td><sub>Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/gusgard"><img src="https://avatars.githubusercontent.com/u/2577356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gusgard"><b>Gustavo Gard</b></a><br><sub>&#64;gusgard</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">83</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/ralexrivero"><img src="https://avatars.githubusercontent.com/u/85240358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ralexrivero"><b>Ronald Alexander</b></a><br><sub>&#64;ralexrivero</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">73</td>
 <td><sub>Montevideo, Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/cristopherpds"><img src="https://avatars.githubusercontent.com/u/29117443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristopherpds"><b>Cristopher Paiva</b></a><br><sub>&#64;cristopherpds</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">115</td>
+<td><sub>Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>

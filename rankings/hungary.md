@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/banzaicloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banzaicloud/koperator"><b>banzaicloud/koperator</b></a> <sub>archived</sub><br><sub>Oh no! Yet another Apache Kafka operator for Kubernetes</sub></td>
 <td align="right"><b>787</b></td>
-<td align="right">196</td>
+<td align="right">197</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -528,17 +528,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/raszi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raszi/node-tmp"><b>raszi/node-tmp</b></a><br><sub>Temporary file and directory creator for node.js</sub></td>
-<td align="right"><b>774</b></td>
-<td align="right">108</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/cssplot"><b>asciimoo/cssplot</b></a><br><sub>Pure CSS charts</sub></td>
 <td align="right"><b>774</b></td>
 <td align="right">44</td>
 <td>CSS</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/raszi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raszi/node-tmp"><b>raszi/node-tmp</b></a><br><sub>Temporary file and directory creator for node.js</sub></td>
+<td align="right"><b>773</b></td>
+<td align="right">108</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -746,7 +746,7 @@
 | PHP | 2 | █ | 1.8k | #46 <a href="https://github.com/hisorange/browser-detect">hisorange/browser-detect</a> |
 | Shell | 2 | █ | 1.7k | #55 <a href="https://github.com/coderofsalvation/kanban.bash">coderofsalvation/kanban.bash</a> |
 | Kotlin | 2 | █ | 1.5k | #69 <a href="https://github.com/Hexworks/zircon">Hexworks/zircon</a> |
-| CSS | 2 | █ | 1.5k | #74 <a href="https://github.com/asciimoo/cssplot">asciimoo/cssplot</a> |
+| CSS | 2 | █ | 1.5k | #73 <a href="https://github.com/asciimoo/cssplot">asciimoo/cssplot</a> |
 | Lua | 1 | ▌ | 3.1k | #14 <a href="https://github.com/Aylur/dotfiles">Aylur/dotfiles</a> |
 | Objective-C | 1 | ▌ | 1.3k | #41 <a href="https://github.com/milgra/macmediakeyforwarder">milgra/macmediakeyforwarder</a> |
 | Dockerfile | 1 | ▌ | 1.2k | #43 <a href="https://github.com/sequenceiq/hadoop-docker">sequenceiq/hadoop-docker</a> |

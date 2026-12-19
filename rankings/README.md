@@ -59,8 +59,8 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 6 | 🇩🇿 [Algeria](./algeria.md) | 🟢 100 | 67k | <sub>skuza-oss/vodka · ★ 14k</sub> |
 | 7 | 🇹🇳 [Tunisia](./tunisia.md) | 🟢 100 | 52k | <sub>rayenghanmi/RyTuneX · ★ 5.7k</sub> |
 | 8 | 🇹🇿 [Tanzania](./tanzania.md) | 🟡 100 | 24k | <sub>NASA-AMMOS/3DTilesRendererJS · ★ 2.6k</sub> |
-| 9 | 🇪🇹 [Ethiopia](./ethiopia.md) | 🟢 100 | 18k | <sub>frectonz/sql-studio · ★ 3.7k</sub> |
-| 10 | 🇨🇲 [Cameroon](./cameroon.md) | 🟡 100 | 18k | <sub>ln-dev7/circle · ★ 4.8k</sub> |
+| 9 | 🇨🇲 [Cameroon](./cameroon.md) | 🟡 100 | 18k | <sub>ln-dev7/circle · ★ 4.8k</sub> |
+| 10 | 🇪🇹 [Ethiopia](./ethiopia.md) | 🟢 100 | 18k | <sub>frectonz/sql-studio · ★ 3.7k</sub> |
 | 11 | 🇸🇳 [Senegal](./senegal.md) | 🟡 100 | 17k | <sub>iib0011/omni-tools · ★ 11k</sub> |
 | 12 | 🇧🇯 [Benin](./benin.md) | 🟡 100 | 15k | <sub>JideGuru/FlutterEbookApp · ★ 3.3k</sub> |
 | 13 | 🇬🇭 [Ghana](./ghana.md) | 🟡 100 | 14k | <sub>emonney/QuickApp · ★ 1.4k</sub> |
@@ -161,7 +161,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 42 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 100 | 9.9k | <sub>tortuvshin/open-apps · ★ 4.5k</sub> |
 | 43 | 🇰🇬 [Kyrgyzstan](./kyrgyzstan.md) | 🟡 100 | 9.2k | <sub>eszdman/PhotonCamera · ★ 1.2k</sub> |
 | 44 | 🇵🇸 [Palestine](./palestine.md) | 🟡 100 | 6.9k | <sub>skmail/responsive-viewer · ★ 847</sub> |
-| 45 | 🇾🇪 [Yemen](./yemen.md) | 🟡 100 | 5.3k | <sub>AhmedSaadi0/NibrasShell · ★ 790</sub> |
+| 45 | 🇾🇪 [Yemen](./yemen.md) | 🟡 100 | 5.3k | <sub>AhmedSaadi0/NibrasShell · ★ 789</sub> |
 | 46 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 100 | 4.2k | <sub>vbauerster/mpb · ★ 2.5k</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟡 100 | 1.9k | <sub>opensoldat/opensoldat · ★ 1.5k</sub> |
 | 48 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 100 | 1.6k | <sub>shukkkur/VolleyVision · ★ 343</sub> |
@@ -252,7 +252,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 16 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 100 | 5.9k | <sub>cake-tech/cake&#95;wallet · ★ 2.1k</sub> |
 | 17 | 🇨🇺 [Cuba](./cuba.md) | 🟡 100 | 4.9k | <sub>swl-x/MystiQ · ★ 596</sub> |
 | 18 | 🇭🇳 [Honduras](./honduras.md) | 🟡 100 | 4.7k | <sub>Siumauricio/rippleui · ★ 1.0k</sub> |
-| 19 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 100 | 4.3k | <sub>miaru3d/FacebookBot · ★ 413</sub> |
+| 19 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 100 | 4.5k | <sub>miaru3d/FacebookBot · ★ 413</sub> |
 | 20 | 🇬🇱 [Greenland](./greenland.md) | 🟡 100 | 3.9k | <sub>Jiiks/BetterDiscordApp · ★ 1.3k</sub> |
 | 21 | 🇧🇧 [Barbados](./barbados.md) | 🟡 100 | 3.2k | <sub>kaku2015/ColorfulNews · ★ 1.3k</sub> |
 | 22 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟡 100 | 2.8k | <sub>justmoon/node-bignum · ★ 417</sub> |

@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/PrithivirajDamodaran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrithivirajDamodaran/Parrot_Paraphraser"><b>PrithivirajDamodaran/Parrot&#95;Paraphraser</b></a><br><sub>A practical and feature-rich paraphrasing framework to augment human intents in text form to build robust NLU models fo…</sub></td>
-<td align="right"><b>921</b></td>
+<td align="right"><b>920</b></td>
 <td align="right">152</td>
 <td>Python</td>
 </tr>
@@ -487,14 +487,14 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/grugq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grugq/portal"><b>grugq/portal</b></a><br><sub>Personal Onion Router To Assure Liberty</sub></td>
-<td align="right"><b>832</b></td>
+<td align="right"><b>833</b></td>
 <td align="right">78</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/terminal-portfolio"><b>satnaing/terminal-portfolio</b></a><br><sub>Terminal style portfolio website built with React, TypeScript and Styled-Components.</sub></td>
-<td align="right"><b>831</b></td>
+<td align="right"><b>830</b></td>
 <td align="right">161</td>
 <td>TypeScript</td>
 </tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/npwitk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npwitk/Macintosh-Skeletal-Filled"><b>npwitk/Macintosh-Skeletal-Filled</b></a><br><sub>helllllllllloooo font! Turns out it&#39;s called Macintosh Skeletal</sub></td>
-<td align="right"><b>806</b></td>
+<td align="right"><b>807</b></td>
 <td align="right">76</td>
 <td>—</td>
 </tr>

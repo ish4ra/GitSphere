@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>526</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;869k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>526</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;868k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KR.json">JSON</a>
 
 </div>
 
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/brody-0125"><img src="https://avatars.githubusercontent.com/u/67903919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brody-0125"><b>Seokhyeon Kim</b></a><br><sub>&#64;brody-0125 · 489 followers</sub></td>
+<td><a href="https://github.com/brody-0125"><img src="https://avatars.githubusercontent.com/u/67903919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brody-0125"><b>Seokhyeon Kim</b></a><br><sub>&#64;brody-0125 · 490 followers</sub></td>
 <td align="right"><b>4,942</b></td>
 <td align="right">4,484</td>
 <td align="right">289</td>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/pmh-only"><img src="https://avatars.githubusercontent.com/u/39158228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmh-only"><b>Minhyeok Park</b></a><br><sub>&#64;pmh-only · 231 followers</sub></td>
+<td><a href="https://github.com/pmh-only"><img src="https://avatars.githubusercontent.com/u/39158228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmh-only"><b>Minhyeok Park</b></a><br><sub>&#64;pmh-only · 232 followers</sub></td>
 <td align="right"><b>3,798</b></td>
 <td align="right">3,678</td>
 <td align="right">34</td>
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/lemon-mint"><img src="https://avatars.githubusercontent.com/u/55233766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemon-mint"><b>lemon-mint</b></a><br><sub>&#64;lemon-mint · 224 followers</sub></td>
+<td><a href="https://github.com/lemon-mint"><img src="https://avatars.githubusercontent.com/u/55233766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemon-mint"><b>lemon-mint</b></a><br><sub>&#64;lemon-mint · 223 followers</sub></td>
 <td align="right"><b>3,003</b></td>
 <td align="right">2,494</td>
 <td align="right">397</td>
@@ -1015,11 +1015,11 @@
 | 179 | [LeoKang](https://github.com/LeoKang) <sub>&#64;LeoKang</sub> | **675** | 623 | 1 | 0 | 2 |
 | 180 | [Patryk Dwórznik](https://github.com/dworznik) <sub>&#64;dworznik</sub> | **674** | 255 | 187 | 0 | 210 |
 | 181 | [정선우](https://github.com/seonwooj0810) <sub>&#64;seonwooj0810</sub> | **669** | 425 | 166 | 0 | 3 |
-| 182 | [Phil Chang](https://github.com/lasagnaphil) <sub>&#64;lasagnaphil</sub> | **662** | 653 | 3 | 0 | 0 |
-| 183 | [Taegeon Alan Go](https://github.com/gtg7784) <sub>&#64;gtg7784</sub> | **661** | 577 | 52 | 5 | 1 |
-| 184 | [Nur Adnan Chowdhury](https://github.com/Nur-Adnan) <sub>&#64;Nur-Adnan</sub> | **650** | 576 | 59 | 1 | 0 |
-| 185 | [Hugo MG Sung](https://github.com/hugoMGSung) <sub>&#64;hugoMGSung</sub> | **642** | 605 | 4 | 0 | 2 |
-| 186 | [HEROPY](https://github.com/ParkYoungWoong) <sub>&#64;ParkYoungWoong</sub> | **637** | 591 | 4 | 3 | 0 |
+| 182 | [HEROPY](https://github.com/ParkYoungWoong) <sub>&#64;ParkYoungWoong</sub> | **664** | 617 | 4 | 3 | 0 |
+| 183 | [Phil Chang](https://github.com/lasagnaphil) <sub>&#64;lasagnaphil</sub> | **662** | 653 | 3 | 0 | 0 |
+| 184 | [Taegeon Alan Go](https://github.com/gtg7784) <sub>&#64;gtg7784</sub> | **661** | 577 | 52 | 5 | 1 |
+| 185 | [Nur Adnan Chowdhury](https://github.com/Nur-Adnan) <sub>&#64;Nur-Adnan</sub> | **650** | 576 | 59 | 1 | 0 |
+| 186 | [Hugo MG Sung](https://github.com/hugoMGSung) <sub>&#64;hugoMGSung</sub> | **642** | 605 | 4 | 0 | 2 |
 | 187 | [Jinwook Kim](https://github.com/sparklaunch) <sub>&#64;sparklaunch</sub> | **632** | 569 | 22 | 6 | 3 |
 | 188 | [Hyeseong Kim](https://github.com/cometkim) <sub>&#64;cometkim</sub> | **627** | 478 | 78 | 10 | 29 |
 | 189 | [lukewire](https://github.com/lukewire129) <sub>&#64;lukewire129</sub> | **602** | 550 | 18 | 0 | 19 |
@@ -1030,30 +1030,30 @@
 | 194 | [seungha-kim](https://github.com/seungha-kim) <sub>&#64;seungha-kim</sub> | **579** | 392 | 180 | 0 | 1 |
 | 195 | [Seokhee Chang](https://github.com/seok-hee97) <sub>&#64;seok-hee97</sub> | **574** | 548 | 6 | 0 | 0 |
 | 196 | [Jisang Yun](https://github.com/balhyo-younjisang) <sub>&#64;balhyo-younjisang</sub> | **569** | 316 | 224 | 9 | 10 |
-| 197 | [byunghoo.yu](https://github.com/goyusia) <sub>&#64;goyusia</sub> | **566** | 562 | 0 | 0 | 1 |
-| 198 | [Taehong Kim](https://github.com/peppy0510) <sub>&#64;peppy0510</sub> | **564** | 556 | 0 | 0 | 0 |
-| 199 | [sangwon](https://github.com/nowgnas) <sub>&#64;nowgnas</sub> | **564** | 409 | 140 | 0 | 0 |
-| 200 | [Soul Lee](https://github.com/soulee-dev) <sub>&#64;soulee-dev</sub> | **564** | 365 | 150 | 18 | 4 |
-| 201 | [Bora Lee](https://github.com/Violet-Bora-Lee) <sub>&#64;Violet-Bora-Lee</sub> | **561** | 508 | 12 | 5 | 6 |
-| 202 | [Servercat](https://github.com/sarguments) <sub>&#64;sarguments</sub> | **537** | 483 | 13 | 12 | 6 |
-| 203 | [Won-Kyu Park](https://github.com/wkpark) <sub>&#64;wkpark</sub> | **529** | 347 | 142 | 12 | 4 |
-| 204 | [lumiknit](https://github.com/lumiknit) <sub>&#64;lumiknit</sub> | **526** | 500 | 11 | 0 | 1 |
-| 205 | [Edison Jwa](https://github.com/EdisonJwa) <sub>&#64;EdisonJwa</sub> | **526** | 469 | 30 | 2 | 2 |
-| 206 | [Kwanghoon Choi](https://github.com/kwanghoon) <sub>&#64;kwanghoon</sub> | **516** | 471 | 11 | 0 | 0 |
-| 207 | [Choi JaeHun](https://github.com/ash-hun) <sub>&#64;ash-hun</sub> | **515** | 305 | 121 | 16 | 10 |
-| 208 | [Haseeb / 하시브](https://github.com/QuantumNovice) <sub>&#64;QuantumNovice</sub> | **507** | 466 | 7 | 2 | 6 |
-| 209 | [Chansung Park](https://github.com/deep-diver) <sub>&#64;deep-diver</sub> | **503** | 473 | 1 | 2 | 0 |
-| 210 | [Ahn JungMin](https://github.com/minsOne) <sub>&#64;minsOne</sub> | **503** | 413 | 58 | 0 | 20 |
-| 211 | [마리임](https://github.com/mjkim0727) <sub>&#64;mjkim0727</sub> | **502** | 485 | 7 | 0 | 4 |
-| 212 | [Hwan Soo Kang](https://github.com/ai7dnn) <sub>&#64;ai7dnn</sub> | **501** | 492 | 0 | 0 | 0 |
-| 213 | [seok](https://github.com/Alfex4936) <sub>&#64;Alfex4936</sub> | **488** | 481 | 1 | 0 | 1 |
-| 214 | [Youngbin Han](https://github.com/sukso96100) <sub>&#64;sukso96100</sub> | **487** | 443 | 7 | 11 | 23 |
-| 215 | [seongbin](https://github.com/seongbin9786) <sub>&#64;seongbin9786</sub> | **480** | 299 | 120 | 0 | 45 |
-| 216 | [Hyun Woo Kim](https://github.com/khw11044) <sub>&#64;khw11044</sub> | **476** | 451 | 14 | 0 | 2 |
-| 217 | [Junsuk Oh](https://github.com/junsuk5) <sub>&#64;junsuk5</sub> | **470** | 417 | 4 | 27 | 4 |
-| 218 | [Shinyoung Kim](https://github.com/rolroralra) <sub>&#64;rolroralra</sub> | **469** | 349 | 39 | 0 | 33 |
-| 219 | [Jack J. Woehr](https://github.com/jwoehr) <sub>&#64;jwoehr</sub> | **442** | 326 | 36 | 6 | 42 |
-| 220 | [이정호](https://github.com/oli999) <sub>&#64;oli999</sub> | **438** | 400 | 3 | 3 | 1 |
+| 197 | [Taehong Kim](https://github.com/peppy0510) <sub>&#64;peppy0510</sub> | **564** | 556 | 0 | 0 | 0 |
+| 198 | [sangwon](https://github.com/nowgnas) <sub>&#64;nowgnas</sub> | **564** | 409 | 140 | 0 | 0 |
+| 199 | [Soul Lee](https://github.com/soulee-dev) <sub>&#64;soulee-dev</sub> | **564** | 365 | 150 | 18 | 4 |
+| 200 | [Bora Lee](https://github.com/Violet-Bora-Lee) <sub>&#64;Violet-Bora-Lee</sub> | **561** | 508 | 12 | 5 | 6 |
+| 201 | [Servercat](https://github.com/sarguments) <sub>&#64;sarguments</sub> | **537** | 483 | 13 | 12 | 6 |
+| 202 | [Won-Kyu Park](https://github.com/wkpark) <sub>&#64;wkpark</sub> | **529** | 347 | 142 | 12 | 4 |
+| 203 | [lumiknit](https://github.com/lumiknit) <sub>&#64;lumiknit</sub> | **526** | 500 | 11 | 0 | 1 |
+| 204 | [Edison Jwa](https://github.com/EdisonJwa) <sub>&#64;EdisonJwa</sub> | **526** | 469 | 30 | 2 | 2 |
+| 205 | [Kwanghoon Choi](https://github.com/kwanghoon) <sub>&#64;kwanghoon</sub> | **516** | 471 | 11 | 0 | 0 |
+| 206 | [Choi JaeHun](https://github.com/ash-hun) <sub>&#64;ash-hun</sub> | **515** | 305 | 121 | 16 | 10 |
+| 207 | [Haseeb / 하시브](https://github.com/QuantumNovice) <sub>&#64;QuantumNovice</sub> | **507** | 466 | 7 | 2 | 6 |
+| 208 | [Chansung Park](https://github.com/deep-diver) <sub>&#64;deep-diver</sub> | **503** | 473 | 1 | 2 | 0 |
+| 209 | [Ahn JungMin](https://github.com/minsOne) <sub>&#64;minsOne</sub> | **503** | 413 | 58 | 0 | 20 |
+| 210 | [마리임](https://github.com/mjkim0727) <sub>&#64;mjkim0727</sub> | **502** | 485 | 7 | 0 | 4 |
+| 211 | [Hwan Soo Kang](https://github.com/ai7dnn) <sub>&#64;ai7dnn</sub> | **501** | 492 | 0 | 0 | 0 |
+| 212 | [seok](https://github.com/Alfex4936) <sub>&#64;Alfex4936</sub> | **488** | 481 | 1 | 0 | 1 |
+| 213 | [Youngbin Han](https://github.com/sukso96100) <sub>&#64;sukso96100</sub> | **487** | 443 | 7 | 11 | 23 |
+| 214 | [seongbin](https://github.com/seongbin9786) <sub>&#64;seongbin9786</sub> | **480** | 299 | 120 | 0 | 45 |
+| 215 | [Hyun Woo Kim](https://github.com/khw11044) <sub>&#64;khw11044</sub> | **476** | 451 | 14 | 0 | 2 |
+| 216 | [Junsuk Oh](https://github.com/junsuk5) <sub>&#64;junsuk5</sub> | **470** | 417 | 4 | 27 | 4 |
+| 217 | [Shinyoung Kim](https://github.com/rolroralra) <sub>&#64;rolroralra</sub> | **469** | 349 | 39 | 0 | 33 |
+| 218 | [Jack J. Woehr](https://github.com/jwoehr) <sub>&#64;jwoehr</sub> | **442** | 326 | 36 | 6 | 42 |
+| 219 | [이정호](https://github.com/oli999) <sub>&#64;oli999</sub> | **438** | 400 | 3 | 3 | 1 |
+| 220 | [byunghoo.yu](https://github.com/goyusia) <sub>&#64;goyusia</sub> | **437** | 432 | 0 | 0 | 1 |
 | 221 | [Iha Shin (신의하)](https://github.com/XiNiHa) <sub>&#64;XiNiHa</sub> | **436** | 285 | 70 | 10 | 59 |
 | 222 | [Joon Soo Jeong / Ph.D](https://github.com/JSJeong-me) <sub>&#64;JSJeong-me</sub> | **430** | 426 | 0 | 0 | 0 |
 | 223 | [Hyojeon Yoon](https://github.com/hjyoon) <sub>&#64;hjyoon</sub> | **425** | 390 | 8 | 0 | 9 |
@@ -1143,7 +1143,7 @@
 | 299 | [Jinkyou Son](https://github.com/nallwhy) <sub>&#64;nallwhy</sub> | **210** | 109 | 71 | 0 | 18 |
 | 300 | [니콜라스](https://github.com/serranoarevalo) <sub>&#64;serranoarevalo</sub> | **207** | 188 | 17 | 1 | 0 |
 | 301 | [sailfish009](https://github.com/sailfish009) <sub>&#64;sailfish009</sub> | **207** | 152 | 1 | 0 | 1 |
-| 302 | [deadman](https://github.com/yeochul-jeon) <sub>&#64;yeochul-jeon</sub> | **205** | 105 | 2 | 0 | 6 |
+| 302 | [deadman](https://github.com/yeochul-jeon) <sub>&#64;yeochul-jeon</sub> | **205** | 104 | 2 | 0 | 7 |
 | 303 | [YEAHx4](https://github.com/5tarlight) <sub>&#64;5tarlight</sub> | **204** | 172 | 13 | 12 | 2 |
 | 304 | [Haneul Lee](https://github.com/le2sky) <sub>&#64;le2sky</sub> | **203** | 180 | 12 | 6 | 3 |
 | 305 | [Helloyunho](https://github.com/Helloyunho) <sub>&#64;Helloyunho</sub> | **202** | 160 | 13 | 5 | 7 |
@@ -1154,9 +1154,9 @@
 | 310 | [Kang Hyojun](https://github.com/kanghyojun) <sub>&#64;kanghyojun</sub> | **190** | 173 | 1 | 1 | 0 |
 | 311 | [Suhun Han](https://github.com/ssut) <sub>&#64;ssut</sub> | **180** | 161 | 9 | 1 | 0 |
 | 312 | [Eunkwang Jeon](https://github.com/jeonsworld) <sub>&#64;jeonsworld</sub> | **178** | 118 | 41 | 0 | 5 |
-| 313 | [Yunseok](https://github.com/hannut91) <sub>&#64;hannut91</sub> | **177** | 175 | 0 | 0 | 0 |
-| 314 | [Sunguk Lee](https://github.com/d3m3vilurr) <sub>&#64;d3m3vilurr</sub> | **175** | 92 | 23 | 30 | 19 |
-| 315 | [Jae Jin](https://github.com/Kadantte) <sub>&#64;Kadantte</sub> | **174** | 29 | 1 | 0 | 45 |
+| 313 | [Sunguk Lee](https://github.com/d3m3vilurr) <sub>&#64;d3m3vilurr</sub> | **175** | 92 | 23 | 30 | 19 |
+| 314 | [Jae Jin](https://github.com/Kadantte) <sub>&#64;Kadantte</sub> | **174** | 29 | 1 | 0 | 45 |
+| 315 | [Yunseok](https://github.com/hannut91) <sub>&#64;hannut91</sub> | **167** | 165 | 0 | 0 | 0 |
 | 316 | [Leopard627](https://github.com/leopard627) <sub>&#64;leopard627</sub> | **163** | 129 | 8 | 0 | 0 |
 | 317 | [Changwoo Nam](https://github.com/chwnam) <sub>&#64;chwnam</sub> | **162** | 154 | 0 | 0 | 0 |
 | 318 | [Sung Jeon](https://github.com/BasixKOR) <sub>&#64;BasixKOR</sub> | **158** | 89 | 13 | 1 | 31 |
@@ -1170,48 +1170,48 @@
 | 326 | [Jaeyoung Chun](https://github.com/hisplan) <sub>&#64;hisplan</sub> | **145** | 125 | 1 | 3 | 2 |
 | 327 | [Ian Y. Choi](https://github.com/ianychoi) <sub>&#64;ianychoi</sub> | **143** | 66 | 11 | 44 | 13 |
 | 328 | [Kun](https://github.com/1ambda) <sub>&#64;1ambda</sub> | **139** | 137 | 0 | 0 | 0 |
-| 329 | [도미닉](https://github.com/AppleCEO) <sub>&#64;AppleCEO</sub> | **126** | 118 | 0 | 0 | 0 |
-| 330 | [Ju-young Shin](https://github.com/DENGARDEN) <sub>&#64;DENGARDEN</sub> | **126** | 66 | 8 | 2 | 1 |
-| 331 | [Jason Juhyun Kim](https://github.com/mtinet) <sub>&#64;mtinet</sub> | **123** | 105 | 3 | 0 | 0 |
-| 332 | [JG](https://github.com/newmind) <sub>&#64;newmind</sub> | **122** | 68 | 29 | 0 | 0 |
-| 333 | [Smarthug](https://github.com/smarthug) <sub>&#64;smarthug</sub> | **121** | 94 | 4 | 0 | 0 |
-| 334 | [Haewon Shin](https://github.com/haew0nsh1n) <sub>&#64;haew0nsh1n</sub> | **121** | 93 | 7 | 0 | 0 |
-| 335 | [romee](https://github.com/fivetop) <sub>&#64;fivetop</sub> | **117** | 90 | 0 | 0 | 0 |
-| 336 | [Dooly](https://github.com/wkddnjset) <sub>&#64;wkddnjset</sub> | **116** | 106 | 0 | 0 | 0 |
-| 337 | [Waterticket](https://github.com/Waterticket) <sub>&#64;Waterticket</sub> | **116** | 102 | 2 | 0 | 4 |
-| 338 | [Taeho Kim (Tedd)](https://github.com/dittos) <sub>&#64;dittos</sub> | **115** | 105 | 1 | 1 | 4 |
-| 339 | [Hamza Kyamanywa](https://github.com/untilhamza) <sub>&#64;untilhamza</sub> | **115** | 45 | 25 | 0 | 4 |
-| 340 | [Jung Yeon Lee](https://github.com/curieuxjy) <sub>&#64;curieuxjy</sub> | **114** | 93 | 6 | 0 | 3 |
-| 341 | [Hojin Yang](https://github.com/tnraro) <sub>&#64;tnraro</sub> | **111** | 105 | 1 | 0 | 0 |
-| 342 | [이재윤(jaeyoon.lee)](https://github.com/sosow0212) <sub>&#64;sosow0212</sub> | **107** | 73 | 17 | 0 | 1 |
-| 343 | [Minho Ryang](https://github.com/minhoryang) <sub>&#64;minhoryang</sub> | **107** | 61 | 12 | 2 | 20 |
-| 344 | [Fernando](https://github.com/techinpark) <sub>&#64;techinpark</sub> | **106** | 83 | 11 | 0 | 0 |
-| 345 | [Dongjun Na](https://github.com/nadongjun) <sub>&#64;nadongjun</sub> | **105** | 51 | 36 | 0 | 12 |
-| 346 | [mikigom](https://github.com/mikigom) <sub>&#64;mikigom</sub> | **103** | 94 | 2 | 0 | 2 |
-| 347 | [Duknam Yoo](https://github.com/yoo2001818) <sub>&#64;yoo2001818</sub> | **102** | 99 | 0 | 0 | 0 |
-| 348 | [Kyungyeol Kim](https://github.com/chitacan) <sub>&#64;chitacan</sub> | **97** | 96 | 0 | 0 | 0 |
-| 349 | [L2J](https://github.com/lemondkel) <sub>&#64;lemondkel</sub> | **97** | 63 | 25 | 0 | 0 |
-| 350 | [Byonghun Lee](https://github.com/tolluset) <sub>&#64;tolluset</sub> | **95** | 83 | 3 | 0 | 1 |
-| 351 | [Sungyup Nam](https://github.com/redpack-kr) <sub>&#64;redpack-kr</sub> | **93** | 0 | 0 | 0 | 0 |
-| 352 | [Jiho Choi](https://github.com/JihoChoi) <sub>&#64;JihoChoi</sub> | **90** | 85 | 0 | 0 | 2 |
-| 353 | [.](https://github.com/idkwim) <sub>&#64;idkwim</sub> | **90** | 2 | 0 | 0 | 0 |
-| 354 | [R2turnTrue](https://github.com/R2turnTrue) <sub>&#64;R2turnTrue</sub> | **89** | 70 | 6 | 0 | 0 |
-| 355 | [perillamint](https://github.com/perillamint) <sub>&#64;perillamint</sub> | **89** | 68 | 5 | 0 | 4 |
-| 356 | [MinJae Kwon](https://github.com/mingrammer) <sub>&#64;mingrammer</sub> | **89** | 65 | 14 | 7 | 0 |
-| 357 | [Bonggyun Lee](https://github.com/deptno) <sub>&#64;deptno</sub> | **86** | 74 | 12 | 0 | 0 |
-| 358 | [Junbum Lee](https://github.com/Beomi) <sub>&#64;Beomi</sub> | **85** | 71 | 2 | 0 | 2 |
-| 359 | [Gyusun Yeom](https://github.com/Perlmint) <sub>&#64;Perlmint</sub> | **83** | 57 | 12 | 2 | 2 |
-| 360 | [Daybrush (Younkue Choi)](https://github.com/daybrush) <sub>&#64;daybrush</sub> | **82** | 55 | 17 | 7 | 0 |
-| 361 | [Nako Sung](https://github.com/nakosung) <sub>&#64;nakosung</sub> | **81** | 63 | 16 | 0 | 0 |
-| 362 | [Jeong-Gun Lee](https://github.com/jeonggunlee) <sub>&#64;jeonggunlee</sub> | **79** | 69 | 0 | 0 | 0 |
-| 363 | [Jeff Gu Kang](https://github.com/JeffGuKang) <sub>&#64;JeffGuKang</sub> | **78** | 74 | 0 | 0 | 1 |
-| 364 | [TaeYoung Kim](https://github.com/Taeyoung96) <sub>&#64;Taeyoung96</sub> | **78** | 57 | 6 | 0 | 6 |
-| 365 | [Chanmin](https://github.com/C17AN) <sub>&#64;C17AN</sub> | **78** | 57 | 6 | 0 | 1 |
-| 366 | [Clifford Choi](https://github.com/ulgoon) <sub>&#64;ulgoon</sub> | **77** | 39 | 13 | 0 | 15 |
-| 367 | [sangseok youn](https://github.com/amamov) <sub>&#64;amamov</sub> | **76** | 64 | 0 | 0 | 0 |
-| 368 | [KyungHo Jung](https://github.com/moltak) <sub>&#64;moltak</sub> | **75** | 71 | 0 | 0 | 0 |
-| 369 | [Snowapril](https://github.com/Snowapril) <sub>&#64;Snowapril</sub> | **75** | 66 | 1 | 0 | 1 |
-| 370 | [Sardor Muminov](https://github.com/muminoff) <sub>&#64;muminoff</sub> | **74** | 70 | 1 | 0 | 1 |
+| 329 | [Ju-young Shin](https://github.com/DENGARDEN) <sub>&#64;DENGARDEN</sub> | **126** | 66 | 8 | 2 | 1 |
+| 330 | [Jason Juhyun Kim](https://github.com/mtinet) <sub>&#64;mtinet</sub> | **123** | 105 | 3 | 0 | 0 |
+| 331 | [JG](https://github.com/newmind) <sub>&#64;newmind</sub> | **122** | 68 | 29 | 0 | 0 |
+| 332 | [Smarthug](https://github.com/smarthug) <sub>&#64;smarthug</sub> | **121** | 94 | 4 | 0 | 0 |
+| 333 | [Haewon Shin](https://github.com/haew0nsh1n) <sub>&#64;haew0nsh1n</sub> | **121** | 93 | 7 | 0 | 0 |
+| 334 | [romee](https://github.com/fivetop) <sub>&#64;fivetop</sub> | **117** | 90 | 0 | 0 | 0 |
+| 335 | [Dooly](https://github.com/wkddnjset) <sub>&#64;wkddnjset</sub> | **116** | 106 | 0 | 0 | 0 |
+| 336 | [Waterticket](https://github.com/Waterticket) <sub>&#64;Waterticket</sub> | **116** | 102 | 2 | 0 | 4 |
+| 337 | [Taeho Kim (Tedd)](https://github.com/dittos) <sub>&#64;dittos</sub> | **115** | 105 | 1 | 1 | 4 |
+| 338 | [Hamza Kyamanywa](https://github.com/untilhamza) <sub>&#64;untilhamza</sub> | **115** | 45 | 25 | 0 | 4 |
+| 339 | [Jung Yeon Lee](https://github.com/curieuxjy) <sub>&#64;curieuxjy</sub> | **114** | 93 | 6 | 0 | 3 |
+| 340 | [Hojin Yang](https://github.com/tnraro) <sub>&#64;tnraro</sub> | **111** | 105 | 1 | 0 | 0 |
+| 341 | [이재윤(jaeyoon.lee)](https://github.com/sosow0212) <sub>&#64;sosow0212</sub> | **107** | 73 | 17 | 0 | 1 |
+| 342 | [Minho Ryang](https://github.com/minhoryang) <sub>&#64;minhoryang</sub> | **107** | 61 | 12 | 2 | 20 |
+| 343 | [Fernando](https://github.com/techinpark) <sub>&#64;techinpark</sub> | **106** | 83 | 11 | 0 | 0 |
+| 344 | [Dongjun Na](https://github.com/nadongjun) <sub>&#64;nadongjun</sub> | **105** | 51 | 36 | 0 | 12 |
+| 345 | [mikigom](https://github.com/mikigom) <sub>&#64;mikigom</sub> | **103** | 94 | 2 | 0 | 2 |
+| 346 | [Duknam Yoo](https://github.com/yoo2001818) <sub>&#64;yoo2001818</sub> | **102** | 99 | 0 | 0 | 0 |
+| 347 | [Kyungyeol Kim](https://github.com/chitacan) <sub>&#64;chitacan</sub> | **97** | 96 | 0 | 0 | 0 |
+| 348 | [L2J](https://github.com/lemondkel) <sub>&#64;lemondkel</sub> | **97** | 63 | 25 | 0 | 0 |
+| 349 | [Byonghun Lee](https://github.com/tolluset) <sub>&#64;tolluset</sub> | **95** | 83 | 3 | 0 | 1 |
+| 350 | [Sungyup Nam](https://github.com/redpack-kr) <sub>&#64;redpack-kr</sub> | **93** | 0 | 0 | 0 | 0 |
+| 351 | [Jiho Choi](https://github.com/JihoChoi) <sub>&#64;JihoChoi</sub> | **90** | 85 | 0 | 0 | 2 |
+| 352 | [.](https://github.com/idkwim) <sub>&#64;idkwim</sub> | **90** | 2 | 0 | 0 | 0 |
+| 353 | [R2turnTrue](https://github.com/R2turnTrue) <sub>&#64;R2turnTrue</sub> | **89** | 70 | 6 | 0 | 0 |
+| 354 | [perillamint](https://github.com/perillamint) <sub>&#64;perillamint</sub> | **89** | 68 | 5 | 0 | 4 |
+| 355 | [MinJae Kwon](https://github.com/mingrammer) <sub>&#64;mingrammer</sub> | **89** | 65 | 14 | 7 | 0 |
+| 356 | [Bonggyun Lee](https://github.com/deptno) <sub>&#64;deptno</sub> | **86** | 74 | 12 | 0 | 0 |
+| 357 | [Junbum Lee](https://github.com/Beomi) <sub>&#64;Beomi</sub> | **85** | 71 | 2 | 0 | 2 |
+| 358 | [Gyusun Yeom](https://github.com/Perlmint) <sub>&#64;Perlmint</sub> | **83** | 57 | 12 | 2 | 2 |
+| 359 | [Daybrush (Younkue Choi)](https://github.com/daybrush) <sub>&#64;daybrush</sub> | **82** | 55 | 17 | 7 | 0 |
+| 360 | [Nako Sung](https://github.com/nakosung) <sub>&#64;nakosung</sub> | **81** | 63 | 16 | 0 | 0 |
+| 361 | [Jeong-Gun Lee](https://github.com/jeonggunlee) <sub>&#64;jeonggunlee</sub> | **79** | 69 | 0 | 0 | 0 |
+| 362 | [Jeff Gu Kang](https://github.com/JeffGuKang) <sub>&#64;JeffGuKang</sub> | **78** | 74 | 0 | 0 | 1 |
+| 363 | [TaeYoung Kim](https://github.com/Taeyoung96) <sub>&#64;Taeyoung96</sub> | **78** | 57 | 6 | 0 | 6 |
+| 364 | [Chanmin](https://github.com/C17AN) <sub>&#64;C17AN</sub> | **78** | 57 | 6 | 0 | 1 |
+| 365 | [Clifford Choi](https://github.com/ulgoon) <sub>&#64;ulgoon</sub> | **77** | 39 | 13 | 0 | 15 |
+| 366 | [sangseok youn](https://github.com/amamov) <sub>&#64;amamov</sub> | **76** | 64 | 0 | 0 | 0 |
+| 367 | [KyungHo Jung](https://github.com/moltak) <sub>&#64;moltak</sub> | **75** | 71 | 0 | 0 | 0 |
+| 368 | [Snowapril](https://github.com/Snowapril) <sub>&#64;Snowapril</sub> | **75** | 66 | 1 | 0 | 1 |
+| 369 | [Sardor Muminov](https://github.com/muminoff) <sub>&#64;muminoff</sub> | **74** | 70 | 1 | 0 | 1 |
+| 370 | [도미닉](https://github.com/AppleCEO) <sub>&#64;AppleCEO</sub> | **74** | 67 | 0 | 0 | 0 |
 | 371 | [0xJanger](https://github.com/devjanger) <sub>&#64;devjanger</sub> | **70** | 59 | 1 | 0 | 1 |
 | 372 | [YoungDon Choi](https://github.com/DavidChoi76) <sub>&#64;DavidChoi76</sub> | **70** | 54 | 4 | 0 | 5 |
 | 373 | [Iván](https://github.com/ivanms1) <sub>&#64;ivanms1</sub> | **70** | 30 | 1 | 15 | 21 |
@@ -1267,10 +1267,10 @@
 | 423 | [Captain Pangyo](https://github.com/joshua1988) <sub>&#64;joshua1988</sub> | **29** | 25 | 0 | 0 | 1 |
 | 424 | [Sangwoong Yoon](https://github.com/swyoon) <sub>&#64;swyoon</sub> | **29** | 23 | 0 | 0 | 2 |
 | 425 | [chaeplin](https://github.com/chaeplin) <sub>&#64;chaeplin</sub> | **28** | 26 | 2 | 0 | 0 |
-| 426 | [Eunhwan Park](https://github.com/JudePark96) <sub>&#64;JudePark96</sub> | **28** | 15 | 0 | 0 | 9 |
-| 427 | [Derrick Kim](https://github.com/derrickkim0109) <sub>&#64;derrickkim0109</sub> | **28** | 10 | 6 | 0 | 7 |
-| 428 | [Jihyun Yu](https://github.com/yjh0502) <sub>&#64;yjh0502</sub> | **27** | 26 | 0 | 0 | 0 |
-| 429 | [Toru Wonyoung Choi](https://github.com/TORU0239) <sub>&#64;TORU0239</sub> | **27** | 17 | 7 | 0 | 0 |
+| 426 | [Derrick Kim](https://github.com/derrickkim0109) <sub>&#64;derrickkim0109</sub> | **28** | 10 | 6 | 0 | 7 |
+| 427 | [Jihyun Yu](https://github.com/yjh0502) <sub>&#64;yjh0502</sub> | **27** | 26 | 0 | 0 | 0 |
+| 428 | [Toru Wonyoung Choi](https://github.com/TORU0239) <sub>&#64;TORU0239</sub> | **27** | 17 | 7 | 0 | 0 |
+| 429 | [Eunhwan Park](https://github.com/JudePark96) <sub>&#64;JudePark96</sub> | **27** | 14 | 0 | 0 | 9 |
 | 430 | [Khawar Islam](https://github.com/khawar-islam) <sub>&#64;khawar-islam</sub> | **26** | 24 | 0 | 0 | 0 |
 | 431 | [최승현(Choi Wheatley)](https://github.com/ChoiWheatley) <sub>&#64;ChoiWheatley</sub> | **26** | 18 | 3 | 0 | 0 |
 | 432 | [cryptozeny](https://github.com/cryptozeny) <sub>&#64;cryptozeny</sub> | **26** | 10 | 0 | 14 | 2 |

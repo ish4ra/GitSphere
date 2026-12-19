@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;105k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;105k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LU.json">JSON</a>
 
 </div>
 
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/paillave.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paillave/Etl.Net"><b>paillave/Etl.Net</b></a><br><sub>Mass processing data with a complete ETL for .net developers</sub></td>
-<td align="right"><b>812</b></td>
+<td align="right"><b>813</b></td>
 <td align="right">106</td>
 <td>C#</td>
 </tr>
@@ -292,14 +292,14 @@
 <td align="right">39</td>
 <td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/primecount"><b>kimwalisch/primecount</b></a><br><sub>🚀 Fast prime counting function library</sub></td>
 <td align="right"><b>369</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/costezki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/costezki/awesome-nlprojects"><b>costezki/awesome-nlprojects</b></a><br><sub>List of projects related to Natural Language Processing (NLP) that make a geek smile for they exist</sub></td>
 <td align="right"><b>366</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td>—</td>
 </tr>
 <tr>

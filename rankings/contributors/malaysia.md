@@ -350,21 +350,21 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/drshahizan"><img src="https://avatars.githubusercontent.com/u/81284918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drshahizan"><b>Mohd Shahizan Othman</b></a><br><sub>&#64;drshahizan · 1,372 followers</sub></td>
-<td align="right"><b>1,680</b></td>
-<td align="right">1,676</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/bluwy"><img src="https://avatars.githubusercontent.com/u/34116392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bluwy"><b>Bjorn Lu</b></a><br><sub>&#64;bluwy · 1,673 followers</sub></td>
 <td align="right"><b>1,676</b></td>
 <td align="right">785</td>
 <td align="right">276</td>
 <td align="right">585</td>
 <td align="right">16</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/drshahizan"><img src="https://avatars.githubusercontent.com/u/81284918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drshahizan"><b>Mohd Shahizan Othman</b></a><br><sub>&#64;drshahizan · 1,372 followers</sub></td>
+<td align="right"><b>1,662</b></td>
+<td align="right">1,658</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/amirahnasihah"><img src="https://avatars.githubusercontent.com/u/89834315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirahnasihah"><b>Amirah Nasihah</b></a><br><sub>&#64;amirahnasihah · 215 followers</sub></td>
+<td><a href="https://github.com/amirahnasihah"><img src="https://avatars.githubusercontent.com/u/89834315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirahnasihah"><b>Amirah Nasihah</b></a><br><sub>&#64;amirahnasihah · 214 followers</sub></td>
 <td align="right"><b>661</b></td>
 <td align="right">567</td>
 <td align="right">34</td>
@@ -1012,25 +1012,25 @@
 | 176 | [Mirza](https://github.com/mirza-sync) <sub>&#64;mirza-sync</sub> | **220** | 211 | 0 | 0 | 0 |
 | 177 | [Daryl Chan](https://github.com/daryl-c82) <sub>&#64;daryl-c82</sub> | **219** | 94 | 13 | 6 | 19 |
 | 178 | [dark-warlord14](https://github.com/dark-warlord14) <sub>&#64;dark-warlord14</sub> | **218** | 192 | 17 | 0 | 0 |
-| 179 | [Muhammad Adib bin Ahmad Roslan](https://github.com/adbrsln) <sub>&#64;adbrsln</sub> | **214** | 210 | 0 | 0 | 0 |
-| 180 | [MUHAMMAD SYAKEER BIN ABDUL RAHMAN](https://github.com/SyakeerRahman) <sub>&#64;SyakeerRahman</sub> | **214** | 167 | 23 | 0 | 0 |
-| 181 | [Brian Har](https://github.com/BLTC-520) <sub>&#64;BLTC-520</sub> | **213** | 135 | 38 | 0 | 0 |
-| 182 | [Farhan Helmy](https://github.com/farhan-helmy) <sub>&#64;farhan-helmy</sub> | **207** | 120 | 57 | 7 | 3 |
-| 183 | [Fairuz Wan Ismail](https://github.com/wmfairuz) <sub>&#64;wmfairuz</sub> | **204** | 197 | 0 | 0 | 0 |
-| 184 | [Colin Charles](https://github.com/byte) <sub>&#64;byte</sub> | **204** | 183 | 2 | 0 | 7 |
+| 179 | [Colin Charles](https://github.com/byte) <sub>&#64;byte</sub> | **215** | 194 | 2 | 0 | 7 |
+| 180 | [Muhammad Adib bin Ahmad Roslan](https://github.com/adbrsln) <sub>&#64;adbrsln</sub> | **214** | 210 | 0 | 0 | 0 |
+| 181 | [MUHAMMAD SYAKEER BIN ABDUL RAHMAN](https://github.com/SyakeerRahman) <sub>&#64;SyakeerRahman</sub> | **214** | 167 | 23 | 0 | 0 |
+| 182 | [Brian Har](https://github.com/BLTC-520) <sub>&#64;BLTC-520</sub> | **213** | 135 | 38 | 0 | 0 |
+| 183 | [Farhan Helmy](https://github.com/farhan-helmy) <sub>&#64;farhan-helmy</sub> | **207** | 120 | 57 | 7 | 3 |
+| 184 | [Fairuz Wan Ismail](https://github.com/wmfairuz) <sub>&#64;wmfairuz</sub> | **204** | 197 | 0 | 0 | 0 |
 | 185 | [Joseph Emmanuel Chay](https://github.com/josephchay) <sub>&#64;josephchay</sub> | **204** | 178 | 0 | 0 | 0 |
 | 186 | [Xambitt](https://github.com/AmirolAhmad) <sub>&#64;AmirolAhmad</sub> | **200** | 196 | 3 | 0 | 0 |
 | 187 | [Kajidataonline](https://github.com/ismailsakdo) <sub>&#64;ismailsakdo</sub> | **196** | 192 | 0 | 0 | 0 |
 | 188 | [Sujay Pillai](https://github.com/sujaypillai) <sub>&#64;sujaypillai</sub> | **195** | 112 | 41 | 4 | 17 |
-| 189 | [ad](https://github.com/xputerax) <sub>&#64;xputerax</sub> | **193** | 182 | 0 | 0 | 0 |
-| 190 | [Habib](https://github.com/ShuvoHabib) <sub>&#64;ShuvoHabib</sub> | **193** | 173 | 16 | 0 | 0 |
-| 191 | [Muhammad Shihab Uddin](https://github.com/shihabmi7) <sub>&#64;shihabmi7</sub> | **191** | 150 | 39 | 0 | 0 |
-| 192 | [Max Saad](https://github.com/mazemax) <sub>&#64;mazemax</sub> | **188** | 147 | 29 | 0 | 3 |
-| 193 | [Kasparov](https://github.com/muhamadherwan) <sub>&#64;muhamadherwan</sub> | **186** | 183 | 0 | 0 | 0 |
-| 194 | [AnuarRazii](https://github.com/AnuarRazii) <sub>&#64;AnuarRazii</sub> | **184** | 39 | 20 | 25 | 0 |
-| 195 | [Abu Huzaifah Bin Haji Bidin](https://github.com/maercaestro) <sub>&#64;maercaestro</sub> | **183** | 167 | 0 | 0 | 0 |
-| 196 | [Nazir Noori](https://github.com/nazirnoor) <sub>&#64;nazirnoor</sub> | **182** | 144 | 0 | 0 | 0 |
-| 197 | [Sugakesshaa](https://github.com/bheatleyyy) <sub>&#64;bheatleyyy</sub> | **181** | 179 | 0 | 0 | 0 |
+| 189 | [Sugakesshaa](https://github.com/bheatleyyy) <sub>&#64;bheatleyyy</sub> | **193** | 192 | 0 | 0 | 0 |
+| 190 | [ad](https://github.com/xputerax) <sub>&#64;xputerax</sub> | **193** | 182 | 0 | 0 | 0 |
+| 191 | [Habib](https://github.com/ShuvoHabib) <sub>&#64;ShuvoHabib</sub> | **193** | 173 | 16 | 0 | 0 |
+| 192 | [Muhammad Shihab Uddin](https://github.com/shihabmi7) <sub>&#64;shihabmi7</sub> | **191** | 150 | 39 | 0 | 0 |
+| 193 | [Max Saad](https://github.com/mazemax) <sub>&#64;mazemax</sub> | **188** | 147 | 29 | 0 | 3 |
+| 194 | [Kasparov](https://github.com/muhamadherwan) <sub>&#64;muhamadherwan</sub> | **186** | 183 | 0 | 0 | 0 |
+| 195 | [AnuarRazii](https://github.com/AnuarRazii) <sub>&#64;AnuarRazii</sub> | **184** | 39 | 20 | 25 | 0 |
+| 196 | [Abu Huzaifah Bin Haji Bidin](https://github.com/maercaestro) <sub>&#64;maercaestro</sub> | **183** | 167 | 0 | 0 | 0 |
+| 197 | [Nazir Noori](https://github.com/nazirnoor) <sub>&#64;nazirnoor</sub> | **182** | 144 | 0 | 0 | 0 |
 | 198 | [&#64;Slayer41](https://github.com/ksealmalaysia41-lang) <sub>&#64;ksealmalaysia41-lang</sub> | **181** | 7 | 15 | 29 | 30 |
 | 199 | [Ahmad Rahimie](https://github.com/eimihar) <sub>&#64;eimihar</sub> | **179** | 163 | 0 | 0 | 0 |
 | 200 | [jimmy54](https://github.com/jimmy54) <sub>&#64;jimmy54</sub> | **172** | 23 | 58 | 0 | 31 |
@@ -1393,7 +1393,7 @@
 | 🥇 | [Siak Hooi](https://github.com/siakhooi) <sub>&#64;siakhooi</sub> | **1,772** | #14 |
 | 🥈 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **943** | #18 |
 | 🥉 | [kosiew](https://github.com/kosiew) <sub>&#64;kosiew</sub> | **665** | #39 |
-| 4 | [Bjorn Lu](https://github.com/bluwy) <sub>&#64;bluwy</sub> | **585** | #38 |
+| 4 | [Bjorn Lu](https://github.com/bluwy) <sub>&#64;bluwy</sub> | **585** | #37 |
 | 5 | [Shahmir Varqha](https://github.com/Light2Dark) <sub>&#64;Light2Dark</sub> | **528** | #30 |
 | 6 | [Mohammed Yasin](https://github.com/Y-T-G) <sub>&#64;Y-T-G</sub> | **106** | #82 |
 | 7 | [Jens Tirsvad Nielsen](https://github.com/Tirsvad) <sub>&#64;Tirsvad</sub> | **105** | #8 |
@@ -1425,7 +1425,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 592 of 2,022 discovered developers (1,430 awaiting measurement).
+- **Measured:** 592 of 2,041 discovered developers (1,449 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

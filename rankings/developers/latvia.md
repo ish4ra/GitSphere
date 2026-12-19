@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/profelis"><img src="https://avatars.githubusercontent.com/u/250935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/profelis"><b>Dima Granetchi</b></a><br><sub>&#64;profelis</sub></td>
-<td align="right"><b>78</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">72</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>

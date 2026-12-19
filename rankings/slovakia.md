@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;114k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Kotlin &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;114k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Kotlin &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SK.json">JSON</a>
 
 </div>
 
@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/sv222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sv222/aws-cloud-architecture-handbook"><b>sv222/aws-cloud-architecture-handbook</b></a><br><sub>Practical AWS cloud architecture handbook for engineers: core services, design patterns, limits, security, cost optimiz…</sub></td>
+<td align="right"><b>361</b></td>
+<td align="right">99</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Keyboard"><b>SimpleMobileTools/Simple-Keyboard</b></a><br><sub>Easy keyboard for inserting all kinds of texts, special characters and numbers.</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">123</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/sv222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sv222/aws-cloud-architecture-handbook"><b>sv222/aws-cloud-architecture-handbook</b></a><br><sub>Practical AWS cloud architecture handbook for engineers: core services, design patterns, limits, security, cost optimiz…</sub></td>
-<td align="right"><b>358</b></td>
-<td align="right">96</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/silverqx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silverqx/TinyORM"><b>silverqx/TinyORM</b></a><br><sub>Modern C++ ORM library</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">38</td>
 <td>C++</td>
 </tr>

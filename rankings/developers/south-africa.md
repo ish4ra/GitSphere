@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/siyabuilds"><img src="https://avatars.githubusercontent.com/u/110550090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siyabuilds"><b>Siyabonga Samson Lukhele</b></a><br><sub>&#64;siyabuilds</sub></td>
-<td align="right"><b>233</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">59</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -528,17 +528,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/GregSithole"><img src="https://avatars.githubusercontent.com/u/18423188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GregSithole"><b>Greg Sithole</b></a><br><sub>&#64;GregSithole</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">28</td>
+<td><sub>Midrand, Gauteng</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/kamikazechaser"><img src="https://avatars.githubusercontent.com/u/18488025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamikazechaser"><b>Mohamed Sohail</b></a><br><sub>&#64;kamikazechaser</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">171</td>
 <td><sub>Cape Town, South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/GregSithole"><img src="https://avatars.githubusercontent.com/u/18423188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GregSithole"><b>Greg Sithole</b></a><br><sub>&#64;GregSithole</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">28</td>
-<td><sub>Midrand, Gauteng</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -557,30 +557,30 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/Dumisani21"><img src="https://avatars.githubusercontent.com/u/76276338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dumisani21"><b>Dumisani Mbonani</b></a><br><sub>&#64;Dumisani21</sub></td>
-<td align="right"><b>217</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">35</td>
 <td><sub>Gauteng, South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/AlexJuca"><img src="https://avatars.githubusercontent.com/u/5229195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexJuca"><b>Alexandre Antonio Juca</b></a><br><sub>&#64;AlexJuca</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">249</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/Rethabile2004"><img src="https://avatars.githubusercontent.com/u/177023752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rethabile2004"><b>Rethabile Eric Siase</b></a><br><sub>&#64;Rethabile2004</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">64</td>
+<td><sub>South Africa, Free State, Bloemfontein</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/BioGeek"><img src="https://avatars.githubusercontent.com/u/59344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BioGeek"><b>Jeroen Van Goey</b></a><br><sub>&#64;BioGeek</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">322</td>
 <td><sub>Cape Town, South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/Rethabile2004"><img src="https://avatars.githubusercontent.com/u/177023752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rethabile2004"><b>Rethabile Eric Siase</b></a><br><sub>&#64;Rethabile2004</sub></td>
-<td align="right"><b>213</b></td>
-<td align="right">64</td>
-<td><sub>South Africa, Free State, Bloemfontein</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -1672,7 +1672,7 @@
 | Durban | 29 | █ | #100 <a href="https://github.com/markwhitfeld">&#64;markwhitfeld</a> |
 | Gauteng | 13 | ▌ | #77 <a href="https://github.com/Dumisani21">&#64;Dumisani21</a> |
 | Western Cape | 8 | ▎ | #17 <a href="https://github.com/mortolian">&#64;mortolian</a> |
-| Midrand | 6 | ▎ | #74 <a href="https://github.com/GregSithole">&#64;GregSithole</a> |
+| Midrand | 6 | ▎ | #73 <a href="https://github.com/GregSithole">&#64;GregSithole</a> |
 | Stellenbosch | 6 | ▎ | #128 <a href="https://github.com/DawievLill">&#64;DawievLill</a> |
 | Cape Town South Africa | 4 | ▏ | #189 <a href="https://github.com/MarcoVCarreira">&#64;MarcoVCarreira</a> |
 | Sandton | 4 | ▏ | #253 <a href="https://github.com/gtchakama">&#64;gtchakama</a> |

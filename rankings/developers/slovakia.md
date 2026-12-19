@@ -661,24 +661,24 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/dpino"><img src="https://avatars.githubusercontent.com/u/11567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpino"><b>Diego Pino</b></a><br><sub>&#64;dpino</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">95</td>
-<td><sub>Košice, Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/rogyar"><img src="https://avatars.githubusercontent.com/u/2148959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogyar"><b>Yaroslav Rogoza</b></a><br><sub>&#64;rogyar</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">49</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/johnnypea"><img src="https://avatars.githubusercontent.com/u/169748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnnypea"><b>Ján Bočínec</b></a><br><sub>&#64;johnnypea</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">42</td>
 <td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/dpino"><img src="https://avatars.githubusercontent.com/u/11567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpino"><b>Diego Pino</b></a><br><sub>&#64;dpino</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">95</td>
+<td><sub>Košice, Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -774,9 +774,9 @@
 | 140 | [Evangelos](https://github.com/estamos) <sub>&#64;estamos</sub> | **59** | 20 | <sub>BC, KI</sub> |
 | 141 | [Peter Plevko](https://github.com/PeterPlevko) <sub>&#64;PeterPlevko</sub> | **59** | 6 | <sub>Slovakia</sub> |
 | 142 | [rmd26](https://github.com/robert2687) <sub>&#64;robert2687</sub> | **58** | 242 | <sub>Slovakia</sub> |
-| 143 | [Silver Zachara](https://github.com/silverqx) <sub>&#64;silverqx</sub> | **58** | 78 | <sub>Slovakia</sub> |
-| 144 | [Michael Scholtz](https://github.com/scholtzm) <sub>&#64;scholtzm</sub> | **57** | 30 | <sub>Bratislava, Slovakia</sub> |
-| 145 | [Daniel Derevjanik](https://github.com/dderevjanik) <sub>&#64;dderevjanik</sub> | **56** | 104 | <sub>Slovakia</sub> |
+| 143 | [Michael Scholtz](https://github.com/scholtzm) <sub>&#64;scholtzm</sub> | **57** | 30 | <sub>Bratislava, Slovakia</sub> |
+| 144 | [Daniel Derevjanik](https://github.com/dderevjanik) <sub>&#64;dderevjanik</sub> | **56** | 104 | <sub>Slovakia</sub> |
+| 145 | [Silver Zachara](https://github.com/silverqx) <sub>&#64;silverqx</sub> | **56** | 78 | <sub>Slovakia</sub> |
 | 146 | [stanleyprojects](https://github.com/stanleyondrus) <sub>&#64;stanleyondrus</sub> | **56** | 16 | <sub>Slovakia</sub> |
 | 147 | [Matus Kysel](https://github.com/MatusKysel) <sub>&#64;MatusKysel</sub> | **55** | 93 | <sub>Slovakia</sub> |
 | 148 | [Martin Hrabovcin](https://github.com/mhrabovcin) <sub>&#64;mhrabovcin</sub> | **55** | 64 | <sub>Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,857 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,877 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

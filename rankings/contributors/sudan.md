@@ -269,21 +269,21 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/majzoub-alsiddig"><img src="https://avatars.githubusercontent.com/u/220141858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majzoub-alsiddig"><b>Majzoub Al siddig</b></a><br><sub>&#64;majzoub-alsiddig · 8 followers</sub></td>
+<td align="right"><b>311</b></td>
+<td align="right">254</td>
+<td align="right">20</td>
+<td align="right">2</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/Abonsama"><img src="https://avatars.githubusercontent.com/u/76903202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abonsama"><b>Mohamed Adil</b></a><br><sub>&#64;Abonsama · 8 followers</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">302</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/majzoub-alsiddig"><img src="https://avatars.githubusercontent.com/u/220141858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majzoub-alsiddig"><b>Majzoub Al siddig</b></a><br><sub>&#64;majzoub-alsiddig · 7 followers</sub></td>
-<td align="right"><b>301</b></td>
-<td align="right">248</td>
-<td align="right">17</td>
-<td align="right">1</td>
-<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -620,6 +620,15 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/ali418"><img src="https://avatars.githubusercontent.com/u/56452709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali418"><b>Ali Adam yajoub</b></a><br><sub>&#64;ali418 · 3 followers</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">117</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/mohammed-elhaj"><img src="https://avatars.githubusercontent.com/u/78878412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammed-elhaj"><b>Mohammed Elhaj Sami</b></a><br><sub>&#64;mohammed-elhaj · 24 followers</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">135</td>
@@ -628,7 +637,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Agido26"><img src="https://avatars.githubusercontent.com/u/127201707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agido26"><b>Abdelrahman Mohamed Abdalla</b></a><br><sub>&#64;Agido26 · 4 followers</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">122</td>
@@ -637,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/daemon-bixia"><img src="https://avatars.githubusercontent.com/u/42561778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daemon-bixia"><b>Muhammad Salah</b></a><br><sub>&#64;daemon-bixia · 39 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">134</td>
@@ -646,22 +655,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/MohamedElsiddig"><img src="https://avatars.githubusercontent.com/u/45309741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedElsiddig"><b>Mohamed Elsiddig</b></a><br><sub>&#64;MohamedElsiddig · 10 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">112</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/ali418"><img src="https://avatars.githubusercontent.com/u/56452709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali418"><b>Ali Adam yajoub</b></a><br><sub>&#64;ali418 · 3 followers</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">110</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1231,9 +1231,9 @@
 | 4 | [Ali Alhashimi](https://github.com/alilibx) <sub>&#64;alilibx</sub> | **4** | #2 |
 | 5 | [Ani1966](https://github.com/yousifani16-source) <sub>&#64;yousifani16-source</sub> | **3** | #152 |
 | 6 | [YOUSIF ANI](https://github.com/yousifyou) <sub>&#64;yousifyou</sub> | **3** | #183 |
-| 7 | [momen](https://github.com/momenkamalx) <sub>&#64;momenkamalx</sub> | **2** | #64 |
-| 8 | [abdulla bashir](https://github.com/3bdalla3adil) <sub>&#64;3bdalla3adil</sub> | **1** | #14 |
-| 9 | [Majzoub Al siddig](https://github.com/majzoub-alsiddig) <sub>&#64;majzoub-alsiddig</sub> | **1** | #29 |
+| 7 | [Majzoub Al siddig](https://github.com/majzoub-alsiddig) <sub>&#64;majzoub-alsiddig</sub> | **2** | #28 |
+| 8 | [momen](https://github.com/momenkamalx) <sub>&#64;momenkamalx</sub> | **2** | #64 |
+| 9 | [abdulla bashir](https://github.com/3bdalla3adil) <sub>&#64;3bdalla3adil</sub> | **1** | #14 |
 | 10 | [Garang Makuach Deng](https://github.com/garango123) <sub>&#64;garango123</sub> | **1** | #37 |
 
 </details>
@@ -1263,7 +1263,7 @@
 - **Measured:** 563 of 1,490 discovered developers (927 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 20 of 106 in round 1.
+- **Location discovery:** term 23 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

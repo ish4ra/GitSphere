@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/TARQkop"><img src="https://avatars.githubusercontent.com/u/210092720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TARQkop"><b>TARIQ</b></a><br><sub>&#64;TARQkop · 213 followers</sub></td>
+<td><a href="https://github.com/TARQkop"><img src="https://avatars.githubusercontent.com/u/210092720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TARQkop"><b>TARIQ</b></a><br><sub>&#64;TARQkop · 212 followers</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">234</td>
 <td align="right">3</td>
@@ -1141,10 +1141,10 @@
 | 297 | [Banu Mariwan](https://github.com/banumariwan) <sub>&#64;banumariwan</sub> | **10** | 7 | 0 | 0 | 0 |
 | 298 | [karim kurda](https://github.com/kkurdaaa) <sub>&#64;kkurdaaa</sub> | **10** | 6 | 0 | 0 | 0 |
 | 299 | [Diyar Bakr](https://github.com/Diyar) <sub>&#64;Diyar</sub> | **10** | 6 | 3 | 0 | 0 |
-| 300 | [Abrar Muthanna Rakea](https://github.com/abrar997) <sub>&#64;abrar997</sub> | **10** | 0 | 9 | 0 | 0 |
-| 301 | [Mohammed Fadhil](https://github.com/mohfadhil) <sub>&#64;mohfadhil</sub> | **9** | 8 | 0 | 0 | 0 |
-| 302 | [Ahmed Falih Al-kraidi](https://github.com/z7pz) <sub>&#64;z7pz</sub> | **9** | 7 | 0 | 0 | 0 |
-| 303 | [Abdullah Ghaith](https://github.com/AntiSourceHub) <sub>&#64;AntiSourceHub</sub> | **9** | 5 | 0 | 0 | 0 |
+| 300 | [Abdullah Ghaith](https://github.com/AntiSourceHub) <sub>&#64;AntiSourceHub</sub> | **10** | 6 | 0 | 0 | 0 |
+| 301 | [Abrar Muthanna Rakea](https://github.com/abrar997) <sub>&#64;abrar997</sub> | **10** | 0 | 9 | 0 | 0 |
+| 302 | [Mohammed Fadhil](https://github.com/mohfadhil) <sub>&#64;mohfadhil</sub> | **9** | 8 | 0 | 0 | 0 |
+| 303 | [Ahmed Falih Al-kraidi](https://github.com/z7pz) <sub>&#64;z7pz</sub> | **9** | 7 | 0 | 0 | 0 |
 | 304 | [Ali Hassan](https://github.com/alihdev) <sub>&#64;alihdev</sub> | **9** | 4 | 0 | 1 | 0 |
 | 305 | [Mohamed Baqer Al-Oraibi](https://github.com/mohamedoraibi) <sub>&#64;mohamedoraibi</sub> | **9** | 4 | 1 | 0 | 0 |
 | 306 | [Murtaja Adnan](https://github.com/murtaja1) <sub>&#64;murtaja1</sub> | **9** | 1 | 8 | 0 | 0 |

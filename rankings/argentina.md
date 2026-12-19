@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 594</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 595</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -523,48 +523,48 @@
 <td align="right">72</td>
 <td><img src="https://github.com/atralice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atralice/Curso.Prep.Henry"><b>atralice/Curso.Prep.Henry</b></a><br><sub>Curso de Preparación para Ingresar a Henry.</sub></td>
 <td align="right"><b>927</b></td>
-<td align="right">23,565</td>
+<td align="right">23,562</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/lambdaclass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lambdaclass/ethrex"><b>lambdaclass/ethrex</b></a><br><sub>Minimalist, stable, modular, fast, and ZK native implementation of the Ethereum protocol in Rust. L1 and L2 execution c…</sub></td>
+<td align="right"><b>923</b></td>
+<td align="right">274</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/SpartanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpartanJ/efsw"><b>SpartanJ/efsw</b></a><br><sub>efsw is a C++ cross-platform file system watcher and notifier.</sub></td>
 <td align="right"><b>923</b></td>
 <td align="right">140</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/natayadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/natayadev/dataengineering-roadmap"><b>natayadev/dataengineering-roadmap</b></a><br><sub>Un repositorio más con conceptos básicos, desafíos técnicos y recursos sobre ingeniería de datos en español 🧙✨</sub></td>
 <td align="right"><b>923</b></td>
 <td align="right">86</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/AntonioTepsich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntonioTepsich/Convolutional-KANs"><b>AntonioTepsich/Convolutional-KANs</b></a><br><sub>This project extends the idea of the innovative architecture of Kolmogorov-Arnold Networks (KAN) to the Convolutional L…</sub></td>
 <td align="right"><b>920</b></td>
 <td align="right">94</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">76</td>
-<td><img src="https://github.com/lambdaclass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lambdaclass/ethrex"><b>lambdaclass/ethrex</b></a><br><sub>Minimalist, stable, modular, fast, and ZK native implementation of the Ethereum protocol in Rust. L1 and L2 execution c…</sub></td>
-<td align="right"><b>917</b></td>
-<td align="right">272</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">77</td>
 <td><img src="https://github.com/reingart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reingart/pyfpdf"><b>reingart/pyfpdf</b></a><br><sub>Simple PDF generation for Python (FPDF PHP port)</sub></td>
 <td align="right"><b>912</b></td>
-<td align="right">677</td>
+<td align="right">680</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/linuxmobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxmobile/shin"><b>linuxmobile/shin</b></a><br><sub>A study in structural evolution. An elegant NixOS environment designed to move with the rhythm of your creative core.</sub></td>
-<td align="right"><b>892</b></td>
+<td align="right"><b>888</b></td>
 <td align="right">48</td>
 <td>Nix</td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/aaaguirrep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aaaguirrep/offensive-docker"><b>aaaguirrep/offensive-docker</b></a> <sub>archived</sub><br><sub>Offensive Docker is an image with the more used offensive tools to create an environment easily and quickly to launch a…</sub></td>
-<td align="right"><b>773</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">157</td>
 <td>Dockerfile</td>
 </tr>
@@ -753,10 +753,10 @@
 | Nim | 1 | ▍ | 1.1k | #55 <a href="https://github.com/juancarlospaco/faster-than-requests">juancarlospaco/faster-than-requests</a> |
 | Starlark | 1 | ▍ | 1.0k | #61 <a href="https://github.com/lucperkins/colossus">lucperkins/colossus</a> |
 | Pug | 1 | ▍ | 930 | #71 <a href="https://github.com/frontend-rescue/keep-up-to-date">frontend-rescue/keep-up-to-date</a> |
-| Nix | 1 | ▍ | 892 | #78 <a href="https://github.com/linuxmobile/shin">linuxmobile/shin</a> |
+| Nix | 1 | ▍ | 888 | #78 <a href="https://github.com/linuxmobile/shin">linuxmobile/shin</a> |
 | Processing | 1 | ▍ | 879 | #81 <a href="https://github.com/manoloide/AllSketchs">manoloide/AllSketchs</a> |
 | CSS | 1 | ▍ | 817 | #87 <a href="https://github.com/atom-material/atom-material-ui">atom-material/atom-material-ui</a> |
-| Dockerfile | 1 | ▍ | 773 | #91 <a href="https://github.com/aaaguirrep/offensive-docker">aaaguirrep/offensive-docker</a> |
+| Dockerfile | 1 | ▍ | 772 | #91 <a href="https://github.com/aaaguirrep/offensive-docker">aaaguirrep/offensive-docker</a> |
 | Elixir | 1 | ▍ | 718 | #99 <a href="https://github.com/valpackett/httpotion">valpackett/httpotion</a> |
 
 </details>

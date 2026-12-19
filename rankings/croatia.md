@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_crowdfunding"><b>adrianhajdin/project&#95;crowdfunding</b></a><br><sub>With a stunning design, connected to the blockchain, metamask pairing, interaction with smart contracts, sending Ethere…</sub></td>
-<td align="right"><b>781</b></td>
+<td align="right"><b>780</b></td>
 <td align="right">396</td>
 <td>JavaScript</td>
 </tr>

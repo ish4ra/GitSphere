@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZW.json">JSON</a>
 
 </div>
 
@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/ndoubismarck"><img src="https://avatars.githubusercontent.com/u/33604641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndoubismarck"><b>Bismarck Ndou</b></a><br><sub>&#64;ndoubismarck</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">20</td>
+<td align="right"><b>54</b></td>
+<td align="right">21</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
@@ -451,45 +451,45 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/PraiseTechzw"><img src="https://avatars.githubusercontent.com/u/156639155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PraiseTechzw"><b>Praise Masunga</b></a><br><sub>&#64;PraiseTechzw</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">184</td>
-<td><sub>Chinhoyi, Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/VincentMugondora"><img src="https://avatars.githubusercontent.com/u/166591818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentMugondora"><b>Vincent Mugondora</b></a><br><sub>&#64;VincentMugondora</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">127</td>
 <td><sub>Mufakose, Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/tate2301"><img src="https://avatars.githubusercontent.com/u/16937098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tate2301"><b>Atipamara</b></a><br><sub>&#64;tate2301</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">104</td>
 <td><sub>Masvingo, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/tyfahpundo"><img src="https://avatars.githubusercontent.com/u/63162693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyfahpundo"><b>tyfah</b></a><br><sub>&#64;tyfahpundo</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">81</td>
 <td><sub>Harare Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/terencetachiona"><img src="https://avatars.githubusercontent.com/u/19327960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terencetachiona"><b>Terence Tachiona</b></a><br><sub>&#64;terencetachiona</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">28</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/cliffordgama"><img src="https://avatars.githubusercontent.com/u/53076065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliffordgama"><b>Clifford Gama</b></a><br><sub>&#64;cliffordgama</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">25</td>
 <td><sub>Harare, Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/PraiseTechzw"><img src="https://avatars.githubusercontent.com/u/156639155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PraiseTechzw"><b>Praise Masunga</b></a><br><sub>&#64;PraiseTechzw</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">184</td>
+<td><sub>Chinhoyi, Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -1671,7 +1671,7 @@
 | Harare Zimbabwe | 59 | █▎ | #4 <a href="https://github.com/KnowledgeSeeker101-bit">&#64;KnowledgeSeeker101-bit</a> |
 | Mutare | 11 | ▎ | #8 <a href="https://github.com/kculz">&#64;kculz</a> |
 | Bulawayo Zimbabwe | 11 | ▎ | #87 <a href="https://github.com/KumaloWilson">&#64;KumaloWilson</a> |
-| Masvingo | 8 | ▏ | #64 <a href="https://github.com/tate2301">&#64;tate2301</a> |
+| Masvingo | 8 | ▏ | #63 <a href="https://github.com/tate2301">&#64;tate2301</a> |
 | Zimbabwe Harare | 7 | ▏ | #31 <a href="https://github.com/123nicky">&#64;123nicky</a> |
 | Gweru | 6 | ▏ | #247 <a href="https://github.com/mashcom">&#64;mashcom</a> |
 | Victoria Falls | 4 | ▏ | #130 <a href="https://github.com/rileyhawk1417">&#64;rileyhawk1417</a> |

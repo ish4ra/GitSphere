@@ -987,7 +987,7 @@
 | 345 | [Kirill Shevchenko](https://github.com/Vimpil) <sub>&#64;Vimpil</sub> | **4** | 39 | <sub>Montenegro</sub> |
 | 346 | [Valentin K](https://github.com/ValDagon) <sub>&#64;ValDagon</sub> | **4** | 33 | <sub>Montenegro</sub> |
 | 347 | [Jaksa Vlahovic](https://github.com/jaksa-v) <sub>&#64;jaksa-v</sub> | **4** | 32 | <sub>Montenegro</sub> |
-| 348 | [Alexander Shekhovtsov](https://github.com/Xandir150) <sub>&#64;Xandir150</sub> | **4** | 30 | <sub>Montenegro</sub> |
+| 348 | [Alexander Shekhovtsov](https://github.com/Xandir150) <sub>&#64;Xandir150</sub> | **4** | 31 | <sub>Montenegro</sub> |
 | 349 | [Edgard Novak](https://github.com/Ednokia777) <sub>&#64;Ednokia777</sub> | **4** | 29 | <sub>Montenegro, Budva</sub> |
 | 350 | [Luka Jovanovic](https://github.com/LukaJovanovic357) <sub>&#64;LukaJovanovic357</sub> | **4** | 25 | <sub>Cetinje, Montenegro</sub> |
 | 351 | [Albert Suntic](https://github.com/developeritsme) <sub>&#64;developeritsme</sub> | **4** | 21 | <sub>Podgorica, Montenegro</sub> |

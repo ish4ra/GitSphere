@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/clarkhawk"><img src="https://avatars.githubusercontent.com/u/208855188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clarkhawk"><b>Clark Hawk</b></a><br><sub>&#64;clarkhawk</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">53</td>
+<td><sub>Togo</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/amk-7"><img src="https://avatars.githubusercontent.com/u/85028048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amk-7"><b>Abdoul Malik KONDI</b></a><br><sub>&#64;amk-7</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">52</td>
 <td><sub>Lome, Togo</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/clarkhawk"><img src="https://avatars.githubusercontent.com/u/208855188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clarkhawk"><b>Clark Hawk</b></a><br><sub>&#64;clarkhawk</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">51</td>
-<td><sub>Togo</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -853,7 +853,7 @@
 | 219 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **7** | 70 | <sub>lomé-TOGO</sub> |
 | 220 | [Yao Gervais Amoah](https://github.com/gervais-amoah) <sub>&#64;gervais-amoah</sub> | **7** | 66 | <sub>Lomé, Togo</sub> |
 | 221 | [Sewonou Lokossou](https://github.com/sewonou) <sub>&#64;sewonou</sub> | **7** | 62 | <sub>Lomé-Togo</sub> |
-| 222 | [Johncross00](https://github.com/Johncross00) <sub>&#64;Johncross00</sub> | **7** | 52 | <sub>Togo</sub> |
+| 222 | [Johncross00](https://github.com/Johncross00) <sub>&#64;Johncross00</sub> | **7** | 53 | <sub>Togo</sub> |
 | 223 | [Amos ATSUVIA](https://github.com/amosvictor97) <sub>&#64;amosvictor97</sub> | **7** | 50 | <sub>Togo</sub> |
 | 224 | [julien KOLANI Yendoupabe](https://github.com/julienkolani) <sub>&#64;julienkolani</sub> | **7** | 47 | <sub>Lomé-Togo</sub> |
 | 225 | [Nelsdev](https://github.com/Nels-G) <sub>&#64;Nels-G</sub> | **7** | 46 | <sub>Lomé, TOGO</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,305 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 32 of 37 in round 1.
+- **Location discovery:** term 35 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

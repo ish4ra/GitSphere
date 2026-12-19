@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
 
 </div>
 
@@ -465,58 +465,58 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/francisdanzo"><img src="https://avatars.githubusercontent.com/u/173243953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisdanzo"><b>Francis Ndayubaha</b></a><br><sub>&#64;francisdanzo</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">18</td>
+<td><sub>Bujumbura, Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/tutubunso"><img src="https://avatars.githubusercontent.com/u/70760225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tutubunso"><b>Butungane Aymard</b></a><br><sub>&#64;tutubunso</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td><sub>Bujumbura,Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Jodick-Ndayisenga"><img src="https://avatars.githubusercontent.com/u/107569609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jodick-Ndayisenga"><b>Jodick Ndayisenga</b></a><br><sub>&#64;Jodick-Ndayisenga</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">114</td>
 <td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Guy-Gustave"><img src="https://avatars.githubusercontent.com/u/56753805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Guy-Gustave"><b>NIGABA GUY GUSTAVE</b></a><br><sub>&#64;Guy-Gustave</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">80</td>
 <td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/Ambaza-Marcelo"><img src="https://avatars.githubusercontent.com/u/84043779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ambaza-Marcelo"><b>Ambaza Marcellin</b></a><br><sub>&#64;Ambaza-Marcelo</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">24</td>
 <td><sub>bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/kulondwa"><img src="https://avatars.githubusercontent.com/u/87100963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulondwa"><b>KulondwaLandry</b></a><br><sub>&#64;kulondwa</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">7</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/ubuviz"><img src="https://avatars.githubusercontent.com/u/44606662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ubuviz"><b>Ubuhinga bwa Vizion</b></a><br><sub>&#64;ubuviz</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/257lad"><img src="https://avatars.githubusercontent.com/u/140239904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/257lad"><b>Isaac NDAYIZEYE</b></a><br><sub>&#64;257lad</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">26</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/francisdanzo"><img src="https://avatars.githubusercontent.com/u/173243953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisdanzo"><b>Francis Ndayubaha</b></a><br><sub>&#64;francisdanzo</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">18</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>

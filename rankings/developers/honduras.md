@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Siumauricio"><img src="https://avatars.githubusercontent.com/u/47042324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siumauricio"><b>Mauricio Siu</b></a><br><sub>&#64;Siumauricio</sub></td>
-<td align="right"><b>629</b></td>
+<td align="right"><b>630</b></td>
 <td align="right">94</td>
 <td><sub>Honduras, San Pedro Sula</sub></td>
 </tr>

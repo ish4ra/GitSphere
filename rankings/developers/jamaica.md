@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/njbrown"><img src="https://avatars.githubusercontent.com/u/1708550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njbrown"><b>Nicolas Brown</b></a><br><sub>&#64;njbrown</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">30</td>
 <td><sub>Jamaica</sub></td>
 </tr>

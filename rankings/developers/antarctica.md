@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 392</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -768,9 +768,9 @@
 | 134 | [whipslashcd](https://github.com/whiplashcd) <sub>&#64;whiplashcd</sub> | **8** | 23 | <sub>Antarctica</sub> |
 | 135 | [DEBAJYOTI CHOUDHURY](https://github.com/Debajyoti137) <sub>&#64;Debajyoti137</sub> | **8** | 21 | <sub>Antarctica</sub> |
 | 136 | [Lukas Pavlicek](https://github.com/Lukasisnot) <sub>&#64;Lukasisnot</sub> | **8** | 21 | <sub>Antarctica</sub> |
-| 137 | [SuFl](https://github.com/SuFl3770) <sub>&#64;SuFl3770</sub> | **8** | 19 | <sub>Antarctica</sub> |
-| 138 | [Direnta](https://github.com/Direnta) <sub>&#64;Direnta</sub> | **8** | 13 | <sub>Antarctica</sub> |
-| 139 | [Samuel Yuan](https://github.com/sdkyuanpanda) <sub>&#64;sdkyuanpanda</sub> | **8** | 13 | <sub>antarctica</sub> |
+| 137 | [Direnta](https://github.com/Direnta) <sub>&#64;Direnta</sub> | **8** | 13 | <sub>Antarctica</sub> |
+| 138 | [Samuel Yuan](https://github.com/sdkyuanpanda) <sub>&#64;sdkyuanpanda</sub> | **8** | 13 | <sub>antarctica</sub> |
+| 139 | [SuFl](https://github.com/SuFl3770) <sub>&#64;SuFl3770</sub> | **8** | 8 | <sub>Antarctica</sub> |
 | 140 | [Git Leaked](https://github.com/GitLeaked) <sub>&#64;GitLeaked</sub> | **8** | 2 | <sub>Antarctica</sub> |
 | 141 | [Garrick M. Affe Hochmann](https://github.com/M1chaelpH) <sub>&#64;M1chaelpH</sub> | **8** | 0 | <sub>Antarctica</sub> |
 | 142 | [Mario Tamargo Sanz](https://github.com/MarioTamargo) <sub>&#64;MarioTamargo</sub> | **8** | 0 | <sub>Antártida</sub> |

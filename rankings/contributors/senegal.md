@@ -440,6 +440,15 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/mormbathie"><img src="https://avatars.githubusercontent.com/u/40276302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mormbathie"><b>mor mbathie</b></a><br><sub>&#64;mormbathie · 22 followers</sub></td>
+<td align="right"><b>382</b></td>
+<td align="right">348</td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse · 88 followers</sub></td>
 <td align="right"><b>382</b></td>
 <td align="right">313</td>
@@ -448,7 +457,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Cheikh-Kanteye"><img src="https://avatars.githubusercontent.com/u/115119568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cheikh-Kanteye"><b>ChikaJr</b></a><br><sub>&#64;Cheikh-Kanteye · 9 followers</sub></td>
 <td align="right"><b>380</b></td>
 <td align="right">292</td>
@@ -457,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/issa2580"><img src="https://avatars.githubusercontent.com/u/105415053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/issa2580"><b>Issa Diop</b></a><br><sub>&#64;issa2580 · 5 followers</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">376</td>
@@ -466,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/ndourmouhammad"><img src="https://avatars.githubusercontent.com/u/123220695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndourmouhammad"><b>Mouhammad Ndour</b></a><br><sub>&#64;ndourmouhammad · 11 followers</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">331</td>
@@ -475,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Shado2107"><img src="https://avatars.githubusercontent.com/u/45469186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shado2107"><b>Pavel Romanus</b></a><br><sub>&#64;Shado2107 · 27 followers</sub></td>
 <td align="right"><b>370</b></td>
 <td align="right">362</td>
@@ -484,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/codeurluce"><img src="https://avatars.githubusercontent.com/u/96286635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeurluce"><b>Lucien</b></a><br><sub>&#64;codeurluce · 6 followers</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">229</td>
@@ -493,7 +502,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/TheShvdow"><img src="https://avatars.githubusercontent.com/u/49823565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheShvdow"><b>TheShvdow</b></a><br><sub>&#64;TheShvdow · 19 followers</sub></td>
 <td align="right"><b>353</b></td>
 <td align="right">287</td>
@@ -502,7 +511,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/zlorgoncho1"><img src="https://avatars.githubusercontent.com/u/57920555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zlorgoncho1"><b>zlorg</b></a><br><sub>&#64;zlorgoncho1 · 44 followers</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">320</td>
@@ -511,7 +520,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/sdley"><img src="https://avatars.githubusercontent.com/u/102539941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdley"><b>Souleymane DIALLO</b></a><br><sub>&#64;sdley · 27 followers</sub></td>
 <td align="right"><b>340</b></td>
 <td align="right">333</td>
@@ -520,7 +529,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/abdotop"><img src="https://avatars.githubusercontent.com/u/119938180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdotop"><b>Abdou TOP</b></a><br><sub>&#64;abdotop · 31 followers</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">162</td>
@@ -529,7 +538,7 @@
 <td align="right">47</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/BigLineDev0"><img src="https://avatars.githubusercontent.com/u/136323884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BigLineDev0"><b>Aliou DIALLO</b></a><br><sub>&#64;BigLineDev0 · 3 followers</sub></td>
 <td align="right"><b>328</b></td>
 <td align="right">279</td>
@@ -538,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/aliou27"><img src="https://avatars.githubusercontent.com/u/141981805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliou27"><b>Aliou Ba</b></a><br><sub>&#64;aliou27 · 26 followers</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">288</td>
@@ -547,20 +556,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Zicrou"><img src="https://avatars.githubusercontent.com/u/23462565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zicrou"><b>Abdou Aziz Seck</b></a><br><sub>&#64;Zicrou · 6 followers</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">293</td>
 <td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/mormbathie"><img src="https://avatars.githubusercontent.com/u/40276302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mormbathie"><b>mor mbathie</b></a><br><sub>&#64;mormbathie · 22 followers</sub></td>
-<td align="right"><b>314</b></td>
-<td align="right">275</td>
-<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1343,7 +1343,7 @@
 | 5 | [ZOUBEIR IBRAHIMA](https://github.com/Zoubeir23) <sub>&#64;Zoubeir23</sub> | **75** | #3 |
 | 6 | [Ibrahima Gabar Diop](https://github.com/Gblack98) <sub>&#64;Gblack98</sub> | **65** | #33 |
 | 7 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **52** | #2 |
-| 8 | [Abdou TOP](https://github.com/abdotop) <sub>&#64;abdotop</sub> | **47** | #56 |
+| 8 | [Abdou TOP](https://github.com/abdotop) <sub>&#64;abdotop</sub> | **47** | #57 |
 | 9 | [Ibrahima G. Coulibaly](https://github.com/iib0011) <sub>&#64;iib0011</sub> | **35** | #6 |
 | 10 | [dofbi.eth](https://github.com/dofbi) <sub>&#64;dofbi</sub> | **35** | #32 |
 
@@ -1353,7 +1353,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 572 of 1,536 discovered developers (964 awaiting measurement).
+- **Measured:** 572 of 1,615 discovered developers (1,043 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 8 of 124 in round 1.

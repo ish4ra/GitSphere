@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/tokkozhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tokkozhin/react-native-neomorph-shadows"><b>tokkozhin/react-native-neomorph-shadows</b></a><br><sub>Shadows and neumorphism/neomorphism for iOS &amp; Android (like iOS).</sub></td>
-<td align="right"><b>826</b></td>
+<td align="right"><b>825</b></td>
 <td align="right">97</td>
 <td>JavaScript</td>
 </tr>
@@ -277,14 +277,14 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/shinovon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shinovon/KEmulator"><b>shinovon/KEmulator</b></a><br><sub>KEmulator nnmod</sub></td>
-<td align="right"><b>528</b></td>
+<td align="right"><b>529</b></td>
 <td align="right">52</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/creewick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creewick/MontereyRainmeter"><b>creewick/MontereyRainmeter</b></a> <sub>archived</sub><br><sub>MacOS style widget pack for Windows</sub></td>
-<td align="right"><b>522</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">62</td>
 <td>C++</td>
 </tr>

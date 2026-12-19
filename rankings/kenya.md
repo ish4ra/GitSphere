@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/vet-management-system"><b>JohnMwendwa/vet-management-system</b></a><br><sub>This is an admin dashboard built for managing hospital/vet services</sub></td>
-<td align="right"><b>369</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/LTS-tech-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LTS-tech-community/data-science-resources"><b>LTS-tech-community/data-science-resources</b></a><br><sub>Data science, machine learning books and resources</sub></td>
-<td align="right"><b>221</b></td>
+<td align="right"><b>222</b></td>
 <td align="right">70</td>
 <td>—</td>
 </tr>

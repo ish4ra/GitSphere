@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/gto76"><img src="https://avatars.githubusercontent.com/u/1396046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gto76"><b>Jure Šorn</b></a><br><sub>&#64;gto76</sub></td>
-<td align="right"><b>1,239</b></td>
+<td align="right"><b>1,238</b></td>
 <td align="right">44</td>
 <td><sub>Ljubljana</sub></td>
 </tr>
@@ -734,10 +734,10 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Uroš Trstenjak](https://github.com/trco) <sub>&#64;trco</sub> | **65** | 36 | <sub>Kidričevo, Slovenia</sub> |
 | 102 | [Denis Arh](https://github.com/darh) <sub>&#64;darh</sub> | **65** | 23 | <sub>Slovenia</sub> |
-| 103 | [Gašper Dobrovoljc](https://github.com/gapidobri) <sub>&#64;gapidobri</sub> | **64** | 107 | <sub>Slovenia</sub> |
-| 104 | [Sebastjan Trepca](https://github.com/trepca) <sub>&#64;trepca</sub> | **64** | 31 | <sub>Slovenia</sub> |
-| 105 | [Ajasja Ljubetič](https://github.com/ajasja) <sub>&#64;ajasja</sub> | **64** | 0 | <sub>Ljubljana</sub> |
-| 106 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **63** | 121 | <sub>SubWork, Bled, Slovenia</sub> |
+| 103 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **64** | 122 | <sub>SubWork, Bled, Slovenia</sub> |
+| 104 | [Gašper Dobrovoljc](https://github.com/gapidobri) <sub>&#64;gapidobri</sub> | **64** | 107 | <sub>Slovenia</sub> |
+| 105 | [Sebastjan Trepca](https://github.com/trepca) <sub>&#64;trepca</sub> | **64** | 31 | <sub>Slovenia</sub> |
+| 106 | [Ajasja Ljubetič](https://github.com/ajasja) <sub>&#64;ajasja</sub> | **64** | 0 | <sub>Ljubljana</sub> |
 | 107 | [Blaž Dular](https://github.com/xBlaz3kx) <sub>&#64;xBlaz3kx</sub> | **63** | 59 | <sub>Ljubljana, Slovenia</sub> |
 | 108 | [Anže Jenšterle](https://github.com/craftbyte) <sub>&#64;craftbyte</sub> | **63** | 58 | <sub>Novo mesto, Slovenia</sub> |
 | 109 | [Alexander Pletnev](https://github.com/RusAlex) <sub>&#64;RusAlex</sub> | **62** | 47 | <sub>Litija, Slovenia</sub> |

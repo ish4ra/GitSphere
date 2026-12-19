@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/justinas"><img src="https://avatars.githubusercontent.com/u/662666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justinas"><b>Justinas Stankevičius</b></a><br><sub>&#64;justinas</sub></td>
-<td align="right"><b>323</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">60</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>

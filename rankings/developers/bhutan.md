@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><a href="https://github.com/AmitPokhrel05082002"><img src="https://avatars.githubusercontent.com/u/129354623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmitPokhrel05082002"><b>Amit Sharma</b></a><br><sub>&#64;AmitPokhrel05082002</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">19</td>
+<td align="right">21</td>
 <td><sub>Babesa, Thimphu</sub></td>
 </tr>
 <tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/Tenzin10"><img src="https://avatars.githubusercontent.com/u/9116719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tenzin10"><b>Tenzin Dorjee</b></a><br><sub>&#64;Tenzin10</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">28</td>
-<td><sub>Thimphu</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/DhanBirSunwar"><img src="https://avatars.githubusercontent.com/u/45319595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DhanBirSunwar"><b>Dhan Bir Sunwar</b></a><br><sub>&#64;DhanBirSunwar</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">25</td>
 <td><sub>Thimphu Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/ugy420"><img src="https://avatars.githubusercontent.com/u/126694882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ugy420"><b>Ugyen Wangda Gyeltshen</b></a><br><sub>&#64;ugy420</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">21</td>
+<td><sub>Bhutan</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,16 +732,16 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Ugyen Wangda Gyeltshen](https://github.com/ugy420) <sub>&#64;ugy420</sub> | **5** | 21 | <sub>Bhutan</sub> |
-| 102 | [Sonam Jigme Yoezer](https://github.com/sonam-yoezer) <sub>&#64;sonam-yoezer</sub> | **5** | 16 | <sub>Thimphu, Bhutan</sub> |
-| 103 | [Chimi Tshering](https://github.com/ChimTshering) <sub>&#64;ChimTshering</sub> | **5** | 15 | <sub>Bhutan</sub> |
-| 104 | [Tsheltrim Pemo](https://github.com/TsheltrimPemo04) <sub>&#64;TsheltrimPemo04</sub> | **5** | 14 | <sub>Thimphu, Bhutan</sub> |
-| 105 | [Darshan](https://github.com/deeKodar) <sub>&#64;deeKodar</sub> | **5** | 13 | <sub>Thimphu</sub> |
-| 106 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **5** | 12 | <sub>Kingdom of Bhutan</sub> |
-| 107 | [Chador Wangchuk](https://github.com/wangchuk99) <sub>&#64;wangchuk99</sub> | **5** | 5 | <sub>Thimphu, Bhutan</sub> |
-| 108 | [Choki](https://github.com/choki-dorji) <sub>&#64;choki-dorji</sub> | **4** | 115 | <sub>Thimphu Bhutan</sub> |
-| 109 | [ThuktenSingye](https://github.com/ThuktenSingye) <sub>&#64;ThuktenSingye</sub> | **4** | 39 | <sub>Bhutan</sub> |
-| 110 | [Gautam Sunuwar](https://github.com/sunofwar2323) <sub>&#64;sunofwar2323</sub> | **4** | 37 | <sub>Bhutan</sub> |
+| 101 | [Sonam Jigme Yoezer](https://github.com/sonam-yoezer) <sub>&#64;sonam-yoezer</sub> | **5** | 16 | <sub>Thimphu, Bhutan</sub> |
+| 102 | [Chimi Tshering](https://github.com/ChimTshering) <sub>&#64;ChimTshering</sub> | **5** | 15 | <sub>Bhutan</sub> |
+| 103 | [Tsheltrim Pemo](https://github.com/TsheltrimPemo04) <sub>&#64;TsheltrimPemo04</sub> | **5** | 14 | <sub>Thimphu, Bhutan</sub> |
+| 104 | [Darshan](https://github.com/deeKodar) <sub>&#64;deeKodar</sub> | **5** | 13 | <sub>Thimphu</sub> |
+| 105 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **5** | 12 | <sub>Kingdom of Bhutan</sub> |
+| 106 | [Chador Wangchuk](https://github.com/wangchuk99) <sub>&#64;wangchuk99</sub> | **5** | 5 | <sub>Thimphu, Bhutan</sub> |
+| 107 | [Choki](https://github.com/choki-dorji) <sub>&#64;choki-dorji</sub> | **4** | 115 | <sub>Thimphu Bhutan</sub> |
+| 108 | [ThuktenSingye](https://github.com/ThuktenSingye) <sub>&#64;ThuktenSingye</sub> | **4** | 39 | <sub>Bhutan</sub> |
+| 109 | [Gautam Sunuwar](https://github.com/sunofwar2323) <sub>&#64;sunofwar2323</sub> | **4** | 37 | <sub>Bhutan</sub> |
+| 110 | [Tenzin Dorjee](https://github.com/Tenzin10) <sub>&#64;Tenzin10</sub> | **4** | 28 | <sub>Thimphu</sub> |
 | 111 | [Nar Bdr Kharka](https://github.com/naryeen) <sub>&#64;naryeen</sub> | **4** | 27 | <sub>Mongar, Bhutan</sub> |
 | 112 | [Jigme Tenzin Chogyel](https://github.com/JigmeTenzinChogyel) <sub>&#64;JigmeTenzinChogyel</sub> | **4** | 26 | <sub>Thimphu, Bhutan</sub> |
 | 113 | [Thukten Dendup](https://github.com/thukten) <sub>&#64;thukten</sub> | **4** | 25 | <sub>Thimphu</sub> |

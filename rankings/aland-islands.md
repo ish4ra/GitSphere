@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/namnlos-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namnlos-io/choc_keycaps"><b>namnlos-io/choc&#95;keycaps</b></a><br><sub>Collected keycaps for Choc switches.</sub></td>
-<td align="right"><b>359</b></td>
+<td align="right"><b>360</b></td>
 <td align="right">29</td>
 <td>—</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 18 | ████████ | 594 | #2 <a href="https://github.com/namnlos-io/choc_keycaps">namnlos-io/choc&#95;keycaps</a> |
+| No language detected | 18 | ████████ | 595 | #2 <a href="https://github.com/namnlos-io/choc_keycaps">namnlos-io/choc&#95;keycaps</a> |
 | Python | 11 | ████▉ | 336 | #6 <a href="https://github.com/Serendipity-Theme/vs-code">Serendipity-Theme/vs-code</a> |
 | Java | 10 | ████▌ | 716 | #1 <a href="https://github.com/mayabot/mynlp">mayabot/mynlp</a> |
 | HCL | 9 | ████ | 354 | #4 <a href="https://github.com/rahulwagh/Terraform-Topics">rahulwagh/Terraform-Topics</a> |

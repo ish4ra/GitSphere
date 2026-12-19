@@ -264,14 +264,14 @@
 <td align="right">35</td>
 <td><img src="https://github.com/effectussoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/effectussoftware/react-custom-roulette"><b>effectussoftware/react-custom-roulette</b></a><br><sub>Repository for the react-custom-roulette library</sub></td>
 <td align="right"><b>364</b></td>
-<td align="right">142</td>
+<td align="right">141</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/acoppes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acoppes/unity-history-window"><b>acoppes/unity-history-window</b></a><br><sub>A simple selection history window for Unity.</sub></td>
 <td align="right"><b>352</b></td>
-<td align="right">30</td>
+<td align="right">28</td>
 <td>C#</td>
 </tr>
 <tr>

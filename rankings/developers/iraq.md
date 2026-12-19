@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/TARQkop"><img src="https://avatars.githubusercontent.com/u/210092720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TARQkop"><b>TARIQ</b></a><br><sub>&#64;TARQkop</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">28</td>
 <td><sub>IRAQ</sub></td>
 </tr>

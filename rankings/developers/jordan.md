@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Sad3nwl"><img src="https://avatars.githubusercontent.com/u/173697427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sad3nwl"><b>Sadeen</b></a><br><sub>&#64;Sad3nwl</sub></td>
-<td align="right"><b>212</b></td>
+<td align="right"><b>213</b></td>
 <td align="right">22</td>
 <td><sub>Amman ,Jordan</sub></td>
 </tr>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/mohammadqaderi"><img src="https://avatars.githubusercontent.com/u/42898771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammadqaderi"><b>Mohammad Qaderi</b></a><br><sub>&#64;mohammadqaderi</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">52</td>
-<td><sub>Jordan &#124; Amman</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/mahmoudkhudairi"><img src="https://avatars.githubusercontent.com/u/10994276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahmoudkhudairi"><b>Mahmoud Khudairi</b></a><br><sub>&#64;mahmoudkhudairi</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">10</td>
 <td><sub>Amman,Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/mohammadqaderi"><img src="https://avatars.githubusercontent.com/u/42898771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammadqaderi"><b>Mohammad Qaderi</b></a><br><sub>&#64;mohammadqaderi</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">52</td>
+<td><sub>Jordan &#124; Amman</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -640,37 +640,37 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/LinuxDevil"><img src="https://avatars.githubusercontent.com/u/25366285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LinuxDevil"><b>Ali Mohammad</b></a><br><sub>&#64;LinuxDevil</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">52</td>
-<td><sub>Amman, Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/azawawi"><img src="https://avatars.githubusercontent.com/u/82854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azawawi"><b>Ahmad M. Zawawi</b></a><br><sub>&#64;azawawi</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">46</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/baraahhawari"><img src="https://avatars.githubusercontent.com/u/51928607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baraahhawari"><b>Bara&#39;ah Hawari</b></a><br><sub>&#64;baraahhawari</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">40</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Aseel-Dweedar"><img src="https://avatars.githubusercontent.com/u/81557016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aseel-Dweedar"><b>Aseel Dweedar</b></a><br><sub>&#64;Aseel-Dweedar</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">64</td>
 <td><sub>Amman-Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/sarahhudaib"><img src="https://avatars.githubusercontent.com/u/30231798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarahhudaib"><b>Sarah Hudaib</b></a><br><sub>&#64;sarahhudaib</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">56</td>
+<td><sub>Amman, Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/LinuxDevil"><img src="https://avatars.githubusercontent.com/u/25366285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LinuxDevil"><b>Ali Mohammad</b></a><br><sub>&#64;LinuxDevil</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">36</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>

@@ -197,6 +197,15 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/batdorj-s"><img src="https://avatars.githubusercontent.com/u/215383951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batdorj-s"><b>batdorj</b></a><br><sub>&#64;batdorj-s · 4 followers</sub></td>
+<td align="right"><b>712</b></td>
+<td align="right">694</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/BaskaLemon"><img src="https://avatars.githubusercontent.com/u/257442232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaskaLemon"><b>Baasandorj Erdenebayar</b></a><br><sub>&#64;BaskaLemon · 2 followers</sub></td>
 <td align="right"><b>705</b></td>
 <td align="right">423</td>
@@ -205,21 +214,12 @@
 <td align="right">91</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/E-Zaya"><img src="https://avatars.githubusercontent.com/u/263893198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/E-Zaya"><b>Zaya</b></a><br><sub>&#64;E-Zaya · 0 followers</sub></td>
 <td align="right"><b>634</b></td>
 <td align="right">450</td>
 <td align="right">174</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/batdorj-s"><img src="https://avatars.githubusercontent.com/u/215383951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batdorj-s"><b>batdorj</b></a><br><sub>&#64;batdorj-s · 4 followers</sub></td>
-<td align="right"><b>633</b></td>
-<td align="right">616</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1250,7 +1250,7 @@
 | 5 | [Danny Otgontsetseg](https://github.com/danny-oko) <sub>&#64;danny-oko</sub> | **261** | #4 |
 | 6 | [Turtuvshin Byambaa](https://github.com/tortuvshin) <sub>&#64;tortuvshin</sub> | **221** | #2 |
 | 7 | [mf](https://github.com/bsunduibazrr) <sub>&#64;bsunduibazrr</sub> | **177** | #3 |
-| 8 | [Zaya](https://github.com/E-Zaya) <sub>&#64;E-Zaya</sub> | **174** | #21 |
+| 8 | [Zaya](https://github.com/E-Zaya) <sub>&#64;E-Zaya</sub> | **174** | #22 |
 | 9 | [Temuujin](https://github.com/Temuujinhub) <sub>&#64;Temuujinhub</sub> | **159** | #37 |
 | 10 | [Enkhee](https://github.com/Enkhee-iu) <sub>&#64;Enkhee-iu</sub> | **118** | #15 |
 
@@ -1264,7 +1264,7 @@
 | 🥇 | [Danny Otgontsetseg](https://github.com/danny-oko) <sub>&#64;danny-oko</sub> | **109** | #4 |
 | 🥈 | [Enkhee](https://github.com/Enkhee-iu) <sub>&#64;Enkhee-iu</sub> | **107** | #15 |
 | 🥉 | [Batbileg](https://github.com/Batbileg247) <sub>&#64;Batbileg247</sub> | **73** | #60 |
-| 4 | [Baasandorj Erdenebayar](https://github.com/BaskaLemon) <sub>&#64;BaskaLemon</sub> | **70** | #20 |
+| 4 | [Baasandorj Erdenebayar](https://github.com/BaskaLemon) <sub>&#64;BaskaLemon</sub> | **70** | #21 |
 | 5 | [Amartuvshin Surenjav](https://github.com/Amartuvshins0404) <sub>&#64;Amartuvshins0404</sub> | **57** | #7 |
 | 6 | [Ankhbayar Munkhbaatar](https://github.com/anhaa0219) <sub>&#64;anhaa0219</sub> | **49** | #24 |
 | 7 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **49** | #85 |
@@ -1283,7 +1283,7 @@
 | 🥈 | [Danny Otgontsetseg](https://github.com/danny-oko) <sub>&#64;danny-oko</sub> | **260** | #4 |
 | 🥉 | [mf](https://github.com/bsunduibazrr) <sub>&#64;bsunduibazrr</sub> | **152** | #3 |
 | 4 | [BzY&#42;FuZy](https://github.com/bzyfuzy) <sub>&#64;bzyfuzy</sub> | **138** | #41 |
-| 5 | [Baasandorj Erdenebayar](https://github.com/BaskaLemon) <sub>&#64;BaskaLemon</sub> | **91** | #20 |
+| 5 | [Baasandorj Erdenebayar](https://github.com/BaskaLemon) <sub>&#64;BaskaLemon</sub> | **91** | #21 |
 | 6 | [Бат-Орших](https://github.com/orshih6) <sub>&#64;orshih6</sub> | **90** | #10 |
 | 7 | [Namuun](https://github.com/Namuun0521) <sub>&#64;Namuun0521</sub> | **88** | #28 |
 | 8 | [khangaikhuu](https://github.com/khangaikhuu) <sub>&#64;khangaikhuu</sub> | **85** | #52 |

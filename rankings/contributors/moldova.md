@@ -449,21 +449,21 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/danmorcov88"><img src="https://avatars.githubusercontent.com/u/120363581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danmorcov88"><b>Dan Morcov</b></a><br><sub>&#64;danmorcov88 · 0 followers</sub></td>
+<td align="right"><b>578</b></td>
+<td align="right">494</td>
+<td align="right">60</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/yuliitezarygml"><img src="https://avatars.githubusercontent.com/u/180295310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuliitezarygml"><b>Iulian Terentii</b></a><br><sub>&#64;yuliitezarygml · 8 followers</sub></td>
 <td align="right"><b>576</b></td>
 <td align="right">519</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/danmorcov88"><img src="https://avatars.githubusercontent.com/u/120363581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danmorcov88"><b>Dan Morcov</b></a><br><sub>&#64;danmorcov88 · 0 followers</sub></td>
-<td align="right"><b>564</b></td>
-<td align="right">480</td>
-<td align="right">60</td>
-<td align="right">0</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -855,8 +855,8 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/sdwck"><img src="https://avatars.githubusercontent.com/u/121903864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdwck"><b>Sadwick</b></a><br><sub>&#64;sdwck · 4 followers</sub></td>
-<td align="right"><b>274</b></td>
-<td align="right">263</td>
+<td align="right"><b>276</b></td>
+<td align="right">265</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

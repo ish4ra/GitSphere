@@ -233,6 +233,15 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/shafeehhecker"><img src="https://avatars.githubusercontent.com/u/98475872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shafeehhecker"><b>Muhammed Shafeeh</b></a><br><sub>&#64;shafeehhecker · 2 followers</sub></td>
+<td align="right"><b>707</b></td>
+<td align="right">684</td>
+<td align="right">5</td>
+<td align="right">3</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/elorm116"><img src="https://avatars.githubusercontent.com/u/108437098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elorm116"><b>Anthony</b></a><br><sub>&#64;elorm116 · 12 followers</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">643</td>
@@ -241,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/sal0-h"><img src="https://avatars.githubusercontent.com/u/89770629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sal0-h"><b>Salman Hajizada</b></a><br><sub>&#64;sal0-h · 13 followers</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">616</td>
@@ -250,7 +259,7 @@
 <td align="right">20</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/shafiiiq"><img src="https://avatars.githubusercontent.com/u/139889911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shafiiiq"><b>Muhammed Shafeek</b></a><br><sub>&#64;shafiiiq · 4 followers</sub></td>
 <td align="right"><b>693</b></td>
 <td align="right">693</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/aadhilpm"><img src="https://avatars.githubusercontent.com/u/36843795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aadhilpm"><b>Aadhil</b></a><br><sub>&#64;aadhilpm · 15 followers</sub></td>
 <td align="right"><b>688</b></td>
 <td align="right">655</td>
@@ -268,22 +277,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/atick-faisal"><img src="https://avatars.githubusercontent.com/u/38709932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atick-faisal"><b>Atick Faisal</b></a><br><sub>&#64;atick-faisal · 87 followers</sub></td>
 <td align="right"><b>682</b></td>
 <td align="right">409</td>
 <td align="right">38</td>
 <td align="right">213</td>
 <td align="right">16</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/shafeehhecker"><img src="https://avatars.githubusercontent.com/u/98475872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shafeehhecker"><b>Muhammed Shafeeh</b></a><br><sub>&#64;shafeehhecker · 2 followers</sub></td>
-<td align="right"><b>673</b></td>
-<td align="right">650</td>
-<td align="right">5</td>
-<td align="right">3</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1295,7 +1295,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Hussain Aminu](https://github.com/hussain4real) <sub>&#64;hussain4real</sub> | **365** | #7 |
-| 🥈 | [Atick Faisal](https://github.com/atick-faisal) <sub>&#64;atick-faisal</sub> | **213** | #28 |
+| 🥈 | [Atick Faisal](https://github.com/atick-faisal) <sub>&#64;atick-faisal</sub> | **213** | #29 |
 | 🥉 | [Asemerald](https://github.com/Asemerald) <sub>&#64;Asemerald</sub> | **62** | #40 |
 | 4 | [Erastus Kirui](https://github.com/Engineersticity) <sub>&#64;Engineersticity</sub> | **57** | #16 |
 | 5 | [Snowy](https://github.com/Snowy7) <sub>&#64;Snowy7</sub> | **29** | #3 |
@@ -1329,10 +1329,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 576 of 1,575 discovered developers (999 awaiting measurement).
+- **Measured:** 576 of 1,577 discovered developers (1,001 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 16 of 43 in round 1.
+- **Location discovery:** term 19 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

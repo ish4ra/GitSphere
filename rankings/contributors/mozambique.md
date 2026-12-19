@@ -323,21 +323,21 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/JoaquimMagode"><img src="https://avatars.githubusercontent.com/u/135075390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoaquimMagode"><b>Joaquim Magode</b></a><br><sub>&#64;JoaquimMagode · 14 followers</sub></td>
-<td align="right"><b>382</b></td>
-<td align="right">355</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/JerryAlafo"><img src="https://avatars.githubusercontent.com/u/162057325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerryAlafo"><b>Jerry de Jesus</b></a><br><sub>&#64;JerryAlafo · 1 followers</sub></td>
 <td align="right"><b>369</b></td>
 <td align="right">358</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/JoaquimMagode"><img src="https://avatars.githubusercontent.com/u/135075390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoaquimMagode"><b>Joaquim Magode</b></a><br><sub>&#64;JoaquimMagode · 14 followers</sub></td>
+<td align="right"><b>356</b></td>
+<td align="right">331</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1074,10 +1074,10 @@
 | 238 | [Joao-Roberto13](https://github.com/Joao-Roberto13) <sub>&#64;Joao-Roberto13</sub> | **22** | 17 | 0 | 0 | 0 |
 | 239 | [Gildo Chauze](https://github.com/gildoch) <sub>&#64;gildoch</sub> | **21** | 20 | 0 | 0 | 0 |
 | 240 | [Énio Marcos](https://github.com/eniomarcosm) <sub>&#64;eniomarcosm</sub> | **21** | 20 | 0 | 0 | 0 |
-| 241 | [Edilson Matola](https://github.com/edilsonmatola) <sub>&#64;edilsonmatola</sub> | **21** | 18 | 1 | 0 | 0 |
-| 242 | [Adolfo Ricardo](https://github.com/adolforicardo) <sub>&#64;adolforicardo</sub> | **21** | 17 | 0 | 0 | 0 |
-| 243 | [corteisjr](https://github.com/corteisjr) <sub>&#64;corteisjr</sub> | **21** | 14 | 2 | 0 | 0 |
-| 244 | [Victor Panguene](https://github.com/victorpanguene) <sub>&#64;victorpanguene</sub> | **20** | 20 | 0 | 0 | 0 |
+| 241 | [Adolfo Ricardo](https://github.com/adolforicardo) <sub>&#64;adolforicardo</sub> | **21** | 17 | 0 | 0 | 0 |
+| 242 | [corteisjr](https://github.com/corteisjr) <sub>&#64;corteisjr</sub> | **21** | 14 | 2 | 0 | 0 |
+| 243 | [Victor Panguene](https://github.com/victorpanguene) <sub>&#64;victorpanguene</sub> | **20** | 20 | 0 | 0 | 0 |
+| 244 | [Edilson Matola](https://github.com/edilsonmatola) <sub>&#64;edilsonmatola</sub> | **20** | 18 | 1 | 0 | 0 |
 | 245 | [Elio Tovele](https://github.com/eliotovele) <sub>&#64;eliotovele</sub> | **20** | 18 | 0 | 0 | 0 |
 | 246 | [Tatenda](https://github.com/ProlificCoder17) <sub>&#64;ProlificCoder17</sub> | **20** | 12 | 0 | 0 | 0 |
 | 247 | [Hermenegildo Luis](https://github.com/hermenluis00) <sub>&#64;hermenluis00</sub> | **20** | 8 | 0 | 0 | 0 |

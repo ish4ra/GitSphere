@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/LinuxDevil"><img src="https://avatars.githubusercontent.com/u/25366285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LinuxDevil"><b>Ali Mohammad</b></a><br><sub>&#64;LinuxDevil · 65 followers</sub></td>
+<td><a href="https://github.com/LinuxDevil"><img src="https://avatars.githubusercontent.com/u/25366285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LinuxDevil"><b>Ali Mohammad</b></a><br><sub>&#64;LinuxDevil · 64 followers</sub></td>
 <td align="right"><b>2,641</b></td>
 <td align="right">1,378</td>
 <td align="right">1,162</td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/Sad3nwl"><img src="https://avatars.githubusercontent.com/u/173697427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sad3nwl"><b>Sadeen</b></a><br><sub>&#64;Sad3nwl · 212 followers</sub></td>
+<td><a href="https://github.com/Sad3nwl"><img src="https://avatars.githubusercontent.com/u/173697427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sad3nwl"><b>Sadeen</b></a><br><sub>&#64;Sad3nwl · 213 followers</sub></td>
 <td align="right"><b>707</b></td>
 <td align="right">665</td>
 <td align="right">21</td>

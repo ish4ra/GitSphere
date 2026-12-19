@@ -35,12 +35,12 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/kaioken"><img src="https://avatars.githubusercontent.com/u/118385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaioken"><b>Max Castro</b></a><br><sub>&#64;kaioken · 86 followers</sub></td>
-<td align="right"><b>11,381</b></td>
-<td align="right">7,488</td>
-<td align="right">2,918</td>
-<td align="right">974</td>
-<td align="right">1</td>
+<td><a href="https://github.com/kaioken"><img src="https://avatars.githubusercontent.com/u/118385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaioken"><b>Max Castro</b></a><br><sub>&#64;kaioken · 85 followers</sub></td>
+<td align="right"><b>11,459</b></td>
+<td align="right">7,548</td>
+<td align="right">2,913</td>
+<td align="right">996</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Jadhielv"><img src="https://avatars.githubusercontent.com/u/24376900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jadhielv"><b>Jadhiel Vélez</b></a><br><sub>&#64;Jadhielv · 217 followers</sub></td>
+<td><a href="https://github.com/Jadhielv"><img src="https://avatars.githubusercontent.com/u/24376900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jadhielv"><b>Jadhiel Vélez</b></a><br><sub>&#64;Jadhielv · 216 followers</sub></td>
 <td align="right"><b>1,035</b></td>
 <td align="right">670</td>
 <td align="right">65</td>
@@ -1076,8 +1076,8 @@
 | 240 | [Micol Peralta](https://github.com/MicolPA) <sub>&#64;MicolPA</sub> | **53** | 50 | 1 | 0 | 0 |
 | 241 | [Maximo Espinal](https://github.com/NojovenNo) <sub>&#64;NojovenNo</sub> | **53** | 33 | 9 | 5 | 2 |
 | 242 | [Hansell Dev](https://github.com/Hanseruu) <sub>&#64;Hanseruu</sub> | **52** | 35 | 4 | 0 | 0 |
-| 243 | [Carlos de los santos](https://github.com/CarlosA21) <sub>&#64;CarlosA21</sub> | **51** | 45 | 0 | 0 | 0 |
-| 244 | [Josue Grullon](https://github.com/josuegrullon) <sub>&#64;josuegrullon</sub> | **51** | 42 | 9 | 0 | 0 |
+| 243 | [Josue Grullon](https://github.com/josuegrullon) <sub>&#64;josuegrullon</sub> | **51** | 42 | 9 | 0 | 0 |
+| 244 | [Carlos de los santos](https://github.com/CarlosA21) <sub>&#64;CarlosA21</sub> | **50** | 44 | 0 | 0 | 0 |
 | 245 | [Joel Germán](https://github.com/joel-pcg) <sub>&#64;joel-pcg</sub> | **50** | 39 | 2 | 1 | 3 |
 | 246 | [Julio Delgado Tapia](https://github.com/Blast06) <sub>&#64;Blast06</sub> | **50** | 37 | 11 | 0 | 0 |
 | 247 | [Adrian Muñoz](https://github.com/freelinerd) <sub>&#64;freelinerd</sub> | **47** | 43 | 0 | 0 | 0 |
@@ -1341,7 +1341,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Alex Castillo González](https://github.com/pcbeingused33) <sub>&#64;pcbeingused33</sub> | **6,191** | #3 |
 | 🥈 | [Dmitry Kropachev](https://github.com/dkropachev) <sub>&#64;dkropachev</sub> | **4,006** | #1 |
-| 🥉 | [Max Castro](https://github.com/kaioken) <sub>&#64;kaioken</sub> | **2,918** | #2 |
+| 🥉 | [Max Castro](https://github.com/kaioken) <sub>&#64;kaioken</sub> | **2,913** | #2 |
 | 4 | [Eduardo Burgos](https://github.com/eburgos) <sub>&#64;eburgos</sub> | **949** | #6 |
 | 5 | [Frederick Peñalo](https://github.com/FredPeal) <sub>&#64;FredPeal</sub> | **748** | #16 |
 | 6 | [Xaviel Terrero](https://github.com/XavielT) <sub>&#64;XavielT</sub> | **671** | #5 |
@@ -1358,7 +1358,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Dmitry Kropachev](https://github.com/dkropachev) <sub>&#64;dkropachev</sub> | **1,541** | #1 |
-| 🥈 | [Max Castro](https://github.com/kaioken) <sub>&#64;kaioken</sub> | **974** | #2 |
+| 🥈 | [Max Castro](https://github.com/kaioken) <sub>&#64;kaioken</sub> | **996** | #2 |
 | 🥉 | [xeno097](https://github.com/xeno097) <sub>&#64;xeno097</sub> | **585** | #34 |
 | 4 | [Jadhiel Vélez](https://github.com/Jadhielv) <sub>&#64;Jadhielv</sub> | **280** | #32 |
 | 5 | [Jorge S. Cuesta](https://github.com/jorgecuesta) <sub>&#64;jorgecuesta</sub> | **86** | #27 |

@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/melbahja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melbahja/seo"><b>melbahja/seo</b></a><br><sub>🐘 Simple PHP library to help developers 🍻 do better on-page SEO optimization 🤖</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">56</td>
 <td>PHP</td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/khaouitiabdelhakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaouitiabdelhakim/Gmail-Creation-Automation-Python"><b>khaouitiabdelhakim/Gmail-Creation-Automation-Python</b></a><br><sub>This script allows you to automate the creation of Gmail accounts using the Selenium automation framework with the Chro…</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">103</td>
 <td>Python</td>
 </tr>

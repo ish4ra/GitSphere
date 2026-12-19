@@ -262,31 +262,31 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/kobbyprincee"><img src="https://avatars.githubusercontent.com/u/130059867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobbyprincee"><b>William Kwabena Akoto</b></a><br><sub>&#64;kobbyprincee</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">26</td>
+<td><sub>Accra,Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/Bendomey"><img src="https://avatars.githubusercontent.com/u/41929243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bendomey"><b>Ben Domey</b></a><br><sub>&#64;Bendomey</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">87</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
-<td><a href="https://github.com/kobbyprincee"><img src="https://avatars.githubusercontent.com/u/130059867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobbyprincee"><b>William Kwabena Akoto</b></a><br><sub>&#64;kobbyprincee</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">26</td>
-<td><sub>Accra,Ghana</sub></td>
+<td align="right">37</td>
+<td><a href="https://github.com/micanduamon"><img src="https://avatars.githubusercontent.com/u/134288963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micanduamon"><b>Code Catalyst</b></a><br><sub>&#64;micanduamon</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">8</td>
+<td><sub>Sekondi-Takoradi</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/emonney"><img src="https://avatars.githubusercontent.com/u/12655596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emonney"><b>Ebenezer Monney</b></a><br><sub>&#64;emonney</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">18</td>
 <td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/micanduamon"><img src="https://avatars.githubusercontent.com/u/134288963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micanduamon"><b>Code Catalyst</b></a><br><sub>&#64;micanduamon</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">8</td>
-<td><sub>Sekondi-Takoradi</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/justice-tieku"><img src="https://avatars.githubusercontent.com/u/172638530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justice-tieku"><b>JUSTICE TIEKU</b></a><br><sub>&#64;justice-tieku</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">34</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>

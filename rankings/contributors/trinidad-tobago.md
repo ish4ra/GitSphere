@@ -287,21 +287,21 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/joes9987"><img src="https://avatars.githubusercontent.com/u/46075221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joes9987"><b>Joseph Singh</b></a><br><sub>&#64;joes9987 · 1 followers</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">129</td>
+<td align="right">28</td>
+<td align="right">0</td>
+<td align="right">49</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/martial-plains"><img src="https://avatars.githubusercontent.com/u/41553768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martial-plains"><b>Allister Isaiah Harvey</b></a><br><sub>&#64;martial-plains · 5 followers</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">187</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">10</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/joes9987"><img src="https://avatars.githubusercontent.com/u/46075221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joes9987"><b>Joseph Singh</b></a><br><sub>&#64;joes9987 · 1 followers</sub></td>
-<td align="right"><b>230</b></td>
-<td align="right">128</td>
-<td align="right">27</td>
-<td align="right">0</td>
-<td align="right">49</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -342,8 +342,8 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/IshikaGopie"><img src="https://avatars.githubusercontent.com/u/60522247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IshikaGopie"><b>Ishika&#95;Gopie</b></a><br><sub>&#64;IshikaGopie · 3 followers</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">159</td>
+<td align="right"><b>190</b></td>
+<td align="right">158</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">18</td>
@@ -966,11 +966,11 @@
 | 130 | [Johan J. Azacon Orsini](https://github.com/azaconorsini) <sub>&#64;azaconorsini</sub> | **20** | 16 | 0 | 0 | 0 |
 | 131 | [Shaya Karim](https://github.com/ShyGuy2345) <sub>&#64;ShyGuy2345</sub> | **20** | 14 | 0 | 0 | 0 |
 | 132 | [Maniek-praktyki](https://github.com/Maniek-praktyki) <sub>&#64;Maniek-praktyki</sub> | **20** | 11 | 0 | 0 | 0 |
-| 133 | [Reon Augustus](https://github.com/nerd868) <sub>&#64;nerd868</sub> | **20** | 10 | 0 | 0 | 0 |
-| 134 | [☣┌͜∩͜┐͜(͜◣͜&#95;͜◢͜)͜┌͜∩͜┐☣](https://github.com/trinib) <sub>&#64;trinib</sub> | **19** | 19 | 0 | 0 | 0 |
-| 135 | [Teri Charles](https://github.com/teri-c) <sub>&#64;teri-c</sub> | **19** | 16 | 0 | 0 | 0 |
-| 136 | [نشين بن محمد](https://github.com/alighieridevvv) <sub>&#64;alighieridevvv</sub> | **19** | 13 | 1 | 0 | 0 |
-| 137 | [Shay Grant](https://github.com/shaygrantt) <sub>&#64;shaygrantt</sub> | **19** | 10 | 0 | 0 | 0 |
+| 133 | [Shay Grant](https://github.com/shaygrantt) <sub>&#64;shaygrantt</sub> | **20** | 10 | 0 | 0 | 0 |
+| 134 | [Reon Augustus](https://github.com/nerd868) <sub>&#64;nerd868</sub> | **20** | 10 | 0 | 0 | 0 |
+| 135 | [☣┌͜∩͜┐͜(͜◣͜&#95;͜◢͜)͜┌͜∩͜┐☣](https://github.com/trinib) <sub>&#64;trinib</sub> | **19** | 19 | 0 | 0 | 0 |
+| 136 | [Teri Charles](https://github.com/teri-c) <sub>&#64;teri-c</sub> | **19** | 16 | 0 | 0 | 0 |
+| 137 | [نشين بن محمد](https://github.com/alighieridevvv) <sub>&#64;alighieridevvv</sub> | **19** | 13 | 1 | 0 | 0 |
 | 138 | [Ardelle Solomon](https://github.com/Ardelle-S) <sub>&#64;Ardelle-S</sub> | **18** | 16 | 0 | 0 | 0 |
 | 139 | [Hassan Voyeau](https://github.com/hassan-theitguy) <sub>&#64;hassan-theitguy</sub> | **18** | 15 | 0 | 0 | 0 |
 | 140 | [Gerard Ragbir](https://github.com/GerardRagbir) <sub>&#64;GerardRagbir</sub> | **18** | 12 | 4 | 0 | 0 |
@@ -1159,7 +1159,7 @@
 | 🥇 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **1,240** | #1 |
 | 🥈 | [Zetvue](https://github.com/Zetvue) <sub>&#64;Zetvue</sub> | **54** | #73 |
 | 🥉 | [Kendall Arneaud](https://github.com/karneaud) <sub>&#64;karneaud</sub> | **52** | #76 |
-| 4 | [Joseph Singh](https://github.com/joes9987) <sub>&#64;joes9987</sub> | **49** | #31 |
+| 4 | [Joseph Singh](https://github.com/joes9987) <sub>&#64;joes9987</sub> | **49** | #30 |
 | 5 | [Yuvraj Manoo](https://github.com/YuvrajM108) <sub>&#64;YuvrajM108</sub> | **45** | #82 |
 | 6 | [Satyaan Daniel Maharaj](https://github.com/SatyaanM) <sub>&#64;SatyaanM</sub> | **24** | #87 |
 | 7 | [Rishi Latchmepersad](https://github.com/rishi-latchmepersad) <sub>&#64;rishi-latchmepersad</sub> | **21** | #14 |

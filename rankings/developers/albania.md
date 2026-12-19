@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/DenDev712"><img src="https://avatars.githubusercontent.com/u/114522869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DenDev712"><b>Denis Papara</b></a><br><sub>&#64;DenDev712</sub></td>
-<td align="right"><b>217</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">11</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
@@ -402,17 +402,17 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/flakerimi"><img src="https://avatars.githubusercontent.com/u/871482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flakerimi"><b>Flakerim Ismani</b></a><br><sub>&#64;flakerimi</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">113</td>
-<td><sub>Tirane, Albania</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/JetonStojku"><img src="https://avatars.githubusercontent.com/u/10545400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JetonStojku"><b>Jeton Stojku</b></a><br><sub>&#64;JetonStojku</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">14</td>
 <td><sub>Albania</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/flakerimi"><img src="https://avatars.githubusercontent.com/u/871482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flakerimi"><b>Flakerim Ismani</b></a><br><sub>&#64;flakerimi</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">113</td>
+<td><sub>Tirane, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -514,38 +514,38 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/alifaraji64"><img src="https://avatars.githubusercontent.com/u/59441233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alifaraji64"><b>alifaraji64</b></a><br><sub>&#64;alifaraji64</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">88</td>
-<td><sub>albania</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/kukalajet"><img src="https://avatars.githubusercontent.com/u/20740821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kukalajet"><b>Jeton Kukalaj</b></a><br><sub>&#64;kukalajet</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">23</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Baitinq"><img src="https://avatars.githubusercontent.com/u/30861839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baitinq"><b>Baitinq</b></a><br><sub>&#64;Baitinq</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>CET</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/aldocano"><img src="https://avatars.githubusercontent.com/u/8085145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldocano"><b>Aldo Cano</b></a><br><sub>&#64;aldocano</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">40</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/theodhorpandeli"><img src="https://avatars.githubusercontent.com/u/10550843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodhorpandeli"><b>Theodhor Pandeli</b></a><br><sub>&#64;theodhorpandeli</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">4</td>
 <td><sub>Tirana, Albania</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/alifaraji64"><img src="https://avatars.githubusercontent.com/u/59441233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alifaraji64"><b>alifaraji64</b></a><br><sub>&#64;alifaraji64</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">88</td>
+<td><sub>albania</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>

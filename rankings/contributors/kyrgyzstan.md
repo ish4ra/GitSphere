@@ -710,21 +710,21 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/Dasakami"><img src="https://avatars.githubusercontent.com/u/185661299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dasakami"><b>Dan</b></a><br><sub>&#64;Dasakami · 4 followers</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">110</td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">16</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/edzen12"><img src="https://avatars.githubusercontent.com/u/45586276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edzen12"><b>EDZEN OICHIEV</b></a><br><sub>&#64;edzen12 · 63 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">141</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/Dasakami"><img src="https://avatars.githubusercontent.com/u/185661299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dasakami"><b>Dan</b></a><br><sub>&#64;Dasakami · 4 followers</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">99</td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">79</td>

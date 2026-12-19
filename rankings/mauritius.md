@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/giriss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giriss/comfy-image-saver"><b>giriss/comfy-image-saver</b></a><br><sub>All the tools you need to save images with their generation metadata on ComfyUI. Compatible with Civitai &amp; Prompthero g…</sub></td>
 <td align="right"><b>348</b></td>
-<td align="right">80</td>
+<td align="right">83</td>
 <td>Python</td>
 </tr>
 <tr>

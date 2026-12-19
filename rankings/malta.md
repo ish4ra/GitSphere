@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/dottedmag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dottedmag/x2x"><b>dottedmag/x2x</b></a><br><sub>x2x allows the keyboard, mouse on one X display to be used to control another X display.</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">61</td>
 <td>C</td>
 </tr>

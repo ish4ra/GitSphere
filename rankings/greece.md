@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/daviwil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daviwil/dotfiles"><b>daviwil/dotfiles</b></a><br><sub>&#91;MIRROR&#93; The path to GNUrvana</sub></td>
-<td align="right"><b>900</b></td>
-<td align="right">163</td>
-<td>Emacs Lisp</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><img src="https://github.com/iridakos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iridakos/goto"><b>iridakos/goto</b></a><br><sub>Alias and navigate to directories with tab completion in Linux</sub></td>
 <td align="right"><b>900</b></td>
 <td align="right">63</td>
 <td>Shell</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/daviwil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daviwil/dotfiles"><b>daviwil/dotfiles</b></a><br><sub>&#91;MIRROR&#93; The path to GNUrvana</sub></td>
+<td align="right"><b>898</b></td>
+<td align="right">163</td>
+<td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/anestisb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anestisb/android-simg2img"><b>anestisb/android-simg2img</b></a><br><sub>Tool to convert Android sparse images to raw images</sub></td>
 <td align="right"><b>849</b></td>
-<td align="right">226</td>
+<td align="right">225</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/homelab-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/homelab-00/TranscriptionSuite"><b>homelab-00/TranscriptionSuite</b></a><br><sub>A fully local and private Speech-To-Text app, offering multiple model backends, diarization &amp; calendar mode - Available…</sub></td>
 <td align="right"><b>832</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/fakiolinho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fakiolinho/react-loading"><b>fakiolinho/react-loading</b></a><br><sub>React component for loading animations</sub></td>
-<td align="right"><b>814</b></td>
+<td align="right"><b>813</b></td>
 <td align="right">107</td>
 <td>TypeScript</td>
 </tr>
@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-mvfg"><b>Swordpdf/ps5-mvfg</b></a><br><sub>Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu</sub></td>
+<td align="right"><b>810</b></td>
+<td align="right">75</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/tsironis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsironis/lockr"><b>tsironis/lockr</b></a><br><sub>A minimal API wrapper for localStorage</sub></td>
 <td align="right"><b>809</b></td>
 <td align="right">74</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-mvfg"><b>Swordpdf/ps5-mvfg</b></a><br><sub>Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu</sub></td>
-<td align="right"><b>808</b></td>
-<td align="right">75</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">84</td>

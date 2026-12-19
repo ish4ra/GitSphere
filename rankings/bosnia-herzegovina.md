@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 408</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/adnanademovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanademovic/rosrust"><b>adnanademovic/rosrust</b></a><br><sub>Pure Rust implementation of a ROS client library</sub></td>
-<td align="right"><b>788</b></td>
+<td align="right"><b>789</b></td>
 <td align="right">82</td>
 <td>Rust</td>
 </tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/base-stack"><b>code-forge-io/base-stack</b></a><br><sub>The best way to start your react-router v7 project</sub></td>
 <td align="right"><b>365</b></td>
-<td align="right">67</td>
+<td align="right">66</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | Python | 3 | █▎ | 390 | #50 <a href="https://github.com/AleksaMCode/Preferred-Network-List-Sniffer">AleksaMCode/Preferred-Network-List-Snif…</a> |
 | HTML | 3 | █▎ | 352 | #46 <a href="https://github.com/MS-WEB-BN/c41n">MS-WEB-BN/c41n</a> |
 | Lua | 2 | ▊ | 1.8k | #10 <a href="https://github.com/marko-cerovac/material.nvim">marko-cerovac/material.nvim</a> |
-| Rust | 2 | ▊ | 916 | #14 <a href="https://github.com/adnanademovic/rosrust">adnanademovic/rosrust</a> |
+| Rust | 2 | ▊ | 917 | #14 <a href="https://github.com/adnanademovic/rosrust">adnanademovic/rosrust</a> |
 | Swift | 2 | ▊ | 571 | #26 <a href="https://github.com/amerhukic/AHDownloadButton">amerhukic/AHDownloadButton</a> |
 | Scala | 2 | ▊ | 189 | #70 <a href="https://github.com/sake92/hepek">sake92/hepek</a> |
 | PowerShell | 1 | ▍ | 612 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |

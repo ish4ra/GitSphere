@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/stremio-enhanced"><b>REVENGE977/stremio-enhanced</b></a><br><sub>A customizable community-made Stremio desktop client with embedded libmpv, built-in plugin &amp; theme marketplace, upscali…</sub></td>
-<td align="right"><b>925</b></td>
+<td align="right"><b>926</b></td>
 <td align="right">54</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/0xfff0800.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xfff0800/Brute-force-Instagram-2025"><b>0xfff0800/Brute-force-Instagram-2025</b></a><br><sub>Brute force Instagram 2025 insTof 8.4v</sub></td>
-<td align="right"><b>918</b></td>
+<td align="right"><b>917</b></td>
 <td align="right">224</td>
 <td>Python</td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/Yarob50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yarob50/Tarmeez-React-Course"><b>Yarob50/Tarmeez-React-Course</b></a><br><sub>كل الأكواد الخاصة بسلسلة رياكت مقسمة في الفروع حسب الدرس</sub></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">119</td>
 <td>JavaScript</td>
 </tr>
@@ -298,15 +298,15 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/FatoomRe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FatoomRe/Tech-Books"><b>FatoomRe/Tech-Books</b></a><br><sub>This Repository will contain an updated list of Tech books across various fields</sub></td>
-<td align="right"><b>356</b></td>
+<td align="right"><b>357</b></td>
 <td align="right">108</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/SaudiOpenSourceCommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS"><b>SaudiOpenSourceCommunity/SaudiOSS</b></a><br><sub>قائمة بالمشاريع السعودية المفتوحة المصدر</sub></td>
-<td align="right"><b>344</b></td>
-<td align="right">83</td>
+<td align="right"><b>345</b></td>
+<td align="right">82</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -751,7 +751,7 @@
 | Swift | 2 | █ | 751 | #17 <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu">KarimEbrahemAbdelaziz/SwiftyMenu</a> |
 | Ruby | 1 | ▌ | 503 | #22 <a href="https://github.com/usmanbashir/haikunator">usmanbashir/haikunator</a> |
 | Objective-C++ | 1 | ▌ | 420 | #31 <a href="https://github.com/WadhahEssam/react-native-theme-switch-animation">WadhahEssam/react-native-theme-switch-a…</a> |
-| Astro | 1 | ▌ | 344 | #41 <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS">SaudiOpenSourceCommunity/SaudiOSS</a> |
+| Astro | 1 | ▌ | 345 | #41 <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS">SaudiOpenSourceCommunity/SaudiOSS</a> |
 | Fortran | 1 | ▌ | 224 | #64 <a href="https://github.com/davidrpugh/pyeconomics">davidrpugh/pyeconomics</a> |
 | Makefile | 1 | ▌ | 181 | #81 <a href="https://github.com/vectozavr/pseudo3DEngine">vectozavr/pseudo3DEngine</a> |
 | C# | 1 | ▌ | 168 | #88 <a href="https://github.com/Touseefelahi/GigeVision">Touseefelahi/GigeVision</a> |

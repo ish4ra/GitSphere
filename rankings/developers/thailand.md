@@ -739,12 +739,12 @@
 | 105 | [Taweechai Yuenyang](https://github.com/abe27) <sub>&#64;abe27</sub> | **212** | 76 | <sub>Plaeng Yao,Chachoengsao,Thailand</sub> |
 | 106 | [Twin Panitsombat](https://github.com/ruufimon) <sub>&#64;ruufimon</sub> | **211** | 126 | <sub>Bangkok</sub> |
 | 107 | [roylee0704](https://github.com/roylee0704) <sub>&#64;roylee0704</sub> | **210** | 199 | <sub>Bangkok, Thailand</sub> |
-| 108 | [DKKs-](https://github.com/mjkodkks) <sub>&#64;mjkodkks</sub> | **209** | 97 | <sub>Thailand, Kalasin</sub> |
-| 109 | [Myat Min Soe](https://github.com/dev-myatminsoe) <sub>&#64;dev-myatminsoe</sub> | **207** | 7 | <sub>Bangkok, Thailand</sub> |
+| 108 | [DKKs-](https://github.com/mjkodkks) <sub>&#64;mjkodkks</sub> | **208** | 97 | <sub>Thailand, Kalasin</sub> |
+| 109 | [Myat Min Soe](https://github.com/dev-myatminsoe) <sub>&#64;dev-myatminsoe</sub> | **208** | 7 | <sub>Bangkok, Thailand</sub> |
 | 110 | [Palm](https://github.com/PalmDevs) <sub>&#64;PalmDevs</sub> | **206** | 23 | <sub>Thailand</sub> |
-| 111 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **203** | 4,884 | <sub>Bangkok, Thailand.</sub> |
-| 112 | [Teerasej Jiraphatchandej](https://github.com/teerasej) <sub>&#64;teerasej</sub> | **203** | 521 | <sub>Thailand</sub> |
-| 113 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **203** | 153 | <sub>Thailand Bangkok</sub> |
+| 111 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **204** | 153 | <sub>Thailand Bangkok</sub> |
+| 112 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **203** | 4,884 | <sub>Bangkok, Thailand.</sub> |
+| 113 | [Teerasej Jiraphatchandej](https://github.com/teerasej) <sub>&#64;teerasej</sub> | **203** | 521 | <sub>Thailand</sub> |
 | 114 | [windows98SE](https://github.com/windows98SE) <sub>&#64;windows98SE</sub> | **199** | 16 | <sub>Thailand</sub> |
 | 115 | [Aung Kaung Myat](https://github.com/akm-coding) <sub>&#64;akm-coding</sub> | **198** | 76 | <sub>Chiang Mai, Thailand</sub> |
 | 116 | [Lucas Larroche](https://github.com/lucaslarroche) <sub>&#64;lucaslarroche</sub> | **198** | 5 | <sub>Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,067 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 2,086 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

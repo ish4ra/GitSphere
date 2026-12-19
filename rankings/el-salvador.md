@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/scratch-for-discord"><b>Androz2091/scratch-for-discord</b></a><br><sub>🐱Create your own Discord Bot easily using Scratch-styled blocks! Made with Vue.js</sub></td>
 <td align="right"><b>353</b></td>
-<td align="right">122</td>
+<td align="right">121</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 119 stars; 150 attributed candidates are tracked.
-- 139 multi-repository owners are queued for expansion.
+- 138 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

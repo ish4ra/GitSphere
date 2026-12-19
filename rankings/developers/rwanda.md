@@ -227,24 +227,24 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/Mathias-Kabango3"><img src="https://avatars.githubusercontent.com/u/155973706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathias-Kabango3"><b>Mathias Kabango</b></a><br><sub>&#64;Mathias-Kabango3</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">57</td>
+<td><sub>Kigali</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/njosuedev"><img src="https://avatars.githubusercontent.com/u/149709646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njosuedev"><b>NIYOMWUNGERI Josue</b></a><br><sub>&#64;njosuedev</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">5</td>
 <td><sub>kigali,Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/pacifiquem"><img src="https://avatars.githubusercontent.com/u/96472682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pacifiquem"><b>Murangwa Pacifique</b></a><br><sub>&#64;pacifiquem</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">108</td>
 <td><sub>Kigali, Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/Mathias-Kabango3"><img src="https://avatars.githubusercontent.com/u/155973706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathias-Kabango3"><b>Mathias Kabango</b></a><br><sub>&#64;Mathias-Kabango3</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">57</td>
-<td><sub>Kigali</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/mumugisha"><img src="https://avatars.githubusercontent.com/u/79317323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mumugisha"><b>Alphonse Mugisha</b></a><br><sub>&#64;mumugisha</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">153</td>
-<td><sub>Kigali-Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/NyLaurent"><img src="https://avatars.githubusercontent.com/u/150799304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NyLaurent"><b>Nyumbayire Laurent</b></a><br><sub>&#64;NyLaurent</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">92</td>
 <td><sub>Kigali,Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/mumugisha"><img src="https://avatars.githubusercontent.com/u/79317323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mumugisha"><b>Alphonse Mugisha</b></a><br><sub>&#64;mumugisha</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">154</td>
+<td><sub>Kigali-Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,791 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 1,811 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

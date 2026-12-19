@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/svalbard-jan-mayen.md">👥<br><sub>Developers</sub><br><sub>🟢 61</sub></a> | <a href="./contributors/svalbard-jan-mayen.md">🔥<br><sub>Contributors</sub><br><sub>🟢 28</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/svalbard-jan-mayen.md">👥<br><sub>Developers</sub><br><sub>🟢 63</sub></a> | <a href="./contributors/svalbard-jan-mayen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 28</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -764,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 40 multi-repository owners are queued for expansion.
+- 41 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 05 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

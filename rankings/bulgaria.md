@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/solarized-emacs"><b>bbatsov/solarized-emacs</b></a><br><sub>The Solarized colour theme, ported to Emacs.</sub></td>
-<td align="right"><b>863</b></td>
+<td align="right"><b>864</b></td>
 <td align="right">175</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -635,14 +635,14 @@
 <td align="right">88</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/AsyncTCP"><b>me-no-dev/AsyncTCP</b></a> <sub>archived</sub><br><sub>Async TCP Library for ESP32</sub></td>
 <td align="right"><b>798</b></td>
-<td align="right">492</td>
+<td align="right">491</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/ESPAsyncTCP"><b>me-no-dev/ESPAsyncTCP</b></a> <sub>archived</sub><br><sub>Async TCP Library for ESP8266</sub></td>
 <td align="right"><b>783</b></td>
-<td align="right">416</td>
+<td align="right">415</td>
 <td>C++</td>
 </tr>
 <tr>

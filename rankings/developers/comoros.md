@@ -136,7 +136,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/fazad-colab"><img src="https://avatars.githubusercontent.com/u/295232665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazad-colab"><b>Fazad Nassur</b></a><br><sub>&#64;fazad-colab</sub></td>
+<td><a href="https://github.com/fazad-colab"><img src="https://avatars.githubusercontent.com/u/295232665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazad-colab"><b>Fazad Nassur ~ fazad-colab</b></a><br><sub>&#64;fazad-colab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Miringoni Moheli Comores</sub></td>

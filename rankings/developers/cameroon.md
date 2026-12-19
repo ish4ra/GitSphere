@@ -743,7 +743,7 @@
 | 109 | [ngimdock](https://github.com/ngimdock) <sub>&#64;ngimdock</sub> | **47** | 97 | <sub>cameroon</sub> |
 | 110 | [Zeh Brien](https://github.com/Brien123) <sub>&#64;Brien123</sub> | **47** | 46 | <sub>Buea, Cameroon</sub> |
 | 111 | [Bryan Ngongeh](https://github.com/bryanngongeh) <sub>&#64;bryanngongeh</sub> | **47** | 24 | <sub>Cameroon</sub> |
-| 112 | [Fomonyuytar Joseph](https://github.com/Fomonyuytar-Joseph) <sub>&#64;Fomonyuytar-Joseph</sub> | **46** | 117 | <sub>Buea ,Cameroon</sub> |
+| 112 | [Fomonyuytar Joseph](https://github.com/Fomonyuytar-Joseph) <sub>&#64;Fomonyuytar-Joseph</sub> | **46** | 118 | <sub>Buea ,Cameroon</sub> |
 | 113 | [Fombi Favour](https://github.com/Fombi-Favour) <sub>&#64;Fombi-Favour</sub> | **46** | 95 | <sub>Bamenda, Cameroon</sub> |
 | 114 | [ONANA GREGOIRE LEGRAND](https://github.com/psycho237-prog) <sub>&#64;psycho237-prog</sub> | **46** | 74 | <sub>Cameroon</sub> |
 | 115 | [Kongnyuy Livingston Tardzenyuy](https://github.com/LivingstonTardzenyuy) <sub>&#64;LivingstonTardzenyuy</sub> | **46** | 72 | <sub>Cameroon-Bamenda</sub> |
