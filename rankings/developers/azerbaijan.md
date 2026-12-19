@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 496</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 500</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1369,7 +1369,7 @@
 | 719 | [abdullayeff.ar](https://github.com/UserAAR) <sub>&#64;UserAAR</sub> | **18** | 50 | <sub>Azerbaijan,Baku</sub> |
 | 720 | [abdulazizsama](https://github.com/Semulli) <sub>&#64;Semulli</sub> | **18** | 47 | <sub>Baku,Azerbaijan</sub> |
 | 721 | [Dayanat](https://github.com/DANI2999) <sub>&#64;DANI2999</sub> | **18** | 43 | <sub>Azerbaijan</sub> |
-| 722 | [Jalil](https://github.com/JalilAbdullayev) <sub>&#64;JalilAbdullayev</sub> | **18** | 40 | <sub>Baku, Azerbaijan</sub> |
+| 722 | [Jalil](https://github.com/JalilAbdullayev) <sub>&#64;JalilAbdullayev</sub> | **18** | 41 | <sub>Baku, Azerbaijan</sub> |
 | 723 | [Elshan Mammadov](https://github.com/ElshanMov) <sub>&#64;ElshanMov</sub> | **18** | 37 | <sub>Baku, Azerbaijan</sub> |
 | 724 | [Fərəh Feyzullayev](https://github.com/GeminusF) <sub>&#64;GeminusF</sub> | **18** | 35 | <sub>Azerbaijan</sub> |
 | 725 | [Rafael.Azizov](https://github.com/azizovrafael) <sub>&#64;azizovrafael</sub> | **18** | 33 | <sub>Azerbaijan, Baku</sub> |

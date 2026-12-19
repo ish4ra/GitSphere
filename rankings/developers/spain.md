@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 558</sub></a> |
+| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 561</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mouredev"><img src="https://avatars.githubusercontent.com/u/17043402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouredev"><b>Brais Moure</b></a><br><sub>&#64;mouredev</sub></td>
-<td align="right"><b>38,325</b></td>
+<td align="right"><b>38,327</b></td>
 <td align="right">53</td>
 <td><sub>Building software with ♥ from Galicia (Spain) t…</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/javiereguiluz"><img src="https://avatars.githubusercontent.com/u/73419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javiereguiluz"><b>Javier Eguiluz</b></a><br><sub>&#64;javiereguiluz</sub></td>
-<td align="right"><b>1,682</b></td>
+<td align="right"><b>1,683</b></td>
 <td align="right">164</td>
 <td><sub>Vitoria-Gasteiz (Spain)</sub></td>
 </tr>
@@ -881,7 +881,7 @@
 | 247 | [Pablo Chico de Guzman](https://github.com/pchico83) <sub>&#64;pchico83</sub> | **406** | 101 | <sub>Madrid</sub> |
 | 248 | [Antonio Brandi](https://github.com/AntoBrandi) <sub>&#64;AntoBrandi</sub> | **406** | 55 | <sub>Barcelona, Spain</sub> |
 | 249 | [Jorge del Casar](https://github.com/jorgecasar) <sub>&#64;jorgecasar</sub> | **403** | 152 | <sub>Madrid, Spain</sub> |
-| 250 | [Nicolas Gryman](https://github.com/ngryman) <sub>&#64;ngryman</sub> | **400** | 235 | <sub>Barcelona, Spain</sub> |
+| 250 | [Nicolas Gryman](https://github.com/ngryman) <sub>&#64;ngryman</sub> | **399** | 235 | <sub>Barcelona, Spain</sub> |
 
 </details>
 
@@ -957,10 +957,10 @@
 | 315 | [asher](https://github.com/Beelzenef) <sub>&#64;Beelzenef</sub> | **330** | 129 | <sub>Malaga, Andalusia, Spain</sub> |
 | 316 | [Paula Derrenger](https://github.com/pderrenger) <sub>&#64;pderrenger</sub> | **330** | 6 | <sub>Madrid, Spain</sub> |
 | 317 | [Irene RODRIGUEZ RODRIGUEZ](https://github.com/irenerodriguezrod) <sub>&#64;irenerodriguezrod</sub> | **329** | 16 | <sub>Ourense, Galicia, Spain</sub> |
-| 318 | [Felix Ableitner](https://github.com/Nutomic) <sub>&#64;Nutomic</sub> | **328** | 59 | <sub>Spain</sub> |
-| 319 | [Sergi Almar](https://github.com/salmar) <sub>&#64;salmar</sub> | **328** | 31 | <sub>Barcelona, Spain</sub> |
-| 320 | [Nacho Sanchez Gines](https://github.com/drhelius) <sub>&#64;drhelius</sub> | **327** | 123 | <sub>Madrid, Spain</sub> |
-| 321 | [Dominic Clifton](https://github.com/hydra) <sub>&#64;hydra</sub> | **327** | 99 | <sub>Malaga, Spain</sub> |
+| 318 | [Sergi Almar](https://github.com/salmar) <sub>&#64;salmar</sub> | **328** | 31 | <sub>Barcelona, Spain</sub> |
+| 319 | [Nacho Sanchez Gines](https://github.com/drhelius) <sub>&#64;drhelius</sub> | **327** | 123 | <sub>Madrid, Spain</sub> |
+| 320 | [Dominic Clifton](https://github.com/hydra) <sub>&#64;hydra</sub> | **327** | 99 | <sub>Malaga, Spain</sub> |
+| 321 | [Felix Ableitner](https://github.com/Nutomic) <sub>&#64;Nutomic</sub> | **327** | 59 | <sub>Spain</sub> |
 | 322 | [Miguel Molina](https://github.com/erizocosmico) <sub>&#64;erizocosmico</sub> | **325** | 267 | <sub>Spain</sub> |
 | 323 | [Jack Vanlightly](https://github.com/Vanlightly) <sub>&#64;Vanlightly</sub> | **325** | 56 | <sub>Barcelona, Spain</sub> |
 | 324 | [Rafael Caixeta](https://github.com/Caixetadev) <sub>&#64;Caixetadev</sub> | **325** | 54 | <sub>Sama, Astúrias, Espanha</sub> |

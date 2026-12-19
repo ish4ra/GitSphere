@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 319</sub> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 320</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>319</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>320</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FJ.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–319
+### Ranks 101–320
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–319</b></summary>
+<summary><b>Ranks 251–320</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1131,36 +1131,37 @@
 | 287 | [Avery Jameson](https://github.com/LJiang219) <sub>&#64;LJiang219</sub> | **1** | 0 | 0 | 0 | 0 |
 | 288 | [AndyQiu](https://github.com/McFly2017) <sub>&#64;McFly2017</sub> | **1** | 0 | 0 | 0 | 1 |
 | 289 | [gangwei Group](https://github.com/qingclass) <sub>&#64;qingclass</sub> | **1** | 0 | 0 | 0 | 0 |
-| 290 | [Zhang Guofang](https://github.com/vitabling) <sub>&#64;vitabling</sub> | **1** | 0 | 0 | 0 | 0 |
-| 291 | [WZY](https://github.com/WZY1002) <sub>&#64;WZY1002</sub> | **1** | 0 | 0 | 0 | 0 |
-| 292 | [xiyan daddy](https://github.com/xiyandd) <sub>&#64;xiyandd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 293 | [Liu Chunln](https://github.com/123lcllin) <sub>&#64;123lcllin</sub> | **1** | 0 | 0 | 0 | 0 |
-| 294 | [pan](https://github.com/15254042250) <sub>&#64;15254042250</sub> | **1** | 0 | 0 | 0 | 0 |
-| 295 | [Aiferu](https://github.com/aiferu) <sub>&#64;aiferu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 296 | [XieBin](https://github.com/aqxiebin) <sub>&#64;aqxiebin</sub> | **1** | 0 | 0 | 0 | 1 |
-| 297 | [awsalone](https://github.com/awsalone) <sub>&#64;awsalone</sub> | **1** | 0 | 0 | 0 | 0 |
-| 298 | [jack chen](https://github.com/czmchen) <sub>&#64;czmchen</sub> | **1** | 0 | 0 | 0 | 1 |
-| 299 | [donglan](https://github.com/delanbat) <sub>&#64;delanbat</sub> | **1** | 0 | 0 | 0 | 0 |
-| 300 | [Tate Smith](https://github.com/echowiz) <sub>&#64;echowiz</sub> | **1** | 0 | 0 | 0 | 0 |
-| 301 | [LiangLuu](https://github.com/jackLiuliuang) <sub>&#64;jackLiuliuang</sub> | **1** | 0 | 0 | 0 | 0 |
-| 302 | [Jennifer](https://github.com/jieanyixuan) <sub>&#64;jieanyixuan</sub> | **1** | 0 | 0 | 0 | 1 |
-| 303 | [john leo](https://github.com/johnlau3) <sub>&#64;johnlau3</sub> | **1** | 0 | 0 | 0 | 0 |
-| 304 | [Ken Xie](https://github.com/ken-xiepeng) <sub>&#64;ken-xiepeng</sub> | **1** | 0 | 0 | 0 | 0 |
-| 305 | [LIPEIXIN](https://github.com/knight2020) <sub>&#64;knight2020</sub> | **1** | 0 | 0 | 0 | 0 |
-| 306 | [ZhouCan](https://github.com/kwepvbn) <sub>&#64;kwepvbn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 307 | [joe](https://github.com/liuhuicmd) <sub>&#64;liuhuicmd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 308 | [Yonghui Li](https://github.com/liyonghui951002) <sub>&#64;liyonghui951002</sub> | **1** | 0 | 1 | 0 | 0 |
-| 309 | [Joan zhang](https://github.com/LoJoan1216) <sub>&#64;LoJoan1216</sub> | **1** | 0 | 0 | 0 | 0 |
-| 310 | [li Xiang Shun](https://github.com/mu-zi-feng) <sub>&#64;mu-zi-feng</sub> | **1** | 0 | 0 | 0 | 0 |
-| 311 | [Nick](https://github.com/Nickwolfard) <sub>&#64;Nickwolfard</sub> | **1** | 0 | 0 | 0 | 0 |
-| 312 | [YuWeiFeng](https://github.com/qihe0608) <sub>&#64;qihe0608</sub> | **1** | 0 | 0 | 0 | 0 |
-| 313 | [Robert Redd](https://github.com/robertredd1028) <sub>&#64;robertredd1028</sub> | **1** | 0 | 0 | 0 | 0 |
-| 314 | [Liam Yang](https://github.com/swizermeng) <sub>&#64;swizermeng</sub> | **1** | 0 | 0 | 0 | 1 |
-| 315 | [Thomas](https://github.com/Thomaschf) <sub>&#64;Thomaschf</sub> | **1** | 0 | 0 | 0 | 0 |
-| 316 | [Lueilwitz Group](https://github.com/tslcoder) <sub>&#64;tslcoder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 317 | [Clifton Hills](https://github.com/wsyholen) <sub>&#64;wsyholen</sub> | **1** | 0 | 0 | 0 | 0 |
-| 318 | [YOG4321](https://github.com/YOG4321) <sub>&#64;YOG4321</sub> | **1** | 0 | 0 | 0 | 0 |
-| 319 | [Group](https://github.com/zenan-he) <sub>&#64;zenan-he</sub> | **1** | 0 | 0 | 0 | 1 |
+| 290 | [TahzeebaShabnam](https://github.com/TahzeebaShabnam) <sub>&#64;TahzeebaShabnam</sub> | **1** | 0 | 0 | 0 | 0 |
+| 291 | [Zhang Guofang](https://github.com/vitabling) <sub>&#64;vitabling</sub> | **1** | 0 | 0 | 0 | 0 |
+| 292 | [WZY](https://github.com/WZY1002) <sub>&#64;WZY1002</sub> | **1** | 0 | 0 | 0 | 0 |
+| 293 | [xiyan daddy](https://github.com/xiyandd) <sub>&#64;xiyandd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 294 | [Liu Chunln](https://github.com/123lcllin) <sub>&#64;123lcllin</sub> | **1** | 0 | 0 | 0 | 0 |
+| 295 | [pan](https://github.com/15254042250) <sub>&#64;15254042250</sub> | **1** | 0 | 0 | 0 | 0 |
+| 296 | [Aiferu](https://github.com/aiferu) <sub>&#64;aiferu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 297 | [XieBin](https://github.com/aqxiebin) <sub>&#64;aqxiebin</sub> | **1** | 0 | 0 | 0 | 1 |
+| 298 | [awsalone](https://github.com/awsalone) <sub>&#64;awsalone</sub> | **1** | 0 | 0 | 0 | 0 |
+| 299 | [jack chen](https://github.com/czmchen) <sub>&#64;czmchen</sub> | **1** | 0 | 0 | 0 | 1 |
+| 300 | [donglan](https://github.com/delanbat) <sub>&#64;delanbat</sub> | **1** | 0 | 0 | 0 | 0 |
+| 301 | [Tate Smith](https://github.com/echowiz) <sub>&#64;echowiz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 302 | [LiangLuu](https://github.com/jackLiuliuang) <sub>&#64;jackLiuliuang</sub> | **1** | 0 | 0 | 0 | 0 |
+| 303 | [Jennifer](https://github.com/jieanyixuan) <sub>&#64;jieanyixuan</sub> | **1** | 0 | 0 | 0 | 1 |
+| 304 | [john leo](https://github.com/johnlau3) <sub>&#64;johnlau3</sub> | **1** | 0 | 0 | 0 | 0 |
+| 305 | [Ken Xie](https://github.com/ken-xiepeng) <sub>&#64;ken-xiepeng</sub> | **1** | 0 | 0 | 0 | 0 |
+| 306 | [LIPEIXIN](https://github.com/knight2020) <sub>&#64;knight2020</sub> | **1** | 0 | 0 | 0 | 0 |
+| 307 | [ZhouCan](https://github.com/kwepvbn) <sub>&#64;kwepvbn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 308 | [joe](https://github.com/liuhuicmd) <sub>&#64;liuhuicmd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 309 | [Yonghui Li](https://github.com/liyonghui951002) <sub>&#64;liyonghui951002</sub> | **1** | 0 | 1 | 0 | 0 |
+| 310 | [Joan zhang](https://github.com/LoJoan1216) <sub>&#64;LoJoan1216</sub> | **1** | 0 | 0 | 0 | 0 |
+| 311 | [li Xiang Shun](https://github.com/mu-zi-feng) <sub>&#64;mu-zi-feng</sub> | **1** | 0 | 0 | 0 | 0 |
+| 312 | [Nick](https://github.com/Nickwolfard) <sub>&#64;Nickwolfard</sub> | **1** | 0 | 0 | 0 | 0 |
+| 313 | [YuWeiFeng](https://github.com/qihe0608) <sub>&#64;qihe0608</sub> | **1** | 0 | 0 | 0 | 0 |
+| 314 | [Robert Redd](https://github.com/robertredd1028) <sub>&#64;robertredd1028</sub> | **1** | 0 | 0 | 0 | 0 |
+| 315 | [Liam Yang](https://github.com/swizermeng) <sub>&#64;swizermeng</sub> | **1** | 0 | 0 | 0 | 1 |
+| 316 | [Thomas](https://github.com/Thomaschf) <sub>&#64;Thomaschf</sub> | **1** | 0 | 0 | 0 | 0 |
+| 317 | [Lueilwitz Group](https://github.com/tslcoder) <sub>&#64;tslcoder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 318 | [Clifton Hills](https://github.com/wsyholen) <sub>&#64;wsyholen</sub> | **1** | 0 | 0 | 0 | 0 |
+| 319 | [YOG4321](https://github.com/YOG4321) <sub>&#64;YOG4321</sub> | **1** | 0 | 0 | 0 | 0 |
+| 320 | [Group](https://github.com/zenan-he) <sub>&#64;zenan-he</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1218,7 +1219,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 657 of 1,255 discovered developers (598 awaiting measurement).
+- **Measured:** 661 of 1,255 discovered developers (594 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

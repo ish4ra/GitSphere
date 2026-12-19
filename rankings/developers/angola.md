@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 526</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -199,16 +199,16 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/pedromassangocode"><img src="https://avatars.githubusercontent.com/u/67424416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedromassangocode"><b>Pedro Massango</b></a><br><sub>&#64;pedromassangocode</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">7</td>
+<td><a href="https://github.com/NzolaKiampava"><img src="https://avatars.githubusercontent.com/u/81561091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NzolaKiampava"><b>Nzola Kiampava</b></a><br><sub>&#64;NzolaKiampava</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">118</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/NzolaKiampava"><img src="https://avatars.githubusercontent.com/u/81561091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NzolaKiampava"><b>Nzola Kiampava</b></a><br><sub>&#64;NzolaKiampava</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">118</td>
+<td><a href="https://github.com/pedromassangocode"><img src="https://avatars.githubusercontent.com/u/67424416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedromassangocode"><b>Pedro Massango</b></a><br><sub>&#64;pedromassangocode</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">7</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>

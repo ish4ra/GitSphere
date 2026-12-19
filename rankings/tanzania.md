@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 457</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/Tanzania-AI-Community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tanzania-AI-Community/twiga"><b>Tanzania-AI-Community/twiga</b></a><br><sub>Twiga is a WhatsApp bot for Tanzanian educators.</sub></td>
 <td align="right"><b>55</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/friendlylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/friendlylabs/surveyr"><b>friendlylabs/surveyr</b></a><br><sub>An open source data collection and analysis &#124; open source Form builder</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">7</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/Kayange123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kayange123/ecommerce-dashboard"><b>Kayange123/ecommerce-dashboard</b></a><br><sub>A NextJs Ecommerce Admin dashboard to manage stores, billboards, categories and products to the official E-commerce web…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/avict18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avict18/wifite-3.0"><b>avict18/wifite-3.0</b></a><br><sub>Wifite is a Python-based tool that scans for nearby Wi-Fi networks and attempts to crack their passwords using various…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Loan-prediction-with-ML"><b>Kalebu/Loan-prediction-with-ML</b></a><br><sub>Predicts a chance of loan repayment based on historical data</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">12</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/joshdanminja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joshdanminja/my_portfolio"><b>joshdanminja/my&#95;portfolio</b></a><br><sub>React website for my personal portfolio</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Davisy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davisy/Deploy-NLP-Model-with-FastAPI"><b>Davisy/Deploy-NLP-Model-with-FastAPI</b></a><br><sub>Learn how to build and deploy NLP model with FastAPI</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">12</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Longwater1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Longwater1234/gallanfashionstore"><b>Longwater1234/gallanfashionstore</b></a><br><sub>Simple PHP MySQL Fashion e-commerce website. With minimal CSS.</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">10</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -737,7 +737,7 @@
 | Go | 13 | ███▉ | 5.9k | #2 <a href="https://github.com/gernest/utron">gernest/utron</a> |
 | Java | 5 | █▌ | 305 | #36 <a href="https://github.com/NASA-AMMOS/plandev">NASA-AMMOS/plandev</a> |
 | Kotlin | 4 | █▏ | 306 | #45 <a href="https://github.com/ApimorLabs/Reluct">ApimorLabs/Reluct</a> |
-| PHP | 3 | ▉ | 664 | #9 <a href="https://github.com/ringlesoft/laravel-process-approval">ringlesoft/laravel-process-approval</a> |
+| PHP | 3 | ▉ | 667 | #9 <a href="https://github.com/ringlesoft/laravel-process-approval">ringlesoft/laravel-process-approval</a> |
 | HTML | 3 | ▉ | 348 | #23 <a href="https://github.com/cybermsouth-oss/nova-tv-config">cybermsouth-oss/nova-tv-config</a> |
 | No language detected | 2 | ▋ | 1.0k | #6 <a href="https://github.com/spidersuite/SpiderSuite">spidersuite/SpiderSuite</a> |
 | C | 2 | ▋ | 640 | #8 <a href="https://github.com/3nock/OTE">3nock/OTE</a> |
@@ -751,7 +751,7 @@
 | GDScript | 1 | ▎ | 70 | #55 <a href="https://github.com/kidando/gkanban">kidando/gkanban</a> |
 | Dart | 1 | ▎ | 68 | #58 <a href="https://github.com/ebrahimHakimuddin/aniview">ebrahimHakimuddin/aniview</a> |
 | C++ | 1 | ▎ | 37 | #92 <a href="https://github.com/mtangoo/wxDatabase">mtangoo/wxDatabase</a> |
-| Jupyter Notebook | 1 | ▎ | 32 | #99 <a href="https://github.com/Davisy/Deploy-NLP-Model-with-FastAPI">Davisy/Deploy-NLP-Model-with-FastAPI</a> |
+| Jupyter Notebook | 1 | ▎ | 32 | #100 <a href="https://github.com/Davisy/Deploy-NLP-Model-with-FastAPI">Davisy/Deploy-NLP-Model-with-FastAPI</a> |
 
 </details>
 
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 32 stars; 150 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

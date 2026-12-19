@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../united-states.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-states.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
+| <a href="../united-states.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-states.md">🔥<br><sub>Contributors</sub><br><sub>🟡 518</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ry"><img src="https://avatars.githubusercontent.com/u/80?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ry"><b>Ryan Dahl</b></a><br><sub>&#64;ry</sub></td>
-<td align="right"><b>33,662</b></td>
+<td align="right"><b>33,664</b></td>
 <td align="right">67</td>
 <td><sub>California</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/buckyroberts"><img src="https://avatars.githubusercontent.com/u/8547538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buckyroberts"><b>Bucky Roberts</b></a><br><sub>&#64;buckyroberts</sub></td>
-<td align="right"><b>26,936</b></td>
+<td align="right"><b>26,935</b></td>
 <td align="right">45</td>
 <td><sub>New York, NY</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/mitchellh"><img src="https://avatars.githubusercontent.com/u/1299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitchellh"><b>Mitchell Hashimoto</b></a><br><sub>&#64;mitchellh</sub></td>
-<td align="right"><b>25,877</b></td>
+<td align="right"><b>25,878</b></td>
 <td align="right">119</td>
 <td><sub>Los Angeles, CA</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/t3dotgg"><img src="https://avatars.githubusercontent.com/u/6751787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t3dotgg"><b>Theo Browne</b></a><br><sub>&#64;t3dotgg</sub></td>
-<td align="right"><b>22,791</b></td>
+<td align="right"><b>22,816</b></td>
 <td align="right">142</td>
 <td><sub>San Francisco, CA</sub></td>
 </tr>
@@ -305,14 +305,14 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw</sub></td>
-<td align="right"><b>18,472</b></td>
+<td align="right"><b>18,473</b></td>
 <td align="right">1,006</td>
 <td><sub>Half Moon Bay, California</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/trekhleb"><img src="https://avatars.githubusercontent.com/u/3000285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trekhleb"><b>Oleksii Trekhleb</b></a><br><sub>&#64;trekhleb</sub></td>
-<td align="right"><b>18,158</b></td>
+<td align="right"><b>18,157</b></td>
 <td align="right">29</td>
 <td><sub>San Francisco Bay Area</sub></td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/wesm"><img src="https://avatars.githubusercontent.com/u/329591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesm"><b>Wes McKinney</b></a><br><sub>&#64;wesm</sub></td>
-<td align="right"><b>17,216</b></td>
+<td align="right"><b>17,221</b></td>
 <td align="right">137</td>
 <td><sub>Nashville, TN</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/spf13"><img src="https://avatars.githubusercontent.com/u/173412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spf13"><b>Steve Francia</b></a><br><sub>&#64;spf13</sub></td>
-<td align="right"><b>16,697</b></td>
+<td align="right"><b>16,696</b></td>
 <td align="right">133</td>
 <td><sub>NYC</sub></td>
 </tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><a href="https://github.com/romannurik"><img src="https://avatars.githubusercontent.com/u/100155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romannurik"><b>Roman Nurik</b></a><br><sub>&#64;romannurik</sub></td>
-<td align="right"><b>10,686</b></td>
+<td align="right"><b>10,687</b></td>
 <td align="right">73</td>
 <td><sub>New York, NY</sub></td>
 </tr>
@@ -747,7 +747,7 @@
 | 113 | [Ilya Grigorik](https://github.com/igrigorik) <sub>&#64;igrigorik</sub> | **9,131** | 89 | <sub>Portland, OR</sub> |
 | 114 | [Hassan El Mghari](https://github.com/Nutlope) <sub>&#64;Nutlope</sub> | **9,116** | 114 | <sub>New York City, NY</sub> |
 | 115 | [Ahmet Alp Balkan](https://github.com/ahmetb) <sub>&#64;ahmetb</sub> | **8,969** | 240 | <sub>Seattle, WA</sub> |
-| 116 | [James Montemagno](https://github.com/jamesmontemagno) <sub>&#64;jamesmontemagno</sub> | **8,926** | 506 | <sub>Pacific Northwest</sub> |
+| 116 | [James Montemagno](https://github.com/jamesmontemagno) <sub>&#64;jamesmontemagno</sub> | **8,925** | 506 | <sub>Pacific Northwest</sub> |
 | 117 | [Jarred Sumner](https://github.com/Jarred-Sumner) <sub>&#64;Jarred-Sumner</sub> | **8,853** | 280 | <sub>San Francisco, CA</sub> |
 | 118 | [fat](https://github.com/fat) <sub>&#64;fat</sub> | **8,828** | 58 | <sub>Oakland</sub> |
 | 119 | [Lex Fridman](https://github.com/lexfridman) <sub>&#64;lexfridman</sub> | **8,817** | 2 | <sub>Cambridge, MA</sub> |
@@ -760,8 +760,8 @@
 | 126 | [Diana Smith](https://github.com/cyanharlow) <sub>&#64;cyanharlow</sub> | **8,249** | 17 | <sub>SF Bay, CA</sub> |
 | 127 | [John Thompson](https://github.com/springframeworkguru) <sub>&#64;springframeworkguru</sub> | **8,125** | 224 | <sub>Tampa Bay, Florida</sub> |
 | 128 | [Microsoft Open Source](https://github.com/microsoftopensource) <sub>&#64;microsoftopensource</sub> | **8,089** | 0 | <sub>Redmond, WA</sub> |
-| 129 | [Michael Sitarzewski](https://github.com/msitarzewski) <sub>&#64;msitarzewski</sub> | **8,065** | 53 | <sub>Dallas, Texas</sub> |
-| 130 | [Deborah Kurata](https://github.com/DeborahK) <sub>&#64;DeborahK</sub> | **8,014** | 96 | <sub>San Francisco/Silicon Valley, CA</sub> |
+| 129 | [Michael Sitarzewski](https://github.com/msitarzewski) <sub>&#64;msitarzewski</sub> | **8,071** | 53 | <sub>Dallas, Texas</sub> |
+| 130 | [Deborah Kurata](https://github.com/DeborahK) <sub>&#64;DeborahK</sub> | **8,015** | 96 | <sub>San Francisco/Silicon Valley, CA</sub> |
 | 131 | [Mr.Simple](https://github.com/hehonghui) <sub>&#64;hehonghui</sub> | **7,986** | 296 | <sub>USA</sub> |
 | 132 | [Max Howell](https://github.com/mxcl) <sub>&#64;mxcl</sub> | **7,919** | 86 | <sub>Apex, NC, USA</sub> |
 | 133 | [Nader Dabit](https://github.com/dabit3) <sub>&#64;dabit3</sub> | **7,800** | 517 | <sub>Madison, Mississippi</sub> |
@@ -770,7 +770,7 @@
 | 136 | [Steve Klabnik](https://github.com/steveklabnik) <sub>&#64;steveklabnik</sub> | **7,489** | 846 | <sub>Austin, TX</sub> |
 | 137 | [Shawn Charles](https://github.com/CharlesCreativeContent) <sub>&#64;CharlesCreativeContent</sub> | **7,456** | 112 | <sub>San Francisco, CA</sub> |
 | 138 | [Jeff L.](https://github.com/jtleek) <sub>&#64;jtleek</sub> | **7,437** | 113 | <sub>Seattle, WA</sub> |
-| 139 | [Gazi](https://github.com/gazijarin) <sub>&#64;gazijarin</sub> | **7,417** | 20 | <sub>New York City</sub> |
+| 139 | [Gazi](https://github.com/gazijarin) <sub>&#64;gazijarin</sub> | **7,424** | 20 | <sub>New York City</sub> |
 | 140 | [Jeff Heaton](https://github.com/jeffheaton) <sub>&#64;jeffheaton</sub> | **7,210** | 74 | <sub>St. Louis, MO, USA</sub> |
 | 141 | [Charlie Marsh](https://github.com/charliermarsh) <sub>&#64;charliermarsh</sub> | **7,156** | 65 | <sub>Brooklyn, NY</sub> |
 | 142 | [Max Stoiber](https://github.com/mxstbr) <sub>&#64;mxstbr</sub> | **7,153** | 288 | <sub>San Francisco, CA</sub> |
@@ -817,7 +817,7 @@
 | 183 | [Junio C Hamano](https://github.com/gitster) <sub>&#64;gitster</sub> | **5,562** | 9 | <sub>Mountain View, CA</sub> |
 | 184 | [Al Sweigart](https://github.com/asweigart) <sub>&#64;asweigart</sub> | **5,504** | 331 | <sub>USA</sub> |
 | 185 | [Shusen Wang](https://github.com/wangshusen) <sub>&#64;wangshusen</sub> | **5,478** | 42 | <sub>New Jersey, USA</sub> |
-| 186 | [Aidan Follestad](https://github.com/afollestad) <sub>&#64;afollestad</sub> | **5,448** | 37 | <sub>Minnesota</sub> |
+| 186 | [Aidan Follestad](https://github.com/afollestad) <sub>&#64;afollestad</sub> | **5,447** | 37 | <sub>Minnesota</sub> |
 | 187 | [Eugene Yan](https://github.com/eugeneyan) <sub>&#64;eugeneyan</sub> | **5,441** | 81 | <sub>Seattle</sub> |
 | 188 | [Aymeric Damien](https://github.com/aymericdamien) <sub>&#64;aymericdamien</sub> | **5,429** | 13 | <sub>Sunnyvale, CA</sub> |
 | 189 | [Paul O’Shannessy](https://github.com/zpao) <sub>&#64;zpao</sub> | **5,385** | 173 | <sub>Seattle, WA</sub> |
@@ -876,7 +876,7 @@
 | 242 | [Heng Li](https://github.com/lh3) <sub>&#64;lh3</sub> | **4,447** | 141 | <sub>Boston, MA, USA</sub> |
 | 243 | [Hilary Mason](https://github.com/hmason) <sub>&#64;hmason</sub> | **4,433** | 24 | <sub>New York, NY</sub> |
 | 244 | [Vladimir Kharlampidi](https://github.com/nolimits4web) <sub>&#64;nolimits4web</sub> | **4,409** | 26 | <sub>USA</sub> |
-| 245 | [David Khourshid](https://github.com/davidkpiano) <sub>&#64;davidkpiano</sub> | **4,398** | 185 | <sub>Orlando, FL</sub> |
+| 245 | [David Khourshid](https://github.com/davidkpiano) <sub>&#64;davidkpiano</sub> | **4,397** | 185 | <sub>Orlando, FL</sub> |
 | 246 | [Vik Paruchuri](https://github.com/VikParuchuri) <sub>&#64;VikParuchuri</sub> | **4,385** | 89 | <sub>Brooklyn, NY</sub> |
 | 247 | [David Nolen](https://github.com/swannodette) <sub>&#64;swannodette</sub> | **4,375** | 159 | <sub>New York</sub> |
 | 248 | [Christopher Chedeau](https://github.com/vjeux) <sub>&#64;vjeux</sub> | **4,368** | 206 | <sub>East Palo Alto, California</sub> |
@@ -967,7 +967,7 @@
 | 325 | [Chris McCord](https://github.com/chrismccord) <sub>&#64;chrismccord</sub> | **3,681** | 134 | <sub>Charlotte, NC</sub> |
 | 326 | [hzlzh](https://github.com/hzlzh) <sub>&#64;hzlzh</sub> | **3,679** | 105 | <sub>Silicon Valley</sub> |
 | 327 | [Fedor Indutny](https://github.com/indutny) <sub>&#64;indutny</sub> | **3,647** | 400 | <sub>USA</sub> |
-| 328 | [James Long](https://github.com/jlongster) <sub>&#64;jlongster</sub> | **3,645** | 261 | <sub>Richmond, VA</sub> |
+| 328 | [James Long](https://github.com/jlongster) <sub>&#64;jlongster</sub> | **3,647** | 261 | <sub>Richmond, VA</sub> |
 | 329 | [Kent Beck](https://github.com/KentBeck) <sub>&#64;KentBeck</sub> | **3,639** | 63 | <sub>San Francisco, CA USA</sub> |
 | 330 | [João Moura](https://github.com/joaomdmoura) <sub>&#64;joaomdmoura</sub> | **3,638** | 73 | <sub>San Fracsico, CA, USA</sub> |
 | 331 | [Chris Oliver](https://github.com/excid3) <sub>&#64;excid3</sub> | **3,614** | 393 | <sub>St. Louis, MO</sub> |
@@ -1069,8 +1069,8 @@
 | 427 | [Earle F. Philhower, III](https://github.com/earlephilhower) <sub>&#64;earlephilhower</sub> | **2,783** | 126 | <sub>Orange County, CA</sub> |
 | 428 | [Peace](https://github.com/Cyebukayire) <sub>&#64;Cyebukayire</sub> | **2,781** | 249 | <sub>Atlanta, Georgia</sub> |
 | 429 | [Maziar Raissi](https://github.com/maziarraissi) <sub>&#64;maziarraissi</sub> | **2,775** | 21 | <sub>Riverside, California</sub> |
-| 430 | [Chris Garry](https://github.com/chrislgarry) <sub>&#64;chrislgarry</sub> | **2,768** | 33 | <sub>United States</sub> |
-| 431 | [Lee Reilly](https://github.com/leereilly) <sub>&#64;leereilly</sub> | **2,760** | 488 | <sub>San Francisco, CA</sub> |
+| 430 | [Lee Reilly](https://github.com/leereilly) <sub>&#64;leereilly</sub> | **2,769** | 488 | <sub>San Francisco, CA</sub> |
+| 431 | [Chris Garry](https://github.com/chrislgarry) <sub>&#64;chrislgarry</sub> | **2,768** | 33 | <sub>United States</sub> |
 | 432 | [Nick Craver](https://github.com/NickCraver) <sub>&#64;NickCraver</sub> | **2,759** | 104 | <sub>Winston-Salem, NC</sub> |
 | 433 | [Stefanie Jane](https://github.com/hyperb1iss) <sub>&#64;hyperb1iss</sub> | **2,747** | 89 | <sub>Seattle, WA</sub> |
 | 434 | [Aman Chadha](https://github.com/amanchadha) <sub>&#64;amanchadha</sub> | **2,736** | 88 | <sub>San Francisco Bay Area, CA</sub> |
@@ -1087,15 +1087,15 @@
 | 445 | [Wesley Willians](https://github.com/wesleywillians) <sub>&#64;wesleywillians</sub> | **2,684** | 69 | <sub>Orlando</sub> |
 | 446 | [Josh Lockhart](https://github.com/codeguy) <sub>&#64;codeguy</sub> | **2,671** | 14 | <sub>Chapel Hill, North Carolina</sub> |
 | 447 | [Joe Haddad](https://github.com/Timer) <sub>&#64;Timer</sub> | **2,660** | 160 | <sub>Medina, Ohio</sub> |
-| 448 | [Jesse Squires](https://github.com/jessesquires) <sub>&#64;jessesquires</sub> | **2,653** | 43 | <sub>Oakland, CA</sub> |
+| 448 | [Jesse Squires](https://github.com/jessesquires) <sub>&#64;jessesquires</sub> | **2,654** | 43 | <sub>Oakland, CA</sub> |
 | 449 | [Michael Royal](https://github.com/mikeroyal) <sub>&#64;mikeroyal</sub> | **2,641** | 393 | <sub>California, USA</sub> |
 | 450 | [CoolStar](https://github.com/coolstar) <sub>&#64;coolstar</sub> | **2,641** | 218 | <sub>San Francisco, CA</sub> |
 | 451 | [Limor &quot;Ladyada&quot; Fried](https://github.com/ladyada) <sub>&#64;ladyada</sub> | **2,641** | 143 | <sub>New York, NY</sub> |
 | 452 | [Randall Degges](https://github.com/rdegges) <sub>&#64;rdegges</sub> | **2,639** | 72 | <sub>Bay Area &#124; Bend, Oregon</sub> |
 | 453 | [James Le](https://github.com/khanhnamle1994) <sub>&#64;khanhnamle1994</sub> | **2,630** | 80 | <sub>San Francisco, CA</sub> |
-| 454 | [Leland Richardson](https://github.com/lelandrichardson) <sub>&#64;lelandrichardson</sub> | **2,626** | 106 | <sub>Denver, CO</sub> |
-| 455 | [Erik Demaine](https://github.com/edemaine) <sub>&#64;edemaine</sub> | **2,625** | 259 | <sub>Cambridge, Massachusetts, USA</sub> |
-| 456 | [0xSero](https://github.com/0xSero) <sub>&#64;0xSero</sub> | **2,625** | 154 | <sub>United States</sub> |
+| 454 | [0xSero](https://github.com/0xSero) <sub>&#64;0xSero</sub> | **2,629** | 154 | <sub>United States</sub> |
+| 455 | [Leland Richardson](https://github.com/lelandrichardson) <sub>&#64;lelandrichardson</sub> | **2,626** | 106 | <sub>Denver, CO</sub> |
+| 456 | [Erik Demaine](https://github.com/edemaine) <sub>&#64;edemaine</sub> | **2,625** | 259 | <sub>Cambridge, Massachusetts, USA</sub> |
 | 457 | [Dave Rupert](https://github.com/davatron5000) <sub>&#64;davatron5000</sub> | **2,625** | 66 | <sub>Austin, TX</sub> |
 | 458 | [Rami Krispin](https://github.com/RamiKrispin) <sub>&#64;RamiKrispin</sub> | **2,624** | 167 | <sub>Cupertino, California, US</sub> |
 | 459 | [Ryan Cavanaugh](https://github.com/RyanCavanaugh) <sub>&#64;RyanCavanaugh</sub> | **2,623** | 150 | <sub>Seattle, WA</sub> |
@@ -1173,7 +1173,7 @@
 | 523 | [Minmin Gong](https://github.com/gongminmin) <sub>&#64;gongminmin</sub> | **2,413** | 47 | <sub>Kirkland, WA, US</sub> |
 | 524 | [Yi Zhu](https://github.com/bryanyzhu) <sub>&#64;bryanyzhu</sub> | **2,412** | 29 | <sub>SF Bay Area</sub> |
 | 525 | [Jason Quense](https://github.com/jquense) <sub>&#64;jquense</sub> | **2,405** | 231 | <sub>New Jersey</sub> |
-| 526 | [Manish Goregaokar](https://github.com/Manishearth) <sub>&#64;Manishearth</sub> | **2,401** | 454 | <sub>Berkeley, CA</sub> |
+| 526 | [Manish Goregaokar](https://github.com/Manishearth) <sub>&#64;Manishearth</sub> | **2,402** | 454 | <sub>Berkeley, CA</sub> |
 | 527 | [Ian Lance Taylor](https://github.com/ianlancetaylor) <sub>&#64;ianlancetaylor</sub> | **2,398** | 12 | <sub>Berkeley, California, USA</sub> |
 | 528 | [Ben Firshman](https://github.com/bfirsh) <sub>&#64;bfirsh</sub> | **2,395** | 245 | <sub>San Francisco, CA, USA</sub> |
 | 529 | [Carlos Toxtli](https://github.com/toxtli) <sub>&#64;toxtli</sub> | **2,383** | 1,153 | <sub>United States</sub> |
@@ -1181,8 +1181,8 @@
 | 531 | [Daniel Spiewak](https://github.com/djspiewak) <sub>&#64;djspiewak</sub> | **2,378** | 154 | <sub>Chicago, IL</sub> |
 | 532 | [David Crawshaw](https://github.com/crawshaw) <sub>&#64;crawshaw</sub> | **2,375** | 60 | <sub>Berkeley, CA</sub> |
 | 533 | [Joe Cheng](https://github.com/jcheng5) <sub>&#64;jcheng5</sub> | **2,374** | 222 | <sub>Redmond, WA (United States)</sub> |
-| 534 | [Stargirl Flowers](https://github.com/theacodes) <sub>&#64;theacodes</sub> | **2,369** | 162 | <sub>Atlanta, Georgia</sub> |
-| 535 | [Mike McNeil](https://github.com/mikermcneil) <sub>&#64;mikermcneil</sub> | **2,368** | 229 | <sub>Austin, Texas</sub> |
+| 534 | [Mike McNeil](https://github.com/mikermcneil) <sub>&#64;mikermcneil</sub> | **2,369** | 229 | <sub>Austin, Texas</sub> |
+| 535 | [Stargirl Flowers](https://github.com/theacodes) <sub>&#64;theacodes</sub> | **2,369** | 162 | <sub>Atlanta, Georgia</sub> |
 | 536 | [Dave Smith](https://github.com/devunwired) <sub>&#64;devunwired</sub> | **2,368** | 35 | <sub>Denver, CO</sub> |
 | 537 | [Alex Sexton](https://github.com/SlexAxton) <sub>&#64;SlexAxton</sub> | **2,366** | 139 | <sub>Austin, TX</sub> |
 | 538 | [Julien Chaumond](https://github.com/julien-c) <sub>&#64;julien-c</sub> | **2,353** | 261 | <sub>Brooklyn, NY</sub> |
@@ -1196,7 +1196,7 @@
 | 546 | [Chris Rebert](https://github.com/cvrebert) <sub>&#64;cvrebert</sub> | **2,333** | 27 | <sub>SF Bay Area, California, USA</sub> |
 | 547 | [Steve Losh](https://github.com/sjl) <sub>&#64;sjl</sub> | **2,328** | 203 | <sub>Ann Arbor, MI</sub> |
 | 548 | [Piasy](https://github.com/Piasy) <sub>&#64;Piasy</sub> | **2,323** | 90 | <sub>San Jose, CA, USA</sub> |
-| 549 | [Frank Fiegel](https://github.com/punkpeye) <sub>&#64;punkpeye</sub> | **2,319** | 12 | <sub>Miami, FL</sub> |
+| 549 | [Frank Fiegel](https://github.com/punkpeye) <sub>&#64;punkpeye</sub> | **2,320** | 12 | <sub>Miami, FL</sub> |
 | 550 | [Will Bond](https://github.com/wbond) <sub>&#64;wbond</sub> | **2,313** | 49 | <sub>Plymouth, NH</sub> |
 | 551 | [Anthony Ferrara](https://github.com/ircmaxell) <sub>&#64;ircmaxell</sub> | **2,311** | 110 | <sub>New York, NY</sub> |
 | 552 | [Kohsuke Kawaguchi](https://github.com/kohsuke) <sub>&#64;kohsuke</sub> | **2,310** | 271 | <sub>San Jose, California</sub> |
@@ -1253,7 +1253,7 @@
 | 603 | [Matei Zaharia](https://github.com/mateiz) <sub>&#64;mateiz</sub> | **2,138** | 20 | <sub>San Francisco, CA</sub> |
 | 604 | [Ethan He](https://github.com/ethanhe42) <sub>&#64;ethanhe42</sub> | **2,136** | 206 | <sub>Palo Alto, CA</sub> |
 | 605 | [Xiaorui Wang](https://github.com/vintagewang) <sub>&#64;vintagewang</sub> | **2,132** | 96 | <sub>San Francisco, CA</sub> |
-| 606 | [Terkel](https://github.com/terkelg) <sub>&#64;terkelg</sub> | **2,129** | 57 | <sub>Brooklyn, NY</sub> |
+| 606 | [Terkel](https://github.com/terkelg) <sub>&#64;terkelg</sub> | **2,130** | 57 | <sub>Brooklyn, NY</sub> |
 | 607 | [Tim Dorr](https://github.com/timdorr) <sub>&#64;timdorr</sub> | **2,124** | 38 | <sub>Atlanta, GA</sub> |
 | 608 | [Matt Layher](https://github.com/mdlayher) <sub>&#64;mdlayher</sub> | **2,120** | 142 | <sub>Kalamazoo, MI</sub> |
 | 609 | [Jeesson](https://github.com/Jeesson) <sub>&#64;Jeesson</sub> | **2,118** | 11 | <sub>Austin, Texas</sub> |
@@ -1268,7 +1268,7 @@
 | 618 | [Carol (Nichols &#124;&#124; Goulding)](https://github.com/carols10cents) <sub>&#64;carols10cents</sub> | **2,093** | 176 | <sub>Pittsburgh, PA, USA</sub> |
 | 619 | [Alejandro Sanchez](https://github.com/alesanchezr) <sub>&#64;alesanchezr</sub> | **2,087** | 220 | <sub>Miami, Florida.</sub> |
 | 620 | [Christopher Jenkins](https://github.com/chrisjenx) <sub>&#64;chrisjenx</sub> | **2,078** | 76 | <sub>Denver, Remote</sub> |
-| 621 | [Aaron Parecki](https://github.com/aaronpk) <sub>&#64;aaronpk</sub> | **2,074** | 148 | <sub>Portland, OR</sub> |
+| 621 | [Aaron Parecki](https://github.com/aaronpk) <sub>&#64;aaronpk</sub> | **2,075** | 148 | <sub>Portland, OR</sub> |
 | 622 | [Harry He](https://github.com/zhedahht) <sub>&#64;zhedahht</sub> | **2,074** | 22 | <sub>Redmond, WA</sub> |
 | 623 | [Frank A. Krueger](https://github.com/praeclarum) <sub>&#64;praeclarum</sub> | **2,068** | 152 | <sub>Seattle, WA</sub> |
 | 624 | [Michael Ramos](https://github.com/backnotprop) <sub>&#64;backnotprop</sub> | **2,064** | 163 | <sub>nyc</sub> |
@@ -1289,7 +1289,7 @@
 | 639 | [Tony Arcieri](https://github.com/tarcieri) <sub>&#64;tarcieri</sub> | **2,026** | 184 | <sub>Denver, CO</sub> |
 | 640 | [Benjamin Qi](https://github.com/bqi343) <sub>&#64;bqi343</sub> | **2,026** | 10 | <sub>USA</sub> |
 | 641 | [cartman](https://github.com/cartlovski) <sub>&#64;cartlovski</sub> | **2,025** | 1 | <sub>south park, phighting, spawn, o…</sub> |
-| 642 | [RocketGod](https://github.com/RocketGod-git) <sub>&#64;RocketGod-git</sub> | **2,021** | 187 | <sub>Los Angeles</sub> |
+| 642 | [RocketGod](https://github.com/RocketGod-git) <sub>&#64;RocketGod-git</sub> | **2,024** | 187 | <sub>Los Angeles</sub> |
 | 643 | [Brian Gesiak](https://github.com/modocache) <sub>&#64;modocache</sub> | **2,020** | 175 | <sub>New York, USA</sub> |
 | 644 | [Haotian Liu](https://github.com/haotian-liu) <sub>&#64;haotian-liu</sub> | **2,019** | 39 | <sub>Cupertino, CA</sub> |
 | 645 | [rs0n](https://github.com/R-s0n) <sub>&#64;R-s0n</sub> | **2,018** | 61 | <sub>Houston, TX</sub> |
@@ -1305,9 +1305,9 @@
 | 655 | [Kara](https://github.com/kara) <sub>&#64;kara</sub> | **1,990** | 82 | <sub>San Francisco, CA</sub> |
 | 656 | [Brandon Jones](https://github.com/toji) <sub>&#64;toji</sub> | **1,990** | 82 | <sub>San Jose, CA</sub> |
 | 657 | [Arman](https://github.com/armankhondker) <sub>&#64;armankhondker</sub> | **1,987** | 41 | <sub>Seattle, WA</sub> |
-| 658 | [Laurens van der Maaten](https://github.com/lvdmaaten) <sub>&#64;lvdmaaten</sub> | **1,986** | 23 | <sub>New York</sub> |
-| 659 | [Alex F.](https://github.com/Alex313031) <sub>&#64;Alex313031</sub> | **1,985** | 469 | <sub>USA</sub> |
-| 660 | [Chris Ferdinandi](https://github.com/cferdinandi) <sub>&#64;cferdinandi</sub> | **1,985** | 260 | <sub>Boston, MA</sub> |
+| 658 | [Chris Ferdinandi](https://github.com/cferdinandi) <sub>&#64;cferdinandi</sub> | **1,986** | 260 | <sub>Boston, MA</sub> |
+| 659 | [Laurens van der Maaten](https://github.com/lvdmaaten) <sub>&#64;lvdmaaten</sub> | **1,986** | 23 | <sub>New York</sub> |
+| 660 | [Alex F.](https://github.com/Alex313031) <sub>&#64;Alex313031</sub> | **1,985** | 469 | <sub>USA</sub> |
 | 661 | [Jon Galloway](https://github.com/jongalloway) <sub>&#64;jongalloway</sub> | **1,985** | 249 | <sub>Jamul, CA</sub> |
 | 662 | [Nate Moore](https://github.com/natemoo-re) <sub>&#64;natemoo-re</sub> | **1,983** | 275 | <sub>NY State</sub> |
 | 663 | [Sébastien Ros](https://github.com/sebastienros) <sub>&#64;sebastienros</sub> | **1,983** | 193 | <sub>Bellevue, WA</sub> |
@@ -1332,8 +1332,8 @@
 | 682 | [Roger Labbe](https://github.com/rlabbe) <sub>&#64;rlabbe</sub> | **1,935** | 38 | <sub>SF Bay Area, California</sub> |
 | 683 | [Anton Tananaev](https://github.com/tananaev) <sub>&#64;tananaev</sub> | **1,931** | 32 | <sub>San Francisco Bay Area</sub> |
 | 684 | [Jay Freeman (saurik)](https://github.com/saurik) <sub>&#64;saurik</sub> | **1,928** | 30 | <sub>Santa Barbara, CA</sub> |
-| 685 | [deedy](https://github.com/deedy) <sub>&#64;deedy</sub> | **1,923** | 76 | <sub>San Francisco, CA</sub> |
-| 686 | [Jason Borowski](https://github.com/esc0rtd3w) <sub>&#64;esc0rtd3w</sub> | **1,922** | 428 | <sub>OHIO</sub> |
+| 685 | [Jason Borowski](https://github.com/esc0rtd3w) <sub>&#64;esc0rtd3w</sub> | **1,924** | 428 | <sub>OHIO</sub> |
+| 686 | [deedy](https://github.com/deedy) <sub>&#64;deedy</sub> | **1,923** | 76 | <sub>San Francisco, CA</sub> |
 | 687 | [Hassan Habib](https://github.com/hassanhabib) <sub>&#64;hassanhabib</sub> | **1,921** | 203 | <sub>Redmond, WA</sub> |
 | 688 | [dongxu](https://github.com/c4pt0r) <sub>&#64;c4pt0r</sub> | **1,920** | 358 | <sub>San Francisco Bay Area</sub> |
 | 689 | [Tom Dale](https://github.com/tomdale) <sub>&#64;tomdale</sub> | **1,918** | 116 | <sub>NYC</sub> |
@@ -1386,8 +1386,8 @@
 | 736 | [Zhuang Liu](https://github.com/liuzhuang13) <sub>&#64;liuzhuang13</sub> | **1,821** | 20 | <sub>Princeton, NJ</sub> |
 | 737 | [Kevin Kwok](https://github.com/antimatter15) <sub>&#64;antimatter15</sub> | **1,820** | 351 | <sub>San Francisco, CA</sub> |
 | 738 | [Kevin Thomas](https://github.com/mytechnotalent) <sub>&#64;mytechnotalent</sub> | **1,820** | 272 | <sub>Washington, D.C.</sub> |
-| 739 | [Eric Niebler](https://github.com/ericniebler) <sub>&#64;ericniebler</sub> | **1,819** | 55 | <sub>Seattle, WA</sub> |
-| 740 | [Marcos Paulo Pazzinatto](https://github.com/MarcosPPazzinatto) <sub>&#64;MarcosPPazzinatto</sub> | **1,819** | 36 | <sub>USA</sub> |
+| 739 | [Marcos Paulo Pazzinatto](https://github.com/MarcosPPazzinatto) <sub>&#64;MarcosPPazzinatto</sub> | **1,819** | 36 | <sub>USA</sub> |
+| 740 | [Eric Niebler](https://github.com/ericniebler) <sub>&#64;ericniebler</sub> | **1,818** | 55 | <sub>Seattle, WA</sub> |
 | 741 | [boB Rudis](https://github.com/hrbrmstr) <sub>&#64;hrbrmstr</sub> | **1,815** | 765 | <sub>Maine</sub> |
 | 742 | [Yancey Wang](https://github.com/wangyu-) <sub>&#64;wangyu-</sub> | **1,813** | 195 | <sub>Clemson, South Carolina</sub> |
 | 743 | [Estelle Weyl](https://github.com/estelle) <sub>&#64;estelle</sub> | **1,809** | 187 | <sub>California, USA</sub> |
@@ -1596,9 +1596,9 @@
 | 938 | [./c²](https://github.com/cagataycali) <sub>&#64;cagataycali</sub> | **1,462** | 468 | <sub>NYC</sub> |
 | 939 | [Jeff Hicks](https://github.com/jdhitsolutions) <sub>&#64;jdhitsolutions</sub> | **1,462** | 125 | <sub>New York</sub> |
 | 940 | [Mike Hartington](https://github.com/mhartington) <sub>&#64;mhartington</sub> | **1,461** | 517 | <sub>Rhode Island</sub> |
-| 941 | [Sahil Dua](https://github.com/sahildua2305) <sub>&#64;sahildua2305</sub> | **1,461** | 192 | <sub>San Francisco, United States</sub> |
-| 942 | [Wassim SAMAD](https://github.com/wass08) <sub>&#64;wass08</sub> | **1,461** | 178 | <sub>Tampa, FL</sub> |
-| 943 | [Jonathan Neal](https://github.com/jonathantneal) <sub>&#64;jonathantneal</sub> | **1,460** | 359 | <sub>Georgia, USA</sub> |
+| 941 | [Wassim SAMAD](https://github.com/wass08) <sub>&#64;wass08</sub> | **1,461** | 178 | <sub>Tampa, FL</sub> |
+| 942 | [Jonathan Neal](https://github.com/jonathantneal) <sub>&#64;jonathantneal</sub> | **1,460** | 359 | <sub>Georgia, USA</sub> |
+| 943 | [Sahil Dua](https://github.com/sahildua2305) <sub>&#64;sahildua2305</sub> | **1,460** | 192 | <sub>San Francisco, United States</sub> |
 | 944 | [Andreas Klöckner](https://github.com/inducer) <sub>&#64;inducer</sub> | **1,458** | 244 | <sub>Champaign, IL</sub> |
 | 945 | [Tom Moor](https://github.com/tommoor) <sub>&#64;tommoor</sub> | **1,457** | 138 | <sub>Brooklyn, New York</sub> |
 | 946 | [Jiwei Li](https://github.com/jiweil) <sub>&#64;jiweil</sub> | **1,457** | 13 | <sub>Stanford, CA</sub> |

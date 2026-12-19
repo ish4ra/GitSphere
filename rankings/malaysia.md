@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 538</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 542</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/AzimsTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzimsTech/Android_Hacking"><b>AzimsTech/Android&#95;Hacking</b></a><br><sub>All things Android &#124; Happy New Year 🎉 2026️⃣</sub></td>
+<td align="right"><b>314</b></td>
+<td align="right">46</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/xiesuichao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiesuichao/KLineView"><b>xiesuichao/KLineView</b></a><br><sub>Android股票走势图K线控件</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">72</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/AzimsTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzimsTech/Android_Hacking"><b>AzimsTech/Android&#95;Hacking</b></a><br><sub>All things Android &#124; Happy New Year 🎉 2026️⃣</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">46</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">87</td>

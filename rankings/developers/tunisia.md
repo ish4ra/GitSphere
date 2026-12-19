@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 475</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 478</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -754,15 +754,15 @@
 | 120 | [kronk0s](https://github.com/krankos) <sub>&#64;krankos</sub> | **122** | 91 | <sub>Tunisia</sub> |
 | 121 | [Karim Ben Romdhane](https://github.com/karoumbr) <sub>&#64;karoumbr</sub> | **121** | 105 | <sub>Tunisia</sub> |
 | 122 | [Ghazi Triki](https://github.com/GhaziTriki) <sub>&#64;GhaziTriki</sub> | **117** | 22 | <sub>Tunisia</sub> |
-| 123 | [Khouloud ALKHAMMASSI](https://github.com/ggirlk) <sub>&#64;ggirlk</sub> | **116** | 60 | <sub>Tunisia</sub> |
-| 124 | [Mohamed Taoufik TEKAYA](https://github.com/MohamedTaoufik) <sub>&#64;MohamedTaoufik</sub> | **115** | 710 | <sub>Tunisia-Sousse</sub> |
+| 123 | [Mohamed Taoufik TEKAYA](https://github.com/MohamedTaoufik) <sub>&#64;MohamedTaoufik</sub> | **116** | 710 | <sub>Tunisia-Sousse</sub> |
+| 124 | [Khouloud ALKHAMMASSI](https://github.com/ggirlk) <sub>&#64;ggirlk</sub> | **115** | 60 | <sub>Tunisia</sub> |
 | 125 | [Rayen Ghanmi](https://github.com/rayenghanmi) <sub>&#64;rayenghanmi</sub> | **114** | 8 | <sub>Tunisia</sub> |
-| 126 | [ammar mariam](https://github.com/Mariamamar) <sub>&#64;Mariamamar</sub> | **113** | 3 | <sub>tunis</sub> |
-| 127 | [Exil](https://github.com/exil0867) <sub>&#64;exil0867</sub> | **112** | 44 | <sub>Monastir, Tunisia</sub> |
+| 126 | [Aliester](https://github.com/AliesterEroan) <sub>&#64;AliesterEroan</sub> | **113** | 21 | <sub>Tunisia</sub> |
+| 127 | [ammar mariam](https://github.com/Mariamamar) <sub>&#64;Mariamamar</sub> | **113** | 3 | <sub>tunis</sub> |
 | 128 | [ben hssan med amin](https://github.com/medamin20) <sub>&#64;medamin20</sub> | **112** | 17 | <sub>Tunisia</sub> |
-| 129 | [Baha chammakhi](https://github.com/bahachammakhi) <sub>&#64;bahachammakhi</sub> | **110** | 93 | <sub>Tunis</sub> |
-| 130 | [Chouikhi Abdallah](https://github.com/Chouikhi-abdallah) <sub>&#64;Chouikhi-abdallah</sub> | **110** | 42 | <sub>Tunisia</sub> |
-| 131 | [Aliester](https://github.com/AliesterEroan) <sub>&#64;AliesterEroan</sub> | **110** | 21 | <sub>Tunisia</sub> |
+| 129 | [Exil](https://github.com/exil0867) <sub>&#64;exil0867</sub> | **111** | 44 | <sub>Monastir, Tunisia</sub> |
+| 130 | [Baha chammakhi](https://github.com/bahachammakhi) <sub>&#64;bahachammakhi</sub> | **110** | 93 | <sub>Tunis</sub> |
+| 131 | [Chouikhi Abdallah](https://github.com/Chouikhi-abdallah) <sub>&#64;Chouikhi-abdallah</sub> | **110** | 42 | <sub>Tunisia</sub> |
 | 132 | [Ali LABBENE](https://github.com/ALABSTM) <sub>&#64;ALABSTM</sub> | **110** | 16 | <sub>Tunis</sub> |
 | 133 | [Miled](https://github.com/miled) <sub>&#64;miled</sub> | **110** | 9 | <sub>Tunisia, Tunis.</sub> |
 | 134 | [Mohamed Arbi](https://github.com/Goodnight77) <sub>&#64;Goodnight77</sub> | **109** | 119 | <sub>Tunisia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,014 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,038 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 502</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -960,14 +960,14 @@
 | 318 | [Aadithyan Rajesh](https://github.com/aadithyanr) <sub>&#64;aadithyanr</sub> | **114** | 108 | <sub>dubai</sub> |
 | 319 | [Alireza Ebrahimkhani](https://github.com/AlirezaEbrahimkhani) <sub>&#64;AlirezaEbrahimkhani</sub> | **114** | 60 | <sub>Dubai, United Arab Emirates</sub> |
 | 320 | [Fajri Koto](https://github.com/fajri91) <sub>&#64;fajri91</sub> | **114** | 56 | <sub>Abu Dhabi</sub> |
-| 321 | [DeadPackets](https://github.com/DeadPackets) <sub>&#64;DeadPackets</sub> | **114** | 47 | <sub>Dubai, United Arab Emirates</sub> |
-| 322 | [Arnav](https://github.com/11kzpk-1906) <sub>&#64;11kzpk-1906</sub> | **113** | 6 | <sub>Dibba, Fujairah, UAE</sub> |
+| 321 | [DeadPackets](https://github.com/DeadPackets) <sub>&#64;DeadPackets</sub> | **114** | 46 | <sub>Dubai, United Arab Emirates</sub> |
+| 322 | [Arnav](https://github.com/11kzpk-1906) <sub>&#64;11kzpk-1906</sub> | **114** | 6 | <sub>Dibba, Fujairah, UAE</sub> |
 | 323 | [Sri Harsha](https://github.com/hardlyhuman) <sub>&#64;hardlyhuman</sub> | **112** | 200 | <sub>Abudhabi</sub> |
 | 324 | [Ali Zahid](https://github.com/alizahid) <sub>&#64;alizahid</sub> | **112** | 50 | <sub>Dubai</sub> |
 | 325 | [de](https://github.com/de-pesh) <sub>&#64;de-pesh</sub> | **112** | 39 | <sub>Dubai</sub> |
 | 326 | [Ali H. Askar](https://github.com/alihaskar) <sub>&#64;alihaskar</sub> | **111** | 711 | <sub>Dubai</sub> |
 | 327 | [Matteo Gobbi](https://github.com/matteogobbi) <sub>&#64;matteogobbi</sub> | **111** | 95 | <sub>Dubai</sub> |
-| 328 | [Neil Jagdish Patel](https://github.com/njpatel) <sub>&#64;njpatel</sub> | **111** | 67 | <sub>Dubai, United Arab Emirates</sub> |
+| 328 | [Neil Jagdish Patel](https://github.com/njpatel) <sub>&#64;njpatel</sub> | **111** | 68 | <sub>Dubai, United Arab Emirates</sub> |
 | 329 | [Maxime](https://github.com/ctsmax) <sub>&#64;ctsmax</sub> | **111** | 3 | <sub>United Arab Emirates</sub> |
 | 330 | [Yousaf K Hamza](https://github.com/yousafkhamza) <sub>&#64;yousafkhamza</sub> | **109** | 84 | <sub>United Arab Emirates</sub> |
 | 331 | [Gantavya Malviya](https://github.com/gantavyamalviya) <sub>&#64;gantavyamalviya</sub> | **109** | 33 | <sub>Dubai, UAE</sub> |

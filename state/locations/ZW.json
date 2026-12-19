@@ -6,9 +6,9 @@
 "terms": {"count":66,"fingerprint":"66:9a0f41f1"},
 "termIndex": 13,
 "specIndex": 0,
-"active": {"term":"Harare","kind":"users","queue":[{"metric":[25000001,50000000],"created":null,"cursor":null,"page":1},{"metric":[0,25000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-19T13:37:07.339Z","stats":{"splits":2,"leaves":1,"pages":1}},
+"active": {"term":"Harare","kind":"users","queue":[{"metric":[3125001,6250000],"created":null,"cursor":null,"page":1},{"metric":[0,3125000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-19T13:37:07.339Z","stats":{"splits":5,"leaves":4,"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":174,"pages":142,"accounts":4668},
+"stats": {"requests":180,"pages":145,"accounts":4668},
 "updatedAt": "2026-12-19T13:37:07.339Z"
 }

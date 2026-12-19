@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -791,10 +791,10 @@
 | 157 | [Rajan Bhattarai](https://github.com/cdrrazan) <sub>&#64;cdrrazan</sub> | **113** | 43 | <sub>Nepal</sub> |
 | 158 | [Bibhuti Poudyal](https://github.com/bibhuticoder) <sub>&#64;bibhuticoder</sub> | **112** | 94 | <sub>Kathmandu</sub> |
 | 159 | [Suzan Rana](https://github.com/suzan-rana) <sub>&#64;suzan-rana</sub> | **112** | 32 | <sub>Kathmandu, Nepal</sub> |
-| 160 | [Saran Pariyar](https://github.com/Saran-pariyar) <sub>&#64;Saran-pariyar</sub> | **111** | 61 | <sub>Ilam,Nepal</sub> |
-| 161 | [Madan Sapkota](https://github.com/remotemerge) <sub>&#64;remotemerge</sub> | **111** | 8 | <sub>Kathmandu, Nepal</sub> |
-| 162 | [Samarajya Shrestha](https://github.com/samarajyastha) <sub>&#64;samarajyastha</sub> | **110** | 26 | <sub>Itahari, Nepal</sub> |
-| 163 | [ZARA](https://github.com/Nirzarah) <sub>&#64;Nirzarah</sub> | **110** | 9 | <sub>Nepal</sub> |
+| 160 | [ZARA](https://github.com/Nirzarah) <sub>&#64;Nirzarah</sub> | **112** | 9 | <sub>Nepal</sub> |
+| 161 | [Saran Pariyar](https://github.com/Saran-pariyar) <sub>&#64;Saran-pariyar</sub> | **111** | 61 | <sub>Ilam,Nepal</sub> |
+| 162 | [Samarajya Shrestha](https://github.com/samarajyastha) <sub>&#64;samarajyastha</sub> | **111** | 26 | <sub>Itahari, Nepal</sub> |
+| 163 | [Madan Sapkota](https://github.com/remotemerge) <sub>&#64;remotemerge</sub> | **111** | 8 | <sub>Kathmandu, Nepal</sub> |
 | 164 | [Hari Lamichhane](https://github.com/hari) <sub>&#64;hari</sub> | **109** | 22 | <sub>Pokhara</sub> |
 | 165 | [Gaurav Giri](https://github.com/thegauravgiri) <sub>&#64;thegauravgiri</sub> | **108** | 80 | <sub>Nepal</sub> |
 | 166 | [Artur Neumann](https://github.com/individual-it) <sub>&#64;individual-it</sub> | **108** | 53 | <sub>Nepal / Pokhara</sub> |

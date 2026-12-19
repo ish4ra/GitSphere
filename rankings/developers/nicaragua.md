@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 473</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 475</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/KICKFURY"><img src="https://avatars.githubusercontent.com/u/92235575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KICKFURY"><b>Byron José Guzmán Duarte</b></a><br><sub>&#64;KICKFURY</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">15</td>
 <td><sub>Matagalpa - Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/linuxmel27"><img src="https://avatars.githubusercontent.com/u/186744180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxmel27"><b>Melvin Pineda</b></a><br><sub>&#64;linuxmel27</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">0</td>
 <td><sub>Leon, Nicaragua</sub></td>
 </tr>
@@ -1122,7 +1122,7 @@
 | 480 | [Josue Merlos](https://github.com/JosueMerlos) <sub>&#64;JosueMerlos</sub> | **6** | 20 | <sub>Nicaragua</sub> |
 | 481 | [Scarlett](https://github.com/ssoteloserrano) <sub>&#64;ssoteloserrano</sub> | **6** | 20 | <sub>Nicaragua</sub> |
 | 482 | [Wilhelm Reyes](https://github.com/WilhelmPro007) <sub>&#64;WilhelmPro007</sub> | **6** | 20 | <sub>Nicaragua</sub> |
-| 483 | [Diego Alejandro Morales](https://github.com/diegoxd12wee436) <sub>&#64;diegoxd12wee436</sub> | **6** | 18 | <sub>Nicaragua</sub> |
+| 483 | [Diego Alejandro Morales](https://github.com/diegoxd12wee436) <sub>&#64;diegoxd12wee436</sub> | **6** | 19 | <sub>Nicaragua</sub> |
 | 484 | [Eliel J. E. Escoto](https://github.com/ElielJEE) <sub>&#64;ElielJEE</sub> | **6** | 18 | <sub>Nicaragua</sub> |
 | 485 | [Juancasantito](https://github.com/juancasantito) <sub>&#64;juancasantito</sub> | **6** | 18 | <sub>Leon,Nicaragua</sub> |
 | 486 | [Luis Rodriguez](https://github.com/GALUSARO91) <sub>&#64;GALUSARO91</sub> | **6** | 17 | <sub>Managua Nicaragua</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"PS","name":"Palestine","slug":"palestine"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":7,"candidates":1836,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":141,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":7,"candidates":1836,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":141,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjgwMzg2NTk=","login":"shadeed","name":"Ahmad Shadeed","url":"https://github.com/shadeed","avatarUrl":"https://avatars.githubusercontent.com/u/8038659?s=80&v=4","followers":1861,"publicRepos":24,"location":"Tulkarm, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":2,"id":"MDQ6VXNlcjY1MTUxNzAx","login":"sondosaabed","name":"Sondos Ahmad Aabed","url":"https://github.com/sondosaabed","avatarUrl":"https://avatars.githubusercontent.com/u/65151701?s=80&v=4","followers":813,"publicRepos":127,"location":"Code for Palestine, Al-Bireh","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjI2MzIxMzI2","login":"AkramYamin","name":"Akram Yameen","url":"https://github.com/AkramYamin","avatarUrl":"https://avatars.githubusercontent.com/u/26321326?s=80&v=4","followers":7,"publicRepos":18,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjM3NjUwNTM2","login":"shaima96","name":"shaimaihdoosh","url":"https://github.com/shaima96","avatarUrl":"https://avatars.githubusercontent.com/u/37650536?s=80&v=4","followers":7,"publicRepos":18,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "da24c961d5c819ba",
-"updatedAt": "2026-12-19T20:53:19.497Z",
+"contentHash": "f12dffcdfe4c4076",
+"updatedAt": "2026-12-19T21:28:03.178Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-19T20:53:19.497Z"
+"generatedAt": "2026-12-19T21:28:03.178Z"
 }

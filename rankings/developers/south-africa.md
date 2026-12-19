@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 502</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -827,17 +827,17 @@
 | 193 | [Johann Kellerman](https://github.com/kellerza) <sub>&#64;kellerza</sub> | **114** | 43 | <sub>South Africa</sub> |
 | 194 | [Michael E.](https://github.com/okmich) <sub>&#64;okmich</sub> | **113** | 52 | <sub>Johannesburg, South Africa</sub> |
 | 195 | [ordnmash](https://github.com/Ordnmash) <sub>&#64;Ordnmash</sub> | **113** | 19 | <sub>South Africa, Mpumalanga, Mkhuh…</sub> |
-| 196 | [Charlie Smith](https://github.com/Moopinger) <sub>&#64;Moopinger</sub> | **113** | 10 | <sub>South Africa</sub> |
-| 197 | [ashley](https://github.com/ashley-code01) <sub>&#64;ashley-code01</sub> | **112** | 11 | <sub>South Africa, Rustenburg</sub> |
-| 198 | [Tshepang Masia](https://github.com/TSH3PH4NG) <sub>&#64;TSH3PH4NG</sub> | **112** | 7 | <sub>South Africa</sub> |
-| 199 | [Simanga Mchunu](https://github.com/Simacoder) <sub>&#64;Simacoder</sub> | **111** | 198 | <sub>Soweto</sub> |
+| 196 | [ashley](https://github.com/ashley-code01) <sub>&#64;ashley-code01</sub> | **113** | 11 | <sub>South Africa, Rustenburg</sub> |
+| 197 | [Charlie Smith](https://github.com/Moopinger) <sub>&#64;Moopinger</sub> | **113** | 10 | <sub>South Africa</sub> |
+| 198 | [Simanga Mchunu](https://github.com/Simacoder) <sub>&#64;Simacoder</sub> | **112** | 198 | <sub>Soweto</sub> |
+| 199 | [Tshepang Masia](https://github.com/TSH3PH4NG) <sub>&#64;TSH3PH4NG</sub> | **112** | 7 | <sub>South Africa</sub> |
 | 200 | [Rashaad Essop](https://github.com/skopp) <sub>&#64;skopp</sub> | **110** | 839 | <sub>Johannesburg, South Africa</sub> |
 | 201 | [Alexander Oloo](https://github.com/alekcz) <sub>&#64;alekcz</sub> | **110** | 81 | <sub>Pretoria, Gauteng, South Africa</sub> |
-| 202 | [Pierre du Plessis](https://github.com/pierredup) <sub>&#64;pierredup</sub> | **109** | 225 | <sub>South Africa</sub> |
-| 203 | [Solomzi Jikani](https://github.com/wiredmartian) <sub>&#64;wiredmartian</sub> | **109** | 66 | <sub>South Africa</sub> |
-| 204 | [Ralf Kistner](https://github.com/rkistner) <sub>&#64;rkistner</sub> | **109** | 22 | <sub>Stellenbosch, South Africa</sub> |
-| 205 | [Barry Buck](https://github.com/Nubuck) <sub>&#64;Nubuck</sub> | **109** | 20 | <sub>Johannesburg, South Africa</sub> |
-| 206 | [Reabetswe Matake](https://github.com/Rea2003) <sub>&#64;Rea2003</sub> | **109** | 10 | <sub>Germiston</sub> |
+| 202 | [Reabetswe Matake](https://github.com/Rea2003) <sub>&#64;Rea2003</sub> | **110** | 10 | <sub>Germiston</sub> |
+| 203 | [Pierre du Plessis](https://github.com/pierredup) <sub>&#64;pierredup</sub> | **109** | 225 | <sub>South Africa</sub> |
+| 204 | [Solomzi Jikani](https://github.com/wiredmartian) <sub>&#64;wiredmartian</sub> | **109** | 66 | <sub>South Africa</sub> |
+| 205 | [Ralf Kistner](https://github.com/rkistner) <sub>&#64;rkistner</sub> | **109** | 22 | <sub>Stellenbosch, South Africa</sub> |
+| 206 | [Barry Buck](https://github.com/Nubuck) <sub>&#64;Nubuck</sub> | **109** | 20 | <sub>Johannesburg, South Africa</sub> |
 | 207 | [Leo Gopal](https://github.com/leogopal) <sub>&#64;leogopal</sub> | **108** | 207 | <sub>Remote from South African (CPT/…</sub> |
 | 208 | [Zanny Athalia](https://github.com/ZannyM) <sub>&#64;ZannyM</sub> | **108** | 12 | <sub>Johannesburg</sub> |
 | 209 | [Sibongiseni](https://github.com/mindsgn) <sub>&#64;mindsgn</sub> | **107** | 121 | <sub>South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,169 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,194 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

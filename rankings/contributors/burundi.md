@@ -558,8 +558,8 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/Tutyonick-Oscar"><img src="https://avatars.githubusercontent.com/u/125222173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tutyonick-Oscar"><b>Tutyonick-Oscar</b></a><br><sub>&#64;Tutyonick-Oscar · 18 followers</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">64</td>
+<td align="right"><b>70</b></td>
+<td align="right">65</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -585,8 +585,8 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/mwambaro"><img src="https://avatars.githubusercontent.com/u/7888587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwambaro"><b>Obed-Edom Nkezabahizi</b></a><br><sub>&#64;mwambaro · 2 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">64</td>
+<td align="right"><b>63</b></td>
+<td align="right">62</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -603,8 +603,8 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/emmadiblo257"><img src="https://avatars.githubusercontent.com/u/240155059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmadiblo257"><b>Emmadiblo Uwizeyimana</b></a><br><sub>&#64;emmadiblo257 · 2 followers</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">48</td>
+<td align="right"><b>57</b></td>
+<td align="right">47</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

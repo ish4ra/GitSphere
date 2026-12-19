@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 453</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,23 +535,23 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/leopiney"><img src="https://avatars.githubusercontent.com/u/15099524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leopiney"><b>Leonardo Piñeyro</b></a><br><sub>&#64;leopiney</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">37</td>
-<td><sub>Montevideo, Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/smartinez87"><img src="https://avatars.githubusercontent.com/u/83449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smartinez87"><b>Sebastian Martinez</b></a><br><sub>&#64;smartinez87</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">16</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/ralexrivero"><img src="https://avatars.githubusercontent.com/u/85240358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ralexrivero"><b>Ronald Alexander</b></a><br><sub>&#64;ralexrivero</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">73</td>
+<td><sub>Montevideo, Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/leopiney"><img src="https://avatars.githubusercontent.com/u/15099524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leopiney"><b>Leonardo Piñeyro</b></a><br><sub>&#64;leopiney</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">37</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,027 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,029 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

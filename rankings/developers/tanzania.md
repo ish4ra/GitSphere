@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 457</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1262,7 +1262,7 @@
 | 612 | [Godfrey](https://github.com/massawegodii) <sub>&#64;massawegodii</sub> | **11** | 37 | <sub>Tanzania</sub> |
 | 613 | [PhortKid](https://github.com/PhortKid) <sub>&#64;PhortKid</sub> | **11** | 37 | <sub>Tanzania, Dar es Salaam</sub> |
 | 614 | [Gee2130](https://github.com/GLory2130) <sub>&#64;GLory2130</sub> | **11** | 35 | <sub>Dar es Salaam, Tanzania</sub> |
-| 615 | [Peter Patrick](https://github.com/PETER-p220) <sub>&#64;PETER-p220</sub> | **11** | 33 | <sub>Dar es salaam,Tanzania</sub> |
+| 615 | [Peter Patrick](https://github.com/PETER-p220) <sub>&#64;PETER-p220</sub> | **11** | 34 | <sub>Dar es salaam,Tanzania</sub> |
 | 616 | [abraham](https://github.com/abra-abe) <sub>&#64;abra-abe</sub> | **11** | 30 | <sub>Dar es Salaam, Tanzania</sub> |
 | 617 | [SELU DOTO ISENGE](https://github.com/dolese) <sub>&#64;dolese</sub> | **11** | 30 | <sub>Tanzania</sub> |
 | 618 | [swayjames](https://github.com/swaijames) <sub>&#64;swaijames</sub> | **11** | 25 | <sub>Tanzania</sub> |

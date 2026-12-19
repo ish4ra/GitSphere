@@ -5,7 +5,7 @@
 "country": {"code":"SJ","name":"Svalbard & Jan Mayen","slug":"svalbard-jan-mayen"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":41,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":5,"terms":13,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":41,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":8,"terms":13,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOHduiMA","name":"standards","nameWithOwner":"PrinsFrank/standards","url":"https://github.com/PrinsFrank/standards","description":"A collection of standards as PHP Enums: ISO3166, ISO4217, ISO639...","stars":489,"forks":17,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2022-06-07T17:07:27Z","pushedAt":"2026-12-18T20:51:47Z","archived":false,"owner":{"login":"PrinsFrank","name":null,"type":"User","url":"https://github.com/PrinsFrank","location":"Haarlem, Netherlands & Longyearbyen, Svalbard","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"R_kgDOHSxPQA","name":"pdfparser","nameWithOwner":"PrinsFrank/pdfparser","url":"https://github.com/PrinsFrank/pdfparser","description":"PHP library to read and extract text, markdown, metadata & images from PDFs - Fast & Low memory - Built from scratch","stars":192,"forks":24,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2022-05-06T17:40:01Z","pushedAt":"2026-12-16T19:53:06Z","archived":false,"owner":{"login":"PrinsFrank","name":null,"type":"User","url":"https://github.com/PrinsFrank","location":"Haarlem, Netherlands & Longyearbyen, Svalbard","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDORoWOkg","name":"bad-apple-in-browser","nameWithOwner":"encrize/bad-apple-in-browser","url":"https://github.com/encrize/bad-apple-in-browser","description":null,"stars":2,"forks":0,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2026-03-16T10:29:39Z","pushedAt":"2026-03-29T14:08:02Z","archived":false,"owner":{"login":"encrize","name":"encrize","type":"User","url":"https://github.com/encrize","location":"Svalbard og Jan Mayen","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDORymgUA","name":"chess-vs-checkers","nameWithOwner":"encrize/chess-vs-checkers","url":"https://github.com/encrize/chess-vs-checkers","description":"chess vs checkers for iframe vith stupid AI","stars":2,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2026-03-27T17:56:13Z","pushedAt":"2026-09-24T18:48:59Z","archived":false,"owner":{"login":"encrize","name":"encrize","type":"User","url":"https://github.com/encrize","location":"Svalbard og Jan Mayen","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "f43fd95c903355dd",
-"updatedAt": "2026-12-19T13:21:13.105Z",
+"contentHash": "ad718bdc2c35008c",
+"updatedAt": "2026-12-19T21:28:03.178Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-19T13:21:13.105Z"
+"generatedAt": "2026-12-19T21:28:03.178Z"
 }

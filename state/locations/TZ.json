@@ -6,9 +6,9 @@
 "terms": {"count":145,"fingerprint":"145:8dc5bbcf"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Tanzania","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-19T13:03:49.404Z","stats":{"pages":1}},
+"active": {"term":"Tanzania","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-19T13:03:49.404Z","stats":{"pages":7}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":174,"pages":143,"accounts":5901},
+"stats": {"requests":180,"pages":149,"accounts":6201},
 "updatedAt": "2026-12-19T13:03:49.404Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 558</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 560</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,17 +430,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/Richienb"><img src="https://avatars.githubusercontent.com/u/29491356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richienb"><b>Richie Bendall</b></a><br><sub>&#64;Richienb</sub></td>
-<td align="right"><b>430</b></td>
-<td align="right">1,616</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/VeNoMouS"><img src="https://avatars.githubusercontent.com/u/597545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VeNoMouS"><b>VeNoMouS</b></a><br><sub>&#64;VeNoMouS</sub></td>
 <td align="right"><b>430</b></td>
 <td align="right">14</td>
 <td><sub>New Zealand</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/Richienb"><img src="https://avatars.githubusercontent.com/u/29491356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richienb"><b>Richie Bendall</b></a><br><sub>&#64;Richienb</sub></td>
+<td align="right"><b>429</b></td>
+<td align="right">1,616</td>
+<td><sub>Auckland, New Zealand</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -909,8 +909,8 @@
 | 267 | [sinnovah](https://github.com/sinnovah) <sub>&#64;sinnovah</sub> | **121** | 2 | <sub>New Zealand</sub> |
 | 268 | [Antony Stubbs](https://github.com/astubbs) <sub>&#64;astubbs</sub> | **120** | 87 | <sub>Auckland, New Zealand</sub> |
 | 269 | [Kevin Isom](https://github.com/Kevnz) <sub>&#64;Kevnz</sub> | **117** | 779 | <sub>New Zealand</sub> |
-| 270 | [Rich Dougherty](https://github.com/richdougherty) <sub>&#64;richdougherty</sub> | **117** | 130 | <sub>New Zealand</sub> |
-| 271 | [Eileen McNaughton](https://github.com/eileenmcnaughton) <sub>&#64;eileenmcnaughton</sub> | **116** | 251 | <sub>Whangarei</sub> |
+| 270 | [Eileen McNaughton](https://github.com/eileenmcnaughton) <sub>&#64;eileenmcnaughton</sub> | **116** | 251 | <sub>Whangarei</sub> |
+| 271 | [Rich Dougherty](https://github.com/richdougherty) <sub>&#64;richdougherty</sub> | **116** | 130 | <sub>New Zealand</sub> |
 | 272 | [Luke Hardiman](https://github.com/lukesUbuntu) <sub>&#64;lukesUbuntu</sub> | **116** | 63 | <sub>Palmerston North</sub> |
 | 273 | [Ashley Schroder](https://github.com/aschroder) <sub>&#64;aschroder</sub> | **116** | 18 | <sub>Auckland</sub> |
 | 274 | [ilovemycomputr](https://github.com/ilovemycomputr) <sub>&#64;ilovemycomputr</sub> | **116** | 2 | <sub>🇳🇿</sub> |

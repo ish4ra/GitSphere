@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 590</sub></a> |
+| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 593</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/nvbn"><img src="https://avatars.githubusercontent.com/u/1114542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvbn"><b>Vladimir Iakovlev</b></a><br><sub>&#64;nvbn</sub></td>
-<td align="right"><b>2,107</b></td>
+<td align="right"><b>2,108</b></td>
 <td align="right">101</td>
 <td><sub>Amsterdam, The Netherlands</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/urish"><img src="https://avatars.githubusercontent.com/u/892318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urish"><b>Uri Shaked</b></a><br><sub>&#64;urish</sub></td>
-<td align="right"><b>1,491</b></td>
+<td align="right"><b>1,492</b></td>
 <td align="right">601</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/terrakok"><img src="https://avatars.githubusercontent.com/u/3532155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terrakok"><b>Konstantin</b></a><br><sub>&#64;terrakok</sub></td>
-<td align="right"><b>1,177</b></td>
+<td align="right"><b>1,176</b></td>
 <td align="right">86</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -952,9 +952,9 @@
 | 310 | [David Grs](https://github.com/david-grs) <sub>&#64;david-grs</sub> | **358** | 44 | <sub>Amsterdam, Netherlands</sub> |
 | 311 | [Gökay Gürcan](https://github.com/gokaygurcan) <sub>&#64;gokaygurcan</sub> | **357** | 173 | <sub>The Netherlands</sub> |
 | 312 | [Felipe Arruda Pontes](https://github.com/arruda) <sub>&#64;arruda</sub> | **357** | 172 | <sub>Maastricht - Netherlands</sub> |
-| 313 | [Bruno Schaatsbergen](https://github.com/bschaatsbergen) <sub>&#64;bschaatsbergen</sub> | **357** | 159 | <sub>Amsterdam, the Netherlands</sub> |
-| 314 | [william light](https://github.com/wrl) <sub>&#64;wrl</sub> | **357** | 39 | <sub>Rotterdam, NL</sub> |
-| 315 | [Anne Ogborn](https://github.com/Anniepoo) <sub>&#64;Anniepoo</sub> | **356** | 118 | <sub>Enschede, Netherlands</sub> |
+| 313 | [william light](https://github.com/wrl) <sub>&#64;wrl</sub> | **357** | 39 | <sub>Rotterdam, NL</sub> |
+| 314 | [Anne Ogborn](https://github.com/Anniepoo) <sub>&#64;Anniepoo</sub> | **356** | 118 | <sub>Enschede, Netherlands</sub> |
+| 315 | [Bruno Schaatsbergen](https://github.com/bschaatsbergen) <sub>&#64;bschaatsbergen</sub> | **355** | 159 | <sub>Amsterdam, the Netherlands</sub> |
 | 316 | [Marcel van der Veldt](https://github.com/marcelveldt) <sub>&#64;marcelveldt</sub> | **354** | 19 | <sub>Rosmalen, The Netherlands</sub> |
 | 317 | [John Mair](https://github.com/banister) <sub>&#64;banister</sub> | **353** | 77 | <sub>The Hague, Netherlands</sub> |
 | 318 | [Joe Shenouda](https://github.com/joe-shenouda) <sub>&#64;joe-shenouda</sub> | **350** | 21 | <sub>The Netherlands</sub> |

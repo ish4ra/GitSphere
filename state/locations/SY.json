@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:11:10.608Z",
 "terms": {"count":136,"fingerprint":"136:cca53f1b"},
-"termIndex": 15,
-"specIndex": 1,
-"active": null,
+"termIndex": 16,
+"specIndex": 0,
+"active": {"term":"Aleppo","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-19T21:10:55.550Z","stats":{"pages":5}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":174,"pages":143,"accounts":4522},
-"updatedAt": "2026-12-19T13:02:22.850Z"
+"stats": {"requests":180,"pages":149,"accounts":4772},
+"updatedAt": "2026-12-19T21:10:55.550Z"
 }

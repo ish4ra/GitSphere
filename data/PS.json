@@ -5,7 +5,7 @@
 "country": {"code":"PS","name":"Palestine","slug":"palestine"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":75,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":141,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":75,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":141,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTkzMzc0Njg=","name":"responsive-viewer","nameWithOwner":"skmail/responsive-viewer","url":"https://github.com/skmail/responsive-viewer","description":"Responsive Viewer - chrome extension to show multiple screens in one view.","stars":847,"forks":94,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2019-07-28T21:09:40Z","pushedAt":"2025-10-12T08:46:47Z","archived":false,"owner":{"login":"skmail","name":null,"type":"User","url":"https://github.com/skmail","location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODk1NTYyMjY=","name":"headers-css","nameWithOwner":"shadeed/headers-css","url":"https://github.com/shadeed/headers-css","description":"The blueprint HTML and CSS for 17+ website headers","stars":518,"forks":80,"primaryLanguage":"HTML","license":null,"createdAt":"2020-08-22T19:47:35Z","pushedAt":"2020-11-01T10:01:01Z","archived":false,"owner":{"login":"shadeed","name":"Ahmad Shadeed","type":"User","url":"https://github.com/shadeed","location":"Tulkarm, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOK8_UMw","name":"MoviesApp","nameWithOwner":"AhmadShubita/MoviesApp","url":"https://github.com/AhmadShubita/MoviesApp","description":null,"stars":15,"forks":0,"primaryLanguage":"Kotlin","license":{"spdxId":"MIT"},"createdAt":"2023-12-23T13:02:27Z","pushedAt":"2024-04-28T10:56:30Z","archived":false,"owner":{"login":"AhmadShubita","name":"Ahmad Shubita","type":"User","url":"https://github.com/AhmadShubita","location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOPJ0lwQ","name":"Data_Structures_Course","nameWithOwner":"hashimsaffarini/Data_Structures_Course","url":"https://github.com/hashimsaffarini/Data_Structures_Course","description":"Complete Java Data Structures course with custom implementations, problem-solving, and clean examples. Perfect for students and self-learners.","stars":15,"forks":0,"primaryLanguage":"Java","license":null,"createdAt":"2025-07-09T18:47:01Z","pushedAt":"2025-09-08T13:35:11Z","archived":false,"owner":{"login":"hashimsaffarini","name":"Hashim Saffarini","type":"User","url":"https://github.com/hashimsaffarini","location":"Palestine-Tulkarm","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "a63809af9585d156",
-"updatedAt": "2026-12-19T20:53:19.497Z",
+"contentHash": "2ac518b1db6688c0",
+"updatedAt": "2026-12-19T21:28:03.178Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-19T20:53:19.497Z"
+"generatedAt": "2026-12-19T21:28:03.178Z"
 }

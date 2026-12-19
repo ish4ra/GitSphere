@@ -5,7 +5,7 @@
 "country": {"code":"TJ","name":"Tajikistan","slug":"tajikistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1311,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":46,"terms":97,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1311,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":49,"terms":97,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCSZUhQ","login":"abdullokhonz","name":"Abdullokhon Ghaibulloev","url":"https://github.com/abdullokhonz","avatarUrl":"https://avatars.githubusercontent.com/u/153506949?s=80&v=4","followers":423,"publicRepos":23,"location":"Khujand, Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"U_kgDOCIMXqg","login":"RahimovAbdurahmon","name":null,"url":"https://github.com/RahimovAbdurahmon","avatarUrl":"https://avatars.githubusercontent.com/u/142809002?s=80&v=4","followers":267,"publicRepos":24,"location":"Tajikistan, Dushanbe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
@@ -514,9 +514,9 @@
   {"rank":505,"id":"U_kgDOCl8vSg","login":"Sadam-Dev","name":"Sadam","url":"https://github.com/Sadam-Dev","avatarUrl":"https://avatars.githubusercontent.com/u/174010186?s=80&v=4","followers":3,"publicRepos":7,"location":"Taikistan, Dushanbe","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":506,"id":"U_kgDOCViFHw","login":"sharaf8","name":"Sharaf Niyozov","url":"https://github.com/sharaf8","avatarUrl":"https://avatars.githubusercontent.com/u/156796191?s=80&v=4","followers":3,"publicRepos":7,"location":"Vahdat, Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":507,"id":"U_kgDOCgHpeA","login":"farhodshoh","name":"Bahodurzoda","url":"https://github.com/farhodshoh","avatarUrl":"https://avatars.githubusercontent.com/u/167897464?s=80&v=4","followers":3,"publicRepos":6,"location":"dushanbe","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-19"},
-  {"rank":508,"id":"U_kgDOBjeNhw","login":"foxlye","name":null,"url":"https://github.com/foxlye","avatarUrl":"https://avatars.githubusercontent.com/u/104304007?s=80&v=4","followers":3,"publicRepos":6,"location":"Tadjikistan, Dushanbe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
-  {"rank":509,"id":"U_kgDOBYK3IA","login":"levilq","name":"Loiq Amonbekov","url":"https://github.com/levilq","avatarUrl":"https://avatars.githubusercontent.com/u/92452640?s=80&v=4","followers":3,"publicRepos":6,"location":"Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":510,"id":"U_kgDOBilspA","login":"ManuchehrTilloev","name":null,"url":"https://github.com/ManuchehrTilloev","avatarUrl":"https://avatars.githubusercontent.com/u/103378084?s=80&v=4","followers":3,"publicRepos":6,"location":"Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":508,"id":"U_kgDOBjeNhw","login":"foxlye","name":null,"url":"https://github.com/foxlye","avatarUrl":"https://avatars.githubusercontent.com/u/104304007?s=80&v=4","followers":3,"publicRepos":6,"location":"Tadjikistan, Dushanbe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
+  {"rank":509,"id":"U_kgDOBYK3IA","login":"levilq","name":"Loiq Amonbekov","url":"https://github.com/levilq","avatarUrl":"https://avatars.githubusercontent.com/u/92452640?s=80&v=4","followers":3,"publicRepos":6,"location":"Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
+  {"rank":510,"id":"U_kgDOBilspA","login":"ManuchehrTilloev","name":null,"url":"https://github.com/ManuchehrTilloev","avatarUrl":"https://avatars.githubusercontent.com/u/103378084?s=80&v=4","followers":3,"publicRepos":6,"location":"Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":511,"id":"U_kgDOB99ZOQ","login":"Sheakplay","name":"Sheakplay","url":"https://github.com/Sheakplay","avatarUrl":"https://avatars.githubusercontent.com/u/132077881?s=80&v=4","followers":3,"publicRepos":6,"location":"Dushanbe, Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":512,"id":"U_kgDOESlouQ","login":"B-Saidafzalkhon","name":"Saidafzalkhon B.","url":"https://github.com/B-Saidafzalkhon","avatarUrl":"https://avatars.githubusercontent.com/u/287926457?s=80&v=4","followers":3,"publicRepos":5,"location":"Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":513,"id":"MDQ6VXNlcjYwMDcwMTc1","login":"Daler0002","name":"Daler Murodi","url":"https://github.com/Daler0002","avatarUrl":"https://avatars.githubusercontent.com/u/60070175?s=80&v=4","followers":3,"publicRepos":5,"location":"Tajikistan,Khujand","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjY4NDk2MjIy","login":"diyorbek02","name":"RAIS","url":"https://github.com/diyorbek02","avatarUrl":"https://avatars.githubusercontent.com/u/68496222?s=80&v=4","followers":0,"publicRepos":2,"location":"Таджикистан","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":1000,"id":"MDQ6VXNlcjgyODAzMjAw","login":"dusty123ofc","name":"Dusty","url":"https://github.com/dusty123ofc","avatarUrl":"https://avatars.githubusercontent.com/u/82803200?s=80&v=4","followers":0,"publicRepos":2,"location":"Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "ad48fb71c6a9b1f1",
-"updatedAt": "2026-12-19T20:53:19.497Z",
+"contentHash": "d907bf408466d922",
+"updatedAt": "2026-12-19T21:28:03.178Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-19T20:53:19.497Z"
+"generatedAt": "2026-12-19T21:28:03.178Z"
 }

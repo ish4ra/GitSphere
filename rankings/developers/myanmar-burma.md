@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 453</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/IndieCoderMM"><img src="https://avatars.githubusercontent.com/u/72640048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IndieCoderMM"><b>Hein Thant</b></a><br><sub>&#64;IndieCoderMM</sub></td>
-<td align="right"><b>113</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">111</td>
 <td><sub>Myanmar</sub></td>
 </tr>
@@ -1632,30 +1632,30 @@
 | 974 | [Kyaw Xinn Koko](https://github.com/kyawzinkoko) <sub>&#64;kyawzinkoko</sub> | **4** | 20 | <sub>Yangon &gt; Myanmar</sub> |
 | 975 | [Shin Maung Maung](https://github.com/skmetheloper) <sub>&#64;skmetheloper</sub> | **4** | 20 | <sub>Yangon, Myanmar (Burma)</sub> |
 | 976 | [Coding Foxie](https://github.com/Coding-Foxie) <sub>&#64;Coding-Foxie</sub> | **4** | 19 | <sub>Mandalay, Myanmar</sub> |
-| 977 | [Thuta Tun](https://github.com/ctxthuta) <sub>&#64;ctxthuta</sub> | **4** | 19 | <sub>Yangon, Myanmar.</sub> |
-| 978 | [nyilatt99](https://github.com/NyiLatt35) <sub>&#64;NyiLatt35</sub> | **4** | 19 | <sub>Myanmar</sub> |
-| 979 | [Phyo Ei Kyaw](https://github.com/phy097) <sub>&#64;phy097</sub> | **4** | 19 | <sub>Yangon, Myanmar</sub> |
-| 980 | [Thura Moe](https://github.com/ThuraMoe) <sub>&#64;ThuraMoe</sub> | **4** | 19 | <sub>Myanmar</sub> |
-| 981 | [Inky Chalk](https://github.com/thuyamaungg) <sub>&#64;thuyamaungg</sub> | **4** | 19 | <sub>Myanmar</sub> |
-| 982 | [Aung Thurein Tun](https://github.com/attthurein) <sub>&#64;attthurein</sub> | **4** | 18 | <sub>Yangon, Myanmar</sub> |
-| 983 | [Han Lin Khaing](https://github.com/hanlinkhaing) <sub>&#64;hanlinkhaing</sub> | **4** | 18 | <sub>Yangon, Myanmar</sub> |
-| 984 | [Yan Paing Phyo](https://github.com/Remus-git) <sub>&#64;Remus-git</sub> | **4** | 18 | <sub>Myanmar</sub> |
-| 985 | [SoeHtetAung](https://github.com/SHA85) <sub>&#64;SHA85</sub> | **4** | 18 | <sub>Yangon, Myanmar</sub> |
-| 986 | [Honey Htun](https://github.com/HoneyHtun96) <sub>&#64;HoneyHtun96</sub> | **4** | 17 | <sub>Yangon, Myanmar</sub> |
-| 987 | [Kaung Pyae Shan](https://github.com/kaung-pyae-shan) <sub>&#64;kaung-pyae-shan</sub> | **4** | 17 | <sub>Yangon, Myanmar</sub> |
-| 988 | [Kaung Zaw Han (Han)](https://github.com/Kevin-1999-Dev) <sub>&#64;Kevin-1999-Dev</sub> | **4** | 17 | <sub>Myanmar</sub> |
-| 989 | [devzyden](https://github.com/kohtut007) <sub>&#64;kohtut007</sub> | **4** | 17 | <sub>Yangon, Myanmar</sub> |
-| 990 | [Kaung Khant Lin](https://github.com/KoKhant02) <sub>&#64;KoKhant02</sub> | **4** | 17 | <sub>Yangon, Myanmar</sub> |
-| 991 | [Hsu Myat Noe](https://github.com/NoeNoe25) <sub>&#64;NoeNoe25</sub> | **4** | 17 | <sub>Myanmar</sub> |
-| 992 | [SattPaing](https://github.com/SattPaingDtn) <sub>&#64;SattPaingDtn</sub> | **4** | 17 | <sub>Myanmar</sub> |
-| 993 | [Wai Yan Tun Oo](https://github.com/WaiYanTunOo) <sub>&#64;WaiYanTunOo</sub> | **4** | 17 | <sub>Yangon, Myanmar</sub> |
-| 994 | [talachan](https://github.com/talachanmon) <sub>&#64;talachanmon</sub> | **4** | 16 | <sub>Ye, Mon State, Myanmar</sub> |
-| 995 | [YawStar](https://github.com/YawStar) <sub>&#64;YawStar</sub> | **4** | 16 | <sub>Burma (Myanmar)</sub> |
-| 996 | [Htet-Lin-Aung](https://github.com/Htet-Lin-Aung) <sub>&#64;Htet-Lin-Aung</sub> | **4** | 15 | <sub>Myanmar</sub> |
-| 997 | [Khant Nyein Zaw](https://github.com/khantnyeinzaw03) <sub>&#64;khantnyeinzaw03</sub> | **4** | 15 | <sub>Yangon, Myanmar</sub> |
-| 998 | [Zett](https://github.com/kyizet) <sub>&#64;kyizet</sub> | **4** | 15 | <sub>Yangon/Myanmar</sub> |
-| 999 | [Wai Phyo Aung](https://github.com/waiphyoaungitman) <sub>&#64;waiphyoaungitman</sub> | **4** | 15 | <sub>Myanmar</sub> |
-| 1000 | [Aung Khant Kyaw](https://github.com/AKhantKyaw) <sub>&#64;AKhantKyaw</sub> | **4** | 14 | <sub>Myanmar,Mandalay</sub> |
+| 977 | [nyilatt99](https://github.com/NyiLatt35) <sub>&#64;NyiLatt35</sub> | **4** | 19 | <sub>Myanmar</sub> |
+| 978 | [Phyo Ei Kyaw](https://github.com/phy097) <sub>&#64;phy097</sub> | **4** | 19 | <sub>Yangon, Myanmar</sub> |
+| 979 | [Thura Moe](https://github.com/ThuraMoe) <sub>&#64;ThuraMoe</sub> | **4** | 19 | <sub>Myanmar</sub> |
+| 980 | [Inky Chalk](https://github.com/thuyamaungg) <sub>&#64;thuyamaungg</sub> | **4** | 19 | <sub>Myanmar</sub> |
+| 981 | [Aung Thurein Tun](https://github.com/attthurein) <sub>&#64;attthurein</sub> | **4** | 18 | <sub>Yangon, Myanmar</sub> |
+| 982 | [Han Lin Khaing](https://github.com/hanlinkhaing) <sub>&#64;hanlinkhaing</sub> | **4** | 18 | <sub>Yangon, Myanmar</sub> |
+| 983 | [Yan Paing Phyo](https://github.com/Remus-git) <sub>&#64;Remus-git</sub> | **4** | 18 | <sub>Myanmar</sub> |
+| 984 | [SoeHtetAung](https://github.com/SHA85) <sub>&#64;SHA85</sub> | **4** | 18 | <sub>Yangon, Myanmar</sub> |
+| 985 | [Honey Htun](https://github.com/HoneyHtun96) <sub>&#64;HoneyHtun96</sub> | **4** | 17 | <sub>Yangon, Myanmar</sub> |
+| 986 | [Kaung Pyae Shan](https://github.com/kaung-pyae-shan) <sub>&#64;kaung-pyae-shan</sub> | **4** | 17 | <sub>Yangon, Myanmar</sub> |
+| 987 | [Kaung Zaw Han (Han)](https://github.com/Kevin-1999-Dev) <sub>&#64;Kevin-1999-Dev</sub> | **4** | 17 | <sub>Myanmar</sub> |
+| 988 | [devzyden](https://github.com/kohtut007) <sub>&#64;kohtut007</sub> | **4** | 17 | <sub>Yangon, Myanmar</sub> |
+| 989 | [Kaung Khant Lin](https://github.com/KoKhant02) <sub>&#64;KoKhant02</sub> | **4** | 17 | <sub>Yangon, Myanmar</sub> |
+| 990 | [Hsu Myat Noe](https://github.com/NoeNoe25) <sub>&#64;NoeNoe25</sub> | **4** | 17 | <sub>Myanmar</sub> |
+| 991 | [SattPaing](https://github.com/SattPaingDtn) <sub>&#64;SattPaingDtn</sub> | **4** | 17 | <sub>Myanmar</sub> |
+| 992 | [Wai Yan Tun Oo](https://github.com/WaiYanTunOo) <sub>&#64;WaiYanTunOo</sub> | **4** | 17 | <sub>Yangon, Myanmar</sub> |
+| 993 | [talachan](https://github.com/talachanmon) <sub>&#64;talachanmon</sub> | **4** | 16 | <sub>Ye, Mon State, Myanmar</sub> |
+| 994 | [YawStar](https://github.com/YawStar) <sub>&#64;YawStar</sub> | **4** | 16 | <sub>Burma (Myanmar)</sub> |
+| 995 | [Htet-Lin-Aung](https://github.com/Htet-Lin-Aung) <sub>&#64;Htet-Lin-Aung</sub> | **4** | 15 | <sub>Myanmar</sub> |
+| 996 | [Khant Nyein Zaw](https://github.com/khantnyeinzaw03) <sub>&#64;khantnyeinzaw03</sub> | **4** | 15 | <sub>Yangon, Myanmar</sub> |
+| 997 | [Zett](https://github.com/kyizet) <sub>&#64;kyizet</sub> | **4** | 15 | <sub>Yangon/Myanmar</sub> |
+| 998 | [Wai Phyo Aung](https://github.com/waiphyoaungitman) <sub>&#64;waiphyoaungitman</sub> | **4** | 15 | <sub>Myanmar</sub> |
+| 999 | [Aung Khant Kyaw](https://github.com/AKhantKyaw) <sub>&#64;AKhantKyaw</sub> | **4** | 14 | <sub>Myanmar,Mandalay</sub> |
+| 1000 | [Aung Htoo Myat Khaing](https://github.com/AungHtooMyatKhaing) <sub>&#64;AungHtooMyatKhaing</sub> | **4** | 14 | <sub>Yangon, Myanmar</sub> |
 
 </details>
 
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,868 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,867 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

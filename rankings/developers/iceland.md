@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 466</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -626,17 +626,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/kookooclock"><img src="https://avatars.githubusercontent.com/u/276783893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kookooclock"><b>avery / kookoo</b></a><br><sub>&#64;kookooclock</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">1</td>
+<td><sub>ꕀ 𝘥𝘰𝘤𝘬𝘴 → 𝘱𝘢𝘳𝘵𝘺 𝘪𝘴𝘭𝘢𝘯𝘥/𝘳𝘰𝘭𝘦…</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/arnihermann"><img src="https://avatars.githubusercontent.com/u/35656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnihermann"><b>Árni Hermann Reynisson</b></a><br><sub>&#64;arnihermann</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">56</td>
 <td><sub>Reykjavik, Iceland</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/kookooclock"><img src="https://avatars.githubusercontent.com/u/276783893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kookooclock"><b>avery / kookoo</b></a><br><sub>&#64;kookooclock</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">1</td>
-<td><sub>ꕀ 𝘥𝘰𝘤𝘬𝘴 → 𝘱𝘢𝘳𝘵𝘺 𝘪𝘴𝘭𝘢𝘯𝘥/𝘳𝘰𝘭𝘦…</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -914,14 +914,14 @@
 | 272 | [clown &#124; #1 TSN fan](https://github.com/zydrateclown) <sub>&#64;zydrateclown</sub> | **35** | 0 | <sub>Barrel Storage OR party island…</sub> |
 | 273 | [Gunnlaugur Thor Briem](https://github.com/gthb) <sub>&#64;gthb</sub> | **34** | 145 | <sub>Reykjavík, Iceland</sub> |
 | 274 | [vostok](https://github.com/V8ST8K) <sub>&#64;V8ST8K</sub> | **34** | 84 | <sub>Iceland, Reykyavik</sub> |
-| 275 | [boogs](https://github.com/boogsbunny) <sub>&#64;boogsbunny</sub> | **34** | 27 | <sub>Sky Island</sub> |
-| 276 | [Hugi Thordarson](https://github.com/hugithordarson) <sub>&#64;hugithordarson</sub> | **34** | 21 | <sub>Rekjavik, Iceland</sub> |
-| 277 | [X&#95;Yuppe&#95;X](https://github.com/inestaladjadi123-byte) <sub>&#64;inestaladjadi123-byte</sub> | **34** | 0 | <sub>Country human area / sometmies…</sub> |
-| 278 | [kXmb](https://github.com/z33ro-k) <sub>&#64;z33ro-k</sub> | **34** | 0 | <sub>Island of #####</sub> |
-| 279 | [flower&#95;elf](https://github.com/flower-elf) <sub>&#64;flower-elf</sub> | **33** | 69 | <sub>Sky Island</sub> |
-| 280 | [Gísli Kristjánsson](https://github.com/gislik) <sub>&#64;gislik</sub> | **33** | 57 | <sub>Reykjavik, Iceland</sub> |
-| 281 | [ℳιуα](https://github.com/Miyaku) <sub>&#64;Miyaku</sub> | **33** | 45 | <sub>Borneo Island</sub> |
-| 282 | [Arnav Mehta](https://github.com/arnavmehta7) <sub>&#64;arnavmehta7</sub> | **33** | 40 | <sub>Island</sub> |
+| 275 | [Arnav Mehta](https://github.com/arnavmehta7) <sub>&#64;arnavmehta7</sub> | **34** | 40 | <sub>Island</sub> |
+| 276 | [boogs](https://github.com/boogsbunny) <sub>&#64;boogsbunny</sub> | **34** | 27 | <sub>Sky Island</sub> |
+| 277 | [Hugi Thordarson](https://github.com/hugithordarson) <sub>&#64;hugithordarson</sub> | **34** | 21 | <sub>Rekjavik, Iceland</sub> |
+| 278 | [X&#95;Yuppe&#95;X](https://github.com/inestaladjadi123-byte) <sub>&#64;inestaladjadi123-byte</sub> | **34** | 0 | <sub>Country human area / sometmies…</sub> |
+| 279 | [kXmb](https://github.com/z33ro-k) <sub>&#64;z33ro-k</sub> | **34** | 0 | <sub>Island of #####</sub> |
+| 280 | [flower&#95;elf](https://github.com/flower-elf) <sub>&#64;flower-elf</sub> | **33** | 69 | <sub>Sky Island</sub> |
+| 281 | [Gísli Kristjánsson](https://github.com/gislik) <sub>&#64;gislik</sub> | **33** | 57 | <sub>Reykjavik, Iceland</sub> |
+| 282 | [ℳιуα](https://github.com/Miyaku) <sub>&#64;Miyaku</sub> | **33** | 45 | <sub>Borneo Island</sub> |
 | 283 | [Sulaiman Oboody](https://github.com/LSafer) <sub>&#64;LSafer</sub> | **33** | 28 | <sub>Iceland</sub> |
 | 284 | [Kristinn Sigurðsson](https://github.com/kris-sigur) <sub>&#64;kris-sigur</sub> | **33** | 26 | <sub>Iceland</sub> |
 | 285 | [Nia Catlin](https://github.com/ncatlin) <sub>&#64;ncatlin</sub> | **33** | 25 | <sub>Cake-filled grey old island</sub> |

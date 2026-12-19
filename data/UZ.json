@@ -5,7 +5,7 @@
 "country": {"code":"UZ","name":"Uzbekistan","slug":"uzbekistan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":72,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":107,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":72,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":106,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2MzQwOTk3MQ==","name":"nvidia-patch","nameWithOwner":"keylase/nvidia-patch","url":"https://github.com/keylase/nvidia-patch","description":"This patch removes restriction on maximum number of simultaneous NVENC video encoding sessions imposed by Nvidia to consumer-grade GPUs.","stars":4939,"forks":395,"primaryLanguage":"Python","license":null,"createdAt":"2016-07-15T09:30:34Z","pushedAt":"2026-12-17T14:59:50Z","archived":false,"owner":{"login":"keylase","name":"Keylase","type":"User","url":"https://github.com/keylase","location":"Tashkent","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOP4KlIg","name":"ComfyUI_VNCCS","nameWithOwner":"AHEKOT/ComfyUI_VNCCS","url":"https://github.com/AHEKOT/ComfyUI_VNCCS","description":"Visual Novel Character Creation Suite is a comprehensive tool for creating character sprites for visual novels. It allows you to create unique characters with…","stars":1845,"forks":121,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2025-09-27T22:45:45Z","pushedAt":"2026-12-16T15:39:21Z","archived":false,"owner":{"login":"AHEKOT","name":"MiuProject","type":"User","url":"https://github.com/AHEKOT","location":"Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOQLLvHw","name":"iPortfolio","nameWithOwner":"CodeAcademic/iPortfolio","url":"https://github.com/CodeAcademic/iPortfolio","description":null,"stars":72,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2025-10-29T04:43:04Z","pushedAt":"2025-10-29T06:52:58Z","archived":false,"owner":{"login":"CodeAcademic","name":"Jaloliddin Mamarasulov","type":"User","url":"https://github.com/CodeAcademic","location":"Tashkent","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-18"},
   {"rank":100,"id":"R_kgDOSOltgg","name":"MoviApp","nameWithOwner":"CodeAcademic/MoviApp","url":"https://github.com/CodeAcademic/MoviApp","description":null,"stars":72,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2026-04-28T06:40:56Z","pushedAt":"2026-04-28T06:48:35Z","archived":false,"owner":{"login":"CodeAcademic","name":"Jaloliddin Mamarasulov","type":"User","url":"https://github.com/CodeAcademic","location":"Tashkent","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "7a2867073e8e3464",
-"updatedAt": "2026-12-19T20:53:19.497Z",
+"contentHash": "98b7b32eaf508053",
+"updatedAt": "2026-12-19T21:28:03.178Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-19T20:53:19.497Z"
+"generatedAt": "2026-12-19T21:28:03.178Z"
 }
