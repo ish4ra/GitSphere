@@ -5,7 +5,7 @@
 "country": {"code":"PA","name":"Panama","slug":"panama"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1508,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":81,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1508,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":23,"terms":81,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBag1PQ","login":"alebeta06","name":"Alejandro Betancourt","url":"https://github.com/alebeta06","avatarUrl":"https://avatars.githubusercontent.com/u/94909757?s=80&v=4","followers":352,"publicRepos":65,"location":"Panamá","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"U_kgDOCAMAjQ","login":"AvaoCore","name":"Avao Foundation - Core","url":"https://github.com/AvaoCore","avatarUrl":"https://avatars.githubusercontent.com/u/134414477?s=80&v=4","followers":224,"publicRepos":7,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
@@ -305,7 +305,7 @@
   {"rank":296,"id":"U_kgDOB74GZQ","login":"Tykillita","name":"Rubén","url":"https://github.com/Tykillita","avatarUrl":"https://avatars.githubusercontent.com/u/129893989?s=80&v=4","followers":6,"publicRepos":13,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":297,"id":"MDQ6VXNlcjE0NDgzMzE=","login":"NOD507","name":"Nodier Torres","url":"https://github.com/NOD507","avatarUrl":"https://avatars.githubusercontent.com/u/1448331?s=80&v=4","followers":6,"publicRepos":11,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":298,"id":"MDQ6VXNlcjY3MjAzNjE2","login":"JLH2593","name":"Jorge Herrera","url":"https://github.com/JLH2593","avatarUrl":"https://avatars.githubusercontent.com/u/67203616?s=80&v=4","followers":6,"publicRepos":10,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
-  {"rank":299,"id":"MDQ6VXNlcjU2ODE0Mjk1","login":"joselbrown","name":"Jose Brown","url":"https://github.com/joselbrown","avatarUrl":"https://avatars.githubusercontent.com/u/56814295?s=80&v=4","followers":6,"publicRepos":10,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":299,"id":"MDQ6VXNlcjU2ODE0Mjk1","login":"joselbrown","name":"Jose Brown","url":"https://github.com/joselbrown","avatarUrl":"https://avatars.githubusercontent.com/u/56814295?s=80&v=4","followers":6,"publicRepos":10,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":300,"id":"MDQ6VXNlcjE0MzM5Njk5","login":"JuanBGonzalez","name":"Juan B Gonzalez M","url":"https://github.com/JuanBGonzalez","avatarUrl":"https://avatars.githubusercontent.com/u/14339699?s=80&v=4","followers":6,"publicRepos":10,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":301,"id":"MDQ6VXNlcjgyMzMxNjYw","login":"NikolaiGuerra25","name":"Nikolai Guerra","url":"https://github.com/NikolaiGuerra25","avatarUrl":"https://avatars.githubusercontent.com/u/82331660?s=80&v=4","followers":6,"publicRepos":10,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":302,"id":"MDQ6VXNlcjEzOTk1Mw==","login":"arjona","name":"Ariel Arjona","url":"https://github.com/arjona","avatarUrl":"https://avatars.githubusercontent.com/u/139953?s=80&v=4","followers":6,"publicRepos":7,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjEwNjkxMzI3","login":"Liliapp","name":"Lilia App","url":"https://github.com/Liliapp","avatarUrl":"https://avatars.githubusercontent.com/u/10691327?s=80&v=4","followers":1,"publicRepos":0,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"U_kgDOEJX-xg","login":"liz352","name":"Liz Delgado","url":"https://github.com/liz352","avatarUrl":"https://avatars.githubusercontent.com/u/278265542?s=80&v=4","followers":1,"publicRepos":0,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "cb0d908239fbc0e5",
-"updatedAt": "2026-12-19T12:42:21.523Z",
+"contentHash": "ad3e44bbcf742b29",
+"updatedAt": "2026-12-19T13:21:13.105Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-19T12:42:21.523Z"
+"generatedAt": "2026-12-19T13:21:13.105Z"
 }

@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/waterlou"><img src="https://avatars.githubusercontent.com/u/68549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waterlou"><b>Water Lou</b></a><br><sub>&#64;waterlou · 80 followers</sub></td>
+<td><a href="https://github.com/waterlou"><img src="https://avatars.githubusercontent.com/u/68549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waterlou"><b>Water Lou</b></a><br><sub>&#64;waterlou · 79 followers</sub></td>
 <td align="right"><b>1,715</b></td>
 <td align="right">1,692</td>
 <td align="right">1</td>

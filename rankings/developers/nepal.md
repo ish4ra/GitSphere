@@ -737,12 +737,12 @@
 | 103 | [Bibek Panthi](https://github.com/bpanthi977) <sub>&#64;bpanthi977</sub> | **152** | 76 | <sub>Nepal</sub> |
 | 104 | [Sujan Subedi](https://github.com/sujansubedi89) <sub>&#64;sujansubedi89</sub> | **150** | 26 | <sub>Nepal</sub> |
 | 105 | [Binit Acharya](https://github.com/BinitAcharya7) <sub>&#64;BinitAcharya7</sub> | **150** | 22 | <sub>Kathmandu, Nepal</sub> |
-| 106 | [Kshitij](https://github.com/kshitijrajsharma) <sub>&#64;kshitijrajsharma</sub> | **149** | 156 | <sub>Pokhara,Nepal</sub> |
-| 107 | [suman-kumar-goit](https://github.com/suman-goit) <sub>&#64;suman-goit</sub> | **147** | 13 | <sub>nepal</sub> |
+| 106 | [suman-kumar-goit](https://github.com/suman-goit) <sub>&#64;suman-goit</sub> | **150** | 13 | <sub>nepal</sub> |
+| 107 | [Kshitij](https://github.com/kshitijrajsharma) <sub>&#64;kshitijrajsharma</sub> | **149** | 156 | <sub>Pokhara,Nepal</sub> |
 | 108 | [Nirmal Dahal - #Nittam](https://github.com/TheNittam) <sub>&#64;TheNittam</sub> | **147** | 7 | <sub>Kathmandu, Nepal</sub> |
 | 109 | [Adarsha Acharya](https://github.com/adarshaacharya) <sub>&#64;adarshaacharya</sub> | **145** | 70 | <sub>Kathmandu, Nepal</sub> |
 | 110 | [Pratish Shrestha](https://github.com/pratishshr) <sub>&#64;pratishshr</sub> | **144** | 59 | <sub>Kathmandu, Nepal</sub> |
-| 111 | [Akash Adhikari](https://github.com/akashadhikari) <sub>&#64;akashadhikari</sub> | **143** | 115 | <sub>Nepal</sub> |
+| 111 | [Akash Adhikari](https://github.com/akashadhikari) <sub>&#64;akashadhikari</sub> | **143** | 114 | <sub>Nepal</sub> |
 | 112 | [Aashish Karki](https://github.com/Aashish079) <sub>&#64;Aashish079</sub> | **143** | 78 | <sub>Lalitpur, Kathmandu</sub> |
 | 113 | [Er. Shiva K. Shrestha](https://github.com/ErSKS) <sub>&#64;ErSKS</sub> | **142** | 115 | <sub>Libali, Bhaktapur, Nepal</sub> |
 | 114 | [Prashant Subedi](https://github.com/prashantsubedii) <sub>&#64;prashantsubedii</sub> | **142** | 13 | <sub>Chitwan, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,096 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,106 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

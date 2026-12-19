@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 587</sub></a> |
+| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/craftzdog"><img src="https://avatars.githubusercontent.com/u/1332805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craftzdog"><b>Takuya Matsuyama</b></a><br><sub>&#64;craftzdog</sub></td>
-<td align="right"><b>11,855</b></td>
+<td align="right"><b>11,853</b></td>
 <td align="right">172</td>
 <td><sub>Osaka, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/XiaomingX"><img src="https://avatars.githubusercontent.com/u/5387930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XiaomingX"><b>Y11</b></a><br><sub>&#64;XiaomingX</sub></td>
-<td align="right"><b>11,422</b></td>
+<td align="right"><b>11,423</b></td>
 <td align="right">63</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/mattatz"><img src="https://avatars.githubusercontent.com/u/1085910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattatz"><b>Masatatsu Nakamura</b></a><br><sub>&#64;mattatz</sub></td>
-<td align="right"><b>1,397</b></td>
+<td align="right"><b>1,398</b></td>
 <td align="right">93</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -1440,10 +1440,10 @@
 | 782 | [sakikomikado](https://github.com/komietty) <sub>&#64;komietty</sub> | **279** | 15 | <sub>Tokyo</sub> |
 | 783 | [kaizen&#95;nagoya](https://github.com/kaizen-nagoya) <sub>&#64;kaizen-nagoya</sub> | **278** | 82 | <sub>Nagoya, Japan</sub> |
 | 784 | [Joe Zou](https://github.com/zouyx) <sub>&#64;zouyx</sub> | **278** | 64 | <sub>Japan</sub> |
-| 785 | [Hibariya](https://github.com/hibariya) <sub>&#64;hibariya</sub> | **277** | 120 | <sub>Tokyo, Japan</sub> |
-| 786 | [Masayuki Iwai](https://github.com/miyabi) <sub>&#64;miyabi</sub> | **277** | 68 | <sub>Tokyo</sub> |
-| 787 | [Suresh Murali](https://github.com/sureshmurali) <sub>&#64;sureshmurali</sub> | **277** | 16 | <sub>Tokyo, Japan</sub> |
-| 788 | [xor](https://github.com/xororz) <sub>&#64;xororz</sub> | **277** | 15 | <sub>秋葉原</sub> |
+| 785 | [xor](https://github.com/xororz) <sub>&#64;xororz</sub> | **278** | 15 | <sub>秋葉原</sub> |
+| 786 | [Hibariya](https://github.com/hibariya) <sub>&#64;hibariya</sub> | **277** | 120 | <sub>Tokyo, Japan</sub> |
+| 787 | [Masayuki Iwai](https://github.com/miyabi) <sub>&#64;miyabi</sub> | **277** | 68 | <sub>Tokyo</sub> |
+| 788 | [Suresh Murali](https://github.com/sureshmurali) <sub>&#64;sureshmurali</sub> | **277** | 16 | <sub>Tokyo, Japan</sub> |
 | 789 | [sakai taigo](https://github.com/sakai1250) <sub>&#64;sakai1250</sub> | **276** | 31 | <sub>Japan-Aichi</sub> |
 | 790 | [Hiroyuki Sato](https://github.com/shspage) <sub>&#64;shspage</sub> | **276** | 13 | <sub>Tokyo</sub> |
 | 791 | [inori](https://github.com/lnkiai) <sub>&#64;lnkiai</sub> | **276** | 5 | <sub>Japan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,254 attributed developers are tracked; the cutoff is 229 followers.
+- Organizations are excluded. 2,256 attributed developers are tracked; the cutoff is 229 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

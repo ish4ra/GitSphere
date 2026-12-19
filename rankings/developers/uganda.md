@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/keithndiema"><img src="https://avatars.githubusercontent.com/u/226254351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithndiema"><b>Keith Ndiema</b></a><br><sub>&#64;keithndiema</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">7</td>
 <td><sub>Uganda</sub></td>
 </tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,740 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,752 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 562</sub></a> |
+| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 563</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/amitshekhariitbhu"><img src="https://avatars.githubusercontent.com/u/9877145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amitshekhariitbhu"><b>AMIT SHEKHAR</b></a><br><sub>&#64;amitshekhariitbhu</sub></td>
-<td align="right"><b>9,125</b></td>
+<td align="right"><b>9,126</b></td>
 <td align="right">67</td>
 <td><sub>Bangalore, India</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/jaiswaladi246"><img src="https://avatars.githubusercontent.com/u/32607172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaiswaladi246"><b>Aditya Jaiswal</b></a><br><sub>&#64;jaiswaladi246</sub></td>
-<td align="right"><b>4,865</b></td>
+<td align="right"><b>4,866</b></td>
 <td align="right">91</td>
 <td><sub>Gurgaon</sub></td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/aryashah2k"><img src="https://avatars.githubusercontent.com/u/73865728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aryashah2k"><b>Arya Shah</b></a><br><sub>&#64;aryashah2k</sub></td>
-<td align="right"><b>2,770</b></td>
+<td align="right"><b>2,773</b></td>
 <td align="right">110</td>
 <td><sub>Mumbai, India</sub></td>
 </tr>
@@ -833,7 +833,7 @@
 | 199 | [Pranav Lathigara](https://github.com/pranavlathigara) <sub>&#64;pranavlathigara</sub> | **1,369** | 1,453 | <sub>Rajkot</sub> |
 | 200 | [Aditya Duggirala](https://github.com/adityalenova) <sub>&#64;adityalenova</sub> | **1,368** | 13 | <sub>Hyderabad,India</sub> |
 | 201 | [Mohit Kumar](https://github.com/kinghacker0) <sub>&#64;kinghacker0</sub> | **1,361** | 27 | <sub>India</sub> |
-| 202 | [Samir Paul](https://github.com/SamirPaulb) <sub>&#64;SamirPaulb</sub> | **1,356** | 18 | <sub>Bengaluru, Karnataka, India</sub> |
+| 202 | [Samir Paul](https://github.com/SamirPaulb) <sub>&#64;SamirPaulb</sub> | **1,355** | 18 | <sub>Bengaluru, Karnataka, India</sub> |
 | 203 | [Suraj Kushwah](https://github.com/bugswriter) <sub>&#64;bugswriter</sub> | **1,347** | 92 | <sub>India</sub> |
 | 204 | [Ravi Shankar](https://github.com/ravdy) <sub>&#64;ravdy</sub> | **1,336** | 134 | <sub>Bangalore</sub> |
 | 205 | [Kaiwalya Koparkar](https://github.com/kaiwalyakoparkar) <sub>&#64;kaiwalyakoparkar</sub> | **1,334** | 228 | <sub>Nashik, India</sub> |
@@ -1345,10 +1345,10 @@
 | 695 | [Pulkit Aggarwal](https://github.com/aggarwalpulkit596) <sub>&#64;aggarwalpulkit596</sub> | **515** | 137 | <sub>New Delhi</sub> |
 | 696 | [Sudhanshu Ambastha](https://github.com/Sudhanshu-Ambastha) <sub>&#64;Sudhanshu-Ambastha</sub> | **515** | 124 | <sub>India</sub> |
 | 697 | [Saurabh Kumar](https://github.com/theskumar) <sub>&#64;theskumar</sub> | **515** | 83 | <sub>New Delhi, India</sub> |
-| 698 | [Abhishek Keshri](https://github.com/2KAbhishek) <sub>&#64;2KAbhishek</sub> | **514** | 263 | <sub>Rampurhat, West Bengal, India</sub> |
-| 699 | [Meet B](https://github.com/Coding-Meet) <sub>&#64;Coding-Meet</sub> | **514** | 137 | <sub>India</sub> |
-| 700 | [Sumanth](https://github.com/Sumanth077) <sub>&#64;Sumanth077</sub> | **514** | 80 | <sub>India</sub> |
-| 701 | [Anurag Singh](https://github.com/anuragsinghbam) <sub>&#64;anuragsinghbam</sub> | **514** | 78 | <sub>Bangalore, Karnataka</sub> |
+| 698 | [Meet B](https://github.com/Coding-Meet) <sub>&#64;Coding-Meet</sub> | **514** | 137 | <sub>India</sub> |
+| 699 | [Sumanth](https://github.com/Sumanth077) <sub>&#64;Sumanth077</sub> | **514** | 80 | <sub>India</sub> |
+| 700 | [Anurag Singh](https://github.com/anuragsinghbam) <sub>&#64;anuragsinghbam</sub> | **514** | 78 | <sub>Bangalore, Karnataka</sub> |
+| 701 | [Abhishek Keshri](https://github.com/2KAbhishek) <sub>&#64;2KAbhishek</sub> | **513** | 263 | <sub>Rampurhat, West Bengal, India</sub> |
 | 702 | [Vivek Rajendran](https://github.com/vividvilla) <sub>&#64;vividvilla</sub> | **512** | 77 | <sub>Bengaluru</sub> |
 | 703 | [Rajeev N Bharshetty](https://github.com/rShetty) <sub>&#64;rShetty</sub> | **512** | 41 | <sub>Bangalore</sub> |
 | 704 | [Mohit Sehrawat](https://github.com/m-sehrawat) <sub>&#64;m-sehrawat</sub> | **512** | 21 | <sub>Delhi, India</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,410 attributed developers are tracked; the cutoff is 404 followers.
+- Organizations are excluded. 2,412 attributed developers are tracked; the cutoff is 404 followers.
 - **Location discovery:** term 0 of 184 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

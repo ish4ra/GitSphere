@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 472</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 473</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -403,8 +403,8 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/netxms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netxms/netxms"><b>netxms/netxms</b></a><br><sub>NetXMS - Open Source network and infrastructure monitoring and management</sub></td>
-<td align="right"><b>441</b></td>
-<td align="right">90</td>
+<td align="right"><b>442</b></td>
+<td align="right">93</td>
 <td>C++</td>
 </tr>
 <tr>

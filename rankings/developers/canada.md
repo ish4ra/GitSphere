@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 634</sub></a> |
+| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 635</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/graydon"><img src="https://avatars.githubusercontent.com/u/14097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/graydon"><b>Graydon Hoare</b></a><br><sub>&#64;graydon</sub></td>
-<td align="right"><b>8,130</b></td>
+<td align="right"><b>8,132</b></td>
 <td align="right">620</td>
 <td><sub>Vancouver, BC</sub></td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/mor10"><img src="https://avatars.githubusercontent.com/u/1132200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mor10"><b>Morten Rand-Hendriksen</b></a><br><sub>&#64;mor10</sub></td>
-<td align="right"><b>1,816</b></td>
+<td align="right"><b>1,815</b></td>
 <td align="right">146</td>
 <td><sub>Burnaby, BC</sub></td>
 </tr>
@@ -957,7 +957,7 @@
 | 315 | [CaiCai](https://github.com/hi-caicai) <sub>&#64;hi-caicai</sub> | **674** | 7 | <sub>Canada</sub> |
 | 316 | [Jeremiah Senkpiel](https://github.com/Fishrock123) <sub>&#64;Fishrock123</sub> | **673** | 211 | <sub>North Okanagan, BC</sub> |
 | 317 | [ujihisa](https://github.com/ujihisa) <sub>&#64;ujihisa</sub> | **671** | 406 | <sub>Vancouver, Canada</sub> |
-| 318 | [Alex Suraci](https://github.com/vito) <sub>&#64;vito</sub> | **671** | 290 | <sub>Toronto, ON</sub> |
+| 318 | [Alex Suraci](https://github.com/vito) <sub>&#64;vito</sub> | **670** | 290 | <sub>Toronto, ON</sub> |
 | 319 | [LI Daobing](https://github.com/lidaobing) <sub>&#64;lidaobing</sub> | **668** | 127 | <sub>Burnaby, BC, Canada</sub> |
 | 320 | [David Churchill](https://github.com/davechurchill) <sub>&#64;davechurchill</sub> | **668** | 22 | <sub>Newfoundland, Canada</sub> |
 | 321 | [Dr. Loonies](https://github.com/losingloonies) <sub>&#64;losingloonies</sub> | **661** | 3 | <sub>Canada</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,311 attributed developers are tracked; the cutoff is 256 followers.
+- Organizations are excluded. 2,312 attributed developers are tracked; the cutoff is 256 followers.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

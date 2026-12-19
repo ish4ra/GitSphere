@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 553</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 554</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -782,10 +782,10 @@
 | 148 | [Giorgos Sfikas](https://github.com/sfikas) <sub>&#64;sfikas</sub> | **154** | 47 | <sub>Athens, Greece</sub> |
 | 149 | [Sergios Karagiannakos](https://github.com/SergiosKar) <sub>&#64;SergiosKar</sub> | **154** | 43 | <sub>Athens, Greece</sub> |
 | 150 | [Hlöðver Sigurðsson](https://github.com/hlolli) <sub>&#64;hlolli</sub> | **152** | 160 | <sub>Athens Greece</sub> |
-| 151 | [Panagiotis Vryonis](https://github.com/vrypan) <sub>&#64;vrypan</sub> | **151** | 112 | <sub>Athens, Greece</sub> |
+| 151 | [Panagiotis Vryonis](https://github.com/vrypan) <sub>&#64;vrypan</sub> | **151** | 113 | <sub>Athens, Greece</sub> |
 | 152 | [petrostrak](https://github.com/petrostrak) <sub>&#64;petrostrak</sub> | **150** | 230 | <sub>Athens, Greece</sub> |
 | 153 | [Nick Palladinos](https://github.com/palladin) <sub>&#64;palladin</sub> | **148** | 46 | <sub>Greece</sub> |
-| 154 | [GFOSS Developers](https://github.com/ellakdev) <sub>&#64;ellakdev</sub> | **148** | 17 | <sub>Athens, Greece</sub> |
+| 154 | [GFOSS Developers](https://github.com/ellakdev) <sub>&#64;ellakdev</sub> | **147** | 17 | <sub>Athens, Greece</sub> |
 | 155 | [Pierros Papadeas](https://github.com/ppapadeas) <sub>&#64;ppapadeas</sub> | **146** | 94 | <sub>Athens, Greece</sub> |
 | 156 | [Alchemy](https://github.com/AlchemyTweaks) <sub>&#64;AlchemyTweaks</sub> | **145** | 10 | <sub>Greece</sub> |
 | 157 | [Antonis Kalipetis](https://github.com/akalipetis) <sub>&#64;akalipetis</sub> | **144** | 118 | <sub>Athens, Greece</sub> |

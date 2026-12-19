@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Mubder"><img src="https://avatars.githubusercontent.com/u/46130504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubder"><b>Mubder Alfaris</b></a><br><sub>&#64;Mubder</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">3</td>
+<td align="right"><b>149</b></td>
+<td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>

@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>79,650 contributors ranked · 250 countries with results</sub>
+<sub>79,771 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -113,7 +113,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>334,314</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>118,886</b> | 🇧🇷 <a href="./rankings/developers/brazil.md">Brazil</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>110,771</b> | 🇸🇬 <a href="./rankings/developers/singapore.md">Singapore</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,236</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,239</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/12994887?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peng-zhihui"><b>稚晖</b></a> <sub>&#64;peng-zhihui</sub> | <b>87,848</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/5550850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a> <sub>&#64;bradtraversy</sub> | <b>76,806</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/66577?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JakeWharton"><b>Jake Wharton</b></a> <sub>&#64;JakeWharton</sub> | <b>68,862</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
@@ -136,7 +136,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | 7 | <img src="https://avatars.githubusercontent.com/u/40143?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ptarjan"><b>Paul Tarjan</b></a> <sub>&#64;ptarjan</sub> | <b>192,586</b> | 🇨🇦 <a href="./rankings/contributors/canada.md">Canada</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/26280046?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kjuulh"><b>Kasper Juul Hermansen</b></a> <sub>&#64;kjuulh</sub> | <b>186,125</b> | 🇩🇰 <a href="./rankings/contributors/denmark.md">Denmark</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/86390213?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/0x15BA88FF"><b>Cyan.dev</b></a> <sub>&#64;0x15BA88FF</sub> | <b>174,598</b> | 🇬🇭 <a href="./rankings/contributors/ghana.md">Ghana</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/56532938?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Abdlrrahman"><b>Abdlrrahman Shibani</b></a> <sub>&#64;Abdlrrahman</sub> | <b>162,849</b> | 🇱🇾 <a href="./rankings/contributors/libya.md">Libya</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/31034706?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/altinsoft"><b>AltinSoft Information Technologies</b></a> <sub>&#64;altinsoft</sub> | <b>165,270</b> | 🇹🇷 <a href="./rankings/contributors/turkiye.md">Türkiye</a> |
 
 <sub><a href="./rankings/global/contributors.md">Top 100 →</a> &nbsp;·&nbsp; <a href="./rankings/global/contributors-by-pull-requests.md">by pull requests</a> &nbsp;·&nbsp; <a href="./rankings/global/contributors-by-reviews.md">by code reviews</a></sub>
 
@@ -162,7 +162,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | Ranking | 🟢 Published | 🟡 Provisional | 🔵 Building | 🟠 Stale | ⚪ No attributable results | 🔴 Blocked | Total |
 | :-- | --: | --: | --: | --: | --: | --: | --: |
 | Top Repositories | 139 | 111 | 0 | 0 | 0 | 0 | 250 |
-| Top Developers | 116 | 134 | 0 | 0 | 0 | 0 | 250 |
+| Top Developers | 117 | 133 | 0 | 0 | 0 | 0 | 250 |
 | Top Contributors | 88 | 162 | 0 | 0 | 0 | 0 | 250 |
 
 Every country has exactly one status per ranking. **Published** means coverage was established by the scans; **Provisional** rankings are verified results while deeper discovery continues. Nothing is presented as complete unless the scan establishes it.

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 446</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 447</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AShujiao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AShujiao/vscode-background-cover"><b>AShujiao/vscode-background-cover</b></a><br><sub>vscode扩展，添加一张你喜欢的图片铺满整个vscode ..</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>470</b></td>
 <td align="right">45</td>
 <td>HTML</td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/LSafer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LSafer/edgeseek"><b>LSafer/edgeseek</b></a><br><sub>The Source Code of Edge Seek</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>444</b></td>
 <td align="right">22</td>
 <td>Kotlin</td>
 </tr>

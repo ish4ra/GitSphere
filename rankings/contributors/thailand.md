@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 529</sub> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 530</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>529</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;479k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>530</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;479k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
 
 </div>
 
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/anoochit"><img src="https://avatars.githubusercontent.com/u/1182518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anoochit"><b>Anuchit Chalothorn</b></a><br><sub>&#64;anoochit · 146 followers</sub></td>
+<td><a href="https://github.com/anoochit"><img src="https://avatars.githubusercontent.com/u/1182518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anoochit"><b>Anuchit Chalothorn</b></a><br><sub>&#64;anoochit · 144 followers</sub></td>
 <td align="right"><b>1,383</b></td>
 <td align="right">1,339</td>
 <td align="right">2</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–529
+### Ranks 101–530
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,39 +1346,40 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–529</b></summary>
+<summary><b>Ranks 501–530</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 501 | [Nattaphoom Chaipreecha](https://github.com/attomos) <sub>&#64;attomos</sub> | **3** | 0 | 0 | 0 | 1 |
 | 502 | [Anak Mirasing](https://github.com/igroomgrim) <sub>&#64;igroomgrim</sub> | **3** | 0 | 1 | 0 | 0 |
 | 503 | [Shahidul Islam](https://github.com/zeromsi) <sub>&#64;zeromsi</sub> | **3** | 0 | 0 | 0 | 0 |
-| 504 | [Ratchaphon Hinsui](https://github.com/Ratchaphon1412) <sub>&#64;Ratchaphon1412</sub> | **2** | 2 | 0 | 0 | 0 |
-| 505 | [Kotchaphan Muangsan](https://github.com/WeRockStar) <sub>&#64;WeRockStar</sub> | **2** | 1 | 0 | 0 | 1 |
-| 506 | [Sethanant Pipatpakorn](https://github.com/thetkpark) <sub>&#64;thetkpark</sub> | **2** | 1 | 0 | 0 | 0 |
-| 507 | [Makkhawan Voraboot](https://github.com/itoonx) <sub>&#64;itoonx</sub> | **2** | 1 | 0 | 0 | 0 |
-| 508 | [Junlapong L.](https://github.com/junlapong) <sub>&#64;junlapong</sub> | **2** | 1 | 1 | 0 | 0 |
-| 509 | [Jamie Lennox](https://github.com/jamielennox) <sub>&#64;jamielennox</sub> | **2** | 1 | 0 | 0 | 1 |
-| 510 | [Joe](https://github.com/Joe-joey1) <sub>&#64;Joe-joey1</sub> | **2** | 1 | 0 | 0 | 0 |
-| 511 | [Phonpitak Amornlerdlittichai](https://github.com/HEEPOKE) <sub>&#64;HEEPOKE</sub> | **2** | 1 | 1 | 0 | 0 |
-| 512 | [safesuk](https://github.com/b5710546232) <sub>&#64;b5710546232</sub> | **2** | 0 | 0 | 0 | 0 |
-| 513 | [Wasin Wongkum](https://github.com/kkmonster) <sub>&#64;kkmonster</sub> | **2** | 0 | 0 | 0 | 0 |
-| 514 | [Tiravat (TO) Assavapokee](https://github.com/tiravata) <sub>&#64;tiravata</sub> | **2** | 0 | 0 | 0 | 0 |
-| 515 | [Sarayu.Noo](https://github.com/kingland) <sub>&#64;kingland</sub> | **2** | 0 | 0 | 0 | 0 |
-| 516 | [Arkom Thaicharoen](https://github.com/artchula) <sub>&#64;artchula</sub> | **2** | 0 | 0 | 0 | 0 |
-| 517 | [Casey Flynn](https://github.com/cflynn07) <sub>&#64;cflynn07</sub> | **1** | 1 | 0 | 0 | 0 |
-| 518 | [Boy Chawin](https://github.com/boychawin) <sub>&#64;boychawin</sub> | **1** | 1 | 0 | 0 | 0 |
-| 519 | [Mariepatek Dedeers](https://github.com/marie1st) <sub>&#64;marie1st</sub> | **1** | 1 | 0 | 0 | 0 |
-| 520 | [Jean Jordaan](https://github.com/jean) <sub>&#64;jean</sub> | **1** | 0 | 0 | 0 | 0 |
-| 521 | [poonsht](https://github.com/aslupin) <sub>&#64;aslupin</sub> | **1** | 0 | 1 | 0 | 0 |
-| 522 | [Warodom Khamphanchai](https://github.com/kwarodom) <sub>&#64;kwarodom</sub> | **1** | 0 | 0 | 0 | 0 |
-| 523 | [fightcodejulia](https://github.com/juzdepom) <sub>&#64;juzdepom</sub> | **1** | 0 | 0 | 0 | 0 |
-| 524 | [s.dim](https://github.com/vernomcrp) <sub>&#64;vernomcrp</sub> | **1** | 0 | 0 | 0 | 0 |
-| 525 | [Pakinwet Saksamerprom](https://github.com/Pakinwet) <sub>&#64;Pakinwet</sub> | **1** | 0 | 0 | 0 | 0 |
-| 526 | [devRabbiz](https://github.com/devRabbiz) <sub>&#64;devRabbiz</sub> | **1** | 0 | 0 | 0 | 0 |
-| 527 | [JantapaBH](https://github.com/jantapabh) <sub>&#64;jantapabh</sub> | **1** | 0 | 0 | 0 | 0 |
-| 528 | [Parkpoom Pongsawat](https://github.com/parkpoomd) <sub>&#64;parkpoomd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 529 | [Chanon Sae-lee](https://github.com/yong0011) <sub>&#64;yong0011</sub> | **1** | 0 | 0 | 0 | 0 |
+| 504 | [Jackie](https://github.com/jakkraphan) <sub>&#64;jakkraphan</sub> | **3** | 0 | 0 | 0 | 0 |
+| 505 | [Ratchaphon Hinsui](https://github.com/Ratchaphon1412) <sub>&#64;Ratchaphon1412</sub> | **2** | 2 | 0 | 0 | 0 |
+| 506 | [Kotchaphan Muangsan](https://github.com/WeRockStar) <sub>&#64;WeRockStar</sub> | **2** | 1 | 0 | 0 | 1 |
+| 507 | [Sethanant Pipatpakorn](https://github.com/thetkpark) <sub>&#64;thetkpark</sub> | **2** | 1 | 0 | 0 | 0 |
+| 508 | [Makkhawan Voraboot](https://github.com/itoonx) <sub>&#64;itoonx</sub> | **2** | 1 | 0 | 0 | 0 |
+| 509 | [Junlapong L.](https://github.com/junlapong) <sub>&#64;junlapong</sub> | **2** | 1 | 1 | 0 | 0 |
+| 510 | [Jamie Lennox](https://github.com/jamielennox) <sub>&#64;jamielennox</sub> | **2** | 1 | 0 | 0 | 1 |
+| 511 | [Joe](https://github.com/Joe-joey1) <sub>&#64;Joe-joey1</sub> | **2** | 1 | 0 | 0 | 0 |
+| 512 | [Phonpitak Amornlerdlittichai](https://github.com/HEEPOKE) <sub>&#64;HEEPOKE</sub> | **2** | 1 | 1 | 0 | 0 |
+| 513 | [safesuk](https://github.com/b5710546232) <sub>&#64;b5710546232</sub> | **2** | 0 | 0 | 0 | 0 |
+| 514 | [Wasin Wongkum](https://github.com/kkmonster) <sub>&#64;kkmonster</sub> | **2** | 0 | 0 | 0 | 0 |
+| 515 | [Tiravat (TO) Assavapokee](https://github.com/tiravata) <sub>&#64;tiravata</sub> | **2** | 0 | 0 | 0 | 0 |
+| 516 | [Sarayu.Noo](https://github.com/kingland) <sub>&#64;kingland</sub> | **2** | 0 | 0 | 0 | 0 |
+| 517 | [Arkom Thaicharoen](https://github.com/artchula) <sub>&#64;artchula</sub> | **2** | 0 | 0 | 0 | 0 |
+| 518 | [Casey Flynn](https://github.com/cflynn07) <sub>&#64;cflynn07</sub> | **1** | 1 | 0 | 0 | 0 |
+| 519 | [Boy Chawin](https://github.com/boychawin) <sub>&#64;boychawin</sub> | **1** | 1 | 0 | 0 | 0 |
+| 520 | [Mariepatek Dedeers](https://github.com/marie1st) <sub>&#64;marie1st</sub> | **1** | 1 | 0 | 0 | 0 |
+| 521 | [Jean Jordaan](https://github.com/jean) <sub>&#64;jean</sub> | **1** | 0 | 0 | 0 | 0 |
+| 522 | [poonsht](https://github.com/aslupin) <sub>&#64;aslupin</sub> | **1** | 0 | 1 | 0 | 0 |
+| 523 | [Warodom Khamphanchai](https://github.com/kwarodom) <sub>&#64;kwarodom</sub> | **1** | 0 | 0 | 0 | 0 |
+| 524 | [fightcodejulia](https://github.com/juzdepom) <sub>&#64;juzdepom</sub> | **1** | 0 | 0 | 0 | 0 |
+| 525 | [s.dim](https://github.com/vernomcrp) <sub>&#64;vernomcrp</sub> | **1** | 0 | 0 | 0 | 0 |
+| 526 | [Pakinwet Saksamerprom](https://github.com/Pakinwet) <sub>&#64;Pakinwet</sub> | **1** | 0 | 0 | 0 | 0 |
+| 527 | [devRabbiz](https://github.com/devRabbiz) <sub>&#64;devRabbiz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 528 | [JantapaBH](https://github.com/jantapabh) <sub>&#64;jantapabh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 529 | [Parkpoom Pongsawat](https://github.com/parkpoomd) <sub>&#64;parkpoomd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 530 | [Chanon Sae-lee](https://github.com/yong0011) <sub>&#64;yong0011</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1442,7 +1443,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 575 of 2,086 discovered developers (1,511 awaiting measurement).
+- **Measured:** 576 of 2,099 discovered developers (1,523 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

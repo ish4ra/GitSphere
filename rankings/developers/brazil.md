@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 631</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 633</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/caarlos0"><img src="https://avatars.githubusercontent.com/u/245435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caarlos0"><b>Carlos Alexandro Becker</b></a><br><sub>&#64;caarlos0</sub></td>
+<td align="right"><b>4,735</b></td>
+<td align="right">101</td>
+<td><sub>Brazil</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/lucasrmagalhaes"><img src="https://avatars.githubusercontent.com/u/43296467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucasrmagalhaes"><b>Lucas Magalhães</b></a><br><sub>&#64;lucasrmagalhaes</sub></td>
 <td align="right"><b>4,734</b></td>
 <td align="right">212</td>
 <td><sub>Esteio, RS - Brazil</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/caarlos0"><img src="https://avatars.githubusercontent.com/u/245435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caarlos0"><b>Carlos Alexandro Becker</b></a><br><sub>&#64;caarlos0</sub></td>
-<td align="right"><b>4,734</b></td>
-<td align="right">101</td>
-<td><sub>Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -741,7 +741,7 @@
 | 107 | [Giovanni Bassi](https://github.com/giggio) <sub>&#64;giggio</sub> | **1,993** | 102 | <sub>Brazil</sub> |
 | 108 | [Fernando Masanori](https://github.com/fmasanori) <sub>&#64;fmasanori</sub> | **1,991** | 265 | <sub>São José dos Campos</sub> |
 | 109 | [Deyvid Nascimento](https://github.com/deyvin) <sub>&#64;deyvin</sub> | **1,976** | 31 | <sub>Rio de Janeiro</sub> |
-| 110 | [Yuri Rousseff](https://github.com/YuriRDev) <sub>&#64;YuriRDev</sub> | **1,958** | 13 | <sub>Brazil</sub> |
+| 110 | [Yuri Rousseff](https://github.com/YuriRDev) <sub>&#64;YuriRDev</sub> | **1,959** | 13 | <sub>Brazil</sub> |
 | 111 | [KAYOKG](https://github.com/KAYOKG) <sub>&#64;KAYOKG</sub> | **1,949** | 12 | <sub>Belo Horizonte - MG</sub> |
 | 112 | [Professor José de Assis](https://github.com/professorjosedeassis) <sub>&#64;professorjosedeassis</sub> | **1,931** | 42 | <sub>São Paulo,SP,Brazil</sub> |
 | 113 | [Juliana Amoasei](https://github.com/JulianaAmoasei) <sub>&#64;JulianaAmoasei</sub> | **1,930** | 25 | <sub>São Paulo</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 379 followers.
+- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 379 followers.
 - **Location discovery:** term 0 of 156 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

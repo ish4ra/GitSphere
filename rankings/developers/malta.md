@@ -318,23 +318,23 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/marian2js"><img src="https://avatars.githubusercontent.com/u/4909681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marian2js"><b>Mariano Pardo</b></a><br><sub>&#64;marian2js</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">50</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/mccxiv"><img src="https://avatars.githubusercontent.com/u/1700359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mccxiv"><b>Andrea Stella</b></a><br><sub>&#64;mccxiv</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">45</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/ccpend"><img src="https://avatars.githubusercontent.com/u/7973625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccpend"><b>大师</b></a><br><sub>&#64;ccpend</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">30</td>
+<td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/marian2js"><img src="https://avatars.githubusercontent.com/u/4909681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marian2js"><b>Mariano Pardo</b></a><br><sub>&#64;marian2js</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">50</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>

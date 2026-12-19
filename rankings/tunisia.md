@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 457</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/StreamLabsTikTokStreamKeyGenerator"><b>Loukious/StreamLabsTikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio using Streamlabs API</sub></td>
-<td align="right"><b>460</b></td>
-<td align="right">93</td>
+<td align="right"><b>461</b></td>
+<td align="right">92</td>
 <td>Python</td>
 </tr>
 <tr>

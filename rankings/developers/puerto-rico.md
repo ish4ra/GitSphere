@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/perazaharmonics"><img src="https://avatars.githubusercontent.com/u/141517235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/perazaharmonics"><b>J. Enrique Peraza, MEngEE</b></a><br><sub>&#64;perazaharmonics</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">8</td>
 <td><sub>Hatillo, Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/danysantiago"><img src="https://avatars.githubusercontent.com/u/1844995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danysantiago"><b>Daniel Santiago</b></a><br><sub>&#64;danysantiago</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">60</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,679 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 20 of 84 in round 1.
+- **Location discovery:** term 23 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

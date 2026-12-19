@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/jcardama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcardama/LeopardWM"><b>jcardama/LeopardWM</b></a><br><sub>A tiling window manager for Windows</sub></td>
-<td align="right"><b>478</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">25</td>
 <td>Rust</td>
 </tr>
@@ -747,7 +747,7 @@
 | Objective-C | 3 | █▉ | 567 | #9 <a href="https://github.com/deivuh/DODropletManager-OSX">deivuh/DODropletManager-OSX</a> |
 | Astro | 3 | █▉ | 326 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
 | Vim Script | 2 | █▎ | 570 | #13 <a href="https://github.com/wuelnerdotexe/vim-enfocado">wuelnerdotexe/vim-enfocado</a> |
-| Rust | 2 | █▎ | 514 | #10 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
+| Rust | 2 | █▎ | 517 | #10 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
 | CSS | 2 | █▎ | 483 | #11 <a href="https://github.com/Guerra24/Firefox-UWP-Style">Guerra24/Firefox-UWP-Style</a> |
 | Jupyter Notebook | 2 | █▎ | 140 | #25 <a href="https://github.com/jinchuika/ai-22">jinchuika/ai-22</a> |
 | Pascal | 2 | █▎ | 87 | #41 <a href="https://github.com/jachguate/jachLogMgr">jachguate/jachLogMgr</a> |

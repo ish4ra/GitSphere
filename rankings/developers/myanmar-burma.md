@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 440</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/ROM-robotics"><img src="https://avatars.githubusercontent.com/u/26279204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ROM-robotics"><b>ROM Robotics</b></a><br><sub>&#64;ROM-robotics</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">457</td>
+<td align="right">458</td>
 <td><sub>Yangon , Myanmar</sub></td>
 </tr>
 <tr>
@@ -276,17 +276,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/mixin27"><img src="https://avatars.githubusercontent.com/u/12999232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mixin27"><b>Kyaw Zayar Tun</b></a><br><sub>&#64;mixin27</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">164</td>
+<td><sub>Yangon</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/ShoonLeiNaing"><img src="https://avatars.githubusercontent.com/u/63739542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShoonLeiNaing"><b>Shoon</b></a><br><sub>&#64;ShoonLeiNaing</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">33</td>
 <td><sub>Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/mixin27"><img src="https://avatars.githubusercontent.com/u/12999232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mixin27"><b>Kyaw Zayar Tun</b></a><br><sub>&#64;mixin27</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">164</td>
-<td><sub>Yangon</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>

@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/ferjoaguilar"><img src="https://avatars.githubusercontent.com/u/86094628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferjoaguilar"><b>Fernando Jose Aguilar Rivas</b></a><br><sub>&#64;ferjoaguilar</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">103</td>
-<td><sub>El Salvador, San Salvador</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/TosinAF"><img src="https://avatars.githubusercontent.com/u/2206858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TosinAF"><b>Tosin Afolabi</b></a><br><sub>&#64;TosinAF</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">35</td>
 <td><sub>San Francisco, US</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/ferjoaguilar"><img src="https://avatars.githubusercontent.com/u/86094628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferjoaguilar"><b>Fernando Jose Aguilar Rivas</b></a><br><sub>&#64;ferjoaguilar</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">103</td>
+<td><sub>El Salvador, San Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,931 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 0 of 71 in round 1.
+- **Location discovery:** term 1 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

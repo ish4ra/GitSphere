@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 564</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 565</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -791,11 +791,11 @@
 | 157 | [Daniel Correa](https://github.com/danielgara) <sub>&#64;danielgara</sub> | **148** | 165 | <sub>Medellín, Colombia</sub> |
 | 158 | [Sebastian Beltran](https://github.com/bjohansebas) <sub>&#64;bjohansebas</sub> | **148** | 140 | <sub>Colombia</sub> |
 | 159 | [Javier Cómbita Téllez](https://github.com/jcomte23) <sub>&#64;jcomte23</sub> | **148** | 88 | <sub>Barranquilla, Colombia</sub> |
-| 160 | [Jose R. Zapata](https://github.com/JoseRZapata) <sub>&#64;JoseRZapata</sub> | **148** | 32 | <sub>Medellin, Colombia</sub> |
-| 161 | [Hermes Alejandro Acevedo](https://github.com/sha2cs) <sub>&#64;sha2cs</sub> | **148** | 5 | <sub>Colombia</sub> |
-| 162 | [Andrés García](https://github.com/tech-andgar) <sub>&#64;tech-andgar</sub> | **147** | 208 | <sub>Colombia</sub> |
-| 163 | [Bethsy Falcon](https://github.com/Bethsyf) <sub>&#64;Bethsyf</sub> | **147** | 85 | <sub>Medellín, Colombia</sub> |
-| 164 | [Carlos Yazid](https://github.com/CarlosYazid) <sub>&#64;CarlosYazid</sub> | **147** | 36 | <sub>Medellín</sub> |
+| 160 | [Carlos Yazid](https://github.com/CarlosYazid) <sub>&#64;CarlosYazid</sub> | **148** | 36 | <sub>Medellín</sub> |
+| 161 | [Jose R. Zapata](https://github.com/JoseRZapata) <sub>&#64;JoseRZapata</sub> | **148** | 32 | <sub>Medellin, Colombia</sub> |
+| 162 | [Hermes Alejandro Acevedo](https://github.com/sha2cs) <sub>&#64;sha2cs</sub> | **148** | 5 | <sub>Colombia</sub> |
+| 163 | [Andrés García](https://github.com/tech-andgar) <sub>&#64;tech-andgar</sub> | **147** | 208 | <sub>Colombia</sub> |
+| 164 | [Bethsy Falcon](https://github.com/Bethsyf) <sub>&#64;Bethsyf</sub> | **147** | 85 | <sub>Medellín, Colombia</sub> |
 | 165 | [Manuel Zapata](https://github.com/manuelzapata) <sub>&#64;manuelzapata</sub> | **147** | 27 | <sub>Colombia</sub> |
 | 166 | [I&#39;am Diego](https://github.com/DevZyxlJs) <sub>&#64;DevZyxlJs</sub> | **147** | 2 | <sub>Colombia</sub> |
 | 167 | [Angel Sanchez Tenjo](https://github.com/AngelSanchezT) <sub>&#64;AngelSanchezT</sub> | **146** | 51 | <sub>Bogota, Colombia</sub> |

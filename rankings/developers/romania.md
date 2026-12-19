@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 535</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 536</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/mishoo"><img src="https://avatars.githubusercontent.com/u/334725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mishoo"><b>Mihai Bazon</b></a><br><sub>&#64;mishoo</sub></td>
-<td align="right"><b>1,091</b></td>
+<td align="right"><b>1,090</b></td>
 <td align="right">49</td>
 <td><sub>Iasi, Romania</sub></td>
 </tr>
@@ -777,14 +777,14 @@
 | 143 | [Stefan](https://github.com/StefanSelfTaught) <sub>&#64;StefanSelfTaught</sub> | **156** | 53 | <sub>Romania</sub> |
 | 144 | [Andrei Ignat](https://github.com/ignatandrei) <sub>&#64;ignatandrei</sub> | **153** | 183 | <sub>Romania</sub> |
 | 145 | [Richard Vencu](https://github.com/rvencu) <sub>&#64;rvencu</sub> | **153** | 29 | <sub>Sibiu, Romania</sub> |
-| 146 | [Ale &#124; Mrs. Hodukavich](https://github.com/freakedoutgirl) <sub>&#64;freakedoutgirl</sub> | **153** | 1 | <sub>Romania</sub> |
+| 146 | [Ale &#124; Mrs. Oliveira](https://github.com/freakedoutgirl) <sub>&#64;freakedoutgirl</sub> | **153** | 1 | <sub>Romania</sub> |
 | 147 | [Andrei Cioban](https://github.com/andreicioban) <sub>&#64;andreicioban</sub> | **152** | 47 | <sub>Romania</sub> |
 | 148 | [Roland Bogosi](https://github.com/RoliSoft) <sub>&#64;RoliSoft</sub> | **152** | 32 | <sub>Târgu Mureș, Romania</sub> |
 | 149 | [Constantin Câmpean](https://github.com/costinEEST) <sub>&#64;costinEEST</sub> | **149** | 145 | <sub>Bucharest</sub> |
-| 150 | [Decebal Suiu](https://github.com/decebals) <sub>&#64;decebals</sub> | **147** | 37 | <sub>Bucharest</sub> |
-| 151 | [Ihuoma NKechi Bridget](https://github.com/bridgetthnkechi87-cloud) <sub>&#64;bridgetthnkechi87-cloud</sub> | **146** | 32 | <sub>Cluj-Napoca Romania</sub> |
-| 152 | [Florin Gogianu](https://github.com/floringogianu) <sub>&#64;floringogianu</sub> | **145** | 28 | <sub>Bucharest</sub> |
-| 153 | [Daniel Gafni](https://github.com/danielgafni) <sub>&#64;danielgafni</sub> | **144** | 72 | <sub>Bucharest</sub> |
+| 150 | [Ihuoma NKechi Bridget](https://github.com/bridgetthnkechi87-cloud) <sub>&#64;bridgetthnkechi87-cloud</sub> | **148** | 32 | <sub>Cluj-Napoca Romania</sub> |
+| 151 | [Decebal Suiu](https://github.com/decebals) <sub>&#64;decebals</sub> | **147** | 37 | <sub>Bucharest</sub> |
+| 152 | [Daniel Gafni](https://github.com/danielgafni) <sub>&#64;danielgafni</sub> | **145** | 72 | <sub>Bucharest</sub> |
+| 153 | [Florin Gogianu](https://github.com/floringogianu) <sub>&#64;floringogianu</sub> | **145** | 28 | <sub>Bucharest</sub> |
 | 154 | [CRISTIAN CIUREA](https://github.com/cristianciurea) <sub>&#64;cristianciurea</sub> | **144** | 3 | <sub>Bucharest, Romania</sub> |
 | 155 | [Liviu Epure](https://github.com/liviuepure) <sub>&#64;liviuepure</sub> | **141** | 335 | <sub>Romania</sub> |
 | 156 | [Viorel Mocanu](https://github.com/ViorelMocanu) <sub>&#64;ViorelMocanu</sub> | **140** | 32 | <sub>Bucharest, Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,113 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,132 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

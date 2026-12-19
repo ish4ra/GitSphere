@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/Aldin-SXR"><img src="https://avatars.githubusercontent.com/u/24822460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aldin-SXR"><b>Aldin Kovačević</b></a><br><sub>&#64;Aldin-SXR</sub></td>
 <td align="right"><b>146</b></td>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><sub>Sarajevo</sub></td>
 </tr>
 <tr>

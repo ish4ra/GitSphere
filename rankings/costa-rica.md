@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/fernando-skills"><b>Klerith/fernando-skills</b></a><br><sub>Spec-driven development skills for Claude Code, Cursor, Codex, and Antigravity. By Fernando Herrera.</sub></td>
-<td align="right"><b>449</b></td>
+<td align="right"><b>453</b></td>
 <td align="right">72</td>
 <td>Shell</td>
 </tr>

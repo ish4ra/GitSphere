@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,23 +151,23 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/AfonsoAfony"><img src="https://avatars.githubusercontent.com/u/144967415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AfonsoAfony"><b>Afonso Narciso Da Silva</b></a><br><sub>&#64;AfonsoAfony</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">21</td>
 <td><sub>Luanda/Angola</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/Jovanysfive"><img src="https://avatars.githubusercontent.com/u/115149298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jovanysfive"><b>Job Bento</b></a><br><sub>&#64;Jovanysfive</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">11</td>
-<td><sub>Angola/Luanda</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/bacarPereira"><img src="https://avatars.githubusercontent.com/u/43761389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bacarPereira"><b>Abú-Bakr Pereira K</b></a><br><sub>&#64;bacarPereira</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">7</td>
 <td><sub>Luanda,Angola</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/Jovanysfive"><img src="https://avatars.githubusercontent.com/u/115149298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jovanysfive"><b>Job Bento</b></a><br><sub>&#64;Jovanysfive</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">11</td>
+<td><sub>Angola/Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>

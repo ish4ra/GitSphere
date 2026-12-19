@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 613</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 615</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -912,8 +912,8 @@
 | 270 | [Fabien Benetou](https://github.com/Utopiah) <sub>&#64;Utopiah</sub> | **154** | 158 | <sub>Brussels</sub> |
 | 271 | [Alexander Barth](https://github.com/Alexander-Barth) <sub>&#64;Alexander-Barth</sub> | **154** | 98 | <sub>Liege, Belgium</sub> |
 | 272 | [Stijn Debrouwere](https://github.com/debrouwere) <sub>&#64;debrouwere</sub> | **153** | 77 | <sub>Ghent, Belgium</sub> |
-| 273 | [NicolasBouzin](https://github.com/NicolasBZN) <sub>&#64;NicolasBZN</sub> | **153** | 25 | <sub>Belgium</sub> |
-| 274 | [Achraf Boutat](https://github.com/achrafbou1) <sub>&#64;achrafbou1</sub> | **152** | 29 | <sub>Belgium</sub> |
+| 273 | [Achraf Boutat](https://github.com/achrafbou1) <sub>&#64;achrafbou1</sub> | **153** | 29 | <sub>Belgium</sub> |
+| 274 | [NicolasBouzin](https://github.com/NicolasBZN) <sub>&#64;NicolasBZN</sub> | **153** | 25 | <sub>Belgium</sub> |
 | 275 | [Ben Lauwens](https://github.com/BenLauwens) <sub>&#64;BenLauwens</sub> | **152** | 28 | <sub>Brussels</sub> |
 | 276 | [Leminos](https://github.com/mxhm11cr) <sub>&#64;mxhm11cr</sub> | **152** | 3 | <sub>Belgium</sub> |
 | 277 | [Aad Versteden](https://github.com/madnificent) <sub>&#64;madnificent</sub> | **150** | 126 | <sub>Belgium</sub> |
@@ -930,14 +930,14 @@
 | 288 | [Sebastien Sanfilippo](https://github.com/sebsan) <sub>&#64;sebsan</sub> | **146** | 7 | <sub>Belgium</sub> |
 | 289 | [Tivisse](https://github.com/tivisse) <sub>&#64;tivisse</sub> | **146** | 6 | <sub>Belgium</sub> |
 | 290 | [Jérôme Coupé](https://github.com/jeromecoupe) <sub>&#64;jeromecoupe</sub> | **145** | 70 | <sub>Bruxelles</sub> |
-| 291 | [Shaman](https://github.com/5jamaan) <sub>&#64;5jamaan</sub> | **145** | 6 | <sub>Brussel</sub> |
-| 292 | [Geoffrey Dhuyvetters](https://github.com/geoffreydhuyvetters) <sub>&#64;geoffreydhuyvetters</sub> | **145** | 3 | <sub>Belgium</sub> |
+| 291 | [Geoffrey Dhuyvetters](https://github.com/geoffreydhuyvetters) <sub>&#64;geoffreydhuyvetters</sub> | **145** | 3 | <sub>Belgium</sub> |
+| 292 | [Shaman](https://github.com/5jamaan) <sub>&#64;5jamaan</sub> | **145** | 1 | <sub>Brussel</sub> |
 | 293 | [Simon Menke](https://github.com/fd) <sub>&#64;fd</sub> | **144** | 191 | <sub>Belgium</sub> |
 | 294 | [Nedjima Belgacem](https://github.com/NEDJIMAbelgacem) <sub>&#64;NEDJIMAbelgacem</sub> | **143** | 32 | <sub>Belgium</sub> |
 | 295 | [Christophe Beyls](https://github.com/cbeyls) <sub>&#64;cbeyls</sub> | **143** | 27 | <sub>Belgium</sub> |
-| 296 | [Azdine](https://github.com/AzdineElJattari) <sub>&#64;AzdineElJattari</sub> | **143** | 1 | <sub>Belgium</sub> |
-| 297 | [Nicolas De Boose](https://github.com/Nikoms) <sub>&#64;Nikoms</sub> | **142** | 55 | <sub>Brussels</sub> |
-| 298 | [Baptiste Grosjean](https://github.com/grosjeanbaptiste) <sub>&#64;grosjeanbaptiste</sub> | **142** | 18 | <sub>Bruxelles</sub> |
+| 296 | [Baptiste Grosjean](https://github.com/grosjeanbaptiste) <sub>&#64;grosjeanbaptiste</sub> | **143** | 18 | <sub>Bruxelles</sub> |
+| 297 | [Azdine](https://github.com/AzdineElJattari) <sub>&#64;AzdineElJattari</sub> | **143** | 1 | <sub>Belgium</sub> |
+| 298 | [Nicolas De Boose](https://github.com/Nikoms) <sub>&#64;Nikoms</sub> | **142** | 55 | <sub>Brussels</sub> |
 | 299 | [Charles Moulliard](https://github.com/cmoulliard) <sub>&#64;cmoulliard</sub> | **142** | 17 | <sub>Belgium</sub> |
 | 300 | [Olivier Bonaventure](https://github.com/obonaventure) <sub>&#64;obonaventure</sub> | **141** | 78 | <sub>Louvain-la-Neuve, Belgium</sub> |
 | 301 | [Ramkrishna Acharya](https://github.com/q-viper) <sub>&#64;q-viper</sub> | **141** | 48 | <sub>Leuven, Belgium</sub> |

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/ProcessInjectionTechniques"><b>Offensive-Panda/ProcessInjectionTechniques</b></a><br><sub>This comprehensive process injection series is crafted for cybersecurity enthusiasts, researchers, and professionals wh…</sub></td>
-<td align="right"><b>477</b></td>
+<td align="right"><b>478</b></td>
 <td align="right">86</td>
 <td>C++</td>
 </tr>
@@ -763,7 +763,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 34 stars; 150 attributed candidates are tracked.
 - 108 multi-repository owners are queued for expansion.
-- **Location discovery:** term 19 of 43 in round 1.
+- **Location discovery:** term 22 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/lalabuy948.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lalabuy948/PhoenixAnalytics"><b>lalabuy948/PhoenixAnalytics</b></a><br><sub>📊 Plug and play analytics for Phoenix applications.</sub></td>
-<td align="right"><b>457</b></td>
+<td align="right"><b>456</b></td>
 <td align="right">26</td>
 <td>Elixir</td>
 </tr>
@@ -750,7 +750,7 @@
 | Pascal | 2 | ▊ | 634 | #42 <a href="https://github.com/hgourvest/superobject">hgourvest/superobject</a> |
 | Dockerfile | 2 | ▊ | 515 | #52 <a href="https://github.com/qdm12/godevcontainer">qdm12/godevcontainer</a> |
 | PowerShell | 1 | ▍ | 593 | #24 <a href="https://github.com/kmkz/Pentesting">kmkz/Pentesting</a> |
-| Elixir | 1 | ▍ | 457 | #29 <a href="https://github.com/lalabuy948/PhoenixAnalytics">lalabuy948/PhoenixAnalytics</a> |
+| Elixir | 1 | ▍ | 456 | #29 <a href="https://github.com/lalabuy948/PhoenixAnalytics">lalabuy948/PhoenixAnalytics</a> |
 | Solidity | 1 | ▍ | 269 | #57 <a href="https://github.com/TokenySolutions/T-REX">TokenySolutions/T-REX</a> |
 | Visual Basic .NET | 1 | ▍ | 216 | #74 <a href="https://github.com/SvenGDK/XboxMediaUSB">SvenGDK/XboxMediaUSB</a> |
 | Svelte | 1 | ▍ | 213 | #76 <a href="https://github.com/ticruz38/svelte-sheets">ticruz38/svelte-sheets</a> |

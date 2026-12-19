@@ -706,7 +706,7 @@
   {"rank":697,"id":"U_kgDOB8jBGg","login":"RabbiDeBarthez","name":"Divin Guelord Mbama Bilouatou","url":"https://github.com/RabbiDeBarthez","avatarUrl":"https://avatars.githubusercontent.com/u/130597146?s=80&v=4","followers":0,"publicRepos":2,"location":"Congo-Brazzaville","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":698,"id":"U_kgDODNEW0A","login":"Ramazanikahuyajean","name":"Ramazani Kahuya Jran","url":"https://github.com/Ramazanikahuyajean","avatarUrl":"https://avatars.githubusercontent.com/u/215029456?s=80&v=4","followers":0,"publicRepos":2,"location":"Congo (République démocratique du)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":699,"id":"U_kgDOBcu43g","login":"roy1l","name":"Dany Romaric KOUMBA-NZASSI","url":"https://github.com/roy1l","avatarUrl":"https://avatars.githubusercontent.com/u/97237214?s=80&v=4","followers":0,"publicRepos":2,"location":"Pointe-Noire, Congo Brazzaville","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
-  {"rank":700,"id":"U_kgDODkCv6A","login":"sengadafi-alt","name":"Dafi Senga Nimi","url":"https://github.com/sengadafi-alt","avatarUrl":"https://avatars.githubusercontent.com/u/239120360?s=80&v=4","followers":0,"publicRepos":2,"location":"Congo (République démocratique du)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
+  {"rank":700,"id":"U_kgDODkCv6A","login":"sengadafi-alt","name":"Dafi Senga Nimi","url":"https://github.com/sengadafi-alt","avatarUrl":"https://avatars.githubusercontent.com/u/239120360?s=80&v=4","followers":0,"publicRepos":2,"location":"Congo (République démocratique du)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":701,"id":"U_kgDOEbHiNA","login":"soladelux","name":"soladelux","url":"https://github.com/soladelux","avatarUrl":"https://avatars.githubusercontent.com/u/296870452?s=80&v=4","followers":0,"publicRepos":2,"location":"Brazzaville, République du Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":702,"id":"U_kgDOCjQ9nA","login":"stevevila","name":null,"url":"https://github.com/stevevila","avatarUrl":"https://avatars.githubusercontent.com/u/171195804?s=80&v=4","followers":0,"publicRepos":2,"location":"Brazzaville","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
   {"rank":703,"id":"MDQ6VXNlcjc4MzczNTA=","login":"synahub","name":"SynapseHub","url":"https://github.com/synahub","avatarUrl":"https://avatars.githubusercontent.com/u/7837350?s=80&v=4","followers":0,"publicRepos":2,"location":"Goma, Dem. Rep. of Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDODdCfcA","login":"vernant-Nganga","name":"vernant Nganga","url":"https://github.com/vernant-Nganga","avatarUrl":"https://avatars.githubusercontent.com/u/231776112?s=80&v=4","followers":0,"publicRepos":0,"location":"Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":1000,"id":"MDQ6VXNlcjE4MjEzMTU5","login":"vipanga","name":"Valéry","url":"https://github.com/vipanga","avatarUrl":"https://avatars.githubusercontent.com/u/18213159?s=80&v=4","followers":0,"publicRepos":0,"location":"D.R. Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "82c7549661c89bb0",
-"updatedAt": "2026-12-19T12:42:21.523Z",
+"contentHash": "f0b04eabffc840b4",
+"updatedAt": "2026-12-19T13:21:13.105Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-19T12:42:21.523Z"
+"generatedAt": "2026-12-19T13:21:13.105Z"
 }

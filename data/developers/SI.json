@@ -43,8 +43,8 @@
   {"rank":34,"id":"MDQ6VXNlcjE2MzI3NDY4","login":"tomaztk","name":"Tomaz Kastrun","url":"https://github.com/tomaztk","avatarUrl":"https://avatars.githubusercontent.com/u/16327468?s=80&v=4","followers":167,"publicRepos":124,"location":"Ljubljana, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":35,"id":"MDQ6VXNlcjEzNzUwMDU=","login":"refaktor","name":"Refaktor","url":"https://github.com/refaktor","avatarUrl":"https://avatars.githubusercontent.com/u/1375005?s=80&v=4","followers":163,"publicRepos":45,"location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":36,"id":"MDQ6VXNlcjM4NjEwNDA5","login":"Vid201","name":"Vid Kersic","url":"https://github.com/Vid201","avatarUrl":"https://avatars.githubusercontent.com/u/38610409?s=80&v=4","followers":159,"publicRepos":55,"location":"Maribor, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
-  {"rank":37,"id":"MDQ6VXNlcjUyMzk5OTY2","login":"mytja","name":"Mitja Ševerkar","url":"https://github.com/mytja","avatarUrl":"https://avatars.githubusercontent.com/u/52399966?s=80&v=4","followers":150,"publicRepos":74,"location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
-  {"rank":38,"id":"MDQ6VXNlcjEwMzY1ODUz","login":"OBattler","name":"Miran Grča","url":"https://github.com/OBattler","avatarUrl":"https://avatars.githubusercontent.com/u/10365853?s=80&v=4","followers":147,"publicRepos":9,"location":"Koper, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
+  {"rank":37,"id":"MDQ6VXNlcjUyMzk5OTY2","login":"mytja","name":"Mitja Ševerkar","url":"https://github.com/mytja","avatarUrl":"https://avatars.githubusercontent.com/u/52399966?s=80&v=4","followers":150,"publicRepos":74,"location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
+  {"rank":38,"id":"MDQ6VXNlcjEwMzY1ODUz","login":"OBattler","name":"Miran Grča","url":"https://github.com/OBattler","avatarUrl":"https://avatars.githubusercontent.com/u/10365853?s=80&v=4","followers":147,"publicRepos":9,"location":"Koper, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":39,"id":"MDQ6VXNlcjIzODczMTU=","login":"janezd","name":"Janez Demšar","url":"https://github.com/janezd","avatarUrl":"https://avatars.githubusercontent.com/u/2387315?s=80&v=4","followers":140,"publicRepos":55,"location":"Ljubljana, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":40,"id":"MDQ6VXNlcjE0MzQ1MzA=","login":"Legoless","name":"Dal Rupnik","url":"https://github.com/Legoless","avatarUrl":"https://avatars.githubusercontent.com/u/1434530?s=80&v=4","followers":139,"publicRepos":36,"location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":41,"id":"U_kgDOBuS0hQ","login":"rokbenko","name":"Rok Benko","url":"https://github.com/rokbenko","avatarUrl":"https://avatars.githubusercontent.com/u/115651717?s=80&v=4","followers":136,"publicRepos":4,"location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjkyNzQyOTM=","login":"gasperthegracner","name":"Gašper Gračner","url":"https://github.com/gasperthegracner","avatarUrl":"https://avatars.githubusercontent.com/u/9274293?s=80&v=4","followers":7,"publicRepos":9,"location":"Celje, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjYzNTEy","login":"sect2k","name":"Mitja Pagon","url":"https://github.com/sect2k","avatarUrl":"https://avatars.githubusercontent.com/u/63512?s=80&v=4","followers":7,"publicRepos":9,"location":"Kranj, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "8bb592f3f2cf32c2",
-"updatedAt": "2026-12-19T12:42:21.523Z",
+"contentHash": "9d91a53fa7dfae43",
+"updatedAt": "2026-12-19T13:21:13.105Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-19T12:42:21.523Z"
+"generatedAt": "2026-12-19T13:21:13.105Z"
 }

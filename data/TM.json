@@ -5,7 +5,7 @@
 "country": {"code":"TM","name":"Turkmenistan","slug":"turkmenistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":52,"terms":132,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":55,"terms":132,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk3NjQ1NTQ2Mw==","name":"mpb","nameWithOwner":"vbauerster/mpb","url":"https://github.com/vbauerster/mpb","description":"multi progress bar for Go cli applications","stars":2512,"forks":132,"primaryLanguage":"Go","license":{"spdxId":"Unlicense"},"createdAt":"2016-12-14T11:56:29Z","pushedAt":"2026-12-04T17:00:51Z","archived":false,"owner":{"login":"vbauerster","name":"Vladimir Bauer","type":"User","url":"https://github.com/vbauerster","location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOPPtthA","name":"my-best-resources","nameWithOwner":"Shatlyk1011/my-best-resources","url":"https://github.com/Shatlyk1011/my-best-resources","description":"A curated set of design resources, component libraries, stock images, and tools to simplify workflows for frontend developers and designers.","stars":229,"forks":44,"primaryLanguage":null,"license":null,"createdAt":"2025-07-20T14:49:23Z","pushedAt":"2026-12-11T01:00:18Z","archived":false,"owner":{"login":"Shatlyk1011","name":"Shatlyk","type":"User","url":"https://github.com/Shatlyk1011","location":"Turkmenabat","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-19"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOGpnxeA","name":"bellik","nameWithOwner":"mergenchik/bellik","url":"https://github.com/mergenchik/bellik","description":"note taking app tutorial","stars":4,"forks":2,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2022-01-10T05:50:01Z","pushedAt":"2022-04-18T12:15:51Z","archived":false,"owner":{"login":"mergenchik","name":"Mergen AGAYEV","type":"User","url":"https://github.com/mergenchik","location":"Ashgabat, Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"},
   {"rank":100,"id":"R_kgDOL0iARQ","name":"simple-ddd-structure","nameWithOwner":"GuljahanG/simple-ddd-structure","url":"https://github.com/GuljahanG/simple-ddd-structure","description":null,"stars":4,"forks":1,"primaryLanguage":"PHP","license":null,"createdAt":"2024-04-28T22:43:49Z","pushedAt":"2024-04-28T23:02:31Z","archived":false,"owner":{"login":"GuljahanG","name":"Guljahan Ilmedova","type":"User","url":"https://github.com/GuljahanG","location":"Turkmenistan Ashgabat","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "4a6bf9c4371273b4",
-"updatedAt": "2026-12-19T12:42:21.523Z",
+"contentHash": "b603ee4970ecd3af",
+"updatedAt": "2026-12-19T13:21:13.105Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-19T12:42:21.523Z"
+"generatedAt": "2026-12-19T13:21:13.105Z"
 }

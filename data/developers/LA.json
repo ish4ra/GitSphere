@@ -617,7 +617,7 @@
   {"rank":608,"id":"MDQ6VXNlcjM5NDUzMjY2","login":"Jean-Lebourg","name":"Jean Lebourg","url":"https://github.com/Jean-Lebourg","avatarUrl":"https://avatars.githubusercontent.com/u/39453266?s=80&v=4","followers":0,"publicRepos":0,"location":"Vientiane, Laos","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":609,"id":"U_kgDOCrHHjw","login":"jhn168","name":null,"url":"https://github.com/jhn168","avatarUrl":"https://avatars.githubusercontent.com/u/179423119?s=80&v=4","followers":0,"publicRepos":0,"location":"Vientiane Capital, Lao PDR.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":610,"id":"U_kgDOES6xWw","login":"jigchore-tech","name":null,"url":"https://github.com/jigchore-tech","avatarUrl":"https://avatars.githubusercontent.com/u/288272731?s=80&v=4","followers":0,"publicRepos":0,"location":"Laos, Vientiane","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
-  {"rank":611,"id":"MDQ6VXNlcjcxMjUwMzU0","login":"johnbaldwinasia","name":null,"url":"https://github.com/johnbaldwinasia","avatarUrl":"https://avatars.githubusercontent.com/u/71250354?s=80&v=4","followers":0,"publicRepos":0,"location":"Laos","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":611,"id":"MDQ6VXNlcjcxMjUwMzU0","login":"johnbaldwinasia","name":null,"url":"https://github.com/johnbaldwinasia","avatarUrl":"https://avatars.githubusercontent.com/u/71250354?s=80&v=4","followers":0,"publicRepos":0,"location":"Laos","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":612,"id":"MDQ6VXNlcjM5NjMwMDMx","login":"JohnVAENKHAM","name":"JOHN","url":"https://github.com/JohnVAENKHAM","avatarUrl":"https://avatars.githubusercontent.com/u/39630031?s=80&v=4","followers":0,"publicRepos":0,"location":"Laos","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":613,"id":"MDQ6VXNlcjY3NDI1MTU4","login":"jojoe2222","name":null,"url":"https://github.com/jojoe2222","avatarUrl":"https://avatars.githubusercontent.com/u/67425158?s=80&v=4","followers":0,"publicRepos":0,"location":"Laos","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":614,"id":"U_kgDOEcMLRg","login":"kan-usg","name":"Kanpong Kittipong","url":"https://github.com/kan-usg","avatarUrl":"https://avatars.githubusercontent.com/u/297995078?s=80&v=4","followers":0,"publicRepos":0,"location":"Vientiane Capital, Laos","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
@@ -704,8 +704,8 @@
   {"rank":695,"id":"MDQ6VXNlcjU1Nzc0ODE5","login":"yuaomee","name":null,"url":"https://github.com/yuaomee","avatarUrl":"https://avatars.githubusercontent.com/u/55774819?s=80&v=4","followers":0,"publicRepos":0,"location":"laos","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":696,"id":"U_kgDOECgUHg","login":"z113772460-sudo","name":"国旗哥哥","url":"https://github.com/z113772460-sudo","avatarUrl":"https://avatars.githubusercontent.com/u/271062046?s=80&v=4","followers":0,"publicRepos":0,"location":"laos","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "bffd33d8237f5369",
-"updatedAt": "2026-12-19T12:42:21.523Z",
+"contentHash": "33464fa9db4d973b",
+"updatedAt": "2026-12-19T13:21:13.105Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-19T12:42:21.523Z"
+"generatedAt": "2026-12-19T13:21:13.105Z"
 }
