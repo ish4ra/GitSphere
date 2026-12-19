@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 524</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/karpetrosyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karpetrosyan/hishel"><b>karpetrosyan/hishel</b></a><br><sub>Elegant HTTP Caching for Python</sub></td>
 <td align="right"><b>425</b></td>
-<td align="right">59</td>
+<td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/rockbite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockbite/localforge"><b>rockbite/localforge</b></a><br><sub>Local coding agent with neat UI</sub></td>
+<td align="right"><b>400</b></td>
+<td align="right">46</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/bleakgrey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bleakgrey/tootle"><b>bleakgrey/tootle</b></a> <sub>archived</sub><br><sub>GTK-based Mastodon client for Linux</sub></td>
 <td align="right"><b>399</b></td>
 <td align="right">56</td>
 <td>Vala</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/rockbite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockbite/localforge"><b>rockbite/localforge</b></a><br><sub>Local coding agent with neat UI</sub></td>
-<td align="right"><b>399</b></td>
-<td align="right">46</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -747,7 +747,7 @@
 | PHP | 3 | █▌ | 2.1k | #16 <a href="https://github.com/khanamiryan/php-qrcode-detector-decoder">khanamiryan/php-qrcode-detector-decoder</a> |
 | Go | 3 | █▌ | 1.9k | #17 <a href="https://github.com/m0n0x41d/haft">m0n0x41d/haft</a> |
 | Cuda | 1 | ▌ | 1.3k | #22 <a href="https://github.com/unum-cloud/UForm">unum-cloud/UForm</a> |
-| Vala | 1 | ▌ | 399 | #54 <a href="https://github.com/bleakgrey/tootle">bleakgrey/tootle</a> |
+| Vala | 1 | ▌ | 399 | #55 <a href="https://github.com/bleakgrey/tootle">bleakgrey/tootle</a> |
 | Vim Script | 1 | ▌ | 397 | #57 <a href="https://github.com/bagrat/vim-buffet">bagrat/vim-buffet</a> |
 | Haxe | 1 | ▌ | 338 | #67 <a href="https://github.com/RealyUniqueName/StablexUI">RealyUniqueName/StablexUI</a> |
 | Pascal | 1 | ▌ | 298 | #77 <a href="https://github.com/vtereshkov/xdpw">vtereshkov/xdpw</a> |

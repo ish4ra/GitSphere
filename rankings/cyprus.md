@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/HostlistsRegistry"><b>AdguardTeam/HostlistsRegistry</b></a><br><sub>Known hosts blocklists that are made available to the users of AdGuard products</sub></td>
 <td align="right"><b>426</b></td>
-<td align="right">117</td>
+<td align="right">116</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/merikbest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/merikbest/ecommerce-spring-reactjs"><b>merikbest/ecommerce-spring-reactjs</b></a><br><sub>🌺 eCommerce online shop. Using Java, Spring Boot, JWT, OAuth2.0, React.js, Redux Toolkit, Ant Design, REST API, GraphQL</sub></td>
 <td align="right"><b>398</b></td>
-<td align="right">210</td>
+<td align="right">211</td>
 <td>Java</td>
 </tr>
 <tr>

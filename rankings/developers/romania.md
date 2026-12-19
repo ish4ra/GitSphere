@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 536</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 543</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/DavidHDev"><img src="https://avatars.githubusercontent.com/u/48634587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidHDev"><b>David</b></a><br><sub>&#64;DavidHDev</sub></td>
-<td align="right"><b>3,347</b></td>
+<td align="right"><b>3,348</b></td>
 <td align="right">20</td>
 <td><sub>Cluj-Napoca</sub></td>
 </tr>
@@ -794,7 +794,7 @@
 | 160 | [Bogdan Iancu](https://github.com/BogdanIancu) <sub>&#64;BogdanIancu</sub> | **136** | 31 | <sub>Bucharest, Romania</sub> |
 | 161 | [Canciu Costin](https://github.com/CanciuCostin) <sub>&#64;CanciuCostin</sub> | **136** | 15 | <sub>Bucharest</sub> |
 | 162 | [Anton Kulaga](https://github.com/antonkulaga) <sub>&#64;antonkulaga</sub> | **133** | 251 | <sub>Bucharest, Romania</sub> |
-| 163 | [Hatu Denis-Alexandru](https://github.com/deniz2104) <sub>&#64;deniz2104</sub> | **131** | 29 | <sub>Bucharest</sub> |
+| 163 | [Hatu Denis-Alexandru](https://github.com/deniz2104) <sub>&#64;deniz2104</sub> | **132** | 29 | <sub>Bucharest</sub> |
 | 164 | [Florin C](https://github.com/voltlog) <sub>&#64;voltlog</sub> | **129** | 26 | <sub>Constanta, Romania</sub> |
 | 165 | [Stefan Cosma](https://github.com/stefanbc) <sub>&#64;stefanbc</sub> | **129** | 21 | <sub>Sibiu, Romania</sub> |
 | 166 | [Alex Suhan](https://github.com/asuhan) <sub>&#64;asuhan</sub> | **128** | 18 | <sub>Bucharest</sub> |

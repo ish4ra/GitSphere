@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 533</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 541</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -835,29 +835,29 @@
 | 201 | [zyx](https://github.com/nyebe) <sub>&#64;nyebe</sub> | **144** | 13 | <sub>Manila, Manila</sub> |
 | 202 | [Steven Ferrer](https://github.com/stevenferrer) <sub>&#64;stevenferrer</sub> | **142** | 144 | <sub>Manila</sub> |
 | 203 | [Rix Mape](https://github.com/rixmape) <sub>&#64;rixmape</sub> | **142** | 27 | <sub>Philippines</sub> |
-| 204 | [Myawmyaw](https://github.com/ecoknows) <sub>&#64;ecoknows</sub> | **140** | 37 | <sub>Philippines</sub> |
-| 205 | [cr4shcod3](https://github.com/cr4shcod3) <sub>&#64;cr4shcod3</sub> | **140** | 2 | <sub>Philippines</sub> |
-| 206 | [roy cyril dosado](https://github.com/rcdosado) <sub>&#64;rcdosado</sub> | **139** | 81 | <sub>puerto princesa city, palawan</sub> |
-| 207 | [Glenn Raya](https://github.com/glennraya) <sub>&#64;glennraya</sub> | **139** | 42 | <sub>Philippines</sub> |
+| 204 | [cr4shcod3](https://github.com/cr4shcod3) <sub>&#64;cr4shcod3</sub> | **140** | 2 | <sub>Philippines</sub> |
+| 205 | [roy cyril dosado](https://github.com/rcdosado) <sub>&#64;rcdosado</sub> | **139** | 81 | <sub>puerto princesa city, palawan</sub> |
+| 206 | [Glenn Raya](https://github.com/glennraya) <sub>&#64;glennraya</sub> | **139** | 42 | <sub>Philippines</sub> |
+| 207 | [Myawmyaw](https://github.com/ecoknows) <sub>&#64;ecoknows</sub> | **139** | 37 | <sub>Philippines</sub> |
 | 208 | [Cliff Amadeus F. Evangelio](https://github.com/cliffamadeus) <sub>&#64;cliffamadeus</sub> | **139** | 36 | <sub>Bukidnon, Philippines</sub> |
 | 209 | [Jasper C](https://github.com/japzio) <sub>&#64;japzio</sub> | **139** | 19 | <sub>Cebu, Philippines</sub> |
 | 210 | [Dale Moncayo](https://github.com/dalemoncayo) <sub>&#64;dalemoncayo</sub> | **139** | 17 | <sub>Philippines</sub> |
-| 211 | [Ronald Laz](https://github.com/lexus654) <sub>&#64;lexus654</sub> | **138** | 51 | <sub>Philippines</sub> |
-| 212 | [Roldan Montilla Jr](https://github.com/roldanjr) <sub>&#64;roldanjr</sub> | **138** | 20 | <sub>Philippines (UTC+8)</sub> |
-| 213 | [CATHIO](https://github.com/saintofdecay) <sub>&#64;saintofdecay</sub> | **138** | 1 | <sub>in the Philippines</sub> |
-| 214 | [John Micheal Acera](https://github.com/johnmichealacera) <sub>&#64;johnmichealacera</sub> | **137** | 101 | <sub>Philippines</sub> |
-| 215 | [Paul John Santos](https://github.com/pjzpadskg) <sub>&#64;pjzpadskg</sub> | **136** | 10 | <sub>Cebu City, Philippines</sub> |
-| 216 | [heyydelv](https://github.com/delvdeepr) <sub>&#64;delvdeepr</sub> | **136** | 5 | <sub>PH, LAG</sub> |
-| 217 | [Jeio](https://github.com/jeio-dev) <sub>&#64;jeio-dev</sub> | **136** | 5 | <sub>Philippines</sub> |
+| 211 | [John Micheal Acera](https://github.com/johnmichealacera) <sub>&#64;johnmichealacera</sub> | **138** | 101 | <sub>Philippines</sub> |
+| 212 | [Ronald Laz](https://github.com/lexus654) <sub>&#64;lexus654</sub> | **138** | 51 | <sub>Philippines</sub> |
+| 213 | [Roldan Montilla Jr](https://github.com/roldanjr) <sub>&#64;roldanjr</sub> | **138** | 20 | <sub>Philippines (UTC+8)</sub> |
+| 214 | [CATHIO](https://github.com/saintofdecay) <sub>&#64;saintofdecay</sub> | **138** | 1 | <sub>in the Philippines</sub> |
+| 215 | [Jeio](https://github.com/jeio-dev) <sub>&#64;jeio-dev</sub> | **137** | 5 | <sub>Philippines</sub> |
+| 216 | [Paul John Santos](https://github.com/pjzpadskg) <sub>&#64;pjzpadskg</sub> | **136** | 10 | <sub>Cebu City, Philippines</sub> |
+| 217 | [heyydelv](https://github.com/delvdeepr) <sub>&#64;delvdeepr</sub> | **136** | 5 | <sub>PH, LAG</sub> |
 | 218 | [John Lester Legaspi](https://github.com/PseudoDevs) <sub>&#64;PseudoDevs</sub> | **135** | 56 | <sub>Manila , Philippines</sub> |
 | 219 | [Saya](https://github.com/Deivu) <sub>&#64;Deivu</sub> | **135** | 44 | <sub>Philippines</sub> |
 | 220 | [Harukiro](https://github.com/itsmeharuki) <sub>&#64;itsmeharuki</sub> | **134** | 86 | <sub>Roxas, Oriental Mindoro Philipp…</sub> |
 | 221 | [Mark Edzel Potane](https://github.com/mpotane) <sub>&#64;mpotane</sub> | **134** | 66 | <sub>Philippines</sub> |
-| 222 | [Joshua Russel Uy](https://github.com/JOSHUA-A69) <sub>&#64;JOSHUA-A69</sub> | **134** | 42 | <sub>Philippines</sub> |
-| 223 | [Luck](https://github.com/luckstraw) <sub>&#64;luckstraw</sub> | **134** | 8 | <sub>Philippines</sub> |
-| 224 | [Charles Jason](https://github.com/selrahcjt) <sub>&#64;selrahcjt</sub> | **133** | 10 | <sub>Philippines</sub> |
+| 222 | [Joshua Russel Uy](https://github.com/JOSHUA-A69) <sub>&#64;JOSHUA-A69</sub> | **133** | 42 | <sub>Philippines</sub> |
+| 223 | [Charles Jason](https://github.com/selrahcjt) <sub>&#64;selrahcjt</sub> | **133** | 10 | <sub>Philippines</sub> |
+| 224 | [Luck](https://github.com/luckstraw) <sub>&#64;luckstraw</sub> | **133** | 8 | <sub>Philippines</sub> |
 | 225 | [Josh Daniel Bañares](https://github.com/joshxfi) <sub>&#64;joshxfi</sub> | **132** | 54 | <sub>Bacolod City, Philippines</sub> |
-| 226 | [J457](https://github.com/7wp81x) <sub>&#64;7wp81x</sub> | **131** | 53 | <sub>Phillipines</sub> |
+| 226 | [J457](https://github.com/7wp81x) <sub>&#64;7wp81x</sub> | **132** | 53 | <sub>Phillipines</sub> |
 | 227 | [⋆. ୨ THEREALEXAৎ🎀](https://github.com/badlything) <sub>&#64;badlything</sub> | **131** | 15 | <sub>Philippines</sub> |
 | 228 | [Rn Santos](https://github.com/rn-santos227) <sub>&#64;rn-santos227</sub> | **130** | 101 | <sub>Philippines</sub> |
 | 229 | [Jap Alekhin Llemos](https://github.com/japalekhin) <sub>&#64;japalekhin</sub> | **130** | 44 | <sub>Palo, Leyte, PH</sub> |

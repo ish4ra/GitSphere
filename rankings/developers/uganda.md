@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 447</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 452</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -759,9 +759,9 @@
 | 125 | [ayaf&#95;bless](https://github.com/Ayaf-Bless) <sub>&#64;Ayaf-Bless</sub> | **59** | 86 | <sub>Uganda/Kampala</sub> |
 | 126 | [Cosmas Wasswa](https://github.com/cosywasswa) <sub>&#64;cosywasswa</sub> | **59** | 59 | <sub>Kampala,Uganda</sub> |
 | 127 | [Tamale Talemwa Collins](https://github.com/ttcollins) <sub>&#64;ttcollins</sub> | **59** | 16 | <sub>Kampala, Uganda</sub> |
-| 128 | [Galiwango Ananiya](https://github.com/gango-anan) <sub>&#64;gango-anan</sub> | **58** | 58 | <sub>Kampala, Uganda</sub> |
-| 129 | [Francis Wayungi](https://github.com/wayungi) <sub>&#64;wayungi</sub> | **58** | 49 | <sub>Kampala Uganda</sub> |
-| 130 | [Moureen Caroline O](https://github.com/Jadamoureen) <sub>&#64;Jadamoureen</sub> | **57** | 126 | <sub>Kampala,Uganda</sub> |
+| 128 | [Francis Wayungi](https://github.com/wayungi) <sub>&#64;wayungi</sub> | **58** | 49 | <sub>Kampala Uganda</sub> |
+| 129 | [Moureen Caroline O](https://github.com/Jadamoureen) <sub>&#64;Jadamoureen</sub> | **57** | 126 | <sub>Kampala,Uganda</sub> |
+| 130 | [Galiwango Ananiya](https://github.com/gango-anan) <sub>&#64;gango-anan</sub> | **57** | 58 | <sub>Kampala, Uganda</sub> |
 | 131 | [Dan Carpenter](https://github.com/error27) <sub>&#64;error27</sub> | **57** | 7 | <sub>Uganda</sub> |
 | 132 | [Isaac Pitwa](https://github.com/isaacpitwa) <sub>&#64;isaacpitwa</sub> | **56** | 139 | <sub>kampala,Uganda</sub> |
 | 133 | [Agasha Bornittah](https://github.com/Bornittah) <sub>&#64;Bornittah</sub> | **56** | 83 | <sub>Mbarara, Uganda</sub> |

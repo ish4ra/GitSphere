@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 440</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 446</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -241,24 +241,24 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/ALTUM-02"><img src="https://avatars.githubusercontent.com/u/253796738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALTUM-02"><b>Altum02</b></a><br><sub>&#64;ALTUM-02</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">8</td>
+<td><sub>Dodoma - Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/nickyrabit"><img src="https://avatars.githubusercontent.com/u/7089058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickyrabit"><b>Nicholaus Legnard</b></a><br><sub>&#64;nickyrabit</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">32</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Davisy"><img src="https://avatars.githubusercontent.com/u/20296550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Davisy"><b>Davis David</b></a><br><sub>&#64;Davisy</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">60</td>
 <td><sub>Dar es salaam,Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/ALTUM-02"><img src="https://avatars.githubusercontent.com/u/253796738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALTUM-02"><b>Altum02</b></a><br><sub>&#64;ALTUM-02</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">8</td>
-<td><sub>Dodoma - Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/T4z4r"><img src="https://avatars.githubusercontent.com/u/121530115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T4z4r"><b>Baltazar Christian</b></a><br><sub>&#64;T4z4r</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">103</td>
 <td><sub>Tanzania</sub></td>
 </tr>

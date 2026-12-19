@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 538</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoomSmart"><b>Thatchapon Unprasert</b></a><br><sub>&#64;PoomSmart</sub></td>
-<td align="right"><b>1,324</b></td>
+<td align="right"><b>1,323</b></td>
 <td align="right">365</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -837,8 +837,8 @@
 | 203 | [Leo Derek](https://github.com/TainYanTun) <sub>&#64;TainYanTun</sub> | **134** | 26 | <sub>Thailand / Muak Lek, Saraburi</sub> |
 | 204 | [ocodo](https://github.com/ocodo) <sub>&#64;ocodo</sub> | **133** | 291 | <sub>Thailand</sub> |
 | 205 | [Vaz](https://github.com/vazw) <sub>&#64;vazw</sub> | **133** | 87 | <sub>Northern, Thailand</sub> |
-| 206 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **132** | 4 | <sub>bangkok</sub> |
-| 207 | [Thanee Charattrakool](https://github.com/Planxnx) <sub>&#64;Planxnx</sub> | **131** | 34 | <sub>Bangkok, Thailand</sub> |
+| 206 | [Thanee Charattrakool](https://github.com/Planxnx) <sub>&#64;Planxnx</sub> | **132** | 34 | <sub>Bangkok, Thailand</sub> |
+| 207 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **132** | 4 | <sub>bangkok</sub> |
 | 208 | [Runyasak Chaengnaimuang](https://github.com/runyasak) <sub>&#64;runyasak</sub> | **130** | 268 | <sub>Thailand</sub> |
 | 209 | [Sakol Assawasagool](https://github.com/koobitor) <sub>&#64;koobitor</sub> | **130** | 188 | <sub>Thailand</sub> |
 | 210 | [Panu](https://github.com/ppnwt) <sub>&#64;ppnwt</sub> | **130** | 173 | <sub>Bangkok, Thailand</sub> |

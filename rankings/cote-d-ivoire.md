@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 464</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/Angislad20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Angislad20/dealflow"><b>Angislad20/dealflow</b></a><br><sub>Plateforme d&#39;analyse et de présélection d&#39;opportunités d&#39;investissement en Private Equity, combinant analyse financière…</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/baudoliver7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baudoliver7/lightweight-db"><b>baudoliver7/lightweight-db</b></a><br><sub>Databases for fast uses in Java</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Bleu-Yves-Sopoude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bleu-Yves-Sopoude/AwesomeB-es6"><b>Bleu-Yves-Sopoude/AwesomeB-es6</b></a><br><sub>Add awesome books&quot; typically refers to the act of including or incorporating exceptional books into a reading list, col…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Bleu-Yves-Sopoude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bleu-Yves-Sopoude/first-capstone"><b>Bleu-Yves-Sopoude/first-capstone</b></a><br><sub>This project is the capstone project a created after the first Microverse module, it is about FEMUA, one of the big mus…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/guindosaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindosaros/admin"><b>guindosaros/admin</b></a><br><sub>customer admin</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/guindosaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindosaros/api"><b>guindosaros/api</b></a><br><sub>exo1</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/guindosaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindosaros/botnike"><b>guindosaros/botnike</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,27 +728,27 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by TypeScript (13 repositories)</summary>
+<summary><b>21 languages</b> — led by TypeScript (14 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 13 | ████████ | 232 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
-| No language detected | 9 | █████▌ | 671 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
-| Java | 9 | █████▌ | 615 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
-| PHP | 9 | █████▌ | 336 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
-| JavaScript | 8 | ████▉ | 485 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
-| CSS | 7 | ████▎ | 140 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
-| Dart | 6 | ███▊ | 57 | #36 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
-| HTML | 6 | ███▊ | 54 | #40 <a href="https://github.com/angebagui/equilibre-orm">angebagui/equilibre-orm</a> |
-| Python | 6 | ███▊ | 52 | #37 <a href="https://github.com/MiessanEmmanuel/site-scroll-video">MiessanEmmanuel/site-scroll-video</a> |
-| Go | 4 | ██▌ | 77 | #15 <a href="https://github.com/luuuc/sense">luuuc/sense</a> |
-| Jupyter Notebook | 4 | ██▌ | 64 | #21 <a href="https://github.com/Mr-KAM/cartograpy">Mr-KAM/cartograpy</a> |
-| Kotlin | 3 | █▉ | 59 | #20 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
-| C++ | 3 | █▉ | 37 | #28 <a href="https://github.com/kingcortex/pic_in_pic">kingcortex/pic&#95;in&#95;pic</a> |
-| Shell | 3 | █▉ | 29 | #42 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
-| Vue | 2 | █▎ | 280 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
-| C | 2 | █▎ | 215 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
-| V | 2 | █▎ | 22 | #38 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
+| TypeScript | 14 | ████████ | 239 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
+| No language detected | 9 | █████▏ | 671 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
+| Java | 9 | █████▏ | 615 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
+| PHP | 9 | █████▏ | 336 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
+| JavaScript | 8 | ████▋ | 485 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
+| CSS | 7 | ████ | 140 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
+| Dart | 6 | ███▍ | 57 | #36 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
+| HTML | 6 | ███▍ | 54 | #40 <a href="https://github.com/angebagui/equilibre-orm">angebagui/equilibre-orm</a> |
+| Python | 5 | ██▉ | 45 | #37 <a href="https://github.com/MiessanEmmanuel/site-scroll-video">MiessanEmmanuel/site-scroll-video</a> |
+| Go | 4 | ██▎ | 77 | #15 <a href="https://github.com/luuuc/sense">luuuc/sense</a> |
+| Jupyter Notebook | 4 | ██▎ | 64 | #21 <a href="https://github.com/Mr-KAM/cartograpy">Mr-KAM/cartograpy</a> |
+| Kotlin | 3 | █▊ | 59 | #20 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
+| C++ | 3 | █▊ | 37 | #28 <a href="https://github.com/kingcortex/pic_in_pic">kingcortex/pic&#95;in&#95;pic</a> |
+| Shell | 3 | █▊ | 29 | #42 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
+| Vue | 2 | █▏ | 280 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
+| C | 2 | █▏ | 215 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
+| V | 2 | █▏ | 22 | #38 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
 | MDX | 1 | ▋ | 46 | #17 <a href="https://github.com/lomiafrica/lomi.">lomiafrica/lomi.</a> |
 | SCSS | 1 | ▋ | 15 | #33 <a href="https://github.com/andreatchori/Fendee">andreatchori/Fendee</a> |
 | Blade | 1 | ▋ | 7 | #89 <a href="https://github.com/gabeta/laravel-custom-sms-channels">gabeta/laravel-custom-sms-channels</a> |
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
-- 85 multi-repository owners are queued for expansion.
+- 84 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

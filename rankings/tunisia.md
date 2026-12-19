@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 457</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 466</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/miled.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miled/wordpress-social-login"><b>miled/wordpress-social-login</b></a><br><sub>WordPress Social Login</sub></td>
 <td align="right"><b>399</b></td>
-<td align="right">219</td>
+<td align="right">220</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
+<td align="right"><b>392</b></td>
+<td align="right">93</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/HassenPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HassenPy/django-pdb"><b>HassenPy/django-pdb</b></a><br><sub>Gives you &#96;manage.py runserver --pdb&#96; and &#96;manage.py test --pdb&#96;</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">60</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
-<td align="right"><b>389</b></td>
-<td align="right">93</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">33</td>

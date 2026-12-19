@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 512</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/lamosty"><img src="https://avatars.githubusercontent.com/u/4988512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lamosty"><b>Rastislav Lamos</b></a><br><sub>&#64;lamosty</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">26</td>
 <td><sub>Bratislava</sub></td>
 </tr>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChmaraX"><b>Adam Chmara</b></a><br><sub>&#64;ChmaraX</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">31</td>
+<td><sub>Slovakia, Bratislava</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/mostypc123"><img src="https://avatars.githubusercontent.com/u/140317448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostypc123"><b>Juraj Kollár</b></a><br><sub>&#64;mostypc123</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">83</td>
 <td><sub>Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChmaraX"><b>Adam Chmara</b></a><br><sub>&#64;ChmaraX</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">31</td>
-<td><sub>Slovakia, Bratislava</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -799,12 +799,12 @@
 | 165 | [Boris Bielik](https://github.com/bielikb) <sub>&#64;bielikb</sub> | **51** | 39 | <sub>Bratislava, Slovakia</sub> |
 | 166 | [Roman Sisik](https://github.com/sixo) <sub>&#64;sixo</sub> | **51** | 18 | <sub>Bratislava, Slovakia</sub> |
 | 167 | [Lukáš Poláček](https://github.com/lukipuki) <sub>&#64;lukipuki</sub> | **51** | 14 | <sub>Pezinok, Slovakia</sub> |
-| 168 | [Patrik Bóna](https://github.com/mrhead) <sub>&#64;mrhead</sub> | **50** | 58 | <sub>Slovakia</sub> |
-| 169 | [miroslava ka](https://github.com/miroslavaka) <sub>&#64;miroslavaka</sub> | **50** | 56 | <sub>Bratislava, Slovakia</sub> |
-| 170 | [Marian Rusnak](https://github.com/marian-r) <sub>&#64;marian-r</sub> | **50** | 51 | <sub>Kosice, Slovakia</sub> |
-| 171 | [Martyn Davies](https://github.com/martyndavies) <sub>&#64;martyndavies</sub> | **50** | 41 | <sub>Košice, SK</sub> |
-| 172 | [Tomas Pytel](https://github.com/Pytlicek) <sub>&#64;Pytlicek</sub> | **50** | 26 | <sub>Slovakia/Bratislava</sub> |
-| 173 | [Ján Kušnír](https://github.com/yanokusnir-ai) <sub>&#64;yanokusnir-ai</sub> | **50** | 2 | <sub>Slovakia, Bratislava</sub> |
+| 168 | [Ján Kušnír](https://github.com/yanokusnir-ai) <sub>&#64;yanokusnir-ai</sub> | **51** | 2 | <sub>Slovakia, Bratislava</sub> |
+| 169 | [Patrik Bóna](https://github.com/mrhead) <sub>&#64;mrhead</sub> | **50** | 58 | <sub>Slovakia</sub> |
+| 170 | [miroslava ka](https://github.com/miroslavaka) <sub>&#64;miroslavaka</sub> | **50** | 56 | <sub>Bratislava, Slovakia</sub> |
+| 171 | [Marian Rusnak](https://github.com/marian-r) <sub>&#64;marian-r</sub> | **50** | 51 | <sub>Kosice, Slovakia</sub> |
+| 172 | [Martyn Davies](https://github.com/martyndavies) <sub>&#64;martyndavies</sub> | **50** | 41 | <sub>Košice, SK</sub> |
+| 173 | [Tomas Pytel](https://github.com/Pytlicek) <sub>&#64;Pytlicek</sub> | **50** | 26 | <sub>Slovakia/Bratislava</sub> |
 | 174 | [Lubomir Panak](https://github.com/drakh) <sub>&#64;drakh</sub> | **50** | 0 | <sub>Bratislava</sub> |
 | 175 | [Miňo Martiniak](https://github.com/Burgyn) <sub>&#64;Burgyn</sub> | **49** | 112 | <sub>Žilina, Slovakia</sub> |
 | 176 | [Michal Svrček](https://github.com/svrcekmichal) <sub>&#64;svrcekmichal</sub> | **48** | 29 | <sub>Bratislava, Slovakia</sub> |

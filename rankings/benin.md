@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 443</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 453</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/DazBot13-boopt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DazBot13-boopt/king-of-the-hill"><b>DazBot13-boopt/king-of-the-hill</b></a><br><sub>Single-file bash toolkit for King of the Hill CTF: instant box recon, one-command lockdown, detached crown loop and ant…</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/underscoDe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/underscoDe/alx-higher_level_programming"><b>underscoDe/alx-higher&#95;level&#95;programming</b></a><br><sub>This repository contains programs written for the higher-level programming track at ALX Africa - Holberton School.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/PythonBenin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PythonBenin/kkiapay-python"><b>PythonBenin/kkiapay-python</b></a><br><sub>💰 🐍 🇧🇯 Community-driven Admin KkiaPay Sdk for Python</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/tawaliou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tawaliou/TinyDatabase_Arduino"><b>tawaliou/TinyDatabase&#95;Arduino</b></a><br><sub>Library to manage EEPROM of microcontroller with a syntax like SQL queries</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/hbiaou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hbiaou/openalex-mcp"><b>hbiaou/openalex-mcp</b></a><br><sub>An MCP server designed for academic literature research using the OpenAlex free API.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/onesine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onesine/demo-react-tailwindcss-select"><b>onesine/demo-react-tailwindcss-select</b></a><br><sub>This is demo of react-tailwindcss-select</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/yamdev07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yamdev07/yamdev07"><b>yamdev07/yamdev07</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part1"><b>GeneralTradingSarl/mql5&#95;indicators&#95;mt5&#95;part1</b></a><br><sub>Part 1/4 of an 845+ open-source MQL5 indicator collection for MetaTrader 5: technical analysis tools for forex trading.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>MQL5</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/yamdev07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yamdev07/CuniApp"><b>yamdev07/CuniApp</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/simple-drawing-app-collab"><b>JideGuru/simple-drawing-app-collab</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/NemesisX1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NemesisX1/NemesisX1"><b>NemesisX1/NemesisX1</b></a><br><sub>Me in a nutshell</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/node-docker-tutorial"><b>koladev32/node-docker-tutorial</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/django-react-auth-app"><b>koladev32/django-react-auth-app</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/stangandaho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stangandaho/declas"><b>stangandaho/declas</b></a><br><sub>Species detection and classification software designed to handle efficiently camera trap data.</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,13 +728,13 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by Dart (29 repositories)</summary>
+<summary><b>21 languages</b> — led by Dart (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Dart | 29 | ████████ | 11k | #1 <a href="https://github.com/JideGuru/FlutterEbookApp">JideGuru/FlutterEbookApp</a> |
 | TypeScript | 20 | █████▌ | 1.8k | #5 <a href="https://github.com/onesine/react-tailwindcss-datepicker">onesine/react-tailwindcss-datepicker</a> |
-| Python | 10 | ██▊ | 352 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
+| Python | 9 | ██▌ | 338 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
 | JavaScript | 8 | ██▎ | 388 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
 | Java | 4 | █▏ | 235 | #18 <a href="https://github.com/JideGuru/epub_viewer">JideGuru/epub&#95;viewer</a> |
 | Jupyter Notebook | 3 | ▉ | 182 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
@@ -751,7 +751,8 @@
 | Perl | 1 | ▎ | 25 | #60 <a href="https://github.com/underscoDe/alx-low_level_programming">underscoDe/alx-low&#95;level&#95;programming</a> |
 | MQL4 | 1 | ▎ | 24 | #65 <a href="https://github.com/GeneralTradingSarl/mql4_experts">GeneralTradingSarl/mql4&#95;experts</a> |
 | Astro | 1 | ▎ | 17 | #87 <a href="https://github.com/marqetintl/django-astro-jsx-demo">marqetintl/django-astro-jsx-demo</a> |
-| C++ | 1 | ▎ | 16 | #90 <a href="https://github.com/tawaliou/TinyDatabase_Arduino">tawaliou/TinyDatabase&#95;Arduino</a> |
+| Shell | 1 | ▎ | 17 | #88 <a href="https://github.com/DazBot13-boopt/king-of-the-hill">DazBot13-boopt/king-of-the-hill</a> |
+| C++ | 1 | ▎ | 16 | #91 <a href="https://github.com/tawaliou/TinyDatabase_Arduino">tawaliou/TinyDatabase&#95;Arduino</a> |
 
 </details>
 
@@ -761,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 14 stars; 150 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

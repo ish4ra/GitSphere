@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 473</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 479</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/creewick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creewick/uWidgets"><b>creewick/uWidgets</b></a><br><sub>Standalone .NET application with a variety of customizable widgets</sub></td>
-<td align="right"><b>400</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">33</td>
 <td>C#</td>
 </tr>

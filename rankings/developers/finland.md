@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 584</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 591</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1115,7 +1115,7 @@
 | 473 | [Marko Mäkelä](https://github.com/dr-m) <sub>&#64;dr-m</sub> | **85** | 14 | <sub>Vantaa, Finland</sub> |
 | 474 | [Tuomo Venäläinen](https://github.com/vendu) <sub>&#64;vendu</sub> | **85** | 10 | <sub>Finland</sub> |
 | 475 | [rasmus](https://github.com/ahtavarasmus) <sub>&#64;ahtavarasmus</sub> | **85** | 0 | <sub>Helsinki</sub> |
-| 476 | [Luukas Pörtfors](https://github.com/lajp) <sub>&#64;lajp</sub> | **84** | 71 | <sub>Finland</sub> |
+| 476 | [Luukas Pörtfors](https://github.com/lajp) <sub>&#64;lajp</sub> | **84** | 72 | <sub>Finland</sub> |
 | 477 | [Henrik Nygren](https://github.com/nygrenh) <sub>&#64;nygrenh</sub> | **84** | 64 | <sub>Helsinki, Finland</sub> |
 | 478 | [Heikki Hellgren](https://github.com/drodil) <sub>&#64;drodil</sub> | **84** | 49 | <sub>Kempele, Finland</sub> |
 | 479 | [Eevis Panula](https://github.com/eevajonnapanula) <sub>&#64;eevajonnapanula</sub> | **84** | 48 | <sub>Finland</sub> |
@@ -1649,7 +1649,7 @@
 | 991 | [Tumppi066](https://github.com/Tumppi066) <sub>&#64;Tumppi066</sub> | **47** | 8 | <sub>Tampere, Finland</sub> |
 | 992 | [Duyen Nguyen](https://github.com/Duyen-codes) <sub>&#64;Duyen-codes</sub> | **46** | 113 | <sub>Vantaa, Finland</sub> |
 | 993 | [HyeSoo](https://github.com/flyjwayur) <sub>&#64;flyjwayur</sub> | **46** | 78 | <sub>Finland</sub> |
-| 994 | [Ossi Herrala](https://github.com/oherrala) <sub>&#64;oherrala</sub> | **46** | 71 | <sub>Oulu, Finland</sub> |
+| 994 | [Ossi Herrala](https://github.com/oherrala) <sub>&#64;oherrala</sub> | **46** | 72 | <sub>Oulu, Finland</sub> |
 | 995 | [Guowei Lv](https://github.com/lvguowei) <sub>&#64;lvguowei</sub> | **46** | 68 | <sub>Helsinki, Finland</sub> |
 | 996 | [Niko Virtala](https://github.com/nikovirtala) <sub>&#64;nikovirtala</sub> | **46** | 67 | <sub>Finland</sub> |
 | 997 | [Antti Pohjola](https://github.com/Summeli) <sub>&#64;Summeli</sub> | **46** | 60 | <sub>Oulu, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,135 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,134 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

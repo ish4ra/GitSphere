@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 376</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1303,18 +1303,18 @@
 | 653 | [Saumya Mariam](https://github.com/miamathews) <sub>&#64;miamathews</sub> | **1** | 8 | <sub>Kuwait</sub> |
 | 654 | [Moustafa Afifi](https://github.com/MMAfifi96) <sub>&#64;MMAfifi96</sub> | **1** | 8 | <sub>Kuwait</sub> |
 | 655 | [Sadoon Al-Bader](https://github.com/Sadoon-AlBader) <sub>&#64;Sadoon-AlBader</sub> | **1** | 8 | <sub>Salmiya, Kuwait</sub> |
-| 656 | [Usamah Klair](https://github.com/usamahklair) <sub>&#64;usamahklair</sub> | **1** | 8 | <sub>Kuwait</sub> |
-| 657 | [Anuar Nurkenov](https://github.com/anuar-nurkenov) <sub>&#64;anuar-nurkenov</sub> | **1** | 7 | <sub>Kuwait City, Kuwait</sub> |
-| 658 | [Ramy](https://github.com/elmag7ol) <sub>&#64;elmag7ol</sub> | **1** | 7 | <sub>Kuwait</sub> |
-| 659 | [Hussain](https://github.com/hussainmhh) <sub>&#64;hussainmhh</sub> | **1** | 7 | <sub>Kuwait</sub> |
-| 660 | [KingHasibul &#91;HK&#93;](https://github.com/kinghasibul) <sub>&#64;kinghasibul</sub> | **1** | 7 | <sub>Kuwait City</sub> |
-| 661 | [Suresh Adhikari](https://github.com/miliksaha) <sub>&#64;miliksaha</sub> | **1** | 7 | <sub>Kuwait</sub> |
-| 662 | [Mohammad](https://github.com/mnmkuw) <sub>&#64;mnmkuw</sub> | **1** | 7 | <sub>Kuwait</sub> |
-| 663 | [NagaraniGanesan](https://github.com/nagaraniganesan) <sub>&#64;nagaraniganesan</sub> | **1** | 7 | <sub>kuwait</sub> |
-| 664 | [noorshames](https://github.com/noorshames) <sub>&#64;noorshames</sub> | **1** | 7 | <sub>Kuwait</sub> |
-| 665 | [Jayendra Pandey](https://github.com/pjayendra166) <sub>&#64;pjayendra166</sub> | **1** | 7 | <sub>Kuwait</sub> |
-| 666 | [Rafee](https://github.com/RafeeSamith) <sub>&#64;RafeeSamith</sub> | **1** | 7 | <sub>Kuwait</sub> |
-| 667 | [MohammadShahjahanMia](https://github.com/shahjahan12003) <sub>&#64;shahjahan12003</sub> | **1** | 7 | <sub>Doha, Kuwait</sub> |
+| 656 | [MohammadShahjahanMia](https://github.com/shahjahan12003) <sub>&#64;shahjahan12003</sub> | **1** | 8 | <sub>Doha, Kuwait</sub> |
+| 657 | [Usamah Klair](https://github.com/usamahklair) <sub>&#64;usamahklair</sub> | **1** | 8 | <sub>Kuwait</sub> |
+| 658 | [Anuar Nurkenov](https://github.com/anuar-nurkenov) <sub>&#64;anuar-nurkenov</sub> | **1** | 7 | <sub>Kuwait City, Kuwait</sub> |
+| 659 | [Ramy](https://github.com/elmag7ol) <sub>&#64;elmag7ol</sub> | **1** | 7 | <sub>Kuwait</sub> |
+| 660 | [Hussain](https://github.com/hussainmhh) <sub>&#64;hussainmhh</sub> | **1** | 7 | <sub>Kuwait</sub> |
+| 661 | [KingHasibul &#91;HK&#93;](https://github.com/kinghasibul) <sub>&#64;kinghasibul</sub> | **1** | 7 | <sub>Kuwait City</sub> |
+| 662 | [Suresh Adhikari](https://github.com/miliksaha) <sub>&#64;miliksaha</sub> | **1** | 7 | <sub>Kuwait</sub> |
+| 663 | [Mohammad](https://github.com/mnmkuw) <sub>&#64;mnmkuw</sub> | **1** | 7 | <sub>Kuwait</sub> |
+| 664 | [NagaraniGanesan](https://github.com/nagaraniganesan) <sub>&#64;nagaraniganesan</sub> | **1** | 7 | <sub>kuwait</sub> |
+| 665 | [noorshames](https://github.com/noorshames) <sub>&#64;noorshames</sub> | **1** | 7 | <sub>Kuwait</sub> |
+| 666 | [Jayendra Pandey](https://github.com/pjayendra166) <sub>&#64;pjayendra166</sub> | **1** | 7 | <sub>Kuwait</sub> |
+| 667 | [Rafee](https://github.com/RafeeSamith) <sub>&#64;RafeeSamith</sub> | **1** | 7 | <sub>Kuwait</sub> |
 | 668 | [Mohammad AME Alawadi](https://github.com/Therealawadi) <sub>&#64;Therealawadi</sub> | **1** | 7 | <sub>Kuwait</sub> |
 | 669 | [Abdullah Imran](https://github.com/AbdullahImranRafiq) <sub>&#64;AbdullahImranRafiq</sub> | **1** | 6 | <sub>Kuwait</sub> |
 | 670 | [Mohammad Awis Alswedani](https://github.com/awisalswedani) <sub>&#64;awisalswedani</sub> | **1** | 6 | <sub>Kuwait</sub> |

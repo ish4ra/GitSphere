@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 512</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -591,23 +591,23 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/yanokusnir-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yanokusnir-ai/one-node-flux-2-klein"><b>yanokusnir-ai/one-node-flux-2-klein</b></a><br><sub>ComfyUI custom node for Flux 2 Klein: image generation, image editing, inpainting, outpainting, faceswap and more. All…</sub></td>
+<td align="right"><b>426</b></td>
+<td align="right">32</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/araghon007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/araghon007/X1nput"><b>araghon007/X1nput</b></a><br><sub>Xinput hook for Impulse Trigger emulation</sub></td>
 <td align="right"><b>425</b></td>
 <td align="right">39</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">83</td>
-<td><img src="https://github.com/yanokusnir-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yanokusnir-ai/one-node-flux-2-klein"><b>yanokusnir-ai/one-node-flux-2-klein</b></a><br><sub>ComfyUI custom node for Flux 2 Klein: image generation, image editing, inpainting, outpainting, faceswap and more. All…</sub></td>
-<td align="right"><b>425</b></td>
-<td align="right">32</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">84</td>
 <td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
 <td align="right"><b>417</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/VlcekM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VlcekM/MeitouClient"><b>VlcekM/MeitouClient</b></a><br><sub>Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy o…</sub></td>
+<td align="right"><b>399</b></td>
+<td align="right">74</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/peterpaulis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterpaulis/StaticDataTableViewController"><b>peterpaulis/StaticDataTableViewController</b></a><br><sub>Enables animated hide/show of static cells and sections</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">44</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/misosvec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misosvec/SingleRowCalendar"><b>misosvec/SingleRowCalendar</b></a><br><sub>Android library for horizontal single row calendar. With this library, you aren&#39;t attached to library built-in UI. You…</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">55</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Commons"><b>SimpleMobileTools/Simple-Commons</b></a><br><sub>Some helper functions and shared resources to be used only by the simple apps suite.</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">365</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ostrolucky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ostrolucky/Bulk-Bing-Image-downloader"><b>ostrolucky/Bulk-Bing-Image-downloader</b></a><br><sub>Download full sized images returned from bing image search</sub></td>
 <td align="right"><b>375</b></td>
 <td align="right">109</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Burgyn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Burgyn/MMLib.SwaggerForOcelot"><b>Burgyn/MMLib.SwaggerForOcelot</b></a><br><sub>This repo contains swagger extension for ocelot.</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">98</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Flashlight"><b>SimpleMobileTools/Simple-Flashlight</b></a><br><sub>A simple modern flashlight with SOS, stroboscope &amp; bright display, has no ads.</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">177</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/dderevjanik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dderevjanik/github-vscode-icons"><b>dderevjanik/github-vscode-icons</b></a><br><sub>📦 vscode-icons for github, nearly 1000 file/folder icons</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">28</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/JAndrassy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JAndrassy/WiFiEspAT"><b>JAndrassy/WiFiEspAT</b></a><br><sub>Arduino networking library. Standard Arduino WiFi networking API over ESP8266 or ESP32 AT commands.</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">49</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/sv222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sv222/aws-cloud-architecture-handbook"><b>sv222/aws-cloud-architecture-handbook</b></a><br><sub>Practical AWS cloud architecture handbook for engineers: core services, design patterns, limits, security, cost optimiz…</sub></td>
 <td align="right"><b>361</b></td>
 <td align="right">99</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Keyboard"><b>SimpleMobileTools/Simple-Keyboard</b></a><br><sub>Easy keyboard for inserting all kinds of texts, special characters and numbers.</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">123</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/BetaRavener.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BetaRavener/uPyLoader"><b>BetaRavener/uPyLoader</b></a><br><sub>File transfer and communication tool for MicroPython boards</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">79</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/silverqx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silverqx/TinyORM"><b>silverqx/TinyORM</b></a><br><sub>Modern C++ ORM library</sub></td>
 <td align="right"><b>353</b></td>
 <td align="right">38</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/j91321.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/j91321/rext"><b>j91321/rext</b></a><br><sub>Router EXploitation Toolkit - small toolkit for easy creation and usage of various python scripts that work with embedd…</sub></td>
-<td align="right"><b>349</b></td>
-<td align="right">101</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -734,17 +734,17 @@
 | :-- | --: | :-- | --: | :-- |
 | Kotlin | 23 | ████████ | 23k | #6 <a href="https://github.com/SimpleMobileTools/Simple-Gallery">SimpleMobileTools/Simple-Gallery</a> |
 | JavaScript | 10 | ███▌ | 12k | #5 <a href="https://github.com/totaljs/framework">totaljs/framework</a> |
-| Python | 10 | ███▌ | 7.5k | #12 <a href="https://github.com/JurajNyiri/HomeAssistant-Tapo-Control">JurajNyiri/HomeAssistant-Tapo-Control</a> |
+| Python | 9 | ███▏ | 7.2k | #12 <a href="https://github.com/JurajNyiri/HomeAssistant-Tapo-Control">JurajNyiri/HomeAssistant-Tapo-Control</a> |
 | C | 8 | ██▊ | 13k | #1 <a href="https://github.com/haad/proxychains">haad/proxychains</a> |
 | C++ | 8 | ██▊ | 12k | #4 <a href="https://github.com/JakubVojvoda/design-patterns-cpp">JakubVojvoda/design-patterns-cpp</a> |
 | No language detected | 8 | ██▊ | 8.5k | #13 <a href="https://github.com/michalmalik/linux-re-101">michalmalik/linux-re-101</a> |
 | TypeScript | 5 | █▊ | 6.3k | #10 <a href="https://github.com/dorny/paths-filter">dorny/paths-filter</a> |
+| C# | 4 | █▍ | 1.8k | #50 <a href="https://github.com/jlucansky/Quartzmin">jlucansky/Quartzmin</a> |
 | Go | 3 | █ | 7.6k | #2 <a href="https://github.com/ondrajz/go-callvis">ondrajz/go-callvis</a> |
 | PHP | 3 | █ | 6.9k | #3 <a href="https://github.com/itsgoingd/clockwork">itsgoingd/clockwork</a> |
 | Java | 3 | █ | 2.4k | #21 <a href="https://github.com/mauron85/react-native-background-geolocation">mauron85/react-native-background-geoloc…</a> |
 | HTML | 3 | █ | 1.7k | #45 <a href="https://github.com/ckissi/kinetics">ckissi/kinetics</a> |
 | Rust | 3 | █ | 1.7k | #36 <a href="https://github.com/obeli-sk/obelisk">obeli-sk/obelisk</a> |
-| C# | 3 | █ | 1.4k | #50 <a href="https://github.com/jlucansky/Quartzmin">jlucansky/Quartzmin</a> |
 | Makefile | 2 | ▊ | 1.5k | #28 <a href="https://github.com/MartinHeinz/python-project-blueprint">MartinHeinz/python-project-blueprint</a> |
 | CSS | 2 | ▊ | 808 | #85 <a href="https://github.com/itsgoingd/clockwork-chrome">itsgoingd/clockwork-chrome</a> |
 | Lua | 1 | ▍ | 3.6k | #9 <a href="https://github.com/tomasklaen/uosc">tomasklaen/uosc</a> |
@@ -752,7 +752,7 @@
 | Zig | 1 | ▍ | 720 | #40 <a href="https://github.com/lalinsky/zio">lalinsky/zio</a> |
 | Shell | 1 | ▍ | 553 | #55 <a href="https://github.com/bielikb/xcframeworks">bielikb/xcframeworks</a> |
 | Assembly | 1 | ▍ | 475 | #71 <a href="https://github.com/z00m128/sjasmplus">z00m128/sjasmplus</a> |
-| Objective-C | 1 | ▍ | 396 | #88 <a href="https://github.com/peterpaulis/StaticDataTableViewController">peterpaulis/StaticDataTableViewControll…</a> |
+| Objective-C | 1 | ▍ | 396 | #89 <a href="https://github.com/peterpaulis/StaticDataTableViewController">peterpaulis/StaticDataTableViewControll…</a> |
 
 </details>
 
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 349 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 353 stars; 150 attributed candidates are tracked.
 - 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

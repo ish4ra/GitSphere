@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 499</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -739,7 +739,7 @@
 | 105 | [Dušan D. Majkić](https://github.com/dmajkic) <sub>&#64;dmajkic</sub> | **137** | 30 | <sub>Belgrade</sub> |
 | 106 | [Aleksandar Djordjevic](https://github.com/DeeJayElly) <sub>&#64;DeeJayElly</sub> | **136** | 91 | <sub>Belgrade, Serbia</sub> |
 | 107 | [Zeljko Hrcek](https://github.com/hzeljko) <sub>&#64;hzeljko</sub> | **136** | 3 | <sub>Belgrade, Serbia</sub> |
-| 108 | [Branko Vukmirovic](https://github.com/rastabrane) <sub>&#64;rastabrane</sub> | **134** | 281 | <sub>Beograd</sub> |
+| 108 | [Branko Vukmirovic](https://github.com/rastabrane) <sub>&#64;rastabrane</sub> | **135** | 281 | <sub>Beograd</sub> |
 | 109 | [Mladen Jovanović](https://github.com/mladenjovanovic) <sub>&#64;mladenjovanovic</sub> | **134** | 16 | <sub>Belgrade, Serbia</sub> |
 | 110 | [Marko Jocić](https://github.com/jocicmarko) <sub>&#64;jocicmarko</sub> | **133** | 2 | <sub>Novi Sad, Serbia</sub> |
 | 111 | [Igor Dejanović](https://github.com/igordejanovic) <sub>&#64;igordejanovic</sub> | **132** | 56 | <sub>Novi Sad, Serbia</sub> |

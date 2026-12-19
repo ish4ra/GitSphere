@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 538</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 545</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -964,8 +964,8 @@
 | 322 | [Lucas Napomucena](https://github.com/lucasnapomucena) <sub>&#64;lucasnapomucena</sub> | **143** | 11 | <sub>Porto - Portugal</sub> |
 | 323 | [Imren R](https://github.com/ImrenR) <sub>&#64;ImrenR</sub> | **142** | 39 | <sub>Portugal</sub> |
 | 324 | [Antão Almada](https://github.com/aalmada) <sub>&#64;aalmada</sub> | **142** | 27 | <sub>Lisbon, Portugal</sub> |
-| 325 | [Wellington Nascimento](https://github.com/wellingtonjhn) <sub>&#64;wellingtonjhn</sub> | **142** | 24 | <sub>Porto, Portugal</sub> |
-| 326 | [Rodrigo Fernandes](https://github.com/BrRodrigo1504) <sub>&#64;BrRodrigo1504</sub> | **142** | 23 | <sub>Portugal</sub> |
+| 325 | [Rodrigo Fernandes](https://github.com/BrRodrigo1504) <sub>&#64;BrRodrigo1504</sub> | **142** | 23 | <sub>Portugal</sub> |
+| 326 | [Wellington Nascimento](https://github.com/wellingtonjhn) <sub>&#64;wellingtonjhn</sub> | **141** | 24 | <sub>Porto, Portugal</sub> |
 | 327 | [Hilton Tavares](https://github.com/hilton-tavares) <sub>&#64;hilton-tavares</sub> | **141** | 6 | <sub>Coimbra, Portugal</sub> |
 | 328 | [Paulo Morgado](https://github.com/paulomorgado) <sub>&#64;paulomorgado</sub> | **140** | 156 | <sub>Portugal</sub> |
 | 329 | [André Ferreira](https://github.com/aferreira44) <sub>&#64;aferreira44</sub> | **140** | 134 | <sub>Lisbon, Portugal</sub> |
@@ -974,10 +974,10 @@
 | 332 | [Philip Nuzhnyi](https://github.com/callmephilip) <sub>&#64;callmephilip</sub> | **139** | 121 | <sub>🧜♂️ Caparica City, Portugal</sub> |
 | 333 | [André Moreira](https://github.com/DoStini) <sub>&#64;DoStini</sub> | **139** | 51 | <sub>Portugal</sub> |
 | 334 | [Luís Miguel](https://github.com/Quicksaver) <sub>&#64;Quicksaver</sub> | **139** | 49 | <sub>Portugal</sub> |
-| 335 | [Diego Nascimento](https://github.com/diegonvs) <sub>&#64;diegonvs</sub> | **137** | 115 | <sub>Lisbon, Portugal</sub> |
-| 336 | [Geo Carncross](https://github.com/geocar) <sub>&#64;geocar</sub> | **137** | 73 | <sub>Portugal</sub> |
-| 337 | [Ana Paula Carneiro](https://github.com/anacsv) <sub>&#64;anacsv</sub> | **137** | 24 | <sub>Oporto - Portugal</sub> |
-| 338 | [Telmo Goncalves](https://github.com/0xtelmo) <sub>&#64;0xtelmo</sub> | **137** | 18 | <sub>Portugal</sub> |
+| 335 | [Geo Carncross](https://github.com/geocar) <sub>&#64;geocar</sub> | **137** | 73 | <sub>Portugal</sub> |
+| 336 | [Ana Paula Carneiro](https://github.com/anacsv) <sub>&#64;anacsv</sub> | **137** | 24 | <sub>Oporto - Portugal</sub> |
+| 337 | [Telmo Goncalves](https://github.com/0xtelmo) <sub>&#64;0xtelmo</sub> | **137** | 18 | <sub>Portugal</sub> |
+| 338 | [Diego Nascimento](https://github.com/diegonvs) <sub>&#64;diegonvs</sub> | **136** | 115 | <sub>Portugal</sub> |
 | 339 | [José Duarte](https://github.com/jmg-duarte) <sub>&#64;jmg-duarte</sub> | **136** | 75 | <sub>Portugal</sub> |
 | 340 | [Rafael Nunes Verger](https://github.com/rafaelverger) <sub>&#64;rafaelverger</sub> | **136** | 23 | <sub>Porto, Portugal</sub> |
 | 341 | [Lucio Paiva](https://github.com/luciopaiva) <sub>&#64;luciopaiva</sub> | **135** | 176 | <sub>Lisbon, Portugal</sub> |
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Lisbon | 197 | ████████ | #8 <a href="https://github.com/m1guelpf">&#64;m1guelpf</a> |
+| Lisbon | 196 | ████████ | #8 <a href="https://github.com/m1guelpf">&#64;m1guelpf</a> |
 | Porto | 168 | ██████▉ | #15 <a href="https://github.com/SimCoderYoutube">&#64;SimCoderYoutube</a> |
 | Braga | 43 | █▊ | #9 <a href="https://github.com/nelsonic">&#64;nelsonic</a> |
 | Lisboa | 29 | █▏ | #18 <a href="https://github.com/sgolemon">&#64;sgolemon</a> |

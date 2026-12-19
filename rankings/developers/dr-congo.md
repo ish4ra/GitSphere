@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 513</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 518</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1245,9 +1245,9 @@
 | 595 | [Mbiya-Ngandu Luboya, Henri](https://github.com/hmbiyangandu) <sub>&#64;hmbiyangandu</sub> | **2** | 19 | <sub>Kinshasa/Ngaliema</sub> |
 | 596 | [JOSUE BONDO](https://github.com/Josuebondo) <sub>&#64;Josuebondo</sub> | **2** | 19 | <sub>kinshasa</sub> |
 | 597 | [Carl Kitenge](https://github.com/carlkitenge) <sub>&#64;carlkitenge</sub> | **2** | 18 | <sub>Lubumbashi, DRC</sub> |
-| 598 | [Tematrius](https://github.com/tematrius) <sub>&#64;tematrius</sub> | **2** | 17 | <sub>Kinshasa</sub> |
-| 599 | [g8ks](https://github.com/g8ks) <sub>&#64;g8ks</sub> | **2** | 16 | <sub>Kinshasa</sub> |
-| 600 | [ghennysoft](https://github.com/ghennysoft) <sub>&#64;ghennysoft</sub> | **2** | 16 | <sub>Kinshasa, RDC</sub> |
+| 598 | [ghennysoft](https://github.com/ghennysoft) <sub>&#64;ghennysoft</sub> | **2** | 17 | <sub>Kinshasa, RDC</sub> |
+| 599 | [Tematrius](https://github.com/tematrius) <sub>&#64;tematrius</sub> | **2** | 17 | <sub>Kinshasa</sub> |
+| 600 | [g8ks](https://github.com/g8ks) <sub>&#64;g8ks</sub> | **2** | 16 | <sub>Kinshasa</sub> |
 | 601 | [Timothée Kabwe](https://github.com/harold92342) <sub>&#64;harold92342</sub> | **2** | 16 | <sub>Kolwezi, DRC</sub> |
 | 602 | [Michée NONGA](https://github.com/mnonga) <sub>&#64;mnonga</sub> | **2** | 16 | <sub>Kinshasa</sub> |
 | 603 | [Don Nathanael](https://github.com/Nathana2022) <sub>&#64;Nathana2022</sub> | **2** | 16 | <sub>Kinshasa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,610 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,625 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 28 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

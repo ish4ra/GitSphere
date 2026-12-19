@@ -5,7 +5,7 @@
 "country": {"code":"CU","name":"Cuba","slug":"cuba"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":90,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":90,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDIyNzE5MDI=","name":"MystiQ","nameWithOwner":"swl-x/MystiQ","url":"https://github.com/swl-x/MystiQ","description":"Qt5/C++ FFmpeg Media Converter","stars":596,"forks":82,"primaryLanguage":"C++","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-08-14T04:02:26Z","pushedAt":"2024-06-12T02:50:36Z","archived":false,"owner":{"login":"swl-x","name":"SWL-X Project","type":"Organization","url":"https://github.com/swl-x","location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOHLgXKQ","name":"GamerHack.github.io","nameWithOwner":"GamerHack/GamerHack.github.io","url":"https://github.com/GamerHack/GamerHack.github.io","description":"PS4 Jailbreak for all exploitable firmwares","stars":334,"forks":275,"primaryLanguage":"HTML","license":null,"createdAt":"2022-04-15T03:36:41Z","pushedAt":"2026-12-14T19:48:58Z","archived":false,"owner":{"login":"GamerHack","name":null,"type":"User","url":"https://github.com/GamerHack","location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-19"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJyPU9A","name":"metaheuristics","nameWithOwner":"matcom/metaheuristics","url":"https://github.com/matcom/metaheuristics","description":"A crash course on metaheuristics, graduate level","stars":15,"forks":4,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"MIT"},"createdAt":"2023-06-21T11:32:21Z","pushedAt":"2023-07-07T03:03:43Z","archived":true,"owner":{"login":"matcom","name":"School of Math and Computer Science, UH","type":"Organization","url":"https://github.com/matcom","location":"La Habana, Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOQ1sdpA","name":"kodekloud.inspector","nameWithOwner":"rodnye/kodekloud.inspector","url":"https://github.com/rodnye/kodekloud.inspector","description":"Inspector for all KodeKloud courses compiled in markdown","stars":15,"forks":2,"primaryLanguage":"TypeScript","license":null,"createdAt":"2026-01-08T00:28:58Z","pushedAt":"2026-05-12T19:03:38Z","archived":false,"owner":{"login":"rodnye","name":"Rodny Estrada León","type":"User","url":"https://github.com/rodnye","location":"La Habana, Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "0108a837b6ae1518",
-"updatedAt": "2026-12-19T12:42:21.523Z",
+"contentHash": "fdbe7be78074c895",
+"updatedAt": "2026-12-19T14:01:34.650Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-19T12:42:21.523Z"
+"generatedAt": "2026-12-19T14:01:34.650Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 474</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1027,10 +1027,10 @@
 | 385 | [Ian Richards](https://github.com/monarch-ian471) <sub>&#64;monarch-ian471</sub> | **6** | 11 | <sub>Malawi</sub> |
 | 386 | [chancy ngosi](https://github.com/ChiangPong) <sub>&#64;ChiangPong</sub> | **6** | 9 | <sub>Lilongwe, Malawi</sub> |
 | 387 | [Paul Chinkhuntha](https://github.com/CynikAmani) <sub>&#64;CynikAmani</sub> | **6** | 8 | <sub>Lilongwe, Malawi</sub> |
-| 388 | [Innocent Mwandama](https://github.com/imwandama) <sub>&#64;imwandama</sub> | **6** | 8 | <sub>Lilongwe, Malawi</sub> |
-| 389 | [Sydney Mtima](https://github.com/SydneyMtima) <sub>&#64;SydneyMtima</sub> | **6** | 8 | <sub>Lilongwe,Malawi</sub> |
-| 390 | [Temwanani Manda](https://github.com/africanDillinger) <sub>&#64;africanDillinger</sub> | **6** | 7 | <sub>Lilongwe,Malawi</sub> |
-| 391 | [Glory](https://github.com/Glorybk100) <sub>&#64;Glorybk100</sub> | **6** | 7 | <sub>Malawi</sub> |
+| 388 | [Glory](https://github.com/Glorybk100) <sub>&#64;Glorybk100</sub> | **6** | 8 | <sub>Malawi</sub> |
+| 389 | [Innocent Mwandama](https://github.com/imwandama) <sub>&#64;imwandama</sub> | **6** | 8 | <sub>Lilongwe, Malawi</sub> |
+| 390 | [Sydney Mtima](https://github.com/SydneyMtima) <sub>&#64;SydneyMtima</sub> | **6** | 8 | <sub>Lilongwe,Malawi</sub> |
+| 391 | [Temwanani Manda](https://github.com/africanDillinger) <sub>&#64;africanDillinger</sub> | **6** | 7 | <sub>Lilongwe,Malawi</sub> |
 | 392 | [theu](https://github.com/ShadreckTheu) <sub>&#64;ShadreckTheu</sub> | **6** | 7 | <sub>Lilongwe</sub> |
 | 393 | [Asher Ziba](https://github.com/asherziba) <sub>&#64;asherziba</sub> | **6** | 6 | <sub>Lilongwe</sub> |
 | 394 | [Zulu Gift](https://github.com/Bed-Com-09-19) <sub>&#64;Bed-Com-09-19</sub> | **6** | 6 | <sub>Zomba, Malawi</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 473</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 481</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -270,8 +270,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">58</td>
+<td align="right"><b>432</b></td>
+<td align="right">59</td>
 <td>C</td>
 </tr>
 <tr>

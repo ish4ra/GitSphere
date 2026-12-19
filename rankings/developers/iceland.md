@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 447</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 452</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/Vanillayuri"><img src="https://avatars.githubusercontent.com/u/195929156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vanillayuri"><b>‘ V ANILLA Y a o I ‚ ට ̫ ට</b></a><br><sub>&#64;Vanillayuri</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">4</td>
+<td><sub>Island, osc, forsaken area</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/baldurbjarnason"><img src="https://avatars.githubusercontent.com/u/1508412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baldurbjarnason"><b>Baldur Bjarnason</b></a><br><sub>&#64;baldurbjarnason</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">33</td>
 <td><sub>Hveragerði, Iceland</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/Vanillayuri"><img src="https://avatars.githubusercontent.com/u/195929156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vanillayuri"><b>‘ V ANILLA Y a o I ‚ ට ̫ ට</b></a><br><sub>&#64;Vanillayuri</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">4</td>
-<td><sub>Island, osc, forsaken area</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>

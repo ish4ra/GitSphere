@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -738,7 +738,7 @@
 | 104 | [Saad](https://github.com/Saad-Bashar) <sub>&#64;Saad-Bashar</sub> | **147** | 65 | <sub>Malaysia</sub> |
 | 105 | [Ridhwan Razali](https://github.com/ridhwanrazaliwork) <sub>&#64;ridhwanrazaliwork</sub> | **146** | 44 | <sub>Kuala Lumpur</sub> |
 | 106 | [yllvar](https://github.com/yllvar) <sub>&#64;yllvar</sub> | **143** | 301 | <sub>Kuala Lumpur</sub> |
-| 107 | [Faiz Mokhtar](https://github.com/faizmokh) <sub>&#64;faizmokh</sub> | **142** | 71 | <sub>Malaysia</sub> |
+| 107 | [Faiz Mokhtar](https://github.com/faizmokh) <sub>&#64;faizmokh</sub> | **141** | 71 | <sub>Malaysia</sub> |
 | 108 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **140** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 109 | [Yan Cheng Cheok](https://github.com/yccheok) <sub>&#64;yccheok</sub> | **140** | 180 | <sub>Malaysia</sub> |
 | 110 | [Rex Low](https://github.com/rexlow) <sub>&#64;rexlow</sub> | **140** | 76 | <sub>Kuala Lumpur, Malaysia</sub> |
@@ -751,9 +751,9 @@
 | 117 | [ORCHORDS.COM](https://github.com/ORCHORDS) <sub>&#64;ORCHORDS</sub> | **138** | 2 | <sub>Malaysia</sub> |
 | 118 | [Yong Shean](https://github.com/yshean) <sub>&#64;yshean</sub> | **137** | 60 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 119 | [Thevesh Theva](https://github.com/Thevesh) <sub>&#64;Thevesh</sub> | **137** | 18 | <sub>Kuala Lumpur</sub> |
-| 120 | [Shravan](https://github.com/macvsrpro) <sub>&#64;macvsrpro</sub> | **137** | 12 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 121 | [&#91;email&#93;](https://github.com/X601169957911) <sub>&#64;X601169957911</sub> | **137** | 10 | <sub>Malaysia</sub> |
-| 122 | [Farhan Syah](https://github.com/farhan-syah) <sub>&#64;farhan-syah</sub> | **136** | 39 | <sub>Malaysia</sub> |
+| 120 | [&#91;email&#93;](https://github.com/X601169957911) <sub>&#64;X601169957911</sub> | **137** | 10 | <sub>Malaysia</sub> |
+| 121 | [Farhan Syah](https://github.com/farhan-syah) <sub>&#64;farhan-syah</sub> | **136** | 40 | <sub>Malaysia</sub> |
+| 122 | [Shravan](https://github.com/macvsrpro) <sub>&#64;macvsrpro</sub> | **136** | 12 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 123 | [Zakria Al murissi](https://github.com/zakriaalmorissi) <sub>&#64;zakriaalmorissi</sub> | **136** | 7 | <sub>malaysia</sub> |
 | 124 | [Pendakwah Teknologi](https://github.com/pendakwahteknologi) <sub>&#64;pendakwahteknologi</sub> | **134** | 24 | <sub>Malaysia</sub> |
 | 125 | [rocketscream](https://github.com/rocketscream) <sub>&#64;rocketscream</sub> | **133** | 29 | <sub>Malaysia</sub> |

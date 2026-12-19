@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 449</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/vasilirigels.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasilirigels/travel-app"><b>vasilirigels/travel-app</b></a><br><sub>Hilink Travel Web App</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><img src="https://github.com/theringsofsaturn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theringsofsaturn/data-structures-and-algorithms"><b>theringsofsaturn/data-structures-and-algorithms</b></a><br><sub>A collection of the most significant data structures and algorithm solutions, which I studied and practiced or most oft…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/vasilirigels.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasilirigels/travel-app"><b>vasilirigels/travel-app</b></a><br><sub>Hilink Travel Web App</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>

@@ -5,7 +5,7 @@
 "country": {"code":"AO","name":"Angola","slug":"angola"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":85,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":134,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":85,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":3,"terms":134,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNjU2ODQ1MzU=","name":"100-redteam-projects","nameWithOwner":"kurogai/100-redteam-projects","url":"https://github.com/kurogai/100-redteam-projects","description":"Projects for security students","stars":2952,"forks":420,"primaryLanguage":"Python","license":null,"createdAt":"2020-05-20T20:57:38Z","pushedAt":"2026-03-29T15:40:43Z","archived":false,"owner":{"login":"kurogai","name":"Héber Júlio","type":"User","url":"https://github.com/kurogai","location":"Luanda / Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTYzNjIwNTk=","name":"menu_flutter","nameWithOwner":"braulio94/menu_flutter","url":"https://github.com/braulio94/menu_flutter","description":"🍝 restaurant menu app made with flutter inspired by this design https://goo.gl/jChLBV","stars":620,"forks":134,"primaryLanguage":"Dart","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2018-01-05T08:35:43Z","pushedAt":"2020-07-26T04:18:56Z","archived":false,"owner":{"login":"braulio94","name":"Braulio Cassule","type":"User","url":"https://github.com/braulio94","location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOQrouYw","name":"tabernacleorm","nameWithOwner":"ganilson/tabernacleorm","url":"https://github.com/ganilson/tabernacleorm","description":null,"stars":15,"forks":2,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2025-12-19T11:13:24Z","pushedAt":"2026-01-08T13:09:17Z","archived":false,"owner":{"login":"ganilson","name":"Ganilson Garcia","type":"User","url":"https://github.com/ganilson","location":"Angola","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxODgwNTA4OTQ=","name":"proxypay-kotlin","nameWithOwner":"nextbss/proxypay-kotlin","url":"https://github.com/nextbss/proxypay-kotlin","description":"A Java/Kotlin library to access and interact with the ProxyPay API","stars":15,"forks":2,"primaryLanguage":"Kotlin","license":null,"createdAt":"2019-05-22T14:02:59Z","pushedAt":"2019-12-16T15:39:24Z","archived":false,"owner":{"login":"nextbss","name":"NEXT Solutions","type":"Organization","url":"https://github.com/nextbss","location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "3315a0fdc3ddc0d4",
-"updatedAt": "2026-12-19T12:42:21.523Z",
+"contentHash": "e98692b9cbdcd080",
+"updatedAt": "2026-12-19T14:01:34.650Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-19T12:42:21.523Z"
+"generatedAt": "2026-12-19T14:01:34.650Z"
 }

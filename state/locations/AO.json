@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:48:04.589Z",
 "terms": {"count":134,"fingerprint":"134:8ed7d82e"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Angola","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T19:55:40.821Z","stats":{"pages":14}},
+"termIndex": 3,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":174,"pages":143,"accounts":5892},
-"updatedAt": "2026-12-18T19:55:40.821Z"
+"stats": {"requests":180,"pages":149,"accounts":5954},
+"updatedAt": "2026-12-19T13:37:58.913Z"
 }

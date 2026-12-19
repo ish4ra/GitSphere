@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 524</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/sponomarev"><img src="https://avatars.githubusercontent.com/u/2322774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sponomarev"><b>Sergey Ponomarev</b></a><br><sub>&#64;sponomarev</sub></td>
 <td align="right"><b>138</b></td>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,992 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,017 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

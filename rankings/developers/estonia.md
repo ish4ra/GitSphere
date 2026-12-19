@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 521</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -800,10 +800,10 @@
 | 166 | [Ilja Livenson](https://github.com/livenson) <sub>&#64;livenson</sub> | **65** | 98 | <sub>Estonia</sub> |
 | 167 | [Ismail Dogan](https://github.com/dogaanismail) <sub>&#64;dogaanismail</sub> | **65** | 74 | <sub>Estonia/Tallinn</sub> |
 | 168 | [Evgeny Zborovsky](https://github.com/yuv4ik) <sub>&#64;yuv4ik</sub> | **65** | 36 | <sub>Estonia</sub> |
-| 169 | [Carl-Robert Linnupuu](https://github.com/carlrobertoh) <sub>&#64;carlrobertoh</sub> | **65** | 7 | <sub>Estonia</sub> |
-| 170 | [Katrin](https://github.com/Katrin-AI-br) <sub>&#64;Katrin-AI-br</sub> | **65** | 0 | <sub>Tallinn, Estonia</sub> |
-| 171 | [Tadas Talaikis](https://github.com/talaikis) <sub>&#64;talaikis</sub> | **64** | 32 | <sub>Estonia</sub> |
-| 172 | [Henri Normak](https://github.com/henrinormak) <sub>&#64;henrinormak</sub> | **64** | 24 | <sub>Estonia, Tallinn</sub> |
+| 169 | [Henri Normak](https://github.com/henrinormak) <sub>&#64;henrinormak</sub> | **65** | 24 | <sub>Estonia, Tallinn</sub> |
+| 170 | [Carl-Robert Linnupuu](https://github.com/carlrobertoh) <sub>&#64;carlrobertoh</sub> | **65** | 7 | <sub>Estonia</sub> |
+| 171 | [Katrin](https://github.com/Katrin-AI-br) <sub>&#64;Katrin-AI-br</sub> | **65** | 0 | <sub>Tallinn, Estonia</sub> |
+| 172 | [Tadas Talaikis](https://github.com/talaikis) <sub>&#64;talaikis</sub> | **64** | 32 | <sub>Estonia</sub> |
 | 173 | [Krister Viirsaar](https://github.com/KristerV) <sub>&#64;KristerV</sub> | **63** | 132 | <sub>Estonia</sub> |
 | 174 | [Olumide](https://github.com/lumie31) <sub>&#64;lumie31</sub> | **63** | 78 | <sub>Tallinn, Estonia</sub> |
 | 175 | [Karl Sutt](https://github.com/karls) <sub>&#64;karls</sub> | **63** | 66 | <sub>Estonia</sub> |
@@ -1286,7 +1286,7 @@
 | 636 | [Andres Toomsalu](https://github.com/mainframe) <sub>&#64;mainframe</sub> | **18** | 42 | <sub>Estonia</sub> |
 | 637 | [Arsalan Ahmad](https://github.com/ArsalanDotMe) <sub>&#64;ArsalanDotMe</sub> | **18** | 41 | <sub>Estonia</sub> |
 | 638 | [Mihhail Sidorin](https://github.com/uzzer) <sub>&#64;uzzer</sub> | **18** | 41 | <sub>Tallinn, Estonia</sub> |
-| 639 | [Matvei](https://github.com/Sqrilizz) <sub>&#64;Sqrilizz</sub> | **18** | 40 | <sub>Tallinn, Estonia</sub> |
+| 639 | [Matvei](https://github.com/Sqrilizz) <sub>&#64;Sqrilizz</sub> | **18** | 39 | <sub>Tallinn, Estonia</sub> |
 | 640 | [Dmitri Baranov](https://github.com/l3m4rk) <sub>&#64;l3m4rk</sub> | **18** | 36 | <sub>Tallinn, Estonia</sub> |
 | 641 | [Gaspar Karm](https://github.com/gasparka) <sub>&#64;gasparka</sub> | **18** | 30 | <sub>Estonia</sub> |
 | 642 | [Hossein Mortazavi](https://github.com/h0ssein2011) <sub>&#64;h0ssein2011</sub> | **18** | 30 | <sub>Tallinn , Estonia</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 571</sub></a> |
+| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/JuliusBrussee"><img src="https://avatars.githubusercontent.com/u/104168679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuliusBrussee"><b>Julius Brussee</b></a><br><sub>&#64;JuliusBrussee</sub></td>
-<td align="right"><b>3,148</b></td>
+<td align="right"><b>3,150</b></td>
 <td align="right">24</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/djc"><img src="https://avatars.githubusercontent.com/u/158471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djc"><b>Dirkjan Ochtman</b></a><br><sub>&#64;djc</sub></td>
-<td align="right"><b>1,631</b></td>
+<td align="right"><b>1,632</b></td>
 <td align="right">254</td>
 <td><sub>Bilthoven</sub></td>
 </tr>
@@ -841,7 +841,7 @@
 | 207 | [David Baumgold](https://github.com/singingwolfboy) <sub>&#64;singingwolfboy</sub> | **502** | 401 | <sub>Amsterdam, NL</sub> |
 | 208 | [Renée](https://github.com/goto-bus-stop) <sub>&#64;goto-bus-stop</sub> | **497** | 378 | <sub>Groningen, Netherlands</sub> |
 | 209 | [Evgeniy Sergeev](https://github.com/soersoft) <sub>&#64;soersoft</sub> | **497** | 22 | <sub>Utrecht, Netherlands</sub> |
-| 210 | [David Stotijn](https://github.com/dstotijn) <sub>&#64;dstotijn</sub> | **496** | 79 | <sub>Amsterdam, The Netherlands</sub> |
+| 210 | [David Stotijn](https://github.com/dstotijn) <sub>&#64;dstotijn</sub> | **494** | 79 | <sub>Amsterdam, The Netherlands</sub> |
 | 211 | [Dirkjan Bussink](https://github.com/dbussink) <sub>&#64;dbussink</sub> | **494** | 47 | <sub>Netherlands</sub> |
 | 212 | [Reinier van der Leer](https://github.com/Pwuts) <sub>&#64;Pwuts</sub> | **493** | 40 | <sub>Delft, NL</sub> |
 | 213 | [Alex Strick van Linschoten](https://github.com/strickvl) <sub>&#64;strickvl</sub> | **491** | 235 | <sub>Delft, The Netherlands</sub> |
@@ -1632,9 +1632,9 @@
 | 974 | [Sander Mak](https://github.com/sandermak) <sub>&#64;sandermak</sub> | **143** | 30 | <sub>The Netherlands</sub> |
 | 975 | [Jasper de Groot](https://github.com/jaspermdegroot) <sub>&#64;jaspermdegroot</sub> | **143** | 6 | <sub>Amsterdam, The Netherlands</sub> |
 | 976 | [Rene Lergner](https://github.com/ReneLergner) <sub>&#64;ReneLergner</sub> | **143** | 3 | <sub>The Netherlands</sub> |
-| 977 | [Jeroen Visser](https://github.com/jeroenvisser101) <sub>&#64;jeroenvisser101</sub> | **142** | 162 | <sub>Amsterdam, NL</sub> |
-| 978 | [Willian van der Velde](https://github.com/Willianvdv) <sub>&#64;Willianvdv</sub> | **142** | 146 | <sub>Groningen, The Netherlands</sub> |
-| 979 | [Hatem Hatamleh](https://github.com/hatem-hatamleh) <sub>&#64;hatem-hatamleh</sub> | **142** | 11 | <sub>Netherlands</sub> |
+| 977 | [Hatem Hatamleh](https://github.com/hatem-hatamleh) <sub>&#64;hatem-hatamleh</sub> | **142** | 11 | <sub>Netherlands</sub> |
+| 978 | [Jeroen Visser](https://github.com/jeroenvisser101) <sub>&#64;jeroenvisser101</sub> | **141** | 162 | <sub>Amsterdam, NL</sub> |
+| 979 | [Willian van der Velde](https://github.com/Willianvdv) <sub>&#64;Willianvdv</sub> | **141** | 146 | <sub>Groningen, The Netherlands</sub> |
 | 980 | [Komi Golova](https://github.com/jesyspa) <sub>&#64;jesyspa</sub> | **141** | 84 | <sub>Utrecht, The Netherlands</sub> |
 | 981 | [Bas van Beek](https://github.com/basvanbeek) <sub>&#64;basvanbeek</sub> | **141** | 80 | <sub>Amersfoort, The Netherlands</sub> |
 | 982 | [Eelco Wiersma](https://github.com/Pagebakers) <sub>&#64;Pagebakers</sub> | **141** | 78 | <sub>The Netherlands</sub> |

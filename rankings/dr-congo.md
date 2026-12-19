@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dr-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 513</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dr-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 518</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/DRC-COVID19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DRC-COVID19/stopcoronavirus.cd"><b>DRC-COVID19/stopcoronavirus.cd</b></a><br><sub>Stop Coronavirus COVID-19 RDC - Situation Épidémiologique en RDC</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">4</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/bernard-ng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernard-ng/drc-election-2023"><b>bernard-ng/drc-election-2023</b></a><br><sub>Reconstructing and verifying the 2023 presidential election results in the Democratic Republic of Congo: A data-driven…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/chiztechnology.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chiztechnology/Todo-List"><b>chiztechnology/Todo-List</b></a><br><sub>Simple TODO List project using webpack and ES6 SyntaxSimple TODO List project using webpack and ES6 Syntax This reposit…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/katendeglory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/katendeglory/soft-ui-library"><b>katendeglory/soft-ui-library</b></a><br><sub>A Collection of UI Elements implementing a neumorphic design pattern with light/dark mode toggle.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ljoboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ljoboy/zikalizer"><b>ljoboy/zikalizer</b></a><br><sub>Lecteur de multimédia fait en javascript</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/AndrixNg1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrixNg1/AndrixNg1"><b>AndrixNg1/AndrixNg1</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/AndrixNg1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrixNg1/api-mail"><b>AndrixNg1/api-mail</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/chrinoreEsambu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrinoreEsambu/advancedtodoapp"><b>chrinoreEsambu/advancedtodoapp</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>Vue</td>
 </tr>
 </tbody>
 </table>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>15 languages</b> — led by PHP (16 repositories)</summary>
+<summary><b>15 languages</b> — led by PHP (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| PHP | 16 | ████████ | 327 | #7 <a href="https://github.com/Y5neKO/qq_xml_ip">Y5neKO/qq&#95;xml&#95;ip</a> |
-| Python | 15 | ███████▌ | 349 | #9 <a href="https://github.com/ChengenH/contract-moniter">ChengenH/contract-moniter</a> |
-| No language detected | 14 | ███████ | 684 | #1 <a href="https://github.com/foocker/deeplearningtheory">foocker/deeplearningtheory</a> |
-| CSS | 9 | ████▌ | 79 | #51 <a href="https://github.com/guillainbisimwa/electron-hpnk">guillainbisimwa/electron-hpnk</a> |
-| Dart | 8 | ████ | 427 | #3 <a href="https://github.com/JonathanMonga/flutter_gradients">JonathanMonga/flutter&#95;gradients</a> |
-| HTML | 8 | ████ | 108 | #26 <a href="https://github.com/smithexauceyayama/PORTFOLIO">smithexauceyayama/PORTFOLIO</a> |
-| JavaScript | 7 | ███▌ | 137 | #21 <a href="https://github.com/Y5neKO/Suo5forNodejs">Y5neKO/Suo5forNodejs</a> |
-| TypeScript | 7 | ███▌ | 84 | #27 <a href="https://github.com/Bienfait-ijambo/nuxt-ecommerce">Bienfait-ijambo/nuxt-ecommerce</a> |
-| Vue | 3 | █▌ | 346 | #2 <a href="https://github.com/donmbelembe/vue-dragscroll">donmbelembe/vue-dragscroll</a> |
-| TeX | 3 | █▌ | 254 | #10 <a href="https://github.com/foocker/mmdetection-code-analysis">foocker/mmdetection-code-analysis</a> |
-| Shell | 3 | █▌ | 97 | #16 <a href="https://github.com/jdodds/aif">jdodds/aif</a> |
+| PHP | 17 | ████████ | 334 | #7 <a href="https://github.com/Y5neKO/qq_xml_ip">Y5neKO/qq&#95;xml&#95;ip</a> |
+| Python | 15 | ███████ | 349 | #9 <a href="https://github.com/ChengenH/contract-moniter">ChengenH/contract-moniter</a> |
+| No language detected | 14 | ██████▋ | 684 | #1 <a href="https://github.com/foocker/deeplearningtheory">foocker/deeplearningtheory</a> |
+| CSS | 9 | ████▎ | 79 | #51 <a href="https://github.com/guillainbisimwa/electron-hpnk">guillainbisimwa/electron-hpnk</a> |
+| Dart | 8 | ███▊ | 427 | #3 <a href="https://github.com/JonathanMonga/flutter_gradients">JonathanMonga/flutter&#95;gradients</a> |
+| HTML | 8 | ███▊ | 108 | #26 <a href="https://github.com/smithexauceyayama/PORTFOLIO">smithexauceyayama/PORTFOLIO</a> |
+| JavaScript | 7 | ███▎ | 137 | #21 <a href="https://github.com/Y5neKO/Suo5forNodejs">Y5neKO/Suo5forNodejs</a> |
+| TypeScript | 7 | ███▎ | 84 | #27 <a href="https://github.com/Bienfait-ijambo/nuxt-ecommerce">Bienfait-ijambo/nuxt-ecommerce</a> |
+| TeX | 3 | █▍ | 254 | #10 <a href="https://github.com/foocker/mmdetection-code-analysis">foocker/mmdetection-code-analysis</a> |
+| Shell | 3 | █▍ | 97 | #16 <a href="https://github.com/jdodds/aif">jdodds/aif</a> |
+| Vue | 2 | █ | 339 | #2 <a href="https://github.com/donmbelembe/vue-dragscroll">donmbelembe/vue-dragscroll</a> |
 | Java | 2 | █ | 296 | #4 <a href="https://github.com/Y5neKO/ShiroEXP">Y5neKO/ShiroEXP</a> |
 | Kotlin | 2 | █ | 134 | #12 <a href="https://github.com/yveskalume/gemini-chat">yveskalume/gemini-chat</a> |
 | Jupyter Notebook | 2 | █ | 19 | #46 <a href="https://github.com/Gbelsalvador/malaria-IA">Gbelsalvador/malaria-IA</a> |
@@ -756,7 +756,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 28 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

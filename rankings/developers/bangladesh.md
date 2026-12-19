@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../bangladesh.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
+| <a href="../bangladesh.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 629</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/learnwithsumit"><img src="https://avatars.githubusercontent.com/u/73503432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/learnwithsumit"><b>Learn with Sumit</b></a><br><sub>&#64;learnwithsumit</sub></td>
-<td align="right"><b>7,603</b></td>
+<td align="right"><b>7,602</b></td>
 <td align="right">93</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
@@ -1253,48 +1253,48 @@
 | 603 | [Md Rahul Ali](https://github.com/rahulfordev) <sub>&#64;rahulfordev</sub> | **141** | 141 | <sub>Natore</sub> |
 | 604 | [Rohid](https://github.com/iam-rohid) <sub>&#64;iam-rohid</sub> | **141** | 124 | <sub>Bangladesh</sub> |
 | 605 | [Sharafat Karim](https://github.com/SharafatKarim) <sub>&#64;SharafatKarim</sub> | **141** | 97 | <sub>Bangladesh</sub> |
-| 606 | [Abir Alahe](https://github.com/abir-alahe) <sub>&#64;abir-alahe</sub> | **141** | 93 | <sub>Dhaka, Bangladesh</sub> |
-| 607 | [Engr. Md Ashikur Rahman](https://github.com/MdAshikurRahman) <sub>&#64;MdAshikurRahman</sub> | **141** | 33 | <sub>Dhaka, Bangladesh</sub> |
-| 608 | [Sheikh Heera](https://github.com/heera) <sub>&#64;heera</sub> | **141** | 25 | <sub>Sylhet, Bangladesh.</sub> |
-| 609 | [Shah Arafat](https://github.com/Shaharafat) <sub>&#64;Shaharafat</sub> | **141** | 1 | <sub>Dhaka, Bangladesh</sub> |
-| 610 | [Mobarak Hosen](https://github.com/imShakil) <sub>&#64;imShakil</sub> | **140** | 145 | <sub>Dhaka, Bangladesh</sub> |
-| 611 | [Mubashshir](https://github.com/ahmubashshir) <sub>&#64;ahmubashshir</sub> | **140** | 46 | <sub>Dhaka, Bangladesh</sub> |
-| 612 | [Shunjid Rahman Showrov](https://github.com/shunjid) <sub>&#64;shunjid</sub> | **140** | 41 | <sub>Dhaka, Bangladesh</sub> |
-| 613 | [Ramisa Alam](https://github.com/ramisa2108) <sub>&#64;ramisa2108</sub> | **140** | 19 | <sub>Dhaka, Bangladesh</sub> |
+| 606 | [Engr. Md Ashikur Rahman](https://github.com/MdAshikurRahman) <sub>&#64;MdAshikurRahman</sub> | **141** | 33 | <sub>Dhaka, Bangladesh</sub> |
+| 607 | [Sheikh Heera](https://github.com/heera) <sub>&#64;heera</sub> | **141** | 25 | <sub>Sylhet, Bangladesh.</sub> |
+| 608 | [Shah Arafat](https://github.com/Shaharafat) <sub>&#64;Shaharafat</sub> | **141** | 1 | <sub>Dhaka, Bangladesh</sub> |
+| 609 | [Mobarak Hosen](https://github.com/imShakil) <sub>&#64;imShakil</sub> | **140** | 145 | <sub>Dhaka, Bangladesh</sub> |
+| 610 | [Abir Alahe](https://github.com/abir-alahe) <sub>&#64;abir-alahe</sub> | **140** | 93 | <sub>Dhaka, Bangladesh</sub> |
+| 611 | [Shunjid Rahman Showrov](https://github.com/shunjid) <sub>&#64;shunjid</sub> | **140** | 41 | <sub>Dhaka, Bangladesh</sub> |
+| 612 | [Ramisa Alam](https://github.com/ramisa2108) <sub>&#64;ramisa2108</sub> | **140** | 19 | <sub>Dhaka, Bangladesh</sub> |
+| 613 | [Benny / Angel](https://github.com/braginskitty) <sub>&#64;braginskitty</sub> | **140** | 2 | <sub>Hetalia , deltarune/undertale ,…</sub> |
 | 614 | [Abdur Rahman](https://github.com/abdurrahman1746) <sub>&#64;abdurrahman1746</sub> | **140** | 1 | <sub>Rajshahi</sub> |
 | 615 | [Rayed Bin Wahed](https://github.com/rayed-therap) <sub>&#64;rayed-therap</sub> | **139** | 107 | <sub>Dhaka, Bangladesh</sub> |
 | 616 | [Sabbir Ahmed](https://github.com/sabbir1991) <sub>&#64;sabbir1991</sub> | **139** | 98 | <sub>Dhaka, Bangladesh</sub> |
 | 617 | [Tasnim Ahmed](https://github.com/tasnim7ahmed) <sub>&#64;tasnim7ahmed</sub> | **139** | 49 | <sub>Kushtia, Bangladesh</sub> |
-| 618 | [Benny / Angel](https://github.com/braginskitty) <sub>&#64;braginskitty</sub> | **139** | 2 | <sub>Hetalia , deltarune/undertale ,…</sub> |
-| 619 | [MD SAMI](https://github.com/mdsami) <sub>&#64;mdsami</sub> | **138** | 842 | <sub>Dhaka,Bangladesh</sub> |
-| 620 | [Shahriar P. Shuvo](https://github.com/shahriarpshuvo) <sub>&#64;shahriarpshuvo</sub> | **138** | 77 | <sub>Dhaka, Bangladesh</sub> |
-| 621 | [ꫝBᗫᴜ͢ℓℓዙȺ 🟡](https://github.com/Xylon-404) <sub>&#64;Xylon-404</sub> | **138** | 68 | <sub>Bangladesh</sub> |
-| 622 | [Rayan Hossain](https://github.com/rayan2228) <sub>&#64;rayan2228</sub> | **138** | 15 | <sub>Dhaka ,Bangladesh</sub> |
-| 623 | [Abdur Rahman Talha](https://github.com/AbdurrahmanTalha) <sub>&#64;AbdurrahmanTalha</sub> | **137** | 142 | <sub>Bangladesh</sub> |
-| 624 | [Al- Amin](https://github.com/CodeWithAlamin) <sub>&#64;CodeWithAlamin</sub> | **137** | 78 | <sub>Dhaka, Bangladesh</sub> |
-| 625 | [areenatanim](https://github.com/areenatanim) <sub>&#64;areenatanim</sub> | **137** | 53 | <sub>dhaka, Bangladesh</sub> |
-| 626 | [Mehedi Hasan Tarek](https://github.com/codebytarek) <sub>&#64;codebytarek</sub> | **137** | 37 | <sub>Bangladesh</sub> |
-| 627 | [Mohammad Rajaul Islam](https://github.com/springapidev) <sub>&#64;springapidev</sub> | **136** | 180 | <sub>Dhaka, Bangladesh</sub> |
-| 628 | [Jahidul Islam Zim](https://github.com/jahidulislamzim) <sub>&#64;jahidulislamzim</sub> | **136** | 69 | <sub>Mohammadpur, Dhaka, Bangladesh</sub> |
-| 629 | [Afia Mubassira](https://github.com/afiaafia) <sub>&#64;afiaafia</sub> | **136** | 33 | <sub>📍 Manikganj, Dhaka, Bangladesh</sub> |
-| 630 | [Roman](https://github.com/iamromandev) <sub>&#64;iamromandev</sub> | **136** | 31 | <sub>Bangladesh</sub> |
-| 631 | [Upendra Singha Allen](https://github.com/lenymode) <sub>&#64;lenymode</sub> | **136** | 31 | <sub>Bangladesh</sub> |
-| 632 | [Moin Khan](https://github.com/MoinKhancse) <sub>&#64;MoinKhancse</sub> | **136** | 28 | <sub>Dhaka,Bangladesh</sub> |
-| 633 | [Shrikanta Mazumder](https://github.com/ShrikantaMazumder) <sub>&#64;ShrikantaMazumder</sub> | **135** | 94 | <sub>Bangladesh</sub> |
-| 634 | [Rakibul Islam](https://github.com/raykibul) <sub>&#64;raykibul</sub> | **135** | 73 | <sub>Bangladesh</sub> |
-| 635 | [Rashik Rahman](https://github.com/RashikRahman) <sub>&#64;RashikRahman</sub> | **135** | 61 | <sub>Dhaka, Bangladesh</sub> |
-| 636 | [Tamim Hasan](https://github.com/tamimhasan404) <sub>&#64;tamimhasan404</sub> | **135** | 23 | <sub>Bangladesh</sub> |
-| 637 | [Mir Hamza Rahman](https://github.com/mirhamzarahman) <sub>&#64;mirhamzarahman</sub> | **134** | 159 | <sub>bangladesh, dhaka</sub> |
-| 638 | [Md Jahidul Hamid](https://github.com/neurobin) <sub>&#64;neurobin</sub> | **134** | 58 | <sub>Chuadanga, Bangladesh</sub> |
-| 639 | [Niloy Das Robin](https://github.com/BALLISTICrobin) <sub>&#64;BALLISTICrobin</sub> | **134** | 38 | <sub>Bangladesh</sub> |
+| 618 | [Mubashshir](https://github.com/ahmubashshir) <sub>&#64;ahmubashshir</sub> | **139** | 46 | <sub>Dhaka, Bangladesh</sub> |
+| 619 | [Afia Mubassira](https://github.com/afiaafia) <sub>&#64;afiaafia</sub> | **139** | 33 | <sub>📍 Manikganj, Dhaka, Bangladesh</sub> |
+| 620 | [Roman](https://github.com/iamromandev) <sub>&#64;iamromandev</sub> | **139** | 31 | <sub>Bangladesh</sub> |
+| 621 | [MD SAMI](https://github.com/mdsami) <sub>&#64;mdsami</sub> | **138** | 842 | <sub>Dhaka,Bangladesh</sub> |
+| 622 | [Shahriar P. Shuvo](https://github.com/shahriarpshuvo) <sub>&#64;shahriarpshuvo</sub> | **138** | 77 | <sub>Dhaka, Bangladesh</sub> |
+| 623 | [ꫝBᗫᴜ͢ℓℓዙȺ 🟡](https://github.com/Xylon-404) <sub>&#64;Xylon-404</sub> | **138** | 68 | <sub>Bangladesh</sub> |
+| 624 | [Rayan Hossain](https://github.com/rayan2228) <sub>&#64;rayan2228</sub> | **138** | 15 | <sub>Dhaka ,Bangladesh</sub> |
+| 625 | [Abdur Rahman Talha](https://github.com/AbdurrahmanTalha) <sub>&#64;AbdurrahmanTalha</sub> | **137** | 142 | <sub>Bangladesh</sub> |
+| 626 | [Al- Amin](https://github.com/CodeWithAlamin) <sub>&#64;CodeWithAlamin</sub> | **137** | 78 | <sub>Dhaka, Bangladesh</sub> |
+| 627 | [areenatanim](https://github.com/areenatanim) <sub>&#64;areenatanim</sub> | **137** | 53 | <sub>dhaka, Bangladesh</sub> |
+| 628 | [Niloy Das Robin](https://github.com/BALLISTICrobin) <sub>&#64;BALLISTICrobin</sub> | **137** | 38 | <sub>Bangladesh</sub> |
+| 629 | [Mehedi Hasan Tarek](https://github.com/codebytarek) <sub>&#64;codebytarek</sub> | **137** | 37 | <sub>Bangladesh</sub> |
+| 630 | [Mohammad Rajaul Islam](https://github.com/springapidev) <sub>&#64;springapidev</sub> | **136** | 180 | <sub>Dhaka, Bangladesh</sub> |
+| 631 | [Jahidul Islam Zim](https://github.com/jahidulislamzim) <sub>&#64;jahidulislamzim</sub> | **136** | 69 | <sub>Mohammadpur, Dhaka, Bangladesh</sub> |
+| 632 | [Upendra Singha Allen](https://github.com/lenymode) <sub>&#64;lenymode</sub> | **136** | 31 | <sub>Bangladesh</sub> |
+| 633 | [Moin Khan](https://github.com/MoinKhancse) <sub>&#64;MoinKhancse</sub> | **136** | 28 | <sub>Dhaka,Bangladesh</sub> |
+| 634 | [Shrikanta Mazumder](https://github.com/ShrikantaMazumder) <sub>&#64;ShrikantaMazumder</sub> | **135** | 94 | <sub>Bangladesh</sub> |
+| 635 | [Rakibul Islam](https://github.com/raykibul) <sub>&#64;raykibul</sub> | **135** | 73 | <sub>Bangladesh</sub> |
+| 636 | [Rashik Rahman](https://github.com/RashikRahman) <sub>&#64;RashikRahman</sub> | **135** | 61 | <sub>Dhaka, Bangladesh</sub> |
+| 637 | [Tamim Hasan](https://github.com/tamimhasan404) <sub>&#64;tamimhasan404</sub> | **135** | 23 | <sub>Bangladesh</sub> |
+| 638 | [Mir Hamza Rahman](https://github.com/mirhamzarahman) <sub>&#64;mirhamzarahman</sub> | **134** | 159 | <sub>bangladesh, dhaka</sub> |
+| 639 | [Md Jahidul Hamid](https://github.com/neurobin) <sub>&#64;neurobin</sub> | **134** | 58 | <sub>Chuadanga, Bangladesh</sub> |
 | 640 | [Masudur Rahman Sifat](https://github.com/Mr-SxR) <sub>&#64;Mr-SxR</sub> | **134** | 14 | <sub>Madaripur, Dhaka, Bangladesh</sub> |
 | 641 | [Santo Shakil](https://github.com/santoshakil) <sub>&#64;santoshakil</sub> | **133** | 234 | <sub>Dhaka, Bangladesh</sub> |
-| 642 | [mehedi imun](https://github.com/mehedi-imun) <sub>&#64;mehedi-imun</sub> | **133** | 153 | <sub>bangladesh</sub> |
-| 643 | [Mahbub Alam](https://github.com/mahbubul14) <sub>&#64;mahbubul14</sub> | **133** | 55 | <sub>Khulna, Bangladesh</sub> |
-| 644 | [Sanviraj Zahin Haque](https://github.com/JasonHaque) <sub>&#64;JasonHaque</sub> | **133** | 47 | <sub>Dhaka,Bangladesh</sub> |
-| 645 | [Iftekhar Rifat](https://github.com/Agontuk) <sub>&#64;Agontuk</sub> | **133** | 45 | <sub>Rampura, Dhaka, Bangladesh</sub> |
-| 646 | [Shahin Mahmud](https://github.com/BackAged) <sub>&#64;BackAged</sub> | **133** | 33 | <sub>Dhaka, Bangladesh</sub> |
-| 647 | [Dhrupo](https://github.com/dhrupo) <sub>&#64;dhrupo</sub> | **132** | 163 | <sub>Sylhet, Bangladesh</sub> |
+| 642 | [Dhrupo](https://github.com/dhrupo) <sub>&#64;dhrupo</sub> | **133** | 163 | <sub>Sylhet, Bangladesh</sub> |
+| 643 | [mehedi imun](https://github.com/mehedi-imun) <sub>&#64;mehedi-imun</sub> | **133** | 153 | <sub>bangladesh</sub> |
+| 644 | [Mahbub Alam](https://github.com/mahbubul14) <sub>&#64;mahbubul14</sub> | **133** | 55 | <sub>Khulna, Bangladesh</sub> |
+| 645 | [Sanviraj Zahin Haque](https://github.com/JasonHaque) <sub>&#64;JasonHaque</sub> | **133** | 47 | <sub>Dhaka,Bangladesh</sub> |
+| 646 | [Iftekhar Rifat](https://github.com/Agontuk) <sub>&#64;Agontuk</sub> | **133** | 45 | <sub>Rampura, Dhaka, Bangladesh</sub> |
+| 647 | [Shahin Mahmud](https://github.com/BackAged) <sub>&#64;BackAged</sub> | **133** | 33 | <sub>Dhaka, Bangladesh</sub> |
 | 648 | [Nisat Fariza](https://github.com/NishatFariza) <sub>&#64;NishatFariza</sub> | **132** | 118 | <sub>Bangladesh</sub> |
 | 649 | [Saiful Islam Sojib](https://github.com/saifulislamsojib) <sub>&#64;saifulislamsojib</sub> | **132** | 98 | <sub>Dhaka, Bangladesh</sub> |
 | 650 | [Abdul Momin Sakib](https://github.com/abdulmominsakib) <sub>&#64;abdulmominsakib</sub> | **132** | 51 | <sub>Chittagong, BD</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,328 attributed developers are tracked; the cutoff is 89 followers.
+- Organizations are excluded. 2,368 attributed developers are tracked; the cutoff is 89 followers.
 - **Location discovery:** term 0 of 172 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

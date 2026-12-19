@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1328,7 +1328,7 @@
 | 678 | [Oumar Thiombane](https://github.com/vibedarkness) <sub>&#64;vibedarkness</sub> | **4** | 54 | <sub>Dakar, Senegal</sub> |
 | 679 | [diarra lassana](https://github.com/laspi0) <sub>&#64;laspi0</sub> | **4** | 49 | <sub>dakar</sub> |
 | 680 | [Mass Gueye](https://github.com/mass-gueye) <sub>&#64;mass-gueye</sub> | **4** | 49 | <sub>Dakar</sub> |
-| 681 | [Dieu Merci KIMPOLO](https://github.com/DieuMerciKIMPOLO) <sub>&#64;DieuMerciKIMPOLO</sub> | **4** | 47 | <sub>Dakar, Sénégal</sub> |
+| 681 | [Dieu Merci KIMPOLO](https://github.com/DieuMerciKIMPOLO) <sub>&#64;DieuMerciKIMPOLO</sub> | **4** | 48 | <sub>Dakar, Sénégal</sub> |
 | 682 | [LeRoiDavid](https://github.com/LeRoiDavid) <sub>&#64;LeRoiDavid</sub> | **4** | 47 | <sub>Sénégal / Dakar</sub> |
 | 683 | [MANIMPIRE GASANA Elysee](https://github.com/GasanaElysee12) <sub>&#64;GasanaElysee12</sub> | **4** | 46 | <sub>Senegal</sub> |
 | 684 | [Amadou Diakha Diop](https://github.com/add23082004) <sub>&#64;add23082004</sub> | **4** | 42 | <sub>Dakar, Senegal</sub> |

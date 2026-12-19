@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 416</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 420</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1175,11 +1175,11 @@
 | 525 | [Alla Barakat](https://github.com/allalimu) <sub>&#64;allalimu</sub> | **2** | 5 | <sub>Benghazi, Libya</sub> |
 | 526 | [Ayat Elawej](https://github.com/Ayatelawej) <sub>&#64;Ayatelawej</sub> | **2** | 5 | <sub>Tripoli, Libya</sub> |
 | 527 | [Mustafa Derbasi](https://github.com/Derbaaa) <sub>&#64;Derbaaa</sub> | **2** | 5 | <sub>Libya</sub> |
-| 528 | [mosab alrojpany](https://github.com/mosabalrojpany) <sub>&#64;mosabalrojpany</sub> | **2** | 5 | <sub>libya, tripoly</sub> |
-| 529 | [Nouralhuda M](https://github.com/nouralhudamali) <sub>&#64;nouralhudamali</sub> | **2** | 5 | <sub>Libya</sub> |
-| 530 | [Ahmed Shlibek](https://github.com/AHMEDshlibk) <sub>&#64;AHMEDshlibk</sub> | **2** | 4 | <sub>libya</sub> |
-| 531 | [zak bouhali](https://github.com/albouhali) <sub>&#64;albouhali</sub> | **2** | 4 | <sub>libya</sub> |
-| 532 | [Ahmed](https://github.com/elaybe) <sub>&#64;elaybe</sub> | **2** | 4 | <sub>Tripoli, Libya</sub> |
+| 528 | [Ahmed](https://github.com/elaybe) <sub>&#64;elaybe</sub> | **2** | 5 | <sub>Tripoli, Libya</sub> |
+| 529 | [mosab alrojpany](https://github.com/mosabalrojpany) <sub>&#64;mosabalrojpany</sub> | **2** | 5 | <sub>libya, tripoly</sub> |
+| 530 | [Nouralhuda M](https://github.com/nouralhudamali) <sub>&#64;nouralhudamali</sub> | **2** | 5 | <sub>Libya</sub> |
+| 531 | [Ahmed Shlibek](https://github.com/AHMEDshlibk) <sub>&#64;AHMEDshlibk</sub> | **2** | 4 | <sub>libya</sub> |
+| 532 | [zak bouhali](https://github.com/albouhali) <sub>&#64;albouhali</sub> | **2** | 4 | <sub>libya</sub> |
 | 533 | [HK,Root](https://github.com/hmodykhrtoto) <sub>&#64;hmodykhrtoto</sub> | **2** | 4 | <sub>Libya</sub> |
 | 534 | [Khamis Nasir](https://github.com/Khamisnasir) <sub>&#64;Khamisnasir</sub> | **2** | 4 | <sub>Libya</sub> |
 | 535 | [Muftah Jumaa Al-Fadli](https://github.com/muftahjumma5-ux) <sub>&#64;muftahjumma5-ux</sub> | **2** | 4 | <sub>Libya</sub> |

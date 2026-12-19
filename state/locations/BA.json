@@ -6,9 +6,9 @@
 "terms": {"count":123,"fingerprint":"123:985f2af0"},
 "termIndex": 1,
 "specIndex": 0,
-"active": {"term":"Bosnia","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T08:51:35.300Z","stats":{"splits":26,"leaves":25,"pages":42}},
+"active": {"term":"Bosnia","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T08:51:35.300Z","stats":{"splits":27,"leaves":26,"pages":47}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":174,"pages":120,"accounts":3656},
+"stats": {"requests":180,"pages":125,"accounts":3881},
 "updatedAt": "2026-12-17T08:51:35.300Z"
 }

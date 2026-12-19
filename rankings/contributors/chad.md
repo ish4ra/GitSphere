@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../chad.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/chad.md">👥<br><sub>Developers</sub><br><sub>🟢 337</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 156</sub> |
+| <a href="../chad.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/chad.md">👥<br><sub>Developers</sub><br><sub>🟢 338</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 157</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–156
+### Ranks 101–157
 
 <details>
-<summary><b>Ranks 101–156</b></summary>
+<summary><b>Ranks 101–157</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -975,21 +975,22 @@
 | 139 | [Ahmat hassane](https://github.com/amahaniahmathassane-creator) <sub>&#64;amahaniahmathassane-creator</sub> | **1** | 0 | 0 | 0 | 0 |
 | 140 | [Chad Innovation](https://github.com/chadinnovation) <sub>&#64;chadinnovation</sub> | **1** | 0 | 0 | 0 | 0 |
 | 141 | [aigle-One](https://github.com/choromafils92) <sub>&#64;choromafils92</sub> | **1** | 0 | 0 | 0 | 0 |
-| 142 | [Génial Reounodji](https://github.com/genialreounodji60-blip) <sub>&#64;genialreounodji60-blip</sub> | **1** | 0 | 0 | 0 | 0 |
-| 143 | [Jeudi Mala](https://github.com/Jmala27) <sub>&#64;Jmala27</sub> | **1** | 0 | 0 | 0 | 0 |
-| 144 | [sloth](https://github.com/kairos1778) <sub>&#64;kairos1778</sub> | **1** | 0 | 0 | 0 | 0 |
-| 145 | [Adoum Francis Logamou](https://github.com/Lafman-2025) <sub>&#64;Lafman-2025</sub> | **1** | 0 | 0 | 0 | 0 |
-| 146 | [MAHAMAT](https://github.com/mahamatahmatoumar1995-cell) <sub>&#64;mahamatahmatoumar1995-cell</sub> | **1** | 0 | 0 | 0 | 0 |
-| 147 | [mahamatbrahimdjibrine](https://github.com/mahamatbrahimdjibrine) <sub>&#64;mahamatbrahimdjibrine</sub> | **1** | 0 | 0 | 0 | 0 |
-| 148 | [Manso Empire](https://github.com/mansoempire) <sub>&#64;mansoempire</sub> | **1** | 0 | 0 | 0 | 0 |
-| 149 | [MBC-235](https://github.com/martybabacisse-collab) <sub>&#64;martybabacisse-collab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 150 | [Sylvère MBAI-OGOM](https://github.com/mbaiogomsylvere) <sub>&#64;mbaiogomsylvere</sub> | **1** | 0 | 0 | 0 | 0 |
-| 151 | [Ndilnodji](https://github.com/ndilnodji235) <sub>&#64;ndilnodji235</sub> | **1** | 0 | 0 | 0 | 0 |
-| 152 | [Ndomich KGB](https://github.com/Ndomichkgb) <sub>&#64;Ndomichkgb</sub> | **1** | 0 | 0 | 0 | 0 |
-| 153 | [pen-network](https://github.com/pen-network) <sub>&#64;pen-network</sub> | **1** | 0 | 0 | 0 | 0 |
-| 154 | [RIBAT FINANCES](https://github.com/ribatfinances) <sub>&#64;ribatfinances</sub> | **1** | 0 | 0 | 0 | 0 |
-| 155 | [SOBDIBE Padeuh](https://github.com/sobdibepadeuh3-wq) <sub>&#64;sobdibepadeuh3-wq</sub> | **1** | 0 | 0 | 0 | 0 |
-| 156 | [Sogeccom](https://github.com/sogeccom-chad) <sub>&#64;sogeccom-chad</sub> | **1** | 0 | 0 | 0 | 0 |
+| 142 | [Douglas07-web](https://github.com/Douglas07-web) <sub>&#64;Douglas07-web</sub> | **1** | 0 | 0 | 0 | 0 |
+| 143 | [Génial Reounodji](https://github.com/genialreounodji60-blip) <sub>&#64;genialreounodji60-blip</sub> | **1** | 0 | 0 | 0 | 0 |
+| 144 | [Jeudi Mala](https://github.com/Jmala27) <sub>&#64;Jmala27</sub> | **1** | 0 | 0 | 0 | 0 |
+| 145 | [sloth](https://github.com/kairos1778) <sub>&#64;kairos1778</sub> | **1** | 0 | 0 | 0 | 0 |
+| 146 | [Adoum Francis Logamou](https://github.com/Lafman-2025) <sub>&#64;Lafman-2025</sub> | **1** | 0 | 0 | 0 | 0 |
+| 147 | [MAHAMAT](https://github.com/mahamatahmatoumar1995-cell) <sub>&#64;mahamatahmatoumar1995-cell</sub> | **1** | 0 | 0 | 0 | 0 |
+| 148 | [mahamatbrahimdjibrine](https://github.com/mahamatbrahimdjibrine) <sub>&#64;mahamatbrahimdjibrine</sub> | **1** | 0 | 0 | 0 | 0 |
+| 149 | [Manso Empire](https://github.com/mansoempire) <sub>&#64;mansoempire</sub> | **1** | 0 | 0 | 0 | 0 |
+| 150 | [MBC-235](https://github.com/martybabacisse-collab) <sub>&#64;martybabacisse-collab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 151 | [Sylvère MBAI-OGOM](https://github.com/mbaiogomsylvere) <sub>&#64;mbaiogomsylvere</sub> | **1** | 0 | 0 | 0 | 0 |
+| 152 | [Ndilnodji](https://github.com/ndilnodji235) <sub>&#64;ndilnodji235</sub> | **1** | 0 | 0 | 0 | 0 |
+| 153 | [Ndomich KGB](https://github.com/Ndomichkgb) <sub>&#64;Ndomichkgb</sub> | **1** | 0 | 0 | 0 | 0 |
+| 154 | [pen-network](https://github.com/pen-network) <sub>&#64;pen-network</sub> | **1** | 0 | 0 | 0 | 0 |
+| 155 | [RIBAT FINANCES](https://github.com/ribatfinances) <sub>&#64;ribatfinances</sub> | **1** | 0 | 0 | 0 | 0 |
+| 156 | [SOBDIBE Padeuh](https://github.com/sobdibepadeuh3-wq) <sub>&#64;sobdibepadeuh3-wq</sub> | **1** | 0 | 0 | 0 | 0 |
+| 157 | [Sogeccom](https://github.com/sogeccom-chad) <sub>&#64;sogeccom-chad</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1048,7 +1049,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 337 of 337 discovered developers (0 awaiting measurement).
+- **Measured:** 338 of 338 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

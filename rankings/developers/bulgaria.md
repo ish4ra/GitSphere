@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 576</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1350,8 +1350,8 @@
 | 700 | [Nikolay Nikolaev](https://github.com/nickolaev) <sub>&#64;nickolaev</sub> | **33** | 75 | <sub>Sofia, Bulgaria</sub> |
 | 701 | [Nikita Koynov](https://github.com/nkoynov) <sub>&#64;nkoynov</sub> | **33** | 66 | <sub>Bulgaria</sub> |
 | 702 | [Boril Boyanov](https://github.com/bhdz) <sub>&#64;bhdz</sub> | **33** | 63 | <sub>&#91;:Sofia/Bulgaria/EU/Earth/Sol.1…</sub> |
-| 703 | [Vasyl Zakharchenko](https://github.com/vzakharchenko) <sub>&#64;vzakharchenko</sub> | **33** | 48 | <sub>Bulgaria</sub> |
-| 704 | [Atanas Minev](https://github.com/atmin) <sub>&#64;atmin</sub> | **33** | 47 | <sub>Sofia, Bulgaria</sub> |
+| 703 | [Atanas Minev](https://github.com/atmin) <sub>&#64;atmin</sub> | **33** | 48 | <sub>Sofia, Bulgaria</sub> |
+| 704 | [Vasyl Zakharchenko](https://github.com/vzakharchenko) <sub>&#64;vzakharchenko</sub> | **33** | 48 | <sub>Bulgaria</sub> |
 | 705 | [Nikolay.Kostadinov](https://github.com/NikolayKostadinov) <sub>&#64;NikolayKostadinov</sub> | **33** | 45 | <sub>Burgas; Bulgaria</sub> |
 | 706 | [Stefan Gogov](https://github.com/stekatag) <sub>&#64;stekatag</sub> | **33** | 45 | <sub>Bulgaria</sub> |
 | 707 | [Ralin Chimev](https://github.com/ralinc) <sub>&#64;ralinc</sub> | **33** | 36 | <sub>Sofia, BULGARIA</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,172 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,188 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
