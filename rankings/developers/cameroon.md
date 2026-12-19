@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AssahBismarkabah"><b>Assah Bismark</b></a><br><sub>&#64;AssahBismarkabah</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">82</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Level237"><img src="https://avatars.githubusercontent.com/u/84333489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Level237"><b>Balep Martin</b></a><br><sub>&#64;Level237</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">123</td>
 <td><sub>Douala-Cameroun</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/tegha-romeo"><img src="https://avatars.githubusercontent.com/u/180978410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tegha-romeo"><b>tegha-romeo</b></a><br><sub>&#64;tegha-romeo</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">37</td>
 <td><sub>Bangante, Cameroon</sub></td>
 </tr>

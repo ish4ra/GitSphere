@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 541</sub></a> |
+| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -747,8 +747,8 @@
 | 113 | [Clinton Nwachukwu](https://github.com/CodeWithClinton) <sub>&#64;CodeWithClinton</sub> | **274** | 153 | <sub>Nigeria</sub> |
 | 114 | [David Michael](https://github.com/davidinmichael) <sub>&#64;davidinmichael</sub> | **274** | 62 | <sub>Port Harcourt, Nigeria</sub> |
 | 115 | [Aso Orji](https://github.com/asoorji) <sub>&#64;asoorji</sub> | **272** | 208 | <sub>Lagos, Nigeria</sub> |
-| 116 | [Ibitoye Olayemi](https://github.com/saintraphael94) <sub>&#64;saintraphael94</sub> | **272** | 30 | <sub>Nigeria</sub> |
-| 117 | [Michael Obi](https://github.com/MichaelObi) <sub>&#64;MichaelObi</sub> | **272** | 25 | <sub>Abuja, Nigeria</sub> |
+| 116 | [Michael Obi](https://github.com/MichaelObi) <sub>&#64;MichaelObi</sub> | **272** | 25 | <sub>Abuja, Nigeria</sub> |
+| 117 | [Ibitoye Olayemi](https://github.com/saintraphael94) <sub>&#64;saintraphael94</sub> | **271** | 30 | <sub>Nigeria</sub> |
 | 118 | [Abdul.tsx](https://github.com/Samadeen) <sub>&#64;Samadeen</sub> | **269** | 224 | <sub>Abuja, Nigeria.</sub> |
 | 119 | [Samuel Sunday](https://github.com/standardsam) <sub>&#64;standardsam</sub> | **268** | 3 | <sub>Nigeria</sub> |
 | 120 | [Chijioke Nnekwelugo](https://github.com/Cj-Nnekwelugo) <sub>&#64;Cj-Nnekwelugo</sub> | **266** | 26 | <sub>Nigeria</sub> |
@@ -757,7 +757,7 @@
 | 123 | [Somtochi Onyekwere](https://github.com/somtochiama) <sub>&#64;somtochiama</sub> | **261** | 125 | <sub>Nigeria</sub> |
 | 124 | [Timonwa Akintokun](https://github.com/Timonwa) <sub>&#64;Timonwa</sub> | **261** | 85 | <sub>Lagos, Nigeria</sub> |
 | 125 | [Edz](https://github.com/julzedz) <sub>&#64;julzedz</sub> | **261** | 75 | <sub>Enugu</sub> |
-| 126 | [Babajide Awodire Samuel](https://github.com/RhymezxCode) <sub>&#64;RhymezxCode</sub> | **260** | 127 | <sub>Nigeria</sub> |
+| 126 | [Babajide Awodire Samuel](https://github.com/RhymezxCode) <sub>&#64;RhymezxCode</sub> | **259** | 127 | <sub>Nigeria</sub> |
 | 127 | [Eniolabab20](https://github.com/Eniolabab20) <sub>&#64;Eniolabab20</sub> | **258** | 0 | <sub>IBADAN NIGERIA</sub> |
 | 128 | [Aroyehun Sulaiman Babatunde](https://github.com/Trustwords) <sub>&#64;Trustwords</sub> | **257** | 13 | <sub>Lagos Nigeria</sub> |
 | 129 | [Fiat99](https://github.com/Fiat99) <sub>&#64;Fiat99</sub> | **256** | 1 | <sub>Ogun Nigeria</sub> |

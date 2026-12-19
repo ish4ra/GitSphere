@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 790</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 295</sub> |
+| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 790</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 296</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>295</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>296</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–295
+### Ranks 101–296
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–295</b></summary>
+<summary><b>Ranks 251–296</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1131,12 +1131,13 @@
 | 287 | [Pema Wangyel](https://github.com/pemawangyel) <sub>&#64;pemawangyel</sub> | **1** | 0 | 0 | 0 | 0 |
 | 288 | [Yogesh Sharma](https://github.com/Y0geshsharma) <sub>&#64;Y0geshsharma</sub> | **1** | 0 | 0 | 0 | 0 |
 | 289 | [soanm wangda](https://github.com/20100330160007-web) <sub>&#64;20100330160007-web</sub> | **1** | 0 | 0 | 0 | 0 |
-| 290 | [Krishna K Acharya](https://github.com/KRiS-Na1) <sub>&#64;KRiS-Na1</sub> | **1** | 0 | 0 | 0 | 0 |
-| 291 | [Jigme lepcha](https://github.com/ljigem) <sub>&#64;ljigem</sub> | **1** | 0 | 0 | 0 | 0 |
-| 292 | [Tara Acharja](https://github.com/Sleepyy911) <sub>&#64;Sleepyy911</sub> | **1** | 0 | 0 | 0 | 0 |
-| 293 | [Tandin Pelmo](https://github.com/tandin282) <sub>&#64;tandin282</sub> | **1** | 0 | 0 | 0 | 0 |
-| 294 | [Tandin](https://github.com/tandinw77) <sub>&#64;tandinw77</sub> | **1** | 0 | 0 | 0 | 1 |
-| 295 | [Ugyen Dorji Jabla](https://github.com/ugyenjabla) <sub>&#64;ugyenjabla</sub> | **1** | 0 | 0 | 0 | 0 |
+| 290 | [Authentic Bhutan Tours](https://github.com/authenticbhutantours) <sub>&#64;authenticbhutantours</sub> | **1** | 0 | 0 | 0 | 0 |
+| 291 | [Krishna K Acharya](https://github.com/KRiS-Na1) <sub>&#64;KRiS-Na1</sub> | **1** | 0 | 0 | 0 | 0 |
+| 292 | [Jigme lepcha](https://github.com/ljigem) <sub>&#64;ljigem</sub> | **1** | 0 | 0 | 0 | 0 |
+| 293 | [Tara Acharja](https://github.com/Sleepyy911) <sub>&#64;Sleepyy911</sub> | **1** | 0 | 0 | 0 | 0 |
+| 294 | [Tandin Pelmo](https://github.com/tandin282) <sub>&#64;tandin282</sub> | **1** | 0 | 0 | 0 | 0 |
+| 295 | [Tandin](https://github.com/tandinw77) <sub>&#64;tandinw77</sub> | **1** | 0 | 0 | 0 | 1 |
+| 296 | [Ugyen Dorji Jabla](https://github.com/ugyenjabla) <sub>&#64;ugyenjabla</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1200,7 +1201,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 641 of 790 discovered developers (149 awaiting measurement).
+- **Measured:** 649 of 790 discovered developers (141 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

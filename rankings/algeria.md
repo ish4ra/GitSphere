@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 526</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/BYTEDz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BYTEDz/PCLink"><b>BYTEDz/PCLink</b></a><br><sub>Cross-platform desktop app for secure remote PC control and management, featuring a lightweight built-in WebUI and API…</sub></td>
-<td align="right"><b>956</b></td>
+<td align="right"><b>955</b></td>
 <td align="right">60</td>
 <td>Python</td>
 </tr>

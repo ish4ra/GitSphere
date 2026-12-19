@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 537</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -138,14 +138,14 @@
 <td align="right">17</td>
 <td><img src="https://github.com/FDX100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FDX100/Auto_Tor_IP_changer"><b>FDX100/Auto&#95;Tor&#95;IP&#95;changer</b></a><br><sub>change your Ip address automatically This tool based on tor project</sub></td>
 <td align="right"><b>1,187</b></td>
-<td align="right">307</td>
+<td align="right">306</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/0xRadikal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRadikal/Free-v2ray-Configs"><b>0xRadikal/Free-v2ray-Configs</b></a><br><sub>🔒 Free V2Ray configs auto-updated every 15m &#124; VLESS, VMess, Trojan, Shadowsocks, Hysteria2, Reality &#124; subscription lin…</sub></td>
-<td align="right"><b>1,007</b></td>
-<td align="right">74</td>
+<td align="right"><b>1,009</b></td>
+<td align="right">73</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 525</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/PisethMao"><img src="https://avatars.githubusercontent.com/u/126128991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PisethMao"><b>PisethMao</b></a><br><sub>&#64;PisethMao</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">99</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
@@ -1391,7 +1391,7 @@
 | 741 | [DIN SEANGMENG](https://github.com/dinseangmeng) <sub>&#64;dinseangmeng</sub> | **5** | 43 | <sub>Cambodia</sub> |
 | 742 | [Sengly Sea](https://github.com/MizuLy) <sub>&#64;MizuLy</sub> | **5** | 41 | <sub>Cambodia</sub> |
 | 743 | [ChhunLong](https://github.com/Chhunlong) <sub>&#64;Chhunlong</sub> | **5** | 40 | <sub>Phnom Penh, Cambodia</sub> |
-| 744 | [EM DiYA](https://github.com/emdiya) <sub>&#64;emdiya</sub> | **5** | 38 | <sub>Cambodia</sub> |
+| 744 | [EM DiYA](https://github.com/emdiya) <sub>&#64;emdiya</sub> | **5** | 39 | <sub>Cambodia</sub> |
 | 745 | [Samnang Chhuon](https://github.com/SamnangChhuon) <sub>&#64;SamnangChhuon</sub> | **5** | 37 | <sub>Phnom Penh, Cambodia</sub> |
 | 746 | [SOK Piseth](https://github.com/S0KPiseth) <sub>&#64;S0KPiseth</sub> | **5** | 36 | <sub>Cambodia</sub> |
 | 747 | [Philippe](https://github.com/hengphilippe) <sub>&#64;hengphilippe</sub> | **5** | 33 | <sub>Cambodia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,816 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,849 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

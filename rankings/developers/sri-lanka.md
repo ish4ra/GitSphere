@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/pasindusampath"><img src="https://avatars.githubusercontent.com/u/104705509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pasindusampath"><b>Pasindu Sampath</b></a><br><sub>&#64;pasindusampath</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>272</b></td>
 <td align="right">78</td>
 <td><sub>Nugegoda</sub></td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/Nadeera3784"><img src="https://avatars.githubusercontent.com/u/22231476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nadeera3784"><b>Nadeera Sampath</b></a><br><sub>&#64;Nadeera3784</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>263</b></td>
 <td align="right">689</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/Gimsara2004"><img src="https://avatars.githubusercontent.com/u/221732120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gimsara2004"><b>Gimsara Pieris</b></a><br><sub>&#64;Gimsara2004</sub></td>
-<td align="right"><b>249</b></td>
-<td align="right">22</td>
-<td><sub>Gampaha</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/Damantha126"><img src="https://avatars.githubusercontent.com/u/77870723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Damantha126"><b>Damantha Jasinghe</b></a><br><sub>&#64;Damantha126</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">23</td>
 <td><sub>Matara, Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/Gimsara2004"><img src="https://avatars.githubusercontent.com/u/221732120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gimsara2004"><b>Gimsara Pieris</b></a><br><sub>&#64;Gimsara2004</sub></td>
+<td align="right"><b>248</b></td>
+<td align="right">22</td>
+<td><sub>Gampaha</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/tsuresh"><img src="https://avatars.githubusercontent.com/u/3047253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsuresh"><b>Suresh Peiris</b></a><br><sub>&#64;tsuresh</sub></td>
 <td align="right"><b>237</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
 <tr>
@@ -1241,19 +1241,19 @@
 | 591 | [Aseem Ibn Imthiyas](https://github.com/Aseem-ibn-imthiyas) <sub>&#64;Aseem-ibn-imthiyas</sub> | **53** | 25 | <sub>Saintamaruthu, Ampara, Sri Lanka</sub> |
 | 592 | [Vishwa Rupasinghe](https://github.com/V1SHW4) <sub>&#64;V1SHW4</sub> | **53** | 15 | <sub>Colombo,Sri Lanka</sub> |
 | 593 | [Wathsala Vishwajith](https://github.com/wathsala-vishwajith) <sub>&#64;wathsala-vishwajith</sub> | **52** | 94 | <sub>Sri Lanka</sub> |
-| 594 | [Gayan Virajith](https://github.com/gayanvirajith) <sub>&#64;gayanvirajith</sub> | **52** | 91 | <sub>Colombo, Sri Lanka</sub> |
-| 595 | [Athiththan Kathirgamasegaran](https://github.com/athiththan11) <sub>&#64;athiththan11</sub> | **52** | 81 | <sub>Colombo, Sri Lanka</sub> |
-| 596 | [Nisal Chandira De Zoysa](https://github.com/NisalDeZoysa) <sub>&#64;NisalDeZoysa</sub> | **52** | 76 | <sub>Matara, Sri Lanka</sub> |
-| 597 | [Isuru B. Ranapana](https://github.com/IsuruBRanapana) <sub>&#64;IsuruBRanapana</sub> | **52** | 73 | <sub>Kegalle, Sri Lanka.</sub> |
-| 598 | [Navin Thamindu](https://github.com/navintc) <sub>&#64;navintc</sub> | **52** | 68 | <sub>Kandy, Sri Lanka</sub> |
-| 599 | [Salitha Tennakoon](https://github.com/salitha10) <sub>&#64;salitha10</sub> | **52** | 61 | <sub>Sri Lanka</sub> |
-| 600 | [Isuru Shehara](https://github.com/isurushehara) <sub>&#64;isurushehara</sub> | **52** | 44 | <sub>Sri Lanka</sub> |
-| 601 | [Isuru Nanayakkara](https://github.com/Isuru-Nanayakkara) <sub>&#64;Isuru-Nanayakkara</sub> | **52** | 43 | <sub>Colombo, Sri Lanka</sub> |
-| 602 | [Sankha Jayalath](https://github.com/SankhaJay) <sub>&#64;SankhaJay</sub> | **52** | 36 | <sub>Sri Lanka</sub> |
-| 603 | [Chamodi Kulathunga](https://github.com/ChamodiKu) <sub>&#64;ChamodiKu</sub> | **52** | 27 | <sub>Matara , Sri Lanka</sub> |
-| 604 | [Viraj Sandakelum](https://github.com/virajSandakelum) <sub>&#64;virajSandakelum</sub> | **52** | 21 | <sub>Piliyandala, Sri Lanka</sub> |
-| 605 | [Voyager-minudaSaswitha](https://github.com/msvoyager) <sub>&#64;msvoyager</sub> | **52** | 13 | <sub>Sri lanka</sub> |
-| 606 | [Virul Nirmala Wickramasinghe](https://github.com/iamvirul) <sub>&#64;iamvirul</sub> | **51** | 119 | <sub>Sri Lanka</sub> |
+| 594 | [Athiththan Kathirgamasegaran](https://github.com/athiththan11) <sub>&#64;athiththan11</sub> | **52** | 81 | <sub>Colombo, Sri Lanka</sub> |
+| 595 | [Nisal Chandira De Zoysa](https://github.com/NisalDeZoysa) <sub>&#64;NisalDeZoysa</sub> | **52** | 76 | <sub>Matara, Sri Lanka</sub> |
+| 596 | [Isuru B. Ranapana](https://github.com/IsuruBRanapana) <sub>&#64;IsuruBRanapana</sub> | **52** | 73 | <sub>Kegalle, Sri Lanka.</sub> |
+| 597 | [Navin Thamindu](https://github.com/navintc) <sub>&#64;navintc</sub> | **52** | 68 | <sub>Kandy, Sri Lanka</sub> |
+| 598 | [Salitha Tennakoon](https://github.com/salitha10) <sub>&#64;salitha10</sub> | **52** | 61 | <sub>Sri Lanka</sub> |
+| 599 | [Isuru Shehara](https://github.com/isurushehara) <sub>&#64;isurushehara</sub> | **52** | 44 | <sub>Sri Lanka</sub> |
+| 600 | [Isuru Nanayakkara](https://github.com/Isuru-Nanayakkara) <sub>&#64;Isuru-Nanayakkara</sub> | **52** | 43 | <sub>Colombo, Sri Lanka</sub> |
+| 601 | [Sankha Jayalath](https://github.com/SankhaJay) <sub>&#64;SankhaJay</sub> | **52** | 36 | <sub>Sri Lanka</sub> |
+| 602 | [Chamodi Kulathunga](https://github.com/ChamodiKu) <sub>&#64;ChamodiKu</sub> | **52** | 27 | <sub>Matara , Sri Lanka</sub> |
+| 603 | [Viraj Sandakelum](https://github.com/virajSandakelum) <sub>&#64;virajSandakelum</sub> | **52** | 21 | <sub>Piliyandala, Sri Lanka</sub> |
+| 604 | [Voyager-minudaSaswitha](https://github.com/msvoyager) <sub>&#64;msvoyager</sub> | **52** | 13 | <sub>Sri lanka</sub> |
+| 605 | [Virul Nirmala Wickramasinghe](https://github.com/iamvirul) <sub>&#64;iamvirul</sub> | **51** | 119 | <sub>Sri Lanka</sub> |
+| 606 | [Gayan Virajith](https://github.com/gayanvirajith) <sub>&#64;gayanvirajith</sub> | **51** | 91 | <sub>Colombo, Sri Lanka</sub> |
 | 607 | [Hasindu Lanka](https://github.com/HasinduLanka) <sub>&#64;HasinduLanka</sub> | **51** | 71 | <sub>Sri Lanka</sub> |
 | 608 | [Pawan Perera](https://github.com/PinsaraPerera) <sub>&#64;PinsaraPerera</sub> | **51** | 70 | <sub>Colombo, Sri Lanka</sub> |
 | 609 | [Mihir Chakma](https://github.com/mihirchakma) <sub>&#64;mihirchakma</sub> | **51** | 66 | <sub>Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,090 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,119 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

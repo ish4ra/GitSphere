@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/bengris32"><img src="https://avatars.githubusercontent.com/u/74118785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bengris32"><b>Ben</b></a><br><sub>&#64;bengris32</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">47</td>
 <td><sub>Isle of Man</sub></td>
 </tr>

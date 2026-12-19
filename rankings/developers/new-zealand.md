@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 523</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 529</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -740,9 +740,9 @@
 | 106 | [Chelsea Farley](https://github.com/chelseafarley) <sub>&#64;chelseafarley</sub> | **263** | 158 | <sub>Auckland</sub> |
 | 107 | [Robert O&#39;Callahan](https://github.com/rocallahan) <sub>&#64;rocallahan</sub> | **251** | 33 | <sub>Auckland, New Zealand</sub> |
 | 108 | [Adam Clark](https://github.com/saddam213) <sub>&#64;saddam213</sub> | **251** | 13 | <sub>New Zealand</sub> |
-| 109 | [Mohamed Noor](https://github.com/MohamedHNoor) <sub>&#64;MohamedHNoor</sub> | **248** | 136 | <sub>Wellington New Zealand</sub> |
-| 110 | [Dylan McKay](https://github.com/dylanmckay) <sub>&#64;dylanmckay</sub> | **248** | 102 | <sub>Wellington, New Zealand</sub> |
-| 111 | [Chandoo](https://github.com/chandoo-org) <sub>&#64;chandoo-org</sub> | **248** | 6 | <sub>Wellington, New Zealand</sub> |
+| 109 | [Chandoo](https://github.com/chandoo-org) <sub>&#64;chandoo-org</sub> | **249** | 6 | <sub>Wellington, New Zealand</sub> |
+| 110 | [Mohamed Noor](https://github.com/MohamedHNoor) <sub>&#64;MohamedHNoor</sub> | **248** | 136 | <sub>Wellington New Zealand</sub> |
+| 111 | [Dylan McKay](https://github.com/dylanmckay) <sub>&#64;dylanmckay</sub> | **248** | 102 | <sub>Wellington, New Zealand</sub> |
 | 112 | [howzus](https://github.com/dreamineering) <sub>&#64;dreamineering</sub> | **246** | 112 | <sub>New Zealand</sub> |
 | 113 | [Juri Hahn](https://github.com/ur5us) <sub>&#64;ur5us</sub> | **244** | 81 | <sub>Auckland, NZ</sub> |
 | 114 | [Brendan Hay](https://github.com/brendanhay) <sub>&#64;brendanhay</sub> | **242** | 67 | <sub>Christchurch, New Zealand</sub> |
@@ -1158,15 +1158,15 @@
 | 508 | [Martyn Smith](https://github.com/martynsmith) <sub>&#64;martynsmith</sub> | **66** | 32 | <sub>Wellington, New Zealand</sub> |
 | 509 | [David Dempsey](https://github.com/ddempsey) <sub>&#64;ddempsey</sub> | **66** | 29 | <sub>Christchurch, New Zealand</sub> |
 | 510 | [TiM](https://github.com/hampsterx) <sub>&#64;hampsterx</sub> | **66** | 24 | <sub>New Zealand</sub> |
-| 511 | [Bruce](https://github.com/halfer53) <sub>&#64;halfer53</sub> | **66** | 20 | <sub>Auckland, NZ</sub> |
-| 512 | [Peter Zuo](https://github.com/clpsz) <sub>&#64;clpsz</sub> | **66** | 14 | <sub>Hamilton, New Zealand</sub> |
-| 513 | [Duskfallcrew](https://github.com/ash-bluepollution95) <sub>&#64;ash-bluepollution95</sub> | **66** | 2 | <sub>New Zealand</sub> |
-| 514 | [Gerard Paapu](https://github.com/gerardpaapu) <sub>&#64;gerardpaapu</sub> | **65** | 125 | <sub>New Zealand</sub> |
-| 515 | [Mark Mayo](https://github.com/marksmayo) <sub>&#64;marksmayo</sub> | **65** | 123 | <sub>Christchurch, New Zealand</sub> |
-| 516 | [Jeremy Shipman](https://github.com/jedateach) <sub>&#64;jedateach</sub> | **65** | 84 | <sub>New Zealand</sub> |
-| 517 | [David Cole](https://github.com/davidcole1340) <sub>&#64;davidcole1340</sub> | **65** | 52 | <sub>New Zealand</sub> |
-| 518 | [Kelly Milligan](https://github.com/kellymilligan) <sub>&#64;kellymilligan</sub> | **65** | 38 | <sub>Auckland, New Zealand</sub> |
-| 519 | [Michael Lascarides](https://github.com/lascarides) <sub>&#64;lascarides</sub> | **65** | 21 | <sub>Dunedin, New Zealand</sub> |
+| 511 | [Peter Zuo](https://github.com/clpsz) <sub>&#64;clpsz</sub> | **66** | 14 | <sub>Hamilton, New Zealand</sub> |
+| 512 | [Duskfallcrew](https://github.com/ash-bluepollution95) <sub>&#64;ash-bluepollution95</sub> | **66** | 2 | <sub>New Zealand</sub> |
+| 513 | [Gerard Paapu](https://github.com/gerardpaapu) <sub>&#64;gerardpaapu</sub> | **65** | 125 | <sub>New Zealand</sub> |
+| 514 | [Mark Mayo](https://github.com/marksmayo) <sub>&#64;marksmayo</sub> | **65** | 123 | <sub>Christchurch, New Zealand</sub> |
+| 515 | [Jeremy Shipman](https://github.com/jedateach) <sub>&#64;jedateach</sub> | **65** | 84 | <sub>New Zealand</sub> |
+| 516 | [David Cole](https://github.com/davidcole1340) <sub>&#64;davidcole1340</sub> | **65** | 52 | <sub>New Zealand</sub> |
+| 517 | [Kelly Milligan](https://github.com/kellymilligan) <sub>&#64;kellymilligan</sub> | **65** | 38 | <sub>Auckland, New Zealand</sub> |
+| 518 | [Michael Lascarides](https://github.com/lascarides) <sub>&#64;lascarides</sub> | **65** | 21 | <sub>Dunedin, New Zealand</sub> |
+| 519 | [Bruce](https://github.com/halfer53) <sub>&#64;halfer53</sub> | **65** | 20 | <sub>Auckland, NZ</sub> |
 | 520 | [AxcLogo](https://github.com/axclogo) <sub>&#64;axclogo</sub> | **65** | 19 | <sub>New Zealand</sub> |
 | 521 | [John Blance](https://github.com/jblance) <sub>&#64;jblance</sub> | **65** | 14 | <sub>Wellington, New Zealand</sub> |
 | 522 | [Mia Villaseñor](https://github.com/villasenor) <sub>&#64;villasenor</sub> | **65** | 14 | <sub>New Zealand</sub> |

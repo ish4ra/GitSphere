@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 353</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,9 +25,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/eszdman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eszdman/PhotonCamera"><b>eszdman/PhotonCamera</b></a><br><sub>Android Camera that uses Enhanced image processing</sub></td>
-<td align="right"><b>1,161</b></td>
+<td align="right"><b>1,164</b></td>
 <td align="right">113</td>
-<td>C++</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -737,11 +737,12 @@
 | JavaScript | 15 | ████▊ | 698 | #12 <a href="https://github.com/CyberLight/caninclude">CyberLight/caninclude</a> |
 | PHP | 6 | █▉ | 473 | #6 <a href="https://github.com/intelliants/subrion">intelliants/subrion</a> |
 | Go | 5 | █▋ | 130 | #40 <a href="https://github.com/gotidy/copy">gotidy/copy</a> |
-| C++ | 4 | █▎ | 1.6k | #1 <a href="https://github.com/eszdman/PhotonCamera">eszdman/PhotonCamera</a> |
 | Pascal | 4 | █▎ | 367 | #16 <a href="https://github.com/AlexanderBagel/ProcessMemoryMap">AlexanderBagel/ProcessMemoryMap</a> |
+| C++ | 3 | █ | 416 | #5 <a href="https://github.com/buzzySmile/qBreakpad">buzzySmile/qBreakpad</a> |
 | Objective-C | 3 | █ | 328 | #18 <a href="https://github.com/Antol/APPaginalTableView">Antol/APPaginalTableView</a> |
 | Dart | 3 | █ | 122 | #33 <a href="https://github.com/delletenebre/Yamus">delletenebre/Yamus</a> |
 | Swift | 3 | █ | 73 | #55 <a href="https://github.com/ekamalov/EKLongPress">ekamalov/EKLongPress</a> |
+| Java | 2 | ▋ | 1.2k | #1 <a href="https://github.com/eszdman/PhotonCamera">eszdman/PhotonCamera</a> |
 | Kotlin | 2 | ▋ | 95 | #25 <a href="https://github.com/4inodev/Neomorphic-FrameLayout-Android">4inodev/Neomorphic-FrameLayout-Android</a> |
 | TypeScript | 2 | ▋ | 88 | #26 <a href="https://github.com/sokoloff-rv/photopane">sokoloff-rv/photopane</a> |
 | Vim Script | 1 | ▍ | 963 | #2 <a href="https://github.com/artur-shaik/vim-javacomplete2">artur-shaik/vim-javacomplete2</a> |
@@ -754,7 +755,6 @@
 | Ruby | 1 | ▍ | 39 | #46 <a href="https://github.com/ZeroOneStudio/rubykassa">ZeroOneStudio/rubykassa</a> |
 | SourcePawn | 1 | ▍ | 35 | #51 <a href="https://github.com/Emana202/L4D2-Survivor-Bot-AI-Improver">Emana202/L4D2-Survivor-Bot-AI-Improver</a> |
 | SCSS | 1 | ▍ | 28 | #58 <a href="https://github.com/Problem-With-Pr0blems/flowers">Problem-With-Pr0blems/flowers</a> |
-| Java | 1 | ▍ | 24 | #61 <a href="https://github.com/delletenebre/SerialManager2">delletenebre/SerialManager2</a> |
 | QML | 1 | ▍ | 19 | #71 <a href="https://github.com/buzzySmile/qml-image-viewer">buzzySmile/qml-image-viewer</a> |
 
 </details>

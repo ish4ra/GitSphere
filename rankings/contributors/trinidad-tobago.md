@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 267</sub> |
+| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 268</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>267</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>268</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–267
+### Ranks 101–268
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1059,56 +1059,57 @@
 | 223 | [Yhonathon Maharaj](https://github.com/Yhonathon-Maharaj) <sub>&#64;Yhonathon-Maharaj</sub> | **3** | 2 | 0 | 0 | 0 |
 | 224 | [Nigel Henry](https://github.com/nigelhenry) <sub>&#64;nigelhenry</sub> | **3** | 2 | 0 | 0 | 0 |
 | 225 | [Noveck J. Gowandan](https://github.com/noveck) <sub>&#64;noveck</sub> | **3** | 2 | 0 | 0 | 0 |
-| 226 | [Jason Armstrong](https://github.com/jasn-armstrng) <sub>&#64;jasn-armstrng</sub> | **3** | 0 | 0 | 0 | 1 |
-| 227 | [Angel Stewart](https://github.com/astewart42) <sub>&#64;astewart42</sub> | **3** | 0 | 2 | 0 | 0 |
-| 228 | [Hanna Abigail Samaroo](https://github.com/hsamaodf) <sub>&#64;hsamaodf</sub> | **3** | 0 | 0 | 0 | 0 |
-| 229 | [Trini Dev](https://github.com/triniinteractive) <sub>&#64;triniinteractive</sub> | **3** | 0 | 0 | 0 | 0 |
-| 230 | [Daniel Yatali](https://github.com/DanielYatali) <sub>&#64;DanielYatali</sub> | **2** | 2 | 0 | 0 | 0 |
-| 231 | [Kerron King](https://github.com/KerronKing) <sub>&#64;KerronKing</sub> | **2** | 1 | 0 | 0 | 0 |
-| 232 | [Khadine Rambert](https://github.com/KhadineR) <sub>&#64;KhadineR</sub> | **2** | 1 | 0 | 0 | 0 |
-| 233 | [Naresh Seegobin](https://github.com/NareshSeegobin) <sub>&#64;NareshSeegobin</sub> | **2** | 1 | 0 | 0 | 0 |
-| 234 | [Syam Nath](https://github.com/hatchlinguist) <sub>&#64;hatchlinguist</sub> | **2** | 1 | 0 | 0 | 0 |
-| 235 | [Termisha Hercules](https://github.com/Termisha) <sub>&#64;Termisha</sub> | **2** | 1 | 0 | 0 | 0 |
-| 236 | [Xeon](https://github.com/XeonFx1) <sub>&#64;XeonFx1</sub> | **2** | 1 | 0 | 0 | 0 |
-| 237 | [Devon Murray](https://github.com/devxlag) <sub>&#64;devxlag</sub> | **2** | 0 | 0 | 0 | 0 |
-| 238 | [Shastri Singh](https://github.com/shastri-singh) <sub>&#64;shastri-singh</sub> | **2** | 0 | 0 | 0 | 0 |
-| 239 | [Kevnical](https://github.com/KevonGarcia) <sub>&#64;KevonGarcia</sub> | **2** | 0 | 0 | 0 | 0 |
-| 240 | [rvm](https://github.com/rudra-maharaj) <sub>&#64;rudra-maharaj</sub> | **2** | 0 | 0 | 0 | 0 |
-| 241 | [Shiraz](https://github.com/shiraz2k25) <sub>&#64;shiraz2k25</sub> | **2** | 0 | 0 | 0 | 0 |
-| 242 | [Darnell Daniell](https://github.com/XavierDevTT) <sub>&#64;XavierDevTT</sub> | **2** | 0 | 0 | 0 | 0 |
-| 243 | [Rishi Ali](https://github.com/XineTnt) <sub>&#64;XineTnt</sub> | **2** | 0 | 0 | 0 | 0 |
-| 244 | [Inzamam Rahaman](https://github.com/InzamamRahaman) <sub>&#64;InzamamRahaman</sub> | **1** | 1 | 0 | 0 | 0 |
-| 245 | [Daniel John](https://github.com/ecngjohn10011) <sub>&#64;ecngjohn10011</sub> | **1** | 1 | 0 | 0 | 0 |
-| 246 | [Justin Baldeosingh](https://github.com/Boldoosang) <sub>&#64;Boldoosang</sub> | **1** | 1 | 0 | 0 | 0 |
-| 247 | [Keron Maharaj](https://github.com/SavageFRVR) <sub>&#64;SavageFRVR</sub> | **1** | 0 | 0 | 0 | 0 |
-| 248 | [BreretonCodez](https://github.com/BreretonCodez) <sub>&#64;BreretonCodez</sub> | **1** | 0 | 0 | 0 | 0 |
-| 249 | [Darnell Noel](https://github.com/DNoel26) <sub>&#64;DNoel26</sub> | **1** | 0 | 0 | 0 | 0 |
-| 250 | [Battler08](https://github.com/Battler08) <sub>&#64;Battler08</sub> | **1** | 0 | 0 | 0 | 0 |
+| 226 | [Xcamden](https://github.com/DenellJ) <sub>&#64;DenellJ</sub> | **3** | 1 | 1 | 0 | 0 |
+| 227 | [Jason Armstrong](https://github.com/jasn-armstrng) <sub>&#64;jasn-armstrng</sub> | **3** | 0 | 0 | 0 | 1 |
+| 228 | [Angel Stewart](https://github.com/astewart42) <sub>&#64;astewart42</sub> | **3** | 0 | 2 | 0 | 0 |
+| 229 | [Hanna Abigail Samaroo](https://github.com/hsamaodf) <sub>&#64;hsamaodf</sub> | **3** | 0 | 0 | 0 | 0 |
+| 230 | [Trini Dev](https://github.com/triniinteractive) <sub>&#64;triniinteractive</sub> | **3** | 0 | 0 | 0 | 0 |
+| 231 | [Daniel Yatali](https://github.com/DanielYatali) <sub>&#64;DanielYatali</sub> | **2** | 2 | 0 | 0 | 0 |
+| 232 | [Kerron King](https://github.com/KerronKing) <sub>&#64;KerronKing</sub> | **2** | 1 | 0 | 0 | 0 |
+| 233 | [Khadine Rambert](https://github.com/KhadineR) <sub>&#64;KhadineR</sub> | **2** | 1 | 0 | 0 | 0 |
+| 234 | [Naresh Seegobin](https://github.com/NareshSeegobin) <sub>&#64;NareshSeegobin</sub> | **2** | 1 | 0 | 0 | 0 |
+| 235 | [Syam Nath](https://github.com/hatchlinguist) <sub>&#64;hatchlinguist</sub> | **2** | 1 | 0 | 0 | 0 |
+| 236 | [Termisha Hercules](https://github.com/Termisha) <sub>&#64;Termisha</sub> | **2** | 1 | 0 | 0 | 0 |
+| 237 | [Xeon](https://github.com/XeonFx1) <sub>&#64;XeonFx1</sub> | **2** | 1 | 0 | 0 | 0 |
+| 238 | [Devon Murray](https://github.com/devxlag) <sub>&#64;devxlag</sub> | **2** | 0 | 0 | 0 | 0 |
+| 239 | [Shastri Singh](https://github.com/shastri-singh) <sub>&#64;shastri-singh</sub> | **2** | 0 | 0 | 0 | 0 |
+| 240 | [Kevnical](https://github.com/KevonGarcia) <sub>&#64;KevonGarcia</sub> | **2** | 0 | 0 | 0 | 0 |
+| 241 | [rvm](https://github.com/rudra-maharaj) <sub>&#64;rudra-maharaj</sub> | **2** | 0 | 0 | 0 | 0 |
+| 242 | [Shiraz](https://github.com/shiraz2k25) <sub>&#64;shiraz2k25</sub> | **2** | 0 | 0 | 0 | 0 |
+| 243 | [Darnell Daniell](https://github.com/XavierDevTT) <sub>&#64;XavierDevTT</sub> | **2** | 0 | 0 | 0 | 0 |
+| 244 | [Rishi Ali](https://github.com/XineTnt) <sub>&#64;XineTnt</sub> | **2** | 0 | 0 | 0 | 0 |
+| 245 | [Inzamam Rahaman](https://github.com/InzamamRahaman) <sub>&#64;InzamamRahaman</sub> | **1** | 1 | 0 | 0 | 0 |
+| 246 | [Daniel John](https://github.com/ecngjohn10011) <sub>&#64;ecngjohn10011</sub> | **1** | 1 | 0 | 0 | 0 |
+| 247 | [Justin Baldeosingh](https://github.com/Boldoosang) <sub>&#64;Boldoosang</sub> | **1** | 1 | 0 | 0 | 0 |
+| 248 | [Keron Maharaj](https://github.com/SavageFRVR) <sub>&#64;SavageFRVR</sub> | **1** | 0 | 0 | 0 | 0 |
+| 249 | [BreretonCodez](https://github.com/BreretonCodez) <sub>&#64;BreretonCodez</sub> | **1** | 0 | 0 | 0 | 0 |
+| 250 | [Darnell Noel](https://github.com/DNoel26) <sub>&#64;DNoel26</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
 <details>
-<summary><b>Ranks 251–267</b></summary>
+<summary><b>Ranks 251–268</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Ray Dookie](https://github.com/raydookie) <sub>&#64;raydookie</sub> | **1** | 0 | 0 | 0 | 0 |
-| 252 | [Saleem Ali](https://github.com/brynjolf23) <sub>&#64;brynjolf23</sub> | **1** | 0 | 0 | 0 | 0 |
-| 253 | [Roger K.](https://github.com/kirtontt) <sub>&#64;kirtontt</sub> | **1** | 0 | 0 | 0 | 1 |
-| 254 | [iFusionTT](https://github.com/ifusiontt) <sub>&#64;ifusiontt</sub> | **1** | 0 | 0 | 0 | 1 |
-| 255 | [Kevin](https://github.com/kshep92) <sub>&#64;kshep92</sub> | **1** | 0 | 0 | 0 | 0 |
-| 256 | [Saleem Ali](https://github.com/SaleemVFX) <sub>&#64;SaleemVFX</sub> | **1** | 0 | 0 | 0 | 1 |
-| 257 | [Shinu](https://github.com/Shinu) <sub>&#64;Shinu</sub> | **1** | 0 | 0 | 0 | 1 |
-| 258 | [Trevon Bevan Bernard](https://github.com/Trevy05) <sub>&#64;Trevy05</sub> | **1** | 0 | 0 | 0 | 0 |
-| 259 | [Keshon Sandy](https://github.com/Aalpha777) <sub>&#64;Aalpha777</sub> | **1** | 0 | 0 | 0 | 1 |
-| 260 | [Anill Maraj](https://github.com/AnillMaraj) <sub>&#64;AnillMaraj</sub> | **1** | 0 | 0 | 0 | 1 |
-| 261 | [Stephan Wilson](https://github.com/Chiggs-I-Am) <sub>&#64;Chiggs-I-Am</sub> | **1** | 0 | 0 | 0 | 1 |
-| 262 | [Ashly Ramessar](https://github.com/CodingWithAshlyRamessar) <sub>&#64;CodingWithAshlyRamessar</sub> | **1** | 0 | 0 | 0 | 0 |
-| 263 | [Luca Castillo](https://github.com/FaustGJ-lab) <sub>&#64;FaustGJ-lab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 264 | [IWhoI](https://github.com/IWhoI) <sub>&#64;IWhoI</sub> | **1** | 0 | 0 | 0 | 0 |
-| 265 | [John Boyd](https://github.com/jboyd79) <sub>&#64;jboyd79</sub> | **1** | 0 | 0 | 0 | 1 |
-| 266 | [Kerlan London](https://github.com/kerlanlondon) <sub>&#64;kerlanlondon</sub> | **1** | 0 | 0 | 0 | 0 |
-| 267 | [Melissa Pascal](https://github.com/MelissaPascal) <sub>&#64;MelissaPascal</sub> | **1** | 0 | 0 | 0 | 0 |
+| 251 | [Battler08](https://github.com/Battler08) <sub>&#64;Battler08</sub> | **1** | 0 | 0 | 0 | 0 |
+| 252 | [Ray Dookie](https://github.com/raydookie) <sub>&#64;raydookie</sub> | **1** | 0 | 0 | 0 | 0 |
+| 253 | [Saleem Ali](https://github.com/brynjolf23) <sub>&#64;brynjolf23</sub> | **1** | 0 | 0 | 0 | 0 |
+| 254 | [Roger K.](https://github.com/kirtontt) <sub>&#64;kirtontt</sub> | **1** | 0 | 0 | 0 | 1 |
+| 255 | [iFusionTT](https://github.com/ifusiontt) <sub>&#64;ifusiontt</sub> | **1** | 0 | 0 | 0 | 1 |
+| 256 | [Kevin](https://github.com/kshep92) <sub>&#64;kshep92</sub> | **1** | 0 | 0 | 0 | 0 |
+| 257 | [Saleem Ali](https://github.com/SaleemVFX) <sub>&#64;SaleemVFX</sub> | **1** | 0 | 0 | 0 | 1 |
+| 258 | [Shinu](https://github.com/Shinu) <sub>&#64;Shinu</sub> | **1** | 0 | 0 | 0 | 1 |
+| 259 | [Trevon Bevan Bernard](https://github.com/Trevy05) <sub>&#64;Trevy05</sub> | **1** | 0 | 0 | 0 | 0 |
+| 260 | [Keshon Sandy](https://github.com/Aalpha777) <sub>&#64;Aalpha777</sub> | **1** | 0 | 0 | 0 | 1 |
+| 261 | [Anill Maraj](https://github.com/AnillMaraj) <sub>&#64;AnillMaraj</sub> | **1** | 0 | 0 | 0 | 1 |
+| 262 | [Stephan Wilson](https://github.com/Chiggs-I-Am) <sub>&#64;Chiggs-I-Am</sub> | **1** | 0 | 0 | 0 | 1 |
+| 263 | [Ashly Ramessar](https://github.com/CodingWithAshlyRamessar) <sub>&#64;CodingWithAshlyRamessar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 264 | [Luca Castillo](https://github.com/FaustGJ-lab) <sub>&#64;FaustGJ-lab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 265 | [IWhoI](https://github.com/IWhoI) <sub>&#64;IWhoI</sub> | **1** | 0 | 0 | 0 | 0 |
+| 266 | [John Boyd](https://github.com/jboyd79) <sub>&#64;jboyd79</sub> | **1** | 0 | 0 | 0 | 1 |
+| 267 | [Kerlan London](https://github.com/kerlanlondon) <sub>&#64;kerlanlondon</sub> | **1** | 0 | 0 | 0 | 0 |
+| 268 | [Melissa Pascal](https://github.com/MelissaPascal) <sub>&#64;MelissaPascal</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1172,7 +1173,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 551 of 854 discovered developers (303 awaiting measurement).
+- **Measured:** 558 of 854 discovered developers (296 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

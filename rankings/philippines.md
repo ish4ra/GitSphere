@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 514</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 521</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Lameguy64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lameguy64/PSn00bSDK"><b>Lameguy64/PSn00bSDK</b></a><br><sub>The most powerful open source SDK for the PS1 (as far as open source PS1 SDKs go). Not recommended for beginner use.</sub></td>
-<td align="right"><b>1,158</b></td>
+<td align="right"><b>1,159</b></td>
 <td align="right">88</td>
 <td>C</td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/markterence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markterence/discord-quest-completer"><b>markterence/discord-quest-completer</b></a><br><sub>A Windows desktop application to complete quests on Discord without installing the full actual games.</sub></td>
-<td align="right"><b>1,048</b></td>
+<td align="right"><b>1,050</b></td>
 <td align="right">103</td>
 <td>Vue</td>
 </tr>
@@ -750,7 +750,7 @@
 | Ruby | 2 | ▉ | 1.1k | #62 <a href="https://github.com/kbparagua/paloma">kbparagua/paloma</a> |
 | Kotlin | 1 | ▌ | 2.3k | #12 <a href="https://github.com/tyron12233/CodeAssist">tyron12233/CodeAssist</a> |
 | Astro | 1 | ▌ | 1.5k | #18 <a href="https://github.com/bryllim/workout-guide">bryllim/workout-guide</a> |
-| Vue | 1 | ▌ | 1.0k | #30 <a href="https://github.com/markterence/discord-quest-completer">markterence/discord-quest-completer</a> |
+| Vue | 1 | ▌ | 1.1k | #30 <a href="https://github.com/markterence/discord-quest-completer">markterence/discord-quest-completer</a> |
 | Shell | 1 | ▌ | 934 | #31 <a href="https://github.com/janleigh/dotfiles">janleigh/dotfiles</a> |
 | QML | 1 | ▌ | 796 | #42 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
 | Visual Basic .NET | 1 | ▌ | 631 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 544</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/awesome-jsgames"><b>proyecto26/awesome-jsgames</b></a><br><sub>A curated list of awesome JavaScript Games 🎮</sub></td>
 <td align="right"><b>998</b></td>
-<td align="right">149</td>
+<td align="right">150</td>
 <td>—</td>
 </tr>
 <tr>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/rohaquinlop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohaquinlop/complexipy"><b>rohaquinlop/complexipy</b></a><br><sub>Blazingly fast cognitive complexity analysis for Python, written in Rust.</sub></td>
-<td align="right"><b>949</b></td>
-<td align="right">30</td>
+<td align="right"><b>951</b></td>
+<td align="right">29</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold-3"><b>aqlaboratory/openfold-3</b></a><br><sub>A fully open source biomolecular structure prediction model based on AlphaFold3</sub></td>
-<td align="right"><b>948</b></td>
+<td align="right"><b>949</b></td>
 <td align="right">196</td>
 <td>Python</td>
 </tr>

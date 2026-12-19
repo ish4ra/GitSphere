@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -696,30 +696,30 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/Kaweechelchen"><img src="https://avatars.githubusercontent.com/u/781648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaweechelchen"><b>Thierry</b></a><br><sub>&#64;Kaweechelchen</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">24</td>
-<td><sub>Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/Mohammed-Ashour"><img src="https://avatars.githubusercontent.com/u/7958954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-Ashour"><b>Mohammed Ashour</b></a><br><sub>&#64;Mohammed-Ashour</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">65</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/lalabuy948"><img src="https://avatars.githubusercontent.com/u/24271777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lalabuy948"><b>Daniil Popov</b></a><br><sub>&#64;lalabuy948</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">48</td>
 <td><sub>Luxembourg, Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/AhmedKhaledAK"><img src="https://avatars.githubusercontent.com/u/20759120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedKhaledAK"><b>Ahmed Khaled</b></a><br><sub>&#64;AhmedKhaledAK</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">30</td>
+<td><sub>Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/Kaweechelchen"><img src="https://avatars.githubusercontent.com/u/781648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaweechelchen"><b>Thierry</b></a><br><sub>&#64;Kaweechelchen</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">24</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 </tbody>
@@ -761,9 +761,9 @@
 | 127 | [topce](https://github.com/topce) <sub>&#64;topce</sub> | **45** | 12 | <sub>Luxembourg</sub> |
 | 128 | [Roman Kalyakin](https://github.com/theorm) <sub>&#64;theorm</sub> | **43** | 114 | <sub>Luxembourg</sub> |
 | 129 | [Guilherme Donato](https://github.com/guilhermednt) <sub>&#64;guilhermednt</sub> | **43** | 39 | <sub>Luxembourg</sub> |
-| 130 | [WEI Yufei](https://github.com/WeiYufei) <sub>&#64;WeiYufei</sub> | **43** | 2 | <sub>Cessange, Luxembourg</sub> |
-| 131 | [Moustapha Cheikh](https://github.com/moustaphacheikh) <sub>&#64;moustaphacheikh</sub> | **42** | 139 | <sub>Luxembourg</sub> |
-| 132 | [Deus-Ex](https://github.com/koosoli) <sub>&#64;koosoli</sub> | **42** | 37 | <sub>Luxembourg</sub> |
+| 130 | [Deus-Ex](https://github.com/koosoli) <sub>&#64;koosoli</sub> | **43** | 37 | <sub>Luxembourg</sub> |
+| 131 | [WEI Yufei](https://github.com/WeiYufei) <sub>&#64;WeiYufei</sub> | **43** | 2 | <sub>Cessange, Luxembourg</sub> |
+| 132 | [Moustapha Cheikh](https://github.com/moustaphacheikh) <sub>&#64;moustaphacheikh</sub> | **42** | 139 | <sub>Luxembourg</sub> |
 | 133 | [Soumia Zohra El Mestari](https://github.com/ZSoumia) <sub>&#64;ZSoumia</sub> | **42** | 32 | <sub>Luxembourg</sub> |
 | 134 | [Joker2a](https://github.com/joker2a) <sub>&#64;joker2a</sub> | **42** | 17 | <sub>Luxembourg</sub> |
 | 135 | [Illya Kysil](https://github.com/ikysil) <sub>&#64;ikysil</sub> | **41** | 91 | <sub>Luxembourg</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 541</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/PwnPad"><b>twelvesec/PwnPad</b></a><br><sub>PwnPad is an affordable, hands-on hardware hacking platform built for practical learning. It features a range of challe…</sub></td>
-<td align="right"><b>1,212</b></td>
+<td align="right"><b>1,211</b></td>
 <td align="right">112</td>
 <td>C++</td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2</b></a><br><sub>Raylib C++ Starter Template for VSCODE V2</sub></td>
-<td align="right"><b>1,085</b></td>
+<td align="right"><b>1,086</b></td>
 <td align="right">86</td>
 <td>C++</td>
 </tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/FORTH-ModelBasedTracker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FORTH-ModelBasedTracker/MocapNET"><b>FORTH-ModelBasedTracker/MocapNET</b></a><br><sub>A real-time method that estimates the 3D human pose directly in the popular Bio Vision Hierarchy (BVH) format, given es…</sub></td>
 <td align="right"><b>957</b></td>
-<td align="right">145</td>
+<td align="right">144</td>
 <td>C++</td>
 </tr>
 <tr>

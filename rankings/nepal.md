@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -110,14 +110,14 @@
 <td align="right">13</td>
 <td><img src="https://github.com/ghimiresunil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghimiresunil/Top-AI-Tools"><b>ghimiresunil/Top-AI-Tools</b></a><br><sub>Curated list of AI Tools</sub></td>
 <td align="right"><b>964</b></td>
-<td align="right">791</td>
+<td align="right">794</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/antigem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antigem/antigem"><b>antigem/antigem</b></a><br><sub>A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to provide a full Android coding…</sub></td>
-<td align="right"><b>939</b></td>
-<td align="right">283</td>
+<td align="right"><b>947</b></td>
+<td align="right">284</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | Dart | 15 | ██████▋ | 12k | #1 <a href="https://github.com/lohanidamodar/flutter_ui_challenges">lohanidamodar/flutter&#95;ui&#95;challenges</a> |
 | TypeScript | 12 | █████▍ | 8.4k | #4 <a href="https://github.com/codse/animata">codse/animata</a> |
 | No language detected | 11 | ████▉ | 5.1k | #10 <a href="https://github.com/bishwaghimire/ai-learning-roadmaps">bishwaghimire/ai-learning-roadmaps</a> |
-| Kotlin | 4 | █▊ | 3.7k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
+| Kotlin | 4 | █▊ | 3.8k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
 | HTML | 4 | █▊ | 1.4k | #25 <a href="https://github.com/NischalDawadi/Hyprlust">NischalDawadi/Hyprlust</a> |
 | Java | 3 | █▍ | 1.1k | #32 <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example">gtiwari333/spring-boot-real-world-web-a…</a> |
 | Rust | 3 | █▍ | 1.0k | #33 <a href="https://github.com/AbhishekBarali/SpeakoFlow">AbhishekBarali/SpeakoFlow</a> |

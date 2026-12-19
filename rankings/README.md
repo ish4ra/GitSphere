@@ -54,7 +54,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 1 | 🇪🇬 [Egypt](./egypt.md) | 🟢 100 | 282k | <sub>D4Vinci/Scrapling · ★ 110k</sub> |
 | 2 | 🇳🇬 [Nigeria](./nigeria.md) | 🟢 100 | 135k | <sub>abiosoft/colima · ★ 32k</sub> |
 | 3 | 🇿🇦 [South Africa](./south-africa.md) | 🟢 100 | 124k | <sub>cobusgreyling/loop-engineering · ★ 12k</sub> |
-| 4 | 🇲🇦 [Morocco](./morocco.md) | 🟢 100 | 116k | <sub>NawfalMotii79/PLFM&#95;RADAR · ★ 28k</sub> |
+| 4 | 🇲🇦 [Morocco](./morocco.md) | 🟢 100 | 119k | <sub>NawfalMotii79/PLFM&#95;RADAR · ★ 28k</sub> |
 | 5 | 🇰🇪 [Kenya](./kenya.md) | 🟢 100 | 71k | <sub>maxwellito/vivus · ★ 16k</sub> |
 | 6 | 🇩🇿 [Algeria](./algeria.md) | 🟢 100 | 67k | <sub>skuza-oss/vodka · ★ 14k</sub> |
 | 7 | 🇹🇳 [Tunisia](./tunisia.md) | 🟢 100 | 52k | <sub>rayenghanmi/RyTuneX · ★ 5.7k</sub> |
@@ -138,7 +138,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 19 | 🇵🇭 [Philippines](./philippines.md) | 🟢 100 | 117k | <sub>audreyfeldroy/favicon-cheat-sheet · ★ 9.9k</sub> |
 | 20 | 🇲🇾 [Malaysia](./malaysia.md) | 🟢 100 | 110k | <sub>MoonTechLab/LunaTV · ★ 11k</sub> |
 | 21 | 🇦🇲 [Armenia](./armenia.md) | 🟢 100 | 93k | <sub>nopSolutions/nopCommerce · ★ 10k</sub> |
-| 22 | 🇱🇰 [Sri Lanka](./sri-lanka.md) | 🟢 100 | 89k | <sub>neutralinojs/neutralinojs · ★ 8.7k</sub> |
+| 22 | 🇱🇰 [Sri Lanka](./sri-lanka.md) | 🟢 100 | 88k | <sub>neutralinojs/neutralinojs · ★ 8.7k</sub> |
 | 23 | 🇬🇪 [Georgia](./georgia.md) | 🟢 100 | 76k | <sub>databasus/databasus · ★ 9.5k</sub> |
 | 24 | 🇳🇵 [Nepal](./nepal.md) | 🟢 100 | 59k | <sub>lohanidamodar/flutter&#95;ui&#95;challenges · ★ 4.7k</sub> |
 | 25 | 🇸🇦 [Saudi Arabia](./saudi-arabia.md) | 🟢 100 | 43k | <sub>orangci/walls-catppuccin-mocha · ★ 3.0k</sub> |
@@ -206,7 +206,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 29 | 🇷🇸 [Serbia](./serbia.md) | 🟢 100 | 166k | <sub>milanm/DevOps-Roadmap · ★ 21k</sub> |
 | 30 | 🇮🇸 [Iceland](./iceland.md) | 🟢 100 | 161k | <sub>asgeirtj/system&#95;prompts&#95;leaks · ★ 75k</sub> |
 | 31 | 🇧🇾 [Belarus](./belarus.md) | 🟢 100 | 135k | <sub>boykopovar/AnyPS5 · ★ 64k</sub> |
-| 32 | 🇸🇰 [Slovakia](./slovakia.md) | 🟢 100 | 113k | <sub>haad/proxychains · ★ 8.0k</sub> |
+| 32 | 🇸🇰 [Slovakia](./slovakia.md) | 🟢 100 | 114k | <sub>haad/proxychains · ★ 8.0k</sub> |
 | 33 | 🇱🇹 [Lithuania](./lithuania.md) | 🟢 100 | 107k | <sub>epicmaxco/vuestic-admin · ★ 11k</sub> |
 | 34 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟢 100 | 105k | <sub>RunaCapital/awesome-oss-alternatives · ★ 20k</sub> |
 | 35 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟢 100 | 60k | <sub>adnanh/webhook · ★ 12k</sub> |

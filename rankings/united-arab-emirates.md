@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 470</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 475</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -354,15 +354,15 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/ayoubfathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoubfathi/leaky-paths"><b>ayoubfathi/leaky-paths</b></a><br><sub>A collection of special paths linked to common sensitive APIs, devops internals, frameworks conf, known misconfiguratio…</sub></td>
-<td align="right"><b>1,209</b></td>
+<td align="right"><b>1,210</b></td>
 <td align="right">171</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/leap71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leap71/PicoGK"><b>leap71/PicoGK</b></a><br><sub>PicoGK is a compact and robust geometry kernel for Computational Engineering</sub></td>
-<td align="right"><b>1,202</b></td>
-<td align="right">202</td>
+<td align="right"><b>1,203</b></td>
+<td align="right">201</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Flask-Web-App-Tutorial"><b>techwithtim/Flask-Web-App-Tutorial</b></a><br><sub>Code for the note storing flask web app made during a YouTube video.</sub></td>
-<td align="right"><b>1,008</b></td>
-<td align="right">1,048</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><img src="https://github.com/matteogobbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matteogobbi/MGSpotyViewController"><b>matteogobbi/MGSpotyViewController</b></a><br><sub>Beautiful viewController with a tableView and amazing effects like a viewController in the Spotify app.</sub></td>
 <td align="right"><b>1,008</b></td>
 <td align="right">100</td>
 <td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Flask-Web-App-Tutorial"><b>techwithtim/Flask-Web-App-Tutorial</b></a><br><sub>Code for the note storing flask web app made during a YouTube video.</sub></td>
+<td align="right"><b>1,007</b></td>
+<td align="right">1,046</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -752,7 +752,7 @@
 | Kotlin | 1 | ▍ | 1.4k | #40 <a href="https://github.com/anastr/SpeedView">anastr/SpeedView</a> |
 | Dart | 1 | ▍ | 1.3k | #45 <a href="https://github.com/hugeicons/hugeicons">hugeicons/hugeicons</a> |
 | Haskell | 1 | ▍ | 1.1k | #52 <a href="https://github.com/graninas/software-design-in-haskell">graninas/software-design-in-haskell</a> |
-| HTML | 1 | ▍ | 1.0k | #57 <a href="https://github.com/techwithtim/Flask-Web-App-Tutorial">techwithtim/Flask-Web-App-Tutorial</a> |
+| HTML | 1 | ▍ | 1.0k | #58 <a href="https://github.com/techwithtim/Flask-Web-App-Tutorial">techwithtim/Flask-Web-App-Tutorial</a> |
 | Jupyter Notebook | 1 | ▍ | 989 | #59 <a href="https://github.com/ematvey/tensorflow-seq2seq-tutorials">ematvey/tensorflow-seq2seq-tutorials</a> |
 | LiveScript | 1 | ▍ | 701 | #97 <a href="https://github.com/furqanZafar/react-selectize">furqanZafar/react-selectize</a> |
 

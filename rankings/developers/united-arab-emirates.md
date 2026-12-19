@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 470</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 475</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -742,7 +742,7 @@
 | 108 | [Bilawal Hameed](https://github.com/bih) <sub>&#64;bih</sub> | **263** | 50 | <sub>Dubai, UAE</sub> |
 | 109 | [Naji El Kotob](https://github.com/NajiElKotob) <sub>&#64;NajiElKotob</sub> | **262** | 139 | <sub>United Arab Emirates</sub> |
 | 110 | [Yankee](https://github.com/yankeexe) <sub>&#64;yankeexe</sub> | **259** | 114 | <sub>Abu Dhabi</sub> |
-| 111 | [Arsenii Kulikov](https://github.com/klkvr) <sub>&#64;klkvr</sub> | **258** | 44 | <sub>Dubai, United Arab Emirates</sub> |
+| 111 | [Arsenii Kulikov](https://github.com/klkvr) <sub>&#64;klkvr</sub> | **258** | 45 | <sub>Dubai, United Arab Emirates</sub> |
 | 112 | [Tanujit Chakraborty](https://github.com/ctanujit) <sub>&#64;ctanujit</sub> | **258** | 33 | <sub>Abu Dhabi</sub> |
 | 113 | [Tingting Liao](https://github.com/TingtingLiao) <sub>&#64;TingtingLiao</sub> | **257** | 30 | <sub>Abu Dhabi</sub> |
 | 114 | [Robin Ebers](https://github.com/robinebers) <sub>&#64;robinebers</sub> | **257** | 27 | <sub>Dubai</sub> |
@@ -758,8 +758,8 @@
 | 124 | [DenizParlak](https://github.com/DenizParlak) <sub>&#64;DenizParlak</sub> | **247** | 46 | <sub>Dubai</sub> |
 | 125 | [Dani El-Ayyass](https://github.com/dayyass) <sub>&#64;dayyass</sub> | **246** | 38 | <sub>Dubai, UAE</sub> |
 | 126 | [TechRate](https://github.com/TechRate) <sub>&#64;TechRate</sub> | **246** | 2 | <sub>Dubai, UAE</sub> |
-| 127 | [Aman Raj](https://github.com/AmanRaj1608) <sub>&#64;AmanRaj1608</sub> | **242** | 99 | <sub>Dubai, UAE</sub> |
-| 128 | [Aliza Ali](https://github.com/stackmasteraliza) <sub>&#64;stackmasteraliza</sub> | **242** | 60 | <sub>Dubai</sub> |
+| 127 | [Aliza Ali](https://github.com/stackmasteraliza) <sub>&#64;stackmasteraliza</sub> | **243** | 60 | <sub>Dubai</sub> |
+| 128 | [Aman Raj](https://github.com/AmanRaj1608) <sub>&#64;AmanRaj1608</sub> | **242** | 99 | <sub>Dubai, UAE</sub> |
 | 129 | [Yousef Restom](https://github.com/yrestom) <sub>&#64;yrestom</sub> | **240** | 188 | <sub>UAE</sub> |
 | 130 | [Pranjal Paliwal](https://github.com/betterclever) <sub>&#64;betterclever</sub> | **240** | 112 | <sub>Dubai</sub> |
 | 131 | [Blondel Seumo](https://github.com/BlondelSeumo) <sub>&#64;BlondelSeumo</sub> | **238** | 187 | <sub>Dubaî / UAE</sub> |

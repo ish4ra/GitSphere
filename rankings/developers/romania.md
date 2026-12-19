@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 518</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 523</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/valinet"><img src="https://avatars.githubusercontent.com/u/6503598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valinet"><b>Valentin Radu</b></a><br><sub>&#64;valinet</sub></td>
-<td align="right"><b>1,705</b></td>
+<td align="right"><b>1,706</b></td>
 <td align="right">62</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/alessioalex"><img src="https://avatars.githubusercontent.com/u/332898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alessioalex"><b>Alexandru Vlăduţu</b></a><br><sub>&#64;alessioalex</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">260</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/alexjercan"><img src="https://avatars.githubusercontent.com/u/48100248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexjercan"><b>Alexandru Jercan</b></a><br><sub>&#64;alexjercan</sub></td>
 <td align="right"><b>243</b></td>
-<td align="right">183</td>
+<td align="right">184</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
 <tr>
@@ -592,14 +592,14 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/NYOGamesCOM"><img src="https://avatars.githubusercontent.com/u/3257915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NYOGamesCOM"><b>13Thomas</b></a><br><sub>&#64;NYOGamesCOM</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>240</b></td>
 <td align="right">102</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/alinaduca"><img src="https://avatars.githubusercontent.com/u/94075775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alinaduca"><b>Alina Duca</b></a><br><sub>&#64;alinaduca</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>240</b></td>
 <td align="right">32</td>
 <td><sub>Iași, România</sub></td>
 </tr>
@@ -825,9 +825,9 @@
 | 191 | [Chelaru Ciprian](https://github.com/chelaruc) <sub>&#64;chelaruc</sub> | **114** | 7 | <sub>Bucharest</sub> |
 | 192 | [Andrei Alecu](https://github.com/andreialecu) <sub>&#64;andreialecu</sub> | **113** | 249 | <sub>Bucharest</sub> |
 | 193 | [Andrei Dragomir](https://github.com/adragomir) <sub>&#64;adragomir</sub> | **113** | 76 | <sub>Bucharest</sub> |
-| 194 | [Adrian-George Bostan](https://github.com/adrg) <sub>&#64;adrg</sub> | **113** | 22 | <sub>Galati, Romania</sub> |
-| 195 | [Andrei Istodorescu](https://github.com/aistodorescu) <sub>&#64;aistodorescu</sub> | **113** | 4 | <sub>Romania</sub> |
-| 196 | [Andrei Tudor Călin](https://github.com/acln0) <sub>&#64;acln0</sub> | **112** | 32 | <sub>Sibiu, Romania</sub> |
+| 194 | [Andrei Istodorescu](https://github.com/aistodorescu) <sub>&#64;aistodorescu</sub> | **113** | 4 | <sub>Romania</sub> |
+| 195 | [Andrei Tudor Călin](https://github.com/acln0) <sub>&#64;acln0</sub> | **112** | 32 | <sub>Sibiu, Romania</sub> |
+| 196 | [Adrian-George Bostan](https://github.com/adrg) <sub>&#64;adrg</sub> | **112** | 22 | <sub>Galati, Romania</sub> |
 | 197 | [Radu Alexandru Popescu](https://github.com/u0m3) <sub>&#64;u0m3</sub> | **112** | 12 | <sub>Bucharest, Romania</sub> |
 | 198 | [vstamate](https://github.com/vstamate) <sub>&#64;vstamate</sub> | **111** | 66 | <sub>Romania, Iași</sub> |
 | 199 | [Nazare Emanuel-Ioan](https://github.com/einazare) <sub>&#64;einazare</sub> | **111** | 12 | <sub>Bucharest, Romania</sub> |

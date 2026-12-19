@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 392</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/RahimovAbdurahmon"><img src="https://avatars.githubusercontent.com/u/142809002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahimovAbdurahmon"><b>RahimovAbdurahmon</b></a><br><sub>&#64;RahimovAbdurahmon</sub></td>
 <td align="right"><b>267</b></td>
-<td align="right">22</td>
+<td align="right">24</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
 <tr>
@@ -1352,15 +1352,15 @@
 | 702 | [Dilnoza Nugmanova](https://github.com/dilnozanugmanova03-glitch) <sub>&#64;dilnozanugmanova03-glitch</sub> | **1** | 7 | <sub>Tajikistan</sub> |
 | 703 | [Shodiev-21](https://github.com/FVShodiev) <sub>&#64;FVShodiev</sub> | **1** | 7 | <sub>Таджикистан, поселок мехнатабад</sub> |
 | 704 | [Umedjon](https://github.com/kitobhona) <sub>&#64;kitobhona</sub> | **1** | 7 | <sub>TAJIKISTAN</sub> |
-| 705 | [Majidov Lochinbek](https://github.com/lochinbekmajidov) <sub>&#64;lochinbekmajidov</sub> | **1** | 7 | <sub>Tajikistan Khujand</sub> |
-| 706 | [Sunatullo](https://github.com/qurbonovsunatullo546-del) <sub>&#64;qurbonovsunatullo546-del</sub> | **1** | 7 | <sub>Vahdat, Tajikistan</sub> |
-| 707 | [Shuhrat Sharifjonov](https://github.com/sh-sharifjonov) <sub>&#64;sh-sharifjonov</sub> | **1** | 7 | <sub>Khujand, Tajikistan</sub> |
-| 708 | [Sanjar](https://github.com/simplysanjar) <sub>&#64;simplysanjar</sub> | **1** | 7 | <sub>Tursunzoda, Tajikistan</sub> |
-| 709 | [Firuz](https://github.com/FiruzFaizulloev) <sub>&#64;FiruzFaizulloev</sub> | **1** | 6 | <sub>Tajikistan</sub> |
-| 710 | [Ismatullo Mukhamedzhanov](https://github.com/Ismatik) <sub>&#64;Ismatik</sub> | **1** | 6 | <sub>Dushanbe, Tajikistan</sub> |
-| 711 | [Khamza N.](https://github.com/khamzanabiev) <sub>&#64;khamzanabiev</sub> | **1** | 6 | <sub>Dushanbe, Tajikistan</sub> |
-| 712 | [Khidirov](https://github.com/khidirov113) <sub>&#64;khidirov113</sub> | **1** | 6 | <sub>Tajikistan</sub> |
-| 713 | [Yokub](https://github.com/kibajon) <sub>&#64;kibajon</sub> | **1** | 6 | <sub>Tajikistan,Dushanbe</sub> |
+| 705 | [Sunatullo](https://github.com/qurbonovsunatullo546-del) <sub>&#64;qurbonovsunatullo546-del</sub> | **1** | 7 | <sub>Vahdat, Tajikistan</sub> |
+| 706 | [Shuhrat Sharifjonov](https://github.com/sh-sharifjonov) <sub>&#64;sh-sharifjonov</sub> | **1** | 7 | <sub>Khujand, Tajikistan</sub> |
+| 707 | [Sanjar](https://github.com/simplysanjar) <sub>&#64;simplysanjar</sub> | **1** | 7 | <sub>Tursunzoda, Tajikistan</sub> |
+| 708 | [Firuz](https://github.com/FiruzFaizulloev) <sub>&#64;FiruzFaizulloev</sub> | **1** | 6 | <sub>Tajikistan</sub> |
+| 709 | [Ismatullo Mukhamedzhanov](https://github.com/Ismatik) <sub>&#64;Ismatik</sub> | **1** | 6 | <sub>Dushanbe, Tajikistan</sub> |
+| 710 | [Khamza N.](https://github.com/khamzanabiev) <sub>&#64;khamzanabiev</sub> | **1** | 6 | <sub>Dushanbe, Tajikistan</sub> |
+| 711 | [Khidirov](https://github.com/khidirov113) <sub>&#64;khidirov113</sub> | **1** | 6 | <sub>Tajikistan</sub> |
+| 712 | [Yokub](https://github.com/kibajon) <sub>&#64;kibajon</sub> | **1** | 6 | <sub>Tajikistan,Dushanbe</sub> |
+| 713 | [Majidov Lochinbek](https://github.com/lochinbekmajidov) <sub>&#64;lochinbekmajidov</sub> | **1** | 6 | <sub>Tajikistan Khujand</sub> |
 | 714 | [Parvona](https://github.com/par23i) <sub>&#64;par23i</sub> | **1** | 6 | <sub>Tajikistan Tursunzade</sub> |
 | 715 | [Umar](https://github.com/Umar-Backend-Charp) <sub>&#64;Umar-Backend-Charp</sub> | **1** | 6 | <sub>Tajikistan</sub> |
 | 716 | [Umar](https://github.com/umar-backend-tjk) <sub>&#64;umar-backend-tjk</sub> | **1** | 6 | <sub>Tajikistan/Dushanbe</sub> |

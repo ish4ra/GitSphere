@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 546</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 554</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/introduction-to-git-and-github-ebook"><b>bobbyiliev/introduction-to-git-and-github-ebook</b></a><br><sub>Free Introduction to Git and GitHub eBook</sub></td>
-<td align="right"><b>1,130</b></td>
+<td align="right"><b>1,132</b></td>
 <td align="right">201</td>
 <td>HTML</td>
 </tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/ivopetkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivopetkov/responsively-lazy"><b>ivopetkov/responsively-lazy</b></a><br><sub>Lazy load responsive images and HTML</sub></td>
 <td align="right"><b>1,090</b></td>
-<td align="right">44</td>
+<td align="right">43</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/Whimfoome.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Whimfoome/godot-FirstPersonStarter"><b>Whimfoome/godot-FirstPersonStarter</b></a><br><sub>FPS (First Person Shooter) controller template for Godot 4 to give starter content for a new or already existing projec…</sub></td>
-<td align="right"><b>1,046</b></td>
+<td align="right"><b>1,045</b></td>
 <td align="right">66</td>
 <td>GDScript</td>
 </tr>
@@ -542,7 +542,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/PactInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PactInteractive/image-downloader"><b>PactInteractive/image-downloader</b></a><br><sub>⬇️ Download images from the web with ease. A browser extension for Google Chrome, Microsoft Edge, and Brave.</sub></td>
+<td><img src="https://github.com/PactInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PactInteractive/image-downloader"><b>PactInteractive/image-downloader</b></a><br><sub>⬇️ Download images from the web with ease. A browser extension for Google Chrome, Microsoft Edge, Brave, and Firefox.</sub></td>
 <td align="right"><b>1,004</b></td>
 <td align="right">323</td>
 <td>JavaScript</td>
@@ -558,21 +558,21 @@
 <td align="right">77</td>
 <td><img src="https://github.com/dbrizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbrizov/Unity-WaterBuoyancy"><b>dbrizov/Unity-WaterBuoyancy</b></a><br><sub>Water Buoyancy Simulation for Unity</sub></td>
 <td align="right"><b>967</b></td>
-<td align="right">124</td>
+<td align="right">123</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/HackSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackSoftware/Django-Styleguide-Example"><b>HackSoftware/Django-Styleguide-Example</b></a><br><sub>Repository for example styleguide project</sub></td>
 <td align="right"><b>960</b></td>
-<td align="right">146</td>
+<td align="right">147</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/AI-Bootcamp"><b>curiousily/AI-Bootcamp</b></a><br><sub>Self-paced bootcamp on Generative AI. Tutorials on ML fundamentals, Ollama, LLMs, RAGs, LangChain, LangGraph, Fine-tuni…</sub></td>
 <td align="right"><b>959</b></td>
-<td align="right">300</td>
+<td align="right">301</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

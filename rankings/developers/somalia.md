@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1407,14 +1407,14 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 751 | [Asayr](https://github.com/cadnaanahmed1) <sub>&#64;cadnaanahmed1</sub> | **1** | 12 | <sub>somalia</sub> |
-| 752 | [Iman](https://github.com/iman0989) <sub>&#64;iman0989</sub> | **1** | 12 | <sub>somali</sub> |
-| 753 | [Abubakar Abdisalam](https://github.com/Islow2024) <sub>&#64;Islow2024</sub> | **1** | 12 | <sub>Somalia,Puntland,Bosaso</sub> |
-| 754 | [Abdirahman Mohamed Abdiaziz](https://github.com/mabdi1234) <sub>&#64;mabdi1234</sub> | **1** | 12 | <sub>somalia</sub> |
-| 755 | [Pr0ksy](https://github.com/Pr0ksy) <sub>&#64;Pr0ksy</sub> | **1** | 12 | <sub>Somalia</sub> |
-| 756 | [Abdishakur Mohamud](https://github.com/abdishakur-1) <sub>&#64;abdishakur-1</sub> | **1** | 11 | <sub>Mogadishu,Somalia</sub> |
-| 757 | [Eng Abdullahi](https://github.com/abdullahi2312) <sub>&#64;abdullahi2312</sub> | **1** | 11 | <sub>Mogadishu, Somalia</sub> |
-| 758 | [Mohamed Sa,id Mohamed](https://github.com/C119046) <sub>&#64;C119046</sub> | **1** | 11 | <sub>Mogadishu Somalia</sub> |
-| 759 | [EdPwn1](https://github.com/EdPwn1) <sub>&#64;EdPwn1</sub> | **1** | 11 | <sub>Somalia</sub> |
+| 752 | [EdPwn1](https://github.com/EdPwn1) <sub>&#64;EdPwn1</sub> | **1** | 12 | <sub>Somalia</sub> |
+| 753 | [Iman](https://github.com/iman0989) <sub>&#64;iman0989</sub> | **1** | 12 | <sub>somali</sub> |
+| 754 | [Abubakar Abdisalam](https://github.com/Islow2024) <sub>&#64;Islow2024</sub> | **1** | 12 | <sub>Somalia,Puntland,Bosaso</sub> |
+| 755 | [Abdirahman Mohamed Abdiaziz](https://github.com/mabdi1234) <sub>&#64;mabdi1234</sub> | **1** | 12 | <sub>somalia</sub> |
+| 756 | [Pr0ksy](https://github.com/Pr0ksy) <sub>&#64;Pr0ksy</sub> | **1** | 12 | <sub>Somalia</sub> |
+| 757 | [Abdishakur Mohamud](https://github.com/abdishakur-1) <sub>&#64;abdishakur-1</sub> | **1** | 11 | <sub>Mogadishu,Somalia</sub> |
+| 758 | [Eng Abdullahi](https://github.com/abdullahi2312) <sub>&#64;abdullahi2312</sub> | **1** | 11 | <sub>Mogadishu, Somalia</sub> |
+| 759 | [Mohamed Sa,id Mohamed](https://github.com/C119046) <sub>&#64;C119046</sub> | **1** | 11 | <sub>Mogadishu Somalia</sub> |
 | 760 | [Abdullahi Abdihakiim](https://github.com/engabdulahi) <sub>&#64;engabdulahi</sub> | **1** | 11 | <sub>Garowe-Somalia</sub> |
 | 761 | [Mukhtar Ibrahim](https://github.com/shiin450) <sub>&#64;shiin450</sub> | **1** | 11 | <sub>Mogadishu, Somalia</sub> |
 | 762 | [Shuceeyb](https://github.com/shuceeyb) <sub>&#64;shuceeyb</sub> | **1** | 11 | <sub>Somalia</sub> |

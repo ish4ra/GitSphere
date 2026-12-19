@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 489</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 496</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1298,7 +1298,7 @@
 | 648 | [Jordan S. L. Nguepi](https://github.com/danjor667) <sub>&#64;danjor667</sub> | **17** | 73 | <sub>Kigali,Rwanda</sub> |
 | 649 | [Yves Muhoza](https://github.com/hozayves) <sub>&#64;hozayves</sub> | **17** | 73 | <sub>Kigali, Rwanda</sub> |
 | 650 | [Hugues Ishema](https://github.com/ISHEMAH) <sub>&#64;ISHEMAH</sub> | **17** | 68 | <sub>Kigali,Rwanda</sub> |
-| 651 | [Samuel Babalola](https://github.com/SammyGbabs) <sub>&#64;SammyGbabs</sub> | **17** | 67 | <sub>Kigali, Rwanda</sub> |
+| 651 | [Samuel Babalola](https://github.com/SammyGbabs) <sub>&#64;SammyGbabs</sub> | **17** | 68 | <sub>Kigali, Rwanda</sub> |
 | 652 | [Shema Eric](https://github.com/shemaeric) <sub>&#64;shemaeric</sub> | **17** | 62 | <sub>Kigali, Rwanda</sub> |
 | 653 | [Ishimwe Benitha](https://github.com/Benitish1) <sub>&#64;Benitish1</sub> | **17** | 61 | <sub>Kigali, Rwanda</sub> |
 | 654 | [Ahadi Cyizere](https://github.com/PRIEST099) <sub>&#64;PRIEST099</sub> | **17** | 61 | <sub>Kigali, Rwanda</sub> |
@@ -1607,7 +1607,7 @@
 | 949 | [Niyomwungeri Parmenide Ishimwe](https://github.com/Nide17) <sub>&#64;Nide17</sub> | **10** | 71 | <sub>Kigali-Rwanda</sub> |
 | 950 | [Yvan](https://github.com/yvanddniyo) <sub>&#64;yvanddniyo</sub> | **10** | 69 | <sub>Kigali, Rwanda</sub> |
 | 951 | [Deborah Kamikazi](https://github.com/Deborah-Kamikazi) <sub>&#64;Deborah-Kamikazi</sub> | **10** | 67 | <sub>Kigali, Rwanda</sub> |
-| 952 | [Leo Constantin](https://github.com/leconstantin) <sub>&#64;leconstantin</sub> | **10** | 67 | <sub>Kigali, Rwanda</sub> |
+| 952 | [Leo Constantin](https://github.com/leconstantin) <sub>&#64;leconstantin</sub> | **10** | 66 | <sub>Kigali, Rwanda</sub> |
 | 953 | [Munezeroherman](https://github.com/KM-Herman) <sub>&#64;KM-Herman</sub> | **10** | 65 | <sub>Kigali, Rwanda</sub> |
 | 954 | [Success Ituma](https://github.com/Success85) <sub>&#64;Success85</sub> | **10** | 63 | <sub>Rwanda</sub> |
 | 955 | [Ashgan Mustafa](https://github.com/ashggan) <sub>&#64;ashggan</sub> | **10** | 61 | <sub>kigali , Rwanda</sub> |

@@ -6,9 +6,9 @@
 "terms": {"count":89,"fingerprint":"89:d0dbd442"},
 "termIndex": 19,
 "specIndex": 0,
-"active": {"term":"Bishkek","kind":"users","queue":[{"metric":[12500001,25000000],"created":null,"cursor":null,"page":1},{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T21:27:08.657Z","stats":{"splits":3,"leaves":2,"pages":2}},
+"active": {"term":"Bishkek","kind":"users","queue":[{"metric":[1562501,3125000],"created":null,"cursor":null,"page":1},{"metric":[0,1562500],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T21:27:08.657Z","stats":{"splits":6,"leaves":5,"pages":5}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":162,"pages":130,"accounts":3438},
+"stats": {"requests":168,"pages":133,"accounts":3438},
 "updatedAt": "2026-12-18T21:27:08.657Z"
 }

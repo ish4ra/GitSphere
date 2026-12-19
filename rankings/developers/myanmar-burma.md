@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 428</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,31 +150,31 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/trhura"><img src="https://avatars.githubusercontent.com/u/420541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trhura"><b>Thura Hlaing</b></a><br><sub>&#64;trhura</sub></td>
+<td align="right"><b>265</b></td>
+<td align="right">74</td>
+<td><sub>Yangon, Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/tharhtetsan"><img src="https://avatars.githubusercontent.com/u/25545264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tharhtetsan"><b>Thar Htet San</b></a><br><sub>&#64;tharhtetsan</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">88</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><a href="https://github.com/trhura"><img src="https://avatars.githubusercontent.com/u/420541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trhura"><b>Thura Hlaing</b></a><br><sub>&#64;trhura</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">74</td>
-<td><sub>Yangon, Myanmar</sub></td>
+<td align="right">21</td>
+<td><a href="https://github.com/Hsuzarnimaung"><img src="https://avatars.githubusercontent.com/u/34119132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hsuzarnimaung"><b>Hsu Zarni Maung</b></a><br><sub>&#64;Hsuzarnimaung</sub></td>
+<td align="right"><b>263</b></td>
+<td align="right">24</td>
+<td><sub>Tamu, Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/AungWinnHtut"><img src="https://avatars.githubusercontent.com/u/12848180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AungWinnHtut"><b>Dr. Aung Win Htut</b></a><br><sub>&#64;AungWinnHtut</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">231</td>
 <td><sub>Pyin Oo Lwin</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/Hsuzarnimaung"><img src="https://avatars.githubusercontent.com/u/34119132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hsuzarnimaung"><b>Hsu Zarni Maung</b></a><br><sub>&#64;Hsuzarnimaung</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">24</td>
-<td><sub>Tamu, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,799 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,830 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

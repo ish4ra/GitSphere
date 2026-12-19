@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/EvarinthoSec"><img src="https://avatars.githubusercontent.com/u/103030954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvarinthoSec"><b>Awarin Warraekalak</b></a><br><sub>&#64;EvarinthoSec</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>272</b></td>
 <td align="right">21</td>
 <td><sub>Surat Thani, Thailand</sub></td>
 </tr>
@@ -577,31 +577,31 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/zacksiri"><img src="https://avatars.githubusercontent.com/u/134488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zacksiri"><b>Zack Siri</b></a><br><sub>&#64;zacksiri</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">53</td>
-<td><sub>Bangkok, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/Nacnano"><img src="https://avatars.githubusercontent.com/u/59221274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nacnano"><b>Chotpisit Adunsehawat</b></a><br><sub>&#64;Nacnano</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">75</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
+<td align="right">81</td>
+<td><a href="https://github.com/zacksiri"><img src="https://avatars.githubusercontent.com/u/134488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zacksiri"><b>Zack Siri</b></a><br><sub>&#64;zacksiri</sub></td>
+<td align="right"><b>263</b></td>
+<td align="right">53</td>
+<td><sub>Bangkok, Thailand</sub></td>
+</tr>
+<tr>
 <td align="right">82</td>
+<td><a href="https://github.com/citizen428"><img src="https://avatars.githubusercontent.com/u/47985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/citizen428"><b>Michael Kohl</b></a><br><sub>&#64;citizen428</sub></td>
+<td align="right"><b>260</b></td>
+<td align="right">143</td>
+<td><sub>Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/pallat"><img src="https://avatars.githubusercontent.com/u/7007368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pallat"><b>Pallat Anchaleechamaikorn</b></a><br><sub>&#64;pallat</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">285</td>
 <td><sub>Bangkok, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/citizen428"><img src="https://avatars.githubusercontent.com/u/47985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/citizen428"><b>Michael Kohl</b></a><br><sub>&#64;citizen428</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">143</td>
-<td><sub>Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -647,24 +647,24 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/SiwakornPhimpanit"><img src="https://avatars.githubusercontent.com/u/211640734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiwakornPhimpanit"><b>Siwakorn Phimpanit</b></a><br><sub>&#64;SiwakornPhimpanit</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">197</td>
+<td><sub>296/9 Ban Aram Mongkhon, Yang Talat Subdistrict…</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/lifeiscontent"><img src="https://avatars.githubusercontent.com/u/180963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lifeiscontent"><b>Aaron Reisman</b></a><br><sub>&#64;lifeiscontent</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">161</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/AbhiAgarwal"><img src="https://avatars.githubusercontent.com/u/2313562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbhiAgarwal"><b>Abhi Agarwal</b></a><br><sub>&#64;AbhiAgarwal</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">107</td>
 <td><sub>Bangkok, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/SiwakornPhimpanit"><img src="https://avatars.githubusercontent.com/u/211640734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiwakornPhimpanit"><b>Siwakorn Phimpanit</b></a><br><sub>&#64;SiwakornPhimpanit</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">197</td>
-<td><sub>296/9 Ban Aram Mongkhon, Yang Talat Subdistrict…</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 415</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 420</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/suaad997"><img src="https://avatars.githubusercontent.com/u/78461539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suaad997"><b>SuadAljuaid</b></a><br><sub>&#64;suaad997</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>263</b></td>
 <td align="right">45</td>
 <td><sub>yemen ,sana&#39;a</sub></td>
 </tr>
@@ -1104,7 +1104,7 @@
 | 462 | [Yahya AL-Nuaimi](https://github.com/Alnuimi) <sub>&#64;Alnuimi</sub> | **7** | 21 | <sub>Yemen ,Sana&#39;a</sub> |
 | 463 | [Mohammad Soltan](https://github.com/alyousfy77885) <sub>&#64;alyousfy77885</sub> | **7** | 20 | <sub>Yemen</sub> |
 | 464 | [Omair Mohammed](https://github.com/OmairM0) <sub>&#64;OmairM0</sub> | **7** | 20 | <sub>Yemen</sub> |
-| 465 | [osama alhimyari](https://github.com/osamaalhimyari) <sub>&#64;osamaalhimyari</sub> | **7** | 17 | <sub>Sana&#39;a , Yemen</sub> |
+| 465 | [osama alhimyari](https://github.com/osamaalhimyari) <sub>&#64;osamaalhimyari</sub> | **7** | 18 | <sub>Sana&#39;a , Yemen</sub> |
 | 466 | [Senior Software developer Ahmad Oudah](https://github.com/AhmadOudah) <sub>&#64;AhmadOudah</sub> | **7** | 15 | <sub>Sana&#39;a-Yemen</sub> |
 | 467 | [Mohammed H. Sallam](https://github.com/mhsallam) <sub>&#64;mhsallam</sub> | **7** | 15 | <sub>Yemen</sub> |
 | 468 | [Salah hazaea](https://github.com/salahAhazaa) <sub>&#64;salahAhazaa</sub> | **7** | 15 | <sub>اليمن</sub> |

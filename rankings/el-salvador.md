@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 475</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/terrakube-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terrakube-io/terrakube"><b>terrakube-io/terrakube</b></a><br><sub>Open source IaC Automation and Collaboration Software.</sub></td>
-<td align="right"><b>1,112</b></td>
-<td align="right">174</td>
+<td align="right"><b>1,128</b></td>
+<td align="right">175</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 12 | ████████ | 12k | #4 <a href="https://github.com/binux/qiandao">binux/qiandao</a> |
-| Java | 12 | ████████ | 7.2k | #7 <a href="https://github.com/WindySha/Xpatch">WindySha/Xpatch</a> |
+| Java | 12 | ████████ | 7.3k | #7 <a href="https://github.com/WindySha/Xpatch">WindySha/Xpatch</a> |
 | Python | 10 | ██████▋ | 33k | #1 <a href="https://github.com/binux/pyspider">binux/pyspider</a> |
 | No language detected | 8 | █████▍ | 3.1k | #12 <a href="https://github.com/gokceneraslan/awesome-deepbio">gokceneraslan/awesome-deepbio</a> |
 | TypeScript | 8 | █████▍ | 2.9k | #25 <a href="https://github.com/Androz2091/discord-player">Androz2091/discord-player</a> |

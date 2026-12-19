@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 594</sub></a> |
+| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 601</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/CelaDaniel"><img src="https://avatars.githubusercontent.com/u/13622306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CelaDaniel"><b>Daniel Cela</b></a><br><sub>&#64;CelaDaniel</sub></td>
-<td align="right"><b>12,833</b></td>
+<td align="right"><b>12,832</b></td>
 <td align="right">115</td>
 <td><sub>Hamburg, Germany 🇩🇪</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/pms67"><img src="https://avatars.githubusercontent.com/u/34550389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pms67"><b>Philip Salmony</b></a><br><sub>&#64;pms67</sub></td>
-<td align="right"><b>5,779</b></td>
+<td align="right"><b>5,780</b></td>
 <td align="right">28</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/codebytere"><img src="https://avatars.githubusercontent.com/u/2036040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codebytere"><b>Shelley Vohr</b></a><br><sub>&#64;codebytere</sub></td>
-<td align="right"><b>3,982</b></td>
+<td align="right"><b>3,983</b></td>
 <td align="right">111</td>
 <td><sub>Berlin</sub></td>
 </tr>
@@ -802,7 +802,7 @@
 | 168 | [WESAM OTHMAN](https://github.com/wisamosman) <sub>&#64;wisamosman</sub> | **1,380** | 67 | <sub>Germany</sub> |
 | 169 | [Aleksey Shipilëv](https://github.com/shipilev) <sub>&#64;shipilev</sub> | **1,376** | 76 | <sub>Potsdam, Germany</sub> |
 | 170 | [Prepakis Georgios](https://github.com/kernelstub) <sub>&#64;kernelstub</sub> | **1,375** | 44 | <sub>Munich, Germany</sub> |
-| 171 | [Antonin RAFFIN](https://github.com/araffin) <sub>&#64;araffin</sub> | **1,373** | 91 | <sub>Munich</sub> |
+| 171 | [Antonin RAFFIN](https://github.com/araffin) <sub>&#64;araffin</sub> | **1,374** | 91 | <sub>Munich</sub> |
 | 172 | [Dat Tran](https://github.com/datitran) <sub>&#64;datitran</sub> | **1,368** | 68 | <sub>Berlin</sub> |
 | 173 | [Kevin Jahns](https://github.com/dmonad) <sub>&#64;dmonad</sub> | **1,362** | 46 | <sub>Berlin, Germany</sub> |
 | 174 | [James Tauber](https://github.com/jtauber) <sub>&#64;jtauber</sub> | **1,344** | 151 | <sub>Erlangen, Bavaria</sub> |
@@ -1568,11 +1568,11 @@
 | 910 | [Tom Schmelzer](https://github.com/schmelto) <sub>&#64;schmelto</sub> | **374** | 5 | <sub>Germany</sub> |
 | 911 | [Jonne Haß](https://github.com/jhass) <sub>&#64;jhass</sub> | **373** | 84 | <sub>Berlin, Germany</sub> |
 | 912 | [Anthony Alaribe](https://github.com/tonyalaribe) <sub>&#64;tonyalaribe</sub> | **372** | 232 | <sub>Berlin</sub> |
-| 913 | [vincanger](https://github.com/vincanger) <sub>&#64;vincanger</sub> | **372** | 109 | <sub>Heidelberg, Germany</sub> |
-| 914 | [Denis Blank](https://github.com/Naios) <sub>&#64;Naios</sub> | **372** | 89 | <sub>Germany</sub> |
-| 915 | [Kersten](https://github.com/kr-stn) <sub>&#64;kr-stn</sub> | **372** | 22 | <sub>Munich, Germany</sub> |
-| 916 | [Andreas Linde](https://github.com/DerAndereAndi) <sub>&#64;DerAndereAndi</sub> | **372** | 13 | <sub>Germany</sub> |
-| 917 | [Oleh Prypin](https://github.com/oprypin) <sub>&#64;oprypin</sub> | **371** | 117 | <sub>Munich, Germany</sub> |
+| 913 | [Oleh Prypin](https://github.com/oprypin) <sub>&#64;oprypin</sub> | **372** | 117 | <sub>Munich, Germany</sub> |
+| 914 | [vincanger](https://github.com/vincanger) <sub>&#64;vincanger</sub> | **372** | 109 | <sub>Heidelberg, Germany</sub> |
+| 915 | [Denis Blank](https://github.com/Naios) <sub>&#64;Naios</sub> | **372** | 89 | <sub>Germany</sub> |
+| 916 | [Kersten](https://github.com/kr-stn) <sub>&#64;kr-stn</sub> | **372** | 22 | <sub>Munich, Germany</sub> |
+| 917 | [Andreas Linde](https://github.com/DerAndereAndi) <sub>&#64;DerAndereAndi</sub> | **372** | 13 | <sub>Germany</sub> |
 | 918 | [Natalie](https://github.com/Pisush) <sub>&#64;Pisush</sub> | **371** | 61 | <sub>Berlin</sub> |
 | 919 | [Tusamma Sal Sabil](https://github.com/tssovi) <sub>&#64;tssovi</sub> | **371** | 49 | <sub>Berlin</sub> |
 | 920 | [Antoni Kępiński](https://github.com/xxczaki) <sub>&#64;xxczaki</sub> | **370** | 234 | <sub>Berlin, Germany</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,344 attributed developers are tracked; the cutoff is 345 followers.
+- Organizations are excluded. 2,345 attributed developers are tracked; the cutoff is 345 followers.
 - **Location discovery:** term 0 of 137 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

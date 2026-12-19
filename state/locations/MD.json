@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-12-13T04:01:49.190Z",
 "terms": {"count":126,"fingerprint":"126:363186cc"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Moldova","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-07T14:00:54Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-13T04:01:49.190Z","stats":{"splits":29,"leaves":29,"pages":91}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":120,"pages":91,"accounts":3311},
-"updatedAt": "2026-12-13T04:01:49.190Z"
+"stats": {"requests":126,"pages":97,"accounts":3586},
+"updatedAt": "2026-12-19T00:09:38.122Z"
 }

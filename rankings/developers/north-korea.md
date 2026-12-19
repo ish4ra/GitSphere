@@ -675,49 +675,49 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><a href="https://github.com/back2era"><img src="https://avatars.githubusercontent.com/u/252774063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/back2era"><b>back2era</b></a><br><sub>&#64;back2era</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">7</td>
+<td><sub>north korea</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/ArchVivi"><img src="https://avatars.githubusercontent.com/u/24535879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArchVivi"><b>Vivienne</b></a><br><sub>&#64;ArchVivi</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Pyongyang, North Korea</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/ianywhere321"><img src="https://avatars.githubusercontent.com/u/108618168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianywhere321"><b>ianywhere321</b></a><br><sub>&#64;ianywhere321</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>North Korea</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/mdlsvensson"><img src="https://avatars.githubusercontent.com/u/38759823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdlsvensson"><b>Lurben Flurbenstein</b></a><br><sub>&#64;mdlsvensson</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Pyongyang</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/san1003"><img src="https://avatars.githubusercontent.com/u/114583306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/san1003"><b>emokhai</b></a><br><sub>&#64;san1003</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>north korea</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Lominub44"><img src="https://avatars.githubusercontent.com/u/145709216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lominub44"><b>Lominub44</b></a><br><sub>&#64;Lominub44</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>North Korea</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><a href="https://github.com/AnonymousLords"><img src="https://avatars.githubusercontent.com/u/25907022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnonymousLords"><b>John</b></a><br><sub>&#64;AnonymousLords</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td><sub>North Korea</sub></td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Sajmi96"><img src="https://avatars.githubusercontent.com/u/211961805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sajmi96"><b>Sajmi96</b></a><br><sub>&#64;Sajmi96</sub></td>
+<td><a href="https://github.com/AnonymousLords"><img src="https://avatars.githubusercontent.com/u/25907022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnonymousLords"><b>John</b></a><br><sub>&#64;AnonymousLords</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>North Korea</sub></td>
@@ -732,21 +732,21 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [FARMMAMA](https://github.com/FARMMAMA245) <sub>&#64;FARMMAMA245</sub> | **3** | 1 | <sub>north korea</sub> |
-| 102 | [ik](https://github.com/8vz) <sub>&#64;8vz</sub> | **3** | 0 | <sub>north korea</sub> |
-| 103 | [deafkite42](https://github.com/deafkite42) <sub>&#64;deafkite42</sub> | **3** | 0 | <sub>North Korea</sub> |
-| 104 | [ElonMusk69](https://github.com/ElonMusk69) <sub>&#64;ElonMusk69</sub> | **3** | 0 | <sub>Pyongyang, North Korea</sub> |
-| 105 | [chihtung](https://github.com/chihtungzzz) <sub>&#64;chihtungzzz</sub> | **2** | 61 | <sub>North Korea</sub> |
-| 106 | [xrxbsx](https://github.com/xrxbsx) <sub>&#64;xrxbsx</sub> | **2** | 43 | <sub>North Korea</sub> |
-| 107 | [renxiaoyao](https://github.com/renxiaoyaoo) <sub>&#64;renxiaoyaoo</sub> | **2** | 30 | <sub>North Korea</sub> |
-| 108 | [Liam](https://github.com/15lcobb) <sub>&#64;15lcobb</sub> | **2** | 14 | <sub>north korea</sub> |
-| 109 | [кирилл](https://github.com/flizarrq) <sub>&#64;flizarrq</sub> | **2** | 13 | <sub>North Korea</sub> |
-| 110 | [তাপস পাল ✌](https://github.com/jugnu-007) <sub>&#64;jugnu-007</sub> | **2** | 13 | <sub>North Korea</sub> |
-| 111 | [andyblog](https://github.com/andyblog) <sub>&#64;andyblog</sub> | **2** | 12 | <sub>North Korea</sub> |
-| 112 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **2** | 10 | <sub>North Korea, Pyongyang</sub> |
-| 113 | [belle](https://github.com/atomicbelle) <sub>&#64;atomicbelle</sub> | **2** | 8 | <sub>Yodok political prison camp (요덕…</sub> |
-| 114 | [Quna](https://github.com/qunalpha) <sub>&#64;qunalpha</sub> | **2** | 8 | <sub>North Korea</sub> |
-| 115 | [back2era](https://github.com/back2era) <sub>&#64;back2era</sub> | **2** | 5 | <sub>north korea</sub> |
+| 101 | [Sajmi96](https://github.com/Sajmi96) <sub>&#64;Sajmi96</sub> | **3** | 2 | <sub>North Korea</sub> |
+| 102 | [FARMMAMA](https://github.com/FARMMAMA245) <sub>&#64;FARMMAMA245</sub> | **3** | 1 | <sub>north korea</sub> |
+| 103 | [ik](https://github.com/8vz) <sub>&#64;8vz</sub> | **3** | 0 | <sub>north korea</sub> |
+| 104 | [deafkite42](https://github.com/deafkite42) <sub>&#64;deafkite42</sub> | **3** | 0 | <sub>North Korea</sub> |
+| 105 | [ElonMusk69](https://github.com/ElonMusk69) <sub>&#64;ElonMusk69</sub> | **3** | 0 | <sub>Pyongyang, North Korea</sub> |
+| 106 | [chihtung](https://github.com/chihtungzzz) <sub>&#64;chihtungzzz</sub> | **2** | 61 | <sub>North Korea</sub> |
+| 107 | [xrxbsx](https://github.com/xrxbsx) <sub>&#64;xrxbsx</sub> | **2** | 43 | <sub>North Korea</sub> |
+| 108 | [renxiaoyao](https://github.com/renxiaoyaoo) <sub>&#64;renxiaoyaoo</sub> | **2** | 30 | <sub>North Korea</sub> |
+| 109 | [Liam](https://github.com/15lcobb) <sub>&#64;15lcobb</sub> | **2** | 14 | <sub>north korea</sub> |
+| 110 | [кирилл](https://github.com/flizarrq) <sub>&#64;flizarrq</sub> | **2** | 13 | <sub>North Korea</sub> |
+| 111 | [তাপস পাল ✌](https://github.com/jugnu-007) <sub>&#64;jugnu-007</sub> | **2** | 13 | <sub>North Korea</sub> |
+| 112 | [andyblog](https://github.com/andyblog) <sub>&#64;andyblog</sub> | **2** | 12 | <sub>North Korea</sub> |
+| 113 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **2** | 10 | <sub>North Korea, Pyongyang</sub> |
+| 114 | [belle](https://github.com/atomicbelle) <sub>&#64;atomicbelle</sub> | **2** | 8 | <sub>Yodok political prison camp (요덕…</sub> |
+| 115 | [Quna](https://github.com/qunalpha) <sub>&#64;qunalpha</sub> | **2** | 8 | <sub>North Korea</sub> |
 | 116 | [git-hub-yandexlyceum](https://github.com/git-hub-yandexlyceum) <sub>&#64;git-hub-yandexlyceum</sub> | **2** | 4 | <sub>North korea</sub> |
 | 117 | [jeongwooan](https://github.com/jeongwooan) <sub>&#64;jeongwooan</sub> | **2** | 4 | <sub>Democratic People&#39;s Republic of…</sub> |
 | 118 | [Dynamic](https://github.com/DynamiccGD) <sub>&#64;DynamiccGD</sub> | **2** | 3 | <sub>North Korea</sub> |
@@ -1239,7 +1239,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 565 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 73 of 130 in round 1.
+- **Location discovery:** term 76 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

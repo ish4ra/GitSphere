@@ -5,7 +5,7 @@
 "country": {"code":"MR","name":"Mauritania","slug":"mauritania"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":473,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":74,"terms":104,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":473,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":77,"terms":104,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOB487vw","login":"AymanMady","name":"Bechir Mady","url":"https://github.com/AymanMady","avatarUrl":"https://avatars.githubusercontent.com/u/126827455?s=80&v=4","followers":156,"publicRepos":37,"location":"Nouakchott Mauritania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"U_kgDODVEgEQ","login":"Hexendi","name":"HxND","url":"https://github.com/Hexendi","avatarUrl":"https://avatars.githubusercontent.com/u/223420433?s=80&v=4","followers":80,"publicRepos":11,"location":"Mauritania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -481,8 +481,8 @@
   {"rank":472,"id":"U_kgDOBnGjzw","login":"TANJI1","name":"Med salem","url":"https://github.com/TANJI1","avatarUrl":"https://avatars.githubusercontent.com/u/108110799?s=80&v=4","followers":0,"publicRepos":0,"location":"Nouakchott Mauritanie","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":473,"id":"U_kgDODbFv-g","login":"vall88","name":"vall88","url":"https://github.com/vall88","avatarUrl":"https://avatars.githubusercontent.com/u/229732346?s=80&v=4","followers":0,"publicRepos":0,"location":"Mauritanie","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "37ef6535e4320dd1",
-"updatedAt": "2026-12-18T23:06:51.963Z",
+"contentHash": "e181f1afc5d1cd49",
+"updatedAt": "2026-12-19T00:29:37.703Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T23:06:51.963Z"
+"generatedAt": "2026-12-19T00:29:37.703Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 501</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_ai_mern_image_generation"><b>adrianhajdin/project&#95;ai&#95;mern&#95;image&#95;generation</b></a><br><sub>Build and Deploy a Full Stack MERN AI Image Generation App MidJourney &amp; DALL E Clone</sub></td>
 <td align="right"><b>1,197</b></td>
-<td align="right">339</td>
+<td align="right">340</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -521,31 +521,31 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/dkorunic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkorunic/betteralign"><b>dkorunic/betteralign</b></a><br><sub>Detect and fix suboptimal struct field layout in Go: reduces padding and GC pointer bytes, rewrites files while preserv…</sub></td>
-<td align="right"><b>1,089</b></td>
-<td align="right">23</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><img src="https://github.com/borisbabic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borisbabic/browser_cookie3"><b>borisbabic/browser&#95;cookie3</b></a><br><sub>This is a fork of browser&#95;cookie</sub></td>
 <td align="right"><b>1,088</b></td>
 <td align="right">170</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">73</td>
+<td><img src="https://github.com/dkorunic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkorunic/betteralign"><b>dkorunic/betteralign</b></a><br><sub>Detect and fix suboptimal struct field layout in Go: reduces padding and GC pointer bytes, rewrites files while preserv…</sub></td>
+<td align="right"><b>1,088</b></td>
+<td align="right">23</td>
+<td>Go</td>
+</tr>
+<tr>
 <td align="right">74</td>
+<td><img src="https://github.com/bytechefhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytechefhq/bytechef"><b>bytechefhq/bytechef</b></a><br><sub>Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapie…</sub></td>
+<td align="right"><b>1,071</b></td>
+<td align="right">192</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_music_player"><b>adrianhajdin/project&#95;music&#95;player</b></a><br><sub>Master modern web development by building an improved version of Spotify. With a modern homepage, fully-fledged music p…</sub></td>
 <td align="right"><b>1,069</b></td>
 <td align="right">302</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/bytechefhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytechefhq/bytechef"><b>bytechefhq/bytechef</b></a><br><sub>Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapie…</sub></td>
-<td align="right"><b>1,069</b></td>
-<td align="right">191</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -585,8 +585,8 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/shanteacontrols.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanteacontrols/OpenDeck"><b>shanteacontrols/OpenDeck</b></a><br><sub>A platform for building interactive control and sensing devices using MIDI and OSC built with Zephyr RTOS.</sub></td>
-<td align="right"><b>973</b></td>
-<td align="right">72</td>
+<td align="right"><b>974</b></td>
+<td align="right">73</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/mariosemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariosemes/PornHub-downloader-python"><b>mariosemes/PornHub-downloader-python</b></a><br><sub>Download stuff from PH the easy way.</sub></td>
-<td align="right"><b>948</b></td>
+<td align="right"><b>950</b></td>
 <td align="right">228</td>
 <td>Python</td>
 </tr>
