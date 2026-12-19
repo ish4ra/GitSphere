@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>150</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>150</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SZ.json">JSON</a>
 
 </div>
 
@@ -305,6 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/mncediCm"><img src="https://avatars.githubusercontent.com/u/196194083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mncediCm"><b>Mncedisi Masuku</b></a><br><sub>&#64;mncediCm · 0 followers</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">41</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/benele-m"><img src="https://avatars.githubusercontent.com/u/259622962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benele-m"><b>Benele Mamba</b></a><br><sub>&#64;benele-m · 2 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">37</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/LumainTBS"><img src="https://avatars.githubusercontent.com/u/155542829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LumainTBS"><b>Malumane Thembumenzi S</b></a><br><sub>&#64;LumainTBS · 0 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">42</td>
@@ -322,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Njabulo240"><img src="https://avatars.githubusercontent.com/u/66144429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Njabulo240"><b>Njabulo Mamba</b></a><br><sub>&#64;Njabulo240 · 36 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">44</td>
@@ -331,19 +340,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/LuvKhe"><img src="https://avatars.githubusercontent.com/u/206030389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuvKhe"><b>Letho</b></a><br><sub>&#64;LuvKhe · 0 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">42</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/mncediCm"><img src="https://avatars.githubusercontent.com/u/196194083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mncediCm"><b>Mncedisi Masuku</b></a><br><sub>&#64;mncediCm · 0 followers</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -929,11 +929,11 @@
 | 287 | [Gentil-cizungu](https://github.com/Gentil-cizungu) <sub>&#64;Gentil-cizungu</sub> | **1** | 17 | <sub>Congo</sub> |
 | 288 | [Coeurcy](https://github.com/yota-E363) <sub>&#64;yota-E363</sub> | **1** | 16 | <sub>Congo-Brazzaville</sub> |
 | 289 | [femom](https://github.com/femom) <sub>&#64;femom</sub> | **1** | 15 | <sub>Congo</sub> |
-| 290 | [Nestor phaku](https://github.com/hassanpakou) <sub>&#64;hassanpakou</sub> | **1** | 15 | <sub>Pointe-noire</sub> |
-| 291 | [LOULENGO Jacques Euthyche](https://github.com/Gaara242) <sub>&#64;Gaara242</sub> | **1** | 14 | <sub>Congo</sub> |
-| 292 | [Rabby Boussa](https://github.com/rabbyboussa) <sub>&#64;rabbyboussa</sub> | **1** | 14 | <sub>Pointe Noire</sub> |
-| 293 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **1** | 13 | <sub>Congo, brazzaville</sub> |
-| 294 | [Franck Nz](https://github.com/FranckNz05) <sub>&#64;FranckNz05</sub> | **1** | 12 | <sub>Congo - Brazzaville</sub> |
+| 290 | [Franck Nz](https://github.com/FranckNz05) <sub>&#64;FranckNz05</sub> | **1** | 15 | <sub>Congo - Brazzaville</sub> |
+| 291 | [Nestor phaku](https://github.com/hassanpakou) <sub>&#64;hassanpakou</sub> | **1** | 15 | <sub>Pointe-noire</sub> |
+| 292 | [LOULENGO Jacques Euthyche](https://github.com/Gaara242) <sub>&#64;Gaara242</sub> | **1** | 14 | <sub>Congo</sub> |
+| 293 | [Rabby Boussa](https://github.com/rabbyboussa) <sub>&#64;rabbyboussa</sub> | **1** | 14 | <sub>Pointe Noire</sub> |
+| 294 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **1** | 13 | <sub>Congo, brazzaville</sub> |
 | 295 | [MardoDev NDOLO](https://github.com/MardoDev) <sub>&#64;MardoDev</sub> | **1** | 12 | <sub>République du CONGO</sub> |
 | 296 | [Émile LOUNGOUALA](https://github.com/Milio-Dev) <sub>&#64;Milio-Dev</sub> | **1** | 12 | <sub>Pointe-Noire, Republic Of Congo</sub> |
 | 297 | [Richedman ONKOUO](https://github.com/richedmanonkouo) <sub>&#64;richedmanonkouo</sub> | **1** | 12 | <sub>Brazzaville, CONGO</sub> |

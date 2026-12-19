@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>188</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>188</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -269,9 +269,9 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/slayercode1"><img src="https://avatars.githubusercontent.com/u/86052870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slayercode1"><b>Yann Clain</b></a><br><sub>&#64;slayercode1 · 3 followers</sub></td>
-<td align="right"><b>261</b></td>
-<td align="right">259</td>
+<td><a href="https://github.com/slayercode1"><img src="https://avatars.githubusercontent.com/u/86052870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slayercode1"><b>Yann Clain</b></a><br><sub>&#64;slayercode1 · 2 followers</sub></td>
+<td align="right"><b>281</b></td>
+<td align="right">279</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

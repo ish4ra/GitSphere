@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AX.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/Terraform-Topics"><b>rahulwagh/Terraform-Topics</b></a><br><sub>Example code for the Terraform tutorials on jhooq.com and the Rahul Wagh YouTube channel: locals, modules, state, works…</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">768</td>
 <td>HCL</td>
 </tr>
@@ -735,7 +735,7 @@
 | No language detected | 18 | ████████ | 595 | #2 <a href="https://github.com/namnlos-io/choc_keycaps">namnlos-io/choc&#95;keycaps</a> |
 | Python | 11 | ████▉ | 336 | #6 <a href="https://github.com/Serendipity-Theme/vs-code">Serendipity-Theme/vs-code</a> |
 | Java | 10 | ████▌ | 716 | #1 <a href="https://github.com/mayabot/mynlp">mayabot/mynlp</a> |
-| HCL | 9 | ████ | 354 | #4 <a href="https://github.com/rahulwagh/Terraform-Topics">rahulwagh/Terraform-Topics</a> |
+| HCL | 9 | ████ | 355 | #4 <a href="https://github.com/rahulwagh/Terraform-Topics">rahulwagh/Terraform-Topics</a> |
 | HTML | 6 | ██▋ | 30 | #24 <a href="https://github.com/rahulwagh/ansible-zero-to-expert-masterclass">rahulwagh/ansible-zero-to-expert-master…</a> |
 | JavaScript | 6 | ██▋ | 26 | #18 <a href="https://github.com/October45/piscine-js">October45/piscine-js</a> |
 | TypeScript | 5 | ██▎ | 73 | #15 <a href="https://github.com/AiForecast/aiforecast">AiForecast/aiforecast</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 410</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/cosmic"><b>ublue-os/cosmic</b></a> <sub>archived</sub><br><sub>A Fedora Atomic based OSTree Image with the COSMIC desktop environment. Thanks to Drakulix for initial image.</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">18</td>
 <td>Dockerfile</td>
 </tr>
@@ -742,7 +742,7 @@
 | C | 6 | ████ | 3.7k | #9 <a href="https://github.com/MarlinFirmware/Configurations">MarlinFirmware/Configurations</a> |
 | Just | 5 | ███▍ | 12k | #3 <a href="https://github.com/ublue-os/bazzite">ublue-os/bazzite</a> |
 | Java | 5 | ███▍ | 1.7k | #14 <a href="https://github.com/sedmelluq/lavaplayer">sedmelluq/lavaplayer</a> |
-| Dockerfile | 4 | ██▋ | 974 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
+| Dockerfile | 4 | ██▋ | 973 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
 | Rust | 3 | ██ | 6.4k | #5 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
 | Ruby | 3 | ██ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
 | C++ | 2 | █▍ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |

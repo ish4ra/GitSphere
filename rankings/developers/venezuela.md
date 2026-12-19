@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 459</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 461</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VE.json">JSON</a>
 
 </div>
 
@@ -284,44 +284,44 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/fcoagz"><img src="https://avatars.githubusercontent.com/u/103836660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcoagz"><b>Francisco Griman</b></a><br><sub>&#64;fcoagz</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">34</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/joenpaco"><img src="https://avatars.githubusercontent.com/u/14839666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joenpaco"><b>Jose Parico</b></a><br><sub>&#64;joenpaco</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">31</td>
+<td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/fredkrudger"><img src="https://avatars.githubusercontent.com/u/15826553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredkrudger"><b>Freddie</b></a><br><sub>&#64;fredkrudger</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">21</td>
+<td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/MoonJeWoong"><img src="https://avatars.githubusercontent.com/u/31722737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoonJeWoong"><b>hiiro</b></a><br><sub>&#64;MoonJeWoong</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">47</td>
 <td><sub>Hanyang Univ (ERICA). CSE</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><a href="https://github.com/fredkrudger"><img src="https://avatars.githubusercontent.com/u/15826553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredkrudger"><b>Freddie</b></a><br><sub>&#64;fredkrudger</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">21</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/dbriceno10"><img src="https://avatars.githubusercontent.com/u/77646379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbriceno10"><b>Daniel Briceño</b></a><br><sub>&#64;dbriceno10</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">89</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/R3mmurd"><img src="https://avatars.githubusercontent.com/u/943506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R3mmurd"><b>Alejandro Mujica</b></a><br><sub>&#64;R3mmurd</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">44</td>
 <td><sub>Mérida, Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/joenpaco"><img src="https://avatars.githubusercontent.com/u/14839666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joenpaco"><b>Jose Parico</b></a><br><sub>&#64;joenpaco</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">31</td>
-<td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -437,24 +437,24 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/0x4171341"><img src="https://avatars.githubusercontent.com/u/3232654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x4171341"><b>0x4171341</b></a><br><sub>&#64;0x4171341</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">109</td>
-<td><sub>venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/araod14"><img src="https://avatars.githubusercontent.com/u/99058835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/araod14"><b>Daniel Arao</b></a><br><sub>&#64;araod14</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">67</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Pioxscorpio"><img src="https://avatars.githubusercontent.com/u/37488041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pioxscorpio"><b>José Valerio</b></a><br><sub>&#64;Pioxscorpio</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">9</td>
 <td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/0x4171341"><img src="https://avatars.githubusercontent.com/u/3232654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x4171341"><b>0x4171341</b></a><br><sub>&#64;0x4171341</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">109</td>
+<td><sub>venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>

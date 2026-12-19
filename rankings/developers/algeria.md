@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 564</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 567</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DZ.json">JSON</a>
 
 </div>
 
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/azouaoui-med"><img src="https://avatars.githubusercontent.com/u/25878302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azouaoui-med"><b>Mohamed Azouaoui</b></a><br><sub>&#64;azouaoui-med</sub></td>
-<td align="right"><b>570</b></td>
+<td align="right"><b>569</b></td>
 <td align="right">25</td>
 <td><sub>Algeria, Algiers</sub></td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/RahilGhanem"><img src="https://avatars.githubusercontent.com/u/146113919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahilGhanem"><b>Ghanem Rahil</b></a><br><sub>&#64;RahilGhanem</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>206</b></td>
 <td align="right">19</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -767,7 +767,7 @@
 | 133 | [mouadh bali](https://github.com/balimou) <sub>&#64;balimou</sub> | **122** | 7 | <sub>EL OUED, Algeria</sub> |
 | 134 | [KHALDOUN Mohsen](https://github.com/mohsenuss91) <sub>&#64;mohsenuss91</sub> | **121** | 469 | <sub>Algeria, El tarf, El kala</sub> |
 | 135 | [abdallah bouhannache](https://github.com/abdallahbouhannache) <sub>&#64;abdallahbouhannache</sub> | **121** | 173 | <sub>algeria</sub> |
-| 136 | [Amine Mokeddem](https://github.com/MokeddemAmine) <sub>&#64;MokeddemAmine</sub> | **121** | 46 | <sub>Algeria, Tlemcen</sub> |
+| 136 | [Amine Mokeddem](https://github.com/MokeddemAmine) <sub>&#64;MokeddemAmine</sub> | **120** | 46 | <sub>Algeria, Tlemcen</sub> |
 | 137 | [Yasser Messahli](https://github.com/yassermessahli) <sub>&#64;yassermessahli</sub> | **120** | 24 | <sub>Sétif</sub> |
 | 138 | [Bennacer Mohamed Akram](https://github.com/akramex-dz) <sub>&#64;akramex-dz</sub> | **120** | 23 | <sub>Blida , Algeria</sub> |
 | 139 | [ShininGami](https://github.com/ScriptSK) <sub>&#64;ScriptSK</sub> | **118** | 19 | <sub>Algeria</sub> |
@@ -835,9 +835,9 @@
 | 201 | [Fares Sayah](https://github.com/fares-ds) <sub>&#64;fares-ds</sub> | **85** | 52 | <sub>Sétif, Algeria</sub> |
 | 202 | [Fayçal Kaddouri](https://github.com/BackPackerDz) <sub>&#64;BackPackerDz</sub> | **85** | 40 | <sub>Algeria Algiers</sub> |
 | 203 | [Ahmed Gouasmia](https://github.com/AhmedGsa) <sub>&#64;AhmedGsa</sub> | **85** | 38 | <sub>Souk Ahras, Algeria</sub> |
-| 204 | [Ali Fellahi](https://github.com/alilosoft) <sub>&#64;alilosoft</sub> | **84** | 500 | <sub>Algeria</sub> |
-| 205 | [Moncef Aissaoui](https://github.com/modecode22) <sub>&#64;modecode22</sub> | **84** | 102 | <sub>Algeria</sub> |
-| 206 | [Larbi Said Chikh](https://github.com/larbi1512) <sub>&#64;larbi1512</sub> | **84** | 27 | <sub>Algeria</sub> |
+| 204 | [Moncef Aissaoui](https://github.com/modecode22) <sub>&#64;modecode22</sub> | **84** | 102 | <sub>Algeria</sub> |
+| 205 | [Larbi Said Chikh](https://github.com/larbi1512) <sub>&#64;larbi1512</sub> | **84** | 27 | <sub>Algeria</sub> |
+| 206 | [Ali Fellahi](https://github.com/alilosoft) <sub>&#64;alilosoft</sub> | **83** | 500 | <sub>Algeria</sub> |
 | 207 | [Ultrasdzcoder](https://github.com/udc2020) <sub>&#64;udc2020</sub> | **83** | 67 | <sub>algeria</sub> |
 | 208 | [pixel2175](https://github.com/pixel2175) <sub>&#64;pixel2175</sub> | **83** | 25 | <sub>Blida, Algeria</sub> |
 | 209 | [FELLAH Abdelnour](https://github.com/abdelnour13) <sub>&#64;abdelnour13</sub> | **83** | 15 | <sub>Mostaganem,Algeria.</sub> |
@@ -941,15 +941,15 @@
 | 299 | [Akram Badreddine Laissaoui](https://github.com/Neburam) <sub>&#64;Neburam</sub> | **60** | 8 | <sub>Algiers, Algeria</sub> |
 | 300 | [alaa](https://github.com/alaakawther) <sub>&#64;alaakawther</sub> | **60** | 7 | <sub>algeria</sub> |
 | 301 | [Anis](https://github.com/anisloum) <sub>&#64;anisloum</sub> | **60** | 2 | <sub>Algeria</sub> |
-| 302 | [LoopingLily🌸](https://github.com/hasnahadd) <sub>&#64;hasnahadd</sub> | **59** | 136 | <sub>algeria</sub> |
-| 303 | [Kaouther](https://github.com/Kaoutherbo) <sub>&#64;Kaoutherbo</sub> | **59** | 110 | <sub>Algeria</sub> |
-| 304 | [Abdelhak AISSAT](https://github.com/abdelhak2406) <sub>&#64;abdelhak2406</sub> | **59** | 62 | <sub>Algeria</sub> |
-| 305 | [Mohamed El-Khalil Beneddra](https://github.com/khalilbnd) <sub>&#64;khalilbnd</sub> | **59** | 50 | <sub>Mostaganem, Algeria</sub> |
-| 306 | [ikram messaoud](https://github.com/ikram713) <sub>&#64;ikram713</sub> | **59** | 35 | <sub>algiers - Algeria</sub> |
-| 307 | [Achraf Abdelouadoud Nessighaoui](https://github.com/achrafness) <sub>&#64;achrafness</sub> | **59** | 28 | <sub>Algeria</sub> |
-| 308 | [Samy Rahim](https://github.com/Samio735) <sub>&#64;Samio735</sub> | **59** | 27 | <sub>Algeirs, Algeria</sub> |
-| 309 | [Tarik Zakaria Benmerar](https://github.com/tarikbenmerar) <sub>&#64;tarikbenmerar</sub> | **59** | 16 | <sub>Algeria</sub> |
-| 310 | [Wahid&#95;Slimani](https://github.com/Wahid-heisenberg) <sub>&#64;Wahid-heisenberg</sub> | **59** | 16 | <sub>Bejaia-Algeria</sub> |
+| 302 | [Kaouther](https://github.com/Kaoutherbo) <sub>&#64;Kaoutherbo</sub> | **59** | 110 | <sub>Algeria</sub> |
+| 303 | [Abdelhak AISSAT](https://github.com/abdelhak2406) <sub>&#64;abdelhak2406</sub> | **59** | 62 | <sub>Algeria</sub> |
+| 304 | [Mohamed El-Khalil Beneddra](https://github.com/khalilbnd) <sub>&#64;khalilbnd</sub> | **59** | 50 | <sub>Mostaganem, Algeria</sub> |
+| 305 | [ikram messaoud](https://github.com/ikram713) <sub>&#64;ikram713</sub> | **59** | 35 | <sub>algiers - Algeria</sub> |
+| 306 | [Achraf Abdelouadoud Nessighaoui](https://github.com/achrafness) <sub>&#64;achrafness</sub> | **59** | 28 | <sub>Algeria</sub> |
+| 307 | [Samy Rahim](https://github.com/Samio735) <sub>&#64;Samio735</sub> | **59** | 27 | <sub>Algeirs, Algeria</sub> |
+| 308 | [Tarik Zakaria Benmerar](https://github.com/tarikbenmerar) <sub>&#64;tarikbenmerar</sub> | **59** | 16 | <sub>Algeria</sub> |
+| 309 | [Wahid&#95;Slimani](https://github.com/Wahid-heisenberg) <sub>&#64;Wahid-heisenberg</sub> | **59** | 16 | <sub>Bejaia-Algeria</sub> |
+| 310 | [LoopingLily🌸](https://github.com/hasnahadd) <sub>&#64;hasnahadd</sub> | **58** | 136 | <sub>algeria</sub> |
 | 311 | [MohammedBelkacem](https://github.com/MohammedBelkacem) <sub>&#64;MohammedBelkacem</sub> | **58** | 68 | <sub>Algeria</sub> |
 | 312 | [Yakoub](https://github.com/ATOUIYakoub) <sub>&#64;ATOUIYakoub</sub> | **58** | 26 | <sub>Setif,Algeria</sub> |
 | 313 | [Mohanned Kadache](https://github.com/muohannedxd) <sub>&#64;muohannedxd</sub> | **58** | 18 | <sub>Algeria</sub> |

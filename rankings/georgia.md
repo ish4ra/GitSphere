@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 401</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/artichokeee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artichokeee/test-assignments"><b>artichokeee/test-assignments</b></a><br><sub>Тестовые задания для тестировщиков и автоматизаторов: API, веб, мобильные, SQL, тест-дизайн, документация</sub></td>
-<td align="right"><b>348</b></td>
+<td align="right"><b>349</b></td>
 <td align="right">120</td>
 <td>—</td>
 </tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/ttodua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttodua/useful-php-scripts"><b>ttodua/useful-php-scripts</b></a><br><sub>several different,useful php scripts and functions</sub></td>
 <td align="right"><b>331</b></td>
-<td align="right">176</td>
+<td align="right">175</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/ssbb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssbb/tako"><b>ssbb/tako</b></a><br><sub>34 key EC split keyboard</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">16</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/NullTale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullTale/GiLight2D"><b>NullTale/GiLight2D</b></a><br><sub>⚪ Experimental ✨ 2D Raytracing for Unity Urp</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">13</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/ssbb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssbb/tako"><b>ssbb/tako</b></a><br><sub>34 key EC split keyboard</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">16</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Kirogodye"><img src="https://avatars.githubusercontent.com/u/86606133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kirogodye"><b>Kirogodye</b></a><br><sub>&#64;Kirogodye</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">16</td>
 <td><sub>Burundi</sub></td>
 </tr>

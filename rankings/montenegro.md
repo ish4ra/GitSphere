@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/raycastly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raycastly/texture-ripper"><b>raycastly/texture-ripper</b></a><br><sub>Extract and flatten textures from perspective images.</sub></td>
-<td align="right"><b>331</b></td>
+<td align="right"><b>332</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/anlar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anlar/tewi"><b>anlar/tewi</b></a><br><sub>Text-based interface for BitTorrent clients (Transmission, qBittorrent, Deluge, rTorrent)</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
@@ -767,7 +767,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 30 stars; 150 attributed candidates are tracked.
 - 97 multi-repository owners are queued for expansion.
-- **Location discovery:** term 40 of 44 in round 1.
+- **Location discovery:** term 43 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

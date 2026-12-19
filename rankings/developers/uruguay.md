@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 451</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 453</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;38k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;38k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UY.json">JSON</a>
 
 </div>
 
@@ -318,22 +318,22 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/n1colasf"><img src="https://avatars.githubusercontent.com/u/82982815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1colasf"><b>Nicolas</b></a><br><sub>&#64;n1colasf</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">33</td>
+<td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/mats-claassen"><img src="https://avatars.githubusercontent.com/u/8573865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mats-claassen"><b>Mathias Claassen</b></a><br><sub>&#64;mats-claassen</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">8</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><a href="https://github.com/n1colasf"><img src="https://avatars.githubusercontent.com/u/82982815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1colasf"><b>Nicolas</b></a><br><sub>&#64;n1colasf</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">33</td>
-<td><sub>Uruguay</sub></td>
-</tr>
-<tr>
 <td align="right">45</td>
 <td><a href="https://github.com/erikfloresq"><img src="https://avatars.githubusercontent.com/u/1220717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erikfloresq"><b>Erik Flores</b></a><br><sub>&#64;erikfloresq</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">69</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>

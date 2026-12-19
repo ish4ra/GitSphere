@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>273</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;784 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>273</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;782 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GP.json">JSON</a>
 
 </div>
 
@@ -73,24 +73,24 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/guadeloupe"><img src="https://avatars.githubusercontent.com/u/526580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guadeloupe"><b>Guadeloupe</b></a><br><sub>&#64;guadeloupe</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td><sub>Guadeloupe - London - Paris</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/macojaune"><img src="https://avatars.githubusercontent.com/u/5950142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macojaune"><b>macojaune</b></a><br><sub>&#64;macojaune</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">39</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/sboli"><img src="https://avatars.githubusercontent.com/u/984240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sboli"><b>Bolivar Stephen</b></a><br><sub>&#64;sboli</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">27</td>
 <td><sub>Guadeloupe</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/guadeloupe"><img src="https://avatars.githubusercontent.com/u/526580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guadeloupe"><b>Guadeloupe</b></a><br><sub>&#64;guadeloupe</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">0</td>
+<td><sub>Guadeloupe - London - Paris</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>

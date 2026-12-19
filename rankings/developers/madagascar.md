@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 528</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MG.json">JSON</a>
 
 </div>
 
@@ -514,24 +514,24 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/anjaniacatus"><img src="https://avatars.githubusercontent.com/u/652121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anjaniacatus"><b>Afenomamy</b></a><br><sub>&#64;anjaniacatus</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">28</td>
-<td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/Tomefy5"><img src="https://avatars.githubusercontent.com/u/171571362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tomefy5"><b>Tomefy Ny Soa Andry Tsiresy Andriambonihaja</b></a><br><sub>&#64;Tomefy5</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">12</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/LegendaryGhost"><img src="https://avatars.githubusercontent.com/u/108069670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LegendaryGhost"><b>Rihantiana Mbolatsiory</b></a><br><sub>&#64;LegendaryGhost</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">54</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/anjaniacatus"><img src="https://avatars.githubusercontent.com/u/652121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anjaniacatus"><b>Afenomamy</b></a><br><sub>&#64;anjaniacatus</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">28</td>
+<td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1366,10 +1366,10 @@
 | 716 | [Mahefa Bienvenu](https://github.com/mahf-TB) <sub>&#64;mahf-TB</sub> | **5** | 24 | <sub>Madagascar</sub> |
 | 717 | [PyWendi](https://github.com/PyWendi) <sub>&#64;PyWendi</sub> | **5** | 23 | <sub>Madagascar</sub> |
 | 718 | [Franck RAKOTOARISOA](https://github.com/Happy-Franck) <sub>&#64;Happy-Franck</sub> | **5** | 22 | <sub>Antananarivo, Madagascar</sub> |
-| 719 | [NyAnja](https://github.com/nyyanja) <sub>&#64;nyyanja</sub> | **5** | 21 | <sub>Madagascar</sub> |
-| 720 | [Mampionona Rinasoa Ramarosandratana](https://github.com/Ramarosandratan) <sub>&#64;Ramarosandratan</sub> | **5** | 20 | <sub>Antananarivo, Madagascar</sub> |
-| 721 | [Njiva Niaina](https://github.com/njiva-niaina) <sub>&#64;njiva-niaina</sub> | **5** | 19 | <sub>Madagascar</sub> |
-| 722 | [RAKOTOVAO Mirindrampitia Diamondraniaina](https://github.com/MirindrampitiaRakotovao) <sub>&#64;MirindrampitiaRakotovao</sub> | **5** | 18 | <sub>Madagascar</sub> |
+| 719 | [Mampionona Rinasoa Ramarosandratana](https://github.com/Ramarosandratan) <sub>&#64;Ramarosandratan</sub> | **5** | 20 | <sub>Antananarivo, Madagascar</sub> |
+| 720 | [Njiva Niaina](https://github.com/njiva-niaina) <sub>&#64;njiva-niaina</sub> | **5** | 19 | <sub>Madagascar</sub> |
+| 721 | [RAKOTOVAO Mirindrampitia Diamondraniaina](https://github.com/MirindrampitiaRakotovao) <sub>&#64;MirindrampitiaRakotovao</sub> | **5** | 18 | <sub>Madagascar</sub> |
+| 722 | [NyAnja](https://github.com/nyyanja) <sub>&#64;nyyanja</sub> | **5** | 18 | <sub>Madagascar</sub> |
 | 723 | [Rabearimanana Faniriniaina Luciano](https://github.com/rfluciano) <sub>&#64;rfluciano</sub> | **5** | 18 | <sub>Fianarantsoa, Madagascar</sub> |
 | 724 | [Tifanioh Randrianoelina](https://github.com/TifaniohMF) <sub>&#64;TifaniohMF</sub> | **5** | 18 | <sub>Madagascar, Antananarivo</sub> |
 | 725 | [Ramarajaona Anjatiana](https://github.com/ajvirtual) <sub>&#64;ajvirtual</sub> | **5** | 17 | <sub>Madagascar/Antananarivo</sub> |

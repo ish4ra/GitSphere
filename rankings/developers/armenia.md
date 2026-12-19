@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 533</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AM.json">JSON</a>
 
 </div>
 
@@ -762,7 +762,7 @@
 | 128 | [Farzin Firoozi](https://github.com/Farzin-Firoozi) <sub>&#64;Farzin-Firoozi</sub> | **55** | 46 | <sub>Yerevan, Armenia</sub> |
 | 129 | [Martin](https://github.com/MartinXPN) <sub>&#64;MartinXPN</sub> | **55** | 30 | <sub>Armenia</sub> |
 | 130 | [Bleak Grey](https://github.com/bleakgrey) <sub>&#64;bleakgrey</sub> | **55** | 29 | <sub>Armenia</sub> |
-| 131 | [Alexey Murz Korepov](https://github.com/MurzNN) <sub>&#64;MurzNN</sub> | **54** | 125 | <sub>Yerevan, Armenia</sub> |
+| 131 | [Alexey Murz Korepov](https://github.com/MurzNN) <sub>&#64;MurzNN</sub> | **54** | 126 | <sub>Yerevan, Armenia</sub> |
 | 132 | [Vahe Abovyan](https://github.com/VaheAA) <sub>&#64;VaheAA</sub> | **54** | 31 | <sub>Armenia</sub> |
 | 133 | [Tigran Azatyan](https://github.com/azatyan) <sub>&#64;azatyan</sub> | **54** | 26 | <sub>Yerevan, Armenia</sub> |
 | 134 | [Savva Surenkov](https://github.com/surenkov) <sub>&#64;surenkov</sub> | **54** | 26 | <sub>Yerevan, Armenia</sub> |
@@ -813,21 +813,21 @@
 | 179 | [Amirhossein Adhami](https://github.com/AmooAti) <sub>&#64;AmooAti</sub> | **42** | 33 | <sub>Yerevan, Armenia</sub> |
 | 180 | [Marie Nazaryan](https://github.com/jesuismarie) <sub>&#64;jesuismarie</sub> | **42** | 31 | <sub>Yerevan, Armenia</sub> |
 | 181 | [Gagik Hakobyan](https://github.com/gagikh) <sub>&#64;gagikh</sub> | **42** | 13 | <sub>Aparan, Armenia</sub> |
-| 182 | [Narek Aharonyan](https://github.com/Aharonyan-Narek) <sub>&#64;Aharonyan-Narek</sub> | **41** | 123 | <sub>Yerevan/Armenia</sub> |
-| 183 | [Aram Zhamkochyan](https://github.com/aramzham) <sub>&#64;aramzham</sub> | **41** | 30 | <sub>Yerevan, Armenia</sub> |
-| 184 | [Yervand Aghababyan](https://github.com/dnavre) <sub>&#64;dnavre</sub> | **41** | 27 | <sub>Yerevan, Armenia</sub> |
-| 185 | [Davit Petrosyan](https://github.com/dpetrosy) <sub>&#64;dpetrosy</sub> | **41** | 26 | <sub>Yerevan, Armenia</sub> |
-| 186 | [Davit Harutyunyan](https://github.com/mikron) <sub>&#64;mikron</sub> | **41** | 25 | <sub>Armenia, Yerevan</sub> |
-| 187 | [Maksim Zimaliev](https://github.com/cryogenian) <sub>&#64;cryogenian</sub> | **40** | 163 | <sub>Yerevan, Armenia</sub> |
-| 188 | [Gurgen](https://github.com/rasjonell) <sub>&#64;rasjonell</sub> | **40** | 48 | <sub>Yerevan, Armenia</sub> |
-| 189 | [David Arutyunyan](https://github.com/davidarny) <sub>&#64;davidarny</sub> | **40** | 8 | <sub>Armenia, Yerevan</sub> |
-| 190 | [Vasiliy](https://github.com/vasekva) <sub>&#64;vasekva</sub> | **39** | 34 | <sub>Yerevan, Armenia</sub> |
-| 191 | [Evgeny Boger](https://github.com/evgeny-boger) <sub>&#64;evgeny-boger</sub> | **39** | 29 | <sub>Yerevan, Armenia</sub> |
-| 192 | [Oleg Andrushko](https://github.com/nubick) <sub>&#64;nubick</sub> | **39** | 9 | <sub>Armenia, Yerevan</sub> |
-| 193 | [Narek Maloyan](https://github.com/maloyan) <sub>&#64;maloyan</sub> | **39** | 0 | <sub>Yerevan</sub> |
-| 194 | [Leonid Svyatov](https://github.com/svyatov) <sub>&#64;svyatov</sub> | **38** | 53 | <sub>Yerevan, Armenia</sub> |
-| 195 | [Imi Kiani](https://github.com/imikiani) <sub>&#64;imikiani</sub> | **38** | 40 | <sub>Armenia</sub> |
-| 196 | [Vlad Serebrennikov](https://github.com/Endilll) <sub>&#64;Endilll</sub> | **38** | 0 | <sub>Yerevan</sub> |
+| 182 | [Aram Zhamkochyan](https://github.com/aramzham) <sub>&#64;aramzham</sub> | **41** | 30 | <sub>Yerevan, Armenia</sub> |
+| 183 | [Yervand Aghababyan](https://github.com/dnavre) <sub>&#64;dnavre</sub> | **41** | 27 | <sub>Yerevan, Armenia</sub> |
+| 184 | [Davit Petrosyan](https://github.com/dpetrosy) <sub>&#64;dpetrosy</sub> | **41** | 26 | <sub>Yerevan, Armenia</sub> |
+| 185 | [Davit Harutyunyan](https://github.com/mikron) <sub>&#64;mikron</sub> | **41** | 25 | <sub>Armenia, Yerevan</sub> |
+| 186 | [Maksim Zimaliev](https://github.com/cryogenian) <sub>&#64;cryogenian</sub> | **40** | 163 | <sub>Yerevan, Armenia</sub> |
+| 187 | [Gurgen](https://github.com/rasjonell) <sub>&#64;rasjonell</sub> | **40** | 48 | <sub>Yerevan, Armenia</sub> |
+| 188 | [David Arutyunyan](https://github.com/davidarny) <sub>&#64;davidarny</sub> | **40** | 8 | <sub>Armenia, Yerevan</sub> |
+| 189 | [Vasiliy](https://github.com/vasekva) <sub>&#64;vasekva</sub> | **39** | 34 | <sub>Yerevan, Armenia</sub> |
+| 190 | [Evgeny Boger](https://github.com/evgeny-boger) <sub>&#64;evgeny-boger</sub> | **39** | 29 | <sub>Yerevan, Armenia</sub> |
+| 191 | [Oleg Andrushko](https://github.com/nubick) <sub>&#64;nubick</sub> | **39** | 9 | <sub>Armenia, Yerevan</sub> |
+| 192 | [Narek Maloyan](https://github.com/maloyan) <sub>&#64;maloyan</sub> | **39** | 0 | <sub>Yerevan</sub> |
+| 193 | [Leonid Svyatov](https://github.com/svyatov) <sub>&#64;svyatov</sub> | **38** | 53 | <sub>Yerevan, Armenia</sub> |
+| 194 | [Imi Kiani](https://github.com/imikiani) <sub>&#64;imikiani</sub> | **38** | 40 | <sub>Armenia</sub> |
+| 195 | [Vlad Serebrennikov](https://github.com/Endilll) <sub>&#64;Endilll</sub> | **38** | 0 | <sub>Yerevan</sub> |
+| 196 | [Narek Aharonyan](https://github.com/Aharonyan-Narek) <sub>&#64;Aharonyan-Narek</sub> | **37** | 123 | <sub>Yerevan/Armenia</sub> |
 | 197 | [Arthur Minasyan](https://github.com/ArtMin96) <sub>&#64;ArtMin96</sub> | **37** | 74 | <sub>Yerevan, Armenia</sub> |
 | 198 | [Alexey Trofimenko](https://github.com/codesnik) <sub>&#64;codesnik</sub> | **37** | 72 | <sub>Yerevan</sub> |
 | 199 | [Narek Tamazyan](https://github.com/natamazy) <sub>&#64;natamazy</sub> | **37** | 14 | <sub>Gyumri, Armenia</sub> |

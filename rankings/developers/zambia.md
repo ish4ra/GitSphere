@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 458</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1084,7 +1084,7 @@
 | 442 | [Joel Musonda](https://github.com/joel-musonda) <sub>&#64;joel-musonda</sub> | **6** | 17 | <sub>Kitwe, Zambia</sub> |
 | 443 | [jabulani sinkala](https://github.com/jabu325) <sub>&#64;jabu325</sub> | **6** | 16 | <sub>lusaka,zambia</sub> |
 | 444 | [Benson Musonda](https://github.com/Bensonmusonda) <sub>&#64;Bensonmusonda</sub> | **6** | 14 | <sub>kabwe,zambia</sub> |
-| 445 | [Enos M. Nsamba](https://github.com/enosintech) <sub>&#64;enosintech</sub> | **6** | 14 | <sub>Lusaka, Zambia</sub> |
+| 445 | [Enos M. Nsamba](https://github.com/enosintech) <sub>&#64;enosintech</sub> | **6** | 13 | <sub>Lusaka, Zambia</sub> |
 | 446 | [Madalitso Tembo](https://github.com/tembomadalitso) <sub>&#64;tembomadalitso</sub> | **6** | 13 | <sub>Lusaka, Zambia</sub> |
 | 447 | [Kaminga Philimon](https://github.com/philimonkaminga) <sub>&#64;philimonkaminga</sub> | **6** | 12 | <sub>Lusaka, Zambia</sub> |
 | 448 | [Happy Tabo Mbaleni](https://github.com/tmbaleni) <sub>&#64;tmbaleni</sub> | **6** | 12 | <sub>Lusaka, Zambia</sub> |

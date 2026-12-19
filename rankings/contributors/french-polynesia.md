@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
 
 </div>
 
@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/Freezermod"><img src="https://avatars.githubusercontent.com/u/71080485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Freezermod"><b>Freezermod</b></a><br><sub>&#64;Freezermod · 0 followers</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">55</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/laurentpellet"><img src="https://avatars.githubusercontent.com/u/11530611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurentpellet"><b>Laurent PELLET</b></a><br><sub>&#64;laurentpellet · 2 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">58</td>
@@ -232,22 +241,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/jpcweb"><img src="https://avatars.githubusercontent.com/u/5606551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpcweb"><b>Jeremie</b></a><br><sub>&#64;jpcweb · 8 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">19</td>
 <td align="right">14</td>
 <td align="right">22</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/Freezermod"><img src="https://avatars.githubusercontent.com/u/71080485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Freezermod"><b>Freezermod</b></a><br><sub>&#64;Freezermod · 0 followers</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">34</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -584,7 +584,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **149** | #4 |
-| 🥈 | [Jeremie](https://github.com/jpcweb) <sub>&#64;jpcweb</sub> | **22** | #24 |
+| 🥈 | [Jeremie](https://github.com/jpcweb) <sub>&#64;jpcweb</sub> | **22** | #25 |
 | 🥉 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **21** | #12 |
 | 4 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **15** | #11 |
 | 5 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **2** | #7 |

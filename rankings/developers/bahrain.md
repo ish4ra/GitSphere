@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 489</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BH.json">JSON</a>
 
 </div>
 
@@ -444,44 +444,44 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/Danab19"><img src="https://avatars.githubusercontent.com/u/127206851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danab19"><b>Dana Barhoom</b></a><br><sub>&#64;Danab19</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">14</td>
-<td><sub>Bahrain</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/ahmadrzaa"><img src="https://avatars.githubusercontent.com/u/43694428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadrzaa"><b>Ahmad Raza</b></a><br><sub>&#64;ahmadrzaa</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">10</td>
 <td><sub>Manama, Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Msr7799"><img src="https://avatars.githubusercontent.com/u/172179837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Msr7799"><b>mohamed alromaihi</b></a><br><sub>&#64;Msr7799</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">76</td>
 <td><sub>bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/halalgami"><img src="https://avatars.githubusercontent.com/u/136950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halalgami"><b>Algam</b></a><br><sub>&#64;halalgami</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">54</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/isados"><img src="https://avatars.githubusercontent.com/u/4066483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isados"><b>Isa AlDoseri</b></a><br><sub>&#64;isados</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">28</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Mohamed-Alasfoor"><img src="https://avatars.githubusercontent.com/u/158215288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Alasfoor"><b>Mohamed-Alasfoor</b></a><br><sub>&#64;Mohamed-Alasfoor</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">26</td>
+<td><sub>Bahrain</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/Danab19"><img src="https://avatars.githubusercontent.com/u/127206851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danab19"><b>Dana Barhoom</b></a><br><sub>&#64;Danab19</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">14</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>

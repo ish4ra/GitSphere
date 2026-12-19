@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 475</sub></a> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 476</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BF.json">JSON</a>
 
 </div>
 
@@ -838,8 +838,8 @@
 | 204 | [Mimbouré Yara](https://github.com/MimboureYara) <sub>&#64;MimboureYara</sub> | **3** | 21 | <sub>Ouagadougou</sub> |
 | 205 | [Fredisar&#64;Egocentrique](https://github.com/Fredisar) <sub>&#64;Fredisar</sub> | **3** | 19 | <sub>Burkina Faso</sub> |
 | 206 | [Halilou Soro](https://github.com/soro06) <sub>&#64;soro06</sub> | **3** | 19 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 207 | [Abdine NIKIEMA](https://github.com/Abdine24) <sub>&#64;Abdine24</sub> | **3** | 17 | <sub>Burkina Faso, Hauts-Bassins</sub> |
-| 208 | [Mama Fadel DIAWARA](https://github.com/delfa25) <sub>&#64;delfa25</sub> | **3** | 17 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 207 | [Mama Fadel DIAWARA](https://github.com/delfa25) <sub>&#64;delfa25</sub> | **3** | 18 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 208 | [Abdine NIKIEMA](https://github.com/Abdine24) <sub>&#64;Abdine24</sub> | **3** | 17 | <sub>Burkina Faso, Hauts-Bassins</sub> |
 | 209 | [Yacouba Sawadogo](https://github.com/Ovoxoi) <sub>&#64;Ovoxoi</sub> | **3** | 15 | <sub>Ouagadougou</sub> |
 | 210 | [saadoukou ouedraogo](https://github.com/sidiki-codeur) <sub>&#64;sidiki-codeur</sub> | **3** | 15 | <sub>BURKINA FASO</sub> |
 | 211 | [BANOGO](https://github.com/tbanogo) <sub>&#64;tbanogo</sub> | **3** | 15 | <sub>Burkina Faso</sub> |
@@ -881,7 +881,7 @@
 | 247 | [Sigmales](https://github.com/Sigmales) <sub>&#64;Sigmales</sub> | **2** | 41 | <sub>Burkina-Faso</sub> |
 | 248 | [TOUGMA](https://github.com/TOUGMA) <sub>&#64;TOUGMA</sub> | **2** | 41 | <sub>Ouagadougou</sub> |
 | 249 | [Jean-Francois Zouba](https://github.com/Shazam72) <sub>&#64;Shazam72</sub> | **2** | 34 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 250 | [Spécialiste en Solutions Numériques](https://github.com/etan-nestor) <sub>&#64;etan-nestor</sub> | **2** | 25 | <sub>OUAGADOUGOU</sub> |
+| 250 | [Ouedraogo Bonaventure Cheick Hamed](https://github.com/CheickOuedraogo) <sub>&#64;CheickOuedraogo</sub> | **2** | 25 | <sub>Burkina Faso</sub> |
 
 </details>
 
@@ -890,7 +890,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Ouedraogo Bonaventure Cheick Hamed](https://github.com/CheickOuedraogo) <sub>&#64;CheickOuedraogo</sub> | **2** | 24 | <sub>Burkina Faso</sub> |
+| 251 | [Spécialiste en Solutions Numériques](https://github.com/etan-nestor) <sub>&#64;etan-nestor</sub> | **2** | 25 | <sub>OUAGADOUGOU</sub> |
 | 252 | [Dalyo Sid Ousmane OURBA](https://github.com/dalyo) <sub>&#64;dalyo</sub> | **2** | 24 | <sub>Burkina Faso</sub> |
 | 253 | [Ouedraogo Ibrahim](https://github.com/OuedraogoIbrahim) <sub>&#64;OuedraogoIbrahim</sub> | **2** | 23 | <sub>Ouagadougou</sub> |
 | 254 | [FANDIE Yombissé Michel](https://github.com/yombisse) <sub>&#64;yombisse</sub> | **2** | 23 | <sub>Ouagadougou</sub> |

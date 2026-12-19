@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 423</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 424</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1056,8 +1056,8 @@
 | 414 | [Albaghdadi Aboubakr](https://github.com/alb-noah) <sub>&#64;alb-noah</sub> | **3** | 31 | <sub>Libya</sub> |
 | 415 | [Abdullah Ishtiwy](https://github.com/alslimany) <sub>&#64;alslimany</sub> | **3** | 28 | <sub>Libya</sub> |
 | 416 | [Anas Eddanfor](https://github.com/AnasAdda) <sub>&#64;AnasAdda</sub> | **3** | 27 | <sub>Libya</sub> |
-| 417 | [Nasereddin Taher](https://github.com/nsrdeen) <sub>&#64;nsrdeen</sub> | **3** | 24 | <sub>Tripoli - Libya</sub> |
-| 418 | [IN B](https://github.com/CODE-NAME-IN-B) <sub>&#64;CODE-NAME-IN-B</sub> | **3** | 23 | <sub>Libya</sub> |
+| 417 | [IN B](https://github.com/CODE-NAME-IN-B) <sub>&#64;CODE-NAME-IN-B</sub> | **3** | 24 | <sub>Libya</sub> |
+| 418 | [Nasereddin Taher](https://github.com/nsrdeen) <sub>&#64;nsrdeen</sub> | **3** | 24 | <sub>Tripoli - Libya</sub> |
 | 419 | [Osama0Fakroun](https://github.com/Osama0Fakroun) <sub>&#64;Osama0Fakroun</sub> | **3** | 22 | <sub>Libya</sub> |
 | 420 | [Abulhamid Ahmed Eisay Omar](https://github.com/AbdulHamidNoubaa) <sub>&#64;AbdulHamidNoubaa</sub> | **3** | 20 | <sub>sebha libya</sub> |
 | 421 | [Firas&#95;Omar](https://github.com/FirasOmar2000) <sub>&#64;FirasOmar2000</sub> | **3** | 20 | <sub>Libya</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,348 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 42 of 108 in round 1.
+- Organizations are excluded. 1,349 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 45 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

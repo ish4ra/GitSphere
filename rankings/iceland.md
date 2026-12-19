@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 461</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -696,9 +696,9 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/thordursk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thordursk/gauge-ui"><b>thordursk/gauge-ui</b></a><br><sub>Composable SVG gauges for React, distributed as a shadcn registry.</sub></td>
-<td align="right"><b>200</b></td>
-<td align="right">9</td>
+<td><img src="https://github.com/doddiskula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doddiskula/gauge-ui"><b>doddiskula/gauge-ui</b></a><br><sub>Composable SVG gauges for React, distributed as a shadcn registry.</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>

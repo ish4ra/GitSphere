@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;146 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;146 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GW.json">JSON</a>
 
 </div>
 
@@ -241,63 +241,63 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/baldeinfamara10-droid"><img src="https://avatars.githubusercontent.com/u/261684557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baldeinfamara10-droid"><b>Infamara bruxo07</b></a><br><sub>&#64;baldeinfamara10-droid</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Guiné-Bissau</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/iandimidanamj"><img src="https://avatars.githubusercontent.com/u/130682901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iandimidanamj"><b>Midana Iandi</b></a><br><sub>&#64;iandimidanamj</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bairro Militar Bissau (Guiné-Bissau)</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/ItchonDev"><img src="https://avatars.githubusercontent.com/u/214507122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ItchonDev"><b>Itchon Cardoso</b></a><br><sub>&#64;ItchonDev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bissau,Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Jcuino"><img src="https://avatars.githubusercontent.com/u/54535852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jcuino"><b>Jailson Cuino Costa</b></a><br><sub>&#64;Jcuino</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guinea Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Netchip"><img src="https://avatars.githubusercontent.com/u/56556464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Netchip"><b>David VINE</b></a><br><sub>&#64;Netchip</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guinea Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Reinaldoaugustonanque"><img src="https://avatars.githubusercontent.com/u/171147581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Reinaldoaugustonanque"><b>Reinaldo Augusto Nanque</b></a><br><sub>&#64;Reinaldoaugustonanque</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/yasiaforeverwest"><img src="https://avatars.githubusercontent.com/u/181608866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasiaforeverwest"><b>yasiaforeverwest</b></a><br><sub>&#64;yasiaforeverwest</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guinee-Bissau (GW)</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/abduramanedjalo06"><img src="https://avatars.githubusercontent.com/u/313614596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abduramanedjalo06"><b>Abduramane Djaló</b></a><br><sub>&#64;abduramanedjalo06</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
-<td><a href="https://github.com/baiojava"><img src="https://avatars.githubusercontent.com/u/115591788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baiojava"><b>Lamine Baio</b></a><br><sub>&#64;baiojava</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Guiné-Bissau</sub></td>
-</tr>
-<tr>
 <td align="right">40</td>
-<td><a href="https://github.com/baldeinfamara10-droid"><img src="https://avatars.githubusercontent.com/u/261684557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baldeinfamara10-droid"><b>Infamara bruxo07</b></a><br><sub>&#64;baldeinfamara10-droid</sub></td>
+<td><a href="https://github.com/baiojava"><img src="https://avatars.githubusercontent.com/u/115591788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baiojava"><b>Lamine Baio</b></a><br><sub>&#64;baiojava</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guiné-Bissau</sub></td>

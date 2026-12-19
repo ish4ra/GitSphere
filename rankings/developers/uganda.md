@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 458</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 459</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UG.json">JSON</a>
 
 </div>
 
@@ -738,7 +738,7 @@
 | 104 | [Timothy D Meadows II](https://github.com/TimothyMeadows) <sub>&#64;TimothyMeadows</sub> | **67** | 0 | <sub>a Tree</sub> |
 | 105 | [Dhieu David](https://github.com/Dhie-boop) <sub>&#64;Dhie-boop</sub> | **66** | 71 | <sub>Kampala, Uganda</sub> |
 | 106 | [Catherine K](https://github.com/kemigabocatherine) <sub>&#64;kemigabocatherine</sub> | **65** | 22 | <sub>Uganda</sub> |
-| 107 | [Isaac Newton](https://github.com/Wobomba) <sub>&#64;Wobomba</sub> | **64** | 126 | <sub>Kampala, Uganda</sub> |
+| 107 | [Isaac Newton](https://github.com/Wobomba) <sub>&#64;Wobomba</sub> | **64** | 127 | <sub>Kampala, Uganda</sub> |
 | 108 | [Moses Mugisha](https://github.com/mossplix) <sub>&#64;mossplix</sub> | **64** | 86 | <sub>Kampala Uganda</sub> |
 | 109 | [Segayi Andrew](https://github.com/CodeNinjaUG) <sub>&#64;CodeNinjaUG</sub> | **64** | 83 | <sub>Uganda</sub> |
 | 110 | [rw3h4](https://github.com/rw3h4) <sub>&#64;rw3h4</sub> | **64** | 9 | <sub>Kampala - Uganda</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GQ.json">JSON</a>
 
 </div>
 
@@ -98,10 +98,10 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/rodrigobielo"><img src="https://avatars.githubusercontent.com/u/165976001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigobielo"><b>Rodrigo Boichekú Bielo</b></a><br><sub>&#64;rodrigobielo · 0 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">30</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Adrian-sami"><img src="https://avatars.githubusercontent.com/u/220576636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adrian-sami"><b>Adrian Fernando</b></a><br><sub>&#64;Adrian-sami · 0 followers</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">37</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -116,18 +116,18 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/Nico-es"><img src="https://avatars.githubusercontent.com/u/210747947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nico-es"><b>Mama Grande Technologies S.L</b></a><br><sub>&#64;Nico-es · 0 followers</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">35</td>
+<td><a href="https://github.com/rodrigobielo"><img src="https://avatars.githubusercontent.com/u/165976001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigobielo"><b>Rodrigo Boichekú Bielo</b></a><br><sub>&#64;rodrigobielo · 0 followers</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Adrian-sami"><img src="https://avatars.githubusercontent.com/u/220576636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adrian-sami"><b>Adrian Fernando</b></a><br><sub>&#64;Adrian-sami · 0 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">30</td>
+<td><a href="https://github.com/Nico-es"><img src="https://avatars.githubusercontent.com/u/210747947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nico-es"><b>Mama Grande Technologies S.L</b></a><br><sub>&#64;Nico-es · 0 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">35</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -417,7 +417,8 @@
 | 🥉 | [Sirineo Barila](https://github.com/barsie) <sub>&#64;barsie</sub> | **7** | #4 |
 | 4 | [VIcente Hugo Mba](https://github.com/vicentehmba) <sub>&#64;vicentehmba</sub> | **4** | #10 |
 | 5 | [Carlos Daniel Ondo Angue](https://github.com/cdoaweb) <sub>&#64;cdoaweb</sub> | **2** | #5 |
-| 6 | [Dorac](https://github.com/belsa) <sub>&#64;belsa</sub> | **1** | #24 |
+| 6 | [Adrian Fernando](https://github.com/Adrian-sami) <sub>&#64;Adrian-sami</sub> | **1** | #9 |
+| 7 | [Dorac](https://github.com/belsa) <sub>&#64;belsa</sub> | **1** | #24 |
 
 </details>
 

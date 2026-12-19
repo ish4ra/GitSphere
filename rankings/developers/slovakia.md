@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 519</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SK.json">JSON</a>
 
 </div>
 
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/jsarenik"><img src="https://avatars.githubusercontent.com/u/244565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsarenik"><b>Ján Sáreník</b></a><br><sub>&#64;jsarenik</sub></td>
-<td align="right"><b>123</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">152</td>
 <td><sub>Slovakia</sub></td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/webmandesign"><img src="https://avatars.githubusercontent.com/u/2456735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/webmandesign"><b>Oliver Juhas</b></a><br><sub>&#64;webmandesign</sub></td>
-<td align="right"><b>88</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">78</td>
 <td><sub>Slovakia, EU</sub></td>
 </tr>
@@ -752,9 +752,9 @@
 | 118 | [Robin Cussol](https://github.com/RobinCsl) <sub>&#64;RobinCsl</sub> | **70** | 63 | <sub>Trenčín, Slovakia</sub> |
 | 119 | [Mykyta S.](https://github.com/MykytaSalykin) <sub>&#64;MykytaSalykin</sub> | **70** | 8 | <sub>Slovakia</sub> |
 | 120 | [Jan Margeta](https://github.com/jmargeta) <sub>&#64;jmargeta</sub> | **68** | 107 | <sub>Trencianska Tepla, Slovakia</sub> |
-| 121 | [Ivan Dlugos](https://github.com/vaind) <sub>&#64;vaind</sub> | **68** | 93 | <sub>Bratislava, Slovakia</sub> |
-| 122 | [Pavol Pidanič](https://github.com/PaulNoth) <sub>&#64;PaulNoth</sub> | **68** | 17 | <sub>Slovakia</sub> |
-| 123 | [Peter Oravec](https://github.com/peteroravec) <sub>&#64;peteroravec</sub> | **68** | 3 | <sub>Slovakia</sub> |
+| 121 | [Pavol Pidanič](https://github.com/PaulNoth) <sub>&#64;PaulNoth</sub> | **68** | 17 | <sub>Slovakia</sub> |
+| 122 | [Peter Oravec](https://github.com/peteroravec) <sub>&#64;peteroravec</sub> | **68** | 3 | <sub>Slovakia</sub> |
+| 123 | [Ivan Dlugos](https://github.com/vaind) <sub>&#64;vaind</sub> | **67** | 93 | <sub>Bratislava, Slovakia</sub> |
 | 124 | [Rastislav Vysoky](https://github.com/recrof) <sub>&#64;recrof</sub> | **67** | 41 | <sub>Bratislava, Slovakia</sub> |
 | 125 | [Stanislav](https://github.com/sv222) <sub>&#64;sv222</sub> | **65** | 0 | <sub>Bratislava</sub> |
 | 126 | [Robert Starsi](https://github.com/klevo) <sub>&#64;klevo</sub> | **64** | 46 | <sub>Slovakia</sub> |
@@ -774,9 +774,9 @@
 | 140 | [Evangelos](https://github.com/estamos) <sub>&#64;estamos</sub> | **59** | 20 | <sub>BC, KI</sub> |
 | 141 | [Peter Plevko](https://github.com/PeterPlevko) <sub>&#64;PeterPlevko</sub> | **59** | 6 | <sub>Slovakia</sub> |
 | 142 | [rmd26](https://github.com/robert2687) <sub>&#64;robert2687</sub> | **58** | 242 | <sub>Slovakia</sub> |
-| 143 | [Michael Scholtz](https://github.com/scholtzm) <sub>&#64;scholtzm</sub> | **57** | 30 | <sub>Bratislava, Slovakia</sub> |
-| 144 | [Daniel Derevjanik](https://github.com/dderevjanik) <sub>&#64;dderevjanik</sub> | **56** | 104 | <sub>Slovakia</sub> |
-| 145 | [Silver Zachara](https://github.com/silverqx) <sub>&#64;silverqx</sub> | **56** | 78 | <sub>Slovakia</sub> |
+| 143 | [Silver Zachara](https://github.com/silverqx) <sub>&#64;silverqx</sub> | **57** | 78 | <sub>Slovakia</sub> |
+| 144 | [Michael Scholtz](https://github.com/scholtzm) <sub>&#64;scholtzm</sub> | **57** | 30 | <sub>Bratislava, Slovakia</sub> |
+| 145 | [Daniel Derevjanik](https://github.com/dderevjanik) <sub>&#64;dderevjanik</sub> | **56** | 104 | <sub>Slovakia</sub> |
 | 146 | [stanleyprojects](https://github.com/stanleyondrus) <sub>&#64;stanleyondrus</sub> | **56** | 16 | <sub>Slovakia</sub> |
 | 147 | [Matus Kysel](https://github.com/MatusKysel) <sub>&#64;MatusKysel</sub> | **55** | 93 | <sub>Slovakia</sub> |
 | 148 | [Martin Hrabovcin](https://github.com/mhrabovcin) <sub>&#64;mhrabovcin</sub> | **55** | 64 | <sub>Slovakia</sub> |

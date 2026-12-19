@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/nainglinaung"><img src="https://avatars.githubusercontent.com/u/914416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nainglinaung"><b>Naing Lin Aung</b></a><br><sub>&#64;nainglinaung</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">74</td>
+<td><sub>Yangon</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/aunghtetmyatoo"><img src="https://avatars.githubusercontent.com/u/54427053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aunghtetmyatoo"><b>aunghtetmyatoo</b></a><br><sub>&#64;aunghtetmyatoo</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">40</td>
 <td><sub>Yangon, Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/nainglinaung"><img src="https://avatars.githubusercontent.com/u/914416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nainglinaung"><b>Naing Lin Aung</b></a><br><sub>&#64;nainglinaung</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">74</td>
-<td><sub>Yangon</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,853 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,868 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

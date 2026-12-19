@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;781 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;781 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PF.json">JSON</a>
 
 </div>
 
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/Freezermod"><img src="https://avatars.githubusercontent.com/u/71080485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Freezermod"><b>Freezermod</b></a><br><sub>&#64;Freezermod</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>French Polynesia</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/m4na"><img src="https://avatars.githubusercontent.com/u/4180966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m4na"><b>Raimana MAN SANG</b></a><br><sub>&#64;m4na</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Papeete</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Tamaizen"><img src="https://avatars.githubusercontent.com/u/38374092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tamaizen"><b>LEHARTEL</b></a><br><sub>&#64;Tamaizen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Tahiti - Arue</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/xbrimee"><img src="https://avatars.githubusercontent.com/u/230787416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xbrimee"><b>Noah Temeharo</b></a><br><sub>&#64;xbrimee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Tahiti, Polynésie française</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/crickyuutoshimoto"><img src="https://avatars.githubusercontent.com/u/183112900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crickyuutoshimoto"><b>crickyuutoshimoto</b></a><br><sub>&#64;crickyuutoshimoto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>French Polynesia (PF)</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/ffolituu"><img src="https://avatars.githubusercontent.com/u/63270361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ffolituu"><b>ffolituu</b></a><br><sub>&#64;ffolituu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>French Polynesia, Tahiti</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Freezermod"><img src="https://avatars.githubusercontent.com/u/71080485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Freezermod"><b>Freezermod</b></a><br><sub>&#64;Freezermod</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>French Polynesia</sub></td>
 </tr>
 </tbody>
 </table>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 486</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 488</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -417,30 +417,30 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/ninsent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ninsent/Ore-UI-theme-pack"><b>ninsent/Ore-UI-theme-pack</b></a><br><sub>Minecraft Bedrock inspired Ore UI theme for Prism Launcher.</sub></td>
-<td align="right"><b>344</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS"><b>QazSmartVision-AI/FaceSDK-Android-iOS</b></a><br><sub>Face recognition SDK for Android, iOS, Flutter, React-Native, MAUI, Ionic Cordova. NIST FRTE top-ranked. On-device and…</sub></td>
+<td align="right"><b>341</b></td>
+<td align="right">333</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/patterns"><b>Hexlet/patterns</b></a><br><sub>Language agnostic patterns description</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">55</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/kekland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kekland/equinox"><b>kekland/equinox</b></a> <sub>archived</sub><br><sub>Flutter UI library based on Eva Design System ✨</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">33</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS"><b>QazSmartVision-AI/FaceSDK-Android-iOS</b></a><br><sub>Face recognition SDK for Android, iOS, Flutter, React-Native, MAUI, Ionic Cordova. NIST FRTE top-ranked. On-device and…</sub></td>
-<td align="right"><b>330</b></td>
-<td align="right">323</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -682,17 +682,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/disintar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintar/toncli"><b>disintar/toncli</b></a><br><sub>TON Command Line Interface - easy smart contract manipulation</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">45</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/unstppbl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unstppbl/gowap"><b>unstppbl/gowap</b></a><br><sub>Wappalyzer implementation in Go</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">43</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/disintar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintar/toncli"><b>disintar/toncli</b></a><br><sub>TON Command Line Interface - easy smart contract manipulation</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">45</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -746,11 +746,11 @@
 | Rust | 3 | █▌ | 1.8k | #22 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
 | TypeScript | 3 | █▌ | 1.7k | #17 <a href="https://github.com/millida/launcher">millida/launcher</a> |
 | C# | 3 | █▌ | 1.6k | #25 <a href="https://github.com/Sh3lldon/FullBypass">Sh3lldon/FullBypass</a> |
-| Dart | 3 | █▌ | 870 | #59 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
+| Dart | 3 | █▌ | 870 | #60 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
 | Rich Text Format | 1 | ▌ | 6.8k | #4 <a href="https://github.com/Hexlet/ru-test-assignments">Hexlet/ru-test-assignments</a> |
 | SCSS | 1 | ▌ | 438 | #49 <a href="https://github.com/Hexlet/hexletguides.github.io">Hexlet/hexletguides.github.io</a> |
 | Objective-C | 1 | ▌ | 390 | #52 <a href="https://github.com/mixdesign/AAShareBubbles">mixdesign/AAShareBubbles</a> |
-| CSS | 1 | ▌ | 344 | #57 <a href="https://github.com/ninsent/Ore-UI-theme-pack">ninsent/Ore-UI-theme-pack</a> |
+| CSS | 1 | ▌ | 352 | #57 <a href="https://github.com/ninsent/Ore-UI-theme-pack">ninsent/Ore-UI-theme-pack</a> |
 | Vue | 1 | ▌ | 220 | #89 <a href="https://github.com/hiyali/vue-smooth-picker">hiyali/vue-smooth-picker</a> |
 | MATLAB | 1 | ▌ | 216 | #90 <a href="https://github.com/olzhas/rrt_toolbox">olzhas/rrt&#95;toolbox</a> |
 

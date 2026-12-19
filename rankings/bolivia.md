@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 535</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 538</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/adanft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adanft/TekkenTagDecomp"><b>adanft/TekkenTagDecomp</b></a><br><sub>Matching decompilation and native PC port of Tekken Tag Tournament (PS2). Contains no game data.</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">3</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/paolojoaquinp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paolojoaquinp/book_summary_app"><b>paolojoaquinp/book&#95;summary&#95;app</b></a></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/gmendozah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmendozah/data-structures-and-algorithms"><b>gmendozah/data-structures-and-algorithms</b></a><br><sub>This repo helps keep track about exercises, Jupyter Notebooks and projects from the Data Structures &amp; Algorithms Nanode…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">15</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/vitiko98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitiko98/mopidy-qobuz"><b>vitiko98/mopidy-qobuz</b></a><br><sub>Mopidy extension for playing Hi-res/Lossless music from Qobuz</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/jknaudt21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jknaudt21/Option-Scraper-BlackScholes"><b>jknaudt21/Option-Scraper-BlackScholes</b></a><br><sub>Repo for scraping option data required for the Black Scholes model. Data is scraped from S&amp;P500 companies</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">7</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/JHIMMY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JHIMMY/HMI-Jadsa"><b>JHIMMY/HMI-Jadsa</b></a><br><sub>This is the arduino sketch for the HMI Series of my Youtube channel</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">6</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -733,14 +733,14 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 24 | ████████ | 7.0k | #2 <a href="https://github.com/vitiko98/qobuz-dl">vitiko98/qobuz-dl</a> |
-| No language detected | 10 | ███▍ | 870 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
+| No language detected | 9 | ███ | 850 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
 | Rust | 8 | ██▋ | 464 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
 | TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
 | Lua | 6 | ██ | 340 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
 | Dart | 5 | █▋ | 389 | #12 <a href="https://github.com/VictorRancesCode/flutter_dialogflow">VictorRancesCode/flutter&#95;dialogflow</a> |
+| C | 5 | █▋ | 153 | #31 <a href="https://github.com/alphaonex86/CatchChallenger">alphaonex86/CatchChallenger</a> |
 | PHP | 4 | █▍ | 163 | #28 <a href="https://github.com/parkhub/envoyer-deploy">parkhub/envoyer-deploy</a> |
 | JavaScript | 4 | █▍ | 134 | #40 <a href="https://github.com/yracnet/vite-plugin-api-routes">yracnet/vite-plugin-api-routes</a> |
-| C | 4 | █▍ | 132 | #31 <a href="https://github.com/alphaonex86/CatchChallenger">alphaonex86/CatchChallenger</a> |
 | Jupyter Notebook | 3 | █ | 88 | #37 <a href="https://github.com/gmendozah/AWS-Machine-Learning-Scholarship-Program">gmendozah/AWS-Machine-Learning-Scholars…</a> |
 | Ruby | 2 | ▋ | 1.3k | #4 <a href="https://github.com/owen2345/camaleon-cms">owen2345/camaleon-cms</a> |
 | C++ | 2 | ▋ | 548 | #6 <a href="https://github.com/alphaonex86/Ultracopier">alphaonex86/Ultracopier</a> |

@@ -115,24 +115,24 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/Pocket-sys32"><img src="https://avatars.githubusercontent.com/u/78187710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pocket-sys32"><b>Manraj Thandi</b></a><br><sub>&#64;Pocket-sys32</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">18</td>
+<td><sub>Greenland</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/piaere"><img src="https://avatars.githubusercontent.com/u/98769814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piaere"><b>piære</b></a><br><sub>&#64;piaere</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">16</td>
 <td><sub>greenland</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/qovero"><img src="https://avatars.githubusercontent.com/u/101450817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qovero"><b>qovero</b></a><br><sub>&#64;qovero</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td><sub>Nuuk, Greenland</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/Pocket-sys32"><img src="https://avatars.githubusercontent.com/u/78187710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pocket-sys32"><b>Manraj Thandi</b></a><br><sub>&#64;Pocket-sys32</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">18</td>
-<td><sub>Greenland</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>

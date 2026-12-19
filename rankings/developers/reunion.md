@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>437</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>437</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RE.json">JSON</a>
 
 </div>
 
@@ -732,28 +732,28 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Yann Clain](https://github.com/slayercode1) <sub>&#64;slayercode1</sub> | **3** | 6 | <sub>Réunion</sub> |
-| 102 | [USM-CHU-FGUYON](https://github.com/USM-CHU-FGuyon) <sub>&#64;USM-CHU-FGuyon</sub> | **3** | 4 | <sub>La Réunion</sub> |
-| 103 | [deepcookie](https://github.com/deepcookie) <sub>&#64;deepcookie</sub> | **3** | 3 | <sub>Réunion</sub> |
-| 104 | [Frederic Labbe](https://github.com/fredericlabbe) <sub>&#64;fredericlabbe</sub> | **3** | 3 | <sub>Plant Protection Platform (3P),…</sub> |
-| 105 | [TristanPy](https://github.com/TristanPy) <sub>&#64;TristanPy</sub> | **3** | 3 | <sub>La Réunion</sub> |
-| 106 | [Holsteing Andy](https://github.com/FlaZSelo) <sub>&#64;FlaZSelo</sub> | **3** | 2 | <sub>Réunion</sub> |
-| 107 | [Arthur](https://github.com/arthurqqq) <sub>&#64;arthurqqq</sub> | **3** | 1 | <sub>La Réunion</sub> |
-| 108 | [Mickael Mahabot](https://github.com/mahabot) <sub>&#64;mahabot</sub> | **3** | 1 | <sub>La Réunion</sub> |
-| 109 | [walcotty97](https://github.com/walcotty97) <sub>&#64;walcotty97</sub> | **3** | 1 | <sub>Réunion</sub> |
-| 110 | [Elodie François](https://github.com/framelelo) <sub>&#64;framelelo</sub> | **3** | 0 | <sub>Île de la Réunion</sub> |
-| 111 | [Laurent Partal](https://github.com/lpartal) <sub>&#64;lpartal</sub> | **3** | 0 | <sub>Saint Denis, La Réunion</sub> |
-| 112 | [FLOW](https://github.com/FlorentRVE) <sub>&#64;FlorentRVE</sub> | **2** | 32 | <sub>La Réunion</sub> |
-| 113 | [Ashvin Panchoo](https://github.com/apanchoo) <sub>&#64;apanchoo</sub> | **2** | 31 | <sub>Réunion, Tampon</sub> |
-| 114 | [Gaëtan S.](https://github.com/Strime) <sub>&#64;Strime</sub> | **2** | 31 | <sub>La Réunion 🌋</sub> |
-| 115 | [Ludovic PELTIER](https://github.com/ludovicplt) <sub>&#64;ludovicplt</sub> | **2** | 28 | <sub>Saint-Denis de la réunion</sub> |
-| 116 | [totoff974](https://github.com/totoff974) <sub>&#64;totoff974</sub> | **2** | 19 | <sub>La Réunion</sub> |
-| 117 | [Benjamin.S](https://github.com/benjamin-si) <sub>&#64;benjamin-si</sub> | **2** | 13 | <sub>Ile de la Réunion</sub> |
-| 118 | [Morgan](https://github.com/Morgan974) <sub>&#64;Morgan974</sub> | **2** | 12 | <sub>île de la Réunion</sub> |
-| 119 | [Mathis Coutaye](https://github.com/mcoutaye) <sub>&#64;mcoutaye</sub> | **2** | 11 | <sub>La Réunion</sub> |
-| 120 | [Jhonatan GALAIS](https://github.com/komiifo) <sub>&#64;komiifo</sub> | **2** | 9 | <sub>La Réunion</sub> |
-| 121 | [Anthony Turpin](https://github.com/AnthonyTurpinDev) <sub>&#64;AnthonyTurpinDev</sub> | **2** | 6 | <sub>La Réunion</sub> |
-| 122 | [Tydevelopper](https://github.com/maakino) <sub>&#64;maakino</sub> | **2** | 6 | <sub>La Réunion</sub> |
+| 101 | [USM-CHU-FGUYON](https://github.com/USM-CHU-FGuyon) <sub>&#64;USM-CHU-FGuyon</sub> | **3** | 4 | <sub>La Réunion</sub> |
+| 102 | [deepcookie](https://github.com/deepcookie) <sub>&#64;deepcookie</sub> | **3** | 3 | <sub>Réunion</sub> |
+| 103 | [Frederic Labbe](https://github.com/fredericlabbe) <sub>&#64;fredericlabbe</sub> | **3** | 3 | <sub>Plant Protection Platform (3P),…</sub> |
+| 104 | [TristanPy](https://github.com/TristanPy) <sub>&#64;TristanPy</sub> | **3** | 3 | <sub>La Réunion</sub> |
+| 105 | [Holsteing Andy](https://github.com/FlaZSelo) <sub>&#64;FlaZSelo</sub> | **3** | 2 | <sub>Réunion</sub> |
+| 106 | [Arthur](https://github.com/arthurqqq) <sub>&#64;arthurqqq</sub> | **3** | 1 | <sub>La Réunion</sub> |
+| 107 | [Mickael Mahabot](https://github.com/mahabot) <sub>&#64;mahabot</sub> | **3** | 1 | <sub>La Réunion</sub> |
+| 108 | [walcotty97](https://github.com/walcotty97) <sub>&#64;walcotty97</sub> | **3** | 1 | <sub>Réunion</sub> |
+| 109 | [Elodie François](https://github.com/framelelo) <sub>&#64;framelelo</sub> | **3** | 0 | <sub>Île de la Réunion</sub> |
+| 110 | [Laurent Partal](https://github.com/lpartal) <sub>&#64;lpartal</sub> | **3** | 0 | <sub>Saint Denis, La Réunion</sub> |
+| 111 | [FLOW](https://github.com/FlorentRVE) <sub>&#64;FlorentRVE</sub> | **2** | 32 | <sub>La Réunion</sub> |
+| 112 | [Ashvin Panchoo](https://github.com/apanchoo) <sub>&#64;apanchoo</sub> | **2** | 31 | <sub>Réunion, Tampon</sub> |
+| 113 | [Gaëtan S.](https://github.com/Strime) <sub>&#64;Strime</sub> | **2** | 31 | <sub>La Réunion 🌋</sub> |
+| 114 | [Ludovic PELTIER](https://github.com/ludovicplt) <sub>&#64;ludovicplt</sub> | **2** | 28 | <sub>Saint-Denis de la réunion</sub> |
+| 115 | [totoff974](https://github.com/totoff974) <sub>&#64;totoff974</sub> | **2** | 19 | <sub>La Réunion</sub> |
+| 116 | [Benjamin.S](https://github.com/benjamin-si) <sub>&#64;benjamin-si</sub> | **2** | 13 | <sub>Ile de la Réunion</sub> |
+| 117 | [Morgan](https://github.com/Morgan974) <sub>&#64;Morgan974</sub> | **2** | 12 | <sub>île de la Réunion</sub> |
+| 118 | [Mathis Coutaye](https://github.com/mcoutaye) <sub>&#64;mcoutaye</sub> | **2** | 11 | <sub>La Réunion</sub> |
+| 119 | [Jhonatan GALAIS](https://github.com/komiifo) <sub>&#64;komiifo</sub> | **2** | 9 | <sub>La Réunion</sub> |
+| 120 | [Anthony Turpin](https://github.com/AnthonyTurpinDev) <sub>&#64;AnthonyTurpinDev</sub> | **2** | 6 | <sub>La Réunion</sub> |
+| 121 | [Tydevelopper](https://github.com/maakino) <sub>&#64;maakino</sub> | **2** | 6 | <sub>La Réunion</sub> |
+| 122 | [Yann Clain](https://github.com/slayercode1) <sub>&#64;slayercode1</sub> | **2** | 6 | <sub>Réunion</sub> |
 | 123 | [matthieu-viel-fr](https://github.com/matthieu-viel-fr) <sub>&#64;matthieu-viel-fr</sub> | **2** | 4 | <sub>Saint-pierre La Réunion</sub> |
 | 124 | [Romain Grau](https://github.com/shlaguaguel) <sub>&#64;shlaguaguel</sub> | **2** | 4 | <sub>La Réunion</sub> |
 | 125 | [Titide42](https://github.com/Titide42) <sub>&#64;Titide42</sub> | **2** | 4 | <sub>Réunion</sub> |

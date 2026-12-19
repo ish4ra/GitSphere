@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>50</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>50</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GG.json">JSON</a>
 
 </div>
 
@@ -207,11 +207,11 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/GromitDog"><img src="https://avatars.githubusercontent.com/u/115340094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GromitDog"><b>Gromit</b></a><br><sub>&#64;GromitDog · 0 followers</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">8</td>
-<td align="right">3</td>
+<td align="right"><b>15</b></td>
+<td align="right">7</td>
+<td align="right">2</td>
 <td align="right">0</td>
-<td align="right">3</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -521,9 +521,9 @@
 | 4 | [Tom Upson](https://github.com/tomupson) <sub>&#64;tomupson</sub> | **7** | #22 |
 | 5 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **6** | #1 |
 | 6 | [Daniel Lake](https://github.com/laked0601) <sub>&#64;laked0601</sub> | **3** | #14 |
-| 7 | [Gromit](https://github.com/GromitDog) <sub>&#64;GromitDog</sub> | **3** | #21 |
-| 8 | [TokenCanvasIO](https://github.com/TokenCanvasIO) <sub>&#64;TokenCanvasIO</sub> | **3** | #24 |
-| 9 | [Digerati](https://github.com/DigeratiDesign) <sub>&#64;DigeratiDesign</sub> | **2** | #8 |
+| 7 | [TokenCanvasIO](https://github.com/TokenCanvasIO) <sub>&#64;TokenCanvasIO</sub> | **3** | #24 |
+| 8 | [Digerati](https://github.com/DigeratiDesign) <sub>&#64;DigeratiDesign</sub> | **2** | #8 |
+| 9 | [Gromit](https://github.com/GromitDog) <sub>&#64;GromitDog</sub> | **2** | #21 |
 | 10 | [Elania](https://github.com/Elania-Marvers) <sub>&#64;Elania-Marvers</sub> | **1** | #10 |
 
 </details>

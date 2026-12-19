@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>402</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;127k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>402</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;127k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
 
 </div>
 
@@ -216,10 +216,10 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/itrcz"><img src="https://avatars.githubusercontent.com/u/2022624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itrcz"><b>Ilya Trikoz</b></a><br><sub>&#64;itrcz · 12 followers</sub></td>
-<td align="right"><b>1,336</b></td>
-<td align="right">1,185</td>
-<td align="right">132</td>
-<td align="right">15</td>
+<td align="right"><b>1,345</b></td>
+<td align="right">1,189</td>
+<td align="right">133</td>
+<td align="right">18</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -728,15 +728,6 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/alexryakhin"><img src="https://avatars.githubusercontent.com/u/70145449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexryakhin"><b>Aleksandr Riakhin</b></a><br><sub>&#64;alexryakhin · 10 followers</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">197</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/extractor361"><img src="https://avatars.githubusercontent.com/u/49840362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/extractor361"><b>extractor361</b></a><br><sub>&#64;extractor361 · 0 followers</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">189</td>
@@ -745,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/ValDagon"><img src="https://avatars.githubusercontent.com/u/31501846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ValDagon"><b>Valentin K</b></a><br><sub>&#64;ValDagon · 4 followers</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">144</td>
@@ -754,7 +745,7 @@
 <td align="right">22</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/eIGato"><img src="https://avatars.githubusercontent.com/u/15613061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eIGato"><b>Evgenii Denisov</b></a><br><sub>&#64;eIGato · 5 followers</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">174</td>
@@ -763,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/mrpetrukovich"><img src="https://avatars.githubusercontent.com/u/194584013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrpetrukovich"><b>mrpetrukovich</b></a><br><sub>&#64;mrpetrukovich · 2 followers</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">148</td>
@@ -772,11 +763,20 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/glebson1988"><img src="https://avatars.githubusercontent.com/u/18693912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glebson1988"><b>Gleb</b></a><br><sub>&#64;glebson1988 · 10 followers</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">181</td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/alexryakhin"><img src="https://avatars.githubusercontent.com/u/70145449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexryakhin"><b>Aleksandr Riakhin</b></a><br><sub>&#64;alexryakhin · 10 followers</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">184</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -982,13 +982,13 @@
 | 146 | [Sladjan Jeremic](https://github.com/SladjanJ) <sub>&#64;SladjanJ</sub> | **72** | 65 | 0 | 0 | 0 |
 | 147 | [Mariya](https://github.com/MariyaShusharina) <sub>&#64;MariyaShusharina</sub> | **72** | 62 | 4 | 0 | 3 |
 | 148 | [Evgenii Mishechkin](https://github.com/Evgenii-Mishechkin) <sub>&#64;Evgenii-Mishechkin</sub> | **71** | 53 | 2 | 10 | 1 |
-| 149 | [Irina Shafeeva](https://github.com/IrinaShafeeva) <sub>&#64;IrinaShafeeva</sub> | **70** | 68 | 0 | 0 | 0 |
-| 150 | [Oleg Koval](https://github.com/olegkoval) <sub>&#64;olegkoval</sub> | **69** | 66 | 0 | 1 | 0 |
-| 151 | [thisisgreathill](https://github.com/thisisgreathill) <sub>&#64;thisisgreathill</sub> | **69** | 48 | 2 | 0 | 0 |
-| 152 | [Vladimir Ignatev](https://github.com/vladignatyev) <sub>&#64;vladignatyev</sub> | **67** | 48 | 4 | 0 | 4 |
-| 153 | [Aleksandar Dlabač](https://github.com/adlabac) <sub>&#64;adlabac</sub> | **66** | 63 | 0 | 0 | 0 |
-| 154 | [LooNuH](https://github.com/LooNuH-dev) <sub>&#64;LooNuH-dev</sub> | **66** | 61 | 0 | 0 | 0 |
-| 155 | [Pronin Anton](https://github.com/Nightw0rk) <sub>&#64;Nightw0rk</sub> | **66** | 46 | 16 | 1 | 0 |
+| 149 | [Pronin Anton](https://github.com/Nightw0rk) <sub>&#64;Nightw0rk</sub> | **71** | 50 | 17 | 1 | 0 |
+| 150 | [Irina Shafeeva](https://github.com/IrinaShafeeva) <sub>&#64;IrinaShafeeva</sub> | **70** | 68 | 0 | 0 | 0 |
+| 151 | [Oleg Koval](https://github.com/olegkoval) <sub>&#64;olegkoval</sub> | **69** | 66 | 0 | 1 | 0 |
+| 152 | [thisisgreathill](https://github.com/thisisgreathill) <sub>&#64;thisisgreathill</sub> | **69** | 48 | 2 | 0 | 0 |
+| 153 | [Vladimir Ignatev](https://github.com/vladignatyev) <sub>&#64;vladignatyev</sub> | **67** | 48 | 4 | 0 | 4 |
+| 154 | [Aleksandar Dlabač](https://github.com/adlabac) <sub>&#64;adlabac</sub> | **66** | 63 | 0 | 0 | 0 |
+| 155 | [LooNuH](https://github.com/LooNuH-dev) <sub>&#64;LooNuH-dev</sub> | **66** | 61 | 0 | 0 | 0 |
 | 156 | [Andrey Kapustin](https://github.com/progmult) <sub>&#64;progmult</sub> | **63** | 61 | 0 | 0 | 0 |
 | 157 | [Srdjan](https://github.com/purgea) <sub>&#64;purgea</sub> | **63** | 55 | 0 | 0 | 0 |
 | 158 | [ivanosh](https://github.com/ivanosh) <sub>&#64;ivanosh</sub> | **63** | 49 | 12 | 0 | 0 |
@@ -1307,10 +1307,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 617 of 1,350 discovered developers (733 awaiting measurement).
+- **Measured:** 619 of 1,351 discovered developers (732 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 40 of 44 in round 1.
+- **Location discovery:** term 43 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

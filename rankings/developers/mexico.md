@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 524</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 525</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -855,7 +855,7 @@
 | 221 | [Jorge Andrade](https://github.com/jorandradefig) <sub>&#64;jorandradefig</sub> | **168** | 55 | <sub>Mexico City</sub> |
 | 222 | [Eduardo Flores](https://github.com/edfloreshz) <sub>&#64;edfloreshz</sub> | **167** | 27 | <sub>Mexico</sub> |
 | 223 | [Normando Alán Ramírez Delgado](https://github.com/NormandoRamirezDelgado) <sub>&#64;NormandoRamirezDelgado</sub> | **167** | 13 | <sub>Cd. Victoria, Tamaulipas</sub> |
-| 224 | [Omar Flores Salazar](https://github.com/sazardev) <sub>&#64;sazardev</sub> | **166** | 181 | <sub>Mexicali, B.C, Mexico</sub> |
+| 224 | [Omar Flores Salazar](https://github.com/sazardev) <sub>&#64;sazardev</sub> | **165** | 181 | <sub>Mexicali, B.C, Mexico</sub> |
 | 225 | [David Moreno](https://github.com/damog) <sub>&#64;damog</sub> | **165** | 40 | <sub>Mérida, Yuc</sub> |
 | 226 | [Bubu](https://github.com/BubuDavid) <sub>&#64;BubuDavid</sub> | **164** | 118 | <sub>México</sub> |
 | 227 | [Hector Cuesta-Arvizu](https://github.com/hmcuesta) <sub>&#64;hmcuesta</sub> | **163** | 64 | <sub>Mexico City</sub> |
@@ -969,9 +969,9 @@
 | 327 | [César Salazar](https://github.com/cesarsalazar) <sub>&#64;cesarsalazar</sub> | **125** | 39 | <sub>Mexico City</sub> |
 | 328 | [Fabián Heredia Montiel](https://github.com/fabianhjr) <sub>&#64;fabianhjr</sub> | **125** | 31 | <sub>Mexico City, Mexico</sub> |
 | 329 | [Carlos Ordonez](https://github.com/softwarechido) <sub>&#64;softwarechido</sub> | **124** | 24 | <sub>Mexico</sub> |
-| 330 | [Gibran Fuentes-Pineda](https://github.com/gibranfp) <sub>&#64;gibranfp</sub> | **124** | 16 | <sub>Mexico City, Mexico</sub> |
-| 331 | [rakion99](https://github.com/rakion99) <sub>&#64;rakion99</sub> | **124** | 16 | <sub>Mexico</sub> |
-| 332 | [Brandon G. Neri](https://github.com/arcanite24) <sub>&#64;arcanite24</sub> | **123** | 83 | <sub>CDMX</sub> |
+| 330 | [rakion99](https://github.com/rakion99) <sub>&#64;rakion99</sub> | **124** | 16 | <sub>Mexico</sub> |
+| 331 | [Brandon G. Neri](https://github.com/arcanite24) <sub>&#64;arcanite24</sub> | **123** | 83 | <sub>CDMX</sub> |
+| 332 | [Gibran Fuentes-Pineda](https://github.com/gibranfp) <sub>&#64;gibranfp</sub> | **123** | 16 | <sub>Mexico City, Mexico</sub> |
 | 333 | [Ray Parra](https://github.com/RayParra) <sub>&#64;RayParra</sub> | **123** | 8 | <sub>Mexico</sub> |
 | 334 | [Segasi](https://github.com/segasi) <sub>&#64;segasi</sub> | **122** | 40 | <sub>Ciudad de México</sub> |
 | 335 | [Ramón Sesma](https://github.com/ramonsesma) <sub>&#64;ramonsesma</sub> | **122** | 38 | <sub>Puebla, Mexico</sub> |
@@ -987,14 +987,14 @@
 | 345 | [Lawrence McDaniel](https://github.com/lpm0073) <sub>&#64;lpm0073</sub> | **120** | 35 | <sub>Mexico City</sub> |
 | 346 | [Edgard David Iván Muñoz Chávez](https://github.com/okhosting) <sub>&#64;okhosting</sub> | **120** | 19 | <sub>Mexico</sub> |
 | 347 | [Códigos de Programación](https://github.com/CodigosdeProgramacion) <sub>&#64;CodigosdeProgramacion</sub> | **120** | 13 | <sub>México</sub> |
-| 348 | [Primitivo R. Montero](https://github.com/primitivorm) <sub>&#64;primitivorm</sub> | **119** | 73 | <sub>Mexico DF</sub> |
-| 349 | [Jamal Shahverdiev](https://github.com/jamalshahverdiev) <sub>&#64;jamalshahverdiev</sub> | **118** | 153 | <sub>Mexico</sub> |
+| 348 | [Jamal Shahverdiev](https://github.com/jamalshahverdiev) <sub>&#64;jamalshahverdiev</sub> | **118** | 153 | <sub>Mexico</sub> |
+| 349 | [Primitivo R. Montero](https://github.com/primitivorm) <sub>&#64;primitivorm</sub> | **118** | 73 | <sub>Mexico DF</sub> |
 | 350 | [Alicia Gaona](https://github.com/AliciaGaona) <sub>&#64;AliciaGaona</sub> | **118** | 71 | <sub>México</sub> |
 | 351 | [Julio Cabrera](https://github.com/juliocabrera820) <sub>&#64;juliocabrera820</sub> | **118** | 32 | <sub>Mérida, Yucatán, México</sub> |
 | 352 | [Javier Benek](https://github.com/benek) <sub>&#64;benek</sub> | **118** | 21 | <sub>Querétaro, México.</sub> |
-| 353 | [Carlos Trejo](https://github.com/Carlos8510) <sub>&#64;Carlos8510</sub> | **117** | 3,753 | <sub>Mexico</sub> |
-| 354 | [Tyson L. Swetnam](https://github.com/tyson-swetnam) <sub>&#64;tyson-swetnam</sub> | **117** | 230 | <sub>Albuquerque New Mexico</sub> |
-| 355 | [José Manuel Cota](https://github.com/jmcota) <sub>&#64;jmcota</sub> | **117** | 0 | <sub>Mexico</sub> |
+| 353 | [José Manuel Cota](https://github.com/jmcota) <sub>&#64;jmcota</sub> | **118** | 0 | <sub>Mexico</sub> |
+| 354 | [Carlos Trejo](https://github.com/Carlos8510) <sub>&#64;Carlos8510</sub> | **117** | 3,753 | <sub>Mexico</sub> |
+| 355 | [Tyson L. Swetnam](https://github.com/tyson-swetnam) <sub>&#64;tyson-swetnam</sub> | **117** | 230 | <sub>Albuquerque New Mexico</sub> |
 | 356 | [Samus Gray](https://github.com/samusgray) <sub>&#64;samusgray</sub> | **116** | 110 | <sub>Mexico City, Mexico</sub> |
 | 357 | [Miguel Enriquez](https://github.com/ElderMael) <sub>&#64;ElderMael</sub> | **116** | 109 | <sub>Mexico</sub> |
 | 358 | [Evelia Lorena Coss-Navarrete](https://github.com/EveliaCoss) <sub>&#64;EveliaCoss</sub> | **116** | 85 | <sub>Mexico</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,145 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,164 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

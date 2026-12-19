@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/aub-mind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aub-mind/arabert"><b>aub-mind/arabert</b></a><br><sub>Pre-trained Transformers for Arabic Language Understanding and Generation (Arabic BERT, Arabic GPT2, Arabic ELECTRA)</sub></td>
-<td align="right"><b>743</b></td>
+<td align="right"><b>744</b></td>
 <td align="right">152</td>
 <td>Python</td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/munchy-bytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munchy-bytes/FreeDevCertifications"><b>munchy-bytes/FreeDevCertifications</b></a><br><sub>A list of professional certifications provided at no cost.</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/mozartec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mozartec/capacitor-microphone"><b>mozartec/capacitor-microphone</b></a><br><sub>This Microphone API provides the ability to interact with the microphone and record Audio</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">15</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/brave-chat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brave-chat/brave-chat-server"><b>brave-chat/brave-chat-server</b></a><br><sub>Brave Chat server powered by FastAPI, SQLAlchemy, Redis, SingleStoreDB and friends.</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/john70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/john70/JianshenVideoEditorWeb"><b>john70/JianshenVideoEditorWeb</b></a><br><sub>《剪神》简介：一个跨平台Web（音频/视频）在线剪辑神器！A cross-platform Web (audio/video) online editing artifact!</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/mhasbini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhasbini/gmail_analyzer"><b>mhasbini/gmail&#95;analyzer</b></a><br><sub>Show statistics of your Gmail account</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/callmephil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmephil/SunWellCore"><b>callmephil/SunWellCore</b></a><br><sub>This is lite distribution of SunWellCore. (Sunwell.pl)</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">61</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/mohamadmansourX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamadmansourX/Merge_COCO_FILES"><b>mohamadmansourX/Merge&#95;COCO&#95;FILES</b></a><br><sub>merging coco files</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ChrisRahme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChrisRahme/FYP-Chatbot"><b>ChrisRahme/FYP-Chatbot</b></a><br><sub>WebApp: https://github.com/ChrisRahme/fyp-webapp</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/KABBOUCHI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KABBOUCHI/adonisjs-jobs"><b>KABBOUCHI/adonisjs-jobs</b></a><br><sub>Job processing for AdonisJS</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/mohamadzoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamadzoh/tideorm"><b>mohamadzoh/tideorm</b></a><br><sub>Async ActiveRecord ORM for Rust: your structs are the models, relations are fields, and typed queries catch mistakes at…</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/MoRebaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoRebaie/Sequences-Time-Series-Prediction-in-Tensorflow"><b>MoRebaie/Sequences-Time-Series-Prediction-in-Tensorflow</b></a><br><sub>This Repo includes my work in the Sequences and Time Series course of the Tensorflow in Practice Specialization by deep…</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">28</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/VitoMedlej.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VitoMedlej/free-developer-portfolio-template"><b>VitoMedlej/free-developer-portfolio-template</b></a><br><sub>✨A free awesome personal portfolio template for software engineers to display their projects and skills✨</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">28</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/KhaledSaeed18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhaledSaeed18/node-express-boilerplate"><b>KhaledSaeed18/node-express-boilerplate</b></a><br><sub>Production-ready Express + TypeScript backend boilerplate with clean layered architecture, dependency injection, JWT +…</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">9</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Mahmoud7Osman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmoud7Osman/Burpsuite"><b>Mahmoud7Osman/Burpsuite</b></a><br><sub>Activation For Burpsuite Professional By UNCIA</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">6</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -733,9 +733,9 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 14 | ████████ | 1.1k | #16 <a href="https://github.com/munchy-bytes/FreeDevCertifications">munchy-bytes/FreeDevCertifications</a> |
-| Python | 12 | ██████▉ | 5.7k | #1 <a href="https://github.com/anasty17/mirror-leech-telegram-bot">anasty17/mirror-leech-telegram-bot</a> |
-| No language detected | 9 | █████▏ | 3.1k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
+| Python | 13 | ███████▍ | 5.8k | #1 <a href="https://github.com/anasty17/mirror-leech-telegram-bot">anasty17/mirror-leech-telegram-bot</a> |
 | TypeScript | 9 | █████▏ | 1.3k | #4 <a href="https://github.com/KABBOUCHI/vue-tippy">KABBOUCHI/vue-tippy</a> |
+| No language detected | 8 | ████▋ | 3.0k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
 | C++ | 7 | ████ | 688 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
 | PHP | 6 | ███▍ | 849 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▉ | 335 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
@@ -765,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 37 stars; 150 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- 83 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

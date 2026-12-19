@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 474</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 476</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/sibylassana95"><img src="https://avatars.githubusercontent.com/u/103085452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sibylassana95"><b>Lassana siby</b></a><br><sub>&#64;sibylassana95</sub></td>
 <td align="right"><b>119</b></td>
-<td align="right">285</td>
+<td align="right">286</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>473</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>473</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MR.json">JSON</a>
 
 </div>
 
@@ -737,7 +737,7 @@
 | 103 | [Ousmane Gueye](https://github.com/OusmaneGueye4993) <sub>&#64;OusmaneGueye4993</sub> | **5** | 12 | <sub>Nouakchott - Nouadhibou -Maurit…</sub> |
 | 104 | [Mohamed MOHAMED SALEM](https://github.com/MohamedSalem32) <sub>&#64;MohamedSalem32</sub> | **5** | 11 | <sub>Nouakchott, Mauritania</sub> |
 | 105 | [Mohamed Ahmedou](https://github.com/mohamed-ahmedou) <sub>&#64;mohamed-ahmedou</sub> | **5** | 9 | <sub>Nouckchott-Mauritania</sub> |
-| 106 | [someone](https://github.com/manocmr) <sub>&#64;manocmr</sub> | **5** | 6 | <sub>Mauritania</sub> |
+| 106 | [someone](https://github.com/manocmr) <sub>&#64;manocmr</sub> | **5** | 7 | <sub>Mauritania</sub> |
 | 107 | [YUSI](https://github.com/yusi-wr) <sub>&#64;yusi-wr</sub> | **5** | 5 | <sub>Africa/Mauritania</sub> |
 | 108 | [Fatimata Abdarrahmane Dia](https://github.com/fatimata-ad) <sub>&#64;fatimata-ad</sub> | **5** | 4 | <sub>Nouakchott, Mauritania</sub> |
 | 109 | [Mohamed Jiyed](https://github.com/NejmiSidaty) <sub>&#64;NejmiSidaty</sub> | **5** | 4 | <sub>Nouakchott, Mauritania</sub> |
@@ -1145,7 +1145,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 473 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 80 of 104 in round 1.
+- **Location discovery:** term 83 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

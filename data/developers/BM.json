@@ -204,9 +204,9 @@
   {"rank":195,"id":"MDQ6VXNlcjI2NTI3NDU3","login":"Sirquinton","name":"Jordan","url":"https://github.com/Sirquinton","avatarUrl":"https://avatars.githubusercontent.com/u/26527457?s=80&v=4","followers":0,"publicRepos":1,"location":"Bermuda Triangle","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":196,"id":"MDQ6VXNlcjI5NDk1OTUy","login":"SkidBurn","name":"Aubert Hadaway","url":"https://github.com/SkidBurn","avatarUrl":"https://avatars.githubusercontent.com/u/29495952?s=80&v=4","followers":0,"publicRepos":1,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":197,"id":"U_kgDOBYXN4Q","login":"Sparo54","name":"Sparo","url":"https://github.com/Sparo54","avatarUrl":"https://avatars.githubusercontent.com/u/92655073?s=80&v=4","followers":0,"publicRepos":1,"location":"Bermuda Triangle","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
-  {"rank":198,"id":"MDQ6VXNlcjY4MTEwMDI5","login":"stephansjdw","name":"Mr SJD","url":"https://github.com/stephansjdw","avatarUrl":"https://avatars.githubusercontent.com/u/68110029?s=80&v=4","followers":0,"publicRepos":1,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
-  {"rank":199,"id":"MDQ6VXNlcjYxMTMxNTY4","login":"steventoews","name":null,"url":"https://github.com/steventoews","avatarUrl":"https://avatars.githubusercontent.com/u/61131568?s=80&v=4","followers":0,"publicRepos":1,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
-  {"rank":200,"id":"MDQ6VXNlcjMwNjYxMDQ4","login":"ThadMurdoch","name":"Thaddeus Murdoch","url":"https://github.com/ThadMurdoch","avatarUrl":"https://avatars.githubusercontent.com/u/30661048?s=80&v=4","followers":0,"publicRepos":1,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
+  {"rank":198,"id":"MDQ6VXNlcjY4MTEwMDI5","login":"stephansjdw","name":"Mr SJD","url":"https://github.com/stephansjdw","avatarUrl":"https://avatars.githubusercontent.com/u/68110029?s=80&v=4","followers":0,"publicRepos":1,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
+  {"rank":199,"id":"MDQ6VXNlcjYxMTMxNTY4","login":"steventoews","name":null,"url":"https://github.com/steventoews","avatarUrl":"https://avatars.githubusercontent.com/u/61131568?s=80&v=4","followers":0,"publicRepos":1,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
+  {"rank":200,"id":"MDQ6VXNlcjMwNjYxMDQ4","login":"ThadMurdoch","name":"Thaddeus Murdoch","url":"https://github.com/ThadMurdoch","avatarUrl":"https://avatars.githubusercontent.com/u/30661048?s=80&v=4","followers":0,"publicRepos":1,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":201,"id":"MDQ6VXNlcjM0NzAxNzky","login":"velocityledger","name":"Velocity Ledger Technology","url":"https://github.com/velocityledger","avatarUrl":"https://avatars.githubusercontent.com/u/34701792?s=80&v=4","followers":0,"publicRepos":1,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":202,"id":"U_kgDOCMJTOw","login":"1V4N69","name":"1V4N69","url":"https://github.com/1V4N69","avatarUrl":"https://avatars.githubusercontent.com/u/146953019?s=80&v=4","followers":0,"publicRepos":0,"location":"Bermuda trekanten","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":203,"id":"MDQ6VXNlcjQ2NzYxMDM3","login":"abutterworth-fm","name":"Andrew F Butterworth","url":"https://github.com/abutterworth-fm","avatarUrl":"https://avatars.githubusercontent.com/u/46761037?s=80&v=4","followers":0,"publicRepos":0,"location":"Hamimlton, Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
@@ -283,8 +283,8 @@
   {"rank":274,"id":"MDQ6VXNlcjgwNDI0NTg4","login":"WarwickCapital","name":null,"url":"https://github.com/WarwickCapital","avatarUrl":"https://avatars.githubusercontent.com/u/80424588?s=80&v=4","followers":0,"publicRepos":0,"location":"The Swan Building, 26 Victoria St., Hamilton HM12, Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":275,"id":"U_kgDOCifbvQ","login":"WhimTheRaven","name":"WhimTheRaven","url":"https://github.com/WhimTheRaven","avatarUrl":"https://avatars.githubusercontent.com/u/170384317?s=80&v=4","followers":0,"publicRepos":0,"location":"bermuda triangle","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "097a496d7f0c8efe",
-"updatedAt": "2026-12-19T17:40:08.253Z",
-"verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-19T17:40:08.253Z"
+"contentHash": "a78d64dcfda8587e",
+"updatedAt": "2026-12-19T20:53:19.497Z",
+"verifiedOn": "2026-12-13",
+"generatedAt": "2026-12-19T20:53:19.497Z"
 }

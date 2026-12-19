@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 547</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -326,14 +326,14 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/hemantapkh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hemantapkh/PyBirthdayWish"><b>hemantapkh/PyBirthdayWish</b></a><br><sub>🎈🎁 Wish your loved one a warm Happy Birthday in a pythonic way inside a terminal.</sub></td>
-<td align="right"><b>343</b></td>
+<td align="right"><b>344</b></td>
 <td align="right">237</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/S4NKALP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S4NKALP/Modus"><b>S4NKALP/Modus</b></a><br><sub>A modular and extensible shell for Hyprland, written on Fabric.</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>342</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/prajwalch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prajwalch/yazap"><b>prajwalch/yazap</b></a><br><sub>🔧 The ultimate Zig library for seamless command line argument parsing.</sub></td>
 <td align="right"><b>207</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td>Zig</td>
 </tr>
 <tr>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/chamanbravo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chamanbravo/upstat"><b>chamanbravo/upstat</b></a><br><sub>🟢 a simple open-source, self-hosted status monitoring tool</sub></td>
 <td align="right"><b>199</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>

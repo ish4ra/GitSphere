@@ -941,18 +941,18 @@
 | 105 | [Isselkou Sedigh](https://github.com/isselkou-sedigh) <sub>&#64;isselkou-sedigh</sub> | **29** | 27 | 0 | 0 | 0 |
 | 106 | [Mohamed El Moctar Aloueimine](https://github.com/medsidatt) <sub>&#64;medsidatt</sub> | **29** | 13 | 14 | 0 | 0 |
 | 107 | [Ehya-Ag](https://github.com/Ehya-Ag) <sub>&#64;Ehya-Ag</sub> | **28** | 23 | 0 | 0 | 0 |
-| 108 | [MohamedenMohammedzein](https://github.com/mohamedenmohammedzein-ship-it) <sub>&#64;mohamedenmohammedzein-ship-it</sub> | **28** | 19 | 0 | 0 | 0 |
-| 109 | [محمد عبد](https://github.com/danabja-spec) <sub>&#64;danabja-spec</sub> | **28** | 19 | 1 | 0 | 0 |
-| 110 | [Aicha el Atigh](https://github.com/striving-16) <sub>&#64;striving-16</sub> | **26** | 22 | 0 | 0 | 0 |
-| 111 | [Mohamed Ahmed](https://github.com/MohamedAhmeddiye) <sub>&#64;MohamedAhmeddiye</sub> | **26** | 11 | 0 | 0 | 0 |
-| 112 | [Lala Aicha El Vadel](https://github.com/leloufadel) <sub>&#64;leloufadel</sub> | **25** | 23 | 0 | 0 | 0 |
-| 113 | [Kamaranka kawou](https://github.com/24606-eng) <sub>&#64;24606-eng</sub> | **25** | 19 | 0 | 0 | 0 |
-| 114 | [MMJ](https://github.com/medmjoud) <sub>&#64;medmjoud</sub> | **24** | 22 | 0 | 0 | 0 |
-| 115 | [Abdel Kader Maguiraga](https://github.com/Kader198) <sub>&#64;Kader198</sub> | **24** | 21 | 0 | 0 | 0 |
-| 116 | [Fall-Brahim](https://github.com/Fall-Brahim) <sub>&#64;Fall-Brahim</sub> | **24** | 19 | 0 | 0 | 1 |
-| 117 | [Aminatou](https://github.com/Mn2268) <sub>&#64;Mn2268</sub> | **24** | 17 | 0 | 0 | 0 |
-| 118 | [MED Habib](https://github.com/medabdellahihabib) <sub>&#64;medabdellahihabib</sub> | **23** | 21 | 0 | 0 | 0 |
-| 119 | [someone](https://github.com/manocmr) <sub>&#64;manocmr</sub> | **23** | 17 | 0 | 0 | 0 |
+| 108 | [someone](https://github.com/manocmr) <sub>&#64;manocmr</sub> | **28** | 21 | 0 | 0 | 0 |
+| 109 | [MohamedenMohammedzein](https://github.com/mohamedenmohammedzein-ship-it) <sub>&#64;mohamedenmohammedzein-ship-it</sub> | **28** | 19 | 0 | 0 | 0 |
+| 110 | [محمد عبد](https://github.com/danabja-spec) <sub>&#64;danabja-spec</sub> | **28** | 19 | 1 | 0 | 0 |
+| 111 | [Aicha el Atigh](https://github.com/striving-16) <sub>&#64;striving-16</sub> | **26** | 22 | 0 | 0 | 0 |
+| 112 | [Mohamed Ahmed](https://github.com/MohamedAhmeddiye) <sub>&#64;MohamedAhmeddiye</sub> | **26** | 11 | 0 | 0 | 0 |
+| 113 | [Lala Aicha El Vadel](https://github.com/leloufadel) <sub>&#64;leloufadel</sub> | **25** | 23 | 0 | 0 | 0 |
+| 114 | [Kamaranka kawou](https://github.com/24606-eng) <sub>&#64;24606-eng</sub> | **25** | 19 | 0 | 0 | 0 |
+| 115 | [MMJ](https://github.com/medmjoud) <sub>&#64;medmjoud</sub> | **24** | 22 | 0 | 0 | 0 |
+| 116 | [Abdel Kader Maguiraga](https://github.com/Kader198) <sub>&#64;Kader198</sub> | **24** | 21 | 0 | 0 | 0 |
+| 117 | [Fall-Brahim](https://github.com/Fall-Brahim) <sub>&#64;Fall-Brahim</sub> | **24** | 19 | 0 | 0 | 1 |
+| 118 | [Aminatou](https://github.com/Mn2268) <sub>&#64;Mn2268</sub> | **24** | 17 | 0 | 0 | 0 |
+| 119 | [MED Habib](https://github.com/medabdellahihabib) <sub>&#64;medabdellahihabib</sub> | **23** | 21 | 0 | 0 | 0 |
 | 120 | [Djariata SOW](https://github.com/djaryatasow2) <sub>&#64;djaryatasow2</sub> | **23** | 17 | 1 | 0 | 0 |
 | 121 | [Cheikh Gaoussou](https://github.com/Chico-geo) <sub>&#64;Chico-geo</sub> | **23** | 15 | 2 | 0 | 0 |
 | 122 | [Ismail DIOP](https://github.com/tafirka) <sub>&#64;tafirka</sub> | **22** | 21 | 0 | 0 | 0 |
@@ -1167,7 +1167,7 @@
 - **Measured:** 473 of 473 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 80 of 104 in round 1.
+- **Location discovery:** term 83 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

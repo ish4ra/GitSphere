@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 471</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 474</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -199,24 +199,24 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/daboujohan-hub"><img src="https://avatars.githubusercontent.com/u/243510535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daboujohan-hub"><b>Diomandé Abou johan</b></a><br><sub>&#64;daboujohan-hub</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">43</td>
+<td><sub>San Pedro, Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/Shadracthechosenone"><img src="https://avatars.githubusercontent.com/u/136488113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shadracthechosenone"><b>Shadrac</b></a><br><sub>&#64;Shadracthechosenone</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">13</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/eaedk"><img src="https://avatars.githubusercontent.com/u/28601730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eaedk"><b>Emmanuel KOUPOH</b></a><br><sub>&#64;eaedk</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">151</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/daboujohan-hub"><img src="https://avatars.githubusercontent.com/u/243510535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daboujohan-hub"><b>Diomandé Abou johan</b></a><br><sub>&#64;daboujohan-hub</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">43</td>
-<td><sub>San Pedro, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

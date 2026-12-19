@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GW.json">JSON</a>
 
 </div>
 
@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/baldeinfamara10-droid"><img src="https://avatars.githubusercontent.com/u/261684557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baldeinfamara10-droid"><b>Infamara bruxo07</b></a><br><sub>&#64;baldeinfamara10-droid · 0 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/gilgilberto31"><img src="https://avatars.githubusercontent.com/u/52712977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gilgilberto31"><b>Gilberto Gil</b></a><br><sub>&#64;gilgilberto31 · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -115,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/snrpato"><img src="https://avatars.githubusercontent.com/u/35657683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snrpato"><b>PA Mensah</b></a><br><sub>&#64;snrpato · 103 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -124,22 +133,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/mamadudarame"><img src="https://avatars.githubusercontent.com/u/39845955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamadudarame"><b>Mamadu Darame</b></a><br><sub>&#64;mamadudarame · 1 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/baldeinfamara10-droid"><img src="https://avatars.githubusercontent.com/u/261684557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baldeinfamara10-droid"><b>Infamara bruxo07</b></a><br><sub>&#64;baldeinfamara10-droid · 0 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -252,7 +252,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Atchutchi B Ferreira](https://github.com/atchutchi) <sub>&#64;atchutchi</sub> | **5** | #1 |
-| 🥈 | [Mamadu Darame](https://github.com/mamadudarame) <sub>&#64;mamadudarame</sub> | **1** | #12 |
+| 🥈 | [Mamadu Darame](https://github.com/mamadudarame) <sub>&#64;mamadudarame</sub> | **1** | #13 |
 
 </details>
 

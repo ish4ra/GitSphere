@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 473</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 475</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/m2l33k"><img src="https://avatars.githubusercontent.com/u/147231338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m2l33k"><b>malek aziz hassayoun</b></a><br><sub>&#64;m2l33k</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">26</td>
 <td><sub>TUNISIA , ELGHEZALA</sub></td>
 </tr>
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/guerbejhamdi"><img src="https://avatars.githubusercontent.com/u/60189133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guerbejhamdi"><b>Hamdi Guerbej</b></a><br><sub>&#64;guerbejhamdi</sub></td>
-<td align="right"><b>213</b></td>
-<td align="right">26</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/ChaoukiBayoudhi"><img src="https://avatars.githubusercontent.com/u/41877049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChaoukiBayoudhi"><b>Chaouki Bayoudhi</b></a><br><sub>&#64;ChaoukiBayoudhi</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">277</td>
 <td><sub>Tunisia - Tunis</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/guerbejhamdi"><img src="https://avatars.githubusercontent.com/u/60189133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guerbejhamdi"><b>Hamdi Guerbej</b></a><br><sub>&#64;guerbejhamdi</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">26</td>
+<td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -556,17 +556,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/Ahmed-Tombari"><img src="https://avatars.githubusercontent.com/u/108124844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed-Tombari"><b>Ahmed TOMBARI</b></a><br><sub>&#64;Ahmed-Tombari</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">28</td>
+<td><sub>Ariana Ville, Gouvernorat Ariana, Tunisie</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/omarabid"><img src="https://avatars.githubusercontent.com/u/909237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarabid"><b>Abid Omar</b></a><br><sub>&#64;omarabid</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">49</td>
 <td><sub>Tunis, Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/Ahmed-Tombari"><img src="https://avatars.githubusercontent.com/u/108124844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed-Tombari"><b>Ahmed TOMBARI</b></a><br><sub>&#64;Ahmed-Tombari</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">28</td>
-<td><sub>Ariana Ville, Gouvernorat Ariana, Tunisie</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>

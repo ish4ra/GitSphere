@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
+| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 590</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/pi0"><img src="https://avatars.githubusercontent.com/u/5158436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pi0"><b>Pooya Parsa</b></a><br><sub>&#64;pi0</sub></td>
-<td align="right"><b>5,344</b></td>
+<td align="right"><b>5,345</b></td>
 <td align="right">437</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/can1357"><img src="https://avatars.githubusercontent.com/u/11807264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/can1357"><b>Can Bölük</b></a><br><sub>&#64;can1357</sub></td>
-<td align="right"><b>4,029</b></td>
+<td align="right"><b>4,030</b></td>
 <td align="right">75</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/soxoj"><img src="https://avatars.githubusercontent.com/u/31013580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soxoj"><b>Soxoj</b></a><br><sub>&#64;soxoj</sub></td>
-<td align="right"><b>2,451</b></td>
+<td align="right"><b>2,452</b></td>
 <td align="right">116</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/jfversluis"><img src="https://avatars.githubusercontent.com/u/939291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jfversluis"><b>Gerald Versluis</b></a><br><sub>&#64;jfversluis</sub></td>
-<td align="right"><b>1,947</b></td>
+<td align="right"><b>1,946</b></td>
 <td align="right">437</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/JerBouma"><img src="https://avatars.githubusercontent.com/u/46355364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerBouma"><b>Jeroen Bouma</b></a><br><sub>&#64;JerBouma</sub></td>
-<td align="right"><b>1,594</b></td>
+<td align="right"><b>1,595</b></td>
 <td align="right">15</td>
 <td><sub>Utrecht, The Netherlands</sub></td>
 </tr>
@@ -1180,10 +1180,10 @@
 | 530 | [Gordon](https://github.com/HayesGordon) <sub>&#64;HayesGordon</sub> | **243** | 27 | <sub>Netherlands</sub> |
 | 531 | [Jankees van Woezik](https://github.com/jankeesvw) <sub>&#64;jankeesvw</sub> | **242** | 108 | <sub>Netherlands</sub> |
 | 532 | [Qyriad](https://github.com/Qyriad) <sub>&#64;Qyriad</sub> | **242** | 94 | <sub>Netherlands</sub> |
-| 533 | [Dennis Kaarsemaker](https://github.com/seveas) <sub>&#64;seveas</sub> | **241** | 84 | <sub>Lelystad</sub> |
-| 534 | [Reza Shalbaf Zadeh](https://github.com/ShalbafZadeh) <sub>&#64;ShalbafZadeh</sub> | **241** | 29 | <sub>Amsterdam, The Netherlands</sub> |
-| 535 | [Mitchel](https://github.com/MitchelSt) <sub>&#64;MitchelSt</sub> | **241** | 24 | <sub>the Netherlands</sub> |
-| 536 | [Mohammed1500052](https://github.com/Mohammed1500052) <sub>&#64;Mohammed1500052</sub> | **241** | 6 | <sub>Netherlands</sub> |
+| 533 | [Reza Shalbaf Zadeh](https://github.com/ShalbafZadeh) <sub>&#64;ShalbafZadeh</sub> | **241** | 29 | <sub>Amsterdam, The Netherlands</sub> |
+| 534 | [Mitchel](https://github.com/MitchelSt) <sub>&#64;MitchelSt</sub> | **241** | 24 | <sub>the Netherlands</sub> |
+| 535 | [Mohammed1500052](https://github.com/Mohammed1500052) <sub>&#64;Mohammed1500052</sub> | **241** | 6 | <sub>Netherlands</sub> |
+| 536 | [Dennis Kaarsemaker](https://github.com/seveas) <sub>&#64;seveas</sub> | **240** | 84 | <sub>Lelystad</sub> |
 | 537 | [Jeffrey Lanters](https://github.com/jeffreylanters) <sub>&#64;jeffreylanters</sub> | **239** | 15 | <sub>Eindhoven NB, The Netherlands</sub> |
 | 538 | [Thom Wiggers](https://github.com/thomwiggers) <sub>&#64;thomwiggers</sub> | **238** | 182 | <sub>The Netherlands</sub> |
 | 539 | [Sven Luijten](https://github.com/svenluijten) <sub>&#64;svenluijten</sub> | **238** | 71 | <sub>The Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,199 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,220 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

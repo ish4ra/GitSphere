@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../comoros.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 53</sub> | <a href="../contributors/comoros.md">🔥<br><sub>Contributors</sub><br><sub>🟡 23</sub></a> |
+| <a href="../comoros.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 52</sub> | <a href="../contributors/comoros.md">🔥<br><sub>Contributors</sub><br><sub>🟢 22</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>53</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;35 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;35 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KM.json">JSON</a>
 
 </div>
 
@@ -213,181 +213,174 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/jVasiliou796"><img src="https://avatars.githubusercontent.com/u/330789456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jVasiliou796"><b>Julia Portillo</b></a><br><sub>&#64;jVasiliou796</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Nueva Comoras</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/Kaissanes"><img src="https://avatars.githubusercontent.com/u/193379985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaissanes"><b>Kaissane Said</b></a><br><sub>&#64;Kaissanes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>comores</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/m-abz"><img src="https://avatars.githubusercontent.com/u/159437113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-abz"><b>AbZ M.</b></a><br><sub>&#64;m-abz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/mymouzioini"><img src="https://avatars.githubusercontent.com/u/27345899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mymouzioini"><b>mymouzioini</b></a><br><sub>&#64;mymouzioini</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Comores</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/NizarMouridi"><img src="https://avatars.githubusercontent.com/u/209629779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NizarMouridi"><b>NizarMouridi</b></a><br><sub>&#64;NizarMouridi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Comores</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/sarredrissa-dev"><img src="https://avatars.githubusercontent.com/u/258446367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarredrissa-dev"><b>Edrissa Sarr</b></a><br><sub>&#64;sarredrissa-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Comoros Islands</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/state321Herobrine000000"><img src="https://avatars.githubusercontent.com/u/154684459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/state321Herobrine000000"><b>state321Herobrine000000</b></a><br><sub>&#64;state321Herobrine000000</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/ANADEN-KM"><img src="https://avatars.githubusercontent.com/u/176988742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ANADEN-KM"><b>Agence Nationale de Développement du Numérique - Comores</b></a><br><sub>&#64;ANADEN-KM</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Moroni, Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/azzhyinc-cloud"><img src="https://avatars.githubusercontent.com/u/252213684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azzhyinc-cloud"><b>AZZHY SAS</b></a><br><sub>&#64;azzhyinc-cloud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/BEEComores"><img src="https://avatars.githubusercontent.com/u/109249852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEEComores"><b>Bureau d&#39;Études Environnementales des Comores</b></a><br><sub>&#64;BEEComores</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Comores</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/daoud269"><img src="https://avatars.githubusercontent.com/u/108516005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daoud269"><b>Daoud Maoulida</b></a><br><sub>&#64;daoud269</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Comores</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Darknahayane"><img src="https://avatars.githubusercontent.com/u/24317408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darknahayane"><b>Darknahayane</b></a><br><sub>&#64;Darknahayane</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/demzex5"><img src="https://avatars.githubusercontent.com/u/196761051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demzex5"><b>mlambavou</b></a><br><sub>&#64;demzex5</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/hassanidjaloud"><img src="https://avatars.githubusercontent.com/u/60346325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassanidjaloud"><b>HDNINETYFOUR</b></a><br><sub>&#64;hassanidjaloud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Moroni/Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/recode269"><img src="https://avatars.githubusercontent.com/u/181147692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/recode269"><b>Yassire Daniel Allaoui</b></a><br><sub>&#64;recode269</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>comores moroni</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Schams-blip"><img src="https://avatars.githubusercontent.com/u/209396752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Schams-blip"><b>Chamime</b></a><br><sub>&#64;Schams-blip</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Ouani Anjouan Comore</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/adminnextcomtech"><img src="https://avatars.githubusercontent.com/u/316945747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adminnextcomtech"><b>Inoussa Youssouf</b></a><br><sub>&#64;adminnextcomtech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Comores</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/black-x"><img src="https://avatars.githubusercontent.com/u/36209346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/black-x"><b>ben6</b></a><br><sub>&#64;black-x</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>comores</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/cccommon17"><img src="https://avatars.githubusercontent.com/u/161036913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cccommon17"><b>Carl Carpenter</b></a><br><sub>&#64;cccommon17</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/difoua"><img src="https://avatars.githubusercontent.com/u/76606733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/difoua"><b>Fouad IBRAHIM</b></a><br><sub>&#64;difoua</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/Faouzidine-Houdhaifi"><img src="https://avatars.githubusercontent.com/u/315624599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faouzidine-Houdhaifi"><b>Faouzidine Houdhaifi</b></a><br><sub>&#64;Faouzidine-Houdhaifi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Comores, Moroni</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/geoffintelligence-byte"><img src="https://avatars.githubusercontent.com/u/249107883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geoffintelligence-byte"><b>MyNameIsGeoff</b></a><br><sub>&#64;geoffintelligence-byte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Comores</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/hdninetyfour"><img src="https://avatars.githubusercontent.com/u/152382750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hdninetyfour"><b>HASSANI DJALOUD</b></a><br><sub>&#64;hdninetyfour</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Moroni, Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/kaderb"><img src="https://avatars.githubusercontent.com/u/6330125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaderb"><b>Kader Irchad Barry</b></a><br><sub>&#64;kaderb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Moroni, Comoros Islands</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/NovaKom-startup"><img src="https://avatars.githubusercontent.com/u/283351938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NovaKom-startup"><b>NovaKom</b></a><br><sub>&#64;NovaKom-startup</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Moroni, Comores</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/shakur0078"><img src="https://avatars.githubusercontent.com/u/226011786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakur0078"><b>MD. Abdus Shakur</b></a><br><sub>&#64;shakur0078</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -414,10 +407,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
-- Organizations are excluded. 53 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 86 of 88 in round 1.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
+- Organizations are excluded. 52 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** round completed 19 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

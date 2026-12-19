@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
 
 </div>
 
@@ -62,6 +62,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/masalaempire"><img src="https://avatars.githubusercontent.com/u/135567944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masalaempire"><b>SimonLM</b></a><br><sub>&#64;masalaempire · 2 followers</sub></td>
+<td align="right"><b>298</b></td>
+<td align="right">256</td>
+<td align="right">28</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/WingWR"><img src="https://avatars.githubusercontent.com/u/181842210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WingWR"><b>WingWR</b></a><br><sub>&#64;WingWR · 6 followers</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">225</td>
@@ -70,19 +79,10 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">6</td>
-<td><a href="https://github.com/masalaempire"><img src="https://avatars.githubusercontent.com/u/135567944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masalaempire"><b>SimonLM</b></a><br><sub>&#64;masalaempire · 2 followers</sub></td>
-<td align="right"><b>274</b></td>
-<td align="right">237</td>
-<td align="right">23</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Pocket-sys32"><img src="https://avatars.githubusercontent.com/u/78187710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pocket-sys32"><b>Manraj Thandi</b></a><br><sub>&#64;Pocket-sys32 · 9 followers</sub></td>
-<td align="right"><b>263</b></td>
-<td align="right">232</td>
+<td><a href="https://github.com/Pocket-sys32"><img src="https://avatars.githubusercontent.com/u/78187710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pocket-sys32"><b>Manraj Thandi</b></a><br><sub>&#64;Pocket-sys32 · 10 followers</sub></td>
+<td align="right"><b>264</b></td>
+<td align="right">233</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -504,9 +504,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **209** | #1 |
 | 🥈 | [Filze](https://github.com/filzehoka) <sub>&#64;filzehoka</sub> | **73** | #2 |
-| 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **60** | #5 |
-| 4 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **25** | #8 |
-| 5 | [SimonLM](https://github.com/masalaempire) <sub>&#64;masalaempire</sub> | **23** | #6 |
+| 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **60** | #6 |
+| 4 | [SimonLM](https://github.com/masalaempire) <sub>&#64;masalaempire</sub> | **28** | #5 |
+| 5 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **25** | #8 |
 | 6 | [Brede Jørgensen](https://github.com/MiniScoob) <sub>&#64;MiniScoob</sub> | **17** | #21 |
 | 7 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **13** | #15 |
 | 8 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **11** | #7 |
@@ -522,7 +522,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **60** | #1 |
 | 🥈 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **8** | #15 |
-| 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **2** | #5 |
+| 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **2** | #6 |
 | 4 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **1** | #8 |
 
 </details>
@@ -537,7 +537,7 @@
 | 🥉 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **9** | #1 |
 | 4 | [Daniel Estévez-Barcia](https://github.com/DaniEstevezBarcia) <sub>&#64;DaniEstevezBarcia</sub> | **6** | #32 |
 | 5 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **5** | #9 |
-| 6 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **4** | #5 |
+| 6 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **4** | #6 |
 | 7 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **2** | #7 |
 | 8 | [Filze](https://github.com/filzehoka) <sub>&#64;filzehoka</sub> | **1** | #2 |
 | 9 | [ibdj](https://github.com/ibdj) <sub>&#64;ibdj</sub> | **1** | #3 |

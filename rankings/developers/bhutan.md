@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>790</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>790</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BT.json">JSON</a>
 
 </div>
 
@@ -746,8 +746,8 @@
 | 112 | [Jigme Tenzin Chogyel](https://github.com/JigmeTenzinChogyel) <sub>&#64;JigmeTenzinChogyel</sub> | **4** | 26 | <sub>Thimphu, Bhutan</sub> |
 | 113 | [Thukten Dendup](https://github.com/thukten) <sub>&#64;thukten</sub> | **4** | 25 | <sub>Thimphu</sub> |
 | 114 | [Jigme Phuntsho Wangyel](https://github.com/JigmePwangyel) <sub>&#64;JigmePwangyel</sub> | **4** | 21 | <sub>Bhutan</sub> |
-| 115 | [Dorji Tshering](https://github.com/dorji-tshering) <sub>&#64;dorji-tshering</sub> | **4** | 17 | <sub>Thimphu, Bhutan</sub> |
-| 116 | [Choedra Gyamtsho](https://github.com/Choedra) <sub>&#64;Choedra</sub> | **4** | 15 | <sub>Chubachu, Thimphu</sub> |
+| 115 | [Choedra Gyamtsho](https://github.com/Choedra) <sub>&#64;Choedra</sub> | **4** | 18 | <sub>Chubachu, Thimphu</sub> |
+| 116 | [Dorji Tshering](https://github.com/dorji-tshering) <sub>&#64;dorji-tshering</sub> | **4** | 17 | <sub>Thimphu, Bhutan</sub> |
 | 117 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **4** | 14 | <sub>Thimphu, Bhutan</sub> |
 | 118 | [Sonam Wangchuk](https://github.com/SonamWangchuk77jr) <sub>&#64;SonamWangchuk77jr</sub> | **4** | 9 | <sub>Thimphu</sub> |
 | 119 | [Budha Kumar Rai](https://github.com/Buddhaa97) <sub>&#64;Buddhaa97</sub> | **4** | 8 | <sub>Bhutan</sub> |

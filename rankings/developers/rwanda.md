@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RW.json">JSON</a>
 
 </div>
 
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">16</td>
+<td><sub>rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/rukundo-kevin"><img src="https://avatars.githubusercontent.com/u/38954786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rukundo-kevin"><b>Rukundo Kevin</b></a><br><sub>&#64;rukundo-kevin</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">21</td>
 <td><sub>Kigali, Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">16</td>
-<td><sub>rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -682,30 +682,30 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/aimemalaika"><img src="https://avatars.githubusercontent.com/u/28307960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimemalaika"><b>Aime Malaika</b></a><br><sub>&#64;aimemalaika</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">116</td>
-<td><sub>Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/manziosee"><img src="https://avatars.githubusercontent.com/u/85952735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manziosee"><b>manzi osee</b></a><br><sub>&#64;manziosee</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">109</td>
 <td><sub>Kigali,Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/itsgratien"><img src="https://avatars.githubusercontent.com/u/27460888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsgratien"><b>gratien</b></a><br><sub>&#64;itsgratien</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">74</td>
 <td><sub>Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Chiki-tella"><img src="https://avatars.githubusercontent.com/u/182369638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chiki-tella"><b>Christella Munezero Impano</b></a><br><sub>&#64;Chiki-tella</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">44</td>
+<td><sub>Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/aimemalaika"><img src="https://avatars.githubusercontent.com/u/28307960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimemalaika"><b>Aime Malaika</b></a><br><sub>&#64;aimemalaika</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">116</td>
 <td><sub>Rwanda</sub></td>
 </tr>
 <tr>
@@ -739,8 +739,8 @@
 | 105 | [SAUVÉ Jean-Luc](https://github.com/SauveJeanLuc) <sub>&#64;SauveJeanLuc</sub> | **82** | 115 | <sub>Rwanda</sub> |
 | 106 | [Elie Mugenzi](https://github.com/eliemugenzi) <sub>&#64;eliemugenzi</sub> | **81** | 67 | <sub>Rwanda,Kigali</sub> |
 | 107 | [mukunzidd](https://github.com/mukunzidd) <sub>&#64;mukunzidd</sub> | **80** | 173 | <sub>Kigali, Rwanda</sub> |
-| 108 | [Mahinga Rodin](https://github.com/mahingaRodin) <sub>&#64;mahingaRodin</sub> | **80** | 99 | <sub>Kigali , Rwanda</sub> |
-| 109 | [Mukama Steven](https://github.com/stevenmukama) <sub>&#64;stevenmukama</sub> | **79** | 121 | <sub>Rwanda</sub> |
+| 108 | [Mukama Steven](https://github.com/stevenmukama) <sub>&#64;stevenmukama</sub> | **80** | 122 | <sub>Rwanda</sub> |
+| 109 | [Mahinga Rodin](https://github.com/mahingaRodin) <sub>&#64;mahingaRodin</sub> | **80** | 99 | <sub>Kigali , Rwanda</sub> |
 | 110 | [MUGISHA Thicien](https://github.com/thicien) <sub>&#64;thicien</sub> | **79** | 47 | <sub>Kigali, Rwanda</sub> |
 | 111 | [Musangamfura Emmanuel](https://github.com/musangamfure) <sub>&#64;musangamfure</sub> | **78** | 160 | <sub>Rwanda</sub> |
 | 112 | [Dieudonne DUSHIME](https://github.com/duxdudu) <sub>&#64;duxdudu</sub> | **78** | 50 | <sub>kigal-rwanda</sub> |

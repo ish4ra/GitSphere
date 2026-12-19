@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 489</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,66 +542,66 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/coded-streams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coded-streams/strlabstudio"><b>coded-streams/strlabstudio</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/kelvindecosta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelvindecosta/tubby"><b>kelvindecosta/tubby</b></a><br><sub>:house&#95;with&#95;garden: A utility for the Genshin Impact Housing system</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/WDI-SEA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WDI-SEA/express-project-organizer"><b>WDI-SEA/express-project-organizer</b></a><br><sub>&#91;express, node, sql&#93;</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">400</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/WDI-SEA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WDI-SEA/link-shortener"><b>WDI-SEA/link-shortener</b></a><br><sub>Create an Express app to shorten links &#91;express&#93;</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">116</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/mansourcodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mansourcodes/country-databases"><b>mansourcodes/country-databases</b></a><br><sub>Country Names / Phone Codes / Currency Codes</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">29</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/waelisa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waelisa/Transmission-seedbox"><b>waelisa/Transmission-seedbox</b></a><br><sub>Install script for Transmission seedbox</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/imcr1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imcr1/TiktokDL-APP"><b>imcr1/TiktokDL-APP</b></a><br><sub>A modern and user-friendly Flutter application that allows you to download TikTok videos without watermark. Built with…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/iret33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iret33/inkscape-pen-fill"><b>iret33/inkscape-pen-fill</b></a><br><sub>Inkscape extension that fills closed shapes with concentric or spiral inset paths for pen plotters. Pen-size aware, smo…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/AHMED-ABDULLA-BH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHMED-ABDULLA-BH/nawaos"><b>AHMED-ABDULLA-BH/nawaos</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/coded-streams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coded-streams/strlabstudio"><b>coded-streams/strlabstudio</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 20 | ████████ | 300 | #16 <a href="https://github.com/FnrDev/slash-commands">FnrDev/slash-commands</a> |
+| JavaScript | 20 | ████████ | 301 | #16 <a href="https://github.com/FnrDev/slash-commands">FnrDev/slash-commands</a> |
 | Python | 15 | ██████ | 448 | #11 <a href="https://github.com/kelvindecosta/picharsso">kelvindecosta/picharsso</a> |
 | C# | 12 | ████▊ | 1.3k | #4 <a href="https://github.com/naweed/MauiTubePlayer">naweed/MauiTubePlayer</a> |
 | No language detected | 11 | ████▍ | 3.1k | #2 <a href="https://github.com/venomous0x/WhatsAPI">venomous0x/WhatsAPI</a> |

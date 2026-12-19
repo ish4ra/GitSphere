@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>32</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>32</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
 
 </div>
 
@@ -126,9 +126,9 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/portonaute"><img src="https://avatars.githubusercontent.com/u/88395919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/portonaute"><b>Pierre Lacombe</b></a><br><sub>&#64;portonaute · 0 followers</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>25</b></td>
 <td align="right">20</td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -330,8 +330,8 @@
 | 6 | [Carlteck](https://github.com/carlteck) <sub>&#64;carlteck</sub> | **6** | #7 |
 | 7 | [drainerw](https://github.com/drainerw) <sub>&#64;drainerw</sub> | **3** | #24 |
 | 8 | [Dawn Alexander](https://github.com/highotutorn) <sub>&#64;highotutorn</sub> | **2** | #2 |
-| 9 | [Alix](https://github.com/alixdet) <sub>&#64;alixdet</sub> | **2** | #27 |
-| 10 | [Pierre Lacombe](https://github.com/portonaute) <sub>&#64;portonaute</sub> | **1** | #12 |
+| 9 | [Pierre Lacombe](https://github.com/portonaute) <sub>&#64;portonaute</sub> | **2** | #12 |
+| 10 | [Alix](https://github.com/alixdet) <sub>&#64;alixdet</sub> | **2** | #27 |
 
 </details>
 

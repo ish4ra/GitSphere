@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 472</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 473</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,38 +486,38 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/lars505"><img src="https://avatars.githubusercontent.com/u/31805135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lars505"><b>Angel Larios</b></a><br><sub>&#64;lars505</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">37</td>
-<td><sub>Jinotepe/Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/FreeAoi"><img src="https://avatars.githubusercontent.com/u/45021001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreeAoi"><b>Free 公園</b></a><br><sub>&#64;FreeAoi</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">9</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/billiramirez"><img src="https://avatars.githubusercontent.com/u/22375999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/billiramirez"><b>Billi Ramirez</b></a><br><sub>&#64;billiramirez</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">109</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/JuanSobalvarro"><img src="https://avatars.githubusercontent.com/u/114633789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanSobalvarro"><b>Juan Sobalvarro</b></a><br><sub>&#64;JuanSobalvarro</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">66</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Cvga"><img src="https://avatars.githubusercontent.com/u/26945290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cvga"><b>Carlos Vega</b></a><br><sub>&#64;Cvga</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">56</td>
 <td><sub>Masaya, Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/lars505"><img src="https://avatars.githubusercontent.com/u/31805135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lars505"><b>Angel Larios</b></a><br><sub>&#64;lars505</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">37</td>
+<td><sub>Jinotepe/Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Managua | 297 | ████████ | #14 <a href="https://github.com/soyjimmysaenz">&#64;soyjimmysaenz</a> |
-| Masaya | 11 | ▎ | #71 <a href="https://github.com/Cvga">&#64;Cvga</a> |
+| Masaya | 11 | ▎ | #70 <a href="https://github.com/Cvga">&#64;Cvga</a> |
 | Managua - Nicaragua | 9 | ▎ | #102 <a href="https://github.com/FranciscoMelen10">&#64;FranciscoMelen10</a> |
 | Granada | 8 | ▎ | #131 <a href="https://github.com/Remy349">&#64;Remy349</a> |
 | Nueva Guinea | 7 | ▎ | #44 <a href="https://github.com/darwinsalinas">&#64;darwinsalinas</a> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,589 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 29 of 112 in round 1.
+- Organizations are excluded. 1,596 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 32 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

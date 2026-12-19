@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../comoros.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/comoros.md">👥<br><sub>Developers</sub><br><sub>🟡 53</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 23</sub> |
+| <a href="../comoros.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/comoros.md">👥<br><sub>Developers</sub><br><sub>🟢 52</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 22</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>22</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KM.json">JSON</a>
 
 </div>
 
@@ -152,15 +152,6 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/jVasiliou796"><img src="https://avatars.githubusercontent.com/u/330789456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jVasiliou796"><b>Julia Portillo</b></a><br><sub>&#64;jVasiliou796 · 0 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/m-abz"><img src="https://avatars.githubusercontent.com/u/159437113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-abz"><b>AbZ M.</b></a><br><sub>&#64;m-abz · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -169,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/ANADEN-KM"><img src="https://avatars.githubusercontent.com/u/176988742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ANADEN-KM"><b>Agence Nationale de Développement du Numérique - Comores</b></a><br><sub>&#64;ANADEN-KM · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -178,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/abdallahsoulaimana"><img src="https://avatars.githubusercontent.com/u/67747492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallahsoulaimana"><b>Abdallah Soulaimana</b></a><br><sub>&#64;abdallahsoulaimana · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -187,7 +178,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/adminnextcomtech"><img src="https://avatars.githubusercontent.com/u/316945747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adminnextcomtech"><b>Inoussa Youssouf</b></a><br><sub>&#64;adminnextcomtech · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -196,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/demzex5"><img src="https://avatars.githubusercontent.com/u/196761051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demzex5"><b>mlambavou</b></a><br><sub>&#64;demzex5 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -205,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Faouzidine-Houdhaifi"><img src="https://avatars.githubusercontent.com/u/315624599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faouzidine-Houdhaifi"><b>Faouzidine Houdhaifi</b></a><br><sub>&#64;Faouzidine-Houdhaifi · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -214,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/mymouzioini"><img src="https://avatars.githubusercontent.com/u/27345899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mymouzioini"><b>mymouzioini</b></a><br><sub>&#64;mymouzioini · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -223,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/NovaKom-startup"><img src="https://avatars.githubusercontent.com/u/283351938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NovaKom-startup"><b>NovaKom</b></a><br><sub>&#64;NovaKom-startup · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -249,11 +240,11 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 53 of 53 discovered developers (0 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 52 of 52 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 86 of 88 in round 1.
+- **Location discovery:** round completed 19 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

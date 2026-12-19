@@ -20,8 +20,8 @@
   {"rank":11,"id":"U_kgDOD2zhPw","login":"djan-guru","name":"djan-guru","url":"https://github.com/djan-guru","avatarUrl":"https://avatars.githubusercontent.com/u/258793791?s=80&v=4","followers":2,"publicRepos":1,"location":"lib/src/django","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-19"},
   {"rank":12,"id":"MDQ6VXNlcjc3OTI2ODM=","login":"EKSwitaj","name":"Elizabeth Kate Switaj","url":"https://github.com/EKSwitaj","avatarUrl":"https://avatars.githubusercontent.com/u/7792683?s=80&v=4","followers":1,"publicRepos":5,"location":"Majuro, Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":13,"id":"U_kgDOBkdKfA","login":"baolood","name":"BAO LE DAO","url":"https://github.com/baolood","avatarUrl":"https://avatars.githubusercontent.com/u/105335420?s=80&v=4","followers":1,"publicRepos":2,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
-  {"rank":14,"id":"U_kgDOCLx64A","login":"zettahash-dev","name":"Zettahash","url":"https://github.com/zettahash-dev","avatarUrl":"https://avatars.githubusercontent.com/u/146569952?s=80&v=4","followers":1,"publicRepos":2,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":15,"id":"MDQ6VXNlcjI5NjEzMDMw","login":"7d00med","name":null,"url":"https://github.com/7d00med","avatarUrl":"https://avatars.githubusercontent.com/u/29613030?s=80&v=4","followers":1,"publicRepos":0,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
+  {"rank":14,"id":"U_kgDOCLx64A","login":"zettahash-dev","name":"Zettahash","url":"https://github.com/zettahash-dev","avatarUrl":"https://avatars.githubusercontent.com/u/146569952?s=80&v=4","followers":1,"publicRepos":2,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
+  {"rank":15,"id":"MDQ6VXNlcjI5NjEzMDMw","login":"7d00med","name":null,"url":"https://github.com/7d00med","avatarUrl":"https://avatars.githubusercontent.com/u/29613030?s=80&v=4","followers":1,"publicRepos":0,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":16,"id":"U_kgDOCERZrQ","login":"hoh-bot","name":"House of Hamsters","url":"https://github.com/hoh-bot","avatarUrl":"https://avatars.githubusercontent.com/u/138697133?s=80&v=4","followers":1,"publicRepos":0,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":17,"id":"MDQ6VXNlcjU1MTEzOTQ4","login":"jkeliman","name":"John Kelimana","url":"https://github.com/jkeliman","avatarUrl":"https://avatars.githubusercontent.com/u/55113948?s=80&v=4","followers":0,"publicRepos":11,"location":"Majuro, Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":18,"id":"U_kgDOCtNCvg","login":"disasterboyximik","name":null,"url":"https://github.com/disasterboyximik","avatarUrl":"https://avatars.githubusercontent.com/u/181617342?s=80&v=4","followers":0,"publicRepos":7,"location":"Marshall Islands (MH)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
@@ -53,8 +53,8 @@
   {"rank":44,"id":"MDQ6VXNlcjI0ODQ5NTg4","login":"Trade12Trading","name":null,"url":"https://github.com/Trade12Trading","avatarUrl":"https://avatars.githubusercontent.com/u/24849588?s=80&v=4","followers":0,"publicRepos":0,"location":"Majuro, Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":45,"id":"U_kgDOB8VGyg","login":"Unli5672","name":"Kai kisim","url":"https://github.com/Unli5672","avatarUrl":"https://avatars.githubusercontent.com/u/130369226?s=80&v=4","followers":0,"publicRepos":0,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "7c1085a654855291",
-"updatedAt": "2026-12-19T14:01:34.650Z",
-"verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-19T14:01:34.650Z"
+"contentHash": "7af92dd6f8bda69e",
+"updatedAt": "2026-12-19T20:53:19.497Z",
+"verifiedOn": "2026-12-14",
+"generatedAt": "2026-12-19T20:53:19.497Z"
 }

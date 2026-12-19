@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JM.json">JSON</a>
 
 </div>
 
@@ -577,58 +577,58 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/vwainne"><img src="https://avatars.githubusercontent.com/u/5638538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vwainne"><b>vwainne</b></a><br><sub>&#64;vwainne</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">2</td>
-<td><sub>Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/RowAtk"><img src="https://avatars.githubusercontent.com/u/38235261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RowAtk"><b>Rowan Atkinson</b></a><br><sub>&#64;RowAtk</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">57</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/wycliffepeart"><img src="https://avatars.githubusercontent.com/u/19231737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wycliffepeart"><b>Wycliffe Peart</b></a><br><sub>&#64;wycliffepeart</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">26</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/nkkee"><img src="https://avatars.githubusercontent.com/u/7411205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nkkee"><b>Nicholas Kee</b></a><br><sub>&#64;nkkee</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">25</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/shakeanehinds"><img src="https://avatars.githubusercontent.com/u/44011884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakeanehinds"><b>syde</b></a><br><sub>&#64;shakeanehinds</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">24</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Rajeime"><img src="https://avatars.githubusercontent.com/u/64752782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rajeime"><b>Rajeime Roberts</b></a><br><sub>&#64;Rajeime</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">23</td>
 <td><sub>jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/matjames007"><img src="https://avatars.githubusercontent.com/u/1425164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matjames007"><b>Matthew Budram</b></a><br><sub>&#64;matjames007</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">13</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/jonnyesmith"><img src="https://avatars.githubusercontent.com/u/303342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonnyesmith"><b>Jonathan Smith</b></a><br><sub>&#64;jonnyesmith</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">10</td>
+<td><sub>Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/vwainne"><img src="https://avatars.githubusercontent.com/u/5638538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vwainne"><b>vwainne</b></a><br><sub>&#64;vwainne</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
@@ -766,16 +766,16 @@
 | 132 | [Javian Cummings](https://github.com/JavianTheGreek) <sub>&#64;JavianTheGreek</sub> | **13** | 19 | <sub>Kingston, Jamaica</sub> |
 | 133 | [Jasmine Tracey](https://github.com/jasminetracey) <sub>&#64;jasminetracey</sub> | **13** | 6 | <sub>Kingston, Jamaica</sub> |
 | 134 | [Etta Lin](https://github.com/ettalin) <sub>&#64;ettalin</sub> | **13** | 4 | <sub>Jamaica</sub> |
-| 135 | [Brandon](https://github.com/bfranklyn) <sub>&#64;bfranklyn</sub> | **13** | 2 | <sub>Kingston, Jamaica</sub> |
-| 136 | [Masturain Chand](https://github.com/Masturain-Chand) <sub>&#64;Masturain-Chand</sub> | **12** | 79 | <sub>Jamaica , Queens , NY 11432</sub> |
-| 137 | [Dowen Robinson](https://github.com/enahsor) <sub>&#64;enahsor</sub> | **12** | 58 | <sub>Jamaica</sub> |
-| 138 | [Andre Vidal](https://github.com/vidalCreates) <sub>&#64;vidalCreates</sub> | **12** | 24 | <sub>Jamaica</sub> |
-| 139 | [Nathaniel Campbell](https://github.com/nathaniel-the-dev) <sub>&#64;nathaniel-the-dev</sub> | **12** | 22 | <sub>Jamaica</sub> |
-| 140 | [Adrian Bailey](https://github.com/adrian3xl) <sub>&#64;adrian3xl</sub> | **12** | 20 | <sub>Jamaica</sub> |
-| 141 | [Kenny Sutherland](https://github.com/VektorTech) <sub>&#64;VektorTech</sub> | **12** | 17 | <sub>Jamaica</sub> |
-| 142 | [Stephen Clarke](https://github.com/sdclarkelab) <sub>&#64;sdclarkelab</sub> | **12** | 16 | <sub>Jamaica</sub> |
-| 143 | [Glen Henry](https://github.com/Spritewrench) <sub>&#64;Spritewrench</sub> | **12** | 12 | <sub>Jamaica</sub> |
-| 144 | [Mario Dennis](https://github.com/mdennis10) <sub>&#64;mdennis10</sub> | **12** | 11 | <sub>Jamaica</sub> |
+| 135 | [Masturain Chand](https://github.com/Masturain-Chand) <sub>&#64;Masturain-Chand</sub> | **12** | 79 | <sub>Jamaica , Queens , NY 11432</sub> |
+| 136 | [Dowen Robinson](https://github.com/enahsor) <sub>&#64;enahsor</sub> | **12** | 58 | <sub>Jamaica</sub> |
+| 137 | [Andre Vidal](https://github.com/vidalCreates) <sub>&#64;vidalCreates</sub> | **12** | 24 | <sub>Jamaica</sub> |
+| 138 | [Nathaniel Campbell](https://github.com/nathaniel-the-dev) <sub>&#64;nathaniel-the-dev</sub> | **12** | 22 | <sub>Jamaica</sub> |
+| 139 | [Adrian Bailey](https://github.com/adrian3xl) <sub>&#64;adrian3xl</sub> | **12** | 20 | <sub>Jamaica</sub> |
+| 140 | [Kenny Sutherland](https://github.com/VektorTech) <sub>&#64;VektorTech</sub> | **12** | 17 | <sub>Jamaica</sub> |
+| 141 | [Stephen Clarke](https://github.com/sdclarkelab) <sub>&#64;sdclarkelab</sub> | **12** | 16 | <sub>Jamaica</sub> |
+| 142 | [Glen Henry](https://github.com/Spritewrench) <sub>&#64;Spritewrench</sub> | **12** | 12 | <sub>Jamaica</sub> |
+| 143 | [Mario Dennis](https://github.com/mdennis10) <sub>&#64;mdennis10</sub> | **12** | 11 | <sub>Jamaica</sub> |
+| 144 | [Brandon](https://github.com/bfranklyn) <sub>&#64;bfranklyn</sub> | **12** | 2 | <sub>Kingston, Jamaica</sub> |
 | 145 | [KG](https://github.com/hackerrithm) <sub>&#64;hackerrithm</sub> | **11** | 72 | <sub>Jamaica</sub> |
 | 146 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **11** | 59 | <sub>Jamaica</sub> |
 | 147 | [Raniel Brown](https://github.com/klasikcorp30) <sub>&#64;klasikcorp30</sub> | **11** | 53 | <sub>Kingston, Jamaica</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"MR","name":"Mauritania","slug":"mauritania"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":473,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":80,"terms":104,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":473,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":83,"terms":104,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOB487vw","login":"AymanMady","name":"Bechir Mady","url":"https://github.com/AymanMady","avatarUrl":"https://avatars.githubusercontent.com/u/126827455?s=80&v=4","followers":156,"publicRepos":37,"location":"Nouakchott Mauritania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":2,"id":"U_kgDODVEgEQ","login":"Hexendi","name":"HxND","url":"https://github.com/Hexendi","avatarUrl":"https://avatars.githubusercontent.com/u/223420433?s=80&v=4","followers":80,"publicRepos":11,"location":"Mauritania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -112,7 +112,7 @@
   {"rank":103,"id":"U_kgDOC4efWg","login":"OusmaneGueye4993","name":"Ousmane Gueye","url":"https://github.com/OusmaneGueye4993","avatarUrl":"https://avatars.githubusercontent.com/u/193437530?s=80&v=4","followers":5,"publicRepos":12,"location":"Nouakchott - Nouadhibou -Mauritanie","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":104,"id":"U_kgDOB-1dAg","login":"MohamedSalem32","name":"Mohamed MOHAMED SALEM","url":"https://github.com/MohamedSalem32","avatarUrl":"https://avatars.githubusercontent.com/u/132996354?s=80&v=4","followers":5,"publicRepos":11,"location":"Nouakchott, Mauritania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":105,"id":"U_kgDOBdAHKg","login":"mohamed-ahmedou","name":"Mohamed Ahmedou","url":"https://github.com/mohamed-ahmedou","avatarUrl":"https://avatars.githubusercontent.com/u/97519402?s=80&v=4","followers":5,"publicRepos":9,"location":"Nouckchott-Mauritania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
-  {"rank":106,"id":"U_kgDOCY9a2A","login":"manocmr","name":"someone","url":"https://github.com/manocmr","avatarUrl":"https://avatars.githubusercontent.com/u/160389848?s=80&v=4","followers":5,"publicRepos":6,"location":"Mauritania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
+  {"rank":106,"id":"U_kgDOCY9a2A","login":"manocmr","name":"someone","url":"https://github.com/manocmr","avatarUrl":"https://avatars.githubusercontent.com/u/160389848?s=80&v=4","followers":5,"publicRepos":7,"location":"Mauritania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":107,"id":"U_kgDOBYZkNA","login":"yusi-wr","name":"YUSI","url":"https://github.com/yusi-wr","avatarUrl":"https://avatars.githubusercontent.com/u/92693556?s=80&v=4","followers":5,"publicRepos":5,"location":"Africa/Mauritania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":108,"id":"U_kgDOCIMfMQ","login":"fatimata-ad","name":"Fatimata Abdarrahmane Dia","url":"https://github.com/fatimata-ad","avatarUrl":"https://avatars.githubusercontent.com/u/142810929?s=80&v=4","followers":5,"publicRepos":4,"location":"Nouakchott, Mauritania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":109,"id":"MDQ6VXNlcjc0MDE4MjU4","login":"NejmiSidaty","name":"Mohamed Jiyed","url":"https://github.com/NejmiSidaty","avatarUrl":"https://avatars.githubusercontent.com/u/74018258?s=80&v=4","followers":5,"publicRepos":4,"location":"Nouakchott, Mauritania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
@@ -168,7 +168,7 @@
   {"rank":159,"id":"U_kgDODIo2zg","login":"Teyeb911","name":"Teyeb_sidi","url":"https://github.com/Teyeb911","avatarUrl":"https://avatars.githubusercontent.com/u/210384590?s=80&v=4","followers":3,"publicRepos":12,"location":"Mauritania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":160,"id":"MDQ6VXNlcjUzMjI4MDYw","login":"Eyoubdylla","name":"Eyoub","url":"https://github.com/Eyoubdylla","avatarUrl":"https://avatars.githubusercontent.com/u/53228060?s=80&v=4","followers":3,"publicRepos":9,"location":"Mauritanie","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":161,"id":"MDQ6VXNlcjY0NzM5NjIz","login":"ahmedmaouloud-aboubacar","name":"Aboubacar AhmedMaouloud","url":"https://github.com/ahmedmaouloud-aboubacar","avatarUrl":"https://avatars.githubusercontent.com/u/64739623?s=80&v=4","followers":3,"publicRepos":8,"location":"Nouakchott-Mauritania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
-  {"rank":162,"id":"U_kgDOD9v5vw","login":"Git-moud1","name":"medmahmoud-github","url":"https://github.com/Git-moud1","avatarUrl":"https://avatars.githubusercontent.com/u/266074559?s=80&v=4","followers":3,"publicRepos":5,"location":"nouackchott,Mauritania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
+  {"rank":162,"id":"U_kgDOD9v5vw","login":"Git-moud1","name":"medmahmoud-github","url":"https://github.com/Git-moud1","avatarUrl":"https://avatars.githubusercontent.com/u/266074559?s=80&v=4","followers":3,"publicRepos":5,"location":"nouackchott,Mauritania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":163,"id":"MDQ6VXNlcjgwNjM2NTAx","login":"EL-Arby","name":null,"url":"https://github.com/EL-Arby","avatarUrl":"https://avatars.githubusercontent.com/u/80636501?s=80&v=4","followers":3,"publicRepos":4,"location":"Nouakchott-Mauritanie","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":164,"id":"MDQ6VXNlcjE4MDgyMjI=","login":"eljoud","name":"El Joud Taki","url":"https://github.com/eljoud","avatarUrl":"https://avatars.githubusercontent.com/u/1808222?s=80&v=4","followers":3,"publicRepos":2,"location":"Mauritania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":165,"id":"MDQ6VXNlcjU1MTQzNDY4","login":"endrorytm","name":"afalfl","url":"https://github.com/endrorytm","avatarUrl":"https://avatars.githubusercontent.com/u/55143468?s=80&v=4","followers":3,"publicRepos":2,"location":"Mauritania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -481,8 +481,8 @@
   {"rank":472,"id":"U_kgDOBnGjzw","login":"TANJI1","name":"Med salem","url":"https://github.com/TANJI1","avatarUrl":"https://avatars.githubusercontent.com/u/108110799?s=80&v=4","followers":0,"publicRepos":0,"location":"Nouakchott Mauritanie","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":473,"id":"U_kgDODbFv-g","login":"vall88","name":"vall88","url":"https://github.com/vall88","avatarUrl":"https://avatars.githubusercontent.com/u/229732346?s=80&v=4","followers":0,"publicRepos":0,"location":"Mauritanie","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "82041f5b79e5bc2b",
-"updatedAt": "2026-12-19T12:42:21.523Z",
-"verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-19T12:42:21.523Z"
+"contentHash": "8b322a56b2570c0e",
+"updatedAt": "2026-12-19T20:53:19.497Z",
+"verifiedOn": "2026-12-13",
+"generatedAt": "2026-12-19T20:53:19.497Z"
 }

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 510</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 512</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SI.json">JSON</a>
 
 </div>
 
@@ -717,9 +717,9 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/firefly-cpp"><img src="https://avatars.githubusercontent.com/u/1633361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firefly-cpp"><b>Iztok Fister Jr.</b></a><br><sub>&#64;firefly-cpp</sub></td>
+<td><a href="https://github.com/gapidobri"><img src="https://avatars.githubusercontent.com/u/34812805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gapidobri"><b>Gašper Dobrovoljc</b></a><br><sub>&#64;gapidobri</sub></td>
 <td align="right"><b>65</b></td>
-<td align="right">84</td>
+<td align="right">108</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 </tbody>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Uroš Trstenjak](https://github.com/trco) <sub>&#64;trco</sub> | **65** | 36 | <sub>Kidričevo, Slovenia</sub> |
-| 102 | [Denis Arh](https://github.com/darh) <sub>&#64;darh</sub> | **65** | 23 | <sub>Slovenia</sub> |
-| 103 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **64** | 122 | <sub>SubWork, Bled, Slovenia</sub> |
-| 104 | [Gašper Dobrovoljc](https://github.com/gapidobri) <sub>&#64;gapidobri</sub> | **64** | 107 | <sub>Slovenia</sub> |
+| 101 | [Iztok Fister Jr.](https://github.com/firefly-cpp) <sub>&#64;firefly-cpp</sub> | **65** | 84 | <sub>Slovenia</sub> |
+| 102 | [Uroš Trstenjak](https://github.com/trco) <sub>&#64;trco</sub> | **65** | 36 | <sub>Kidričevo, Slovenia</sub> |
+| 103 | [Denis Arh](https://github.com/darh) <sub>&#64;darh</sub> | **65** | 23 | <sub>Slovenia</sub> |
+| 104 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **64** | 122 | <sub>SubWork, Bled, Slovenia</sub> |
 | 105 | [Sebastjan Trepca](https://github.com/trepca) <sub>&#64;trepca</sub> | **64** | 31 | <sub>Slovenia</sub> |
 | 106 | [Ajasja Ljubetič](https://github.com/ajasja) <sub>&#64;ajasja</sub> | **64** | 0 | <sub>Ljubljana</sub> |
 | 107 | [Blaž Dular](https://github.com/xBlaz3kx) <sub>&#64;xBlaz3kx</sub> | **63** | 59 | <sub>Ljubljana, Slovenia</sub> |
@@ -1307,9 +1307,9 @@
 | 657 | [Leonardo](https://github.com/LeonardoTononi) <sub>&#64;LeonardoTononi</sub> | **11** | 34 | <sub>Slovenia</sub> |
 | 658 | [Luka Kljun](https://github.com/LukaKljun) <sub>&#64;LukaKljun</sub> | **11** | 31 | <sub>Slovenia</sub> |
 | 659 | [Jernej](https://github.com/jernejc) <sub>&#64;jernejc</sub> | **11** | 30 | <sub>Slovenia</sub> |
-| 660 | [Žiga Slatnar Štagar](https://github.com/Privatech38) <sub>&#64;Privatech38</sub> | **11** | 30 | <sub>Slovenia</sub> |
-| 661 | [Sven Ahac](https://github.com/svenahac) <sub>&#64;svenahac</sub> | **11** | 30 | <sub>Slovenia</sub> |
-| 662 | [Jernej Fijačko](https://github.com/mikrohard) <sub>&#64;mikrohard</sub> | **11** | 29 | <sub>Slovenia</sub> |
+| 660 | [Jernej Fijačko](https://github.com/mikrohard) <sub>&#64;mikrohard</sub> | **11** | 30 | <sub>Slovenia</sub> |
+| 661 | [Žiga Slatnar Štagar](https://github.com/Privatech38) <sub>&#64;Privatech38</sub> | **11** | 30 | <sub>Slovenia</sub> |
+| 662 | [Sven Ahac](https://github.com/svenahac) <sub>&#64;svenahac</sub> | **11** | 30 | <sub>Slovenia</sub> |
 | 663 | [Domen Koder](https://github.com/domenkoder) <sub>&#64;domenkoder</sub> | **11** | 28 | <sub>Tolmin, Slovenia</sub> |
 | 664 | [Miha Rajšter](https://github.com/miharajster) <sub>&#64;miharajster</sub> | **11** | 28 | <sub>Slovenia</sub> |
 | 665 | [Primož Verdnik](https://github.com/drye) <sub>&#64;drye</sub> | **11** | 27 | <sub>Slovenia, EU</sub> |

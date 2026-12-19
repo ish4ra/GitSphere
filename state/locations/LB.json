@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T12:44:16.626Z",
 "terms": {"count":61,"fingerprint":"61:676a4599"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Lebanon","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:22:08Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:44:16.626Z","stats":{"splits":31,"leaves":31,"pages":143}},
+"specIndex": 1,
+"active": {"term":"Lebanon","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-19T20:28:29.984Z","stats":{"pages":5}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":174,"pages":143,"accounts":5913},
-"updatedAt": "2026-11-23T12:44:16.626Z"
+"stats": {"requests":180,"pages":149,"accounts":6177},
+"updatedAt": "2026-12-19T20:28:29.984Z"
 }

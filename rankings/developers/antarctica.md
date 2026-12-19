@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 410</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AQ.json">JSON</a>
 
 </div>
 
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/KrLite"><img src="https://avatars.githubusercontent.com/u/68179735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrLite"><b>KrLite</b></a><br><sub>&#64;KrLite</sub></td>
-<td align="right"><b>123</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">26</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -757,7 +757,7 @@
 | 123 | [EnLithia](https://github.com/EnLithia) <sub>&#64;EnLithia</sub> | **9** | 52 | <sub>Antarctica</sub> |
 | 124 | [redd](https://github.com/redd-rl) <sub>&#64;redd-rl</sub> | **9** | 36 | <sub>antarctica</sub> |
 | 125 | [duub qnnp](https://github.com/duub) <sub>&#64;duub</sub> | **9** | 25 | <sub>Antarctica</sub> |
-| 126 | [Lambholl](https://github.com/Lambholl) <sub>&#64;Lambholl</sub> | **9** | 15 | <sub>Antarctica</sub> |
+| 126 | [Lambholl](https://github.com/Lambholl) <sub>&#64;Lambholl</sub> | **9** | 17 | <sub>Antarctica</sub> |
 | 127 | [Nextrack](https://github.com/NextrackFrozen) <sub>&#64;NextrackFrozen</sub> | **9** | 6 | <sub>antartide</sub> |
 | 128 | [xRappy](https://github.com/xialight) <sub>&#64;xialight</sub> | **9** | 6 | <sub>Antarctica</sub> |
 | 129 | [Build Bot](https://github.com/BuildBot42) <sub>&#64;BuildBot42</sub> | **9** | 5 | <sub>Antarctica</sub> |

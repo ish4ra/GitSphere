@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MM.json">JSON</a>
 
 </div>
 
@@ -549,178 +549,178 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/burma-project-ideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/burma-project-ideas/movie-ticket-online-booking-system"><b>burma-project-ideas/movie-ticket-online-booking-system</b></a><br><sub>Movie Ticket Online Booking System</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/offsec_WE"><b>sailay1996/offsec&#95;WE</b></a><br><sub>learning case to prepare OSWE</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/SECOMN_EoP"><b>sailay1996/SECOMN&#95;EoP</b></a><br><sub>Sound Research SECOMN service Privilege Escalation (windows 10)</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">12</td>
 <td>Batchfile</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/thitlwincoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thitlwincoder/direct_link"><b>thitlwincoder/direct&#95;link</b></a><br><sub>Direct link extractor from URL to stream and download directly</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">21</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/thantoeaungat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thantoeaungat/firehose"><b>thantoeaungat/firehose</b></a></td>
 <td align="right"><b>37</b></td>
 <td align="right">15</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/MinSiThu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MinSiThu/MyanmarGPT"><b>MinSiThu/MyanmarGPT</b></a><br><sub>The very first and largest Burmese GPT in Myanmar</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/SaPhyoThuHtet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaPhyoThuHtet/myanmar-nlp-tool"><b>SaPhyoThuHtet/myanmar-nlp-tool</b></a><br><sub>Natural Language Processing Tool</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/javascript-book"><b>eimg/javascript-book</b></a><br><sub>Code samples for JavaScript Book written by Ei Maung</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">15</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/naingyeminn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naingyeminn/mm-kb"><b>naingyeminn/mm-kb</b></a><br><sub>Myanmar Keyboards for Ubuntu</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">13</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ninjastrikers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ninjastrikers/nexus-nodes"><b>ninjastrikers/nexus-nodes</b></a><br><sub>A fully automated V2Ray subscription aggregator. This repository collects, cleans, and sorts configurations from variou…</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/K4UNG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/K4UNG/svelte-otp"><b>K4UNG/svelte-otp</b></a><br><sub>A lightweight, customizable OTP input component for Svelte</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">8</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/myanmar-text-breaker"><b>eimg/myanmar-text-breaker</b></a><br><sub>Syllable and word, breaker/boundary-segmentation for Myanmar text in JavaScript</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
+<td><img src="https://github.com/burma-project-ideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/burma-project-ideas/min-thein-kha-lat-htauk-bay-din"><b>burma-project-ideas/min-thein-kha-lat-htauk-bay-din</b></a><br><sub>Min Thein Kha - Lat Htauk Bay Din</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/Thant998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thant998/OnlineBookStore"><b>Thant998/OnlineBookStore</b></a><br><sub>The Online Book Shopping Store to manage, buy, add, remove and sell books. Book name and Quantity selection, auto recei…</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">91</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/burmese-text-classifier"><b>eimg/burmese-text-classifier</b></a><br><sub>A neural network based text classification system for Burmese</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/pndaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pndaza/tesseract-myanmar"><b>pndaza/tesseract-myanmar</b></a> <sub>archived</sub><br><sub>Tesseract OCR - Myanmar</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/sannlynnhtun-coding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannlynnhtun-coding/basic-course"><b>sannlynnhtun-coding/basic-course</b></a><br><sub>General Knowledge လေးတွေ စုစည်းဖို့အတွက် လုပ်ထားတဲ့ Repository ပါ</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/trhura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trhura/paytan"><b>trhura/paytan</b></a><br><sub>Collections of algorithms for Myanmar language processing</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/phyohtetarkar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phyohtetarkar/hope-elearning-web"><b>phyohtetarkar/hope-elearning-web</b></a><br><sub>E-learning frontend project using micro-frontend architecture</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/knwin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knwin/OpenTopography-DEM-Downloader-qgis-plugin"><b>knwin/OpenTopography-DEM-Downloader-qgis-plugin</b></a><br><sub>QGIS plugin to dwonload DEMs from OpenTopography.org</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/PyaeSoneAungRgn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyaeSoneAungRgn/atomic-locks-middleware"><b>PyaeSoneAungRgn/atomic-locks-middleware</b></a><br><sub>A package designed to ensure that only one request is processed at a time.</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
+<td><img src="https://github.com/laranex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laranex/laravel-myanmar-payments"><b>laranex/laravel-myanmar-payments</b></a><br><sub>Laravel integration for Myanmar payment gateways: KBZ Pay, Wave Pay, Wave Pay Mini App, AYA Pay, Yoma MMQR and CyberSou…</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">10</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/bootstrap-book"><b>eimg/bootstrap-book</b></a><br><sub>Code samples for Bootstrap book written by Ei Maung</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/ybs-data-json"><b>eimg/ybs-data-json</b></a><br><sub>YBS Data - Simplify JSON</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/TravisA9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TravisA9/NaquadahBrowser"><b>TravisA9/NaquadahBrowser</b></a><br><sub>A web browser built in Julia Language from the ground up.</sub></td>
+<td align="right">100</td>
+<td><img src="https://github.com/burma-project-ideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/burma-project-ideas/dream-dictionary"><b>burma-project-ideas/dream-dictionary</b></a><br><sub>Dream Dictionary</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">2</td>
-<td>Julia</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/sanpyaelin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanpyaelin/react-native-collapse-view"><b>sanpyaelin/react-native-collapse-view</b></a> <sub>archived</sub><br><sub>Collapse component for react native</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">15</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Thant998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thant998/oop-project"><b>Thant998/oop-project</b></a><br><sub>Mini Project in Java Object Oriented Programming</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">14</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/TwizzyIndy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TwizzyIndy/icloud_id_info"><b>TwizzyIndy/icloud&#95;id&#95;info</b></a><br><sub>Get Apple Account Informations using some APIs</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">5</td>
-<td>Python</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,33 +728,32 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by No language detected (15 repositories)</summary>
+<summary><b>22 languages</b> — led by No language detected (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 15 | ████████ | 1.3k | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
-| TypeScript | 13 | ██████▉ | 1.1k | #13 <a href="https://github.com/channyeintun/next-editor">channyeintun/next-editor</a> |
-| Python | 13 | ██████▉ | 830 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
-| JavaScript | 11 | █████▉ | 1.6k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
-| C | 7 | ███▊ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
-| PHP | 6 | ███▎ | 695 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
-| Java | 5 | ██▋ | 1.3k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
-| C++ | 5 | ██▋ | 712 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
-| Kotlin | 3 | █▋ | 244 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
-| HTML | 3 | █▋ | 216 | #31 <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook">lwinmoepaing/html-and-css-beginner-to-s…</a> |
-| Shell | 3 | █▋ | 185 | #37 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
-| Dart | 3 | █▋ | 184 | #28 <a href="https://github.com/ko-htut/yoyo-player">ko-htut/yoyo-player</a> |
-| PowerShell | 2 | █▏ | 306 | #18 <a href="https://github.com/sailay1996/cve-2020-1337-poc">sailay1996/cve-2020-1337-poc</a> |
-| Jupyter Notebook | 2 | █▏ | 106 | #54 <a href="https://github.com/Wathon/data_engineering_with_python-track-datacamp">Wathon/data&#95;engineering&#95;with&#95;python-tra…</a> |
+| No language detected | 18 | ████████ | 1.4k | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
+| TypeScript | 13 | █████▊ | 1.1k | #13 <a href="https://github.com/channyeintun/next-editor">channyeintun/next-editor</a> |
+| Python | 12 | █████▍ | 800 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
+| JavaScript | 10 | ████▌ | 1.5k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
+| C | 7 | ███▏ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
+| PHP | 7 | ███▏ | 726 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
+| C++ | 5 | ██▎ | 712 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
+| Java | 4 | █▊ | 1.3k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
+| Kotlin | 3 | █▍ | 244 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
+| HTML | 3 | █▍ | 216 | #31 <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook">lwinmoepaing/html-and-css-beginner-to-s…</a> |
+| Shell | 3 | █▍ | 185 | #37 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
+| Dart | 3 | █▍ | 184 | #28 <a href="https://github.com/ko-htut/yoyo-player">ko-htut/yoyo-player</a> |
+| PowerShell | 2 | ▉ | 306 | #18 <a href="https://github.com/sailay1996/cve-2020-1337-poc">sailay1996/cve-2020-1337-poc</a> |
+| Jupyter Notebook | 2 | ▉ | 106 | #54 <a href="https://github.com/Wathon/data_engineering_with_python-track-datacamp">Wathon/data&#95;engineering&#95;with&#95;python-tra…</a> |
 | Go | 1 | ▌ | 902 | #2 <a href="https://github.com/netgoat-xyz/netgoat">netgoat-xyz/netgoat</a> |
 | VBScript | 1 | ▌ | 604 | #5 <a href="https://github.com/sailay1996/awesome_windows_logical_bugs">sailay1996/awesome&#95;windows&#95;logical&#95;bugs</a> |
 | Clojure | 1 | ▌ | 65 | #47 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |
 | Swift | 1 | ▌ | 64 | #49 <a href="https://github.com/sethuaung/ITIL_V4_Materials">sethuaung/ITIL&#95;V4&#95;Materials</a> |
 | CSS | 1 | ▌ | 45 | #69 <a href="https://github.com/eimg/tinymvc">eimg/tinymvc</a> |
 | C# | 1 | ▌ | 41 | #73 <a href="https://github.com/sannlynnhtun-coding/DotNetTrainingBatch4">sannlynnhtun-coding/DotNetTrainingBatch4</a> |
-| Batchfile | 1 | ▌ | 38 | #77 <a href="https://github.com/sailay1996/SECOMN_EoP">sailay1996/SECOMN&#95;EoP</a> |
-| Svelte | 1 | ▌ | 36 | #85 <a href="https://github.com/K4UNG/svelte-otp">K4UNG/svelte-otp</a> |
-| Julia | 1 | ▌ | 31 | #97 <a href="https://github.com/TravisA9/NaquadahBrowser">TravisA9/NaquadahBrowser</a> |
+| Batchfile | 1 | ▌ | 38 | #78 <a href="https://github.com/sailay1996/SECOMN_EoP">sailay1996/SECOMN&#95;EoP</a> |
+| Svelte | 1 | ▌ | 36 | #86 <a href="https://github.com/K4UNG/svelte-otp">K4UNG/svelte-otp</a> |
 
 </details>
 
@@ -763,8 +762,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 30 stars; 150 attributed candidates are tracked.
-- 112 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 31 stars; 150 attributed candidates are tracked.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

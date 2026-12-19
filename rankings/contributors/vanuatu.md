@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>20</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>20</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VU.json">JSON</a>
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/yjulio"><img src="https://avatars.githubusercontent.com/u/186765808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjulio"><b>Julio Yaruel</b></a><br><sub>&#64;yjulio · 0 followers</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">135</td>
+<td align="right"><b>143</b></td>
+<td align="right">134</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

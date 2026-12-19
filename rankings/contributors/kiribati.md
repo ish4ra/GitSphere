@@ -107,21 +107,21 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/riteta-rimon"><img src="https://avatars.githubusercontent.com/u/182829735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riteta-rimon"><b>Riteta Rimon</b></a><br><sub>&#64;riteta-rimon · 0 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">5</td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/XxFulecoxX"><img src="https://avatars.githubusercontent.com/u/334698413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XxFulecoxX"><b>Fuleco</b></a><br><sub>&#64;XxFulecoxX · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/riteta-rimon"><img src="https://avatars.githubusercontent.com/u/182829735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riteta-rimon"><b>Riteta Rimon</b></a><br><sub>&#64;riteta-rimon · 0 followers</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -190,7 +190,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Riteta Rimon](https://github.com/riteta-rimon) <sub>&#64;riteta-rimon</sub> | **5** | #10 |
+| 🥇 | [Riteta Rimon](https://github.com/riteta-rimon) <sub>&#64;riteta-rimon</sub> | **3** | #11 |
 | 🥈 | [jorm](https://github.com/jormguy) <sub>&#64;jormguy</sub> | **2** | #13 |
 | 🥉 | [Daniil](https://github.com/Lambdius) <sub>&#64;Lambdius</sub> | **1** | #1 |
 | 4 | [truneosprinter](https://github.com/truneosprinter) <sub>&#64;truneosprinter</sub> | **1** | #7 |

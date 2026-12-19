@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 335</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 338</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GD.json">JSON</a>
 
 </div>
 
@@ -1107,8 +1107,8 @@
 | 465 | [Bryan Moreno](https://github.com/sersoker) <sub>&#64;sersoker</sub> | **5** | 24 | <sub>Granada</sub> |
 | 466 | [Shashank Mishra](https://github.com/CyberShanks) <sub>&#64;CyberShanks</sub> | **5** | 23 | <sub>Granada</sub> |
 | 467 | [Enrique Palma](https://github.com/kikepb7) <sub>&#64;kikepb7</sub> | **5** | 22 | <sub>Granada</sub> |
-| 468 | [JOSE SAMOS JIMENEZ](https://github.com/josesamos) <sub>&#64;josesamos</sub> | **5** | 21 | <sub>Granada</sub> |
-| 469 | [Trudy Gill](https://github.com/trudygill) <sub>&#64;trudygill</sub> | **5** | 21 | <sub>Grenada</sub> |
+| 468 | [Trudy Gill](https://github.com/trudygill) <sub>&#64;trudygill</sub> | **5** | 22 | <sub>Grenada</sub> |
+| 469 | [JOSE SAMOS JIMENEZ](https://github.com/josesamos) <sub>&#64;josesamos</sub> | **5** | 21 | <sub>Granada</sub> |
 | 470 | [Gorka Carmona Pino](https://github.com/Gorkacp) <sub>&#64;Gorkacp</sub> | **5** | 20 | <sub>Granada</sub> |
 | 471 | [Samuel Alarcon Cuadros](https://github.com/kaizensamuel) <sub>&#64;kaizensamuel</sub> | **5** | 20 | <sub>Granada</sub> |
 | 472 | [Elvira Castillo](https://github.com/layoel) <sub>&#64;layoel</sub> | **5** | 20 | <sub>Granada</sub> |

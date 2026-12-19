@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 413</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 415</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/whoiskay404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whoiskay404/Recon_Security_v2"><b>whoiskay404/Recon&#95;Security&#95;v2</b></a><br><sub>A fast, multi-threaded reconnaissance framework built for bug bounty hunters and penetration testers. It automates the…</sub></td>
-<td align="right"><b>14</b></td>
+<td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
@@ -737,7 +737,7 @@
 | TypeScript | 14 | ██████▋ | 1.3k | #1 <a href="https://github.com/darula-hpp/shimmer-from-structure">darula-hpp/shimmer-from-structure</a> |
 | No language detected | 11 | █████▏ | 75 | #11 <a href="https://github.com/kalungia/How-to-Install-ERPNext-on-Ubuntu-22.04-LTS">kalungia/How-to-Install-ERPNext-on-Ubun…</a> |
 | Jupyter Notebook | 9 | ████▎ | 66 | #8 <a href="https://github.com/Modingwa/Data-Engineering-Capstone-Project">Modingwa/Data-Engineering-Capstone-Proj…</a> |
-| Python | 9 | ████▎ | 48 | #12 <a href="https://github.com/whoiskay404/Recon_Security_v2">whoiskay404/Recon&#95;Security&#95;v2</a> |
+| Python | 9 | ████▎ | 49 | #12 <a href="https://github.com/whoiskay404/Recon_Security_v2">whoiskay404/Recon&#95;Security&#95;v2</a> |
 | HTML | 5 | ██▍ | 29 | #14 <a href="https://github.com/Developers-Circle-Gaborone/bwjobsforgraduates">Developers-Circle-Gaborone/bwjobsforgra…</a> |
 | Java | 4 | █▉ | 20 | #27 <a href="https://github.com/mrmotsumi/Java-Algorithms-AND-Data-Structures">mrmotsumi/Java-Algorithms-AND-Data-Stru…</a> |
 | Dart | 4 | █▉ | 13 | #54 <a href="https://github.com/DreuDavids/Fade">DreuDavids/Fade</a> |

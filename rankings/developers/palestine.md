@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 437</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 438</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PS.json">JSON</a>
 
 </div>
 
@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/mhmdio"><img src="https://avatars.githubusercontent.com/u/11231023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhmdio"><b>Mohammed Almusaddar</b></a><br><sub>&#64;mhmdio</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">82</td>
-<td><sub>Gaza, Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/dalia2323"><img src="https://avatars.githubusercontent.com/u/104034156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalia2323"><b>dalia2323</b></a><br><sub>&#64;dalia2323</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">25</td>
 <td><sub>Qalqilya, Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/mhmdio"><img src="https://avatars.githubusercontent.com/u/11231023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhmdio"><b>Mohammed Almusaddar</b></a><br><sub>&#64;mhmdio</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">82</td>
+<td><sub>Gaza, Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -402,38 +402,38 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/mohammedsalah7"><img src="https://avatars.githubusercontent.com/u/28189827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammedsalah7"><b>Mohammed M. Salah</b></a><br><sub>&#64;mohammedsalah7</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">50</td>
-<td><sub>Gaza - Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/MeqdadDev"><img src="https://avatars.githubusercontent.com/u/28983415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeqdadDev"><b>Meqdad Darwish</b></a><br><sub>&#64;MeqdadDev</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">55</td>
-<td><sub>Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/Eng-MaysQasem"><img src="https://avatars.githubusercontent.com/u/124937725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-MaysQasem"><b>Mays Qasem</b></a><br><sub>&#64;Eng-MaysQasem</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">49</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">56</td>
+<td><a href="https://github.com/MeqdadDev"><img src="https://avatars.githubusercontent.com/u/28983415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeqdadDev"><b>Meqdad Darwish</b></a><br><sub>&#64;MeqdadDev</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">55</td>
+<td><sub>Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/Jacob11Q1"><img src="https://avatars.githubusercontent.com/u/38016471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jacob11Q1"><b>Jacob Qumsiyeh</b></a><br><sub>&#64;Jacob11Q1</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">58</td>
 <td><sub>Palestine - West Bank - Beit Sahour</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Belal-Alkhatib"><img src="https://avatars.githubusercontent.com/u/87735826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Belal-Alkhatib"><b>Belal Alkhatib</b></a><br><sub>&#64;Belal-Alkhatib</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">51</td>
 <td><sub>palestine, Gaza</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/mohammedsalah7"><img src="https://avatars.githubusercontent.com/u/28189827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammedsalah7"><b>Mohammed M. Salah</b></a><br><sub>&#64;mohammedsalah7</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">50</td>
+<td><sub>Gaza - Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1671,7 +1671,7 @@
 | Palestine - Gaza | 39 | ████▌ | #28 <a href="https://github.com/Mohammed-Alhams">&#64;Mohammed-Alhams</a> |
 | Nablus | 22 | ██▌ | #18 <a href="https://github.com/wafa200099">&#64;wafa200099</a> |
 | Palestine-Gaza | 22 | ██▌ | #84 <a href="https://github.com/YaseenOmar">&#64;YaseenOmar</a> |
-| Gaza - Palestine | 14 | █▋ | #55 <a href="https://github.com/mohammedsalah7">&#64;mohammedsalah7</a> |
+| Gaza - Palestine | 14 | █▋ | #59 <a href="https://github.com/mohammedsalah7">&#64;mohammedsalah7</a> |
 | Jenin | 12 | █▍ | #14 <a href="https://github.com/Nedal-Esrar">&#64;Nedal-Esrar</a> |
 | Ramallah - Palestine | 12 | █▍ | #315 <a href="https://github.com/diaabadaha">&#64;diaabadaha</a> |
 | Palestine - Ramallah | 11 | █▎ | #20 <a href="https://github.com/DiaeddinTahboub">&#64;DiaeddinTahboub</a> |

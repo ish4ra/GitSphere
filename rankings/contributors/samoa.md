@@ -62,6 +62,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/Radr443"><img src="https://avatars.githubusercontent.com/u/189172251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Radr443"><b>Radr</b></a><br><sub>&#64;Radr443 · 2 followers</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">145</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/ainsofs"><img src="https://avatars.githubusercontent.com/u/11662399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ainsofs"><b>Ainsof So&#39;o</b></a><br><sub>&#64;ainsofs · 13 followers</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">51</td>
@@ -70,7 +79,7 @@
 <td align="right">31</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/RichardVBoi"><img src="https://avatars.githubusercontent.com/u/192209989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichardVBoi"><b>Richard Panama Vaalotu</b></a><br><sub>&#64;RichardVBoi · 1 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">69</td>
@@ -79,22 +88,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/iwtem"><img src="https://avatars.githubusercontent.com/u/76606053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iwtem"><b>Iwtem</b></a><br><sub>&#64;iwtem · 10 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">69</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/Radr443"><img src="https://avatars.githubusercontent.com/u/189172251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Radr443"><b>Radr</b></a><br><sub>&#64;Radr443 · 2 followers</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">69</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -197,7 +197,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Anthony George Williams](https://github.com/Hamobcdev) <sub>&#64;Hamobcdev</sub> | **247** | #1 |
-| 🥈 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **24** | #5 |
+| 🥈 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **24** | #6 |
 | 🥉 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **16** | #4 |
 | 4 | [Raharinjatovo Mbolatiana](https://github.com/raharinjatovo) <sub>&#64;raharinjatovo</sub> | **9** | #9 |
 | 5 | [Alesana Eteuati Jr](https://github.com/Green-Ranger11) <sub>&#64;Green-Ranger11</sub> | **1** | #2 |
@@ -218,11 +218,11 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **31** | #5 |
+| 🥇 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **31** | #6 |
 | 🥈 | [Eugene F. Barker](https://github.com/genebarker) <sub>&#64;genebarker</sub> | **4** | #3 |
 | 🥉 | [Anthony George Williams](https://github.com/Hamobcdev) <sub>&#64;Hamobcdev</sub> | **1** | #1 |
 | 4 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **1** | #4 |
-| 5 | [Radr](https://github.com/Radr443) <sub>&#64;Radr443</sub> | **1** | #8 |
+| 5 | [Radr](https://github.com/Radr443) <sub>&#64;Radr443</sub> | **1** | #5 |
 | 6 | [Raharinjatovo Mbolatiana](https://github.com/raharinjatovo) <sub>&#64;raharinjatovo</sub> | **1** | #9 |
 | 7 | [duchonic](https://github.com/duchonic) <sub>&#64;duchonic</sub> | **1** | #11 |
 

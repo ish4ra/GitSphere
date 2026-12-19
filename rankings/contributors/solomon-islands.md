@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/M4573RLYNX"><img src="https://avatars.githubusercontent.com/u/66709306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M4573RLYNX"><b>Geolynx Saemane</b></a><br><sub>&#64;M4573RLYNX · 4 followers</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">177</td>
+<td align="right"><b>208</b></td>
+<td align="right">180</td>
 <td align="right">17</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -313,9 +313,10 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Emerson Towne](https://github.com/lininn) <sub>&#64;lininn</sub> | **5** | #1 |
-| 🥈 | [Watson Cyrus Anikwai](https://github.com/anikwai) <sub>&#64;anikwai</sub> | **4** | #6 |
-| 🥉 | [laloe74](https://github.com/laloe74) <sub>&#64;laloe74</sub> | **1** | #3 |
+| 🥇 | [Geolynx Saemane](https://github.com/M4573RLYNX) <sub>&#64;M4573RLYNX</sub> | **6** | #4 |
+| 🥈 | [Emerson Towne](https://github.com/lininn) <sub>&#64;lininn</sub> | **5** | #1 |
+| 🥉 | [Watson Cyrus Anikwai](https://github.com/anikwai) <sub>&#64;anikwai</sub> | **4** | #6 |
+| 4 | [laloe74](https://github.com/laloe74) <sub>&#64;laloe74</sub> | **1** | #3 |
 
 </details>
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>30</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>30</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
 
 </div>
 
@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/SimplyHero-dev"><img src="https://avatars.githubusercontent.com/u/192004276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimplyHero-dev"><b>SimplyHero-dev</b></a><br><sub>&#64;SimplyHero-dev · 2 followers</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">111</td>
+<td align="right"><b>133</b></td>
+<td align="right">127</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sigurdfandersen-sudo"><img src="https://avatars.githubusercontent.com/u/281984889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sigurdfandersen-sudo"><b>Sigurd</b></a><br><sub>&#64;sigurdfandersen-sudo · 6 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">44</td>
+<td align="right"><b>50</b></td>
+<td align="right">46</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

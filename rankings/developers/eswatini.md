@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;847 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;847 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
 
 </div>
 
@@ -803,15 +803,15 @@
 | 169 | [Njabulo Nkululeko Hlophe](https://github.com/Mabhengu77) <sub>&#64;Mabhengu77</sub> | **0** | 6 | <sub>Mbabane, Eswatini</sub> |
 | 170 | [Keshinro Uthman Babatunde](https://github.com/meekkeshi) <sub>&#64;meekkeshi</sub> | **0** | 6 | <sub>swaziland, manzini</sub> |
 | 171 | [Mfundo Dlamini](https://github.com/Mfundvo) <sub>&#64;Mfundvo</sub> | **0** | 6 | <sub>Swaziland</sub> |
-| 172 | [NontoAnalytics](https://github.com/NONTOKOZO337) <sub>&#64;NONTOKOZO337</sub> | **0** | 6 | <sub>Mbabane, Eswatini</sub> |
-| 173 | [Sifundo Ginindza](https://github.com/Sifundo202003184) <sub>&#64;Sifundo202003184</sub> | **0** | 6 | <sub>Matsapha, Eswatini</sub> |
-| 174 | [troutsisaryoku](https://github.com/troutsisaryoku) <sub>&#64;troutsisaryoku</sub> | **0** | 6 | <sub>eSwatini (SZ)</sub> |
-| 175 | [domireknetankist](https://github.com/domireknetankist) <sub>&#64;domireknetankist</sub> | **0** | 5 | <sub>eSwatini (SZ)</sub> |
-| 176 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **0** | 5 | <sub>Eswatini</sub> |
-| 177 | [metalobrutuah](https://github.com/IpConfiq) <sub>&#64;IpConfiq</sub> | **0** | 5 | <sub>Bitch</sub> |
-| 178 | [Malumane Thembumenzi S](https://github.com/LumainTBS) <sub>&#64;LumainTBS</sub> | **0** | 5 | <sub>Mbabane, Eswatini</sub> |
-| 179 | [Celumusa Michael Mpimbili](https://github.com/Michaelcelosh) <sub>&#64;Michaelcelosh</sub> | **0** | 5 | <sub>Swaziland</sub> |
-| 180 | [Mncedisi Masuku](https://github.com/mncediCm) <sub>&#64;mncediCm</sub> | **0** | 5 | <sub>Eswatini, Mbabane</sub> |
+| 172 | [Mncedisi Masuku](https://github.com/mncediCm) <sub>&#64;mncediCm</sub> | **0** | 6 | <sub>Eswatini, Mbabane</sub> |
+| 173 | [NontoAnalytics](https://github.com/NONTOKOZO337) <sub>&#64;NONTOKOZO337</sub> | **0** | 6 | <sub>Mbabane, Eswatini</sub> |
+| 174 | [Sifundo Ginindza](https://github.com/Sifundo202003184) <sub>&#64;Sifundo202003184</sub> | **0** | 6 | <sub>Matsapha, Eswatini</sub> |
+| 175 | [troutsisaryoku](https://github.com/troutsisaryoku) <sub>&#64;troutsisaryoku</sub> | **0** | 6 | <sub>eSwatini (SZ)</sub> |
+| 176 | [domireknetankist](https://github.com/domireknetankist) <sub>&#64;domireknetankist</sub> | **0** | 5 | <sub>eSwatini (SZ)</sub> |
+| 177 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **0** | 5 | <sub>Eswatini</sub> |
+| 178 | [metalobrutuah](https://github.com/IpConfiq) <sub>&#64;IpConfiq</sub> | **0** | 5 | <sub>Bitch</sub> |
+| 179 | [Malumane Thembumenzi S](https://github.com/LumainTBS) <sub>&#64;LumainTBS</sub> | **0** | 5 | <sub>Mbabane, Eswatini</sub> |
+| 180 | [Celumusa Michael Mpimbili](https://github.com/Michaelcelosh) <sub>&#64;Michaelcelosh</sub> | **0** | 5 | <sub>Swaziland</sub> |
 | 181 | [sanekleepainkiller](https://github.com/sanekleepainkiller) <sub>&#64;sanekleepainkiller</sub> | **0** | 5 | <sub>Eswatini (SZ)</sub> |
 | 182 | [833AshPotatoQueer](https://github.com/833AshPotatoQueer) <sub>&#64;833AshPotatoQueer</sub> | **0** | 4 | <sub>Lobamba</sub> |
 | 183 | [Senzo Dlamini](https://github.com/dlaminiss) <sub>&#64;dlaminiss</sub> | **0** | 4 | <sub>Eswatini</sub> |

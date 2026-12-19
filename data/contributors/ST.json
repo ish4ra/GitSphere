@@ -13,10 +13,10 @@
   {"rank":4,"id":"U_kgDOBZNghw","login":"benildebonfim","name":"Benilde","url":"https://github.com/benildebonfim","avatarUrl":"https://avatars.githubusercontent.com/u/93544583?s=80&v=4","followers":45,"publicRepos":14,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":3,"commits":2,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-15T12:00:00Z","windowTo":"2026-12-15T12:00:00Z","measuredOn":"2026-12-15"}},
   {"rank":5,"id":"U_kgDODx8pOA","login":"alekssanderquintas","name":"Alekssander Costa","url":"https://github.com/alekssanderquintas","avatarUrl":"https://avatars.githubusercontent.com/u/253700408?s=80&v=4","followers":0,"publicRepos":1,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18","contributions":{"public":3,"commits":1,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-14T18:00:00Z","windowTo":"2026-12-14T18:00:00Z","measuredOn":"2026-12-14"}},
   {"rank":6,"id":"MDQ6VXNlcjcxODgyMjg3","login":"joaopontifice","name":"John","url":"https://github.com/joaopontifice","avatarUrl":"https://avatars.githubusercontent.com/u/71882287?s=80&v=4","followers":9,"publicRepos":2,"location":"Água Grande, São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19","contributions":{"public":2,"commits":2,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-19T07:00:00Z","windowTo":"2026-12-19T07:00:00Z","measuredOn":"2026-12-19"}},
-  {"rank":7,"id":"U_kgDOEWBZJQ","login":"sousalucio2025-alt","name":"Lúcio Carvalho","url":"https://github.com/sousalucio2025-alt","avatarUrl":"https://avatars.githubusercontent.com/u/291526949?s=80&v=4","followers":0,"publicRepos":0,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-12T18:00:00Z","windowTo":"2026-12-12T18:00:00Z","measuredOn":"2026-12-12"}}
+  {"rank":7,"id":"U_kgDOEWBZJQ","login":"sousalucio2025-alt","name":"Lúcio Carvalho","url":"https://github.com/sousalucio2025-alt","avatarUrl":"https://avatars.githubusercontent.com/u/291526949?s=80&v=4","followers":0,"publicRepos":0,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-19T20:00:00Z","windowTo":"2026-12-19T20:00:00Z","measuredOn":"2026-12-19"}}
 ],
-"contentHash": "06a086886a76fb76",
-"updatedAt": "2026-12-19T07:35:19.130Z",
-"verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-19T07:35:19.130Z"
+"contentHash": "2cc9ba5fd3c91bcc",
+"updatedAt": "2026-12-19T20:53:19.497Z",
+"verifiedOn": "2026-12-14",
+"generatedAt": "2026-12-19T20:53:19.497Z"
 }

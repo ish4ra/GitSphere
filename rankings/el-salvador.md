@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 497</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 500</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -458,22 +458,22 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/antongulin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antongulin/opencode-skill-creator"><b>antongulin/opencode-skill-creator</b></a><br><sub>Create, test, and optimize OpenCode skills. Supports OpenCode V2 and V1 ≥ 1.18.29. Adapted from Anthropic&#39;s skill-creat…</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">27</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-giveaways-bot"><b>Androz2091/discord-giveaways-bot</b></a><br><sub>🎁Giveways Bot using the discord-giveaways package</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">163</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><img src="https://github.com/antongulin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antongulin/opencode-skill-creator"><b>antongulin/opencode-skill-creator</b></a><br><sub>Create, test, and optimize OpenCode skills. Supports OpenCode V2 and V1 ≥ 1.18.29. Adapted from Anthropic&#39;s skill-creat…</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">26</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">65</td>
 <td><img src="https://github.com/jmwilson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmwilson/oshw-active-probe"><b>jmwilson/oshw-active-probe</b></a><br><sub>2GHz single-ended active probe design</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">63</td>
 <td>Assembly</td>
 </tr>
@@ -754,7 +754,7 @@
 | Elixir | 1 | ▋ | 459 | #33 <a href="https://github.com/grempe/ex_rated">grempe/ex&#95;rated</a> |
 | Elm | 1 | ▋ | 308 | #44 <a href="https://github.com/huytd/kanelm">huytd/kanelm</a> |
 | Dart | 1 | ▋ | 211 | #62 <a href="https://github.com/liangxianzhe/creator">liangxianzhe/creator</a> |
-| Assembly | 1 | ▋ | 201 | #65 <a href="https://github.com/jmwilson/oshw-active-probe">jmwilson/oshw-active-probe</a> |
+| Assembly | 1 | ▋ | 202 | #65 <a href="https://github.com/jmwilson/oshw-active-probe">jmwilson/oshw-active-probe</a> |
 | C++ | 1 | ▋ | 137 | #89 <a href="https://github.com/WindySha/bypassHiddenApiRestriction">WindySha/bypassHiddenApiRestriction</a> |
 | Perl | 1 | ▋ | 119 | #100 <a href="https://github.com/calio/form-input-nginx-module">calio/form-input-nginx-module</a> |
 

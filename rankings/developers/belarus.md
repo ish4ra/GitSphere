@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 421</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
 
 </div>
 
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/Cooler2"><img src="https://avatars.githubusercontent.com/u/10284020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cooler2"><b>Ivan Polyacov</b></a><br><sub>&#64;Cooler2</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">13</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -742,10 +742,10 @@
 | 108 | [falke](https://github.com/falkebtw) <sub>&#64;falkebtw</sub> | **51** | 12 | <sub>belarus</sub> |
 | 109 | [Yakov Tereshenkov](https://github.com/tereshenkov29) <sub>&#64;tereshenkov29</sub> | **50** | 16 | <sub>Minsk, Belarus</sub> |
 | 110 | [Cyneprepou4uk](https://github.com/cyneprepou4uk) <sub>&#64;cyneprepou4uk</sub> | **50** | 7 | <sub>Minsk, Belarus</sub> |
-| 111 | [James](https://github.com/jakwuh) <sub>&#64;jakwuh</sub> | **49** | 90 | <sub>Belarus</sub> |
-| 112 | [InfiniteCoder](https://github.com/InfiniteCoder01) <sub>&#64;InfiniteCoder01</sub> | **49** | 84 | <sub>Belarus, Minsk</sub> |
-| 113 | [Maksim](https://github.com/Viiprogrammer) <sub>&#64;Viiprogrammer</sub> | **49** | 51 | <sub>Belarus</sub> |
-| 114 | [Vitaliy Pankov](https://github.com/NasterVill) <sub>&#64;NasterVill</sub> | **48** | 3 | <sub>Minsk, Belarus</sub> |
+| 111 | [InfiniteCoder](https://github.com/InfiniteCoder01) <sub>&#64;InfiniteCoder01</sub> | **49** | 84 | <sub>Belarus, Minsk</sub> |
+| 112 | [Maksim](https://github.com/Viiprogrammer) <sub>&#64;Viiprogrammer</sub> | **49** | 51 | <sub>Belarus</sub> |
+| 113 | [Vitaliy Pankov](https://github.com/NasterVill) <sub>&#64;NasterVill</sub> | **48** | 3 | <sub>Minsk, Belarus</sub> |
+| 114 | [James](https://github.com/jakwuh) <sub>&#64;jakwuh</sub> | **47** | 90 | <sub>Belarus</sub> |
 | 115 | [Vladimir Nadulich](https://github.com/240596448) <sub>&#64;240596448</sub> | **47** | 63 | <sub>Belarus</sub> |
 | 116 | [Milli](https://github.com/Milli-Mi) <sub>&#64;Milli-Mi</sub> | **47** | 21 | <sub>Belarus, Grodno</sub> |
 | 117 | [Andrew Volkov](https://github.com/vol4ok) <sub>&#64;vol4ok</sub> | **46** | 63 | <sub>Minsk, Belarus</sub> |
@@ -784,7 +784,7 @@
 | 150 | [Denis Igorevich](https://github.com/gh0st3e) <sub>&#64;gh0st3e</sub> | **38** | 31 | <sub>Minsk, Belarus</sub> |
 | 151 | [Raman Marozau](https://github.com/Wern-rm) <sub>&#64;Wern-rm</sub> | **38** | 12 | <sub>Belarus, Minsk</sub> |
 | 152 | [Sasha Kid](https://github.com/sashakid) <sub>&#64;sashakid</sub> | **38** | 0 | <sub>Minsk, BY</sub> |
-| 153 | [Alexander Ruliov](https://github.com/Rulexec) <sub>&#64;Rulexec</sub> | **37** | 84 | <sub>Minsk, Belarus</sub> |
+| 153 | [Alexander Ruliov](https://github.com/Rulexec) <sub>&#64;Rulexec</sub> | **37** | 86 | <sub>Minsk, Belarus</sub> |
 | 154 | [NeikoSV](https://github.com/sneiko) <sub>&#64;sneiko</sub> | **37** | 52 | <sub>Belarus, Minsk</sub> |
 | 155 | [Eduard Panasiuk](https://github.com/somedev) <sub>&#64;somedev</sub> | **37** | 32 | <sub>Minsk, Belarus</sub> |
 | 156 | [Vladislav Polyakov](https://github.com/polRk) <sub>&#64;polRk</sub> | **36** | 145 | <sub>Minsk, Belarus</sub> |
