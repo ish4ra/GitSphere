@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 438</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/RahimovAbdurahmon"><img src="https://avatars.githubusercontent.com/u/142809002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahimovAbdurahmon"><b>RahimovAbdurahmon</b></a><br><sub>&#64;RahimovAbdurahmon</sub></td>
 <td align="right"><b>267</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
 <tr>
@@ -913,9 +913,9 @@
 | 271 | [Suhrob Saidov](https://github.com/s-suhrob) <sub>&#64;s-suhrob</sub> | **8** | 7 | <sub>Dushanbe, Tajikistan</sub> |
 | 272 | [Abduaziz](https://github.com/abduazizaminov) <sub>&#64;abduazizaminov</sub> | **8** | 6 | <sub>Tajikistan</sub> |
 | 273 | [Husniddin](https://github.com/abdukholiqovhusniddin) <sub>&#64;abdukholiqovhusniddin</sub> | **8** | 6 | <sub>Tajikistan, Khujand</sub> |
-| 274 | [Sultonzoda Abdulloh](https://github.com/sultonzoda2011) <sub>&#64;sultonzoda2011</sub> | **8** | 5 | <sub>Dushanbe</sub> |
-| 275 | [Abdullo](https://github.com/Abdullo04) <sub>&#64;Abdullo04</sub> | **8** | 4 | <sub>Tajikistan</sub> |
-| 276 | [Ikbol](https://github.com/ikbolnav) <sub>&#64;ikbolnav</sub> | **8** | 4 | <sub>Tajikistan</sub> |
+| 274 | [Abdullo](https://github.com/Abdullo04) <sub>&#64;Abdullo04</sub> | **8** | 4 | <sub>Tajikistan</sub> |
+| 275 | [Ikbol](https://github.com/ikbolnav) <sub>&#64;ikbolnav</sub> | **8** | 4 | <sub>Tajikistan</sub> |
+| 276 | [Sultonzoda Abdulloh](https://github.com/sultonzoda2011) <sub>&#64;sultonzoda2011</sub> | **8** | 4 | <sub>Dushanbe</sub> |
 | 277 | [Hasan](https://github.com/HasanAbdullozoda3663) <sub>&#64;HasanAbdullozoda3663</sub> | **8** | 3 | <sub>Dushanbe, Tajikistan</sub> |
 | 278 | [Roman Grushenkov](https://github.com/romangrushenkov) <sub>&#64;romangrushenkov</sub> | **8** | 3 | <sub>Dushanbe</sub> |
 | 279 | [Umed Safarov](https://github.com/smuhriddin2006) <sub>&#64;smuhriddin2006</sub> | **8** | 2 | <sub>Dushanbe, Tajikistan</sub> |

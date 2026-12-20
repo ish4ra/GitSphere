@@ -134,18 +134,18 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/sammed384"><img src="https://avatars.githubusercontent.com/u/182732033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammed384"><b>Samatar Mohamed Ali</b></a><br><sub>&#64;sammed384 · 4 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">64</td>
+<td><a href="https://github.com/nassir-cybersan"><img src="https://avatars.githubusercontent.com/u/278711846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nassir-cybersan"><b>ABDELNASSIR</b></a><br><sub>&#64;nassir-cybersan · 0 followers</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">68</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/nassir-cybersan"><img src="https://avatars.githubusercontent.com/u/278711846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nassir-cybersan"><b>ABDELNASSIR</b></a><br><sub>&#64;nassir-cybersan · 0 followers</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">68</td>
+<td><a href="https://github.com/sammed384"><img src="https://avatars.githubusercontent.com/u/182732033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammed384"><b>Samatar Mohamed Ali</b></a><br><sub>&#64;sammed384 · 4 followers</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">58</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/ABDOURAHMAN-ILTIREH"><img src="https://avatars.githubusercontent.com/u/111226361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABDOURAHMAN-ILTIREH"><b>ABOURAHMAN ILTIREH</b></a><br><sub>&#64;ABDOURAHMAN-ILTIREH · 3 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/nullbyte-low"><img src="https://avatars.githubusercontent.com/u/244079627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nullbyte-low"><b>Sébastien</b></a><br><sub>&#64;nullbyte-low · 2 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">26</td>
@@ -232,20 +241,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/YACIN-DEV-100"><img src="https://avatars.githubusercontent.com/u/270619145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YACIN-DEV-100"><b>YACIN YOUSSOUF</b></a><br><sub>&#64;YACIN-DEV-100 · 4 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">5</td>
 <td align="right">22</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/ABDOURAHMAN-ILTIREH"><img src="https://avatars.githubusercontent.com/u/111226361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABDOURAHMAN-ILTIREH"><b>ABOURAHMAN ILTIREH</b></a><br><sub>&#64;ABDOURAHMAN-ILTIREH · 3 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">28</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -820,7 +820,7 @@
 | 🥇 | [Djama Ali Houssein](https://github.com/djama77) <sub>&#64;djama77</sub> | **98** | #1 |
 | 🥈 | [Amadou Bah](https://github.com/Ama-dou) <sub>&#64;Ama-dou</sub> | **36** | #22 |
 | 🥉 | [Naeemali](https://github.com/Naeemalis) <sub>&#64;Naeemalis</sub> | **28** | #2 |
-| 4 | [YACIN YOUSSOUF](https://github.com/YACIN-DEV-100) <sub>&#64;YACIN-DEV-100</sub> | **22** | #24 |
+| 4 | [YACIN YOUSSOUF](https://github.com/YACIN-DEV-100) <sub>&#64;YACIN-DEV-100</sub> | **22** | #25 |
 | 5 | [fathia abdourahman mohamed](https://github.com/fathia09) <sub>&#64;fathia09</sub> | **15** | #18 |
 | 6 | [Mohamed Cheikh](https://github.com/jibo-zz) <sub>&#64;jibo-zz</sub> | **9** | #10 |
 | 7 | [Ahmed Mohamed Ismael](https://github.com/AhmedMedIsmael) <sub>&#64;AhmedMedIsmael</sub> | **4** | #46 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 459</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 462</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -790,31 +790,31 @@
 | 156 | [Dusko Angirevic](https://github.com/dysk0) <sub>&#64;dysk0</sub> | **19** | 10 | <sub>Bosnia &amp; Herzegovina</sub> |
 | 157 | [Adnan Mujagic](https://github.com/adnan-mujagic) <sub>&#64;adnan-mujagic</sub> | **19** | 9 | <sub>Bosnia and Herzegovina</sub> |
 | 158 | [Elm](https://github.com/ElmTheDev) <sub>&#64;ElmTheDev</sub> | **19** | 9 | <sub>Bosnia &amp; Herzegovina</sub> |
-| 159 | [Nerman](https://github.com/NermanLegacy) <sub>&#64;NermanLegacy</sub> | **19** | 9 | <sub>Bosnia and Herzegovina</sub> |
-| 160 | [Nurdan Okcu Tanich](https://github.com/nurdanokcu) <sub>&#64;nurdanokcu</sub> | **18** | 117 | <sub>Bosnia and Herzegovina</sub> |
-| 161 | [Adis](https://github.com/hllvc) <sub>&#64;hllvc</sub> | **18** | 41 | <sub>Sarajevo, Bosnia &amp; Herzegovina</sub> |
-| 162 | [Trax](https://github.com/elektronika-ba) <sub>&#64;elektronika-ba</sub> | **18** | 37 | <sub>Bosnia and Herzegovina</sub> |
-| 163 | [Ahmed Škulj](https://github.com/ahmedskulj00) <sub>&#64;ahmedskulj00</sub> | **18** | 31 | <sub>Kakanj, Bosnia and Herzegovina</sub> |
-| 164 | [Adian Kozlica](https://github.com/AdianKozlica) <sub>&#64;AdianKozlica</sub> | **18** | 28 | <sub>Bihać, Bosnia and Herzegovina</sub> |
-| 165 | [Denis-Tojaga](https://github.com/Denis-Tojaga) <sub>&#64;Denis-Tojaga</sub> | **18** | 24 | <sub>Mostar. Bosnia and Herzegovina</sub> |
-| 166 | [Mehmed Baždar](https://github.com/Gigaxel) <sub>&#64;Gigaxel</sub> | **18** | 20 | <sub>Konjic, Bosnia and Herzegovina</sub> |
-| 167 | [Admir Hodzic](https://github.com/admirhodzic) <sub>&#64;admirhodzic</sub> | **18** | 19 | <sub>Bosnia and Herzegovina</sub> |
-| 168 | [Emin Muftic](https://github.com/eminmuftic) <sub>&#64;eminmuftic</sub> | **18** | 2 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 169 | [Ahmet Macić](https://github.com/moahmo) <sub>&#64;moahmo</sub> | **18** | 2 | <sub>Mostar, Bosnia and Herzegovina</sub> |
-| 170 | [Denis Onder](https://github.com/denis-onder) <sub>&#64;denis-onder</sub> | **17** | 157 | <sub>Gradačac, Bosnia and Herzegovina</sub> |
-| 171 | [Sasha Tatar](https://github.com/sasatatar) <sub>&#64;sasatatar</sub> | **17** | 109 | <sub>Banja Luka, Bosnia and Herzegov…</sub> |
-| 172 | [Nikola Nikić](https://github.com/nikicn) <sub>&#64;nikicn</sub> | **17** | 32 | <sub>Bosnia and Herzegovina</sub> |
-| 173 | [Ademir Beširović](https://github.com/besirovic) <sub>&#64;besirovic</sub> | **17** | 28 | <sub>Bosnia and Herzegovina</sub> |
-| 174 | [Elvir Tabakovic](https://github.com/elvir92) <sub>&#64;elvir92</sub> | **17** | 19 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 175 | [Ognjen Mišić](https://github.com/ogmzh) <sub>&#64;ogmzh</sub> | **17** | 18 | <sub>Banja Luka, Bosnia and Herzegov…</sub> |
-| 176 | [Edin Fazlic](https://github.com/edinfazlic) <sub>&#64;edinfazlic</sub> | **17** | 17 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 177 | [Emir Ibrisimovic](https://github.com/g1sha) <sub>&#64;g1sha</sub> | **17** | 17 | <sub>Brčko/Mostar, Bosnia and Herzeg…</sub> |
-| 178 | [Alem Tatarević](https://github.com/mrbosco) <sub>&#64;mrbosco</sub> | **17** | 17 | <sub>Cazin, Bosnia and Herzegovina</sub> |
-| 179 | [Mirza Arifovic](https://github.com/rimzoni) <sub>&#64;rimzoni</sub> | **17** | 17 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 180 | [Branimir Dragicevic](https://github.com/Branimir) <sub>&#64;Branimir</sub> | **17** | 16 | <sub>Bijeljina, Bosnia and Herzegovi…</sub> |
-| 181 | [Damir Bolic](https://github.com/bolicd) <sub>&#64;bolicd</sub> | **17** | 15 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 182 | [kamber5](https://github.com/kamber5) <sub>&#64;kamber5</sub> | **17** | 13 | <sub>Basement in Zenica, Bosnia and…</sub> |
-| 183 | [Bakir Gracic](https://github.com/bakirgdev) <sub>&#64;bakirgdev</sub> | **17** | 10 | <sub>Sarajevo, Bosnia</sub> |
+| 159 | [Nurdan Okcu Tanich](https://github.com/nurdanokcu) <sub>&#64;nurdanokcu</sub> | **18** | 117 | <sub>Bosnia and Herzegovina</sub> |
+| 160 | [Adis](https://github.com/hllvc) <sub>&#64;hllvc</sub> | **18** | 41 | <sub>Sarajevo, Bosnia &amp; Herzegovina</sub> |
+| 161 | [Trax](https://github.com/elektronika-ba) <sub>&#64;elektronika-ba</sub> | **18** | 37 | <sub>Bosnia and Herzegovina</sub> |
+| 162 | [Ahmed Škulj](https://github.com/ahmedskulj00) <sub>&#64;ahmedskulj00</sub> | **18** | 31 | <sub>Kakanj, Bosnia and Herzegovina</sub> |
+| 163 | [Adian Kozlica](https://github.com/AdianKozlica) <sub>&#64;AdianKozlica</sub> | **18** | 28 | <sub>Bihać, Bosnia and Herzegovina</sub> |
+| 164 | [Denis-Tojaga](https://github.com/Denis-Tojaga) <sub>&#64;Denis-Tojaga</sub> | **18** | 24 | <sub>Mostar. Bosnia and Herzegovina</sub> |
+| 165 | [Mehmed Baždar](https://github.com/Gigaxel) <sub>&#64;Gigaxel</sub> | **18** | 20 | <sub>Konjic, Bosnia and Herzegovina</sub> |
+| 166 | [Admir Hodzic](https://github.com/admirhodzic) <sub>&#64;admirhodzic</sub> | **18** | 19 | <sub>Bosnia and Herzegovina</sub> |
+| 167 | [Emin Muftic](https://github.com/eminmuftic) <sub>&#64;eminmuftic</sub> | **18** | 2 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
+| 168 | [Ahmet Macić](https://github.com/moahmo) <sub>&#64;moahmo</sub> | **18** | 2 | <sub>Mostar, Bosnia and Herzegovina</sub> |
+| 169 | [Denis Onder](https://github.com/denis-onder) <sub>&#64;denis-onder</sub> | **17** | 157 | <sub>Gradačac, Bosnia and Herzegovina</sub> |
+| 170 | [Sasha Tatar](https://github.com/sasatatar) <sub>&#64;sasatatar</sub> | **17** | 109 | <sub>Banja Luka, Bosnia and Herzegov…</sub> |
+| 171 | [Nikola Nikić](https://github.com/nikicn) <sub>&#64;nikicn</sub> | **17** | 32 | <sub>Bosnia and Herzegovina</sub> |
+| 172 | [Ademir Beširović](https://github.com/besirovic) <sub>&#64;besirovic</sub> | **17** | 28 | <sub>Bosnia and Herzegovina</sub> |
+| 173 | [Elvir Tabakovic](https://github.com/elvir92) <sub>&#64;elvir92</sub> | **17** | 19 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
+| 174 | [Ognjen Mišić](https://github.com/ogmzh) <sub>&#64;ogmzh</sub> | **17** | 18 | <sub>Banja Luka, Bosnia and Herzegov…</sub> |
+| 175 | [Edin Fazlic](https://github.com/edinfazlic) <sub>&#64;edinfazlic</sub> | **17** | 17 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
+| 176 | [Emir Ibrisimovic](https://github.com/g1sha) <sub>&#64;g1sha</sub> | **17** | 17 | <sub>Brčko/Mostar, Bosnia and Herzeg…</sub> |
+| 177 | [Alem Tatarević](https://github.com/mrbosco) <sub>&#64;mrbosco</sub> | **17** | 17 | <sub>Cazin, Bosnia and Herzegovina</sub> |
+| 178 | [Mirza Arifovic](https://github.com/rimzoni) <sub>&#64;rimzoni</sub> | **17** | 17 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
+| 179 | [Branimir Dragicevic](https://github.com/Branimir) <sub>&#64;Branimir</sub> | **17** | 16 | <sub>Bijeljina, Bosnia and Herzegovi…</sub> |
+| 180 | [Damir Bolic](https://github.com/bolicd) <sub>&#64;bolicd</sub> | **17** | 15 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
+| 181 | [kamber5](https://github.com/kamber5) <sub>&#64;kamber5</sub> | **17** | 13 | <sub>Basement in Zenica, Bosnia and…</sub> |
+| 182 | [Bakir Gracic](https://github.com/bakirgdev) <sub>&#64;bakirgdev</sub> | **17** | 10 | <sub>Sarajevo, Bosnia</sub> |
+| 183 | [Nerman](https://github.com/NermanLegacy) <sub>&#64;NermanLegacy</sub> | **17** | 9 | <sub>Bosnia and Herzegovina</sub> |
 | 184 | [Dusko Licanin](https://github.com/DanLika) <sub>&#64;DanLika</sub> | **17** | 4 | <sub>Banja Luka, Bosnia and Herzegov…</sub> |
 | 185 | [Enio Kaljic](https://github.com/eniokaljic) <sub>&#64;eniokaljic</sub> | **17** | 4 | <sub>Bosnia and Herzegovina</sub> |
 | 186 | [Dino](https://github.com/Halke) <sub>&#64;Halke</sub> | **16** | 40 | <sub>Zenica, Bosnia and Herzegovina</sub> |
@@ -1676,10 +1676,10 @@
 | Visoko | 10 | ▎ | #263 <a href="https://github.com/thePi314">&#64;thePi314</a> |
 | Bijeljina | 8 | ▎ | #18 <a href="https://github.com/MS-WEB-BN">&#64;MS-WEB-BN</a> |
 | Bugojno | 5 | ▏ | #110 <a href="https://github.com/armanossiloko">&#64;armanossiloko</a> |
-| Bihać | 5 | ▏ | #164 <a href="https://github.com/AdianKozlica">&#64;AdianKozlica</a> |
-| Konjic | 5 | ▏ | #166 <a href="https://github.com/Gigaxel">&#64;Gigaxel</a> |
+| Bihać | 5 | ▏ | #163 <a href="https://github.com/AdianKozlica">&#64;AdianKozlica</a> |
+| Konjic | 5 | ▏ | #165 <a href="https://github.com/Gigaxel">&#64;Gigaxel</a> |
 | Doboj | 5 | ▏ | #237 <a href="https://github.com/Steffannj">&#64;Steffannj</a> |
-| Cazin | 4 | ▏ | #178 <a href="https://github.com/mrbosco">&#64;mrbosco</a> |
+| Cazin | 4 | ▏ | #177 <a href="https://github.com/mrbosco">&#64;mrbosco</a> |
 | Zivinice | 4 | ▏ | #261 <a href="https://github.com/arminbajric">&#64;arminbajric</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,702 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,725 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 1 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

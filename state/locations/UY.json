@@ -6,9 +6,9 @@
 "terms": {"count":80,"fingerprint":"80:547a2d31"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Uruguay","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-03T03:51:01Z","2025-09-13T07:33:13Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2022-02-09T20:26:35Z","2024-07-03T03:51:00Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T05:37:43Z","2022-02-09T20:26:34Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:37:42Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:15:25.016Z","stats":{"splits":34,"leaves":31,"pages":152}},
+"active": {"term":"Uruguay","kind":"users","queue":[{"metric":[0,0],"created":["2023-04-23T00:08:48Z","2024-07-03T03:51:00Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T20:26:35Z","2023-04-23T00:08:47Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T05:37:43Z","2022-02-09T20:26:34Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:37:42Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:15:25.016Z","stats":{"splits":35,"leaves":32,"pages":157}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":186,"pages":152,"accounts":6481},
+"stats": {"requests":192,"pages":157,"accounts":6682},
 "updatedAt": "2026-11-24T11:15:25.016Z"
 }

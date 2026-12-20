@@ -5,7 +5,7 @@
 "country": {"code":"AZ","name":"Azerbaijan","slug":"azerbaijan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":40,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":185,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":40,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":185,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKUt_Hg","name":"invoify","nameWithOwner":"al1abb/invoify","url":"https://github.com/al1abb/invoify","description":"An invoice generator app built using Next.js, Typescript, and Shadcn","stars":6410,"forks":760,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2023-09-17T16:56:48Z","pushedAt":"2026-08-24T02:55:34Z","archived":false,"owner":{"login":"al1abb","name":"Ali Abbasov","type":"User","url":"https://github.com/al1abb","location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOLQWt4Q","name":"ScrewFast","nameWithOwner":"mearashadowfax/ScrewFast","url":"https://github.com/mearashadowfax/ScrewFast","description":"Open-source Astro website template with sleek, customizable TailwindCSS components","stars":1457,"forks":396,"primaryLanguage":"Astro","license":{"spdxId":"MIT"},"createdAt":"2024-02-09T23:52:17Z","pushedAt":"2026-12-17T09:31:01Z","archived":false,"owner":{"login":"mearashadowfax","name":"Emil Gulamov","type":"User","url":"https://github.com/mearashadowfax","location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDORe42pA","name":"devkit","nameWithOwner":"nazarli-shabnam/devkit","url":"https://github.com/nazarli-shabnam/devkit","description":"CLI to set up local dev environments from a single config: dependencies, DB migrations, seed, and docker-compose generation. Add .dev-env.yml and run devkit se…","stars":40,"forks":26,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-03-05T06:36:04Z","pushedAt":"2026-11-11T09:22:43Z","archived":false,"owner":{"login":"nazarli-shabnam","name":"Shabnam","type":"User","url":"https://github.com/nazarli-shabnam","location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOPdy9Fg","name":"Telegram-Premium-Patcher","nameWithOwner":"1mirabbas/Telegram-Premium-Patcher","url":"https://github.com/1mirabbas/Telegram-Premium-Patcher","description":"Telegram premium patcher is a program that unlock Telegram premium features.","stars":40,"forks":12,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2025-08-14T09:00:48Z","pushedAt":"2026-07-08T06:46:05Z","archived":false,"owner":{"login":"1mirabbas","name":"Mirabbas Aghalarov","type":"User","url":"https://github.com/1mirabbas","location":"azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "9c4ad935e8acd3d2",
-"updatedAt": "2026-12-20T11:27:34.593Z",
+"contentHash": "dae79dda42ee64c8",
+"updatedAt": "2026-12-20T12:06:11.734Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-20T11:27:34.593Z"
+"generatedAt": "2026-12-20T12:06:11.734Z"
 }

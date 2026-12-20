@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 618</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 622</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/kdankov"><img src="https://avatars.githubusercontent.com/u/147749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdankov"><b>Konstantin Dankov</b></a><br><sub>&#64;kdankov</sub></td>
+<td><a href="https://github.com/Stradivario"><img src="https://avatars.githubusercontent.com/u/19847933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stradivario"><b>Kristiqn Tachev</b></a><br><sub>&#64;Stradivario</sub></td>
 <td align="right"><b>248</b></td>
-<td align="right">14</td>
-<td><sub>Sofia, Bulgaria</sub></td>
+<td align="right">153</td>
+<td><sub>Sofia/Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/Stradivario"><img src="https://avatars.githubusercontent.com/u/19847933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stradivario"><b>Kristiqn Tachev</b></a><br><sub>&#64;Stradivario</sub></td>
+<td><a href="https://github.com/kdankov"><img src="https://avatars.githubusercontent.com/u/147749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdankov"><b>Konstantin Dankov</b></a><br><sub>&#64;kdankov</sub></td>
 <td align="right"><b>247</b></td>
-<td align="right">153</td>
-<td><sub>Sofia/Bulgaria</sub></td>
+<td align="right">14</td>
+<td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -535,24 +535,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/ivan-karaivanov"><img src="https://avatars.githubusercontent.com/u/121175066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-karaivanov"><b>Ivan Karaivanov</b></a><br><sub>&#64;ivan-karaivanov</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">64</td>
+<td><sub>Sofia,Bulgaria</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/hammer4"><img src="https://avatars.githubusercontent.com/u/14360644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hammer4"><b>Kiril Georgiev</b></a><br><sub>&#64;hammer4</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">2</td>
 <td><sub>Varna, Bulgaria</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/inodentry"><img src="https://avatars.githubusercontent.com/u/40234599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inodentry"><b>Ida Iyes</b></a><br><sub>&#64;inodentry</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">20</td>
 <td><sub>Bulgaria</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/ivan-karaivanov"><img src="https://avatars.githubusercontent.com/u/121175066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-karaivanov"><b>Ivan Karaivanov</b></a><br><sub>&#64;ivan-karaivanov</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">64</td>
-<td><sub>Sofia,Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,240 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,253 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

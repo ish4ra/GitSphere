@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 554</sub></a> |
+| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 560</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -736,8 +736,8 @@
 | 102 | [Amine Ait Ouazghour](https://github.com/amaitou) <sub>&#64;amaitou</sub> | **247** | 35 | <sub>Morocco - Casablaca</sub> |
 | 103 | [adil alouan](https://github.com/vedil17) <sub>&#64;vedil17</sub> | **244** | 21 | <sub>Casablanca</sub> |
 | 104 | [Hamza El Maarouf](https://github.com/itsmaarouf) <sub>&#64;itsmaarouf</sub> | **242** | 7 | <sub>Morocco, Tangier</sub> |
-| 105 | [Youssef](https://github.com/Luffixos) <sub>&#64;Luffixos</sub> | **237** | 7 | <sub>Morocco</sub> |
-| 106 | [YassiNe](https://github.com/badriyassine) <sub>&#64;badriyassine</sub> | **235** | 25 | <sub>Morocco</sub> |
+| 105 | [YassiNe](https://github.com/badriyassine) <sub>&#64;badriyassine</sub> | **239** | 25 | <sub>Morocco</sub> |
+| 106 | [Youssef](https://github.com/Luffixos) <sub>&#64;Luffixos</sub> | **237** | 7 | <sub>Morocco</sub> |
 | 107 | [!лубна](https://github.com/Loubna-ALFIDI) <sub>&#64;Loubna-ALFIDI</sub> | **234** | 35 | <sub>Morocco</sub> |
 | 108 | [Abdelhadi Sabani](https://github.com/awbx) <sub>&#64;awbx</sub> | **233** | 38 | <sub>Morocco</sub> |
 | 109 | [Siham Ben Daia](https://github.com/SihamBen) <sub>&#64;SihamBen</sub> | **233** | 26 | <sub>Morocco</sub> |

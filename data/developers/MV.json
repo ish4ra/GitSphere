@@ -397,7 +397,7 @@
   {"rank":388,"id":"MDQ6VXNlcjkwNzA4NA==","login":"ozilch","name":"Wisham Faroog","url":"https://github.com/ozilch","avatarUrl":"https://avatars.githubusercontent.com/u/907084?s=80&v=4","followers":1,"publicRepos":0,"location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":389,"id":"U_kgDODj65FQ","login":"papagreco","name":"Xoxlioi Boubouristoi","url":"https://github.com/papagreco","avatarUrl":"https://avatars.githubusercontent.com/u/238991637?s=80&v=4","followers":1,"publicRepos":0,"location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":390,"id":"MDQ6VXNlcjIwMDM5ODA2","login":"proton555","name":null,"url":"https://github.com/proton555","avatarUrl":"https://avatars.githubusercontent.com/u/20039806?s=80&v=4","followers":1,"publicRepos":0,"location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
-  {"rank":391,"id":"MDQ6VXNlcjUzODY5Mzg0","login":"samahmujthaba","name":"Samaah Mujuthaba","url":"https://github.com/samahmujthaba","avatarUrl":"https://avatars.githubusercontent.com/u/53869384?s=80&v=4","followers":1,"publicRepos":0,"location":"Addu, Meedhoo","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"},
+  {"rank":391,"id":"MDQ6VXNlcjUzODY5Mzg0","login":"samahmujthaba","name":"Samaah Mujuthaba","url":"https://github.com/samahmujthaba","avatarUrl":"https://avatars.githubusercontent.com/u/53869384?s=80&v=4","followers":1,"publicRepos":0,"location":"Addu, Meedhoo","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-20"},
   {"rank":392,"id":"MDQ6VXNlcjU3ODc5OA==","login":"saxeed","name":"Ahmed Saeed","url":"https://github.com/saxeed","avatarUrl":"https://avatars.githubusercontent.com/u/578798?s=80&v=4","followers":1,"publicRepos":0,"location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":393,"id":"U_kgDOCVsozA","login":"shahadatac","name":"SHAWON PVT LTD","url":"https://github.com/shahadatac","avatarUrl":"https://avatars.githubusercontent.com/u/156969164?s=80&v=4","followers":1,"publicRepos":0,"location":"H. Vaifini, 8th floor-B, Nirolhu Magu, K. Male, Maldives","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":394,"id":"MDQ6VXNlcjg0NjI4ODE5","login":"shaheedinvestment","name":"SHAHEED Investment","url":"https://github.com/shaheedinvestment","avatarUrl":"https://avatars.githubusercontent.com/u/84628819?s=80&v=4","followers":1,"publicRepos":0,"location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -896,8 +896,8 @@
   {"rank":887,"id":"MDQ6VXNlcjE2MTc0NzQw","login":"zunain","name":"Zunain Shareef","url":"https://github.com/zunain","avatarUrl":"https://avatars.githubusercontent.com/u/16174740?s=80&v=4","followers":0,"publicRepos":0,"location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":888,"id":"MDQ6VXNlcjcwOTYyMjY2","login":"ZunainShareef","name":"Zunain Shareef","url":"https://github.com/ZunainShareef","avatarUrl":"https://avatars.githubusercontent.com/u/70962266?s=80&v=4","followers":0,"publicRepos":0,"location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "609bf0d65cf7a45b",
-"updatedAt": "2026-12-20T11:27:34.593Z",
+"contentHash": "581a7df8fb8d1372",
+"updatedAt": "2026-12-20T12:06:11.734Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-20T11:27:34.593Z"
+"generatedAt": "2026-12-20T12:06:11.734Z"
 }

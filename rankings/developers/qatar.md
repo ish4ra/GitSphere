@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 461</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -815,18 +815,18 @@
 | 181 | [Yasser AKBBACH](https://github.com/yasserakbbach) <sub>&#64;yasserakbbach</sub> | **11** | 22 | <sub>Qatar</sub> |
 | 182 | [ammar karkour](https://github.com/ammarkarkour) <sub>&#64;ammarkarkour</sub> | **11** | 12 | <sub>Doha / Qatar</sub> |
 | 183 | [Mahmoud Mohamed Hatim](https://github.com/MahmoudMHatim43) <sub>&#64;MahmoudMHatim43</sub> | **11** | 11 | <sub>Doha, Qatar</sub> |
-| 184 | [Mohammad Akef Habbal](https://github.com/Akefhabbal) <sub>&#64;Akefhabbal</sub> | **11** | 3 | <sub>Qatar</sub> |
-| 185 | [ARUNKUMAR THAMILARASU](https://github.com/tktarun03) <sub>&#64;tktarun03</sub> | **10** | 116 | <sub>doha, qatar</sub> |
-| 186 | [Godfrey Livumbazi](https://github.com/godfreyw53) <sub>&#64;godfreyw53</sub> | **10** | 48 | <sub>Doha, Qatar</sub> |
-| 187 | [Mohammed Mudassir](https://github.com/heliphix) <sub>&#64;heliphix</sub> | **10** | 38 | <sub>Doha, Qatar</sub> |
-| 188 | [Abdulaziz Al-Homaid](https://github.com/abalhomaid) <sub>&#64;abalhomaid</sub> | **10** | 26 | <sub>Qatar</sub> |
-| 189 | [agbor jonathan tambe](https://github.com/tambe-jonathan) <sub>&#64;tambe-jonathan</sub> | **10** | 19 | <sub>Doha,Qatar</sub> |
-| 190 | [Mohamed Ghoul](https://github.com/mohamedghoul) <sub>&#64;mohamedghoul</sub> | **10** | 18 | <sub>Doha, Qatar</sub> |
-| 191 | [Marcus](https://github.com/marcus-mm2206892) <sub>&#64;marcus-mm2206892</sub> | **10** | 14 | <sub>Doha, Qatar</sub> |
-| 192 | [Amir Nasr](https://github.com/VoidZero69) <sub>&#64;VoidZero69</sub> | **10** | 13 | <sub>Qatar</sub> |
-| 193 | [Fathima.P](https://github.com/fathihh) <sub>&#64;fathihh</sub> | **10** | 12 | <sub>DOHA,QATAR</sub> |
-| 194 | [Aly Soliman](https://github.com/zkander) <sub>&#64;zkander</sub> | **10** | 12 | <sub>Doha, Qatar</sub> |
-| 195 | [Daanish Khan](https://github.com/Daanishk) <sub>&#64;Daanishk</sub> | **10** | 10 | <sub>Doha, Qatar</sub> |
+| 184 | [Daanish Khan](https://github.com/Daanishk) <sub>&#64;Daanishk</sub> | **11** | 10 | <sub>Doha, Qatar</sub> |
+| 185 | [Mohammad Akef Habbal](https://github.com/Akefhabbal) <sub>&#64;Akefhabbal</sub> | **11** | 3 | <sub>Qatar</sub> |
+| 186 | [ARUNKUMAR THAMILARASU](https://github.com/tktarun03) <sub>&#64;tktarun03</sub> | **10** | 116 | <sub>doha, qatar</sub> |
+| 187 | [Godfrey Livumbazi](https://github.com/godfreyw53) <sub>&#64;godfreyw53</sub> | **10** | 48 | <sub>Doha, Qatar</sub> |
+| 188 | [Mohammed Mudassir](https://github.com/heliphix) <sub>&#64;heliphix</sub> | **10** | 38 | <sub>Doha, Qatar</sub> |
+| 189 | [Abdulaziz Al-Homaid](https://github.com/abalhomaid) <sub>&#64;abalhomaid</sub> | **10** | 26 | <sub>Qatar</sub> |
+| 190 | [agbor jonathan tambe](https://github.com/tambe-jonathan) <sub>&#64;tambe-jonathan</sub> | **10** | 19 | <sub>Doha,Qatar</sub> |
+| 191 | [Mohamed Ghoul](https://github.com/mohamedghoul) <sub>&#64;mohamedghoul</sub> | **10** | 18 | <sub>Doha, Qatar</sub> |
+| 192 | [Marcus](https://github.com/marcus-mm2206892) <sub>&#64;marcus-mm2206892</sub> | **10** | 14 | <sub>Doha, Qatar</sub> |
+| 193 | [Amir Nasr](https://github.com/VoidZero69) <sub>&#64;VoidZero69</sub> | **10** | 13 | <sub>Qatar</sub> |
+| 194 | [Fathima.P](https://github.com/fathihh) <sub>&#64;fathihh</sub> | **10** | 12 | <sub>DOHA,QATAR</sub> |
+| 195 | [Aly Soliman](https://github.com/zkander) <sub>&#64;zkander</sub> | **10** | 12 | <sub>Doha, Qatar</sub> |
 | 196 | [Layan Alwattar](https://github.com/Layan-Alwattar) <sub>&#64;Layan-Alwattar</sub> | **10** | 9 | <sub>Asia/Qatar</sub> |
 | 197 | [Muhammad Asif Khan](https://github.com/muasifk) <sub>&#64;muasifk</sub> | **10** | 8 | <sub>Qatar</sub> |
 | 198 | [Syed Zubair](https://github.com/syedz9) <sub>&#64;syedz9</sub> | **10** | 6 | <sub>Doha, Qatar</sub> |

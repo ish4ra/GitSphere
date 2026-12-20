@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 554</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1217,7 +1217,7 @@
 | 567 | [Christopher Villamarín](https://github.com/xeland314) <sub>&#64;xeland314</sub> | **13** | 57 | <sub>Quito, Ecuador</sub> |
 | 568 | [Jonathan Jesús Sánchez Lucas](https://github.com/jonato96) <sub>&#64;jonato96</sub> | **13** | 55 | <sub>Ecuador</sub> |
 | 569 | [Carlos G. Encalada B.](https://github.com/skcode7) <sub>&#64;skcode7</sub> | **13** | 54 | <sub>Quito-Ecuador</sub> |
-| 570 | [SebastiaN](https://github.com/serobalino) <sub>&#64;serobalino</sub> | **13** | 49 | <sub>Quito - Ecuador</sub> |
+| 570 | [SebastiaN](https://github.com/serobalino) <sub>&#64;serobalino</sub> | **13** | 50 | <sub>Quito - Ecuador</sub> |
 | 571 | [Christian Raphael](https://github.com/rapharen) <sub>&#64;rapharen</sub> | **13** | 44 | <sub>Ecuador</sub> |
 | 572 | [NicolasWebDev](https://github.com/NicolasWebDev) <sub>&#64;NicolasWebDev</sub> | **13** | 38 | <sub>Quito, Pichincha, Ecuador</sub> |
 | 573 | [Aaron Carrasco](https://github.com/eacarras) <sub>&#64;eacarras</sub> | **13** | 36 | <sub>Ecuador</sub> |

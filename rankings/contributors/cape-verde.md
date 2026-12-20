@@ -977,18 +977,18 @@
 | 141 | [Nelson Djony Ramalho Alves Oliveira](https://github.com/netchon) <sub>&#64;netchon</sub> | **7** | 0 | 0 | 0 | 7 |
 | 142 | [Andy Chen](https://github.com/amazingandyyy) <sub>&#64;amazingandyyy</sub> | **6** | 5 | 0 | 0 | 1 |
 | 143 | [Erickson de Carvalho Vaz](https://github.com/EricksonVaz) <sub>&#64;EricksonVaz</sub> | **6** | 5 | 0 | 0 | 0 |
-| 144 | [MrSpinola](https://github.com/JoelsonSpinola) <sub>&#64;JoelsonSpinola</sub> | **5** | 5 | 0 | 0 | 0 |
-| 145 | [Rafael Pires](https://github.com/RafaelPires06) <sub>&#64;RafaelPires06</sub> | **5** | 4 | 0 | 0 | 0 |
-| 146 | [Ailson Moreira](https://github.com/AilsonEsi) <sub>&#64;AilsonEsi</sub> | **5** | 4 | 0 | 0 | 0 |
-| 147 | [Paulo J Barros](https://github.com/pwotwo) <sub>&#64;pwotwo</sub> | **5** | 1 | 1 | 0 | 0 |
-| 148 | [Héricles Lima](https://github.com/hericlesLima) <sub>&#64;hericlesLima</sub> | **5** | 0 | 0 | 0 | 5 |
-| 149 | [Marcel Yekini](https://github.com/IMarcelF) <sub>&#64;IMarcelF</sub> | **4** | 4 | 0 | 0 | 0 |
-| 150 | [Rui Sousa](https://github.com/Sousa10) <sub>&#64;Sousa10</sub> | **4** | 4 | 0 | 0 | 0 |
-| 151 | [eduardospencer](https://github.com/eduardospencer) <sub>&#64;eduardospencer</sub> | **4** | 3 | 0 | 0 | 0 |
-| 152 | [Isaías Cardoso](https://github.com/icdigitaldev) <sub>&#64;icdigitaldev</sub> | **4** | 2 | 0 | 0 | 1 |
-| 153 | [Elisio Lima](https://github.com/litcha) <sub>&#64;litcha</sub> | **4** | 2 | 0 | 0 | 0 |
-| 154 | [Wiltavs](https://github.com/Wilshow) <sub>&#64;Wilshow</sub> | **4** | 2 | 2 | 0 | 0 |
-| 155 | [Pavan Kunchala](https://github.com/Pavankunchala) <sub>&#64;Pavankunchala</sub> | **4** | 1 | 2 | 0 | 0 |
+| 144 | [Pavan Kunchala](https://github.com/Pavankunchala) <sub>&#64;Pavankunchala</sub> | **6** | 2 | 2 | 0 | 0 |
+| 145 | [MrSpinola](https://github.com/JoelsonSpinola) <sub>&#64;JoelsonSpinola</sub> | **5** | 5 | 0 | 0 | 0 |
+| 146 | [Rafael Pires](https://github.com/RafaelPires06) <sub>&#64;RafaelPires06</sub> | **5** | 4 | 0 | 0 | 0 |
+| 147 | [Ailson Moreira](https://github.com/AilsonEsi) <sub>&#64;AilsonEsi</sub> | **5** | 4 | 0 | 0 | 0 |
+| 148 | [Paulo J Barros](https://github.com/pwotwo) <sub>&#64;pwotwo</sub> | **5** | 1 | 1 | 0 | 0 |
+| 149 | [Héricles Lima](https://github.com/hericlesLima) <sub>&#64;hericlesLima</sub> | **5** | 0 | 0 | 0 | 5 |
+| 150 | [Marcel Yekini](https://github.com/IMarcelF) <sub>&#64;IMarcelF</sub> | **4** | 4 | 0 | 0 | 0 |
+| 151 | [Rui Sousa](https://github.com/Sousa10) <sub>&#64;Sousa10</sub> | **4** | 4 | 0 | 0 | 0 |
+| 152 | [eduardospencer](https://github.com/eduardospencer) <sub>&#64;eduardospencer</sub> | **4** | 3 | 0 | 0 | 0 |
+| 153 | [Isaías Cardoso](https://github.com/icdigitaldev) <sub>&#64;icdigitaldev</sub> | **4** | 2 | 0 | 0 | 1 |
+| 154 | [Elisio Lima](https://github.com/litcha) <sub>&#64;litcha</sub> | **4** | 2 | 0 | 0 | 0 |
+| 155 | [Wiltavs](https://github.com/Wilshow) <sub>&#64;Wilshow</sub> | **4** | 2 | 2 | 0 | 0 |
 | 156 | [matt debergalis](https://github.com/debergalis) <sub>&#64;debergalis</sub> | **4** | 1 | 1 | 0 | 0 |
 | 157 | [Philipe dos Reis](https://github.com/Philzinn) <sub>&#64;Philzinn</sub> | **3** | 3 | 0 | 0 | 0 |
 | 158 | [Andrew Taber](https://github.com/ataber) <sub>&#64;ataber</sub> | **3** | 2 | 0 | 0 | 0 |

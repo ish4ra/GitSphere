@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 397</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 403</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1349,9 +1349,9 @@
 | 699 | [Talant](https://github.com/urbanbboy) <sub>&#64;urbanbboy</sub> | **5** | 25 | <sub>Kyrgyzstan</sub> |
 | 700 | [Beka](https://github.com/samatuulu) <sub>&#64;samatuulu</sub> | **5** | 24 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 701 | [Asan Azimkulov](https://github.com/AsanAzimkulov) <sub>&#64;AsanAzimkulov</sub> | **5** | 23 | <sub>Kyrgyzstan</sub> |
-| 702 | [Temirlan Nurdinov](https://github.com/tnurdinov) <sub>&#64;tnurdinov</sub> | **5** | 23 | <sub>Kyrgyzstan, Bishkek</sub> |
-| 703 | [Noors](https://github.com/noors312) <sub>&#64;noors312</sub> | **5** | 22 | <sub>Kyrgyzstan</sub> |
-| 704 | [Abdulloh Sadirov](https://github.com/sadirov-dev) <sub>&#64;sadirov-dev</sub> | **5** | 22 | <sub>Kyrgyzstan</sub> |
+| 702 | [Abdulloh Sadirov](https://github.com/sadirov-dev) <sub>&#64;sadirov-dev</sub> | **5** | 23 | <sub>Kyrgyzstan</sub> |
+| 703 | [Temirlan Nurdinov](https://github.com/tnurdinov) <sub>&#64;tnurdinov</sub> | **5** | 23 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 704 | [Noors](https://github.com/noors312) <sub>&#64;noors312</sub> | **5** | 22 | <sub>Kyrgyzstan</sub> |
 | 705 | [Ahmad](https://github.com/tsakaevakhmad) <sub>&#64;tsakaevakhmad</sub> | **5** | 20 | <sub>Kyrgyzstan/Bishkek</sub> |
 | 706 | [Adi](https://github.com/Atoktobekov) <sub>&#64;Atoktobekov</sub> | **5** | 19 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 707 | [Mariiam Raiimzhanova](https://github.com/markodesu) <sub>&#64;markodesu</sub> | **5** | 19 | <sub>Naryn, Kyrgyzstan</sub> |

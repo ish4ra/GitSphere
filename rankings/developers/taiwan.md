@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 578</sub></a> |
+| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 587</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -890,19 +890,19 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [ɴᴇᴋᴏ](https://github.com/NeKoOuO) <sub>&#64;NeKoOuO</sub> | **253** | 47 | <sub>Taiwan</sub> |
-| 252 | [Jazz Yao-Tsung Wang](https://github.com/jazzwang) <sub>&#64;jazzwang</sub> | **252** | 59 | <sub>HsinChu, Taiwan</sub> |
+| 251 | [Jazz Yao-Tsung Wang](https://github.com/jazzwang) <sub>&#64;jazzwang</sub> | **253** | 59 | <sub>HsinChu, Taiwan</sub> |
+| 252 | [ɴᴇᴋᴏ](https://github.com/NeKoOuO) <sub>&#64;NeKoOuO</sub> | **253** | 47 | <sub>Taiwan</sub> |
 | 253 | [Ash Wu](https://github.com/hSATAC) <sub>&#64;hSATAC</sub> | **250** | 129 | <sub>Taiwan</sub> |
 | 254 | [程式人雜誌](https://github.com/programmermagazine) <sub>&#64;programmermagazine</sub> | **250** | 35 | <sub>Taiwan + Kinmen</sub> |
-| 255 | [BlueT - Matthew Lien - 練喆明](https://github.com/bluet) <sub>&#64;bluet</sub> | **249** | 95 | <sub>Nantou county, Taiwan</sub> |
-| 256 | [limbo](https://github.com/limboinf) <sub>&#64;limboinf</sub> | **249** | 53 | <sub>Taipei, Taiwan</sub> |
-| 257 | [Cheton Wu](https://github.com/cheton) <sub>&#64;cheton</sub> | **248** | 151 | <sub>Taiwan</sub> |
+| 255 | [limbo](https://github.com/limboinf) <sub>&#64;limboinf</sub> | **249** | 53 | <sub>Taipei, Taiwan</sub> |
+| 256 | [Cheton Wu](https://github.com/cheton) <sub>&#64;cheton</sub> | **248** | 151 | <sub>Taiwan</sub> |
+| 257 | [BlueT - Matthew Lien - 練喆明](https://github.com/bluet) <sub>&#64;bluet</sub> | **248** | 95 | <sub>Nantou county, Taiwan</sub> |
 | 258 | [雨蒼](https://github.com/billy3321) <sub>&#64;billy3321</sub> | **244** | 131 | <sub>Taiwan Taipei</sub> |
 | 259 | [Chia-An Lee](https://github.com/calee0219) <sub>&#64;calee0219</sub> | **242** | 175 | <sub>Taiwan</sub> |
 | 260 | [Johann CHANG (JAHNG)](https://github.com/johannjahng) <sub>&#64;johannjahng</sub> | **241** | 204 | <sub>Taipei</sub> |
-| 261 | [gnehs](https://github.com/gnehs) <sub>&#64;gnehs</sub> | **240** | 124 | <sub>Taiwan</sub> |
-| 262 | [Gergely Imreh](https://github.com/imrehg) <sub>&#64;imrehg</sub> | **239** | 528 | <sub>Taiwan</sub> |
-| 263 | [Samina Fu](https://github.com/sufuf3) <sub>&#64;sufuf3</sub> | **239** | 244 | <sub>Hsinchu, Taiwan</sub> |
+| 261 | [Gergely Imreh](https://github.com/imrehg) <sub>&#64;imrehg</sub> | **239** | 529 | <sub>Taiwan</sub> |
+| 262 | [Samina Fu](https://github.com/sufuf3) <sub>&#64;sufuf3</sub> | **239** | 244 | <sub>Hsinchu, Taiwan</sub> |
+| 263 | [gnehs](https://github.com/gnehs) <sub>&#64;gnehs</sub> | **239** | 124 | <sub>Taiwan</sub> |
 | 264 | [戴均民](https://github.com/taichunmin) <sub>&#64;taichunmin</sub> | **237** | 217 | <sub>Taiwan</sub> |
 | 265 | [Li-Wen Hsu](https://github.com/lwhsu) <sub>&#64;lwhsu</sub> | **236** | 279 | <sub>Taipei, Taiwan</sub> |
 | 266 | [Kelp](https://github.com/kelp404) <sub>&#64;kelp404</sub> | **236** | 51 | <sub>Taipei, Taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,135 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,152 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

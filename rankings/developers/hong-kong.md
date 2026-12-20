@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 606</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 615</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -771,13 +771,13 @@
 | 137 | [Yilun Chen](https://github.com/chenyilun95) <sub>&#64;chenyilun95</sub> | **265** | 14 | <sub>Hong Kong</sub> |
 | 138 | [Zhijian Qiao](https://github.com/qiaozhijian) <sub>&#64;qiaozhijian</sub> | **264** | 127 | <sub>Hong Kong</sub> |
 | 139 | [Nathan Hammond](https://github.com/nathanhammond) <sub>&#64;nathanhammond</sub> | **264** | 116 | <sub>Hong Kong</sub> |
-| 140 | [Jax Tam](https://github.com/EnhancedJax) <sub>&#64;EnhancedJax</sub> | **263** | 52 | <sub>Hong Kong</sub> |
-| 141 | [Yao(Mark) Mu](https://github.com/YaoMarkMu) <sub>&#64;YaoMarkMu</sub> | **262** | 56 | <sub>Hong Kong</sub> |
-| 142 | [Bo Yang](https://github.com/Yang7879) <sub>&#64;Yang7879</sub> | **262** | 5 | <sub>Hong Kong</sub> |
+| 140 | [Yao(Mark) Mu](https://github.com/YaoMarkMu) <sub>&#64;YaoMarkMu</sub> | **262** | 56 | <sub>Hong Kong</sub> |
+| 141 | [Bo Yang](https://github.com/Yang7879) <sub>&#64;Yang7879</sub> | **262** | 5 | <sub>Hong Kong</sub> |
+| 142 | [Jax Tam](https://github.com/EnhancedJax) <sub>&#64;EnhancedJax</sub> | **261** | 52 | <sub>Hong Kong</sub> |
 | 143 | [AlexFan](https://github.com/AlexFanw) <sub>&#64;AlexFanw</sub> | **260** | 15 | <sub>Hong Kong</sub> |
 | 144 | [kf](https://github.com/7kfpun) <sub>&#64;7kfpun</sub> | **254** | 108 | <sub>Hong Kong</sub> |
 | 145 | [XiaoDong](https://github.com/xiaodong2008) <sub>&#64;xiaodong2008</sub> | **253** | 51 | <sub>Hong Kong</sub> |
-| 146 | [Jiazhi Yang](https://github.com/YTEP-ZHI) <sub>&#64;YTEP-ZHI</sub> | **253** | 34 | <sub>Hong Kong SAR</sub> |
+| 146 | [Jiazhi Yang](https://github.com/YTEP-ZHI) <sub>&#64;YTEP-ZHI</sub> | **252** | 34 | <sub>Hong Kong SAR</sub> |
 | 147 | [Fangneng Zhan](https://github.com/fnzhan) <sub>&#64;fnzhan</sub> | **251** | 10 | <sub>Hong Kong</sub> |
 | 148 | [Quinton Miller](https://github.com/HertzDevil) <sub>&#64;HertzDevil</sub> | **250** | 64 | <sub>Hong Kong SAR</sub> |
 | 149 | [Joseph Wang](https://github.com/joequant) <sub>&#64;joequant</sub> | **246** | 250 | <sub>Hong Kong</sub> |
@@ -832,7 +832,7 @@
 | 198 | [H.Z](https://github.com/zhuhu00) <sub>&#64;zhuhu00</sub> | **194** | 45 | <sub>Hong Kong</sub> |
 | 199 | [Jeremy Lam aka. Vistanz](https://github.com/JLChnToZ) <sub>&#64;JLChnToZ</sub> | **192** | 117 | <sub>Hong Kong</sub> |
 | 200 | [Tianju Xue](https://github.com/tianjuxue) <sub>&#64;tianjuxue</sub> | **192** | 13 | <sub>Hong Kong</sub> |
-| 201 | [Yue Su](https://github.com/Selen-Suyue) <sub>&#64;Selen-Suyue</sub> | **190** | 38 | <sub>Hong Kong SAR</sub> |
+| 201 | [Yue Su](https://github.com/Selen-Suyue) <sub>&#64;Selen-Suyue</sub> | **191** | 38 | <sub>Hong Kong SAR</sub> |
 | 202 | [hongyang](https://github.com/HongyangDu) <sub>&#64;HongyangDu</sub> | **190** | 27 | <sub>Hong Kong</sub> |
 | 203 | [Zhe Liu](https://github.com/happinesslz) <sub>&#64;happinesslz</sub> | **190** | 18 | <sub>Hong Kong</sub> |
 | 204 | [Mirza Waleed](https://github.com/waleedgeo) <sub>&#64;waleedgeo</sub> | **188** | 40 | <sub>Hong Kong SAR</sub> |

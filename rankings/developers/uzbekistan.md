@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 493</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 499</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,8 +263,8 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/Azizbek432"><img src="https://avatars.githubusercontent.com/u/217930423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azizbek432"><b>Azizbek Abdullayev</b></a><br><sub>&#64;Azizbek432</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">51</td>
+<td align="right"><b>269</b></td>
+<td align="right">52</td>
 <td><sub>Uzbekistan, Khorezm, Khanka</sub></td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/ibragimov-owner"><img src="https://avatars.githubusercontent.com/u/233426522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibragimov-owner"><b>Ibragimov Muhammadali</b></a><br><sub>&#64;ibragimov-owner</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">17</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,141 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,159 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

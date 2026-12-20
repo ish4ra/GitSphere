@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 602</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 608</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -346,16 +346,16 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/kaymen99"><img src="https://avatars.githubusercontent.com/u/83681204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaymen99"><b>Aimen Kerrour</b></a><br><sub>&#64;kaymen99</sub></td>
-<td align="right"><b>267</b></td>
-<td align="right">38</td>
+<td><a href="https://github.com/neon-x-hub"><img src="https://avatars.githubusercontent.com/u/146082188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neon-x-hub"><b>Abderrahmane MEMMOU</b></a><br><sub>&#64;neon-x-hub</sub></td>
+<td align="right"><b>271</b></td>
+<td align="right">30</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/neon-x-hub"><img src="https://avatars.githubusercontent.com/u/146082188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neon-x-hub"><b>Abderrahmane MEMMOU</b></a><br><sub>&#64;neon-x-hub</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">30</td>
+<td><a href="https://github.com/kaymen99"><img src="https://avatars.githubusercontent.com/u/83681204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaymen99"><b>Aimen Kerrour</b></a><br><sub>&#64;kaymen99</sub></td>
+<td align="right"><b>267</b></td>
+<td align="right">38</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/Bendz07"><img src="https://avatars.githubusercontent.com/u/138626004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bendz07"><b>Bennadji Abdelali</b></a><br><sub>&#64;Bendz07</sub></td>
+<td align="right"><b>263</b></td>
+<td align="right">13</td>
+<td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/SamBelkacem"><img src="https://avatars.githubusercontent.com/u/33413333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamBelkacem"><b>Sami Belkacem</b></a><br><sub>&#64;SamBelkacem</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">8</td>
 <td><sub>Algiers, Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/Bendz07"><img src="https://avatars.githubusercontent.com/u/138626004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bendz07"><b>Bennadji Abdelali</b></a><br><sub>&#64;Bendz07</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">13</td>
-<td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/Bensmail-anis"><img src="https://avatars.githubusercontent.com/u/113096088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bensmail-anis"><b>Bensmail Anis</b></a><br><sub>&#64;Bensmail-anis</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">11</td>
+<td><sub>Algiers , Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/tixxdz"><img src="https://avatars.githubusercontent.com/u/1549291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tixxdz"><b>Djalal Harouni</b></a><br><sub>&#64;tixxdz</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">31</td>
 <td><sub>Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/Bensmail-anis"><img src="https://avatars.githubusercontent.com/u/113096088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bensmail-anis"><b>Bensmail Anis</b></a><br><sub>&#64;Bensmail-anis</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">11</td>
-<td><sub>Algiers , Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>

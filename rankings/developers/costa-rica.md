@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 529</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 536</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -612,24 +612,24 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/davidacm"><img src="https://avatars.githubusercontent.com/u/12722923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidacm"><b>David CM</b></a><br><sub>&#64;davidacm</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">37</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/rbadillap"><img src="https://avatars.githubusercontent.com/u/3170758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbadillap"><b>Ronny Badilla</b></a><br><sub>&#64;rbadillap</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">94</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/diestrin"><img src="https://avatars.githubusercontent.com/u/909327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diestrin"><b>Diego Barahona</b></a><br><sub>&#64;diestrin</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">76</td>
 <td><sub>San Jose, Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/davidacm"><img src="https://avatars.githubusercontent.com/u/12722923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidacm"><b>David CM</b></a><br><sub>&#64;davidacm</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">38</td>
+<td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>

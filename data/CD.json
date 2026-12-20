@@ -5,7 +5,7 @@
 "country": {"code":"CD","name":"DR Congo","slug":"dr-congo"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":31,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":34,"terms":112,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNTM1NDYwMTk=","name":"deeplearningtheory","nameWithOwner":"foocker/deeplearningtheory","url":"https://github.com/foocker/deeplearningtheory","description":null,"stars":279,"forks":27,"primaryLanguage":null,"license":{"spdxId":"Apache-2.0"},"createdAt":"2021-04-01T02:14:18Z","pushedAt":"2026-03-14T03:39:20Z","archived":false,"owner":{"login":"foocker","name":"fq","type":"User","url":"https://github.com/foocker","location":"CD","attribution":{"confidence":"medium","evidence":"country-code"}},"verifiedOn":"2026-12-19"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDMwNDc1MDQ=","name":"vue-dragscroll","nameWithOwner":"donmbelembe/vue-dragscroll","url":"https://github.com/donmbelembe/vue-dragscroll","description":"A vue directive to make a scrollable element scroll by draging to the scroll direction","stars":264,"forks":33,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2017-09-10T17:18:28Z","pushedAt":"2026-09-14T08:07:17Z","archived":false,"owner":{"login":"donmbelembe","name":null,"type":"User","url":"https://github.com/donmbelembe","location":"Kinshasa, DRC","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOM-b7vA","name":"AndrixNg1","nameWithOwner":"AndrixNg1/AndrixNg1","url":"https://github.com/AndrixNg1/AndrixNg1","description":"Config files for my GitHub profile.","stars":7,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2024-10-10T16:38:53Z","pushedAt":"2026-10-11T08:49:08Z","archived":false,"owner":{"login":"AndrixNg1","name":"AndrixNg1","type":"User","url":"https://github.com/AndrixNg1","location":"DR Congo, Lubumbashi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOOnurKA","name":"api-mail","nameWithOwner":"AndrixNg1/api-mail","url":"https://github.com/AndrixNg1/api-mail","description":null,"stars":7,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2025-05-10T14:27:29Z","pushedAt":"2026-06-16T07:32:30Z","archived":false,"owner":{"login":"AndrixNg1","name":"AndrixNg1","type":"User","url":"https://github.com/AndrixNg1","location":"DR Congo, Lubumbashi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "310034652e5e71b2",
-"updatedAt": "2026-12-20T11:27:34.593Z",
+"contentHash": "a4d86dc4b23947d0",
+"updatedAt": "2026-12-20T12:06:11.734Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-20T11:27:34.593Z"
+"generatedAt": "2026-12-20T12:06:11.734Z"
 }

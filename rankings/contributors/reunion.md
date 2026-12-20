@@ -665,19 +665,19 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/rodeofly"><img src="https://avatars.githubusercontent.com/u/575999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodeofly"><b>Florian Tobé</b></a><br><sub>&#64;rodeofly · 5 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">18</td>
-<td align="right">14</td>
+<td><a href="https://github.com/DavidB-gift"><img src="https://avatars.githubusercontent.com/u/285109375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidB-gift"><b>David BILLAUD</b></a><br><sub>&#64;DavidB-gift · 0 followers</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">29</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/DavidB-gift"><img src="https://avatars.githubusercontent.com/u/285109375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidB-gift"><b>David BILLAUD</b></a><br><sub>&#64;DavidB-gift · 0 followers</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">29</td>
-<td align="right">0</td>
+<td><a href="https://github.com/rodeofly"><img src="https://avatars.githubusercontent.com/u/575999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodeofly"><b>Florian Tobé</b></a><br><sub>&#64;rodeofly · 5 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">15</td>
+<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

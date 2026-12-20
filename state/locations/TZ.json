@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:14:31.405Z",
 "terms": {"count":145,"fingerprint":"145:8dc5bbcf"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Tanzania","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-19T13:03:49.404Z","stats":{"pages":13}},
+"termIndex": 1,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":186,"pages":155,"accounts":6501},
-"updatedAt": "2026-12-19T13:03:49.404Z"
+"stats": {"requests":192,"pages":161,"accounts":6790},
+"updatedAt": "2026-12-20T11:42:35.863Z"
 }

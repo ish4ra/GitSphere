@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 344</sub></a> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1217,107 +1217,107 @@
 | 567 | [Ruth Korotoumou coulibaly](https://github.com/coulibalyruth453-ai) <sub>&#64;coulibalyruth453-ai</sub> | **0** | 1 | <sub>Bamako/ Mali</sub> |
 | 568 | [Dev Sô](https://github.com/DevSo-code) <sub>&#64;DevSo-code</sub> | **0** | 1 | <sub>Mali</sub> |
 | 569 | [Diango700](https://github.com/Diango700) <sub>&#64;Diango700</sub> | **0** | 1 | <sub>MALI</sub> |
-| 570 | [Daga Mamadou DEMBELE](https://github.com/Draken-dg) <sub>&#64;Draken-dg</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
-| 571 | [Electronique S S](https://github.com/electroniquesogobasolution-design) <sub>&#64;electroniquesogobasolution-design</sub> | **0** | 1 | <sub>Magnambougou, Bamako, Mali</sub> |
-| 572 | [Fanta Maiga](https://github.com/Fanta-Maiga) <sub>&#64;Fanta-Maiga</sub> | **0** | 1 | <sub>Bamako-MALI</sub> |
-| 573 | [Fily Mohamed Sakine](https://github.com/FilyMSakine) <sub>&#64;FilyMSakine</sub> | **0** | 1 | <sub>Mali</sub> |
-| 574 | [Forex-Afrique](https://github.com/Forex-Afrique) <sub>&#64;Forex-Afrique</sub> | **0** | 1 | <sub>Mali</sub> |
-| 575 | [G1ngerSnaps (Alex)](https://github.com/G1ngerSnaps) <sub>&#64;G1ngerSnaps</sub> | **0** | 1 | <sub>Timbuktu</sub> |
-| 576 | [Gilles KPANOU - Anaizan](https://github.com/Gilles-AnaizanGroup) <sub>&#64;Gilles-AnaizanGroup</sub> | **0** | 1 | <sub>Mali</sub> |
-| 577 | [Magas](https://github.com/goodAgent-820) <sub>&#64;goodAgent-820</sub> | **0** | 1 | <sub>Mali, N&#39;gabacoro-droit</sub> |
-| 578 | [GoundoMakan72](https://github.com/GoundoMakan72) <sub>&#64;GoundoMakan72</sub> | **0** | 1 | <sub>Bamako/Mali</sub> |
-| 579 | [hollis87gtp](https://github.com/hollis87gtp) <sub>&#64;hollis87gtp</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
-| 580 | [Ibrahima KEITA](https://github.com/IB-Design-stact) <sub>&#64;IB-Design-stact</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 581 | [ibiKeita](https://github.com/ibrahimfkeita-bit) <sub>&#64;ibrahimfkeita-bit</sub> | **0** | 1 | <sub>Mali</sub> |
-| 582 | [Isby](https://github.com/isbydem9) <sub>&#64;isbydem9</sub> | **0** | 1 | <sub>Bamako - Mali</sub> |
-| 583 | [Issa Doumbia](https://github.com/isdou-tech) <sub>&#64;isdou-tech</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
-| 584 | [SPORTLINK](https://github.com/ismoh10) <sub>&#64;ismoh10</sub> | **0** | 1 | <sub>Bamako Mali</sub> |
-| 585 | [Jameszolljune](https://github.com/Jameszolljune) <sub>&#64;Jameszolljune</sub> | **0** | 1 | <sub>Timbuktu</sub> |
-| 586 | [⁸Dessery kamate](https://github.com/kamatesh) <sub>&#64;kamatesh</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 587 | [Tiger](https://github.com/KingBahba) <sub>&#64;KingBahba</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 588 | [Mohamed](https://github.com/Koppzer92) <sub>&#64;Koppzer92</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 589 | [Lamine SAMATE](https://github.com/lsamate) <sub>&#64;lsamate</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 590 | [MalehaMogazouMaiga](https://github.com/MalehaMogazouMaiga) <sub>&#64;MalehaMogazouMaiga</sub> | **0** | 1 | <sub>BAMAKO MALI</sub> |
-| 591 | [Mali Developpeur](https://github.com/mali-developpeur) <sub>&#64;mali-developpeur</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 592 | [MCW](https://github.com/mcwconsulting) <sub>&#64;mcwconsulting</sub> | **0** | 1 | <sub>Bamako Mali</sub> |
-| 593 | [Mahamadou Sidibe](https://github.com/mdsceo) <sub>&#64;mdsceo</sub> | **0** | 1 | <sub>Mali</sub> |
-| 594 | [M&#95;KONE](https://github.com/MKgis) <sub>&#64;MKgis</sub> | **0** | 1 | <sub>Mali</sub> |
-| 595 | [Mahamadou Kouma](https://github.com/mkouma) <sub>&#64;mkouma</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
-| 596 | [Marius Nkenfack](https://github.com/mnkenfack) <sub>&#64;mnkenfack</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 597 | [Mohame982](https://github.com/Mohame982) <sub>&#64;Mohame982</sub> | **0** | 1 | <sub>Mali</sub> |
-| 598 | [Mossa Ag ALMAIMOUNE](https://github.com/mossaag8353-dotcom) <sub>&#64;mossaag8353-dotcom</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 599 | [Moussa Fofana](https://github.com/Moussa-cheickna-fofana) <sub>&#64;Moussa-cheickna-fofana</sub> | **0** | 1 | <sub>Bamako,Mali</sub> |
-| 600 | [Moussa kante](https://github.com/mousskante2016-jpg) <sub>&#64;mousskante2016-jpg</sub> | **0** | 1 | <sub>Bamako Mali</sub> |
-| 601 | [Moustaphg](https://github.com/moustaphg) <sub>&#64;moustaphg</sub> | **0** | 1 | <sub>Mali</sub> |
-| 602 | [Boubakar Diallo](https://github.com/nashzm5zvmn) <sub>&#64;nashzm5zvmn</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
-| 603 | [nkp-26](https://github.com/nkp-26) <sub>&#64;nkp-26</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 604 | [Oso Boyÿ](https://github.com/Osoboy-hacker) <sub>&#64;Osoboy-hacker</sub> | **0** | 1 | <sub>Mali</sub> |
-| 605 | [Oury](https://github.com/Oury-03) <sub>&#64;Oury-03</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 606 | [PabloHoyo](https://github.com/PabloHoyo) <sub>&#64;PabloHoyo</sub> | **0** | 1 | <sub>Tombouctou</sub> |
-| 607 | [Camara Mamourou](https://github.com/realkamisama) <sub>&#64;realkamisama</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
-| 608 | [RMD RETROUVER MES DOCUMENTS](https://github.com/retrouvermesdocumentsrmd-pixel) <sub>&#64;retrouvermesdocumentsrmd-pixel</sub> | **0** | 1 | <sub>Mali</sub> |
-| 609 | [Riche Boulby](https://github.com/richeboulby) <sub>&#64;richeboulby</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 610 | [Dramane Samaké](https://github.com/samakedramane176-code) <sub>&#64;samakedramane176-code</sub> | **0** | 1 | <sub>Mali</sub> |
-| 611 | [Hamma Al Hadji Diall](https://github.com/Sanoussi-ux) <sub>&#64;Sanoussi-ux</sub> | **0** | 1 | <sub>Bamako,Mali</sub> |
-| 612 | [Obed Sidibé](https://github.com/Sidbed) <sub>&#64;Sidbed</sub> | **0** | 1 | <sub>Tombouctou</sub> |
-| 613 | [Boub&#39;s SiDiBÉ](https://github.com/sidibeml) <sub>&#64;sidibeml</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 614 | [SIDY GORY](https://github.com/sidygory006-sys) <sub>&#64;sidygory006-sys</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 615 | [SATLX](https://github.com/sobragui) <sub>&#64;sobragui</sub> | **0** | 1 | <sub>Mali</sub> |
-| 616 | [Soungalo GOITA](https://github.com/soungalongoita2014-tech) <sub>&#64;soungalongoita2014-tech</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
-| 617 | [SyatJuice](https://github.com/stayjuice) <sub>&#64;stayjuice</sub> | **0** | 1 | <sub>Timbuktu</sub> |
-| 618 | [Drag](https://github.com/Sunfer01) <sub>&#64;Sunfer01</sub> | **0** | 1 | <sub>Mali</sub> |
-| 619 | [SYNCORE](https://github.com/syncoreprojet-ship-it) <sub>&#64;syncoreprojet-ship-it</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 620 | [Moussa TOURE](https://github.com/touremoussab) <sub>&#64;touremoussab</sub> | **0** | 1 | <sub>Tombouctou</sub> |
-| 621 | [traoremdt](https://github.com/traoremdt) <sub>&#64;traoremdt</sub> | **0** | 1 | <sub>Mali</sub> |
-| 622 | [Wakanda](https://github.com/w66098244k) <sub>&#64;w66098244k</sub> | **0** | 1 | <sub>MALI</sub> |
-| 623 | [Assane](https://github.com/Wata90) <sub>&#64;Wata90</sub> | **0** | 1 | <sub>Mali</sub> |
-| 624 | [Yacouba Dembele](https://github.com/yacoubadembele399) <sub>&#64;yacoubadembele399</sub> | **0** | 1 | <sub>Mali</sub> |
-| 625 | [Ethan Boubacar](https://github.com/yorke34mv4) <sub>&#64;yorke34mv4</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
-| 626 | [2026-10E3csapat](https://github.com/2026-10E3csapat) <sub>&#64;2026-10E3csapat</sub> | **0** | 0 | <sub>Timbuktu</sub> |
-| 627 | [Abdel Kader Diarra](https://github.com/AbdelKad07) <sub>&#64;AbdelKad07</sub> | **0** | 0 | <sub>Mali</sub> |
-| 628 | [Abdoul jabar Boubacar](https://github.com/Abdoul-jabar) <sub>&#64;Abdoul-jabar</sub> | **0** | 0 | <sub>Bamako</sub> |
-| 629 | [LE GENIE ABDOU MAIGA](https://github.com/abdoumaiga) <sub>&#64;abdoumaiga</sub> | **0** | 0 | <sub>GAO</sub> |
-| 630 | [Abdrahamane Coulibaly](https://github.com/abdramanetiticoulibaly-hash) <sub>&#64;abdramanetiticoulibaly-hash</sub> | **0** | 0 | <sub>Bamako / Mali</sub> |
-| 631 | [Abdoulaye Maiga](https://github.com/ablojiba1991-dot) <sub>&#64;ablojiba1991-dot</sub> | **0** | 0 | <sub>Mali</sub> |
-| 632 | [Aboubacar Sidiki Sidibé](https://github.com/AboubacarDev) <sub>&#64;AboubacarDev</sub> | **0** | 0 | <sub>Mali</sub> |
-| 633 | [Abraham POUDIOUGO](https://github.com/abrahampoudiougo79-collab) <sub>&#64;abrahampoudiougo79-collab</sub> | **0** | 0 | <sub>Bamako</sub> |
-| 634 | [AbSANOGO](https://github.com/AbSANOGO) <sub>&#64;AbSANOGO</sub> | **0** | 0 | <sub>Bamako</sub> |
-| 635 | [Diallo Adama](https://github.com/Ad140786) <sub>&#64;Ad140786</sub> | **0** | 0 | <sub>Bamako</sub> |
-| 636 | [AdamaKone7717](https://github.com/AdamaKone7717) <sub>&#64;AdamaKone7717</sub> | **0** | 0 | <sub>Segou,Mali</sub> |
-| 637 | [afro](https://github.com/afroder) <sub>&#64;afroder</sub> | **0** | 0 | <sub>Bamako</sub> |
-| 638 | [Agnes Olivier KONATE](https://github.com/agnesokonate-commits) <sub>&#64;agnesokonate-commits</sub> | **0** | 0 | <sub>Hamdallaye ACI2000 , Bamako, Ma…</sub> |
-| 639 | [AileneVinson](https://github.com/AileneVinson) <sub>&#64;AileneVinson</sub> | **0** | 0 | <sub>mali</sub> |
-| 640 | [Aliou Coulibaly](https://github.com/alioucoulibaly275-ui) <sub>&#64;alioucoulibaly275-ui</sub> | **0** | 0 | <sub>Bamako, Mali</sub> |
-| 641 | [alkaoudev](https://github.com/alkaoudembele1-ops) <sub>&#64;alkaoudembele1-ops</sub> | **0** | 0 | <sub>Mali (san)</sub> |
-| 642 | [Amiral The Stampede](https://github.com/Alphadil1) <sub>&#64;Alphadil1</sub> | **0** | 0 | <sub>Bamako, Magnambougou</sub> |
-| 643 | [ALY KEITA](https://github.com/Alyalby) <sub>&#64;Alyalby</sub> | **0** | 0 | <sub>Bamako, Mali</sub> |
-| 644 | [Abdourahmane Maïga](https://github.com/amankagroup) <sub>&#64;amankagroup</sub> | **0** | 0 | <sub>Bamako</sub> |
-| 645 | [Amara Bagayoko](https://github.com/amara00223) <sub>&#64;amara00223</sub> | **0** | 0 | <sub>Mali</sub> |
-| 646 | [Aminata Sidibé](https://github.com/AminataSidibe) <sub>&#64;AminataSidibe</sub> | **0** | 0 | <sub>Sabalibougou, Bamako/Mali</sub> |
-| 647 | [thekernel](https://github.com/AMOSHACK) <sub>&#64;AMOSHACK</sub> | **0** | 0 | <sub>Bamako</sub> |
-| 648 | [Anaye144](https://github.com/Anaye144) <sub>&#64;Anaye144</sub> | **0** | 0 | <sub>Mali</sub> |
-| 649 | [Ali Toure](https://github.com/babaseydou) <sub>&#64;babaseydou</sub> | **0** | 0 | <sub>Bamako-Mali</sub> |
-| 650 | [Ballo Alioune Badara](https://github.com/badmansama) <sub>&#64;badmansama</sub> | **0** | 0 | <sub>bamako</sub> |
-| 651 | [KÆL ÆTHIS](https://github.com/bagayokofousseni4-os) <sub>&#64;bagayokofousseni4-os</sub> | **0** | 0 | <sub>Mali</sub> |
-| 652 | [Fadal](https://github.com/Bakhyay14) <sub>&#64;Bakhyay14</sub> | **0** | 0 | <sub>Bamako</sub> |
-| 653 | [Bandiougou SACKO System &amp; Network Engin…](https://github.com/bandiougou91) <sub>&#64;bandiougou91</sub> | **0** | 0 | <sub>Bamako, Mali</sub> |
-| 654 | [Souleymane SYLLA](https://github.com/Bassolo) <sub>&#64;Bassolo</sub> | **0** | 0 | <sub>Bamako, Mali</sub> |
-| 655 | [Bebian Keita](https://github.com/bebiannipsey) <sub>&#64;bebiannipsey</sub> | **0** | 0 | <sub>Bamako/Mali</sub> |
-| 656 | [M Ben TRAORE](https://github.com/benmusohealth) <sub>&#64;benmusohealth</sub> | **0** | 0 | <sub>Bamako</sub> |
-| 657 | [Benoit-dembele](https://github.com/Benoit-dembele) <sub>&#64;Benoit-dembele</sub> | **0** | 0 | <sub>Mali</sub> |
-| 658 | [Big Market](https://github.com/bigmarketgroup) <sub>&#64;bigmarketgroup</sub> | **0** | 0 | <sub>Mali</sub> |
-| 659 | [Bill Tech](https://github.com/BillTech223) <sub>&#64;BillTech223</sub> | **0** | 0 | <sub>Mali</sub> |
-| 660 | [Bytewinds](https://github.com/bytewinds) <sub>&#64;bytewinds</sub> | **0** | 0 | <sub>Bamako</sub> |
-| 661 | [cheickoumartraore](https://github.com/cheickoumartraore) <sub>&#64;cheickoumartraore</sub> | **0** | 0 | <sub>Mali</sub> |
-| 662 | [Christian Diarra](https://github.com/chrisnrcd) <sub>&#64;chrisnrcd</sub> | **0** | 0 | <sub>Mali</sub> |
-| 663 | [RileyDavis223](https://github.com/cissmaria223) <sub>&#64;cissmaria223</sub> | **0** | 0 | <sub>Bamako,Mali</sub> |
-| 664 | [DJENEBA SAGARA](https://github.com/D-SAGARA) <sub>&#64;D-SAGARA</sub> | **0** | 0 | <sub>Mali-Bko</sub> |
-| 665 | [Sanogo](https://github.com/D1362) <sub>&#64;D1362</sub> | **0** | 0 | <sub>Mali</sub> |
-| 666 | [Debian-0ne](https://github.com/Debian-0ne) <sub>&#64;Debian-0ne</sub> | **0** | 0 | <sub>MALI</sub> |
-| 667 | [DEBY DRISSA SIDIBE](https://github.com/debydrissasidibe) <sub>&#64;debydrissasidibe</sub> | **0** | 0 | <sub>MALI</sub> |
-| 668 | [Boubacar Dembele](https://github.com/dembeleboubacar729-creator) <sub>&#64;dembeleboubacar729-creator</sub> | **0** | 0 | <sub>Bamako</sub> |
-| 669 | [dev-dds-tech](https://github.com/dev-dds-teh) <sub>&#64;dev-dds-teh</sub> | **0** | 0 | <sub>Bamako, ML</sub> |
-| 670 | [Diarra Aboubacar](https://github.com/diarraaboubacar908-ctrl) <sub>&#64;diarraaboubacar908-ctrl</sub> | **0** | 0 | <sub>Bamako, MALI</sub> |
+| 570 | [Diarra Aboubacar](https://github.com/diarraaboubacar908-ctrl) <sub>&#64;diarraaboubacar908-ctrl</sub> | **0** | 1 | <sub>Bamako, MALI</sub> |
+| 571 | [Daga Mamadou DEMBELE](https://github.com/Draken-dg) <sub>&#64;Draken-dg</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
+| 572 | [Electronique S S](https://github.com/electroniquesogobasolution-design) <sub>&#64;electroniquesogobasolution-design</sub> | **0** | 1 | <sub>Magnambougou, Bamako, Mali</sub> |
+| 573 | [Fanta Maiga](https://github.com/Fanta-Maiga) <sub>&#64;Fanta-Maiga</sub> | **0** | 1 | <sub>Bamako-MALI</sub> |
+| 574 | [Fily Mohamed Sakine](https://github.com/FilyMSakine) <sub>&#64;FilyMSakine</sub> | **0** | 1 | <sub>Mali</sub> |
+| 575 | [Forex-Afrique](https://github.com/Forex-Afrique) <sub>&#64;Forex-Afrique</sub> | **0** | 1 | <sub>Mali</sub> |
+| 576 | [G1ngerSnaps (Alex)](https://github.com/G1ngerSnaps) <sub>&#64;G1ngerSnaps</sub> | **0** | 1 | <sub>Timbuktu</sub> |
+| 577 | [Gilles KPANOU - Anaizan](https://github.com/Gilles-AnaizanGroup) <sub>&#64;Gilles-AnaizanGroup</sub> | **0** | 1 | <sub>Mali</sub> |
+| 578 | [Magas](https://github.com/goodAgent-820) <sub>&#64;goodAgent-820</sub> | **0** | 1 | <sub>Mali, N&#39;gabacoro-droit</sub> |
+| 579 | [GoundoMakan72](https://github.com/GoundoMakan72) <sub>&#64;GoundoMakan72</sub> | **0** | 1 | <sub>Bamako/Mali</sub> |
+| 580 | [hollis87gtp](https://github.com/hollis87gtp) <sub>&#64;hollis87gtp</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
+| 581 | [Ibrahima KEITA](https://github.com/IB-Design-stact) <sub>&#64;IB-Design-stact</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 582 | [ibiKeita](https://github.com/ibrahimfkeita-bit) <sub>&#64;ibrahimfkeita-bit</sub> | **0** | 1 | <sub>Mali</sub> |
+| 583 | [Isby](https://github.com/isbydem9) <sub>&#64;isbydem9</sub> | **0** | 1 | <sub>Bamako - Mali</sub> |
+| 584 | [Issa Doumbia](https://github.com/isdou-tech) <sub>&#64;isdou-tech</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
+| 585 | [SPORTLINK](https://github.com/ismoh10) <sub>&#64;ismoh10</sub> | **0** | 1 | <sub>Bamako Mali</sub> |
+| 586 | [Jameszolljune](https://github.com/Jameszolljune) <sub>&#64;Jameszolljune</sub> | **0** | 1 | <sub>Timbuktu</sub> |
+| 587 | [⁸Dessery kamate](https://github.com/kamatesh) <sub>&#64;kamatesh</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 588 | [Tiger](https://github.com/KingBahba) <sub>&#64;KingBahba</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 589 | [Mohamed](https://github.com/Koppzer92) <sub>&#64;Koppzer92</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 590 | [Lamine SAMATE](https://github.com/lsamate) <sub>&#64;lsamate</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 591 | [MalehaMogazouMaiga](https://github.com/MalehaMogazouMaiga) <sub>&#64;MalehaMogazouMaiga</sub> | **0** | 1 | <sub>BAMAKO MALI</sub> |
+| 592 | [Mali Developpeur](https://github.com/mali-developpeur) <sub>&#64;mali-developpeur</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 593 | [MCW](https://github.com/mcwconsulting) <sub>&#64;mcwconsulting</sub> | **0** | 1 | <sub>Bamako Mali</sub> |
+| 594 | [Mahamadou Sidibe](https://github.com/mdsceo) <sub>&#64;mdsceo</sub> | **0** | 1 | <sub>Mali</sub> |
+| 595 | [M&#95;KONE](https://github.com/MKgis) <sub>&#64;MKgis</sub> | **0** | 1 | <sub>Mali</sub> |
+| 596 | [Mahamadou Kouma](https://github.com/mkouma) <sub>&#64;mkouma</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
+| 597 | [Marius Nkenfack](https://github.com/mnkenfack) <sub>&#64;mnkenfack</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 598 | [Mohame982](https://github.com/Mohame982) <sub>&#64;Mohame982</sub> | **0** | 1 | <sub>Mali</sub> |
+| 599 | [Mossa Ag ALMAIMOUNE](https://github.com/mossaag8353-dotcom) <sub>&#64;mossaag8353-dotcom</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 600 | [Moussa Fofana](https://github.com/Moussa-cheickna-fofana) <sub>&#64;Moussa-cheickna-fofana</sub> | **0** | 1 | <sub>Bamako,Mali</sub> |
+| 601 | [Moussa kante](https://github.com/mousskante2016-jpg) <sub>&#64;mousskante2016-jpg</sub> | **0** | 1 | <sub>Bamako Mali</sub> |
+| 602 | [Moustaphg](https://github.com/moustaphg) <sub>&#64;moustaphg</sub> | **0** | 1 | <sub>Mali</sub> |
+| 603 | [Boubakar Diallo](https://github.com/nashzm5zvmn) <sub>&#64;nashzm5zvmn</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
+| 604 | [nkp-26](https://github.com/nkp-26) <sub>&#64;nkp-26</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 605 | [Oso Boyÿ](https://github.com/Osoboy-hacker) <sub>&#64;Osoboy-hacker</sub> | **0** | 1 | <sub>Mali</sub> |
+| 606 | [Oury](https://github.com/Oury-03) <sub>&#64;Oury-03</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 607 | [PabloHoyo](https://github.com/PabloHoyo) <sub>&#64;PabloHoyo</sub> | **0** | 1 | <sub>Tombouctou</sub> |
+| 608 | [Camara Mamourou](https://github.com/realkamisama) <sub>&#64;realkamisama</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
+| 609 | [RMD RETROUVER MES DOCUMENTS](https://github.com/retrouvermesdocumentsrmd-pixel) <sub>&#64;retrouvermesdocumentsrmd-pixel</sub> | **0** | 1 | <sub>Mali</sub> |
+| 610 | [Riche Boulby](https://github.com/richeboulby) <sub>&#64;richeboulby</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 611 | [Dramane Samaké](https://github.com/samakedramane176-code) <sub>&#64;samakedramane176-code</sub> | **0** | 1 | <sub>Mali</sub> |
+| 612 | [Hamma Al Hadji Diall](https://github.com/Sanoussi-ux) <sub>&#64;Sanoussi-ux</sub> | **0** | 1 | <sub>Bamako,Mali</sub> |
+| 613 | [Obed Sidibé](https://github.com/Sidbed) <sub>&#64;Sidbed</sub> | **0** | 1 | <sub>Tombouctou</sub> |
+| 614 | [Boub&#39;s SiDiBÉ](https://github.com/sidibeml) <sub>&#64;sidibeml</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 615 | [SIDY GORY](https://github.com/sidygory006-sys) <sub>&#64;sidygory006-sys</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 616 | [SATLX](https://github.com/sobragui) <sub>&#64;sobragui</sub> | **0** | 1 | <sub>Mali</sub> |
+| 617 | [Soungalo GOITA](https://github.com/soungalongoita2014-tech) <sub>&#64;soungalongoita2014-tech</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
+| 618 | [SyatJuice](https://github.com/stayjuice) <sub>&#64;stayjuice</sub> | **0** | 1 | <sub>Timbuktu</sub> |
+| 619 | [Drag](https://github.com/Sunfer01) <sub>&#64;Sunfer01</sub> | **0** | 1 | <sub>Mali</sub> |
+| 620 | [SYNCORE](https://github.com/syncoreprojet-ship-it) <sub>&#64;syncoreprojet-ship-it</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 621 | [Moussa TOURE](https://github.com/touremoussab) <sub>&#64;touremoussab</sub> | **0** | 1 | <sub>Tombouctou</sub> |
+| 622 | [traoremdt](https://github.com/traoremdt) <sub>&#64;traoremdt</sub> | **0** | 1 | <sub>Mali</sub> |
+| 623 | [Wakanda](https://github.com/w66098244k) <sub>&#64;w66098244k</sub> | **0** | 1 | <sub>MALI</sub> |
+| 624 | [Assane](https://github.com/Wata90) <sub>&#64;Wata90</sub> | **0** | 1 | <sub>Mali</sub> |
+| 625 | [Yacouba Dembele](https://github.com/yacoubadembele399) <sub>&#64;yacoubadembele399</sub> | **0** | 1 | <sub>Mali</sub> |
+| 626 | [Ethan Boubacar](https://github.com/yorke34mv4) <sub>&#64;yorke34mv4</sub> | **0** | 1 | <sub>Bamako, Mali</sub> |
+| 627 | [2026-10E3csapat](https://github.com/2026-10E3csapat) <sub>&#64;2026-10E3csapat</sub> | **0** | 0 | <sub>Timbuktu</sub> |
+| 628 | [Abdel Kader Diarra](https://github.com/AbdelKad07) <sub>&#64;AbdelKad07</sub> | **0** | 0 | <sub>Mali</sub> |
+| 629 | [Abdoul jabar Boubacar](https://github.com/Abdoul-jabar) <sub>&#64;Abdoul-jabar</sub> | **0** | 0 | <sub>Bamako</sub> |
+| 630 | [LE GENIE ABDOU MAIGA](https://github.com/abdoumaiga) <sub>&#64;abdoumaiga</sub> | **0** | 0 | <sub>GAO</sub> |
+| 631 | [Abdrahamane Coulibaly](https://github.com/abdramanetiticoulibaly-hash) <sub>&#64;abdramanetiticoulibaly-hash</sub> | **0** | 0 | <sub>Bamako / Mali</sub> |
+| 632 | [Abdoulaye Maiga](https://github.com/ablojiba1991-dot) <sub>&#64;ablojiba1991-dot</sub> | **0** | 0 | <sub>Mali</sub> |
+| 633 | [Aboubacar Sidiki Sidibé](https://github.com/AboubacarDev) <sub>&#64;AboubacarDev</sub> | **0** | 0 | <sub>Mali</sub> |
+| 634 | [Abraham POUDIOUGO](https://github.com/abrahampoudiougo79-collab) <sub>&#64;abrahampoudiougo79-collab</sub> | **0** | 0 | <sub>Bamako</sub> |
+| 635 | [AbSANOGO](https://github.com/AbSANOGO) <sub>&#64;AbSANOGO</sub> | **0** | 0 | <sub>Bamako</sub> |
+| 636 | [Diallo Adama](https://github.com/Ad140786) <sub>&#64;Ad140786</sub> | **0** | 0 | <sub>Bamako</sub> |
+| 637 | [AdamaKone7717](https://github.com/AdamaKone7717) <sub>&#64;AdamaKone7717</sub> | **0** | 0 | <sub>Segou,Mali</sub> |
+| 638 | [afro](https://github.com/afroder) <sub>&#64;afroder</sub> | **0** | 0 | <sub>Bamako</sub> |
+| 639 | [Agnes Olivier KONATE](https://github.com/agnesokonate-commits) <sub>&#64;agnesokonate-commits</sub> | **0** | 0 | <sub>Hamdallaye ACI2000 , Bamako, Ma…</sub> |
+| 640 | [AileneVinson](https://github.com/AileneVinson) <sub>&#64;AileneVinson</sub> | **0** | 0 | <sub>mali</sub> |
+| 641 | [Aliou Coulibaly](https://github.com/alioucoulibaly275-ui) <sub>&#64;alioucoulibaly275-ui</sub> | **0** | 0 | <sub>Bamako, Mali</sub> |
+| 642 | [alkaoudev](https://github.com/alkaoudembele1-ops) <sub>&#64;alkaoudembele1-ops</sub> | **0** | 0 | <sub>Mali (san)</sub> |
+| 643 | [Amiral The Stampede](https://github.com/Alphadil1) <sub>&#64;Alphadil1</sub> | **0** | 0 | <sub>Bamako, Magnambougou</sub> |
+| 644 | [ALY KEITA](https://github.com/Alyalby) <sub>&#64;Alyalby</sub> | **0** | 0 | <sub>Bamako, Mali</sub> |
+| 645 | [Abdourahmane Maïga](https://github.com/amankagroup) <sub>&#64;amankagroup</sub> | **0** | 0 | <sub>Bamako</sub> |
+| 646 | [Amara Bagayoko](https://github.com/amara00223) <sub>&#64;amara00223</sub> | **0** | 0 | <sub>Mali</sub> |
+| 647 | [Aminata Sidibé](https://github.com/AminataSidibe) <sub>&#64;AminataSidibe</sub> | **0** | 0 | <sub>Sabalibougou, Bamako/Mali</sub> |
+| 648 | [thekernel](https://github.com/AMOSHACK) <sub>&#64;AMOSHACK</sub> | **0** | 0 | <sub>Bamako</sub> |
+| 649 | [Anaye144](https://github.com/Anaye144) <sub>&#64;Anaye144</sub> | **0** | 0 | <sub>Mali</sub> |
+| 650 | [Ali Toure](https://github.com/babaseydou) <sub>&#64;babaseydou</sub> | **0** | 0 | <sub>Bamako-Mali</sub> |
+| 651 | [Ballo Alioune Badara](https://github.com/badmansama) <sub>&#64;badmansama</sub> | **0** | 0 | <sub>bamako</sub> |
+| 652 | [KÆL ÆTHIS](https://github.com/bagayokofousseni4-os) <sub>&#64;bagayokofousseni4-os</sub> | **0** | 0 | <sub>Mali</sub> |
+| 653 | [Fadal](https://github.com/Bakhyay14) <sub>&#64;Bakhyay14</sub> | **0** | 0 | <sub>Bamako</sub> |
+| 654 | [Bandiougou SACKO System &amp; Network Engin…](https://github.com/bandiougou91) <sub>&#64;bandiougou91</sub> | **0** | 0 | <sub>Bamako, Mali</sub> |
+| 655 | [Souleymane SYLLA](https://github.com/Bassolo) <sub>&#64;Bassolo</sub> | **0** | 0 | <sub>Bamako, Mali</sub> |
+| 656 | [Bebian Keita](https://github.com/bebiannipsey) <sub>&#64;bebiannipsey</sub> | **0** | 0 | <sub>Bamako/Mali</sub> |
+| 657 | [M Ben TRAORE](https://github.com/benmusohealth) <sub>&#64;benmusohealth</sub> | **0** | 0 | <sub>Bamako</sub> |
+| 658 | [Benoit-dembele](https://github.com/Benoit-dembele) <sub>&#64;Benoit-dembele</sub> | **0** | 0 | <sub>Mali</sub> |
+| 659 | [Big Market](https://github.com/bigmarketgroup) <sub>&#64;bigmarketgroup</sub> | **0** | 0 | <sub>Mali</sub> |
+| 660 | [Bill Tech](https://github.com/BillTech223) <sub>&#64;BillTech223</sub> | **0** | 0 | <sub>Mali</sub> |
+| 661 | [Bytewinds](https://github.com/bytewinds) <sub>&#64;bytewinds</sub> | **0** | 0 | <sub>Bamako</sub> |
+| 662 | [cheickoumartraore](https://github.com/cheickoumartraore) <sub>&#64;cheickoumartraore</sub> | **0** | 0 | <sub>Mali</sub> |
+| 663 | [Christian Diarra](https://github.com/chrisnrcd) <sub>&#64;chrisnrcd</sub> | **0** | 0 | <sub>Mali</sub> |
+| 664 | [RileyDavis223](https://github.com/cissmaria223) <sub>&#64;cissmaria223</sub> | **0** | 0 | <sub>Bamako,Mali</sub> |
+| 665 | [DJENEBA SAGARA](https://github.com/D-SAGARA) <sub>&#64;D-SAGARA</sub> | **0** | 0 | <sub>Mali-Bko</sub> |
+| 666 | [Sanogo](https://github.com/D1362) <sub>&#64;D1362</sub> | **0** | 0 | <sub>Mali</sub> |
+| 667 | [Debian-0ne](https://github.com/Debian-0ne) <sub>&#64;Debian-0ne</sub> | **0** | 0 | <sub>MALI</sub> |
+| 668 | [DEBY DRISSA SIDIBE](https://github.com/debydrissasidibe) <sub>&#64;debydrissasidibe</sub> | **0** | 0 | <sub>MALI</sub> |
+| 669 | [Boubacar Dembele](https://github.com/dembeleboubacar729-creator) <sub>&#64;dembeleboubacar729-creator</sub> | **0** | 0 | <sub>Bamako</sub> |
+| 670 | [dev-dds-tech](https://github.com/dev-dds-teh) <sub>&#64;dev-dds-teh</sub> | **0** | 0 | <sub>Bamako, ML</sub> |
 | 671 | [Mr. D](https://github.com/diarramservices-spec) <sub>&#64;diarramservices-spec</sub> | **0** | 0 | <sub>Mali</sub> |
 | 672 | [DigitalE](https://github.com/digital-e-corp) <sub>&#64;digital-e-corp</sub> | **0** | 0 | <sub>Bamako, Mali</sub> |
 | 673 | [DI-ITMA](https://github.com/DItItma) <sub>&#64;DItItma</sub> | **0** | 0 | <sub>Baco Djicoroni ACI, Bamako, Mali</sub> |
@@ -1454,7 +1454,7 @@
 | Gao | 4 | ▏ | #140 <a href="https://github.com/maigus223">&#64;maigus223</a> |
 | Mopti | 3 | ▏ | #106 <a href="https://github.com/kv5t">&#64;kv5t</a> |
 | Sikasso | 3 | ▏ | #302 <a href="https://github.com/Drissa83">&#64;Drissa83</a> |
-| Tombouctou | 3 | ▏ | #606 <a href="https://github.com/PabloHoyo">&#64;PabloHoyo</a> |
+| Tombouctou | 3 | ▏ | #607 <a href="https://github.com/PabloHoyo">&#64;PabloHoyo</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T10:47:54.011Z",
 "terms": {"count":135,"fingerprint":"135:912fe589"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Armenia","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:23:57Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:47:54.011Z","stats":{"splits":32,"leaves":32,"pages":160}},
+"specIndex": 1,
+"active": {"term":"Armenia","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-20T11:45:51.518Z","stats":{"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":192,"pages":160,"accounts":6764},
-"updatedAt": "2026-11-22T10:47:54.011Z"
+"stats": {"requests":198,"pages":166,"accounts":7022},
+"updatedAt": "2026-12-20T11:45:51.518Z"
 }
