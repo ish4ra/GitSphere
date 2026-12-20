@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 479</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PS.json">JSON</a>
 
 </div>
 
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/tr4cex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tr4cex/TikTok-Encryption"><b>tr4cex/TikTok-Encryption</b></a><br><sub>Free &amp; open-source TikTok encryption algorithms - Includes x-argus, x-ladon, x-gorgon, x-khronos, x-ss-req-ticket, x-tt…</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>

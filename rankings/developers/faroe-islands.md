@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>135</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;692 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>135</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;693 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/kruseio"><img src="https://avatars.githubusercontent.com/u/46799551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kruseio"><b>Ragnar Kruse</b></a><br><sub>&#64;kruseio</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">22</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>

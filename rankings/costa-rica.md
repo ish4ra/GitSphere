@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 544</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -409,317 +409,317 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/madprops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madprops/blog"><b>madprops/blog</b></a><br><sub>I might write stuff here sometimes</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">3</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><img src="https://github.com/Solvosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Solvosoft/djreservation"><b>Solvosoft/djreservation</b></a><br><sub>Django reservation system</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">36</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/faritvidal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faritvidal/Config-Traefik-2.2.X"><b>faritvidal/Config-Traefik-2.2.X</b></a><br><sub>This is a repository that you create in order to have some scenarios in which you can use Traefik efficiently, it has a…</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><img src="https://github.com/JoanEsquivel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoanEsquivel/cypress-cucumber-boilerplate"><b>JoanEsquivel/cypress-cucumber-boilerplate</b></a><br><sub>Cypress.IO Project using Javascript and Cucumber to start automating E2E tests just cloning it and installing dependenc…</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">123</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><img src="https://github.com/JaumeGelabert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaumeGelabert/agency-template"><b>JaumeGelabert/agency-template</b></a><br><sub>This repo is a NextJS, Tailwind, React template for agencies. Free. Open Source. Use this template to build your agency…</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><img src="https://github.com/tropicalizacion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tropicalizacion/ferias"><b>tropicalizacion/ferias</b></a><br><sub>Sitio web con información de las ferias del agricultor en Costa Rica, en desarrollo por el TCU &quot;Tropicalización de la T…</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><img src="https://github.com/improbabilidades.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/improbabilidades/proyecto"><b>improbabilidades/proyecto</b></a><br><sub>Proyecto de programación de IE0405 - Modelos Probabilísticos de Señales y Sistemas en 2025 - I</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">9</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><img src="https://github.com/fabianabarca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabianabarca/kalouk-js"><b>fabianabarca/kalouk-js</b></a><br><sub>Componentes web para interactividad con contenidos de matemáticas y programación.</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><img src="https://github.com/fabianabarca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabianabarca/kalouk-web"><b>fabianabarca/kalouk-web</b></a><br><sub>Servidor de Kalouk</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><img src="https://github.com/fabianabarca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabianabarca/kalouk-mcp"><b>fabianabarca/kalouk-mcp</b></a><br><sub>Servidor de contexto de Kalouk para agentes de inteligencia artificial.</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><img src="https://github.com/tylergannon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tylergannon/toastr-rails"><b>tylergannon/toastr-rails</b></a> <sub>archived</sub><br><sub>Rails engine for https://github.com/CodeSeven/toastr</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">42</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><img src="https://github.com/fabianabarca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabianabarca/kalouk-cli"><b>fabianabarca/kalouk-cli</b></a><br><sub>Command line interface for interacting with Kalouk tools and services.</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/fabianabarca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabianabarca/kalouk-xyz"><b>fabianabarca/kalouk-xyz</b></a><br><sub>Sitio web con presentaciones interactivas usando Kalouk.</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/databus"><b>simovilab/databus</b></a><br><sub>A real-time server implementing the GTFS Schedule and Realtime specifications for transit data management.</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/nest-teslo-shop"><b>Klerith/nest-teslo-shop</b></a><br><sub>Repositorio del proyecto de TesloShop de mi curso de NestJS</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">148</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/tito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tito/kivy-gmaps"><b>tito/kivy-gmaps</b></a><br><sub>Google maps integration within Kivy application</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/reporte-sitp"><b>simovilab/reporte-sitp</b></a><br><sub>InfoTP (Sistemas de información para el transporte público inteligente): una guía práctica de diseño e implementación</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus"><b>simovilab/infobus</b></a><br><sub>Information distribution platform for passenger transit information services using GTFS Schedule and GTFS Realtime</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/flutter-cinemapedia"><b>Klerith/flutter-cinemapedia</b></a><br><sub>Aplicación de películas de Flutter - Riverpod</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">44</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/ElNinjaGaiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElNinjaGaiden/Dapper.DataRepositories"><b>ElNinjaGaiden/Dapper.DataRepositories</b></a><br><sub>Base structures to implement Data Repository pattern upon Dapper as MicroOrm.</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">31</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/tito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tito/pymt"><b>tito/pymt</b></a> <sub>archived</sub><br><sub>A multitouch python framework</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-mcp"><b>simovilab/infobus-mcp</b></a><br><sub>Model Context Protocol server enabling AI assistants to access transit information through standardized interfaces</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/databus-app"><b>simovilab/databus-app</b></a><br><sub>Cross-platform mobile application for bus drivers and fleet operators to collect real-time vehicle telemetry and GPS tr…</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/django-app-gtfs"><b>simovilab/django-app-gtfs</b></a><br><sub>Reusable Django application providing GTFS data models, import/export utilities, and validation services</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/gruebite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gruebite/zzz"><b>gruebite/zzz</b></a><br><sub>Simple and boring human readable data format for Zig.</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">7</td>
 <td>Zig</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-cms"><b>simovilab/infobus-cms</b></a><br><sub>Passenger-focused content management platform for creating transit information with scheduled publishing and template m…</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-screens"><b>simovilab/infobus-screens</b></a><br><sub>Digital signage system for displaying real-time transit information</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/daniorca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daniorca/cardwallet"><b>daniorca/cardwallet</b></a><br><sub>Card Wallet App written in Flutter</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">41</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-data"><b>simovilab/infobus-data</b></a><br><sub>Business intelligence dashboard for analyzing ridership patterns and service performance with interactive visualizations</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-web"><b>simovilab/infobus-web</b></a><br><sub>Web application for a transit system using Infobús</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/darkguy2008.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkguy2008/hotplugger"><b>darkguy2008/hotplugger</b></a><br><sub>VirtIO (VFIO) USB Port passthrough helper</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/.github"><b>simovilab/.github</b></a></td>
 <td align="right"><b>91</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/tuto1902.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuto1902/filament-pet-clinic"><b>tuto1902/filament-pet-clinic</b></a><br><sub>A fictional Pet Clinic Admin Panel made with Filament v3</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">30</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/skylartaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skylartaylor/cros-updates"><b>skylartaylor/cros-updates</b></a><br><sub>A modern, fast, and accessible website for tracking Chrome OS version updates, recovery images, and device information.</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/databus-editor"><b>simovilab/databus-editor</b></a><br><sub>Interactive web application for creating and editing GTFS Schedule datasets with visual map interface and validation to…</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/bikenv"><b>simovilab/bikenv</b></a><br><sub>Análisis topográfico y topológico de la red vial de una región para un estudio de las variables ambientales que influye…</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/bucr-web"><b>simovilab/bucr-web</b></a><br><sub>Sitio web del servicio de bus interno de la Universidad de Costa Rica (primera versión estática).</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/databus-stop-times"><b>simovilab/databus-stop-times</b></a><br><sub>Machine learning service for predicting vehicle arrival times using online and heuristic search forecasting algorithms</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-app"><b>simovilab/infobus-app</b></a><br><sub>Native mobile application for iOS and Android providing personalized transit experience with offline maps and push noti…</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/databus-admin"><b>simovilab/databus-admin</b></a><br><sub>Web-based administrative dashboard for transit operators to manage GTFS datasets and configure real-time feeds</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-admin"><b>simovilab/infobus-admin</b></a><br><sub>Administrative interface for managing passenger information services and controlling content distribution across multip…</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ronnythedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronnythedev/dotnet-clean-architecture-skills"><b>ronnythedev/dotnet-clean-architecture-skills</b></a><br><sub>27 AI-ready skills for generating production-grade .NET code — Clean Architecture, CQRS, DDD. Works with Claude Code, G…</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/pencelab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pencelab/CollapsingToolbarInCompose"><b>pencelab/CollapsingToolbarInCompose</b></a><br><sub>A Coordinator Layout-like component in Jetpack Compose.</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">11</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/edurojasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edurojasr/Windows-Terminal-Night-Owl-Theme"><b>edurojasr/Windows-Terminal-Night-Owl-Theme</b></a><br><sub>Color schemes inspired by the Night Owl theme for VS Code by Sarah Drasner for Windows Terminal</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/davidacm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidacm/NVDA-IBMTTS-Driver"><b>davidacm/NVDA-IBMTTS-Driver</b></a><br><sub>This project is aimed at developing and maintaining the NVDA IBMTTS driver. IBMTTS is a synthesizer similar to Eloquenc…</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">31</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/michaelhidalgo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelhidalgo/attack-to-elk"><b>michaelhidalgo/attack-to-elk</b></a><br><sub>This program exports MITRE ATT&amp;CK framework in ELK dashboard</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">36</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -728,31 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by Python (20 repositories)</summary>
+<summary><b>21 languages</b> — led by Python (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 20 | ████████ | 4.3k | #2 <a href="https://github.com/Jeffser/Alpaca">Jeffser/Alpaca</a> |
-| No language detected | 17 | ██████▊ | 2.6k | #7 <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity">r0r0x-xx/AeroSpace-Cybersecurity</a> |
-| TypeScript | 12 | ████▊ | 4.5k | #1 <a href="https://github.com/glittercowboy/taches-cc-resources">glittercowboy/taches-cc-resources</a> |
-| JavaScript | 8 | ███▎ | 1.7k | #4 <a href="https://github.com/Klerith/mas-talento">Klerith/mas-talento</a> |
-| Java | 5 | ██ | 1.9k | #5 <a href="https://github.com/labexp/osmtracker-android">labexp/osmtracker-android</a> |
-| Dart | 5 | ██ | 906 | #17 <a href="https://github.com/Klerith/animate_do_package">Klerith/animate&#95;do&#95;package</a> |
-| HTML | 5 | ██ | 717 | #27 <a href="https://github.com/glittercowboy/plugin-freedom-system">glittercowboy/plugin-freedom-system</a> |
-| Shell | 4 | █▋ | 1.0k | #11 <a href="https://github.com/Klerith/fernando-skills">Klerith/fernando-skills</a> |
-| C++ | 3 | █▎ | 740 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
-| PHP | 3 | █▎ | 730 | #15 <a href="https://github.com/Orphail/laravel-ddd">Orphail/laravel-ddd</a> |
-| Ruby | 3 | █▎ | 563 | #20 <a href="https://github.com/apokalipto/devise_saml_authenticatable">apokalipto/devise&#95;saml&#95;authenticatable</a> |
+| Python | 21 | ████████ | 4.4k | #2 <a href="https://github.com/Jeffser/Alpaca">Jeffser/Alpaca</a> |
+| No language detected | 16 | ██████▏ | 2.5k | #7 <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity">r0r0x-xx/AeroSpace-Cybersecurity</a> |
+| TypeScript | 12 | ████▋ | 4.5k | #1 <a href="https://github.com/glittercowboy/taches-cc-resources">glittercowboy/taches-cc-resources</a> |
+| JavaScript | 8 | ███ | 1.7k | #4 <a href="https://github.com/Klerith/mas-talento">Klerith/mas-talento</a> |
+| Java | 5 | █▉ | 1.9k | #5 <a href="https://github.com/labexp/osmtracker-android">labexp/osmtracker-android</a> |
+| Dart | 5 | █▉ | 906 | #17 <a href="https://github.com/Klerith/animate_do_package">Klerith/animate&#95;do&#95;package</a> |
+| HTML | 5 | █▉ | 717 | #27 <a href="https://github.com/glittercowboy/plugin-freedom-system">glittercowboy/plugin-freedom-system</a> |
+| Shell | 4 | █▌ | 1.0k | #11 <a href="https://github.com/Klerith/fernando-skills">Klerith/fernando-skills</a> |
+| C++ | 3 | █▏ | 740 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
+| PHP | 3 | █▏ | 730 | #15 <a href="https://github.com/Orphail/laravel-ddd">Orphail/laravel-ddd</a> |
+| Ruby | 3 | █▏ | 563 | #20 <a href="https://github.com/apokalipto/devise_saml_authenticatable">apokalipto/devise&#95;saml&#95;authenticatable</a> |
 | Jupyter Notebook | 2 | ▊ | 545 | #12 <a href="https://github.com/improbabilidades/PyX">improbabilidades/PyX</a> |
 | Go | 2 | ▊ | 435 | #28 <a href="https://github.com/ctreminiom/go-atlassian">ctreminiom/go-atlassian</a> |
 | CSS | 2 | ▊ | 387 | #23 <a href="https://github.com/Klerith/curso-VSCode">Klerith/curso-VSCode</a> |
 | Lua | 2 | ▊ | 290 | #33 <a href="https://github.com/datwaft/bubbly.nvim">datwaft/bubbly.nvim</a> |
-| Vue | 2 | ▊ | 179 | #85 <a href="https://github.com/simovilab/infobus-web">simovilab/infobus-web</a> |
+| Vue | 2 | ▊ | 179 | #84 <a href="https://github.com/simovilab/infobus-web">simovilab/infobus-web</a> |
 | CoffeeScript | 1 | ▍ | 492 | #8 <a href="https://github.com/darkguy2008/parallelshell">darkguy2008/parallelshell</a> |
 | Rust | 1 | ▍ | 139 | #41 <a href="https://github.com/ixpantia/faucet">ixpantia/faucet</a> |
-| C# | 1 | ▍ | 96 | #75 <a href="https://github.com/ElNinjaGaiden/Dapper.DataRepositories">ElNinjaGaiden/Dapper.DataRepositories</a> |
-| Zig | 1 | ▍ | 93 | #80 <a href="https://github.com/gruebite/zzz">gruebite/zzz</a> |
-| Kotlin | 1 | ▍ | 83 | #98 <a href="https://github.com/pencelab/CollapsingToolbarInCompose">pencelab/CollapsingToolbarInCompose</a> |
+| C# | 1 | ▍ | 96 | #74 <a href="https://github.com/ElNinjaGaiden/Dapper.DataRepositories">ElNinjaGaiden/Dapper.DataRepositories</a> |
+| Zig | 1 | ▍ | 93 | #79 <a href="https://github.com/gruebite/zzz">gruebite/zzz</a> |
+| Kotlin | 1 | ▍ | 83 | #97 <a href="https://github.com/pencelab/CollapsingToolbarInCompose">pencelab/CollapsingToolbarInCompose</a> |
 
 </details>
 
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 82 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 149 attributed candidates are tracked.
 - 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/malawi.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 519</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/malawi.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 526</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,101 +605,101 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/twabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twabi/NetAgentBench"><b>twabi/NetAgentBench</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/geekquest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geekquest/amagwilitsa"><b>geekquest/amagwilitsa</b></a><br><sub>A non-exhaustive list of Malawian companies that hire software engineers and their tech stacks.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate_Cyber_Defense_Network_Monitoring_Engine_Cli.rs"><b>Iankulani/Accurate&#95;Cyber&#95;Defense&#95;Network&#95;Monitoring&#95;Engine&#95;Cli.rs</b></a><br><sub>Accurate&#95;Cyber&#95;Defense&#95;Network&#95;Monitoring&#95;Engine&#95;Cli.rs is a powerful command-line network monitoring tool written in R…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate_Cyber_Defense_Next_Gen_Scanning_Tool"><b>Iankulani/Accurate&#95;Cyber&#95;Defense&#95;Next&#95;Gen&#95;Scanning&#95;Tool</b></a><br><sub>The Accurate Cyber Defense – Next-Gen Scanning Tool is a high-performance, cross-platform cyber security engine develop…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-Gamma-Version"><b>Iankulani/Accurate-Cyber-Defense-Gamma-Version</b></a><br><sub>Accurate-Cyber-Defense – Gamma Version is a cutting-edge cybersecurity platform designed to enhance organizational resi…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Forex-Trading-Bot"><b>Iankulani/Accurate-Forex-Trading-Bot</b></a><br><sub>Accurate Trading Bot</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Black-Swan-DOC"><b>Iankulani/Black-Swan-DOC</b></a><br><sub>BLACK&#95;SWAN&#95;V4 · Documentation</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/crab-spyd3r-bot"><b>Iankulani/crab-spyd3r-bot</b></a><br><sub>Crab-Spyder-Bot is a powerful automation tool that seamlessly integrates Nmap and Metasploit commands with popular mess…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/IanKulan.com"><b>Iankulani/IanKulan.com</b></a><br><sub>Ian Kulani Website</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/spyk3-bolt"><b>Iankulani/spyk3-bolt</b></a><br><sub>spyk3 bolt</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/warphish"><b>Iankulani/warphish</b></a><br><sub>War Phish is an advanced cybersecurity operations platform engineered to unify offensive security testing, social engin…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/lawreay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lawreay/fastphunzira"><b>lawreay/fastphunzira</b></a><br><sub>e-learning platform designed to make online education, assessment, and certification simple and accessible. The platfor…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mcleanka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcleanka/vue-file-manager"><b>mcleanka/vue-file-manager</b></a><br><sub>Vue file manager</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/melodykellys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melodykellys/melodykellys"><b>melodykellys/melodykellys</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/twabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twabi/NetAgentBench"><b>twabi/NetAgentBench</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 29 | ████████ | 439 | #5 <a href="https://github.com/JimmyXtesla/BILN">JimmyXtesla/BILN</a> |
+| Python | 29 | ████████ | 440 | #5 <a href="https://github.com/JimmyXtesla/BILN">JimmyXtesla/BILN</a> |
 | JavaScript | 11 | ███ | 287 | #1 <a href="https://github.com/ngomile/anigrab">ngomile/anigrab</a> |
 | No language detected | 10 | ██▊ | 199 | #8 <a href="https://github.com/BenedictZuze/FL_Studio_2026_Unlocked">BenedictZuze/FL&#95;Studio&#95;2026&#95;Unlocked</a> |
 | Go | 7 | █▉ | 210 | #3 <a href="https://github.com/zikani03/groupby">zikani03/groupby</a> |
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
-- **Location discovery:** term 37 of 46 in round 1.
+- **Location discovery:** term 40 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

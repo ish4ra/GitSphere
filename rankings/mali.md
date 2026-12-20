@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟢 778</sub></a> | <a href="./contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 353</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟢 778</sub></a> | <a href="./contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 356</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;501 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;503 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ML.json">JSON</a>
 
 </div>
 
@@ -101,24 +101,24 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/RobotsMali-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobotsMali-AI/bambara-asr"><b>RobotsMali-AI/bambara-asr</b></a><br><sub>Exploring Automatic Speech Recognition for underresourced bambara language</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/RobotsMali-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobotsMali-AI/datasets"><b>RobotsMali-AI/datasets</b></a><br><sub>Machine Translation parallel Dataset for Bambara - French Text</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/Ifiboys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ifiboys/flutter_starter_kit"><b>Ifiboys/flutter&#95;starter&#95;kit</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><img src="https://github.com/RobotsMali-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobotsMali-AI/bambara-asr"><b>RobotsMali-AI/bambara-asr</b></a><br><sub>Exploring Automatic Speech Recognition for underresourced bambara language</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -234,101 +234,101 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/IbrahimCodeur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IbrahimCodeur/saas-blind-security"><b>IbrahimCodeur/saas-blind-security</b></a><br><sub>An AI-powered SaaS security framework combining automated security scanners, GitHub workflows, and advanced instruction…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/Lex-corp-crypto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lex-corp-crypto/bambara-pos-tagging"><b>Lex-corp-crypto/bambara-pos-tagging</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/lilpacy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lilpacy/auto_align_app"><b>lilpacy/auto&#95;align&#95;app</b></a><br><sub>自動並び替えタスク管理アプリ</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/minato223.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minato223/car_store_app_ui"><b>minato223/car&#95;store&#95;app&#95;ui</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/Sidaty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sidaty/mda_atelier_01"><b>Sidaty/mda&#95;atelier&#95;01</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/user0000111222sey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/user0000111222sey/Morse_translator-TERMUX"><b>user0000111222sey/Morse&#95;translator-TERMUX</b></a><br><sub>Translate message into morse code and output via flashlight</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/0xInDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xInDev/OpenASK"><b>0xInDev/OpenASK</b></a><br><sub>OpenASK est une solution open-source pour créer et gérer des sondages, évaluations et enquêtes avec un backend solide e…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Dayifour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dayifour/smartSchool"><b>Dayifour/smartSchool</b></a><br><sub>Web platform for managing educational resources and tools, facilitating interaction between students, teachers, and adm…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/yeleman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeleman/nosmsd"><b>yeleman/nosmsd</b></a><br><sub>A Python wrapper around Gammu-smsd Database</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/BalloIbrahima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BalloIbrahima/tikODC"><b>BalloIbrahima/tikODC</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Abbv75.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abbv75/younouss"><b>Abbv75/younouss</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/BalloIbrahima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BalloIbrahima/flutterFashion"><b>BalloIbrahima/flutterFashion</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Barou93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Barou93/OumarMAURET_3_14032021"><b>Barou93/OumarMAURET&#95;3&#95;14032021</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Dayifour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dayifour/fileTidy"><b>Dayifour/fileTidy</b></a><br><sub>Download Sort Bot is a Node.js script that automatically organizes downloaded files into specific folders based on thei…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/IbrahimCodeur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IbrahimCodeur/saas-blind-security"><b>IbrahimCodeur/saas-blind-security</b></a><br><sub>An AI-powered SaaS security framework combining automated security scanners, GitHub workflows, and advanced instruction…</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -732,18 +732,18 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 24 | ████████ | 103 | #7 <a href="https://github.com/yeleman/nosms">yeleman/nosms</a> |
+| Python | 24 | ████████ | 104 | #7 <a href="https://github.com/yeleman/nosms">yeleman/nosms</a> |
 | Dart | 15 | █████ | 84 | #2 <a href="https://github.com/minato223/journey_world">minato223/journey&#95;world</a> |
 | TypeScript | 10 | ███▍ | 49 | #10 <a href="https://github.com/Dayifour/nexus">Dayifour/nexus</a> |
 | JavaScript | 9 | ███ | 73 | #3 <a href="https://github.com/Dayifour/video_downloader">Dayifour/video&#95;downloader</a> |
-| HTML | 8 | ██▋ | 31 | #12 <a href="https://github.com/RobotsMali-AI/datasets">RobotsMali-AI/datasets</a> |
+| HTML | 8 | ██▋ | 31 | #13 <a href="https://github.com/RobotsMali-AI/datasets">RobotsMali-AI/datasets</a> |
 | Java | 7 | ██▍ | 21 | #45 <a href="https://github.com/IvinoDev/GestionRegionsAPI">IvinoDev/GestionRegionsAPI</a> |
 | PHP | 6 | ██ | 27 | #5 <a href="https://github.com/Ibracilinks/OrangeMoney">Ibracilinks/OrangeMoney</a> |
 | No language detected | 4 | █▍ | 18 | #18 <a href="https://github.com/sudoping01/sudoping01">sudoping01/sudoping01</a> |
 | C | 3 | █ | 16 | #6 <a href="https://github.com/sudoping01/aws-kvs-webrtc-stream-dockerised">sudoping01/aws-kvs-webrtc-stream-docker…</a> |
-| Shell | 3 | █ | 10 | #44 <a href="https://github.com/IbrahimCodeur/saas-blind-security">IbrahimCodeur/saas-blind-security</a> |
-| Jupyter Notebook | 2 | ▋ | 8 | #31 <a href="https://github.com/Lex-corp-crypto/bambara-pos-tagging">Lex-corp-crypto/bambara-pos-tagging</a> |
-| Ruby | 2 | ▋ | 8 | #32 <a href="https://github.com/lilpacy/auto_align_app">lilpacy/auto&#95;align&#95;app</a> |
+| Shell | 3 | █ | 11 | #31 <a href="https://github.com/IbrahimCodeur/saas-blind-security">IbrahimCodeur/saas-blind-security</a> |
+| Jupyter Notebook | 2 | ▋ | 8 | #32 <a href="https://github.com/Lex-corp-crypto/bambara-pos-tagging">Lex-corp-crypto/bambara-pos-tagging</a> |
+| Ruby | 2 | ▋ | 8 | #33 <a href="https://github.com/lilpacy/auto_align_app">lilpacy/auto&#95;align&#95;app</a> |
 | CSS | 2 | ▋ | 6 | #65 <a href="https://github.com/touredri/Portfolio">touredri/Portfolio</a> |
 | C# | 1 | ▍ | 26 | #1 <a href="https://github.com/mkantem/tikzedt">mkantem/tikzedt</a> |
 | Rust | 1 | ▍ | 9 | #8 <a href="https://github.com/Ifiboys/rust-envsafe-cli">Ifiboys/rust-envsafe-cli</a> |

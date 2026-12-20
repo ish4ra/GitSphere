@@ -479,31 +479,31 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/velokey-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/velokey-ai/awesome-seedance-2.5-prompts"><b>velokey-ai/awesome-seedance-2.5-prompts</b></a><br><sub>🎬 Curated Seedance 2.5 video prompts with preview frames — auto-generated README, EN/中文</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/Clean-PHP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clean-PHP/CleanPHP"><b>Clean-PHP/CleanPHP</b></a><br><sub>CleanPHP，快速安全的开发框架。</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/DockMaster-Pro"><b>devlive-community/DockMaster-Pro</b></a><br><sub>DockMaster Pro is a macOS Dock bar enhancement tool, aiming to upgrade the native Dock from an &quot;application launcher&quot; t…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Xipe.cc"><b>Canonball90/Xipe.cc</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/velokey-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/velokey-ai/awesome-seedance-2.5-prompts"><b>velokey-ai/awesome-seedance-2.5-prompts</b></a><br><sub>🎬 Curated Seedance 2.5 video prompts with preview frames — auto-generated README, EN/中文</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -734,19 +734,19 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 35 | ████████ | 36k | #1 <a href="https://github.com/neoclide/coc.nvim">neoclide/coc.nvim</a> |
 | Java | 14 | ███▎ | 1.4k | #4 <a href="https://github.com/devlive-community/metaforge">devlive-community/metaforge</a> |
-| Python | 10 | ██▎ | 155 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
+| Python | 10 | ██▎ | 156 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
 | JavaScript | 8 | █▉ | 644 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
 | No language detected | 8 | █▉ | 48 | #53 <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support">EchoAPI-Team/echoapi-for-vscode-support</a> |
 | Go | 4 | ▉ | 880 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
 | Rust | 4 | ▉ | 81 | #47 <a href="https://github.com/sockrockets/sockrocket">sockrockets/sockrocket</a> |
 | C | 3 | ▋ | 16 | #61 <a href="https://github.com/zhuhai-and/LV9AndroidWatch">zhuhai-and/LV9AndroidWatch</a> |
-| PHP | 3 | ▋ | 11 | #66 <a href="https://github.com/Clean-PHP/CleanPHP">Clean-PHP/CleanPHP</a> |
+| PHP | 3 | ▋ | 11 | #67 <a href="https://github.com/Clean-PHP/CleanPHP">Clean-PHP/CleanPHP</a> |
 | C++ | 2 | ▌ | 467 | #10 <a href="https://github.com/NLPOptimize/flash-tokenizer">NLPOptimize/flash-tokenizer</a> |
 | Vim Script | 2 | ▌ | 344 | #17 <a href="https://github.com/neoclide/vim-jsx-improve">neoclide/vim-jsx-improve</a> |
 | Vue | 2 | ▌ | 303 | #30 <a href="https://github.com/devlive-community/view-shadcn-ui">devlive-community/view-shadcn-ui</a> |
 | Kotlin | 1 | ▎ | 24 | #50 <a href="https://github.com/Vpay-Collection/vpay-android">Vpay-Collection/vpay-android</a> |
 | Shell | 1 | ▎ | 10 | #57 <a href="https://github.com/mannheim-network/spacex-script">mannheim-network/spacex-script</a> |
-| HTML | 1 | ▎ | 5 | #67 <a href="https://github.com/devlive-community/DockMaster-Pro">devlive-community/DockMaster-Pro</a> |
+| HTML | 1 | ▎ | 5 | #68 <a href="https://github.com/devlive-community/DockMaster-Pro">devlive-community/DockMaster-Pro</a> |
 | Dockerfile | 1 | ▎ | 3 | #81 <a href="https://github.com/xfiretrace/stap-container">xfiretrace/stap-container</a> |
 | Solidity | 1 | ▎ | 2 | #93 <a href="https://github.com/WeDAOLabs/osairo-contracts-protocol">WeDAOLabs/osairo-contracts-protocol</a> |
 

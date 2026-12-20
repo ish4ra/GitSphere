@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 605</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/InukaAsith"><img src="https://avatars.githubusercontent.com/u/70461117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InukaAsith"><b>Inuka Asith</b></a><br><sub>&#64;InukaAsith</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">138</td>
 <td><sub>Matara, Sri Lanka</sub></td>
 </tr>
@@ -619,24 +619,24 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/charithmadhuranga"><img src="https://avatars.githubusercontent.com/u/23694205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charithmadhuranga"><b>Proto Vision Lab</b></a><br><sub>&#64;charithmadhuranga</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">842</td>
-<td><sub>Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/Travinth"><img src="https://avatars.githubusercontent.com/u/94104126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Travinth"><b>Travinth Dayalaeaswaran</b></a><br><sub>&#64;Travinth</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">14</td>
 <td><sub>Srilanka</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/lakinduakash"><img src="https://avatars.githubusercontent.com/u/12690013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakinduakash"><b>Lakindu Akash</b></a><br><sub>&#64;lakinduakash</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">115</td>
 <td><sub>Colombo,Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/charithmadhuranga"><img src="https://avatars.githubusercontent.com/u/23694205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charithmadhuranga"><b>Proto Vision Lab</b></a><br><sub>&#64;charithmadhuranga</sub></td>
+<td align="right"><b>200</b></td>
+<td align="right">842</td>
+<td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -647,17 +647,17 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/a-sahabandu"><img src="https://avatars.githubusercontent.com/u/151359436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-sahabandu"><b>Arunadha Sahabandu</b></a><br><sub>&#64;a-sahabandu</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">3</td>
+<td><sub>Colombo &#124; Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/LakshanRukantha"><img src="https://avatars.githubusercontent.com/u/64830641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LakshanRukantha"><b>Lakshan Rukantha</b></a><br><sub>&#64;LakshanRukantha</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">91</td>
 <td><sub>Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/a-sahabandu"><img src="https://avatars.githubusercontent.com/u/151359436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-sahabandu"><b>Arunadha Sahabandu</b></a><br><sub>&#64;a-sahabandu</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">3</td>
-<td><sub>Colombo &#124; Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -682,16 +682,16 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/yasindu1997"><img src="https://avatars.githubusercontent.com/u/46299380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasindu1997"><b>Yasindu Sathsara</b></a><br><sub>&#64;yasindu1997</sub></td>
+<td><a href="https://github.com/jayasanka-sack"><img src="https://avatars.githubusercontent.com/u/33048395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jayasanka-sack"><b>Jayasanka Weerasinghe</b></a><br><sub>&#64;jayasanka-sack</sub></td>
 <td align="right"><b>184</b></td>
-<td align="right">100</td>
+<td align="right">135</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/jayasanka-sack"><img src="https://avatars.githubusercontent.com/u/33048395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jayasanka-sack"><b>Jayasanka Weerasinghe</b></a><br><sub>&#64;jayasanka-sack</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">135</td>
+<td><a href="https://github.com/yasindu1997"><img src="https://avatars.githubusercontent.com/u/46299380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasindu1997"><b>Yasindu Sathsara</b></a><br><sub>&#64;yasindu1997</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">100</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,181 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,209 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

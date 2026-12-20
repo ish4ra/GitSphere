@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 498</sub></a> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 501</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/codebadolo"><img src="https://avatars.githubusercontent.com/u/122725139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codebadolo"><b>Badolo Geofroy</b></a><br><sub>&#64;codebadolo</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">165</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Y4NN777"><b>Ragnang-Newende Yanis Axel DABO</b></a><br><sub>&#64;Y4NN777</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">66</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/spwoodcock"><img src="https://avatars.githubusercontent.com/u/78538841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spwoodcock"><b>Sam</b></a><br><sub>&#64;spwoodcock</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>69</b></td>
 <td align="right">54</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>

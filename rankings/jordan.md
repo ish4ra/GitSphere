@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 384</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;20k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;20k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JO.json">JSON</a>
 
 </div>
 
@@ -388,23 +388,23 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/Laith0003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laith0003/ux-skill"><b>Laith0003/ux-skill</b></a><br><sub>Design intelligence engine for AI coding tools. A 171-rule anti-AI-slop linter, 160 brand specs, a 7-axis synthesizer,…</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/rknastenka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rknastenka/obsidian-mini-notes"><b>rknastenka/obsidian-mini-notes</b></a><br><sub>Your quick thoughts, beautifully displayed, with a Google Keep-style colorful card-based view.</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
-<td><img src="https://github.com/Laith0003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laith0003/ux-skill"><b>Laith0003/ux-skill</b></a><br><sub>Design intelligence engine for AI coding tools. A 171-rule anti-AI-slop linter, 160 brand specs, a 7-axis synthesizer,…</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">13</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">55</td>
 <td><img src="https://github.com/buttercloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buttercloud/stripe_tester"><b>buttercloud/stripe&#95;tester</b></a><br><sub>Test Stripe webhooks locally.</sub></td>
 <td align="right"><b>119</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td>Ruby</td>
 </tr>
 <tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟢 778</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 353</sub> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟢 778</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 356</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>353</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>356</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ML.json">JSON</a>
 
 </div>
 
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Lex-corp-crypto"><img src="https://avatars.githubusercontent.com/u/201295366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lex-corp-crypto"><b>Amadou H TRAORE</b></a><br><sub>&#64;Lex-corp-crypto · 60 followers</sub></td>
+<td><a href="https://github.com/Lex-corp-crypto"><img src="https://avatars.githubusercontent.com/u/201295366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lex-corp-crypto"><b>Amadou H TRAORE</b></a><br><sub>&#64;Lex-corp-crypto · 63 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">39</td>
 <td align="right">1</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–353
+### Ranks 101–356
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–353</b></summary>
+<summary><b>Ranks 251–356</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1194,7 +1194,10 @@
 | 350 | [etoil6](https://github.com/fetiguisanogo-lang) <sub>&#64;fetiguisanogo-lang</sub> | **1** | 0 | 0 | 0 | 0 |
 | 351 | [Harouna-Bagayoko](https://github.com/Harouna-Bagayoko) <sub>&#64;Harouna-Bagayoko</sub> | **1** | 0 | 0 | 0 | 0 |
 | 352 | [Harouna Bagayoko](https://github.com/Harouna-Bagayoko07) <sub>&#64;Harouna-Bagayoko07</sub> | **1** | 0 | 0 | 0 | 0 |
-| 353 | [Soungalo GOITA](https://github.com/soungalongoita2014-tech) <sub>&#64;soungalongoita2014-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 353 | [IA Mali](https://github.com/ia-mali) <sub>&#64;ia-mali</sub> | **1** | 0 | 0 | 0 | 0 |
+| 354 | [Ichaka DIARRA](https://github.com/Ichaka21) <sub>&#64;Ichaka21</sub> | **1** | 0 | 0 | 0 | 0 |
+| 355 | [Idrissa Ahmadou Cissé](https://github.com/Idriss-code223) <sub>&#64;Idriss-code223</sub> | **1** | 0 | 0 | 0 | 0 |
+| 356 | [Soungalo GOITA](https://github.com/soungalongoita2014-tech) <sub>&#64;soungalongoita2014-tech</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1258,7 +1261,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 683 of 778 discovered developers (95 awaiting measurement).
+- **Measured:** 693 of 778 discovered developers (85 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

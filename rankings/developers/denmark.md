@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 674</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 683</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -813,13 +813,13 @@
 | 179 | [Duarte O.Carmo](https://github.com/duarteocarmo) <sub>&#64;duarteocarmo</sub> | **208** | 131 | <sub>Copenhagen, Denmark</sub> |
 | 180 | [Carl Riis](https://github.com/carltheperson) <sub>&#64;carltheperson</sub> | **207** | 46 | <sub>Copenhagen</sub> |
 | 181 | [Mads Hartmann](https://github.com/mads-hartmann) <sub>&#64;mads-hartmann</sub> | **206** | 103 | <sub>Denmark</sub> |
-| 182 | [Behzad Motaghi](https://github.com/Motaghi) <sub>&#64;Motaghi</sub> | **206** | 26 | <sub>Vejle, Denmark</sub> |
+| 182 | [Behzad Motaghi](https://github.com/Motaghi) <sub>&#64;Motaghi</sub> | **206** | 27 | <sub>Vejle, Denmark</sub> |
 | 183 | [Peter Brinck](https://github.com/peterbrinck) <sub>&#64;peterbrinck</sub> | **205** | 30 | <sub>Denmark</sub> |
 | 184 | [Tobias Baunbæk Christensen](https://github.com/freeall) <sub>&#64;freeall</sub> | **204** | 95 | <sub>Copenhagen, Denmark</sub> |
 | 185 | [Apoorva Joshi](https://github.com/ApoorvaJ) <sub>&#64;ApoorvaJ</sub> | **204** | 14 | <sub>Copenhagen</sub> |
-| 186 | [Differential Machine Learning by Brian…](https://github.com/differential-machine-learning) <sub>&#64;differential-machine-learning</sub> | **203** | 2 | <sub>Copenhagen</sub> |
-| 187 | [Kenny Levinsen](https://github.com/kennylevinsen) <sub>&#64;kennylevinsen</sub> | **202** | 134 | <sub>Copenhagen, Denmark</sub> |
-| 188 | [Mark Topper](https://github.com/marktopper) <sub>&#64;marktopper</sub> | **200** | 210 | <sub>Denmark / Copenhagen</sub> |
+| 186 | [Mark Topper](https://github.com/marktopper) <sub>&#64;marktopper</sub> | **203** | 213 | <sub>Denmark / Copenhagen</sub> |
+| 187 | [Differential Machine Learning by Brian…](https://github.com/differential-machine-learning) <sub>&#64;differential-machine-learning</sub> | **203** | 2 | <sub>Copenhagen</sub> |
+| 188 | [Kenny Levinsen](https://github.com/kennylevinsen) <sub>&#64;kennylevinsen</sub> | **202** | 134 | <sub>Copenhagen, Denmark</sub> |
 | 189 | [Martin Gausby](https://github.com/gausby) <sub>&#64;gausby</sub> | **200** | 110 | <sub>Copenhagen, Denmark</sub> |
 | 190 | [Henrik Brix Andersen](https://github.com/henrikbrixandersen) <sub>&#64;henrikbrixandersen</sub> | **200** | 63 | <sub>Aarhus, Denmark</sub> |
 | 191 | [Asif Khan Chowdhury](https://github.com/abuasifkhan) <sub>&#64;abuasifkhan</sub> | **199** | 72 | <sub>Copenhagen, Denmark</sub> |
@@ -831,8 +831,8 @@
 | 197 | [Kevin Simper](https://github.com/kevinsimper) <sub>&#64;kevinsimper</sub> | **193** | 317 | <sub>Copenhagen, Denmark</sub> |
 | 198 | [Pema Malling](https://github.com/pema99) <sub>&#64;pema99</sub> | **193** | 115 | <sub>Copenhagen</sub> |
 | 199 | [Bruno Sánchez-Andrade Nuño](https://github.com/brunosan) <sub>&#64;brunosan</sub> | **193** | 91 | <sub>Copenhagen</sub> |
-| 200 | [DaveOps](https://github.com/davejfranco) <sub>&#64;davejfranco</sub> | **191** | 104 | <sub>Copenhagen, Denmark</sub> |
-| 201 | [Sebastian Rindom](https://github.com/srindom) <sub>&#64;srindom</sub> | **191** | 22 | <sub>Copenhagen, DK</sub> |
+| 200 | [Sebastian Rindom](https://github.com/srindom) <sub>&#64;srindom</sub> | **191** | 22 | <sub>Copenhagen, DK</sub> |
+| 201 | [DaveOps](https://github.com/davejfranco) <sub>&#64;davejfranco</sub> | **190** | 104 | <sub>Copenhagen, Denmark</sub> |
 | 202 | [Ali A Eftekhari](https://github.com/simulkade) <sub>&#64;simulkade</sub> | **189** | 49 | <sub>Lyngby</sub> |
 | 203 | [Brian Abbott](https://github.com/briancabbott) <sub>&#64;briancabbott</sub> | **187** | 204 | <sub>Aarhus, DK</sub> |
 | 204 | [stramit](https://github.com/stramit) <sub>&#64;stramit</sub> | **187** | 5 | <sub>Copenhagen</sub> |

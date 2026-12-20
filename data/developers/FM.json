@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":26,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":59,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDODgxtQw","login":"MotherSphere","name":"MotherSphere","url":"https://github.com/MotherSphere","avatarUrl":"https://avatars.githubusercontent.com/u/235695427?s=80&v=4","followers":60,"publicRepos":75,"location":"Colony","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17"},
+  {"rank":1,"id":"U_kgDODgxtQw","login":"MotherSphere","name":"MotherSphere","url":"https://github.com/MotherSphere","avatarUrl":"https://avatars.githubusercontent.com/u/235695427?s=80&v=4","followers":60,"publicRepos":75,"location":"Colony","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-20"},
   {"rank":2,"id":"MDQ6VXNlcjU5NTI3NzE=","login":"edper","name":"Edper","url":"https://github.com/edper","avatarUrl":"https://avatars.githubusercontent.com/u/5952771?s=80&v=4","followers":4,"publicRepos":92,"location":"Federated States of Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":3,"id":"MDQ6VXNlcjU4MTUzODM0","login":"toshioue","name":"Hitoshi Oue","url":"https://github.com/toshioue","avatarUrl":"https://avatars.githubusercontent.com/u/58153834?s=80&v=4","followers":4,"publicRepos":16,"location":"Pohnpei, Micronesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":4,"id":"U_kgDOB1GN0Q","login":"R-e-t-r-o-C-l-o-u-d","name":"Retro Cloud","url":"https://github.com/R-e-t-r-o-C-l-o-u-d","avatarUrl":"https://avatars.githubusercontent.com/u/122785233?s=80&v=4","followers":4,"publicRepos":3,"location":"Federated states of micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -34,8 +34,8 @@
   {"rank":25,"id":"U_kgDOCZWcag","login":"mhaney10","name":"Melanie Haney","url":"https://github.com/mhaney10","avatarUrl":"https://avatars.githubusercontent.com/u/160799850?s=80&v=4","followers":0,"publicRepos":0,"location":"Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":26,"id":"U_kgDODZys5A","login":"SadGirl2","name":"Alisa","url":"https://github.com/SadGirl2","avatarUrl":"https://avatars.githubusercontent.com/u/228371684?s=80&v=4","followers":0,"publicRepos":0,"location":"Nukan, Chuuk, FM","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "9f8a4701cef62429",
-"updatedAt": "2026-12-19T21:28:03.178Z",
+"contentHash": "d31f831552c9e6e1",
+"updatedAt": "2026-12-20T16:46:31.630Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-19T21:28:03.178Z"
+"generatedAt": "2026-12-20T16:46:31.630Z"
 }

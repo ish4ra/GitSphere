@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 617</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 627</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;67k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;67k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
 
 </div>
 
@@ -704,23 +704,23 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/LotfiBoukhemerra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LotfiBoukhemerra/Battery-Health-Checker"><b>LotfiBoukhemerra/Battery-Health-Checker</b></a><br><sub>A Windows tool to check laptop battery health.</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/Kind-Unes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kind-Unes/HabitNow"><b>Kind-Unes/HabitNow</b></a><br><sub>Free, open-source Flutter app for Android and iOS that combines a habit tracker, a to-do list, recurring tasks and a fo…</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">42</td>
-<td>Dart</td>
+<td><img src="https://github.com/msbelaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msbelaid/PlugBrain"><b>msbelaid/PlugBrain</b></a><br><sub>Break the doomscroll habit with a quick math challenge. The more you scroll, the harder it gets. Step away and it gets…</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">39</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/msbelaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msbelaid/PlugBrain"><b>msbelaid/PlugBrain</b></a><br><sub>Break the doomscroll habit with a quick math challenge. The more you scroll, the harder it gets. Step away and it gets…</sub></td>
+<td><img src="https://github.com/01walid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01walid/goarabic"><b>01walid/goarabic</b></a><br><sub>A Go Lang package for dealing with Arabic text.</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">39</td>
-<td>Kotlin</td>
+<td align="right">27</td>
+<td>Go</td>
 </tr>
 </tbody>
 </table>
@@ -735,9 +735,9 @@
 | Python | 28 | ████████ | 22k | #2 <a href="https://github.com/Manisso/fsociety">Manisso/fsociety</a> |
 | TypeScript | 12 | ███▍ | 8.7k | #4 <a href="https://github.com/Younesfdj/gitfut">Younesfdj/gitfut</a> |
 | No language detected | 7 | ██ | 3.6k | #9 <a href="https://github.com/h4x0r-dz/Leaked-Credentials">h4x0r-dz/Leaked-Credentials</a> |
-| Dart | 7 | ██ | 2.0k | #11 <a href="https://github.com/aissat/easy_localization">aissat/easy&#95;localization</a> |
 | Kotlin | 6 | █▊ | 2.9k | #7 <a href="https://github.com/abdallahmehiz/mpvKt">abdallahmehiz/mpvKt</a> |
 | HTML | 6 | █▊ | 2.0k | #12 <a href="https://github.com/azouaoui-med/pro-sidebar-template">azouaoui-med/pro-sidebar-template</a> |
+| Dart | 6 | █▊ | 1.8k | #11 <a href="https://github.com/aissat/easy_localization">aissat/easy&#95;localization</a> |
 | Shell | 4 | █▏ | 1.8k | #10 <a href="https://github.com/M4sc3r4n0/Evil-Droid">M4sc3r4n0/Evil-Droid</a> |
 | JavaScript | 4 | █▏ | 972 | #33 <a href="https://github.com/samirdjelal/mail-dev">samirdjelal/mail-dev</a> |
 | PHP | 4 | █▏ | 612 | #47 <a href="https://github.com/kossa/laradminator">kossa/laradminator</a> |
@@ -745,9 +745,9 @@
 | Jupyter Notebook | 2 | ▋ | 3.5k | #3 <a href="https://github.com/x4nth055/pythoncode-tutorials">x4nth055/pythoncode-tutorials</a> |
 | Vue | 2 | ▋ | 855 | #17 <a href="https://github.com/yaminncco/vue-sidebar-menu">yaminncco/vue-sidebar-menu</a> |
 | Swift | 2 | ▋ | 665 | #22 <a href="https://github.com/aimen08/noty">aimen08/noty</a> |
+| Go | 2 | ▋ | 515 | #30 <a href="https://github.com/edaywalid/undo">edaywalid/undo</a> |
 | Batchfile | 2 | ▋ | 286 | #73 <a href="https://github.com/haithamaouati/BW11">haithamaouati/BW11</a> |
 | HLSL | 1 | ▎ | 14k | #1 <a href="https://github.com/skuza-oss/vodka">skuza-oss/vodka</a> |
-| Go | 1 | ▎ | 400 | #30 <a href="https://github.com/edaywalid/undo">edaywalid/undo</a> |
 | GDScript | 1 | ▎ | 368 | #32 <a href="https://github.com/OBKF/Godot-Trail-System">OBKF/Godot-Trail-System</a> |
 | Pascal | 1 | ▎ | 319 | #36 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |
 | C | 1 | ▎ | 316 | #37 <a href="https://github.com/skuza-oss/downhill-revived">skuza-oss/downhill-revived</a> |

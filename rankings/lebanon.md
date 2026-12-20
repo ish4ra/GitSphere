@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 488</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 495</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -220,17 +220,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/YasserShkeir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserShkeir/django-smart-ratelimit"><b>YasserShkeir/django-smart-ratelimit</b></a><br><sub>A flexible and efficient rate limiting library for Django applications</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/Mahmoud7Osman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmoud7Osman/Cleny"><b>Mahmoud7Osman/Cleny</b></a><br><sub>Cleny is An Interpreted Coding Language Used To Facilitate UI Structuring And Styling For CLI Based Projects</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">37</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/YasserShkeir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserShkeir/django-smart-ratelimit"><b>YasserShkeir/django-smart-ratelimit</b></a><br><sub>A flexible and efficient rate limiting library for Django applications</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">5</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -766,7 +766,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 37 stars; 150 attributed candidates are tracked.
 - 83 multi-repository owners are queued for expansion.
-- **Location discovery:** term 3 of 61 in round 1.
+- **Location discovery:** term 6 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

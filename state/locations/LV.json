@@ -6,9 +6,9 @@
 "terms": {"count":136,"fingerprint":"136:76da565a"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Latvia","kind":"organizations","queue":[{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-20T00:56:18.010Z","stats":{"splits":4,"leaves":4,"pages":4}},
+"active": {"term":"Latvia","kind":"organizations","queue":[{"metric":[0,781250],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-20T00:56:18.010Z","stats":{"splits":7,"leaves":7,"pages":7}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":189,"pages":154,"accounts":6229},
+"stats": {"requests":195,"pages":157,"accounts":6229},
 "updatedAt": "2026-12-20T00:56:18.010Z"
 }

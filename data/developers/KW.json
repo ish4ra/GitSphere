@@ -386,7 +386,7 @@
   {"rank":377,"id":"MDQ6VXNlcjI1NTY1NTc=","login":"manthan108","name":"Manthan","url":"https://github.com/manthan108","avatarUrl":"https://avatars.githubusercontent.com/u/2556557?s=80&v=4","followers":3,"publicRepos":12,"location":"Kuwait","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":378,"id":"MDQ6VXNlcjg4NDIyMjcz","login":"jawadbinazhar","name":"Jawad Bin Azhar","url":"https://github.com/jawadbinazhar","avatarUrl":"https://avatars.githubusercontent.com/u/88422273?s=80&v=4","followers":3,"publicRepos":11,"location":"Kuwait","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":379,"id":"MDQ6VXNlcjIxMDEzNTYz","login":"khaled-sharaf","name":"Khaled Muhammed Sharaf Eldin","url":"https://github.com/khaled-sharaf","avatarUrl":"https://avatars.githubusercontent.com/u/21013563?s=80&v=4","followers":3,"publicRepos":11,"location":"Kuwait","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
-  {"rank":380,"id":"MDQ6VXNlcjg1MDEzMjkw","login":"SuFxGIT","name":"Abdullah Al-Baqer","url":"https://github.com/SuFxGIT","avatarUrl":"https://avatars.githubusercontent.com/u/85013290?s=80&v=4","followers":3,"publicRepos":11,"location":"Kuwait city","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
+  {"rank":380,"id":"MDQ6VXNlcjg1MDEzMjkw","login":"SuFxGIT","name":"Abdullah Al-Baqer","url":"https://github.com/SuFxGIT","avatarUrl":"https://avatars.githubusercontent.com/u/85013290?s=80&v=4","followers":3,"publicRepos":11,"location":"Kuwait city","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-20"},
   {"rank":381,"id":"MDQ6VXNlcjc0OTI1MzAz","login":"erfanveisi2","name":"Erfan Veisi","url":"https://github.com/erfanveisi2","avatarUrl":"https://avatars.githubusercontent.com/u/74925303?s=80&v=4","followers":3,"publicRepos":10,"location":"Kuwait","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":382,"id":"U_kgDOBzoh-g","login":"1NaserQ8","name":"Naser Salamat","url":"https://github.com/1NaserQ8","avatarUrl":"https://avatars.githubusercontent.com/u/121250298?s=80&v=4","followers":3,"publicRepos":8,"location":"kuwait","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":383,"id":"MDQ6VXNlcjU5Mzk0MDgw","login":"aamir-tauqeer","name":"Aamir Tauqeer","url":"https://github.com/aamir-tauqeer","avatarUrl":"https://avatars.githubusercontent.com/u/59394080?s=80&v=4","followers":3,"publicRepos":8,"location":"Kuwait","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjU1MTgxMjAz","login":"engahnasr22","name":"Ahmed Nasr","url":"https://github.com/engahnasr22","avatarUrl":"https://avatars.githubusercontent.com/u/55181203?s=80&v=4","followers":0,"publicRepos":13,"location":"Kuwait","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"U_kgDODVFZJg","login":"Synapsekw","name":"Synapse-Solutions","url":"https://github.com/Synapsekw","avatarUrl":"https://avatars.githubusercontent.com/u/223435046?s=80&v=4","followers":0,"publicRepos":13,"location":"Kuwait","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "8043f0193296f5e9",
-"updatedAt": "2026-12-20T12:06:11.734Z",
+"contentHash": "47bc81014335b325",
+"updatedAt": "2026-12-20T16:46:31.630Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-20T12:06:11.734Z"
+"generatedAt": "2026-12-20T16:46:31.630Z"
 }

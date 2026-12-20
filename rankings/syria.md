@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 525</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 533</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ahmed-alnassif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-alnassif/GKID-Kernels"><b>ahmed-alnassif/GKID-Kernels</b></a><br><sub>Blazing-fast GKI kernels with KernelSU / ReSukiSU + SUSFS, Baseband Guard, 300Hz, BBRv3, MGLRU &amp; battery/performance op…</sub></td>
-<td align="right"><b>113</b></td>
+<td align="right"><b>114</b></td>
 <td align="right">70</td>
 <td>Shell</td>
 </tr>
@@ -741,7 +741,7 @@
 | Blade | 6 | ██▌ | 201 | #51 <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise">Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;dia…</a> |
 | C++ | 5 | ██▏ | 300 | #27 <a href="https://github.com/YamanQD/AntWare">YamanQD/AntWare</a> |
 | PHP | 5 | ██▏ | 154 | #49 <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-ERP-private">Eng-Hasan-Hajjar/gg-repository-ERP-priv…</a> |
-| Shell | 4 | █▋ | 356 | #10 <a href="https://github.com/firasuke/mussel">firasuke/mussel</a> |
+| Shell | 4 | █▋ | 357 | #10 <a href="https://github.com/firasuke/mussel">firasuke/mussel</a> |
 | NetLogo | 2 | ▉ | 66 | #72 <a href="https://github.com/Eng-Hasan-Hajjar/Simulating-Concurrent-and-Balanced-Forces-in-Dynamic-Systems-Using-NetLogo">Eng-Hasan-Hajjar/Simulating-Concurrent-…</a> |
 | Jupyter Notebook | 1 | ▍ | 4.3k | #1 <a href="https://github.com/evoiz/Agentic-Design-Patterns">evoiz/Agentic-Design-Patterns</a> |
 | Swift | 1 | ▍ | 173 | #7 <a href="https://github.com/musamatini/WarpKey">musamatini/WarpKey</a> |

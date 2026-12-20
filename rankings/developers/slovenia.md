@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 557</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 565</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -915,7 +915,7 @@
 | 273 | [Gregor Majcen](https://github.com/majcn) <sub>&#64;majcn</sub> | **28** | 78 | <sub>Slovenia</sub> |
 | 274 | [Tomaz Lovrec](https://github.com/slax0rr) <sub>&#64;slax0rr</sub> | **28** | 49 | <sub>Slovenia</sub> |
 | 275 | [Michael Holub](https://github.com/mholub) <sub>&#64;mholub</sub> | **28** | 27 | <sub>Ljubljana, Slovenia</sub> |
-| 276 | [Hoornet](https://github.com/hoornet) <sub>&#64;hoornet</sub> | **28** | 26 | <sub>Slovenia</sub> |
+| 276 | [Hoornet](https://github.com/hoornet) <sub>&#64;hoornet</sub> | **28** | 25 | <sub>Slovenia</sub> |
 | 277 | [Jan Haložan](https://github.com/JanHalozan) <sub>&#64;JanHalozan</sub> | **28** | 22 | <sub>Slovenia</sub> |
 | 278 | [Tijan](https://github.com/0xTijan) <sub>&#64;0xTijan</sub> | **28** | 16 | <sub>Slovenia</sub> |
 | 279 | [Matjaž Finžgar](https://github.com/mfin) <sub>&#64;mfin</sub> | **28** | 15 | <sub>Ljubljana, Slovenia</sub> |

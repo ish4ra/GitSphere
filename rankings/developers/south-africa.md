@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 554</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -612,38 +612,38 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">18</td>
+<td><sub>Johannesburg</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/nogesiyasanga"><img src="https://avatars.githubusercontent.com/u/136093300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nogesiyasanga"><b>Siyasanga Noge</b></a><br><sub>&#64;nogesiyasanga</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">6</td>
 <td><sub>Cape Town</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
+<td><a href="https://github.com/Philani56"><img src="https://avatars.githubusercontent.com/u/101722952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Philani56"><b>Nhlakanipho Philani Khumalo</b></a><br><sub>&#64;Philani56</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">91</td>
+<td><sub>South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/bley-gold"><img src="https://avatars.githubusercontent.com/u/136028346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bley-gold"><b>Blessings Mwale</b></a><br><sub>&#64;bley-gold</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">12</td>
 <td><sub>Pretoria, South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><a href="https://github.com/Philani56"><img src="https://avatars.githubusercontent.com/u/101722952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Philani56"><b>Nhlakanipho Philani Khumalo</b></a><br><sub>&#64;Philani56</sub></td>
-<td align="right"><b>200</b></td>
-<td align="right">91</td>
-<td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/khanyicode"><img src="https://avatars.githubusercontent.com/u/141396685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khanyicode"><b>khanyisile</b></a><br><sub>&#64;khanyicode</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">22</td>
 <td><sub>south africa</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">18</td>
-<td><sub>Johannesburg</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/iiwiiInsider"><img src="https://avatars.githubusercontent.com/u/163913868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiwiiInsider"><b>Kyle Darrell Blackburn</b></a><br><sub>&#64;iiwiiInsider</sub></td>
-<td align="right"><b>190</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">25</td>
 <td><sub>Cape Town</sub></td>
 </tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/markwhitfeld"><img src="https://avatars.githubusercontent.com/u/1948265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markwhitfeld"><b>Mark Whitfeld</b></a><br><sub>&#64;markwhitfeld</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">37</td>
-<td><sub>Durban, South Africa</sub></td>
+<td><a href="https://github.com/mathew-jones-za"><img src="https://avatars.githubusercontent.com/u/92756446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathew-jones-za"><b>Mathew Jones</b></a><br><sub>&#64;mathew-jones-za</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">6</td>
+<td><sub>South Africa</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Mathew Jones](https://github.com/mathew-jones-za) <sub>&#64;mathew-jones-za</sub> | **184** | 6 | <sub>South Africa</sub> |
+| 101 | [Mark Whitfeld](https://github.com/markwhitfeld) <sub>&#64;markwhitfeld</sub> | **184** | 37 | <sub>Durban, South Africa</sub> |
 | 102 | [Hardy Lutula](https://github.com/dylut2000) <sub>&#64;dylut2000</sub> | **181** | 78 | <sub>johannesburg</sub> |
 | 103 | [IT varsity](https://github.com/itvarsity) <sub>&#64;itvarsity</sub> | **180** | 11 | <sub>Durban, South Africa</sub> |
 | 104 | [Ako Atem](https://github.com/Akoatem) <sub>&#64;Akoatem</sub> | **179** | 80 | <sub>Cape Town</sub> |
@@ -1669,7 +1669,7 @@
 | Cape Town | 233 | ████████ | #7 <a href="https://github.com/schalkventer">&#64;schalkventer</a> |
 | Johannesburg | 149 | █████▏ | #3 <a href="https://github.com/KabeloM13">&#64;KabeloM13</a> |
 | Pretoria | 40 | █▍ | #8 <a href="https://github.com/mikechiloane">&#64;mikechiloane</a> |
-| Durban | 29 | █ | #100 <a href="https://github.com/markwhitfeld">&#64;markwhitfeld</a> |
+| Durban | 29 | █ | #101 <a href="https://github.com/markwhitfeld">&#64;markwhitfeld</a> |
 | Gauteng | 13 | ▌ | #76 <a href="https://github.com/Dumisani21">&#64;Dumisani21</a> |
 | Western Cape | 8 | ▎ | #17 <a href="https://github.com/mortolian">&#64;mortolian</a> |
 | Midrand | 6 | ▎ | #73 <a href="https://github.com/GregSithole">&#64;GregSithole</a> |

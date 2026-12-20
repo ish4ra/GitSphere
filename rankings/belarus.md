@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 459</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -647,17 +647,17 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/jekhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekhor/yogabook-linux"><b>jekhor/yogabook-linux</b></a><br><sub>Yoga Book Linux porting efforts, umbrella repository for link all pieces together</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">16</td>
+<td>ASL</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/Stiffstream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stiffstream/json_dto"><b>Stiffstream/json&#95;dto</b></a><br><sub>A small header-only library for converting data between json representation and c++ structs</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">19</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/jekhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekhor/yogabook-linux"><b>jekhor/yogabook-linux</b></a><br><sub>Yoga Book Linux porting efforts, umbrella repository for link all pieces together</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">16</td>
-<td>ASL</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -760,7 +760,7 @@
 | Lua | 1 | ▋ | 191 | #77 <a href="https://github.com/indiesoftby/defold-scene3d">indiesoftby/defold-scene3d</a> |
 | Haskell | 1 | ▋ | 181 | #80 <a href="https://github.com/therepanic/openleetcode">therepanic/openleetcode</a> |
 | TeX | 1 | ▋ | 181 | #79 <a href="https://github.com/yzh44yzh/elixir_course">yzh44yzh/elixir&#95;course</a> |
-| ASL | 1 | ▋ | 164 | #91 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
+| ASL | 1 | ▋ | 165 | #90 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
 | Elixir | 1 | ▋ | 156 | #98 <a href="https://github.com/yltsrc/geocalc">yltsrc/geocalc</a> |
 
 </details>

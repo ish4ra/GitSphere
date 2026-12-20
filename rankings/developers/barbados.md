@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/paulmiu"><img src="https://avatars.githubusercontent.com/u/3653465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulmiu"><b>Paul Miu</b></a><br><sub>&#64;paulmiu</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">4</td>
 <td><sub>Barbados</sub></td>
 </tr>

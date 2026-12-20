@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/xeno3dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeno3dev/slate113-mk1"><b>xeno3dev/slate113-mk1</b></a><br><sub>Flipper Zero + One Like Pentesting Device</sub></td>
+<td><img src="https://github.com/xeno3dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeno3dev/slate113-mk1"><b>xeno3dev/slate113-mk1</b></a><br><sub>Mirror of Slate113</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>

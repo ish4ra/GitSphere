@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:49:19.219Z",
 "terms": {"count":152,"fingerprint":"152:80a2b438"},
-"termIndex": 41,
-"specIndex": 1,
-"active": null,
+"termIndex": 44,
+"specIndex": 0,
+"active": {"term":"Ulaanbaatar","kind":"users","queue":[{"metric":[50000001,100000000],"created":null,"cursor":null,"page":1},{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-20T16:23:39.353Z","stats":{"splits":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":192,"pages":163,"accounts":2933},
-"updatedAt": "2026-12-20T07:21:13.065Z"
+"stats": {"requests":198,"pages":168,"accounts":2933},
+"updatedAt": "2026-12-20T16:23:39.353Z"
 }

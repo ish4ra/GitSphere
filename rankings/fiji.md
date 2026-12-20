@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 335</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -297,38 +297,38 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/Geekmaxxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Geekmaxxer/ScriptHookV-NX"><b>Geekmaxxer/ScriptHookV-NX</b></a><br><sub>GTA V Nintendo Switch modding framework with native NRO plugins, cooperative scripting, custom natives, persistent sett…</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/evesgf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evesgf/LarkFramework"><b>evesgf/LarkFramework</b></a><br><sub>从零开始unity热更新框架</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/LPTim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LPTim/SideBar-master"><b>LPTim/SideBar-master</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/MultiUserClaw"><b>mucsbr/MultiUserClaw</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/salamiGeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salamiGeek/PID_C_template"><b>salamiGeek/PID&#95;C&#95;template</b></a><br><sub>经典又精简的位置式PID和增量式PID模板</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/Geekmaxxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Geekmaxxer/ScriptHookV-NX"><b>Geekmaxxer/ScriptHookV-NX</b></a><br><sub>GTA V Nintendo Switch modding framework with native NRO plugins, cooperative scripting, custom natives, persistent sett…</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -514,108 +514,108 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/Geekmaxxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Geekmaxxer/gta-radio-editor"><b>Geekmaxxer/gta-radio-editor</b></a><br><sub>A simple radio editor catered to GTA 5 ports that lets you swap tracks from hardcoded radio station .rpf files</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/Geekmaxxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Geekmaxxer/GTA5NX-MG-Menu"><b>Geekmaxxer/GTA5NX-MG-Menu</b></a><br><sub>A simple mod menu SDK for the GTA 5-NX/Switch Port (SDK Requires GTA 5 SRC with Network Fix) Download Version: v1.0.8 (…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Scheme</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/LangfordKuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LangfordKuo/AutoAntiCC"><b>LangfordKuo/AutoAntiCC</b></a><br><sub>通过实时监测服务器负载实现在被CC攻击时，自动调用CloudFlareAPI开盾防御CC攻击。</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/lxy2018.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxy2018/TencentCourse-Downloader"><b>lxy2018/TencentCourse-Downloader</b></a><br><sub>腾讯课堂视频下载，腾讯课堂模拟登陆，自动批量多线程下载</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/anuraganands.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anuraganands/SMOTified-GAN_release_version"><b>anuraganands/SMOTified-GAN&#95;release&#95;version</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>Scilab</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/open-source-force.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-source-force/Sprite-Deets-App"><b>open-source-force/Sprite-Deets-App</b></a><br><sub>A tool to assist editing sprite metadata for importing into any game engine.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/salamiGeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salamiGeek/cppTest"><b>salamiGeek/cppTest</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/m986883511.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m986883511/KingGloryBrushCoins"><b>m986883511/KingGloryBrushCoins</b></a><br><sub>a easy scipt that can brush gold coins in king glory</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/c-Academic"><b>mucsbr/c-Academic</b></a><br><sub>啥都不是</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/SMani0547.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SMani0547/PacMan"><b>SMani0547/PacMan</b></a><br><sub>COUNTERPOINT PAC-MAN ARCADE: a Pac-Man game with ghost AI, difficulty modes and a company leaderboard.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/TroveXsc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TroveXsc/grok-bot-free"><b>TroveXsc/grok-bot-free</b></a><br><sub>Use Grok Bot without sign-in, connect custom models, and run a self-hosted desktop with persistent workspaces. For lear…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/ArmancTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArmancTeam/spotiweb"><b>ArmancTeam/spotiweb</b></a><br><sub>Spotilol Android</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/gurlan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gurlan/dream"><b>gurlan/dream</b></a><br><sub>算命小程序</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/RaySharing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaySharing/GetHanziBihuaGIF"><b>RaySharing/GetHanziBihuaGIF</b></a><br><sub>Python获取百度汉语的汉字笔顺GIF动图</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/shadowzey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadowzey/MySite"><b>shadowzey/MySite</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/Geekmaxxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Geekmaxxer/gta-radio-editor"><b>Geekmaxxer/gta-radio-editor</b></a><br><sub>A simple radio editor catered to GTA 5 ports that lets you swap tracks from hardcoded radio station .rpf files</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 23 | ████████ | 599 | #4 <a href="https://github.com/mucsbr/amq2api">mucsbr/amq2api</a> |
-| C# | 16 | █████▋ | 249 | #9 <a href="https://github.com/188867052/MatrixAdmin">188867052/MatrixAdmin</a> |
+| C# | 16 | █████▋ | 250 | #9 <a href="https://github.com/188867052/MatrixAdmin">188867052/MatrixAdmin</a> |
 | TypeScript | 9 | ███▏ | 82 | #22 <a href="https://github.com/rht-fsang/ai-blog-public">rht-fsang/ai-blog-public</a> |
 | No language detected | 9 | ███▏ | 64 | #33 <a href="https://github.com/JonGates/infobright">JonGates/infobright</a> |
 | Java | 7 | ██▍ | 201 | #7 <a href="https://github.com/LPTim/Stop-master">LPTim/Stop-master</a> |
@@ -749,13 +749,13 @@
 | Astro | 1 | ▍ | 17 | #25 <a href="https://github.com/anav5704/CS000">anav5704/CS000</a> |
 | Shell | 1 | ▍ | 15 | #28 <a href="https://github.com/mucsbr/BlockTheSpot-Mac-Arm">mucsbr/BlockTheSpot-Mac-Arm</a> |
 | Elixir | 1 | ▍ | 14 | #32 <a href="https://github.com/rsgrafx/TestingTalk">rsgrafx/TestingTalk</a> |
-| C++ | 1 | ▍ | 9 | #44 <a href="https://github.com/Geekmaxxer/ScriptHookV-NX">Geekmaxxer/ScriptHookV-NX</a> |
+| C++ | 1 | ▍ | 11 | #40 <a href="https://github.com/Geekmaxxer/ScriptHookV-NX">Geekmaxxer/ScriptHookV-NX</a> |
 | Dart | 1 | ▍ | 9 | #46 <a href="https://github.com/coderlfm/luckin-coffee">coderlfm/luckin-coffee</a> |
 | Svelte | 1 | ▍ | 9 | #45 <a href="https://github.com/anav5704/links.anav.dev">anav5704/links.anav.dev</a> |
-| Scheme | 1 | ▍ | 6 | #71 <a href="https://github.com/Geekmaxxer/GTA5NX-MG-Menu">Geekmaxxer/GTA5NX-MG-Menu</a> |
-| Go | 1 | ▍ | 5 | #78 <a href="https://github.com/mucsbr/c-Academic">mucsbr/c-Academic</a> |
-| PHP | 1 | ▍ | 5 | #82 <a href="https://github.com/gurlan/dream">gurlan/dream</a> |
-| Scilab | 1 | ▍ | 5 | #74 <a href="https://github.com/anuraganands/SMOTified-GAN_release_version">anuraganands/SMOTified-GAN&#95;release&#95;vers…</a> |
+| Scheme | 1 | ▍ | 6 | #72 <a href="https://github.com/Geekmaxxer/GTA5NX-MG-Menu">Geekmaxxer/GTA5NX-MG-Menu</a> |
+| Go | 1 | ▍ | 5 | #79 <a href="https://github.com/mucsbr/c-Academic">mucsbr/c-Academic</a> |
+| PHP | 1 | ▍ | 5 | #83 <a href="https://github.com/gurlan/dream">gurlan/dream</a> |
+| Scilab | 1 | ▍ | 5 | #75 <a href="https://github.com/anuraganands/SMOTified-GAN_release_version">anuraganands/SMOTified-GAN&#95;release&#95;vers…</a> |
 
 </details>
 

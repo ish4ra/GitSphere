@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 720</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 729</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -859,13 +859,13 @@
 | 225 | [Mario Hahn](https://github.com/mariohahn) <sub>&#64;mariohahn</sub> | **202** | 40 | <sub>Vienna</sub> |
 | 226 | [Michael Egger](https://github.com/gcarq) <sub>&#64;gcarq</sub> | **201** | 35 | <sub>Austria</sub> |
 | 227 | [Black-Seraph](https://github.com/Black-Seraph) <sub>&#64;Black-Seraph</sub> | **201** | 22 | <sub>Austria</sub> |
-| 228 | [Joney](https://github.com/joney-0117) <sub>&#64;joney-0117</sub> | **199** | 23 | <sub>Vienna, Austria</sub> |
+| 228 | [Joney](https://github.com/joney-0117) <sub>&#64;joney-0117</sub> | **198** | 23 | <sub>Vienna, Austria</sub> |
 | 229 | [Flavius Aspra](https://github.com/flavius) <sub>&#64;flavius</sub> | **195** | 55 | <sub>Austria</sub> |
-| 230 | [Claire Xen](https://github.com/clairexen) <sub>&#64;clairexen</sub> | **193** | 11 | <sub>Vienna</sub> |
-| 231 | [Christian Assing](https://github.com/chassing) <sub>&#64;chassing</sub> | **192** | 103 | <sub>Austria</sub> |
-| 232 | [Alex](https://github.com/segler-alex) <sub>&#64;segler-alex</sub> | **192** | 27 | <sub>Austria, Vienna</sub> |
-| 233 | [Franz Enzenhofer](https://github.com/franzenzenhofer) <sub>&#64;franzenzenhofer</sub> | **191** | 52 | <sub>Vienna, Austria</sub> |
-| 234 | [Altin Kelmendi](https://github.com/altink7) <sub>&#64;altink7</sub> | **190** | 81 | <sub>Wien</sub> |
+| 230 | [Altin Kelmendi](https://github.com/altink7) <sub>&#64;altink7</sub> | **194** | 81 | <sub>Wien</sub> |
+| 231 | [Claire Xen](https://github.com/clairexen) <sub>&#64;clairexen</sub> | **193** | 11 | <sub>Vienna</sub> |
+| 232 | [Christian Assing](https://github.com/chassing) <sub>&#64;chassing</sub> | **192** | 103 | <sub>Austria</sub> |
+| 233 | [Alex](https://github.com/segler-alex) <sub>&#64;segler-alex</sub> | **192** | 27 | <sub>Austria, Vienna</sub> |
+| 234 | [Franz Enzenhofer](https://github.com/franzenzenhofer) <sub>&#64;franzenzenhofer</sub> | **191** | 52 | <sub>Vienna, Austria</sub> |
 | 235 | [Abdalrahman Ibrahim](https://github.com/Geekgineer) <sub>&#64;Geekgineer</sub> | **190** | 46 | <sub>Austria</sub> |
 | 236 | [Mathias Panzenböck](https://github.com/panzi) <sub>&#64;panzi</sub> | **189** | 243 | <sub>Austria</sub> |
 | 237 | [Martin Schürrer](https://github.com/MSch) <sub>&#64;MSch</sub> | **189** | 173 | <sub>Vienna, Austria</sub> |
@@ -1360,20 +1360,20 @@
 | 710 | [Jan Müller](https://github.com/DerYeger) <sub>&#64;DerYeger</sub> | **74** | 91 | <sub>Vienna, Austria</sub> |
 | 711 | [Moritz Baron](https://github.com/rfuzzo) <sub>&#64;rfuzzo</sub> | **74** | 89 | <sub>Austria</sub> |
 | 712 | [M64](https://github.com/M64GitHub) <sub>&#64;M64GitHub</sub> | **74** | 77 | <sub>Vienna / Austria</sub> |
-| 713 | [Ales Kuchar](https://github.com/kuchaale) <sub>&#64;kuchaale</sub> | **74** | 61 | <sub>Austria</sub> |
-| 714 | [Patrik Kernstock](https://github.com/patschi) <sub>&#64;patschi</sub> | **74** | 59 | <sub>Austria, Lower Austria</sub> |
-| 715 | [Özgür Ipekci](https://github.com/ozguripekci) <sub>&#64;ozguripekci</sub> | **74** | 52 | <sub>Vienna, Austria</sub> |
-| 716 | [hannibal2](https://github.com/hannibal002) <sub>&#64;hannibal002</sub> | **74** | 40 | <sub>Austria</sub> |
-| 717 | [Vitalii Frants](https://github.com/LuckyIntegral) <sub>&#64;LuckyIntegral</sub> | **74** | 38 | <sub>Vienna, Austria</sub> |
-| 718 | [Daniela Kohls](https://github.com/danigro77) <sub>&#64;danigro77</sub> | **74** | 37 | <sub>Horitschon, Austria</sub> |
-| 719 | [max](https://github.com/quotentiroler) <sub>&#64;quotentiroler</sub> | **74** | 34 | <sub>Tyrol, Austria · San Francisco</sub> |
-| 720 | [Matthias Schnetzer](https://github.com/mschnetzer) <sub>&#64;mschnetzer</sub> | **74** | 30 | <sub>Vienna, Austria</sub> |
-| 721 | [square](https://github.com/Inve1951) <sub>&#64;Inve1951</sub> | **74** | 21 | <sub>Austria</sub> |
-| 722 | [Julian](https://github.com/lo0pin) <sub>&#64;lo0pin</sub> | **74** | 13 | <sub>Austria</sub> |
-| 723 | [Hamidreza Norouzi](https://github.com/hamidrezanorouzi) <sub>&#64;hamidrezanorouzi</sub> | **74** | 10 | <sub>Vienna, Austria</sub> |
-| 724 | [Martin Gratzer](https://github.com/mgratzer) <sub>&#64;mgratzer</sub> | **74** | 9 | <sub>Klagenfurt, Austria</sub> |
-| 725 | [Shubhamkar Ayare](https://github.com/digikar99) <sub>&#64;digikar99</sub> | **73** | 79 | <sub>Vienna, Austria</sub> |
-| 726 | [Arnar](https://github.com/arnarg) <sub>&#64;arnarg</sub> | **73** | 67 | <sub>Austria</sub> |
+| 713 | [Patrik Kernstock](https://github.com/patschi) <sub>&#64;patschi</sub> | **74** | 59 | <sub>Austria, Lower Austria</sub> |
+| 714 | [Özgür Ipekci](https://github.com/ozguripekci) <sub>&#64;ozguripekci</sub> | **74** | 52 | <sub>Vienna, Austria</sub> |
+| 715 | [hannibal2](https://github.com/hannibal002) <sub>&#64;hannibal002</sub> | **74** | 40 | <sub>Austria</sub> |
+| 716 | [Vitalii Frants](https://github.com/LuckyIntegral) <sub>&#64;LuckyIntegral</sub> | **74** | 38 | <sub>Vienna, Austria</sub> |
+| 717 | [Daniela Kohls](https://github.com/danigro77) <sub>&#64;danigro77</sub> | **74** | 37 | <sub>Horitschon, Austria</sub> |
+| 718 | [max](https://github.com/quotentiroler) <sub>&#64;quotentiroler</sub> | **74** | 34 | <sub>Tyrol, Austria · San Francisco</sub> |
+| 719 | [Matthias Schnetzer](https://github.com/mschnetzer) <sub>&#64;mschnetzer</sub> | **74** | 30 | <sub>Vienna, Austria</sub> |
+| 720 | [square](https://github.com/Inve1951) <sub>&#64;Inve1951</sub> | **74** | 21 | <sub>Austria</sub> |
+| 721 | [Julian](https://github.com/lo0pin) <sub>&#64;lo0pin</sub> | **74** | 13 | <sub>Austria</sub> |
+| 722 | [Hamidreza Norouzi](https://github.com/hamidrezanorouzi) <sub>&#64;hamidrezanorouzi</sub> | **74** | 10 | <sub>Vienna, Austria</sub> |
+| 723 | [Martin Gratzer](https://github.com/mgratzer) <sub>&#64;mgratzer</sub> | **74** | 9 | <sub>Klagenfurt, Austria</sub> |
+| 724 | [Shubhamkar Ayare](https://github.com/digikar99) <sub>&#64;digikar99</sub> | **73** | 79 | <sub>Vienna, Austria</sub> |
+| 725 | [Arnar](https://github.com/arnarg) <sub>&#64;arnarg</sub> | **73** | 67 | <sub>Austria</sub> |
+| 726 | [Ales Kuchar](https://github.com/kuchaale) <sub>&#64;kuchaale</sub> | **73** | 62 | <sub>Austria</sub> |
 | 727 | [E.P](https://github.com/herou) <sub>&#64;herou</sub> | **73** | 56 | <sub>Vienna, Austria / Remote</sub> |
 | 728 | [Andreas Petersson](https://github.com/apetersson) <sub>&#64;apetersson</sub> | **73** | 54 | <sub>Austria</sub> |
 | 729 | [Márton Balassi](https://github.com/mbalassi) <sub>&#64;mbalassi</sub> | **73** | 41 | <sub>Linz, Austria</sub> |

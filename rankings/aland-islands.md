@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/ansible-examples"><b>rahulwagh/ansible-examples</b></a></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">405</td>
 <td>Jinja</td>
 </tr>
@@ -747,7 +747,7 @@
 | Lua | 2 | ▉ | 5 | #61 <a href="https://github.com/Sequoia-Theme/neovim">Sequoia-Theme/neovim</a> |
 | CSS | 2 | ▉ | 4 | #87 <a href="https://github.com/Sequoia-Theme/spicetify">Sequoia-Theme/spicetify</a> |
 | C# | 2 | ▉ | 2 | #95 <a href="https://github.com/Muamaidbengt/BlingRus">Muamaidbengt/BlingRus</a> |
-| Jinja | 1 | ▌ | 118 | #7 <a href="https://github.com/rahulwagh/ansible-examples">rahulwagh/ansible-examples</a> |
+| Jinja | 1 | ▌ | 119 | #7 <a href="https://github.com/rahulwagh/ansible-examples">rahulwagh/ansible-examples</a> |
 | Haskell | 1 | ▌ | 87 | #10 <a href="https://github.com/weeezes/plot">weeezes/plot</a> |
 | GDScript | 1 | ▌ | 8 | #30 <a href="https://github.com/JerryMalmstrom/no-bullshit-drifting">JerryMalmstrom/no-bullshit-drifting</a> |
 | C++ | 1 | ▌ | 3 | #55 <a href="https://github.com/eMakerStudio/C_PlusPlus_Qt5_RaspberryPi">eMakerStudio/C&#95;PlusPlus&#95;Qt5&#95;RaspberryPi</a> |

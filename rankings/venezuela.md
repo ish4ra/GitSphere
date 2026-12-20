@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 502</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -311,66 +311,66 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/uamo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uamo11/OpenManager"><b>uamo11/OpenManager</b></a><br><sub>Dual-panel Android file manager &amp; reverse engineering suite (MT Manager alternative). DEX/Smali &amp; HEX editor, Apktool,…</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">16</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/martinberlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinberlin/CalEPD"><b>martinberlin/CalEPD</b></a><br><sub>Epaper ESP-IDF component with GFX capabilities and multi SPI support</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">17</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/headshot2017.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/headshot2017/sm64-san-andreas"><b>headshot2017/sm64-san-andreas</b></a><br><sub>Super Mario 64 in GTA San Andreas</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">17</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Nenirey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nenirey/AWGG"><b>Nenirey/AWGG</b></a><br><sub>Advanced Wget GUI</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">30</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/gforcada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gforcada/flake8-builtins"><b>gforcada/flake8-builtins</b></a><br><sub>Check for python builtins being used as variables or parameters</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/phanorcoll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phanorcoll/muxie"><b>phanorcoll/muxie</b></a><br><sub>Muxie is a terminal user interface (TUI) tool for tmux that simplifies session management. Define your entire developme…</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Ezzz-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ezzz-dev/Nostalrius"><b>Ezzz-dev/Nostalrius</b></a> <sub>archived</sub><br><sub>Nostalrius is a 7.7 Tibia Clone Project based on The Forgotten Server 1.2 and CipSoft files.</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">81</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><img src="https://github.com/CableDorado2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CableDorado2/Ikemen-Plus-Ultra"><b>CableDorado2/Ikemen-Plus-Ultra</b></a><br><sub>Updated branch of the classic S-SIZE IKEMEN. (An Open Source 2D Fighting Game Engine that contains New Features and imp…</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">25</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">49</td>
-<td><img src="https://github.com/uamo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uamo11/OpenManager"><b>uamo11/OpenManager</b></a><br><sub>Dual-panel Android file manager &amp; reverse engineering suite (MT Manager alternative). DEX/Smali &amp; HEX editor, Apktool,…</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">13</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><img src="https://github.com/NTBBloodbath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NTBBloodbath/sweetie.nvim"><b>NTBBloodbath/sweetie.nvim</b></a><br><sub>A clean, delightful and highly customizable Neovim colorscheme written in Lua</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">5</td>
 <td>Lua</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/CableDorado2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CableDorado2/Ikemen-Plus-Ultra"><b>CableDorado2/Ikemen-Plus-Ultra</b></a><br><sub>Updated branch of the classic S-SIZE IKEMEN. (An Open Source 2D Fighting Game Engine that contains New Features and imp…</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">25</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -744,13 +744,13 @@
 | Java | 5 | ██▉ | 480 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
 | Vue | 4 | ██▎ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
 | CSS | 4 | ██▎ | 875 | #12 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
-| Kotlin | 2 | █▏ | 769 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
+| Kotlin | 2 | █▏ | 784 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
 | Rust | 2 | █▏ | 134 | #64 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
 | Nasal | 2 | █▏ | 111 | #75 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
 | Swift | 1 | ▋ | 310 | #15 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
 | Nix | 1 | ▋ | 140 | #36 <a href="https://github.com/andersonjoseph/jailed-agents">andersonjoseph/jailed-agents</a> |
-| Pascal | 1 | ▋ | 119 | #44 <a href="https://github.com/Nenirey/AWGG">Nenirey/AWGG</a> |
-| Go | 1 | ▋ | 115 | #46 <a href="https://github.com/phanorcoll/muxie">phanorcoll/muxie</a> |
+| Pascal | 1 | ▋ | 120 | #45 <a href="https://github.com/Nenirey/AWGG">Nenirey/AWGG</a> |
+| Go | 1 | ▋ | 115 | #47 <a href="https://github.com/phanorcoll/muxie">phanorcoll/muxie</a> |
 | Ruby | 1 | ▋ | 73 | #70 <a href="https://github.com/mois3x/sweet-alert-rails-confirm">mois3x/sweet-alert-rails-confirm</a> |
 | MATLAB | 1 | ▋ | 58 | #80 <a href="https://github.com/zhanglichao/generatedTIR_tracking">zhanglichao/generatedTIR&#95;tracking</a> |
 | HTML | 1 | ▋ | 48 | #97 <a href="https://github.com/jsantanders/modular-monolith-nestjs">jsantanders/modular-monolith-nestjs</a> |

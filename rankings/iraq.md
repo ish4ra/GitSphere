@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 474</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 481</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -528,17 +528,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/hussainhumam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hussainhumam/CurvioEQ"><b>hussainhumam/CurvioEQ</b></a><br><sub>Per-app equalizer for Windows (Qt/C++, WASAPI loopback)</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/pageton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pageton/tui-design-skill"><b>pageton/tui-design-skill</b></a><br><sub>Production-grade AI skill for designing and building polished terminal UIs — Bubble Tea, Textual, Ratatui, and Ink. Wor…</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">3</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/hussainhumam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hussainhumam/CurvioEQ"><b>hussainhumam/CurvioEQ</b></a><br><sub>Per-app equalizer for Windows (Qt/C++, WASAPI loopback)</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">1</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -740,7 +740,7 @@
 | C# | 6 | ██▎ | 962 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
 | Dart | 6 | ██▎ | 863 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
 | No language detected | 6 | ██▎ | 560 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
-| C++ | 5 | █▉ | 443 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
+| C++ | 5 | █▉ | 444 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
 | Kotlin | 4 | █▌ | 322 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
 | Java | 4 | █▌ | 244 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |

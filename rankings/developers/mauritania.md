@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Kader198"><img src="https://avatars.githubusercontent.com/u/67896413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kader198"><b>Abdel Kader Maguiraga</b></a><br><sub>&#64;Kader198</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">22</td>
-<td><sub>MAURITANIA</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/MdMahmoudSaid"><img src="https://avatars.githubusercontent.com/u/197679762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MdMahmoudSaid"><b>Mohamed Mahmoud Said</b></a><br><sub>&#64;MdMahmoudSaid</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">20</td>
 <td><sub>Nouakchott,Mauriania</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/Kader198"><img src="https://avatars.githubusercontent.com/u/67896413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kader198"><b>Abdel Kader Maguiraga</b></a><br><sub>&#64;Kader198</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">22</td>
+<td><sub>MAURITANIA</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -1145,7 +1145,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 473 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 89 of 104 in round 1.
+- **Location discovery:** term 92 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 644</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 651</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -737,11 +737,11 @@
 | 103 | [Daniel Herrera Sánchez](https://github.com/weincoder) <sub>&#64;weincoder</sub> | **194** | 98 | <sub>Medellín</sub> |
 | 104 | [Nicolás Guarín-Zapata](https://github.com/nicoguaro) <sub>&#64;nicoguaro</sub> | **194** | 88 | <sub>Medellín</sub> |
 | 105 | [Juan Carlos Ruiz Pacheco](https://github.com/JuanKRuiz) <sub>&#64;JuanKRuiz</sub> | **194** | 28 | <sub>Bogotá, Colombia</sub> |
-| 106 | [Julian David](https://github.com/juliandavidmr) <sub>&#64;juliandavidmr</sub> | **192** | 160 | <sub>Colombia, Huila</sub> |
+| 106 | [Julian David](https://github.com/juliandavidmr) <sub>&#64;juliandavidmr</sub> | **191** | 161 | <sub>Colombia, Huila</sub> |
 | 107 | [Hernando Enrique Moreno Moreno](https://github.com/hulkike) <sub>&#64;hulkike</sub> | **190** | 172 | <sub>Colombia, Bogotá</sub> |
 | 108 | [Steveen Echeverri](https://github.com/StyvenSoft) <sub>&#64;StyvenSoft</sub> | **188** | 101 | <sub>Colombia</sub> |
-| 109 | [Camila Lenis](https://github.com/camilaleniss) <sub>&#64;camilaleniss</sub> | **187** | 44 | <sub>Cali, Colombia</sub> |
-| 110 | [Pedraza A. Henry](https://github.com/merlinepedra) <sub>&#64;merlinepedra</sub> | **185** | 1,076 | <sub>Colombia</sub> |
+| 109 | [Pedraza A. Henry](https://github.com/merlinepedra) <sub>&#64;merlinepedra</sub> | **185** | 1,076 | <sub>Colombia</sub> |
+| 110 | [Camila Lenis](https://github.com/camilaleniss) <sub>&#64;camilaleniss</sub> | **185** | 44 | <sub>Cali, Colombia</sub> |
 | 111 | [Clark](https://github.com/Ciprwoo) <sub>&#64;Ciprwoo</sub> | **184** | 51 | <sub>Columbia</sub> |
 | 112 | [Sebastian Agudelo](https://github.com/illuminaki) <sub>&#64;illuminaki</sub> | **183** | 107 | <sub>Medellin Colombia</sub> |
 | 113 | [Simon Escobar Benitez](https://github.com/sescobb27) <sub>&#64;sescobb27</sub> | **182** | 96 | <sub>Medellin</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;440 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;441 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VA.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Liturgical-Calendar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI"><b>Liturgical-Calendar/LiturgicalCalendarAPI</b></a><br><sub>A PHP script / API endpoint that will generate the Roman Catholic liturgical calendar for any given year, calculating t…</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">38</td>
 <td>PHP</td>
 </tr>
@@ -735,7 +735,7 @@
 | No language detected | 20 | ████████ | 46 | #5 <a href="https://github.com/LBreda/costituzione">LBreda/costituzione</a> |
 | JavaScript | 14 | █████▋ | 31 | #6 <a href="https://github.com/LBreda/NodeAtacAPI">LBreda/NodeAtacAPI</a> |
 | Python | 13 | █████▎ | 68 | #4 <a href="https://github.com/dmpanel/discord-autoposter">dmpanel/discord-autoposter</a> |
-| PHP | 8 | ███▎ | 135 | #1 <a href="https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI">Liturgical-Calendar/LiturgicalCalendarA…</a> |
+| PHP | 8 | ███▎ | 136 | #1 <a href="https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI">Liturgical-Calendar/LiturgicalCalendarA…</a> |
 | HTML | 5 | ██ | 3 | #42 <a href="https://github.com/b0o0q/qwq.github.io">b0o0q/qwq.github.io</a> |
 | C | 4 | █▋ | 4 | #24 <a href="https://github.com/Czuowuek-SOS/C-RidEdid">Czuowuek-SOS/C-RidEdid</a> |
 | C++ | 4 | █▋ | 2 | #45 <a href="https://github.com/Czuowuek-SOS/Arcflux">Czuowuek-SOS/Arcflux</a> |

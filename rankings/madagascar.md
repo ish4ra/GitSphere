@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 580</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/music-player"><b>tsirysndr/music-player</b></a><br><sub>An extensible music server written in Rust , single binary, zero dependency 🚀🎵✨</sub></td>
-<td align="right"><b>537</b></td>
-<td align="right">35</td>
+<td align="right"><b>538</b></td>
+<td align="right">34</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/netpr1s0ner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netpr1s0ner/RuishuBypass"><b>netpr1s0ner/RuishuBypass</b></a><br><sub>瑞数 bypass all</sub></td>
 <td align="right"><b>120</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -94,11 +94,11 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 41 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟡 100 | 891 | <sub>gokoururi/homepage · ★ 132</sub> |
 | 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 758 | <sub>kodjodevf/d4rt · ★ 77</sub> |
 | 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 669 | <sub>ntu-aris/MMAUD · ★ 302</sub> |
-| 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 625 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
+| 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 626 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
 | 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 511 | <sub>alidi-hassani/IMEI-Tracker · ★ 16</sub> |
-| 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 501 | <sub>mkantem/tikzedt · ★ 26</sub> |
-| 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 420 | <sub>jattanjie21/plan-and-build · ★ 18</sub> |
+| 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 503 | <sub>mkantem/tikzedt · ★ 26</sub> |
+| 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 429 | <sub>turkbull/FutureClient-v3.1 · ★ 27</sub> |
 | 49 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 92 | 343 | <sub>silkjs/tedis · ★ 147</sub> |
 | 50 | 🇬🇦 [Gabon](./gabon.md) | 🟡 100 | 292 | <sub>Mantas-2155X/illusion-wine-guide · ★ 58</sub> |
 | 51 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 100 | 277 | <sub>Njabulo240/InventorySystem · ★ 39</sub> |
@@ -226,7 +226,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 49 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟡 100 | 1.7k | <sub>PrinsFrank/standards · ★ 489</sub> |
 | 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟡 100 | 1.0k | <sub>Llandy3d/pytheus · ★ 96</sub> |
 | 51 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟡 100 | 1.0k | <sub>kruseio/hygg · ★ 365</sub> |
-| 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 100 | 440 | <sub>Liturgical-Calendar/LiturgicalCalen… · ★ 116</sub> |
+| 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 100 | 441 | <sub>Liturgical-Calendar/LiturgicalCalen… · ★ 117</sub> |
 
 ### 🌎 North America
 
@@ -264,7 +264,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 796 | <sub>astros3x/Astri · ★ 131</sub> |
 | 29 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 100 | 457 | <sub>IanLKaplan/matchingEngine · ★ 119</sub> |
 | 30 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 100 | 393 | <sub>peakshift/bitcoin-ux · ★ 41</sub> |
-| 31 | 🇦🇼 [Aruba](./aruba.md) | 🟢 100 | 390 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 122</sub> |
+| 31 | 🇦🇼 [Aruba](./aruba.md) | 🟢 100 | 391 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 122</sub> |
 | 32 | 🇲🇸 [Montserrat](./montserrat.md) | 🟢 100 | 214 | <sub>m3f157O/combine&#95;harvester · ★ 109</sub> |
 | 33 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟢 100 | 190 | <sub>findonflow/find · ★ 33</sub> |
 | 34 | 🇹🇨 [Turks &amp; Caicos Islands](./turks-caicos-islands.md) | 🟢 100 | 159 | <sub>doobeh/Flask-S3-Uploader · ★ 97</sub> |

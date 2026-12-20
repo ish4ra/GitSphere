@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 573</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 582</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/SKB-TECH"><img src="https://avatars.githubusercontent.com/u/107865172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SKB-TECH"><b>SKB-TECH</b></a><br><sub>&#64;SKB-TECH</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>187</b></td>
 <td align="right">92</td>
 <td><sub>DR CONGO</sub></td>
 </tr>
@@ -570,38 +570,38 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/ChengenH"><img src="https://avatars.githubusercontent.com/u/36215014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChengenH"><b>Andi</b></a><br><sub>&#64;ChengenH</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
-<td><sub>CD</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/ObedOMM"><img src="https://avatars.githubusercontent.com/u/53335727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ObedOMM"><b>Obed Mulumba</b></a><br><sub>&#64;ObedOMM</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">135</td>
 <td><sub>Kinshasa</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/rosairekota"><img src="https://avatars.githubusercontent.com/u/48548004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rosairekota"><b>rkota</b></a><br><sub>&#64;rosairekota</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">110</td>
 <td><sub>RDC/Kinshasa</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/gshimatu"><img src="https://avatars.githubusercontent.com/u/126994615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gshimatu"><b>gshimatu</b></a><br><sub>&#64;gshimatu</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">29</td>
 <td><sub>Kinshasa, RDC</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Hermacle"><img src="https://avatars.githubusercontent.com/u/108938603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hermacle"><b>Hermacle Kihenyegho</b></a><br><sub>&#64;Hermacle</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">27</td>
 <td><sub>Kinshasa</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/ChengenH"><img src="https://avatars.githubusercontent.com/u/36215014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChengenH"><b>Andi</b></a><br><sub>&#64;ChengenH</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">0</td>
+<td><sub>CD</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -1012,8 +1012,8 @@
 | 370 | [isaac bolili bakambala](https://github.com/isaacbolili2001-debug) <sub>&#64;isaacbolili2001-debug</sub> | **5** | 10 | <sub>kinshasa</sub> |
 | 371 | [Jacques Milenge](https://github.com/jacquesbedo) <sub>&#64;jacquesbedo</sub> | **5** | 10 | <sub>Lubumbashi / Haut-Katanga / RD…</sub> |
 | 372 | [JOSEPH MBIKI](https://github.com/JOSEPH19-cyber) <sub>&#64;JOSEPH19-cyber</sub> | **5** | 9 | <sub>RD Congo, Kinshasa</sub> |
-| 373 | [Shadex-Nyx](https://github.com/Shadex-Nyx) <sub>&#64;Shadex-Nyx</sub> | **5** | 9 | <sub>Kinshasa</sub> |
-| 374 | [Joel Syasi](https://github.com/joelsyasi03) <sub>&#64;joelsyasi03</sub> | **5** | 8 | <sub>Kinshasa</sub> |
+| 373 | [Joel Syasi](https://github.com/joelsyasi03) <sub>&#64;joelsyasi03</sub> | **5** | 8 | <sub>Kinshasa</sub> |
+| 374 | [Shadex-Nyx](https://github.com/Shadex-Nyx) <sub>&#64;Shadex-Nyx</sub> | **5** | 8 | <sub>Kinshasa</sub> |
 | 375 | [BIMPEKU KANGELA Delphin](https://github.com/delphinkangela97) <sub>&#64;delphinkangela97</sub> | **5** | 7 | <sub>Goma/DR CONGO</sub> |
 | 376 | [KAMO JOSUE](https://github.com/kamojosue09-blip) <sub>&#64;kamojosue09-blip</sub> | **5** | 6 | <sub>BUKAVU</sub> |
 | 377 | [Barro kakolo](https://github.com/Gitayah) <sub>&#64;Gitayah</sub> | **5** | 5 | <sub>Kinshasa/Rdc</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 537</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 543</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,28 +242,28 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/raven"><b>martian56/raven</b></a><br><sub>Raven is a new systems and application programming language designed to combine the performance and control of C++, the…</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">32</td>
+<td align="right"><b>118</b></td>
+<td align="right">33</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/doofzoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doofzoff/SIMURG"><b>doofzoff/SIMURG</b></a><br><sub>Zero-leak online detection of LLM decoding corruption and Free Web Search for your AI agents! Catch repetition loops, l…</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/feyzilim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feyzilim/clipfactory"><b>feyzilim/clipfactory</b></a><br><sub>Topic + template → short vertical video from your own B-roll: AI script, voice, scene plan, captions, FFmpeg render. Mu…</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/abdullaabdullazade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullaabdullazade/mt7902_driver"><b>abdullaabdullazade/mt7902&#95;driver</b></a><br><sub>Linux driver for MediaTek MT7902 — WiFi + Bluetooth in one package.</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">4</td>
 <td>C</td>
 </tr>
@@ -744,7 +744,7 @@
 | Kotlin | 4 | █▎ | 519 | #15 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Astro | 3 | █ | 1.8k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
 | Java | 3 | █ | 319 | #17 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
-| C | 3 | █ | 228 | #35 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
+| C | 3 | █ | 230 | #35 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | HTML | 2 | ▋ | 340 | #14 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
 | PHP | 1 | ▍ | 387 | #10 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
 | QML | 1 | ▍ | 165 | #25 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |

@@ -283,24 +283,24 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/MelPeslier"><img src="https://avatars.githubusercontent.com/u/35856216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelPeslier"><b>Mel</b></a><br><sub>&#64;MelPeslier</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">35</td>
+<td><sub>Guyane</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/rob-miller"><img src="https://avatars.githubusercontent.com/u/3370432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rob-miller"><b>Rob Miller</b></a><br><sub>&#64;rob-miller</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">14</td>
 <td><sub>Georgetown, Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/amritaramnauth"><img src="https://avatars.githubusercontent.com/u/11462412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amritaramnauth"><b>Amrita Ramnauth</b></a><br><sub>&#64;amritaramnauth</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td><sub>Guyana</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/MelPeslier"><img src="https://avatars.githubusercontent.com/u/35856216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelPeslier"><b>Mel</b></a><br><sub>&#64;MelPeslier</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">35</td>
-<td><sub>Guyane</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -933,7 +933,7 @@
 | :-- | --: | :-- | :-- |
 | Georgetown | 48 | ████████ | #23 <a href="https://github.com/JoshuaKissoon">&#64;JoshuaKissoon</a> |
 | French Guyana | 10 | █▋ | #22 <a href="https://github.com/Akanjiro">&#64;Akanjiro</a> |
-| Guyane | 9 | █▌ | #40 <a href="https://github.com/MelPeslier">&#64;MelPeslier</a> |
+| Guyane | 9 | █▌ | #38 <a href="https://github.com/MelPeslier">&#64;MelPeslier</a> |
 | Georgetown Guyana | 7 | █▏ | #51 <a href="https://github.com/rayonhunte">&#64;rayonhunte</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

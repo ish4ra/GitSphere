@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/kareldonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kareldonk/QuantumGate"><b>kareldonk/QuantumGate</b></a><br><sub>QuantumGate is a peer-to-peer (P2P) communications protocol, library and API written in C++.</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">22</td>
 <td>C++</td>
 </tr>
@@ -741,7 +741,7 @@
 | HTML | 5 | █▎ | 16 | #36 <a href="https://github.com/dcruz1990/django-misclientes">dcruz1990/django-misclientes</a> |
 | Dart | 4 | █ | 17 | #39 <a href="https://github.com/shayant98/RecyclePointLocator">shayant98/RecyclePointLocator</a> |
 | Vue | 3 | ▊ | 8 | #71 <a href="https://github.com/divergentvisiontechnologies/swarv">divergentvisiontechnologies/swarv</a> |
-| C++ | 2 | ▌ | 190 | #2 <a href="https://github.com/kareldonk/QuantumGate">kareldonk/QuantumGate</a> |
+| C++ | 2 | ▌ | 189 | #2 <a href="https://github.com/kareldonk/QuantumGate">kareldonk/QuantumGate</a> |
 | Lua | 2 | ▌ | 26 | #10 <a href="https://github.com/ragnarok22/whereami.nvim">ragnarok22/whereami.nvim</a> |
 | Java | 2 | ▌ | 15 | #14 <a href="https://github.com/nerkarso/self-order-kiosk">nerkarso/self-order-kiosk</a> |
 | C# | 2 | ▌ | 8 | #50 <a href="https://github.com/JhonatanJavierDev/SampLauncher">JhonatanJavierDev/SampLauncher</a> |

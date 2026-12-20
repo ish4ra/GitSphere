@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/liberia.md">👥<br><sub>Developers</sub><br><sub>🟢 895</sub></a> | <a href="./contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/liberia.md">👥<br><sub>Developers</sub><br><sub>🟢 895</sub></a> | <a href="./contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 330</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -171,73 +171,73 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/Last-Mile-Health.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Last-Mile-Health/ODK-Liberia-LaptopTransfer"><b>Last-Mile-Health/ODK-Liberia-LaptopTransfer</b></a><br><sub>Windows native app to handle bluetooth data transfers and application updates between a laptop and an Android phone run…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">3</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/Last-Mile-Health.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Last-Mile-Health/Palm-Kiosk"><b>Last-Mile-Health/Palm-Kiosk</b></a><br><sub>Kiosk program for restricting Android users to a configurable set of applications.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/1989shack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1989shack/Free-Websites-Hosting"><b>1989shack/Free-Websites-Hosting</b></a><br><sub>Free Websites Hosting Servers and database platform</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/forumhouse-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/forumhouse-oss/laravel-validator"><b>forumhouse-oss/laravel-validator</b></a><br><sub>Laravel custom validators</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/Kwagei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kwagei/week-1-portfolio-website-Mark1993Monger"><b>Kwagei/week-1-portfolio-website-Mark1993Monger</b></a><br><sub>week-1-portfolio-website-Mark1993Monger created by GitHub Classroom</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/R-cloud-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R-cloud-git/ai-craft"><b>R-cloud-git/ai-craft</b></a><br><sub>🐙 AI Craft delivers structured workflow prompts for software development across AI platforms, with Claude AI workflows…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/RA9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RA9/odc-showcase"><b>RA9/odc-showcase</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">13</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/gdgmonrovia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdgmonrovia/colabo"><b>gdgmonrovia/colabo</b></a><br><sub>A space to get acquited with everything github and to learn how to collaborate with others - A GDG Monrovia Project</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/Last-Mile-Health.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Last-Mile-Health/LastMileData"><b>Last-Mile-Health/LastMileData</b></a><br><sub>Database platform for Last Mile Health</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/1989shack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1989shack/1989shack.com"><b>1989shack/1989shack.com</b></a><br><sub>Web Hosting, Domains Registrars, DNS Records with WHOIS Protection and IP Servers addresses</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/Last-Mile-Health.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Last-Mile-Health/ODK-Liberia-LaptopTransfer"><b>Last-Mile-Health/ODK-Liberia-LaptopTransfer</b></a><br><sub>Windows native app to handle bluetooth data transfers and application updates between a laptop and an Android phone run…</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">3</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 23 | ████████ | 39 | #18 <a href="https://github.com/mdsomah/nir-statistic-webapp">mdsomah/nir-statistic-webapp</a> |
 | No language detected | 16 | █████▋ | 143 | #3 <a href="https://github.com/RobertWeijie/IS-KnowledgeBase">RobertWeijie/IS-KnowledgeBase</a> |
-| HTML | 12 | ████▏ | 21 | #25 <a href="https://github.com/Kwagei/week-1-portfolio-website-Mark1993Monger">Kwagei/week-1-portfolio-website-Mark199…</a> |
+| HTML | 12 | ████▏ | 21 | #26 <a href="https://github.com/Kwagei/week-1-portfolio-website-Mark1993Monger">Kwagei/week-1-portfolio-website-Mark199…</a> |
 | PHP | 9 | ███▏ | 59 | #12 <a href="https://github.com/fhteam/laravel-amqp">fhteam/laravel-amqp</a> |
 | Python | 8 | ██▊ | 1.0k | #1 <a href="https://github.com/JimmyLiang-lzm/biliDownloader_GUI">JimmyLiang-lzm/biliDownloader&#95;GUI</a> |
 | TypeScript | 7 | ██▍ | 15 | #19 <a href="https://github.com/RA9/tan-compose">RA9/tan-compose</a> |
@@ -742,8 +742,8 @@
 | Ruby | 3 | █ | 922 | #2 <a href="https://github.com/livingstyleguide/livingstyleguide">livingstyleguide/livingstyleguide</a> |
 | C | 2 | ▊ | 7 | #20 <a href="https://github.com/timtjoe/tokenizer">timtjoe/tokenizer</a> |
 | Jupyter Notebook | 2 | ▊ | 6 | #21 <a href="https://github.com/weimufeng/Data100_2021_fall">weimufeng/Data100&#95;2021&#95;fall</a> |
-| Java | 2 | ▊ | 5 | #22 <a href="https://github.com/Last-Mile-Health/Palm-Kiosk">Last-Mile-Health/Palm-Kiosk</a> |
-| C# | 2 | ▊ | 4 | #31 <a href="https://github.com/Last-Mile-Health/ODK-Liberia-LaptopTransfer">Last-Mile-Health/ODK-Liberia-LaptopTran…</a> |
+| C# | 2 | ▊ | 5 | #22 <a href="https://github.com/Last-Mile-Health/ODK-Liberia-LaptopTransfer">Last-Mile-Health/ODK-Liberia-LaptopTran…</a> |
+| Java | 2 | ▊ | 5 | #23 <a href="https://github.com/Last-Mile-Health/Palm-Kiosk">Last-Mile-Health/Palm-Kiosk</a> |
 | Objective-C | 1 | ▍ | 77 | #6 <a href="https://github.com/midnightchip/SnapBack">midnightchip/SnapBack</a> |
 | Logos | 1 | ▍ | 57 | #7 <a href="https://github.com/midnightchip/Asteroid">midnightchip/Asteroid</a> |
 | Lua | 1 | ▍ | 53 | #9 <a href="https://github.com/saiaapiz/GGInjector">saiaapiz/GGInjector</a> |
@@ -751,7 +751,7 @@
 | Blade | 1 | ▍ | 2 | #72 <a href="https://github.com/tangaye/schoolmate">tangaye/schoolmate</a> |
 | CSS | 1 | ▍ | 2 | #58 <a href="https://github.com/eNyanforh/mycampus.io">eNyanforh/mycampus.io</a> |
 | LLVM | 1 | ▍ | 2 | #34 <a href="https://github.com/cruso003/conduit">cruso003/conduit</a> |
-| Svelte | 1 | ▍ | 2 | #27 <a href="https://github.com/RA9/odc-showcase">RA9/odc-showcase</a> |
+| Svelte | 1 | ▍ | 2 | #28 <a href="https://github.com/RA9/odc-showcase">RA9/odc-showcase</a> |
 | Stata | 1 | ▍ | 1 | #98 <a href="https://github.com/ddolo/ipachecksetup">ddolo/ipachecksetup</a> |
 | Vue | 1 | ▍ | 1 | #96 <a href="https://github.com/benjaminangafua/silk-road">benjaminangafua/silk-road</a> |
 

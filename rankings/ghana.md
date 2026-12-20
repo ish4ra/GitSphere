@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 577</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 586</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,51 +284,51 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/MusheAbdulHakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MusheAbdulHakim/Smarthr-hr-payroll-project-employee-management-System"><b>MusheAbdulHakim/Smarthr-hr-payroll-project-employee-management-System</b></a> <sub>archived</sub><br><sub>Smart HR Management system with php and mysql</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">47</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/RedHatPentester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB"><b>RedHatPentester/DIGITAL-FORENSICS-CTF-LAB</b></a><br><sub>Custom Built Digital Forensics Labs</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">17</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/cutlass"><b>1mrnewton/cutlass</b></a><br><sub>A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in AI agent a…</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">23</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/danteata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danteata/awesome-aws-lambda"><b>danteata/awesome-aws-lambda</b></a><br><sub>Curated list of Awesome AWS Lambda seed repos, starters, boilerplates, examples, tutorials, components, modules, videos…</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">24</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/go-gurl"><b>blackmann/go-gurl</b></a><br><sub>Curl TUI with Go as Postman replacement</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">5</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/bamtak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bamtak/machine-learning-implemetation-python"><b>bamtak/machine-learning-implemetation-python</b></a><br><sub>Basic Machine Learning implementation with python</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">56</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/KwabenBerko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KwabenBerko/OpenWeatherMap-Android-Library"><b>KwabenBerko/OpenWeatherMap-Android-Library</b></a><br><sub>A wrapper for the openweathermap REST API</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">34</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/cutlass"><b>1mrnewton/cutlass</b></a><br><sub>A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in AI agent a…</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">20</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -739,13 +739,13 @@
 | No language detected | 8 | ████▎ | 893 | #12 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
 | Python | 7 | ███▊ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
 | Java | 7 | ███▊ | 828 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
-| Rust | 6 | ███▎ | 911 | #18 <a href="https://github.com/catherineonline1987/accountedge">catherineonline1987/accountedge</a> |
+| Rust | 6 | ███▎ | 916 | #18 <a href="https://github.com/catherineonline1987/accountedge">catherineonline1987/accountedge</a> |
 | CSS | 4 | ██▏ | 244 | #47 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | C++ | 3 | █▋ | 395 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
 | Go | 3 | █▋ | 317 | #32 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
+| HTML | 2 | █▏ | 181 | #39 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
 | C# | 2 | █▏ | 180 | #35 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
-| HTML | 2 | █▏ | 180 | #39 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
-| Jupyter Notebook | 2 | █▏ | 149 | #42 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
+| Jupyter Notebook | 2 | █▏ | 149 | #43 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
 | Lua | 1 | ▌ | 247 | #13 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
 | Shell | 1 | ▌ | 90 | #55 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
 | Crystal | 1 | ▌ | 57 | #76 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |

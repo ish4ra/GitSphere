@@ -5,7 +5,7 @@
 "country": {"code":"NG","name":"Nigeria","slug":"nigeria"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":181,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":181,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0MDMwMjA1MzE=","name":"colima","nameWithOwner":"abiosoft/colima","url":"https://github.com/abiosoft/colima","description":"Container runtimes on macOS (and Linux) with minimal setup","stars":32098,"forks":662,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2021-09-04T09:52:22Z","pushedAt":"2026-10-13T21:49:45Z","archived":false,"owner":{"login":"abiosoft","name":"Abiola Ibrahim","type":"User","url":"https://github.com/abiosoft","location":"Nigeria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOVgVHyQ","name":"kiri","nameWithOwner":"libracoder/kiri","url":"https://github.com/libracoder/kiri","description":"Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers","stars":18373,"forks":918,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-11-02T16:11:30Z","pushedAt":"2026-12-18T09:25:05Z","archived":false,"owner":{"login":"libracoder","name":"Precious Okwu","type":"User","url":"https://github.com/libracoder","location":"Abuja, Nigeria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMzAyODE4NDU=","name":"golang-gin","nameWithOwner":"codehakase/golang-gin","url":"https://github.com/codehakase/golang-gin","description":"Build a Golang app with the Gin framework, and authenticate with Auth0 + JWT","stars":183,"forks":63,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2018-04-19T23:09:39Z","pushedAt":"2021-04-17T06:37:51Z","archived":false,"owner":{"login":"codehakase","name":"Francis Sunday","type":"User","url":"https://github.com/codehakase","location":"Lagos, Nigeria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyOTU2NTQyNA==","name":"Open-Exam-Suite","nameWithOwner":"bolorundurowb/Open-Exam-Suite","url":"https://github.com/bolorundurowb/Open-Exam-Suite","description":"🎓 Open-source exam creator & simulator - design, build, and take computer-based practice tests. A free alternative to Visual CertExam Suite, built on .NET 10.","stars":181,"forks":56,"primaryLanguage":"C#","license":{"spdxId":"GPL-3.0"},"createdAt":"2015-01-21T01:48:12Z","pushedAt":"2026-12-11T12:28:06Z","archived":false,"owner":{"login":"bolorundurowb","name":"Winner-Timothy Bolorunduro","type":"User","url":"https://github.com/bolorundurowb","location":"Lagos, Nigeria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "bb119998a6ea9f5b",
-"updatedAt": "2026-12-20T11:27:34.593Z",
+"contentHash": "eeb615f374e140b2",
+"updatedAt": "2026-12-20T16:46:31.630Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-20T11:27:34.593Z"
+"generatedAt": "2026-12-20T16:46:31.630Z"
 }

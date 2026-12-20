@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 792</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 792</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 391</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kemalstudio"><b>Kemal Atayev</b></a><br><sub>&#64;Kemalstudio</sub></td>
-<td align="right"><b>246</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">27</td>
 <td><sub>Turkmenistan / Ashgabat</sub></td>
 </tr>
@@ -157,24 +157,24 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/Shatlyk1011"><img src="https://avatars.githubusercontent.com/u/90685859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shatlyk1011"><b>Shatlyk</b></a><br><sub>&#64;Shatlyk1011</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">49</td>
+<td><sub>Turkmenabat</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/atageldi194229"><img src="https://avatars.githubusercontent.com/u/75357565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atageldi194229"><b>Atageldi</b></a><br><sub>&#64;atageldi194229</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">48</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/MerlinEmris"><img src="https://avatars.githubusercontent.com/u/24506754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerlinEmris"><b>Merdan Chariyarov</b></a><br><sub>&#64;MerlinEmris</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">26</td>
 <td><sub>Ashgabat</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/Shatlyk1011"><img src="https://avatars.githubusercontent.com/u/90685859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shatlyk1011"><b>Shatlyk</b></a><br><sub>&#64;Shatlyk1011</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">0</td>
-<td><sub>Turkmenabat</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/kakajansh"><img src="https://avatars.githubusercontent.com/u/7093483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kakajansh"><b>Kakajan SH</b></a><br><sub>&#64;kakajansh</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">38</td>
-<td><sub>Ashgabat</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/krahmanov"><img src="https://avatars.githubusercontent.com/u/70893861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krahmanov"><b>Kerim Rahmanov</b></a><br><sub>&#64;krahmanov</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">1</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/kakajansh"><img src="https://avatars.githubusercontent.com/u/7093483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kakajansh"><b>Kakajan SH</b></a><br><sub>&#64;kakajansh</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">38</td>
+<td><sub>Ashgabat</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1461,7 +1461,7 @@
 | Ashgabat | 288 | ████████ | #2 <a href="https://github.com/evgeniy-dammer">&#64;evgeniy-dammer</a> |
 | Balkan | 19 | ▌ | #242 <a href="https://github.com/sekuchu">&#64;sekuchu</a> |
 | Mary | 18 | ▌ | #187 <a href="https://github.com/yazkhanov93">&#64;yazkhanov93</a> |
-| Turkmenabat | 11 | ▎ | #22 <a href="https://github.com/Shatlyk1011">&#64;Shatlyk1011</a> |
+| Turkmenabat | 11 | ▎ | #20 <a href="https://github.com/Shatlyk1011">&#64;Shatlyk1011</a> |
 | Ashgabat Turkmenistan | 7 | ▎ | #52 <a href="https://github.com/wekilos">&#64;wekilos</a> |
 | Turkmenistan Ashgabat | 6 | ▏ | #73 <a href="https://github.com/Ezkahan">&#64;Ezkahan</a> |
 | Türkmenistan | 6 | ▏ | #248 <a href="https://github.com/MUSA-ANN1">&#64;MUSA-ANN1</a> |

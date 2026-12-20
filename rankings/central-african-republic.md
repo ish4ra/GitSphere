@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/Oefenweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oefenweb/ansible-haproxy"><b>Oefenweb/ansible-haproxy</b></a><br><sub>Ansible role to set up (the latest version of) HAProxy in Ubuntu systems</sub></td>
 <td align="right"><b>123</b></td>
-<td align="right">103</td>
+<td align="right">102</td>
 <td>Jinja</td>
 </tr>
 <tr>

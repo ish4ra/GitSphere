@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 601</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 609</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/0x1iii1ii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x1iii1ii/ps4_autoLL"><b>0x1iii1ii/ps4&#95;autoLL</b></a><br><sub>Auto load HEN with Lua + Lapse exploit for PS4</sub></td>
 <td align="right"><b>123</b></td>
-<td align="right">14</td>
+<td align="right">13</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/EKYCSolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EKYCSolutions/ekyc-id-flutter"><b>EKYCSolutions/ekyc-id-flutter</b></a><br><sub>An easy to use SDK for developing Identity Verification for KYC process. With this SDK, developers can quickly integrat…</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">12</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/Choeng-Rayu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Choeng-Rayu/rayu-cli"><b>Choeng-Rayu/rayu-cli</b></a><br><sub>Open-source AI coding agent CLI with multi-provider support, local models, MCP, and specialized AI agents.</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Socret360.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Socret360/object-detection-in-keras"><b>Socret360/object-detection-in-keras</b></a></td>
 <td align="right"><b>46</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/island"><b>Chensokheng/island</b></a></td>
 <td align="right"><b>44</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Sovichea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sovichea/avr-i2c-library"><b>Sovichea/avr-i2c-library</b></a><br><sub>This library is the implementation of TWI on AVR microcontrollers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">9</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
+<td><img src="https://github.com/EKYCSolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EKYCSolutions/khmer-ocr-benchmark-dataset"><b>EKYCSolutions/khmer-ocr-benchmark-dataset</b></a><br><sub>A standardized benchmark dataset for Khmer Optical Character Recognition (OCR) engine.</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/mrrtmob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrrtmob/kiri-ocr"><b>mrrtmob/kiri-ocr</b></a><br><sub>Kiri OCR is a lightweight, OCR library for English and Khmer documents.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/rin-yato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rin-yato/opencode-simulator"><b>rin-yato/opencode-simulator</b></a><br><sub>An OpenCode Desktop plugin that embeds a live iOS Simulator and gives agents tools to drive it.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/VannetNang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VannetNang/pos-system"><b>VannetNang/pos-system</b></a><br><sub>A modern Point of Sale (POS) system built with Laravel 12 and NEXT JS. This system supports seamless payment processing…</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-firebase-boilerplate"><b>Chensokheng/next-firebase-boilerplate</b></a></td>
 <td align="right"><b>43</b></td>
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/react-tailwind-calendar"><b>Chensokheng/react-tailwind-calendar</b></a></td>
 <td align="right"><b>42</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/vocal"><b>seanghay/vocal</b></a><br><sub>A vocal source separation</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/back-kh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/back-kh/PALM-LAY-Multi-Script-Cross-Regional-Dataset-for-Layout-Analysis"><b>back-kh/PALM-LAY-Multi-Script-Cross-Regional-Dataset-for-Layout-Analysis</b></a><br><sub>&#91;ICDAR-2025&#93; PALM-LAY is the first unified, cross-regional annotated dataset specifically designed for layout analysis…</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">3</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/rest-api"><b>Chensokheng/rest-api</b></a></td>
-<td align="right"><b>41</b></td>
-<td align="right">23</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Sovichea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sovichea/typsastra"><b>Sovichea/typsastra</b></a><br><sub>A complex-script-first Typst environment for research and long-form multilingual writing. Built with Tauri, Bun, and Co…</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by TypeScript (23 repositories)</summary>
+<summary><b>17 languages</b> — led by TypeScript (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 23 | ████████ | 1.5k | #14 <a href="https://github.com/cheat2001/angkorgit">cheat2001/angkorgit</a> |
-| Python | 15 | █████▎ | 2.1k | #4 <a href="https://github.com/amosjyng/langchain-visualizer">amosjyng/langchain-visualizer</a> |
-| JavaScript | 13 | ████▌ | 2.7k | #1 <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet">nysamnang/react-native-raw-bottom-sheet</a> |
-| Java | 13 | ████▌ | 1.2k | #11 <a href="https://github.com/newVkDing2/coinc">newVkDing2/coinc</a> |
-| Dart | 6 | ██▏ | 1.5k | #2 <a href="https://github.com/theachoem/storypad">theachoem/storypad</a> |
-| Ruby | 4 | █▍ | 1.2k | #3 <a href="https://github.com/dwilkie/carrierwave_direct">dwilkie/carrierwave&#95;direct</a> |
-| HTML | 4 | █▍ | 632 | #6 <a href="https://github.com/0x1iii1ii/PPPwn-Luckfox">0x1iii1ii/PPPwn-Luckfox</a> |
-| No language detected | 4 | █▍ | 392 | #22 <a href="https://github.com/rotati/wiki">rotati/wiki</a> |
-| Vue | 4 | █▍ | 372 | #18 <a href="https://github.com/amvstrm/amvstrm">amvstrm/amvstrm</a> |
-| Lua | 3 | █ | 274 | #24 <a href="https://github.com/0x1iii1ii/ps4_autoLL">0x1iii1ii/ps4&#95;autoLL</a> |
-| C++ | 3 | █ | 191 | #49 <a href="https://github.com/ggonnella/gfaviz">ggonnella/gfaviz</a> |
+| TypeScript | 21 | ████████ | 1.5k | #14 <a href="https://github.com/cheat2001/angkorgit">cheat2001/angkorgit</a> |
+| Python | 16 | ██████▏ | 2.1k | #4 <a href="https://github.com/amosjyng/langchain-visualizer">amosjyng/langchain-visualizer</a> |
+| JavaScript | 13 | █████ | 2.7k | #1 <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet">nysamnang/react-native-raw-bottom-sheet</a> |
+| Java | 13 | █████ | 1.2k | #11 <a href="https://github.com/newVkDing2/coinc">newVkDing2/coinc</a> |
+| Dart | 7 | ██▋ | 1.6k | #2 <a href="https://github.com/theachoem/storypad">theachoem/storypad</a> |
+| Ruby | 4 | █▌ | 1.2k | #3 <a href="https://github.com/dwilkie/carrierwave_direct">dwilkie/carrierwave&#95;direct</a> |
+| HTML | 4 | █▌ | 632 | #6 <a href="https://github.com/0x1iii1ii/PPPwn-Luckfox">0x1iii1ii/PPPwn-Luckfox</a> |
+| No language detected | 4 | █▌ | 392 | #22 <a href="https://github.com/rotati/wiki">rotati/wiki</a> |
+| Vue | 4 | █▌ | 372 | #18 <a href="https://github.com/amvstrm/amvstrm">amvstrm/amvstrm</a> |
+| Lua | 3 | █▏ | 274 | #24 <a href="https://github.com/0x1iii1ii/ps4_autoLL">0x1iii1ii/ps4&#95;autoLL</a> |
+| C++ | 3 | █▏ | 191 | #49 <a href="https://github.com/ggonnella/gfaviz">ggonnella/gfaviz</a> |
 | PHP | 2 | ▊ | 598 | #5 <a href="https://github.com/angkosal/laravel-pos">angkosal/laravel-pos</a> |
 | C | 2 | ▊ | 110 | #57 <a href="https://github.com/len/korg-prologue">len/korg-prologue</a> |
 | Jupyter Notebook | 1 | ▍ | 249 | #10 <a href="https://github.com/lim-anggun/FgSegNet">lim-anggun/FgSegNet</a> |
@@ -757,8 +757,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 41 stars; 150 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 42 stars; 150 attributed candidates are tracked.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

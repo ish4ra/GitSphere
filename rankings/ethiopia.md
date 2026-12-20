@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 615</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 625</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Minimal-Shopping-App-UI"><b>devefy/Flutter-Minimal-Shopping-App-UI</b></a></td>
-<td align="right"><b>118</b></td>
-<td align="right">49</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><img src="https://github.com/fodydev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fodydev/afrim"><b>fodydev/afrim</b></a><br><sub>Input method framework that help you to build your own input method engine.</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">6</td>
 <td>Rust</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Minimal-Shopping-App-UI"><b>devefy/Flutter-Minimal-Shopping-App-UI</b></a></td>
+<td align="right"><b>117</b></td>
+<td align="right">49</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">36</td>

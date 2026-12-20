@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 385</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1289,16 +1289,16 @@
 | 639 | [Nadir Ahmed](https://github.com/NadirAhmedMohamed) <sub>&#64;NadirAhmedMohamed</sub> | **1** | 7 | <sub>Khartoum, Sudan</sub> |
 | 640 | [&#95;&#95;YoxiF&#95;&#95;](https://github.com/YoussifCodes) <sub>&#64;YoussifCodes</sub> | **1** | 7 | <sub>Sudan</sub> |
 | 641 | [abdelgayoom](https://github.com/abdelgayoom) <sub>&#64;abdelgayoom</sub> | **1** | 6 | <sub>Sudan</sub> |
-| 642 | [AHMED BASHIR ALI](https://github.com/ahmed12126) <sub>&#64;ahmed12126</sub> | **1** | 6 | <sub>khartoum</sub> |
-| 643 | [Awab mohammed](https://github.com/awabo) <sub>&#64;awabo</sub> | **1** | 6 | <sub>Sudan</sub> |
-| 644 | [Ghazi Esam](https://github.com/Ghazi305) <sub>&#64;Ghazi305</sub> | **1** | 6 | <sub>Khartoum Sudan</sub> |
-| 645 | [Minna AI services](https://github.com/hadiHAbuhusam) <sub>&#64;hadiHAbuhusam</sub> | **1** | 6 | <sub>sudan</sub> |
-| 646 | [Ahmed](https://github.com/itswagella) <sub>&#64;itswagella</sub> | **1** | 6 | <sub>sudan-khartoum</sub> |
-| 647 | [Kobeh Bashar Kobeh](https://github.com/KBH141336) <sub>&#64;KBH141336</sub> | **1** | 6 | <sub>Sudan</sub> |
-| 648 | [Mohammed Matar](https://github.com/mo9) <sub>&#64;mo9</sub> | **1** | 6 | <sub>sudan</sub> |
-| 649 | [mohammed adil](https://github.com/mohammedadil2) <sub>&#64;mohammedadil2</sub> | **1** | 6 | <sub>Khartoum, sudan</sub> |
-| 650 | [Osman Yousif](https://github.com/Osman0Yousif) <sub>&#64;Osman0Yousif</sub> | **1** | 6 | <sub>Sudan</sub> |
-| 651 | [Hassan](https://github.com/Abuali12) <sub>&#64;Abuali12</sub> | **1** | 5 | <sub>Sudan, Red Sea state</sub> |
+| 642 | [Hassan](https://github.com/Abuali12) <sub>&#64;Abuali12</sub> | **1** | 6 | <sub>Sudan, Red Sea state</sub> |
+| 643 | [AHMED BASHIR ALI](https://github.com/ahmed12126) <sub>&#64;ahmed12126</sub> | **1** | 6 | <sub>khartoum</sub> |
+| 644 | [Awab mohammed](https://github.com/awabo) <sub>&#64;awabo</sub> | **1** | 6 | <sub>Sudan</sub> |
+| 645 | [Ghazi Esam](https://github.com/Ghazi305) <sub>&#64;Ghazi305</sub> | **1** | 6 | <sub>Khartoum Sudan</sub> |
+| 646 | [Minna AI services](https://github.com/hadiHAbuhusam) <sub>&#64;hadiHAbuhusam</sub> | **1** | 6 | <sub>sudan</sub> |
+| 647 | [Ahmed](https://github.com/itswagella) <sub>&#64;itswagella</sub> | **1** | 6 | <sub>sudan-khartoum</sub> |
+| 648 | [Kobeh Bashar Kobeh](https://github.com/KBH141336) <sub>&#64;KBH141336</sub> | **1** | 6 | <sub>Sudan</sub> |
+| 649 | [Mohammed Matar](https://github.com/mo9) <sub>&#64;mo9</sub> | **1** | 6 | <sub>sudan</sub> |
+| 650 | [mohammed adil](https://github.com/mohammedadil2) <sub>&#64;mohammedadil2</sub> | **1** | 6 | <sub>Khartoum, sudan</sub> |
+| 651 | [Osman Yousif](https://github.com/Osman0Yousif) <sub>&#64;Osman0Yousif</sub> | **1** | 6 | <sub>Sudan</sub> |
 | 652 | [Abubaker Kamal](https://github.com/Abubakerkamal) <sub>&#64;Abubakerkamal</sub> | **1** | 5 | <sub>Sudan</sub> |
 | 653 | [Ahmed Al Sadiq](https://github.com/aetooo9) <sub>&#64;aetooo9</sub> | **1** | 5 | <sub>Sudan - Khartoum</sub> |
 | 654 | [Ahmed Ebrahim Gabralla](https://github.com/ahmedibrahimgabralla99) <sub>&#64;ahmedibrahimgabralla99</sub> | **1** | 5 | <sub>Sudan-Khartoum</sub> |

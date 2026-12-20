@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 601</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 609</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/0x1iii1ii"><img src="https://avatars.githubusercontent.com/u/73976219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x1iii1ii"><b>liiseng</b></a><br><sub>&#64;0x1iii1ii</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">44</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -768,17 +768,17 @@
 | 134 | [ឃុន សុផាវិស្នុកា](https://github.com/Sophavisnuka) <sub>&#64;Sophavisnuka</sub> | **27** | 52 | <sub>Cambodia, Krong-ta-khmau.</sub> |
 | 135 | [Hiro](https://github.com/KanSovichai) <sub>&#64;KanSovichai</sub> | **27** | 35 | <sub>Phnom Penh, Cambodia</sub> |
 | 136 | [Veha Veha](https://github.com/Veha0001) <sub>&#64;Veha0001</sub> | **27** | 34 | <sub>Cambodia(Phnom Penh)</sub> |
-| 137 | [Sarath](https://github.com/sarath-c-sandwich) <sub>&#64;sarath-c-sandwich</sub> | **27** | 33 | <sub>Phnom Penh, Cambodia</sub> |
-| 138 | [Chan Nath](https://github.com/nathchan) <sub>&#64;nathchan</sub> | **27** | 32 | <sub>Cambodia</sub> |
-| 139 | [Dominic Preap](https://github.com/dominic-preap) <sub>&#64;dominic-preap</sub> | **27** | 24 | <sub>Cambodia</sub> |
-| 140 | [lawrence.hok](https://github.com/Layheng-Hok) <sub>&#64;Layheng-Hok</sub> | **27** | 17 | <sub>Phnom Penh, Cambodia</sub> |
-| 141 | [THECyb0rg Lab](https://github.com/THECyb0rgLab) <sub>&#64;THECyb0rgLab</sub> | **27** | 8 | <sub>Phnom Penh, Cambodia</sub> |
-| 142 | [Chou Chamnan](https://github.com/chamnan-dev) <sub>&#64;chamnan-dev</sub> | **26** | 113 | <sub>Phnom Penh, Cambodia</sub> |
-| 143 | [Soknoy](https://github.com/soknoy12) <sub>&#64;soknoy12</sub> | **26** | 79 | <sub>Phnom Penh, Cambodia</sub> |
-| 144 | [Tmob](https://github.com/mrrtmob) <sub>&#64;mrrtmob</sub> | **26** | 77 | <sub>Phnom penh, Cambodia</sub> |
-| 145 | [chintey](https://github.com/Chinteyley) <sub>&#64;Chinteyley</sub> | **26** | 60 | <sub>Cambodia</sub> |
-| 146 | [Pak Maneth](https://github.com/Manethpak) <sub>&#64;Manethpak</sub> | **26** | 47 | <sub>Cambodia</sub> |
-| 147 | [Visay Keo](https://github.com/visay) <sub>&#64;visay</sub> | **26** | 43 | <sub>Phnom Penh, Cambodia</sub> |
+| 137 | [Chan Nath](https://github.com/nathchan) <sub>&#64;nathchan</sub> | **27** | 32 | <sub>Cambodia</sub> |
+| 138 | [Dominic Preap](https://github.com/dominic-preap) <sub>&#64;dominic-preap</sub> | **27** | 24 | <sub>Cambodia</sub> |
+| 139 | [lawrence.hok](https://github.com/Layheng-Hok) <sub>&#64;Layheng-Hok</sub> | **27** | 17 | <sub>Phnom Penh, Cambodia</sub> |
+| 140 | [THECyb0rg Lab](https://github.com/THECyb0rgLab) <sub>&#64;THECyb0rgLab</sub> | **27** | 8 | <sub>Phnom Penh, Cambodia</sub> |
+| 141 | [Chou Chamnan](https://github.com/chamnan-dev) <sub>&#64;chamnan-dev</sub> | **26** | 113 | <sub>Phnom Penh, Cambodia</sub> |
+| 142 | [Soknoy](https://github.com/soknoy12) <sub>&#64;soknoy12</sub> | **26** | 79 | <sub>Phnom Penh, Cambodia</sub> |
+| 143 | [Tmob](https://github.com/mrrtmob) <sub>&#64;mrrtmob</sub> | **26** | 77 | <sub>Phnom penh, Cambodia</sub> |
+| 144 | [chintey](https://github.com/Chinteyley) <sub>&#64;Chinteyley</sub> | **26** | 60 | <sub>Cambodia</sub> |
+| 145 | [Pak Maneth](https://github.com/Manethpak) <sub>&#64;Manethpak</sub> | **26** | 47 | <sub>Cambodia</sub> |
+| 146 | [Visay Keo](https://github.com/visay) <sub>&#64;visay</sub> | **26** | 43 | <sub>Phnom Penh, Cambodia</sub> |
+| 147 | [Sarath](https://github.com/sarath-c-sandwich) <sub>&#64;sarath-c-sandwich</sub> | **26** | 33 | <sub>Phnom Penh, Cambodia</sub> |
 | 148 | [Kheang](https://github.com/thormengkheang) <sub>&#64;thormengkheang</sub> | **26** | 30 | <sub>Phnom Penh, Cambodia</sub> |
 | 149 | [phanna](https://github.com/phannaly) <sub>&#64;phannaly</sub> | **26** | 27 | <sub>Cambodia</sub> |
 | 150 | [Sarakorn Sakol](https://github.com/shurricanex) <sub>&#64;shurricanex</sub> | **26** | 15 | <sub>Phnom Penh, Cambodia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,935 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,939 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

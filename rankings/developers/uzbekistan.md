@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 512</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -403,14 +403,14 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/Samirjon018"><img src="https://avatars.githubusercontent.com/u/315224858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samirjon018"><b>Sᴀᴍɪʀᴊᴏɴ</b></a><br><sub>&#64;Samirjon018</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">17</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/asakew"><img src="https://avatars.githubusercontent.com/u/46191008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asakew"><b>Akmal Sindarov</b></a><br><sub>&#64;asakew</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">93</td>
 <td><sub>Kattakurgan city, Uzbekistan</sub></td>
 </tr>
@@ -1418,7 +1418,7 @@
 | 760 | [Rahmiddin Asiydinov](https://github.com/rahmiddinasiydinov) <sub>&#64;rahmiddinasiydinov</sub> | **22** | 75 | <sub>Tashkent, Uzbekistan</sub> |
 | 761 | [Asadulloh](https://github.com/Asadullokh27) <sub>&#64;Asadullokh27</sub> | **22** | 72 | <sub>Uzbekistan</sub> |
 | 762 | [ConaMobileOld](https://github.com/ConaMobile) <sub>&#64;ConaMobile</sub> | **22** | 71 | <sub>Uzbekistan</sub> |
-| 763 | [Orifjon Yunusjonov](https://github.com/abuo24) <sub>&#64;abuo24</sub> | **22** | 63 | <sub>Uzbekistan, Tashkent</sub> |
+| 763 | [Orifjon Yunusjonov](https://github.com/abuo24) <sub>&#64;abuo24</sub> | **22** | 64 | <sub>Uzbekistan, Tashkent</sub> |
 | 764 | [Bilol](https://github.com/Bilol03) <sub>&#64;Bilol03</sub> | **22** | 61 | <sub>Tashkent/Uzbekistan</sub> |
 | 765 | [Alisher Abdimuminov](https://github.com/alisherabdimuminov) <sub>&#64;alisherabdimuminov</sub> | **22** | 58 | <sub>Uzbekistan/Samarkand</sub> |
 | 766 | [Javohir Nurmatjonov](https://github.com/javoxirone) <sub>&#64;javoxirone</sub> | **22** | 58 | <sub>Tashkent, Uzbekistan</sub> |

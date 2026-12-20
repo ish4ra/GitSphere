@@ -8,7 +8,7 @@
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":52,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":88,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQzNjA3ODk=","login":"linkhousni","name":"Housni Issouffa","url":"https://github.com/linkhousni","avatarUrl":"https://avatars.githubusercontent.com/u/4360789?s=80&v=4","followers":8,"publicRepos":8,"location":"Moroni - Comoros","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
-  {"rank":2,"id":"MDQ6VXNlcjM5OTgxODg0","login":"faustfizz","name":"Youssouf Mbaé AS","url":"https://github.com/faustfizz","avatarUrl":"https://avatars.githubusercontent.com/u/39981884?s=80&v=4","followers":6,"publicRepos":246,"location":"Comoros","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
+  {"rank":2,"id":"MDQ6VXNlcjM5OTgxODg0","login":"faustfizz","name":"Youssouf Mbaé AS","url":"https://github.com/faustfizz","avatarUrl":"https://avatars.githubusercontent.com/u/39981884?s=80&v=4","followers":6,"publicRepos":246,"location":"Comoros","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":3,"id":"MDQ6VXNlcjcyMjEzNTI2","login":"azad-YM","name":"Abdoul-wahid","url":"https://github.com/azad-YM","avatarUrl":"https://avatars.githubusercontent.com/u/72213526?s=80&v=4","followers":5,"publicRepos":17,"location":"Comores","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":4,"id":"MDQ6VXNlcjEzNDgwNTI0","login":"maanrouf","name":"Maanrouf","url":"https://github.com/maanrouf","avatarUrl":"https://avatars.githubusercontent.com/u/13480524?s=80&v=4","followers":3,"publicRepos":15,"location":"Comoros","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":5,"id":"MDQ6VXNlcjg2ODU5NTk5","login":"Kymhd","name":"Kayoum","url":"https://github.com/Kymhd","avatarUrl":"https://avatars.githubusercontent.com/u/86859599?s=80&v=4","followers":3,"publicRepos":9,"location":"Comores","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -60,8 +60,8 @@
   {"rank":51,"id":"U_kgDOEOObgg","login":"NovaKom-startup","name":"NovaKom","url":"https://github.com/NovaKom-startup","avatarUrl":"https://avatars.githubusercontent.com/u/283351938?s=80&v=4","followers":0,"publicRepos":0,"location":"Moroni, Comores","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":52,"id":"U_kgDODXiqig","login":"shakur0078","name":"MD. Abdus Shakur","url":"https://github.com/shakur0078","avatarUrl":"https://avatars.githubusercontent.com/u/226011786?s=80&v=4","followers":0,"publicRepos":0,"location":"Chandra","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "17b56ecdecafaf97",
-"updatedAt": "2026-12-20T07:44:09.780Z",
+"contentHash": "77364aad89d9879f",
+"updatedAt": "2026-12-20T16:46:31.630Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-20T07:44:09.780Z"
+"generatedAt": "2026-12-20T16:46:31.630Z"
 }

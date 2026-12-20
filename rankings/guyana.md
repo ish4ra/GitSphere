@@ -185,185 +185,185 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/V75inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V75inc/integral-core"><b>V75inc/integral-core</b></a><br><sub>Integral Foundation (open core) — substrate without commercial Apps</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/SocialKademlia"><b>JoshuaKissoon/SocialKademlia</b></a><br><sub>Kademlia Routing Protocol with improvements for Decentralized Social Networks.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/ktappdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktappdev/diagnostic-comments.nvim"><b>ktappdev/diagnostic-comments.nvim</b></a><br><sub>A lightweight Neovim plugin that easy to share your code to llm for fixes, the errors are displayed as comments above t…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Vidyaratha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vidyaratha/RFC_draftFOSSpolicy"><b>Vidyaratha/RFC&#95;draftFOSSpolicy</b></a><br><sub>Request for Comments : Draft policy on the use of Free and Open Source Software within the public sector in Guyana</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/xbze3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xbze3/financegy"><b>xbze3/financegy</b></a><br><sub>The unofficial Python library for accessing financial data from the Guyana Stock Exchange (GSE).</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">28</td>
-<td><img src="https://github.com/V75inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V75inc/integral-core"><b>V75inc/integral-core</b></a><br><sub>Integral Foundation (open core) — substrate without commercial Apps</sub></td>
+<td align="right">29</td>
+<td><img src="https://github.com/Kalpa-Services.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalpa-Services/mmg-wp-plugin"><b>Kalpa-Services/mmg-wp-plugin</b></a><br><sub>WooCommerce Gateway that uses the MMG Checkout API to process payments</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td>Python</td>
+<td align="right">3</td>
+<td>PHP</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/codedbychavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedbychavez/react-docker-live-reload"><b>codedbychavez/react-docker-live-reload</b></a><br><sub>To show students how to make live reload work in a react docker setup</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">30</td>
-<td><img src="https://github.com/Kalpa-Services.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalpa-Services/mmg-wp-plugin"><b>Kalpa-Services/mmg-wp-plugin</b></a><br><sub>WooCommerce Gateway that uses the MMG Checkout API to process payments</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td>PHP</td>
+<td align="right">31</td>
+<td><img src="https://github.com/V75inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V75inc/Guyana-News-Dataset"><b>V75inc/Guyana-News-Dataset</b></a><br><sub>A public repository of the Guyana News content processed and formatted for digital use.</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/codedbychavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedbychavez/configcat-vue"><b>codedbychavez/configcat-vue</b></a><br><sub>Vue.js SDK for ConfigCat Feature Flags (community maintained)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/Likir"><b>JoshuaKissoon/Likir</b></a><br><sub>Likir is a DHT designed and initially developed by some university students. More info found here http://likir.di.unito…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/ktappdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktappdev/pi-trajectory"><b>ktappdev/pi-trajectory</b></a><br><sub>Trajectory For All — a browser-based inspection surface for pi coding agent sessions. Local-first, read-only, replay-on…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/LucasWz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LucasWz/Whatsapp_Bulk_Sender"><b>LucasWz/Whatsapp&#95;Bulk&#95;Sender</b></a><br><sub>Simple project to send multiple messages with thumbnail in whatsapp web and keep track of sendings</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/MelPeslier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MelPeslier/Shader-It"><b>MelPeslier/Shader-It</b></a><br><sub>Learning how to do cools effects with shaders in Godot !</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/MelPeslier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MelPeslier/simple-dot-shader"><b>MelPeslier/simple-dot-shader</b></a><br><sub>: )</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>GDShader</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/racMart00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/racMart00/patch_d2lod_1-14d"><b>racMart00/patch&#95;d2lod&#95;1-14d</b></a> <sub>archived</sub><br><sub>This unofficial Diablo 2 LOD 1.14d patch introduces fresh modifications that let you experiment with your character bui…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/racMart00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/racMart00/payment-gateway-stripe"><b>racMart00/payment-gateway-stripe</b></a><br><sub>Stripe integration test for payment methods and user creation using dart</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/xbze3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xbze3/spotil"><b>xbze3/spotil</b></a><br><sub>A python program that can download songs listed in a public Spotify Playlist.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/ClintonYounge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClintonYounge/ES6-Awesome-Books"><b>ClintonYounge/ES6-Awesome-Books</b></a><br><sub>ES6 Awesome books is a simple website that allows you to add and remove books from a list it displays on a separate sec…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/ClintonYounge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClintonYounge/Experience-Guyana"><b>ClintonYounge/Experience-Guyana</b></a><br><sub>Experience Guyana is a capstone project to create a unique piece to my portfolio. Using Cindy Shin&#39;s project, that can…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/ClintonYounge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClintonYounge/portfolio"><b>ClintonYounge/portfolio</b></a><br><sub>My Portfolio Project is a starter exercise to create a porfolio based on specific settings and requirements to ensure p…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/ClintonYounge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClintonYounge/To-Do-List-Project"><b>ClintonYounge/To-Do-List-Project</b></a><br><sub>To-Do List Project is a project where I set up a basic to-do list web application utilizing webpack configurations and…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Ddenobrega.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ddenobrega/Ddenobrega"><b>Ddenobrega/Ddenobrega</b></a><br><sub>github index</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/ktappdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktappdev/bad-words-thing"><b>ktappdev/bad-words-thing</b></a><br><sub>Lyricut — lyrics safety scanner for radio. Flags explicit content, generates compliance reports. Built for broadcasters…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Meltingman-melting3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Meltingman-melting3d/flexytrack"><b>Meltingman-melting3d/flexytrack</b></a><br><sub># FlexyTrack FlexyTrack is a Blender extension that automatically applies chained Damped Track constraints from the act…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/racMart00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/racMart00/cinemapedia"><b>racMart00/cinemapedia</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/racMart00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/racMart00/widget_app"><b>racMart00/widget&#95;app</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/V75inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V75inc/Guyana-News-Dataset"><b>V75inc/Guyana-News-Dataset</b></a><br><sub>A public repository of the Guyana News content processed and formatted for digital use.</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -732,16 +732,16 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 16 | ████████ | 44 | #18 <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5">zer0bytz/Beelink-SER5-Pro-MacOS15.5</a> |
+| No language detected | 16 | ████████ | 45 | #18 <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5">zer0bytz/Beelink-SER5-Pro-MacOS15.5</a> |
 | JavaScript | 13 | ██████▌ | 40 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
-| Python | 11 | █████▌ | 37 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
+| Python | 11 | █████▌ | 38 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
 | Java | 10 | █████ | 235 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
 | TypeScript | 8 | ████ | 350 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
-| PHP | 5 | ██▌ | 40 | #11 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
-| HTML | 5 | ██▌ | 12 | #29 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
-| Dart | 4 | ██ | 12 | #37 <a href="https://github.com/racMart00/patch_d2lod_1-14d">racMart00/patch&#95;d2lod&#95;1-14d</a> |
+| PHP | 5 | ██▌ | 41 | #11 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
+| HTML | 5 | ██▌ | 12 | #30 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
+| Dart | 4 | ██ | 12 | #38 <a href="https://github.com/racMart00/patch_d2lod_1-14d">racMart00/patch&#95;d2lod&#95;1-14d</a> |
 | C++ | 3 | █▌ | 6 | #70 <a href="https://github.com/racMart00/flutter-toktik">racMart00/flutter-toktik</a> |
-| CSS | 3 | █▌ | 6 | #42 <a href="https://github.com/ClintonYounge/portfolio">ClintonYounge/portfolio</a> |
+| CSS | 3 | █▌ | 6 | #43 <a href="https://github.com/ClintonYounge/portfolio">ClintonYounge/portfolio</a> |
 | Ruby | 3 | █▌ | 3 | #84 <a href="https://github.com/ClintonYounge/Catalog-Of-Things-Ruby-Capstone">ClintonYounge/Catalog-Of-Things-Ruby-Ca…</a> |
 | QML | 2 | █ | 265 | #1 <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell">LUCKYS1NGHH/ChillPill-Shell</a> |
 | C | 2 | █ | 68 | #8 <a href="https://github.com/WebPlatformForEmbedded/libwpe">WebPlatformForEmbedded/libwpe</a> |
@@ -752,9 +752,9 @@
 | Objective-C | 1 | ▌ | 48 | #10 <a href="https://github.com/rob-miller/rTracker">rob-miller/rTracker</a> |
 | Logtalk | 1 | ▌ | 12 | #14 <a href="https://github.com/sandogeorge/webtalk">sandogeorge/webtalk</a> |
 | Swift | 1 | ▌ | 10 | #17 <a href="https://github.com/rob-miller/rTracker-swift">rob-miller/rTracker-swift</a> |
-| Lua | 1 | ▌ | 5 | #25 <a href="https://github.com/ktappdev/diagnostic-comments.nvim">ktappdev/diagnostic-comments.nvim</a> |
-| GDScript | 1 | ▌ | 3 | #35 <a href="https://github.com/MelPeslier/Shader-It">MelPeslier/Shader-It</a> |
-| GDShader | 1 | ▌ | 3 | #36 <a href="https://github.com/MelPeslier/simple-dot-shader">MelPeslier/simple-dot-shader</a> |
+| Lua | 1 | ▌ | 5 | #26 <a href="https://github.com/ktappdev/diagnostic-comments.nvim">ktappdev/diagnostic-comments.nvim</a> |
+| GDScript | 1 | ▌ | 3 | #36 <a href="https://github.com/MelPeslier/Shader-It">MelPeslier/Shader-It</a> |
+| GDShader | 1 | ▌ | 3 | #37 <a href="https://github.com/MelPeslier/simple-dot-shader">MelPeslier/simple-dot-shader</a> |
 | R | 1 | ▌ | 2 | #50 <a href="https://github.com/VincyaneBadouard/LoggingLab">VincyaneBadouard/LoggingLab</a> |
 | Vue | 1 | ▌ | 2 | #59 <a href="https://github.com/codedbychavez/grepbase">codedbychavez/grepbase</a> |
 | Batchfile | 1 | ▌ | 1 | #88 <a href="https://github.com/Devon-Wintz/PythonExtensionInstaller">Devon-Wintz/PythonExtensionInstaller</a> |
