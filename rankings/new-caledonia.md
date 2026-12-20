@@ -542,143 +542,143 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/dirlligafu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dirlligafu/X4Companion"><b>dirlligafu/X4Companion</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/sidneywm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidneywm/iconic-dropdown"><b>sidneywm/iconic-dropdown</b></a><br><sub>:star2: A dropdown component written in pure JavaScript - IE11+ compatible</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/AnthonySigogne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnthonySigogne/entity-extraction"><b>AnthonySigogne/entity-extraction</b></a><br><sub>API to extract entities from a text (Company, Place,...).</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/jchable.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jchable/okf4net"><b>jchable/okf4net</b></a><br><sub>Zero-dependency .NET implementation of the Open Knowledge Format (OKF) v0.2: knowledge bundles as directories of markdo…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/120dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/120dev/ElasticSearch-postgres"><b>120dev/ElasticSearch-postgres</b></a><br><sub>PostGres To ElasticSearch in Go</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/adriens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriens/schemacrawler-snapcraft"><b>adriens/schemacrawler-snapcraft</b></a><br><sub>A first attempt to create a java snap package</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/alexistoulotte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexistoulotte/association_callbacks"><b>alexistoulotte/association&#95;callbacks</b></a><br><sub>Callbacks for ActiveRecord associations</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/digitalearthpacific.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalearthpacific/dep-analytics-lab-image"><b>digitalearthpacific/dep-analytics-lab-image</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Gecka-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gecka-Apps/NextBridge"><b>Gecka-Apps/NextBridge</b></a><br><sub>Roundcube plugin for seamless Nextcloud integration - attach files, save attachments, insert share links, and add calen…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Gecka-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gecka-Apps/nextcloud-roundcube-bridge"><b>Gecka-Apps/nextcloud-roundcube-bridge</b></a><br><sub>Nextcloud app providing file &amp; calendar bridge between RoundCube and Nextcloud</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/PacificCommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PacificCommunity/AspNetMvcOktaOpenIdAuth"><b>PacificCommunity/AspNetMvcOktaOpenIdAuth</b></a><br><sub>Code sample demonstrating the use of OpenID Connect with Okta for SPC Accounts</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/a-thomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-thomas/android-bootstrap"><b>a-thomas/android-bootstrap</b></a><br><sub>A template/bootstrap/boilerplate application that includes tons of great open source tools and frameworks.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1,102</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/OPS-NC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OPS-NC/FormationLinux-lvl2"><b>OPS-NC/FormationLinux-lvl2</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/pmietlicki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pmietlicki/docker-php-apache-ldap"><b>pmietlicki/docker-php-apache-ldap</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/TooFuW.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TooFuW/appli_edt_univ"><b>TooFuW/appli&#95;edt&#95;univ</b></a><br><sub>Application pour accéder à l&#39;EDT de l&#39;UNC</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/120dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/120dev/template-api"><b>120dev/template-api</b></a><br><sub>This project allows to create Posts, Categories via an interface API type</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/adriens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriens/chocolatey-schemacrawler"><b>adriens/chocolatey-schemacrawler</b></a><br><sub>Chocolatey package source to install schemacrawler</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/adriens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriens/MAILBOX_notifier"><b>adriens/MAILBOX&#95;notifier</b></a><br><sub>Arduino Based mailbox notifier</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/adriens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriens/schemacrawler-rpm"><b>adriens/schemacrawler-rpm</b></a><br><sub>rpm install of schemacrawler</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/darwiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwiin/darwiin.github.com"><b>darwiin/darwiin.github.com</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/dirlligafu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dirlligafu/X4Companion"><b>dirlligafu/X4Companion</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -744,15 +744,15 @@
 | Ruby | 4 | █▋ | 24 | #29 <a href="https://github.com/alexistoulotte/bundler_bash_completion">alexistoulotte/bundler&#95;bash&#95;completion</a> |
 | Jupyter Notebook | 3 | █▎ | 21 | #30 <a href="https://github.com/digitalearthpacific/depal">digitalearthpacific/depal</a> |
 | PHP | 3 | █▎ | 21 | #31 <a href="https://github.com/Gecka-Apps/Gecka-Terms-Ordering">Gecka-Apps/Gecka-Terms-Ordering</a> |
-| TypeScript | 3 | █▎ | 12 | #61 <a href="https://github.com/Jorire/homebridge-myfoxhc2">Jorire/homebridge-myfoxhc2</a> |
+| TypeScript | 3 | █▎ | 13 | #61 <a href="https://github.com/Jorire/homebridge-myfoxhc2">Jorire/homebridge-myfoxhc2</a> |
 | TeX | 2 | ▉ | 1.1k | #1 <a href="https://github.com/darwiin/yaac-another-awesome-cv">darwiin/yaac-another-awesome-cv</a> |
 | Dart | 2 | ▉ | 10 | #44 <a href="https://github.com/lschaeffer313/domaine-nc-mobile">lschaeffer313/domaine-nc-mobile</a> |
 | C# | 2 | ▉ | 9 | #67 <a href="https://github.com/maitredede/Peachpie.Extensions">maitredede/Peachpie.Extensions</a> |
-| Dockerfile | 2 | ▉ | 7 | #81 <a href="https://github.com/digitalearthpacific/dep-analytics-lab-image">digitalearthpacific/dep-analytics-lab-i…</a> |
+| Dockerfile | 2 | ▉ | 7 | #82 <a href="https://github.com/digitalearthpacific/dep-analytics-lab-image">digitalearthpacific/dep-analytics-lab-i…</a> |
 | PowerShell | 1 | ▍ | 12 | #24 <a href="https://github.com/sschorgen/PowerShell">sschorgen/PowerShell</a> |
 | Julia | 1 | ▍ | 7 | #48 <a href="https://github.com/gvdr/DotProductGraphs.jl">gvdr/DotProductGraphs.jl</a> |
 | Objective-C | 1 | ▍ | 5 | #64 <a href="https://github.com/a-thomas/SimpleGridView">a-thomas/SimpleGridView</a> |
-| Go | 1 | ▍ | 4 | #78 <a href="https://github.com/120dev/ElasticSearch-postgres">120dev/ElasticSearch-postgres</a> |
+| Go | 1 | ▍ | 4 | #79 <a href="https://github.com/120dev/ElasticSearch-postgres">120dev/ElasticSearch-postgres</a> |
 
 </details>
 

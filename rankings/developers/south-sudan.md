@@ -52,17 +52,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/in0finite"><img src="https://avatars.githubusercontent.com/u/22325861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/in0finite"><b>in0finite</b></a><br><sub>&#64;in0finite</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">31</td>
+<td><sub>/opt/Unity/Editor/</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/cmd2001"><img src="https://avatars.githubusercontent.com/u/25078724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmd2001"><b>Amagi&#95;Yukisaki</b></a><br><sub>&#64;cmd2001</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">55</td>
 <td><sub>Unity, Deneb</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/in0finite"><img src="https://avatars.githubusercontent.com/u/22325861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/in0finite"><b>in0finite</b></a><br><sub>&#64;in0finite</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">31</td>
-<td><sub>/opt/Unity/Editor/</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/riakizo"><img src="https://avatars.githubusercontent.com/u/111291699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riakizo"><b>Riak Isaac</b></a><br><sub>&#64;riakizo</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>35</b></td>
 <td align="right">24</td>
 <td><sub>South Sudan</sub></td>
 </tr>
@@ -1039,7 +1039,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Juba | 149 | ████████ | #2 <a href="https://github.com/Maiz27">&#64;Maiz27</a> |
-| Unity | 6 | ▍ | #5 <a href="https://github.com/cmd2001">&#64;cmd2001</a> |
+| Unity | 6 | ▍ | #6 <a href="https://github.com/cmd2001">&#64;cmd2001</a> |
 | South Sudan juba | 4 | ▎ | #70 <a href="https://github.com/dakdiu">&#64;dakdiu</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/angola.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/angola.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 583</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><img src="https://github.com/kurogai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurogai/deepweb-scappering"><b>kurogai/deepweb-scappering</b></a><br><sub>Discover hidden deepweb pages</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">20</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><img src="https://github.com/celestinolopes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/celestinolopes/dashboard-flutter-web"><b>celestinolopes/dashboard-flutter-web</b></a><br><sub>This Dashboard was made to show one of the use cases in which Flutter web is applied.</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">33</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><img src="https://github.com/kurogai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurogai/deepweb-scappering"><b>kurogai/deepweb-scappering</b></a><br><sub>Discover hidden deepweb pages</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">20</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>

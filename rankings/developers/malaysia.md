@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 603</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 607</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -466,106 +466,106 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/ihatezlp"><img src="https://avatars.githubusercontent.com/u/298579201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihatezlp"><b>ZLP</b></a><br><sub>&#64;ihatezlp</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">19</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/sandokanCat"><img src="https://avatars.githubusercontent.com/u/170438344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandokanCat"><b>Gonzalo Cabezas Núñez</b></a><br><sub>&#64;sandokanCat</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">17</td>
+<td><sub>Mompracem, Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/hamzahjamad"><img src="https://avatars.githubusercontent.com/u/16928309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamzahjamad"><b>Hamzah Jamad</b></a><br><sub>&#64;hamzahjamad</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">40</td>
 <td><sub>Kota Kinabalu, Sabah</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/samleong123"><img src="https://avatars.githubusercontent.com/u/58818070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samleong123"><b>Sam Sam</b></a><br><sub>&#64;samleong123</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">45</td>
 <td><sub>Petaling Jaya , Selangor , Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/samtarmizi"><img src="https://avatars.githubusercontent.com/u/48077864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samtarmizi"><b>TARMIZI SANUSI</b></a><br><sub>&#64;samtarmizi</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">106</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/AliCharper"><img src="https://avatars.githubusercontent.com/u/12136692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliCharper"><b>AliKolahdoozan</b></a><br><sub>&#64;AliCharper</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">18</td>
 <td><sub>KUL/Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
+<td><a href="https://github.com/specterjwg"><img src="https://avatars.githubusercontent.com/u/32509423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/specterjwg"><b>specterjwg</b></a><br><sub>&#64;specterjwg</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">4</td>
+<td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/fahidattique55"><img src="https://avatars.githubusercontent.com/u/12518061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fahidattique55"><b>Fahid Attique</b></a><br><sub>&#64;fahidattique55</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">60</td>
 <td><sub>Kuala lumpur, Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
-<td><a href="https://github.com/sandokanCat"><img src="https://avatars.githubusercontent.com/u/170438344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandokanCat"><b>Gonzalo Cabezas Núñez</b></a><br><sub>&#64;sandokanCat</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">17</td>
-<td><sub>Mompracem, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/LeeKahSeng"><img src="https://avatars.githubusercontent.com/u/28749333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeeKahSeng"><b>Lee Kah Seng</b></a><br><sub>&#64;LeeKahSeng</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">35</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Laikaiyong"><img src="https://avatars.githubusercontent.com/u/76078213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Laikaiyong"><b>vandyck.lai</b></a><br><sub>&#64;Laikaiyong</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">149</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/faizalrozihan"><img src="https://avatars.githubusercontent.com/u/103793376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faizalrozihan"><b>faizalrozihan</b></a><br><sub>&#64;faizalrozihan</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">30</td>
 <td><sub>Kota Bharu Jelawat Bachok Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/pickfire"><img src="https://avatars.githubusercontent.com/u/4687791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pickfire"><b>Ivan Tham</b></a><br><sub>&#64;pickfire</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">253</td>
 <td><sub>Malaysia, Earth</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/tylim88"><img src="https://avatars.githubusercontent.com/u/5227509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tylim88"><b>Acid Coder</b></a><br><sub>&#64;tylim88</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">87</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/abebegetchawzz"><img src="https://avatars.githubusercontent.com/u/318339012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abebegetchawzz"><b>Aizat Khalid</b></a><br><sub>&#64;abebegetchawzz</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">2</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/farisology"><img src="https://avatars.githubusercontent.com/u/11160466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farisology"><b>Fares Hasan</b></a><br><sub>&#64;farisology</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">137</td>
-<td><sub>Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/specterjwg"><img src="https://avatars.githubusercontent.com/u/32509423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/specterjwg"><b>specterjwg</b></a><br><sub>&#64;specterjwg</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">4</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
@@ -1674,7 +1674,7 @@
 | Johor | 10 | ▎ | #114 <a href="https://github.com/mrhery">&#64;mrhery</a> |
 | Shah Alam | 9 | ▎ | #4 <a href="https://github.com/rc-chuah">&#64;rc-chuah</a> |
 | Petaling Jaya | 7 | ▎ | #55 <a href="https://github.com/Darkguyaiman">&#64;Darkguyaiman</a> |
-| Kota Kinabalu | 7 | ▎ | #65 <a href="https://github.com/hamzahjamad">&#64;hamzahjamad</a> |
+| Kota Kinabalu | 7 | ▎ | #66 <a href="https://github.com/hamzahjamad">&#64;hamzahjamad</a> |
 | Putrajaya | 6 | ▏ | #14 <a href="https://github.com/MoH-Malaysia">&#64;MoH-Malaysia</a> |
 | Kuching | 4 | ▏ | #5 <a href="https://github.com/bluwy">&#64;bluwy</a> |
 | Kedah | 3 | ▏ | #2 <a href="https://github.com/huseinzol05">&#64;huseinzol05</a> |

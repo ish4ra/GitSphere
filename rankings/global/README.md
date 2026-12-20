@@ -42,8 +42,8 @@ GitHub Markdown cannot sort tables, so each useful ordering is its own page. Pic
 | --: | :-- | --: | :-- |
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>334,369</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>118,911</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>110,775</b> | 🇸🇬 <a href="../developers/singapore.md">Singapore</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,243</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>110,790</b> | 🇸🇬 <a href="../developers/singapore.md">Singapore</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,245</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/12994887?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peng-zhihui"><b>稚晖</b></a> <sub>&#64;peng-zhihui</sub> | <b>87,849</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
 
 ### 🔥 Contributors

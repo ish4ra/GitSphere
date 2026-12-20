@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 465</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1297,20 +1297,20 @@
 | 647 | [Yousef Abudabos](https://github.com/yousefabudabos) <sub>&#64;yousefabudabos</sub> | **1** | 5 | <sub>libya - Misurata</sub> |
 | 648 | [Fourteen](https://github.com/1409ly) <sub>&#64;1409ly</sub> | **1** | 4 | <sub>Libya</sub> |
 | 649 | [a6sharif](https://github.com/a6sharif) <sub>&#64;a6sharif</sub> | **1** | 4 | <sub>Libya / some where</sub> |
-| 650 | [Abdulalim Elmozogi](https://github.com/aleam99) <sub>&#64;aleam99</sub> | **1** | 4 | <sub>libya, Tripoli</sub> |
-| 651 | [Mohammed Boukhries](https://github.com/badegit) <sub>&#64;badegit</sub> | **1** | 4 | <sub>Benghazi - Libya</sub> |
-| 652 | [WerfallyDevs](https://github.com/CyperDem0n) <sub>&#64;CyperDem0n</sub> | **1** | 4 | <sub>Libya</sub> |
-| 653 | [Fox Benghazi](https://github.com/FoxBenghazi92) <sub>&#64;FoxBenghazi92</sub> | **1** | 4 | <sub>Libya - Benghazi</sub> |
-| 654 | [Green Libya](https://github.com/greenlibya) <sub>&#64;greenlibya</sub> | **1** | 4 | <sub>Tripoli, Libya.</sub> |
-| 655 | [Hani Tetouha](https://github.com/HaniTetouha) <sub>&#64;HaniTetouha</sub> | **1** | 4 | <sub>Libya</sub> |
-| 656 | [Sanad](https://github.com/KingKnull) <sub>&#64;KingKnull</sub> | **1** | 4 | <sub>Tripoli, Libya</sub> |
-| 657 | [abdo&#95;kwict](https://github.com/m1-abdo) <sub>&#64;m1-abdo</sub> | **1** | 4 | <sub>Libya</sub> |
-| 658 | [Maryam Alawkly](https://github.com/Maryam-Alawkly) <sub>&#64;Maryam-Alawkly</sub> | **1** | 4 | <sub>Libya</sub> |
-| 659 | [Mohamed Elkharraz](https://github.com/MaxizZoro) <sub>&#64;MaxizZoro</sub> | **1** | 4 | <sub>Libya</sub> |
-| 660 | [Mohammed Ali naseb](https://github.com/mohammed0818a) <sub>&#64;mohammed0818a</sub> | **1** | 4 | <sub>Libya , Al Bayda</sub> |
-| 661 | [Osama .K Ramadan](https://github.com/not0sama) <sub>&#64;not0sama</sub> | **1** | 4 | <sub>sabratha/Libya</sub> |
-| 662 | [Omar&#95;M&#95;Alajely](https://github.com/SrTd-Ly) <sub>&#64;SrTd-Ly</sub> | **1** | 4 | <sub>Libya</sub> |
-| 663 | [Abdulrhman](https://github.com/abdoabjja9-debug) <sub>&#64;abdoabjja9-debug</sub> | **1** | 3 | <sub>Misrata, Libya</sub> |
+| 650 | [Abdulrhman](https://github.com/abdoabjja9-debug) <sub>&#64;abdoabjja9-debug</sub> | **1** | 4 | <sub>Misrata, Libya</sub> |
+| 651 | [Abdulalim Elmozogi](https://github.com/aleam99) <sub>&#64;aleam99</sub> | **1** | 4 | <sub>libya, Tripoli</sub> |
+| 652 | [Mohammed Boukhries](https://github.com/badegit) <sub>&#64;badegit</sub> | **1** | 4 | <sub>Benghazi - Libya</sub> |
+| 653 | [WerfallyDevs](https://github.com/CyperDem0n) <sub>&#64;CyperDem0n</sub> | **1** | 4 | <sub>Libya</sub> |
+| 654 | [Fox Benghazi](https://github.com/FoxBenghazi92) <sub>&#64;FoxBenghazi92</sub> | **1** | 4 | <sub>Libya - Benghazi</sub> |
+| 655 | [Green Libya](https://github.com/greenlibya) <sub>&#64;greenlibya</sub> | **1** | 4 | <sub>Tripoli, Libya.</sub> |
+| 656 | [Hani Tetouha](https://github.com/HaniTetouha) <sub>&#64;HaniTetouha</sub> | **1** | 4 | <sub>Libya</sub> |
+| 657 | [Sanad](https://github.com/KingKnull) <sub>&#64;KingKnull</sub> | **1** | 4 | <sub>Tripoli, Libya</sub> |
+| 658 | [abdo&#95;kwict](https://github.com/m1-abdo) <sub>&#64;m1-abdo</sub> | **1** | 4 | <sub>Libya</sub> |
+| 659 | [Maryam Alawkly](https://github.com/Maryam-Alawkly) <sub>&#64;Maryam-Alawkly</sub> | **1** | 4 | <sub>Libya</sub> |
+| 660 | [Mohamed Elkharraz](https://github.com/MaxizZoro) <sub>&#64;MaxizZoro</sub> | **1** | 4 | <sub>Libya</sub> |
+| 661 | [Mohammed Ali naseb](https://github.com/mohammed0818a) <sub>&#64;mohammed0818a</sub> | **1** | 4 | <sub>Libya , Al Bayda</sub> |
+| 662 | [Osama .K Ramadan](https://github.com/not0sama) <sub>&#64;not0sama</sub> | **1** | 4 | <sub>sabratha/Libya</sub> |
+| 663 | [Omar&#95;M&#95;Alajely](https://github.com/SrTd-Ly) <sub>&#64;SrTd-Ly</sub> | **1** | 4 | <sub>Libya</sub> |
 | 664 | [ahmedgeloshe](https://github.com/ahmedgeloshe) <sub>&#64;ahmedgeloshe</sub> | **1** | 3 | <sub>libya</sub> |
 | 665 | [أحمد عبدالسلام عبدالعاطي](https://github.com/AHMEDxBOR3Y) <sub>&#64;AHMEDxBOR3Y</sub> | **1** | 3 | <sub>Al-Baydah Libya</sub> |
 | 666 | [Ans Elbousiffi](https://github.com/AnsEMU) <sub>&#64;AnsEMU</sub> | **1** | 3 | <sub>Tripoli/Libya</sub> |

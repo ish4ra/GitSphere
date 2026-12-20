@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Fuzzworth"><img src="https://avatars.githubusercontent.com/u/6101893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fuzzworth"><b>Nyangasi Mhozya</b></a><br><sub>&#64;Fuzzworth</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">47</td>
 <td><sub>Botswana</sub></td>
 </tr>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Goitseone-Themba"><img src="https://avatars.githubusercontent.com/u/97857682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goitseone-Themba"><b>ISOTOPE &#124; THEMBA</b></a><br><sub>&#64;Goitseone-Themba</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>98</b></td>
 <td align="right">73</td>
 <td><sub>Botswana</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darula-hpp"><b>Olebogeng Mbedzi</b></a><br><sub>&#64;darula-hpp</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>84</b></td>
 <td align="right">19</td>
 <td><sub>Gaborone</sub></td>
 </tr>

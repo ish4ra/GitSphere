@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 524</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -549,23 +549,23 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/Mino260806"><img src="https://avatars.githubusercontent.com/u/53614199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mino260806"><b>Mino</b></a><br><sub>&#64;Mino260806</sub></td>
+<td><a href="https://github.com/Ahmed-Tombari"><img src="https://avatars.githubusercontent.com/u/108124844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed-Tombari"><b>Ahmed TOMBARI</b></a><br><sub>&#64;Ahmed-Tombari</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">28</td>
-<td><sub>Tunis</sub></td>
+<td><sub>Ariana Ville, Gouvernorat Ariana, Tunisie</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/Ahmed-Tombari"><img src="https://avatars.githubusercontent.com/u/108124844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed-Tombari"><b>Ahmed TOMBARI</b></a><br><sub>&#64;Ahmed-Tombari</sub></td>
-<td align="right"><b>176</b></td>
+<td><a href="https://github.com/Mino260806"><img src="https://avatars.githubusercontent.com/u/53614199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mino260806"><b>Mino</b></a><br><sub>&#64;Mino260806</sub></td>
+<td align="right"><b>179</b></td>
 <td align="right">28</td>
-<td><sub>Ariana Ville, Gouvernorat Ariana, Tunisie</sub></td>
+<td><sub>Tunis</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/omarabid"><img src="https://avatars.githubusercontent.com/u/909237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarabid"><b>Abid Omar</b></a><br><sub>&#64;omarabid</sub></td>
 <td align="right"><b>175</b></td>
-<td align="right">49</td>
+<td align="right">47</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
 <tr>
@@ -577,31 +577,31 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/aychaall"><img src="https://avatars.githubusercontent.com/u/116449689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aychaall"><b>aicha allagui</b></a><br><sub>&#64;aychaall</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">21</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/ysfmrbt"><img src="https://avatars.githubusercontent.com/u/20901880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ysfmrbt"><b>Youssef Mrabet</b></a><br><sub>&#64;ysfmrbt</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">34</td>
 <td><sub>Sfax, Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Chadi7781"><img src="https://avatars.githubusercontent.com/u/43905999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chadi7781"><b>Chadi Troudi</b></a><br><sub>&#64;Chadi7781</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">105</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/liliasfaxi"><img src="https://avatars.githubusercontent.com/u/4893677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liliasfaxi"><b>Lilia Sfaxi</b></a><br><sub>&#64;liliasfaxi</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">57</td>
 <td><sub>Tunis, Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/aychaall"><img src="https://avatars.githubusercontent.com/u/116449689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aychaall"><b>aicha allagui</b></a><br><sub>&#64;aychaall</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">21</td>
-<td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -784,7 +784,7 @@
 | 150 | [Mohamed Reguigui](https://github.com/ReguiguiMohamed) <sub>&#64;ReguiguiMohamed</sub> | **100** | 51 | <sub>Sfax , Tunisia</sub> |
 | 151 | [Kira Aziz](https://github.com/kiraaziz) <sub>&#64;kiraaziz</sub> | **100** | 43 | <sub>Tunisia</sub> |
 | 152 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **99** | 67 | <sub>Tunisia, Monastir</sub> |
-| 153 | [matrix](https://github.com/issam2021) <sub>&#64;issam2021</sub> | **98** | 57 | <sub>tunisia</sub> |
+| 153 | [matrix](https://github.com/issam2021) <sub>&#64;issam2021</sub> | **97** | 57 | <sub>tunisia</sub> |
 | 154 | [Ahmed Rebai](https://github.com/AhmedRebai) <sub>&#64;AhmedRebai</sub> | **97** | 49 | <sub>Tunis Tunisia</sub> |
 | 155 | [Anis Eleuch](https://github.com/vadmeste) <sub>&#64;vadmeste</sub> | **94** | 73 | <sub>Tunis, Tunisia</sub> |
 | 156 | [Shukri AlGhunmi](https://github.com/chokri29) <sub>&#64;chokri29</sub> | **94** | 5 | <sub>Tunisia</sub> |
@@ -1669,7 +1669,7 @@
 | Tunis | 137 | ████████ | #2 <a href="https://github.com/JawherKl">&#64;JawherKl</a> |
 | Sousse | 23 | █▍ | #237 <a href="https://github.com/datalink747">&#64;datalink747</a> |
 | Ariana | 19 | █▏ | #16 <a href="https://github.com/ShaheenJawadi">&#64;ShaheenJawadi</a> |
-| Sfax | 16 | ▉ | #80 <a href="https://github.com/ysfmrbt">&#64;ysfmrbt</a> |
+| Sfax | 16 | ▉ | #81 <a href="https://github.com/ysfmrbt">&#64;ysfmrbt</a> |
 | Monastir | 13 | ▊ | #5 <a href="https://github.com/ahmnouira">&#64;ahmnouira</a> |
 | Nabeul | 7 | ▍ | #443 <a href="https://github.com/CHYou2Sef">&#64;CHYou2Sef</a> |
 | Hammamet | 5 | ▎ | #364 <a href="https://github.com/stoufa88">&#64;stoufa88</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,073 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,085 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

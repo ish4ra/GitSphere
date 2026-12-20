@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 567</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 570</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/michaltakac"><img src="https://avatars.githubusercontent.com/u/6513576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaltakac"><b>Michal Takac</b></a><br><sub>&#64;michaltakac</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">223</td>
-<td><sub>Košice, Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/TheMorc"><img src="https://avatars.githubusercontent.com/u/13377926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheMorc"><b>Richard Gráčik</b></a><br><sub>&#64;TheMorc</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">88</td>
 <td><sub>Biskupová, Topolčany, SLOVENSKÓÓ!</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/michaltakac"><img src="https://avatars.githubusercontent.com/u/6513576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaltakac"><b>Michal Takac</b></a><br><sub>&#64;michaltakac</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">223</td>
+<td><sub>Košice, Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -757,9 +757,9 @@
 | 123 | [Ivan Dlugos](https://github.com/vaind) <sub>&#64;vaind</sub> | **67** | 93 | <sub>Bratislava, Slovakia</sub> |
 | 124 | [Rastislav Vysoky](https://github.com/recrof) <sub>&#64;recrof</sub> | **67** | 41 | <sub>Bratislava, Slovakia</sub> |
 | 125 | [Stanislav](https://github.com/sv222) <sub>&#64;sv222</sub> | **65** | 0 | <sub>Bratislava</sub> |
-| 126 | [Robert Starsi](https://github.com/klevo) <sub>&#64;klevo</sub> | **64** | 46 | <sub>Slovakia</sub> |
-| 127 | [Ivan Mincik](https://github.com/imincik) <sub>&#64;imincik</sub> | **63** | 110 | <sub>Slovakia</sub> |
-| 128 | [Michal Chovanec](https://github.com/michalnand) <sub>&#64;michalnand</sub> | **63** | 99 | <sub>Slovakia</sub> |
+| 126 | [Ivan Mincik](https://github.com/imincik) <sub>&#64;imincik</sub> | **63** | 110 | <sub>Slovakia</sub> |
+| 127 | [Michal Chovanec](https://github.com/michalnand) <sub>&#64;michalnand</sub> | **63** | 99 | <sub>Slovakia</sub> |
+| 128 | [Robert Starsi](https://github.com/klevo) <sub>&#64;klevo</sub> | **63** | 46 | <sub>Slovakia</sub> |
 | 129 | [Peter Kaššák](https://github.com/cache-sk) <sub>&#64;cache-sk</sub> | **63** | 34 | <sub>Slovakia</sub> |
 | 130 | [Filip Papranec](https://github.com/filippofilip95) <sub>&#64;filippofilip95</sub> | **63** | 29 | <sub>Slovakia</sub> |
 | 131 | [Juraj Borza](https://github.com/jborza) <sub>&#64;jborza</sub> | **62** | 195 | <sub>Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,958 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,979 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

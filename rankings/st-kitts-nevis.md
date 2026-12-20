@@ -297,7 +297,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/shopxlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shopxlabs/shopxcommunity"><b>shopxlabs/shopxcommunity</b></a></td>
+<td><img src="https://github.com/shopxlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shopxlabs/shopxcommunity"><b>shopxlabs/shopxcommunity</b></a> <sub>archived</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td>—</td>
@@ -437,7 +437,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/shopxlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shopxlabs/SHOPX_TCPeNFT_depricated"><b>shopxlabs/SHOPX&#95;TCPeNFT&#95;depricated</b></a><br><sub>Ethereum contracts for Spl.yt Core Protocol</sub></td>
+<td><img src="https://github.com/shopxlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shopxlabs/SHOPX_TCPeNFT_depricated"><b>shopxlabs/SHOPX&#95;TCPeNFT&#95;depricated</b></a> <sub>archived</sub><br><sub>Ethereum contracts for Spl.yt Core Protocol</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 572</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -584,24 +584,24 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">23</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/Bryan-Herrera-DEV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bryan-Herrera-DEV/Python-Mp3Mp4-Downloader"><b>Bryan-Herrera-DEV/Python-Mp3Mp4-Downloader</b></a><br><sub>Music and video downloader, Made with love by Bryan Herrera</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/baguilar6174.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baguilar6174/node-template-server"><b>baguilar6174/node-template-server</b></a><br><sub>Boilerplate Node projects with Express, Typescript and Clean Architecture</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">22</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">84</td>

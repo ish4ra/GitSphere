@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/AguelDawma"><img src="https://avatars.githubusercontent.com/u/103673250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AguelDawma"><b>Thapelo Sekhonyana</b></a><br><sub>&#64;AguelDawma · 1 followers</sub></td>
+<td><a href="https://github.com/AguelDawma"><img src="https://avatars.githubusercontent.com/u/103673250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AguelDawma"><b>Thapelo Sekhonyana</b></a><br><sub>&#64;AguelDawma · 2 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">69</td>
 <td align="right">10</td>

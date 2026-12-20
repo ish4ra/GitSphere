@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 510</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/Dockershelf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dockershelf/dockershelf"><b>Dockershelf/dockershelf</b></a><br><sub>A repository containing useful, lightweight and reliable dockerfiles.</sub></td>
-<td align="right"><b>98</b></td>
+<td align="right"><b>99</b></td>
 <td align="right">13</td>
 <td>Shell</td>
 </tr>
@@ -740,7 +740,7 @@
 | JavaScript | 7 | ████ | 993 | #19 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
 | C++ | 7 | ████ | 821 | #25 <a href="https://github.com/NodeppOfficial/nodepp">NodeppOfficial/nodepp</a> |
 | C | 5 | ██▉ | 1.5k | #7 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
-| Shell | 5 | ██▉ | 547 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
+| Shell | 5 | ██▉ | 548 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
 | Java | 5 | ██▉ | 480 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
 | Vue | 4 | ██▎ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
 | CSS | 4 | ██▎ | 875 | #12 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |

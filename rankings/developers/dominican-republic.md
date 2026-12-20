@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 570</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 575</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,23 +402,23 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/eduarprog"><img src="https://avatars.githubusercontent.com/u/102840664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eduarprog"><b>Eduardo Sanchez Baez</b></a><br><sub>&#64;eduarprog</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">12</td>
-<td><sub>Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/josuegrullon"><img src="https://avatars.githubusercontent.com/u/11460967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josuegrullon"><b>Josue Grullon</b></a><br><sub>&#64;josuegrullon</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">67</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/GlitchyPSIX"><img src="https://avatars.githubusercontent.com/u/11571952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GlitchyPSIX"><b>GlitchyPSI</b></a><br><sub>&#64;GlitchyPSIX</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">37</td>
+<td><sub>Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/eduarprog"><img src="https://avatars.githubusercontent.com/u/102840664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eduarprog"><b>Eduardo Sanchez Baez</b></a><br><sub>&#64;eduarprog</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">12</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>

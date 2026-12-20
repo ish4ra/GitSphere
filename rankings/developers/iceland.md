@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 518</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 521</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -354,30 +354,30 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/omg-xtao"><img src="https://avatars.githubusercontent.com/u/100690902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omg-xtao"><b>omg-xtao</b></a><br><sub>&#64;omg-xtao</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">77</td>
 <td><sub>Island</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/LooIsSleeping"><img src="https://avatars.githubusercontent.com/u/261083356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LooIsSleeping"><b>Half Asleep Loo</b></a><br><sub>&#64;LooIsSleeping</sub></td>
-<td align="right"><b>179</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">1</td>
 <td><sub>Bakery, Library, Island, literally anywhere els…</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/CL0UDVEIL"><img src="https://avatars.githubusercontent.com/u/122629336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CL0UDVEIL"><b>. Pip ︵︵︵ 🩸</b></a><br><sub>&#64;CL0UDVEIL</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">1</td>
+<td><sub>𐐩 : Usually Island , docks , md area</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/gaiabulous"><img src="https://avatars.githubusercontent.com/u/188392206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaiabulous"><b>˚⟡🔮 ◞ gaia / elly / earth</b></a><br><sub>&#64;gaiabulous</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">0</td>
 <td><sub>📍﹒ you will usually see me in the solarballs a…</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/CL0UDVEIL"><img src="https://avatars.githubusercontent.com/u/122629336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CL0UDVEIL"><b>. Pip ︵︵︵ 🩸</b></a><br><sub>&#64;CL0UDVEIL</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">1</td>
-<td><sub>𐐩 : Usually Island , docks , md area</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -851,12 +851,12 @@
 | 217 | [AShujiao](https://github.com/AShujiao) <sub>&#64;AShujiao</sub> | **46** | 20 | <sub>China Ice Fire Island</sub> |
 | 218 | [Alex Couper](https://github.com/alexcouper) <sub>&#64;alexcouper</sub> | **45** | 65 | <sub>Reykjavik, Iceland</sub> |
 | 219 | [Madeleine](https://github.com/madeleine-patience) <sub>&#64;madeleine-patience</sub> | **45** | 27 | <sub>Vancouver Island</sub> |
-| 220 | [Paul G](https://github.com/disegnovitruviano) <sub>&#64;disegnovitruviano</sub> | **44** | 152 | <sub>yoshi&#39;s island</sub> |
-| 221 | [Skúli Arnlaugsson](https://github.com/arnlaugsson) <sub>&#64;arnlaugsson</sub> | **44** | 68 | <sub>Reykjavík, Iceland</sub> |
-| 222 | [atagen](https://github.com/atagen) <sub>&#64;atagen</sub> | **44** | 46 | <sub>Bunker Island</sub> |
-| 223 | [Kasem Shibli](https://github.com/kasem545) <sub>&#64;kasem545</sub> | **44** | 44 | <sub>Null Island</sub> |
-| 224 | [Hlynur Óskar Guðmundsson](https://github.com/Glitch-is) <sub>&#64;Glitch-is</sub> | **44** | 29 | <sub>Iceland</sub> |
-| 225 | [Racoon](https://github.com/veroxsity) <sub>&#64;veroxsity</sub> | **44** | 15 | <sub>The United Kingdom of Great Bri…</sub> |
+| 220 | [Racoon](https://github.com/veroxsity) <sub>&#64;veroxsity</sub> | **45** | 15 | <sub>The United Kingdom of Great Bri…</sub> |
+| 221 | [Paul G](https://github.com/disegnovitruviano) <sub>&#64;disegnovitruviano</sub> | **44** | 152 | <sub>yoshi&#39;s island</sub> |
+| 222 | [Skúli Arnlaugsson](https://github.com/arnlaugsson) <sub>&#64;arnlaugsson</sub> | **44** | 68 | <sub>Reykjavík, Iceland</sub> |
+| 223 | [atagen](https://github.com/atagen) <sub>&#64;atagen</sub> | **44** | 46 | <sub>Bunker Island</sub> |
+| 224 | [Kasem Shibli](https://github.com/kasem545) <sub>&#64;kasem545</sub> | **44** | 44 | <sub>Null Island</sub> |
+| 225 | [Hlynur Óskar Guðmundsson](https://github.com/Glitch-is) <sub>&#64;Glitch-is</sub> | **44** | 29 | <sub>Iceland</sub> |
 | 226 | [Joshua Escala](https://github.com/calajosh) <sub>&#64;calajosh</sub> | **44** | 9 | <sub>Bantayan Island</sub> |
 | 227 | [kai ☁️](https://github.com/kaisckr) <sub>&#64;kaisckr</sub> | **44** | 1 | <sub>♡ ︶ docks, genshin/dangan area,…</sub> |
 | 228 | [🎀 Kyu / Kiwi . 𖹭 .ᐟ ᶻzZ](https://github.com/Kyuwri) <sub>&#64;Kyuwri</sub> | **44** | 1 | <sub>Mainly in safe server, Glitch P…</sub> |

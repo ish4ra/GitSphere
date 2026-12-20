@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 573</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 574</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,16 +542,16 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/milostosic"><img src="https://avatars.githubusercontent.com/u/1654399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milostosic"><b>Милош Тошић</b></a><br><sub>&#64;milostosic</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">6</td>
-<td><sub>Belgrade, Serbia</sub></td>
+<td><a href="https://github.com/kirilinsky"><img src="https://avatars.githubusercontent.com/u/37263320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirilinsky"><b>Kir</b></a><br><sub>&#64;kirilinsky</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">63</td>
+<td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/nbursa"><img src="https://avatars.githubusercontent.com/u/14315378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbursa"><b>Nenad Bursać</b></a><br><sub>&#64;nbursa</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">72</td>
+<td><a href="https://github.com/milostosic"><img src="https://avatars.githubusercontent.com/u/1654399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milostosic"><b>Милош Тошић</b></a><br><sub>&#64;milostosic</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">6</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
@@ -564,37 +564,37 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/nikolalsvk"><img src="https://avatars.githubusercontent.com/u/3028124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikolalsvk"><b>Nikola Đuza</b></a><br><sub>&#64;nikolalsvk</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">117</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/nbursa"><img src="https://avatars.githubusercontent.com/u/14315378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbursa"><b>Nenad Bursać</b></a><br><sub>&#64;nbursa</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">72</td>
+<td><sub>Belgrade, Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/kutovoys"><img src="https://avatars.githubusercontent.com/u/10119698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kutovoys"><b>Sergey Kutovoy</b></a><br><sub>&#64;kutovoys</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">32</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
-<td><a href="https://github.com/MaxGekk"><img src="https://avatars.githubusercontent.com/u/1580697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaxGekk"><b>Maxim Gekk</b></a><br><sub>&#64;MaxGekk</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">22</td>
-<td><sub>Belgrade, Serbia</sub></td>
-</tr>
-<tr>
 <td align="right">81</td>
 <td><a href="https://github.com/zlatnaspirala"><img src="https://avatars.githubusercontent.com/u/3426783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zlatnaspirala"><b>Nikola</b></a><br><sub>&#64;zlatnaspirala</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">82</td>
 <td><sub>Serbia , Nis</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/kirilinsky"><img src="https://avatars.githubusercontent.com/u/37263320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirilinsky"><b>Kir</b></a><br><sub>&#64;kirilinsky</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">63</td>
-<td><sub>Serbia</sub></td>
+<td><a href="https://github.com/MaxGekk"><img src="https://avatars.githubusercontent.com/u/1580697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaxGekk"><b>Maxim Gekk</b></a><br><sub>&#64;MaxGekk</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">22</td>
+<td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,114 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,160 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

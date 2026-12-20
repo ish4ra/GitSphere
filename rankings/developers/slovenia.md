@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 565</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 567</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/proteansec"><img src="https://avatars.githubusercontent.com/u/1753498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/proteansec"><b>Protean Security</b></a><br><sub>&#64;proteansec</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">39</td>
-<td><sub>Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/tomaztk"><img src="https://avatars.githubusercontent.com/u/16327468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomaztk"><b>Tomaz Kastrun</b></a><br><sub>&#64;tomaztk</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">124</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/proteansec"><img src="https://avatars.githubusercontent.com/u/1753498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/proteansec"><b>Protean Security</b></a><br><sub>&#64;proteansec</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">39</td>
+<td><sub>Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -976,7 +976,7 @@
 | 334 | [Tim Rekelj](https://github.com/timrekelj) <sub>&#64;timrekelj</sub> | **23** | 36 | <sub>Slovenia</sub> |
 | 335 | [Luka Penger](https://github.com/luka1995) <sub>&#64;luka1995</sub> | **23** | 33 | <sub>Slovenia</sub> |
 | 336 | [Marko Samastur](https://github.com/samastur) <sub>&#64;samastur</sub> | **23** | 30 | <sub>Slovenia</sub> |
-| 337 | [Matej Pevec](https://github.com/MysteriousWolf) <sub>&#64;MysteriousWolf</sub> | **23** | 26 | <sub>Slovenia</sub> |
+| 337 | [Matej Pevec](https://github.com/MysteriousWolf) <sub>&#64;MysteriousWolf</sub> | **23** | 27 | <sub>Slovenia</sub> |
 | 338 | [mxtejj](https://github.com/mxtejj) <sub>&#64;mxtejj</sub> | **23** | 24 | <sub>slovenia</sub> |
 | 339 | [Žiga Kralj](https://github.com/gigibu5) <sub>&#64;gigibu5</sub> | **23** | 21 | <sub>Slovenia</sub> |
 | 340 | [Gregor Kovač](https://github.com/gregorkovac) <sub>&#64;gregorkovac</sub> | **23** | 21 | <sub>Slovenia</sub> |
@@ -1014,7 +1014,7 @@
 | 372 | [Demjan](https://github.com/VesterDe) <sub>&#64;VesterDe</sub> | **21** | 32 | <sub>Slovenia</sub> |
 | 373 | [Vid Drobnič](https://github.com/viddrobnic) <sub>&#64;viddrobnic</sub> | **21** | 29 | <sub>Slovenia</sub> |
 | 374 | [Luka Prebil Grintal](https://github.com/LukaPrebil) <sub>&#64;LukaPrebil</sub> | **21** | 28 | <sub>Slovenia</sub> |
-| 375 | [Marko Zajc](https://github.com/markozajc) <sub>&#64;markozajc</sub> | **21** | 26 | <sub>Slovenia</sub> |
+| 375 | [Marko Zajc](https://github.com/markozajc) <sub>&#64;markozajc</sub> | **21** | 27 | <sub>Slovenia</sub> |
 | 376 | [Matej Drame](https://github.com/matejd) <sub>&#64;matejd</sub> | **21** | 26 | <sub>Slovenia</sub> |
 | 377 | [urluur](https://github.com/urluur) <sub>&#64;urluur</sub> | **21** | 23 | <sub>Slovenia</sub> |
 | 378 | [Matej Svajger](https://github.com/matejsvajger) <sub>&#64;matejsvajger</sub> | **21** | 21 | <sub>Slovenia</sub> |

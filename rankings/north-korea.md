@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/dddqmmx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dddqmmx/arirang"><b>dddqmmx/arirang</b></a><br><sub>An Xposed module focused on privacy protection, restricting unnecessary access to sensitive device data and minimizing…</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/The-Red-Serpent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The-Red-Serpent/Red-Teaming"><b>The-Red-Serpent/Red-Teaming</b></a><br><sub>Personal Notes :)</sub></td>
-<td align="right"><b>17</b></td>
+<td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td>Shell</td>
 </tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/xiaov2bclient"><b>sunyuchentrx/xiaov2bclient</b></a><br><sub>xiaov2b 配套的客户端源码碎片</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">24</td>
+<td align="right">23</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -743,7 +743,7 @@
 | TypeScript | 3 | ▉ | 85 | #18 <a href="https://github.com/lijiaxing1997/AIPPT">lijiaxing1997/AIPPT</a> |
 | Objective-C | 2 | ▋ | 376 | #5 <a href="https://github.com/wubianxiaoxian/PureCamera-Demo">wubianxiaoxian/PureCamera-Demo</a> |
 | C++ | 2 | ▋ | 97 | #12 <a href="https://github.com/94q/valorant-internal">94q/valorant-internal</a> |
-| Shell | 2 | ▋ | 32 | #30 <a href="https://github.com/The-Red-Serpent/Red-Teaming">The-Red-Serpent/Red-Teaming</a> |
+| Shell | 2 | ▋ | 33 | #30 <a href="https://github.com/The-Red-Serpent/Red-Teaming">The-Red-Serpent/Red-Teaming</a> |
 | HTML | 2 | ▋ | 10 | #46 <a href="https://github.com/brendan-lee/SMT">brendan-lee/SMT</a> |
 | Batchfile | 2 | ▋ | 9 | #42 <a href="https://github.com/SleekZ/Fortnite-EAC-Forcer">SleekZ/Fortnite-EAC-Forcer</a> |
 | PHP | 1 | ▎ | 157 | #10 <a href="https://github.com/EwingYangs/weixin-order">EwingYangs/weixin-order</a> |

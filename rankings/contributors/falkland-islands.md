@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/trrt54999"><img src="https://avatars.githubusercontent.com/u/144596981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trrt54999"><b>trrt54999</b></a><br><sub>&#64;trrt54999 · 7 followers</sub></td>
+<td><a href="https://github.com/trrt54999"><img src="https://avatars.githubusercontent.com/u/144596981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trrt54999"><b>trrt54999</b></a><br><sub>&#64;trrt54999 · 6 followers</sub></td>
 <td align="right"><b>337</b></td>
 <td align="right">269</td>
 <td align="right">35</td>

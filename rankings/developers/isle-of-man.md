@@ -304,24 +304,24 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Cam-Wheeler"><img src="https://avatars.githubusercontent.com/u/98394754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cam-Wheeler"><b>Cam Wheeler</b></a><br><sub>&#64;Cam-Wheeler</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">18</td>
-<td><sub>Edinburgh and Isle of Man</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/ManxStef"><img src="https://avatars.githubusercontent.com/u/116098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManxStef"><b>Stef Pause</b></a><br><sub>&#64;ManxStef</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/lily-silva"><img src="https://avatars.githubusercontent.com/u/38285251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lily-silva"><b>Lily Silva</b></a><br><sub>&#64;lily-silva</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">20</td>
 <td><sub>Isle of Man</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/Cam-Wheeler"><img src="https://avatars.githubusercontent.com/u/98394754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cam-Wheeler"><b>Cam Wheeler</b></a><br><sub>&#64;Cam-Wheeler</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">18</td>
+<td><sub>Edinburgh and Isle of Man</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;393 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;393 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LC.json">JSON</a>
 
 </div>
 
@@ -251,7 +251,7 @@
 <td><img src="https://github.com/ec-intl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ec-intl/dotfiles"><b>ec-intl/dotfiles</b></a><br><sub>For configuration dotfiles</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
-<td>Shell</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -728,28 +728,27 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by Python (19 repositories)</summary>
+<summary><b>22 languages</b> — led by Python (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 19 | ████████ | 45 | #14 <a href="https://github.com/uqleiguo/NN-DBIM">uqleiguo/NN-DBIM</a> |
-| No language detected | 16 | ██████▊ | 33 | #6 <a href="https://github.com/peakshift/awesome-ldk">peakshift/awesome-ldk</a> |
-| TypeScript | 11 | ████▋ | 103 | #1 <a href="https://github.com/peakshift/bitcoin-ux">peakshift/bitcoin-ux</a> |
-| JavaScript | 11 | ████▋ | 59 | #2 <a href="https://github.com/destinydriven/cakephp-highcharts">destinydriven/cakephp-highcharts</a> |
-| PHP | 9 | ███▊ | 44 | #5 <a href="https://github.com/UVLabs/wordpress-plugin-boilerplate">UVLabs/wordpress-plugin-boilerplate</a> |
-| HTML | 7 | ███ | 12 | #20 <a href="https://github.com/peakshift/bed.money">peakshift/bed.money</a> |
+| Python | 20 | ████████ | 48 | #14 <a href="https://github.com/uqleiguo/NN-DBIM">uqleiguo/NN-DBIM</a> |
+| No language detected | 16 | ██████▍ | 33 | #6 <a href="https://github.com/peakshift/awesome-ldk">peakshift/awesome-ldk</a> |
+| TypeScript | 11 | ████▍ | 103 | #1 <a href="https://github.com/peakshift/bitcoin-ux">peakshift/bitcoin-ux</a> |
+| JavaScript | 11 | ████▍ | 59 | #2 <a href="https://github.com/destinydriven/cakephp-highcharts">destinydriven/cakephp-highcharts</a> |
+| PHP | 9 | ███▋ | 44 | #5 <a href="https://github.com/UVLabs/wordpress-plugin-boilerplate">UVLabs/wordpress-plugin-boilerplate</a> |
+| HTML | 7 | ██▊ | 12 | #20 <a href="https://github.com/peakshift/bed.money">peakshift/bed.money</a> |
 | Jupyter Notebook | 4 | █▋ | 25 | #4 <a href="https://github.com/SiyuLiu0329/python-3d-image-augmentation">SiyuLiu0329/python-3d-image-augmentation</a> |
 | C | 3 | █▎ | 18 | #12 <a href="https://github.com/bythos14/SceShaccCgExt">bythos14/SceShaccCgExt</a> |
 | Java | 3 | █▎ | 3 | #56 <a href="https://github.com/Calixte-Williams/SALCC_Events">Calixte-Williams/SALCC&#95;Events</a> |
-| R | 2 | ▉ | 10 | #11 <a href="https://github.com/OB-lab/James_et_al._2021-MBE">OB-lab/James&#95;et&#95;al.&#95;2021-MBE</a> |
-| C++ | 2 | ▉ | 2 | #88 <a href="https://github.com/Pendu1699/itch-orderbook">Pendu1699/itch-orderbook</a> |
-| PowerShell | 2 | ▉ | 2 | #75 <a href="https://github.com/EdselEdward/active-directory-iam-lab">EdselEdward/active-directory-iam-lab</a> |
+| R | 2 | ▊ | 10 | #11 <a href="https://github.com/OB-lab/James_et_al._2021-MBE">OB-lab/James&#95;et&#95;al.&#95;2021-MBE</a> |
+| C++ | 2 | ▊ | 2 | #88 <a href="https://github.com/Pendu1699/itch-orderbook">Pendu1699/itch-orderbook</a> |
+| PowerShell | 2 | ▊ | 2 | #75 <a href="https://github.com/EdselEdward/active-directory-iam-lab">EdselEdward/active-directory-iam-lab</a> |
 | SCSS | 1 | ▍ | 10 | #9 <a href="https://github.com/peakshift/bolt.fun">peakshift/bolt.fun</a> |
 | Gherkin | 1 | ▍ | 4 | #22 <a href="https://github.com/peakshift/peakshift-contracts">peakshift/peakshift-contracts</a> |
 | MATLAB | 1 | ▍ | 4 | #24 <a href="https://github.com/uqleiguo/Rotation-of-MR-images">uqleiguo/Rotation-of-MR-images</a> |
 | Pascal | 1 | ▍ | 3 | #26 <a href="https://github.com/DavidPacio/TARI-PriorArt">DavidPacio/TARI-PriorArt</a> |
 | Rust | 1 | ▍ | 3 | #35 <a href="https://github.com/n0dal/inkroot">n0dal/inkroot</a> |
-| Shell | 1 | ▍ | 3 | #33 <a href="https://github.com/ec-intl/dotfiles">ec-intl/dotfiles</a> |
 | Swift | 1 | ▍ | 3 | #30 <a href="https://github.com/SiyuLiu0329/CoreData_Training_brian_voong">SiyuLiu0329/CoreData&#95;Training&#95;brian&#95;voo…</a> |
 | CSS | 1 | ▍ | 2 | #47 <a href="https://github.com/Ojasva77/MicoudSec">Ojasva77/MicoudSec</a> |
 | Julia | 1 | ▍ | 2 | #45 <a href="https://github.com/ec-intl/PTColors.jl">ec-intl/PTColors.jl</a> |

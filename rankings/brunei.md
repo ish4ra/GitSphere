@@ -360,59 +360,59 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/PenguinMiaou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PenguinMiaou/claude-channel-whatsapp"><b>PenguinMiaou/claude-channel-whatsapp</b></a><br><sub>WhatsApp channel plugin for Claude Code — bridge WhatsApp messages to Claude via MCP</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/Anak-IT-Brunei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anak-IT-Brunei/jari2ku"><b>Anak-IT-Brunei/jari2ku</b></a><br><sub>Jari-Jari Ku app.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/anwari-fikri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anwari-fikri/linktree-clone"><b>anwari-fikri/linktree-clone</b></a><br><sub>Linktree clone using NextJS and Supabase</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/BenitzCoding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenitzCoding/Safe-Eval"><b>BenitzCoding/Safe-Eval</b></a><br><sub>The code for safe code evaluation on discord bots. This might have a few bugs, so, as a community we should report and…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/hazimyussof.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hazimyussof/bruventure"><b>hazimyussof/bruventure</b></a><br><sub>Bruventure is an android application which is aimed for hikers in Brunei to find places and locations for hiking.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/kuroza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kuroza/EHR-Besu"><b>kuroza/EHR-Besu</b></a><br><sub>Blockchain-enabled Secure and Efficient Electronic Health Record Management System Using Hyperledger Besu, NuCypher, an…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/lordsayur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordsayur/waktu-sembahyang-brunei-vue"><b>lordsayur/waktu-sembahyang-brunei-vue</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/MirzaMukri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MirzaMukri/PlayerSocials"><b>MirzaMukri/PlayerSocials</b></a><br><sub>Minecraft Plugins: Player socials w/levels, rewards system and more....</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><img src="https://github.com/PenguinMiaou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PenguinMiaou/claude-channel-whatsapp"><b>PenguinMiaou/claude-channel-whatsapp</b></a><br><sub>WhatsApp channel plugin for Claude Code — bridge WhatsApp messages to Claude via MCP</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/PenguinMiaou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PenguinMiaou/awesome-claude-code-plugins"><b>PenguinMiaou/awesome-claude-code-plugins</b></a><br><sub>A curated, categorized directory of Claude Code plugins — with one-line install commands and community ratings.</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td>—</td>
 </tr>
 <tr>
@@ -743,13 +743,13 @@
 | Java | 3 | █▎ | 5 | #47 <a href="https://github.com/thewheat/Intercom-Test-App-for-Android">thewheat/Intercom-Test-App-for-Android</a> |
 | Jupyter Notebook | 2 | ▉ | 43 | #5 <a href="https://github.com/Qoyyuum/Forex-MT5-Bot">Qoyyuum/Forex-MT5-Bot</a> |
 | Lua | 2 | ▉ | 5 | #34 <a href="https://github.com/amirulmenjeni/dotfiles">amirulmenjeni/dotfiles</a> |
-| Vue | 2 | ▉ | 3 | #54 <a href="https://github.com/lordsayur/waktu-sembahyang-brunei-vue">lordsayur/waktu-sembahyang-brunei-vue</a> |
+| Vue | 2 | ▉ | 3 | #55 <a href="https://github.com/lordsayur/waktu-sembahyang-brunei-vue">lordsayur/waktu-sembahyang-brunei-vue</a> |
 | Dockerfile | 1 | ▍ | 36 | #6 <a href="https://github.com/Qoyyuum/quasar-devops">Qoyyuum/quasar-devops</a> |
 | C | 1 | ▍ | 9 | #14 <a href="https://github.com/Wollabebes/ST7789-Display-Pico-RP2040">Wollabebes/ST7789-Display-Pico-RP2040</a> |
 | MATLAB | 1 | ▍ | 6 | #20 <a href="https://github.com/nz-is/radar-target-generation-and-detection">nz-is/radar-target-generation-and-detec…</a> |
 | R | 1 | ▍ | 5 | #26 <a href="https://github.com/Bruneiverse/bruneimap">Bruneiverse/bruneimap</a> |
 | Ruby | 1 | ▍ | 4 | #31 <a href="https://github.com/thewheat/intercom-out-of-office">thewheat/intercom-out-of-office</a> |
-| Kotlin | 1 | ▍ | 2 | #52 <a href="https://github.com/hazimyussof/bruventure">hazimyussof/bruventure</a> |
+| Kotlin | 1 | ▍ | 2 | #53 <a href="https://github.com/hazimyussof/bruventure">hazimyussof/bruventure</a> |
 | Rust | 1 | ▍ | 2 | #57 <a href="https://github.com/PenguinMiaou/Speech">PenguinMiaou/Speech</a> |
 
 </details>

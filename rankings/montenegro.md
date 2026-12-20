@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 440</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 441</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/itrcz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itrcz/calab"><b>itrcz/calab</b></a><br><sub>Open-source workspace for teams: chat, voice &amp; video calls, task boards, wiki, file drive, calendar and even emails — i…</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
@@ -640,17 +640,17 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/Ivamic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivamic/immich-steward"><b>Ivamic/immich-steward</b></a><br><sub>Self-hosted companion for Immich that finds where photos without GPS were taken. Suggestions from photos taken close in…</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/nacl-stream-js"><b>dchest/nacl-stream-js</b></a><br><sub>Streaming encryption based on TweetNaCl.js</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/Ivamic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivamic/immich-steward"><b>Ivamic/immich-steward</b></a><br><sub>Self-hosted companion for Immich that finds where photos without GPS were taken. Suggestions from photos taken close in…</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">91</td>

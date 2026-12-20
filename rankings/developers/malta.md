@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 465</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/ianharrigan"><img src="https://avatars.githubusercontent.com/u/3024242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianharrigan"><b>Ian Harrigan</b></a><br><sub>&#64;ianharrigan</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>125</b></td>
 <td align="right">54</td>
 <td><sub>Malta</sub></td>
 </tr>
@@ -332,16 +332,16 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/marian2js"><img src="https://avatars.githubusercontent.com/u/4909681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marian2js"><b>Mariano Pardo</b></a><br><sub>&#64;marian2js</sub></td>
+<td><a href="https://github.com/killroy42"><img src="https://avatars.githubusercontent.com/u/1201793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/killroy42"><b>Sven Neumann</b></a><br><sub>&#64;killroy42</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">50</td>
+<td align="right">29</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/killroy42"><img src="https://avatars.githubusercontent.com/u/1201793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/killroy42"><b>Sven Neumann</b></a><br><sub>&#64;killroy42</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">29</td>
+<td><a href="https://github.com/marian2js"><img src="https://avatars.githubusercontent.com/u/4909681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marian2js"><b>Mariano Pardo</b></a><br><sub>&#64;marian2js</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">50</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>

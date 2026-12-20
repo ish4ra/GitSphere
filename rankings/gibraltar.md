@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/prediction-market-agent"><b>gnosis/prediction-market-agent</b></a></td>
 <td align="right"><b>91</b></td>
-<td align="right">27</td>
+<td align="right">26</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

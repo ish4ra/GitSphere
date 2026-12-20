@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 373</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 155</sub> |
+| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 373</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 156</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>155</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JE.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–155
+### Ranks 101–156
 
 <details>
-<summary><b>Ranks 101–155</b></summary>
+<summary><b>Ranks 101–156</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -983,12 +983,13 @@
 | 147 | [Jonathan Gabriel Romero](https://github.com/yahoofinanceSPv1) <sub>&#64;yahoofinanceSPv1</sub> | **1** | 0 | 0 | 0 | 0 |
 | 148 | [Yann](https://github.com/EpicYann10) <sub>&#64;EpicYann10</sub> | **1** | 0 | 0 | 0 | 0 |
 | 149 | [Reed Rosenberg](https://github.com/spacecoffin) <sub>&#64;spacecoffin</sub> | **1** | 0 | 0 | 0 | 1 |
-| 150 | [niko-frameworks](https://github.com/niko-frameworks) <sub>&#64;niko-frameworks</sub> | **1** | 0 | 0 | 0 | 0 |
-| 151 | [Oliver](https://github.com/oliverbuterbaugh) <sub>&#64;oliverbuterbaugh</sub> | **1** | 0 | 0 | 0 | 0 |
-| 152 | [Roman A.](https://github.com/raa155) <sub>&#64;raa155</sub> | **1** | 0 | 0 | 0 | 0 |
-| 153 | [Michael Weitman](https://github.com/tortion) <sub>&#64;tortion</sub> | **1** | 0 | 0 | 0 | 1 |
-| 154 | [wally by golly!](https://github.com/wallybygolly) <sub>&#64;wallybygolly</sub> | **1** | 0 | 0 | 0 | 0 |
-| 155 | [Joshua Raslowksy](https://github.com/joshraslowsky) <sub>&#64;joshraslowsky</sub> | **1** | 0 | 1 | 0 | 0 |
+| 150 | [Jay Barnes](https://github.com/jaybarnes) <sub>&#64;jaybarnes</sub> | **1** | 0 | 0 | 0 | 1 |
+| 151 | [niko-frameworks](https://github.com/niko-frameworks) <sub>&#64;niko-frameworks</sub> | **1** | 0 | 0 | 0 | 0 |
+| 152 | [Oliver](https://github.com/oliverbuterbaugh) <sub>&#64;oliverbuterbaugh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 153 | [Roman A.](https://github.com/raa155) <sub>&#64;raa155</sub> | **1** | 0 | 0 | 0 | 0 |
+| 154 | [Michael Weitman](https://github.com/tortion) <sub>&#64;tortion</sub> | **1** | 0 | 0 | 0 | 1 |
+| 155 | [wally by golly!](https://github.com/wallybygolly) <sub>&#64;wallybygolly</sub> | **1** | 0 | 0 | 0 | 0 |
+| 156 | [Joshua Raslowksy](https://github.com/joshraslowsky) <sub>&#64;joshraslowsky</sub> | **1** | 0 | 1 | 0 | 0 |
 
 </details>
 
@@ -1052,7 +1053,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 364 of 373 discovered developers (9 awaiting measurement).
+- **Measured:** 368 of 373 discovered developers (5 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 17 in round 1.

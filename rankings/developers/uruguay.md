@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 509</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1411,7 +1411,7 @@
 | 753 | [Maximo Piva](https://github.com/maxpiva) <sub>&#64;maxpiva</sub> | **13** | 39 | <sub>Montevideo, Uruguay</sub> |
 | 754 | [Roniel Lopez](https://github.com/roniel-rhack) <sub>&#64;roniel-rhack</sub> | **13** | 35 | <sub>Montevideo, Uruguay</sub> |
 | 755 | [Santiago Doldán](https://github.com/santiagodoldan) <sub>&#64;santiagodoldan</sub> | **13** | 35 | <sub>Montevideo, Uruguay</sub> |
-| 756 | [Alejandro Lopez Osornio](https://github.com/alopezo) <sub>&#64;alopezo</sub> | **13** | 33 | <sub>Montevideo, Uruguay</sub> |
+| 756 | [Alejandro Lopez Osornio](https://github.com/alopezo) <sub>&#64;alopezo</sub> | **13** | 34 | <sub>Montevideo, Uruguay</sub> |
 | 757 | [CubanJaco](https://github.com/CubanJaco) <sub>&#64;CubanJaco</sub> | **13** | 33 | <sub>Uruguay</sub> |
 | 758 | [Kevin Expósito](https://github.com/kexposito) <sub>&#64;kexposito</sub> | **13** | 33 | <sub>Montevideo, Uruguay</sub> |
 | 759 | [Alejandro Aliaga](https://github.com/aledev) <sub>&#64;aledev</sub> | **13** | 29 | <sub>Montevideo, Uruguay</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,034 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,044 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

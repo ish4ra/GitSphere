@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 459</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 461</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/EVOLCORE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EVOLCORE/FalconEye-FPV"><b>EVOLCORE/FalconEye-FPV</b></a><br><sub>Autonomous AI FPV Drone System: Edge AI vision (YOLO11/TensorRT), visual tracking &amp; collision intercept, multi-drone ai…</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/henryruhs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henryruhs/handpick"><b>henryruhs/handpick</b></a><br><sub>Handpick conditional dependencies like a boss</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/EVOLCORE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EVOLCORE/FalconEye-FPV"><b>EVOLCORE/FalconEye-FPV</b></a><br><sub>Autonomous AI FPV Drone System: Edge AI vision (YOLO11/TensorRT), visual tracking &amp; collision intercept, multi-drone ai…</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -584,24 +584,24 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/0x96f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x96f/justty"><b>0x96f/justty</b></a><br><sub>A simple native macOS terminal built with Swift and libghostty</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">1</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/saskodh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saskodh/framework"><b>saskodh/framework</b></a><br><sub>Lightweight web framework for NodeJS inspired by Spring framework</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/gocemitevski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gocemitevski/bushava-azbuka"><b>gocemitevski/bushava-azbuka</b></a><br><sub>Дигитализирана верзија на книгата „Бушава азбука“ на Горан Стефановски и Душан Петричиќ</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">3</td>
 <td>SCSS</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/0x96f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x96f/justty"><b>0x96f/justty</b></a><br><sub>A simple native macOS terminal built with Swift and libghostty</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">1</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -753,7 +753,7 @@
 | Makefile | 1 | ▋ | 60 | #48 <a href="https://github.com/gdamjan/secure-boot">gdamjan/secure-boot</a> |
 | Lua | 1 | ▋ | 43 | #60 <a href="https://github.com/gerazov/ollama-chat.nvim">gerazov/ollama-chat.nvim</a> |
 | Astro | 1 | ▋ | 36 | #71 <a href="https://github.com/DBozhinovski/astro-theme-ltree">DBozhinovski/astro-theme-ltree</a> |
-| SCSS | 1 | ▋ | 26 | #82 <a href="https://github.com/gocemitevski/bushava-azbuka">gocemitevski/bushava-azbuka</a> |
+| SCSS | 1 | ▋ | 26 | #83 <a href="https://github.com/gocemitevski/bushava-azbuka">gocemitevski/bushava-azbuka</a> |
 | Haskell | 1 | ▋ | 25 | #89 <a href="https://github.com/Risto-Stevcev/haskell-church-encodings">Risto-Stevcev/haskell-church-encodings</a> |
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 501</sub></a> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -38,24 +38,24 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/Heathclifffs"><img src="https://avatars.githubusercontent.com/u/105719415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heathclifffs"><b>Yipene Harold BASSOLE</b></a><br><sub>&#64;Heathclifffs</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">25</td>
+<td><sub>BURKINA FASO</sub></td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/amirrezahaqi"><img src="https://avatars.githubusercontent.com/u/88787993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirrezahaqi"><b>amirrezahaqi</b></a><br><sub>&#64;amirrezahaqi</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">15</td>
 <td><sub>Guilan Province</sub></td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/ammarsalahi"><img src="https://avatars.githubusercontent.com/u/24721813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ammarsalahi"><b>Ammar Salahi</b></a><br><sub>&#64;ammarsalahi</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">35</td>
 <td><sub>Guilan</sub></td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/Heathclifffs"><img src="https://avatars.githubusercontent.com/u/105719415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heathclifffs"><b>Yipene Harold BASSOLE</b></a><br><sub>&#64;Heathclifffs</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">25</td>
-<td><sub>BURKINA FASO</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/bsrodrigue"><img src="https://avatars.githubusercontent.com/u/50233108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsrodrigue"><b>Badini Rachid Rodrigue</b></a><br><sub>&#64;bsrodrigue</sub></td>
 <td align="right"><b>96</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><sub>Burkina Faso - Ouagadougou</sub></td>
 </tr>
 <tr>
@@ -164,38 +164,38 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/MannoBak"><img src="https://avatars.githubusercontent.com/u/142823204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MannoBak"><b>Hermann Bakouan</b></a><br><sub>&#64;MannoBak</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">17</td>
+<td><sub>Ouagadougou,BURKINA FASO</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/PANK4SS"><img src="https://avatars.githubusercontent.com/u/187225425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PANK4SS"><b>Pankassi Jean-Louis Rayane BICABA</b></a><br><sub>&#64;PANK4SS</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">9</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/sokevinjonas"><img src="https://avatars.githubusercontent.com/u/142751744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokevinjonas"><b>SO Kevin Jonas Gningnabe</b></a><br><sub>&#64;sokevinjonas</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">97</td>
 <td><sub>BURKINA FASO</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/ArielShadrac"><img src="https://avatars.githubusercontent.com/u/155587622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielShadrac"><b>Ouedraogo Fildouindé Ariel Shadrac</b></a><br><sub>&#64;ArielShadrac</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">78</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/NICE-DEV226"><img src="https://avatars.githubusercontent.com/u/218308544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NICE-DEV226"><b>Azaël Wend-panga SAWADOGO</b></a><br><sub>&#64;NICE-DEV226</sub></td>
-<td align="right"><b>38</b></td>
+<td align="right"><b>39</b></td>
 <td align="right">61</td>
 <td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/MannoBak"><img src="https://avatars.githubusercontent.com/u/142823204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MannoBak"><b>Hermann Bakouan</b></a><br><sub>&#64;MannoBak</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">16</td>
-<td><sub>Ouagadougou,BURKINA FASO</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>

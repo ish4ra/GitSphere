@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 616</sub></a> |
+| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mouredev"><img src="https://avatars.githubusercontent.com/u/17043402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouredev"><b>Brais Moure</b></a><br><sub>&#64;mouredev</sub></td>
-<td align="right"><b>38,329</b></td>
+<td align="right"><b>38,333</b></td>
 <td align="right">53</td>
 <td><sub>Building software with ♥ from Galicia (Spain) t…</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/antoniosarosi"><img src="https://avatars.githubusercontent.com/u/54243067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoniosarosi"><b>Antonio Sarosi</b></a><br><sub>&#64;antoniosarosi</sub></td>
-<td align="right"><b>3,384</b></td>
+<td align="right"><b>3,383</b></td>
 <td align="right">45</td>
 <td><sub>Spain</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Kikobeats"><img src="https://avatars.githubusercontent.com/u/2096101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kikobeats"><b>Jose Francisco &#39;Kiko&#39; Verdú Gambín</b></a><br><sub>&#64;Kikobeats</sub></td>
-<td align="right"><b>1,750</b></td>
+<td align="right"><b>1,749</b></td>
 <td align="right">549</td>
 <td><sub>Murcia, Spain</sub></td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/pheralb"><img src="https://avatars.githubusercontent.com/u/62877300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pheralb"><b>Pablo Hdez</b></a><br><sub>&#64;pheralb</sub></td>
-<td align="right"><b>1,147</b></td>
+<td align="right"><b>1,148</b></td>
 <td align="right">59</td>
 <td><sub>Spain</sub></td>
 </tr>
@@ -1289,43 +1289,43 @@
 | 639 | [Iñaki Ucar](https://github.com/Enchufa2) <sub>&#64;Enchufa2</sub> | **183** | 92 | <sub>Madrid, Spain</sub> |
 | 640 | [Fabio Ribeiro](https://github.com/faabiosr) <sub>&#64;faabiosr</sub> | **183** | 54 | <sub>Madrid</sub> |
 | 641 | [Jorge Turrado Ferrero](https://github.com/JorTurFer) <sub>&#64;JorTurFer</sub> | **182** | 153 | <sub>Vitoria-Gasteiz (Spain)</sub> |
-| 642 | [Fawzi Essam](https://github.com/iifawzi) <sub>&#64;iifawzi</sub> | **182** | 147 | <sub>Barcelona, Spain</sub> |
+| 642 | [Fawzi Essam](https://github.com/iifawzi) <sub>&#64;iifawzi</sub> | **182** | 149 | <sub>Barcelona, Spain</sub> |
 | 643 | [Shargon](https://github.com/shargon) <sub>&#64;shargon</sub> | **182** | 52 | <sub>Spain</sub> |
 | 644 | [Ferran Basora](https://github.com/fcsonline) <sub>&#64;fcsonline</sub> | **181** | 132 | <sub>Barcelona, Spain</sub> |
-| 645 | [Victoriano Izquierdo](https://github.com/victoriano) <sub>&#64;victoriano</sub> | **181** | 57 | <sub>Madrid, Spain</sub> |
-| 646 | [Camila Guerrero](https://github.com/mcguegi) <sub>&#64;mcguegi</sub> | **181** | 54 | <sub>Madrid, Spain</sub> |
-| 647 | [deantonious](https://github.com/deantonious) <sub>&#64;deantonious</sub> | **181** | 25 | <sub>Madrid, Spain</sub> |
+| 645 | [Camila Guerrero](https://github.com/mcguegi) <sub>&#64;mcguegi</sub> | **181** | 54 | <sub>Madrid, Spain</sub> |
+| 646 | [deantonious](https://github.com/deantonious) <sub>&#64;deantonious</sub> | **181** | 25 | <sub>Madrid, Spain</sub> |
+| 647 | [Victoriano Izquierdo](https://github.com/victoriano) <sub>&#64;victoriano</sub> | **180** | 57 | <sub>Madrid, Spain</sub> |
 | 648 | [Dulce](https://github.com/iamdulce) <sub>&#64;iamdulce</sub> | **180** | 33 | <sub>Madrid, Spain</sub> |
 | 649 | [Miguel Fernández](https://github.com/miguelff) <sub>&#64;miguelff</sub> | **179** | 43 | <sub>Getxo, Basque Country, Spain</sub> |
 | 650 | [Juan Ezquerro LLanes](https://github.com/arrase) <sub>&#64;arrase</sub> | **178** | 67 | <sub>Spain</sub> |
-| 651 | [Borja Paz Rodríguez](https://github.com/borjapazr) <sub>&#64;borjapazr</sub> | **178** | 20 | <sub>Galicia, Spain</sub> |
-| 652 | [Nekodificador](https://github.com/Nekodificador) <sub>&#64;Nekodificador</sub> | **178** | 18 | <sub>Spain</sub> |
+| 651 | [Nekodificador](https://github.com/Nekodificador) <sub>&#64;Nekodificador</sub> | **178** | 18 | <sub>Spain</sub> |
+| 652 | [Jordi Garcia Castillon](https://github.com/gcjordi) <sub>&#64;gcjordi</sub> | **177** | 523 | <sub>Catalonia</sub> |
 | 653 | [Arananet](https://github.com/arananet) <sub>&#64;arananet</sub> | **177** | 132 | <sub>Spain</sub> |
-| 654 | [Juan](https://github.com/sobhanrafi) <sub>&#64;sobhanrafi</sub> | **177** | 1 | <sub>Granada, Spain</sub> |
-| 655 | [Jordi Garcia Castillon](https://github.com/gcjordi) <sub>&#64;gcjordi</sub> | **176** | 523 | <sub>Catalonia</sub> |
-| 656 | [Dan Tamas](https://github.com/rborn) <sub>&#64;rborn</sub> | **176** | 349 | <sub>Spain</sub> |
-| 657 | [Israel Herraiz](https://github.com/iht) <sub>&#64;iht</sub> | **176** | 123 | <sub>Madrid, Spain</sub> |
-| 658 | [Sergio Sánchez](https://github.com/sergio11) <sub>&#64;sergio11</sub> | **176** | 104 | <sub>Spain</sub> |
-| 659 | [Yamila Moreno](https://github.com/yamila-moreno) <sub>&#64;yamila-moreno</sub> | **176** | 82 | <sub>Madrid, Spain</sub> |
-| 660 | [Jaime Huerta-Cepas](https://github.com/jhcepas) <sub>&#64;jhcepas</sub> | **176** | 34 | <sub>Madrid - Spain</sub> |
-| 661 | [miguelmtz](https://github.com/miguelmtzinf) <sub>&#64;miguelmtzinf</sub> | **176** | 25 | <sub>Spain</sub> |
+| 654 | [Dan Tamas](https://github.com/rborn) <sub>&#64;rborn</sub> | **176** | 349 | <sub>Spain</sub> |
+| 655 | [Israel Herraiz](https://github.com/iht) <sub>&#64;iht</sub> | **176** | 123 | <sub>Madrid, Spain</sub> |
+| 656 | [Sergio Sánchez](https://github.com/sergio11) <sub>&#64;sergio11</sub> | **176** | 104 | <sub>Spain</sub> |
+| 657 | [Yamila Moreno](https://github.com/yamila-moreno) <sub>&#64;yamila-moreno</sub> | **176** | 82 | <sub>Madrid, Spain</sub> |
+| 658 | [Jaime Huerta-Cepas](https://github.com/jhcepas) <sub>&#64;jhcepas</sub> | **176** | 34 | <sub>Madrid - Spain</sub> |
+| 659 | [miguelmtz](https://github.com/miguelmtzinf) <sub>&#64;miguelmtzinf</sub> | **176** | 25 | <sub>Spain</sub> |
+| 660 | [Borja Paz Rodríguez](https://github.com/borjapazr) <sub>&#64;borjapazr</sub> | **176** | 20 | <sub>Galicia, Spain</sub> |
+| 661 | [Juan](https://github.com/sobhanrafi) <sub>&#64;sobhanrafi</sub> | **176** | 1 | <sub>Granada, Spain</sub> |
 | 662 | [Javier Sánchez - Marín](https://github.com/vieron) <sub>&#64;vieron</sub> | **175** | 96 | <sub>Barcelona, Spain</sub> |
 | 663 | [Pablo Garrido](https://github.com/pablogs9) <sub>&#64;pablogs9</sub> | **175** | 63 | <sub>Madrid</sub> |
 | 664 | [guillerp](https://github.com/guillerp8) <sub>&#64;guillerp8</sub> | **175** | 58 | <sub>Barcelona, Catalonia</sub> |
 | 665 | [Jimena Cambronero](https://github.com/JimenaCambronero) <sub>&#64;JimenaCambronero</sub> | **175** | 25 | <sub>Madrid</sub> |
 | 666 | [Alberto Fanjul](https://github.com/albfan) <sub>&#64;albfan</sub> | **174** | 472 | <sub>Gijón, Spain</sub> |
 | 667 | [Jorge Sanz](https://github.com/jsanz) <sub>&#64;jsanz</sub> | **174** | 108 | <sub>Valencia, Spain</sub> |
-| 668 | [Georvic Tur](https://github.com/J0hnG4lt) <sub>&#64;J0hnG4lt</sub> | **174** | 66 | <sub>Spain</sub> |
-| 669 | [Hans Topo](https://github.com/dreadlocked) <sub>&#64;dreadlocked</sub> | **174** | 32 | <sub>Madrid</sub> |
-| 670 | [Albert Coronado](https://github.com/acoronadoc) <sub>&#64;acoronadoc</sub> | **174** | 22 | <sub>Girona</sub> |
-| 671 | [Victor Velazquez](https://github.com/vicmaster) <sub>&#64;vicmaster</sub> | **173** | 150 | <sub>Spain</sub> |
-| 672 | [Adrian Perez](https://github.com/aperezdc) <sub>&#64;aperezdc</sub> | **173** | 143 | <sub>Sunny Central Spain</sub> |
-| 673 | [Julien Deswaef](https://github.com/xuv) <sub>&#64;xuv</sub> | **173** | 77 | <sub>Barcelona, Spain</sub> |
+| 668 | [Hans Topo](https://github.com/dreadlocked) <sub>&#64;dreadlocked</sub> | **174** | 32 | <sub>Madrid</sub> |
+| 669 | [Albert Coronado](https://github.com/acoronadoc) <sub>&#64;acoronadoc</sub> | **174** | 22 | <sub>Girona</sub> |
+| 670 | [Victor Velazquez](https://github.com/vicmaster) <sub>&#64;vicmaster</sub> | **173** | 150 | <sub>Spain</sub> |
+| 671 | [Adrian Perez](https://github.com/aperezdc) <sub>&#64;aperezdc</sub> | **173** | 143 | <sub>Sunny Central Spain</sub> |
+| 672 | [Julien Deswaef](https://github.com/xuv) <sub>&#64;xuv</sub> | **173** | 77 | <sub>Barcelona, Spain</sub> |
+| 673 | [Georvic Tur](https://github.com/J0hnG4lt) <sub>&#64;J0hnG4lt</sub> | **173** | 66 | <sub>Spain</sub> |
 | 674 | [Jarroba Web](https://github.com/jarroba) <sub>&#64;jarroba</sub> | **173** | 56 | <sub>Madrid</sub> |
 | 675 | [Raul Fraile](https://github.com/raulfraile) <sub>&#64;raulfraile</sub> | **173** | 45 | <sub>Spain</sub> |
 | 676 | [Juan Leyva](https://github.com/jleyva) <sub>&#64;jleyva</sub> | **173** | 30 | <sub>Spain</sub> |
-| 677 | [albertoandroid](https://github.com/albertoandroid) <sub>&#64;albertoandroid</sub> | **171** | 165 | <sub>Madrid</sub> |
-| 678 | [Sai Kishor Kothakota](https://github.com/saikishor) <sub>&#64;saikishor</sub> | **171** | 113 | <sub>Barcelona, Spain</sub> |
+| 677 | [Sai Kishor Kothakota](https://github.com/saikishor) <sub>&#64;saikishor</sub> | **172** | 113 | <sub>Barcelona, Spain</sub> |
+| 678 | [albertoandroid](https://github.com/albertoandroid) <sub>&#64;albertoandroid</sub> | **171** | 165 | <sub>Madrid</sub> |
 | 679 | [David Charte](https://github.com/fdavidcl) <sub>&#64;fdavidcl</sub> | **171** | 109 | <sub>Granada, Spain</sub> |
 | 680 | [Alexey Svetliakov](https://github.com/asvetliakov) <sub>&#64;asvetliakov</sub> | **171** | 98 | <sub>Alicante, Spain</sub> |
 | 681 | [Raul Melo](https://github.com/raulfdm) <sub>&#64;raulfdm</sub> | **171** | 78 | <sub>Spain</sub> |
@@ -1521,10 +1521,10 @@
 | 863 | [Fernando Rodriguez Romero](https://github.com/frr149) <sub>&#64;frr149</sub> | **141** | 25 | <sub>Madrid, Spain</sub> |
 | 864 | [Angelo Theodorou](https://github.com/encelo) <sub>&#64;encelo</sub> | **141** | 21 | <sub>Granada, Spain</sub> |
 | 865 | [Ray](https://github.com/raytrapi) <sub>&#64;raytrapi</sub> | **141** | 18 | <sub>Asturias, España</sub> |
-| 866 | [Álvaro Mondéjar Rubio](https://github.com/mondeja) <sub>&#64;mondeja</sub> | **140** | 240 | <sub>Málaga, Spain</sub> |
-| 867 | [Alberto García Hierro](https://github.com/fiam) <sub>&#64;fiam</sub> | **140** | 92 | <sub>Gijón</sub> |
-| 868 | [Adrián Moreno](https://github.com/adrianmo) <sub>&#64;adrianmo</sub> | **140** | 76 | <sub>Spain</sub> |
-| 869 | [Marcos S.](https://github.com/MarcosNASA) <sub>&#64;MarcosNASA</sub> | **140** | 31 | <sub>Valencia, Spain</sub> |
+| 866 | [Alberto García Hierro](https://github.com/fiam) <sub>&#64;fiam</sub> | **140** | 92 | <sub>Gijón</sub> |
+| 867 | [Adrián Moreno](https://github.com/adrianmo) <sub>&#64;adrianmo</sub> | **140** | 76 | <sub>Spain</sub> |
+| 868 | [Marcos S.](https://github.com/MarcosNASA) <sub>&#64;MarcosNASA</sub> | **140** | 31 | <sub>Valencia, Spain</sub> |
+| 869 | [Álvaro Mondéjar Rubio](https://github.com/mondeja) <sub>&#64;mondeja</sub> | **139** | 240 | <sub>Málaga, Spain</sub> |
 | 870 | [Víctor Cuervo](https://github.com/victorcuervo) <sub>&#64;victorcuervo</sub> | **139** | 57 | <sub>Madrid, Barcelona</sub> |
 | 871 | [Domingo Gallardo López](https://github.com/domingogallardo) <sub>&#64;domingogallardo</sub> | **139** | 48 | <sub>Allicante, Spain</sub> |
 | 872 | [Yuri](https://github.com/Yuripetusko) <sub>&#64;Yuripetusko</sub> | **139** | 45 | <sub>Spain</sub> |

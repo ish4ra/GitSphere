@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 481</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 484</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -775,9 +775,9 @@
 | 141 | [haie](https://github.com/doomed-neko) <sub>&#64;doomed-neko</sub> | **45** | 27 | <sub>Iraq</sub> |
 | 142 | [shad-abdulsamad](https://github.com/shad-abdulsamad) <sub>&#64;shad-abdulsamad</sub> | **45** | 16 | <sub>Kurdistan Region-Iraq</sub> |
 | 143 | [Nameer Haider](https://github.com/NAMEER242) <sub>&#64;NAMEER242</sub> | **45** | 10 | <sub>Iraq, Najaf</sub> |
-| 144 | [Meer Bahadin](https://github.com/meerbahadin) <sub>&#64;meerbahadin</sub> | **45** | 0 | <sub>Sulaymaniyah</sub> |
-| 145 | [karim kurda](https://github.com/kkurdaaa) <sub>&#64;kkurdaaa</sub> | **44** | 29 | <sub>Iraq, Erbil</sub> |
-| 146 | [Omer Husni](https://github.com/omerHusni) <sub>&#64;omerHusni</sub> | **44** | 16 | <sub>Erbil - Iraq</sub> |
+| 144 | [karim kurda](https://github.com/kkurdaaa) <sub>&#64;kkurdaaa</sub> | **44** | 29 | <sub>Iraq, Erbil</sub> |
+| 145 | [Omer Husni](https://github.com/omerHusni) <sub>&#64;omerHusni</sub> | **44** | 16 | <sub>Erbil - Iraq</sub> |
+| 146 | [Meer Bahadin](https://github.com/meerbahadin) <sub>&#64;meerbahadin</sub> | **44** | 0 | <sub>Sulaymaniyah</sub> |
 | 147 | [OpenMOSE](https://github.com/OpenMOSE) <sub>&#64;OpenMOSE</sub> | **44** | 0 | <sub>Asian</sub> |
 | 148 | [Darya](https://github.com/daryanaji) <sub>&#64;daryanaji</sub> | **43** | 76 | <sub>Erbil, Iraq</sub> |
 | 149 | [Omar Yosuif](https://github.com/omarYousifKamal) <sub>&#64;omarYousifKamal</sub> | **43** | 66 | <sub>Iraq</sub> |

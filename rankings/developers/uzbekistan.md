@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 512</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -437,29 +437,29 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/unbrokencivilization"><img src="https://avatars.githubusercontent.com/u/51368522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unbrokencivilization"><b>Ibrohim</b></a><br><sub>&#64;unbrokencivilization</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">50</td>
+<td><sub>Tashkent, Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/begyy"><img src="https://avatars.githubusercontent.com/u/44405438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/begyy"><b>Bekhzod</b></a><br><sub>&#64;begyy</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">54</td>
 <td><sub>Uzbekistan,Tashkent</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
-<td><a href="https://github.com/unbrokencivilization"><img src="https://avatars.githubusercontent.com/u/51368522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unbrokencivilization"><b>Ibrohim</b></a><br><sub>&#64;unbrokencivilization</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">50</td>
-<td><sub>Tashkent, Uzbekistan</sub></td>
-</tr>
-<tr>
 <td align="right">62</td>
 <td><a href="https://github.com/Abduep53"><img src="https://avatars.githubusercontent.com/u/188174699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abduep53"><b>Yusufbek Abdurakhimov</b></a><br><sub>&#64;Abduep53</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">22</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/Mrprogrammer201"><img src="https://avatars.githubusercontent.com/u/158126630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mrprogrammer201"><b>Samvel Mirzoyants</b></a><br><sub>&#64;Mrprogrammer201</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">0</td>
 <td><sub>Uzbekistan/Tashkent</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,159 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,178 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -98,14 +98,14 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
 | 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 511 | <sub>alidi-hassani/IMEI-Tracker · ★ 16</sub> |
 | 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 503 | <sub>mkantem/tikzedt · ★ 26</sub> |
-| 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 429 | <sub>turkbull/FutureClient-v3.1 · ★ 27</sub> |
+| 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 428 | <sub>turkbull/FutureClient-v3.1 · ★ 27</sub> |
 | 49 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 92 | 343 | <sub>silkjs/tedis · ★ 147</sub> |
 | 50 | 🇬🇦 [Gabon](./gabon.md) | 🟡 100 | 292 | <sub>Mantas-2155X/illusion-wine-guide · ★ 58</sub> |
 | 51 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 100 | 277 | <sub>Njabulo240/InventorySystem · ★ 39</sub> |
 | 52 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 100 | 157 | <sub>moustapha-aden/sakinah · ★ 10</sub> |
 | 53 | 🇪🇭 [Western Sahara](./western-sahara.md) | 🟢 100 | 150 | <sub>tecmie/rettiwt · ★ 71</sub> |
 | 54 | 🇸🇭 [St. Helena](./st-helena.md) | 🟢 100 | 131 | <sub>Gabegi/entity-framework-core-reposi… · ★ 34</sub> |
-| 55 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟢 100 | 65 | <sub>benildebonfim/Proj&#95;Apresentacao · ★ 2</sub> |
+| 55 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟢 100 | 66 | <sub>benildebonfim/Proj&#95;Apresentacao · ★ 2</sub> |
 | 56 | 🇾🇹 [Mayotte](./mayotte.md) | 🟢 100 | 59 | <sub>ssrb/mega-structure · ★ 18</sub> |
 | 57 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 100 | 42 | <sub>nibblesoft/dictionary-thesaurus · ★ 9</sub> |
 | 58 | 🇰🇲 [Comoros](./comoros.md) | 🟢 100 | 36 | <sub>fazad-colab/MonQuizKivy · ★ 9</sub> |
@@ -261,7 +261,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 25 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 944 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
 | 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 100 | 816 | <sub>saveourtool/diktat · ★ 571</sub> |
 | 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 809 | <sub>XileHUD/poe&#95;overlay · ★ 153</sub> |
-| 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 796 | <sub>astros3x/Astri · ★ 131</sub> |
+| 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 797 | <sub>astros3x/Astri · ★ 131</sub> |
 | 29 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 100 | 457 | <sub>IanLKaplan/matchingEngine · ★ 119</sub> |
 | 30 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 100 | 393 | <sub>peakshift/bitcoin-ux · ★ 41</sub> |
 | 31 | 🇦🇼 [Aruba](./aruba.md) | 🟢 100 | 391 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 122</sub> |

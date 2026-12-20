@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 753</sub> | <a href="../contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 293</sub></a> |
+| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 753</sub> | <a href="../contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 294</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BruinGrowly"><b>Wellington Taureka</b></a><br><sub>&#64;BruinGrowly</sub></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">11</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/soapshippingceo"><img src="https://avatars.githubusercontent.com/u/273202465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soapshippingceo"><b>soapshippingceo</b></a><br><sub>&#64;soapshippingceo</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>180</b></td>
 <td align="right">1</td>
 <td><sub>⠀ ⠀p-did / osdd-1b ⠀⠀⠀﹒ ⠀⠀⠀⠀ ⠀⠀⠀⠀</sub></td>
 </tr>
@@ -143,37 +143,37 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/lordgabriel98"><img src="https://avatars.githubusercontent.com/u/62271314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordgabriel98"><b>Gabriel Baje</b></a><br><sub>&#64;lordgabriel98</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">15</td>
-<td><sub>Port Moresby, Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/wilfred-wulbou"><img src="https://avatars.githubusercontent.com/u/25276623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilfred-wulbou"><b>Wilfred Wulbou</b></a><br><sub>&#64;wilfred-wulbou</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">11</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><a href="https://github.com/loiwai"><img src="https://avatars.githubusercontent.com/u/65390171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loiwai"><b>Loi Wai</b></a><br><sub>&#64;loiwai</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">9</td>
-<td><sub>Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
+<td align="right">19</td>
 <td><a href="https://github.com/gwarvi"><img src="https://avatars.githubusercontent.com/u/885200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gwarvi"><b>Gordon Warvi</b></a><br><sub>&#64;gwarvi</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">20</td>
+<td><a href="https://github.com/lordgabriel98"><img src="https://avatars.githubusercontent.com/u/62271314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordgabriel98"><b>Gabriel Baje</b></a><br><sub>&#64;lordgabriel98</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">15</td>
+<td><sub>Port Moresby, Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/rex-makusia"><img src="https://avatars.githubusercontent.com/u/193579130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rex-makusia"><b>Rex Makusia</b></a><br><sub>&#64;rex-makusia</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">14</td>
+<td><sub>Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/loiwai"><img src="https://avatars.githubusercontent.com/u/65390171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loiwai"><b>Loi Wai</b></a><br><sub>&#64;loiwai</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">9</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>

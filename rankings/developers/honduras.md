@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 494</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 498</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1231,10 +1231,10 @@
 | 581 | [Carlos Interiano](https://github.com/Carint) <sub>&#64;Carint</sub> | **4** | 23 | <sub>Santa Rosa de Copan, Honduras</sub> |
 | 582 | [Ruben Quiroz Zuniga](https://github.com/Quiroz-Zuniga) <sub>&#64;Quiroz-Zuniga</sub> | **4** | 23 | <sub>Honduras</sub> |
 | 583 | [Victor Pineda](https://github.com/victor19pa) <sub>&#64;victor19pa</sub> | **4** | 23 | <sub>Tegucigalpa, HN</sub> |
-| 584 | [Rsoto95](https://github.com/Rsoto95) <sub>&#64;Rsoto95</sub> | **4** | 21 | <sub>El Progreso Yoro Honduras</sub> |
-| 585 | [Zacarias Bendeck](https://github.com/ZacariasBendeck) <sub>&#64;ZacariasBendeck</sub> | **4** | 21 | <sub>Tegucigalpa, Honduras</sub> |
-| 586 | [Héctor Caballero Espinoza](https://github.com/HC809) <sub>&#64;HC809</sub> | **4** | 20 | <sub>San Pedro Sula, Honduras</sub> |
-| 587 | [Josue](https://github.com/Klaustrophobia) <sub>&#64;Klaustrophobia</sub> | **4** | 20 | <sub>Honduras</sub> |
+| 584 | [Zacarias Bendeck](https://github.com/ZacariasBendeck) <sub>&#64;ZacariasBendeck</sub> | **4** | 21 | <sub>Tegucigalpa, Honduras</sub> |
+| 585 | [Héctor Caballero Espinoza](https://github.com/HC809) <sub>&#64;HC809</sub> | **4** | 20 | <sub>San Pedro Sula, Honduras</sub> |
+| 586 | [Josue](https://github.com/Klaustrophobia) <sub>&#64;Klaustrophobia</sub> | **4** | 20 | <sub>Honduras</sub> |
+| 587 | [Rsoto95](https://github.com/Rsoto95) <sub>&#64;Rsoto95</sub> | **4** | 20 | <sub>El Progreso Yoro Honduras</sub> |
 | 588 | [Adonay Vasquez](https://github.com/adonayvasquezz) <sub>&#64;adonayvasquezz</sub> | **4** | 19 | <sub>Comayagua, Honduras</sub> |
 | 589 | [Fernando Quintanilla](https://github.com/fq962) <sub>&#64;fq962</sub> | **4** | 19 | <sub>San Pedro Sula</sub> |
 | 590 | [Ricardo de Jesús Pineda](https://github.com/richarddj01) <sub>&#64;richarddj01</sub> | **4** | 18 | <sub>Honduras</sub> |

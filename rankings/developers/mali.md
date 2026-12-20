@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 356</sub></a> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/Lex-corp-crypto"><img src="https://avatars.githubusercontent.com/u/201295366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lex-corp-crypto"><b>Amadou H TRAORE</b></a><br><sub>&#64;Lex-corp-crypto</sub></td>
 <td align="right"><b>63</b></td>
-<td align="right">16</td>
+<td align="right">18</td>
 <td><sub>Mali/Bamako</sub></td>
 </tr>
 <tr>
@@ -866,8 +866,8 @@
 | 232 | [Mamadou A Maiga](https://github.com/M2AML) <sub>&#64;M2AML</sub> | **1** | 27 | <sub>Mali, Bamako</sub> |
 | 233 | [Mamoutou Yalcouyé](https://github.com/MoutouBoys) <sub>&#64;MoutouBoys</sub> | **1** | 25 | <sub>Mali, Bamako, kalaban coura ACI</sub> |
 | 234 | [SKYPPER](https://github.com/skypper109) <sub>&#64;skypper109</sub> | **1** | 21 | <sub>Mali</sub> |
-| 235 | [Malet Sidibe](https://github.com/sidibemallet8-sudo) <sub>&#64;sidibemallet8-sudo</sub> | **1** | 20 | <sub>MALI</sub> |
-| 236 | [Coulibaly](https://github.com/ckabah) <sub>&#64;ckabah</sub> | **1** | 19 | <sub>Mali</sub> |
+| 235 | [Coulibaly](https://github.com/ckabah) <sub>&#64;ckabah</sub> | **1** | 19 | <sub>Mali</sub> |
+| 236 | [Malet Sidibe](https://github.com/sidibemallet8-sudo) <sub>&#64;sidibemallet8-sudo</sub> | **1** | 19 | <sub>MALI</sub> |
 | 237 | [Maimouna T. Coulibaly](https://github.com/mymunah-07lmtc) <sub>&#64;mymunah-07lmtc</sub> | **1** | 17 | <sub>Bamako, Mali</sub> |
 | 238 | [Noumouténè Traoré](https://github.com/Noum684) <sub>&#64;Noum684</sub> | **1** | 17 | <sub>Mali</sub> |
 | 239 | [Fatou Touré](https://github.com/phatwo) <sub>&#64;phatwo</sub> | **1** | 17 | <sub>Bamako, Mali</sub> |

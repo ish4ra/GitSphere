@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 523</sub> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 524</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>523</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;87k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>524</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;87k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
 
 </div>
 
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/masterde"><img src="https://avatars.githubusercontent.com/u/96039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masterde"><b>Baker</b></a><br><sub>&#64;masterde · 37 followers</sub></td>
-<td align="right"><b>1,656</b></td>
-<td align="right">1,416</td>
+<td align="right"><b>1,654</b></td>
+<td align="right">1,415</td>
 <td align="right">175</td>
 <td align="right">0</td>
 <td align="right">55</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–523
+### Ranks 101–524
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1017,19 +1017,19 @@
 | 181 | [MD Sofiul Bashar](https://github.com/mdsofiulbashar) <sub>&#64;mdsofiulbashar</sub> | **83** | 81 | 0 | 0 | 0 |
 | 182 | [Sayed Ali](https://github.com/sayod111) <sub>&#64;sayod111</sub> | **81** | 60 | 5 | 0 | 0 |
 | 183 | [Yasmeen Ebrahim](https://github.com/yasmeeneb1999) <sub>&#64;yasmeeneb1999</sub> | **81** | 56 | 14 | 0 | 0 |
-| 184 | [Ahmed Almadhoob](https://github.com/almadhoob) <sub>&#64;almadhoob</sub> | **79** | 73 | 0 | 0 | 1 |
-| 185 | [Mohamed Alalwan](https://github.com/mohamed-alalwan) <sub>&#64;mohamed-alalwan</sub> | **78** | 69 | 6 | 0 | 0 |
-| 186 | [KHALID](https://github.com/khalidprogrammer18) <sub>&#64;khalidprogrammer18</sub> | **78** | 57 | 0 | 0 | 0 |
+| 184 | [Mohamed Alalwan](https://github.com/mohamed-alalwan) <sub>&#64;mohamed-alalwan</sub> | **78** | 69 | 6 | 0 | 0 |
+| 185 | [KHALID](https://github.com/khalidprogrammer18) <sub>&#64;khalidprogrammer18</sub> | **78** | 57 | 0 | 0 | 0 |
+| 186 | [Ahmed Almadhoob](https://github.com/almadhoob) <sub>&#64;almadhoob</sub> | **77** | 71 | 0 | 0 | 1 |
 | 187 | [Mahmood Alturabi](https://github.com/matmood-dev) <sub>&#64;matmood-dev</sub> | **77** | 65 | 4 | 0 | 0 |
 | 188 | [Mahad Ahmad](https://github.com/m9ahmad) <sub>&#64;m9ahmad</sub> | **77** | 62 | 0 | 0 | 0 |
 | 189 | [Mohammed Nabil](https://github.com/ghubnab99) <sub>&#64;ghubnab99</sub> | **77** | 59 | 11 | 0 | 1 |
 | 190 | [Mahdi Haji](https://github.com/mahdawemghr) <sub>&#64;mahdawemghr</sub> | **76** | 67 | 0 | 0 | 0 |
-| 191 | [Kelvin DeCosta](https://github.com/kelvindecosta) <sub>&#64;kelvindecosta</sub> | **75** | 73 | 0 | 0 | 1 |
-| 192 | [Jumanaiqbal](https://github.com/Jumanaiqbal) <sub>&#64;Jumanaiqbal</sub> | **75** | 69 | 0 | 0 | 0 |
-| 193 | [Yasser Al Masri](https://github.com/yasseralmasrii) <sub>&#64;yasseralmasrii</sub> | **75** | 56 | 5 | 0 | 0 |
-| 194 | [Muhammad Fajis Madathil](https://github.com/thefajiz) <sub>&#64;thefajiz</sub> | **74** | 69 | 0 | 0 | 0 |
-| 195 | [Moh&#39;d Al-Mawla](https://github.com/cptmohd-cell) <sub>&#64;cptmohd-cell</sub> | **73** | 53 | 0 | 0 | 0 |
-| 196 | [Christian](https://github.com/beyonkuhre) <sub>&#64;beyonkuhre</sub> | **73** | 50 | 9 | 4 | 4 |
+| 191 | [Jumanaiqbal](https://github.com/Jumanaiqbal) <sub>&#64;Jumanaiqbal</sub> | **75** | 69 | 0 | 0 | 0 |
+| 192 | [Yasser Al Masri](https://github.com/yasseralmasrii) <sub>&#64;yasseralmasrii</sub> | **75** | 56 | 5 | 0 | 0 |
+| 193 | [Muhammad Fajis Madathil](https://github.com/thefajiz) <sub>&#64;thefajiz</sub> | **74** | 69 | 0 | 0 | 0 |
+| 194 | [Moh&#39;d Al-Mawla](https://github.com/cptmohd-cell) <sub>&#64;cptmohd-cell</sub> | **73** | 53 | 0 | 0 | 0 |
+| 195 | [Christian](https://github.com/beyonkuhre) <sub>&#64;beyonkuhre</sub> | **73** | 50 | 9 | 4 | 4 |
+| 196 | [Kelvin DeCosta](https://github.com/kelvindecosta) <sub>&#64;kelvindecosta</sub> | **72** | 70 | 0 | 0 | 1 |
 | 197 | [Manikandan Sakthivel](https://github.com/Manikarthi-vaiha) <sub>&#64;Manikarthi-vaiha</sub> | **72** | 68 | 0 | 0 | 0 |
 | 198 | [♡](https://github.com/latifaalk7) <sub>&#64;latifaalk7</sub> | **72** | 67 | 0 | 0 | 0 |
 | 199 | [Alshakar](https://github.com/alshakar) <sub>&#64;alshakar</sub> | **72** | 66 | 0 | 0 | 0 |
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–523</b></summary>
+<summary><b>Ranks 501–524</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1371,8 +1371,9 @@
 | 519 | [Hasan](https://github.com/Eng-Hasan46) <sub>&#64;Eng-Hasan46</sub> | **1** | 0 | 0 | 0 | 0 |
 | 520 | [Fatema](https://github.com/fjalafoo) <sub>&#64;fjalafoo</sub> | **1** | 0 | 0 | 0 | 0 |
 | 521 | [Hamza Najeeb Khan](https://github.com/hamzanajeebkhan) <sub>&#64;hamzanajeebkhan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 522 | [Mattikan Tongsai](https://github.com/MattikanT) <sub>&#64;MattikanT</sub> | **1** | 0 | 0 | 0 | 0 |
-| 523 | [TAYYAB IDREES](https://github.com/Tayyab342) <sub>&#64;Tayyab342</sub> | **1** | 0 | 0 | 0 | 0 |
+| 522 | [jveena](https://github.com/jveena) <sub>&#64;jveena</sub> | **1** | 0 | 0 | 0 | 0 |
+| 523 | [Mattikan Tongsai](https://github.com/MattikanT) <sub>&#64;MattikanT</sub> | **1** | 0 | 0 | 0 | 0 |
+| 524 | [TAYYAB IDREES](https://github.com/Tayyab342) <sub>&#64;Tayyab342</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1436,7 +1437,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 765 of 1,305 discovered developers (540 awaiting measurement).
+- **Measured:** 770 of 1,305 discovered developers (535 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

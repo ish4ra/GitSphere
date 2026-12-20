@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 589</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 593</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/EdsonAP1"><img src="https://avatars.githubusercontent.com/u/155203145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdsonAP1"><b>ed4r</b></a><br><sub>&#64;EdsonAP1</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">26</td>
 <td><sub>Bolivia</sub></td>
 </tr>
@@ -761,9 +761,9 @@
 | 127 | [Mauricio Arce Torrez](https://github.com/combimauri) <sub>&#64;combimauri</sub> | **26** | 79 | <sub>Cochabamba, Bolivia</sub> |
 | 128 | [Michael Zabala (Mike)](https://github.com/phreakphreak) <sub>&#64;phreakphreak</sub> | **26** | 53 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 129 | [Corali Almanza](https://github.com/coralidiana) <sub>&#64;coralidiana</sub> | **26** | 40 | <sub>La Paz, Bolivia</sub> |
-| 130 | [Hiroshi Takey F. (hiro2233)](https://github.com/hiro2233) <sub>&#64;hiro2233</sub> | **25** | 104 | <sub>Santa Cruz, Bolivia</sub> |
-| 131 | [Paul Fernando Grimaldo Bravo](https://github.com/paulgrimaldo) <sub>&#64;paulgrimaldo</sub> | **25** | 58 | <sub>Santa Cruz de la Siera - Bolivia</sub> |
-| 132 | [Milton Alcides Chino Mamani](https://github.com/MiltonChino) <sub>&#64;MiltonChino</sub> | **25** | 35 | <sub>La Paz, Bolivia</sub> |
+| 130 | [Milton Alcides Chino Mamani](https://github.com/MiltonChino) <sub>&#64;MiltonChino</sub> | **26** | 35 | <sub>La Paz, Bolivia</sub> |
+| 131 | [Hiroshi Takey F. (hiro2233)](https://github.com/hiro2233) <sub>&#64;hiro2233</sub> | **25** | 104 | <sub>Santa Cruz, Bolivia</sub> |
+| 132 | [Paul Fernando Grimaldo Bravo](https://github.com/paulgrimaldo) <sub>&#64;paulgrimaldo</sub> | **25** | 58 | <sub>Santa Cruz de la Siera - Bolivia</sub> |
 | 133 | [Oscar Gauss Carvajal Yucra](https://github.com/OscarGauss) <sub>&#64;OscarGauss</sub> | **25** | 32 | <sub>La Paz, Bolivia</sub> |
 | 134 | [Elizabeth Naomi Tacachira](https://github.com/EllieT7) <sub>&#64;EllieT7</sub> | **25** | 27 | <sub>La Paz, Bolivia</sub> |
 | 135 | [Andres Huerta](https://github.com/Andres2310) <sub>&#64;Andres2310</sub> | **25** | 21 | <sub>La paz, Bolivia</sub> |

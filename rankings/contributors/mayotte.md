@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/beeraw"><img src="https://avatars.githubusercontent.com/u/3447138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beeraw"><b>Jean-Luc Petit</b></a><br><sub>&#64;beeraw · 34 followers</sub></td>
+<td><a href="https://github.com/beeraw"><img src="https://avatars.githubusercontent.com/u/3447138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beeraw"><b>Jean-Luc Petit</b></a><br><sub>&#64;beeraw · 33 followers</sub></td>
 <td align="right"><b>643</b></td>
 <td align="right">625</td>
 <td align="right">7</td>

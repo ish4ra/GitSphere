@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;329 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;326 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VA.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah</sub></td>
-<td align="right"><b>35</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">73</td>
 <td><sub>Vatican</sub></td>
 </tr>
@@ -94,45 +94,45 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/dru91ce"><img src="https://avatars.githubusercontent.com/u/98011531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dru91ce"><b>dru91ce</b></a><br><sub>&#64;dru91ce</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">11</td>
-<td><sub>Vatican City (Holy See)</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/0xSums"><img src="https://avatars.githubusercontent.com/u/177404123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xSums"><b>﷽</b></a><br><sub>&#64;0xSums</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>Vatican City, Vatican</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/Czuowuek-SOS"><img src="https://avatars.githubusercontent.com/u/91487506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Czuowuek-SOS"><b>amogus</b></a><br><sub>&#64;Czuowuek-SOS</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">14</td>
 <td><sub>Vatican</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/stanlin21"><img src="https://avatars.githubusercontent.com/u/101525162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stanlin21"><b>stanlin</b></a><br><sub>&#64;stanlin21</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">7</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Bayu-Risanto"><img src="https://avatars.githubusercontent.com/u/36344804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bayu-Risanto"><b>Christoforus Bayu Risanto</b></a><br><sub>&#64;Bayu-Risanto</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Vatican City State</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/SavageAnonymous"><img src="https://avatars.githubusercontent.com/u/22918731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SavageAnonymous"><b>Will Beattie</b></a><br><sub>&#64;SavageAnonymous</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City?</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/dru91ce"><img src="https://avatars.githubusercontent.com/u/98011531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dru91ce"><b>dru91ce</b></a><br><sub>&#64;dru91ce</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">11</td>
+<td><sub>Vatican City (Holy See)</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>

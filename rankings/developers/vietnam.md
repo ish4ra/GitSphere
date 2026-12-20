@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 564</sub></a> |
+| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 567</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/taovietducofficial"><img src="https://avatars.githubusercontent.com/u/95725645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taovietducofficial"><b>Tào Việt Đức</b></a><br><sub>&#64;taovietducofficial</sub></td>
-<td align="right"><b>664</b></td>
+<td align="right"><b>665</b></td>
 <td align="right">37</td>
 <td><sub>Thành phố Hồ Chí Minh</sub></td>
 </tr>
@@ -856,10 +856,10 @@
 | 222 | [Hoang Manh Khiem](https://github.com/hoangmanhkhiem) <sub>&#64;hoangmanhkhiem</sub> | **183** | 202 | <sub>Ha Noi, Viet Nam</sub> |
 | 223 | [Huy Minh](https://github.com/hmtheboy154) <sub>&#64;hmtheboy154</sub> | **182** | 153 | <sub>Hai Duong, VN</sub> |
 | 224 | [Quan Nguyen](https://github.com/anhquan291) <sub>&#64;anhquan291</sub> | **182** | 102 | <sub>Ho Chi Minh City</sub> |
-| 225 | [Duoc Nguyen](https://github.com/nguyenvanduocit) <sub>&#64;nguyenvanduocit</sub> | **181** | 503 | <sub>Việt Nam</sub> |
-| 226 | [Tuan Nguyen](https://github.com/natuanorg) <sub>&#64;natuanorg</sub> | **181** | 242 | <sub>Ha Noi</sub> |
-| 227 | [Khanh Tran](https://github.com/khanhtc1202) <sub>&#64;khanhtc1202</sub> | **181** | 163 | <sub>Hanoi, Vietnam</sub> |
-| 228 | [Cody](https://github.com/anhthii) <sub>&#64;anhthii</sub> | **181** | 67 | <sub>Ho Chi Minh, Viet Nam</sub> |
+| 225 | [Cody](https://github.com/anhthii) <sub>&#64;anhthii</sub> | **182** | 67 | <sub>Ho Chi Minh, Viet Nam</sub> |
+| 226 | [Duoc Nguyen](https://github.com/nguyenvanduocit) <sub>&#64;nguyenvanduocit</sub> | **181** | 505 | <sub>Việt Nam</sub> |
+| 227 | [Tuan Nguyen](https://github.com/natuanorg) <sub>&#64;natuanorg</sub> | **181** | 242 | <sub>Ha Noi</sub> |
+| 228 | [Khanh Tran](https://github.com/khanhtc1202) <sub>&#64;khanhtc1202</sub> | **181** | 163 | <sub>Hanoi, Vietnam</sub> |
 | 229 | [Alex Nguyễn](https://github.com/8syncdev) <sub>&#64;8syncdev</sub> | **181** | 64 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 230 | [Huynh Duc Duy](https://github.com/huynhducduy) <sub>&#64;huynhducduy</sub> | **181** | 59 | <sub>Ho Chi Minh City, Viet Nam</sub> |
 | 231 | [Pham Thanh Lam](https://github.com/lampts) <sub>&#64;lampts</sub> | **179** | 325 | <sub>HCMC</sub> |
@@ -872,13 +872,13 @@
 | 238 | [CuongIT](https://github.com/Cuongyd196) <sub>&#64;Cuongyd196</sub> | **176** | 72 | <sub>Thanh Hoa</sub> |
 | 239 | [Phan Xuan Quang](https://github.com/phanxuanquang) <sub>&#64;phanxuanquang</sub> | **173** | 28 | <sub>HCMC, Viet Nam</sub> |
 | 240 | [BigDargon](https://github.com/bigdargon) <sub>&#64;bigdargon</sub> | **173** | 11 | <sub>Vietnam</sub> |
-| 241 | [Hoàng Tùng Lâm (Linus)](https://github.com/lamhoangtung) <sub>&#64;lamhoangtung</sub> | **172** | 106 | <sub>Hanoi, Vietnam</sub> |
+| 241 | [Hoàng Tùng Lâm (Linus)](https://github.com/lamhoangtung) <sub>&#64;lamhoangtung</sub> | **171** | 106 | <sub>Hanoi, Vietnam</sub> |
 | 242 | [Đỗ Thành](https://github.com/thanhdo1110) <sub>&#64;thanhdo1110</sub> | **171** | 33 | <sub>Việt Nam</sub> |
-| 243 | [Tien Do](https://github.com/foreverLoveWisdom) <sub>&#64;foreverLoveWisdom</sub> | **170** | 344 | <sub>Ho Chi Minh, Viet Nam</sub> |
-| 244 | [Nguyễn Huỳnh Minh Tiến](https://github.com/TienNHM) <sub>&#64;TienNHM</sub> | **170** | 93 | <sub>Việt Nam</sub> |
-| 245 | [Aztharion](https://github.com/aztharion) <sub>&#64;aztharion</sub> | **170** | 43 | <sub>Việt Nam</sub> |
-| 246 | [Nguyễn Minh Nguyên](https://github.com/nax-handle) <sub>&#64;nax-handle</sub> | **170** | 43 | <sub>Việt Nam</sub> |
-| 247 | [Trấn Thành](https://github.com/thanhfuho1) <sub>&#64;thanhfuho1</sub> | **170** | 1 | <sub>Việt Nam</sub> |
+| 243 | [Nguyễn Huỳnh Minh Tiến](https://github.com/TienNHM) <sub>&#64;TienNHM</sub> | **170** | 92 | <sub>Việt Nam</sub> |
+| 244 | [Aztharion](https://github.com/aztharion) <sub>&#64;aztharion</sub> | **170** | 43 | <sub>Việt Nam</sub> |
+| 245 | [Nguyễn Minh Nguyên](https://github.com/nax-handle) <sub>&#64;nax-handle</sub> | **170** | 43 | <sub>Việt Nam</sub> |
+| 246 | [Trấn Thành](https://github.com/thanhfuho1) <sub>&#64;thanhfuho1</sub> | **170** | 1 | <sub>Việt Nam</sub> |
+| 247 | [Tien Do](https://github.com/foreverLoveWisdom) <sub>&#64;foreverLoveWisdom</sub> | **169** | 344 | <sub>Ho Chi Minh, Viet Nam</sub> |
 | 248 | [Nick / Hoài Nhớ](https://github.com/hoainho) <sub>&#64;hoainho</sub> | **169** | 121 | <sub>Ho Chi Minh</sub> |
 | 249 | [DaiDH](https://github.com/id1945) <sub>&#64;id1945</sub> | **169** | 81 | <sub>Việt Nam</sub> |
 | 250 | [Huỳnh Trần Khanh](https://github.com/huynhtrankhanh) <sub>&#64;huynhtrankhanh</sub> | **169** | 68 | <sub>Vietnam</sub> |
@@ -1121,12 +1121,12 @@
 | 479 | [Hoàng Ngọc Dung](https://github.com/giunzz) <sub>&#64;giunzz</sub> | **100** | 27 | <sub>Việt Nam</sub> |
 | 480 | [Toan Ha](https://github.com/toanhv0x5e) <sub>&#64;toanhv0x5e</sub> | **100** | 8 | <sub>HCMC, Vietnam</sub> |
 | 481 | [Vu Dao](https://github.com/vumdao) <sub>&#64;vumdao</sub> | **99** | 177 | <sub>Ho Chi Minh, Vietnam</sub> |
-| 482 | [Le Nhut Nam](https://github.com/lnhutnam) <sub>&#64;lnhutnam</sub> | **99** | 91 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 483 | [Hien Nguyen](https://github.com/hiennguyen92) <sub>&#64;hiennguyen92</sub> | **99** | 77 | <sub>Ho Chi Minh</sub> |
-| 484 | [Thanh Luan](https://github.com/thanhluan73) <sub>&#64;thanhluan73</sub> | **99** | 6 | <sub>Viet Nam</sub> |
-| 485 | [laptrinhjavaweb.com](https://github.com/lamtraining) <sub>&#64;lamtraining</sub> | **99** | 3 | <sub>Hồ Chí Minh City</sub> |
-| 486 | [Hoàng Anh anh Hoàng Cây](https://github.com/BocuaCay) <sub>&#64;BocuaCay</sub> | **99** | 2 | <sub>Vietnam</sub> |
-| 487 | [Khiem Doan](https://github.com/khiemdoan) <sub>&#64;khiemdoan</sub> | **98** | 131 | <sub>Hanoi, Vietnam</sub> |
+| 482 | [Khiem Doan](https://github.com/khiemdoan) <sub>&#64;khiemdoan</sub> | **99** | 131 | <sub>Hanoi, Vietnam</sub> |
+| 483 | [Le Nhut Nam](https://github.com/lnhutnam) <sub>&#64;lnhutnam</sub> | **99** | 91 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 484 | [Hien Nguyen](https://github.com/hiennguyen92) <sub>&#64;hiennguyen92</sub> | **99** | 77 | <sub>Ho Chi Minh</sub> |
+| 485 | [Thanh Luan](https://github.com/thanhluan73) <sub>&#64;thanhluan73</sub> | **99** | 6 | <sub>Viet Nam</sub> |
+| 486 | [laptrinhjavaweb.com](https://github.com/lamtraining) <sub>&#64;lamtraining</sub> | **99** | 3 | <sub>Hồ Chí Minh City</sub> |
+| 487 | [Hoàng Anh anh Hoàng Cây](https://github.com/BocuaCay) <sub>&#64;BocuaCay</sub> | **99** | 2 | <sub>Vietnam</sub> |
 | 488 | [taidh](https://github.com/DauHoangTai) <sub>&#64;DauHoangTai</sub> | **98** | 36 | <sub>VietNam</sub> |
 | 489 | [Xeus Nguyen](https://github.com/Xeus-Territory) <sub>&#64;Xeus-Territory</sub> | **98** | 25 | <sub>Viet Nam</sub> |
 | 490 | [HoanTV](https://github.com/hoantv) <sub>&#64;hoantv</sub> | **98** | 15 | <sub>Vietnam</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,231 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,242 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

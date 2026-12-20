@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 481</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 484</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -94,24 +94,24 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/estevaosimao"><img src="https://avatars.githubusercontent.com/u/196484571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/estevaosimao"><b>Estevão Simão</b></a><br><sub>&#64;estevaosimao</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">18</td>
+<td><sub>Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/albrtinoaugusto"><img src="https://avatars.githubusercontent.com/u/55478805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albrtinoaugusto"><b>Albertino Augusto</b></a><br><sub>&#64;albrtinoaugusto</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">76</td>
 <td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/kelven939"><img src="https://avatars.githubusercontent.com/u/112175768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelven939"><b>Kelven Bruno Carlos Lopes Bulha (KB)</b></a><br><sub>&#64;kelven939</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">43</td>
 <td><sub>Beira, Sofala, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/estevaosimao"><img src="https://avatars.githubusercontent.com/u/196484571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/estevaosimao"><b>Estevão Simão</b></a><br><sub>&#64;estevaosimao</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">18</td>
-<td><sub>Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Maputo | 406 | ████████ | #2 <a href="https://github.com/JoneBulande">&#64;JoneBulande</a> |
 | Moçambique | 62 | █▎ | #30 <a href="https://github.com/heliocarlitos">&#64;heliocarlitos</a> |
-| Beira | 29 | ▋ | #12 <a href="https://github.com/kelven939">&#64;kelven939</a> |
+| Beira | 29 | ▋ | #13 <a href="https://github.com/kelven939">&#64;kelven939</a> |
 | Maputo - Mozambique | 20 | ▍ | #35 <a href="https://github.com/bernardoaa">&#64;bernardoaa</a> |
 | Maputo-Mozambique | 16 | ▍ | #65 <a href="https://github.com/Jay-Ubisse">&#64;Jay-Ubisse</a> |
 | Matola | 11 | ▎ | #15 <a href="https://github.com/ltsaiete">&#64;ltsaiete</a> |

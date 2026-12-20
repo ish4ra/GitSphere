@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟢 778</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 356</sub> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟢 778</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 358</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>356</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>358</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ML.json">JSON</a>
 
 </div>
 
@@ -440,19 +440,19 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/sidibemallet8-sudo"><img src="https://avatars.githubusercontent.com/u/227627135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidibemallet8-sudo"><b>Malet Sidibe</b></a><br><sub>&#64;sidibemallet8-sudo · 1 followers</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">81</td>
-<td align="right">3</td>
+<td><a href="https://github.com/Amadoubamia"><img src="https://avatars.githubusercontent.com/u/187881652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amadoubamia"><b>Amadou Bamia</b></a><br><sub>&#64;Amadoubamia · 0 followers</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">90</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/Amadoubamia"><img src="https://avatars.githubusercontent.com/u/187881652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amadoubamia"><b>Amadou Bamia</b></a><br><sub>&#64;Amadoubamia · 0 followers</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">90</td>
-<td align="right">0</td>
+<td><a href="https://github.com/sidibemallet8-sudo"><img src="https://avatars.githubusercontent.com/u/227627135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidibemallet8-sudo"><b>Malet Sidibe</b></a><br><sub>&#64;sidibemallet8-sudo · 1 followers</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">78</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -764,20 +764,20 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/Lex-corp-crypto"><img src="https://avatars.githubusercontent.com/u/201295366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lex-corp-crypto"><b>Amadou H TRAORE</b></a><br><sub>&#64;Lex-corp-crypto · 63 followers</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">41</td>
+<td align="right">1</td>
+<td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/jumeau97"><img src="https://avatars.githubusercontent.com/u/58072574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jumeau97"><b>Alassane SANOGO</b></a><br><sub>&#64;jumeau97 · 0 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">49</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/Lex-corp-crypto"><img src="https://avatars.githubusercontent.com/u/201295366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lex-corp-crypto"><b>Amadou H TRAORE</b></a><br><sub>&#64;Lex-corp-crypto · 63 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">39</td>
-<td align="right">1</td>
-<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–356
+### Ranks 101–358
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–356</b></summary>
+<summary><b>Ranks 251–358</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1197,7 +1197,9 @@
 | 353 | [IA Mali](https://github.com/ia-mali) <sub>&#64;ia-mali</sub> | **1** | 0 | 0 | 0 | 0 |
 | 354 | [Ichaka DIARRA](https://github.com/Ichaka21) <sub>&#64;Ichaka21</sub> | **1** | 0 | 0 | 0 | 0 |
 | 355 | [Idrissa Ahmadou Cissé](https://github.com/Idriss-code223) <sub>&#64;Idriss-code223</sub> | **1** | 0 | 0 | 0 | 0 |
-| 356 | [Soungalo GOITA](https://github.com/soungalongoita2014-tech) <sub>&#64;soungalongoita2014-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 356 | [Jean Claude Keita](https://github.com/jckeita) <sub>&#64;jckeita</sub> | **1** | 0 | 0 | 0 | 0 |
+| 357 | [NoName NoName](https://github.com/jdembele499-hue) <sub>&#64;jdembele499-hue</sub> | **1** | 0 | 0 | 0 | 0 |
+| 358 | [Soungalo GOITA](https://github.com/soungalongoita2014-tech) <sub>&#64;soungalongoita2014-tech</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1261,7 +1263,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 693 of 778 discovered developers (85 awaiting measurement).
+- **Measured:** 697 of 778 discovered developers (81 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

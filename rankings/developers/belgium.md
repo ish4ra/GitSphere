@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 700</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -748,8 +748,8 @@
 | 114 | [Pierre-Antoine Delnatte](https://github.com/leny) <sub>&#64;leny</sub> | **301** | 249 | <sub>Liège, Belgium</sub> |
 | 115 | [Diederik Krols](https://github.com/XamlBrewer) <sub>&#64;XamlBrewer</sub> | **300** | 104 | <sub>Belgium</sub> |
 | 116 | [Tom Deseyn](https://github.com/tmds) <sub>&#64;tmds</sub> | **299** | 139 | <sub>Kortrijk, Belgium</sub> |
-| 117 | [Andy Petrella](https://github.com/andypetrella) <sub>&#64;andypetrella</sub> | **298** | 49 | <sub>Liège Belgium</sub> |
-| 118 | [Stephen Karl Larroque](https://github.com/lrq3000) <sub>&#64;lrq3000</sub> | **297** | 581 | <sub>Belgium</sub> |
+| 117 | [Stephen Karl Larroque](https://github.com/lrq3000) <sub>&#64;lrq3000</sub> | **298** | 581 | <sub>Belgium</sub> |
+| 118 | [Andy Petrella](https://github.com/andypetrella) <sub>&#64;andypetrella</sub> | **298** | 49 | <sub>Liège Belgium</sub> |
 | 119 | [Geert Jan Bex](https://github.com/gjbex) <sub>&#64;gjbex</sub> | **295** | 92 | <sub>Hasselt, Belgium</sub> |
 | 120 | [Tobrun](https://github.com/tobrun) <sub>&#64;tobrun</sub> | **294** | 75 | <sub>Belgium</sub> |
 | 121 | [Andrew SASSOYE](https://github.com/asassoye) <sub>&#64;asassoye</sub> | **293** | 19 | <sub>Belgium</sub> |
@@ -852,10 +852,10 @@
 | 218 | [Bart Jacobs](https://github.com/btj) <sub>&#64;btj</sub> | **186** | 244 | <sub>Leuven, Belgium</sub> |
 | 219 | [Filip Schouwenaars](https://github.com/filipsch) <sub>&#64;filipsch</sub> | **186** | 12 | <sub>Belgium</sub> |
 | 220 | [Andreas Creten](https://github.com/andreascreten) <sub>&#64;andreascreten</sub> | **184** | 55 | <sub>Belgium</sub> |
-| 221 | [Dries Augustyns](https://github.com/driaug) <sub>&#64;driaug</sub> | **184** | 12 | <sub>Belgium</sub> |
-| 222 | [Cyber Threat Defense Lab.](https://github.com/cybersecurity-dev) <sub>&#64;cybersecurity-dev</sub> | **183** | 310 | <sub>Belgium</sub> |
-| 223 | [Koen Vervloesem](https://github.com/koenvervloesem) <sub>&#64;koenvervloesem</sub> | **183** | 42 | <sub>Belgium</sub> |
-| 224 | [Renato Cavalcanti](https://github.com/octonato) <sub>&#64;octonato</sub> | **182** | 280 | <sub>Belgium</sub> |
+| 221 | [Renato Cavalcanti](https://github.com/octonato) <sub>&#64;octonato</sub> | **183** | 280 | <sub>Belgium</sub> |
+| 222 | [Koen Vervloesem](https://github.com/koenvervloesem) <sub>&#64;koenvervloesem</sub> | **183** | 42 | <sub>Belgium</sub> |
+| 223 | [Dries Augustyns](https://github.com/driaug) <sub>&#64;driaug</sub> | **183** | 12 | <sub>Belgium</sub> |
+| 224 | [Cyber Threat Defense Lab.](https://github.com/cybersecurity-dev) <sub>&#64;cybersecurity-dev</sub> | **182** | 310 | <sub>Belgium</sub> |
 | 225 | [Yassine Fathi](https://github.com/m4tt72) <sub>&#64;m4tt72</sub> | **182** | 27 | <sub>Belgium</sub> |
 | 226 | [Paolo De Rosa](https://github.com/paolo-de-rosa) <sub>&#64;paolo-de-rosa</sub> | **182** | 14 | <sub>Brussels</sub> |
 | 227 | [Niels Hofmans](https://github.com/hazcod) <sub>&#64;hazcod</sub> | **181** | 201 | <sub>Belgium</sub> |

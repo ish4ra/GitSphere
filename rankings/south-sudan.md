@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/cmd2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cmd2001/m710q-ql3x-opencore"><b>cmd2001/m710q-ql3x-opencore</b></a><br><sub>Lenovo M710q QL3X Opencore &amp; BIOS</sub></td>
-<td align="right"><b>8</b></td>
+<td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 3.7k | #3 <a href="https://github.com/samccone/drool">samccone/drool</a> |
-| No language detected | 19 | ████████ | 149 | #16 <a href="https://github.com/samccone/issue-and-pr-templates">samccone/issue-and-pr-templates</a> |
+| No language detected | 19 | ████████ | 150 | #16 <a href="https://github.com/samccone/issue-and-pr-templates">samccone/issue-and-pr-templates</a> |
 | C | 10 | ████▎ | 151 | #20 <a href="https://github.com/in0finite/EncryptedDllLoader">in0finite/EncryptedDllLoader</a> |
 | TypeScript | 9 | ███▊ | 3.3k | #1 <a href="https://github.com/samccone/bundle-buddy">samccone/bundle-buddy</a> |
 | C# | 7 | ███ | 2.9k | #2 <a href="https://github.com/in0finite/SanAndreasUnity">in0finite/SanAndreasUnity</a> |

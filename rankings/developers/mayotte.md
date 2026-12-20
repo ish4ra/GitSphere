@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;99 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;98 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YT.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/beeraw"><img src="https://avatars.githubusercontent.com/u/3447138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beeraw"><b>Jean-Luc Petit</b></a><br><sub>&#64;beeraw</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>33</b></td>
 <td align="right">13</td>
 <td><sub>Mayotte</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 485</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -495,22 +495,22 @@
 <td align="right">68</td>
 <td><img src="https://github.com/blainepwnz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blainepwnz/AndroidContacts"><b>blainepwnz/AndroidContacts</b></a><br><sub>Easy to use library for contacts aggregation</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/mikecoj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikecoj/MCDatepicker"><b>mikecoj/MCDatepicker</b></a><br><sub>A vanilla JavaScript Datepicker</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">20</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/UpDownLeftDie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UpDownLeftDie/obs-random-videos"><b>UpDownLeftDie/obs-random-videos</b></a><br><sub>Easily create a random playlist of videos or music</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">6</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/mikecoj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikecoj/MCDatepicker"><b>mikecoj/MCDatepicker</b></a><br><sub>A vanilla JavaScript Datepicker</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">20</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">71</td>

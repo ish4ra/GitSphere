@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah · 35 followers</sub></td>
+<td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah · 34 followers</sub></td>
 <td align="right"><b>569</b></td>
 <td align="right">507</td>
 <td align="right">0</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/dru91ce"><img src="https://avatars.githubusercontent.com/u/98011531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dru91ce"><b>dru91ce</b></a><br><sub>&#64;dru91ce · 4 followers</sub></td>
+<td><a href="https://github.com/dru91ce"><img src="https://avatars.githubusercontent.com/u/98011531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dru91ce"><b>dru91ce</b></a><br><sub>&#64;dru91ce · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

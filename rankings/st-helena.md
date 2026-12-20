@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;131 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;131 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SH.json">JSON</a>
 
 </div>
 
@@ -507,7 +507,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/dados_met"><b>fcoliveira-utfpr/dados&#95;met</b></a><br><sub>brdwgd — dados meteorológicos diários do Brasil (BR-DWGD, 1961–2025)</sub></td>
+<td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/dados_met"><b>fcoliveira-utfpr/dados&#95;met</b></a><br><sub>Dados meteorológicos diários do Brasil (BR-DWGD, 1961–2025) em Python: séries por ponto, município, estado e país, mapa…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -577,7 +577,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/mudanca_climatica_br"><b>fcoliveira-utfpr/mudanca&#95;climatica&#95;br</b></a></td>
+<td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/mudanca_climatica_br"><b>fcoliveira-utfpr/mudanca&#95;climatica&#95;br</b></a><br><sub>código e dados relacionado à pesquisa intitulada: &quot;Biomas brasileiros e tendências do balanço hídrico (1991 a 2020)&quot;</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 490</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PS.json">JSON</a>
 
 </div>
 
@@ -304,24 +304,24 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/ferasbusiness666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ferasbusiness666/ReconForge"><b>ferasbusiness666/ReconForge</b></a></td>
+<td align="right"><b>38</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/SinaLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SinaLab/sinatools"><b>SinaLab/sinatools</b></a></td>
 <td align="right"><b>37</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/ASammour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ASammour/bad-words-AR"><b>ASammour/bad-words-AR</b></a><br><sub>كود بسيط بالجافا سكريبت لكشف النصوص التي تحتوي على ألفاظ نابية</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><img src="https://github.com/ferasbusiness666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ferasbusiness666/ReconForge"><b>ferasbusiness666/ReconForge</b></a></td>
-<td align="right"><b>37</b></td>
-<td align="right">3</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
 - 75 multi-repository owners are queued for expansion.
-- **Location discovery:** term 16 of 141 in round 1.
+- **Location discovery:** term 18 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

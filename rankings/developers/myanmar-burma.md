@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Zai-52"><img src="https://avatars.githubusercontent.com/u/77395208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zai-52"><b>Zaw Ye Htet</b></a><br><sub>&#64;Zai-52</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">10</td>
 <td><sub>Yangon</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 389</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -157,22 +157,22 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/adwoakwabrown"><img src="https://avatars.githubusercontent.com/u/305814630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adwoakwabrown"><b>Ammar Rajihi</b></a><br><sub>&#64;adwoakwabrown</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">2</td>
-<td><sub>Irbid, Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/RazanAl-Quran"><img src="https://avatars.githubusercontent.com/u/55733363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RazanAl-Quran"><b>Razan Al-Quran</b></a><br><sub>&#64;RazanAl-Quran</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">133</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
+<td align="right">21</td>
+<td><a href="https://github.com/adwoakwabrown"><img src="https://avatars.githubusercontent.com/u/305814630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adwoakwabrown"><b>Ammar Rajihi</b></a><br><sub>&#64;adwoakwabrown</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">2</td>
+<td><sub>Irbid, Jordan</sub></td>
+</tr>
+<tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Mohammed-jalamneh"><img src="https://avatars.githubusercontent.com/u/234012929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-jalamneh"><b>Mohammed jalamneh</b></a><br><sub>&#64;Mohammed-jalamneh</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">11</td>
 <td><sub>Irbid , Jordan</sub></td>
 </tr>
@@ -1672,7 +1672,7 @@
 | Jordan-Amman | 16 | ▍ | #4 <a href="https://github.com/tjoudeh">&#64;tjoudeh</a> |
 | Amman Jordan | 16 | ▍ | #48 <a href="https://github.com/se-abdallah">&#64;se-abdallah</a> |
 | Jordan - Amman | 16 | ▍ | #141 <a href="https://github.com/AhmedSakkijha">&#64;AhmedSakkijha</a> |
-| Irbid | 8 | ▎ | #20 <a href="https://github.com/adwoakwabrown">&#64;adwoakwabrown</a> |
+| Irbid | 8 | ▎ | #21 <a href="https://github.com/adwoakwabrown">&#64;adwoakwabrown</a> |
 | Zarqa | 6 | ▏ | #520 <a href="https://github.com/Viltho">&#64;Viltho</a> |
 | Irbid - Jordan | 5 | ▏ | #191 <a href="https://github.com/Leenhazaimeh">&#64;Leenhazaimeh</a> |
 | Irbid-Jordan | 4 | ▏ | #265 <a href="https://github.com/WllaTalafha">&#64;WllaTalafha</a> |

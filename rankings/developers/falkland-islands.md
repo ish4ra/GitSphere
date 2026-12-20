@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FK.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/trrt54999"><img src="https://avatars.githubusercontent.com/u/144596981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trrt54999"><b>trrt54999</b></a><br><sub>&#64;trrt54999</sub></td>
-<td align="right"><b>7</b></td>
+<td align="right"><b>6</b></td>
 <td align="right">13</td>
 <td><sub>Falkland Islands</sub></td>
 </tr>

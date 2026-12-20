@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/ridgesai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ridgesai/ridges"><b>ridgesai/ridges</b></a><br><sub>Building Software Agents On Bittensor</sub></td>
-<td align="right"><b>92</b></td>
+<td align="right"><b>93</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
@@ -737,7 +737,7 @@
 | No language detected | 16 | ██████▍ | 2.2k | #4 <a href="https://github.com/gitcoinco/gitcoinco">gitcoinco/gitcoinco</a> |
 | TypeScript | 16 | ██████▍ | 2.2k | #5 <a href="https://github.com/superfluid-org/protocol-monorepo">superfluid-org/protocol-monorepo</a> |
 | Solidity | 8 | ███▎ | 614 | #18 <a href="https://github.com/berachain/offchain-sdk">berachain/offchain-sdk</a> |
-| Python | 6 | ██▍ | 680 | #11 <a href="https://github.com/gitcoinco/kudosbadges">gitcoinco/kudosbadges</a> |
+| Python | 6 | ██▍ | 681 | #11 <a href="https://github.com/gitcoinco/kudosbadges">gitcoinco/kudosbadges</a> |
 | Rust | 4 | █▋ | 1.3k | #2 <a href="https://github.com/paean-ai/deeptide">paean-ai/deeptide</a> |
 | C++ | 2 | ▊ | 498 | #8 <a href="https://github.com/OceanTroop/orca-one">OceanTroop/orca-one</a> |
 | HTML | 2 | ▊ | 244 | #13 <a href="https://github.com/gitcoinco/creative">gitcoinco/creative</a> |

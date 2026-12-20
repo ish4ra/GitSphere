@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 432</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/jeet-ganguly"><img src="https://avatars.githubusercontent.com/u/140434020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeet-ganguly"><b>Jeet Ganguly</b></a><br><sub>&#64;jeet-ganguly</sub></td>
-<td align="right"><b>39</b></td>
+<td align="right"><b>40</b></td>
 <td align="right">6</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -751,7 +751,7 @@
 | 117 | [FOLLOW ME ON GITHUB LUL](https://github.com/yolo360swagscope) <sub>&#64;yolo360swagscope</sub> | **11** | 3 | <sub>Penguin Village, Antarctica</sub> |
 | 118 | [v0g3lSec](https://github.com/v0g3lSec) <sub>&#64;v0g3lSec</sub> | **11** | 1 | <sub>Antarctica</sub> |
 | 119 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **10** | 38 | <sub>Antarctica</sub> |
-| 120 | [Zerogoki00](https://github.com/Zerogoki00) <sub>&#64;Zerogoki00</sub> | **10** | 17 | <sub>Antarctica</sub> |
+| 120 | [Zerogoki00](https://github.com/Zerogoki00) <sub>&#64;Zerogoki00</sub> | **10** | 18 | <sub>Antarctica</sub> |
 | 121 | [Samir Shahid](https://github.com/Sam772) <sub>&#64;Sam772</sub> | **10** | 15 | <sub>Antarctica</sub> |
 | 122 | [Chef Penguin](https://github.com/thechefpenguin) <sub>&#64;thechefpenguin</sub> | **10** | 1 | <sub>Antarctica</sub> |
 | 123 | [EnLithia](https://github.com/EnLithia) <sub>&#64;EnLithia</sub> | **9** | 52 | <sub>Antarctica</sub> |

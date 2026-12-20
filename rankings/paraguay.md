@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 536</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/skyvanguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyvanguard/awesome-ai-pentesting"><b>skyvanguard/awesome-ai-pentesting</b></a><br><sub>A curated list of AI-powered pentesting tools, frameworks, MCP servers, and resources for autonomous cybersecurity oper…</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>
@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/Sligili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sligili/HDLethalCompany"><b>Sligili/HDLethalCompany</b></a><br><sub>Additional graphics settings for Lethal Company, such as resolution, anti-aliasing. fog quality etc.</sub></td>
 <td align="right"><b>28</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -619,108 +619,108 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/vitorgamer58.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitorgamer58/Telegram_Bot_Bovespa"><b>vitorgamer58/Telegram&#95;Bot&#95;Bovespa</b></a><br><sub>Bot do Telegram que responde com a cotação das ações B3 com dados da api mfinance</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/eeeds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eeeds/employees-attrition-mlops"><b>eeeds/employees-attrition-mlops</b></a><br><sub>Final Project of the MLOps Zoomcamp hosted by DataTalksClub.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">5</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/mauri-medina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauri-medina/pricemory"><b>mauri-medina/pricemory</b></a><br><sub>Tracking and display of price history of products from Paraguay</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/replay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/replay/ngx_http_secure_download"><b>replay/ngx&#95;http&#95;secure&#95;download</b></a><br><sub>module to verify expiring links</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">18</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/iHub-PTI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iHub-PTI/boldo-mobile"><b>iHub-PTI/boldo-mobile</b></a><br><sub>Flutter based mobile application (iOS and Android) for Boldo (Patients).</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">8</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/scraper-supermercados"><b>matiasinsaurralde/scraper-supermercados</b></a><br><sub>Pequeño programa para realizar scraping de precios de supermercados de Paraguay.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">7</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/olrtg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olrtg/nvim-rename-state"><b>olrtg/nvim-rename-state</b></a><br><sub>Rename the getter and the setter of a state hook in react/solidjs at the same time.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/go-web-shell"><b>matiasinsaurralde/go-web-shell</b></a><br><sub>Simple web shell (+web server). Got it running on a rooted Android (checkout Makefile for ARM settings).</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">10</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/wj42ftns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wj42ftns/replace-in-files"><b>wj42ftns/replace-in-files</b></a><br><sub>Replace text in one or more files or globs.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/prolic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prolic/PhpDisruptor"><b>prolic/PhpDisruptor</b></a> <sub>archived</sub><br><sub>High Performance Inter-Thread Messaging Library</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/tchx84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchx84/linka"><b>tchx84/linka</b></a><br><sub>An open source service to record air quality data from community sensors</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/scanterog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scanterog/munin-plugin-docker"><b>scanterog/munin-plugin-docker</b></a><br><sub>Munin plugin for monitoring docker container memory and CPU usage</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">8</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/luissalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luissalgueiro/rs-esrgan"><b>luissalgueiro/rs-esrgan</b></a></td>
 <td align="right"><b>22</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/prolic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prolic/HumusPHPUnitModule"><b>prolic/HumusPHPUnitModule</b></a> <sub>archived</sub><br><sub>module for Zend Framework 2 for unit testing, it is able to test all your zf2 modules and libraries at once</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Elias-Gill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elias-Gill/Walldo"><b>Elias-Gill/Walldo</b></a><br><sub>Walldo, a simple wallpaper changer written in Go</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/language"><b>matiasinsaurralde/language</b></a><br><sub>Experiments with letter frequencies, n-grams and language detection.</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">3</td>
-<td>Ruby</td>
 </tr>
 </tbody>
 </table>
@@ -728,27 +728,26 @@
 ## 🧩 By language
 
 <details>
-<summary><b>27 languages</b> — led by Python (17 repositories)</summary>
+<summary><b>27 languages</b> — led by Python (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 17 | ████████ | 1.8k | #7 <a href="https://github.com/yokarakas/jarvis">yokarakas/jarvis</a> |
-| Go | 11 | █████▏ | 1.3k | #6 <a href="https://github.com/pwh-pwh/aiwechat-vercel">pwh-pwh/aiwechat-vercel</a> |
-| PHP | 11 | █████▏ | 907 | #11 <a href="https://github.com/prolic/fpp">prolic/fpp</a> |
-| JavaScript | 10 | ████▊ | 21k | #1 <a href="https://github.com/PavelDoGreat/WebGL-Fluid-Simulation">PavelDoGreat/WebGL-Fluid-Simulation</a> |
-| TypeScript | 6 | ██▉ | 1.2k | #9 <a href="https://github.com/olrtg/emmet-language-server">olrtg/emmet-language-server</a> |
-| C | 6 | ██▉ | 356 | #21 <a href="https://github.com/replay/ngx_http_consistent_hash">replay/ngx&#95;http&#95;consistent&#95;hash</a> |
-| HTML | 4 | █▉ | 242 | #26 <a href="https://github.com/betofleitass/django_point_of_sale">betofleitass/django&#95;point&#95;of&#95;sale</a> |
+| Python | 18 | ████████ | 1.8k | #7 <a href="https://github.com/yokarakas/jarvis">yokarakas/jarvis</a> |
+| Go | 11 | ████▉ | 1.3k | #6 <a href="https://github.com/pwh-pwh/aiwechat-vercel">pwh-pwh/aiwechat-vercel</a> |
+| PHP | 11 | ████▉ | 907 | #11 <a href="https://github.com/prolic/fpp">prolic/fpp</a> |
+| JavaScript | 10 | ████▌ | 21k | #1 <a href="https://github.com/PavelDoGreat/WebGL-Fluid-Simulation">PavelDoGreat/WebGL-Fluid-Simulation</a> |
+| TypeScript | 6 | ██▋ | 1.2k | #9 <a href="https://github.com/olrtg/emmet-language-server">olrtg/emmet-language-server</a> |
+| C | 6 | ██▋ | 356 | #21 <a href="https://github.com/replay/ngx_http_consistent_hash">replay/ngx&#95;http&#95;consistent&#95;hash</a> |
+| HTML | 4 | █▊ | 242 | #26 <a href="https://github.com/betofleitass/django_point_of_sale">betofleitass/django&#95;point&#95;of&#95;sale</a> |
 | C++ | 3 | █▍ | 569 | #8 <a href="https://github.com/matiasinsaurralde/go-dotnet">matiasinsaurralde/go-dotnet</a> |
 | Java | 3 | █▍ | 443 | #13 <a href="https://github.com/PavelDoGreat/Unity-Android-Live-Wallpaper">PavelDoGreat/Unity-Android-Live-Wallpap…</a> |
 | Rust | 3 | █▍ | 264 | #17 <a href="https://github.com/nemesiscodex/actix-todo">nemesiscodex/actix-todo</a> |
 | Shell | 3 | █▍ | 230 | #24 <a href="https://github.com/NodesBlocks/Haqq-Network">NodesBlocks/Haqq-Network</a> |
 | Kotlin | 3 | █▍ | 208 | #32 <a href="https://github.com/pwh-pwh/fuck_shake">pwh-pwh/fuck&#95;shake</a> |
-| Dart | 2 | █ | 308 | #12 <a href="https://github.com/vito-go/mywords">vito-go/mywords</a> |
-| Swift | 2 | █ | 159 | #23 <a href="https://github.com/AppsBoulevard/ABVideoRangeSlider">AppsBoulevard/ABVideoRangeSlider</a> |
-| Lua | 2 | █ | 136 | #29 <a href="https://github.com/olrtg/nvim-emmet">olrtg/nvim-emmet</a> |
-| No language detected | 2 | █ | 119 | #40 <a href="https://github.com/NodesBlocks/NodesBlocks">NodesBlocks/NodesBlocks</a> |
-| Ruby | 2 | █ | 53 | #77 <a href="https://github.com/matiasinsaurralde/wikipedia">matiasinsaurralde/wikipedia</a> |
+| Dart | 2 | ▉ | 308 | #12 <a href="https://github.com/vito-go/mywords">vito-go/mywords</a> |
+| Swift | 2 | ▉ | 159 | #23 <a href="https://github.com/AppsBoulevard/ABVideoRangeSlider">AppsBoulevard/ABVideoRangeSlider</a> |
+| Lua | 2 | ▉ | 136 | #29 <a href="https://github.com/olrtg/nvim-emmet">olrtg/nvim-emmet</a> |
+| No language detected | 2 | ▉ | 119 | #40 <a href="https://github.com/NodesBlocks/NodesBlocks">NodesBlocks/NodesBlocks</a> |
 | Roff | 1 | ▌ | 1.3k | #4 <a href="https://github.com/matiasinsaurralde/facebook-tunnel">matiasinsaurralde/facebook-tunnel</a> |
 | HLSL | 1 | ▌ | 1.1k | #5 <a href="https://github.com/PavelDoGreat/Super-Blur">PavelDoGreat/Super-Blur</a> |
 | Zig | 1 | ▌ | 85 | #34 <a href="https://github.com/PavelDoGreat/Fluid-Simulation">PavelDoGreat/Fluid-Simulation</a> |
@@ -756,9 +755,10 @@
 | HCL | 1 | ▌ | 62 | #50 <a href="https://github.com/NodesBlocks/testnet-examples">NodesBlocks/testnet-examples</a> |
 | CSS | 1 | ▌ | 44 | #62 <a href="https://github.com/wcs/tepid">wcs/tepid</a> |
 | Jupyter Notebook | 1 | ▌ | 37 | #70 <a href="https://github.com/ParticipaPY/politic-bots">ParticipaPY/politic-bots</a> |
+| Ruby | 1 | ▌ | 31 | #77 <a href="https://github.com/matiasinsaurralde/wikipedia">matiasinsaurralde/wikipedia</a> |
 | C# | 1 | ▌ | 28 | #79 <a href="https://github.com/Sligili/HDLethalCompany">Sligili/HDLethalCompany</a> |
 | PowerShell | 1 | ▌ | 27 | #82 <a href="https://github.com/AstralisSomnium/PowerShell-No-Library-Just-Functions">AstralisSomnium/PowerShell-No-Library-J…</a> |
-| Perl | 1 | ▌ | 22 | #96 <a href="https://github.com/scanterog/munin-plugin-docker">scanterog/munin-plugin-docker</a> |
+| Perl | 1 | ▌ | 22 | #97 <a href="https://github.com/scanterog/munin-plugin-docker">scanterog/munin-plugin-docker</a> |
 
 </details>
 
@@ -768,8 +768,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
-- **Location discovery:** term 16 of 113 in round 1.
+- 94 multi-repository owners are queued for expansion.
+- **Location discovery:** term 18 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

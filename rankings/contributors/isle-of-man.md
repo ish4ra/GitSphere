@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Cam-Wheeler"><img src="https://avatars.githubusercontent.com/u/98394754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cam-Wheeler"><b>Cam Wheeler</b></a><br><sub>&#64;Cam-Wheeler · 10 followers</sub></td>
+<td><a href="https://github.com/Cam-Wheeler"><img src="https://avatars.githubusercontent.com/u/98394754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cam-Wheeler"><b>Cam Wheeler</b></a><br><sub>&#64;Cam-Wheeler · 9 followers</sub></td>
 <td align="right"><b>943</b></td>
 <td align="right">905</td>
 <td align="right">28</td>

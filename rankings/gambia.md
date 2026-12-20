@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;429 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;428 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GM.json">JSON</a>
 
 </div>
 
@@ -206,38 +206,38 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/medmaha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medmaha/github-activity-rewind"><b>medmaha/github-activity-rewind</b></a><br><sub>Get your GitHub activity for any year</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><img src="https://github.com/Mamadou8bah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mamadou8bah/SkillMatch-Backend"><b>Mamadou8bah/SkillMatch-Backend</b></a><br><sub>A platform where companies post jobs, and candidates apply. Employers can search for candidates based on skills, and ca…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><img src="https://github.com/thanos14million605.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thanos14million605/QuickNotes"><b>thanos14million605/QuickNotes</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><img src="https://github.com/turkbull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turkbull/Astera_InstantDive"><b>turkbull/Astera&#95;InstantDive</b></a><br><sub>FPV drone for Minecraft.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><img src="https://github.com/2MCorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2MCorp/openimis-be-graphql-fhir-converter_py"><b>2MCorp/openimis-be-graphql-fhir-converter&#95;py</b></a><br><sub>A Python library for converting between FHIR (Fast Healthcare Interoperability Resources) and GraphQL types. This libra…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/medmaha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medmaha/github-activity-rewind"><b>medmaha/github-activity-rewind</b></a><br><sub>Get your GitHub activity for any year</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 22 | ████████ | 75 | #3 <a href="https://github.com/PaAmatJow/awwwards-landing-page-next-framermotion-gsap">PaAmatJow/awwwards-landing-page-next-fr…</a> |
+| TypeScript | 22 | ████████ | 74 | #3 <a href="https://github.com/PaAmatJow/awwwards-landing-page-next-framermotion-gsap">PaAmatJow/awwwards-landing-page-next-fr…</a> |
 | JavaScript | 16 | █████▉ | 44 | #25 <a href="https://github.com/thanos14million605/FoodyDrop">thanos14million605/FoodyDrop</a> |
 | HTML | 15 | █████▌ | 63 | #8 <a href="https://github.com/Integify/pr-playground">Integify/pr-playground</a> |
 | Python | 10 | ███▋ | 40 | #9 <a href="https://github.com/Michael-Jalloh/ipwebcam">Michael-Jalloh/ipwebcam</a> |

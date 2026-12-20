@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 397</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/Official-IANA-IP-blocks"><b>HotCakeX/Official-IANA-IP-blocks</b></a><br><sub>Official IANA IP blocks for each country &#124; IPV4 and IPV6 &#124; TEXT &#124; CSV &#124; JSON</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">14</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/JordanMicahBennett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JordanMicahBennett/Smart-Ai-Pothole-Detector------Powered-by-Tensorflow-TensorRT-on-Google-Colab-and-or-Jetson-Nano"><b>JordanMicahBennett/Smart-Ai-Pothole-Detector------Powered-by-Tensorflow-TensorRT-on-Google-Colab-and-or-Jetson-Nano</b></a><br><sub>Smart (Ai) Pothole Detector (By Jordan Bennett)</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">33</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/Official-IANA-IP-blocks"><b>HotCakeX/Official-IANA-IP-blocks</b></a><br><sub>Official IANA IP blocks for each country &#124; IPV4 and IPV6 &#124; TEXT &#124; CSV &#124; JSON</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">14</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -746,7 +746,7 @@
 | PowerShell | 3 | █▎ | 210 | #51 <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization">HotCakeX/Privacy-Anonymity-Compartmenta…</a> |
 | C++ | 2 | ▉ | 1.0k | #4 <a href="https://github.com/njbrown/texturelab">njbrown/texturelab</a> |
 | PHP | 2 | ▉ | 264 | #18 <a href="https://github.com/michaelmior/zotero-remarkable">michaelmior/zotero-remarkable</a> |
-| Rust | 2 | ▉ | 178 | #40 <a href="https://github.com/HotCakeX/Official-IANA-IP-blocks">HotCakeX/Official-IANA-IP-blocks</a> |
+| Rust | 2 | ▉ | 179 | #39 <a href="https://github.com/HotCakeX/Official-IANA-IP-blocks">HotCakeX/Official-IANA-IP-blocks</a> |
 | Java | 2 | ▉ | 159 | #32 <a href="https://github.com/marchof/javabubble">marchof/javabubble</a> |
 | Svelte | 1 | ▍ | 150 | #29 <a href="https://github.com/erskingardner/nostr-how">erskingardner/nostr-how</a> |
 | CSS | 1 | ▍ | 97 | #43 <a href="https://github.com/lab11/signpost">lab11/signpost</a> |

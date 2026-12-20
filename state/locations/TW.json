@@ -6,9 +6,9 @@
 "terms": {"count":57,"fingerprint":"57:175ed6dd"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Taiwan","kind":"users","queue":[{"metric":[7,7],"created":null,"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[6,6],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:15.540Z","stats":{"splits":31,"leaves":29,"pages":161}},
+"active": {"term":"Taiwan","kind":"users","queue":[{"metric":[6,6],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:15.540Z","stats":{"splits":31,"leaves":30,"pages":167}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":192,"pages":161,"accounts":6959},
+"stats": {"requests":198,"pages":167,"accounts":7222},
 "updatedAt": "2026-11-24T11:14:15.540Z"
 }

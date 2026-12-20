@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 584</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,38 +276,38 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/Ege-Deniz"><img src="https://avatars.githubusercontent.com/u/91334450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ege-Deniz"><b>Ege</b></a><br><sub>&#64;Ege-Deniz</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">9</td>
+<td><sub>Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/bsekachev"><img src="https://avatars.githubusercontent.com/u/40690378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsekachev"><b>Boris Sekachev</b></a><br><sub>&#64;bsekachev</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">7</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/AhmedELGAMMUDI"><img src="https://avatars.githubusercontent.com/u/60217749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedELGAMMUDI"><b>Ahmed BASET</b></a><br><sub>&#64;AhmedELGAMMUDI</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">42</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/soarez"><img src="https://avatars.githubusercontent.com/u/1357510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soarez"><b>Igor Soarez</b></a><br><sub>&#64;soarez</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">82</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/iamolegga"><img src="https://avatars.githubusercontent.com/u/5501657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamolegga"><b>iamolegga</b></a><br><sub>&#64;iamolegga</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">49</td>
 <td><sub>Λεμεσός, Κύπρος</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/Ege-Deniz"><img src="https://avatars.githubusercontent.com/u/91334450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ege-Deniz"><b>Ege</b></a><br><sub>&#64;Ege-Deniz</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">9</td>
-<td><sub>Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
