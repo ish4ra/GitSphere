@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 479</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 485</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -856,8 +856,8 @@
 | 222 | [Raph049](https://github.com/Raph049) <sub>&#64;Raph049</sub> | **15** | 19 | <sub>Zambia</sub> |
 | 223 | [Elias Phiri](https://github.com/Elias504) <sub>&#64;Elias504</sub> | **15** | 15 | <sub>Lusaka, Zambia</sub> |
 | 224 | [Ack-Mawé 🐥](https://github.com/ackmawe) <sub>&#64;ackmawe</sub> | **15** | 14 | <sub>Zambia, Africa</sub> |
-| 225 | [sosten](https://github.com/sosten303) <sub>&#64;sosten303</sub> | **15** | 14 | <sub>Lusaka,Zambia</sub> |
-| 226 | [Hellen Zulu](https://github.com/hellen004) <sub>&#64;hellen004</sub> | **15** | 13 | <sub>Lusaka, Zambia</sub> |
+| 225 | [Hellen Zulu](https://github.com/hellen004) <sub>&#64;hellen004</sub> | **15** | 14 | <sub>Lusaka, Zambia</sub> |
+| 226 | [sosten](https://github.com/sosten303) <sub>&#64;sosten303</sub> | **15** | 14 | <sub>Lusaka,Zambia</sub> |
 | 227 | [Zwelithini Mphanza](https://github.com/ZwelithiniMphanza) <sub>&#64;ZwelithiniMphanza</sub> | **15** | 12 | <sub>Lusaka Zambia</sub> |
 | 228 | [Isreal chilawa](https://github.com/Israel-chilawa) <sub>&#64;Israel-chilawa</sub> | **15** | 10 | <sub>Solwezi Zambia</sub> |
 | 229 | [Mumbi Chishimba](https://github.com/mumbichishimba) <sub>&#64;mumbichishimba</sub> | **15** | 10 | <sub>Kabwe, Zambia</sub> |

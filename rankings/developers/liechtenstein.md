@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/msanft"><img src="https://avatars.githubusercontent.com/u/58110325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msanft"><b>Moritz Sanft</b></a><br><sub>&#64;msanft</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">69</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/vad-babushkin"><img src="https://avatars.githubusercontent.com/u/9576572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vad-babushkin"><b>vad babushkin</b></a><br><sub>&#64;vad-babushkin</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">156</td>
+<td align="right">158</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>

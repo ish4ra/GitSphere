@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 585</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 592</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/hieudku"><img src="https://avatars.githubusercontent.com/u/121607212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hieudku"><b>Hieu</b></a><br><sub>&#64;hieudku</sub></td>
-<td align="right"><b>550</b></td>
+<td align="right"><b>549</b></td>
 <td align="right">46</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/lukemurraynz"><img src="https://avatars.githubusercontent.com/u/24467442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukemurraynz"><b>Luke Murray</b></a><br><sub>&#64;lukemurraynz</sub></td>
-<td align="right"><b>498</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">255</td>
 <td><sub>Hamilton, New Zealand</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/AmirulAndalib"><img src="https://avatars.githubusercontent.com/u/86344856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirulAndalib"><b>M Amirul</b></a><br><sub>&#64;AmirulAndalib</sub></td>
-<td align="right"><b>467</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">5,270</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/RyanBlundell"><img src="https://avatars.githubusercontent.com/u/18232558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanBlundell"><b>Ryan Blundell</b></a><br><sub>&#64;RyanBlundell</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">0</td>
 <td><sub>Auckland</sub></td>
 </tr>
@@ -759,8 +759,8 @@
 | 125 | [CyberFlame](https://github.com/CyberFlameGO) <sub>&#64;CyberFlameGO</sub> | **219** | 10,441 | <sub>Wellington, New Zealand</sub> |
 | 126 | [Ben Burns](https://github.com/benjamincburns) <sub>&#64;benjamincburns</sub> | **219** | 107 | <sub>Christchurch, New Zealand</sub> |
 | 127 | [DoI](https://github.com/denandz) <sub>&#64;denandz</sub> | **219** | 31 | <sub>Auckland, New Zealand</sub> |
-| 128 | [ShinChven ✨](https://github.com/ShinChven) <sub>&#64;ShinChven</sub> | **217** | 216 | <sub>Auckland, New Zealand</sub> |
-| 129 | [Eion Robb](https://github.com/EionRobb) <sub>&#64;EionRobb</sub> | **217** | 141 | <sub>Christchurch, New Zealand</sub> |
+| 128 | [Eion Robb](https://github.com/EionRobb) <sub>&#64;EionRobb</sub> | **217** | 141 | <sub>Christchurch, New Zealand</sub> |
+| 129 | [ShinChven ✨](https://github.com/ShinChven) <sub>&#64;ShinChven</sub> | **216** | 216 | <sub>Auckland, New Zealand</sub> |
 | 130 | [Le Thu Nguyen](https://github.com/nglthu) <sub>&#64;nglthu</sub> | **214** | 167 | <sub>Auckland, NZ</sub> |
 | 131 | [Zane Hambly](https://github.com/Zaneham) <sub>&#64;Zaneham</sub> | **214** | 110 | <sub>Auckland, New Zealand</sub> |
 | 132 | [Ralph Slooten](https://github.com/axllent) <sub>&#64;axllent</sub> | **213** | 71 | <sub>New Zealand</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../united-states.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-states.md">🔥<br><sub>Contributors</sub><br><sub>🟡 525</sub></a> |
+| <a href="../united-states.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-states.md">🔥<br><sub>Contributors</sub><br><sub>🟡 526</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/getify"><img src="https://avatars.githubusercontent.com/u/150330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/getify"><b>Kyle Simpson</b></a><br><sub>&#64;getify</sub></td>
-<td align="right"><b>45,513</b></td>
+<td align="right"><b>45,514</b></td>
 <td align="right">74</td>
 <td><sub>Austin, TX</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/ChrisTitusTech"><img src="https://avatars.githubusercontent.com/u/7896101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrisTitusTech"><b>Chris Titus</b></a><br><sub>&#64;ChrisTitusTech</sub></td>
-<td align="right"><b>17,150</b></td>
+<td align="right"><b>17,151</b></td>
 <td align="right">104</td>
 <td><sub>Dallas, TX</sub></td>
 </tr>
@@ -1437,8 +1437,8 @@
 | 779 | [Keith Smiley](https://github.com/keith) <sub>&#64;keith</sub> | **1,725** | 303 | <sub>Seattle, WA</sub> |
 | 780 | [Zulko](https://github.com/Zulko) <sub>&#64;Zulko</sub> | **1,723** | 56 | <sub>Cambridge, MA</sub> |
 | 781 | [Craig Dennis](https://github.com/craigsdennis) <sub>&#64;craigsdennis</sub> | **1,722** | 232 | <sub>Portland, OR</sub> |
-| 782 | [Mohamed](https://github.com/Bitwise-01) <sub>&#64;Bitwise-01</sub> | **1,721** | 59 | <sub>United States</sub> |
-| 783 | [Chris Porter](https://github.com/cporter202) <sub>&#64;cporter202</sub> | **1,721** | 45 | <sub>Erie</sub> |
+| 782 | [Chris Porter](https://github.com/cporter202) <sub>&#64;cporter202</sub> | **1,722** | 45 | <sub>Erie</sub> |
+| 783 | [Mohamed](https://github.com/Bitwise-01) <sub>&#64;Bitwise-01</sub> | **1,721** | 59 | <sub>United States</sub> |
 | 784 | [Kevin](https://github.com/techspire0924) <sub>&#64;techspire0924</sub> | **1,720** | 28 | <sub>United States</sub> |
 | 785 | [Ben Ramsey](https://github.com/ramsey) <sub>&#64;ramsey</sub> | **1,717** | 94 | <sub>Nashville, TN</sub> |
 | 786 | [Mykola Grymalyuk](https://github.com/khronokernel) <sub>&#64;khronokernel</sub> | **1,717** | 59 | <sub>Seattle, Washington</sub> |

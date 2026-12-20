@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 443</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,31 +367,31 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/amiraliuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amiraliuks/silent-hill-3-enhanced"><b>amiraliuks/silent-hill-3-enhanced</b></a><br><sub>Project that makes the PC version of Silent Hill 3 run properly on modern systems, with widescreen, 60 FPS, controller…</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/amiranagram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amiranagram/inertia-codeigniter-4"><b>amiranagram/inertia-codeigniter-4</b></a></td>
 <td align="right"><b>29</b></td>
 <td align="right">14</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/YyepPo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YyepPo/Data_Driven_Projectile"><b>YyepPo/Data&#95;Driven&#95;Projectile</b></a><br><sub>A lightweight, high-performance projectile system for Unreal Engine 5, using a data-driven approach with a central bull…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/lindritkrasniqi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lindritkrasniqi/vue-with-pinia"><b>lindritkrasniqi/vue-with-pinia</b></a><br><sub>Vue 3 compositions API with Pinia.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">2</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/amiraliuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amiraliuks/silent-hill-3-enhanced"><b>amiraliuks/silent-hill-3-enhanced</b></a><br><sub>Project that makes the PC version of Silent Hill 3 run properly on modern systems, with widescreen, 60 FPS, controller…</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -743,7 +743,7 @@
 | Go | 5 | ██▏ | 984 | #2 <a href="https://github.com/kujtimiihoxha/kit">kujtimiihoxha/kit</a> |
 | No language detected | 4 | █▋ | 1.3k | #1 <a href="https://github.com/arddluma/awesome-list-rpc-nodes-providers">arddluma/awesome-list-rpc-nodes-provide…</a> |
 | Vue | 4 | █▋ | 286 | #10 <a href="https://github.com/Jettonn/originui-vue">Jettonn/originui-vue</a> |
-| C++ | 3 | █▎ | 72 | #51 <a href="https://github.com/YyepPo/Data_Driven_Projectile">YyepPo/Data&#95;Driven&#95;Projectile</a> |
+| C++ | 3 | █▎ | 74 | #50 <a href="https://github.com/amiraliuks/silent-hill-3-enhanced">amiraliuks/silent-hill-3-enhanced</a> |
 | HTML | 2 | ▉ | 68 | #43 <a href="https://github.com/lendk/Lint-HTML-with-SCSS-CSS">lendk/Lint-HTML-with-SCSS-CSS</a> |
 | Dart | 2 | ▉ | 39 | #65 <a href="https://github.com/majlindavdylaj/lindi_sticker_widget">majlindavdylaj/lindi&#95;sticker&#95;widget</a> |
 | C | 2 | ▉ | 36 | #71 <a href="https://github.com/hylianfin/Aliro-homekey">hylianfin/Aliro-homekey</a> |

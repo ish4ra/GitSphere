@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 554</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 560</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -269,31 +269,31 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/Red-Eric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Eric/ChessHv3"><b>Red-Eric/ChessHv3</b></a></td>
-<td align="right"><b>44</b></td>
-<td align="right">11</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/bsdkrun"><b>tsirysndr/bsdkrun</b></a><br><sub>Instant MicroVMs/Unikernels for macOS and Linux</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><img src="https://github.com/RaveloMevaSoavina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaveloMevaSoavina/baiboly-json"><b>RaveloMevaSoavina/baiboly-json</b></a><br><sub>Baiboly json is all bible book and chapiter in Malagasy language for the purpose of make a different apps (serving all…</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">25</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><img src="https://github.com/letsila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/letsila/slim3-jwt-auth-example"><b>letsila/slim3-jwt-auth-example</b></a><br><sub>Server side implementation example of JWT (JSON Web Token) authentication using Slim3</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">11</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/Red-Eric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Eric/ChessHv3"><b>Red-Eric/ChessHv3</b></a></td>
+<td align="right"><b>43</b></td>
+<td align="right">9</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -739,7 +739,7 @@
 | PHP | 6 | ██▌ | 308 | #17 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
 | Lua | 4 | █▋ | 989 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
 | C | 4 | █▋ | 100 | #58 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |
-| JavaScript | 3 | █▎ | 142 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
+| JavaScript | 3 | █▎ | 141 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
 | Java | 3 | █▎ | 95 | #35 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |
 | PureScript | 2 | ▉ | 164 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
 | Jupyter Notebook | 2 | ▉ | 143 | #15 <a href="https://github.com/netZoo/netZooPy">netZoo/netZooPy</a> |

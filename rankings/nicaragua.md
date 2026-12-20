@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 491</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 496</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -262,24 +262,24 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/FSSRepo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FSSRepo/cleo-editor-android"><b>FSSRepo/cleo-editor-android</b></a><br><sub>CLEO Editor for android, unofficial application for modding GTA:SA Android</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">12</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/fcontreras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcontreras/gindpubs-frameworks"><b>fcontreras/gindpubs-frameworks</b></a><br><sub>Android Version for Baker Frameworks</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">8</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/DeybisMelendez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeybisMelendez/game-tools"><b>DeybisMelendez/game-tools</b></a><br><sub>Tools for Love2D</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">1</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/FSSRepo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FSSRepo/cleo-editor-android"><b>FSSRepo/cleo-editor-android</b></a><br><sub>CLEO Editor for android, unofficial application for modding GTA:SA Android</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">12</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -742,7 +742,7 @@
 | C# | 4 | ██ | 75 | #32 <a href="https://github.com/diegoxd12wee436/FluentWinForms">diegoxd12wee436/FluentWinForms</a> |
 | Lua | 3 | █▌ | 99 | #23 <a href="https://github.com/JezerM/oil-lsp-diagnostics.nvim">JezerM/oil-lsp-diagnostics.nvim</a> |
 | C++ | 3 | █▌ | 79 | #24 <a href="https://github.com/Crdzbird/flowder">Crdzbird/flowder</a> |
-| Java | 3 | █▌ | 71 | #35 <a href="https://github.com/fcontreras/gindpubs-frameworks">fcontreras/gindpubs-frameworks</a> |
+| Java | 3 | █▌ | 73 | #35 <a href="https://github.com/FSSRepo/cleo-editor-android">FSSRepo/cleo-editor-android</a> |
 | CSS | 2 | █ | 76 | #16 <a href="https://github.com/nerdify/db-schema-diagram">nerdify/db-schema-diagram</a> |
 | Jupyter Notebook | 2 | █ | 71 | #17 <a href="https://github.com/narencastellon/Serie-de-tiempo-con-Machine-Learning">narencastellon/Serie-de-tiempo-con-Mach…</a> |
 | Vue | 2 | █ | 55 | #33 <a href="https://github.com/LuisHCK/adm2">LuisHCK/adm2</a> |

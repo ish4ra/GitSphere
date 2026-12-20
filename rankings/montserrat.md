@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;MoonScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;214 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;MoonScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MS.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/MagicStarTrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MagicStarTrace/huawei_cloud"><b>MagicStarTrace/huawei&#95;cloud</b></a><br><sub>华为云 GPS 同步服务（Home Assistant 定位集成）</sub></td>
-<td align="right"><b>17</b></td>
+<td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
@@ -736,7 +736,7 @@
 | MoonScript | 24 | █████▌ | 13 | #7 <a href="https://github.com/Belkworks/quick">Belkworks/quick</a> |
 | TypeScript | 15 | ███▍ | 15 | #4 <a href="https://github.com/Belkworks/tape">Belkworks/tape</a> |
 | Ruby | 6 | █▍ | 8 | #6 <a href="https://github.com/manishval/pearl">manishval/pearl</a> |
-| Python | 4 | ▉ | 53 | #2 <a href="https://github.com/MagicStarTrace/xiaomi_cloud">MagicStarTrace/xiaomi&#95;cloud</a> |
+| Python | 4 | ▉ | 54 | #2 <a href="https://github.com/MagicStarTrace/xiaomi_cloud">MagicStarTrace/xiaomi&#95;cloud</a> |
 | HTML | 4 | ▉ | 0 | #25 <a href="https://github.com/SpicePayne/set08801">SpicePayne/set08801</a> |
 | Shell | 3 | ▋ | 2 | #14 <a href="https://github.com/MagicStarTrace/ubuntu-xrdp-chrom">MagicStarTrace/ubuntu-xrdp-chrom</a> |
 | JavaScript | 3 | ▋ | 0 | #61 <a href="https://github.com/crd-project/tanks-2020-client">crd-project/tanks-2020-client</a> |

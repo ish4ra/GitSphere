@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../curacao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 84</sub> | <a href="../contributors/curacao.md">🔥<br><sub>Contributors</sub><br><sub>🟢 37</sub></a> |
+| <a href="../curacao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 85</sub> | <a href="../contributors/curacao.md">🔥<br><sub>Contributors</sub><br><sub>🟢 38</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>84</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;888 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>85</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;889 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CW.json">JSON</a>
 
 </div>
 
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/rascoop"><img src="https://avatars.githubusercontent.com/u/276458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rascoop"><b>Richard Scoop</b></a><br><sub>&#64;rascoop</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">41</td>
+<td align="right">31</td>
 <td><sub>Curaçao, Dutch Caribbean</sub></td>
 </tr>
 <tr>
@@ -108,24 +108,24 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">24</td>
+<td><sub>Willemstad, Curaçao</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/drosalia"><img src="https://avatars.githubusercontent.com/u/26238503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drosalia"><b>Darrell Rosalia</b></a><br><sub>&#64;drosalia</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/michaelfinies"><img src="https://avatars.githubusercontent.com/u/88624520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelfinies"><b>Michelangelo Finies</b></a><br><sub>&#64;michaelfinies</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Curaçao</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">23</td>
-<td><sub>Willemstad, Curaçao</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/kloostermanw"><img src="https://avatars.githubusercontent.com/u/50216197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kloostermanw"><b>Wiebe</b></a><br><sub>&#64;kloostermanw</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><sub>Willemstad, Curaçao</sub></td>
 </tr>
 <tr>
@@ -493,118 +493,125 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/fishcuracao"><img src="https://avatars.githubusercontent.com/u/361420036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fishcuracao"><b>fish curacao</b></a><br><sub>&#64;fishcuracao</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Curaçao Yacht Club, Brakkeput Ariba Z/N, Curaçao</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/fremozoid"><img src="https://avatars.githubusercontent.com/u/82771767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fremozoid"><b>Fremozoid</b></a><br><sub>&#64;fremozoid</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Genchy"><img src="https://avatars.githubusercontent.com/u/5775476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Genchy"><b>Sjuglenn Martis</b></a><br><sub>&#64;Genchy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/itsmisterfive"><img src="https://avatars.githubusercontent.com/u/252277202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsmisterfive"><b>mr5</b></a><br><sub>&#64;itsmisterfive</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/jk77games"><img src="https://avatars.githubusercontent.com/u/192424939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jk77games"><b>jk77.games</b></a><br><sub>&#64;jk77games</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Main Location: Medium Rare N.V. Korporaalweg 10…</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/JoscTr"><img src="https://avatars.githubusercontent.com/u/129911241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoscTr"><b>Joscelin Trouwborst</b></a><br><sub>&#64;JoscTr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Juwel-Cec"><img src="https://avatars.githubusercontent.com/u/182690808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juwel-Cec"><b>Juwel Cecilia</b></a><br><sub>&#64;Juwel-Cec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/KarimElHajj5999"><img src="https://avatars.githubusercontent.com/u/252369693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarimElHajj5999"><b>Karim Sawda</b></a><br><sub>&#64;KarimElHajj5999</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/kboekhoudt"><img src="https://avatars.githubusercontent.com/u/18255385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kboekhoudt"><b>Kevin Boekhoudt</b></a><br><sub>&#64;kboekhoudt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Willemstad, Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/LaurentWagner"><img src="https://avatars.githubusercontent.com/u/150967761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaurentWagner"><b>Laurent</b></a><br><sub>&#64;LaurentWagner</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/LynnCuracaoExclusive-alt"><img src="https://avatars.githubusercontent.com/u/285493179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LynnCuracaoExclusive-alt"><b>Lynn van Olst</b></a><br><sub>&#64;LynnCuracaoExclusive-alt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/ransano"><img src="https://avatars.githubusercontent.com/u/28196822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ransano"><b>Richenel Ansano</b></a><br><sub>&#64;ransano</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Schalchknot"><img src="https://avatars.githubusercontent.com/u/138712943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Schalchknot"><b>Gabriel Stelita Schalch</b></a><br><sub>&#64;Schalchknot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/stijnpetry"><img src="https://avatars.githubusercontent.com/u/14897978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stijnpetry"><b>Stijn Petry</b></a><br><sub>&#64;stijnpetry</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/swansonreedcw07"><img src="https://avatars.githubusercontent.com/u/317964658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swansonreedcw07"><b>Swanson Reed &#124; Kòrsou</b></a><br><sub>&#64;swansonreedcw07</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Hoogstraat 18, Willemstad, Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/TRavrupabet"><img src="https://avatars.githubusercontent.com/u/268171605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TRavrupabet"><b>Avrupabet TR</b></a><br><sub>&#64;TRavrupabet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/wsueducw"><img src="https://avatars.githubusercontent.com/u/257491815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wsueducw"><b>Western State University (WSU)</b></a><br><sub>&#64;wsueducw</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Western State University Cas Coraweg 105 Curaça…</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Zenzi-Zunder"><img src="https://avatars.githubusercontent.com/u/209714316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zenzi-Zunder"><b>Zenzi Zunder</b></a><br><sub>&#64;Zenzi-Zunder</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -618,7 +625,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 84 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 85 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 06 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,9 +6,9 @@
 "terms": {"count":154,"fingerprint":"154:d51c2bc5"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Algeria","kind":"users","queue":[{"metric":[0,0],"created":["2026-04-18T09:22:08Z","2026-11-22T22:03:28Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2025-09-11T20:40:46Z","2026-04-18T09:22:07Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-01T19:18:03Z","2025-09-11T20:40:45Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T16:32:37Z","2024-07-01T19:18:02Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:01:45Z","2022-02-08T16:32:36Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:28.921Z","stats":{"splits":35,"leaves":30,"pages":146}},
+"active": {"term":"Algeria","kind":"users","queue":[{"metric":[0,0],"created":["2026-04-18T09:22:08Z","2026-11-22T22:03:28Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2025-09-11T20:40:46Z","2026-04-18T09:22:07Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-01T19:18:03Z","2025-09-11T20:40:45Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T16:32:37Z","2024-07-01T19:18:02Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:01:45Z","2022-02-08T16:32:36Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:28.921Z","stats":{"splits":35,"leaves":30,"pages":152}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":181,"pages":146,"accounts":6155},
+"stats": {"requests":187,"pages":152,"accounts":6455},
 "updatedAt": "2026-11-22T22:03:28.920Z"
 }

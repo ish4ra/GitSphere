@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/DrianeDiojanPerez"><img src="https://avatars.githubusercontent.com/u/103059421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrianeDiojanPerez"><b>Driane Diojan Perez</b></a><br><sub>&#64;DrianeDiojanPerez · 2 followers</sub></td>
-<td align="right"><b>1,310</b></td>
-<td align="right">1,282</td>
+<td align="right"><b>1,396</b></td>
+<td align="right">1,368</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/AlexDev404"><img src="https://avatars.githubusercontent.com/u/34188635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexDev404"><b>Immanuel Daviel A. Garcia</b></a><br><sub>&#64;AlexDev404 · 111 followers</sub></td>
+<td><a href="https://github.com/AlexDev404"><img src="https://avatars.githubusercontent.com/u/34188635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexDev404"><b>Immanuel Daviel A. Garcia</b></a><br><sub>&#64;AlexDev404 · 110 followers</sub></td>
 <td align="right"><b>433</b></td>
 <td align="right">300</td>
 <td align="right">53</td>

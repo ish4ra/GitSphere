@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 559</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 566</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/vahan-sahakyan"><img src="https://avatars.githubusercontent.com/u/52359994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vahan-sahakyan"><b>Vahan Sahakyan</b></a><br><sub>&#64;vahan-sahakyan</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">61</td>
+<td align="right"><b>474</b></td>
+<td align="right">63</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
@@ -1536,8 +1536,8 @@
 | 878 | [Davit Manukyan](https://github.com/dawmanukian) <sub>&#64;dawmanukian</sub> | **8** | 31 | <sub>Armenia</sub> |
 | 879 | [Vigen Khachatryan](https://github.com/VigenKhachatryan03) <sub>&#64;VigenKhachatryan03</sub> | **8** | 31 | <sub>Talin Armenia</sub> |
 | 880 | [Sargis Ananyan](https://github.com/mrananyan) <sub>&#64;mrananyan</sub> | **8** | 30 | <sub>Yerevan, Armenia</sub> |
-| 881 | [Adulik](https://github.com/Adulik94) <sub>&#64;Adulik94</sub> | **8** | 29 | <sub>Armenia</sub> |
-| 882 | [Yulia Shaifele](https://github.com/pinkx1) <sub>&#64;pinkx1</sub> | **8** | 29 | <sub>Yerevan, Armenia</sub> |
+| 881 | [Yulia Shaifele](https://github.com/pinkx1) <sub>&#64;pinkx1</sub> | **8** | 30 | <sub>Yerevan, Armenia</sub> |
+| 882 | [Adulik](https://github.com/Adulik94) <sub>&#64;Adulik94</sub> | **8** | 29 | <sub>Armenia</sub> |
 | 883 | [TamaraMurazyan](https://github.com/Tamara556) <sub>&#64;Tamara556</sub> | **8** | 29 | <sub>Armenia</sub> |
 | 884 | [Navid Safavi](https://github.com/navidsafavi) <sub>&#64;navidsafavi</sub> | **8** | 27 | <sub>Yerevan,Armenia (Iranian Nation…</sub> |
 | 885 | [Arthur Tumanyan](https://github.com/arthurtumanyan) <sub>&#64;arthurtumanyan</sub> | **8** | 24 | <sub>Armenia</sub> |

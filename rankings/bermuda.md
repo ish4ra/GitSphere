@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/live-rs"><b>PirateTok/live-rs</b></a><br><sub>TikTok Live WebSocket connector for Rust — real-time chat, gifts, likes, and 60+ event types. No authentication require…</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">4</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/404name.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/404name/funCProject"><b>404name/funCProject</b></a><br><sub>自己写的一些C系列有趣的项目：字符画/字符画剪辑/自动生成迷宫/自动走迷宫/心形自动生成迷宫</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/live-rs"><b>PirateTok/live-rs</b></a><br><sub>TikTok Live WebSocket connector for Rust — real-time chat, gifts, likes, and 60+ event types. No authentication require…</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">4</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">60</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 420</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/pancake-swap-sdk"><b>pancakeswap/pancake-swap-sdk</b></a></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">458</td>
 <td>TypeScript</td>
 </tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kopiur"><b>home-operations/kopiur</b></a><br><sub>A Kopia-native Kubernetes backup operator written in Rust</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>

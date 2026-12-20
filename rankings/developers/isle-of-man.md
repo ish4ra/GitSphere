@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/ybubuzi"><img src="https://avatars.githubusercontent.com/u/102141781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ybubuzi"><b>布布子</b></a><br><sub>&#64;ybubuzi</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><sub>97353 ,Pamala Mill ,West Kerryview ,Kansas ,Isl…</sub></td>
 </tr>
 <tr>

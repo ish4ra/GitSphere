@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/beldex-explorer"><b>Beldex-Coin/beldex-explorer</b></a><br><sub>Python based beldex explorer</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/beldex-storage-server"><b>Beldex-Coin/beldex-storage-server</b></a><br><sub>storage server for beldex</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>C++</td>
 </tr>
 <tr>

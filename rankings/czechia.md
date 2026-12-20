@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 667</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 675</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><img src="https://github.com/Martz90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Martz90/vivify"><b>Martz90/vivify</b></a><br><sub>Vivify is free CSS animation library.</sub></td>
 <td align="right"><b>1,671</b></td>
-<td align="right">148</td>
+<td align="right">149</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -768,7 +768,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,480 stars; 150 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

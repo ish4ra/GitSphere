@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/Industrial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Industrial/id_effect"><b>Industrial/id&#95;effect</b></a><br><sub>Rust Effect&lt;A, E, R&gt; — sync and async functional effects with context/layers and pipe, interpreter-style, no bundled ex…</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">6</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/VladimirHumeniuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VladimirHumeniuk/formy"><b>VladimirHumeniuk/formy</b></a><br><sub>responsive and friendly contact form</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/Industrial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Industrial/id_effect"><b>Industrial/id&#95;effect</b></a><br><sub>Rust Effect&lt;A, E, R&gt; — sync and async functional effects with context/layers and pipe, interpreter-style, no bundled ex…</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">6</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 26 | ████████ | 3.0k | #2 <a href="https://github.com/gnosis/MultiSigWallet">gnosis/MultiSigWallet</a> |
 | TypeScript | 12 | ███▊ | 1.0k | #12 <a href="https://github.com/Holo-Host/web-sdk">Holo-Host/web-sdk</a> |
-| Rust | 12 | ███▊ | 442 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
+| Rust | 12 | ███▊ | 443 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
 | Python | 10 | ███▏ | 1.7k | #1 <a href="https://github.com/TokenMarketNet/smart-contracts">TokenMarketNet/smart-contracts</a> |
 | Vue | 6 | █▉ | 315 | #16 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
 | Go | 4 | █▎ | 740 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |

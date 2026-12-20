@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 424</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -213,24 +213,24 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/buyaka"><img src="https://avatars.githubusercontent.com/u/36476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buyaka"><b>buyaka</b></a><br><sub>&#64;buyaka</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">1,312</td>
-<td><sub>Mongolia</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/zolzaya"><img src="https://avatars.githubusercontent.com/u/115309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zolzaya"><b>Zolzaya Erdenebaatar</b></a><br><sub>&#64;zolzaya</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">45</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/suumiizxc"><img src="https://avatars.githubusercontent.com/u/26677566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suumiizxc"><b>Sumiyadorj Chinzorig</b></a><br><sub>&#64;suumiizxc</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">47</td>
 <td><sub>Ulaanbaatar Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/buyaka"><img src="https://avatars.githubusercontent.com/u/36476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buyaka"><b>buyaka</b></a><br><sub>&#64;buyaka</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">1,339</td>
+<td><sub>Mongolia</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -241,23 +241,23 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/hurelhuyag"><img src="https://avatars.githubusercontent.com/u/1059242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hurelhuyag"><b>Khurelkhuyag</b></a><br><sub>&#64;hurelhuyag</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">92</td>
-<td><sub>Mongolia</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/andyerdene"><img src="https://avatars.githubusercontent.com/u/97221043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andyerdene"><b>Andy Erdene</b></a><br><sub>&#64;andyerdene</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">52</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Uranbold"><img src="https://avatars.githubusercontent.com/u/1425854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uranbold"><b>Убо</b></a><br><sub>&#64;Uranbold</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">52</td>
+<td><sub>Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/hurelhuyag"><img src="https://avatars.githubusercontent.com/u/1059242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hurelhuyag"><b>Khurelkhuyag</b></a><br><sub>&#64;hurelhuyag</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">92</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Ulaanbaatar | 382 | ████████ | #2 <a href="https://github.com/doljko">&#64;doljko</a> |
-| Ulaanbaatar Mongolia | 37 | ▊ | #30 <a href="https://github.com/suumiizxc">&#64;suumiizxc</a> |
+| Ulaanbaatar Mongolia | 37 | ▊ | #29 <a href="https://github.com/suumiizxc">&#64;suumiizxc</a> |
 | Mongolia Ulaanbaatar | 24 | ▌ | #71 <a href="https://github.com/ITsoftMN">&#64;ITsoftMN</a> |
 | UB | 14 | ▎ | #218 <a href="https://github.com/gantulgats">&#64;gantulgats</a> |
 | UB Mongolia | 5 | ▏ | #47 <a href="https://github.com/nyamba">&#64;nyamba</a> |

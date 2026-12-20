@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 493</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 498</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/zied-snoussi"><img src="https://avatars.githubusercontent.com/u/74665047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zied-snoussi"><b>Zied Snoussi</b></a><br><sub>&#64;zied-snoussi</sub></td>
-<td align="right"><b>501</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">37</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
@@ -811,7 +811,7 @@
 | 177 | [Fedi Abdouli](https://github.com/cs-fedy) <sub>&#64;cs-fedy</sub> | **79** | 38 | <sub>Tunisia</sub> |
 | 178 | [Imen Benamar](https://github.com/ImenBenAmar) <sub>&#64;ImenBenAmar</sub> | **79** | 28 | <sub>Tunisia</sub> |
 | 179 | [Majdi Mokhtar](https://github.com/majdimokhtar) <sub>&#64;majdimokhtar</sub> | **77** | 298 | <sub>Tunisia</sub> |
-| 180 | [amine harrabi](https://github.com/Amineharrabi) <sub>&#64;Amineharrabi</sub> | **77** | 48 | <sub>tunisia , sfax</sub> |
+| 180 | [amine harrabi](https://github.com/Amineharrabi) <sub>&#64;Amineharrabi</sub> | **77** | 50 | <sub>tunisia , sfax</sub> |
 | 181 | [Mohamed Salam JEDIDI](https://github.com/JedidiMohamed) <sub>&#64;JedidiMohamed</sub> | **77** | 11 | <sub>Tunis, Tunisia.</sub> |
 | 182 | [Anas Limem](https://github.com/anaslimem) <sub>&#64;anaslimem</sub> | **77** | 0 | <sub>Tunis</sub> |
 | 183 | [bassem jadoui](https://github.com/bassem97) <sub>&#64;bassem97</sub> | **76** | 95 | <sub>Tunisia</sub> |

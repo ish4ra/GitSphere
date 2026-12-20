@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 484</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 490</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/BernieTv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BernieTv/ElevenLabs-Clone"><b>BernieTv/ElevenLabs-Clone</b></a><br><sub>A self-hosted ElevenLabs clone for text-to-speech, voice conversion, and AI audio generation with Docker, FastAPI, and…</sub></td>
-<td align="right"><b>215</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">79</td>
 <td>Python</td>
 </tr>
@@ -361,14 +361,14 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/awesome-claude-output-styles"><b>smixs/awesome-claude-output-styles</b></a><br><sub>Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>160</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/Acadbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Acadbek/lumabar"><b>Acadbek/lumabar</b></a><br><sub>lumabar: a taskbar alternative for Windows 11 and 10. One live widget dock with your apps and 100+ widgets, including A…</sub></td>
-<td align="right"><b>153</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>

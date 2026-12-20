@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/smortex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smortex/harbour-torch"><b>smortex/harbour-torch</b></a><br><sub>A simple torch application for the Jolla phone</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>

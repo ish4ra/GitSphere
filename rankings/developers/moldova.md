@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 464</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/CyberShadow"><img src="https://avatars.githubusercontent.com/u/160894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberShadow"><b>Vladimir Panteleev</b></a><br><sub>&#64;CyberShadow</sub></td>
 <td align="right"><b>520</b></td>
-<td align="right">438</td>
+<td align="right">439</td>
 <td><sub>Moldova, Eastern Europe</sub></td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/nickmessing"><img src="https://avatars.githubusercontent.com/u/1633826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickmessing"><b>Nick Messing</b></a><br><sub>&#64;nickmessing</sub></td>
-<td align="right"><b>348</b></td>
+<td align="right"><b>346</b></td>
 <td align="right">60</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>

@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>85,253 contributors ranked · 250 countries with results</sub>
+<sub>86,113 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -118,7 +118,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | 6 | <img src="https://avatars.githubusercontent.com/u/5550850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a> <sub>&#64;bradtraversy</sub> | <b>76,810</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/66577?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JakeWharton"><b>Jake Wharton</b></a> <sub>&#64;JakeWharton</sub> | <b>68,864</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>63,896</b> | 🇨🇭 <a href="./rankings/developers/switzerland.md">Switzerland</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/11613311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a> <sub>&#64;hiteshchoudhary</sub> | <b>62,002</b> | 🇮🇳 <a href="./rankings/developers/india.md">India</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/11613311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a> <sub>&#64;hiteshchoudhary</sub> | <b>62,004</b> | 🇮🇳 <a href="./rankings/developers/india.md">India</a> |
 | 10 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>60,880</b> | 🇬🇧 <a href="./rankings/developers/united-kingdom.md">United Kingdom</a> |
 
 <sub><a href="./rankings/global/developers.md">Top 100 →</a></sub>
@@ -148,14 +148,14 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | --: | :-- | --: | --: | --: |
 | 🥇 | 🇺🇸 <a href="./rankings/united-states.md">United States</a> | **12M** | 2.4M | 1.5M |
 | 🥈 | 🇨🇳 <a href="./rankings/china.md">China</a> | **5.4M** | 1.2M | 1.0M |
-| 🥉 | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> | **3.2M** | 672k | 976k |
-| 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 435k | 969k |
+| 🥉 | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> | **3.2M** | 672k | 982k |
+| 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 435k | 974k |
 | 5 | 🇮🇳 <a href="./rankings/india.md">India</a> | **2.3M** | 601k | 429k |
 | 6 | 🇨🇦 <a href="./rankings/canada.md">Canada</a> | **2.1M** | 456k | 1.1M |
 | 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **2.0M** | 337k | 710k |
-| 8 | 🇸🇬 <a href="./rankings/singapore.md">Singapore</a> | **1.9M** | 344k | 483k |
-| 9 | 🇳🇱 <a href="./rankings/netherlands.md">Netherlands</a> | **1.5M** | 216k | 870k |
-| 10 | 🇦🇺 <a href="./rankings/australia.md">Australia</a> | **1.4M** | 254k | 745k |
+| 8 | 🇸🇬 <a href="./rankings/singapore.md">Singapore</a> | **1.9M** | 344k | 486k |
+| 9 | 🇳🇱 <a href="./rankings/netherlands.md">Netherlands</a> | **1.5M** | 216k | 871k |
+| 10 | 🇦🇺 <a href="./rankings/australia.md">Australia</a> | **1.4M** | 254k | 746k |
 
 ## 📊 Coverage
 

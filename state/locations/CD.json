@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:54:09.487Z",
 "terms": {"count":112,"fingerprint":"112:d2dbd9f9"},
-"termIndex": 28,
+"termIndex": 31,
 "specIndex": 1,
-"active": {"term":"Kinshasa","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-19T13:41:34.753Z","stats":{"pages":10}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":186,"pages":159,"accounts":4334},
-"updatedAt": "2026-12-19T13:41:34.753Z"
+"stats": {"requests":192,"pages":165,"accounts":4354},
+"updatedAt": "2026-12-20T06:33:15.660Z"
 }

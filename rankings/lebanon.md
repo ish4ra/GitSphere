@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 470</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 474</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/andyabih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andyabih/laravel-to-uml"><b>andyabih/laravel-to-uml</b></a><br><sub>Automagically generate UML diagrams of your Laravel code.</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">17</td>
 <td>PHP</td>
 </tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/technolaaji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technolaaji/scribe-library"><b>technolaaji/scribe-library</b></a><br><sub>A local server for browsing your Kindle Scribe</sub></td>
-<td align="right"><b>42</b></td>
+<td align="right"><b>43</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/KhaledSaeed18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhaledSaeed18/node-express-boilerplate"><b>KhaledSaeed18/node-express-boilerplate</b></a><br><sub>Production-ready Express + TypeScript backend boilerplate with clean layered architecture, dependency injection, JWT +…</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/KABBOUCHI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KABBOUCHI/adonisjs-jobs"><b>KABBOUCHI/adonisjs-jobs</b></a><br><sub>Job processing for AdonisJS</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/mohamadzoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamadzoh/tideorm"><b>mohamadzoh/tideorm</b></a><br><sub>Async ActiveRecord ORM for Rust: your structs are the models, relations are fields, and typed queries catch mistakes at…</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/MoRebaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoRebaie/Sequences-Time-Series-Prediction-in-Tensorflow"><b>MoRebaie/Sequences-Time-Series-Prediction-in-Tensorflow</b></a><br><sub>This Repo includes my work in the Sequences and Time Series course of the Tensorflow in Practice Specialization by deep…</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">28</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/VitoMedlej.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VitoMedlej/free-developer-portfolio-template"><b>VitoMedlej/free-developer-portfolio-template</b></a><br><sub>✨A free awesome personal portfolio template for software engineers to display their projects and skills✨</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">28</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -737,7 +737,7 @@
 | TypeScript | 9 | █████▏ | 1.3k | #4 <a href="https://github.com/KABBOUCHI/vue-tippy">KABBOUCHI/vue-tippy</a> |
 | No language detected | 8 | ████▋ | 3.0k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
 | C++ | 7 | ████ | 688 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
-| PHP | 6 | ███▍ | 849 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
+| PHP | 6 | ███▍ | 850 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▉ | 335 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
 | HTML | 4 | ██▎ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
 | Rust | 4 | ██▎ | 410 | #15 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |

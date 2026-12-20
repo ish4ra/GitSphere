@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 388</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 391</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><img src="https://github.com/Rainexn0b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rainexn0b/naga-control"><b>Rainexn0b/naga-control</b></a><br><sub>Best-effort personal control panel for the Razer Naga V3 Pro on Linux (remapping + hardware settings via OpenRazer, evd…</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 465</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/bolt-research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolt-research/popgym-arcade"><b>bolt-research/popgym-arcade</b></a><br><sub>Atari-style POMDPs</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/awesome-FMCW-LiDAR"><b>DoongLi/awesome-FMCW-LiDAR</b></a><br><sub>A curated list of FMCW-LiDAR papers and resources.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/yangfengzzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yangfengzzz/DigitalVox3"><b>yangfengzzz/DigitalVox3</b></a> <sub>archived</sub><br><sub>Entity-Component Based Graphics Engine rendered by Metal</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
+<td><img src="https://github.com/yangfengzzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yangfengzzz/fluid-engine-Swift"><b>yangfengzzz/fluid-engine-Swift</b></a><br><sub>fluid engine developed by using Swift and Metal which is fully speeding up by using Metal Compute Shader and Grand Cent…</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">5</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/Ruiyang-061X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruiyang-061X/LiSe"><b>Ruiyang-061X/LiSe</b></a><br><sub>&#91;ECCV&#39;24&#93; Approaching Outside: Scaling Unsupervised 3D Object Detection from 2D Scene</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">4</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/doesprintfwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doesprintfwork/MakeInstallmacOS"><b>doesprintfwork/MakeInstallmacOS</b></a><br><sub>For packing macOS Installer</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">13</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Shihang-Wang-58.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shihang-Wang-58/papers_for_molecular_representation"><b>Shihang-Wang-58/papers&#95;for&#95;molecular&#95;representation</b></a><br><sub>Collection of papers for Molecular Representation using AI</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">7</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,16 +728,16 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by No language detected (25 repositories)</summary>
+<summary><b>18 languages</b> — led by No language detected (24 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 25 | ████████ | 4.9k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
-| Python | 24 | ███████▋ | 2.8k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
-| JavaScript | 13 | ████▏ | 1.5k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
-| Shell | 8 | ██▌ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
-| C++ | 8 | ██▌ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
-| Jupyter Notebook | 4 | █▎ | 329 | #24 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
+| No language detected | 24 | ████████ | 4.9k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
+| Python | 24 | ████████ | 2.8k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
+| JavaScript | 13 | ████▍ | 1.5k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
+| Shell | 8 | ██▋ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
+| C++ | 8 | ██▋ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
+| Jupyter Notebook | 4 | █▍ | 329 | #24 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
 | HTML | 3 | █ | 1.7k | #4 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
 | TypeScript | 3 | █ | 328 | #25 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
 | C# | 3 | █ | 163 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
@@ -749,6 +749,7 @@
 | Kotlin | 1 | ▍ | 71 | #56 <a href="https://github.com/chunyangnet/ComicPlus_Pure">chunyangnet/ComicPlus&#95;Pure</a> |
 | R | 1 | ▍ | 63 | #64 <a href="https://github.com/GangLiLab/genekitr">GangLiLab/genekitr</a> |
 | PHP | 1 | ▍ | 55 | #75 <a href="https://github.com/NetherXiaoYu/CloudTowerIDC">NetherXiaoYu/CloudTowerIDC</a> |
+| Swift | 1 | ▍ | 40 | #99 <a href="https://github.com/yangfengzzz/fluid-engine-Swift">yangfengzzz/fluid-engine-Swift</a> |
 
 </details>
 
@@ -757,7 +758,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 39 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 40 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

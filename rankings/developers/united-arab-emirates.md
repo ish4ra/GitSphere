@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 524</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,14 +305,14 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/Gictorbit"><img src="https://avatars.githubusercontent.com/u/34630603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gictorbit"><b>Viktor Ghorbali</b></a><br><sub>&#64;Gictorbit</sub></td>
-<td align="right"><b>502</b></td>
+<td align="right"><b>503</b></td>
 <td align="right">33</td>
 <td><sub>UAE/Dubai</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/Mubashir12392"><img src="https://avatars.githubusercontent.com/u/120396334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubashir12392"><b>Muhammad Mubashir</b></a><br><sub>&#64;Mubashir12392</sub></td>
-<td align="right"><b>490</b></td>
+<td align="right"><b>496</b></td>
 <td align="right">25</td>
 <td><sub>Abu Dhabi, Abu Dhabi Emirate, United Arab Emira…</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/morethanwords"><img src="https://avatars.githubusercontent.com/u/25210241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morethanwords"><b>Eduard Kuzmenko</b></a><br><sub>&#64;morethanwords</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>428</b></td>
 <td align="right">13</td>
 <td><sub>Dubai</sub></td>
 </tr>
@@ -891,11 +891,11 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 251 | [Dhruvin Sarkar](https://github.com/dhruvin-sarkar) <sub>&#64;dhruvin-sarkar</sub> | **139** | 44 | <sub>Dubai</sub> |
-| 252 | [elrakabawi](https://github.com/elrakabawi) <sub>&#64;elrakabawi</sub> | **138** | 123 | <sub>Dubai, UAE</sub> |
-| 253 | [Anas Nakawa](https://github.com/anasnakawa) <sub>&#64;anasnakawa</sub> | **138** | 45 | <sub>Dubai, UAE</sub> |
-| 254 | [Aleksandr Tarasov](https://github.com/aatarasoff) <sub>&#64;aatarasoff</sub> | **137** | 53 | <sub>Dubai, UAE</sub> |
-| 255 | [Alaa Qutaish](https://github.com/alaa) <sub>&#64;alaa</sub> | **136** | 63 | <sub>Dubai, UAE</sub> |
-| 256 | [Roan](https://github.com/roan-maverick) <sub>&#64;roan-maverick</sub> | **136** | 9 | <sub>Dubai</sub> |
+| 252 | [Roan](https://github.com/roan-maverick) <sub>&#64;roan-maverick</sub> | **139** | 9 | <sub>Dubai</sub> |
+| 253 | [elrakabawi](https://github.com/elrakabawi) <sub>&#64;elrakabawi</sub> | **138** | 123 | <sub>Dubai, UAE</sub> |
+| 254 | [Anas Nakawa](https://github.com/anasnakawa) <sub>&#64;anasnakawa</sub> | **138** | 45 | <sub>Dubai, UAE</sub> |
+| 255 | [Aleksandr Tarasov](https://github.com/aatarasoff) <sub>&#64;aatarasoff</sub> | **137** | 53 | <sub>Dubai, UAE</sub> |
+| 256 | [Alaa Qutaish](https://github.com/alaa) <sub>&#64;alaa</sub> | **136** | 63 | <sub>Dubai, UAE</sub> |
 | 257 | [Anant Kanchan](https://github.com/anantcodes) <sub>&#64;anantcodes</sub> | **135** | 77 | <sub>Dubai, United Arab Emirates</sub> |
 | 258 | [Hello, I&#39;m](https://github.com/X4) <sub>&#64;X4</sub> | **135** | 51 | <sub>Dubai, UAW</sub> |
 | 259 | [Abedalkareem Omreyh](https://github.com/Abedalkareem) <sub>&#64;Abedalkareem</sub> | **135** | 33 | <sub>Dubai, United Arab Emirates</sub> |

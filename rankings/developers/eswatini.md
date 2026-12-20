@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;846 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;847 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
 
 </div>
 
@@ -143,24 +143,24 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/SakhileMamba"><img src="https://avatars.githubusercontent.com/u/45123864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SakhileMamba"><b>Sakhile Mamba</b></a><br><sub>&#64;SakhileMamba</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">54</td>
+<td><sub>Eswatini</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/allGhostAnon"><img src="https://avatars.githubusercontent.com/u/31858980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allGhostAnon"><b>Lwazi Dlamini</b></a><br><sub>&#64;allGhostAnon</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td><sub>Mbabane, Swaziland</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Annis-Monadjem"><img src="https://avatars.githubusercontent.com/u/13934141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Annis-Monadjem"><b>Annis Monadjem</b></a><br><sub>&#64;Annis-Monadjem</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td><sub>Swaziland</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/SakhileMamba"><img src="https://avatars.githubusercontent.com/u/45123864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SakhileMamba"><b>Sakhile Mamba</b></a><br><sub>&#64;SakhileMamba</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">54</td>
-<td><sub>Eswatini</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>

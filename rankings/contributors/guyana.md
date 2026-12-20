@@ -117,7 +117,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/rayonhunte"><img src="https://avatars.githubusercontent.com/u/5769425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rayonhunte"><b>Rayon Hunte</b></a><br><sub>&#64;rayonhunte · 5 followers</sub></td>
-<td align="right"><b>164</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">99</td>
 <td align="right">59</td>
 <td align="right">1</td>
@@ -182,9 +182,9 @@
 <td><a href="https://github.com/deonthomasgy"><img src="https://avatars.githubusercontent.com/u/150036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deonthomasgy"><b>Deon Thomas</b></a><br><sub>&#64;deonthomasgy · 18 followers</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">66</td>
-<td align="right">2</td>
-<td align="right">0</td>
 <td align="right">3</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -989,8 +989,8 @@
 | 4 | [LUCKY](https://github.com/LUCKYS1NGHH) <sub>&#64;LUCKYS1NGHH</sub> | **4** | #3 |
 | 5 | [Aditya (Ruben) Prasad](https://github.com/adi-pr) <sub>&#64;adi-pr</sub> | **4** | #9 |
 | 6 | [Leandre Jack](https://github.com/leandrejack-afk) <sub>&#64;leandrejack-afk</sub> | **3** | #17 |
-| 7 | [Deon Thomas](https://github.com/deonthomasgy) <sub>&#64;deonthomasgy</sub> | **3** | #18 |
-| 8 | [Rayon Hunte](https://github.com/rayonhunte) <sub>&#64;rayonhunte</sub> | **2** | #11 |
+| 7 | [Rayon Hunte](https://github.com/rayonhunte) <sub>&#64;rayonhunte</sub> | **2** | #11 |
+| 8 | [Deon Thomas](https://github.com/deonthomasgy) <sub>&#64;deonthomasgy</sub> | **1** | #18 |
 | 9 | [&#91;email&#93;](https://github.com/devondavis790) <sub>&#64;devondavis790</sub> | **1** | #35 |
 | 10 | [ΝΙΚΟΛΑΣ](https://github.com/panoply) <sub>&#64;panoply</sub> | **1** | #43 |
 

@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/ChrispinMk"><img src="https://avatars.githubusercontent.com/u/114681383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrispinMk"><b>Chrispin Mkangya</b></a><br><sub>&#64;ChrispinMk</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">9</td>
-<td><sub>burundi/kamenge/mirango</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/Ildephonse-Mwene"><img src="https://avatars.githubusercontent.com/u/114442781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ildephonse-Mwene"><b>Idé Mwenebitu</b></a><br><sub>&#64;Ildephonse-Mwene</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Bujumbura, Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/ChrispinMk"><img src="https://avatars.githubusercontent.com/u/114681383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrispinMk"><b>Chrispin Mkangya</b></a><br><sub>&#64;ChrispinMk</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">10</td>
+<td><sub>burundi/kamenge/mirango</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>

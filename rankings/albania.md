@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 477</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 480</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,45 +654,45 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/elisvathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elisvathi/tessera"><b>elisvathi/tessera</b></a></td>
+<td align="right"><b>28</b></td>
+<td align="right">3</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/klendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klendi/instagram-clone"><b>klendi/instagram-clone</b></a><br><sub>A instagram clone made in react-native</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/detjonmataj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/detjonmataj/Data-Structure-and-Algorithms-Visualization-in-VR"><b>detjonmataj/Data-Structure-and-Algorithms-Visualization-in-VR</b></a><br><sub>A virtual reality project that visualizes Data Structures and Algorithms for a better understanding. This project is bu…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/fadion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadion/ValidatorAssistant"><b>fadion/ValidatorAssistant</b></a> <sub>archived</sub><br><sub>Decouple validation from Laravel controllers with validation classes</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/licavalentin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/licavalentin/reddit-video-creator"><b>licavalentin/reddit-video-creator</b></a><br><sub>✨📼Create Reddit Videos with JavaScript📼✨</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/filma24-cli"><b>deniscerri/filma24-cli</b></a> <sub>archived</sub><br><sub>Download movies and tv series from filma24 using bash</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/elisvathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elisvathi/tessera"><b>elisvathi/tessera</b></a></td>
-<td align="right"><b>27</b></td>
-<td align="right">3</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -742,7 +742,7 @@
 | HTML | 3 | █▍ | 603 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
 | CSS | 3 | █▍ | 442 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
 | C# | 3 | █▍ | 86 | #82 <a href="https://github.com/nertilpoci/PeopleCounter">nertilpoci/PeopleCounter</a> |
-| C++ | 2 | ▉ | 708 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
+| C++ | 2 | ▉ | 709 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
 | C | 2 | ▉ | 594 | #10 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
 | Swift | 2 | ▉ | 540 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
 | Java | 2 | ▉ | 115 | #38 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |

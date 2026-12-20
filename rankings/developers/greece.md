@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 603</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/weiserdev"><img src="https://avatars.githubusercontent.com/u/112249710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weiserdev"><b>Peter Weiser</b></a><br><sub>&#64;weiserdev</sub></td>
-<td align="right"><b>540</b></td>
+<td align="right"><b>541</b></td>
 <td align="right">16</td>
 <td><sub>Kallithea, Greece</sub></td>
 </tr>
@@ -269,66 +269,66 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/sotos22i"><img src="https://avatars.githubusercontent.com/u/3135304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sotos22i"><b>Sotiris Iliou</b></a><br><sub>&#64;sotos22i</sub></td>
+<td align="right"><b>485</b></td>
+<td align="right">0</td>
+<td><sub>Thessaloniki, Greece</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/GeorgeGkolfis"><img src="https://avatars.githubusercontent.com/u/169752219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeorgeGkolfis"><b>George Gkolfis</b></a><br><sub>&#64;GeorgeGkolfis</sub></td>
+<td align="right"><b>484</b></td>
+<td align="right">5</td>
+<td><sub>Patras, GR</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/louridas"><img src="https://avatars.githubusercontent.com/u/853616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louridas"><b>Panos Louridas</b></a><br><sub>&#64;louridas</sub></td>
 <td align="right"><b>480</b></td>
 <td align="right">39</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><a href="https://github.com/GeorgeGkolfis"><img src="https://avatars.githubusercontent.com/u/169752219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeorgeGkolfis"><b>George Gkolfis</b></a><br><sub>&#64;GeorgeGkolfis</sub></td>
-<td align="right"><b>480</b></td>
-<td align="right">5</td>
-<td><sub>Patras, GR</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/sdroege"><img src="https://avatars.githubusercontent.com/u/301846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdroege"><b>Sebastian Dröge</b></a><br><sub>&#64;sdroege</sub></td>
-<td align="right"><b>476</b></td>
-<td align="right">208</td>
-<td><sub>Thessaloniki, Greece</sub></td>
-</tr>
-<tr>
 <td align="right">39</td>
-<td><a href="https://github.com/sotos22i"><img src="https://avatars.githubusercontent.com/u/3135304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sotos22i"><b>Sotiris Iliou</b></a><br><sub>&#64;sotos22i</sub></td>
-<td align="right"><b>474</b></td>
-<td align="right">0</td>
+<td><a href="https://github.com/sdroege"><img src="https://avatars.githubusercontent.com/u/301846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdroege"><b>Sebastian Dröge</b></a><br><sub>&#64;sdroege</sub></td>
+<td align="right"><b>477</b></td>
+<td align="right">208</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/JimMono98"><img src="https://avatars.githubusercontent.com/u/149162918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimMono98"><b>dMonogenidis</b></a><br><sub>&#64;JimMono98</sub></td>
-<td align="right"><b>456</b></td>
+<td align="right"><b>462</b></td>
 <td align="right">3</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/petros"><img src="https://avatars.githubusercontent.com/u/28818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petros"><b>Petros Amoiridis</b></a><br><sub>&#64;petros</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>446</b></td>
 <td align="right">41</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/angelosstampoulisgithub"><img src="https://avatars.githubusercontent.com/u/176431316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelosstampoulisgithub"><b>Angelos Staboulis</b></a><br><sub>&#64;angelosstampoulisgithub</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>440</b></td>
 <td align="right">177</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/chrismitsdev"><img src="https://avatars.githubusercontent.com/u/74709087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrismitsdev"><b>Chris Mitsiaris</b></a><br><sub>&#64;chrismitsdev</sub></td>
+<td align="right"><b>431</b></td>
+<td align="right">14</td>
+<td><sub>Alexandroupoli, Greece</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/pyscripter"><img src="https://avatars.githubusercontent.com/u/1311616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pyscripter"><b>pyscripter</b></a><br><sub>&#64;pyscripter</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">17</td>
 <td><sub>Greece</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/chrismitsdev"><img src="https://avatars.githubusercontent.com/u/74709087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrismitsdev"><b>Chris Mitsiaris</b></a><br><sub>&#64;chrismitsdev</sub></td>
-<td align="right"><b>425</b></td>
-<td align="right">14</td>
-<td><sub>Alexandroupoli, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,157 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,182 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

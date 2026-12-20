@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟡 696</sub></a> | <a href="./contributors/laos.md">🔥<br><sub>Contributors</sub><br><sub>🟡 279</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟡 696</sub></a> | <a href="./contributors/laos.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -40,13 +40,13 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/topser9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/topser9/kernel_samsung_universal7885"><b>topser9/kernel&#95;samsung&#95;universal7885</b></a><br><sub>Kernel source for the Samsung Galaxy A10/A10e/A20/A20e/A30/A30s/A40/M10s/M20/M30/Tab A 8.0 universal7885 ONEUI3 Overclo…</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/dekitproject.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dekitproject/ux-ui-promax-skill"><b>dekitproject/ux-ui-promax-skill</b></a></td>
-<td align="right"><b>29</b></td>
+<td align="right"><b>30</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 17 | ████████ | 40 | #13 <a href="https://github.com/Phoudthavisack/nodejs-hack-wifi">Phoudthavisack/nodejs-hack-wifi</a> |
 | Dart | 12 | █████▋ | 52 | #9 <a href="https://github.com/Jackk-Doe/Basic_AUTH_with_Flutter_FastAPI">Jackk-Doe/Basic&#95;AUTH&#95;with&#95;Flutter&#95;FastA…</a> |
-| Python | 10 | ████▊ | 58 | #4 <a href="https://github.com/dekitproject/ux-ui-promax-skill">dekitproject/ux-ui-promax-skill</a> |
+| Python | 10 | ████▊ | 59 | #4 <a href="https://github.com/dekitproject/ux-ui-promax-skill">dekitproject/ux-ui-promax-skill</a> |
 | No language detected | 10 | ████▊ | 23 | #15 <a href="https://github.com/loma/NTU-Final-Year-Project-Template--LATEX-">loma/NTU-Final-Year-Project-Template--L…</a> |
 | Makefile | 8 | ███▊ | 32 | #17 <a href="https://github.com/topser9/twrp_device_samsung_a30s">topser9/twrp&#95;device&#95;samsung&#95;a30s</a> |
 | C | 5 | ██▍ | 56 | #3 <a href="https://github.com/topser9/kernel_samsung_universal7885">topser9/kernel&#95;samsung&#95;universal7885</a> |

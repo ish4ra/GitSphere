@@ -98,12 +98,12 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/msanft"><img src="https://avatars.githubusercontent.com/u/58110325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msanft"><b>Moritz Sanft</b></a><br><sub>&#64;msanft · 286 followers</sub></td>
-<td align="right"><b>414</b></td>
-<td align="right">241</td>
-<td align="right">52</td>
-<td align="right">104</td>
-<td align="right">11</td>
+<td><a href="https://github.com/msanft"><img src="https://avatars.githubusercontent.com/u/58110325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msanft"><b>Moritz Sanft</b></a><br><sub>&#64;msanft · 287 followers</sub></td>
+<td align="right"><b>381</b></td>
+<td align="right">219</td>
+<td align="right">46</td>
+<td align="right">101</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -494,6 +494,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/vad-babushkin"><img src="https://avatars.githubusercontent.com/u/9576572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vad-babushkin"><b>vad babushkin</b></a><br><sub>&#64;vad-babushkin · 56 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/CoCoGames-1000"><img src="https://avatars.githubusercontent.com/u/217643141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoCoGames-1000"><b>CocoGames</b></a><br><sub>&#64;CoCoGames-1000 · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
@@ -502,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/mrmotchy"><img src="https://avatars.githubusercontent.com/u/72343164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrmotchy"><b>mr.motchy</b></a><br><sub>&#64;mrmotchy · 334 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
@@ -511,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Unflexibel"><img src="https://avatars.githubusercontent.com/u/135437116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unflexibel"><b>Unflexibel</b></a><br><sub>&#64;Unflexibel · 1 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
@@ -520,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/cowgirlcybernetics"><img src="https://avatars.githubusercontent.com/u/259222910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cowgirlcybernetics"><b>Cowgirl Cybernetics</b></a><br><sub>&#64;cowgirlcybernetics · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/theezachyg"><img src="https://avatars.githubusercontent.com/u/212582811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theezachyg"><b>Zachariah Green</b></a><br><sub>&#64;theezachyg · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
@@ -538,7 +547,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/502BadGatewayFL"><img src="https://avatars.githubusercontent.com/u/195455464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/502BadGatewayFL"><b>502 Bad Gateway</b></a><br><sub>&#64;502BadGatewayFL · 3 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -547,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/marxemat"><img src="https://avatars.githubusercontent.com/u/34583234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marxemat"><b>Mathias M.</b></a><br><sub>&#64;marxemat · 5 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
@@ -556,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/rogerherger"><img src="https://avatars.githubusercontent.com/u/28218763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogerherger"><b>rogerherger</b></a><br><sub>&#64;rogerherger · 4 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/lstk44"><img src="https://avatars.githubusercontent.com/u/104567451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lstk44"><b>Lukas Stark</b></a><br><sub>&#64;lstk44 · 1 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
@@ -574,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/tpcgold"><img src="https://avatars.githubusercontent.com/u/66625570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tpcgold"><b>Goldener Stefan</b></a><br><sub>&#64;tpcgold · 3 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
@@ -583,19 +592,10 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/NicolaKollmann"><img src="https://avatars.githubusercontent.com/u/57948862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NicolaKollmann"><b>Nicola Kollmann</b></a><br><sub>&#64;NicolaKollmann · 2 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/vad-babushkin"><img src="https://avatars.githubusercontent.com/u/9576572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vad-babushkin"><b>vad babushkin</b></a><br><sub>&#64;vad-babushkin · 56 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -954,7 +954,7 @@
 | 4 | [denkfabrik-li](https://github.com/denkfabrik-li) <sub>&#64;denkfabrik-li</sub> | **92** | #14 |
 | 5 | [Oscar Devos](https://github.com/oscardvs) <sub>&#64;oscardvs</sub> | **80** | #1 |
 | 6 | [anon.li](https://github.com/anondotli) <sub>&#64;anondotli</sub> | **58** | #6 |
-| 7 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **52** | #9 |
+| 7 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **46** | #9 |
 | 8 | [Felix Jankowski](https://github.com/FeeJai) <sub>&#64;FeeJai</sub> | **23** | #11 |
 | 9 | [Raphael Seiler](https://github.com/Raphael-Seiler) <sub>&#64;Raphael-Seiler</sub> | **17** | #20 |
 | 10 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **16** | #19 |
@@ -967,7 +967,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Nicolas Eberle](https://github.com/archham) <sub>&#64;archham</sub> | **126** | #8 |
-| 🥈 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **104** | #9 |
+| 🥈 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **101** | #9 |
 | 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **76** | #5 |
 | 4 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **20** | #2 |
 | 5 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **8** | #12 |
@@ -989,8 +989,8 @@
 | 🥉 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **57** | #12 |
 | 4 | [Harry Pfleger](https://github.com/iwhp) <sub>&#64;iwhp</sub> | **17** | #4 |
 | 5 | [Philipp H. Gerber](https://github.com/PhilippHGerber) <sub>&#64;PhilippHGerber</sub> | **13** | #7 |
-| 6 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **11** | #9 |
-| 7 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **9** | #2 |
+| 6 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **9** | #2 |
+| 7 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **9** | #9 |
 | 8 | [Dan Heron](https://github.com/danheron) <sub>&#64;danheron</sub> | **8** | #25 |
 | 9 | [Meret](https://github.com/meretracz) <sub>&#64;meretracz</sub> | **8** | #51 |
 | 10 | [Nicolas Eberle](https://github.com/archham) <sub>&#64;archham</sub> | **7** | #8 |

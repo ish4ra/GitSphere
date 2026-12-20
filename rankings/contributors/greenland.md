@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Naxela"><img src="https://avatars.githubusercontent.com/u/5429817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naxela"><b>Alexander Kleemann</b></a><br><sub>&#64;Naxela · 58 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">57</td>
+<td align="right"><b>66</b></td>
+<td align="right">58</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/ASGDLO"><img src="https://avatars.githubusercontent.com/u/32297705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASGDLO"><b>ASGDLO</b></a><br><sub>&#64;ASGDLO · 149 followers</sub></td>
+<td><a href="https://github.com/ASGDLO"><img src="https://avatars.githubusercontent.com/u/32297705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASGDLO"><b>ASGDLO</b></a><br><sub>&#64;ASGDLO · 148 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

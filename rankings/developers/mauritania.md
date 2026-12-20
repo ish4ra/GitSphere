@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/visola777"><img src="https://avatars.githubusercontent.com/u/235709474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visola777"><b>visola777</b></a><br><sub>&#64;visola777</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">182</td>
 <td><sub>Mauritania</sub></td>
 </tr>

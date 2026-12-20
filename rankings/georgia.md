@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 427</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 432</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,45 +654,45 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/Samukashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samukashvili/LUMEN-PS"><b>Samukashvili/LUMEN-PS</b></a><br><sub>Flatbed-scanner photometric stereo for generating normal, albedo, height, and alpha texture maps.</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/ssbb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssbb/tako"><b>ssbb/tako</b></a><br><sub>34 key EC split keyboard</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/NullTale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullTale/GiLight2D"><b>NullTale/GiLight2D</b></a><br><sub>⚪ Experimental ✨ 2D Raytracing for Unity Urp</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">13</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/paufau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paufau/react-native-multiple-modals"><b>paufau/react-native-multiple-modals</b></a><br><sub>Native implementation with the ability to display multiple Modals</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/laravel11-react-spa"><b>thecodeholic/laravel11-react-spa</b></a><br><sub>Laravel 11 + React SPA with Inertia for managing projects and Tasks.</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">90</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/GraphQLinq"><b>Giorgi/GraphQLinq</b></a> <sub>archived</sub><br><sub>LINQ to GraphQL - Strongly typed GraphQL queries with LINQ query syntax. No more magic strings and runtime errors.</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">20</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Samukashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samukashvili/LUMEN-PS"><b>Samukashvili/LUMEN-PS</b></a><br><sub>Flatbed-scanner photometric stereo for generating normal, albedo, height, and alpha texture maps.</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">12</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>

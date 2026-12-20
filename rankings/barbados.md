@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/daley-mottley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daley-mottley/portfolio"><b>daley-mottley/portfolio</b></a><br><sub>Feel free to rate my portfolio page by giving it a ⭐ if you like it. Thank you, I appreciate your feedback!</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">1</td>
-<td>SCSS</td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><img src="https://github.com/kaku2015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaku2015/PhotoVaultDocs"><b>kaku2015/PhotoVaultDocs</b></a></td>
 <td align="right"><b>27</b></td>
 <td align="right">107</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/daley-mottley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daley-mottley/portfolio"><b>daley-mottley/portfolio</b></a><br><sub>Feel free to rate my portfolio page by giving it a ⭐ if you like it. Thank you, I appreciate your feedback!</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">1</td>
+<td>SCSS</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -741,7 +741,7 @@
 | PHP | 4 | █▍ | 33 | #19 <a href="https://github.com/daley-mottley/customer-support-bot">daley-mottley/customer-support-bot</a> |
 | CSS | 3 | █ | 16 | #36 <a href="https://github.com/diondree/node-express-handlebars-starter">diondree/node-express-handlebars-starter</a> |
 | Ruby | 3 | █ | 7 | #66 <a href="https://github.com/shaquillehinds/ffmpeg">shaquillehinds/ffmpeg</a> |
-| SCSS | 2 | ▊ | 48 | #13 <a href="https://github.com/daley-mottley/portfolio">daley-mottley/portfolio</a> |
+| SCSS | 2 | ▊ | 47 | #14 <a href="https://github.com/daley-mottley/portfolio">daley-mottley/portfolio</a> |
 | C# | 2 | ▊ | 22 | #17 <a href="https://github.com/kaku2015/OnePassWindows">kaku2015/OnePassWindows</a> |
 | Rust | 2 | ▊ | 11 | #30 <a href="https://github.com/hammertoe/ArbitrumOnchainAgent">hammertoe/ArbitrumOnchainAgent</a> |
 | Solidity | 2 | ▊ | 9 | #50 <a href="https://github.com/hammertoe/fevm-replication-certificate">hammertoe/fevm-replication-certificate</a> |

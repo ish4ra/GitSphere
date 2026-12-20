@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/xahiru"><img src="https://avatars.githubusercontent.com/u/766198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xahiru"><b>Ahmed Zahir</b></a><br><sub>&#64;xahiru</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">381</td>
+<td align="right">382</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/ahusan"><img src="https://avatars.githubusercontent.com/u/15189738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahusan"><b>Ahusan Mohamed</b></a><br><sub>&#64;ahusan</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">14</td>
-<td><sub>maldives</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/ismailshuaau"><img src="https://avatars.githubusercontent.com/u/10438384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismailshuaau"><b>Ismail Shuaau</b></a><br><sub>&#64;ismailshuaau</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">39</td>
 <td><sub>Male&#39;, Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/ahusan"><img src="https://avatars.githubusercontent.com/u/15189738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahusan"><b>Ahusan Mohamed</b></a><br><sub>&#64;ahusan</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">14</td>
+<td><sub>maldives</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>

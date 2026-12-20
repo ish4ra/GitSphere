@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;794 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;796 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BZ.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/DrianeDiojanPerez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DrianeDiojanPerez/lazyssh"><b>DrianeDiojanPerez/lazyssh</b></a><br><sub>A simple SSH connection manager TUI.</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>51</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -741,7 +741,7 @@
 | C++ | 5 | █▋ | 77 | #2 <a href="https://github.com/wagerr/wagerr">wagerr/wagerr</a> |
 | TypeScript | 5 | █▋ | 14 | #26 <a href="https://github.com/nova-network-inc/nova-explorer">nova-network-inc/nova-explorer</a> |
 | C | 4 | █▎ | 17 | #14 <a href="https://github.com/AlexDev404/SquirrelOS">AlexDev404/SquirrelOS</a> |
-| Rust | 2 | ▋ | 58 | #4 <a href="https://github.com/DrianeDiojanPerez/lazyssh">DrianeDiojanPerez/lazyssh</a> |
+| Rust | 2 | ▋ | 60 | #4 <a href="https://github.com/DrianeDiojanPerez/lazyssh">DrianeDiojanPerez/lazyssh</a> |
 | PHP | 2 | ▋ | 39 | #6 <a href="https://github.com/AlexDev404/4chan-main">AlexDev404/4chan-main</a> |
 | Dart | 2 | ▋ | 9 | #24 <a href="https://github.com/roock3r/eshop-mobile">roock3r/eshop-mobile</a> |
 | CSS | 2 | ▋ | 5 | #47 <a href="https://github.com/BenjaminBenitez-cmd/deliverypro">BenjaminBenitez-cmd/deliverypro</a> |

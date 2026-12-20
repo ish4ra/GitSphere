@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/android_kernel_mediatek_4.19"><b>bengris32/android&#95;kernel&#95;mediatek&#95;4.19</b></a><br><sub>A star and a follow would be appreciated, you know?</sub></td>
-<td align="right"><b>43</b></td>
+<td align="right"><b>45</b></td>
 <td align="right">25</td>
 <td>C</td>
 </tr>
@@ -736,7 +736,7 @@
 | Python | 14 | ████████ | 243 | #10 <a href="https://github.com/aquacash5/magic-wormhole-exe">aquacash5/magic-wormhole-exe</a> |
 | TypeScript | 11 | ██████▎ | 338 | #7 <a href="https://github.com/thomas-coldwell/expo-image-editor">thomas-coldwell/expo-image-editor</a> |
 | No language detected | 10 | █████▊ | 16k | #1 <a href="https://github.com/braydie/HowToBeAProgrammer">braydie/HowToBeAProgrammer</a> |
-| C | 10 | █████▊ | 231 | #13 <a href="https://github.com/agniv-the-marker/haskell-os">agniv-the-marker/haskell-os</a> |
+| C | 10 | █████▊ | 233 | #13 <a href="https://github.com/agniv-the-marker/haskell-os">agniv-the-marker/haskell-os</a> |
 | C# | 6 | ███▍ | 44 | #36 <a href="https://github.com/braydie/Scientist.NET">braydie/Scientist.NET</a> |
 | CSS | 5 | ██▉ | 105 | #12 <a href="https://github.com/braydie/PragProgTips">braydie/PragProgTips</a> |
 | Swift | 5 | ██▉ | 37 | #35 <a href="https://github.com/PerpetualBeta/WindowPin">PerpetualBeta/WindowPin</a> |

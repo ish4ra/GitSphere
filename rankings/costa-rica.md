@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/tigera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tigera/operator"><b>tigera/operator</b></a><br><sub>Kubernetes operator for installing Calico and Calico Enterprise</sub></td>
 <td align="right"><b>217</b></td>
-<td align="right">161</td>
+<td align="right">162</td>
 <td>Go</td>
 </tr>
 <tr>

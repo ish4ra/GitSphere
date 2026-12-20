@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 571</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -215,13 +215,13 @@
 <td align="right">28</td>
 <td><a href="https://github.com/ravindu644"><img src="https://avatars.githubusercontent.com/u/126038496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravindu644"><b>Ravindu Deshan</b></a><br><sub>&#64;ravindu644</sub></td>
 <td align="right"><b>554</b></td>
-<td align="right">236</td>
+<td align="right">238</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/Dass23M"><img src="https://avatars.githubusercontent.com/u/157539720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dass23M"><b>Dasun Methmal</b></a><br><sub>&#64;Dass23M</sub></td>
-<td align="right"><b>537</b></td>
+<td align="right"><b>546</b></td>
 <td align="right">42</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/NipunaRanasinghe"><img src="https://avatars.githubusercontent.com/u/29032600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NipunaRanasinghe"><b>Nipuna Ranasinghe</b></a><br><sub>&#64;NipunaRanasinghe</sub></td>
-<td align="right"><b>528</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">300</td>
 <td><sub>Colombo,Sri Lanka</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/SasadaSaumya"><img src="https://avatars.githubusercontent.com/u/125494417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SasadaSaumya"><b>Sasanda Saumya Jayasekara</b></a><br><sub>&#64;SasadaSaumya</sub></td>
-<td align="right"><b>490</b></td>
+<td align="right"><b>489</b></td>
 <td align="right">20</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -263,35 +263,35 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/SE-LAPS"><img src="https://avatars.githubusercontent.com/u/87580847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SE-LAPS"><b>Lahiru Senavirathna</b></a><br><sub>&#64;SE-LAPS</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>444</b></td>
 <td align="right">176</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/Buddhikanip"><img src="https://avatars.githubusercontent.com/u/98378758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buddhikanip"><b>Buddhika Senanayake</b></a><br><sub>&#64;Buddhikanip</sub></td>
+<td align="right"><b>440</b></td>
+<td align="right">14</td>
+<td><sub>Colombo, Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/Dilshan-hesara"><img src="https://avatars.githubusercontent.com/u/175910605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dilshan-hesara"><b>Dilshan Hesara</b></a><br><sub>&#64;Dilshan-hesara</sub></td>
+<td align="right"><b>439</b></td>
+<td align="right">60</td>
+<td><sub>Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/poorna-soysa"><img src="https://avatars.githubusercontent.com/u/58545600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poorna-soysa"><b>Poorna Soysa</b></a><br><sub>&#64;poorna-soysa</sub></td>
 <td align="right"><b>437</b></td>
 <td align="right">24</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><a href="https://github.com/Dilshan-hesara"><img src="https://avatars.githubusercontent.com/u/175910605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dilshan-hesara"><b>Dilshan Hesara</b></a><br><sub>&#64;Dilshan-hesara</sub></td>
-<td align="right"><b>435</b></td>
-<td align="right">60</td>
-<td><sub>Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/Buddhikanip"><img src="https://avatars.githubusercontent.com/u/98378758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buddhikanip"><b>Buddhika Senanayake</b></a><br><sub>&#64;Buddhikanip</sub></td>
-<td align="right"><b>434</b></td>
-<td align="right">14</td>
-<td><sub>Colombo, Sri Lanka</sub></td>
-</tr>
-<tr>
 <td align="right">39</td>
 <td><a href="https://github.com/SAVINDU-DESHAN"><img src="https://avatars.githubusercontent.com/u/92288786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SAVINDU-DESHAN"><b>Sανιη∂υ Dєѕнαη</b></a><br><sub>&#64;SAVINDU-DESHAN</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>429</b></td>
 <td align="right">12</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/InukaAsith"><img src="https://avatars.githubusercontent.com/u/70461117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InukaAsith"><b>Inuka Asith</b></a><br><sub>&#64;InukaAsith</sub></td>
-<td align="right"><b>296</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">138</td>
 <td><sub>Matara, Sri Lanka</sub></td>
 </tr>

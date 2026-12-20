@@ -13,25 +13,25 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GU.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/leonshimizu"><img src="https://avatars.githubusercontent.com/u/89651523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonshimizu"><b>Leon Shimizu</b></a><br><sub>&#64;leonshimizu · 5 followers</sub></td>
-<td align="right"><b>25,998</b></td>
-<td align="right">20,472</td>
-<td align="right">4,871</td>
-<td align="right">25</td>
-<td align="right">629</td>
+<td><a href="https://github.com/leonshimizu"><img src="https://avatars.githubusercontent.com/u/89651523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonshimizu"><b>Leon Shimizu</b></a><br><sub>&#64;leonshimizu · 4 followers</sub></td>
+<td align="right"><b>28,607</b></td>
+<td align="right">22,285</td>
+<td align="right">5,375</td>
+<td align="right">32</td>
+<td align="right">914</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -358,7 +358,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **4,871** | #1 |
+| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **5,375** | #1 |
 | 🥈 | [Dannika](https://github.com/dannikate) <sub>&#64;dannikate</sub> | **22** | #4 |
 | 🥉 | [Tim](https://github.com/StoneyTi) <sub>&#64;StoneyTi</sub> | **22** | #6 |
 | 4 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **21** | #2 |
@@ -376,7 +376,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **25** | #1 |
+| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **32** | #1 |
 | 🥈 | [Guam Hydrologic Survey](https://github.com/WERI-GHS) <sub>&#64;WERI-GHS</sub> | **21** | #9 |
 | 🥉 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **15** | #2 |
 | 4 | [Dannika](https://github.com/dannikate) <sub>&#64;dannikate</sub> | **7** | #4 |
@@ -388,7 +388,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **629** | #1 |
+| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **914** | #1 |
 | 🥈 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **374** | #2 |
 | 🥉 | [Chovin](https://github.com/Chovin) <sub>&#64;Chovin</sub> | **44** | #5 |
 | 4 | [Alexander Xavier](https://github.com/lexxiBlue) <sub>&#64;lexxiBlue</sub> | **9** | #21 |

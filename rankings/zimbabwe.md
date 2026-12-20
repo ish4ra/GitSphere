@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 458</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 464</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -290,24 +290,24 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/brendmung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brendmung/AbodeLLM"><b>brendmung/AbodeLLM</b></a><br><sub>AbodeLLM is an offline AI assistant built for Android devices, powered by various compact language models. It runs enti…</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/iconictech-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconictech-dev/Queen-Ruva-AI-Beta"><b>iconictech-dev/Queen-Ruva-AI-Beta</b></a><br><sub>🤖 Queen Ruva AI Beta - Advanced multi-platform AI assistant with chatbot, voice processing, media downloader, and inte…</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">48</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/BitMari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitMari/varimi"><b>BitMari/varimi</b></a><br><sub>A platform for agriculture smart contracts based on the NEO blockchain.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">16</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/brendmung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brendmung/AbodeLLM"><b>brendmung/AbodeLLM</b></a><br><sub>AbodeLLM is an offline AI assistant built for Android devices, powered by various compact language models. It runs enti…</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">3</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -367,157 +367,157 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/kinetiframe"><b>DonnC/kinetiframe</b></a><br><sub>Free, open-source 2D animation studio for Android: frame-by-frame drawing, rigged actors, recorded performances and cam…</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">11</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-rte-extensions"><b>Ju99ernaut/grapesjs-rte-extensions</b></a><br><sub>Extends the grapesjs built-in rich text editor</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/ivanov660.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanov660/SimpleDataManager"><b>ivanov660/SimpleDataManager</b></a><br><sub>Простой менеджер данных</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/raczw"><b>tonderaikawere/raczw</b></a><br><sub>Redemption Apostolic Church (RAC) Website is a modern church website built with Next.js App Router, React, TailwindCSS,…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/nketabaptistchurch"><b>tonderaikawere/nketabaptistchurch</b></a><br><sub>Nketa 8 Baptist Church Community Hub is a modern, responsive church website for Nketa 8 Baptist Church that is located…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/whitelionslegacies"><b>tonderaikawere/whitelionslegacies</b></a><br><sub>React website for White Lions Legacies: car listings, blog, cart &amp; checkout.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-script-editor"><b>Ju99ernaut/grapesjs-script-editor</b></a><br><sub>Edit or attach script to selected component</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/phoscoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phoscoder/wa-cloud-api"><b>phoscoder/wa-cloud-api</b></a><br><sub>Is an unofficial Javascript wrapper for the Whatsapp Cloud API</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/kudzaiprichard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kudzaiprichard/passport-verification-api"><b>kudzaiprichard/passport-verification-api</b></a><br><sub>Passport document verifications using machine learning python sklearn</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/sidecup-family-golf"><b>tonderaikawere/sidecup-family-golf</b></a><br><sub>A responsive frontend mockup inspired by the visual style and layout of the Sidcup Family Golf website, rebuilt as a mo…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/akstar"><b>tonderaikawere/akstar</b></a><br><sub>Premium AK STAR restaurant landing page built with Next.js + Tailwind, statically exported and served by a lightweight…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/aplusdrivingschoolzw"><b>tonderaikawere/aplusdrivingschoolzw</b></a></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/aplusdrivingtests"><b>tonderaikawere/aplusdrivingtests</b></a></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/eatwell"><b>tonderaikawere/eatwell</b></a><br><sub>EatWell - A modern, responsive restaurant website built with Next.js and Tailwind CSS. Features an interactive gallery,…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/jumpstart"><b>tonderaikawere/jumpstart</b></a><br><sub>Jump Start is a mental health movement empowering communities through workshops, resources, and support.</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/serch"><b>tonderaikawere/serch</b></a><br><sub>Serch is a role-based SEO training and digital marketing platform.</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/shaldeen-portfolio"><b>tonderaikawere/shaldeen-portfolio</b></a><br><sub>The official personal portfolio of Shaldeen Dube Kawere, Co-Founder &amp; CEO of Kawerify Tech. Built with React 19, TypeSc…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/micpana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micpana/AI-Powered-Skin-Facial-Condition-Diagnosis-Mobile-Application"><b>micpana/AI-Powered-Skin-Facial-Condition-Diagnosis-Mobile-Application</b></a><br><sub>Cross-platform mobile app that detects facial skin type and conditions using AI. Recommends skincare products based on…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/zim-nike"><b>tonderaikawere/zim-nike</b></a><br><sub>A modern, fully functional e-commerce website inspired by Nike&#39;s design language. Built with React, TypeScript, and Tai…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/favourpreschool"><b>tonderaikawere/favourpreschool</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/fresh-nest-pos"><b>tonderaikawere/fresh-nest-pos</b></a><br><sub>A modern, high-performance Point of Sale (POS) and Inventory Management System designed specifically for real-world ret…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/tonde-portfolio"><b>tonderaikawere/tonde-portfolio</b></a><br><sub>A personal portfolio showcasing some of my projects, skills, and achievements in software development, design, and tech…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/kinetiframe"><b>DonnC/kinetiframe</b></a><br><sub>Free, open-source 2D animation studio for Android: frame-by-frame drawing, rigged actors, recorded performances and cam…</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">11</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/awesome-crewai"><b>zinyando/awesome-crewai</b></a><br><sub>A list of CrewAI resources</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">19</td>
+<td align="right">21</td>
 <td>—</td>
 </tr>
 <tr>
@@ -735,17 +735,17 @@
 | JavaScript | 29 | ████████ | 3.4k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
 | TypeScript | 28 | ███████▊ | 1.1k | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
 | Python | 12 | ███▎ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
-| No language detected | 10 | ██▊ | 938 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
+| No language detected | 10 | ██▊ | 939 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
 | HTML | 5 | █▍ | 216 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
 | Dart | 4 | █▏ | 164 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
 | Java | 3 | ▉ | 62 | #89 <a href="https://github.com/paynow/Paynow-Java-SDK">paynow/Paynow-Java-SDK</a> |
-| Jupyter Notebook | 2 | ▌ | 47 | #57 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
+| Jupyter Notebook | 2 | ▌ | 47 | #58 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
 | PHP | 1 | ▎ | 210 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |
 | 1C Enterprise | 1 | ▎ | 116 | #14 <a href="https://github.com/ivanov660/TestingTool-3">ivanov660/TestingTool-3</a> |
 | Shell | 1 | ▎ | 61 | #25 <a href="https://github.com/phoscoder/uncle-spufus">phoscoder/uncle-spufus</a> |
 | C# | 1 | ▎ | 48 | #31 <a href="https://github.com/dubezOniner/Deep-QLearning-Demo-csharp">dubezOniner/Deep-QLearning-Demo-csharp</a> |
-| CSS | 1 | ▎ | 27 | #65 <a href="https://github.com/tonderaikawere/shaldeen-portfolio">tonderaikawere/shaldeen-portfolio</a> |
-| Kotlin | 1 | ▎ | 25 | #71 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
+| Kotlin | 1 | ▎ | 28 | #50 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
+| CSS | 1 | ▎ | 27 | #66 <a href="https://github.com/tonderaikawere/shaldeen-portfolio">tonderaikawere/shaldeen-portfolio</a> |
 | C++ | 1 | ▎ | 20 | #95 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 563</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/PushoDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PushoDev/proyecto-inventario"><b>PushoDev/proyecto-inventario</b></a><br><sub>Proyecto de Logística del Negocio (Maquetado)</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>50</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
@@ -374,45 +374,45 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/plinkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plinkr/Wild9Recomp"><b>plinkr/Wild9Recomp</b></a><br><sub>Native PC port of the classic PlayStation 1 title &#96;Wild 9&#96;, powered by static recompilation. Features true widescreen,…</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/PushoDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PushoDev/pushodev-portfolio"><b>PushoDev/pushodev-portfolio</b></a><br><sub>Portfolio General</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/MiguelAntonioRS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MiguelAntonioRS/Ecommerce-with-Spring"><b>MiguelAntonioRS/Ecommerce-with-Spring</b></a><br><sub>An Ecommerce project made with spring boot using thymeleaf</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/yeikel16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeikel16/tele_web_app"><b>yeikel16/tele&#95;web&#95;app</b></a><br><sub>Allows communication between your bot and the Web App built in Flutter displayed inside Telegram.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">11</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/gia-uh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gia-uh/argo"><b>gia-uh/argo</b></a> <sub>archived</sub><br><sub>Agent-based Reasoning, Governance, and Orchestration</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/stdevPavelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stdevPavelmc/rflh"><b>stdevPavelmc/rflh</b></a><br><sub>A python3 tool to take a 360 degree survey of the RF spectrum (hamlib + rotctld + RTL-SDR/HackRF)</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">3</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><img src="https://github.com/plinkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plinkr/Wild9Recomp"><b>plinkr/Wild9Recomp</b></a><br><sub>Native PC port of the classic PlayStation 1 title &#96;Wild 9&#96;, powered by static recompilation. Features true widescreen,…</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">0</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 27 | ████████ | 1.1k | #4 <a href="https://github.com/gia-uh/autogoal">gia-uh/autogoal</a> |
 | Shell | 8 | ██▍ | 313 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
-| TypeScript | 7 | ██▏ | 194 | #24 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
+| TypeScript | 7 | ██▏ | 195 | #24 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
 | C++ | 6 | █▊ | 808 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
 | No language detected | 6 | █▊ | 428 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
 | JavaScript | 6 | █▊ | 181 | #28 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
@@ -747,7 +747,7 @@
 | CSS | 3 | ▉ | 82 | #26 <a href="https://github.com/matcom/moogle">matcom/moogle</a> |
 | TeX | 2 | ▋ | 80 | #22 <a href="https://github.com/matcom/dm">matcom/dm</a> |
 | Kotlin | 2 | ▋ | 57 | #31 <a href="https://github.com/orlandev/compose-image-blurhash">orlandev/compose-image-blurhash</a> |
-| C | 2 | ▋ | 39 | #56 <a href="https://github.com/plinkr/Wild9Recomp">plinkr/Wild9Recomp</a> |
+| C | 2 | ▋ | 41 | #51 <a href="https://github.com/plinkr/Wild9Recomp">plinkr/Wild9Recomp</a> |
 | Arduino | 1 | ▎ | 34 | #39 <a href="https://github.com/pavelmc/arduino-arcs">pavelmc/arduino-arcs</a> |
 | Pascal | 1 | ▎ | 20 | #65 <a href="https://github.com/merchise/fortaleza">merchise/fortaleza</a> |
 | SCSS | 1 | ▎ | 16 | #86 <a href="https://github.com/ricar2ce/yii2-material-theme">ricar2ce/yii2-material-theme</a> |
@@ -762,7 +762,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 35 of 90 in round 1.
+- **Location discovery:** term 38 of 90 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

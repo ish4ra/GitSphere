@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 604</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/azjezz"><img src="https://avatars.githubusercontent.com/u/29315886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azjezz"><b>Seifeddine Gmati</b></a><br><sub>&#64;azjezz</sub></td>
+<td><a href="https://github.com/joestump"><img src="https://avatars.githubusercontent.com/u/37667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joestump"><b>Joe Stump</b></a><br><sub>&#64;joestump</sub></td>
 <td align="right"><b>466</b></td>
-<td align="right">172</td>
-<td><sub>Ireland</sub></td>
+<td align="right">135</td>
+<td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/joestump"><img src="https://avatars.githubusercontent.com/u/37667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joestump"><b>Joe Stump</b></a><br><sub>&#64;joestump</sub></td>
+<td><a href="https://github.com/azjezz"><img src="https://avatars.githubusercontent.com/u/29315886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azjezz"><b>Seifeddine Gmati</b></a><br><sub>&#64;azjezz</sub></td>
 <td align="right"><b>465</b></td>
-<td align="right">135</td>
-<td><sub>Dublin, Ireland</sub></td>
+<td align="right">172</td>
+<td><sub>Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/i1idan"><img src="https://avatars.githubusercontent.com/u/61593022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i1idan"><b>Maryam Saeedi</b></a><br><sub>&#64;i1idan</sub></td>
-<td align="right"><b>455</b></td>
+<td align="right"><b>456</b></td>
 <td align="right">86</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/theodesp"><img src="https://avatars.githubusercontent.com/u/328805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodesp"><b>Theofanis Despoudis</b></a><br><sub>&#64;theodesp</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">307</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -493,16 +493,16 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/goenning"><img src="https://avatars.githubusercontent.com/u/94755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goenning"><b>Guilherme Oenning</b></a><br><sub>&#64;goenning</sub></td>
-<td align="right"><b>420</b></td>
-<td align="right">182</td>
+<td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
+<td align="right"><b>423</b></td>
+<td align="right">57</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
-<td align="right"><b>417</b></td>
-<td align="right">57</td>
+<td><a href="https://github.com/goenning"><img src="https://avatars.githubusercontent.com/u/94755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goenning"><b>Guilherme Oenning</b></a><br><sub>&#64;goenning</sub></td>
+<td align="right"><b>420</b></td>
+<td align="right">182</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
@@ -1132,14 +1132,14 @@
 | 490 | [João Pedro](https://github.com/joao-pedro01) <sub>&#64;joao-pedro01</sub> | **82** | 52 | <sub>Cork, Co. Cork, Ireland</sub> |
 | 491 | [John Barrett](https://github.com/jbarrett) <sub>&#64;jbarrett</sub> | **82** | 48 | <sub>Ireland</sub> |
 | 492 | [Sean Murphy](https://github.com/nazarja) <sub>&#64;nazarja</sub> | **82** | 43 | <sub>Meath, Ireland</sub> |
-| 493 | [John Brett](https://github.com/johnbrett) <sub>&#64;johnbrett</sub> | **82** | 28 | <sub>Dublin, Ireland</sub> |
-| 494 | [luben karavelov](https://github.com/luben) <sub>&#64;luben</sub> | **82** | 23 | <sub>dublin, ireland</sub> |
-| 495 | [Jonathan Cremin](https://github.com/kudos) <sub>&#64;kudos</sub> | **82** | 21 | <sub>Dublin, Ireland</sub> |
-| 496 | [Emily Banerjee](https://github.com/Emily-TTG) <sub>&#64;Emily-TTG</sub> | **82** | 16 | <sub>Dublin, Ireland</sub> |
-| 497 | [Eoin Fogarty](https://github.com/eoinfogarty) <sub>&#64;eoinfogarty</sub> | **82** | 16 | <sub>Ireland</sub> |
-| 498 | [Yulver Musa](https://github.com/yulver-musa) <sub>&#64;yulver-musa</sub> | **82** | 15 | <sub>Dublin, Ireland</sub> |
-| 499 | [Pedro Tabacof](https://github.com/tabacof) <sub>&#64;tabacof</sub> | **82** | 14 | <sub>Ireland</sub> |
-| 500 | [Jose Narvaez](https://github.com/goyox86) <sub>&#64;goyox86</sub> | **81** | 132 | <sub>Dublin, Ireland</sub> |
+| 493 | [luben karavelov](https://github.com/luben) <sub>&#64;luben</sub> | **82** | 23 | <sub>dublin, ireland</sub> |
+| 494 | [Jonathan Cremin](https://github.com/kudos) <sub>&#64;kudos</sub> | **82** | 21 | <sub>Dublin, Ireland</sub> |
+| 495 | [Emily Banerjee](https://github.com/Emily-TTG) <sub>&#64;Emily-TTG</sub> | **82** | 16 | <sub>Dublin, Ireland</sub> |
+| 496 | [Eoin Fogarty](https://github.com/eoinfogarty) <sub>&#64;eoinfogarty</sub> | **82** | 16 | <sub>Ireland</sub> |
+| 497 | [Yulver Musa](https://github.com/yulver-musa) <sub>&#64;yulver-musa</sub> | **82** | 15 | <sub>Dublin, Ireland</sub> |
+| 498 | [Pedro Tabacof](https://github.com/tabacof) <sub>&#64;tabacof</sub> | **82** | 14 | <sub>Ireland</sub> |
+| 499 | [Jose Narvaez](https://github.com/goyox86) <sub>&#64;goyox86</sub> | **81** | 132 | <sub>Dublin, Ireland</sub> |
+| 500 | [Fabrizio Cucci](https://github.com/fabriziocucci) <sub>&#64;fabriziocucci</sub> | **81** | 85 | <sub>Dublin</sub> |
 
 </details>
 
@@ -1148,9 +1148,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Fabrizio Cucci](https://github.com/fabriziocucci) <sub>&#64;fabriziocucci</sub> | **81** | 85 | <sub>Dublin</sub> |
-| 502 | [mparaiso](https://github.com/Mparaiso) <sub>&#64;Mparaiso</sub> | **81** | 78 | <sub>Paris, France and sometimes Dub…</sub> |
-| 503 | [Oisín Hurley](https://github.com/oisin) <sub>&#64;oisin</sub> | **81** | 29 | <sub>Dublin, Ireland</sub> |
+| 501 | [mparaiso](https://github.com/Mparaiso) <sub>&#64;Mparaiso</sub> | **81** | 78 | <sub>Paris, France and sometimes Dub…</sub> |
+| 502 | [Oisín Hurley](https://github.com/oisin) <sub>&#64;oisin</sub> | **81** | 29 | <sub>Dublin, Ireland</sub> |
+| 503 | [John Brett](https://github.com/johnbrett) <sub>&#64;johnbrett</sub> | **81** | 28 | <sub>Dublin, Ireland</sub> |
 | 504 | [Francesco Landolfi](https://github.com/flandolfi) <sub>&#64;flandolfi</sub> | **81** | 24 | <sub>Dublin, Ireland</sub> |
 | 505 | [Fergal Walsh](https://github.com/fergalwalsh) <sub>&#64;fergalwalsh</sub> | **81** | 16 | <sub>Ireland</sub> |
 | 506 | [Hao Wu](https://github.com/classicwuhao) <sub>&#64;classicwuhao</sub> | **81** | 10 | <sub>Ireland</sub> |

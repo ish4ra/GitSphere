@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 493</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -776,13 +776,13 @@
 | 142 | [Eugene Mamin](https://github.com/TheDZhon) <sub>&#64;TheDZhon</sub> | **71** | 26 | <sub>Null island</sub> |
 | 143 | [Ramu / pip .](https://github.com/G00DN1IGHT) <sub>&#64;G00DN1IGHT</sub> | **71** | 5 | <sub>safe server btw &#124; bakery , MD a…</sub> |
 | 144 | [RON !!](https://github.com/site12guardian) <sub>&#64;site12guardian</sub> | **71** | 2 | <sub>party island, docks, sometimes…</sub> |
-| 145 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **70** | 177 | <sub>Reykjavík Iceland</sub> |
-| 146 | [clark](https://github.com/twinked) <sub>&#64;twinked</sub> | **70** | 3 | <sub>18+/safe, party island, or wher…</sub> |
-| 147 | [.𝐀ncient.𝐟ossil.﹌﹌ᥬᩤ﹌﹌](https://github.com/RoseVienn) <sub>&#64;RoseVienn</sub> | **70** | 1 | <sub>· Mostly near Forsaken Area/Isl…</sub> |
-| 148 | [Þorvaldur Tumi Baldursson](https://github.com/ofurtumi) <sub>&#64;ofurtumi</sub> | **69** | 80 | <sub>Iceland</sub> |
-| 149 | [Kristinn Örn Sigurðsson](https://github.com/kristinn) <sub>&#64;kristinn</sub> | **69** | 72 | <sub>Iceland</sub> |
-| 150 | [Tryggvi Björgvinsson](https://github.com/trickvi) <sub>&#64;trickvi</sub> | **69** | 58 | <sub>Iceland</sub> |
-| 151 | [✚ ᛪ༙ KICHI ࿐ྂ。 ๋](https://github.com/KOKICHI0UMA) <sub>&#64;KOKICHI0UMA</sub> | **69** | 1 | <sub>Mainly DR area or island</sub> |
+| 145 | [clark](https://github.com/twinked) <sub>&#64;twinked</sub> | **70** | 3 | <sub>18+/safe, party island, or wher…</sub> |
+| 146 | [.𝐀ncient.𝐟ossil.﹌﹌ᥬᩤ﹌﹌](https://github.com/RoseVienn) <sub>&#64;RoseVienn</sub> | **70** | 1 | <sub>· Mostly near Forsaken Area/Isl…</sub> |
+| 147 | [Þorvaldur Tumi Baldursson](https://github.com/ofurtumi) <sub>&#64;ofurtumi</sub> | **69** | 80 | <sub>Iceland</sub> |
+| 148 | [Kristinn Örn Sigurðsson](https://github.com/kristinn) <sub>&#64;kristinn</sub> | **69** | 72 | <sub>Iceland</sub> |
+| 149 | [Tryggvi Björgvinsson](https://github.com/trickvi) <sub>&#64;trickvi</sub> | **69** | 58 | <sub>Iceland</sub> |
+| 150 | [✚ ᛪ༙ KICHI ࿐ྂ。 ๋](https://github.com/KOKICHI0UMA) <sub>&#64;KOKICHI0UMA</sub> | **69** | 1 | <sub>Mainly DR area or island</sub> |
+| 151 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **68** | 177 | <sub>Reykjavík Iceland</sub> |
 | 152 | [Fannar Snær Harðarson](https://github.com/fannarsh) <sub>&#64;fannarsh</sub> | **68** | 40 | <sub>Reykjavík, Iceland</sub> |
 | 153 | [Jón Steinn Elíasson](https://github.com/JonSteinn) <sub>&#64;JonSteinn</sub> | **68** | 19 | <sub>Iceland</sub> |
 | 154 | [★ yue](https://github.com/bIoodheart) <sub>&#64;bIoodheart</sub> | **68** | 0 | <sub>════════════════════ mostly at…</sub> |
@@ -1678,7 +1678,7 @@
 | Kópavogur | 6 | ▍ | #461 <a href="https://github.com/kariskarason">&#64;kariskarason</a> |
 | Turtle Island | 5 | ▎ | #213 <a href="https://github.com/joshseyda">&#64;joshseyda</a> |
 | Reykjavik Iceland | 5 | ▎ | #268 <a href="https://github.com/dcashpeterson">&#64;dcashpeterson</a> |
-| Reykjavík Iceland | 4 | ▎ | #145 <a href="https://github.com/gusthavosouza">&#64;gusthavosouza</a> |
+| Reykjavík Iceland | 4 | ▎ | #151 <a href="https://github.com/gusthavosouza">&#64;gusthavosouza</a> |
 | Hafnarfjörður | 4 | ▎ | #269 <a href="https://github.com/marinofranz">&#64;marinofranz</a> |
 | bakery | 3 | ▏ | #12 <a href="https://github.com/skippadonn">&#64;skippadonn</a> |
 

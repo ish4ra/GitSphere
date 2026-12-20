@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/diasjorge"><img src="https://avatars.githubusercontent.com/u/2731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diasjorge"><b>Jorge Dias</b></a><br><sub>&#64;diasjorge · 86 followers</sub></td>
-<td align="right"><b>1,249</b></td>
-<td align="right">751</td>
-<td align="right">305</td>
-<td align="right">19</td>
-<td align="right">169</td>
+<td align="right"><b>1,207</b></td>
+<td align="right">739</td>
+<td align="right">294</td>
+<td align="right">9</td>
+<td align="right">160</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -754,7 +754,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **305** | #3 |
+| 🥇 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **294** | #3 |
 | 🥈 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **81** | #6 |
 | 🥉 | [Marie-Angélique PIED](https://github.com/marieangeliquepied) <sub>&#64;marieangeliquepied</sub> | **45** | #14 |
 | 4 | [Célia JEAN-BART](https://github.com/Jb-Analytics) <sub>&#64;Jb-Analytics</sub> | **18** | #16 |
@@ -773,9 +773,9 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **50** | #15 |
-| 🥈 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **19** | #3 |
-| 🥉 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **17** | #6 |
-| 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **10** | #29 |
+| 🥈 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **17** | #6 |
+| 🥉 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **10** | #29 |
+| 4 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **9** | #3 |
 | 5 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **1** | #12 |
 | 6 | [Marie-Angélique PIED](https://github.com/marieangeliquepied) <sub>&#64;marieangeliquepied</sub> | **1** | #14 |
 
@@ -788,7 +788,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Pierre-Yves Léglise](https://github.com/pyleglise) <sub>&#64;pyleglise</sub> | **4,689** | #2 |
 | 🥈 | [Guillem Lefait](https://github.com/glefait) <sub>&#64;glefait</sub> | **4,597** | #1 |
-| 🥉 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **169** | #3 |
+| 🥉 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **160** | #3 |
 | 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **27** | #29 |
 | 5 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **12** | #12 |
 | 6 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **11** | #6 |

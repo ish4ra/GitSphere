@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 477</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 480</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -514,16 +514,16 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/davidguri"><img src="https://avatars.githubusercontent.com/u/81036791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidguri"><b>David Guri</b></a><br><sub>&#64;davidguri</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">31</td>
+<td><a href="https://github.com/kocaqi"><img src="https://avatars.githubusercontent.com/u/93770175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kocaqi"><b>Kleo Kocaqi</b></a><br><sub>&#64;kocaqi</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">9</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/kocaqi"><img src="https://avatars.githubusercontent.com/u/93770175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kocaqi"><b>Kleo Kocaqi</b></a><br><sub>&#64;kocaqi</sub></td>
+<td><a href="https://github.com/davidguri"><img src="https://avatars.githubusercontent.com/u/81036791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidguri"><b>David Guri</b></a><br><sub>&#64;davidguri</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">9</td>
+<td align="right">31</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
@@ -647,30 +647,30 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/Korabi123"><img src="https://avatars.githubusercontent.com/u/95239172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Korabi123"><b>Korab Imeri</b></a><br><sub>&#64;Korabi123</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">26</td>
-<td><sub>Albania</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/erlandmuchasaj"><img src="https://avatars.githubusercontent.com/u/6152399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erlandmuchasaj"><b>Erland Muchasaj</b></a><br><sub>&#64;erlandmuchasaj</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">23</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/fitimvata"><img src="https://avatars.githubusercontent.com/u/12052390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitimvata"><b>Fitim Vata</b></a><br><sub>&#64;fitimvata</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td><sub>Tirane, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/elfat-py"><img src="https://avatars.githubusercontent.com/u/104862141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elfat-py"><b>Elfat M</b></a><br><sub>&#64;elfat-py</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">54</td>
+<td><sub>Albania</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/Korabi123"><img src="https://avatars.githubusercontent.com/u/95239172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Korabi123"><b>Korab Imeri</b></a><br><sub>&#64;Korabi123</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">26</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>

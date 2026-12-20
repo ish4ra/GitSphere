@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -690,37 +690,37 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/Skyggedans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Skyggedans/SonicMaster"><b>Skyggedans/SonicMaster</b></a><br><sub>Preset editor, NAM and IR importer for Sonicake Pocket Master/Smart Box</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">5</td>
+<td align="right"><b>33</b></td>
+<td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Cipher"><b>oykos-development-hub/Cipher</b></a><br><sub>Roblox executor &#124; Level 7 · sUNC 98% · Auto-inject &#124; Windows 10/11</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
-<td>Lua</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Krnl-loader"><b>oykos-development-hub/Krnl-loader</b></a><br><sub>Roblox executor &#124; Level 7 · sUNC 98% · UNC 100% &#124; Windows 10/11</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
-<td>Lua</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Vertex-executor"><b>oykos-development-hub/Vertex-executor</b></a><br><sub>Roblox executor &#124; Level 7 · HWID lock · Level 8 &#124; Windows 10/11</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
-<td>Lua</td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><img src="https://github.com/arikon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikon/mocha-istanbul"><b>arikon/mocha-istanbul</b></a> <sub>archived</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">39</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/therustmonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therustmonk/elm-ace"><b>therustmonk/elm-ace</b></a><br><sub>Ace Editor component for Elm</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">8</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/ak4nv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ak4nv/mkb10"><b>ak4nv/mkb10</b></a><br><sub>Международный классификатор болезней МКБ10</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">5</td>
+<td>Jinja</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/pybayesantispam"><b>dchest/pybayesantispam</b></a><br><sub>Simple Bayesian spam rating in Python that is easy to use, small, contained in a single file, and doesn&#39;t require any e…</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">2</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,22 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>25 languages</b> — led by JavaScript (20 repositories)</summary>
+<summary><b>26 languages</b> — led by JavaScript (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 20 | ████████ | 3.9k | #3 <a href="https://github.com/dchest/tweetnacl-js">dchest/tweetnacl-js</a> |
-| Go | 11 | ████▍ | 4.1k | #2 <a href="https://github.com/dchest/captcha">dchest/captcha</a> |
-| C++ | 10 | ████ | 12k | #1 <a href="https://github.com/Const-me/Whisper">Const-me/Whisper</a> |
-| Java | 10 | ████ | 918 | #17 <a href="https://github.com/amelentev/java-oo">amelentev/java-oo</a> |
-| Python | 9 | ███▋ | 2.4k | #4 <a href="https://github.com/mifth/mifthtools">mifth/mifthtools</a> |
-| TypeScript | 6 | ██▍ | 1.0k | #7 <a href="https://github.com/gornostay25/svelte-adapter-bun">gornostay25/svelte-adapter-bun</a> |
-| Lua | 4 | █▋ | 165 | #53 <a href="https://github.com/ivansergeev/gfxp">ivansergeev/gfxp</a> |
-| Shell | 3 | █▎ | 856 | #8 <a href="https://github.com/cblp/yaml-sucks">cblp/yaml-sucks</a> |
-| PHP | 3 | █▎ | 539 | #11 <a href="https://github.com/olegkoval/magento2-regenerate_url_rewrites">olegkoval/magento2-regenerate&#95;url&#95;rewri…</a> |
-| C | 3 | █▎ | 484 | #16 <a href="https://github.com/dchest/webp-quicklook">dchest/webp-quicklook</a> |
-| Rust | 3 | █▎ | 279 | #23 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
-| C# | 3 | █▎ | 236 | #35 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
+| JavaScript | 21 | ████████ | 3.9k | #3 <a href="https://github.com/dchest/tweetnacl-js">dchest/tweetnacl-js</a> |
+| Go | 11 | ████▎ | 4.1k | #2 <a href="https://github.com/dchest/captcha">dchest/captcha</a> |
+| C++ | 10 | ███▊ | 12k | #1 <a href="https://github.com/Const-me/Whisper">Const-me/Whisper</a> |
+| Python | 10 | ███▊ | 2.4k | #4 <a href="https://github.com/mifth/mifthtools">mifth/mifthtools</a> |
+| Java | 10 | ███▊ | 918 | #17 <a href="https://github.com/amelentev/java-oo">amelentev/java-oo</a> |
+| TypeScript | 6 | ██▎ | 1.0k | #7 <a href="https://github.com/gornostay25/svelte-adapter-bun">gornostay25/svelte-adapter-bun</a> |
+| Shell | 3 | █▏ | 856 | #8 <a href="https://github.com/cblp/yaml-sucks">cblp/yaml-sucks</a> |
+| PHP | 3 | █▏ | 539 | #11 <a href="https://github.com/olegkoval/magento2-regenerate_url_rewrites">olegkoval/magento2-regenerate&#95;url&#95;rewri…</a> |
+| C | 3 | █▏ | 484 | #16 <a href="https://github.com/dchest/webp-quicklook">dchest/webp-quicklook</a> |
+| Rust | 3 | █▏ | 279 | #23 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
+| C# | 3 | █▏ | 236 | #35 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
 | Kotlin | 2 | ▊ | 269 | #21 <a href="https://github.com/mladenrakonjac/ModernAndroidApp">mladenrakonjac/ModernAndroidApp</a> |
 | Haskell | 2 | ▊ | 86 | #83 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |
 | Clojure | 1 | ▍ | 322 | #14 <a href="https://github.com/kostafey/ejc-sql">kostafey/ejc-sql</a> |
@@ -751,12 +750,14 @@
 | Swift | 1 | ▍ | 149 | #27 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
 | No language detected | 1 | ▍ | 133 | #33 <a href="https://github.com/ArthurGareginyan/privacy-policy-template">ArthurGareginyan/privacy-policy-template</a> |
 | MQL5 | 1 | ▍ | 100 | #44 <a href="https://github.com/mikha-dev/mt5-rest">mikha-dev/mt5-rest</a> |
+| Lua | 1 | ▍ | 72 | #53 <a href="https://github.com/ivansergeev/gfxp">ivansergeev/gfxp</a> |
 | Objective-C | 1 | ▍ | 70 | #54 <a href="https://github.com/dchest/ellipticlicense">dchest/ellipticlicense</a> |
 | Rebol | 1 | ▍ | 53 | #68 <a href="https://github.com/dockimbel/cheyenne">dockimbel/cheyenne</a> |
 | Racket | 1 | ▍ | 43 | #84 <a href="https://github.com/lockie/racket-sdl2">lockie/racket-sdl2</a> |
 | Emacs Lisp | 1 | ▍ | 41 | #86 <a href="https://github.com/kostafey/organic-green-theme">kostafey/organic-green-theme</a> |
 | Common Lisp | 1 | ▍ | 37 | #91 <a href="https://github.com/lockie/cookiecutter-lisp-game">lockie/cookiecutter-lisp-game</a> |
-| Dart | 1 | ▍ | 32 | #96 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
+| Dart | 1 | ▍ | 33 | #96 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
+| Jinja | 1 | ▍ | 30 | #99 <a href="https://github.com/ak4nv/mkb10">ak4nv/mkb10</a> |
 
 </details>
 
@@ -765,7 +766,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 30 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 30 stars; 147 attributed candidates are tracked.
 - 97 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 20 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

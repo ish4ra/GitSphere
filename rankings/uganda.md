@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/godanaemiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godanaemiru/receipes-app"><b>godanaemiru/receipes-app</b></a></td>
+<td align="right"><b>47</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/Hussseinkizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hussseinkizz/writter-desktop"><b>Hussseinkizz/writter-desktop</b></a><br><sub>The fully offline-first minimal desktop markdown editor for notes and thoughts!</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/godanaemiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godanaemiru/receipes-app"><b>godanaemiru/receipes-app</b></a></td>
-<td align="right"><b>46</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/peterbamuhigire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterbamuhigire/linux-skills"><b>peterbamuhigire/linux-skills</b></a><br><sub>A two-family Linux server management engine — 25 specialist skills, cross-distro shell library, and interactive sk-&#42; sc…</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">3</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/wkambale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wkambale/missingpersons"><b>wkambale/missingpersons</b></a><br><sub>This is a possible list of Ugandans who might get arrested, detained, kidnapped, or go missing following the planned #M…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">36</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/peterbamuhigire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterbamuhigire/linux-skills"><b>peterbamuhigire/linux-skills</b></a><br><sub>A two-family Linux server management engine — 25 specialist skills, cross-distro shell library, and interactive sk-&#42; sc…</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">3</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -733,14 +733,14 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 35 | ████████ | 8.1k | #1 <a href="https://github.com/has2k1/plotnine">has2k1/plotnine</a> |
-| JavaScript | 14 | ███▎ | 809 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
+| JavaScript | 14 | ███▎ | 810 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
 | TypeScript | 10 | ██▎ | 341 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
 | PHP | 9 | ██ | 888 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
 | HTML | 5 | █▏ | 299 | #16 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
 | No language detected | 5 | █▏ | 196 | #41 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
 | Go | 3 | ▋ | 325 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
 | C | 3 | ▋ | 274 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
-| Shell | 3 | ▋ | 210 | #17 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
+| Shell | 3 | ▋ | 211 | #17 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
 | C# | 2 | ▌ | 210 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |
 | Jupyter Notebook | 2 | ▌ | 190 | #15 <a href="https://github.com/has2k1/plotnine-examples">has2k1/plotnine-examples</a> |
 | Java | 2 | ▌ | 127 | #33 <a href="https://github.com/egimaben/WhatsappCloneAndroid">egimaben/WhatsappCloneAndroid</a> |

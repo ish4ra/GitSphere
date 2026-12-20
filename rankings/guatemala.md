@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 497</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/Ardjlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ardjlon/vendor_PixelLauncher"><b>Ardjlon/vendor&#95;PixelLauncher</b></a><br><sub>Pixel Launcher Mod</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">23</td>
-<td>Makefile</td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><img src="https://github.com/RandolphVI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RandolphVI/Next-Basket-Recommendation"><b>RandolphVI/Next-Basket-Recommendation</b></a><br><sub>About Next Basket Recommendations Based on Neural Network.</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">19</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/Ardjlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ardjlon/vendor_PixelLauncher"><b>Ardjlon/vendor&#95;PixelLauncher</b></a><br><sub>Pixel Launcher Mod</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">23</td>
+<td>Makefile</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -754,7 +754,7 @@
 | Assembly | 2 | █▏ | 57 | #81 <a href="https://github.com/luisespino/assembly">luisespino/assembly</a> |
 | Go | 1 | ▋ | 95 | #26 <a href="https://github.com/sergioarmgpl/operating-systems-usac-course">sergioarmgpl/operating-systems-usac-cou…</a> |
 | Kotlin | 1 | ▋ | 53 | #40 <a href="https://github.com/Daniel0110000/DeepCodeStudio">Daniel0110000/DeepCodeStudio</a> |
-| Makefile | 1 | ▋ | 49 | #45 <a href="https://github.com/Ardjlon/vendor_PixelLauncher">Ardjlon/vendor&#95;PixelLauncher</a> |
+| Makefile | 1 | ▋ | 48 | #46 <a href="https://github.com/Ardjlon/vendor_PixelLauncher">Ardjlon/vendor&#95;PixelLauncher</a> |
 | Lua | 1 | ▋ | 43 | #51 <a href="https://github.com/wuelnerdotexe/nvim">wuelnerdotexe/nvim</a> |
 | TeX | 1 | ▋ | 40 | #56 <a href="https://github.com/oschrenk/moderncv-template">oschrenk/moderncv-template</a> |
 | Dockerfile | 1 | ▋ | 39 | #58 <a href="https://github.com/sergioarmgpl/taller-docker">sergioarmgpl/taller-docker</a> |

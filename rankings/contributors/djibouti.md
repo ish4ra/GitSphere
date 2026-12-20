@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/kassimoussa"><img src="https://avatars.githubusercontent.com/u/65886600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kassimoussa"><b>Kassim Moussa Ali</b></a><br><sub>&#64;kassimoussa · 0 followers</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">142</td>
+<td align="right"><b>155</b></td>
+<td align="right">150</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -216,9 +216,9 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Ama-dou"><img src="https://avatars.githubusercontent.com/u/51505362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ama-dou"><b>Amadou Bah</b></a><br><sub>&#64;Ama-dou · 18 followers</sub></td>
-<td align="right"><b>37</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">0</td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -818,7 +818,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Djama Ali Houssein](https://github.com/djama77) <sub>&#64;djama77</sub> | **98** | #1 |
-| 🥈 | [Amadou Bah](https://github.com/Ama-dou) <sub>&#64;Ama-dou</sub> | **37** | #22 |
+| 🥈 | [Amadou Bah](https://github.com/Ama-dou) <sub>&#64;Ama-dou</sub> | **36** | #22 |
 | 🥉 | [Naeemali](https://github.com/Naeemalis) <sub>&#64;Naeemalis</sub> | **28** | #2 |
 | 4 | [YACIN YOUSSOUF](https://github.com/YACIN-DEV-100) <sub>&#64;YACIN-DEV-100</sub> | **22** | #24 |
 | 5 | [fathia abdourahman mohamed](https://github.com/fathia09) <sub>&#64;fathia09</sub> | **15** | #18 |

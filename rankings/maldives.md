@@ -185,30 +185,30 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/MaldivianDevelopers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaldivianDevelopers/awesome-maldives"><b>MaldivianDevelopers/awesome-maldives</b></a><br><sub>A curated list of amazingly awesome libraries, resources and shiny things made by maldivian developers.</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/CustomIcon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CustomIcon/qr-Pyrogram-session"><b>CustomIcon/qr-Pyrogram-session</b></a><br><sub>QR login for pyrogram client</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/oxiqa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oxiqa/IRFuzz"><b>oxiqa/IRFuzz</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/bankofmaldives.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bankofmaldives/bml-connect"><b>bankofmaldives/bml-connect</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">6</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/MaldivianDevelopers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaldivianDevelopers/awesome-maldives"><b>MaldivianDevelopers/awesome-maldives</b></a><br><sub>A curated list of amazingly awesome libraries, resources and shiny things made by maldivian developers.</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | PHP | 21 | █████▋ | 1.0k | #4 <a href="https://github.com/Z3d0X/filament-logger">Z3d0X/filament-logger</a> |
 | TypeScript | 11 | ██▉ | 14k | #1 <a href="https://github.com/seerr-team/seerr">seerr-team/seerr</a> |
 | JavaScript | 7 | █▉ | 329 | #6 <a href="https://github.com/raftalks/ravel">raftalks/ravel</a> |
-| No language detected | 7 | █▉ | 124 | #26 <a href="https://github.com/bankofmaldives/bml-connect">bankofmaldives/bml-connect</a> |
+| No language detected | 7 | █▉ | 125 | #24 <a href="https://github.com/MaldivianDevelopers/awesome-maldives">MaldivianDevelopers/awesome-maldives</a> |
 | C++ | 4 | █▏ | 1.1k | #2 <a href="https://github.com/Raais/ImStudio">Raais/ImStudio</a> |
 | Shell | 4 | █▏ | 172 | #9 <a href="https://github.com/ameer1234567890/OnlineNandroid">ameer1234567890/OnlineNandroid</a> |
 | HTML | 3 | ▊ | 57 | #28 <a href="https://github.com/hadithmv/hadithmv.github.io">hadithmv/hadithmv.github.io</a> |

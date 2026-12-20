@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 397</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 402</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -227,16 +227,16 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/Maryom"><img src="https://avatars.githubusercontent.com/u/3218401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maryom"><b>Mariam AlJamea</b></a><br><sub>&#64;Maryom</sub></td>
+<td><a href="https://github.com/aesmail"><img src="https://avatars.githubusercontent.com/u/602354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aesmail"><b>Abdullah Esmail</b></a><br><sub>&#64;aesmail</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">45</td>
+<td align="right">24</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/aesmail"><img src="https://avatars.githubusercontent.com/u/602354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aesmail"><b>Abdullah Esmail</b></a><br><sub>&#64;aesmail</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">24</td>
+<td><a href="https://github.com/Maryom"><img src="https://avatars.githubusercontent.com/u/3218401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maryom"><b>Mariam AlJamea</b></a><br><sub>&#64;Maryom</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">45</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/asjrx"><img src="https://avatars.githubusercontent.com/u/289467706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asjrx"><b>Ahmad Rashed</b></a><br><sub>&#64;asjrx</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">5</td>
 <td><sub>Kuwait</sub></td>
 </tr>

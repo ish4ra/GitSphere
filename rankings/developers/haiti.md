@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 780</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 304</sub></a> |
+| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 780</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 305</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -746,7 +746,7 @@
 | 112 | [Rootchy](https://github.com/MadeusRootchy) <sub>&#64;MadeusRootchy</sub> | **6** | 28 | <sub>Haiti</sub> |
 | 113 | [Vladimir Beine](https://github.com/vladimirbeine) <sub>&#64;vladimirbeine</sub> | **6** | 27 | <sub>Ave Christophe, Port-au-Prince…</sub> |
 | 114 | [alcindor losthelven](https://github.com/alcindorlosthelven) <sub>&#64;alcindorlosthelven</sub> | **6** | 20 | <sub>Haiti</sub> |
-| 115 | [Mars Doulens](https://github.com/itzmars) <sub>&#64;itzmars</sub> | **6** | 16 | <sub>Port-au-Prince, Haiti</sub> |
+| 115 | [Mars Doulens](https://github.com/itzmars) <sub>&#64;itzmars</sub> | **6** | 17 | <sub>Port-au-Prince, Haiti</sub> |
 | 116 | [Jameson Francisque](https://github.com/jamypurfic) <sub>&#64;jamypurfic</sub> | **6** | 15 | <sub>Haiti</sub> |
 | 117 | [Jyvor Slaadel Mortimer](https://github.com/antifugazis) <sub>&#64;antifugazis</sub> | **6** | 7 | <sub>Port-au-Prince</sub> |
 | 118 | [Ruthno](https://github.com/Ruthno-7877) <sub>&#64;Ruthno-7877</sub> | **6** | 7 | <sub>Haiti</sub> |

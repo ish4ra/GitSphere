@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/aievolutionpl"><img src="https://avatars.githubusercontent.com/u/198483420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aievolutionpl"><b>AI Evolution Polska</b></a><br><sub>&#64;aievolutionpl</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">33</td>
+<td><sub>JERSEY</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/jahdasha"><img src="https://avatars.githubusercontent.com/u/16892573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jahdasha"><b>Jahdasha</b></a><br><sub>&#64;jahdasha</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">27</td>
 <td><sub>Northern New Jersey</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/aievolutionpl"><img src="https://avatars.githubusercontent.com/u/198483420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aievolutionpl"><b>AI Evolution Polska</b></a><br><sub>&#64;aievolutionpl</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">33</td>
-<td><sub>JERSEY</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>

@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JayRKyd"><b>Jay Knowles</b></a><br><sub>&#64;JayRKyd · 6 followers</sub></td>
-<td align="right"><b>554</b></td>
-<td align="right">543</td>
+<td align="right"><b>563</b></td>
+<td align="right">552</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,10 +27,10 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/pjdurden"><img src="https://avatars.githubusercontent.com/u/48603194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjdurden"><b>Prajjwal Chittori</b></a><br><sub>&#64;pjdurden · 147 followers</sub></td>
-<td align="right"><b>2,256</b></td>
-<td align="right">1,653</td>
-<td align="right">313</td>
-<td align="right">0</td>
+<td align="right"><b>2,332</b></td>
+<td align="right">1,679</td>
+<td align="right">329</td>
+<td align="right">32</td>
 <td align="right">207</td>
 </tr>
 <tr>
@@ -198,11 +198,11 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/SuperMohit"><img src="https://avatars.githubusercontent.com/u/7871501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuperMohit"><b>Mohit Talniya</b></a><br><sub>&#64;SuperMohit · 10 followers</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">81</td>
-<td align="right">65</td>
-<td align="right">2</td>
-<td align="right">2</td>
+<td align="right"><b>170</b></td>
+<td align="right">85</td>
+<td align="right">70</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -845,11 +845,11 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **406** | #4 |
-| 🥈 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **313** | #1 |
+| 🥈 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **329** | #1 |
 | 🥉 | [Shannon Williams](https://github.com/RaisinBread42) <sub>&#64;RaisinBread42</sub> | **160** | #6 |
 | 4 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **99** | #2 |
 | 5 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **81** | #5 |
-| 6 | [Mohit Talniya](https://github.com/SuperMohit) <sub>&#64;SuperMohit</sub> | **65** | #20 |
+| 6 | [Mohit Talniya](https://github.com/SuperMohit) <sub>&#64;SuperMohit</sub> | **70** | #20 |
 | 7 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **59** | #7 |
 | 8 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **37** | #17 |
 | 9 | [Nery](https://github.com/renannery) <sub>&#64;renannery</sub> | **34** | #10 |
@@ -865,11 +865,11 @@
 | 🥇 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **167** | #4 |
 | 🥈 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **48** | #7 |
 | 🥉 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **40** | #5 |
-| 4 | [André Ogle](https://github.com/andreogle) <sub>&#64;andreogle</sub> | **10** | #11 |
-| 5 | [Paras Jain](https://github.com/shinchann221) <sub>&#64;shinchann221</sub> | **9** | #32 |
-| 6 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **7** | #17 |
-| 7 | [Damola Olutoke](https://github.com/Adedamola18) <sub>&#64;Adedamola18</sub> | **3** | #13 |
-| 8 | [Mohit Talniya](https://github.com/SuperMohit) <sub>&#64;SuperMohit</sub> | **2** | #20 |
+| 4 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **32** | #1 |
+| 5 | [André Ogle](https://github.com/andreogle) <sub>&#64;andreogle</sub> | **10** | #11 |
+| 6 | [Paras Jain](https://github.com/shinchann221) <sub>&#64;shinchann221</sub> | **9** | #32 |
+| 7 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **7** | #17 |
+| 8 | [Damola Olutoke](https://github.com/Adedamola18) <sub>&#64;Adedamola18</sub> | **3** | #13 |
 | 9 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **1** | #2 |
 | 10 | [Anton Parygin](https://github.com/aramir) <sub>&#64;aramir</sub> | **1** | #45 |
 

@@ -437,24 +437,24 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/bitmartexchange.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitmartexchange/bitmart-skills"><b>bitmartexchange/bitmart-skills</b></a><br><sub>Official skills</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><img src="https://github.com/Abstract-Foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abstract-Foundation/abstract-docs"><b>Abstract-Foundation/abstract-docs</b></a><br><sub>Developer documentation for building on Abstract.</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">115</td>
 <td>MDX</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><img src="https://github.com/berachain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berachain/doc-abis"><b>berachain/doc-abis</b></a><br><sub>This Repo contains all the ABI&#39;s for precompiled contracts and deployed contracts mentioned in Berachain&#39;s Artio (Testn…</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/bitmartexchange.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitmartexchange/bitmart-skills"><b>bitmartexchange/bitmart-skills</b></a><br><sub>Official skills</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">0</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/tensor-foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tensor-foundation/marketplace"><b>tensor-foundation/marketplace</b></a><br><sub>Your one-stop-shop for your NFT needs.</sub></td>
 <td align="right"><b>28</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 | Ruby | 1 | ▍ | 381 | #7 <a href="https://github.com/gitcoinco/code_fund_ads">gitcoinco/code&#95;fund&#95;ads</a> |
 | CSS | 1 | ▍ | 163 | #16 <a href="https://github.com/gitcoinco/codefund">gitcoinco/codefund</a> |
 | Makefile | 1 | ▍ | 36 | #52 <a href="https://github.com/berachain/swe-guidelines">berachain/swe-guidelines</a> |
-| MDX | 1 | ▍ | 32 | #61 <a href="https://github.com/Abstract-Foundation/abstract-docs">Abstract-Foundation/abstract-docs</a> |
+| MDX | 1 | ▍ | 32 | #60 <a href="https://github.com/Abstract-Foundation/abstract-docs">Abstract-Foundation/abstract-docs</a> |
 | Go Template | 1 | ▍ | 30 | #64 <a href="https://github.com/Abstract-Foundation/abstract-node">Abstract-Foundation/abstract-node</a> |
 | Swift | 1 | ▍ | 24 | #86 <a href="https://github.com/gitcoinco/ios">gitcoinco/ios</a> |
 | PowerShell | 1 | ▍ | 21 | #95 <a href="https://github.com/0xaander/iphone-usb-reverse-tethering-windows">0xaander/iphone-usb-reverse-tethering-w…</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/f-9t9it.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f-9t9it/optic_store"><b>f-9t9it/optic&#95;store</b></a><br><sub>ERPNext App for Optical Store</sub></td>
-<td align="right"><b>45</b></td>
+<td align="right"><b>46</b></td>
 <td align="right">64</td>
 <td>Python</td>
 </tr>
@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/fairbird.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fairbird/NCam"><b>fairbird/NCam</b></a><br><sub>NCam: Open Source</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">22</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><img src="https://github.com/meshahid973.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meshahid973/localtify"><b>meshahid973/localtify</b></a><br><sub>Spotify style local music player with playlists, downloads, Discord RPC, custom themes, and pixel-art covers.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/fairbird.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fairbird/NCam"><b>fairbird/NCam</b></a><br><sub>NCam: Open Source</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">22</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 20 | ████████ | 301 | #16 <a href="https://github.com/FnrDev/slash-commands">FnrDev/slash-commands</a> |
-| Python | 15 | ██████ | 448 | #11 <a href="https://github.com/kelvindecosta/picharsso">kelvindecosta/picharsso</a> |
+| Python | 15 | ██████ | 449 | #11 <a href="https://github.com/kelvindecosta/picharsso">kelvindecosta/picharsso</a> |
 | C# | 12 | ████▊ | 1.3k | #4 <a href="https://github.com/naweed/MauiTubePlayer">naweed/MauiTubePlayer</a> |
 | No language detected | 11 | ████▍ | 3.1k | #2 <a href="https://github.com/venomous0x/WhatsAPI">venomous0x/WhatsAPI</a> |
 | Dart | 5 | ██ | 70 | #33 <a href="https://github.com/sayed3li97/Flutter-Firestore-CRUD">sayed3li97/Flutter-Firestore-CRUD</a> |
@@ -741,7 +741,7 @@
 | HTML | 4 | █▋ | 49 | #44 <a href="https://github.com/xCuzSkillz/MusicBot-Premium-Website">xCuzSkillz/MusicBot-Premium-Website</a> |
 | Shell | 3 | █▎ | 4.7k | #1 <a href="https://github.com/walidshaari/Kubernetes-Certified-Administrator">walidshaari/Kubernetes-Certified-Admini…</a> |
 | C++ | 3 | █▎ | 241 | #6 <a href="https://github.com/a7md0/WakeOnLan">a7md0/WakeOnLan</a> |
-| C | 3 | █▎ | 94 | #24 <a href="https://github.com/sfoulad/midad-by-foulad">sfoulad/midad-by-foulad</a> |
+| C | 3 | █▎ | 93 | #24 <a href="https://github.com/sfoulad/midad-by-foulad">sfoulad/midad-by-foulad</a> |
 | Objective-C | 3 | █▎ | 83 | #15 <a href="https://github.com/ExTBH/JodelEmproved">ExTBH/JodelEmproved</a> |
 | Swift | 3 | █▎ | 30 | #52 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |
 | TypeScript | 2 | ▊ | 18 | #64 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |

@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/SakhileMamba"><img src="https://avatars.githubusercontent.com/u/45123864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SakhileMamba"><b>Sakhile Mamba</b></a><br><sub>&#64;SakhileMamba · 8 followers</sub></td>
+<td><a href="https://github.com/SakhileMamba"><img src="https://avatars.githubusercontent.com/u/45123864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SakhileMamba"><b>Sakhile Mamba</b></a><br><sub>&#64;SakhileMamba · 9 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">93</td>
 <td align="right">1</td>
@@ -224,21 +224,21 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/sicelo"><img src="https://avatars.githubusercontent.com/u/3158319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sicelo"><b>Sicelo</b></a><br><sub>&#64;sicelo · 21 followers</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">29</td>
-<td align="right">12</td>
-<td align="right">1</td>
-<td align="right">13</td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/M0NST312"><img src="https://avatars.githubusercontent.com/u/99173411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M0NST312"><b>Menzi Khumalo</b></a><br><sub>&#64;M0NST312 · 7 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">52</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/sicelo"><img src="https://avatars.githubusercontent.com/u/3158319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sicelo"><b>Sicelo</b></a><br><sub>&#64;sicelo · 21 followers</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">29</td>
+<td align="right">12</td>
+<td align="right">1</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -998,12 +998,12 @@
 | 🥈 | [Mayo](https://github.com/mayo23-06-02) <sub>&#64;mayo23-06-02</sub> | **36** | #5 |
 | 🥉 | [Thubelihle Dlamini](https://github.com/Dwaynemaster007) <sub>&#64;Dwaynemaster007</sub> | **33** | #4 |
 | 4 | [Mpumelelo Mancoba Dlamini](https://github.com/mpumelelo810) <sub>&#64;mpumelelo810</sub> | **21** | #6 |
-| 5 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **12** | #23 |
+| 5 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **12** | #24 |
 | 6 | [Mr NeverUndermine](https://github.com/Thando-M448) <sub>&#64;Thando-M448</sub> | **11** | #30 |
 | 7 | [Sandile Dlamini](https://github.com/sandiledlaminia) <sub>&#64;sandiledlaminia</sub> | **11** | #37 |
 | 8 | [Vuyolwethu dlamini](https://github.com/kings12344) <sub>&#64;kings12344</sub> | **10** | #9 |
 | 9 | [Siyabonga Msibi](https://github.com/msibi-ignitious) <sub>&#64;msibi-ignitious</sub> | **10** | #26 |
-| 10 | [Menzi Khumalo](https://github.com/M0NST312) <sub>&#64;M0NST312</sub> | **4** | #24 |
+| 10 | [Menzi Khumalo](https://github.com/M0NST312) <sub>&#64;M0NST312</sub> | **4** | #23 |
 
 </details>
 
@@ -1015,7 +1015,7 @@
 | 🥇 | [Thubelihle Dlamini](https://github.com/Dwaynemaster007) <sub>&#64;Dwaynemaster007</sub> | **28** | #4 |
 | 🥈 | [Charles Bartaria](https://github.com/CBahtaria) <sub>&#64;CBahtaria</sub> | **1** | #3 |
 | 🥉 | [Mpumelelo Mancoba Dlamini](https://github.com/mpumelelo810) <sub>&#64;mpumelelo810</sub> | **1** | #6 |
-| 4 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **1** | #23 |
+| 4 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **1** | #24 |
 | 5 | [Sandile Dlamini](https://github.com/sandiledlaminia) <sub>&#64;sandiledlaminia</sub> | **1** | #37 |
 | 6 | [Phumelela Mdluli](https://github.com/phume03) <sub>&#64;phume03</sub> | **1** | #46 |
 
@@ -1028,7 +1028,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **30** | #1 |
 | 🥈 | [Thubelihle Dlamini](https://github.com/Dwaynemaster007) <sub>&#64;Dwaynemaster007</sub> | **19** | #4 |
-| 🥉 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **13** | #23 |
+| 🥉 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **12** | #24 |
 | 4 | [Nigel Johnson](https://github.com/nigeljohnson73) <sub>&#64;nigeljohnson73</sub> | **3** | #18 |
 | 5 | [wnxumalo](https://github.com/wnxumalo) <sub>&#64;wnxumalo</sub> | **3** | #47 |
 | 6 | [Brian Msane](https://github.com/BrianMsane) <sub>&#64;BrianMsane</sub> | **2** | #49 |

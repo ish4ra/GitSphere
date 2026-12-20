@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/loathers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loathers/crimbo"><b>loathers/crimbo</b></a></td>
 <td align="right"><b>4</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -27,12 +27,12 @@
 <td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC</sub></td>
 <td align="right"><b>531</b></td>
 <td align="right">1</td>
-<td><sub>( ୨୧ ) southpark area or w/ friends</sub></td>
+<td><sub>( ୨୧ ) southpark area or homestuck area but mos…</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Valmpyre"><img src="https://avatars.githubusercontent.com/u/105160904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valmpyre"><b>🎴 Val/ Vix</b></a><br><sub>&#64;Valmpyre</sub></td>
-<td align="right"><b>523</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">0</td>
 <td><sub>Safe: Move around atm ✛ 18+: W/ friends!</sub></td>
 </tr>
@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><a href="https://github.com/deonthomasgy"><img src="https://avatars.githubusercontent.com/u/150036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deonthomasgy"><b>Deon Thomas</b></a><br><sub>&#64;deonthomasgy</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><sub>SA, Guyana, E.C.D, Atlantic Gardens</sub></td>
 </tr>
 <tr>

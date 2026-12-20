@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/acastellana"><img src="https://avatars.githubusercontent.com/u/4104509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acastellana"><b>Albert Castellana</b></a><br><sub>&#64;acastellana · 55 followers</sub></td>
+<td><a href="https://github.com/acastellana"><img src="https://avatars.githubusercontent.com/u/4104509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acastellana"><b>Albert Castellana</b></a><br><sub>&#64;acastellana · 56 followers</sub></td>
 <td align="right"><b>1,201</b></td>
 <td align="right">700</td>
 <td align="right">440</td>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/iuriaranda"><img src="https://avatars.githubusercontent.com/u/510809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iuriaranda"><b>iuri</b></a><br><sub>&#64;iuriaranda · 34 followers</sub></td>
+<td><a href="https://github.com/iuriaranda"><img src="https://avatars.githubusercontent.com/u/510809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iuriaranda"><b>iuri</b></a><br><sub>&#64;iuriaranda · 33 followers</sub></td>
 <td align="right"><b>785</b></td>
 <td align="right">289</td>
 <td align="right">181</td>
@@ -162,9 +162,9 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/l3wi"><img src="https://avatars.githubusercontent.com/u/1716917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3wi"><b>Lewis Freiberg</b></a><br><sub>&#64;l3wi · 85 followers</sub></td>
-<td align="right"><b>680</b></td>
+<td align="right"><b>678</b></td>
 <td align="right">583</td>
-<td align="right">57</td>
+<td align="right">56</td>
 <td align="right">0</td>
 <td align="right">6</td>
 </tr>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/akurkin"><img src="https://avatars.githubusercontent.com/u/88654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akurkin"><b>Alex Kurkin</b></a><br><sub>&#64;akurkin · 45 followers</sub></td>
+<td><a href="https://github.com/akurkin"><img src="https://avatars.githubusercontent.com/u/88654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akurkin"><b>Alex Kurkin</b></a><br><sub>&#64;akurkin · 44 followers</sub></td>
 <td align="right"><b>369</b></td>
 <td align="right">341</td>
 <td align="right">27</td>

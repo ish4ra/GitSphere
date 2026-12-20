@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 475</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,23 +605,23 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/Allan-Davincs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allan-Davincs/FLEX-AI"><b>Allan-Davincs/FLEX-AI</b></a><br><sub>🤖 Flex AI is a powerful WhatsApp AI bot that fuses core logic 🧠 with quantum tech ⚛️. Built for group control 👥 and…</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">166</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><img src="https://github.com/lykmapipo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lykmapipo/ngAA"><b>lykmapipo/ngAA</b></a><br><sub>DRY authentication and authorization for angular and ui-router</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/lykmapipo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lykmapipo/express-mquery"><b>lykmapipo/express-mquery</b></a><br><sub>Expose mongoose query API through HTTP request.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">8</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/Allan-Davincs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allan-Davincs/FLEX-AI"><b>Allan-Davincs/FLEX-AI</b></a><br><sub>🤖 Flex AI is a powerful WhatsApp AI bot that fuses core logic 🧠 with quantum tech ⚛️. Built for group control 👥 and…</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">166</td>
 <td>JavaScript</td>
 </tr>
 <tr>

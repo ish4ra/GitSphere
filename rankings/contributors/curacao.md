@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../curacao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/curacao.md">👥<br><sub>Developers</sub><br><sub>🟢 84</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 37</sub> |
+| <a href="../curacao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/curacao.md">👥<br><sub>Developers</sub><br><sub>🟢 85</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 38</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
 
 </div>
 
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10 · 5 followers</sub></td>
+<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10 · 6 followers</sub></td>
 <td align="right"><b>748</b></td>
 <td align="right">636</td>
 <td align="right">88</td>
@@ -305,6 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/fishcuracao"><img src="https://avatars.githubusercontent.com/u/361420036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fishcuracao"><b>fish curacao</b></a><br><sub>&#64;fishcuracao · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/JoscTr"><img src="https://avatars.githubusercontent.com/u/129911241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoscTr"><b>Joscelin Trouwborst</b></a><br><sub>&#64;JoscTr · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -313,7 +322,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/KarimElHajj5999"><img src="https://avatars.githubusercontent.com/u/252369693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarimElHajj5999"><b>Karim Sawda</b></a><br><sub>&#64;KarimElHajj5999 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -322,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/LynnCuracaoExclusive-alt"><img src="https://avatars.githubusercontent.com/u/285493179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LynnCuracaoExclusive-alt"><b>Lynn van Olst</b></a><br><sub>&#64;LynnCuracaoExclusive-alt · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/swansonreedcw07"><img src="https://avatars.githubusercontent.com/u/317964658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swansonreedcw07"><b>Swanson Reed &#124; Kòrsou</b></a><br><sub>&#64;swansonreedcw07 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/TRavrupabet"><img src="https://avatars.githubusercontent.com/u/268171605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TRavrupabet"><b>Avrupabet TR</b></a><br><sub>&#64;TRavrupabet · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/wsueducw"><img src="https://avatars.githubusercontent.com/u/257491815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wsueducw"><b>Western State University (WSU)</b></a><br><sub>&#64;wsueducw · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -405,7 +414,7 @@
 | 6 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **1** | #3 |
 | 7 | [marc hoffman](https://github.com/dwarfland) <sub>&#64;dwarfland</sub> | **1** | #4 |
 | 8 | [Vlad Verheij](https://github.com/05v) <sub>&#64;05v</sub> | **1** | #17 |
-| 9 | [Joscelin Trouwborst](https://github.com/JoscTr) <sub>&#64;JoscTr</sub> | **1** | #32 |
+| 9 | [Joscelin Trouwborst](https://github.com/JoscTr) <sub>&#64;JoscTr</sub> | **1** | #33 |
 
 </details>
 
@@ -413,7 +422,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 84 of 84 discovered developers (0 awaiting measurement).
+- **Measured:** 85 of 85 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 06 Dec 2026.

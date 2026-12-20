@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 470</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 473</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/MinSiThu"><img src="https://avatars.githubusercontent.com/u/27894558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinSiThu"><b>Min Si Thu</b></a><br><sub>&#64;MinSiThu</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">102</td>
 <td><sub>Myanmar</sub></td>
 </tr>
@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/pndaza"><img src="https://avatars.githubusercontent.com/u/37981688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pndaza"><b>pndaza</b></a><br><sub>&#64;pndaza</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">60</td>
+<td><sub>Mawlamyine, Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/MyatKhineL"><img src="https://avatars.githubusercontent.com/u/63248186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MyatKhineL"><b>MyatKhineL</b></a><br><sub>&#64;MyatKhineL</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">58</td>
 <td><sub>Yangon , Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/pndaza"><img src="https://avatars.githubusercontent.com/u/37981688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pndaza"><b>pndaza</b></a><br><sub>&#64;pndaza</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">60</td>
-<td><sub>Mawlamyine, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -737,7 +737,7 @@
 | 103 | [Ye Min Thu](https://github.com/mryeminthu) <sub>&#64;mryeminthu</sub> | **54** | 57 | <sub>Yangon, Myanmar</sub> |
 | 104 | [Sean Lin](https://github.com/seanlin) <sub>&#64;seanlin</sub> | **54** | 25 | <sub>Myanmar</sub> |
 | 105 | [Hein Ko Zin](https://github.com/HeinKoZin) <sub>&#64;HeinKoZin</sub> | **53** | 78 | <sub>Myanmar</sub> |
-| 106 | [Kaung Zin Hein](https://github.com/K4UNG) <sub>&#64;K4UNG</sub> | **52** | 46 | <sub>Mandalay, Myanmar</sub> |
+| 106 | [Kaung Zin Hein](https://github.com/K4UNG) <sub>&#64;K4UNG</sub> | **51** | 46 | <sub>Mandalay, Myanmar</sub> |
 | 107 | [Than Myo Htet](https://github.com/YoutLone) <sub>&#64;YoutLone</sub> | **50** | 67 | <sub>Yangon, Myanmar</sub> |
 | 108 | [Thaw Lwin Htun](https://github.com/SuThaw) <sub>&#64;SuThaw</sub> | **49** | 70 | <sub>Yangon, Myanmar</sub> |
 | 109 | [Mg Chit](https://github.com/mgchit-coding) <sub>&#64;mgchit-coding</sub> | **49** | 23 | <sub>Yangon, Myanmar</sub> |
@@ -1673,7 +1673,7 @@
 | Magway | 8 | ▏ | #503 <a href="https://github.com/oakkeraung03-pixel">&#64;oakkeraung03-pixel</a> |
 | Myeik | 7 | ▏ | #55 <a href="https://github.com/Kaung-Myat-Hun">&#64;Kaung-Myat-Hun</a> |
 | Yangon Myanmar | 7 | ▏ | #63 <a href="https://github.com/thetmyoekhaing">&#64;thetmyoekhaing</a> |
-| Mawlamyine | 4 | ▏ | #83 <a href="https://github.com/pndaza">&#64;pndaza</a> |
+| Mawlamyine | 4 | ▏ | #82 <a href="https://github.com/pndaza">&#64;pndaza</a> |
 | Pyin Oo Lwin | 3 | ▏ | #9 <a href="https://github.com/winhtut">&#64;winhtut</a> |
 | Rangoon | 3 | ▏ | #335 <a href="https://github.com/kaungyarzar">&#64;kaungyarzar</a> |
 | Myanmar Yangon | 3 | ▏ | #469 <a href="https://github.com/Phyomyatmin646">&#64;Phyomyatmin646</a> |

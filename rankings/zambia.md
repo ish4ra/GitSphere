@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zambia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 479</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zambia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 485</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -255,24 +255,24 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/Musanza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Musanza/Poultry-farming-management-system"><b>Musanza/Poultry-farming-management-system</b></a><br><sub>The aim of this study was to develop an online poultry farming management system to help poultry farmers manage their f…</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">22</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/harrybanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harrybanda/QuickSeek"><b>harrybanda/QuickSeek</b></a><br><sub>QuickSeek is a chrome extension that allows you to easily search and navigate through a YouTube video, you can quickly…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/kampsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kampsy/gwizo"><b>kampsy/gwizo</b></a><br><sub>Simple Go implementation of the Porter Stemmer algorithm with powerful features.</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">2</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/Musanza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Musanza/Poultry-farming-management-system"><b>Musanza/Poultry-farming-management-system</b></a><br><sub>The aim of this study was to develop an online poultry farming management system to help poultry farmers manage their f…</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">22</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -738,8 +738,8 @@
 | TypeScript | 7 | ██▎ | 200 | #12 <a href="https://github.com/Marktawa/blog-strapi">Marktawa/blog-strapi</a> |
 | CSS | 6 | █▉ | 70 | #60 <a href="https://github.com/Mwapsam/portifolio">Mwapsam/portifolio</a> |
 | Dart | 5 | █▋ | 173 | #9 <a href="https://github.com/dhmgroup/dart-wp">dhmgroup/dart-wp</a> |
+| PHP | 4 | █▎ | 69 | #34 <a href="https://github.com/Musanza/Poultry-farming-management-system">Musanza/Poultry-farming-management-syst…</a> |
 | C | 4 | █▎ | 68 | #38 <a href="https://github.com/Emment-Yamikani/gingerOs">Emment-Yamikani/gingerOs</a> |
-| PHP | 4 | █▎ | 68 | #36 <a href="https://github.com/Musanza/Poultry-farming-management-system">Musanza/Poultry-farming-management-syst…</a> |
 | Kotlin | 3 | █ | 95 | #15 <a href="https://github.com/akebu6/Android-Beginner-Projects">akebu6/Android-Beginner-Projects</a> |
 | Shell | 2 | ▋ | 46 | #29 <a href="https://github.com/noirlinux/main">noirlinux/main</a> |
 | Vue | 2 | ▋ | 30 | #56 <a href="https://github.com/malgamves/strapi-dynamic-zones-company-site">malgamves/strapi-dynamic-zones-company-…</a> |
@@ -747,7 +747,7 @@
 | Svelte | 1 | ▍ | 292 | #2 <a href="https://github.com/kampsy/ui">kampsy/ui</a> |
 | GDScript | 1 | ▍ | 58 | #11 <a href="https://github.com/daz-b-like/ProCam2D_Godot4.x">daz-b-like/ProCam2D&#95;Godot4.x</a> |
 | Visual Basic .NET | 1 | ▍ | 31 | #31 <a href="https://github.com/ritchiemwewa/rug">ritchiemwewa/rug</a> |
-| Go | 1 | ▍ | 27 | #35 <a href="https://github.com/kampsy/gwizo">kampsy/gwizo</a> |
+| Go | 1 | ▍ | 27 | #36 <a href="https://github.com/kampsy/gwizo">kampsy/gwizo</a> |
 | Nunjucks | 1 | ▍ | 18 | #48 <a href="https://github.com/malgamves/11ty-x-strapi">malgamves/11ty-x-strapi</a> |
 | C# | 1 | ▍ | 16 | #57 <a href="https://github.com/GlitchGuru19/VeridianPact">GlitchGuru19/VeridianPact</a> |
 | Ruby | 1 | ▍ | 10 | #94 <a href="https://github.com/dhmgroup/bulma-extensions-rails">dhmgroup/bulma-extensions-rails</a> |

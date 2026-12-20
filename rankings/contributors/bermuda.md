@@ -89,21 +89,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/littleblack111"><img src="https://avatars.githubusercontent.com/u/97672521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/littleblack111"><b>littleblack111</b></a><br><sub>&#64;littleblack111 · 17 followers</sub></td>
+<td align="right"><b>372</b></td>
+<td align="right">316</td>
+<td align="right">21</td>
+<td align="right">0</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/Dauriel"><img src="https://avatars.githubusercontent.com/u/16428925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dauriel"><b>Dauriel</b></a><br><sub>&#64;Dauriel · 17 followers</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">174</td>
 <td align="right">120</td>
 <td align="right">0</td>
 <td align="right">38</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/littleblack111"><img src="https://avatars.githubusercontent.com/u/97672521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/littleblack111"><b>littleblack111</b></a><br><sub>&#64;littleblack111 · 17 followers</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">274</td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -810,14 +810,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mark N](https://github.com/louie1066) <sub>&#64;louie1066</sub> | **468** | #4 |
 | 🥈 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **261** | #5 |
-| 🥉 | [Dauriel](https://github.com/Dauriel) <sub>&#64;Dauriel</sub> | **120** | #8 |
+| 🥉 | [Dauriel](https://github.com/Dauriel) <sub>&#64;Dauriel</sub> | **120** | #9 |
 | 4 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **54** | #11 |
 | 5 | [djrarky](https://github.com/djrarky) <sub>&#64;djrarky</sub> | **43** | #17 |
 | 6 | [nvelden](https://github.com/nvelden) <sub>&#64;nvelden</sub> | **40** | #2 |
 | 7 | [Vaibhav S Gowda](https://github.com/Vaibhav-S-Gowda) <sub>&#64;Vaibhav-S-Gowda</sub> | **39** | #1 |
 | 8 | [Sondai Smith](https://github.com/sondaismith) <sub>&#64;sondaismith</sub> | **34** | #16 |
 | 9 | [Calvin Taylor](https://github.com/kolvin) <sub>&#64;kolvin</sub> | **22** | #22 |
-| 10 | [Nicholas Misawo](https://github.com/nicholasmisawo) <sub>&#64;nicholasmisawo</sub> | **20** | #12 |
+| 10 | [littleblack111](https://github.com/littleblack111) <sub>&#64;littleblack111</sub> | **21** | #8 |
 
 </details>
 
@@ -840,12 +840,12 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [nvelden](https://github.com/nvelden) <sub>&#64;nvelden</sub> | **79** | #2 |
-| 🥈 | [Dauriel](https://github.com/Dauriel) <sub>&#64;Dauriel</sub> | **38** | #8 |
+| 🥈 | [Dauriel](https://github.com/Dauriel) <sub>&#64;Dauriel</sub> | **38** | #9 |
 | 🥉 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **37** | #5 |
 | 4 | [Sondai Smith](https://github.com/sondaismith) <sub>&#64;sondaismith</sub> | **31** | #16 |
 | 5 | [James Robinson](https://github.com/etothepii) <sub>&#64;etothepii</sub> | **13** | #19 |
-| 6 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **9** | #11 |
-| 7 | [littleblack111](https://github.com/littleblack111) <sub>&#64;littleblack111</sub> | **8** | #9 |
+| 6 | [littleblack111](https://github.com/littleblack111) <sub>&#64;littleblack111</sub> | **10** | #8 |
+| 7 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **9** | #11 |
 | 8 | [Tinashe](https://github.com/tinashe404) <sub>&#64;tinashe404</sub> | **7** | #33 |
 | 9 | [Michael Fielding](https://github.com/mfielding92) <sub>&#64;mfielding92</sub> | **6** | #13 |
 | 10 | [Ludicolo](https://github.com/ludicoloxbt) <sub>&#64;ludicoloxbt</sub> | **5** | #59 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 427</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 429</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG"><b>chronoss09/GoldHen-Cheats-PKG</b></a><br><sub>Your cheats kingdom to use with the GoldHen Hen on PS4 Jailbreak !!!</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
@@ -402,164 +402,164 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/caddy-ja3ja4"><b>josuebrunel/caddy-ja3ja4</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/leloeduk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloeduk/trouvemoi"><b>leloeduk/trouvemoi</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/3d-bmi-calculator"><b>Osiris-Balonga/3d-bmi-calculator</b></a><br><sub>Responsive BMI calculator with an adaptive 3D mannequin</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/blog-article"><b>Osiris-Balonga/blog-article</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/cinema-website"><b>Osiris-Balonga/cinema-website</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/dashboard-admin"><b>Osiris-Balonga/dashboard-admin</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/DevSetup"><b>Osiris-Balonga/DevSetup</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/galerie-grid"><b>Osiris-Balonga/galerie-grid</b></a><br><sub>Responsive CSS Grid landscape gallery component</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/lernn-mobile-demo"><b>Osiris-Balonga/lernn-mobile-demo</b></a><br><sub>Démonstration statique de l’espace élève Lernn Mobile</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/modulo-quest"><b>Osiris-Balonga/modulo-quest</b></a><br><sub>Une expérience pédagogique gamifiée pour apprendre FizzBuzz et réviser les tables de multiplication.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/navbar-responsive"><b>Osiris-Balonga/navbar-responsive</b></a><br><sub>Responsive Flexbox navbar component without JavaScript</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/porfolio"><b>Osiris-Balonga/porfolio</b></a><br><sub>Responsive bilingual portfolio built with semantic HTML and modern CSS.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/product-card"><b>Osiris-Balonga/product-card</b></a><br><sub>NOIR product cards page built with HTML and CSS</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/responsive-profile-page"><b>Osiris-Balonga/responsive-profile-page</b></a><br><sub>Responsive profile page built with HTML and CSS</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/restaurant"><b>Osiris-Balonga/restaurant</b></a><br><sub>Restaurant menu project for Akieni Academy Phase 2</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/tandem"><b>Osiris-Balonga/tandem</b></a><br><sub>Tableau collaboratif responsive de suivi des tâches et des livrables d&#39;un sprint</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/tokeyi-html-to-design-temp"><b>Osiris-Balonga/tokeyi-html-to-design-temp</b></a><br><sub>Temporary Tokeyi HTML/CSS prototype for html.to.design import</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/trello-cli"><b>Osiris-Balonga/trello-cli</b></a><br><sub>Manage your Trello cards from the terminal. Create, move, and track tasks without leaving your development environment.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/utils-lib"><b>Osiris-Balonga/utils-lib</b></a><br><sub>Forge JS, une bibliothèque pédagogique de 10 fonctions JavaScript avec documentation interactive.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/fongwama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fongwama/EduPalu"><b>fongwama/EduPalu</b></a><br><sub>Application d&#39;information et d&#39;éducation sur le paludisme au Congo.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">12</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Styven-Emmanuel-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Styven-Emmanuel-Dev/Base-WhatsAppBot"><b>Styven-Emmanuel-Dev/Base-WhatsAppBot</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/DanKyungu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanKyungu/OverSheet"><b>DanKyungu/OverSheet</b></a><br><sub>OverSheet is a beautiful and fluent native platforms bottom sheet with a straigthforward implementation</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Chess-AI-pygame-Minimax-"><b>Josephbakulikira/Chess-AI-pygame-Minimax-</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/caddy-ja3ja4"><b>josuebrunel/caddy-ja3ja4</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -734,15 +734,15 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 38 | ████████ | 779 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
 | JavaScript | 13 | ██▊ | 187 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
-| No language detected | 11 | ██▍ | 363 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
+| No language detected | 11 | ██▍ | 364 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
 | CSS | 10 | ██▏ | 104 | #37 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
 | HTML | 10 | ██▏ | 99 | #51 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
 | TypeScript | 5 | █ | 59 | #32 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |
-| Go | 4 | ▉ | 93 | #4 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
+| Go | 4 | ▉ | 94 | #4 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
 | PHP | 4 | ▉ | 65 | #19 <a href="https://github.com/hkfmz/monoShop">hkfmz/monoShop</a> |
 | Lua | 1 | ▎ | 29 | #14 <a href="https://github.com/chronoss09/Script-Mod-PS4">chronoss09/Script-Mod-PS4</a> |
-| Dart | 1 | ▎ | 10 | #55 <a href="https://github.com/leloeduk/trouvemoi">leloeduk/trouvemoi</a> |
-| C# | 1 | ▎ | 9 | #75 <a href="https://github.com/DanKyungu/OverSheet">DanKyungu/OverSheet</a> |
+| Dart | 1 | ▎ | 10 | #56 <a href="https://github.com/leloeduk/trouvemoi">leloeduk/trouvemoi</a> |
+| C# | 1 | ▎ | 9 | #76 <a href="https://github.com/DanKyungu/OverSheet">DanKyungu/OverSheet</a> |
 | Java | 1 | ▎ | 8 | #85 <a href="https://github.com/hkfmz/monopoly_jeu">hkfmz/monopoly&#95;jeu</a> |
 | Ruby | 1 | ▎ | 7 | #92 <a href="https://github.com/destino92/freelance">destino92/freelance</a> |
 
@@ -755,7 +755,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
 - 121 multi-repository owners are queued for expansion.
-- **Location discovery:** term 38 of 46 in round 1.
+- **Location discovery:** term 41 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

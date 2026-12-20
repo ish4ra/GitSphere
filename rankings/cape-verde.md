@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/Brocy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brocy/made-in-caboverde"><b>Brocy/made-in-caboverde</b></a><br><sub>This is a compilation of outstanding tools crafted by Cabo Verde developers, accessible and usable by anyone, anywhere…</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/AgdaScript.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AgdaScript/municipalities-of-cape-verde"><b>AgdaScript/municipalities-of-cape-verde</b></a><br><sub>A complete API with all the municipalities, zones, and streets of Cape Verde to contribute to the digitalization of Cap…</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/AgdaScript.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AgdaScript/cv-maps"><b>AgdaScript/cv-maps</b></a><br><sub>It provides a set of pre-built tools based on maps of Cape Verde, including heatmaps, custom markers, clustering and la…</sub></td>
-<td align="right"><b>13</b></td>
+<td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 22 | ████████ | 1.9k | #4 <a href="https://github.com/amazingandyyy/mern">amazingandyyy/mern</a> |
 | Python | 15 | █████▌ | 2.7k | #1 <a href="https://github.com/blockcypher/explorer">blockcypher/explorer</a> |
-| TypeScript | 14 | █████▏ | 543 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
+| TypeScript | 14 | █████▏ | 545 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
 | No language detected | 8 | ██▉ | 98 | #38 <a href="https://github.com/gplasky/gemini-cli-blueprint-extension">gplasky/gemini-cli-blueprint-extension</a> |
 | Go | 6 | ██▏ | 513 | #10 <a href="https://github.com/sclasen/event-shuttle">sclasen/event-shuttle</a> |
 | Rust | 4 | █▌ | 239 | #23 <a href="https://github.com/Gonzih/crabler">Gonzih/crabler</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
 - 116 multi-repository owners are queued for expansion.
-- **Location discovery:** term 87 of 120 in round 1.
+- **Location discovery:** term 90 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

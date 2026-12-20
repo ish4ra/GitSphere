@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/AndreaFabbri4L"><img src="https://avatars.githubusercontent.com/u/245835993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreaFabbri4L"><b>Andrea</b></a><br><sub>&#64;AndreaFabbri4L</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">8</td>
+<td><sub>Sud Sudan☂💥</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/Deng-Goch"><img src="https://avatars.githubusercontent.com/u/173347835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deng-Goch"><b>Deng Goch</b></a><br><sub>&#64;Deng-Goch</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Melut, Upper Nile State, South Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/AndreaFabbri4L"><img src="https://avatars.githubusercontent.com/u/245835993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreaFabbri4L"><b>Andrea</b></a><br><sub>&#64;AndreaFabbri4L</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">7</td>
-<td><sub>Sud Sudan☂💥</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>

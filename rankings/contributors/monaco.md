@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/vjandrea"><img src="https://avatars.githubusercontent.com/u/1639757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjandrea"><b>Andrea Bergamasco</b></a><br><sub>&#64;vjandrea · 39 followers</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">53</td>
-<td align="right">46</td>
+<td align="right"><b>183</b></td>
+<td align="right">54</td>
+<td align="right">47</td>
 <td align="right">12</td>
-<td align="right">21</td>
+<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -994,7 +994,7 @@
 | 🥉 | [𝐀𝐱𝐞𝐥𝐥𝐞 💫](https://github.com/MissAxelle) <sub>&#64;MissAxelle</sub> | **249** | #6 |
 | 4 | [Cocotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **85** | #13 |
 | 5 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **74** | #7 |
-| 6 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **46** | #9 |
+| 6 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **47** | #9 |
 | 7 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **30** | #5 |
 | 8 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **24** | #8 |
 | 9 | [PierTho](https://github.com/PierreThoumsin) <sub>&#64;PierreThoumsin</sub> | **19** | #29 |
@@ -1027,7 +1027,7 @@
 | 🥇 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **50** | #4 |
 | 🥈 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **28** | #5 |
 | 🥉 | [Brokecdx-](https://github.com/Brokecdx) <sub>&#64;Brokecdx</sub> | **26** | #41 |
-| 4 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **21** | #9 |
+| 4 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **22** | #9 |
 | 5 | [Constantine](https://github.com/co-stig) <sub>&#64;co-stig</sub> | **15** | #10 |
 | 6 | [Christopher Mindus](https://github.com/minduch) <sub>&#64;minduch</sub> | **13** | #63 |
 | 7 | [Matteo De Venuto](https://github.com/matteodevenuto) <sub>&#64;matteodevenuto</sub> | **9** | #19 |

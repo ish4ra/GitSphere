@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/hashimsaffarini"><img src="https://avatars.githubusercontent.com/u/124286269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hashimsaffarini"><b>Hashim Saffarini</b></a><br><sub>&#64;hashimsaffarini</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">60</td>
 <td><sub>Palestine-Tulkarm</sub></td>
 </tr>
@@ -747,11 +747,11 @@
 | 113 | [Mostafa Dallal](https://github.com/mo-dallal) <sub>&#64;mo-dallal</sub> | **48** | 30 | <sub>Palestine,Nablus</sub> |
 | 114 | [Mohammed Chamma](https://github.com/mef51) <sub>&#64;mef51</sub> | **47** | 66 | <sub>Gaza, Palestine</sub> |
 | 115 | [Duha Jarrar](https://github.com/duhajarrar) <sub>&#64;duhajarrar</sub> | **47** | 40 | <sub>Palestine</sub> |
-| 116 | [Moh&#39;d Jaber](https://github.com/mohjaps) <sub>&#64;mohjaps</sub> | **47** | 35 | <sub>Gaza, Palestine</sub> |
-| 117 | [Falastin Bawaqna](https://github.com/flesten-ali) <sub>&#64;flesten-ali</sub> | **47** | 33 | <sub>Palestine, Tulkarm</sub> |
-| 118 | [Muath Hassoun](https://github.com/MuathHassoun) <sub>&#64;MuathHassoun</sub> | **47** | 26 | <sub>Palestine &#124; Nablus</sub> |
-| 119 | [Fayez Nazzal](https://github.com/fayez-nazzal) <sub>&#64;fayez-nazzal</sub> | **46** | 117 | <sub>Palestine</sub> |
-| 120 | [mohammed al sharif](https://github.com/mohammedalsharif) <sub>&#64;mohammedalsharif</sub> | **46** | 36 | <sub>Gaza, Palestine</sub> |
+| 116 | [mohammed al sharif](https://github.com/mohammedalsharif) <sub>&#64;mohammedalsharif</sub> | **47** | 36 | <sub>Gaza, Palestine</sub> |
+| 117 | [Moh&#39;d Jaber](https://github.com/mohjaps) <sub>&#64;mohjaps</sub> | **47** | 35 | <sub>Gaza, Palestine</sub> |
+| 118 | [Falastin Bawaqna](https://github.com/flesten-ali) <sub>&#64;flesten-ali</sub> | **47** | 33 | <sub>Palestine, Tulkarm</sub> |
+| 119 | [Muath Hassoun](https://github.com/MuathHassoun) <sub>&#64;MuathHassoun</sub> | **47** | 26 | <sub>Palestine &#124; Nablus</sub> |
+| 120 | [Fayez Nazzal](https://github.com/fayez-nazzal) <sub>&#64;fayez-nazzal</sub> | **46** | 117 | <sub>Palestine</sub> |
 | 121 | [Osaid Nur](https://github.com/osaidnur) <sub>&#64;osaidnur</sub> | **46** | 31 | <sub>Palestine - Ramallah</sub> |
 | 122 | [Mohammed](https://github.com/MohammedYehia) <sub>&#64;MohammedYehia</sub> | **46** | 30 | <sub>Palestine</sub> |
 | 123 | [Mohammed Riyad El Khoudary](https://github.com/mkhoudary) <sub>&#64;mkhoudary</sub> | **46** | 27 | <sub>Gaza - Palestine</sub> |

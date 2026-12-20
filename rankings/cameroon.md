@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 581</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 589</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/osscameroon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osscameroon/jobsika"><b>osscameroon/jobsika</b></a><br><sub>Company ratings and salaries in Cameroon</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">20</td>
-<td>Vue</td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><img src="https://github.com/glennfaison.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glennfaison/mtn-momo"><b>glennfaison/mtn-momo</b></a><br><sub>Node.js wrapper for the MTN Mobile Money API</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/osscameroon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osscameroon/jobsika"><b>osscameroon/jobsika</b></a><br><sub>Company ratings and salaries in Cameroon</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">19</td>
+<td>Vue</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -753,7 +753,7 @@
 | Go | 1 | ▍ | 51 | #54 <a href="https://github.com/yayolande/go-template-lsp">yayolande/go-template-lsp</a> |
 | GDScript | 1 | ▍ | 35 | #67 <a href="https://github.com/rich1richard/StoryTeller-Engine">rich1richard/StoryTeller-Engine</a> |
 | Rust | 1 | ▍ | 27 | #87 <a href="https://github.com/orust-org/orust-OS">orust-org/orust-OS</a> |
-| Vue | 1 | ▍ | 27 | #84 <a href="https://github.com/osscameroon/jobsika">osscameroon/jobsika</a> |
+| Vue | 1 | ▍ | 27 | #85 <a href="https://github.com/osscameroon/jobsika">osscameroon/jobsika</a> |
 | Jupyter Notebook | 1 | ▍ | 25 | #90 <a href="https://github.com/iws3/MarkGPT">iws3/MarkGPT</a> |
 | Shell | 1 | ▍ | 24 | #98 <a href="https://github.com/JeffreyYAJ/ykali-zsh">JeffreyYAJ/ykali-zsh</a> |
 

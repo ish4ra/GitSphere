@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 790</sub></a> | <a href="./contributors/bhutan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 309</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 790</sub></a> | <a href="./contributors/bhutan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;661 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;660 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BT.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Joi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Joi/phd-dissertation"><b>Joi/phd-dissertation</b></a><br><sub>The Practice of Change - PhD Dissertation by Joichi Ito for Keio University Graduate School of Media and Governance</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">8</td>
 <td>TeX</td>
 </tr>
@@ -746,7 +746,7 @@
 | Rust | 2 | ▊ | 8 | #23 <a href="https://github.com/Joi/jilog">Joi/jilog</a> |
 | Java | 2 | ▊ | 5 | #47 <a href="https://github.com/sonam-yoezer/movie-ticketing-system">sonam-yoezer/movie-ticketing-system</a> |
 | Blade | 1 | ▍ | 119 | #1 <a href="https://github.com/bhutanio/anon.to">bhutanio/anon.to</a> |
-| TeX | 1 | ▍ | 49 | #2 <a href="https://github.com/Joi/phd-dissertation">Joi/phd-dissertation</a> |
+| TeX | 1 | ▍ | 48 | #2 <a href="https://github.com/Joi/phd-dissertation">Joi/phd-dissertation</a> |
 | D2 | 1 | ▍ | 9 | #11 <a href="https://github.com/Joi/ai-agent-learnings">Joi/ai-agent-learnings</a> |
 | Pascal | 1 | ▍ | 5 | #24 <a href="https://github.com/bhutanio/nettime">bhutanio/nettime</a> |
 | QML | 1 | ▍ | 4 | #28 <a href="https://github.com/yesheytenzin/auto-workspace">yesheytenzin/auto-workspace</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 519</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 524</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,24 +535,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/lumnicode"><b>martian56/lumnicode</b></a><br><sub>Free to use web based AI code editor and generator. BYOK (Bring your own keys)</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/huseynovvusal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huseynovvusal/spring-blog-api"><b>huseynovvusal/spring-blog-api</b></a><br><sub>🤓 A RESTful blog API built with Java Spring Boot including features like JWTs, Spring Security, and more. 🌱 Perfect f…</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">74</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/NigarMovsumova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NigarMovsumova/algorithms-for-everybody"><b>NigarMovsumova/algorithms-for-everybody</b></a></td>
 <td align="right"><b>53</b></td>
 <td align="right">35</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/lumnicode"><b>martian56/lumnicode</b></a><br><sub>Free to use web based AI code editor and generator. BYOK (Bring your own keys)</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">8</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -717,9 +717,9 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/VOID"><b>theahmadov/VOID</b></a><br><sub>VOID is for scanning and hacking. There is many popular tools in VOID. You can scan web databases and vulnerabilities.…</sub></td>
+<td><img src="https://github.com/1mirabbas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mirabbas/Telegram-Premium-Patcher"><b>1mirabbas/Telegram-Premium-Patcher</b></a><br><sub>Telegram premium patcher is a program that unlock Telegram premium features.</sub></td>
 <td align="right"><b>40</b></td>
-<td align="right">7</td>
+<td align="right">12</td>
 <td>Python</td>
 </tr>
 </tbody>
