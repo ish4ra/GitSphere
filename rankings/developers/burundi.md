@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/JovinMtl"><img src="https://avatars.githubusercontent.com/u/57398530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovinMtl"><b>Nsanzumukiza Thierry</b></a><br><sub>&#64;JovinMtl</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">34</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>

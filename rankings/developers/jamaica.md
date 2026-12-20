@@ -800,7 +800,7 @@
 | 166 | [Hakeem Clarke](https://github.com/hakeem-jc) <sub>&#64;hakeem-jc</sub> | **10** | 32 | <sub>Kingston, Jamaica</sub> |
 | 167 | [Delano Bailey](https://github.com/delavago) <sub>&#64;delavago</sub> | **10** | 31 | <sub>Jamaica</sub> |
 | 168 | [Kenneth Marshall](https://github.com/kenmarshall) <sub>&#64;kenmarshall</sub> | **10** | 31 | <sub>Kingston, Jamaica</sub> |
-| 169 | [Nathaniel Nation](https://github.com/nnation) <sub>&#64;nnation</sub> | **10** | 27 | <sub>Kingston, Jamaica</sub> |
+| 169 | [Nathaniel Nation](https://github.com/nnation) <sub>&#64;nnation</sub> | **10** | 28 | <sub>Kingston, Jamaica</sub> |
 | 170 | [Daneil Hyman](https://github.com/Daniija) <sub>&#64;Daniija</sub> | **10** | 26 | <sub>Mandeville Jamaica</sub> |
 | 171 | [Hugh Scott](https://github.com/HughScott2002) <sub>&#64;HughScott2002</sub> | **10** | 23 | <sub>Kingston, Jamaica</sub> |
 | 172 | [Joel Plummer](https://github.com/joel-plummer) <sub>&#64;joel-plummer</sub> | **10** | 23 | <sub>Kingston, Jamaica</sub> |
@@ -877,11 +877,11 @@
 | 243 | [Kevin Leyow](https://github.com/kleyow) <sub>&#64;kleyow</sub> | **6** | 55 | <sub>Jamaica</sub> |
 | 244 | [Naomi Silvera](https://github.com/naomitheqa) <sub>&#64;naomitheqa</sub> | **6** | 39 | <sub>Kingston, Jamaica</sub> |
 | 245 | [KIMARI NELSON](https://github.com/KIMARINELSON77109) <sub>&#64;KIMARINELSON77109</sub> | **6** | 28 | <sub>Kingston, Jamaica</sub> |
-| 246 | [Jonathan A. Wilson](https://github.com/Wilson-Wilson) <sub>&#64;Wilson-Wilson</sub> | **6** | 27 | <sub>Jamaica</sub> |
-| 247 | [Alexander McIntosh](https://github.com/Alexcmad) <sub>&#64;Alexcmad</sub> | **6** | 24 | <sub>Jamaica</sub> |
-| 248 | [Kabian Davidson](https://github.com/MiDevenKnow) <sub>&#64;MiDevenKnow</sub> | **6** | 24 | <sub>Jamaica</sub> |
-| 249 | [Elliot Morrison](https://github.com/EM-CodeReever) <sub>&#64;EM-CodeReever</sub> | **6** | 22 | <sub>Kingston. Jamaica</sub> |
-| 250 | [Rackeel Brooks](https://github.com/cout-Rackeel) <sub>&#64;cout-Rackeel</sub> | **6** | 19 | <sub>Jamaica</sub> |
+| 246 | [Dwight Thorpe](https://github.com/MrDay2Day) <sub>&#64;MrDay2Day</sub> | **6** | 28 | <sub>Jamaica</sub> |
+| 247 | [Jonathan A. Wilson](https://github.com/Wilson-Wilson) <sub>&#64;Wilson-Wilson</sub> | **6** | 27 | <sub>Jamaica</sub> |
+| 248 | [Alexander McIntosh](https://github.com/Alexcmad) <sub>&#64;Alexcmad</sub> | **6** | 24 | <sub>Jamaica</sub> |
+| 249 | [Kabian Davidson](https://github.com/MiDevenKnow) <sub>&#64;MiDevenKnow</sub> | **6** | 24 | <sub>Jamaica</sub> |
+| 250 | [Elliot Morrison](https://github.com/EM-CodeReever) <sub>&#64;EM-CodeReever</sub> | **6** | 22 | <sub>Kingston. Jamaica</sub> |
 
 </details>
 
@@ -890,25 +890,25 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [ZenithCodes](https://github.com/dev-murphy) <sub>&#64;dev-murphy</sub> | **6** | 19 | <sub>Jamaica</sub> |
-| 252 | [Norman Wright](https://github.com/NormanEWright) <sub>&#64;NormanEWright</sub> | **6** | 19 | <sub>Jamaica</sub> |
-| 253 | [KenoB](https://github.com/kenoButler) <sub>&#64;kenoButler</sub> | **6** | 15 | <sub>Kingston, Jamaica</sub> |
-| 254 | [Andrew Hall](https://github.com/ahall-medullan) <sub>&#64;ahall-medullan</sub> | **6** | 13 | <sub>Kingston, Jamaica</sub> |
-| 255 | [Karlyle](https://github.com/Karlyle101) <sub>&#64;Karlyle101</sub> | **6** | 11 | <sub>Hanover, jamaica</sub> |
-| 256 | [Ashani Kentish](https://github.com/Daimeku) <sub>&#64;Daimeku</sub> | **6** | 10 | <sub>Kingston, Jamaica</sub> |
-| 257 | [Janvo Aldred](https://github.com/javidalkaruzi) <sub>&#64;javidalkaruzi</sub> | **6** | 10 | <sub>Jamaica</sub> |
-| 258 | [Andre Mason](https://github.com/OwenMargiela) <sub>&#64;OwenMargiela</sub> | **6** | 5 | <sub>Jamaica</sub> |
-| 259 | [Rolando](https://github.com/rolando18) <sub>&#64;rolando18</sub> | **6** | 3 | <sub>Jamaica</sub> |
-| 260 | [Phil Graci](https://github.com/pgraci) <sub>&#64;pgraci</sub> | **6** | 2 | <sub>Los Angeles / Jamaica</sub> |
-| 261 | [Warren Clough](https://github.com/CLOUGH) <sub>&#64;CLOUGH</sub> | **5** | 53 | <sub>Jamaica</sub> |
-| 262 | [Amoy N.](https://github.com/moyanich) <sub>&#64;moyanich</sub> | **5** | 53 | <sub>Jamaica</sub> |
-| 263 | [Future Edge Pro](https://github.com/jesseframework) <sub>&#64;jesseframework</sub> | **5** | 46 | <sub>Kingston Jamaica</sub> |
-| 264 | [Lamar Shaw](https://github.com/Lamar4546) <sub>&#64;Lamar4546</sub> | **5** | 43 | <sub>Jamaica</sub> |
-| 265 | [Shamar Malcolm](https://github.com/marko-a87) <sub>&#64;marko-a87</sub> | **5** | 39 | <sub>Montego Bay, Jamaica</sub> |
-| 266 | [Raheem McDonald](https://github.com/rxheem) <sub>&#64;rxheem</sub> | **5** | 39 | <sub>Kingston, Jamaica</sub> |
-| 267 | [V](https://github.com/ceodevforce) <sub>&#64;ceodevforce</sub> | **5** | 38 | <sub>Jamaica</sub> |
-| 268 | [Armani Brown](https://github.com/ChromeMatic) <sub>&#64;ChromeMatic</sub> | **5** | 33 | <sub>Jamaica</sub> |
-| 269 | [Dwight Thorpe](https://github.com/MrDay2Day) <sub>&#64;MrDay2Day</sub> | **5** | 28 | <sub>Jamaica</sub> |
+| 251 | [Rackeel Brooks](https://github.com/cout-Rackeel) <sub>&#64;cout-Rackeel</sub> | **6** | 19 | <sub>Jamaica</sub> |
+| 252 | [ZenithCodes](https://github.com/dev-murphy) <sub>&#64;dev-murphy</sub> | **6** | 19 | <sub>Jamaica</sub> |
+| 253 | [Norman Wright](https://github.com/NormanEWright) <sub>&#64;NormanEWright</sub> | **6** | 19 | <sub>Jamaica</sub> |
+| 254 | [KenoB](https://github.com/kenoButler) <sub>&#64;kenoButler</sub> | **6** | 15 | <sub>Kingston, Jamaica</sub> |
+| 255 | [Andrew Hall](https://github.com/ahall-medullan) <sub>&#64;ahall-medullan</sub> | **6** | 13 | <sub>Kingston, Jamaica</sub> |
+| 256 | [Karlyle](https://github.com/Karlyle101) <sub>&#64;Karlyle101</sub> | **6** | 11 | <sub>Hanover, jamaica</sub> |
+| 257 | [Ashani Kentish](https://github.com/Daimeku) <sub>&#64;Daimeku</sub> | **6** | 10 | <sub>Kingston, Jamaica</sub> |
+| 258 | [Janvo Aldred](https://github.com/javidalkaruzi) <sub>&#64;javidalkaruzi</sub> | **6** | 10 | <sub>Jamaica</sub> |
+| 259 | [Andre Mason](https://github.com/OwenMargiela) <sub>&#64;OwenMargiela</sub> | **6** | 5 | <sub>Jamaica</sub> |
+| 260 | [Rolando](https://github.com/rolando18) <sub>&#64;rolando18</sub> | **6** | 3 | <sub>Jamaica</sub> |
+| 261 | [Phil Graci](https://github.com/pgraci) <sub>&#64;pgraci</sub> | **6** | 2 | <sub>Los Angeles / Jamaica</sub> |
+| 262 | [Warren Clough](https://github.com/CLOUGH) <sub>&#64;CLOUGH</sub> | **5** | 53 | <sub>Jamaica</sub> |
+| 263 | [Amoy N.](https://github.com/moyanich) <sub>&#64;moyanich</sub> | **5** | 53 | <sub>Jamaica</sub> |
+| 264 | [Future Edge Pro](https://github.com/jesseframework) <sub>&#64;jesseframework</sub> | **5** | 46 | <sub>Kingston Jamaica</sub> |
+| 265 | [Lamar Shaw](https://github.com/Lamar4546) <sub>&#64;Lamar4546</sub> | **5** | 43 | <sub>Jamaica</sub> |
+| 266 | [Shamar Malcolm](https://github.com/marko-a87) <sub>&#64;marko-a87</sub> | **5** | 39 | <sub>Montego Bay, Jamaica</sub> |
+| 267 | [Raheem McDonald](https://github.com/rxheem) <sub>&#64;rxheem</sub> | **5** | 39 | <sub>Kingston, Jamaica</sub> |
+| 268 | [V](https://github.com/ceodevforce) <sub>&#64;ceodevforce</sub> | **5** | 38 | <sub>Jamaica</sub> |
+| 269 | [Armani Brown](https://github.com/ChromeMatic) <sub>&#64;ChromeMatic</sub> | **5** | 33 | <sub>Jamaica</sub> |
 | 270 | [CabTheProgrammer](https://github.com/CabTheProgrammer) <sub>&#64;CabTheProgrammer</sub> | **5** | 27 | <sub>Jamaica</sub> |
 | 271 | [Tristan Thompson](https://github.com/Tristan-Thompson876) <sub>&#64;Tristan-Thompson876</sub> | **5** | 25 | <sub>Kingston Jamaica</sub> |
 | 272 | [Jordan James](https://github.com/JordanJamesJA) <sub>&#64;JordanJamesJA</sub> | **5** | 18 | <sub>Kingston, Jamaica</sub> |
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,329 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 45 of 70 in round 1.
+- **Location discovery:** term 48 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

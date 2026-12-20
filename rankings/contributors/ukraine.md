@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/rssh"><img src="https://avatars.githubusercontent.com/u/191250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rssh"><b>Ruslan Shevchenko</b></a><br><sub>&#64;rssh · 195 followers</sub></td>
+<td><a href="https://github.com/rssh"><img src="https://avatars.githubusercontent.com/u/191250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rssh"><b>Ruslan Shevchenko</b></a><br><sub>&#64;rssh · 196 followers</sub></td>
 <td align="right"><b>8,303</b></td>
 <td align="right">7,733</td>
 <td align="right">468</td>

@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/gabimoncha"><img src="https://avatars.githubusercontent.com/u/39256258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabimoncha"><b>gabimoncha</b></a><br><sub>&#64;gabimoncha · 392 followers</sub></td>
+<td><a href="https://github.com/gabimoncha"><img src="https://avatars.githubusercontent.com/u/39256258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabimoncha"><b>gabimoncha</b></a><br><sub>&#64;gabimoncha · 397 followers</sub></td>
 <td align="right"><b>1,255</b></td>
 <td align="right">928</td>
 <td align="right">240</td>

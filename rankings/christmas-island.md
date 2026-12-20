@@ -108,24 +108,24 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><img src="https://github.com/BiteTheDDDDt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BiteTheDDDDt/LysBot"><b>BiteTheDDDDt/LysBot</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><img src="https://github.com/packd-core.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/packd-core/packs-hackathon"><b>packd-core/packs-hackathon</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/SleekCC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SleekCC/leaked-builds"><b>SleekCC/leaked-builds</b></a><br><sub>Leaked sleek versions</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><img src="https://github.com/BiteTheDDDDt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BiteTheDDDDt/LysBot"><b>BiteTheDDDDt/LysBot</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -734,10 +734,10 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 18 | ████████ | 34 | #9 <a href="https://github.com/BiteTheDDDDt/Blog-Collection">BiteTheDDDDt/Blog-Collection</a> |
 | JavaScript | 10 | ████▌ | 188 | #4 <a href="https://github.com/celtrix-os/Celtrix">celtrix-os/Celtrix</a> |
-| Java | 10 | ████▌ | 21 | #14 <a href="https://github.com/SleekCC/leaked-builds">SleekCC/leaked-builds</a> |
-| TypeScript | 10 | ████▌ | 14 | #13 <a href="https://github.com/packd-core/packs-hackathon">packd-core/packs-hackathon</a> |
+| Java | 10 | ████▌ | 21 | #15 <a href="https://github.com/SleekCC/leaked-builds">SleekCC/leaked-builds</a> |
+| TypeScript | 10 | ████▌ | 14 | #14 <a href="https://github.com/packd-core/packs-hackathon">packd-core/packs-hackathon</a> |
+| Python | 9 | ████ | 16 | #13 <a href="https://github.com/BiteTheDDDDt/LysBot">BiteTheDDDDt/LysBot</a> |
 | C++ | 9 | ████ | 14 | #19 <a href="https://github.com/Altidias/reforger-internal-hook-example">Altidias/reforger-internal-hook-example</a> |
-| Python | 9 | ████ | 13 | #15 <a href="https://github.com/BiteTheDDDDt/LysBot">BiteTheDDDDt/LysBot</a> |
 | Kotlin | 8 | ███▌ | 2.3k | #1 <a href="https://github.com/MateriiApps/OpenCord">MateriiApps/OpenCord</a> |
 | Rust | 6 | ██▋ | 19 | #10 <a href="https://github.com/ElectronicWave/Elemental">ElectronicWave/Elemental</a> |
 | Shell | 3 | █▍ | 113 | #5 <a href="https://github.com/j0nk0/GetRoot-Android-DirtyCow">j0nk0/GetRoot-Android-DirtyCow</a> |

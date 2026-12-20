@@ -279,10 +279,10 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/georgeee"><img src="https://avatars.githubusercontent.com/u/1295394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgeee"><b>George Agapov</b></a><br><sub>&#64;georgeee · 93 followers</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">193</td>
+<td align="right"><b>283</b></td>
+<td align="right">187</td>
 <td align="right">54</td>
-<td align="right">31</td>
+<td align="right">29</td>
 <td align="right">10</td>
 </tr>
 <tr>
@@ -1091,7 +1091,7 @@
 | 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **118** | #22 |
 | 5 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #37 |
 | 6 | [Mykola Marzhan](https://github.com/delgod) <sub>&#64;delgod</sub> | **32** | #48 |
-| 7 | [George Agapov](https://github.com/georgeee) <sub>&#64;georgeee</sub> | **31** | #29 |
+| 7 | [George Agapov](https://github.com/georgeee) <sub>&#64;georgeee</sub> | **29** | #29 |
 | 8 | [Salvador Gironès Gil](https://github.com/sgirones) <sub>&#64;sgirones</sub> | **28** | #47 |
 | 9 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **23** | #27 |
 | 10 | [Jorge Arco](https://github.com/jorge07) <sub>&#64;jorge07</sub> | **18** | #40 |

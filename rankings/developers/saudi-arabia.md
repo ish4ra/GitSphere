@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/Safiullahgithub"><img src="https://avatars.githubusercontent.com/u/141447767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Safiullahgithub"><b>Safi Ullah Khan</b></a><br><sub>&#64;Safiullahgithub</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">44</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/singer-yang"><img src="https://avatars.githubusercontent.com/u/25293821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singer-yang"><b>Xinge Yang</b></a><br><sub>&#64;singer-yang</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">29</td>
 <td><sub>Thuwal, Saudi Arabia</sub></td>
 </tr>

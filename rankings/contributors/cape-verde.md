@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/NunoLima10"><img src="https://avatars.githubusercontent.com/u/84800684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NunoLima10"><b>Nuno Lima</b></a><br><sub>&#64;NunoLima10 · 76 followers</sub></td>
+<td><a href="https://github.com/NunoLima10"><img src="https://avatars.githubusercontent.com/u/84800684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NunoLima10"><b>Nuno Lima</b></a><br><sub>&#64;NunoLima10 · 79 followers</sub></td>
 <td align="right"><b>509</b></td>
 <td align="right">356</td>
 <td align="right">144</td>
@@ -845,8 +845,8 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/Steravy"><img src="https://avatars.githubusercontent.com/u/116315400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Steravy"><b>Stefan Victoria</b></a><br><sub>&#64;Steravy · 20 followers</sub></td>
-<td align="right"><b>24</b></td>
+<td><a href="https://github.com/Denio26"><img src="https://avatars.githubusercontent.com/u/93790860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denio26"><b>Dénio Melo</b></a><br><sub>&#64;Denio26 · 2 followers</sub></td>
+<td align="right"><b>23</b></td>
 <td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -854,9 +854,9 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/Denio26"><img src="https://avatars.githubusercontent.com/u/93790860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denio26"><b>Dénio Melo</b></a><br><sub>&#64;Denio26 · 2 followers</sub></td>
+<td><a href="https://github.com/Steravy"><img src="https://avatars.githubusercontent.com/u/116315400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Steravy"><b>Stefan Victoria</b></a><br><sub>&#64;Steravy · 20 followers</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">22</td>
+<td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

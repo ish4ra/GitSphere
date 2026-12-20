@@ -213,35 +213,35 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/facebook-ads-scraper"><b>2scraper/facebook-ads-scraper</b></a><br><sub>Open-source Facebook Ads scraper in Python for Meta&#39;s Ad Library. Export ad text, media URLs, run dates, platforms and…</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/etsy-scraper"><b>2scraper/etsy-scraper</b></a><br><sub>Open-source Etsy scraper in Python. Export listing title, price, shop name, shop rating and ad flag to JSON or CSV.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/lidl-scraper"><b>2scraper/lidl-scraper</b></a><br><sub>Open-source Lidl US scraper in Python. Export grocery products, prices, unit prices and pack sizes to JSON or CSV.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/tokopedia-scraper"><b>2scraper/tokopedia-scraper</b></a><br><sub>Open-source Tokopedia scraper in Python. Export IDR prices, discounts, ratings, sold counts and shops to JSON or CSV.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">31</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/binance-scraper"><b>2scraper/binance-scraper</b></a><br><sub>Open-source Binance scraper in Python. Export P2P advert prices, copy-trading ROI and announcements to JSON or CSV.</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">32</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/facebook-ads-scraper"><b>2scraper/facebook-ads-scraper</b></a><br><sub>Open-source Facebook Ads scraper in Python for Meta&#39;s Ad Library. Export ad text, media URLs, run dates, platforms and…</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/binance-scraper"><b>2scraper/binance-scraper</b></a><br><sub>Open-source Binance scraper in Python. Export P2P advert prices, copy-trading ROI and announcements to JSON or CSV.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -297,112 +297,112 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/lg-scraper"><b>2scraper/lg-scraper</b></a><br><sub>Open-source LG scraper in Python. Export model codes, titles, screen sizes, model years and categories to JSON or CSV.</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/instagram-scraper"><b>2scraper/instagram-scraper</b></a><br><sub>Open-source Instagram scraper in Python. Export public profiles, followers, posts, likes, comments and captions to JSON…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/mediamarkt-scraper"><b>2scraper/mediamarkt-scraper</b></a><br><sub>Open-source MediaMarkt scraper in Python. Export prices, recommended prices, 30-day lows, ratings, stock and EAN to JSO…</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/lg-scraper"><b>2scraper/lg-scraper</b></a><br><sub>Open-source LG scraper in Python. Export model codes, titles, screen sizes, model years and categories to JSON or CSV.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/mercor-scraper"><b>2scraper/mercor-scraper</b></a><br><sub>Open-source Mercor scraper in Python. Export job titles, pay rates, rate periods, eligibility and company names to JSON…</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/mediamarkt-scraper"><b>2scraper/mediamarkt-scraper</b></a><br><sub>Open-source MediaMarkt scraper in Python. Export prices, recommended prices, 30-day lows, ratings, stock and EAN to JSO…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/opensea-scraper"><b>2scraper/opensea-scraper</b></a><br><sub>Open-source OpenSea scraper in Python. Export NFT prices, best offers, last sales, traits, rarity and owners to JSON or…</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/mercor-scraper"><b>2scraper/mercor-scraper</b></a><br><sub>Open-source Mercor scraper in Python. Export job titles, pay rates, rate periods, eligibility and company names to JSON…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/perplexity-scraper"><b>2scraper/perplexity-scraper</b></a><br><sub>Open-source Perplexity scraper in Python. Export article titles, authors, summaries, view counts and cited sources to J…</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/opensea-scraper"><b>2scraper/opensea-scraper</b></a><br><sub>Open-source OpenSea scraper in Python. Export NFT prices, best offers, last sales, traits, rarity and owners to JSON or…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/sleepnumber-scraper"><b>2scraper/sleepnumber-scraper</b></a><br><sub>Sleep Number mattress scraper in Python. Export size variants with sku, price, sale price, rating and availability to J…</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/perplexity-scraper"><b>2scraper/perplexity-scraper</b></a><br><sub>Open-source Perplexity scraper in Python. Export article titles, authors, summaries, view counts and cited sources to J…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/snapchat-scraper"><b>2scraper/snapchat-scraper</b></a><br><sub>Open-source Snapchat scraper in Python. Export profiles, subscriber counts, Spotlight views and story snaps to JSON or…</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/sleepnumber-scraper"><b>2scraper/sleepnumber-scraper</b></a><br><sub>Sleep Number mattress scraper in Python. Export size variants with sku, price, sale price, rating and availability to J…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/stockx-scraper"><b>2scraper/stockx-scraper</b></a><br><sub>Open-source StockX scraper in Python. Export lowest ask, highest bid, last sale, retail price and style ID to JSON or C…</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/snapchat-scraper"><b>2scraper/snapchat-scraper</b></a><br><sub>Open-source Snapchat scraper in Python. Export profiles, subscriber counts, Spotlight views and story snaps to JSON or…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/transfermarkt-scraper"><b>2scraper/transfermarkt-scraper</b></a><br><sub>Open-source Transfermarkt scraper in Python. Export market values, club squads, transfers and player profiles to JSON o…</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/stockx-scraper"><b>2scraper/stockx-scraper</b></a><br><sub>Open-source StockX scraper in Python. Export lowest ask, highest bid, last sale, retail price and style ID to JSON or C…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/weibo-scraper"><b>2scraper/weibo-scraper</b></a><br><sub>Open-source Weibo scraper in Python. Export full post text, likes, comments, region and posting client to JSON or CSV.</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/transfermarkt-scraper"><b>2scraper/transfermarkt-scraper</b></a><br><sub>Open-source Transfermarkt scraper in Python. Export market values, club squads, transfers and player profiles to JSON o…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/woolworths-scraper"><b>2scraper/woolworths-scraper</b></a><br><sub>Open-source Woolworths scraper in Python. Export prices, unit prices, specials, health star ratings and allergens to JS…</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/weibo-scraper"><b>2scraper/weibo-scraper</b></a><br><sub>Open-source Weibo scraper in Python. Export full post text, likes, comments, region and posting client to JSON or CSV.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/youtube-scraper"><b>2scraper/youtube-scraper</b></a><br><sub>Open-source YouTube scraper in Python. Export comment threads, replies, video metadata and search results to JSON or CS…</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/woolworths-scraper"><b>2scraper/woolworths-scraper</b></a><br><sub>Open-source Woolworths scraper in Python. Export prices, unit prices, specials, health star ratings and allergens to JS…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/youtube-scraper"><b>2scraper/youtube-scraper</b></a><br><sub>Open-source YouTube scraper in Python. Export comment threads, replies, video metadata and search results to JSON or CS…</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/ipad_wechat"><b>Charles-Hello/ipad&#95;wechat</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/facebook-marketplace-scraper"><b>2scraper/facebook-marketplace-scraper</b></a><br><sub>Open-source Facebook Marketplace scraper in Python. Export listing title, price, location, listed date and photo to JSO…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/facebook-pages-scraper"><b>2scraper/facebook-pages-scraper</b></a><br><sub>Open-source Facebook Pages scraper in Python. Export name, category, followers, contacts, opening hours and posts to JS…</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">55</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/instagram-scraper"><b>2scraper/instagram-scraper</b></a><br><sub>Open-source Instagram scraper in Python. Export public profiles, followers, posts, likes, comments and captions to JSON…</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/facebook-pages-scraper"><b>2scraper/facebook-pages-scraper</b></a><br><sub>Open-source Facebook Pages scraper in Python. Export name, category, followers, contacts, opening hours and posts to JS…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>

@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhysShell"><b>PhysShell</b></a><br><sub>&#64;PhysShell · 348 followers</sub></td>
+<td><a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhysShell"><b>PhysShell</b></a><br><sub>&#64;PhysShell · 347 followers</sub></td>
 <td align="right"><b>3,525</b></td>
 <td align="right">2,251</td>
 <td align="right">917</td>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/SapphoSys"><img src="https://avatars.githubusercontent.com/u/22654782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SapphoSys"><b>Chloe</b></a><br><sub>&#64;SapphoSys · 393 followers</sub></td>
+<td><a href="https://github.com/SapphoSys"><img src="https://avatars.githubusercontent.com/u/22654782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SapphoSys"><b>Chloe</b></a><br><sub>&#64;SapphoSys · 392 followers</sub></td>
 <td align="right"><b>2,364</b></td>
 <td align="right">2,300</td>
 <td align="right">25</td>
@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/azamxvit"><img src="https://avatars.githubusercontent.com/u/172853600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamxvit"><b>Azamat</b></a><br><sub>&#64;azamxvit · 371 followers</sub></td>
+<td><a href="https://github.com/azamxvit"><img src="https://avatars.githubusercontent.com/u/172853600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamxvit"><b>Azamat</b></a><br><sub>&#64;azamxvit · 377 followers</sub></td>
 <td align="right"><b>451</b></td>
 <td align="right">387</td>
 <td align="right">22</td>
@@ -1431,7 +1431,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 669 of 2,101 discovered developers (1,432 awaiting measurement).
+- **Measured:** 669 of 2,129 discovered developers (1,460 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 2.

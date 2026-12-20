@@ -792,28 +792,28 @@
 | 158 | [Martino Facchin](https://github.com/facchinm) <sub>&#64;facchinm</sub> | **429** | 200 | <sub>Torino, Italy</sub> |
 | 159 | [Paolo Amoroso](https://github.com/pamoroso) <sub>&#64;pamoroso</sub> | **427** | 19 | <sub>Milan, Italy</sub> |
 | 160 | [Angelo Dell&#39;Aera](https://github.com/buffer) <sub>&#64;buffer</sub> | **421** | 30 | <sub>Italy</sub> |
-| 161 | [Marco Cantu](https://github.com/marcocantu) <sub>&#64;marcocantu</sub> | **415** | 6 | <sub>Italy</sub> |
-| 162 | [Paolo Patierno](https://github.com/ppatierno) <sub>&#64;ppatierno</sub> | **413** | 170 | <sub>Italy</sub> |
-| 163 | [Francesco Franco](https://github.com/Francesco601) <sub>&#64;Francesco601</sub> | **413** | 27 | <sub>Campania; Italy</sub> |
+| 161 | [Francesco Franco](https://github.com/Francesco601) <sub>&#64;Francesco601</sub> | **418** | 27 | <sub>Campania; Italy</sub> |
+| 162 | [Marco Cantu](https://github.com/marcocantu) <sub>&#64;marcocantu</sub> | **415** | 6 | <sub>Italy</sub> |
+| 163 | [Paolo Patierno](https://github.com/ppatierno) <sub>&#64;ppatierno</sub> | **413** | 170 | <sub>Italy</sub> |
 | 164 | [Fabio Collini](https://github.com/fabioCollini) <sub>&#64;fabioCollini</sub> | **411** | 50 | <sub>Firenze</sub> |
 | 165 | [Amer Koleci](https://github.com/amerkoleci) <sub>&#64;amerkoleci</sub> | **411** | 17 | <sub>Padua (Padova), Italy</sub> |
-| 166 | [Bernardo Giordano](https://github.com/BernardoGiordano) <sub>&#64;BernardoGiordano</sub> | **409** | 36 | <sub>Italy</sub> |
+| 166 | [Bernardo Giordano](https://github.com/BernardoGiordano) <sub>&#64;BernardoGiordano</sub> | **410** | 36 | <sub>Italy</sub> |
 | 167 | [Clinton Gormley](https://github.com/clintongormley) <sub>&#64;clintongormley</sub> | **409** | 10 | <sub>Rome, Italy</sub> |
-| 168 | [Diego Beraldin](https://github.com/diegoberaldin) <sub>&#64;diegoberaldin</sub> | **406** | 8 | <sub>Italy</sub> |
+| 168 | [Diego Beraldin](https://github.com/diegoberaldin) <sub>&#64;diegoberaldin</sub> | **405** | 8 | <sub>Italy</sub> |
 | 169 | [Stefano Borzì](https://github.com/Helias) <sub>&#64;Helias</sub> | **403** | 164 | <sub>Italy</sub> |
 | 170 | [Valerio Proietti](https://github.com/kamicane) <sub>&#64;kamicane</sub> | **403** | 63 | <sub>Rome, Italy</sub> |
-| 171 | [Roberto Clapis](https://github.com/empijei) <sub>&#64;empijei</sub> | **402** | 115 | <sub>Milano</sub> |
-| 172 | [Antonio Parata](https://github.com/enkomio) <sub>&#64;enkomio</sub> | **402** | 25 | <sub>Italy</sub> |
+| 171 | [Antonio Parata](https://github.com/enkomio) <sub>&#64;enkomio</sub> | **402** | 25 | <sub>Italy</sub> |
+| 172 | [Roberto Clapis](https://github.com/empijei) <sub>&#64;empijei</sub> | **401** | 115 | <sub>Milano</sub> |
 | 173 | [Giuseppe Trotta](https://github.com/ohpe) <sub>&#64;ohpe</sub> | **401** | 33 | <sub>Italy</sub> |
-| 174 | [Sandro Maglione](https://github.com/SandroMaglione) <sub>&#64;SandroMaglione</sub> | **393** | 85 | <sub>Milan, Italy</sub> |
-| 175 | [Carmine Noviello](https://github.com/cnoviello) <sub>&#64;cnoviello</sub> | **393** | 11 | <sub>Italy</sub> |
-| 176 | [Dieguitux](https://github.com/AkesiSeli) <sub>&#64;AkesiSeli</sub> | **393** | 2 | <sub>Italy</sub> |
+| 174 | [Dieguitux](https://github.com/AkesiSeli) <sub>&#64;AkesiSeli</sub> | **394** | 2 | <sub>Italy</sub> |
+| 175 | [Sandro Maglione](https://github.com/SandroMaglione) <sub>&#64;SandroMaglione</sub> | **393** | 85 | <sub>Milan, Italy</sub> |
+| 176 | [Carmine Noviello](https://github.com/cnoviello) <sub>&#64;cnoviello</sub> | **393** | 11 | <sub>Italy</sub> |
 | 177 | [Giorgio Tani](https://github.com/peazip) <sub>&#64;peazip</sub> | **391** | 3 | <sub>Italy</sub> |
 | 178 | [iVAN](https://github.com/ivan-hc) <sub>&#64;ivan-hc</sub> | **390** | 114 | <sub>Pompei, Italy</sub> |
 | 179 | [Stefano Magni](https://github.com/NoriSte) <sub>&#64;NoriSte</sub> | **388** | 113 | <sub>Lecco (Italy)</sub> |
-| 180 | [Luca](https://github.com/Semplicementeio) <sub>&#64;Semplicementeio</sub> | **386** | 7 | <sub>Milan, Italy</sub> |
-| 181 | [Luca Massaron](https://github.com/lmassaron) <sub>&#64;lmassaron</sub> | **385** | 35 | <sub>Verona, Italy</sub> |
-| 182 | [laluxx](https://github.com/laluxx) <sub>&#64;laluxx</sub> | **384** | 126 | <sub>Italy</sub> |
+| 180 | [Luca](https://github.com/Semplicementeio) <sub>&#64;Semplicementeio</sub> | **387** | 7 | <sub>Milan, Italy</sub> |
+| 181 | [laluxx](https://github.com/laluxx) <sub>&#64;laluxx</sub> | **384** | 126 | <sub>Italy</sub> |
+| 182 | [Luca Massaron](https://github.com/lmassaron) <sub>&#64;lmassaron</sub> | **384** | 35 | <sub>Verona, Italy</sub> |
 | 183 | [LeyckerS](https://github.com/LeyckerS) <sub>&#64;LeyckerS</sub> | **380** | 3 | <sub>Italy</sub> |
 | 184 | [Emiliano Bonassi](https://github.com/emilianobonassi) <sub>&#64;emilianobonassi</sub> | **377** | 90 | <sub>Italy</sub> |
 | 185 | [Paolo &quot;Nusco&quot; Perrotta](https://github.com/nusco) <sub>&#64;nusco</sub> | **377** | 88 | <sub>Italy</sub> |
@@ -830,17 +830,17 @@
 | 196 | [Andrea Pollini](https://github.com/ProfAndreaPollini) <sub>&#64;ProfAndreaPollini</sub> | **369** | 173 | <sub>Italy</sub> |
 | 197 | [Paolo Perego](https://github.com/thesp0nge) <sub>&#64;thesp0nge</sub> | **369** | 146 | <sub>Gessate, Milan, Italy</sub> |
 | 198 | [theMiddle](https://github.com/theMiddleBlue) <sub>&#64;theMiddleBlue</sub> | **368** | 30 | <sub>Italy</sub> |
-| 199 | [Stefano Zaghi](https://github.com/szaghi) <sub>&#64;szaghi</sub> | **365** | 94 | <sub>Rome, Italy</sub> |
-| 200 | [Cristian Maglie](https://github.com/cmaglie) <sub>&#64;cmaglie</sub> | **359** | 53 | <sub>Milano</sub> |
-| 201 | [Giorgio Antonelli](https://github.com/GiorgioAntonelli94) <sub>&#64;GiorgioAntonelli94</sub> | **357** | 12 | <sub>Turin, Italy</sub> |
+| 199 | [Giorgio Antonelli](https://github.com/GiorgioAntonelli94) <sub>&#64;GiorgioAntonelli94</sub> | **366** | 12 | <sub>Turin, Italy</sub> |
+| 200 | [Stefano Zaghi](https://github.com/szaghi) <sub>&#64;szaghi</sub> | **365** | 94 | <sub>Rome, Italy</sub> |
+| 201 | [Cristian Maglie](https://github.com/cmaglie) <sub>&#64;cmaglie</sub> | **359** | 53 | <sub>Milano</sub> |
 | 202 | [Giorgio Boa](https://github.com/gioboa) <sub>&#64;gioboa</sub> | **355** | 245 | <sub>Italy</sub> |
 | 203 | [Livington Merello](https://github.com/LivingtonMerello98) <sub>&#64;LivingtonMerello98</sub> | **349** | 80 | <sub>Italy, Milan</sub> |
 | 204 | [Ivan Morgillo](https://github.com/hamen) <sub>&#64;hamen</sub> | **348** | 145 | <sub>Italy</sub> |
 | 205 | [Pupunzi](https://github.com/pupunzi) <sub>&#64;pupunzi</sub> | **348** | 44 | <sub>Florence Italy</sub> |
 | 206 | [Nicolò Carpignoli](https://github.com/nicolocarpignoli) <sub>&#64;nicolocarpignoli</sub> | **348** | 36 | <sub>Italy</sub> |
 | 207 | [Andrea Cosentino](https://github.com/oscerd) <sub>&#64;oscerd</sub> | **341** | 458 | <sub>Rome, Italy</sub> |
-| 208 | [Sebastiano Vigna](https://github.com/vigna) <sub>&#64;vigna</sub> | **339** | 92 | <sub>Milano, Italia</sub> |
-| 209 | [Matteo Bruni](https://github.com/matteobruni) <sub>&#64;matteobruni</sub> | **338** | 181 | <sub>Italy</sub> |
+| 208 | [Matteo Bruni](https://github.com/matteobruni) <sub>&#64;matteobruni</sub> | **339** | 181 | <sub>Italy</sub> |
+| 209 | [Sebastiano Vigna](https://github.com/vigna) <sub>&#64;vigna</sub> | **339** | 92 | <sub>Milano, Italia</sub> |
 | 210 | [Carlotta Castelluccio](https://github.com/carlotta94c) <sub>&#64;carlotta94c</sub> | **337** | 55 | <sub>Lecce, Italy</sub> |
 | 211 | [Lorenzo Miniero](https://github.com/lminiero) <sub>&#64;lminiero</sub> | **336** | 14 | <sub>Piano di Sorrento, Italy</sub> |
 | 212 | [Gianluca Costa](https://github.com/giancosta86) <sub>&#64;giancosta86</sub> | **334** | 133 | <sub>Bologna (IT)</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,245 attributed developers are tracked; the cutoff is 97 followers.
+- Organizations are excluded. 2,271 attributed developers are tracked; the cutoff is 97 followers.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

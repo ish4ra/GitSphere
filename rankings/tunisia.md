@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/youssefbrr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbrr/self-hosted-runner"><b>youssefbrr/self-hosted-runner</b></a><br><sub>Dockerized solution for setting up a self-hosted GitHub Actions runner. Easily deploy and scale your runners using Dock…</sub></td>
-<td align="right"><b>153</b></td>
+<td align="right"><b>154</b></td>
 <td align="right">52</td>
 <td>Dockerfile</td>
 </tr>
@@ -753,7 +753,7 @@
 | CSS | 1 | ▋ | 349 | #38 <a href="https://github.com/Safouene1/support-palestine-banner">Safouene1/support-palestine-banner</a> |
 | C++ | 1 | ▋ | 317 | #39 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
 | Vue | 1 | ▋ | 185 | #62 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
-| Dockerfile | 1 | ▋ | 153 | #75 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
+| Dockerfile | 1 | ▋ | 154 | #75 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
 | Astro | 1 | ▋ | 124 | #95 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |
 
 </details>

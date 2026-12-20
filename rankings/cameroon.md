@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/xSavitar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xSavitar/programming-books-and-resources"><b>xSavitar/programming-books-and-resources</b></a><br><sub>:book: Collection of programming related books &amp; their frameworks.</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">77</td>
+<td align="right"><b>153</b></td>
+<td align="right">76</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | Python | 14 | █████▏ | 1.4k | #5 <a href="https://github.com/RMPR/atbswp">RMPR/atbswp</a> |
 | Dart | 8 | ██▉ | 602 | #24 <a href="https://github.com/yunweneric/flutter-widgethub">yunweneric/flutter-widgethub</a> |
 | PHP | 6 | ██▏ | 1.8k | #2 <a href="https://github.com/Blair2004/NexoPOS">Blair2004/NexoPOS</a> |
-| HTML | 5 | █▉ | 644 | #12 <a href="https://github.com/ln-dev7/logos-apps">ln-dev7/logos-apps</a> |
+| HTML | 5 | █▉ | 645 | #12 <a href="https://github.com/ln-dev7/logos-apps">ln-dev7/logos-apps</a> |
 | Java | 3 | █▏ | 358 | #29 <a href="https://github.com/CodeBoy722/ViewPager2_Transformers">CodeBoy722/ViewPager2&#95;Transformers</a> |
 | C# | 3 | █▏ | 145 | #45 <a href="https://github.com/YBTopaz8/Dimmer-MAUI">YBTopaz8/Dimmer-MAUI</a> |
 | No language detected | 3 | █▏ | 131 | #49 <a href="https://github.com/chiche-ds/30-Day-Terraform-challenge-">chiche-ds/30-Day-Terraform-challenge-</a> |

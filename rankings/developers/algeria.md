@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 599</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,17 +276,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/gennaro-16"><img src="https://avatars.githubusercontent.com/u/126257599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gennaro-16"><b>Nessal Zakaria Rachid</b></a><br><sub>&#64;gennaro-16</sub></td>
+<td align="right"><b>339</b></td>
+<td align="right">6</td>
+<td><sub>Sidi moussa , Algiers, algeria</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/zakaria-29-dev"><img src="https://avatars.githubusercontent.com/u/59031042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakaria-29-dev"><b>zakaria-29-dev</b></a><br><sub>&#64;zakaria-29-dev</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">58</td>
 <td><sub>Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/gennaro-16"><img src="https://avatars.githubusercontent.com/u/126257599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gennaro-16"><b>Nessal Zakaria Rachid</b></a><br><sub>&#64;gennaro-16</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">6</td>
-<td><sub>Sidi moussa , Algiers, algeria</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>

@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/Iapa"><img src="https://avatars.githubusercontent.com/u/15715584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iapa"><b>Ava Niu</b></a><br><sub>&#64;Iapa · 39 followers</sub></td>
+<td><a href="https://github.com/Iapa"><img src="https://avatars.githubusercontent.com/u/15715584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iapa"><b>Ava Niu</b></a><br><sub>&#64;Iapa · 38 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">32</td>
 <td align="right">3</td>
@@ -1225,7 +1225,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 696 of 1,255 discovered developers (559 awaiting measurement).
+- **Measured:** 697 of 1,255 discovered developers (558 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

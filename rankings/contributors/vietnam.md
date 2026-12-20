@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/tamnd"><img src="https://avatars.githubusercontent.com/u/1218621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamnd"><b>Tam Nguyen Duc</b></a><br><sub>&#64;tamnd · 337 followers</sub></td>
+<td><a href="https://github.com/tamnd"><img src="https://avatars.githubusercontent.com/u/1218621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamnd"><b>Tam Nguyen Duc</b></a><br><sub>&#64;tamnd · 339 followers</sub></td>
 <td align="right"><b>91,679</b></td>
 <td align="right">75,760</td>
 <td align="right">8,821</td>
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoangsvit"><b>David Nguyen</b></a><br><sub>&#64;hoangsvit · 405 followers</sub></td>
+<td><a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoangsvit"><b>David Nguyen</b></a><br><sub>&#64;hoangsvit · 418 followers</sub></td>
 <td align="right"><b>88,920</b></td>
 <td align="right">84,955</td>
 <td align="right">2,078</td>
@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/hunghg255"><img src="https://avatars.githubusercontent.com/u/42096908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hunghg255"><b>Hung Hoang</b></a><br><sub>&#64;hunghg255 · 378 followers</sub></td>
+<td><a href="https://github.com/hunghg255"><img src="https://avatars.githubusercontent.com/u/42096908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hunghg255"><b>Hung Hoang</b></a><br><sub>&#64;hunghg255 · 377 followers</sub></td>
 <td align="right"><b>1,653</b></td>
 <td align="right">1,407</td>
 <td align="right">163</td>

@@ -741,12 +741,12 @@
 | 107 | [Esteban Quezada](https://github.com/quezadaesteban) <sub>&#64;quezadaesteban</sub> | **17** | 2 | <sub>Panama</sub> |
 | 108 | [Johann González](https://github.com/johanngonzalez) <sub>&#64;johanngonzalez</sub> | **17** | 1 | <sub>Panama</sub> |
 | 109 | [Bryan Thomas](https://github.com/bryanjtc) <sub>&#64;bryanjtc</sub> | **16** | 73 | <sub>Panama</sub> |
-| 110 | [Julio Seña](https://github.com/jcsena) <sub>&#64;jcsena</sub> | **16** | 66 | <sub>Panama</sub> |
-| 111 | [Sergio Barria](https://github.com/sergiobarria) <sub>&#64;sergiobarria</sub> | **16** | 57 | <sub>Panama, Panama</sub> |
-| 112 | [jason cai](https://github.com/jasoncai0) <sub>&#64;jasoncai0</sub> | **16** | 54 | <sub>8635 ,Jerold Knoll ,West Albert…</sub> |
-| 113 | [Fabrizio Sgura](https://github.com/xiloss) <sub>&#64;xiloss</sub> | **16** | 46 | <sub>Panama</sub> |
-| 114 | [Yusuf Rawat](https://github.com/Yusuf007R) <sub>&#64;Yusuf007R</sub> | **16** | 37 | <sub>Panama</sub> |
-| 115 | [Javier Feliu](https://github.com/wanderindev) <sub>&#64;wanderindev</sub> | **16** | 6 | <sub>Panama City, Panama</sub> |
+| 110 | [Sergio Barria](https://github.com/sergiobarria) <sub>&#64;sergiobarria</sub> | **16** | 57 | <sub>Panama, Panama</sub> |
+| 111 | [jason cai](https://github.com/jasoncai0) <sub>&#64;jasoncai0</sub> | **16** | 54 | <sub>8635 ,Jerold Knoll ,West Albert…</sub> |
+| 112 | [Fabrizio Sgura](https://github.com/xiloss) <sub>&#64;xiloss</sub> | **16** | 46 | <sub>Panama</sub> |
+| 113 | [Yusuf Rawat](https://github.com/Yusuf007R) <sub>&#64;Yusuf007R</sub> | **16** | 37 | <sub>Panama</sub> |
+| 114 | [Javier Feliu](https://github.com/wanderindev) <sub>&#64;wanderindev</sub> | **16** | 6 | <sub>Panama City, Panama</sub> |
+| 115 | [Julio Seña](https://github.com/jcsena) <sub>&#64;jcsena</sub> | **15** | 66 | <sub>Panama</sub> |
 | 116 | [Roy Henriquez](https://github.com/rhenriquez28) <sub>&#64;rhenriquez28</sub> | **15** | 36 | <sub>Panama</sub> |
 | 117 | [Antoine Berger](https://github.com/antoine-berger) <sub>&#64;antoine-berger</sub> | **15** | 23 | <sub>Panama City, Panama</sub> |
 | 118 | [Aaron C.](https://github.com/A-Cronnex) <sub>&#64;A-Cronnex</sub> | **15** | 18 | <sub>Panama</sub> |

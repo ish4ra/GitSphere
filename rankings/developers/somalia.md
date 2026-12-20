@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/MohamedAbdiaziz"><img src="https://avatars.githubusercontent.com/u/86708771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedAbdiaziz"><b>Mohamed Abdiaziz</b></a><br><sub>&#64;MohamedAbdiaziz</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">54</td>
 <td><sub>Somalia</sub></td>
 </tr>

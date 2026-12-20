@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mattnix4"><img src="https://avatars.githubusercontent.com/u/60849130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattnix4"><b>Nix Ra</b></a><br><sub>&#64;mattnix4</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">117</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/lahatra3"><img src="https://avatars.githubusercontent.com/u/89080737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahatra3"><b>Lahatra Anjara RAVELONARIVO</b></a><br><sub>&#64;lahatra3</sub></td>
+<td align="right"><b>341</b></td>
+<td align="right">118</td>
+<td><sub>Madagascar-Antananarivo</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/ThierryRakotomanana"><img src="https://avatars.githubusercontent.com/u/105288252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThierryRakotomanana"><b>ThierryRakt</b></a><br><sub>&#64;ThierryRakotomanana</sub></td>
 <td align="right"><b>341</b></td>
 <td align="right">58</td>
 <td><sub>Antananarivo</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/lahatra3"><img src="https://avatars.githubusercontent.com/u/89080737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahatra3"><b>Lahatra Anjara RAVELONARIVO</b></a><br><sub>&#64;lahatra3</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">118</td>
-<td><sub>Madagascar-Antananarivo</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/TsitouhRanjafy"><img src="https://avatars.githubusercontent.com/u/133124263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsitouhRanjafy"><b>Tsitohaina</b></a><br><sub>&#64;TsitouhRanjafy</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>332</b></td>
 <td align="right">48</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -647,17 +647,17 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/fatratra-png"><img src="https://avatars.githubusercontent.com/u/245224503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatratra-png"><b>RAFANOMEZANTSOA Ny Fatratra</b></a><br><sub>&#64;fatratra-png</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">84</td>
+<td><sub>Antananarivo, Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/chrys-elrak"><img src="https://avatars.githubusercontent.com/u/40733956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrys-elrak"><b>Chrys Rakotonimanana</b></a><br><sub>&#64;chrys-elrak</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">34</td>
 <td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/fatratra-png"><img src="https://avatars.githubusercontent.com/u/245224503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatratra-png"><b>RAFANOMEZANTSOA Ny Fatratra</b></a><br><sub>&#64;fatratra-png</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">84</td>
-<td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>

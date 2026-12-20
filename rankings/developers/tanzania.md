@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/TheCollinsByte"><img src="https://avatars.githubusercontent.com/u/85203667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheCollinsByte"><b>Collins Boniface</b></a><br><sub>&#64;TheCollinsByte</sub></td>
-<td align="right"><b>392</b></td>
+<td align="right"><b>391</b></td>
 <td align="right">16</td>
 <td><sub>Arusha, Tanzania</sub></td>
 </tr>

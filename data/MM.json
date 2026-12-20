@@ -5,7 +5,7 @@
 "country": {"code":"MM","name":"Myanmar (Burma)","slug":"myanmar-burma"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":31,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":105,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":5,"terms":161,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":31,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":105,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":161,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyODI2Mjc4NjE=","name":"ADB-OTG","nameWithOwner":"KhunHtetzNaing/ADB-OTG","url":"https://github.com/KhunHtetzNaing/ADB-OTG","description":"Android Debug Bridge On The Go.","stars":1014,"forks":432,"primaryLanguage":"Java","license":null,"createdAt":"2020-07-26T10:37:51Z","pushedAt":"2024-05-16T07:33:26Z","archived":false,"owner":{"login":"KhunHtetzNaing","name":"Khun Htetz Naing","type":"User","url":"https://github.com/KhunHtetzNaing","location":"HsiHseng, Myanmar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOPEsFcg","name":"netgoat","nameWithOwner":"netgoat-xyz/netgoat","url":"https://github.com/netgoat-xyz/netgoat","description":"A Cloudflare alternative for local and cloud use, can be used ontop of cloudflare for cloudflares paid features, but for free!","stars":902,"forks":51,"primaryLanguage":"Go","license":{"spdxId":"AGPL-3.0"},"createdAt":"2025-07-01T02:02:32Z","pushedAt":"2026-12-16T13:14:09Z","archived":false,"owner":{"login":"netgoat-xyz","name":"netgoat.xyz","type":"Organization","url":"https://github.com/netgoat-xyz","location":"Myanmar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzMDc4MDE2MTE=","name":"bootstrap-book","nameWithOwner":"eimg/bootstrap-book","url":"https://github.com/eimg/bootstrap-book","description":"Code samples for Bootstrap book written by Ei Maung","stars":31,"forks":9,"primaryLanguage":null,"license":null,"createdAt":"2020-10-27T19:06:41Z","pushedAt":"2021-12-01T07:21:33Z","archived":false,"owner":{"login":"eimg","name":"Ei Maung","type":"User","url":"https://github.com/eimg","location":"Yangon, Myanmar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk4MDA5MzQyOA==","name":"ybs-data-json","nameWithOwner":"eimg/ybs-data-json","url":"https://github.com/eimg/ybs-data-json","description":"YBS Data - Simplify JSON","stars":31,"forks":4,"primaryLanguage":"JavaScript","license":null,"createdAt":"2017-01-26T07:11:35Z","pushedAt":"2017-02-04T07:26:21Z","archived":false,"owner":{"login":"eimg","name":"Ei Maung","type":"User","url":"https://github.com/eimg","location":"Yangon, Myanmar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "b94d553ea4ec8936",
-"updatedAt": "2026-12-20T06:59:49.594Z",
+"contentHash": "aa03ccbde1459a93",
+"updatedAt": "2026-12-20T07:44:09.780Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-20T06:59:49.594Z"
+"generatedAt": "2026-12-20T07:44:09.780Z"
 }

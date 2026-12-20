@@ -426,7 +426,7 @@
 <td><img src="https://github.com/sudoping01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudoping01/context-engineering"><b>sudoping01/context-engineering</b></a><br><sub>Code is a solved problem, software is not. Agents are good at the first, but struggle with the second. So we need to co…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
-<td>Shell</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by Python (23 repositories)</summary>
+<summary><b>18 languages</b> — led by Python (24 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 23 | ████████ | 100 | #7 <a href="https://github.com/yeleman/nosms">yeleman/nosms</a> |
-| Dart | 15 | █████▎ | 84 | #2 <a href="https://github.com/minato223/journey_world">minato223/journey&#95;world</a> |
-| TypeScript | 10 | ███▌ | 49 | #10 <a href="https://github.com/Dayifour/nexus">Dayifour/nexus</a> |
-| JavaScript | 9 | ███▏ | 73 | #3 <a href="https://github.com/Dayifour/video_downloader">Dayifour/video&#95;downloader</a> |
-| HTML | 8 | ██▊ | 31 | #12 <a href="https://github.com/RobotsMali-AI/datasets">RobotsMali-AI/datasets</a> |
+| Python | 24 | ████████ | 103 | #7 <a href="https://github.com/yeleman/nosms">yeleman/nosms</a> |
+| Dart | 15 | █████ | 84 | #2 <a href="https://github.com/minato223/journey_world">minato223/journey&#95;world</a> |
+| TypeScript | 10 | ███▍ | 49 | #10 <a href="https://github.com/Dayifour/nexus">Dayifour/nexus</a> |
+| JavaScript | 9 | ███ | 73 | #3 <a href="https://github.com/Dayifour/video_downloader">Dayifour/video&#95;downloader</a> |
+| HTML | 8 | ██▋ | 31 | #12 <a href="https://github.com/RobotsMali-AI/datasets">RobotsMali-AI/datasets</a> |
 | Java | 7 | ██▍ | 21 | #45 <a href="https://github.com/IvinoDev/GestionRegionsAPI">IvinoDev/GestionRegionsAPI</a> |
-| PHP | 6 | ██▏ | 27 | #5 <a href="https://github.com/Ibracilinks/OrangeMoney">Ibracilinks/OrangeMoney</a> |
+| PHP | 6 | ██ | 27 | #5 <a href="https://github.com/Ibracilinks/OrangeMoney">Ibracilinks/OrangeMoney</a> |
 | No language detected | 4 | █▍ | 18 | #18 <a href="https://github.com/sudoping01/sudoping01">sudoping01/sudoping01</a> |
-| Shell | 4 | █▍ | 13 | #44 <a href="https://github.com/IbrahimCodeur/saas-blind-security">IbrahimCodeur/saas-blind-security</a> |
 | C | 3 | █ | 16 | #6 <a href="https://github.com/sudoping01/aws-kvs-webrtc-stream-dockerised">sudoping01/aws-kvs-webrtc-stream-docker…</a> |
-| Jupyter Notebook | 2 | ▊ | 8 | #31 <a href="https://github.com/Lex-corp-crypto/bambara-pos-tagging">Lex-corp-crypto/bambara-pos-tagging</a> |
-| Ruby | 2 | ▊ | 8 | #32 <a href="https://github.com/lilpacy/auto_align_app">lilpacy/auto&#95;align&#95;app</a> |
-| CSS | 2 | ▊ | 6 | #65 <a href="https://github.com/touredri/Portfolio">touredri/Portfolio</a> |
+| Shell | 3 | █ | 10 | #44 <a href="https://github.com/IbrahimCodeur/saas-blind-security">IbrahimCodeur/saas-blind-security</a> |
+| Jupyter Notebook | 2 | ▋ | 8 | #31 <a href="https://github.com/Lex-corp-crypto/bambara-pos-tagging">Lex-corp-crypto/bambara-pos-tagging</a> |
+| Ruby | 2 | ▋ | 8 | #32 <a href="https://github.com/lilpacy/auto_align_app">lilpacy/auto&#95;align&#95;app</a> |
+| CSS | 2 | ▋ | 6 | #65 <a href="https://github.com/touredri/Portfolio">touredri/Portfolio</a> |
 | C# | 1 | ▍ | 26 | #1 <a href="https://github.com/mkantem/tikzedt">mkantem/tikzedt</a> |
 | Rust | 1 | ▍ | 9 | #8 <a href="https://github.com/Ifiboys/rust-envsafe-cli">Ifiboys/rust-envsafe-cli</a> |
 | MATLAB | 1 | ▍ | 5 | #26 <a href="https://github.com/esch3r/Matlab-Proj">esch3r/Matlab-Proj</a> |

@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/giordano"><img src="https://avatars.githubusercontent.com/u/765740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giordano"><b>Mosè Giordano</b></a><br><sub>&#64;giordano · 366 followers</sub></td>
+<td><a href="https://github.com/giordano"><img src="https://avatars.githubusercontent.com/u/765740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giordano"><b>Mosè Giordano</b></a><br><sub>&#64;giordano · 365 followers</sub></td>
 <td align="right"><b>6,803</b></td>
 <td align="right">4,504</td>
 <td align="right">751</td>
@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/jimeh"><img src="https://avatars.githubusercontent.com/u/39563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimeh"><b>Jim Myhrberg</b></a><br><sub>&#64;jimeh · 392 followers</sub></td>
+<td><a href="https://github.com/jimeh"><img src="https://avatars.githubusercontent.com/u/39563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimeh"><b>Jim Myhrberg</b></a><br><sub>&#64;jimeh · 391 followers</sub></td>
 <td align="right"><b>4,436</b></td>
 <td align="right">2,725</td>
 <td align="right">1,351</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/OliverJAsh"><img src="https://avatars.githubusercontent.com/u/921609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OliverJAsh"><b>Oliver Joseph Ash</b></a><br><sub>&#64;OliverJAsh · 337 followers</sub></td>
+<td><a href="https://github.com/OliverJAsh"><img src="https://avatars.githubusercontent.com/u/921609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OliverJAsh"><b>Oliver Joseph Ash</b></a><br><sub>&#64;OliverJAsh · 336 followers</sub></td>
 <td align="right"><b>3,495</b></td>
 <td align="right">3,070</td>
 <td align="right">361</td>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/gdams"><img src="https://avatars.githubusercontent.com/u/20224954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdams"><b>George Adams</b></a><br><sub>&#64;gdams · 371 followers</sub></td>
+<td><a href="https://github.com/gdams"><img src="https://avatars.githubusercontent.com/u/20224954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdams"><b>George Adams</b></a><br><sub>&#64;gdams · 370 followers</sub></td>
 <td align="right"><b>3,240</b></td>
 <td align="right">950</td>
 <td align="right">502</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/DavidVentura"><img src="https://avatars.githubusercontent.com/u/3650670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidVentura"><b>David Ventura</b></a><br><sub>&#64;DavidVentura · 141 followers</sub></td>
+<td><a href="https://github.com/DavidVentura"><img src="https://avatars.githubusercontent.com/u/3650670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidVentura"><b>David Ventura</b></a><br><sub>&#64;DavidVentura · 142 followers</sub></td>
 <td align="right"><b>3,002</b></td>
 <td align="right">2,899</td>
 <td align="right">38</td>
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/karianna"><img src="https://avatars.githubusercontent.com/u/180840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karianna"><b>Martijn Verburg</b></a><br><sub>&#64;karianna · 331 followers</sub></td>
+<td><a href="https://github.com/karianna"><img src="https://avatars.githubusercontent.com/u/180840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karianna"><b>Martijn Verburg</b></a><br><sub>&#64;karianna · 330 followers</sub></td>
 <td align="right"><b>2,975</b></td>
 <td align="right">911</td>
 <td align="right">28</td>

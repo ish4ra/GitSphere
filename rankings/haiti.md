@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/haiti.md">👥<br><sub>Developers</sub><br><sub>🟡 780</sub></a> | <a href="./contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 305</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/haiti.md">👥<br><sub>Developers</sub><br><sub>🟡 780</sub></a> | <a href="./contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 306</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
 - 113 multi-repository owners are queued for expansion.
-- **Location discovery:** term 84 of 92 in round 1.
+- **Location discovery:** term 87 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

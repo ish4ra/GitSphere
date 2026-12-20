@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Joshk21758"><img src="https://avatars.githubusercontent.com/u/147214909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joshk21758"><b>Mwansa kunda</b></a><br><sub>&#64;Joshk21758</sub></td>
-<td align="right"><b>234</b></td>
+<td align="right"><b>235</b></td>
 <td align="right">11</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>

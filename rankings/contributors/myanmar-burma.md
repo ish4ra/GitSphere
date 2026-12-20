@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinKhantNaung"><b>Min Khant Naung</b></a><br><sub>&#64;MinKhantNaung · 383 followers</sub></td>
+<td><a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinKhantNaung"><b>Min Khant Naung</b></a><br><sub>&#64;MinKhantNaung · 387 followers</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">215</td>
 <td align="right">46</td>
@@ -1381,7 +1381,7 @@
 - **Measured:** 654 of 1,867 discovered developers (1,213 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 5 of 161 in round 1.
+- **Location discovery:** term 6 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

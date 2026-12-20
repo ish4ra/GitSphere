@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Langageneo"><img src="https://avatars.githubusercontent.com/u/215563629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Langageneo"><b>Parfait Guiri</b></a><br><sub>&#64;Langageneo</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>402</b></td>
 <td align="right">48</td>
 <td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
 </tr>
@@ -430,24 +430,24 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/ske-ci"><img src="https://avatars.githubusercontent.com/u/62618356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ske-ci"><b>SIGUI Kessé Emmanuel</b></a><br><sub>&#64;ske-ci</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">129</td>
-<td><sub>Abidjan, Ivory Coast</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/theboss001"><img src="https://avatars.githubusercontent.com/u/34394020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theboss001"><b>Landry Kolaï</b></a><br><sub>&#64;theboss001</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">8</td>
 <td><sub>Abidjan</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/sidevesh"><img src="https://avatars.githubusercontent.com/u/17254413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidevesh"><b>Swapnil Devesh</b></a><br><sub>&#64;sidevesh</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Zeo</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/ske-ci"><img src="https://avatars.githubusercontent.com/u/62618356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ske-ci"><b>SIGUI Kessé Emmanuel</b></a><br><sub>&#64;ske-ci</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">129</td>
+<td><sub>Abidjan, Ivory Coast</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

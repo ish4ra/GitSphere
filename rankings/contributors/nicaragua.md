@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/NathanDraco22"><img src="https://avatars.githubusercontent.com/u/33228327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NathanDraco22"><b>NathanDraco22</b></a><br><sub>&#64;NathanDraco22 · 21 followers</sub></td>
+<td><a href="https://github.com/NathanDraco22"><img src="https://avatars.githubusercontent.com/u/33228327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NathanDraco22"><b>NathanDraco22</b></a><br><sub>&#64;NathanDraco22 · 22 followers</sub></td>
 <td align="right"><b>1,879</b></td>
 <td align="right">1,821</td>
 <td align="right">46</td>

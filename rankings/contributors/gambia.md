@@ -413,15 +413,6 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Konteh"><img src="https://avatars.githubusercontent.com/u/60412669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Konteh"><b>konteh.gm</b></a><br><sub>&#64;Konteh · 2 followers</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">69</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/Dev-Sheikh-551"><img src="https://avatars.githubusercontent.com/u/203988940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev-Sheikh-551"><b>Sheikh Tijan</b></a><br><sub>&#64;Dev-Sheikh-551 · 1 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">70</td>
@@ -430,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/tamsirdev"><img src="https://avatars.githubusercontent.com/u/176211507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamsirdev"><b>Tamsir Njie</b></a><br><sub>&#64;tamsirdev · 83 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">67</td>
@@ -439,10 +430,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/fattyomar240"><img src="https://avatars.githubusercontent.com/u/277460808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fattyomar240"><b>Omar Fatty</b></a><br><sub>&#64;fattyomar240 · 2 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">54</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/Konteh"><img src="https://avatars.githubusercontent.com/u/60412669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Konteh"><b>konteh.gm</b></a><br><sub>&#64;Konteh · 2 followers</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">67</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

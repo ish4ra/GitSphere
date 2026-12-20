@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 599</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/CVE-2024-21762"><b>h4x0r-dz/CVE-2024-21762</b></a><br><sub>out-of-bounds write in Fortinet FortiOS CVE-2024-21762 vulnerability</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/chrhi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrhi/studio"><b>chrhi/studio</b></a><br><sub>Abdullah Agency is a sleek and engaging multi-page agency website template, skillfully crafted using Next.js, Tailwind…</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">47</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/x4nth055.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x4nth055/ethical-hacking-tools-python"><b>x4nth055/ethical-hacking-tools-python</b></a><br><sub>Python programs &amp; tools built in the Ethical Hacking with Python EBook</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">52</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/chrhi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrhi/studio"><b>chrhi/studio</b></a><br><sub>Abdullah Agency is a sleek and engaging multi-page agency website template, skillfully crafted using Next.js, Tailwind…</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">47</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -739,7 +739,7 @@
 | Kotlin | 6 | █▊ | 2.9k | #7 <a href="https://github.com/abdallahmehiz/mpvKt">abdallahmehiz/mpvKt</a> |
 | HTML | 6 | █▊ | 2.0k | #12 <a href="https://github.com/azouaoui-med/pro-sidebar-template">azouaoui-med/pro-sidebar-template</a> |
 | Shell | 4 | █▏ | 1.8k | #10 <a href="https://github.com/M4sc3r4n0/Evil-Droid">M4sc3r4n0/Evil-Droid</a> |
-| JavaScript | 4 | █▏ | 971 | #33 <a href="https://github.com/samirdjelal/mail-dev">samirdjelal/mail-dev</a> |
+| JavaScript | 4 | █▏ | 972 | #33 <a href="https://github.com/samirdjelal/mail-dev">samirdjelal/mail-dev</a> |
 | PHP | 4 | █▏ | 612 | #47 <a href="https://github.com/kossa/laradminator">kossa/laradminator</a> |
 | Java | 3 | ▉ | 692 | #44 <a href="https://github.com/redouane59/twittered">redouane59/twittered</a> |
 | Jupyter Notebook | 2 | ▋ | 3.5k | #3 <a href="https://github.com/x4nth055/pythoncode-tutorials">x4nth055/pythoncode-tutorials</a> |

@@ -787,8 +787,8 @@
 | 153 | [Nikola Georgiev](https://github.com/nikolacapitalx) <sub>&#64;nikolacapitalx</sub> | **1** | 0 | <sub>Isle of Man</sub> |
 | 154 | [Samuel Yap](https://github.com/samuelnubSNHS) <sub>&#64;samuelnubSNHS</sub> | **1** | 0 | <sub>Douglas, Isle of Man</sub> |
 | 155 | [Xuefei](https://github.com/xuefei123) <sub>&#64;xuefei123</sub> | **1** | 0 | <sub>Isle of Man</sub> |
-| 156 | [Katie Louise Snape](https://github.com/KSnape34) <sub>&#64;KSnape34</sub> | **0** | 26 | <sub>Isle of Man</sub> |
-| 157 | [Gellings](https://github.com/Johno78) <sub>&#64;Johno78</sub> | **0** | 25 | <sub>Isle of Man</sub> |
+| 156 | [Gellings](https://github.com/Johno78) <sub>&#64;Johno78</sub> | **0** | 26 | <sub>Isle of Man</sub> |
+| 157 | [Katie Louise Snape](https://github.com/KSnape34) <sub>&#64;KSnape34</sub> | **0** | 26 | <sub>Isle of Man</sub> |
 | 158 | [Josh](https://github.com/jcomish) <sub>&#64;jcomish</sub> | **0** | 21 | <sub>Isle of Man</sub> |
 | 159 | [Rogelio M. Serrano Jr.](https://github.com/r0j3r) <sub>&#64;r0j3r</sub> | **0** | 20 | <sub>Isle of Man</sub> |
 | 160 | [Thomas Clague](https://github.com/ThomasClague) <sub>&#64;ThomasClague</sub> | **0** | 16 | <sub>Isle of Man</sub> |

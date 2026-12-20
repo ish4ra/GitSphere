@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/jattanjie21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jattanjie21/awesome-tools"><b>jattanjie21/awesome-tools</b></a><br><sub>Essential open source software and AI tools for building faster. No fluff, just tools that solve real problems.</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">6</td>
+<td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>

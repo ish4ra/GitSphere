@@ -689,16 +689,16 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/tentone"><img src="https://avatars.githubusercontent.com/u/9158354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tentone"><b>José Ferrão</b></a><br><sub>&#64;tentone</sub></td>
-<td align="right"><b>388</b></td>
-<td align="right">52</td>
+<td><a href="https://github.com/luigicfilho"><img src="https://avatars.githubusercontent.com/u/67793599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luigicfilho"><b>Luigi C. Filho</b></a><br><sub>&#64;luigicfilho</sub></td>
+<td align="right"><b>389</b></td>
+<td align="right">16</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/luigicfilho"><img src="https://avatars.githubusercontent.com/u/67793599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luigicfilho"><b>Luigi C. Filho</b></a><br><sub>&#64;luigicfilho</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">16</td>
+<td><a href="https://github.com/tentone"><img src="https://avatars.githubusercontent.com/u/9158354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tentone"><b>José Ferrão</b></a><br><sub>&#64;tentone</sub></td>
+<td align="right"><b>388</b></td>
+<td align="right">52</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/caiodev"><img src="https://avatars.githubusercontent.com/u/20802238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caiodev"><b>Caio Costa 🇧🇷🇵🇹</b></a><br><sub>&#64;caiodev</sub></td>
-<td align="right"><b>373</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">8</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -732,19 +732,19 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Rui Marinho](https://github.com/rmarinho) <sub>&#64;rmarinho</sub> | **370** | 170 | <sub>Portugal</sub> |
-| 102 | [Daniil Baida](https://github.com/DaniilBaida) <sub>&#64;DaniilBaida</sub> | **370** | 3 | <sub>Barreiro, Portugal</sub> |
+| 101 | [Daniil Baida](https://github.com/DaniilBaida) <sub>&#64;DaniilBaida</sub> | **370** | 3 | <sub>Barreiro, Portugal</sub> |
+| 102 | [Rui Marinho](https://github.com/rmarinho) <sub>&#64;rmarinho</sub> | **369** | 170 | <sub>Portugal</sub> |
 | 103 | [Roberto Cortez](https://github.com/radcortez) <sub>&#64;radcortez</sub> | **368** | 149 | <sub>Coimbra, Portugal</sub> |
 | 104 | [Alcides Fonseca](https://github.com/alcides) <sub>&#64;alcides</sub> | **356** | 126 | <sub>Lisboa, Portugal</sub> |
 | 105 | [Pedro Dias](https://github.com/apocas) <sub>&#64;apocas</sub> | **355** | 92 | <sub>Portugal</sub> |
 | 106 | [Vitalii Rudnykh](https://github.com/a2u) <sub>&#64;a2u</sub> | **349** | 12 | <sub>Portugal</sub> |
 | 107 | [E L E A N D R O](https://github.com/e200) <sub>&#64;e200</sub> | **348** | 45 | <sub>Bragança, Portugal</sub> |
-| 108 | [Michel Pomerantzeff](https://github.com/MichelPomerantzeff) <sub>&#64;MichelPomerantzeff</sub> | **347** | 30 | <sub>Paços de Ferreira, Portugal</sub> |
-| 109 | [Matthias Kretschmann](https://github.com/kremalicious) <sub>&#64;kremalicious</sub> | **345** | 53 | <sub>Lisbon, Portugal</sub> |
-| 110 | [Maria Rey](https://github.com/malerey) <sub>&#64;malerey</sub> | **344** | 415 | <sub>Lisboa, Portugal</sub> |
-| 111 | [JarbasAI](https://github.com/JarbasAl) <sub>&#64;JarbasAl</sub> | **344** | 40 | <sub>Portugal</sub> |
-| 112 | [Diego Arthur](https://github.com/digoarthur) <sub>&#64;digoarthur</sub> | **342** | 77 | <sub>Portugal</sub> |
-| 113 | [Wenceslau Neto](https://github.com/wenceslau) <sub>&#64;wenceslau</sub> | **342** | 77 | <sub>Porto - Portugal</sub> |
+| 108 | [Wenceslau Neto](https://github.com/wenceslau) <sub>&#64;wenceslau</sub> | **347** | 77 | <sub>Porto - Portugal</sub> |
+| 109 | [Michel Pomerantzeff](https://github.com/MichelPomerantzeff) <sub>&#64;MichelPomerantzeff</sub> | **347** | 30 | <sub>Paços de Ferreira, Portugal</sub> |
+| 110 | [Matthias Kretschmann](https://github.com/kremalicious) <sub>&#64;kremalicious</sub> | **345** | 53 | <sub>Lisbon, Portugal</sub> |
+| 111 | [Maria Rey](https://github.com/malerey) <sub>&#64;malerey</sub> | **344** | 415 | <sub>Lisboa, Portugal</sub> |
+| 112 | [JarbasAI](https://github.com/JarbasAl) <sub>&#64;JarbasAl</sub> | **344** | 40 | <sub>Portugal</sub> |
+| 113 | [Diego Arthur](https://github.com/digoarthur) <sub>&#64;digoarthur</sub> | **342** | 77 | <sub>Portugal</sub> |
 | 114 | [João Ribeiro](https://github.com/sys4soft) <sub>&#64;sys4soft</sub> | **341** | 21 | <sub>Portugal</sub> |
 | 115 | [Fabrícia Diniz](https://github.com/FabriciaDiniz) <sub>&#64;FabriciaDiniz</sub> | **339** | 29 | <sub>Fiães</sub> |
 | 116 | [Ani](https://github.com/AniLeo) <sub>&#64;AniLeo</sub> | **335** | 23 | <sub>Portugal</sub> |

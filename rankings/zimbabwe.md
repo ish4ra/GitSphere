@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/jaggerjack61.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaggerjack61/OpenCodeMobile"><b>jaggerjack61/OpenCodeMobile</b></a><br><sub>Native Android client for OpenCode Go. Chat with GLM, Kimi, DeepSeek, Qwen and more, with streaming Markdown, web searc…</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">1</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/terencetachiona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terencetachiona/Machine-Learning-Python-Cookbook"><b>terencetachiona/Machine-Learning-Python-Cookbook</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">14</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/alecmus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alecmus/pc_info"><b>alecmus/pc&#95;info</b></a><br><sub>View essential pc specs in a snap</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/kudzaiprichard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kudzaiprichard/spring-realestate-api"><b>kudzaiprichard/spring-realestate-api</b></a><br><sub>Real-estate restful API with java spring boot and MySQL</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/AyuGram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyuGram/.github"><b>AyuGram/.github</b></a><br><sub>👻</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Ntee-j01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ntee-j01/NTEEJ-MD"><b>Ntee-j01/NTEEJ-MD</b></a><br><sub>Revolutionize your WhatsApp interactions with Nteej&#39;s advanced bot, featuring a robust library that injects excitement…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">56</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/alistairholmes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alistairholmes/devjournal"><b>alistairholmes/devjournal</b></a><br><sub>Dev Journal is a note taking app made for the 7 days of code challenge for the first phase of the ALC with Google Schol…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-svg-editor"><b>Ju99ernaut/grapesjs-svg-editor</b></a><br><sub>Method-Draw intergration into grapesjs</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">8</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -736,17 +736,17 @@
 | TypeScript | 28 | ███████▊ | 1.1k | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
 | Python | 12 | ███▎ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
 | No language detected | 10 | ██▊ | 939 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
-| HTML | 5 | █▍ | 216 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
+| HTML | 4 | █▏ | 197 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
 | Dart | 4 | █▏ | 164 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
 | Java | 3 | ▉ | 62 | #89 <a href="https://github.com/paynow/Paynow-Java-SDK">paynow/Paynow-Java-SDK</a> |
+| Kotlin | 2 | ▌ | 49 | #50 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
 | Jupyter Notebook | 2 | ▌ | 47 | #58 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
 | PHP | 1 | ▎ | 210 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |
 | 1C Enterprise | 1 | ▎ | 116 | #14 <a href="https://github.com/ivanov660/TestingTool-3">ivanov660/TestingTool-3</a> |
 | Shell | 1 | ▎ | 61 | #25 <a href="https://github.com/phoscoder/uncle-spufus">phoscoder/uncle-spufus</a> |
 | C# | 1 | ▎ | 48 | #31 <a href="https://github.com/dubezOniner/Deep-QLearning-Demo-csharp">dubezOniner/Deep-QLearning-Demo-csharp</a> |
-| Kotlin | 1 | ▎ | 28 | #50 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
 | CSS | 1 | ▎ | 27 | #66 <a href="https://github.com/tonderaikawere/shaldeen-portfolio">tonderaikawere/shaldeen-portfolio</a> |
-| C++ | 1 | ▎ | 20 | #95 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |
+| C++ | 1 | ▎ | 20 | #96 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |
 
 </details>
 

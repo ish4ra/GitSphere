@@ -220,22 +220,22 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/BracoZS"><img src="https://avatars.githubusercontent.com/u/100613002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BracoZS"><b>BracoZS</b></a><br><sub>&#64;BracoZS</sub></td>
+<td align="right"><b>413</b></td>
+<td align="right">32</td>
+<td><sub>Peru</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/alainm23"><img src="https://avatars.githubusercontent.com/u/33765137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alainm23"><b>Alain</b></a><br><sub>&#64;alainm23</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">78</td>
 <td><sub>Cusco, Cusco, Perú</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
-<td><a href="https://github.com/BracoZS"><img src="https://avatars.githubusercontent.com/u/100613002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BracoZS"><b>BracoZS</b></a><br><sub>&#64;BracoZS</sub></td>
-<td align="right"><b>406</b></td>
-<td align="right">32</td>
-<td><sub>Peru</sub></td>
-</tr>
-<tr>
 <td align="right">31</td>
 <td><a href="https://github.com/marco-soria"><img src="https://avatars.githubusercontent.com/u/138739751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marco-soria"><b>Marco Soria</b></a><br><sub>&#64;marco-soria</sub></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">225</td>
 <td><sub>Huancayo, Peru</sub></td>
 </tr>
@@ -837,10 +837,10 @@
 | 203 | [KenyiGM](https://github.com/KenyiGM) <sub>&#64;KenyiGM</sub> | **68** | 6 | <sub>Peru</sub> |
 | 204 | [Gian Carlo Quiroz Guzman](https://github.com/gcquirozguzman) <sub>&#64;gcquirozguzman</sub> | **67** | 29 | <sub>Peru</sub> |
 | 205 | [Andre Roldan](https://github.com/yusshu) <sub>&#64;yusshu</sub> | **67** | 24 | <sub>Peru</sub> |
-| 206 | [Juan-Pablo Scaletti](https://github.com/jpsca) <sub>&#64;jpsca</sub> | **67** | 0 | <sub>Lima, Perú</sub> |
-| 207 | [purpe](https://github.com/purpesec) <sub>&#64;purpesec</sub> | **67** | 0 | <sub>Lima-Perú</sub> |
-| 208 | [Pablo](https://github.com/pablodz) <sub>&#64;pablodz</sub> | **66** | 173 | <sub>Peru</sub> |
-| 209 | [Josue Mazco Puma](https://github.com/JossMP) <sub>&#64;JossMP</sub> | **66** | 0 | <sub>Perú</sub> |
+| 206 | [purpe](https://github.com/purpesec) <sub>&#64;purpesec</sub> | **67** | 0 | <sub>Lima-Perú</sub> |
+| 207 | [Pablo](https://github.com/pablodz) <sub>&#64;pablodz</sub> | **66** | 173 | <sub>Peru</sub> |
+| 208 | [Josue Mazco Puma](https://github.com/JossMP) <sub>&#64;JossMP</sub> | **66** | 0 | <sub>Perú</sub> |
+| 209 | [Juan-Pablo Scaletti](https://github.com/jpsca) <sub>&#64;jpsca</sub> | **66** | 0 | <sub>Lima, Perú</sub> |
 | 210 | [Bryan Alegria](https://github.com/bralegz) <sub>&#64;bralegz</sub> | **65** | 27 | <sub>Peru</sub> |
 | 211 | [Xavier Alfaro](https://github.com/xavimondev) <sub>&#64;xavimondev</sub> | **64** | 65 | <sub>Peru</sub> |
 | 212 | [Raul Rodriguez](https://github.com/raul782) <sub>&#64;raul782</sub> | **63** | 58 | <sub>Lima,Peru</sub> |
@@ -1679,7 +1679,7 @@
 | Tacna | 5 | ▏ | #175 <a href="https://github.com/sheylaPozo">&#64;sheylaPozo</a> |
 | Chiclayo | 4 | ▏ | #18 <a href="https://github.com/UskoKruM">&#64;UskoKruM</a> |
 | Cusco - Peru | 4 | ▏ | #168 <a href="https://github.com/Jose-pe">&#64;Jose-pe</a> |
-| Cusco | 3 | ▏ | #29 <a href="https://github.com/alainm23">&#64;alainm23</a> |
+| Cusco | 3 | ▏ | #30 <a href="https://github.com/alainm23">&#64;alainm23</a> |
 | Lima-Perú | 3 | ▏ | #53 <a href="https://github.com/eyllanesc">&#64;eyllanesc</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

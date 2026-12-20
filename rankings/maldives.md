@@ -234,24 +234,24 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/siyamex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siyamex/Free-domain"><b>siyamex/Free-domain</b></a><br><sub>d3v.pro Free Domain For Everyone</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/muizzu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muizzu/OpenVPN-Android"><b>muizzu/OpenVPN-Android</b></a><br><sub>OpenVPN library for android</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">8</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/naxeem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naxeem/raalhu-blog"><b>naxeem/raalhu-blog</b></a><br><sub>A tailwind css blog template</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">6</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/siyamex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siyamex/Free-domain"><b>siyamex/Free-domain</b></a><br><sub>d3v.pro Free Domain For Everyone</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">6</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -736,7 +736,7 @@
 | PHP | 21 | █████▋ | 1.0k | #4 <a href="https://github.com/Z3d0X/filament-logger">Z3d0X/filament-logger</a> |
 | TypeScript | 11 | ██▉ | 14k | #1 <a href="https://github.com/seerr-team/seerr">seerr-team/seerr</a> |
 | JavaScript | 7 | █▉ | 329 | #6 <a href="https://github.com/raftalks/ravel">raftalks/ravel</a> |
-| No language detected | 7 | █▉ | 125 | #24 <a href="https://github.com/MaldivianDevelopers/awesome-maldives">MaldivianDevelopers/awesome-maldives</a> |
+| No language detected | 7 | █▉ | 126 | #24 <a href="https://github.com/MaldivianDevelopers/awesome-maldives">MaldivianDevelopers/awesome-maldives</a> |
 | C++ | 4 | █▏ | 1.1k | #2 <a href="https://github.com/Raais/ImStudio">Raais/ImStudio</a> |
 | Shell | 4 | █▏ | 172 | #9 <a href="https://github.com/ameer1234567890/OnlineNandroid">ameer1234567890/OnlineNandroid</a> |
 | HTML | 3 | ▊ | 57 | #28 <a href="https://github.com/hadithmv/hadithmv.github.io">hadithmv/hadithmv.github.io</a> |
@@ -744,7 +744,7 @@
 | Dart | 2 | ▌ | 30 | #35 <a href="https://github.com/dunkerbunker/Ecom-flutter">dunkerbunker/Ecom-flutter</a> |
 | C | 2 | ▌ | 24 | #57 <a href="https://github.com/roris/mqueue">roris/mqueue</a> |
 | AutoHotkey | 1 | ▎ | 45 | #15 <a href="https://github.com/menixator/hotstring">menixator/hotstring</a> |
-| Java | 1 | ▎ | 23 | #31 <a href="https://github.com/muizzu/OpenVPN-Android">muizzu/OpenVPN-Android</a> |
+| Java | 1 | ▎ | 23 | #32 <a href="https://github.com/muizzu/OpenVPN-Android">muizzu/OpenVPN-Android</a> |
 | Jupyter Notebook | 1 | ▎ | 19 | #40 <a href="https://github.com/DhivehiAI/TTS-Demos">DhivehiAI/TTS-Demos</a> |
 | C# | 1 | ▎ | 17 | #45 <a href="https://github.com/ameer1234567890/mb_MediaControl">ameer1234567890/mb&#95;MediaControl</a> |
 | Go | 1 | ▎ | 9 | #77 <a href="https://github.com/72sevenzy2/Grouter">72sevenzy2/Grouter</a> |

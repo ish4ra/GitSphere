@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/ipeos-and-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ipeos-and-co/docker-spip"><b>ipeos-and-co/docker-spip</b></a><br><sub>Dockerfile permettant de mettre en production un SPIP</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td>Shell</td>
 </tr>
 <tr>

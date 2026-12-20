@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/abirul3881"><img src="https://avatars.githubusercontent.com/u/105318354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abirul3881"><b>Andrei Birul</b></a><br><sub>&#64;abirul3881</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>395</b></td>
 <td align="right">22</td>
 <td><sub>Mozyr,Belarus</sub></td>
 </tr>

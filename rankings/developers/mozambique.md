@@ -591,31 +591,31 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/Edsonjorgef1"><img src="https://avatars.githubusercontent.com/u/22245869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edsonjorgef1"><b>Edson Jorge Francisco</b></a><br><sub>&#64;Edsonjorgef1</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">201</td>
-<td><sub>Mozambique, Sofala, Beira</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/AlgyJr"><img src="https://avatars.githubusercontent.com/u/52712652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlgyJr"><b>Algy Ali Jr.</b></a><br><sub>&#64;AlgyJr</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">58</td>
 <td><sub>Maputo, MZ</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/EltonBata"><img src="https://avatars.githubusercontent.com/u/89780712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EltonBata"><b>Elton Bata</b></a><br><sub>&#64;EltonBata</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">24</td>
 <td><sub>Maputo/Matola</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/ToniMaunde"><img src="https://avatars.githubusercontent.com/u/31246918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ToniMaunde"><b>Milton David</b></a><br><sub>&#64;ToniMaunde</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">13</td>
 <td><sub>Maputo, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/Edsonjorgef1"><img src="https://avatars.githubusercontent.com/u/22245869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edsonjorgef1"><b>Edson Jorge Francisco</b></a><br><sub>&#64;Edsonjorgef1</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">201</td>
+<td><sub>Mozambique, Sofala, Beira</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>

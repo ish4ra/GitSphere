@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/gezibash"><img src="https://avatars.githubusercontent.com/u/14827660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gezibash"><b>Gezim Basha</b></a><br><sub>&#64;gezibash · 24 followers</sub></td>
+<td><a href="https://github.com/gezibash"><img src="https://avatars.githubusercontent.com/u/14827660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gezibash"><b>Gezim Basha</b></a><br><sub>&#64;gezibash · 25 followers</sub></td>
 <td align="right"><b>1,232</b></td>
 <td align="right">650</td>
 <td align="right">418</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/UvejsGj"><img src="https://avatars.githubusercontent.com/u/61552503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UvejsGj"><b>Uvejs Gjelaj</b></a><br><sub>&#64;UvejsGj · 5 followers</sub></td>
+<td><a href="https://github.com/UvejsGj"><img src="https://avatars.githubusercontent.com/u/61552503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UvejsGj"><b>Uvejs Gjelaj</b></a><br><sub>&#64;UvejsGj · 6 followers</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">167</td>
 <td align="right">10</td>

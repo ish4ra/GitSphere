@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/niklasfrick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasfrick/spark-dashboard"><b>niklasfrick/spark-dashboard</b></a><br><sub>Real-time hardware and LLM inference monitoring — GPU, CPU, memory, and vLLM metrics streamed to a dashboard.</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">39</td>
 <td>TypeScript</td>
 </tr>
@@ -737,7 +737,7 @@
 | Erlang | 8 | ██▉ | 1.4k | #2 <a href="https://github.com/aeternity/aeternity">aeternity/aeternity</a> |
 | Go | 7 | ██▌ | 170 | #27 <a href="https://github.com/ParetoSecurity/agent">ParetoSecurity/agent</a> |
 | Vue | 7 | ██▌ | 159 | #29 <a href="https://github.com/aeternity/aepp-base">aeternity/aepp-base</a> |
-| TypeScript | 5 | █▉ | 517 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
+| TypeScript | 5 | █▉ | 520 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
 | Shell | 5 | █▉ | 369 | #6 <a href="https://github.com/TOLDOTECHNIK/buildroot-webkit">TOLDOTECHNIK/buildroot-webkit</a> |
 | C++ | 5 | █▉ | 271 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
 | No language detected | 4 | █▌ | 122 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |

@@ -96,7 +96,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 669 | <sub>ntu-aris/MMAUD · ★ 302</sub> |
 | 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 625 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
-| 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 510 | <sub>alidi-hassani/IMEI-Tracker · ★ 15</sub> |
+| 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 511 | <sub>alidi-hassani/IMEI-Tracker · ★ 16</sub> |
 | 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 501 | <sub>mkantem/tikzedt · ★ 26</sub> |
 | 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 420 | <sub>jattanjie21/plan-and-build · ★ 18</sub> |
 | 49 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 92 | 343 | <sub>silkjs/tedis · ★ 147</sub> |
@@ -260,10 +260,10 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 24 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 951 | <sub>blazux/qwen3.8-Flash-DGX · ★ 564</sub> |
 | 25 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 944 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
 | 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 100 | 816 | <sub>saveourtool/diktat · ★ 571</sub> |
-| 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 810 | <sub>XileHUD/poe&#95;overlay · ★ 153</sub> |
+| 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 809 | <sub>XileHUD/poe&#95;overlay · ★ 153</sub> |
 | 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 796 | <sub>astros3x/Astri · ★ 131</sub> |
 | 29 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 100 | 457 | <sub>IanLKaplan/matchingEngine · ★ 119</sub> |
-| 30 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 100 | 392 | <sub>peakshift/bitcoin-ux · ★ 41</sub> |
+| 30 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 100 | 393 | <sub>peakshift/bitcoin-ux · ★ 41</sub> |
 | 31 | 🇦🇼 [Aruba](./aruba.md) | 🟢 100 | 390 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 122</sub> |
 | 32 | 🇲🇸 [Montserrat](./montserrat.md) | 🟢 100 | 214 | <sub>m3f157O/combine&#95;harvester · ★ 109</sub> |
 | 33 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟢 100 | 190 | <sub>findonflow/find · ★ 33</sub> |

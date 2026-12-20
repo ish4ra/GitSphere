@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>395</b></td>
 <td align="right">40</td>
 <td><sub>Ulaanbaatar</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/kyuna0312"><img src="https://avatars.githubusercontent.com/u/31735410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyuna0312"><b>kyuna0312</b></a><br><sub>&#64;kyuna0312</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">55</td>
 <td><sub>Mongolia</sub></td>
 </tr>
@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/anhbaysgalan1"><img src="https://avatars.githubusercontent.com/u/31855776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anhbaysgalan1"><b>Ankhbayasgalan Davaadorj</b></a><br><sub>&#64;anhbaysgalan1</sub></td>
+<td><a href="https://github.com/orshih6"><img src="https://avatars.githubusercontent.com/u/34618353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orshih6"><b>Бат-Орших</b></a><br><sub>&#64;orshih6</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">436</td>
-<td><sub>Mongolia, Ulaanbaatar</sub></td>
+<td align="right">116</td>
+<td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/orshih6"><img src="https://avatars.githubusercontent.com/u/34618353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orshih6"><b>Бат-Орших</b></a><br><sub>&#64;orshih6</sub></td>
+<td><a href="https://github.com/anhbaysgalan1"><img src="https://avatars.githubusercontent.com/u/31855776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anhbaysgalan1"><b>Ankhbayasgalan Davaadorj</b></a><br><sub>&#64;anhbaysgalan1</sub></td>
 <td align="right"><b>38</b></td>
-<td align="right">116</td>
-<td><sub>Ulaanbaatar, Mongolia</sub></td>
+<td align="right">436</td>
+<td><sub>Mongolia, Ulaanbaatar</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -318,24 +318,24 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/dokind"><img src="https://avatars.githubusercontent.com/u/60846467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dokind"><b>dokind</b></a><br><sub>&#64;dokind</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">30</td>
-<td><sub>Mongolia</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/ulziibox"><img src="https://avatars.githubusercontent.com/u/37016940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulziibox"><b>Bat-Ulzii Batbayar</b></a><br><sub>&#64;ulziibox</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">21</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Anu-Ujin"><img src="https://avatars.githubusercontent.com/u/23444147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anu-Ujin"><b>Anu-Ujin Bat-Ulzii</b></a><br><sub>&#64;Anu-Ujin</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">15</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/dokind"><img src="https://avatars.githubusercontent.com/u/60846467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dokind"><b>dokind</b></a><br><sub>&#64;dokind</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">30</td>
+<td><sub>Mongolia</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1683,8 +1683,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,369 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 38 of 152 in round 1.
+- Organizations are excluded. 1,370 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 41 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

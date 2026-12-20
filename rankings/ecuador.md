@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/DoxWeb"><b>Darkmux/DoxWeb</b></a><br><sub>Herramienta de Doxing que utiliza varios sitios web.</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">24</td>
+<td align="right">23</td>
 <td>Shell</td>
 </tr>
 <tr>

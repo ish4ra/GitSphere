@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/thc1006"><img src="https://avatars.githubusercontent.com/u/84045975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thc1006"><b>秀吉</b></a><br><sub>&#64;thc1006 · 345 followers</sub></td>
+<td><a href="https://github.com/thc1006"><img src="https://avatars.githubusercontent.com/u/84045975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thc1006"><b>秀吉</b></a><br><sub>&#64;thc1006 · 347 followers</sub></td>
 <td align="right"><b>18,617</b></td>
 <td align="right">11,686</td>
 <td align="right">5,405</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/dannypsnl"><img src="https://avatars.githubusercontent.com/u/22004511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dannypsnl"><b>Lîm Tsú-thuàn</b></a><br><sub>&#64;dannypsnl · 356 followers</sub></td>
+<td><a href="https://github.com/dannypsnl"><img src="https://avatars.githubusercontent.com/u/22004511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dannypsnl"><b>Lîm Tsú-thuàn</b></a><br><sub>&#64;dannypsnl · 357 followers</sub></td>
 <td align="right"><b>4,063</b></td>
 <td align="right">3,650</td>
 <td align="right">37</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/Zenobia000"><img src="https://avatars.githubusercontent.com/u/40803296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zenobia000"><b>Sunnyweng</b></a><br><sub>&#64;Zenobia000 · 318 followers</sub></td>
+<td><a href="https://github.com/Zenobia000"><img src="https://avatars.githubusercontent.com/u/40803296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zenobia000"><b>Sunnyweng</b></a><br><sub>&#64;Zenobia000 · 327 followers</sub></td>
 <td align="right"><b>3,222</b></td>
 <td align="right">2,373</td>
 <td align="right">564</td>
@@ -1487,7 +1487,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 630 of 2,136 discovered developers (1,506 awaiting measurement).
+- **Measured:** 630 of 2,135 discovered developers (1,505 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 57 in round 1.

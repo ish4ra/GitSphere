@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yvartpro"><img src="https://avatars.githubusercontent.com/u/176985172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvartpro"><b>Nshemezimana Yves</b></a><br><sub>&#64;yvartpro · 6 followers</sub></td>
-<td align="right"><b>1,623</b></td>
-<td align="right">1,576</td>
+<td align="right"><b>1,625</b></td>
+<td align="right">1,578</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/JovinMtl"><img src="https://avatars.githubusercontent.com/u/57398530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovinMtl"><b>Nsanzumukiza Thierry</b></a><br><sub>&#64;JovinMtl · 367 followers</sub></td>
+<td><a href="https://github.com/JovinMtl"><img src="https://avatars.githubusercontent.com/u/57398530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovinMtl"><b>Nsanzumukiza Thierry</b></a><br><sub>&#64;JovinMtl · 372 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">107</td>
 <td align="right">0</td>

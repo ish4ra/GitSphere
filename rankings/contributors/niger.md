@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/Richouf95"><img src="https://avatars.githubusercontent.com/u/98892986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richouf95"><b>Abdoulaye Wouri Chouf</b></a><br><sub>&#64;Richouf95 · 20 followers</sub></td>
+<td><a href="https://github.com/Richouf95"><img src="https://avatars.githubusercontent.com/u/98892986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richouf95"><b>Abdoulaye Wouri Chouf</b></a><br><sub>&#64;Richouf95 · 21 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">20</td>
 <td align="right">4</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/sabiou"><img src="https://avatars.githubusercontent.com/u/25927652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabiou"><b>Farouk Sabiou</b></a><br><sub>&#64;sabiou · 175 followers</sub></td>
+<td><a href="https://github.com/sabiou"><img src="https://avatars.githubusercontent.com/u/25927652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabiou"><b>Farouk Sabiou</b></a><br><sub>&#64;sabiou · 174 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">11</td>
 <td align="right">0</td>

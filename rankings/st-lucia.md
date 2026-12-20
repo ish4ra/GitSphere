@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;392 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;393 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LC.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/UVLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UVLabs/wordpress-plugin-boilerplate"><b>UVLabs/wordpress-plugin-boilerplate</b></a><br><sub>A WordPress plugin boilerplate inspired by WordPress Plugin Boilerplate Generator structured with MVC, PSR-4 autoloadin…</sub></td>
-<td align="right"><b>13</b></td>
+<td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
@@ -736,7 +736,7 @@
 | No language detected | 16 | ██████▊ | 33 | #6 <a href="https://github.com/peakshift/awesome-ldk">peakshift/awesome-ldk</a> |
 | TypeScript | 11 | ████▋ | 103 | #1 <a href="https://github.com/peakshift/bitcoin-ux">peakshift/bitcoin-ux</a> |
 | JavaScript | 11 | ████▋ | 59 | #2 <a href="https://github.com/destinydriven/cakephp-highcharts">destinydriven/cakephp-highcharts</a> |
-| PHP | 9 | ███▊ | 43 | #5 <a href="https://github.com/UVLabs/wordpress-plugin-boilerplate">UVLabs/wordpress-plugin-boilerplate</a> |
+| PHP | 9 | ███▊ | 44 | #5 <a href="https://github.com/UVLabs/wordpress-plugin-boilerplate">UVLabs/wordpress-plugin-boilerplate</a> |
 | HTML | 7 | ███ | 12 | #20 <a href="https://github.com/peakshift/bed.money">peakshift/bed.money</a> |
 | Jupyter Notebook | 4 | █▋ | 25 | #4 <a href="https://github.com/SiyuLiu0329/python-3d-image-augmentation">SiyuLiu0329/python-3d-image-augmentation</a> |
 | C | 3 | █▎ | 18 | #12 <a href="https://github.com/bythos14/SceShaccCgExt">bythos14/SceShaccCgExt</a> |

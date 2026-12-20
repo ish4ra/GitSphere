@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/fatratra-png"><img src="https://avatars.githubusercontent.com/u/245224503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatratra-png"><b>RAFANOMEZANTSOA Ny Fatratra</b></a><br><sub>&#64;fatratra-png · 43 followers</sub></td>
+<td><a href="https://github.com/fatratra-png"><img src="https://avatars.githubusercontent.com/u/245224503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatratra-png"><b>RAFANOMEZANTSOA Ny Fatratra</b></a><br><sub>&#64;fatratra-png · 45 followers</sub></td>
 <td align="right"><b>4,288</b></td>
 <td align="right">3,637</td>
 <td align="right">340</td>

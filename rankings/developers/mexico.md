@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/gh0stzk"><img src="https://avatars.githubusercontent.com/u/67278339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gh0stzk"><b>gh0stzk</b></a><br><sub>&#64;gh0stzk</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">5</td>
 <td><sub>Mexico City</sub></td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/IoTeacher"><img src="https://avatars.githubusercontent.com/u/2523851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IoTeacher"><b>René Solis R.</b></a><br><sub>&#64;IoTeacher</sub></td>
-<td align="right"><b>361</b></td>
+<td align="right"><b>362</b></td>
 <td align="right">101</td>
 <td><sub>Tijuana,Baja California, MX</sub></td>
 </tr>
@@ -570,45 +570,45 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/ricalanis"><img src="https://avatars.githubusercontent.com/u/3820751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricalanis"><b>Ricardo Alanis</b></a><br><sub>&#64;ricalanis</sub></td>
-<td align="right"><b>358</b></td>
-<td align="right">161</td>
-<td><sub>Monterrey, México</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/c4arl0s"><img src="https://avatars.githubusercontent.com/u/24994818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c4arl0s"><b>Santiago</b></a><br><sub>&#64;c4arl0s</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">228</td>
 <td><sub>México City</sub></td>
 </tr>
 <tr>
+<td align="right">80</td>
+<td><a href="https://github.com/ricalanis"><img src="https://avatars.githubusercontent.com/u/3820751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricalanis"><b>Ricardo Alanis</b></a><br><sub>&#64;ricalanis</sub></td>
+<td align="right"><b>355</b></td>
+<td align="right">161</td>
+<td><sub>Monterrey, México</sub></td>
+</tr>
+<tr>
 <td align="right">81</td>
+<td><a href="https://github.com/mig21010"><img src="https://avatars.githubusercontent.com/u/23622784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mig21010"><b>Miguel Angel Escamilla</b></a><br><sub>&#64;mig21010</sub></td>
+<td align="right"><b>354</b></td>
+<td align="right">19</td>
+<td><sub>Mexico</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/ZLCube"><img src="https://avatars.githubusercontent.com/u/116672365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZLCube"><b>Cube</b></a><br><sub>&#64;ZLCube</sub></td>
 <td align="right"><b>353</b></td>
 <td align="right">48</td>
 <td><sub>México</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/zomars"><img src="https://avatars.githubusercontent.com/u/3504472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zomars"><b>Omar López</b></a><br><sub>&#64;zomars</sub></td>
 <td align="right"><b>351</b></td>
 <td align="right">179</td>
 <td><sub>Culiacán, Mexico</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/jdaroesti"><img src="https://avatars.githubusercontent.com/u/6578215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdaroesti"><b>David Aroesti</b></a><br><sub>&#64;jdaroesti</sub></td>
 <td align="right"><b>351</b></td>
 <td align="right">12</td>
 <td><sub>México</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/mig21010"><img src="https://avatars.githubusercontent.com/u/23622784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mig21010"><b>Miguel Angel Escamilla</b></a><br><sub>&#64;mig21010</sub></td>
-<td align="right"><b>349</b></td>
-<td align="right">19</td>
-<td><sub>Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/sierisimo"><img src="https://avatars.githubusercontent.com/u/1699877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sierisimo"><b>Sier</b></a><br><sub>&#64;sierisimo</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>334</b></td>
 <td align="right">87</td>
 <td><sub>Guadalajara, Mexico</sub></td>
 </tr>
@@ -1670,13 +1670,13 @@
 | México | 82 | ██▉ | #3 <a href="https://github.com/jonmircha">&#64;jonmircha</a> |
 | Guadalajara | 32 | █▏ | #11 <a href="https://github.com/sergiornelas">&#64;sergiornelas</a> |
 | CDMX | 28 | █ | #9 <a href="https://github.com/FernandaOchoa">&#64;FernandaOchoa</a> |
-| Monterrey | 23 | ▊ | #79 <a href="https://github.com/ricalanis">&#64;ricalanis</a> |
+| Monterrey | 23 | ▊ | #80 <a href="https://github.com/ricalanis">&#64;ricalanis</a> |
 | Puebla | 17 | ▋ | #214 <a href="https://github.com/lapanquecita">&#64;lapanquecita</a> |
 | Ciudad de México | 14 | ▌ | #1 <a href="https://github.com/LeonidasEsteban">&#64;LeonidasEsteban</a> |
 | Tijuana | 13 | ▌ | #76 <a href="https://github.com/IoTeacher">&#64;IoTeacher</a> |
 | Colima | 11 | ▍ | #112 <a href="https://github.com/mariochavez">&#64;mariochavez</a> |
 | Merida | 6 | ▎ | #47 <a href="https://github.com/hectormenendez">&#64;hectormenendez</a> |
-| México City | 6 | ▎ | #80 <a href="https://github.com/c4arl0s">&#64;c4arl0s</a> |
+| México City | 6 | ▎ | #79 <a href="https://github.com/c4arl0s">&#64;c4arl0s</a> |
 | Mérida | 6 | ▎ | #126 <a href="https://github.com/jerolan">&#64;jerolan</a> |
 | Querétaro | 6 | ▎ | #128 <a href="https://github.com/alexcamachogz">&#64;alexcamachogz</a> |
 | Chihuahua | 6 | ▎ | #155 <a href="https://github.com/jotredev">&#64;jotredev</a> |

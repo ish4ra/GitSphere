@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/v2board-admin"><b>sunyuchentrx/v2board-admin</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><img src="https://github.com/dddqmmx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dddqmmx/so-vits-svc-cover"><b>dddqmmx/so-vits-svc-cover</b></a><br><sub>这是一个使用so-vits-svc进行ai翻唱的mirai插件</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/v2board-admin"><b>sunyuchentrx/v2board-admin</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -768,7 +768,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
-- **Location discovery:** term 85 of 130 in round 1.
+- **Location discovery:** term 88 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

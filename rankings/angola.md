@@ -290,45 +290,45 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/manuelbento19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manuelbento19/piettro"><b>manuelbento19/piettro</b></a><br><sub>An open-source desktop application for orchestrating multiple AI agents working collaboratively on software projects.</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/DVS2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DVS2000/Flutter-Music"><b>DVS2000/Flutter-Music</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">11</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/angolaosc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angolaosc/mentorship"><b>angolaosc/mentorship</b></a><br><sub>Angola Open-source Community Mentorship Program</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">10</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/angolaosc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angolaosc/angolaosc.org"><b>angolaosc/angolaosc.org</b></a><br><sub>The Angola Open-source Community website.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">23</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/uhmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uhmiller/fastapi-with-django-orm-template"><b>uhmiller/fastapi-with-django-orm-template</b></a><br><sub>A FastAPI with Django ORM Template. Use it as a basic structure to start your new projects</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/eliezerantonio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliezerantonio/flutter_carousel_intro"><b>eliezerantonio/flutter&#95;carousel&#95;intro</b></a></td>
 <td align="right"><b>29</b></td>
 <td align="right">14</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/manuelbento19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manuelbento19/piettro"><b>manuelbento19/piettro</b></a><br><sub>An open-source desktop application for orchestrating multiple AI agents working collaboratively on software projects.</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -733,13 +733,13 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Dart | 29 | ████████ | 3.1k | #2 <a href="https://github.com/braulio94/menu_flutter">braulio94/menu&#95;flutter</a> |
-| TypeScript | 11 | ███ | 316 | #19 <a href="https://github.com/AdilsonFuxe/auth-microservice">AdilsonFuxe/auth-microservice</a> |
+| TypeScript | 11 | ███ | 319 | #19 <a href="https://github.com/AdilsonFuxe/auth-microservice">AdilsonFuxe/auth-microservice</a> |
 | No language detected | 10 | ██▊ | 577 | #6 <a href="https://github.com/kurogai/100-mitre-attack-projects">kurogai/100-mitre-attack-projects</a> |
 | Python | 8 | ██▎ | 3.3k | #1 <a href="https://github.com/kurogai/100-redteam-projects">kurogai/100-redteam-projects</a> |
 | JavaScript | 8 | ██▎ | 222 | #20 <a href="https://github.com/interjs/inter">interjs/inter</a> |
 | Kotlin | 7 | █▉ | 215 | #18 <a href="https://github.com/manuelernesto/meu_kumbu">manuelernesto/meu&#95;kumbu</a> |
 | C++ | 4 | █▏ | 100 | #32 <a href="https://github.com/antonio-nicolau/chaleno">antonio-nicolau/chaleno</a> |
-| HTML | 4 | █▏ | 82 | #40 <a href="https://github.com/angolaosc/mentorship">angolaosc/mentorship</a> |
+| HTML | 4 | █▏ | 82 | #41 <a href="https://github.com/angolaosc/mentorship">angolaosc/mentorship</a> |
 | Shell | 4 | █▏ | 76 | #65 <a href="https://github.com/runtechx/oss-stack">runtechx/oss-stack</a> |
 | Go | 3 | ▉ | 97 | #25 <a href="https://github.com/ortizdavid/go-nopain">ortizdavid/go-nopain</a> |
 | PHP | 3 | ▉ | 65 | #54 <a href="https://github.com/amaralsalgado/angola-provincias-api">amaralsalgado/angola-provincias-api</a> |

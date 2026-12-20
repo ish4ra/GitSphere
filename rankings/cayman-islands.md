@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/berachain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berachain/offchain-sdk"><b>berachain/offchain-sdk</b></a><br><sub>A framework for building off-chain services for EVM chains</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">123</td>
 <td>Solidity</td>
 </tr>
@@ -736,7 +736,7 @@
 | JavaScript | 17 | ██████▊ | 2.6k | #1 <a href="https://github.com/gitcoinco/web">gitcoinco/web</a> |
 | No language detected | 16 | ██████▍ | 2.2k | #4 <a href="https://github.com/gitcoinco/gitcoinco">gitcoinco/gitcoinco</a> |
 | TypeScript | 16 | ██████▍ | 2.2k | #5 <a href="https://github.com/superfluid-org/protocol-monorepo">superfluid-org/protocol-monorepo</a> |
-| Solidity | 8 | ███▎ | 618 | #18 <a href="https://github.com/berachain/offchain-sdk">berachain/offchain-sdk</a> |
+| Solidity | 8 | ███▎ | 614 | #18 <a href="https://github.com/berachain/offchain-sdk">berachain/offchain-sdk</a> |
 | Python | 6 | ██▍ | 680 | #11 <a href="https://github.com/gitcoinco/kudosbadges">gitcoinco/kudosbadges</a> |
 | Rust | 4 | █▋ | 1.3k | #2 <a href="https://github.com/paean-ai/deeptide">paean-ai/deeptide</a> |
 | C++ | 2 | ▊ | 498 | #8 <a href="https://github.com/OceanTroop/orca-one">OceanTroop/orca-one</a> |

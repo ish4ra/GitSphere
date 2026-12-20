@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/Alexejhero"><img src="https://avatars.githubusercontent.com/u/32238504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexejhero"><b>alexvoid</b></a><br><sub>&#64;Alexejhero</sub></td>
-<td align="right"><b>405</b></td>
+<td align="right"><b>406</b></td>
 <td align="right">12</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/gabimoncha"><img src="https://avatars.githubusercontent.com/u/39256258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabimoncha"><b>gabimoncha</b></a><br><sub>&#64;gabimoncha</sub></td>
-<td align="right"><b>392</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">118</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -430,17 +430,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/alqsdeuss"><img src="https://avatars.githubusercontent.com/u/146647799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alqsdeuss"><b>sabrinna</b></a><br><sub>&#64;alqsdeuss</sub></td>
-<td align="right"><b>341</b></td>
-<td align="right">8</td>
-<td><sub>bucharest</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/kleampa"><img src="https://avatars.githubusercontent.com/u/1394512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kleampa"><b>Dragoi Ciprian</b></a><br><sub>&#64;kleampa</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">2</td>
 <td><sub>Bucharest</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/alqsdeuss"><img src="https://avatars.githubusercontent.com/u/146647799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alqsdeuss"><b>sabrinna</b></a><br><sub>&#64;alqsdeuss</sub></td>
+<td align="right"><b>333</b></td>
+<td align="right">8</td>
+<td><sub>bucharest</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>

@@ -552,7 +552,7 @@
 <td><img src="https://github.com/fazad-colab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fazad-colab/Omnimath.dev"><b>fazad-colab/Omnimath.dev</b></a><br><sub>Omnimath.dev est un éditeur EdTech basé aux Comores dédié à l&#39;apprentissage des sciences et des maths. Notre applicatio…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -733,11 +733,11 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 25 | ████████ | 3 | #8 <a href="https://github.com/faustfizz/faustfizz">faustfizz/faustfizz</a> |
-| JavaScript | 16 | █████▏ | 2 | #11 <a href="https://github.com/linkhousni/cursor">linkhousni/cursor</a> |
 | PHP | 15 | ████▊ | 10 | #2 <a href="https://github.com/faustfizz/footup">faustfizz/footup</a> |
+| JavaScript | 15 | ████▊ | 2 | #11 <a href="https://github.com/linkhousni/cursor">linkhousni/cursor</a> |
 | TypeScript | 11 | ███▌ | 2 | #6 <a href="https://github.com/azad-YM/siam">azad-YM/siam</a> |
 | Python | 10 | ███▎ | 10 | #1 <a href="https://github.com/fazad-colab/MonQuizKivy">fazad-colab/MonQuizKivy</a> |
-| HTML | 9 | ██▉ | 2 | #10 <a href="https://github.com/fefe269/git_test">fefe269/git&#95;test</a> |
+| HTML | 10 | ███▎ | 2 | #10 <a href="https://github.com/fefe269/git_test">fefe269/git&#95;test</a> |
 | CSS | 4 | █▎ | 1 | #12 <a href="https://github.com/linkhousni/This">linkhousni/This</a> |
 | Java | 3 | █ | 3 | #3 <a href="https://github.com/SanyaKRY/git-demo">SanyaKRY/git-demo</a> |
 | C++ | 1 | ▍ | 1 | #20 <a href="https://github.com/yvssineyh269/Flutter_bottom_navigation">yvssineyh269/Flutter&#95;bottom&#95;navigation</a> |

@@ -682,24 +682,24 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/doddiskula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doddiskula/gauge-ui"><b>doddiskula/gauge-ui</b></a><br><sub>Composable SVG gauges for React, distributed as a shadcn registry.</sub></td>
+<td align="right"><b>202</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/backend-next"><b>penguin-statistics/backend-next</b></a><br><sub>The refactored Penguin Statistics v3 Backend. Built with Go, fiber, bun and go.uber.org/fx. Uses NATS as MQ and Redis a…</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">20</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/linenoise.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linenoise/asemica"><b>linenoise/asemica</b></a><br><sub>An asemic Markov-chained cipher</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">15</td>
 <td>Perl</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/doddiskula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doddiskula/gauge-ui"><b>doddiskula/gauge-ui</b></a><br><sub>Composable SVG gauges for React, distributed as a shadcn registry.</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">10</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -757,7 +757,7 @@
 | Solidity | 1 | ▌ | 243 | #77 <a href="https://github.com/imbue-bit/no_JIT">imbue-bit/no&#95;JIT</a> |
 | Jupyter Notebook | 1 | ▌ | 223 | #83 <a href="https://github.com/DahnJ/H3-Pandas">DahnJ/H3-Pandas</a> |
 | OCaml | 1 | ▌ | 215 | #89 <a href="https://github.com/technomancy/grenchman">technomancy/grenchman</a> |
-| Perl | 1 | ▌ | 201 | #96 <a href="https://github.com/linenoise/asemica">linenoise/asemica</a> |
+| Perl | 1 | ▌ | 201 | #97 <a href="https://github.com/linenoise/asemica">linenoise/asemica</a> |
 
 </details>
 

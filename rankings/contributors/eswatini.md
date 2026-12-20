@@ -243,8 +243,8 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Fanelemenzi"><img src="https://avatars.githubusercontent.com/u/113801100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fanelemenzi"><b>Fanelesiyibonge Mabuza</b></a><br><sub>&#64;Fanelemenzi · 5 followers</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">50</td>
+<td align="right"><b>55</b></td>
+<td align="right">48</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

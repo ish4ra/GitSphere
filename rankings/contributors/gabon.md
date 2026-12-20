@@ -179,21 +179,21 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/mendoc"><img src="https://avatars.githubusercontent.com/u/19912551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mendoc"><b>Dimitri ONGOUA</b></a><br><sub>&#64;mendoc · 65 followers</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">87</td>
-<td align="right">69</td>
-<td align="right">3</td>
-<td align="right">37</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/ZorfDEV"><img src="https://avatars.githubusercontent.com/u/60615882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZorfDEV"><b>ZOGO NDONG Régis Freddy</b></a><br><sub>&#64;ZorfDEV · 5 followers</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">196</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/mendoc"><img src="https://avatars.githubusercontent.com/u/19912551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mendoc"><b>Dimitri ONGOUA</b></a><br><sub>&#64;mendoc · 65 followers</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">87</td>
+<td align="right">69</td>
+<td align="right">3</td>
+<td align="right">37</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -1020,7 +1020,7 @@
 | 🥈 | [Sevan Kedesh IKISSA PENDY](https://github.com/Kedesh11) <sub>&#64;Kedesh11</sub> | **109** | #7 |
 | 🥉 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **107** | #5 |
 | 4 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **100** | #4 |
-| 5 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **69** | #18 |
+| 5 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **69** | #19 |
 | 6 | [M.G.N CodeWave](https://github.com/mgncodewave) <sub>&#64;mgncodewave</sub> | **56** | #20 |
 | 7 | [waly le dev](https://github.com/waly2020) <sub>&#64;waly2020</sub> | **45** | #22 |
 | 8 | [Glenn Ntoutoume](https://github.com/glennNTM) <sub>&#64;glennNTM</sub> | **41** | #9 |
@@ -1038,7 +1038,7 @@
 | 🥈 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **17** | #4 |
 | 🥉 | [Yannick ABOH](https://github.com/yannickaboh) <sub>&#64;yannickaboh</sub> | **5** | #113 |
 | 4 | [Dylan ONDO](https://github.com/Dylan245-droid) <sub>&#64;Dylan245-droid</sub> | **3** | #16 |
-| 5 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **3** | #18 |
+| 5 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **3** | #19 |
 | 6 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **2** | #5 |
 | 7 | [Orlane Chancia MOUPIGA NZIGOU](https://github.com/moupigachancia-ux) <sub>&#64;moupigachancia-ux</sub> | **1** | #74 |
 
@@ -1050,7 +1050,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mr. ROBOT](https://github.com/Ggboykxz) <sub>&#64;Ggboykxz</sub> | **54** | #1 |
-| 🥈 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **37** | #18 |
+| 🥈 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **37** | #19 |
 | 🥉 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **26** | #4 |
 | 4 | [WORA SOUAMY Louis Martin](https://github.com/lmlouis) <sub>&#64;lmlouis</sub> | **15** | #25 |
 | 5 | [Florent Mouele](https://github.com/moueleflorent423196-png) <sub>&#64;moueleflorent423196-png</sub> | **3** | #101 |

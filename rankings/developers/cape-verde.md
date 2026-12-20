@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/NunoLima10"><img src="https://avatars.githubusercontent.com/u/84800684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NunoLima10"><b>Nuno Lima</b></a><br><sub>&#64;NunoLima10</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>79</b></td>
 <td align="right">44</td>
 <td><sub>Mindelo, Cabo verde</sub></td>
 </tr>

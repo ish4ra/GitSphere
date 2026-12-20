@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/RunaCapital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunaCapital/awesome-oss-alternatives"><b>RunaCapital/awesome-oss-alternatives</b></a><br><sub>Awesome list of open-source startup alternatives to well-known SaaS products 🚀</sub></td>
-<td align="right"><b>19,962</b></td>
-<td align="right">1,139</td>
+<td align="right"><b>19,966</b></td>
+<td align="right">1,138</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/jesse"><b>jesse-ai/jesse</b></a><br><sub>An advanced trading bot written in Python</sub></td>
-<td align="right"><b>8,921</b></td>
-<td align="right">1,301</td>
+<td align="right"><b>8,926</b></td>
+<td align="right">1,303</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/mockoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mockoon/mockoon"><b>mockoon/mockoon</b></a><br><sub>Mockoon is the easiest and quickest way to run mock APIs locally. No remote deployment, no account required, open sourc…</sub></td>
-<td align="right"><b>8,515</b></td>
+<td align="right"><b>8,516</b></td>
 <td align="right">498</td>
 <td>TypeScript</td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/sourcentis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sourcentis/mercator"><b>sourcentis/mercator</b></a><br><sub>Mapping the information system / Cartographie du système d&#39;information</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">83</td>
 <td>PHP</td>
 </tr>
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 160 stars; 150 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- 85 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

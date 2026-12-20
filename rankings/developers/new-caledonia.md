@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/alexistoulotte"><img src="https://avatars.githubusercontent.com/u/25189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexistoulotte"><b>Alexis Toulotte</b></a><br><sub>&#64;alexistoulotte</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">11</td>
 <td><sub>Nouméa</sub></td>
 </tr>

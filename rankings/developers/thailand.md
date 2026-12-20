@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/Rayato159"><img src="https://avatars.githubusercontent.com/u/45897686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayato159"><b>Ruangyot Nanchiang</b></a><br><sub>&#64;Rayato159</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>345</b></td>
 <td align="right">119</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -417,23 +417,23 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/Kuuuuuuuu"><img src="https://avatars.githubusercontent.com/u/69802296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuuuuuuuu"><b>Nayuki</b></a><br><sub>&#64;Kuuuuuuuu</sub></td>
-<td align="right"><b>342</b></td>
+<td align="right"><b>341</b></td>
 <td align="right">21</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/c6feeef2c20750e87212949bb8362b73"><img src="https://avatars.githubusercontent.com/u/4218349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c6feeef2c20750e87212949bb8362b73"><b>Khaled</b></a><br><sub>&#64;c6feeef2c20750e87212949bb8362b73</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">205</td>
-<td><sub>Bangkok, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/B12Plan"><img src="https://avatars.githubusercontent.com/u/161447350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B12Plan"><b>Krungtep</b></a><br><sub>&#64;B12Plan</sub></td>
 <td align="right"><b>339</b></td>
 <td align="right">16</td>
 <td><sub>Bangkok</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/c6feeef2c20750e87212949bb8362b73"><img src="https://avatars.githubusercontent.com/u/4218349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c6feeef2c20750e87212949bb8362b73"><b>Khaled</b></a><br><sub>&#64;c6feeef2c20750e87212949bb8362b73</sub></td>
+<td align="right"><b>338</b></td>
+<td align="right">205</td>
+<td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -735,7 +735,7 @@
 | 101 | [Danny Bentley](https://github.com/dannysbentley) <sub>&#64;dannysbentley</sub> | **219** | 36 | <sub>Bangkok Thailand</sub> |
 | 102 | [Amornchai Kanokpullwad](https://github.com/zoonooz) <sub>&#64;zoonooz</sub> | **217** | 36 | <sub>Thailand</sub> |
 | 103 | [Prab](https://github.com/NotPrab) <sub>&#64;NotPrab</sub> | **217** | 7 | <sub>Thailand</sub> |
-| 104 | [Kevin Batdorf](https://github.com/KevinBatdorf) <sub>&#64;KevinBatdorf</sub> | **215** | 113 | <sub>Chiang Mai, Thailand</sub> |
+| 104 | [Kevin Batdorf](https://github.com/KevinBatdorf) <sub>&#64;KevinBatdorf</sub> | **214** | 113 | <sub>Chiang Mai, Thailand</sub> |
 | 105 | [Taweechai Yuenyang](https://github.com/abe27) <sub>&#64;abe27</sub> | **212** | 76 | <sub>Plaeng Yao,Chachoengsao,Thailand</sub> |
 | 106 | [Twin Panitsombat](https://github.com/ruufimon) <sub>&#64;ruufimon</sub> | **211** | 126 | <sub>Bangkok</sub> |
 | 107 | [roylee0704](https://github.com/roylee0704) <sub>&#64;roylee0704</sub> | **210** | 199 | <sub>Bangkok, Thailand</sub> |
@@ -837,8 +837,8 @@
 | 203 | [Leo Derek](https://github.com/TainYanTun) <sub>&#64;TainYanTun</sub> | **134** | 26 | <sub>Thailand / Muak Lek, Saraburi</sub> |
 | 204 | [ocodo](https://github.com/ocodo) <sub>&#64;ocodo</sub> | **133** | 291 | <sub>Thailand</sub> |
 | 205 | [Vaz](https://github.com/vazw) <sub>&#64;vazw</sub> | **133** | 87 | <sub>Northern, Thailand</sub> |
-| 206 | [Thanee Charattrakool](https://github.com/Planxnx) <sub>&#64;Planxnx</sub> | **132** | 34 | <sub>Bangkok, Thailand</sub> |
-| 207 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **132** | 4 | <sub>bangkok</sub> |
+| 206 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **133** | 4 | <sub>bangkok</sub> |
+| 207 | [Thanee Charattrakool](https://github.com/Planxnx) <sub>&#64;Planxnx</sub> | **132** | 34 | <sub>Bangkok, Thailand</sub> |
 | 208 | [Runyasak Chaengnaimuang](https://github.com/runyasak) <sub>&#64;runyasak</sub> | **130** | 268 | <sub>Thailand</sub> |
 | 209 | [Sakol Assawasagool](https://github.com/koobitor) <sub>&#64;koobitor</sub> | **130** | 188 | <sub>Thailand</sub> |
 | 210 | [Pulak Kanti Bhowmick](https://github.com/pkbhowmick) <sub>&#64;pkbhowmick</sub> | **130** | 97 | <sub>Bangkok, Thailand</sub> |

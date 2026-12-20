@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Prem759-0"><img src="https://avatars.githubusercontent.com/u/186460101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prem759-0"><b>prem-web.dev</b></a><br><sub>&#64;Prem759-0 · 355 followers</sub></td>
+<td><a href="https://github.com/Prem759-0"><img src="https://avatars.githubusercontent.com/u/186460101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prem759-0"><b>prem-web.dev</b></a><br><sub>&#64;Prem759-0 · 363 followers</sub></td>
 <td align="right"><b>5,304</b></td>
 <td align="right">5,115</td>
 <td align="right">79</td>
@@ -1528,7 +1528,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 672 of 2,453 discovered developers (1,781 awaiting measurement).
+- **Measured:** 672 of 2,484 discovered developers (1,812 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 184 in round 2.

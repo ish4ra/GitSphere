@@ -5,7 +5,7 @@
 "country": {"code":"BY","name":"Belarus","slug":"belarus"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":2328,"measuredAccounts":726,"measurementBacklog":1602,"window":{"from":"2025-12-14T18:00:00Z","to":"2026-12-14T18:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":159,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":2328,"measuredAccounts":727,"measurementBacklog":1601,"window":{"from":"2025-12-14T18:00:00Z","to":"2026-12-14T18:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":159,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOBYxFpw","login":"kudima03","name":"Dmitry Kurochkin","url":"https://github.com/kudima03","avatarUrl":"https://avatars.githubusercontent.com/u/93078951?s=80&v=4","followers":16,"publicRepos":139,"location":"Minsk, Belarus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14","contributions":{"public":21879,"commits":12481,"pullRequests":3502,"reviews":4381,"issues":1424,"repositories":91,"windowFrom":"2025-12-14T18:00:00Z","windowTo":"2026-12-14T18:00:00Z","measuredOn":"2026-12-14"}},
   {"rank":2,"id":"MDQ6VXNlcjU5NTg3NTA5","login":"MikalaiKryvusha","name":"Mikalai Kryvusha","url":"https://github.com/MikalaiKryvusha","avatarUrl":"https://avatars.githubusercontent.com/u/59587509?s=80&v=4","followers":21,"publicRepos":40,"location":"Belarus, Minsk","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18","contributions":{"public":10191,"commits":9677,"pullRequests":71,"reviews":1,"issues":406,"repositories":33,"windowFrom":"2025-12-18T12:00:00Z","windowTo":"2026-12-18T12:00:00Z","measuredOn":"2026-12-18"}},
@@ -449,8 +449,8 @@
   {"rank":440,"id":"MDQ6VXNlcjQ3MTc3NDU0","login":"defminder","name":"Minkevich Denis","url":"https://github.com/defminder","avatarUrl":"https://avatars.githubusercontent.com/u/47177454?s=80&v=4","followers":0,"publicRepos":4,"location":"Belarus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-19T06:00:00Z","windowTo":"2026-12-19T06:00:00Z","measuredOn":"2026-12-19"}},
   {"rank":441,"id":"MDQ6VXNlcjEzMjM3NzU2","login":"nalikco","name":"Ihar Karpliuk","url":"https://github.com/nalikco","avatarUrl":"https://avatars.githubusercontent.com/u/13237756?s=80&v=4","followers":0,"publicRepos":3,"location":"Vitebsk, Belarus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-14T14:00:00Z","windowTo":"2026-12-14T14:00:00Z","measuredOn":"2026-12-14"}}
 ],
-"contentHash": "6d757083d2f17b6e",
-"updatedAt": "2026-12-20T06:59:49.594Z",
+"contentHash": "dae61f6f6fc65a60",
+"updatedAt": "2026-12-20T07:44:09.780Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-20T06:59:49.594Z"
+"generatedAt": "2026-12-20T07:44:09.780Z"
 }

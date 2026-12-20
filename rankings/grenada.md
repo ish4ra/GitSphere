@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 353</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 354</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/SalmeronDevZone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SalmeronDevZone/azure-lab"><b>SalmeronDevZone/azure-lab</b></a><br><sub>Simulador de Azure para aprender DevOps sin cuenta ni costes: portal, Cloud Shell, Azure DevOps y una academia de 13 ni…</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">44</td>
 <td>TypeScript</td>
 </tr>
@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/jmv74211.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmv74211/Redes_neuronales"><b>jmv74211/Redes&#95;neuronales</b></a><br><sub>Repositorio creado para construir una red neuronal usando el conjunto de datos MNIST. Realizado para la asignatura de i…</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -570,45 +570,45 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/Miguevrgo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Miguevrgo/Oxide"><b>Miguevrgo/Oxide</b></a><br><sub>Spain Top Chess Engine written in Rust</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">1</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/JacintoCC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JacintoCC/rNPBST"><b>JacintoCC/rNPBST</b></a><br><sub>R package for Non Parametric and Bayesian Statistical Tests</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/PythonGranada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PythonGranada/python-kung-fu"><b>PythonGranada/python-kung-fu</b></a><br><sub>Python challenges for a deadlier programming Kung Fu</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/alebupal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alebupal/tvspy"><b>alebupal/tvspy</b></a><br><sub>A modern, fast, and responsive web application designed to monitor TVHeadend servers in real time. Effortlessly supervi…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/gorgueugr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gorgueugr/page-count"><b>gorgueugr/page-count</b></a><br><sub>Node package for counting pages of files pdf, docx, odt, etc...</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/voghDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voghDev/PlayBattlegrounds"><b>voghDev/PlayBattlegrounds</b></a><br><sub>Sample project to do some requests to the PUBG Open API</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/Miguevrgo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Miguevrgo/Oxide"><b>Miguevrgo/Oxide</b></a><br><sub>Spain Top Chess Engine written in Rust</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">1</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -738,7 +738,7 @@
 | C++ | 7 | ██▋ | 126 | #29 <a href="https://github.com/dmolina/cec2013lsgo">dmolina/cec2013lsgo</a> |
 | JavaScript | 6 | ██▎ | 183 | #20 <a href="https://github.com/bukosabino/truffle-voting-dapp">bukosabino/truffle-voting-dapp</a> |
 | No language detected | 5 | █▉ | 494 | #6 <a href="https://github.com/voghDev/git-pushdemont">voghDev/git-pushdemont</a> |
-| TypeScript | 4 | █▌ | 200 | #12 <a href="https://github.com/SalmeronDevZone/azure-lab">SalmeronDevZone/azure-lab</a> |
+| TypeScript | 4 | █▌ | 202 | #12 <a href="https://github.com/SalmeronDevZone/azure-lab">SalmeronDevZone/azure-lab</a> |
 | Swift | 4 | █▌ | 145 | #15 <a href="https://github.com/toupper/Wyler">toupper/Wyler</a> |
 | PHP | 4 | █▌ | 90 | #23 <a href="https://github.com/Surt/Granada">Surt/Granada</a> |
 | C# | 3 | █▏ | 800 | #4 <a href="https://github.com/lupidan/apple-signin-unity">lupidan/apple-signin-unity</a> |
@@ -755,8 +755,8 @@
 | Lua | 1 | ▍ | 12 | #69 <a href="https://github.com/Miguevrgo/cppdoc">Miguevrgo/cppdoc</a> |
 | R | 1 | ▍ | 12 | #71 <a href="https://github.com/goboru/GhibliBrewer">goboru/GhibliBrewer</a> |
 | Processing | 1 | ▍ | 11 | #76 <a href="https://github.com/pedroruizf/miniguia_processing">pedroruizf/miniguia&#95;processing</a> |
+| Rust | 1 | ▍ | 11 | #79 <a href="https://github.com/Miguevrgo/Oxide">Miguevrgo/Oxide</a> |
 | TeX | 1 | ▍ | 11 | #73 <a href="https://github.com/jmv74211/LaTeX">jmv74211/LaTeX</a> |
-| Rust | 1 | ▍ | 10 | #84 <a href="https://github.com/Miguevrgo/Oxide">Miguevrgo/Oxide</a> |
 | Shell | 1 | ▍ | 10 | #85 <a href="https://github.com/DaniDeniz/IndoorActionDataset">DaniDeniz/IndoorActionDataset</a> |
 | Scala | 1 | ▍ | 9 | #87 <a href="https://github.com/saradelrio/Imb-sampling-ROS_and_RUS">saradelrio/Imb-sampling-ROS&#95;and&#95;RUS</a> |
 

@@ -312,29 +312,29 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/cusaldmsr"><img src="https://avatars.githubusercontent.com/u/93433729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cusaldmsr"><b>Kusal Damsara</b></a><br><sub>&#64;cusaldmsr</sub></td>
-<td align="right"><b>410</b></td>
+<td align="right"><b>416</b></td>
 <td align="right">59</td>
 <td><sub>Matara , Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/sirinath"><img src="https://avatars.githubusercontent.com/u/637415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirinath"><b>Suminda Sirinath Salpitikorala Dharmasena</b></a><br><sub>&#64;sirinath</sub></td>
-<td align="right"><b>400</b></td>
+<td align="right"><b>402</b></td>
 <td align="right">170</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/kasvith"><img src="https://avatars.githubusercontent.com/u/13379595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasvith"><b>Kasun Vithanage</b></a><br><sub>&#64;kasvith</sub></td>
-<td align="right"><b>396</b></td>
-<td align="right">268</td>
+<td><a href="https://github.com/udan-insith"><img src="https://avatars.githubusercontent.com/u/217428075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/udan-insith"><b>Udan Insith</b></a><br><sub>&#64;udan-insith</sub></td>
+<td align="right"><b>397</b></td>
+<td align="right">50</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/udan-insith"><img src="https://avatars.githubusercontent.com/u/217428075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/udan-insith"><b>Udan Insith</b></a><br><sub>&#64;udan-insith</sub></td>
-<td align="right"><b>392</b></td>
-<td align="right">50</td>
+<td><a href="https://github.com/kasvith"><img src="https://avatars.githubusercontent.com/u/13379595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasvith"><b>Kasun Vithanage</b></a><br><sub>&#64;kasvith</sub></td>
+<td align="right"><b>396</b></td>
+<td align="right">268</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
@@ -361,14 +361,14 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Mavros-Lykos"><img src="https://avatars.githubusercontent.com/u/87313168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mavros-Lykos"><b>Charaka Hashan</b></a><br><sub>&#64;Mavros-Lykos</sub></td>
-<td align="right"><b>350</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">56</td>
 <td><sub>Veyangoda, Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/RavinduRB"><img src="https://avatars.githubusercontent.com/u/167113225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RavinduRB"><b>Ravindu Bandara</b></a><br><sub>&#64;RavinduRB</sub></td>
-<td align="right"><b>337</b></td>
+<td align="right"><b>341</b></td>
 <td align="right">77</td>
 <td><sub>Colombo,Srilanka</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/MoviniGayaraa"><img src="https://avatars.githubusercontent.com/u/125722056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoviniGayaraa"><b>Movini Gayara</b></a><br><sub>&#64;MoviniGayaraa</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">27</td>
 <td><sub>Galle,Sri Lanka</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,169 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,181 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

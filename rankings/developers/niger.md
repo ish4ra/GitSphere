@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sabiou"><img src="https://avatars.githubusercontent.com/u/25927652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabiou"><b>Farouk Sabiou</b></a><br><sub>&#64;sabiou</sub></td>
-<td align="right"><b>175</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">63</td>
 <td><sub>Maradi</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Richouf95"><img src="https://avatars.githubusercontent.com/u/98892986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richouf95"><b>Abdoulaye Wouri Chouf</b></a><br><sub>&#64;Richouf95</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">77</td>
 <td><sub>Niamey</sub></td>
 </tr>

@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/chiroro-jr"><img src="https://avatars.githubusercontent.com/u/89645862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chiroro-jr"><b>Nyasha Chiroro</b></a><br><sub>&#64;chiroro-jr · 14 followers</sub></td>
+<td><a href="https://github.com/chiroro-jr"><img src="https://avatars.githubusercontent.com/u/89645862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chiroro-jr"><b>Nyasha Chiroro</b></a><br><sub>&#64;chiroro-jr · 13 followers</sub></td>
 <td align="right"><b>622</b></td>
 <td align="right">563</td>
 <td align="right">34</td>
@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/jaggerjack61"><img src="https://avatars.githubusercontent.com/u/27367989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaggerjack61"><b>Samuel Jarai</b></a><br><sub>&#64;jaggerjack61 · 6 followers</sub></td>
+<td><a href="https://github.com/jaggerjack61"><img src="https://avatars.githubusercontent.com/u/27367989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaggerjack61"><b>Samuel Jarai</b></a><br><sub>&#64;jaggerjack61 · 7 followers</sub></td>
 <td align="right"><b>329</b></td>
 <td align="right">306</td>
 <td align="right">1</td>

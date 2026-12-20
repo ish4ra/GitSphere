@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">27</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/semicolon-js"><b>dchest/semicolon-js</b></a><br><sub>Semicolon.js — the most useful JavaScript library for cargo cult programmers</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">12</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">26</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -747,7 +747,7 @@
 | Haskell | 2 | ▊ | 86 | #83 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |
 | Clojure | 1 | ▍ | 322 | #14 <a href="https://github.com/kostafey/ejc-sql">kostafey/ejc-sql</a> |
 | HTML | 1 | ▍ | 229 | #19 <a href="https://github.com/vladignatyev/crx-extractor">vladignatyev/crx-extractor</a> |
-| Swift | 1 | ▍ | 149 | #27 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
+| Swift | 1 | ▍ | 154 | #26 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
 | No language detected | 1 | ▍ | 133 | #33 <a href="https://github.com/ArthurGareginyan/privacy-policy-template">ArthurGareginyan/privacy-policy-template</a> |
 | MQL5 | 1 | ▍ | 100 | #44 <a href="https://github.com/mikha-dev/mt5-rest">mikha-dev/mt5-rest</a> |
 | Lua | 1 | ▍ | 72 | #53 <a href="https://github.com/ivansergeev/gfxp">ivansergeev/gfxp</a> |

@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <b>🧊 Antarctica</b></sub>
 
-| <a href="./antarctica.md#-top-repositories-in-antarctica">⭐<br><sub>Repositories</sub><br><sub>406 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-developers-in-antarctica">👥<br><sub>Developers</sub><br><sub>1,063 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-contributors-in-antarctica">🔥<br><sub>Contributors</sub><br><sub>440 ranked · 5 countries</sub></a> |
+| <a href="./antarctica.md#-top-repositories-in-antarctica">⭐<br><sub>Repositories</sub><br><sub>406 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-developers-in-antarctica">👥<br><sub>Developers</sub><br><sub>1,063 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-contributors-in-antarctica">🔥<br><sub>Contributors</sub><br><sub>441 ranked · 5 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -42,7 +42,7 @@
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/797193?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nvk"><b>nvk</b></a> <sub>&#64;nvk</sub> | <b>533</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/35402248?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh"><b>r-lyeh</b></a> <sub>&#64;r-lyeh</sub> | <b>461</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/13424781?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/josephpoon"><b>Joseph Poon</b></a> <sub>&#64;josephpoon</sub> | <b>342</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/118616388?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69"><b>Walter</b></a> <sub>&#64;walterwhite-69</sub> | <b>255</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/118616388?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69"><b>Walter</b></a> <sub>&#64;walterwhite-69</sub> | <b>256</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/109507?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kura"><b>Kura</b></a> <sub>&#64;kura</sub> | <b>200</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/15388928?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/DenzelPenzel"><b>DenzelPenzel</b></a> <sub>&#64;DenzelPenzel</sub> | <b>174</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/4181752?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ifarbod"><b>iFarbod</b></a> <sub>&#64;ifarbod</sub> | <b>133</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
@@ -70,7 +70,7 @@ Every country of Antarctica side by side. Select a count to open that ranking; t
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇦🇶 <a href="../antarctica.md">Antarctica</a> | 🟢 <a href="../antarctica.md">100</a> | 93k | 🟢 <a href="../developers/antarctica.md">1,000</a> | 🟡 <a href="../contributors/antarctica.md">420</a> |
+| 🇦🇶 <a href="../antarctica.md">Antarctica</a> | 🟢 <a href="../antarctica.md">100</a> | 93k | 🟢 <a href="../developers/antarctica.md">1,000</a> | 🟡 <a href="../contributors/antarctica.md">421</a> |
 | 🇬🇸 <a href="../south-georgia-south-sandwich-islands.md">South Georgia &amp; South Sandwich Islands</a> | 🟢 <a href="../south-georgia-south-sandwich-islands.md">97</a> | 1.1k | 🟢 <a href="../developers/south-georgia-south-sandwich-islands.md">15</a> | 🟢 <a href="../contributors/south-georgia-south-sandwich-islands.md">3</a> |
 | 🇭🇲 <a href="../heard-mcdonald-islands.md">Heard &amp; McDonald Islands</a> | 🟢 <a href="../heard-mcdonald-islands.md">88</a> | 293 | 🟢 <a href="../developers/heard-mcdonald-islands.md">13</a> | 🟢 <a href="../contributors/heard-mcdonald-islands.md">8</a> |
 | 🇧🇻 <a href="../bouvet-island.md">Bouvet Island</a> | 🟢 <a href="../bouvet-island.md">73</a> | 159 | 🟢 <a href="../developers/bouvet-island.md">18</a> | 🟢 <a href="../contributors/bouvet-island.md">5</a> |

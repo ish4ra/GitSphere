@@ -251,15 +251,6 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/shaquillehinds"><img src="https://avatars.githubusercontent.com/u/52834683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaquillehinds"><b>Shaquille Hinds</b></a><br><sub>&#64;shaquillehinds · 5 followers</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">91</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/Thomas-Heniart"><img src="https://avatars.githubusercontent.com/u/10446295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thomas-Heniart"><b>Thomas Heniart</b></a><br><sub>&#64;Thomas-Heniart · 4 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">30</td>
@@ -268,13 +259,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/lmieulet"><img src="https://avatars.githubusercontent.com/u/2767218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmieulet"><b>Léo Mieulet</b></a><br><sub>&#64;lmieulet · 39 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">68</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/shaquillehinds"><img src="https://avatars.githubusercontent.com/u/52834683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaquillehinds"><b>Shaquille Hinds</b></a><br><sub>&#64;shaquillehinds · 5 followers</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">67</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -989,7 +989,7 @@
 | 5 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **41** | #8 |
 | 6 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **36** | #19 |
 | 7 | [NexusPlatform](https://github.com/BobbyCave246) <sub>&#64;BobbyCave246</sub> | **36** | #25 |
-| 8 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **27** | #27 |
+| 8 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **27** | #26 |
 | 9 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **26** | #11 |
 | 10 | [Ian Hambleton](https://github.com/ianhambleton) <sub>&#64;ianhambleton</sub> | **24** | #2 |
 
@@ -1002,7 +1002,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **163** | #3 |
 | 🥈 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **53** | #8 |
-| 🥉 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **4** | #27 |
+| 🥉 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **4** | #26 |
 | 4 | [Luke](https://github.com/intricate) <sub>&#64;intricate</sub> | **4** | #33 |
 | 5 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **3** | #7 |
 | 6 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **1** | #11 |

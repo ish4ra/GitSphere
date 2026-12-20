@@ -235,29 +235,29 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/haitomnsg"><img src="https://avatars.githubusercontent.com/u/67961014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haitomnsg"><b>Ashish Gupta</b></a><br><sub>&#64;haitomnsg</sub></td>
-<td align="right"><b>400</b></td>
+<td align="right"><b>404</b></td>
 <td align="right">108</td>
 <td><sub>Birgunj, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/twlite"><img src="https://avatars.githubusercontent.com/u/46562212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twlite"><b>Twilight</b></a><br><sub>&#64;twlite</sub></td>
-<td align="right"><b>370</b></td>
-<td align="right">491</td>
-<td><sub>Bhaktapur, Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/rubiin"><img src="https://avatars.githubusercontent.com/u/8222059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubiin"><b>Rubin Bhandari</b></a><br><sub>&#64;rubiin</sub></td>
 <td align="right"><b>369</b></td>
 <td align="right">80</td>
 <td><sub>Kathmandu,Nepal</sub></td>
 </tr>
 <tr>
+<td align="right">33</td>
+<td><a href="https://github.com/twlite"><img src="https://avatars.githubusercontent.com/u/46562212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twlite"><b>Twilight</b></a><br><sub>&#64;twlite</sub></td>
+<td align="right"><b>368</b></td>
+<td align="right">491</td>
+<td><sub>Bhaktapur, Nepal</sub></td>
+</tr>
+<tr>
 <td align="right">34</td>
 <td><a href="https://github.com/SuprimOjha"><img src="https://avatars.githubusercontent.com/u/219619277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuprimOjha"><b>Suprim Ojha</b></a><br><sub>&#64;SuprimOjha</sub></td>
 <td align="right"><b>347</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
@@ -276,17 +276,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/abinash019"><img src="https://avatars.githubusercontent.com/u/158123130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abinash019"><b>abinash019</b></a><br><sub>&#64;abinash019</sub></td>
+<td align="right"><b>335</b></td>
+<td align="right">27</td>
+<td><sub>Kathmandhu, Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/springmusk026"><img src="https://avatars.githubusercontent.com/u/85071855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/springmusk026"><b>Basanta</b></a><br><sub>&#64;springmusk026</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">74</td>
 <td><sub>Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/abinash019"><img src="https://avatars.githubusercontent.com/u/158123130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abinash019"><b>abinash019</b></a><br><sub>&#64;abinash019</sub></td>
-<td align="right"><b>330</b></td>
-<td align="right">27</td>
-<td><sub>Kathmandhu, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1670,7 +1670,7 @@
 | Pokhara | 43 | ▉ | #10 <a href="https://github.com/pushitchaudhary">&#64;pushitchaudhary</a> |
 | Lalitpur | 27 | ▌ | #112 <a href="https://github.com/Aashish079">&#64;Aashish079</a> |
 | Kathmandu Nepal | 22 | ▌ | #47 <a href="https://github.com/erluxman">&#64;erluxman</a> |
-| Bhaktapur | 16 | ▍ | #32 <a href="https://github.com/twlite">&#64;twlite</a> |
+| Bhaktapur | 16 | ▍ | #33 <a href="https://github.com/twlite">&#64;twlite</a> |
 | Butwal | 13 | ▎ | #198 <a href="https://github.com/JeetSaru">&#64;JeetSaru</a> |
 | Itahari | 9 | ▏ | #19 <a href="https://github.com/maheshbasnet089">&#64;maheshbasnet089</a> |
 | Jhapa | 9 | ▏ | #133 <a href="https://github.com/bibekoli">&#64;bibekoli</a> |

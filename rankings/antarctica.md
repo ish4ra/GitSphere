@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 420</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 421</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -514,23 +514,23 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/token-list"><b>pancakeswap/token-list</b></a></td>
-<td align="right"><b>149</b></td>
-<td align="right">364</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/macrocosmcorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macrocosmcorp/tenet"><b>macrocosmcorp/tenet</b></a><br><sub>An Alexandria community initiative to embed all of human belief. See more: https://alex.macrocosm.so/religion</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">3</td>
+<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Anivexa-API"><b>walterwhite-69/Anivexa-API</b></a><br><sub>Anime streaming aggregator API — episodes &amp; stream links from multiple providers via a single AniList ID.</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">205</td>
 <td>JavaScript</td>
 </tr>
 <tr>
+<td align="right">72</td>
+<td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/token-list"><b>pancakeswap/token-list</b></a></td>
+<td align="right"><b>149</b></td>
+<td align="right">365</td>
+<td>TypeScript</td>
+</tr>
+<tr>
 <td align="right">73</td>
-<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Anivexa-API"><b>walterwhite-69/Anivexa-API</b></a><br><sub>Anime streaming aggregator API — episodes &amp; stream links from multiple providers via a single AniList ID.</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">203</td>
+<td><img src="https://github.com/macrocosmcorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macrocosmcorp/tenet"><b>macrocosmcorp/tenet</b></a><br><sub>An Alexandria community initiative to embed all of human belief. See more: https://alex.macrocosm.so/religion</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>

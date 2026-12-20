@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/bruno-keiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bruno-keiko/Restaurant-app"><b>bruno-keiko/Restaurant-app</b></a><br><sub>This application has been created using Next.js. https://tmrestoran.vercel.app/</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">25</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/Atamyrat2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atamyrat2005/Estate-agency"><b>Atamyrat2005/Estate-agency</b></a><br><sub>Estate-agency website is built in php and Laravel. This website can be searched using filters.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/bruno-keiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bruno-keiko/Restaurant-app"><b>bruno-keiko/Restaurant-app</b></a><br><sub>This application has been created using Next.js. https://tmrestoran.vercel.app/</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">25</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -732,13 +732,13 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 13 | ████████ | 297 | #3 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
+| TypeScript | 13 | ████████ | 298 | #3 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
 | Python | 13 | ████████ | 202 | #7 <a href="https://github.com/zeenode/selfbot">zeenode/selfbot</a> |
 | Go | 12 | ███████▍ | 2.8k | #1 <a href="https://github.com/vbauerster/mpb">vbauerster/mpb</a> |
 | JavaScript | 12 | ███████▍ | 159 | #6 <a href="https://github.com/nyansterowo/MongoDB-bot">nyansterowo/MongoDB-bot</a> |
 | No language detected | 10 | ██████▏ | 322 | #2 <a href="https://github.com/Shatlyk1011/my-best-resources">Shatlyk1011/my-best-resources</a> |
 | Dart | 10 | ██████▏ | 176 | #5 <a href="https://github.com/kakajansh/echo">kakajansh/echo</a> |
-| PHP | 6 | ███▊ | 64 | #15 <a href="https://github.com/Atamyrat2005/Estate-agency">Atamyrat2005/Estate-agency</a> |
+| PHP | 6 | ███▊ | 64 | #16 <a href="https://github.com/Atamyrat2005/Estate-agency">Atamyrat2005/Estate-agency</a> |
 | HTML | 4 | ██▌ | 31 | #39 <a href="https://github.com/Atamyrat2005/Atamyrat2005.github.io">Atamyrat2005/Atamyrat2005.github.io</a> |
 | Swift | 4 | ██▌ | 29 | #43 <a href="https://github.com/azamattajiyev/weather-swiftui-app">azamattajiyev/weather-swiftui-app</a> |
 | CSS | 3 | █▉ | 32 | #19 <a href="https://github.com/kakajansh/meteor-famous-leaderboard">kakajansh/meteor-famous-leaderboard</a> |

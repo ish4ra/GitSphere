@@ -137,28 +137,28 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Zukhrik"><img src="https://avatars.githubusercontent.com/u/67275391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zukhrik"><b>Зухриддин Камильжанов</b></a><br><sub>&#64;Zukhrik</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>417</b></td>
 <td align="right">20</td>
 <td><sub>Uzbekistan, Tashkent</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/abdu11aev-samandar"><img src="https://avatars.githubusercontent.com/u/114675741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdu11aev-samandar"><b>Samandar Abdullaev</b></a><br><sub>&#64;abdu11aev-samandar</sub></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">49</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/goldendevuz"><img src="https://avatars.githubusercontent.com/u/187618518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goldendevuz"><b>Abdulmajid Yunusov</b></a><br><sub>&#64;goldendevuz</sub></td>
-<td align="right"><b>362</b></td>
+<td align="right"><b>369</b></td>
 <td align="right">17</td>
 <td><sub>Chilonzor, Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/So1jon"><img src="https://avatars.githubusercontent.com/u/103170814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/So1jon"><b>Sobirjon Nusratov</b></a><br><sub>&#64;So1jon</sub></td>
-<td align="right"><b>361</b></td>
+<td align="right"><b>368</b></td>
 <td align="right">18</td>
 <td><sub>Karmana Uzbekistan</sub></td>
 </tr>

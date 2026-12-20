@@ -101,16 +101,16 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/phpcrazy"><img src="https://avatars.githubusercontent.com/u/2139919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phpcrazy"><b>THIHA</b></a><br><sub>&#64;phpcrazy</sub></td>
+<td><a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinKhantNaung"><b>Min Khant Naung</b></a><br><sub>&#64;MinKhantNaung</sub></td>
 <td align="right"><b>387</b></td>
-<td align="right">36</td>
+<td align="right">50</td>
 <td><sub>Yangon</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinKhantNaung"><b>Min Khant Naung</b></a><br><sub>&#64;MinKhantNaung</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">50</td>
+<td><a href="https://github.com/phpcrazy"><img src="https://avatars.githubusercontent.com/u/2139919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phpcrazy"><b>THIHA</b></a><br><sub>&#64;phpcrazy</sub></td>
+<td align="right"><b>387</b></td>
+<td align="right">36</td>
 <td><sub>Yangon</sub></td>
 </tr>
 <tr>
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,867 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 5 of 161 in round 1.
+- **Location discovery:** term 6 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

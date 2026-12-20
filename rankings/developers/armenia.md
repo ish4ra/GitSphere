@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/OV111"><img src="https://avatars.githubusercontent.com/u/115527223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OV111"><b>Vahe Ohanyan</b></a><br><sub>&#64;OV111</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>357</b></td>
 <td align="right">49</td>
 <td><sub>Yerevan/Armenia</sub></td>
 </tr>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/var77"><img src="https://avatars.githubusercontent.com/u/17221195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/var77"><b>Varik Matevosyan</b></a><br><sub>&#64;var77</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">55</td>
+<td><sub>Armenia</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/gasparyanvazgen"><img src="https://avatars.githubusercontent.com/u/89462790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gasparyanvazgen"><b>Vazgen Gasparyan</b></a><br><sub>&#64;gasparyanvazgen</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">13</td>
 <td><sub>Armenia, Ijevan</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/var77"><img src="https://avatars.githubusercontent.com/u/17221195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/var77"><b>Varik Matevosyan</b></a><br><sub>&#64;var77</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">55</td>
-<td><sub>Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>

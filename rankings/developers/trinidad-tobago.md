@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/inket"><img src="https://avatars.githubusercontent.com/u/679224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inket"><b>Mahdi Bchatnia</b></a><br><sub>&#64;inket</sub></td>
 <td align="right"><b>341</b></td>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><sub>SFO</sub></td>
 </tr>
 <tr>

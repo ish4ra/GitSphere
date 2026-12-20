@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/haiti.md">👥<br><sub>Developers</sub><br><sub>🟡 780</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 305</sub> |
+| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/haiti.md">👥<br><sub>Developers</sub><br><sub>🟡 780</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 306</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>305</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>306</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HT.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–305
+### Ranks 101–306
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–305</b></summary>
+<summary><b>Ranks 251–306</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1141,12 +1141,13 @@
 | 297 | [DESTINE Fedalson](https://github.com/DF-TECH) <sub>&#64;DF-TECH</sub> | **1** | 0 | 0 | 0 | 0 |
 | 298 | [Frantz-Lee Jean-Pierre](https://github.com/frantzlee44-dev) <sub>&#64;frantzlee44-dev</sub> | **1** | 0 | 0 | 0 | 0 |
 | 299 | [BANB](https://github.com/herbytnd2-ui) <sub>&#64;herbytnd2-ui</sub> | **1** | 0 | 0 | 0 | 0 |
-| 300 | [affection](https://github.com/jimputer) <sub>&#64;jimputer</sub> | **1** | 0 | 0 | 0 | 0 |
-| 301 | [Josias Raphael](https://github.com/josirap) <sub>&#64;josirap</sub> | **1** | 0 | 0 | 0 | 0 |
-| 302 | [Eberson Jean](https://github.com/mrcode1-sys) <sub>&#64;mrcode1-sys</sub> | **1** | 0 | 0 | 0 | 0 |
-| 303 | [Freédéric Florville](https://github.com/Rikymarley) <sub>&#64;Rikymarley</sub> | **1** | 0 | 0 | 0 | 0 |
-| 304 | [edromedia](https://github.com/sironel) <sub>&#64;sironel</sub> | **1** | 0 | 0 | 0 | 0 |
-| 305 | [Wildy Jean](https://github.com/wildyjean) <sub>&#64;wildyjean</sub> | **1** | 0 | 1 | 0 | 0 |
+| 300 | [Harry Lindor](https://github.com/hlindor-sys) <sub>&#64;hlindor-sys</sub> | **1** | 0 | 0 | 0 | 0 |
+| 301 | [affection](https://github.com/jimputer) <sub>&#64;jimputer</sub> | **1** | 0 | 0 | 0 | 0 |
+| 302 | [Josias Raphael](https://github.com/josirap) <sub>&#64;josirap</sub> | **1** | 0 | 0 | 0 | 0 |
+| 303 | [Eberson Jean](https://github.com/mrcode1-sys) <sub>&#64;mrcode1-sys</sub> | **1** | 0 | 0 | 0 | 0 |
+| 304 | [Freédéric Florville](https://github.com/Rikymarley) <sub>&#64;Rikymarley</sub> | **1** | 0 | 0 | 0 | 0 |
+| 305 | [edromedia](https://github.com/sironel) <sub>&#64;sironel</sub> | **1** | 0 | 0 | 0 | 0 |
+| 306 | [Wildy Jean](https://github.com/wildyjean) <sub>&#64;wildyjean</sub> | **1** | 0 | 1 | 0 | 0 |
 
 </details>
 
@@ -1206,10 +1207,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 687 of 780 discovered developers (93 awaiting measurement).
+- **Measured:** 688 of 780 discovered developers (92 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 84 of 92 in round 1.
+- **Location discovery:** term 87 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

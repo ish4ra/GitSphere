@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/pemtshewang"><img src="https://avatars.githubusercontent.com/u/77913595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pemtshewang"><b>PemTshewang</b></a><br><sub>&#64;pemtshewang</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>23</b></td>
 <td align="right">106</td>
 <td><sub>Rinchending : Bhutan</sub></td>
 </tr>
@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/yesheytenzin"><img src="https://avatars.githubusercontent.com/u/133156653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesheytenzin"><b>Yeshey Tenzin</b></a><br><sub>&#64;yesheytenzin</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">73</td>
-<td><sub>Thimphu, Bhutan</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/KarmaCST"><img src="https://avatars.githubusercontent.com/u/43682761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarmaCST"><b>Karma Wangchuk</b></a><br><sub>&#64;KarmaCST</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">8</td>
 <td><sub>Phuentsholing, Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/yesheytenzin"><img src="https://avatars.githubusercontent.com/u/133156653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesheytenzin"><b>Yeshey Tenzin</b></a><br><sub>&#64;yesheytenzin</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">73</td>
+<td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -1458,7 +1458,7 @@
 | :-- | --: | :-- | :-- |
 | Thimphu | 342 | ████████ | #1 <a href="https://github.com/kinleyrabgay">&#64;kinleyrabgay</a> |
 | Thimphu Bhutan | 28 | ▋ | #5 <a href="https://github.com/jigmeloday">&#64;jigmeloday</a> |
-| Phuentsholing | 9 | ▎ | #23 <a href="https://github.com/KarmaCST">&#64;KarmaCST</a> |
+| Phuentsholing | 9 | ▎ | #22 <a href="https://github.com/KarmaCST">&#64;KarmaCST</a> |
 | Mongar | 9 | ▎ | #111 <a href="https://github.com/naryeen">&#64;naryeen</a> |
 | Babesa | 8 | ▏ | #19 <a href="https://github.com/sonamtaa">&#64;sonamtaa</a> |
 | Phuntsholing | 8 | ▏ | #141 <a href="https://github.com/pemanamgay710">&#64;pemanamgay710</a> |

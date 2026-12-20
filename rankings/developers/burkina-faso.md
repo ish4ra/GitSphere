@@ -416,38 +416,38 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/traoreera"><b>Eliezer Traore</b></a><br><sub>&#64;traoreera</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">49</td>
+<td><sub>Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/BoukaryDiallo"><img src="https://avatars.githubusercontent.com/u/163854543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoukaryDiallo"><b>Boukary DIALLO</b></a><br><sub>&#64;BoukaryDiallo</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">48</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/adamsoro0321"><img src="https://avatars.githubusercontent.com/u/88541758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamsoro0321"><b>Asbrain</b></a><br><sub>&#64;adamsoro0321</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">44</td>
 <td><sub>BURKINA FASO , Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/c3d-r1c"><img src="https://avatars.githubusercontent.com/u/53544671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c3d-r1c"><b>Wendemi Cedric Tertuis Tapsoba</b></a><br><sub>&#64;c3d-r1c</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">35</td>
 <td><sub>Burkina Faso, Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/issadicko"><img src="https://avatars.githubusercontent.com/u/28827272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/issadicko"><b>ISSA HAMADOU DICKO</b></a><br><sub>&#64;issadicko</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">32</td>
 <td><sub>Ouagadougou</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/traoreera"><b>Eliezer Traore</b></a><br><sub>&#64;traoreera</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">49</td>
-<td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -1195,7 +1195,7 @@
 | 545 | [Vision Business Solutions](https://github.com/visionbusinesssolutions) <sub>&#64;visionbusinesssolutions</sub> | **1** | 0 | <sub>Burkina Faso, Ouagadougou rue C…</sub> |
 | 546 | [ROUAMBA MOUSSA](https://github.com/weldis-creator) <sub>&#64;weldis-creator</sub> | **1** | 0 | <sub>Burkina Faso</sub> |
 | 547 | [YEHOHANAN](https://github.com/YANN-OUEDRAOGO) <sub>&#64;YANN-OUEDRAOGO</sub> | **1** | 0 | <sub>OUAGADOUGOU-BURKINA FASO</sub> |
-| 548 | [S&#64;V&#64;B&#64;F](https://github.com/Edembf) <sub>&#64;Edembf</sub> | **0** | 56 | <sub>Burkina Faso</sub> |
+| 548 | [S&#64;V&#64;B&#64;F](https://github.com/Edembf) <sub>&#64;Edembf</sub> | **0** | 57 | <sub>Burkina Faso</sub> |
 | 549 | [Ousmane Ouedraogo](https://github.com/oousmane) <sub>&#64;oousmane</sub> | **0** | 52 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 550 | [SOME yel-mani Benedicte Lazare](https://github.com/Lazare-tech) <sub>&#64;Lazare-tech</sub> | **0** | 50 | <sub>Burkina Faso/Ouagadougou</sub> |
 | 551 | [José Arthur OUEDRAOGO](https://github.com/Jos-Arthur) <sub>&#64;Jos-Arthur</sub> | **0** | 36 | <sub>Ouagadougou,Burkina Faso</sub> |

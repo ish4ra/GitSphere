@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;810 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;809 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BS.json">JSON</a>
 
 </div>
 
@@ -52,17 +52,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/SubTropica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SubTropica/SubTropica"><b>SubTropica/SubTropica</b></a><br><sub>A Mathematica package for evaluating Euler integrals via tropical geometry</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">1</td>
-<td>Wolfram Language</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><img src="https://github.com/avantgardefinance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avantgardefinance/enzyme-bot"><b>avantgardefinance/enzyme-bot</b></a><br><sub>A naive bot for Enzyme Finance</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/SubTropica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SubTropica/SubTropica"><b>SubTropica/SubTropica</b></a><br><sub>A Mathematica package for evaluating Euler integrals via tropical geometry</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">1</td>
+<td>Wolfram Language</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -742,7 +742,7 @@
 | Ruby | 2 | ▊ | 10 | #25 <a href="https://github.com/snsmith92/blogit">snsmith92/blogit</a> |
 | C# | 2 | ▊ | 7 | #60 <a href="https://github.com/itzzzryze/MeowRice-win11">itzzzryze/MeowRice-win11</a> |
 | Shell | 2 | ▊ | 7 | #55 <a href="https://github.com/tdro/dotfiles">tdro/dotfiles</a> |
-| Wolfram Language | 1 | ▍ | 19 | #5 <a href="https://github.com/SubTropica/SubTropica">SubTropica/SubTropica</a> |
+| Wolfram Language | 1 | ▍ | 18 | #6 <a href="https://github.com/SubTropica/SubTropica">SubTropica/SubTropica</a> |
 | EJS | 1 | ▍ | 10 | #14 <a href="https://github.com/PinePlatforms/Palladium">PinePlatforms/Palladium</a> |
 | Makefile | 1 | ▍ | 9 | #17 <a href="https://github.com/scott-mackenzie/Ubuntu2004-CIS">scott-mackenzie/Ubuntu2004-CIS</a> |
 | Perl | 1 | ▍ | 7 | #26 <a href="https://github.com/lucayepa/electrum-hashcash">lucayepa/electrum-hashcash</a> |

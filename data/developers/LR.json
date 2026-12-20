@@ -86,7 +86,7 @@
   {"rank":77,"id":"MDQ6VXNlcjc5ODUyNjg=","login":"Abayoh","name":"Alexander Bayoh","url":"https://github.com/Abayoh","avatarUrl":"https://avatars.githubusercontent.com/u/7985268?s=80&v=4","followers":3,"publicRepos":26,"location":"Monrovia, Liberia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":78,"id":"MDQ6VXNlcjY3MDY5ODA5","login":"kpainay","name":"KPAINAY","url":"https://github.com/kpainay","avatarUrl":"https://avatars.githubusercontent.com/u/67069809?s=80&v=4","followers":3,"publicRepos":25,"location":"Liberia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":79,"id":"MDQ6VXNlcjE1MTA4ODgz","login":"dorbor","name":"Dorbor Richards","url":"https://github.com/dorbor","avatarUrl":"https://avatars.githubusercontent.com/u/15108883?s=80&v=4","followers":3,"publicRepos":24,"location":"Monrovia Liberia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
-  {"rank":80,"id":"MDQ6VXNlcjYxMTYyNzkx","login":"weimufeng","name":"Mufeng Wei","url":"https://github.com/weimufeng","avatarUrl":"https://avatars.githubusercontent.com/u/61162791?s=80&v=4","followers":3,"publicRepos":18,"location":"Monrovia","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
+  {"rank":80,"id":"MDQ6VXNlcjYxMTYyNzkx","login":"weimufeng","name":"Mufeng Wei","url":"https://github.com/weimufeng","avatarUrl":"https://avatars.githubusercontent.com/u/61162791?s=80&v=4","followers":3,"publicRepos":18,"location":"Monrovia","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-20"},
   {"rank":81,"id":"U_kgDOC4rm7w","login":"nyenneh","name":"Tom N. Nyenneh","url":"https://github.com/nyenneh","avatarUrl":"https://avatars.githubusercontent.com/u/193652463?s=80&v=4","followers":3,"publicRepos":16,"location":"Liberia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":82,"id":"MDQ6VXNlcjU4MzY0OTM5","login":"wimade","name":"Joseph S. K. Pambu Jr.","url":"https://github.com/wimade","avatarUrl":"https://avatars.githubusercontent.com/u/58364939?s=80&v=4","followers":3,"publicRepos":15,"location":"Capitol Hill, Capitol Byepass, Monrovia, Liberia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":83,"id":"U_kgDOCw7TSA","login":"ChrisOctavius","name":"Chris Octavius","url":"https://github.com/ChrisOctavius","avatarUrl":"https://avatars.githubusercontent.com/u/185520968?s=80&v=4","followers":3,"publicRepos":13,"location":"9 Street Sinkor, Monrovia, Liberia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
@@ -903,8 +903,8 @@
   {"rank":894,"id":"U_kgDOBZwbyg","login":"Ztweh","name":"TWEH ZACK TITO","url":"https://github.com/Ztweh","avatarUrl":"https://avatars.githubusercontent.com/u/94116810?s=80&v=4","followers":0,"publicRepos":0,"location":"Liberia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":895,"id":"MDQ6VXNlcjY1OTUzMzA1","login":"zuku133","name":"Wellington Zuku","url":"https://github.com/zuku133","avatarUrl":"https://avatars.githubusercontent.com/u/65953305?s=80&v=4","followers":0,"publicRepos":0,"location":"Monrovia Liberia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "fafa6a802f482b8c",
-"updatedAt": "2026-12-20T06:59:49.594Z",
+"contentHash": "70db78a58d7244ed",
+"updatedAt": "2026-12-20T07:44:09.780Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-20T06:59:49.594Z"
+"generatedAt": "2026-12-20T07:44:09.780Z"
 }

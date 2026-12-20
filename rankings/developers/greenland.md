@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/FandyHanz"><img src="https://avatars.githubusercontent.com/u/144306680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FandyHanz"><b>General Tenzen Yamauchi</b></a><br><sub>&#64;FandyHanz</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">33</td>
 <td><sub>Fjord Dickson, Greenland</sub></td>
 </tr>

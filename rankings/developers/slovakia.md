@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/lalinsky"><img src="https://avatars.githubusercontent.com/u/220839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lalinsky"><b>Lukáš Lalinský</b></a><br><sub>&#64;lalinsky</sub></td>
 <td align="right"><b>391</b></td>
-<td align="right">116</td>
+<td align="right">117</td>
 <td><sub>Trenčín, Slovakia</sub></td>
 </tr>
 <tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/janantala"><img src="https://avatars.githubusercontent.com/u/840789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janantala"><b>Jan Antala</b></a><br><sub>&#64;janantala</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">79</td>
-<td><sub>Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/michaljuhas"><img src="https://avatars.githubusercontent.com/u/2787002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaljuhas"><b>Michal Juhas</b></a><br><sub>&#64;michaljuhas</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">10</td>
 <td><sub>Bratislava, Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/web3coach"><img src="https://avatars.githubusercontent.com/u/54218031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/web3coach"><b>Lukas Lukac</b></a><br><sub>&#64;web3coach</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">1</td>
+<td><sub>Slovakia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Lukas Lukac](https://github.com/web3coach) <sub>&#64;web3coach</sub> | **83** | 1 | <sub>Slovakia</sub> |
+| 101 | [Jan Antala](https://github.com/janantala) <sub>&#64;janantala</sub> | **82** | 79 | <sub>Slovakia</sub> |
 | 102 | [Andrej Shadura](https://github.com/andrewshadura) <sub>&#64;andrewshadura</sub> | **80** | 197 | <sub>Bratislava, Slovakia</sub> |
 | 103 | [Peter Javorsky](https://github.com/tekk) <sub>&#64;tekk</sub> | **79** | 157 | <sub>Banska Bystrica, Slovakia</sub> |
 | 104 | [Boris](https://github.com/oreqizer) <sub>&#64;oreqizer</sub> | **79** | 65 | <sub>Slovakia</sub> |

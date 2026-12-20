@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/fauzaanu"><img src="https://avatars.githubusercontent.com/u/86226565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fauzaanu"><b>Fauzaan Gasim</b></a><br><sub>&#64;fauzaanu</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">230</td>
 <td><sub>Maldives</sub></td>
 </tr>
