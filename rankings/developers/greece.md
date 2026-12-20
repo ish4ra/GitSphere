@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 612</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 619</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -733,8 +733,8 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Harris Raftopoulos](https://github.com/harris21) <sub>&#64;harris21</sub> | **220** | 32 | <sub>Greece</sub> |
-| 102 | [Katerina](https://github.com/Katerinajames) <sub>&#64;Katerinajames</sub> | **218** | 136 | <sub>Greece</sub> |
-| 103 | [Konstantinos Karakatsoulis](https://github.com/kkar) <sub>&#64;kkar</sub> | **215** | 9 | <sub>Athens, Greece</sub> |
+| 102 | [Katerina](https://github.com/Katerinajames) <sub>&#64;Katerinajames</sub> | **219** | 136 | <sub>Greece</sub> |
+| 103 | [Konstantinos Karakatsoulis](https://github.com/kkar) <sub>&#64;kkar</sub> | **216** | 9 | <sub>Athens, Greece</sub> |
 | 104 | [Nicholas K. Dionysopoulos](https://github.com/nikosdion) <sub>&#64;nikosdion</sub> | **214** | 7 | <sub>Athens, Greece</sub> |
 | 105 | [Giorgos Xanthopoulos](https://github.com/Gexos) <sub>&#64;Gexos</sub> | **213** | 16 | <sub>Greece</sub> |
 | 106 | [Nikolaos S. Papaspyrou](https://github.com/nickie) <sub>&#64;nickie</sub> | **207** | 17 | <sub>Athens, Greece</sub> |
@@ -1045,11 +1045,11 @@
 | 403 | [Vasilis Kiriakopoulos](https://github.com/MediaBilly) <sub>&#64;MediaBilly</sub> | **67** | 29 | <sub>Athens, Greece</sub> |
 | 404 | [Konstantinos Skianis](https://github.com/y3nk0) <sub>&#64;y3nk0</sub> | **67** | 29 | <sub>Athens, Greece</sub> |
 | 405 | [Megaklis Vasilakis](https://github.com/momegas) <sub>&#64;momegas</sub> | **67** | 21 | <sub>Athens, Greece</sub> |
-| 406 | [Christos Kasketis](https://github.com/kasketis) <sub>&#64;kasketis</sub> | **67** | 5 | <sub>Athens, Greece</sub> |
-| 407 | [Vassilios Karakoidas](https://github.com/bkarak) <sub>&#64;bkarak</sub> | **66** | 51 | <sub>Athens, Greece</sub> |
-| 408 | [abed](https://github.com/abed42) <sub>&#64;abed42</sub> | **66** | 49 | <sub>Athens, Greece</sub> |
-| 409 | [Alexandros Panagiotakopoulos](https://github.com/AlexandrosPanag) <sub>&#64;AlexandrosPanag</sub> | **66** | 16 | <sub>Heraklion, Crete. Greece</sub> |
-| 410 | [Gerasimos Tsiamalos](https://github.com/tsiger) <sub>&#64;tsiger</sub> | **66** | 6 | <sub>Athens, Greece</sub> |
+| 406 | [Gerasimos Tsiamalos](https://github.com/tsiger) <sub>&#64;tsiger</sub> | **67** | 6 | <sub>Athens, Greece</sub> |
+| 407 | [Christos Kasketis](https://github.com/kasketis) <sub>&#64;kasketis</sub> | **67** | 5 | <sub>Athens, Greece</sub> |
+| 408 | [Vassilios Karakoidas](https://github.com/bkarak) <sub>&#64;bkarak</sub> | **66** | 51 | <sub>Athens, Greece</sub> |
+| 409 | [abed](https://github.com/abed42) <sub>&#64;abed42</sub> | **66** | 49 | <sub>Athens, Greece</sub> |
+| 410 | [Alexandros Panagiotakopoulos](https://github.com/AlexandrosPanag) <sub>&#64;AlexandrosPanag</sub> | **66** | 16 | <sub>Heraklion, Crete. Greece</sub> |
 | 411 | [Παναγιώτης Γεωργακόπουλος](https://github.com/pankgeorg) <sub>&#64;pankgeorg</sub> | **65** | 200 | <sub>Neo Psychiko, Athens, Greece</sub> |
 | 412 | [Vassilis Zafeiris](https://github.com/bzafiris) <sub>&#64;bzafiris</sub> | **65** | 38 | <sub>Athens, Greece</sub> |
 | 413 | [Myrto Inglezou](https://github.com/Myrto-Inglezou) <sub>&#64;Myrto-Inglezou</sub> | **65** | 19 | <sub>Athens,Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,182 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,206 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 471</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 479</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/MariamHasanat"><img src="https://avatars.githubusercontent.com/u/103320980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MariamHasanat"><b>Mariam Hasanat</b></a><br><sub>&#64;MariamHasanat</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">43</td>
+<td><sub>Dura, Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/hayasam"><img src="https://avatars.githubusercontent.com/u/7658783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hayasam"><b>Haya Samaana</b></a><br><sub>&#64;hayasam</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">378</td>
 <td><sub>Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/MariamHasanat"><img src="https://avatars.githubusercontent.com/u/103320980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MariamHasanat"><b>Mariam Hasanat</b></a><br><sub>&#64;MariamHasanat</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">43</td>
-<td><sub>Dura, Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -1371,8 +1371,8 @@
 | 721 | [Laith Amro](https://github.com/Laithamr05) <sub>&#64;Laithamr05</sub> | **10** | 32 | <sub>Palestinian Territories, West B…</sub> |
 | 722 | [Mohammed Ahmed Haroon](https://github.com/muhammadharoun) <sub>&#64;muhammadharoun</sub> | **10** | 32 | <sub>Palestine</sub> |
 | 723 | [Suhaib Mare&#39;e](https://github.com/suhaibmaree) <sub>&#64;suhaibmaree</sub> | **10** | 32 | <sub>Jenin, Palestine</sub> |
-| 724 | [Yasmin Al shawawrh](https://github.com/YasminAlShawawrh) <sub>&#64;YasminAlShawawrh</sub> | **10** | 31 | <sub>Ramallah - Palestine</sub> |
-| 725 | [Ahmad Adas](https://github.com/AhmadAdas21) <sub>&#64;AhmadAdas21</sub> | **10** | 30 | <sub>Palestine</sub> |
+| 724 | [Ahmad Adas](https://github.com/AhmadAdas21) <sub>&#64;AhmadAdas21</sub> | **10** | 31 | <sub>Palestine</sub> |
+| 725 | [Yasmin Al shawawrh](https://github.com/YasminAlShawawrh) <sub>&#64;YasminAlShawawrh</sub> | **10** | 31 | <sub>Ramallah - Palestine</sub> |
 | 726 | [Yahya Haj Ali](https://github.com/Y7EA) <sub>&#64;Y7EA</sub> | **10** | 30 | <sub>Jericho, Palestine</sub> |
 | 727 | [abdalaziz abdallah](https://github.com/AbdalazizAbdallah) <sub>&#64;AbdalazizAbdallah</sub> | **10** | 29 | <sub>Palestine - Gaza strip</sub> |
 | 728 | [Lina jamal](https://github.com/lina-jamal) <sub>&#64;lina-jamal</sub> | **10** | 29 | <sub>Palestine</sub> |

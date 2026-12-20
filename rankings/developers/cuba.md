@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 576</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 586</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,600 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 38 of 90 in round 1.
+- Organizations are excluded. 1,604 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 41 of 90 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

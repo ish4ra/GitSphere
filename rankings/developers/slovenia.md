@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 549</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 557</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1504,7 +1504,7 @@
 | 846 | [Svetlana](https://github.com/Konviser) <sub>&#64;Konviser</sub> | **8** | 30 | <sub>Slovenia</sub> |
 | 847 | [Uroš Tement](https://github.com/utement) <sub>&#64;utement</sub> | **8** | 30 | <sub>Slovenia</sub> |
 | 848 | [okan35](https://github.com/okan35) <sub>&#64;okan35</sub> | **8** | 29 | <sub>Ljubljana,Slovenia</sub> |
-| 849 | [Damjan Žakelj](https://github.com/Freeky7819) <sub>&#64;Freeky7819</sub> | **8** | 27 | <sub>Slovenia</sub> |
+| 849 | [Damjan Žakelj](https://github.com/Freeky7819) <sub>&#64;Freeky7819</sub> | **8** | 28 | <sub>Slovenia</sub> |
 | 850 | [Filip Potočnik](https://github.com/filippotocnik) <sub>&#64;filippotocnik</sub> | **8** | 26 | <sub>Kranj, Slovenia</sub> |
 | 851 | [Andrei Parfenov](https://github.com/andreiparfenov) <sub>&#64;andreiparfenov</sub> | **8** | 25 | <sub>Slovenia</sub> |
 | 852 | [Maj Gaberšček](https://github.com/majbc1999) <sub>&#64;majbc1999</sub> | **8** | 25 | <sub>Bovec, Slovenia</sub> |

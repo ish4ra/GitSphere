@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 854</sub> | <a href="../contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 288</sub></a> |
+| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 854</sub> | <a href="../contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -131,21 +131,21 @@
 <td align="right">16</td>
 <td><a href="https://github.com/etano"><img src="https://avatars.githubusercontent.com/u/868962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/etano"><b>Ethan Brown</b></a><br><sub>&#64;etano</sub></td>
 <td align="right"><b>80</b></td>
-<td align="right">0</td>
+<td align="right">78</td>
 <td><sub>SFO</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hyusap"><img src="https://avatars.githubusercontent.com/u/61765149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hyusap"><b>Ayush Paul</b></a><br><sub>&#64;hyusap</sub></td>
 <td align="right"><b>77</b></td>
-<td align="right">0</td>
+<td align="right">110</td>
 <td><sub>sfo, clt</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/nagwww"><img src="https://avatars.githubusercontent.com/u/691218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nagwww"><b>Nag Medida</b></a><br><sub>&#64;nagwww</sub></td>
 <td align="right"><b>72</b></td>
-<td align="right">0</td>
+<td align="right">50</td>
 <td><sub>SFO</sub></td>
 </tr>
 <tr>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/srix"><img src="https://avatars.githubusercontent.com/u/5801636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srix"><b>Srix</b></a><br><sub>&#64;srix</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">0</td>
+<td align="right">21</td>
 <td><sub>SFO</sub></td>
 </tr>
 <tr>

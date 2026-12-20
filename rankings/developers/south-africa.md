@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 541</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/StuartGordonReid"><img src="https://avatars.githubusercontent.com/u/7847409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StuartGordonReid"><b>Stuart Gordon Reid</b></a><br><sub>&#64;StuartGordonReid</sub></td>
-<td align="right"><b>233</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">10</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -549,36 +549,36 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/Dumisani21"><img src="https://avatars.githubusercontent.com/u/76276338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dumisani21"><b>Dumisani Mbonani</b></a><br><sub>&#64;Dumisani21</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">35</td>
+<td><sub>Gauteng, South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/Rethabile2004"><img src="https://avatars.githubusercontent.com/u/177023752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rethabile2004"><b>Rethabile Eric Siase</b></a><br><sub>&#64;Rethabile2004</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">64</td>
+<td><sub>South Africa, Free State, Bloemfontein</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/anpete"><img src="https://avatars.githubusercontent.com/u/1210944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anpete"><b>Andrew Peters</b></a><br><sub>&#64;anpete</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">34</td>
 <td><sub>Midrand, South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><a href="https://github.com/Dumisani21"><img src="https://avatars.githubusercontent.com/u/76276338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dumisani21"><b>Dumisani Mbonani</b></a><br><sub>&#64;Dumisani21</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">35</td>
-<td><sub>Gauteng, South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/AlexJuca"><img src="https://avatars.githubusercontent.com/u/5229195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexJuca"><b>Alexandre Antonio Juca</b></a><br><sub>&#64;AlexJuca</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">249</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><a href="https://github.com/Rethabile2004"><img src="https://avatars.githubusercontent.com/u/177023752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rethabile2004"><b>Rethabile Eric Siase</b></a><br><sub>&#64;Rethabile2004</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">64</td>
-<td><sub>South Africa, Free State, Bloemfontein</sub></td>
-</tr>
-<tr>
 <td align="right">80</td>
 <td><a href="https://github.com/BioGeek"><img src="https://avatars.githubusercontent.com/u/59344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BioGeek"><b>Jeroen Van Goey</b></a><br><sub>&#64;BioGeek</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>213</b></td>
 <td align="right">322</td>
 <td><sub>Cape Town, South Africa</sub></td>
 </tr>
@@ -1359,7 +1359,7 @@
 | 709 | [stringhandler](https://github.com/stringhandler) <sub>&#64;stringhandler</sub> | **37** | 119 | <sub>Johannesburg, South Africa</sub> |
 | 710 | [Siphamandla Zolakhe](https://github.com/sphavix) <sub>&#64;sphavix</sub> | **37** | 92 | <sub>Johannesburg, South Africa</sub> |
 | 711 | [RuthBlossom (Ruth Stewart)](https://github.com/RuthBlossom) <sub>&#64;RuthBlossom</sub> | **37** | 89 | <sub>South Africa</sub> |
-| 712 | [Hashim Aziz Muhammad](https://github.com/hashimaziz88) <sub>&#64;hashimaziz88</sub> | **37** | 67 | <sub>Johannesburg, South Africa</sub> |
+| 712 | [Hashim Aziz Muhammad](https://github.com/hashimaziz88) <sub>&#64;hashimaziz88</sub> | **37** | 68 | <sub>Johannesburg, South Africa</sub> |
 | 713 | [Nomcebo](https://github.com/Nomcebo-coder-hub) <sub>&#64;Nomcebo-coder-hub</sub> | **37** | 66 | <sub>Durban, South Africa</sub> |
 | 714 | [Rorisang Putu](https://github.com/rorisangputu) <sub>&#64;rorisangputu</sub> | **37** | 59 | <sub>Johannesburg, South Africa</sub> |
 | 715 | [Fortune Ngwenya](https://github.com/FortuneN) <sub>&#64;FortuneN</sub> | **37** | 56 | <sub>Johannesburg, South Africa</sub> |
@@ -1670,7 +1670,7 @@
 | Johannesburg | 149 | █████▏ | #3 <a href="https://github.com/KabeloM13">&#64;KabeloM13</a> |
 | Pretoria | 40 | █▍ | #8 <a href="https://github.com/mikechiloane">&#64;mikechiloane</a> |
 | Durban | 29 | █ | #100 <a href="https://github.com/markwhitfeld">&#64;markwhitfeld</a> |
-| Gauteng | 13 | ▌ | #77 <a href="https://github.com/Dumisani21">&#64;Dumisani21</a> |
+| Gauteng | 13 | ▌ | #76 <a href="https://github.com/Dumisani21">&#64;Dumisani21</a> |
 | Western Cape | 8 | ▎ | #17 <a href="https://github.com/mortolian">&#64;mortolian</a> |
 | Midrand | 6 | ▎ | #73 <a href="https://github.com/GregSithole">&#64;GregSithole</a> |
 | Stellenbosch | 6 | ▎ | #132 <a href="https://github.com/DawievLill">&#64;DawievLill</a> |

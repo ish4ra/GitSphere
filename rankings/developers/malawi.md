@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 514</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 519</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1216,15 +1216,15 @@
 | 566 | [Yankho Funsani](https://github.com/yankhofunsani) <sub>&#64;yankhofunsani</sub> | **3** | 8 | <sub>Malawi</sub> |
 | 567 | [Angella Mhango](https://github.com/Angella-Mhango) <sub>&#64;Angella-Mhango</sub> | **3** | 7 | <sub>mzuzu</sub> |
 | 568 | [Beaton Ndawa](https://github.com/beaton-ndawa) <sub>&#64;beaton-ndawa</sub> | **3** | 7 | <sub>Malawi</sub> |
-| 569 | [Gift Famous Moyo](https://github.com/Gift-Famous-Moyo) <sub>&#64;Gift-Famous-Moyo</sub> | **3** | 6 | <sub>Blantyre-Malawi</sub> |
-| 570 | [Bryan Chabuka](https://github.com/hidden-barrier) <sub>&#64;hidden-barrier</sub> | **3** | 6 | <sub>Lilongwe, Malawi</sub> |
-| 571 | [Francisco Magwira](https://github.com/magwira) <sub>&#64;magwira</sub> | **3** | 6 | <sub>Mangochi Malawi</sub> |
-| 572 | [Mac Maigwa](https://github.com/mmaigwa) <sub>&#64;mmaigwa</sub> | **3** | 6 | <sub>Malawi</sub> |
-| 573 | [Isaac Monawe](https://github.com/Mpheta360) <sub>&#64;Mpheta360</sub> | **3** | 6 | <sub>Blantyre Malawi</sub> |
-| 574 | [Cliff Mnduwira](https://github.com/ogcliff) <sub>&#64;ogcliff</sub> | **3** | 6 | <sub>Malawi</sub> |
-| 575 | [Rhudo Mhango](https://github.com/rudomhango) <sub>&#64;rudomhango</sub> | **3** | 6 | <sub>Lilongwe</sub> |
-| 576 | [steven chungu](https://github.com/stevenchungu) <sub>&#64;stevenchungu</sub> | **3** | 6 | <sub>malawi, zomba</sub> |
-| 577 | [Stuart Sydney Chitsulo](https://github.com/stuartschitsulo) <sub>&#64;stuartschitsulo</sub> | **3** | 6 | <sub>Lilongwe, Malawi</sub> |
+| 569 | [Stuart Sydney Chitsulo](https://github.com/stuartschitsulo) <sub>&#64;stuartschitsulo</sub> | **3** | 7 | <sub>Lilongwe, Malawi</sub> |
+| 570 | [Gift Famous Moyo](https://github.com/Gift-Famous-Moyo) <sub>&#64;Gift-Famous-Moyo</sub> | **3** | 6 | <sub>Blantyre-Malawi</sub> |
+| 571 | [Bryan Chabuka](https://github.com/hidden-barrier) <sub>&#64;hidden-barrier</sub> | **3** | 6 | <sub>Lilongwe, Malawi</sub> |
+| 572 | [Francisco Magwira](https://github.com/magwira) <sub>&#64;magwira</sub> | **3** | 6 | <sub>Mangochi Malawi</sub> |
+| 573 | [Mac Maigwa](https://github.com/mmaigwa) <sub>&#64;mmaigwa</sub> | **3** | 6 | <sub>Malawi</sub> |
+| 574 | [Isaac Monawe](https://github.com/Mpheta360) <sub>&#64;Mpheta360</sub> | **3** | 6 | <sub>Blantyre Malawi</sub> |
+| 575 | [Cliff Mnduwira](https://github.com/ogcliff) <sub>&#64;ogcliff</sub> | **3** | 6 | <sub>Malawi</sub> |
+| 576 | [Rhudo Mhango](https://github.com/rudomhango) <sub>&#64;rudomhango</sub> | **3** | 6 | <sub>Lilongwe</sub> |
+| 577 | [steven chungu](https://github.com/stevenchungu) <sub>&#64;stevenchungu</sub> | **3** | 6 | <sub>malawi, zomba</sub> |
 | 578 | [Charles Chidule](https://github.com/charle-cee) <sub>&#64;charle-cee</sub> | **3** | 5 | <sub>Thyolo Malawi</sub> |
 | 579 | [GRACE SEMANI](https://github.com/Dikaioo) <sub>&#64;Dikaioo</sub> | **3** | 5 | <sub>Blantyre Malawi</sub> |
 | 580 | [LAZARUS MPHANDE](https://github.com/Lazrusjames) <sub>&#64;Lazrusjames</sub> | **3** | 5 | <sub>MALAWI</sub> |

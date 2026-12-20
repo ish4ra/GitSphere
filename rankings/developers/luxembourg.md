@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 518</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1595,10 +1595,10 @@
 | 937 | [Joseph Longworth, PhD](https://github.com/JosephLongworth) <sub>&#64;JosephLongworth</sub> | **5** | 26 | <sub>Luxembourg</sub> |
 | 938 | [Evgeny Zotov](https://github.com/EZotoff) <sub>&#64;EZotoff</sub> | **5** | 25 | <sub>Luxembourg</sub> |
 | 939 | [Gregory Kieffer](https://github.com/bwets) <sub>&#64;bwets</sub> | **5** | 24 | <sub>Luxembourg</sub> |
-| 940 | [Julien Antony](https://github.com/SeriousJul) <sub>&#64;SeriousJul</sub> | **5** | 22 | <sub>Luxembourg</sub> |
-| 941 | [Saifeddine Mahjoub](https://github.com/smahjoub) <sub>&#64;smahjoub</sub> | **5** | 22 | <sub>Luxembourg</sub> |
-| 942 | [drash-course](https://github.com/drash-course) <sub>&#64;drash-course</sub> | **5** | 21 | <sub>Luxembourg</sub> |
-| 943 | [Onyx Leroy](https://github.com/OnyxALeroy) <sub>&#64;OnyxALeroy</sub> | **5** | 21 | <sub>Luxembourg, Luxembourg</sub> |
+| 940 | [Onyx Leroy](https://github.com/OnyxALeroy) <sub>&#64;OnyxALeroy</sub> | **5** | 22 | <sub>Luxembourg, Luxembourg</sub> |
+| 941 | [Julien Antony](https://github.com/SeriousJul) <sub>&#64;SeriousJul</sub> | **5** | 22 | <sub>Luxembourg</sub> |
+| 942 | [Saifeddine Mahjoub](https://github.com/smahjoub) <sub>&#64;smahjoub</sub> | **5** | 22 | <sub>Luxembourg</sub> |
+| 943 | [drash-course](https://github.com/drash-course) <sub>&#64;drash-course</sub> | **5** | 21 | <sub>Luxembourg</sub> |
 | 944 | [Jean-Pol Landrain](https://github.com/jplandrain) <sub>&#64;jplandrain</sub> | **5** | 20 | <sub>Luxembourg</sub> |
 | 945 | [George Miscalencu](https://github.com/miscalencu) <sub>&#64;miscalencu</sub> | **5** | 20 | <sub>Luxembourg</sub> |
 | 946 | [Jakub Pavelek](https://github.com/jpavelek) <sub>&#64;jpavelek</sub> | **5** | 19 | <sub>Luxembourg</sub> |

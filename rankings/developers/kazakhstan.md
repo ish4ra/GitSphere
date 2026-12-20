@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 528</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 536</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1434,7 +1434,7 @@
 | 776 | [Sanzhar Zholdiyarov](https://github.com/szholdiyarov) <sub>&#64;szholdiyarov</sub> | **13** | 51 | <sub>Almaty, Kazakhstan</sub> |
 | 777 | [Sanzhar Kuandyk](https://github.com/SanzharKuandyk) <sub>&#64;SanzharKuandyk</sub> | **13** | 44 | <sub>Astana, Kazakhstan</sub> |
 | 778 | [Daulet Abishev](https://github.com/Dauka03) <sub>&#64;Dauka03</sub> | **13** | 43 | <sub>Almaty, Kazakhstan</sub> |
-| 779 | [Ramazan Kozhagulov](https://github.com/TieBeTie) <sub>&#64;TieBeTie</sub> | **13** | 40 | <sub>Kazakhstan</sub> |
+| 779 | [Ramazan Kozhagulov](https://github.com/TieBeTie) <sub>&#64;TieBeTie</sub> | **13** | 42 | <sub>Kazakhstan</sub> |
 | 780 | [Zhandos Zhumanov](https://github.com/zloy-zhake) <sub>&#64;zloy-zhake</sub> | **13** | 39 | <sub>Almaty, Kazakhstan</sub> |
 | 781 | [Artyom](https://github.com/artcevvv) <sub>&#64;artcevvv</sub> | **13** | 38 | <sub>Astana, Kazakhstan</sub> |
 | 782 | [Sultan](https://github.com/AmangeldiyevSultan) <sub>&#64;AmangeldiyevSultan</sub> | **13** | 32 | <sub>Astana, Kazakhstan</sub> |

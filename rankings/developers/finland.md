@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 649</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 657</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -791,21 +791,21 @@
 | 157 | [Shovan](https://github.com/shovoncse) <sub>&#64;shovoncse</sub> | **234** | 83 | <sub>Oulu, Finland</sub> |
 | 158 | [Juho Teperi](https://github.com/Deraen) <sub>&#64;Deraen</sub> | **229** | 159 | <sub>Tampere, Finland</sub> |
 | 159 | [Fabrizio Ferrai](https://github.com/f-f) <sub>&#64;f-f</sub> | **226** | 82 | <sub>Helsinki, Finland</sub> |
-| 160 | [Joonas Rikkonen](https://github.com/Regalis11) <sub>&#64;Regalis11</sub> | **226** | 3 | <sub>Turku, Finland</sub> |
-| 161 | [Richard Topchii](https://github.com/richardtop) <sub>&#64;richardtop</sub> | **225** | 11 | <sub>Kauniainen, Finland</sub> |
-| 162 | [David Hérault](https://github.com/dherault) <sub>&#64;dherault</sub> | **224** | 220 | <sub>Helsinki, Finland</sub> |
-| 163 | [Tamal Sen](https://github.com/tamal-sen) <sub>&#64;tamal-sen</sub> | **224** | 10 | <sub>Finland</sub> |
-| 164 | [Forrest O.](https://github.com/forresto) <sub>&#64;forresto</sub> | **223** | 114 | <sub>Brasstown, NC / Helsinki, Finla…</sub> |
-| 165 | [Toni Spets](https://github.com/hifi) <sub>&#64;hifi</sub> | **222** | 72 | <sub>Finland</sub> |
-| 166 | [Erik Repo](https://github.com/BiologyTools) <sub>&#64;BiologyTools</sub> | **221** | 43 | <sub>Finland</sub> |
+| 160 | [Erik Repo](https://github.com/BiologyTools) <sub>&#64;BiologyTools</sub> | **226** | 43 | <sub>Finland</sub> |
+| 161 | [Joonas Rikkonen](https://github.com/Regalis11) <sub>&#64;Regalis11</sub> | **226** | 3 | <sub>Turku, Finland</sub> |
+| 162 | [Richard Topchii](https://github.com/richardtop) <sub>&#64;richardtop</sub> | **225** | 11 | <sub>Kauniainen, Finland</sub> |
+| 163 | [David Hérault](https://github.com/dherault) <sub>&#64;dherault</sub> | **224** | 220 | <sub>Helsinki, Finland</sub> |
+| 164 | [Tamal Sen](https://github.com/tamal-sen) <sub>&#64;tamal-sen</sub> | **224** | 10 | <sub>Finland</sub> |
+| 165 | [Forrest O.](https://github.com/forresto) <sub>&#64;forresto</sub> | **223** | 114 | <sub>Brasstown, NC / Helsinki, Finla…</sub> |
+| 166 | [Toni Spets](https://github.com/hifi) <sub>&#64;hifi</sub> | **222** | 72 | <sub>Finland</sub> |
 | 167 | [Marlon Richert](https://github.com/marlonrichert) <sub>&#64;marlonrichert</sub> | **221** | 29 | <sub>Turku, Finland</sub> |
 | 168 | [Arek Hiler](https://github.com/ivyl) <sub>&#64;ivyl</sub> | **220** | 56 | <sub>Finland</sub> |
 | 169 | [Juha Hinkula](https://github.com/juhahinkula) <sub>&#64;juhahinkula</sub> | **219** | 92 | <sub>Finland</sub> |
 | 170 | [Henri Sivonen](https://github.com/hsivonen) <sub>&#64;hsivonen</sub> | **215** | 112 | <sub>Helsinki, Finland</sub> |
-| 171 | [Chu Hoang Son](https://github.com/chuson1996) <sub>&#64;chuson1996</sub> | **213** | 80 | <sub>Helsinki, Finland</sub> |
-| 172 | [Aapo Alasuutari](https://github.com/aapoalas) <sub>&#64;aapoalas</sub> | **212** | 41 | <sub>Tampere, Finland</sub> |
-| 173 | [Archontis Politis](https://github.com/polarch) <sub>&#64;polarch</sub> | **211** | 11 | <sub>Finland</sub> |
-| 174 | [Don Ana](https://github.com/anttiromppanen) <sub>&#64;anttiromppanen</sub> | **210** | 93 | <sub>Helsinki</sub> |
+| 171 | [Don Ana](https://github.com/anttiromppanen) <sub>&#64;anttiromppanen</sub> | **213** | 93 | <sub>Helsinki</sub> |
+| 172 | [Chu Hoang Son](https://github.com/chuson1996) <sub>&#64;chuson1996</sub> | **213** | 80 | <sub>Helsinki, Finland</sub> |
+| 173 | [Aapo Alasuutari](https://github.com/aapoalas) <sub>&#64;aapoalas</sub> | **212** | 41 | <sub>Tampere, Finland</sub> |
+| 174 | [Archontis Politis](https://github.com/polarch) <sub>&#64;polarch</sub> | **211** | 11 | <sub>Finland</sub> |
 | 175 | [Mikko Korpela](https://github.com/mkorpela) <sub>&#64;mkorpela</sub> | **209** | 53 | <sub>Helsinki, Finland</sub> |
 | 176 | [Jonas Enlund](https://github.com/jonase) <sub>&#64;jonase</sub> | **208** | 62 | <sub>Finland</sub> |
 | 177 | [Oleg Podsechin](https://github.com/olegp) <sub>&#64;olegp</sub> | **208** | 43 | <sub>Helsinki, Finland</sub> |
@@ -831,9 +831,9 @@
 | 197 | [Pauli Jokela](https://github.com/Dids) <sub>&#64;Dids</sub> | **191** | 90 | <sub>Finland</sub> |
 | 198 | [Jussi Pakkanen](https://github.com/jpakkane) <sub>&#64;jpakkane</sub> | **190** | 148 | <sub>Finland</sub> |
 | 199 | [Artur Signell](https://github.com/Artur-) <sub>&#64;Artur-</sub> | **186** | 448 | <sub>Turku, Finland</sub> |
-| 200 | [Jani Anttonen](https://github.com/JaniAnttonen) <sub>&#64;JaniAnttonen</sub> | **186** | 59 | <sub>Turku, Finland</sub> |
-| 201 | [Dmitry Kan](https://github.com/DmitryKey) <sub>&#64;DmitryKey</sub> | **186** | 53 | <sub>Espoo, Finland</sub> |
-| 202 | [Ari Arnbjörnsson](https://github.com/Flassari) <sub>&#64;Flassari</sub> | **186** | 22 | <sub>Helsinki, Finland</sub> |
+| 200 | [Dmitry Kan](https://github.com/DmitryKey) <sub>&#64;DmitryKey</sub> | **186** | 53 | <sub>Espoo, Finland</sub> |
+| 201 | [Ari Arnbjörnsson](https://github.com/Flassari) <sub>&#64;Flassari</sub> | **186** | 22 | <sub>Helsinki, Finland</sub> |
+| 202 | [Jani Anttonen](https://github.com/JaniAnttonen) <sub>&#64;JaniAnttonen</sub> | **185** | 59 | <sub>Turku, Finland</sub> |
 | 203 | [GQ](https://github.com/gq23401) <sub>&#64;gq23401</sub> | **185** | 22 | <sub>Helsinki</sub> |
 | 204 | [Jari Oksanen](https://github.com/jarioksa) <sub>&#64;jarioksa</sub> | **184** | 44 | <sub>Helsinki, Finland</sub> |
 | 205 | [Inan Evin](https://github.com/inanevin) <sub>&#64;inanevin</sub> | **184** | 32 | <sub>Helsinki, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,189 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,204 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

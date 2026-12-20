@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 709</sub></a> |
+| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 718</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/standardgalactic"><img src="https://avatars.githubusercontent.com/u/43516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/standardgalactic"><b>Cogito Ergo Sum</b></a><br><sub>&#64;standardgalactic</sub></td>
-<td align="right"><b>34,494</b></td>
+<td align="right"><b>34,509</b></td>
 <td align="right">24,869</td>
 <td><sub>Canada</sub></td>
 </tr>
@@ -74,21 +74,21 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/machadop1407"><img src="https://avatars.githubusercontent.com/u/63262246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/machadop1407"><b>Pedro Machado</b></a><br><sub>&#64;machadop1407</sub></td>
-<td align="right"><b>8,987</b></td>
+<td align="right"><b>8,988</b></td>
 <td align="right">171</td>
 <td><sub>Vancouver, British Columbia, Canada</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/lemire"><img src="https://avatars.githubusercontent.com/u/391987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemire"><b>Daniel Lemire</b></a><br><sub>&#64;lemire</sub></td>
-<td align="right"><b>8,501</b></td>
+<td align="right"><b>8,500</b></td>
 <td align="right">418</td>
 <td><sub>Montreal, Quebec, Canada</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/joshwcomeau"><img src="https://avatars.githubusercontent.com/u/6692932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshwcomeau"><b>Joshua Comeau</b></a><br><sub>&#64;joshwcomeau</sub></td>
-<td align="right"><b>8,229</b></td>
+<td align="right"><b>8,230</b></td>
 <td align="right">235</td>
 <td><sub>Montreal, QC</sub></td>
 </tr>
@@ -907,7 +907,7 @@
 | 265 | [Nick McCullum](https://github.com/nickmccullum) <sub>&#64;nickmccullum</sub> | **780** | 87 | <sub>Canada</sub> |
 | 266 | [Owen Ou](https://github.com/owenthereal) <sub>&#64;owenthereal</sub> | **770** | 239 | <sub>Vancouver, BC</sub> |
 | 267 | [Edward Gómez](https://github.com/egoan82) <sub>&#64;egoan82</sub> | **769** | 14 | <sub>Canada</sub> |
-| 268 | [Terry Jia](https://github.com/jtydhr88) <sub>&#64;jtydhr88</sub> | **766** | 124 | <sub>Toronto, Canada</sub> |
+| 268 | [Terry Jia](https://github.com/jtydhr88) <sub>&#64;jtydhr88</sub> | **767** | 124 | <sub>Toronto, Canada</sub> |
 | 269 | [Boschko](https://github.com/OlivierLaflamme) <sub>&#64;OlivierLaflamme</sub> | **762** | 76 | <sub>Toronto Canada</sub> |
 | 270 | [Muhaimen S. Ahmed](https://github.com/sahmed01a) <sub>&#64;sahmed01a</sub> | **762** | 33 | <sub>Ontario, Canada</sub> |
 | 271 | [Alex Kim](https://github.com/alex000kim) <sub>&#64;alex000kim</sub> | **758** | 116 | <sub>Montreal, QC</sub> |
@@ -1046,7 +1046,7 @@
 | 404 | [Andy McKay](https://github.com/andymckay) <sub>&#64;andymckay</sub> | **536** | 117 | <sub>Vancouver, BC</sub> |
 | 405 | [Aaron Pham](https://github.com/aarnphm) <sub>&#64;aarnphm</sub> | **536** | 45 | <sub>Toronto, Canada</sub> |
 | 406 | [Caroline](https://github.com/carolineschnapp) <sub>&#64;carolineschnapp</sub> | **536** | 45 | <sub>Montreal</sub> |
-| 407 | [Alexander Galea](https://github.com/zazencodes) <sub>&#64;zazencodes</sub> | **531** | 113 | <sub>Toronto, ON</sub> |
+| 407 | [Alexander Galea](https://github.com/zazencodes) <sub>&#64;zazencodes</sub> | **532** | 113 | <sub>Toronto, ON</sub> |
 | 408 | [Julia Naomi](https://github.com/naomijub) <sub>&#64;naomijub</sub> | **530** | 160 | <sub>Canada</sub> |
 | 409 | [Evan Huus](https://github.com/eapache) <sub>&#64;eapache</sub> | **530** | 32 | <sub>Ottawa, Canada</sub> |
 | 410 | [Tristan Sloughter](https://github.com/tsloughter) <sub>&#64;tsloughter</sub> | **524** | 341 | <sub>Barrie, ON</sub> |

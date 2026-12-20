@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 698</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -760,13 +760,13 @@
 | 126 | [jakubtomsu](https://github.com/jakubtomsu) <sub>&#64;jakubtomsu</sub> | **241** | 58 | <sub>Prague</sub> |
 | 127 | [Jiri Spac](https://github.com/capaj) <sub>&#64;capaj</sub> | **238** | 538 | <sub>Brno, Czech republic</sub> |
 | 128 | [Josef Pihrt](https://github.com/josefpihrt) <sub>&#64;josefpihrt</sub> | **234** | 17 | <sub>Prague, Czech Republic</sub> |
-| 129 | [Vojtech Vitek (golang.cz)](https://github.com/VojtechVitek) <sub>&#64;VojtechVitek</sub> | **233** | 83 | <sub>Prague</sub> |
-| 130 | [Vaclav](https://github.com/bruxy70) <sub>&#64;bruxy70</sub> | **230** | 22 | <sub>Czech Republic</sub> |
-| 131 | [Denys](https://github.com/LysenkoDenys) <sub>&#64;LysenkoDenys</sub> | **229** | 92 | <sub>Czech Republic</sub> |
+| 129 | [Denys](https://github.com/LysenkoDenys) <sub>&#64;LysenkoDenys</sub> | **233** | 92 | <sub>Czech Republic</sub> |
+| 130 | [Vojtech Vitek (golang.cz)](https://github.com/VojtechVitek) <sub>&#64;VojtechVitek</sub> | **233** | 83 | <sub>Prague</sub> |
+| 131 | [Vaclav](https://github.com/bruxy70) <sub>&#64;bruxy70</sub> | **230** | 22 | <sub>Czech Republic</sub> |
 | 132 | [Marian Kuziv](https://github.com/jmarkuz) <sub>&#64;jmarkuz</sub> | **228** | 24 | <sub>Prague, Czech Republic</sub> |
 | 133 | [Sanqui](https://github.com/Sanqui) <sub>&#64;Sanqui</sub> | **227** | 97 | <sub>Czechia</sub> |
 | 134 | [David Vavra](https://github.com/davidvavra) <sub>&#64;davidvavra</sub> | **226** | 47 | <sub>Prague, Czech Republic</sub> |
-| 135 | [Filip Navara](https://github.com/filipnavara) <sub>&#64;filipnavara</sub> | **218** | 188 | <sub>Prague</sub> |
+| 135 | [Filip Navara](https://github.com/filipnavara) <sub>&#64;filipnavara</sub> | **217** | 188 | <sub>Prague</sub> |
 | 136 | [Jan Pochyla](https://github.com/jpochyla) <sub>&#64;jpochyla</sub> | **216** | 42 | <sub>Prague</sub> |
 | 137 | [Petr Zemek](https://github.com/s3rvac) <sub>&#64;s3rvac</sub> | **214** | 40 | <sub>Brno, Czech Republic</sub> |
 | 138 | [Honza Bittner](https://github.com/tenhobi) <sub>&#64;tenhobi</sub> | **212** | 112 | <sub>Prague, Czechia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,948 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,014 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

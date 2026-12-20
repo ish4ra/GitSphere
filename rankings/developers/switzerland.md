@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../switzerland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 619</sub></a> |
+| <a href="../switzerland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 628</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/stapelberg"><img src="https://avatars.githubusercontent.com/u/55506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stapelberg"><b>Michael Stapelberg</b></a><br><sub>&#64;stapelberg</sub></td>
-<td align="right"><b>1,737</b></td>
+<td align="right"><b>1,736</b></td>
 <td align="right">275</td>
 <td><sub>Zürich, Switzerland</sub></td>
 </tr>
@@ -980,10 +980,10 @@
 | 338 | [Stefan Hagen](https://github.com/sthagen) <sub>&#64;sthagen</sub> | **234** | 157 | <sub>Switzerland</sub> |
 | 339 | [Robert Zaremba](https://github.com/robert-zaremba) <sub>&#64;robert-zaremba</sub> | **234** | 140 | <sub>Switzerland</sub> |
 | 340 | [nora](https://github.com/Noratrieb) <sub>&#64;Noratrieb</sub> | **232** | 197 | <sub>Switzerland</sub> |
-| 341 | [Thomas Maurer](https://github.com/tma) <sub>&#64;tma</sub> | **232** | 20 | <sub>Switzerland</sub> |
-| 342 | [Jan Mühlemann](https://github.com/jamuhl) <sub>&#64;jamuhl</sub> | **232** | 11 | <sub>Zürich, Switzerland</sub> |
-| 343 | [Natsu Kagami](https://github.com/natsukagami) <sub>&#64;natsukagami</sub> | **231** | 136 | <sub>Lausanne, Switzerland</sub> |
-| 344 | [Adam M. Szalkowski](https://github.com/butzist) <sub>&#64;butzist</sub> | **231** | 71 | <sub>Zürich, Switzerland</sub> |
+| 341 | [Adam M. Szalkowski](https://github.com/butzist) <sub>&#64;butzist</sub> | **232** | 71 | <sub>Zürich, Switzerland</sub> |
+| 342 | [Thomas Maurer](https://github.com/tma) <sub>&#64;tma</sub> | **232** | 20 | <sub>Switzerland</sub> |
+| 343 | [Jan Mühlemann](https://github.com/jamuhl) <sub>&#64;jamuhl</sub> | **232** | 11 | <sub>Zürich, Switzerland</sub> |
+| 344 | [Natsu Kagami](https://github.com/natsukagami) <sub>&#64;natsukagami</sub> | **231** | 136 | <sub>Lausanne, Switzerland</sub> |
 | 345 | [gaelcolas](https://github.com/gaelcolas) <sub>&#64;gaelcolas</sub> | **230** | 80 | <sub>Switzerland</sub> |
 | 346 | [Maria Niță](https://github.com/maria) <sub>&#64;maria</sub> | **230** | 52 | <sub>Zurich, Switzerland</sub> |
 | 347 | [ZinggJM](https://github.com/ZinggJM) <sub>&#64;ZinggJM</sub> | **230** | 38 | <sub>Switzerland</sub> |
@@ -1018,8 +1018,8 @@
 | 376 | [Marcus Hirt](https://github.com/thegreystone) <sub>&#64;thegreystone</sub> | **213** | 74 | <sub>Switzerland</sub> |
 | 377 | [Nguyen Vincent](https://github.com/nguyen-v) <sub>&#64;nguyen-v</sub> | **213** | 49 | <sub>Lausanne, Switzerland</sub> |
 | 378 | [Johannes Bader](https://github.com/baderj) <sub>&#64;baderj</sub> | **213** | 46 | <sub>Switzerland</sub> |
-| 379 | [Pawel](https://github.com/pwoltschk) <sub>&#64;pwoltschk</sub> | **213** | 9 | <sub>Zürich, Switzerland</sub> |
-| 380 | [Samir Talwar](https://github.com/SamirTalwar) <sub>&#64;SamirTalwar</sub> | **212** | 63 | <sub>Zürich, Switzerland</sub> |
+| 379 | [Samir Talwar](https://github.com/SamirTalwar) <sub>&#64;SamirTalwar</sub> | **212** | 63 | <sub>Zürich, Switzerland</sub> |
+| 380 | [Pawel](https://github.com/pwoltschk) <sub>&#64;pwoltschk</sub> | **212** | 9 | <sub>Zürich, Switzerland</sub> |
 | 381 | [freezy](https://github.com/freezy) <sub>&#64;freezy</sub> | **211** | 65 | <sub>Lausanne, Switzerland</sub> |
 | 382 | [Matthias Springer](https://github.com/matthias-springer) <sub>&#64;matthias-springer</sub> | **211** | 58 | <sub>Zurich, Switzerland</sub> |
 | 383 | [Edoardo Debenedetti](https://github.com/dedeswim) <sub>&#64;dedeswim</sub> | **211** | 23 | <sub>Switzerland</sub> |

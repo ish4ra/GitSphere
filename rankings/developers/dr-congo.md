@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 566</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 573</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1264,8 +1264,8 @@
 | 614 | [Enzo Dev](https://github.com/wave3k) <sub>&#64;wave3k</sub> | **2** | 13 | <sub>Congo Kinshasa</sub> |
 | 615 | [Jean-Luc Noah](https://github.com/JeanLuc-Noah) <sub>&#64;JeanLuc-Noah</sub> | **2** | 12 | <sub>RD congo</sub> |
 | 616 | [Tonny NSENGA](https://github.com/talents2kin) <sub>&#64;talents2kin</sub> | **2** | 12 | <sub>Kinshasa</sub> |
-| 617 | [Idris NSIMBA](https://github.com/hache231) <sub>&#64;hache231</sub> | **2** | 11 | <sub>Kinshasa</sub> |
-| 618 | [Gabriel Lubanzadio](https://github.com/2vil) <sub>&#64;2vil</sub> | **2** | 10 | <sub>Kinshasa</sub> |
+| 617 | [Gabriel Lubanzadio](https://github.com/2vil) <sub>&#64;2vil</sub> | **2** | 11 | <sub>Kinshasa</sub> |
+| 618 | [Idris NSIMBA](https://github.com/hache231) <sub>&#64;hache231</sub> | **2** | 11 | <sub>Kinshasa</sub> |
 | 619 | [HESHIMA MAGALABAHA Ezra](https://github.com/heshimakob) <sub>&#64;heshimakob</sub> | **2** | 10 | <sub>DR Congo /Kinshasa</sub> |
 | 620 | [Josue Mbiyavanga](https://github.com/Josue-Mbiyavanga-Jmk) <sub>&#64;Josue-Mbiyavanga-Jmk</sub> | **2** | 10 | <sub>Kinshasa, RDC</sub> |
 | 621 | [ADELINE MANGOMA](https://github.com/lineMangoma) <sub>&#64;lineMangoma</sub> | **2** | 10 | <sub>KINSHASA</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 514</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/tavern-labs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavern-labs-ai/persona-ai-sdk"><b>tavern-labs-ai/persona-ai-sdk</b></a><br><sub>Persona AI SDK: default personas, durable character memory, and Bedrock/OpenAI adapters in one package.</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><img src="https://github.com/Touseefelahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Touseefelahi/GigeVision"><b>Touseefelahi/GigeVision</b></a><br><sub>Simple GigeVision implementation, GVSP, GVCP protocol implemented</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">52</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/tavern-labs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavern-labs-ai/persona-ai-sdk"><b>tavern-labs-ai/persona-ai-sdk</b></a><br><sub>Persona AI SDK: default personas, durable character memory, and Bedrock/OpenAI adapters in one package.</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -754,7 +754,7 @@
 | Astro | 1 | ▌ | 345 | #44 <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS">SaudiOpenSourceCommunity/SaudiOSS</a> |
 | Fortran | 1 | ▌ | 224 | #67 <a href="https://github.com/davidrpugh/pyeconomics">davidrpugh/pyeconomics</a> |
 | Makefile | 1 | ▌ | 181 | #87 <a href="https://github.com/vectozavr/pseudo3DEngine">vectozavr/pseudo3DEngine</a> |
-| C# | 1 | ▌ | 169 | #94 <a href="https://github.com/Touseefelahi/GigeVision">Touseefelahi/GigeVision</a> |
+| C# | 1 | ▌ | 169 | #93 <a href="https://github.com/Touseefelahi/GigeVision">Touseefelahi/GigeVision</a> |
 | SCSS | 1 | ▌ | 164 | #99 <a href="https://github.com/Shoogn/OAuth20Server">Shoogn/OAuth20Server</a> |
 
 </details>

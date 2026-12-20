@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 577</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 583</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -101,17 +101,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/Bryan-M-Almeida"><img src="https://avatars.githubusercontent.com/u/187692907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bryan-M-Almeida"><b>Bryan</b></a><br><sub>&#64;Bryan-M-Almeida</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">21</td>
+<td><sub>Bolívia</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/Pericena"><img src="https://avatars.githubusercontent.com/u/24308878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pericena"><b>Luishiño</b></a><br><sub>&#64;Pericena</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">91</td>
 <td><sub>Bolivia, Santa Cruz</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Bryan-M-Almeida"><img src="https://avatars.githubusercontent.com/u/187692907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bryan-M-Almeida"><b>Bryan</b></a><br><sub>&#64;Bryan-M-Almeida</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">21</td>
-<td><sub>Bolívia</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/jhtan"><img src="https://avatars.githubusercontent.com/u/940883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhtan"><b>Jhonatan Castro</b></a><br><sub>&#64;jhtan</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">36</td>
-<td><sub>El Alto / Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/mauriballes"><img src="https://avatars.githubusercontent.com/u/16750543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauriballes"><b>Mauricio Ballesteros</b></a><br><sub>&#64;mauriballes</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">47</td>
 <td><sub>Santa Cruz, Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/jhtan"><img src="https://avatars.githubusercontent.com/u/940883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhtan"><b>Jhonatan Castro</b></a><br><sub>&#64;jhtan</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">36</td>
+<td><sub>El Alto / Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -1534,8 +1534,8 @@
 | 876 | [Juan Carlos Calatayud Miranda](https://github.com/jccm17) <sub>&#64;jccm17</sub> | **4** | 38 | <sub>Bolivia</sub> |
 | 877 | [poloche](https://github.com/poloche) <sub>&#64;poloche</sub> | **4** | 38 | <sub>Bolivia</sub> |
 | 878 | [Alexander Aguilar](https://github.com/alexolomeo) <sub>&#64;alexolomeo</sub> | **4** | 37 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
-| 879 | [Mijael Vargas](https://github.com/mijaelx64) <sub>&#64;mijaelx64</sub> | **4** | 37 | <sub>Cochabamba, Bolivia</sub> |
-| 880 | [AndyQdev](https://github.com/AndyQdev) <sub>&#64;AndyQdev</sub> | **4** | 36 | <sub>Santa Cruz Bolivia</sub> |
+| 879 | [AndyQdev](https://github.com/AndyQdev) <sub>&#64;AndyQdev</sub> | **4** | 37 | <sub>Santa Cruz Bolivia</sub> |
+| 880 | [Mijael Vargas](https://github.com/mijaelx64) <sub>&#64;mijaelx64</sub> | **4** | 37 | <sub>Cochabamba, Bolivia</sub> |
 | 881 | [Alan Benavides](https://github.com/Avsco) <sub>&#64;Avsco</sub> | **4** | 35 | <sub>Cochabamba/Bolivia</sub> |
 | 882 | [Fernando Ticona](https://github.com/fvcoder) <sub>&#64;fvcoder</sub> | **4** | 34 | <sub>Bolivia</sub> |
 | 883 | [👨💻Edward Avalos – Systems Engineer &#124;…](https://github.com/kirusiya) <sub>&#64;kirusiya</sub> | **4** | 34 | <sub>Bolivia</sub> |

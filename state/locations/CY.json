@@ -6,9 +6,9 @@
 "terms": {"count":105,"fingerprint":"105:a2074f74"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Cyprus","kind":"organizations","queue":[{"metric":[0,24414],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-19T07:51:24.011Z","stats":{"splits":12,"leaves":12,"pages":12}},
+"active": {"term":"Cyprus","kind":"organizations","queue":[{"metric":[0,3051],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-19T07:51:24.011Z","stats":{"splits":15,"leaves":15,"pages":15}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":192,"pages":150,"accounts":5699},
+"stats": {"requests":198,"pages":153,"accounts":5699},
 "updatedAt": "2026-12-18T23:24:57.452Z"
 }

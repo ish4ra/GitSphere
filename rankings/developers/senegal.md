@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 518</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 526</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -957,17 +957,17 @@
 | 315 | [Bouna Bin Abdallah Dramé](https://github.com/BounAbdallah) <sub>&#64;BounAbdallah</sub> | **14** | 73 | <sub>Dakar, SENEGAL</sub> |
 | 316 | [crossben](https://github.com/crossben) <sub>&#64;crossben</sub> | **14** | 50 | <sub>Dakar</sub> |
 | 317 | [BLACKMouha](https://github.com/BLACKMouha) <sub>&#64;BLACKMouha</sub> | **14** | 37 | <sub>Dakar, Senegal</sub> |
-| 318 | [Patrick Vieira](https://github.com/Adromane) <sub>&#64;Adromane</sub> | **14** | 34 | <sub>Dakar</sub> |
-| 319 | [Binta SOW](https://github.com/BintaSOW1) <sub>&#64;BintaSOW1</sub> | **14** | 26 | <sub>Senegal</sub> |
-| 320 | [Mouhamadou Tidiane Seck](https://github.com/moha528) <sub>&#64;moha528</sub> | **14** | 15 | <sub>Dakar, Senegal</sub> |
-| 321 | [Snar Sal — CEO of SENASAL](https://github.com/SENASAL) <sub>&#64;SENASAL</sub> | **14** | 8 | <sub>Senegal</sub> |
-| 322 | [Sidy Diop](https://github.com/Sidydiop2580) <sub>&#64;Sidydiop2580</sub> | **14** | 3 | <sub>Dakar</sub> |
-| 323 | [abdoulDaff](https://github.com/abdoulDaff) <sub>&#64;abdoulDaff</sub> | **13** | 79 | <sub>Dakar, senegal</sub> |
-| 324 | [Baye Fily](https://github.com/baayfily) <sub>&#64;baayfily</sub> | **13** | 43 | <sub>Dakar, Sénégal</sub> |
-| 325 | [Ramata KA](https://github.com/kumbissk) <sub>&#64;kumbissk</sub> | **13** | 42 | <sub>Dakar, SN</sub> |
-| 326 | [Dame Gaye](https://github.com/dgthegeek) <sub>&#64;dgthegeek</sub> | **13** | 41 | <sub>Senegal</sub> |
-| 327 | [Sidy Mohamed SAIZONOU](https://github.com/sidymohamed12) <sub>&#64;sidymohamed12</sub> | **13** | 41 | <sub>Dakar, Sénégal</sub> |
-| 328 | [Aminatou Binetou Wahab NDIAYE](https://github.com/binetouwahab) <sub>&#64;binetouwahab</sub> | **13** | 36 | <sub>Dakar - Mermoz</sub> |
+| 318 | [Aminatou Binetou Wahab NDIAYE](https://github.com/binetouwahab) <sub>&#64;binetouwahab</sub> | **14** | 36 | <sub>Dakar - Mermoz</sub> |
+| 319 | [Patrick Vieira](https://github.com/Adromane) <sub>&#64;Adromane</sub> | **14** | 34 | <sub>Dakar</sub> |
+| 320 | [Binta SOW](https://github.com/BintaSOW1) <sub>&#64;BintaSOW1</sub> | **14** | 26 | <sub>Senegal</sub> |
+| 321 | [Mouhamadou Tidiane Seck](https://github.com/moha528) <sub>&#64;moha528</sub> | **14** | 15 | <sub>Dakar, Senegal</sub> |
+| 322 | [Snar Sal — CEO of SENASAL](https://github.com/SENASAL) <sub>&#64;SENASAL</sub> | **14** | 8 | <sub>Senegal</sub> |
+| 323 | [Sidy Diop](https://github.com/Sidydiop2580) <sub>&#64;Sidydiop2580</sub> | **14** | 3 | <sub>Dakar</sub> |
+| 324 | [abdoulDaff](https://github.com/abdoulDaff) <sub>&#64;abdoulDaff</sub> | **13** | 79 | <sub>Dakar, senegal</sub> |
+| 325 | [Baye Fily](https://github.com/baayfily) <sub>&#64;baayfily</sub> | **13** | 43 | <sub>Dakar, Sénégal</sub> |
+| 326 | [Ramata KA](https://github.com/kumbissk) <sub>&#64;kumbissk</sub> | **13** | 42 | <sub>Dakar, SN</sub> |
+| 327 | [Dame Gaye](https://github.com/dgthegeek) <sub>&#64;dgthegeek</sub> | **13** | 41 | <sub>Senegal</sub> |
+| 328 | [Sidy Mohamed SAIZONOU](https://github.com/sidymohamed12) <sub>&#64;sidymohamed12</sub> | **13** | 41 | <sub>Dakar, Sénégal</sub> |
 | 329 | [Mouhamadou Bamba DIOP](https://github.com/BambaSpoid) <sub>&#64;BambaSpoid</sub> | **13** | 32 | <sub>Dakar, Senegal</sub> |
 | 330 | [Abdoul](https://github.com/mbodj01) <sub>&#64;mbodj01</sub> | **13** | 32 | <sub>Dakar</sub> |
 | 331 | [Baye Mbaye Badiane](https://github.com/dessteyu) <sub>&#64;dessteyu</sub> | **13** | 28 | <sub>Dakar</sub> |

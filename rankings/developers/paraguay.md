@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 519</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 524</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Tom5521"><img src="https://avatars.githubusercontent.com/u/88908582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tom5521"><b>Tom</b></a><br><sub>&#64;Tom5521</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">37</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -999,9 +999,9 @@
 | 357 | [Marcos Ortega](https://github.com/marcos-ortega-180py) <sub>&#64;marcos-ortega-180py</sub> | **17** | 37 | <sub>Asunción, Paraguay</sub> |
 | 358 | [luis.encina](https://github.com/luisencina) <sub>&#64;luisencina</sub> | **17** | 27 | <sub>Paraguay</sub> |
 | 359 | [Atilio Pereira](https://github.com/atiliopereira) <sub>&#64;atiliopereira</sub> | **17** | 25 | <sub>Asunción, Paraguay</sub> |
-| 360 | [Javier Meza](https://github.com/jtsoya539) <sub>&#64;jtsoya539</sub> | **17** | 23 | <sub>Paraguay</sub> |
-| 361 | [Hugo](https://github.com/jbust97) <sub>&#64;jbust97</sub> | **17** | 22 | <sub>Paraguay</sub> |
-| 362 | [Anderson Fariña](https://github.com/InumanSoul) <sub>&#64;InumanSoul</sub> | **17** | 21 | <sub>Paraguay</sub> |
+| 360 | [Anderson Fariña](https://github.com/InumanSoul) <sub>&#64;InumanSoul</sub> | **17** | 23 | <sub>Paraguay</sub> |
+| 361 | [Javier Meza](https://github.com/jtsoya539) <sub>&#64;jtsoya539</sub> | **17** | 23 | <sub>Paraguay</sub> |
+| 362 | [Hugo](https://github.com/jbust97) <sub>&#64;jbust97</sub> | **17** | 22 | <sub>Paraguay</sub> |
 | 363 | [Alberto Gimenez](https://github.com/agimenezpy) <sub>&#64;agimenezpy</sub> | **17** | 20 | <sub>Paraguay</sub> |
 | 364 | [Guido Arce](https://github.com/guidoarce89) <sub>&#64;guidoarce89</sub> | **17** | 19 | <sub>Asunción, Paraguay</sub> |
 | 365 | [LorenaAcosta](https://github.com/LorenaAcosta) <sub>&#64;LorenaAcosta</sub> | **17** | 18 | <sub>Asuncion, Paraguay</sub> |
@@ -1051,7 +1051,7 @@
 | 409 | [Boris Dedoff](https://github.com/keuch2) <sub>&#64;keuch2</sub> | **15** | 29 | <sub>Paraguay</sub> |
 | 410 | [Doriham Russo](https://github.com/hamRS) <sub>&#64;hamRS</sub> | **15** | 26 | <sub>Paraguay</sub> |
 | 411 | [Marcos Adrian Ferreira](https://github.com/marcosferr) <sub>&#64;marcosferr</sub> | **15** | 22 | <sub>Asunción - Paraguay</sub> |
-| 412 | [Miguel Belotto](https://github.com/MiguelBelotto00) <sub>&#64;MiguelBelotto00</sub> | **15** | 21 | <sub>Paraguay</sub> |
+| 412 | [Robert Meyer](https://github.com/Meyer23) <sub>&#64;Meyer23</sub> | **15** | 21 | <sub>San Lorenzo - Paraguay</sub> |
 | 413 | [Leo Pedrozo](https://github.com/LeoPedrozo) <sub>&#64;LeoPedrozo</sub> | **15** | 16 | <sub>Asuncion - Paraguay</sub> |
 | 414 | [Efrain Ortiz](https://github.com/Efraor) <sub>&#64;Efraor</sub> | **15** | 15 | <sub>Paraguay</sub> |
 | 415 | [José Palacios](https://github.com/jlpalaciosb) <sub>&#64;jlpalaciosb</sub> | **15** | 14 | <sub>Paraguay</sub> |
@@ -1073,7 +1073,7 @@
 | 431 | [Ciro Ferrario](https://github.com/123ciro) <sub>&#64;123ciro</sub> | **14** | 27 | <sub>Asuncion - Paraguay</sub> |
 | 432 | [Kevin&#95;Gao410](https://github.com/kevingaona410-cell) <sub>&#64;kevingaona410-cell</sub> | **14** | 23 | <sub>Limpio - Paraguay</sub> |
 | 433 | [Alcides Rivarola](https://github.com/alcides29) <sub>&#64;alcides29</sub> | **14** | 21 | <sub>Paraguay</sub> |
-| 434 | [Robert Meyer](https://github.com/Meyer23) <sub>&#64;Meyer23</sub> | **14** | 21 | <sub>San Lorenzo - Paraguay</sub> |
+| 434 | [Miguel Belotto](https://github.com/MiguelBelotto00) <sub>&#64;MiguelBelotto00</sub> | **14** | 21 | <sub>Paraguay</sub> |
 | 435 | [KSEltar](https://github.com/kseltar) <sub>&#64;kseltar</sub> | **14** | 15 | <sub>Aauncion, Paraguay, South Ameri…</sub> |
 | 436 | [Carlos Segovia](https://github.com/carlossegovia) <sub>&#64;carlossegovia</sub> | **14** | 13 | <sub>Paraguay</sub> |
 | 437 | [Carlos Augusto Osuna](https://github.com/carlososuna86) <sub>&#64;carlososuna86</sub> | **14** | 12 | <sub>Paraguay</sub> |

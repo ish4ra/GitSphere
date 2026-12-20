@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 499</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/bexgboost"><img src="https://avatars.githubusercontent.com/u/56342698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bexgboost"><b>Bex Tuychiev</b></a><br><sub>&#64;bexgboost</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">32</td>
-<td><sub>Uzbekistan</sub></td>
+<td><a href="https://github.com/shoxa0707"><img src="https://avatars.githubusercontent.com/u/101471964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shoxa0707"><b>Shaxboz Zohidov</b></a><br><sub>&#64;shoxa0707</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">25</td>
+<td><sub>Tashkent and Karshi cities, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/shoxa0707"><img src="https://avatars.githubusercontent.com/u/101471964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shoxa0707"><b>Shaxboz Zohidov</b></a><br><sub>&#64;shoxa0707</sub></td>
-<td align="right"><b>229</b></td>
-<td align="right">25</td>
-<td><sub>Tashkent and Karshi cities, Uzbekistan</sub></td>
+<td><a href="https://github.com/bexgboost"><img src="https://avatars.githubusercontent.com/u/56342698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bexgboost"><b>Bex Tuychiev</b></a><br><sub>&#64;bexgboost</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">32</td>
+<td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/drygdryg"><img src="https://avatars.githubusercontent.com/u/43933400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drygdryg"><b>Victor Golovanenko</b></a><br><sub>&#64;drygdryg</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">42</td>
-<td><sub>Donbass region</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/ZiyovuddinTolipov"><img src="https://avatars.githubusercontent.com/u/86546933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZiyovuddinTolipov"><b>Ziyovuddin</b></a><br><sub>&#64;ZiyovuddinTolipov</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">102</td>
 <td><sub>Fergana Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/drygdryg"><img src="https://avatars.githubusercontent.com/u/43933400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drygdryg"><b>Victor Golovanenko</b></a><br><sub>&#64;drygdryg</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">42</td>
+<td><sub>Donbass region</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -857,10 +857,10 @@
 | 223 | [Jahongir Sobirov](https://github.com/Jahongir2007) <sub>&#64;Jahongir2007</sub> | **59** | 58 | <sub>Navoi Uzbekistan</sub> |
 | 224 | [Xusanboyev01](https://github.com/Xusanboyevv01) <sub>&#64;Xusanboyevv01</sub> | **59** | 54 | <sub>Uzbekistan Namangan</sub> |
 | 225 | [Xondamir Mo&#39;minov](https://github.com/xondamirmuminov) <sub>&#64;xondamirmuminov</sub> | **59** | 44 | <sub>Uzbekistan, Jizzax</sub> |
-| 226 | [Murodali Narzullaev](https://github.com/murodalidev) <sub>&#64;murodalidev</sub> | **58** | 38 | <sub>Uzbekistan Tashkent</sub> |
-| 227 | [Isroilov Abduraxmon](https://github.com/abduraxmon24) <sub>&#64;abduraxmon24</sub> | **58** | 10 | <sub>Uzbekistan</sub> |
-| 228 | [Zakir](https://github.com/byzaakir) <sub>&#64;byzaakir</sub> | **58** | 10 | <sub>Uzbekistan, Tashkent</sub> |
-| 229 | [Bedilbek Khamidov](https://github.com/bedilbek) <sub>&#64;bedilbek</sub> | **57** | 63 | <sub>Tashkent, Uzbekistan</sub> |
+| 226 | [Bedilbek Khamidov](https://github.com/bedilbek) <sub>&#64;bedilbek</sub> | **58** | 63 | <sub>Tashkent, Uzbekistan</sub> |
+| 227 | [Murodali Narzullaev](https://github.com/murodalidev) <sub>&#64;murodalidev</sub> | **58** | 38 | <sub>Uzbekistan Tashkent</sub> |
+| 228 | [Isroilov Abduraxmon](https://github.com/abduraxmon24) <sub>&#64;abduraxmon24</sub> | **58** | 10 | <sub>Uzbekistan</sub> |
+| 229 | [Zakir](https://github.com/byzaakir) <sub>&#64;byzaakir</sub> | **58** | 10 | <sub>Uzbekistan, Tashkent</sub> |
 | 230 | [Umarbek Tulayev](https://github.com/tulayev) <sub>&#64;tulayev</sub> | **57** | 34 | <sub>Tashkent, Uzbekistan</sub> |
 | 231 | [Sardor Dushamov](https://github.com/SardorOga) <sub>&#64;SardorOga</sub> | **57** | 27 | <sub>Uzbekistan</sub> |
 | 232 | [Temurbek Farkhodovich](https://github.com/Temurprogram77) <sub>&#64;Temurprogram77</sub> | **57** | 11 | <sub>Qarshi, Uzbekistan</sub> |

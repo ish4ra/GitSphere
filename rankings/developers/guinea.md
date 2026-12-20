@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Berrystatic"><img src="https://avatars.githubusercontent.com/u/258425046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Berrystatic"><b>𝑧𝑦𝑛 🍓. ❛</b></a><br><sub>&#64;Berrystatic</sub></td>
-<td align="right"><b>206</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">1</td>
 <td><sub>At spawn or with my friends/bf (灬^&#95;&#95;^灬)</sub></td>
 </tr>
@@ -1210,7 +1210,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 531 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 61 of 76 in round 2.
+- **Location discovery:** term 64 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

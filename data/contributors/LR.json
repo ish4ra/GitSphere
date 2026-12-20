@@ -5,7 +5,7 @@
 "country": {"code":"LR","name":"Liberia","slug":"liberia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":895,"measuredAccounts":681,"measurementBacklog":214,"window":{"from":"2025-12-20T06:00:00Z","to":"2026-12-20T06:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":42,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":895,"measuredAccounts":691,"measurementBacklog":204,"window":{"from":"2025-12-20T06:00:00Z","to":"2026-12-20T06:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":42,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjg5NTM4Njc4","login":"ryanmsartor","name":"Ryan Sartor","url":"https://github.com/ryanmsartor","avatarUrl":"https://avatars.githubusercontent.com/u/89538678?s=80&v=4","followers":45,"publicRepos":38,"location":"SE Louisiana","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-20","contributions":{"public":2476,"commits":2264,"pullRequests":140,"reviews":28,"issues":20,"repositories":24,"windowFrom":"2025-12-20T06:00:00Z","windowTo":"2026-12-20T06:00:00Z","measuredOn":"2026-12-20"}},
   {"rank":2,"id":"U_kgDODC6AaQ","login":"R-cloud-git","name":"Ralph D.M. Vaye","url":"https://github.com/R-cloud-git","avatarUrl":"https://avatars.githubusercontent.com/u/204374121?s=80&v=4","followers":1,"publicRepos":2,"location":"Monrovia, Liberia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17","contributions":{"public":2115,"commits":2114,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T22:00:00Z","windowTo":"2026-12-17T22:00:00Z","measuredOn":"2026-12-17"}},
@@ -336,8 +336,8 @@
   {"rank":327,"id":"U_kgDODVJAqg","login":"PrimeNovaTech","name":"PrimeNova Technology Inc.","url":"https://github.com/PrimeNovaTech","avatarUrl":"https://avatars.githubusercontent.com/u/223494314?s=80&v=4","followers":0,"publicRepos":1,"location":"Paynesville City, Liberia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-19T13:00:00Z","windowTo":"2026-12-19T13:00:00Z","measuredOn":"2026-12-19"}},
   {"rank":328,"id":"U_kgDODGwI_A","login":"Samsong3025","name":"Sam B Sieh II","url":"https://github.com/Samsong3025","avatarUrl":"https://avatars.githubusercontent.com/u/208406780?s=80&v=4","followers":0,"publicRepos":4,"location":"New Georgia Estate, Monrovia-Liberia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T14:00:00Z","windowTo":"2026-12-17T14:00:00Z","measuredOn":"2026-12-17"}}
 ],
-"contentHash": "3c9545b2f9578ba2",
-"updatedAt": "2026-12-20T12:06:11.734Z",
+"contentHash": "474e4f3e91fd2969",
+"updatedAt": "2026-12-20T12:47:49.471Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-20T12:06:11.734Z"
+"generatedAt": "2026-12-20T12:47:49.471Z"
 }
