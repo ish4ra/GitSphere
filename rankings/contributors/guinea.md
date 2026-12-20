@@ -351,10 +351,10 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/hadpro24"><img src="https://avatars.githubusercontent.com/u/36333565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadpro24"><b>Harouna Diallo</b></a><br><sub>&#64;hadpro24 · 75 followers</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">66</td>
-<td align="right">16</td>
-<td align="right">3</td>
+<td align="right"><b>89</b></td>
+<td align="right">67</td>
+<td align="right">15</td>
+<td align="right">4</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1111,8 +1111,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **10** | #1 |
 | 🥈 | [Pathé PK Diallo](https://github.com/ftd6435) <sub>&#64;ftd6435</sub> | **10** | #11 |
-| 🥉 | [Sita Bérété](https://github.com/sitatec) <sub>&#64;sitatec</sub> | **3** | #5 |
-| 4 | [Harouna Diallo](https://github.com/hadpro24) <sub>&#64;hadpro24</sub> | **3** | #37 |
+| 🥉 | [Harouna Diallo](https://github.com/hadpro24) <sub>&#64;hadpro24</sub> | **4** | #37 |
+| 4 | [Sita Bérété](https://github.com/sitatec) <sub>&#64;sitatec</sub> | **3** | #5 |
 | 5 | [Balde](https://github.com/ibrahimadiegobalde1-cpu) <sub>&#64;ibrahimadiegobalde1-cpu</sub> | **1** | #46 |
 
 </details>

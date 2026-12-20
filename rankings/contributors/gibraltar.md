@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Industrial"><img src="https://avatars.githubusercontent.com/u/3317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Industrial"><b>Tom Wieland</b></a><br><sub>&#64;Industrial · 70 followers</sub></td>
-<td align="right"><b>4,341</b></td>
-<td align="right">2,914</td>
-<td align="right">743</td>
+<td align="right"><b>4,550</b></td>
+<td align="right">2,979</td>
+<td align="right">807</td>
 <td align="right">1</td>
-<td align="right">670</td>
+<td align="right">750</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/heaventree"><img src="https://avatars.githubusercontent.com/u/37344972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heaventree"><b>Heaventree Digital</b></a><br><sub>&#64;heaventree · 1 followers</sub></td>
-<td align="right"><b>318</b></td>
-<td align="right">181</td>
+<td align="right"><b>317</b></td>
+<td align="right">179</td>
 <td align="right">80</td>
 <td align="right">2</td>
 <td align="right">8</td>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/unigib"><img src="https://avatars.githubusercontent.com/u/229180236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unigib"><b>University of Gibraltar</b></a><br><sub>&#64;unigib · 5 followers</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">161</td>
+<td align="right"><b>240</b></td>
+<td align="right">162</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -747,7 +747,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **2,234** | #1 |
 | 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **1,219** | #3 |
-| 🥉 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **743** | #2 |
+| 🥉 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **807** | #2 |
 | 4 | [Harry Northam](https://github.com/harrynortham) <sub>&#64;harrynortham</sub> | **541** | #4 |
 | 5 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **80** | #8 |
 | 6 | [Artem Soldatkin](https://github.com/ArtemSoldatkin) <sub>&#64;ArtemSoldatkin</sub> | **73** | #6 |
@@ -776,7 +776,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **670** | #2 |
+| 🥇 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **750** | #2 |
 | 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **126** | #3 |
 | 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **33** | #1 |
 | 4 | [Kieren](https://github.com/kierennicolas) <sub>&#64;kierennicolas</sub> | **13** | #19 |

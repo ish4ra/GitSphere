@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 323</sub></a> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/heyyyss"><img src="https://avatars.githubusercontent.com/u/29031715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heyyyss"><b>heyyy</b></a><br><sub>&#64;heyyyss</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">145</td>
+<td align="right">147</td>
 <td><sub>588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>

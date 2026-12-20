@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 462</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/dansiegel"><img src="https://avatars.githubusercontent.com/u/3860573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dansiegel"><b>Dan Siegel</b></a><br><sub>&#64;dansiegel</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">110</td>
 <td><sub>Roatan, Honduras</sub></td>
 </tr>

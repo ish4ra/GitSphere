@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../indonesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 592</sub></a> |
+| <a href="../indonesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 601</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;339k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ID.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;340k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ID.json">JSON</a>
 
 </div>
 
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/r17x"><img src="https://avatars.githubusercontent.com/u/16365952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r17x"><b>RiN</b></a><br><sub>&#64;r17x</sub></td>
-<td align="right"><b>897</b></td>
+<td align="right"><b>898</b></td>
 <td align="right">310</td>
 <td><sub>Jakarta, Indonesia</sub></td>
 </tr>
@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/elianiva"><img src="https://avatars.githubusercontent.com/u/51877647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elianiva"><b>Dicha Zelianivan Arkana</b></a><br><sub>&#64;elianiva</sub></td>
-<td align="right"><b>870</b></td>
-<td align="right">117</td>
+<td align="right"><b>869</b></td>
+<td align="right">116</td>
 <td><sub>Indonesia</sub></td>
 </tr>
 <tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/bert093"><img src="https://avatars.githubusercontent.com/u/103609643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bert093"><b>bert093</b></a><br><sub>&#64;bert093</sub></td>
-<td align="right"><b>810</b></td>
+<td align="right"><b>813</b></td>
 <td align="right">18</td>
 <td><sub>Indonesia, West Nusa Tenggara</sub></td>
 </tr>
@@ -459,14 +459,14 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/itsflaid"><img src="https://avatars.githubusercontent.com/u/188039725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsflaid"><b>Muhammad Fadil</b></a><br><sub>&#64;itsflaid</sub></td>
-<td align="right"><b>766</b></td>
+<td align="right"><b>771</b></td>
 <td align="right">22</td>
 <td><sub>East Borneo, Indonesia</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/ramonshabo"><img src="https://avatars.githubusercontent.com/u/22187452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramonshabo"><b>Ramon Shabo</b></a><br><sub>&#64;ramonshabo</sub></td>
-<td align="right"><b>760</b></td>
+<td align="right"><b>766</b></td>
 <td align="right">19</td>
 <td><sub>Bandung</sub></td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/fauzan1892"><img src="https://avatars.githubusercontent.com/u/19247405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fauzan1892"><b>Fauzan Falah</b></a><br><sub>&#64;fauzan1892</sub></td>
-<td align="right"><b>746</b></td>
+<td align="right"><b>750</b></td>
 <td align="right">63</td>
 <td><sub>Bekasi, Indonesia</sub></td>
 </tr>
@@ -500,30 +500,30 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/uocazizah"><img src="https://avatars.githubusercontent.com/u/183350369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uocazizah"><b>! Uoc Azizah 🎀</b></a><br><sub>&#64;uocazizah</sub></td>
+<td align="right"><b>725</b></td>
+<td align="right">12</td>
+<td><sub>Indonesia</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/enjelhutasoit"><img src="https://avatars.githubusercontent.com/u/28510687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enjelhutasoit"><b>Enjel Hutasoit</b></a><br><sub>&#64;enjelhutasoit</sub></td>
 <td align="right"><b>720</b></td>
 <td align="right">31</td>
 <td><sub>Indonesia</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
-<td><a href="https://github.com/uocazizah"><img src="https://avatars.githubusercontent.com/u/183350369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uocazizah"><b>! Uoc Azizah 🎀</b></a><br><sub>&#64;uocazizah</sub></td>
-<td align="right"><b>719</b></td>
-<td align="right">12</td>
-<td><sub>Indonesia</sub></td>
-</tr>
-<tr>
 <td align="right">71</td>
-<td><a href="https://github.com/didinj"><img src="https://avatars.githubusercontent.com/u/1654495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/didinj"><b>Didin Jamaludin</b></a><br><sub>&#64;didinj</sub></td>
-<td align="right"><b>711</b></td>
-<td align="right">454</td>
+<td><a href="https://github.com/pveyes"><img src="https://avatars.githubusercontent.com/u/1614415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pveyes"><b>Fatih Kalifa</b></a><br><sub>&#64;pveyes</sub></td>
+<td align="right"><b>712</b></td>
+<td align="right">58</td>
 <td><sub>Indonesia</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/pveyes"><img src="https://avatars.githubusercontent.com/u/1614415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pveyes"><b>Fatih Kalifa</b></a><br><sub>&#64;pveyes</sub></td>
+<td><a href="https://github.com/didinj"><img src="https://avatars.githubusercontent.com/u/1654495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/didinj"><b>Didin Jamaludin</b></a><br><sub>&#64;didinj</sub></td>
 <td align="right"><b>711</b></td>
-<td align="right">58</td>
+<td align="right">454</td>
 <td><sub>Indonesia</sub></td>
 </tr>
 <tr>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/alsyundawy"><img src="https://avatars.githubusercontent.com/u/6451849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alsyundawy"><b>༺ Initial H ༻</b></a><br><sub>&#64;alsyundawy</sub></td>
 <td align="right"><b>684</b></td>
-<td align="right">700</td>
+<td align="right">701</td>
 <td><sub>DKI Jakarta , Indonesia</sub></td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/hilmanski"><img src="https://avatars.githubusercontent.com/u/4522467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hilmanski"><b>Hilman Ramadhan</b></a><br><sub>&#64;hilmanski</sub></td>
-<td align="right"><b>683</b></td>
+<td align="right"><b>682</b></td>
 <td align="right">121</td>
 <td><sub>makassar, indonesia</sub></td>
 </tr>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/YourWisemaker"><img src="https://avatars.githubusercontent.com/u/29248258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YourWisemaker"><b>Arief Fitranto</b></a><br><sub>&#64;YourWisemaker</sub></td>
 <td align="right"><b>671</b></td>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><sub>Yogyakarta</sub></td>
 </tr>
 <tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/warifp"><img src="https://avatars.githubusercontent.com/u/28912230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/warifp"><b>Wahyu Purnomo</b></a><br><sub>&#64;warifp</sub></td>
-<td align="right"><b>661</b></td>
+<td align="right"><b>659</b></td>
 <td align="right">555</td>
 <td><sub>Indonesia</sub></td>
 </tr>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><a href="https://github.com/naufaldi"><img src="https://avatars.githubusercontent.com/u/13159420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naufaldi"><b>Naufaldi</b></a><br><sub>&#64;naufaldi</sub></td>
 <td align="right"><b>643</b></td>
-<td align="right">392</td>
+<td align="right">393</td>
 <td><sub>Jakarta, Indonesia</sub></td>
 </tr>
 <tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><a href="https://github.com/muhiqsimui"><img src="https://avatars.githubusercontent.com/u/33776809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhiqsimui"><b>Muhammad Iqbal</b></a><br><sub>&#64;muhiqsimui</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>618</b></td>
 <td align="right">39</td>
 <td><sub>Makassar, Indonesia</sub></td>
 </tr>
@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/ikhsan3adi"><img src="https://avatars.githubusercontent.com/u/93766033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikhsan3adi"><b>Ikhsan Satriadi</b></a><br><sub>&#64;ikhsan3adi</sub></td>
-<td align="right"><b>612</b></td>
-<td align="right">70</td>
-<td><sub>Bandung City, West Java, Indonesia</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/dirumahrafif"><img src="https://avatars.githubusercontent.com/u/69278973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dirumahrafif"><b>Programming di Rumahrafif</b></a><br><sub>&#64;dirumahrafif</sub></td>
 <td align="right"><b>612</b></td>
 <td align="right">56</td>
 <td><sub>Yogyakarta</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/ikhsan3adi"><img src="https://avatars.githubusercontent.com/u/93766033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikhsan3adi"><b>Ikhsan Satriadi</b></a><br><sub>&#64;ikhsan3adi</sub></td>
+<td align="right"><b>611</b></td>
+<td align="right">70</td>
+<td><sub>Bandung City, West Java, Indonesia</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -1173,7 +1173,7 @@
 | 523 | [Met](https://github.com/MR-X-junior) <sub>&#64;MR-X-junior</sub> | **189** | 23 | <sub>Indonesia</sub> |
 | 524 | [Alex](https://github.com/Paxsenix0) <sub>&#64;Paxsenix0</sub> | **188** | 19 | <sub>Indonesia</sub> |
 | 525 | [Danil](https://github.com/danilhendrasr) <sub>&#64;danilhendrasr</sub> | **186** | 22 | <sub>Surabaya, Indonesia</sub> |
-| 526 | [Karjok](https://github.com/karjok) <sub>&#64;karjok</sub> | **185** | 121 | <sub>Indonesia</sub> |
+| 526 | [Karjok](https://github.com/karjok) <sub>&#64;karjok</sub> | **185** | 122 | <sub>Indonesia</sub> |
 | 527 | [Wisnu Adi Nurcahyo](https://github.com/wisn) <sub>&#64;wisn</sub> | **185** | 102 | <sub>Indonesia</sub> |
 | 528 | [Raihan Nismara](https://github.com/raihan71) <sub>&#64;raihan71</sub> | **184** | 235 | <sub>Jakarta</sub> |
 | 529 | [twseptian](https://github.com/twseptian) <sub>&#64;twseptian</sub> | **184** | 196 | <sub>Indonesia</sub> |
@@ -1445,13 +1445,13 @@
 | 787 | [Ketut Kumajaya](https://github.com/kumajaya) <sub>&#64;kumajaya</sub> | **142** | 81 | <sub>Bekasi, Indonesia</sub> |
 | 788 | [Juan Christian](https://github.com/HotPotatoC) <sub>&#64;HotPotatoC</sub> | **142** | 69 | <sub>Indonesia</sub> |
 | 789 | [Heical Chandra](https://github.com/CalDev-id) <sub>&#64;CalDev-id</sub> | **141** | 117 | <sub>DKI Jakarta, Indonesia</sub> |
-| 790 | [Faqih Muntashir](https://github.com/itsfaqih) <sub>&#64;itsfaqih</sub> | **141** | 65 | <sub>Yogyakarta, Indonesia</sub> |
-| 791 | [Khamdihi](https://github.com/khamdihi-dev) <sub>&#64;khamdihi-dev</sub> | **141** | 47 | <sub>Indonesia, Central Java, Purbal…</sub> |
-| 792 | [Imam Suharjo](https://github.com/imamsuharjo) <sub>&#64;imamsuharjo</sub> | **141** | 5 | <sub>Yogyakarta</sub> |
-| 793 | [Wign](https://github.com/wignn) <sub>&#64;wignn</sub> | **140** | 146 | <sub>Indonesia</sub> |
-| 794 | [Bhaska](https://github.com/bhska) <sub>&#64;bhska</sub> | **140** | 117 | <sub>Semarang, Indonesia</sub> |
-| 795 | [Ainun Nadhifah Syamsiyah](https://github.com/ainunns) <sub>&#64;ainunns</sub> | **140** | 84 | <sub>Indonesia</sub> |
-| 796 | [Aditya Pratama](https://github.com/Adityacprtm) <sub>&#64;Adityacprtm</sub> | **140** | 69 | <sub>Indonesia</sub> |
+| 790 | [Khamdihi](https://github.com/khamdihi-dev) <sub>&#64;khamdihi-dev</sub> | **141** | 47 | <sub>Indonesia, Central Java, Purbal…</sub> |
+| 791 | [Imam Suharjo](https://github.com/imamsuharjo) <sub>&#64;imamsuharjo</sub> | **141** | 5 | <sub>Yogyakarta</sub> |
+| 792 | [Wign](https://github.com/wignn) <sub>&#64;wignn</sub> | **140** | 146 | <sub>Indonesia</sub> |
+| 793 | [Bhaska](https://github.com/bhska) <sub>&#64;bhska</sub> | **140** | 117 | <sub>Semarang, Indonesia</sub> |
+| 794 | [Ainun Nadhifah Syamsiyah](https://github.com/ainunns) <sub>&#64;ainunns</sub> | **140** | 84 | <sub>Indonesia</sub> |
+| 795 | [Aditya Pratama](https://github.com/Adityacprtm) <sub>&#64;Adityacprtm</sub> | **140** | 69 | <sub>Indonesia</sub> |
+| 796 | [Faqih Muntashir](https://github.com/itsfaqih) <sub>&#64;itsfaqih</sub> | **140** | 65 | <sub>Yogyakarta, Indonesia</sub> |
 | 797 | [ZheHacK](https://github.com/ZheHacK) <sub>&#64;ZheHacK</sub> | **140** | 62 | <sub>Bogor Indonesia</sub> |
 | 798 | [Zain Adam](https://github.com/zainphp) <sub>&#64;zainphp</sub> | **140** | 46 | <sub>Indonesia</sub> |
 | 799 | [Maulana Ifandika](https://github.com/ifandika) <sub>&#64;ifandika</sub> | **140** | 38 | <sub>Indonesia</sub> |

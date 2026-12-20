@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":33,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":59,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjE0NTMxOTA2","login":"xusenlin","name":"Selwyn","url":"https://github.com/xusenlin","avatarUrl":"https://avatars.githubusercontent.com/u/14531906?s=80&v=4","followers":129,"publicRepos":198,"location":"HS","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-19"},
+  {"rank":1,"id":"MDQ6VXNlcjE0NTMxOTA2","login":"xusenlin","name":"Selwyn","url":"https://github.com/xusenlin","avatarUrl":"https://avatars.githubusercontent.com/u/14531906?s=80&v=4","followers":129,"publicRepos":198,"location":"HS","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-20"},
   {"rank":2,"id":"U_kgDOCRtEOw","login":"ikouecode","name":null,"url":"https://github.com/ikouecode","avatarUrl":"https://avatars.githubusercontent.com/u/152781883?s=80&v=4","followers":6,"publicRepos":1,"location":"Central African Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":3,"id":"U_kgDOCmAEpA","login":"yadiOs-a-darel","name":"Alphonso Darel","url":"https://github.com/yadiOs-a-darel","avatarUrl":"https://avatars.githubusercontent.com/u/174064804?s=80&v=4","followers":3,"publicRepos":9,"location":"Bangui, Central African Republic","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":4,"id":"U_kgDODT_JPw","login":"josuehdasse","name":"DASSE TE NGBOKOTA Josué Honoré","url":"https://github.com/josuehdasse","avatarUrl":"https://avatars.githubusercontent.com/u/222284095?s=80&v=4","followers":1,"publicRepos":5,"location":"Bangui, République Centrafricaine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -41,8 +41,8 @@
   {"rank":32,"id":"U_kgDODTj4rg","login":"madomi1madmy","name":null,"url":"https://github.com/madomi1madmy","avatarUrl":"https://avatars.githubusercontent.com/u/221837486?s=80&v=4","followers":0,"publicRepos":0,"location":"Central African Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":33,"id":"U_kgDODlwNkw","login":"sergeboda-cloud","name":"Serge Etiennovitch BODA","url":"https://github.com/sergeboda-cloud","avatarUrl":"https://avatars.githubusercontent.com/u/240913811?s=80&v=4","followers":0,"publicRepos":0,"location":"Bangui, Central African Republic","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"}
 ],
-"contentHash": "0e1217faebcac327",
-"updatedAt": "2026-12-19T20:53:19.497Z",
+"contentHash": "054797ffa7a150a1",
+"updatedAt": "2026-12-20T06:17:15.242Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-19T20:53:19.497Z"
+"generatedAt": "2026-12-20T06:17:15.242Z"
 }

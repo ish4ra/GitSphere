@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 442</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 449</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -178,31 +178,31 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/realkevinbrian"><img src="https://avatars.githubusercontent.com/u/46322274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realkevinbrian"><b>Kevin Brian</b></a><br><sub>&#64;realkevinbrian</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">42</td>
-<td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/mariomthree"><img src="https://avatars.githubusercontent.com/u/54041357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariomthree"><b>Mário M. Mabande</b></a><br><sub>&#64;mariomthree</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">10</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/isaiasnhantumbo"><img src="https://avatars.githubusercontent.com/u/71522302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaiasnhantumbo"><b>Isaias Nhantumbo Junior</b></a><br><sub>&#64;isaiasnhantumbo</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">89</td>
 <td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/EMEDE2014"><img src="https://avatars.githubusercontent.com/u/76013172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EMEDE2014"><b>Emede Momade</b></a><br><sub>&#64;EMEDE2014</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">57</td>
 <td><sub>Nampula/Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/realkevinbrian"><img src="https://avatars.githubusercontent.com/u/46322274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realkevinbrian"><b>Kevin Brian</b></a><br><sub>&#64;realkevinbrian</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">42</td>
+<td><sub>Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -1672,7 +1672,7 @@
 | Maputo - Mozambique | 23 | ▌ | #35 <a href="https://github.com/bernardoaa">&#64;bernardoaa</a> |
 | Maputo-Mozambique | 19 | ▌ | #65 <a href="https://github.com/Jay-Ubisse">&#64;Jay-Ubisse</a> |
 | Matola | 11 | ▎ | #15 <a href="https://github.com/ltsaiete">&#64;ltsaiete</a> |
-| Nampula | 8 | ▎ | #26 <a href="https://github.com/EMEDE2014">&#64;EMEDE2014</a> |
+| Nampula | 8 | ▎ | #25 <a href="https://github.com/EMEDE2014">&#64;EMEDE2014</a> |
 | Maputo Mozambique | 8 | ▎ | #332 <a href="https://github.com/Denilson87">&#64;Denilson87</a> |
 | Mozambique-Maputo | 6 | ▏ | #336 <a href="https://github.com/KelvenBango">&#64;KelvenBango</a> |
 | Mozambique Maputo | 5 | ▏ | #74 <a href="https://github.com/ataidechilaule">&#64;ataidechilaule</a> |

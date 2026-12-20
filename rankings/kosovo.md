@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/Eltion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass"><b>Eltion/Facebook-SSL-Pinning-Bypass</b></a><br><sub>Bypass Facebook SSL pinning on Android devices.</sub></td>
 <td align="right"><b>234</b></td>
-<td align="right">96</td>
+<td align="right">95</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -762,7 +762,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 13 stars; 150 attributed candidates are tracked.
 - 97 multi-repository owners are queued for expansion.
-- **Location discovery:** term 46 of 54 in round 1.
+- **Location discovery:** term 49 of 54 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

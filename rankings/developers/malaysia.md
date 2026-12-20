@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 557</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 565</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/bittensorrider"><img src="https://avatars.githubusercontent.com/u/280573057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bittensorrider"><b>William Wei Ming</b></a><br><sub>&#64;bittensorrider</sub></td>
-<td align="right"><b>893</b></td>
+<td align="right"><b>910</b></td>
 <td align="right">88</td>
 <td><sub>Selangor, Malaysia</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/sanikkenway"><img src="https://avatars.githubusercontent.com/u/5909692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanikkenway"><b>Nik Saiful Anuar</b></a><br><sub>&#64;sanikkenway</sub></td>
-<td align="right"><b>852</b></td>
+<td align="right"><b>858</b></td>
 <td align="right">19</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [kerol](https://github.com/k11q) <sub>&#64;k11q</sub> | **149** | 38 | <sub>Malaysia</sub> |
-| 102 | [Hans Hazairi](https://github.com/hanshazairi) <sub>&#64;hanshazairi</sub> | **149** | 18 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 103 | [Muhammad Rahiman (Ray)](https://github.com/mdrhmn) <sub>&#64;mdrhmn</sub> | **148** | 53 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 101 | [Hans Hazairi](https://github.com/hanshazairi) <sub>&#64;hanshazairi</sub> | **149** | 18 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 102 | [Muhammad Rahiman (Ray)](https://github.com/mdrhmn) <sub>&#64;mdrhmn</sub> | **148** | 53 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 103 | [kerol](https://github.com/k11q) <sub>&#64;k11q</sub> | **148** | 38 | <sub>Malaysia</sub> |
 | 104 | [Saad](https://github.com/Saad-Bashar) <sub>&#64;Saad-Bashar</sub> | **147** | 65 | <sub>Malaysia</sub> |
 | 105 | [Ridhwan Razali](https://github.com/ridhwanrazaliwork) <sub>&#64;ridhwanrazaliwork</sub> | **146** | 44 | <sub>Kuala Lumpur</sub> |
 | 106 | [yllvar](https://github.com/yllvar) <sub>&#64;yllvar</sub> | **143** | 301 | <sub>Kuala Lumpur</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,101 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,100 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

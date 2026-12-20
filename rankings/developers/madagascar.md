@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 546</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 554</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MG.json">JSON</a>
 
 </div>
 
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Angellatoky"><img src="https://avatars.githubusercontent.com/u/181120440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angellatoky"><b>Harilanto Angella</b></a><br><sub>&#64;Angellatoky</sub></td>
-<td align="right"><b>861</b></td>
+<td align="right"><b>863</b></td>
 <td align="right">7</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavFilsDev"><b>F. Miharisoa David Fils RATIANDRAIBE</b></a><br><sub>&#64;DavFilsDev</sub></td>
-<td align="right"><b>617</b></td>
+<td align="right"><b>624</b></td>
 <td align="right">107</td>
 <td><sub>Antananarivo Madagascar</sub></td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/Kevin-rm"><img src="https://avatars.githubusercontent.com/u/142253215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kevin-rm"><b>Kevin Ramarozatovo</b></a><br><sub>&#64;Kevin-rm</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">19</td>
 <td><sub>Antananarivo Madagascar</sub></td>
 </tr>
@@ -465,23 +465,23 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/fetrafaneva"><img src="https://avatars.githubusercontent.com/u/114089063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fetrafaneva"><b>Fetra Faneva</b></a><br><sub>&#64;fetrafaneva</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">23</td>
+<td><sub>Antananarivo, Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/rivo2302"><img src="https://avatars.githubusercontent.com/u/59861055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rivo2302"><b>Rivo Lalaina</b></a><br><sub>&#64;rivo2302</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">16</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/valdoth"><img src="https://avatars.githubusercontent.com/u/50540492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valdoth"><b>NDIMBIARISOA Valdo Tsiaro Hasina</b></a><br><sub>&#64;valdoth</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">75</td>
-<td><sub>Antananarivo, Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/fetrafaneva"><img src="https://avatars.githubusercontent.com/u/114089063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fetrafaneva"><b>Fetra Faneva</b></a><br><sub>&#64;fetrafaneva</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">23</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>

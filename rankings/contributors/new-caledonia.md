@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/adriens"><img src="https://avatars.githubusercontent.com/u/5235127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriens"><b>SALES</b></a><br><sub>&#64;adriens · 82 followers</sub></td>
-<td align="right"><b>3,442</b></td>
-<td align="right">2,803</td>
-<td align="right">301</td>
+<td align="right"><b>3,455</b></td>
+<td align="right">2,814</td>
+<td align="right">302</td>
 <td align="right">15</td>
-<td align="right">291</td>
+<td align="right">293</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -548,6 +548,15 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/6pheR"><img src="https://avatars.githubusercontent.com/u/26140030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6pheR"><b>CipheR&#95;</b></a><br><sub>&#64;6pheR · 8 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">14</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/bpouzet"><img src="https://avatars.githubusercontent.com/u/1146675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpouzet"><b>Benoît Pouzet</b></a><br><sub>&#64;bpouzet · 2 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">11</td>
@@ -556,20 +565,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Anth-Rak"><img src="https://avatars.githubusercontent.com/u/274680046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anth-Rak"><b>Anth-Rak</b></a><br><sub>&#64;Anth-Rak · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">16</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/6pheR"><img src="https://avatars.githubusercontent.com/u/26140030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6pheR"><b>CipheR&#95;</b></a><br><sub>&#64;6pheR · 8 followers</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">13</td>
-<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -983,7 +983,7 @@
 | 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **2,523** | #1 |
 | 🥈 | [Clément Filisetti](https://github.com/NAVIGUIDE-for-Berry-Mappemonde) <sub>&#64;NAVIGUIDE-for-Berry-Mappemonde</sub> | **634** | #2 |
 | 🥉 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **330** | #6 |
-| 4 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **301** | #3 |
+| 4 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **302** | #3 |
 | 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **230** | #7 |
 | 6 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **136** | #11 |
 | 7 | [Guillaume COURTOT](https://github.com/Nem0oo) <sub>&#64;Nem0oo</sub> | **98** | #10 |
@@ -1017,7 +1017,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **414** | #1 |
-| 🥈 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **291** | #3 |
+| 🥈 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **293** | #3 |
 | 🥉 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **246** | #7 |
 | 4 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **39** | #12 |
 | 5 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #19 |

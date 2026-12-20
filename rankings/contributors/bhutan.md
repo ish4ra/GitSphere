@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 790</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 308</sub> |
+| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 790</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 309</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>308</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>309</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–308
+### Ranks 101–309
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–308</b></summary>
+<summary><b>Ranks 251–309</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1146,10 +1146,11 @@
 | 302 | [Kuzu Eats](https://github.com/KuzuEats) <sub>&#64;KuzuEats</sub> | **1** | 0 | 0 | 0 | 0 |
 | 303 | [Lhatsho Melam](https://github.com/lhatshokss) <sub>&#64;lhatshokss</sub> | **1** | 0 | 0 | 0 | 0 |
 | 304 | [Jigme lepcha](https://github.com/ljigem) <sub>&#64;ljigem</sub> | **1** | 0 | 0 | 0 | 0 |
-| 305 | [Tara Acharja](https://github.com/Sleepyy911) <sub>&#64;Sleepyy911</sub> | **1** | 0 | 0 | 0 | 0 |
-| 306 | [Tandin Pelmo](https://github.com/tandin282) <sub>&#64;tandin282</sub> | **1** | 0 | 0 | 0 | 0 |
-| 307 | [Tandin](https://github.com/tandinw77) <sub>&#64;tandinw77</sub> | **1** | 0 | 0 | 0 | 1 |
-| 308 | [Ugyen Dorji Jabla](https://github.com/ugyenjabla) <sub>&#64;ugyenjabla</sub> | **1** | 0 | 0 | 0 | 0 |
+| 305 | [NeedrupTCOSMEOW](https://github.com/needruk007-beep) <sub>&#64;needruk007-beep</sub> | **1** | 0 | 0 | 0 | 0 |
+| 306 | [Tara Acharja](https://github.com/Sleepyy911) <sub>&#64;Sleepyy911</sub> | **1** | 0 | 0 | 0 | 0 |
+| 307 | [Tandin Pelmo](https://github.com/tandin282) <sub>&#64;tandin282</sub> | **1** | 0 | 0 | 0 | 0 |
+| 308 | [Tandin](https://github.com/tandinw77) <sub>&#64;tandinw77</sub> | **1** | 0 | 0 | 0 | 1 |
+| 309 | [Ugyen Dorji Jabla](https://github.com/ugyenjabla) <sub>&#64;ugyenjabla</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1213,7 +1214,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 710 of 790 discovered developers (80 awaiting measurement).
+- **Measured:** 719 of 790 discovered developers (71 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 895</sub> | <a href="../contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 320</sub></a> |
+| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 895</sub> | <a href="../contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 323</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -75,14 +75,14 @@
 <td align="right">8</td>
 <td><a href="https://github.com/JimmyLiang-lzm"><img src="https://avatars.githubusercontent.com/u/57280094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmyLiang-lzm"><b>Jimmy Liang</b></a><br><sub>&#64;JimmyLiang-lzm</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">0</td>
+<td align="right">14</td>
 <td><sub>BUAA</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/ryanmsartor"><img src="https://avatars.githubusercontent.com/u/89538678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryanmsartor"><b>Ryan Sartor</b></a><br><sub>&#64;ryanmsartor</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">0</td>
+<td align="right">38</td>
 <td><sub>SE Louisiana</sub></td>
 </tr>
 <tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/saiaapiz"><img src="https://avatars.githubusercontent.com/u/29090012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saiaapiz"><b>Apiz</b></a><br><sub>&#64;saiaapiz</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">0</td>
+<td align="right">5</td>
 <td><sub>TEE</sub></td>
 </tr>
 <tr>
@@ -507,24 +507,24 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/RobertWeijie"><img src="https://avatars.githubusercontent.com/u/101235259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobertWeijie"><b>Robert Chen</b></a><br><sub>&#64;RobertWeijie</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">10</td>
+<td><sub>BUAA</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/elijahbsombe"><img src="https://avatars.githubusercontent.com/u/104830336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elijahbsombe"><b>Elijah B Sombe</b></a><br><sub>&#64;elijahbsombe</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Paynesville, Montserrado</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/arunponnappan"><img src="https://avatars.githubusercontent.com/u/8467346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arunponnappan"><b>Arun P</b></a><br><sub>&#64;arunponnappan</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>Monrovia</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/RobertWeijie"><img src="https://avatars.githubusercontent.com/u/101235259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobertWeijie"><b>Robert Chen</b></a><br><sub>&#64;RobertWeijie</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td><sub>BUAA</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>

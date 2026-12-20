@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -326,8 +326,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/eblan"><b>face-hh/eblan</b></a><br><sub>A chatbot trained on Counter-Strike 2 game chat, plus the toxicity benchmark and training pipeline behind it.</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">7</td>
+<td align="right"><b>166</b></td>
+<td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley</sub></td>
-<td align="right"><b>539</b></td>
+<td align="right"><b>540</b></td>
 <td align="right">475</td>
 <td><sub>Barbados</sub></td>
 </tr>

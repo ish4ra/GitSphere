@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley · 539 followers</sub></td>
+<td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley · 540 followers</sub></td>
 <td align="right"><b>260</b></td>
 <td align="right">137</td>
 <td align="right">41</td>

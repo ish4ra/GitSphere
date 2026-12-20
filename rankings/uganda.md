@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 475</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/CryceTruly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CryceTruly/trulyexpensesyoutube"><b>CryceTruly/trulyexpensesyoutube</b></a><br><sub>Income expense mgt website w Django</sub></td>
-<td align="right"><b>163</b></td>
+<td align="right"><b>164</b></td>
 <td align="right">155</td>
 <td>Python</td>
 </tr>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/leaderruvuna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs"><b>leaderruvuna/TaxiApp-ReactNative-ExpressJs</b></a><br><sub>A taxi booking app with two parts, the driver and the rider part. The rider needs to request a ride and wait for the dr…</sub></td>
 <td align="right"><b>161</b></td>
-<td align="right">65</td>
+<td align="right">64</td>
 <td>JavaScript</td>
 </tr>
 <tr>

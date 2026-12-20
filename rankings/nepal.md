@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 565</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 573</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -661,17 +661,17 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/TimilsinaBimal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimilsinaBimal/Watchly"><b>TimilsinaBimal/Watchly</b></a><br><sub>Stremio and Nuvio addon for movie and series recommendation</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/evolutionSimulator"><b>adityathebe/evolutionSimulator</b></a><br><sub>Evolution Simulator with Box2D</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/TimilsinaBimal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimilsinaBimal/Watchly"><b>TimilsinaBimal/Watchly</b></a><br><sub>Stremio and Nuvio addon for movie and series recommendation</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">36</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -682,17 +682,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/Azathothas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azathothas/Toolpacks"><b>Azathothas/Toolpacks</b></a> <sub>archived</sub><br><sub>Moved to:: https://github.com/pkgforge/soarpkgs</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">18</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/neplexlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplexlabs/commandkit"><b>neplexlabs/commandkit</b></a><br><sub>The discord.js meta-framework with features such as AI-powered command handler, analytics, feature flags, and more</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Azathothas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azathothas/Toolpacks"><b>Azathothas/Toolpacks</b></a> <sub>archived</sub><br><sub>Moved to:: https://github.com/pkgforge/soarpkgs</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">18</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">97</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 477</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 484</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1052,7 +1052,7 @@
 | 410 | [Artur Maslov](https://github.com/neone35) <sub>&#64;neone35</sub> | **21** | 50 | <sub>Vilnius, Lithuania</sub> |
 | 411 | [Valentin](https://github.com/vasnake) <sub>&#64;vasnake</sub> | **21** | 44 | <sub>Klaipėda, Lithuania</sub> |
 | 412 | [Vaidas Lungis](https://github.com/vaidas-lungis) <sub>&#64;vaidas-lungis</sub> | **21** | 42 | <sub>Kaunas, Lithuania</sub> |
-| 413 | [Sarunas](https://github.com/Grigaliunas) <sub>&#64;Grigaliunas</sub> | **21** | 33 | <sub>Lithuania</sub> |
+| 413 | [Sarunas](https://github.com/Grigaliunas) <sub>&#64;Grigaliunas</sub> | **21** | 32 | <sub>Lithuania</sub> |
 | 414 | [Tomas](https://github.com/tomasmik) <sub>&#64;tomasmik</sub> | **21** | 29 | <sub>Lithuania, Vilnius</sub> |
 | 415 | [Justinas Kavoliūnas](https://github.com/justinaskav) <sub>&#64;justinaskav</sub> | **21** | 27 | <sub>Vilnius, Lithuania</sub> |
 | 416 | [Rhevin F](https://github.com/Rhevin) <sub>&#64;Rhevin</sub> | **21** | 24 | <sub>Lithuania</sub> |

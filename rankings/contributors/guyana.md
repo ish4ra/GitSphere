@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ktappdev"><img src="https://avatars.githubusercontent.com/u/66100652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ktappdev"><b>Ken Andrew Taylor</b></a><br><sub>&#64;ktappdev · 6 followers</sub></td>
-<td align="right"><b>1,334</b></td>
-<td align="right">1,249</td>
-<td align="right">10</td>
+<td align="right"><b>1,403</b></td>
+<td align="right">1,241</td>
+<td align="right">87</td>
 <td align="right">0</td>
 <td align="right">15</td>
 </tr>
@@ -53,20 +53,20 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/blackMastery"><img src="https://avatars.githubusercontent.com/u/9532587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackMastery"><b>kevon Cadogan</b></a><br><sub>&#64;blackMastery · 7 followers</sub></td>
-<td align="right"><b>595</b></td>
-<td align="right">577</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">5</td>
 <td><a href="https://github.com/xbze3"><img src="https://avatars.githubusercontent.com/u/155508437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xbze3"><b>Ezra Minty</b></a><br><sub>&#64;xbze3 · 230 followers</sub></td>
 <td align="right"><b>472</b></td>
 <td align="right">457</td>
 <td align="right">3</td>
 <td align="right">4</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><a href="https://github.com/blackMastery"><img src="https://avatars.githubusercontent.com/u/9532587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackMastery"><b>kevon Cadogan</b></a><br><sub>&#64;blackMastery · 7 followers</sub></td>
+<td align="right"><b>420</b></td>
+<td align="right">405</td>
+<td align="right">1</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -953,14 +953,14 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Sando George](https://github.com/sandogeorge) <sub>&#64;sandogeorge</sub> | **516** | #2 |
-| 🥈 | [Rayon Hunte](https://github.com/rayonhunte) <sub>&#64;rayonhunte</sub> | **59** | #11 |
-| 🥉 | [Chavez Harris](https://github.com/codedbychavez) <sub>&#64;codedbychavez</sub> | **49** | #10 |
-| 4 | [Jason Barnwell](https://github.com/barnwell) <sub>&#64;barnwell</sub> | **36** | #8 |
-| 5 | [Chris Tulsi](https://github.com/christulsi) <sub>&#64;christulsi</sub> | **17** | #22 |
-| 6 | [Craig Sullivan](https://github.com/craig-sul) <sub>&#64;craig-sul</sub> | **16** | #16 |
-| 7 | [Aditya (Ruben) Prasad](https://github.com/adi-pr) <sub>&#64;adi-pr</sub> | **15** | #9 |
-| 8 | [Leandre Jack](https://github.com/leandrejack-afk) <sub>&#64;leandrejack-afk</sub> | **13** | #17 |
-| 9 | [Ken Andrew Taylor](https://github.com/ktappdev) <sub>&#64;ktappdev</sub> | **10** | #1 |
+| 🥈 | [Ken Andrew Taylor](https://github.com/ktappdev) <sub>&#64;ktappdev</sub> | **87** | #1 |
+| 🥉 | [Rayon Hunte](https://github.com/rayonhunte) <sub>&#64;rayonhunte</sub> | **59** | #11 |
+| 4 | [Chavez Harris](https://github.com/codedbychavez) <sub>&#64;codedbychavez</sub> | **49** | #10 |
+| 5 | [Jason Barnwell](https://github.com/barnwell) <sub>&#64;barnwell</sub> | **36** | #8 |
+| 6 | [Chris Tulsi](https://github.com/christulsi) <sub>&#64;christulsi</sub> | **17** | #22 |
+| 7 | [Craig Sullivan](https://github.com/craig-sul) <sub>&#64;craig-sul</sub> | **16** | #16 |
+| 8 | [Aditya (Ruben) Prasad](https://github.com/adi-pr) <sub>&#64;adi-pr</sub> | **15** | #9 |
+| 9 | [Leandre Jack](https://github.com/leandrejack-afk) <sub>&#64;leandrejack-afk</sub> | **13** | #17 |
 | 10 | [David Henry](https://github.com/aG00Dtime) <sub>&#64;aG00Dtime</sub> | **5** | #7 |
 
 </details>
@@ -970,7 +970,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ezra Minty](https://github.com/xbze3) <sub>&#64;xbze3</sub> | **4** | #5 |
+| 🥇 | [Ezra Minty](https://github.com/xbze3) <sub>&#64;xbze3</sub> | **4** | #4 |
 | 🥈 | [Jason Barnwell](https://github.com/barnwell) <sub>&#64;barnwell</sub> | **2** | #8 |
 | 🥉 | [Chavez Harris](https://github.com/codedbychavez) <sub>&#64;codedbychavez</sub> | **2** | #10 |
 | 4 | [Rayon Hunte](https://github.com/rayonhunte) <sub>&#64;rayonhunte</sub> | **1** | #11 |

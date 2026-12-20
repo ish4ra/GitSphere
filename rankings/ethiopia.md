@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 580</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -143,38 +143,38 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/Irfan-soft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Irfan-soft/brainworx-bx-masterdesk"><b>Irfan-soft/brainworx-bx-masterdesk</b></a><br><sub>Brainworx Bx Masterdesk is a mastering console plugin for Windows DAWs. Includes a 5-band EQ, stereo width control and…</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/nabilhassen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nabilhassen/laravel-usage-limiter"><b>nabilhassen/laravel-usage-limiter</b></a><br><sub>A Laravel package to track, limit, &amp; restrict usages of users, accounts, or any other model.</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">12</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Web-Landing-Page"><b>devefy/Flutter-Web-Landing-Page</b></a></td>
 <td align="right"><b>178</b></td>
 <td align="right">78</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Music-Player-UI"><b>devefy/Flutter-Music-Player-UI</b></a></td>
 <td align="right"><b>177</b></td>
 <td align="right">67</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/Bereky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bereky/mern-ecommerce"><b>Bereky/mern-ecommerce</b></a><br><sub>Ecommerce application &#124; React &#124; Node &#124; Express &#124; MongoDB &#124; MERN</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">66</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/Irfan-soft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Irfan-soft/brainworx-bx-masterdesk"><b>Irfan-soft/brainworx-bx-masterdesk</b></a><br><sub>Brainworx Bx Masterdesk is a mastering console plugin for Windows DAWs. Includes a 5-band EQ, stereo width control and…</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -735,12 +735,12 @@
 | Dart | 15 | ████████ | 2.9k | #2 <a href="https://github.com/devefy/Flutter-Story-App-UI">devefy/Flutter-Story-App-UI</a> |
 | C | 15 | ████████ | 1.1k | #37 <a href="https://github.com/degnethab/Ubuntu-25.04-Server-OS">degnethab/Ubuntu-25.04-Server-OS</a> |
 | Python | 11 | █████▉ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
-| PHP | 11 | █████▉ | 994 | #18 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
+| PHP | 11 | █████▉ | 994 | #19 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | TypeScript | 10 | █████▍ | 1.1k | #13 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
-| Rust | 8 | ████▎ | 5.9k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
+| Rust | 8 | ████▎ | 6.0k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | No language detected | 8 | ████▎ | 743 | #16 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | C++ | 5 | ██▋ | 314 | #75 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
-| JavaScript | 4 | ██▏ | 363 | #21 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
+| JavaScript | 4 | ██▏ | 363 | #22 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █▏ | 943 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █▏ | 192 | #35 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Go | 2 | █▏ | 148 | #42 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |

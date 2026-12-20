@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/colinbate"><img src="https://avatars.githubusercontent.com/u/1060912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colinbate"><b>Colin Bate</b></a><br><sub>&#64;colinbate</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">214</td>
+<td align="right">215</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>

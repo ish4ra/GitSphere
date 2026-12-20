@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 519</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -164,24 +164,24 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/lopezgalina21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lopezgalina21/sqlwave-12"><b>lopezgalina21/sqlwave-12</b></a><br><sub>Sqlwave 12 is a SQL database management and query tool for Windows. Includes a visual query builder, schema comparison…</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/Devlaner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devlaner/devlane"><b>Devlaner/devlane</b></a><br><sub>Open-source Jira, Linear, Monday, ClickUp and Plane alternative. Devlane is a modern project management platform to man…</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">68</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/DataNova"><b>mearashadowfax/DataNova</b></a><br><sub>Open-source Astro website template with TailwindCSS, Keystatic CMS, and Astro DB support</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">29</td>
 <td>Astro</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><img src="https://github.com/lopezgalina21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lopezgalina21/sqlwave-12"><b>lopezgalina21/sqlwave-12</b></a><br><sub>Sqlwave 12 is a SQL database management and query tool for Windows. Includes a visual query builder, schema comparison…</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -742,7 +742,7 @@
 | Go | 4 | █▎ | 990 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | Kotlin | 4 | █▎ | 519 | #15 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Astro | 3 | █ | 1.8k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
-| Rust | 3 | █ | 857 | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
+| Rust | 3 | █ | 876 | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
 | Java | 3 | █ | 319 | #17 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
 | C | 3 | █ | 228 | #35 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | HTML | 2 | ▋ | 340 | #14 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |

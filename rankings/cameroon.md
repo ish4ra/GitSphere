@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 573</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 581</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,15 +151,15 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert"><b>donaldte/azure-devops-bootcamp-zero-a-expert</b></a><br><sub>Dépôt pour apprendre Azure à partir de zéro. Ce dépôt couvre l&#39;ensemble des fondamentaux d&#39;Azure requis pour un ingénie…</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">184</td>
+<td align="right"><b>167</b></td>
+<td align="right">185</td>
 <td>HCL</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/Formation-Devops"><b>donaldte/Formation-Devops</b></a><br><sub>Formation DevOps DevOps avec Linux, Shell, Git/GitHub, AWS et CI/CD, Jenkins, Terraform, K8s, Ansible, ArgoCD, Projet,…</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">196</td>
+<td align="right"><b>166</b></td>
+<td align="right">197</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | C | 2 | ▊ | 117 | #37 <a href="https://github.com/douggilliland/Retro-Computers">douggilliland/Retro-Computers</a> |
 | CSS | 1 | ▍ | 372 | #10 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |
 | Nix | 1 | ▍ | 247 | #14 <a href="https://github.com/elliottminns/dotfiles">elliottminns/dotfiles</a> |
-| HCL | 1 | ▍ | 165 | #19 <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert">donaldte/azure-devops-bootcamp-zero-a-e…</a> |
+| HCL | 1 | ▍ | 167 | #19 <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert">donaldte/azure-devops-bootcamp-zero-a-e…</a> |
 | MQL5 | 1 | ▍ | 149 | #23 <a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections">nkanven/MT4-MT5-Trading-EA-Collections</a> |
 | VHDL | 1 | ▍ | 78 | #39 <a href="https://github.com/douggilliland/MultiComp">douggilliland/MultiComp</a> |
 | Go | 1 | ▍ | 51 | #54 <a href="https://github.com/yayolande/go-template-lsp">yayolande/go-template-lsp</a> |

@@ -6,9 +6,9 @@
 "terms": {"count":124,"fingerprint":"124:2341c09e"},
 "termIndex": 8,
 "specIndex": 0,
-"active": {"term":"Dakar","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-27T03:59:24Z","2026-12-17T13:19:11Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2017-05-09T18:39:36Z","2022-02-27T03:59:23Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-09T18:39:35Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T13:19:11.045Z","stats":{"splits":29,"leaves":27,"pages":49}},
+"active": {"term":"Dakar","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-27T03:59:24Z","2026-12-17T13:19:11Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2017-05-09T18:39:36Z","2022-02-27T03:59:23Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-09T18:39:35Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T13:19:11.045Z","stats":{"splits":29,"leaves":27,"pages":55}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":180,"pages":125,"accounts":3238},
+"stats": {"requests":186,"pages":131,"accounts":3538},
 "updatedAt": "2026-12-17T08:12:02.262Z"
 }

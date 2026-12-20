@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 535</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 543</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/gbaldera"><img src="https://avatars.githubusercontent.com/u/1013337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gbaldera"><b>Gustavo Rodriguez Baldera</b></a><br><sub>&#64;gbaldera</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">106</td>
 <td><sub>Santiago de los Caballeros, Dominican Republic</sub></td>
 </tr>
@@ -1407,9 +1407,9 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 751 | [Samuel P. Moronta](https://github.com/Samuel-P-Moronta) <sub>&#64;Samuel-P-Moronta</sub> | **9** | 34 | <sub>Dominican Republic</sub> |
-| 752 | [Raidy Brito](https://github.com/Brito13) <sub>&#64;Brito13</sub> | **9** | 31 | <sub>Dominican Republic</sub> |
-| 753 | [Mariely Roa](https://github.com/MarielyRoa) <sub>&#64;MarielyRoa</sub> | **9** | 31 | <sub>Dominican Republic</sub> |
-| 754 | [Miguel Angel Guante Suero](https://github.com/AngelGuante) <sub>&#64;AngelGuante</sub> | **9** | 30 | <sub>Dominican Republic</sub> |
+| 752 | [Miguel Angel Guante Suero](https://github.com/AngelGuante) <sub>&#64;AngelGuante</sub> | **9** | 31 | <sub>Dominican Republic</sub> |
+| 753 | [Raidy Brito](https://github.com/Brito13) <sub>&#64;Brito13</sub> | **9** | 31 | <sub>Dominican Republic</sub> |
+| 754 | [Mariely Roa](https://github.com/MarielyRoa) <sub>&#64;MarielyRoa</sub> | **9** | 31 | <sub>Dominican Republic</sub> |
 | 755 | [Jesimiel Marte](https://github.com/JMarte03) <sub>&#64;JMarte03</sub> | **9** | 29 | <sub>SD, Dominican Republic 🇩🇴</sub> |
 | 756 | [Armando Diaz Silverio](https://github.com/godrulla) <sub>&#64;godrulla</sub> | **9** | 28 | <sub>Punta Cana, Dominican Republic</sub> |
 | 757 | [Juliano Henriquez](https://github.com/juhenriquez) <sub>&#64;juhenriquez</sub> | **9** | 27 | <sub>Dominican Republic</sub> |

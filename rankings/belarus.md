@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 440</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;135k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;135k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BY.json">JSON</a>
 
 </div>
 
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/image_to_ascii"><b>BEPb/image&#95;to&#95;ascii</b></a><br><sub>Everything is very simple: you either download a picture file or specify its link when running a python script, and out…</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">18</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/custom-qr-generator"><b>alexzhirkevich/custom-qr-generator</b></a><br><sub>Android library for creating QR codes with logo, custom shapes, colors, background image. Powered by ZXing</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">26</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/image_to_ascii"><b>BEPb/image&#95;to&#95;ascii</b></a><br><sub>Everything is very simple: you either download a picture file or specify its link when running a python script, and out…</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">18</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/jekhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekhor/yogabook-linux"><b>jekhor/yogabook-linux</b></a><br><sub>Yoga Book Linux porting efforts, umbrella repository for link all pieces together</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">16</td>
+<td>ASL</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/AndreiDrang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndreiDrang/python3-anticaptcha"><b>AndreiDrang/python3-anticaptcha</b></a><br><sub>Python library for AntiCaptcha.</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">39</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/jekhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekhor/yogabook-linux"><b>jekhor/yogabook-linux</b></a><br><sub>Yoga Book Linux porting efforts, umbrella repository for link all pieces together</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">16</td>
-<td>ASL</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -760,7 +760,7 @@
 | Lua | 1 | ▋ | 191 | #77 <a href="https://github.com/indiesoftby/defold-scene3d">indiesoftby/defold-scene3d</a> |
 | Haskell | 1 | ▋ | 181 | #80 <a href="https://github.com/therepanic/openleetcode">therepanic/openleetcode</a> |
 | TeX | 1 | ▋ | 181 | #79 <a href="https://github.com/yzh44yzh/elixir_course">yzh44yzh/elixir&#95;course</a> |
-| ASL | 1 | ▋ | 162 | #92 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
+| ASL | 1 | ▋ | 164 | #91 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
 | Elixir | 1 | ▋ | 156 | #98 <a href="https://github.com/yltsrc/geocalc">yltsrc/geocalc</a> |
 
 </details>

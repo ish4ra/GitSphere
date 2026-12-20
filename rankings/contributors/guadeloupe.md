@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/xgueret"><img src="https://avatars.githubusercontent.com/u/4532413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xgueret"><b>GUERET Xavier(HIX)</b></a><br><sub>&#64;xgueret · 11 followers</sub></td>
-<td align="right"><b>3,186</b></td>
-<td align="right">2,624</td>
-<td align="right">493</td>
+<td align="right"><b>3,264</b></td>
+<td align="right">2,696</td>
+<td align="right">500</td>
 <td align="right">15</td>
 <td align="right">48</td>
 </tr>
@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/shaneal972"><img src="https://avatars.githubusercontent.com/u/4418061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaneal972"><b>David JACQUA</b></a><br><sub>&#64;shaneal972 · 0 followers</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">131</td>
+<td align="right"><b>135</b></td>
+<td align="right">133</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -791,7 +791,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **1,927** | #1 |
-| 🥈 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **493** | #2 |
+| 🥈 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **500** | #2 |
 | 🥉 | [macojaune](https://github.com/macojaune) <sub>&#64;macojaune</sub> | **241** | #6 |
 | 4 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **237** | #8 |
 | 5 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **112** | #7 |

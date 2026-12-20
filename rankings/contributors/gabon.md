@@ -80,19 +80,19 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/jealife"><img src="https://avatars.githubusercontent.com/u/83034287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jealife"><b>JEaLiFe</b></a><br><sub>&#64;jealife · 8 followers</sub></td>
-<td align="right"><b>466</b></td>
-<td align="right">455</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Kedesh11"><img src="https://avatars.githubusercontent.com/u/212231192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kedesh11"><b>Sevan Kedesh IKISSA PENDY</b></a><br><sub>&#64;Kedesh11 · 1 followers</sub></td>
+<td align="right"><b>460</b></td>
+<td align="right">347</td>
+<td align="right">109</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/Kedesh11"><img src="https://avatars.githubusercontent.com/u/212231192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kedesh11"><b>Sevan Kedesh IKISSA PENDY</b></a><br><sub>&#64;Kedesh11 · 1 followers</sub></td>
-<td align="right"><b>460</b></td>
-<td align="right">347</td>
-<td align="right">109</td>
+<td><a href="https://github.com/jealife"><img src="https://avatars.githubusercontent.com/u/83034287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jealife"><b>JEaLiFe</b></a><br><sub>&#64;jealife · 8 followers</sub></td>
+<td align="right"><b>438</b></td>
+<td align="right">427</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yusufibin"><b>Youssouf ⚜️</b></a><br><sub>&#64;Yusufibin · 19 followers</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">193</td>
+<td align="right"><b>240</b></td>
+<td align="right">192</td>
 <td align="right">30</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/stoneC0der"><img src="https://avatars.githubusercontent.com/u/11365636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stoneC0der"><b>Cedric Megnie N.</b></a><br><sub>&#64;stoneC0der · 33 followers</sub></td>
+<td><a href="https://github.com/stoneC0der"><img src="https://avatars.githubusercontent.com/u/11365636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stoneC0der"><b>Cedric Megnie N.</b></a><br><sub>&#64;stoneC0der · 32 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">46</td>
 <td align="right">1</td>
@@ -1017,7 +1017,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mr. ROBOT](https://github.com/Ggboykxz) <sub>&#64;Ggboykxz</sub> | **1,470** | #1 |
-| 🥈 | [Sevan Kedesh IKISSA PENDY](https://github.com/Kedesh11) <sub>&#64;Kedesh11</sub> | **109** | #8 |
+| 🥈 | [Sevan Kedesh IKISSA PENDY](https://github.com/Kedesh11) <sub>&#64;Kedesh11</sub> | **109** | #7 |
 | 🥉 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **107** | #5 |
 | 4 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **100** | #4 |
 | 5 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **69** | #18 |

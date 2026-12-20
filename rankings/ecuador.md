@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 538</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,59 +339,59 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/Kusumaajay1985.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kusumaajay1985/dmitry-sches-tantra-2"><b>Kusumaajay1985/dmitry-sches-tantra-2</b></a><br><sub>Modulates multistage envelope and LFO shapes for rhythmic gating and panning in the Windows plugin Tantra 2.</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/anil-lopez35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anil-lopez35/httpie-desktop"><b>anil-lopez35/httpie-desktop</b></a><br><sub>Composes and sends HTTP, GraphQL and REST requests with environment variables and response inspection in HTTPie Desktop.</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/rnfbdemo"><b>mikehardy/rnfbdemo</b></a><br><sub>Demonstrator App for react-native-firebase</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">135</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBotV2"><b>GataNina-Li/GataBotV2</b></a><br><sub>¡Hola! 😸 este es el repositorio ✅ Oficial de Gata Dios, aquí se hace actualizaciones ⚡️ sobre GataBot ❤️</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">657</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/tree-sitter-comment"><b>stsewd/tree-sitter-comment</b></a><br><sub>Tree-sitter grammar for comment tags like TODO, FIXME(user).</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">21</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><img src="https://github.com/GabySol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GabySol/OmesTutorials2020"><b>GabySol/OmesTutorials2020</b></a><br><sub>Programas realizados en el canal de youtube OMES.</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">162</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
 <td><img src="https://github.com/bayasdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bayasdev/nvidia-gpu-off"><b>bayasdev/nvidia-gpu-off</b></a> <sub>archived</sub><br><sub>The definitive guide to completely turn off your Nvidia dedicated GPU on Optimus laptops running Linux</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
-<td><img src="https://github.com/Kusumaajay1985.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kusumaajay1985/dmitry-sches-tantra-2"><b>Kusumaajay1985/dmitry-sches-tantra-2</b></a><br><sub>Modulates multistage envelope and LFO shapes for rhythmic gating and panning in the Windows plugin Tantra 2.</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/olabini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olabini/ioke"><b>olabini/ioke</b></a><br><sub>ioke is a new language for the JVM, based on Io and other languages.</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">22</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/anil-lopez35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anil-lopez35/httpie-desktop"><b>anil-lopez35/httpie-desktop</b></a><br><sub>Composes and sends HTTP, GraphQL and REST requests with environment variables and response inspection in HTTPie Desktop.</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">54</td>

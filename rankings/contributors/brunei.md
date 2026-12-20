@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/bumplzz69"><img src="https://avatars.githubusercontent.com/u/12493098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bumplzz69"><b>Eddie</b></a><br><sub>&#64;bumplzz69 · 5 followers</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">0</td>
-<td align="right">213</td>
+<td align="right">200</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
@@ -143,6 +143,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/lordsayur"><img src="https://avatars.githubusercontent.com/u/38073753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordsayur"><b>Omar</b></a><br><sub>&#64;lordsayur · 18 followers</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">128</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/waznahHMS"><img src="https://avatars.githubusercontent.com/u/202608717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waznahHMS"><b>Key</b></a><br><sub>&#64;waznahHMS · 3 followers</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">123</td>
@@ -151,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/ZeeyKhm"><img src="https://avatars.githubusercontent.com/u/36685366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeeyKhm"><b>Azizi Keffli</b></a><br><sub>&#64;ZeeyKhm · 1 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">113</td>
@@ -160,16 +169,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/syahnur197"><img src="https://avatars.githubusercontent.com/u/18722385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syahnur197"><b>Syahnur Nizam</b></a><br><sub>&#64;syahnur197 · 16 followers</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">90</td>
 <td align="right">10</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">3</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/wafeeyhm"><img src="https://avatars.githubusercontent.com/u/8189333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wafeeyhm"><b>Wafeey HM</b></a><br><sub>&#64;wafeeyhm · 3 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">94</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/90XV"><img src="https://avatars.githubusercontent.com/u/181296346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/90XV"><b>adham</b></a><br><sub>&#64;90XV · 0 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">88</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/PenguinMiaou"><img src="https://avatars.githubusercontent.com/u/209870260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PenguinMiaou"><b>PenguinMiaou</b></a><br><sub>&#64;PenguinMiaou · 23 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">72</td>
@@ -196,22 +205,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/princealip211-sketch"><img src="https://avatars.githubusercontent.com/u/295095883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/princealip211-sketch"><b>Prince Alip Robin Clinton (Mohamad Alip Bin Abdullah)</b></a><br><sub>&#64;princealip211-sketch · 0 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">2</td>
 <td align="right">21</td>
 <td align="right">15</td>
 <td align="right">12</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/lordsayur"><img src="https://avatars.githubusercontent.com/u/38073753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordsayur"><b>Omar</b></a><br><sub>&#64;lordsayur · 18 followers</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">78</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -225,10 +225,10 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/thewheat"><img src="https://avatars.githubusercontent.com/u/892961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thewheat"><b>Timothy Lim</b></a><br><sub>&#64;thewheat · 47 followers</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">34</td>
+<td align="right"><b>82</b></td>
+<td align="right">35</td>
 <td align="right">42</td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -954,7 +954,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Christopher Stephen Walker](https://github.com/chriswalker-afk) <sub>&#64;chriswalker-afk</sub> | **989** | #1 |
 | 🥈 | [Grey Matter Coffee Werks](https://github.com/greymattercoffeewerks) <sub>&#64;greymattercoffeewerks</sub> | **776** | #3 |
-| 🥉 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **213** | #8 |
+| 🥉 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **200** | #8 |
 | 4 | [Danial Othman](https://github.com/danialothman) <sub>&#64;danialothman</sub> | **100** | #7 |
 | 5 | [Amirul Menjeni](https://github.com/amirulmenjeni) <sub>&#64;amirulmenjeni</sub> | **58** | #5 |
 | 6 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **44** | #11 |
@@ -970,9 +970,9 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **15** | #20 |
+| 🥇 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **15** | #21 |
 | 🥈 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **4** | #6 |
-| 🥉 | [Timothy Lim](https://github.com/thewheat) <sub>&#64;thewheat</sub> | **3** | #23 |
+| 🥉 | [Timothy Lim](https://github.com/thewheat) <sub>&#64;thewheat</sub> | **4** | #23 |
 | 4 | [Hafiz Izzuddin](https://github.com/hfzizz) <sub>&#64;hfzizz</sub> | **2** | #32 |
 | 5 | [Grey Matter Coffee Werks](https://github.com/greymattercoffeewerks) <sub>&#64;greymattercoffeewerks</sub> | **1** | #3 |
 | 6 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **1** | #8 |
@@ -986,14 +986,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **28** | #6 |
 | 🥈 | [Amirul Menjeni](https://github.com/amirulmenjeni) <sub>&#64;amirulmenjeni</sub> | **23** | #5 |
-| 🥉 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **12** | #20 |
+| 🥉 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **12** | #21 |
 | 4 | [Badli Al Rashid](https://github.com/theothernighttheotherday) <sub>&#64;theothernighttheotherday</sub> | **10** | #61 |
 | 5 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **4** | #11 |
 | 6 | [Nathaniel](https://github.com/nathanielcwm) <sub>&#64;nathanielcwm</sub> | **4** | #25 |
 | 7 | [Hazwan Mohaimin](https://github.com/HazwanMohaimin) <sub>&#64;HazwanMohaimin</sub> | **4** | #55 |
 | 8 | [Christopher Stephen Walker](https://github.com/chriswalker-afk) <sub>&#64;chriswalker-afk</sub> | **3** | #1 |
-| 9 | [PenguinMiaou](https://github.com/PenguinMiaou) <sub>&#64;PenguinMiaou</sub> | **3** | #19 |
-| 10 | [Zam HS](https://github.com/zam-hs) <sub>&#64;zam-hs</sub> | **3** | #26 |
+| 9 | [Syahnur Nizam](https://github.com/syahnur197) <sub>&#64;syahnur197</sub> | **3** | #17 |
+| 10 | [PenguinMiaou](https://github.com/PenguinMiaou) <sub>&#64;PenguinMiaou</sub> | **3** | #20 |
 
 </details>
 

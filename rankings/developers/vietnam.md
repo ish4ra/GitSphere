@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 528</sub></a> |
+| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 535</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,23 +277,23 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/nvh95"><img src="https://avatars.githubusercontent.com/u/8603085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvh95"><b>Hung Viet Nguyen</b></a><br><sub>&#64;nvh95</sub></td>
-<td align="right"><b>696</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">182</td>
 <td><sub>Vietnam</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/YangJiiii"><img src="https://avatars.githubusercontent.com/u/66435047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YangJiiii"><b>YangJiii</b></a><br><sub>&#64;YangJiiii</sub></td>
+<td align="right"><b>690</b></td>
+<td align="right">16</td>
+<td><sub>Việt Nam</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/DanielKehoe"><img src="https://avatars.githubusercontent.com/u/950301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielKehoe"><b>Daniel Kehoe</b></a><br><sub>&#64;DanielKehoe</sub></td>
 <td align="right"><b>690</b></td>
 <td align="right">11</td>
 <td><sub>Da Nang, Vietnam</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/YangJiiii"><img src="https://avatars.githubusercontent.com/u/66435047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YangJiiii"><b>YangJiii</b></a><br><sub>&#64;YangJiiii</sub></td>
-<td align="right"><b>689</b></td>
-<td align="right">16</td>
-<td><sub>Việt Nam</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -326,14 +326,14 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/vinhnx"><img src="https://avatars.githubusercontent.com/u/1097578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinhnx"><b>Vinh Nguyen</b></a><br><sub>&#64;vinhnx</sub></td>
-<td align="right"><b>624</b></td>
+<td align="right"><b>625</b></td>
 <td align="right">255</td>
 <td><sub>Chau Doc, An Giang. Vietnam</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/tuanductran"><img src="https://avatars.githubusercontent.com/u/69758022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuanductran"><b>Tuan Duc Tran</b></a><br><sub>&#64;tuanductran</sub></td>
-<td align="right"><b>607</b></td>
+<td align="right"><b>608</b></td>
 <td align="right">185</td>
 <td><sub>Viet Nam</sub></td>
 </tr>
@@ -354,14 +354,14 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/Nyasami"><img src="https://avatars.githubusercontent.com/u/80683081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nyasami"><b>Nagata Asami</b></a><br><sub>&#64;Nyasami</sub></td>
-<td align="right"><b>597</b></td>
+<td align="right"><b>598</b></td>
 <td align="right">7</td>
 <td><sub>Vietnam</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/longphanquangminh"><img src="https://avatars.githubusercontent.com/u/111166256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longphanquangminh"><b>Minh Long</b></a><br><sub>&#64;longphanquangminh</sub></td>
-<td align="right"><b>589</b></td>
+<td align="right"><b>591</b></td>
 <td align="right">177</td>
 <td><sub>Vietnam</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/J2TeamNNL"><img src="https://avatars.githubusercontent.com/u/26674308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/J2TeamNNL"><b>Nguyễn Nam Long</b></a><br><sub>&#64;J2TeamNNL</sub></td>
-<td align="right"><b>525</b></td>
+<td align="right"><b>526</b></td>
 <td align="right">35</td>
 <td><sub>Hà Nội</sub></td>
 </tr>
@@ -814,7 +814,7 @@
 | 180 | [Harley Trung](https://github.com/harley) <sub>&#64;harley</sub> | **210** | 174 | <sub>Vietnam</sub> |
 | 181 | [Hai Phan](https://github.com/ken107) <sub>&#64;ken107</sub> | **210** | 32 | <sub>Vung Tau, Vietnam</sub> |
 | 182 | [Truong Hoang Dung](https://github.com/revskill10) <sub>&#64;revskill10</sub> | **209** | 1,133 | <sub>Haiphong, Vietnam</sub> |
-| 183 | [Kien Nguyen](https://github.com/ntk148v) <sub>&#64;ntk148v</sub> | **209** | 161 | <sub>Vietnam</sub> |
+| 183 | [Kien Nguyen](https://github.com/ntk148v) <sub>&#64;ntk148v</sub> | **208** | 161 | <sub>Vietnam</sub> |
 | 184 | [Tuan Duong](https://github.com/tuandm) <sub>&#64;tuandm</sub> | **208** | 50 | <sub>HCMC</sub> |
 | 185 | [Nguyen](https://github.com/toan2022) <sub>&#64;toan2022</sub> | **208** | 1 | <sub>viet nam</sub> |
 | 186 | [lengocphuong](https://github.com/ngocphuongle) <sub>&#64;ngocphuongle</sub> | **205** | 1 | <sub>Vietnam</sub> |
@@ -1131,14 +1131,14 @@
 | 489 | [Kaka Nguyen](https://github.com/duccadhv1) <sub>&#64;duccadhv1</sub> | **98** | 139 | <sub>Ha Noi, Viet Nam</sub> |
 | 490 | [Khiem Doan](https://github.com/khiemdoan) <sub>&#64;khiemdoan</sub> | **98** | 131 | <sub>Hanoi, Vietnam</sub> |
 | 491 | [taidh](https://github.com/DauHoangTai) <sub>&#64;DauHoangTai</sub> | **98** | 36 | <sub>VietNam</sub> |
-| 492 | [Lê Huỳnh Đức](https://github.com/lhduc02) <sub>&#64;lhduc02</sub> | **98** | 30 | <sub>Vietnam</sub> |
-| 493 | [Xeus Nguyen](https://github.com/Xeus-Territory) <sub>&#64;Xeus-Territory</sub> | **98** | 25 | <sub>Viet Nam</sub> |
-| 494 | [HoanTV](https://github.com/hoantv) <sub>&#64;hoantv</sub> | **98** | 15 | <sub>Vietnam</sub> |
-| 495 | [Tam Ho](https://github.com/thanhtam-h) <sub>&#64;thanhtam-h</sub> | **98** | 6 | <sub>HoChiMinh City, Vietnam</sub> |
-| 496 | [thaothach](https://github.com/thaothach) <sub>&#64;thaothach</sub> | **98** | 0 | <sub>Vietnam</sub> |
-| 497 | [Cuong](https://github.com/cuongtk8) <sub>&#64;cuongtk8</sub> | **97** | 169 | <sub>Tam Kỳ - Quảng Nam</sub> |
+| 492 | [Xeus Nguyen](https://github.com/Xeus-Territory) <sub>&#64;Xeus-Territory</sub> | **98** | 25 | <sub>Viet Nam</sub> |
+| 493 | [HoanTV](https://github.com/hoantv) <sub>&#64;hoantv</sub> | **98** | 15 | <sub>Vietnam</sub> |
+| 494 | [Tam Ho](https://github.com/thanhtam-h) <sub>&#64;thanhtam-h</sub> | **98** | 6 | <sub>HoChiMinh City, Vietnam</sub> |
+| 495 | [thaothach](https://github.com/thaothach) <sub>&#64;thaothach</sub> | **98** | 0 | <sub>Vietnam</sub> |
+| 496 | [Cuong](https://github.com/cuongtk8) <sub>&#64;cuongtk8</sub> | **97** | 169 | <sub>Tam Kỳ - Quảng Nam</sub> |
+| 497 | [Lê Huỳnh Đức](https://github.com/lhduc02) <sub>&#64;lhduc02</sub> | **97** | 29 | <sub>Vietnam</sub> |
 | 498 | [Hien Tran-Hy Luong](https://github.com/hienlth) <sub>&#64;hienlth</sub> | **97** | 26 | <sub>VietNam</sub> |
-| 499 | [Isa Pham](https://github.com/Johnmark679) <sub>&#64;Johnmark679</sub> | **97** | 0 | <sub>VietNam</sub> |
+| 499 | [Dinh Cong Thanh](https://github.com/ElectroHeavenVN) <sub>&#64;ElectroHeavenVN</sub> | **97** | 19 | <sub>Vietnam</sub> |
 | 500 | [Viễn Đinh](https://github.com/VienDinhCom) <sub>&#64;VienDinhCom</sub> | **97** | 0 | <sub>Da Nang, Viet Nam</sub> |
 
 </details>
@@ -1149,8 +1149,8 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 501 | [Trong Nguyen](https://github.com/nguyenphutrong) <sub>&#64;nguyenphutrong</sub> | **96** | 96 | <sub>Vietnam</sub> |
-| 502 | [Tran Quang Loc](https://github.com/quangloc99) <sub>&#64;quangloc99</sub> | **95** | 54 | <sub>Hanoi, Vietnam</sub> |
-| 503 | [Dinh Cong Thanh](https://github.com/ElectroHeavenVN) <sub>&#64;ElectroHeavenVN</sub> | **95** | 21 | <sub>Vietnam</sub> |
+| 502 | [Isa Pham](https://github.com/Johnmark679) <sub>&#64;Johnmark679</sub> | **96** | 0 | <sub>VietNam</sub> |
+| 503 | [Tran Quang Loc](https://github.com/quangloc99) <sub>&#64;quangloc99</sub> | **95** | 54 | <sub>Hanoi, Vietnam</sub> |
 | 504 | [HaiLan](https://github.com/luutruonghailan) <sub>&#64;luutruonghailan</sub> | **95** | 2 | <sub>VietNam</sub> |
 | 505 | [KhanhIceTea](https://github.com/khanhicetea) <sub>&#64;khanhicetea</sub> | **94** | 219 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 506 | [cpanel10x](https://github.com/vuisme) <sub>&#64;vuisme</sub> | **94** | 109 | <sub>Ho Chi Minh, Vietnam</sub> |
@@ -1158,29 +1158,29 @@
 | 508 | [Tung Dao](https://github.com/tungd) <sub>&#64;tungd</sub> | **94** | 38 | <sub>Hanoi, Vietnam</sub> |
 | 509 | [Vương](https://github.com/vking34) <sub>&#64;vking34</sub> | **93** | 96 | <sub>Hanoi, Vietnam</sub> |
 | 510 | [Hien Vuong](https://github.com/hienvd) <sub>&#64;hienvd</sub> | **93** | 48 | <sub>Ho Chi Minh City, Viet Nam</sub> |
-| 511 | [Dr Mo El-Haj](https://github.com/drelhaj) <sub>&#64;drelhaj</sub> | **93** | 30 | <sub>Hanoi, Vietnam</sub> |
-| 512 | [duong xuanmanh](https://github.com/duongxuanmanh) <sub>&#64;duongxuanmanh</sub> | **93** | 1 | <sub>vietnam</sub> |
-| 513 | [Nguyen Thuan Duong](https://github.com/ThuanNaN) <sub>&#64;ThuanNaN</sub> | **93** | 0 | <sub>Ho Chi Minh, Viet Nam</sub> |
-| 514 | [Võ Văn Hoàng Tuân](https://github.com/whoant) <sub>&#64;whoant</sub> | **92** | 81 | <sub>Nha Trang, VietNam</sub> |
-| 515 | [Huy Hieu PHAM](https://github.com/huyhieupham) <sub>&#64;huyhieupham</sub> | **92** | 12 | <sub>Hanoi, Vietnam</sub> |
-| 516 | [ThuanPhat](https://github.com/ThuanPhat1908) <sub>&#64;ThuanPhat1908</sub> | **92** | 2 | <sub>VietNam</sub> |
-| 517 | [Hung Nguyen](https://github.com/nguyenanhung) <sub>&#64;nguyenanhung</sub> | **91** | 685 | <sub>Hanoi, Vietnam</sub> |
-| 518 | [Phát Nguyễn (Fast)](https://github.com/phatnguyenuit) <sub>&#64;phatnguyenuit</sub> | **91** | 233 | <sub>Ho Chi Minh, Vietnam</sub> |
-| 519 | [Tuan Nguyen](https://github.com/tuzkituan) <sub>&#64;tuzkituan</sub> | **91** | 36 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 511 | [Tuan Nguyen](https://github.com/tuzkituan) <sub>&#64;tuzkituan</sub> | **93** | 38 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 512 | [Dr Mo El-Haj](https://github.com/drelhaj) <sub>&#64;drelhaj</sub> | **93** | 31 | <sub>Hanoi, Vietnam</sub> |
+| 513 | [duong xuanmanh](https://github.com/duongxuanmanh) <sub>&#64;duongxuanmanh</sub> | **93** | 1 | <sub>vietnam</sub> |
+| 514 | [Nguyen Thuan Duong](https://github.com/ThuanNaN) <sub>&#64;ThuanNaN</sub> | **93** | 0 | <sub>Ho Chi Minh, Viet Nam</sub> |
+| 515 | [Võ Văn Hoàng Tuân](https://github.com/whoant) <sub>&#64;whoant</sub> | **92** | 81 | <sub>Nha Trang, VietNam</sub> |
+| 516 | [Huy Hieu PHAM](https://github.com/huyhieupham) <sub>&#64;huyhieupham</sub> | **92** | 12 | <sub>Hanoi, Vietnam</sub> |
+| 517 | [ThuanPhat](https://github.com/ThuanPhat1908) <sub>&#64;ThuanPhat1908</sub> | **92** | 2 | <sub>VietNam</sub> |
+| 518 | [Hung Nguyen](https://github.com/nguyenanhung) <sub>&#64;nguyenanhung</sub> | **91** | 685 | <sub>Hanoi, Vietnam</sub> |
+| 519 | [Phát Nguyễn (Fast)](https://github.com/phatnguyenuit) <sub>&#64;phatnguyenuit</sub> | **91** | 233 | <sub>Ho Chi Minh, Vietnam</sub> |
 | 520 | [Nguyễn Tuấn Thành](https://github.com/ntthanh2603) <sub>&#64;ntthanh2603</sub> | **91** | 25 | <sub>Ha Noi, Vietnam</sub> |
-| 521 | [TayJava](https://github.com/luongquoctay87) <sub>&#64;luongquoctay87</sub> | **91** | 6 | <sub>Hanoi - Vietnam</sub> |
-| 522 | [AJPham](https://github.com/phamtai97) <sub>&#64;phamtai97</sub> | **91** | 0 | <sub>Viet Nam</sub> |
-| 523 | [Kai](https://github.com/codecrack3) <sub>&#64;codecrack3</sub> | **90** | 332 | <sub>vietnam</sub> |
-| 524 | [Pham Van Ngoan](https://github.com/ngoanpv) <sub>&#64;ngoanpv</sub> | **90** | 79 | <sub>Viet Nam</sub> |
-| 525 | [HynDuf](https://github.com/HynDuf) <sub>&#64;HynDuf</sub> | **90** | 46 | <sub>Cau Giay, Ha Noi, Viet Nam</sub> |
-| 526 | [Thanh Nguyen](https://github.com/thanhit95) <sub>&#64;thanhit95</sub> | **90** | 13 | <sub>Ho Chi Minh city, Vietnam</sub> |
-| 527 | [Lê Hậu](https://github.com/howljs) <sub>&#64;howljs</sub> | **90** | 9 | <sub>Ho Chi Minh city, Vietnam</sub> |
+| 521 | [AJPham](https://github.com/phamtai97) <sub>&#64;phamtai97</sub> | **91** | 0 | <sub>Viet Nam</sub> |
+| 522 | [Kai](https://github.com/codecrack3) <sub>&#64;codecrack3</sub> | **90** | 332 | <sub>vietnam</sub> |
+| 523 | [Pham Van Ngoan](https://github.com/ngoanpv) <sub>&#64;ngoanpv</sub> | **90** | 79 | <sub>Viet Nam</sub> |
+| 524 | [HynDuf](https://github.com/HynDuf) <sub>&#64;HynDuf</sub> | **90** | 46 | <sub>Cau Giay, Ha Noi, Viet Nam</sub> |
+| 525 | [Thanh Nguyen](https://github.com/thanhit95) <sub>&#64;thanhit95</sub> | **90** | 13 | <sub>Ho Chi Minh city, Vietnam</sub> |
+| 526 | [Lê Hậu](https://github.com/howljs) <sub>&#64;howljs</sub> | **90** | 9 | <sub>Ho Chi Minh city, Vietnam</sub> |
+| 527 | [TayJava](https://github.com/luongquoctay87) <sub>&#64;luongquoctay87</sub> | **90** | 6 | <sub>Hanoi - Vietnam</sub> |
 | 528 | [nguyen tuannghia](https://github.com/nguyentuannghia) <sub>&#64;nguyentuannghia</sub> | **90** | 1 | <sub>vietnam</sub> |
 | 529 | [Nguyễn Quốc An](https://github.com/an678-mhg) <sub>&#64;an678-mhg</sub> | **90** | 0 | <sub>HCM, VN</sub> |
 | 530 | [Đinh Xuân Vũ](https://github.com/dxv2k) <sub>&#64;dxv2k</sub> | **89** | 134 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 531 | [Việt Hùng](https://github.com/hunglc007) <sub>&#64;hunglc007</sub> | **89** | 28 | <sub>Hanoi, VietNam</sub> |
 | 532 | [Cam Nguyen Tran](https://github.com/cnmeow) <sub>&#64;cnmeow</sub> | **89** | 24 | <sub>Vietnam</sub> |
-| 533 | [Thế Anh Cao](https://github.com/phanmemkhoinghiep) <sub>&#64;phanmemkhoinghiep</sub> | **89** | 20 | <sub>Vietnam</sub> |
+| 533 | [Thế Anh Cao](https://github.com/phanmemkhoinghiep) <sub>&#64;phanmemkhoinghiep</sub> | **89** | 21 | <sub>Vietnam</sub> |
 | 534 | [Maru Design Studio](https://github.com/marudesignstudio) <sub>&#64;marudesignstudio</sub> | **89** | 10 | <sub>Vietnam</sub> |
 | 535 | [T-Troll](https://github.com/T-Troll) <sub>&#64;T-Troll</sub> | **89** | 6 | <sub>Vietnam</sub> |
 | 536 | [Nguyễn Duy Hiếu](https://github.com/nguyenduyhieukma) <sub>&#64;nguyenduyhieukma</sub> | **89** | 4 | <sub>Việt Nam</sub> |
@@ -1190,151 +1190,151 @@
 | 540 | [imduchuyyy 🐬](https://github.com/imduchuyyy) <sub>&#64;imduchuyyy</sub> | **88** | 167 | <sub>VietNam</sub> |
 | 541 | [The Anh Nguyen](https://github.com/ntheanh201) <sub>&#64;ntheanh201</sub> | **88** | 125 | <sub>Hanoi, Vietnam</sub> |
 | 542 | [Vu Pham](https://github.com/phvu) <sub>&#64;phvu</sub> | **88** | 71 | <sub>Ho Chi Minh city, Viet Nam</sub> |
-| 543 | [Lê Hậu](https://github.com/lehau007) <sub>&#64;lehau007</sub> | **88** | 37 | <sub>Vietnam</sub> |
-| 544 | [Hoàng Lê Hải Thanh](https://github.com/hoanglehaithanh) <sub>&#64;hoanglehaithanh</sub> | **88** | 25 | <sub>Ho Chi Minh city, Vietnam</sub> |
-| 545 | [Truong Pham](https://github.com/unlock-new-skill) <sub>&#64;unlock-new-skill</sub> | **88** | 23 | <sub>VietNam</sub> |
-| 546 | [Tumi Le (Lê Hoàng Dũng)](https://github.com/tumivn) <sub>&#64;tumivn</sub> | **88** | 14 | <sub>Vietnam</sub> |
-| 547 | [NGUYEN Hong San](https://github.com/hongsan) <sub>&#64;hongsan</sub> | **88** | 6 | <sub>Vietnam</sub> |
-| 548 | [kuqadk3](https://github.com/kuqadk3) <sub>&#64;kuqadk3</sub> | **88** | 0 | <sub>Viet Nam</sub> |
-| 549 | [Pham Van Khang](https://github.com/vkhangstack) <sub>&#64;vkhangstack</sub> | **87** | 125 | <sub>Vietnam</sub> |
-| 550 | [Linh M. Tran](https://github.com/linhmtran168) <sub>&#64;linhmtran168</sub> | **87** | 113 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 551 | [Diep Pham](https://github.com/favadi) <sub>&#64;favadi</sub> | **87** | 101 | <sub>Hanoi, Vietnam</sub> |
-| 552 | [Enoch Root](https://github.com/schrab) <sub>&#64;schrab</sub> | **87** | 63 | <sub>Vietnam</sub> |
-| 553 | [DuyetBKU](https://github.com/DuyetBKU) <sub>&#64;DuyetBKU</sub> | **87** | 54 | <sub>Vietnam</sub> |
-| 554 | [Peter Nguyen](https://github.com/peterndta) <sub>&#64;peterndta</sub> | **87** | 49 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 555 | [ManhBQ](https://github.com/buiquangmanhhp1999) <sub>&#64;buiquangmanhhp1999</sub> | **87** | 41 | <sub>Ha Noi, Viet Nam</sub> |
-| 556 | [Nguyễn Đức Long](https://github.com/Looooong) <sub>&#64;Looooong</sub> | **87** | 33 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 557 | [Đỗ Trường Giang](https://github.com/trgiangdo) <sub>&#64;trgiangdo</sub> | **87** | 13 | <sub>Vietnam</sub> |
-| 558 | [Nguyễn Ngọc Anh Tú](https://github.com/k4z3x0r) <sub>&#64;k4z3x0r</sub> | **87** | 6 | <sub>Vietnam (UTC+7)</sub> |
-| 559 | [Bùi văn nguyện](https://github.com/buivannguyen) <sub>&#64;buivannguyen</sub> | **87** | 3 | <sub>VietNam</sub> |
-| 560 | [Doffy (0xd0ff9)](https://github.com/dinhbaouit) <sub>&#64;dinhbaouit</sub> | **87** | 0 | <sub>Ho Chi Minh city, Viet Nam</sub> |
-| 561 | [La Quốc Thắng](https://github.com/quocthang0507) <sub>&#64;quocthang0507</sub> | **86** | 167 | <sub>Vietnam</sub> |
-| 562 | [Duc Linh Nguyen ♪](https://github.com/MLX15) <sub>&#64;MLX15</sub> | **86** | 144 | <sub>Vietnam</sub> |
-| 563 | [Leo Nguyen](https://github.com/cuongdevjs) <sub>&#64;cuongdevjs</sub> | **86** | 93 | <sub>Hà Nội, Việt Nam</sub> |
-| 564 | [V1nhNg0](https://github.com/robbert1978) <sub>&#64;robbert1978</sub> | **86** | 61 | <sub>South Vietnam</sub> |
-| 565 | [Quan Pham](https://github.com/Doko-Demo-Doa) <sub>&#64;Doko-Demo-Doa</sub> | **86** | 55 | <sub>Hanoi, Vietnam</sub> |
-| 566 | [Quang Vo](https://github.com/mr-r3bot) <sub>&#64;mr-r3bot</sub> | **86** | 40 | <sub>Viet Nam</sub> |
-| 567 | [Thien Dang Ky](https://github.com/0x1ceKing) <sub>&#64;0x1ceKing</sub> | **86** | 32 | <sub>Ho Chi Minh City, Viet Nam</sub> |
-| 568 | [Trịnh Anh Ngọc](https://github.com/trinhanhngoc) <sub>&#64;trinhanhngoc</sub> | **86** | 2 | <sub>Vietnam</sub> |
-| 569 | [Tuan Tran](https://github.com/TropicalDog17) <sub>&#64;TropicalDog17</sub> | **85** | 146 | <sub>Hanoi, Vietnam</sub> |
-| 570 | [Nguyen Bo](https://github.com/bonguynvan) <sub>&#64;bonguynvan</sub> | **85** | 92 | <sub>Vietnam</sub> |
-| 571 | [Lê Quang Lâm](https://github.com/BadAimWeeb) <sub>&#64;BadAimWeeb</sub> | **85** | 80 | <sub>US (originally Vietnam)</sub> |
+| 543 | [Hoàng Lê Hải Thanh](https://github.com/hoanglehaithanh) <sub>&#64;hoanglehaithanh</sub> | **88** | 25 | <sub>Ho Chi Minh city, Vietnam</sub> |
+| 544 | [Truong Pham](https://github.com/unlock-new-skill) <sub>&#64;unlock-new-skill</sub> | **88** | 23 | <sub>VietNam</sub> |
+| 545 | [NGUYEN Hong San](https://github.com/hongsan) <sub>&#64;hongsan</sub> | **88** | 6 | <sub>Vietnam</sub> |
+| 546 | [kuqadk3](https://github.com/kuqadk3) <sub>&#64;kuqadk3</sub> | **88** | 0 | <sub>Viet Nam</sub> |
+| 547 | [Pham Van Khang](https://github.com/vkhangstack) <sub>&#64;vkhangstack</sub> | **87** | 125 | <sub>Vietnam</sub> |
+| 548 | [Linh M. Tran](https://github.com/linhmtran168) <sub>&#64;linhmtran168</sub> | **87** | 113 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 549 | [Diep Pham](https://github.com/favadi) <sub>&#64;favadi</sub> | **87** | 101 | <sub>Hanoi, Vietnam</sub> |
+| 550 | [Enoch Root](https://github.com/schrab) <sub>&#64;schrab</sub> | **87** | 63 | <sub>Vietnam</sub> |
+| 551 | [DuyetBKU](https://github.com/DuyetBKU) <sub>&#64;DuyetBKU</sub> | **87** | 54 | <sub>Vietnam</sub> |
+| 552 | [ManhBQ](https://github.com/buiquangmanhhp1999) <sub>&#64;buiquangmanhhp1999</sub> | **87** | 41 | <sub>Ha Noi, Viet Nam</sub> |
+| 553 | [Lê Hậu](https://github.com/lehau007) <sub>&#64;lehau007</sub> | **87** | 37 | <sub>Vietnam</sub> |
+| 554 | [Nguyễn Đức Long](https://github.com/Looooong) <sub>&#64;Looooong</sub> | **87** | 33 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 555 | [Tumi Le (Lê Hoàng Dũng)](https://github.com/tumivn) <sub>&#64;tumivn</sub> | **87** | 14 | <sub>Vietnam</sub> |
+| 556 | [Đỗ Trường Giang](https://github.com/trgiangdo) <sub>&#64;trgiangdo</sub> | **87** | 13 | <sub>Vietnam</sub> |
+| 557 | [Nguyễn Ngọc Anh Tú](https://github.com/k4z3x0r) <sub>&#64;k4z3x0r</sub> | **87** | 6 | <sub>Vietnam (UTC+7)</sub> |
+| 558 | [Bùi văn nguyện](https://github.com/buivannguyen) <sub>&#64;buivannguyen</sub> | **87** | 3 | <sub>VietNam</sub> |
+| 559 | [Doffy (0xd0ff9)](https://github.com/dinhbaouit) <sub>&#64;dinhbaouit</sub> | **87** | 0 | <sub>Ho Chi Minh city, Viet Nam</sub> |
+| 560 | [La Quốc Thắng](https://github.com/quocthang0507) <sub>&#64;quocthang0507</sub> | **86** | 167 | <sub>Vietnam</sub> |
+| 561 | [Duc Linh Nguyen ♪](https://github.com/MLX15) <sub>&#64;MLX15</sub> | **86** | 144 | <sub>Vietnam</sub> |
+| 562 | [Leo Nguyen](https://github.com/cuongdevjs) <sub>&#64;cuongdevjs</sub> | **86** | 93 | <sub>Hà Nội, Việt Nam</sub> |
+| 563 | [Quan Pham](https://github.com/Doko-Demo-Doa) <sub>&#64;Doko-Demo-Doa</sub> | **86** | 55 | <sub>Hanoi, Vietnam</sub> |
+| 564 | [Quang Vo](https://github.com/mr-r3bot) <sub>&#64;mr-r3bot</sub> | **86** | 40 | <sub>Viet Nam</sub> |
+| 565 | [Thien Dang Ky](https://github.com/0x1ceKing) <sub>&#64;0x1ceKing</sub> | **86** | 32 | <sub>Ho Chi Minh City, Viet Nam</sub> |
+| 566 | [Trịnh Anh Ngọc](https://github.com/trinhanhngoc) <sub>&#64;trinhanhngoc</sub> | **86** | 2 | <sub>Vietnam</sub> |
+| 567 | [Tuan Tran](https://github.com/TropicalDog17) <sub>&#64;TropicalDog17</sub> | **85** | 146 | <sub>Hanoi, Vietnam</sub> |
+| 568 | [Nguyen Bo](https://github.com/bonguynvan) <sub>&#64;bonguynvan</sub> | **85** | 92 | <sub>Vietnam</sub> |
+| 569 | [Lê Quang Lâm](https://github.com/BadAimWeeb) <sub>&#64;BadAimWeeb</sub> | **85** | 80 | <sub>US (originally Vietnam)</sub> |
+| 570 | [V1nhNg0](https://github.com/robbert1978) <sub>&#64;robbert1978</sub> | **85** | 61 | <sub>South Vietnam</sub> |
+| 571 | [Peter Nguyen](https://github.com/peterndta) <sub>&#64;peterndta</sub> | **85** | 49 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 572 | [Mau Ha Quang](https://github.com/qmauvnt) <sub>&#64;qmauvnt</sub> | **85** | 40 | <sub>Hanoi, Vietnam</sub> |
 | 573 | [kyanh](https://github.com/kyanh83900) <sub>&#64;kyanh83900</sub> | **85** | 4 | <sub>VIETNAM</sub> |
 | 574 | [Minh Luc Van](https://github.com/minhlucvan) <sub>&#64;minhlucvan</sub> | **84** | 414 | <sub>Da Nang, Vietnam</sub> |
 | 575 | [Tu Chu](https://github.com/tucq88) <sub>&#64;tucq88</sub> | **84** | 145 | <sub>Hanoi, Vietnam</sub> |
 | 576 | [Long Vu](https://github.com/hlongvu) <sub>&#64;hlongvu</sub> | **84** | 89 | <sub>Vietnam</sub> |
-| 577 | [Phuong Phan](https://github.com/PhuongFX) <sub>&#64;PhuongFX</sub> | **84** | 60 | <sub>HCM, VietNam</sub> |
-| 578 | [Manhihi](https://github.com/manhnh97) <sub>&#64;manhnh97</sub> | **84** | 48 | <sub>Hanoi, Vietnam</sub> |
-| 579 | [Tran Xuan Nguyen](https://github.com/trannguyen1711) <sub>&#64;trannguyen1711</sub> | **84** | 1 | <sub>VietNam</sub> |
-| 580 | [hngocuyen](https://github.com/hngocuyen) <sub>&#64;hngocuyen</sub> | **84** | 0 | <sub>Ha Dong, Ha Noi</sub> |
-| 581 | [Patrick](https://github.com/patrickphat) <sub>&#64;patrickphat</sub> | **83** | 103 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 582 | [eduardo naufel schettino](https://github.com/schettino72) <sub>&#64;schettino72</sub> | **83** | 68 | <sub>Vietnam</sub> |
-| 583 | [Do Dinh Thy Son](https://github.com/doraeminemon) <sub>&#64;doraeminemon</sub> | **83** | 60 | <sub>Vietnam</sub> |
-| 584 | [Elizabeth Myn (banhmuy)](https://github.com/mylethidiem) <sub>&#64;mylethidiem</sub> | **83** | 38 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 585 | [Frank Richard Hall](https://github.com/frankrichardhall) <sub>&#64;frankrichardhall</sub> | **83** | 26 | <sub>Hanoi, Vietnam</sub> |
-| 586 | [Huy Nguyen](https://github.com/huynguyencong) <sub>&#64;huynguyencong</sub> | **83** | 18 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 587 | [Hiep Le Hoai Nghia](https://github.com/HiepLeHoaiNghia) <sub>&#64;HiepLeHoaiNghia</sub> | **83** | 11 | <sub>Danang, Vietnam</sub> |
-| 588 | [Thành Nhân](https://github.com/NhanAZ) <sub>&#64;NhanAZ</sub> | **83** | 8 | <sub>Vietnam</sub> |
-| 589 | [Huy Giang](https://github.com/huygn) <sub>&#64;huygn</sub> | **82** | 182 | <sub>Ho Chi Minh, Vietnam</sub> |
-| 590 | [Trang Nguyen](https://github.com/trangnth) <sub>&#64;trangnth</sub> | **82** | 119 | <sub>Hanoi, Vietnam</sub> |
-| 591 | [Ngô Nguyên Bằng](https://github.com/bangmaple) <sub>&#64;bangmaple</sub> | **82** | 54 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 592 | [Chanh Le](https://github.com/giaosudau) <sub>&#64;giaosudau</sub> | **82** | 51 | <sub>Vietnam</sub> |
-| 593 | [Daniel Nguyen (Nguyen Van Tan)](https://github.com/doctor-blue) <sub>&#64;doctor-blue</sub> | **82** | 48 | <sub>Ha Noi, Viet Nam</sub> |
-| 594 | [Loi Nguyen Khanh](https://github.com/nkloi) <sub>&#64;nkloi</sub> | **82** | 11 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 595 | [Thien Luong](https://github.com/ThienVanLuong) <sub>&#64;ThienVanLuong</sub> | **82** | 10 | <sub>Hanoi, Vietnam</sub> |
-| 596 | [minhthang](https://github.com/thangthang1987) <sub>&#64;thangthang1987</sub> | **82** | 3 | <sub>vietnam</sub> |
-| 597 | [John Pham](https://github.com/hprobotic) <sub>&#64;hprobotic</sub> | **81** | 242 | <sub>Ho Chi Minh City</sub> |
-| 598 | [SMEW](https://github.com/smew-tech) <sub>&#64;smew-tech</sub> | **81** | 98 | <sub>Vietnam</sub> |
-| 599 | [Huy Thai Nguyen](https://github.com/huythai855) <sub>&#64;huythai855</sub> | **81** | 65 | <sub>Hanoi, Vietnam</sub> |
-| 600 | [Kim CH](https://github.com/kimcuhoang) <sub>&#64;kimcuhoang</sub> | **81** | 46 | <sub>Saigon, Vietnam</sub> |
-| 601 | [Hung Nguyen The](https://github.com/hung96ad) <sub>&#64;hung96ad</sub> | **81** | 43 | <sub>Hanoi, Vietnam</sub> |
-| 602 | [Khang Nguyen](https://github.com/jnguyen095) <sub>&#64;jnguyen095</sub> | **81** | 43 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 603 | [Fx Studio](https://github.com/fx-studio) <sub>&#64;fx-studio</sub> | **81** | 21 | <sub>Da Nang, Viet Nam</sub> |
-| 604 | [Trịnh Huỳnh Thịnh Khang](https://github.com/Tkag0001) <sub>&#64;Tkag0001</sub> | **81** | 20 | <sub>Ho Chi Minh City</sub> |
-| 605 | [Lý Kiều Quyên](https://github.com/quyenly13) <sub>&#64;quyenly13</sub> | **81** | 8 | <sub>Ho Chi Minh (Vietnam)</sub> |
-| 606 | [Nguyen Huu Kim](https://github.com/kimyvgy) <sub>&#64;kimyvgy</sub> | **80** | 75 | <sub>Hanoi, Vietnam</sub> |
-| 607 | [Saintno](https://github.com/tctien342) <sub>&#64;tctien342</sub> | **80** | 72 | <sub>Ho Chi Minh City, Viet Nam</sub> |
-| 608 | [Duc Nguyen](https://github.com/justanhduc) <sub>&#64;justanhduc</sub> | **80** | 63 | <sub>Hanoi</sub> |
-| 609 | [Justin Phan](https://github.com/duysolo) <sub>&#64;duysolo</sub> | **80** | 57 | <sub>Vietnam</sub> |
-| 610 | [Huynh Thi Khanh Linh](https://github.com/bongudth) <sub>&#64;bongudth</sub> | **80** | 22 | <sub>Danang, Vietnam</sub> |
-| 611 | [Vector Nguyen](https://github.com/vectornguyen76) <sub>&#64;vectornguyen76</sub> | **80** | 22 | <sub>Viet Nam</sub> |
-| 612 | [Robin Huy](https://github.com/robinhuy) <sub>&#64;robinhuy</sub> | **80** | 21 | <sub>Vietnam</sub> |
-| 613 | [RandomMaerks](https://github.com/RandomMaerks) <sub>&#64;RandomMaerks</sub> | **80** | 16 | <sub>Hanoi, Vietnam</sub> |
-| 614 | [Trần Bá Thanh Tùng](https://github.com/tranbathanhtung) <sub>&#64;tranbathanhtung</sub> | **80** | 15 | <sub>Việt Nam</sub> |
-| 615 | [Nikita Babko](https://github.com/nikitababko) <sub>&#64;nikitababko</sub> | **79** | 69 | <sub>Nha Trang, Vietnam</sub> |
-| 616 | [Nicheal Pham](https://github.com/nichealpham) <sub>&#64;nichealpham</sub> | **79** | 53 | <sub>Ho Chi Minh city, Vietnam</sub> |
-| 617 | [Anh Nguyễn](https://github.com/AnhNguyenVLU) <sub>&#64;AnhNguyenVLU</sub> | **79** | 26 | <sub>Vietnam</sub> |
-| 618 | [Tri Dang](https://github.com/TriDang) <sub>&#64;TriDang</sub> | **79** | 26 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 619 | [Hoang Tran](https://github.com/hoang-tran) <sub>&#64;hoang-tran</sub> | **79** | 25 | <sub>Vietnam</sub> |
-| 620 | [Waterbus](https://github.com/ninja12445) <sub>&#64;ninja12445</sub> | **79** | 25 | <sub>Vietnam</sub> |
-| 621 | [Nhân(Kevin) Lý](https://github.com/lynhan318) <sub>&#64;lynhan318</sub> | **79** | 12 | <sub>Việt Nam</sub> |
-| 622 | [phungbacuong](https://github.com/phungbacuong) <sub>&#64;phungbacuong</sub> | **79** | 0 | <sub>vietnam</sub> |
-| 623 | [Nguyen Phi Hung](https://github.com/josephkirk) <sub>&#64;josephkirk</sub> | **78** | 185 | <sub>VietNam</sub> |
-| 624 | [0x1a0f4](https://github.com/AlphaNecron) <sub>&#64;AlphaNecron</sub> | **78** | 116 | <sub>Vietnam</sub> |
-| 625 | [quyetlv](https://github.com/quyetlv12) <sub>&#64;quyetlv12</sub> | **78** | 77 | <sub>vietnam</sub> |
-| 626 | [Hung](https://github.com/whatvn) <sub>&#64;whatvn</sub> | **78** | 61 | <sub>Viet Nam</sub> |
-| 627 | [TuanNDA](https://github.com/tuannda) <sub>&#64;tuannda</sub> | **78** | 43 | <sub>HaNoi, VietNam</sub> |
-| 628 | [Hung Le](https://github.com/hunglethanh9) <sub>&#64;hunglethanh9</sub> | **77** | 761 | <sub>Hanoi,Vietnam</sub> |
-| 629 | [Thanh Hoang-Minh](https://github.com/hmthanh) <sub>&#64;hmthanh</sub> | **77** | 552 | <sub>Ho Chi Minh, Vietnam</sub> |
-| 630 | [Tony Tin Nguyen](https://github.com/nguyenquangtin) <sub>&#64;nguyenquangtin</sub> | **77** | 162 | <sub>Danang, Vietnam</sub> |
-| 631 | [Hoàng Trung Nghĩa](https://github.com/trungnghiahoang96) <sub>&#64;trungnghiahoang96</sub> | **77** | 161 | <sub>Vietnam</sub> |
-| 632 | [Tung Thanh Nguyen](https://github.com/windystrife) <sub>&#64;windystrife</sub> | **77** | 42 | <sub>Hanoi, VietNam</sub> |
-| 633 | [Kirill &quot;Kio&quot; Evdokimov](https://github.com/kirevdokimov) <sub>&#64;kirevdokimov</sub> | **77** | 39 | <sub>Currently in Saigon, Vietnam</sub> |
-| 634 | [nguyenlm](https://github.com/leminhnguyen) <sub>&#64;leminhnguyen</sub> | **77** | 37 | <sub>HaNoi, VietNam</sub> |
-| 635 | [9ping](https://github.com/thangphan205) <sub>&#64;thangphan205</sub> | **77** | 20 | <sub>Vietnam</sub> |
-| 636 | [Lê Trần Duy Tân](https://github.com/letranduytan) <sub>&#64;letranduytan</sub> | **77** | 13 | <sub>Vietnam</sub> |
-| 637 | [hieuapp](https://github.com/hieuapp) <sub>&#64;hieuapp</sub> | **77** | 10 | <sub>Hanoi, Vietnam</sub> |
-| 638 | [Khanh Bui](https://github.com/bkdev98) <sub>&#64;bkdev98</sub> | **77** | 0 | <sub>Ho Chi Minh, Viet Nam</sub> |
-| 639 | [Anh Ngọc](https://github.com/pearl2201) <sub>&#64;pearl2201</sub> | **76** | 275 | <sub>Hanoi, Vietnam</sub> |
-| 640 | [Tuan Pham Minh](https://github.com/iamvon) <sub>&#64;iamvon</sub> | **76** | 109 | <sub>Vietnam</sub> |
-| 641 | [Quang Phan](https://github.com/vnphanquang) <sub>&#64;vnphanquang</sub> | **76** | 75 | <sub>Vietnam</sub> |
-| 642 | [lunatic](https://github.com/lunaticwhat) <sub>&#64;lunaticwhat</sub> | **76** | 67 | <sub>Vietnam</sub> |
-| 643 | [Tu Pham (Tony)](https://github.com/tuphamphuong) <sub>&#64;tuphamphuong</sub> | **76** | 66 | <sub>Vietnam</sub> |
-| 644 | [Hoang Nguyen 94 - eBen](https://github.com/nguyenvanhoang26041994) <sub>&#64;nguyenvanhoang26041994</sub> | **76** | 25 | <sub>Da Nang</sub> |
-| 645 | [Truong Bui](https://github.com/truong-bui) <sub>&#64;truong-bui</sub> | **76** | 16 | <sub>Vietnam</sub> |
-| 646 | [duy13](https://github.com/duy13) <sub>&#64;duy13</sub> | **76** | 13 | <sub>Vietnam</sub> |
-| 647 | [Binh0108](https://github.com/Binh0108) <sub>&#64;Binh0108</sub> | **76** | 10 | <sub>VietNam</sub> |
-| 648 | [LocCH](https://github.com/locchh) <sub>&#64;locchh</sub> | **76** | 4 | <sub>Vietnam</sub> |
-| 649 | [Viet Nguyen Duc](https://github.com/VietND96) <sub>&#64;VietND96</sub> | **76** | 1 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 650 | [vuonghaitrieu](https://github.com/vuonghaitrieu) <sub>&#64;vuonghaitrieu</sub> | **76** | 1 | <sub>Vietnam</sub> |
-| 651 | [Lý Phan](https://github.com/leephan2k1) <sub>&#64;leephan2k1</sub> | **76** | 0 | <sub>HCM City, Viet Nam</sub> |
-| 652 | [Thuan Nguyen](https://github.com/thuannv) <sub>&#64;thuannv</sub> | **75** | 349 | <sub>HCMC, Vietnam</sub> |
-| 653 | [Dan Teddy](https://github.com/bonniss) <sub>&#64;bonniss</sub> | **75** | 299 | <sub>Vietnam</sub> |
-| 654 | [Nguyễn Mậu Minh](https://github.com/mewisme) <sub>&#64;mewisme</sub> | **75** | 137 | <sub>BacNinh, VietNam</sub> |
-| 655 | [Hà Gia Kính](https://github.com/giakinh0823) <sub>&#64;giakinh0823</sub> | **75** | 43 | <sub>Hà Nội</sub> |
-| 656 | [Tin Nguyen](https://github.com/tinwritescode) <sub>&#64;tinwritescode</sub> | **75** | 41 | <sub>Vietnam</sub> |
-| 657 | [Hung Minh](https://github.com/igdev116) <sub>&#64;igdev116</sub> | **75** | 23 | <sub>Vietnam</sub> |
-| 658 | [Cao Việt Đức](https://github.com/alexcao194) <sub>&#64;alexcao194</sub> | **75** | 11 | <sub>Ha Dong - Ha Noi</sub> |
-| 659 | [duongthieudu](https://github.com/duongthieudu) <sub>&#64;duongthieudu</sub> | **75** | 1 | <sub>Vietnam</sub> |
-| 660 | [Null](https://github.com/nullmastermind) <sub>&#64;nullmastermind</sub> | **74** | 180 | <sub>Vietnam</sub> |
-| 661 | [Huỳnh Trần Đăng Khoa](https://github.com/htdangkhoa) <sub>&#64;htdangkhoa</sub> | **74** | 176 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 662 | [Debugs](https://github.com/bibo318) <sub>&#64;bibo318</sub> | **74** | 155 | <sub>vietnam</sub> |
-| 663 | [Duc Nguyen](https://github.com/ducntq) <sub>&#64;ducntq</sub> | **74** | 74 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 664 | [Nguyen Quang Minh](https://github.com/minhng99) <sub>&#64;minhng99</sub> | **74** | 67 | <sub>Vietnam</sub> |
-| 665 | [Vũ Trường Giang](https://github.com/giorzang) <sub>&#64;giorzang</sub> | **74** | 34 | <sub>Vietnam</sub> |
-| 666 | [Hoàng](https://github.com/hoang-himself) <sub>&#64;hoang-himself</sub> | **74** | 18 | <sub>Vietnam</sub> |
-| 667 | [Anh Nguyen](https://github.com/qanhnn12) <sub>&#64;qanhnn12</sub> | **74** | 16 | <sub>Vietnam</sub> |
-| 668 | [Mr Khoa](https://github.com/mrkhoa99) <sub>&#64;mrkhoa99</sub> | **74** | 5 | <sub>HCM, Vietnam</sub> |
-| 669 | [Hoàng Anh Tuấn](https://github.com/hoanganhtuan95ptit) <sub>&#64;hoanganhtuan95ptit</sub> | **73** | 64 | <sub>HaNoi, VietNam</sub> |
-| 670 | [Aleksei Artemev](https://github.com/bartleby) <sub>&#64;bartleby</sub> | **73** | 53 | <sub>Vietnam</sub> |
-| 671 | [Minh Hoàng Nguyễn](https://github.com/MinhNguyenDS) <sub>&#64;MinhNguyenDS</sub> | **73** | 28 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 672 | [Heva](https://github.com/south1907) <sub>&#64;south1907</sub> | **73** | 28 | <sub>Viet Nam</sub> |
-| 673 | [Shin24](https://github.com/CP04042K) <sub>&#64;CP04042K</sub> | **73** | 22 | <sub>VietNam</sub> |
-| 674 | [Hai &#124; RISE](https://github.com/hai-rise) <sub>&#64;hai-rise</sub> | **73** | 1 | <sub>Hanoi, Vietnam</sub> |
-| 675 | [81CuongVn](https://github.com/81CuongVn) <sub>&#64;81CuongVn</sub> | **73** | 0 | <sub>Đà Nẵng, Việt Nam</sub> |
-| 676 | [Trần Quang Minh](https://github.com/T-Sunm) <sub>&#64;T-Sunm</sub> | **73** | 0 | <sub>Da Nang , Viet Nam</sub> |
-| 677 | [Mr. Jack Tung](https://github.com/Mr-Jack-Tung) <sub>&#64;Mr-Jack-Tung</sub> | **72** | 647 | <sub>Vietnam</sub> |
-| 678 | [Jang Trịnh](https://github.com/jangtrinh) <sub>&#64;jangtrinh</sub> | **72** | 201 | <sub>Ho Chi Minh, Vietnam</sub> |
-| 679 | [Jason Factor](https://github.com/anhfactor) <sub>&#64;anhfactor</sub> | **72** | 150 | <sub>Vietnam</sub> |
-| 680 | [Huy Tran Van](https://github.com/huytranvan2010) <sub>&#64;huytranvan2010</sub> | **72** | 107 | <sub>Hà Nội, Việt Nam</sub> |
-| 681 | [Nguyen Cong Hoang](https://github.com/openhoangnc) <sub>&#64;openhoangnc</sub> | **72** | 102 | <sub>Vietnam</sub> |
-| 682 | [Quang Dang](https://github.com/quangdangfit) <sub>&#64;quangdangfit</sub> | **72** | 96 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 683 | [Hieuwb](https://github.com/hieuwb) <sub>&#64;hieuwb</sub> | **72** | 71 | <sub>Vietnam</sub> |
-| 684 | [rumi](https://github.com/rumi-chan) <sub>&#64;rumi-chan</sub> | **72** | 38 | <sub>Vietnam</sub> |
-| 685 | [Phong](https://github.com/PASSIONCORNERS) <sub>&#64;PASSIONCORNERS</sub> | **72** | 30 | <sub>Vietnam</sub> |
-| 686 | [Thinhdnt](https://github.com/dnthinh) <sub>&#64;dnthinh</sub> | **72** | 9 | <sub>Vietnam</sub> |
-| 687 | [Tug](https://github.com/tunghp2002) <sub>&#64;tunghp2002</sub> | **72** | 7 | <sub>Vietnam</sub> |
+| 577 | [Manhihi](https://github.com/manhnh97) <sub>&#64;manhnh97</sub> | **84** | 48 | <sub>Hanoi, Vietnam</sub> |
+| 578 | [Tran Xuan Nguyen](https://github.com/trannguyen1711) <sub>&#64;trannguyen1711</sub> | **84** | 1 | <sub>VietNam</sub> |
+| 579 | [hngocuyen](https://github.com/hngocuyen) <sub>&#64;hngocuyen</sub> | **84** | 0 | <sub>Ha Dong, Ha Noi</sub> |
+| 580 | [Patrick](https://github.com/patrickphat) <sub>&#64;patrickphat</sub> | **83** | 103 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 581 | [eduardo naufel schettino](https://github.com/schettino72) <sub>&#64;schettino72</sub> | **83** | 68 | <sub>Vietnam</sub> |
+| 582 | [Frank Richard Hall](https://github.com/frankrichardhall) <sub>&#64;frankrichardhall</sub> | **83** | 26 | <sub>Hanoi, Vietnam</sub> |
+| 583 | [Huy Nguyen](https://github.com/huynguyencong) <sub>&#64;huynguyencong</sub> | **83** | 18 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 584 | [Thành Nhân](https://github.com/NhanAZ) <sub>&#64;NhanAZ</sub> | **83** | 8 | <sub>Vietnam</sub> |
+| 585 | [Huy Giang](https://github.com/huygn) <sub>&#64;huygn</sub> | **82** | 182 | <sub>Ho Chi Minh, Vietnam</sub> |
+| 586 | [Trang Nguyen](https://github.com/trangnth) <sub>&#64;trangnth</sub> | **82** | 119 | <sub>Hanoi, Vietnam</sub> |
+| 587 | [Ngô Nguyên Bằng](https://github.com/bangmaple) <sub>&#64;bangmaple</sub> | **82** | 67 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 588 | [Do Dinh Thy Son](https://github.com/doraeminemon) <sub>&#64;doraeminemon</sub> | **82** | 60 | <sub>Vietnam</sub> |
+| 589 | [Phuong Phan](https://github.com/PhuongFX) <sub>&#64;PhuongFX</sub> | **82** | 60 | <sub>HCM, VietNam</sub> |
+| 590 | [Daniel Nguyen (Nguyen Van Tan)](https://github.com/doctor-blue) <sub>&#64;doctor-blue</sub> | **82** | 48 | <sub>Ha Noi, Viet Nam</sub> |
+| 591 | [Loi Nguyen Khanh](https://github.com/nkloi) <sub>&#64;nkloi</sub> | **82** | 11 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 592 | [Thien Luong](https://github.com/ThienVanLuong) <sub>&#64;ThienVanLuong</sub> | **82** | 10 | <sub>Hanoi, Vietnam</sub> |
+| 593 | [minhthang](https://github.com/thangthang1987) <sub>&#64;thangthang1987</sub> | **82** | 3 | <sub>vietnam</sub> |
+| 594 | [John Pham](https://github.com/hprobotic) <sub>&#64;hprobotic</sub> | **81** | 242 | <sub>Ho Chi Minh City</sub> |
+| 595 | [SMEW](https://github.com/smew-tech) <sub>&#64;smew-tech</sub> | **81** | 98 | <sub>Vietnam</sub> |
+| 596 | [Huy Thai Nguyen](https://github.com/huythai855) <sub>&#64;huythai855</sub> | **81** | 65 | <sub>Hanoi, Vietnam</sub> |
+| 597 | [Chanh Le](https://github.com/giaosudau) <sub>&#64;giaosudau</sub> | **81** | 51 | <sub>Vietnam</sub> |
+| 598 | [Kim CH](https://github.com/kimcuhoang) <sub>&#64;kimcuhoang</sub> | **81** | 46 | <sub>Saigon, Vietnam</sub> |
+| 599 | [Khang Nguyen](https://github.com/jnguyen095) <sub>&#64;jnguyen095</sub> | **81** | 43 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 600 | [Elizabeth Myn (banhmuy)](https://github.com/mylethidiem) <sub>&#64;mylethidiem</sub> | **81** | 38 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 601 | [Anh Nguyễn](https://github.com/AnhNguyenVLU) <sub>&#64;AnhNguyenVLU</sub> | **81** | 26 | <sub>Vietnam</sub> |
+| 602 | [Fx Studio](https://github.com/fx-studio) <sub>&#64;fx-studio</sub> | **81** | 21 | <sub>Da Nang, Viet Nam</sub> |
+| 603 | [Trịnh Huỳnh Thịnh Khang](https://github.com/Tkag0001) <sub>&#64;Tkag0001</sub> | **81** | 20 | <sub>Ho Chi Minh City</sub> |
+| 604 | [Lý Kiều Quyên](https://github.com/quyenly13) <sub>&#64;quyenly13</sub> | **81** | 8 | <sub>Ho Chi Minh (Vietnam)</sub> |
+| 605 | [Nguyen Huu Kim](https://github.com/kimyvgy) <sub>&#64;kimyvgy</sub> | **80** | 75 | <sub>Hanoi, Vietnam</sub> |
+| 606 | [Saintno](https://github.com/tctien342) <sub>&#64;tctien342</sub> | **80** | 72 | <sub>Ho Chi Minh City, Viet Nam</sub> |
+| 607 | [Duc Nguyen](https://github.com/justanhduc) <sub>&#64;justanhduc</sub> | **80** | 63 | <sub>Hanoi</sub> |
+| 608 | [Justin Phan](https://github.com/duysolo) <sub>&#64;duysolo</sub> | **80** | 57 | <sub>Vietnam</sub> |
+| 609 | [Huynh Thi Khanh Linh](https://github.com/bongudth) <sub>&#64;bongudth</sub> | **80** | 22 | <sub>Danang, Vietnam</sub> |
+| 610 | [Vector Nguyen](https://github.com/vectornguyen76) <sub>&#64;vectornguyen76</sub> | **80** | 22 | <sub>Viet Nam</sub> |
+| 611 | [Robin Huy](https://github.com/robinhuy) <sub>&#64;robinhuy</sub> | **80** | 21 | <sub>Vietnam</sub> |
+| 612 | [RandomMaerks](https://github.com/RandomMaerks) <sub>&#64;RandomMaerks</sub> | **80** | 16 | <sub>Hanoi, Vietnam</sub> |
+| 613 | [Trần Bá Thanh Tùng](https://github.com/tranbathanhtung) <sub>&#64;tranbathanhtung</sub> | **80** | 15 | <sub>Việt Nam</sub> |
+| 614 | [Hiep Le Hoai Nghia](https://github.com/HiepLeHoaiNghia) <sub>&#64;HiepLeHoaiNghia</sub> | **80** | 13 | <sub>Danang, Vietnam</sub> |
+| 615 | [Nicheal Pham](https://github.com/nichealpham) <sub>&#64;nichealpham</sub> | **79** | 53 | <sub>Ho Chi Minh city, Vietnam</sub> |
+| 616 | [Hung Nguyen The](https://github.com/hung96ad) <sub>&#64;hung96ad</sub> | **79** | 43 | <sub>Hanoi, Vietnam</sub> |
+| 617 | [Nhân(Kevin) Lý](https://github.com/lynhan318) <sub>&#64;lynhan318</sub> | **79** | 12 | <sub>Việt Nam</sub> |
+| 618 | [Nguyen Phi Hung](https://github.com/josephkirk) <sub>&#64;josephkirk</sub> | **78** | 185 | <sub>VietNam</sub> |
+| 619 | [0x1a0f4](https://github.com/AlphaNecron) <sub>&#64;AlphaNecron</sub> | **78** | 116 | <sub>Vietnam</sub> |
+| 620 | [Hung](https://github.com/whatvn) <sub>&#64;whatvn</sub> | **78** | 61 | <sub>Viet Nam</sub> |
+| 621 | [Tri Dang](https://github.com/TriDang) <sub>&#64;TriDang</sub> | **78** | 26 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 622 | [Hoang Tran](https://github.com/hoang-tran) <sub>&#64;hoang-tran</sub> | **78** | 25 | <sub>Vietnam</sub> |
+| 623 | [phungbacuong](https://github.com/phungbacuong) <sub>&#64;phungbacuong</sub> | **78** | 0 | <sub>vietnam</sub> |
+| 624 | [Hung Le](https://github.com/hunglethanh9) <sub>&#64;hunglethanh9</sub> | **77** | 761 | <sub>Hanoi,Vietnam</sub> |
+| 625 | [Thanh Hoang-Minh](https://github.com/hmthanh) <sub>&#64;hmthanh</sub> | **77** | 552 | <sub>Ho Chi Minh, Vietnam</sub> |
+| 626 | [Tony Tin Nguyen](https://github.com/nguyenquangtin) <sub>&#64;nguyenquangtin</sub> | **77** | 162 | <sub>Danang, Vietnam</sub> |
+| 627 | [Hoàng Trung Nghĩa](https://github.com/trungnghiahoang96) <sub>&#64;trungnghiahoang96</sub> | **77** | 161 | <sub>Vietnam</sub> |
+| 628 | [TuanNDA](https://github.com/tuannda) <sub>&#64;tuannda</sub> | **77** | 43 | <sub>HaNoi, VietNam</sub> |
+| 629 | [Tung Thanh Nguyen](https://github.com/windystrife) <sub>&#64;windystrife</sub> | **77** | 42 | <sub>Hanoi, VietNam</sub> |
+| 630 | [Kirill &quot;Kio&quot; Evdokimov](https://github.com/kirevdokimov) <sub>&#64;kirevdokimov</sub> | **77** | 39 | <sub>Currently in Saigon, Vietnam</sub> |
+| 631 | [nguyenlm](https://github.com/leminhnguyen) <sub>&#64;leminhnguyen</sub> | **77** | 37 | <sub>HaNoi, VietNam</sub> |
+| 632 | [9ping](https://github.com/thangphan205) <sub>&#64;thangphan205</sub> | **77** | 20 | <sub>Vietnam</sub> |
+| 633 | [Hoàng](https://github.com/hoang-himself) <sub>&#64;hoang-himself</sub> | **77** | 18 | <sub>Vietnam</sub> |
+| 634 | [hieuapp](https://github.com/hieuapp) <sub>&#64;hieuapp</sub> | **77** | 10 | <sub>Hanoi, Vietnam</sub> |
+| 635 | [Viet Nguyen Duc](https://github.com/VietND96) <sub>&#64;VietND96</sub> | **77** | 1 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 636 | [Khanh Bui](https://github.com/bkdev98) <sub>&#64;bkdev98</sub> | **77** | 0 | <sub>Ho Chi Minh, Viet Nam</sub> |
+| 637 | [Anh Ngọc](https://github.com/pearl2201) <sub>&#64;pearl2201</sub> | **76** | 275 | <sub>Hanoi, Vietnam</sub> |
+| 638 | [Tuan Pham Minh](https://github.com/iamvon) <sub>&#64;iamvon</sub> | **76** | 109 | <sub>Vietnam</sub> |
+| 639 | [Quang Phan](https://github.com/vnphanquang) <sub>&#64;vnphanquang</sub> | **76** | 75 | <sub>Vietnam</sub> |
+| 640 | [Nikita Babko](https://github.com/nikitababko) <sub>&#64;nikitababko</sub> | **76** | 69 | <sub>Nha Trang, Vietnam</sub> |
+| 641 | [lunatic](https://github.com/lunaticwhat) <sub>&#64;lunaticwhat</sub> | **76** | 67 | <sub>Vietnam</sub> |
+| 642 | [Hoang Nguyen 94 - eBen](https://github.com/nguyenvanhoang26041994) <sub>&#64;nguyenvanhoang26041994</sub> | **76** | 25 | <sub>Da Nang</sub> |
+| 643 | [Waterbus](https://github.com/ninja12445) <sub>&#64;ninja12445</sub> | **76** | 25 | <sub>Vietnam</sub> |
+| 644 | [Truong Bui](https://github.com/truong-bui) <sub>&#64;truong-bui</sub> | **76** | 16 | <sub>Vietnam</sub> |
+| 645 | [duy13](https://github.com/duy13) <sub>&#64;duy13</sub> | **76** | 13 | <sub>Vietnam</sub> |
+| 646 | [Binh0108](https://github.com/Binh0108) <sub>&#64;Binh0108</sub> | **76** | 10 | <sub>VietNam</sub> |
+| 647 | [vuonghaitrieu](https://github.com/vuonghaitrieu) <sub>&#64;vuonghaitrieu</sub> | **76** | 1 | <sub>Vietnam</sub> |
+| 648 | [Lý Phan](https://github.com/leephan2k1) <sub>&#64;leephan2k1</sub> | **76** | 0 | <sub>HCM City, Viet Nam</sub> |
+| 649 | [Thuan Nguyen](https://github.com/thuannv) <sub>&#64;thuannv</sub> | **75** | 349 | <sub>HCMC, Vietnam</sub> |
+| 650 | [Dan Teddy](https://github.com/bonniss) <sub>&#64;bonniss</sub> | **75** | 299 | <sub>Vietnam</sub> |
+| 651 | [Nguyễn Mậu Minh](https://github.com/mewisme) <sub>&#64;mewisme</sub> | **75** | 137 | <sub>BacNinh, VietNam</sub> |
+| 652 | [Tu Pham (Tony)](https://github.com/tuphamphuong) <sub>&#64;tuphamphuong</sub> | **75** | 67 | <sub>Vietnam</sub> |
+| 653 | [Hà Gia Kính](https://github.com/giakinh0823) <sub>&#64;giakinh0823</sub> | **75** | 43 | <sub>Hà Nội</sub> |
+| 654 | [Hung Minh](https://github.com/igdev116) <sub>&#64;igdev116</sub> | **75** | 23 | <sub>Vietnam</sub> |
+| 655 | [Cao Việt Đức](https://github.com/alexcao194) <sub>&#64;alexcao194</sub> | **75** | 11 | <sub>Ha Dong - Ha Noi</sub> |
+| 656 | [duongthieudu](https://github.com/duongthieudu) <sub>&#64;duongthieudu</sub> | **75** | 1 | <sub>Vietnam</sub> |
+| 657 | [Null](https://github.com/nullmastermind) <sub>&#64;nullmastermind</sub> | **74** | 180 | <sub>Vietnam</sub> |
+| 658 | [Huỳnh Trần Đăng Khoa](https://github.com/htdangkhoa) <sub>&#64;htdangkhoa</sub> | **74** | 176 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 659 | [Debugs](https://github.com/bibo318) <sub>&#64;bibo318</sub> | **74** | 155 | <sub>vietnam</sub> |
+| 660 | [quyetlv](https://github.com/quyetlv12) <sub>&#64;quyetlv12</sub> | **74** | 77 | <sub>vietnam</sub> |
+| 661 | [Duc Nguyen](https://github.com/ducntq) <sub>&#64;ducntq</sub> | **74** | 74 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 662 | [Nguyen Quang Minh](https://github.com/minhng99) <sub>&#64;minhng99</sub> | **74** | 67 | <sub>Vietnam</sub> |
+| 663 | [Tin Nguyen](https://github.com/tinwritescode) <sub>&#64;tinwritescode</sub> | **74** | 46 | <sub>Vietnam</sub> |
+| 664 | [Vũ Trường Giang](https://github.com/giorzang) <sub>&#64;giorzang</sub> | **74** | 34 | <sub>Vietnam</sub> |
+| 665 | [Anh Nguyen](https://github.com/qanhnn12) <sub>&#64;qanhnn12</sub> | **74** | 16 | <sub>Vietnam</sub> |
+| 666 | [Lê Trần Duy Tân](https://github.com/letranduytan) <sub>&#64;letranduytan</sub> | **74** | 13 | <sub>Vietnam</sub> |
+| 667 | [LocCH](https://github.com/locchh) <sub>&#64;locchh</sub> | **74** | 0 | <sub>Vietnam</sub> |
+| 668 | [Hoàng Anh Tuấn](https://github.com/hoanganhtuan95ptit) <sub>&#64;hoanganhtuan95ptit</sub> | **73** | 64 | <sub>HaNoi, VietNam</sub> |
+| 669 | [Aleksei Artemev](https://github.com/bartleby) <sub>&#64;bartleby</sub> | **73** | 53 | <sub>Vietnam</sub> |
+| 670 | [Minh Hoàng Nguyễn](https://github.com/MinhNguyenDS) <sub>&#64;MinhNguyenDS</sub> | **73** | 28 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 671 | [Heva](https://github.com/south1907) <sub>&#64;south1907</sub> | **73** | 28 | <sub>Viet Nam</sub> |
+| 672 | [Shin24](https://github.com/CP04042K) <sub>&#64;CP04042K</sub> | **73** | 22 | <sub>VietNam</sub> |
+| 673 | [Hai &#124; RISE](https://github.com/hai-rise) <sub>&#64;hai-rise</sub> | **73** | 1 | <sub>Hanoi, Vietnam</sub> |
+| 674 | [81CuongVn](https://github.com/81CuongVn) <sub>&#64;81CuongVn</sub> | **73** | 0 | <sub>Đà Nẵng, Việt Nam</sub> |
+| 675 | [Trần Quang Minh](https://github.com/T-Sunm) <sub>&#64;T-Sunm</sub> | **73** | 0 | <sub>Da Nang , Viet Nam</sub> |
+| 676 | [Mr. Jack Tung](https://github.com/Mr-Jack-Tung) <sub>&#64;Mr-Jack-Tung</sub> | **72** | 647 | <sub>Vietnam</sub> |
+| 677 | [Jang Trịnh](https://github.com/jangtrinh) <sub>&#64;jangtrinh</sub> | **72** | 201 | <sub>Ho Chi Minh, Vietnam</sub> |
+| 678 | [Jason Factor](https://github.com/anhfactor) <sub>&#64;anhfactor</sub> | **72** | 150 | <sub>Vietnam</sub> |
+| 679 | [Huy Tran Van](https://github.com/huytranvan2010) <sub>&#64;huytranvan2010</sub> | **72** | 107 | <sub>Hà Nội, Việt Nam</sub> |
+| 680 | [Nguyen Cong Hoang](https://github.com/openhoangnc) <sub>&#64;openhoangnc</sub> | **72** | 102 | <sub>Vietnam</sub> |
+| 681 | [Quang Dang](https://github.com/quangdangfit) <sub>&#64;quangdangfit</sub> | **72** | 96 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 682 | [Hieuwb](https://github.com/hieuwb) <sub>&#64;hieuwb</sub> | **72** | 72 | <sub>Vietnam</sub> |
+| 683 | [rumi](https://github.com/rumi-chan) <sub>&#64;rumi-chan</sub> | **72** | 38 | <sub>Vietnam</sub> |
+| 684 | [Phong](https://github.com/PASSIONCORNERS) <sub>&#64;PASSIONCORNERS</sub> | **72** | 30 | <sub>Vietnam</sub> |
+| 685 | [Thinhdnt](https://github.com/dnthinh) <sub>&#64;dnthinh</sub> | **72** | 9 | <sub>Vietnam</sub> |
+| 686 | [Tug](https://github.com/tunghp2002) <sub>&#64;tunghp2002</sub> | **72** | 7 | <sub>Vietnam</sub> |
+| 687 | [Mr Khoa](https://github.com/mrkhoa99) <sub>&#64;mrkhoa99</sub> | **72** | 6 | <sub>HCM, Vietnam</sub> |
 | 688 | [NguyenBangQua](https://github.com/nguyen1606) <sub>&#64;nguyen1606</sub> | **72** | 5 | <sub>Vietnam</sub> |
 | 689 | [Huynh Gia Buu](https://github.com/heyhuynhgiabuu) <sub>&#64;heyhuynhgiabuu</sub> | **72** | 0 | <sub>Vietnam</sub> |
 | 690 | [Tung Pham](https://github.com/shirai91) <sub>&#64;shirai91</sub> | **72** | 0 | <sub>Ha noi, viet nam</sub> |
@@ -1359,7 +1359,7 @@
 | 709 | [Huy Ngo](https://github.com/CisMine) <sub>&#64;CisMine</sub> | **70** | 8 | <sub>Ho Chi Minh, Viet Nam</sub> |
 | 710 | [Vu van hung](https://github.com/vuvanhung2005hd-lang) <sub>&#64;vuvanhung2005hd-lang</sub> | **70** | 7 | <sub>VietNam</sub> |
 | 711 | [Hieu Tran](https://github.com/hieuhani) <sub>&#64;hieuhani</sub> | **70** | 0 | <sub>Hanoi</sub> |
-| 712 | [Kang](https://github.com/khengyun) <sub>&#64;khengyun</sub> | **69** | 101 | <sub>Vietnam</sub> |
+| 712 | [Kang](https://github.com/khengyun) <sub>&#64;khengyun</sub> | **69** | 102 | <sub>Vietnam</sub> |
 | 713 | [Nguyen Hoang Nguyen](https://github.com/nguyenit67) <sub>&#64;nguyenit67</sub> | **69** | 101 | <sub>Vietnam</sub> |
 | 714 | [Trung Kien](https://github.com/ksvbka) <sub>&#64;ksvbka</sub> | **69** | 71 | <sub>Việt Nam</sub> |
 | 715 | [Mefodei](https://github.com/Mefodei) <sub>&#64;Mefodei</sub> | **69** | 50 | <sub>Vietnam</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,189 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,213 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

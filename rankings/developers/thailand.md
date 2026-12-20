@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 566</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 573</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,8 +151,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/bflatastic"><img src="https://avatars.githubusercontent.com/u/46063141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bflatastic"><b>BFlat</b></a><br><sub>&#64;bflatastic</sub></td>
-<td align="right"><b>869</b></td>
-<td align="right">8</td>
+<td align="right"><b>870</b></td>
+<td align="right">9</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/narze"><img src="https://avatars.githubusercontent.com/u/248741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narze"><b>Manassarn &quot;Noom&quot; Manoonchai</b></a><br><sub>&#64;narze</sub></td>
-<td align="right"><b>823</b></td>
+<td align="right"><b>822</b></td>
 <td align="right">478</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/mameeewin"><img src="https://avatars.githubusercontent.com/u/42092608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mameeewin"><b>Thawin Chalermdit</b></a><br><sub>&#64;mameeewin</sub></td>
-<td align="right"><b>801</b></td>
+<td align="right"><b>800</b></td>
 <td align="right">30</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -207,15 +207,15 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/mikelopster"><img src="https://avatars.githubusercontent.com/u/16416604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikelopster"><b>Tanitphon Paniwan</b></a><br><sub>&#64;mikelopster</sub></td>
-<td align="right"><b>646</b></td>
-<td align="right">45</td>
+<td align="right"><b>647</b></td>
+<td align="right">46</td>
 <td><sub>Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/un4ckn0wl3z"><img src="https://avatars.githubusercontent.com/u/16059320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/un4ckn0wl3z"><b>unacknowledged¹³³⁷</b></a><br><sub>&#64;un4ckn0wl3z</sub></td>
-<td align="right"><b>614</b></td>
-<td align="right">909</td>
+<td align="right"><b>615</b></td>
+<td align="right">911</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/jirawatee"><img src="https://avatars.githubusercontent.com/u/1763410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jirawatee"><b>Jirawat Karanwittayakarn</b></a><br><sub>&#64;jirawatee</sub></td>
-<td align="right"><b>588</b></td>
+<td align="right"><b>587</b></td>
 <td align="right">29</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,125 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 2,142 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

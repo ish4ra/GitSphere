@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;105k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;105k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LU.json">JSON</a>
 
 </div>
 
@@ -619,87 +619,87 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/Ningbarbosa8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ningbarbosa8/autodesk-flame-2026"><b>Ningbarbosa8/autodesk-flame-2026</b></a><br><sub>Autodesk Flame 2026 is compositing and visual effects software that lets artists finish high-end shots and grade footag…</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/righettod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/righettod/toolbox-pentest-web"><b>righettod/toolbox-pentest-web</b></a><br><sub>Docker toolbox for pentest of web based application.</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">36</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/example-strategies"><b>jesse-ai/example-strategies</b></a><br><sub>Example trading strategies to get you started with Jesse</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/artgris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artgris/FileManagerBundle"><b>artgris/FileManagerBundle</b></a><br><sub>FileManager is a simple Multilingual File Manager Bundle for Symfony</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">91</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/scaling-up-stylegan2"><b>l4rz/scaling-up-stylegan2</b></a><br><sub>Achieving photorealistic quality by scaling up StyleGAN2</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">12</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/leobenkel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leobenkel/ZparkIO"><b>leobenkel/ZparkIO</b></a><br><sub>Boiler plate framework to use Spark and ZIO together.</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">29</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/jbszczepaniak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbszczepaniak/spotify-cli"><b>jbszczepaniak/spotify-cli</b></a><br><sub>Terminal client for Spotify</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">8</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/gz_moveit2_examples"><b>AndrejOrsula/gz&#95;moveit2&#95;examples</b></a><br><sub>C++ &amp; Python examples of using MoveIt 2 inside Gazebo</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/0xrawsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xrawsec/gene"><b>0xrawsec/gene</b></a><br><sub>Signature engine for all your logs</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">18</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/tinesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinesoft/ngx-cookieconsent"><b>tinesoft/ngx-cookieconsent</b></a><br><sub>Cookie :cookie: Consent module for Angular.</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">31</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/0xrawsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xrawsec/golang-evtx"><b>0xrawsec/golang-evtx</b></a></td>
 <td align="right"><b>171</b></td>
 <td align="right">29</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/boringthegod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boringthegod/postmaniac"><b>boringthegod/postmaniac</b></a><br><sub>Postman OSINT tool to extract creds, token, username, email &amp; more from Postman Public Workspaces</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">18</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Ningbarbosa8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ningbarbosa8/autodesk-flame-2026"><b>Ningbarbosa8/autodesk-flame-2026</b></a><br><sub>Autodesk Flame 2026 is compositing and visual effects software that lets artists finish high-end shots and grade footag…</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -743,7 +743,7 @@
 | C# | 4 | █▌ | 1.9k | #19 <a href="https://github.com/paillave/Etl.Net">paillave/Etl.Net</a> |
 | C | 4 | █▌ | 1.2k | #27 <a href="https://github.com/andreafabrizi/prism">andreafabrizi/prism</a> |
 | Swift | 3 | █▏ | 2.8k | #8 <a href="https://github.com/keepassium/KeePassium">keepassium/KeePassium</a> |
-| Rust | 3 | █▏ | 1.6k | #15 <a href="https://github.com/kunai-project/kunai">kunai-project/kunai</a> |
+| Rust | 3 | █▏ | 1.7k | #15 <a href="https://github.com/kunai-project/kunai">kunai-project/kunai</a> |
 | HTML | 3 | █▏ | 650 | #60 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
 | Shell | 2 | ▊ | 7.6k | #5 <a href="https://github.com/andreafabrizi/Dropbox-Uploader">andreafabrizi/Dropbox-Uploader</a> |
 | CSS | 2 | ▊ | 1.3k | #17 <a href="https://github.com/morteza/bootstrap-rtl">morteza/bootstrap-rtl</a> |
@@ -755,7 +755,7 @@
 | Visual Basic .NET | 1 | ▍ | 216 | #75 <a href="https://github.com/SvenGDK/XboxMediaUSB">SvenGDK/XboxMediaUSB</a> |
 | Svelte | 1 | ▍ | 213 | #77 <a href="https://github.com/ticruz38/svelte-sheets">ticruz38/svelte-sheets</a> |
 | Prolog | 1 | ▍ | 211 | #80 <a href="https://github.com/dtonhofer/prolog_notes">dtonhofer/prolog&#95;notes</a> |
-| Scala | 1 | ▍ | 176 | #90 <a href="https://github.com/leobenkel/ZparkIO">leobenkel/ZparkIO</a> |
+| Scala | 1 | ▍ | 176 | #91 <a href="https://github.com/leobenkel/ZparkIO">leobenkel/ZparkIO</a> |
 | Objective-C | 1 | ▍ | 160 | #100 <a href="https://github.com/kissalexandra/Kayoko">kissalexandra/Kayoko</a> |
 
 </details>

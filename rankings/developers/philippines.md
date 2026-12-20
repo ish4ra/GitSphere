@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 569</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 575</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -117,41 +117,41 @@
 <td align="right">14</td>
 <td><a href="https://github.com/xiv3r"><img src="https://avatars.githubusercontent.com/u/117867334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiv3r"><b>𝑹𝒂𝒇𝒇 𝑨𝒍𝒅𝒔</b></a><br><sub>&#64;xiv3r</sub></td>
 <td align="right"><b>836</b></td>
-<td align="right">463</td>
+<td align="right">465</td>
 <td><sub>Malaybalay City Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/macalinao"><img src="https://avatars.githubusercontent.com/u/401263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macalinao"><b>Ian Macalinao</b></a><br><sub>&#64;macalinao</sub></td>
-<td align="right"><b>792</b></td>
-<td align="right">486</td>
+<td align="right"><b>791</b></td>
+<td align="right">487</td>
 <td><sub>Metro Manila, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/six519"><img src="https://avatars.githubusercontent.com/u/483547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/six519"><b>Ferdinand E. Silva</b></a><br><sub>&#64;six519</sub></td>
+<td align="right"><b>776</b></td>
+<td align="right">168</td>
+<td><sub>Lipa City, Batangas, Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/codedrian"><img src="https://avatars.githubusercontent.com/u/67692336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codedrian"><b>Adrian Gaile Singh</b></a><br><sub>&#64;codedrian</sub></td>
 <td align="right"><b>773</b></td>
 <td align="right">41</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><a href="https://github.com/six519"><img src="https://avatars.githubusercontent.com/u/483547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/six519"><b>Ferdinand E. Silva</b></a><br><sub>&#64;six519</sub></td>
-<td align="right"><b>770</b></td>
-<td align="right">168</td>
-<td><sub>Lipa City, Batangas, Philippines</sub></td>
-</tr>
-<tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Coretech001"><img src="https://avatars.githubusercontent.com/u/288683121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coretech001"><b>Full Stack Software Developer</b></a><br><sub>&#64;Coretech001</sub></td>
-<td align="right"><b>733</b></td>
+<td align="right"><b>744</b></td>
 <td align="right">9</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/marksantiago290"><img src="https://avatars.githubusercontent.com/u/133281370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marksantiago290"><b>MARK</b></a><br><sub>&#64;marksantiago290</sub></td>
-<td align="right"><b>678</b></td>
+<td align="right"><b>677</b></td>
 <td align="right">100</td>
 <td><sub>Angeles, Philippines</sub></td>
 </tr>
@@ -164,43 +164,43 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/sarahzoulinyan"><img src="https://avatars.githubusercontent.com/u/10871389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarahzoulinyan"><b>Sarah Zou</b></a><br><sub>&#64;sarahzoulinyan</sub></td>
+<td align="right"><b>639</b></td>
+<td align="right">31</td>
+<td><sub>Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/ronmarasigan"><img src="https://avatars.githubusercontent.com/u/52983006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronmarasigan"><b>Ron Marasigan</b></a><br><sub>&#64;ronmarasigan</sub></td>
 <td align="right"><b>629</b></td>
 <td align="right">51</td>
 <td><sub>Calapan City, Oriental Mindoro</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Gerald200422"><img src="https://avatars.githubusercontent.com/u/177162394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gerald200422"><b>Gerald P. Balete</b></a><br><sub>&#64;Gerald200422</sub></td>
-<td align="right"><b>628</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">4</td>
 <td><sub>Metro Manila Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
+<td><a href="https://github.com/exezick"><img src="https://avatars.githubusercontent.com/u/32317351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exezick"><b>Exequiel Vibar</b></a><br><sub>&#64;exezick</sub></td>
+<td align="right"><b>625</b></td>
+<td align="right">10</td>
+<td><sub>Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/lxsmnsyc"><img src="https://avatars.githubusercontent.com/u/4783372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lxsmnsyc"><b>Alexis H. Munsayac</b></a><br><sub>&#64;lxsmnsyc</sub></td>
 <td align="right"><b>621</b></td>
 <td align="right">301</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
-<td><a href="https://github.com/exezick"><img src="https://avatars.githubusercontent.com/u/32317351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exezick"><b>Exequiel Vibar</b></a><br><sub>&#64;exezick</sub></td>
-<td align="right"><b>621</b></td>
-<td align="right">9</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/sarahzoulinyan"><img src="https://avatars.githubusercontent.com/u/10871389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarahzoulinyan"><b>Sarah Zou</b></a><br><sub>&#64;sarahzoulinyan</sub></td>
-<td align="right"><b>615</b></td>
-<td align="right">31</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
 <td align="right">26</td>
 <td><a href="https://github.com/RyannKim327"><img src="https://avatars.githubusercontent.com/u/46703268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyannKim327"><b>あゆみ</b></a><br><sub>&#64;RyannKim327</sub></td>
-<td align="right"><b>605</b></td>
+<td align="right"><b>611</b></td>
 <td align="right">154</td>
 <td><sub>Philippines</sub></td>
 </tr>

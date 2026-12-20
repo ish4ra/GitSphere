@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 591</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/gr33kurious"><img src="https://avatars.githubusercontent.com/u/187106256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gr33kurious"><b>Nikolaï Korolkov</b></a><br><sub>&#64;gr33kurious</sub></td>
+<td align="right"><b>820</b></td>
+<td align="right">8</td>
+<td><sub>Ioannina (Ελλάδα)</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/EleftheriaBatsou"><img src="https://avatars.githubusercontent.com/u/17240273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EleftheriaBatsou"><b>Eleftheria Batsou</b></a><br><sub>&#64;EleftheriaBatsou</sub></td>
 <td align="right"><b>815</b></td>
 <td align="right">326</td>
 <td><sub>Thessaloniki, Greece</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/gr33kurious"><img src="https://avatars.githubusercontent.com/u/187106256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gr33kurious"><b>Nikolaï Korolkov</b></a><br><sub>&#64;gr33kurious</sub></td>
-<td align="right"><b>814</b></td>
-<td align="right">8</td>
-<td><sub>Ioannina (Ελλάδα)</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -179,14 +179,14 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/stevsharp"><img src="https://avatars.githubusercontent.com/u/1948318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevsharp"><b>Spyros Ponaris</b></a><br><sub>&#64;stevsharp</sub></td>
-<td align="right"><b>669</b></td>
+<td align="right"><b>671</b></td>
 <td align="right">134</td>
 <td><sub>Athens Greece</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/sisyphus-dev-ai"><img src="https://avatars.githubusercontent.com/u/238992291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sisyphus-dev-ai"><b>Dori</b></a><br><sub>&#64;sisyphus-dev-ai</sub></td>
-<td align="right"><b>669</b></td>
+<td align="right"><b>671</b></td>
 <td align="right">0</td>
 <td><sub>Ephyra, Thesprotia</sub></td>
 </tr>
@@ -200,28 +200,28 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/tyiannak"><img src="https://avatars.githubusercontent.com/u/7922864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyiannak"><b>Theodoros Giannakopoulos</b></a><br><sub>&#64;tyiannak</sub></td>
-<td align="right"><b>628</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">36</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/dkapt"><img src="https://avatars.githubusercontent.com/u/126360859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dkapt"><b>Dimitrios Kapetanios</b></a><br><sub>&#64;dkapt</sub></td>
-<td align="right"><b>615</b></td>
+<td align="right"><b>616</b></td>
 <td align="right">10</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/hackerd2020"><img src="https://avatars.githubusercontent.com/u/67505023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hackerd2020"><b>hackerd2020</b></a><br><sub>&#64;hackerd2020</sub></td>
-<td align="right"><b>591</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">1</td>
 <td><sub>Kolonaki</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/aristath"><img src="https://avatars.githubusercontent.com/u/588688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aristath"><b>Ari Stathopoulos</b></a><br><sub>&#64;aristath</sub></td>
-<td align="right"><b>580</b></td>
+<td align="right"><b>579</b></td>
 <td align="right">104</td>
 <td><sub>Corinth, Greece</sub></td>
 </tr>
@@ -762,10 +762,10 @@
 | 128 | [Nikos M.](https://github.com/foo123) <sub>&#64;foo123</sub> | **163** | 348 | <sub>Athens, Greece</sub> |
 | 129 | [Giannis Polyzos](https://github.com/polyzos) <sub>&#64;polyzos</sub> | **163** | 38 | <sub>Greece</sub> |
 | 130 | [Anyx](https://github.com/4yx) <sub>&#64;4yx</sub> | **163** | 34 | <sub>Greece</sub> |
-| 131 | [Florents Tselai](https://github.com/Florents-Tselai) <sub>&#64;Florents-Tselai</sub> | **162** | 114 | <sub>Athens, Greece</sub> |
-| 132 | [Twilight0](https://github.com/Twilight0) <sub>&#64;Twilight0</sub> | **162** | 98 | <sub>Greece</sub> |
-| 133 | [mgiannopoulos24](https://github.com/mgiannopoulos24) <sub>&#64;mgiannopoulos24</sub> | **162** | 69 | <sub>Greece</sub> |
-| 134 | [Paris Kasidiaris](https://github.com/parisk) <sub>&#64;parisk</sub> | **161** | 120 | <sub>Athens, Greece</sub> |
+| 131 | [Twilight0](https://github.com/Twilight0) <sub>&#64;Twilight0</sub> | **162** | 98 | <sub>Greece</sub> |
+| 132 | [mgiannopoulos24](https://github.com/mgiannopoulos24) <sub>&#64;mgiannopoulos24</sub> | **162** | 69 | <sub>Greece</sub> |
+| 133 | [Paris Kasidiaris](https://github.com/parisk) <sub>&#64;parisk</sub> | **161** | 120 | <sub>Athens, Greece</sub> |
+| 134 | [Florents Tselai](https://github.com/Florents-Tselai) <sub>&#64;Florents-Tselai</sub> | **161** | 114 | <sub>Athens, Greece</sub> |
 | 135 | [Antonis Loukis](https://github.com/antonisloukis) <sub>&#64;antonisloukis</sub> | **161** | 17 | <sub>Greece</sub> |
 | 136 | [Panayiotis Tzagkarakis](https://github.com/ptzagk) <sub>&#64;ptzagk</sub> | **160** | 2,617 | <sub>Athens, Greece</sub> |
 | 137 | [Andreas Kollaros](https://github.com/akDeveloper) <sub>&#64;akDeveloper</sub> | **159** | 22 | <sub>Athens, Greece</sub> |

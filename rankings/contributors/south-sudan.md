@@ -80,9 +80,9 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maiz27"><b>Maged Faiz</b></a><br><sub>&#64;Maiz27 · 432 followers</sub></td>
-<td align="right"><b>1,349</b></td>
-<td align="right">1,184</td>
+<td><a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maiz27"><b>Maged Faiz</b></a><br><sub>&#64;Maiz27 · 437 followers</sub></td>
+<td align="right"><b>1,348</b></td>
+<td align="right">1,183</td>
 <td align="right">82</td>
 <td align="right">3</td>
 <td align="right">79</td>

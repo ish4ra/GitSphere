@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/ReyBan82"><img src="https://avatars.githubusercontent.com/u/91646027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReyBan82"><b>Renante B Baniaga</b></a><br><sub>&#64;ReyBan82 · 65 followers</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">0</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/ThaumX"><img src="https://avatars.githubusercontent.com/u/30677680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThaumX"><b>ThaumX</b></a><br><sub>&#64;ThaumX · 8 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/AlfredoLondono"><img src="https://avatars.githubusercontent.com/u/106455907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlfredoLondono"><b>Alfredo Londono</b></a><br><sub>&#64;AlfredoLondono · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
@@ -169,22 +178,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/mfmitchell24"><img src="https://avatars.githubusercontent.com/u/200572949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfmitchell24"><b>Mfalmog</b></a><br><sub>&#64;mfmitchell24 · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/ReyBan82"><img src="https://avatars.githubusercontent.com/u/91646027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReyBan82"><b>Renante B Baniaga</b></a><br><sub>&#64;ReyBan82 · 65 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -363,7 +363,7 @@
 | 🥉 | [Tim](https://github.com/StoneyTi) <sub>&#64;StoneyTi</sub> | **22** | #6 |
 | 4 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **21** | #2 |
 | 5 | [David Gogue](https://github.com/dagogue671) <sub>&#64;dagogue671</sub> | **4** | #8 |
-| 6 | [Renante B Baniaga](https://github.com/ReyBan82) <sub>&#64;ReyBan82</sub> | **3** | #18 |
+| 6 | [Renante B Baniaga](https://github.com/ReyBan82) <sub>&#64;ReyBan82</sub> | **3** | #15 |
 | 7 | [cidne](https://github.com/cidne) <sub>&#64;cidne</sub> | **2** | #22 |
 | 8 | [Chovin](https://github.com/Chovin) <sub>&#64;Chovin</sub> | **1** | #5 |
 | 9 | [josiah](https://github.com/jlongus) <sub>&#64;jlongus</sub> | **1** | #7 |
@@ -392,7 +392,7 @@
 | 🥈 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **374** | #2 |
 | 🥉 | [Chovin](https://github.com/Chovin) <sub>&#64;Chovin</sub> | **44** | #5 |
 | 4 | [Alexander Xavier](https://github.com/lexxiBlue) <sub>&#64;lexxiBlue</sub> | **9** | #21 |
-| 5 | [Renante B Baniaga](https://github.com/ReyBan82) <sub>&#64;ReyBan82</sub> | **1** | #18 |
+| 5 | [Renante B Baniaga](https://github.com/ReyBan82) <sub>&#64;ReyBan82</sub> | **1** | #15 |
 | 6 | [Notfooledbyallyou](https://github.com/Duplexx52) <sub>&#64;Duplexx52</sub> | **1** | #27 |
 | 7 | [Oddbrother](https://github.com/Oddbrother) <sub>&#64;Oddbrother</sub> | **1** | #28 |
 | 8 | [Natalie Scott](https://github.com/nmscott00) <sub>&#64;nmscott00</sub> | **1** | #30 |

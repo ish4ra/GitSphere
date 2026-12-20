@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 499</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -996,11 +996,11 @@
 | 354 | [Youssef Mohamed Ibrahim](https://github.com/joe7mohamed) <sub>&#64;joe7mohamed</sub> | **3** | 6 | <sub>Bahrain</sub> |
 | 355 | [CodeGuru](https://github.com/naveed786shahid) <sub>&#64;naveed786shahid</sub> | **3** | 6 | <sub>Bahrain</sub> |
 | 356 | [Ahmed Awachi](https://github.com/ahmedawachi) <sub>&#64;ahmedawachi</sub> | **3** | 5 | <sub>Manama, Bahrain</sub> |
-| 357 | [Mohammed Ashaz Shams](https://github.com/AshazDev) <sub>&#64;AshazDev</sub> | **3** | 5 | <sub>Bahrain</sub> |
-| 358 | [Mujtaba Sabt](https://github.com/MAISTRY) <sub>&#64;MAISTRY</sub> | **3** | 5 | <sub>Bahrain</sub> |
-| 359 | [Sara AlKhabbaz](https://github.com/OddSparrow) <sub>&#64;OddSparrow</sub> | **3** | 5 | <sub>Bahrain</sub> |
-| 360 | [ByKleeva](https://github.com/realkaliiva) <sub>&#64;realkaliiva</sub> | **3** | 5 | <sub>BAHRAIN</sub> |
-| 361 | [Anas Omari](https://github.com/anasOmari) <sub>&#64;anasOmari</sub> | **3** | 4 | <sub>Bahrain</sub> |
+| 357 | [Anas Omari](https://github.com/anasOmari) <sub>&#64;anasOmari</sub> | **3** | 5 | <sub>Bahrain</sub> |
+| 358 | [Mohammed Ashaz Shams](https://github.com/AshazDev) <sub>&#64;AshazDev</sub> | **3** | 5 | <sub>Bahrain</sub> |
+| 359 | [Mujtaba Sabt](https://github.com/MAISTRY) <sub>&#64;MAISTRY</sub> | **3** | 5 | <sub>Bahrain</sub> |
+| 360 | [Sara AlKhabbaz](https://github.com/OddSparrow) <sub>&#64;OddSparrow</sub> | **3** | 5 | <sub>Bahrain</sub> |
+| 361 | [ByKleeva](https://github.com/realkaliiva) <sub>&#64;realkaliiva</sub> | **3** | 5 | <sub>BAHRAIN</sub> |
 | 362 | [Husain Ahmed](https://github.com/hussainaali) <sub>&#64;hussainaali</sub> | **3** | 4 | <sub>Bahrain</sub> |
 | 363 | [Nouran](https://github.com/nouranalalalmi) <sub>&#64;nouranalalalmi</sub> | **3** | 4 | <sub>Bahrain</sub> |
 | 364 | [StefanGrobler](https://github.com/stefangrobler) <sub>&#64;stefangrobler</sub> | **3** | 4 | <sub>Bahrain</sub> |

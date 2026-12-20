@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1039,11 +1039,11 @@
 | 397 | [Angel Lindo](https://github.com/angellindo) <sub>&#64;angellindo</sub> | **4** | 11 | <sub>Panama</sub> |
 | 398 | [Jesus Castaneda](https://github.com/jcastaneda06) <sub>&#64;jcastaneda06</sub> | **4** | 11 | <sub>Panama, Panama</sub> |
 | 399 | [Dimas modes](https://github.com/LaviejaD) <sub>&#64;LaviejaD</sub> | **4** | 11 | <sub>Panama</sub> |
-| 400 | [Noah](https://github.com/zNoah-1) <sub>&#64;zNoah-1</sub> | **4** | 11 | <sub>Panama</sub> |
-| 401 | [Analida Corro](https://github.com/analidacorro) <sub>&#64;analidacorro</sub> | **4** | 10 | <sub>Panama City, Panama</sub> |
-| 402 | [Joel Carrasco](https://github.com/Joel-SD) <sub>&#64;Joel-SD</sub> | **4** | 10 | <sub>Panama</sub> |
-| 403 | [Luis Carlos](https://github.com/luiscarlos2000) <sub>&#64;luiscarlos2000</sub> | **4** | 9 | <sub>Panama</sub> |
-| 404 | [Pablo Sánchez](https://github.com/pablo2611) <sub>&#64;pablo2611</sub> | **4** | 9 | <sub>Panama</sub> |
+| 400 | [Pablo Sánchez](https://github.com/pablo2611) <sub>&#64;pablo2611</sub> | **4** | 11 | <sub>Panama</sub> |
+| 401 | [Noah](https://github.com/zNoah-1) <sub>&#64;zNoah-1</sub> | **4** | 11 | <sub>Panama</sub> |
+| 402 | [Analida Corro](https://github.com/analidacorro) <sub>&#64;analidacorro</sub> | **4** | 10 | <sub>Panama City, Panama</sub> |
+| 403 | [Joel Carrasco](https://github.com/Joel-SD) <sub>&#64;Joel-SD</sub> | **4** | 10 | <sub>Panama</sub> |
+| 404 | [Luis Carlos](https://github.com/luiscarlos2000) <sub>&#64;luiscarlos2000</sub> | **4** | 9 | <sub>Panama</sub> |
 | 405 | [Aristides Melendez](https://github.com/AristidesMelendez) <sub>&#64;AristidesMelendez</sub> | **4** | 8 | <sub>Ciudad de Panama, Panama</sub> |
 | 406 | [Federico Madero](https://github.com/emadero) <sub>&#64;emadero</sub> | **4** | 8 | <sub>Panama</sub> |
 | 407 | [Maria Yolanda Garcia Olave](https://github.com/GUAYMI) <sub>&#64;GUAYMI</sub> | **4** | 7 | <sub>Panama</sub> |

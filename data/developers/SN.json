@@ -5,7 +5,7 @@
 "country": {"code":"SN","name":"Senegal","slug":"senegal"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1621,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":124,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1665,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":124,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI5MDI2ODg3","login":"ManuSquall","name":"Charles Emmanuel S. Ndiaye","url":"https://github.com/ManuSquall","avatarUrl":"https://avatars.githubusercontent.com/u/29026887?s=80&v=4","followers":528,"publicRepos":134,"location":"Dakar, Senegal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjMyMjA5Mzk5","login":"ibrahima92","name":"Ibrahima Ndaw","url":"https://github.com/ibrahima92","avatarUrl":"https://avatars.githubusercontent.com/u/32209399?s=80&v=4","followers":317,"publicRepos":42,"location":"Senegal","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCfsRHg","login":"AMZO221","name":"Amacodou Ndiaye","url":"https://github.com/AMZO221","avatarUrl":"https://avatars.githubusercontent.com/u/167448862?s=80&v=4","followers":2,"publicRepos":11,"location":"Senegal , Dakar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":1000,"id":"U_kgDOCvmLxQ","login":"Cheikhfall03","name":"Cheikh Fall","url":"https://github.com/Cheikhfall03","avatarUrl":"https://avatars.githubusercontent.com/u/184126405?s=80&v=4","followers":2,"publicRepos":11,"location":"Dakar, Senegal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"}
 ],
-"contentHash": "6a62ff983f9aa816",
-"updatedAt": "2026-12-20T05:36:26.983Z",
+"contentHash": "2fa424bce19f19d4",
+"updatedAt": "2026-12-20T06:17:15.242Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-20T05:36:26.983Z"
+"generatedAt": "2026-12-20T06:17:15.242Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 427</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -52,59 +52,59 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/muladz3gio"><img src="https://avatars.githubusercontent.com/u/153388774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muladz3gio"><b>muladz3gio</b></a><br><sub>&#64;muladz3gio</sub></td>
+<td align="right"><b>736</b></td>
+<td align="right">14</td>
+<td><sub>Georgia, Tbilisi</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/dachi-khelashvili"><img src="https://avatars.githubusercontent.com/u/147818014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dachi-khelashvili"><b>Dachi Khelashvili</b></a><br><sub>&#64;dachi-khelashvili</sub></td>
 <td align="right"><b>734</b></td>
 <td align="right">24</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">6</td>
-<td><a href="https://github.com/muladz3gio"><img src="https://avatars.githubusercontent.com/u/153388774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muladz3gio"><b>muladz3gio</b></a><br><sub>&#64;muladz3gio</sub></td>
-<td align="right"><b>731</b></td>
-<td align="right">14</td>
+<td align="right">7</td>
+<td><a href="https://github.com/AlakhiarovSalekh"><img src="https://avatars.githubusercontent.com/u/293670084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlakhiarovSalekh"><b>Salekh Alakhiarov</b></a><br><sub>&#64;AlakhiarovSalekh</sub></td>
+<td align="right"><b>729</b></td>
+<td align="right">26</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/gokadzev"><img src="https://avatars.githubusercontent.com/u/79704324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokadzev"><b>Valeri Gokadze</b></a><br><sub>&#64;gokadzev</sub></td>
 <td align="right"><b>481</b></td>
 <td align="right">12</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/rlidwka"><img src="https://avatars.githubusercontent.com/u/999113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rlidwka"><b>Alex Kocharin</b></a><br><sub>&#64;rlidwka</sub></td>
 <td align="right"><b>480</b></td>
 <td align="right">140</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/artichokeee"><img src="https://avatars.githubusercontent.com/u/110253971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artichokeee"><b>Artsiom Rusau</b></a><br><sub>&#64;artichokeee</sub></td>
 <td align="right"><b>480</b></td>
 <td align="right">52</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/kristina-makalatia"><img src="https://avatars.githubusercontent.com/u/33975427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristina-makalatia"><b>Kristina</b></a><br><sub>&#64;kristina-makalatia</sub></td>
 <td align="right"><b>474</b></td>
 <td align="right">489</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/enthusiastdev121"><img src="https://avatars.githubusercontent.com/u/122592934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enthusiastdev121"><b>Paco✨</b></a><br><sub>&#64;enthusiastdev121</sub></td>
 <td align="right"><b>469</b></td>
 <td align="right">129</td>
 <td><sub>Tbilisi, Georgia</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/AlakhiarovSalekh"><img src="https://avatars.githubusercontent.com/u/293670084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlakhiarovSalekh"><b>Salekh Alakhiarov</b></a><br><sub>&#64;AlakhiarovSalekh</sub></td>
-<td align="right"><b>468</b></td>
-<td align="right">26</td>
-<td><sub>Georgia, Tbilisi</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,978 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,979 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 25 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

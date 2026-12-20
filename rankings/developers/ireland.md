@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 591</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Prdsilva80"><img src="https://avatars.githubusercontent.com/u/110048042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prdsilva80"><b>Paulo Roberto</b></a><br><sub>&#64;Prdsilva80</sub></td>
-<td align="right"><b>858</b></td>
+<td align="right"><b>862</b></td>
 <td align="right">15</td>
 <td><sub>Dublin - Ireland</sub></td>
 </tr>
@@ -255,31 +255,31 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/conorheffron"><img src="https://avatars.githubusercontent.com/u/8218626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conorheffron"><b>Conor Heffron</b></a><br><sub>&#64;conorheffron</sub></td>
+<td align="right"><b>598</b></td>
+<td align="right">64</td>
+<td><sub>Kilcock, Co. Kildare, Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/padraic"><img src="https://avatars.githubusercontent.com/u/19780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/padraic"><b>Pádraic Brady</b></a><br><sub>&#64;padraic</sub></td>
 <td align="right"><b>597</b></td>
 <td align="right">54</td>
 <td><sub>Ireland</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/ahmedadeltito"><img src="https://avatars.githubusercontent.com/u/7061888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedadeltito"><b>Ahmed Mohamed</b></a><br><sub>&#64;ahmedadeltito</sub></td>
 <td align="right"><b>596</b></td>
 <td align="right">44</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Rocketknight1"><img src="https://avatars.githubusercontent.com/u/12866554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rocketknight1"><b>Matt</b></a><br><sub>&#64;Rocketknight1</sub></td>
 <td align="right"><b>595</b></td>
 <td align="right">13</td>
 <td><sub>Dublin, Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/conorheffron"><img src="https://avatars.githubusercontent.com/u/8218626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conorheffron"><b>Conor Heffron</b></a><br><sub>&#64;conorheffron</sub></td>
-<td align="right"><b>591</b></td>
-<td align="right">64</td>
-<td><sub>Kilcock, Co. Kildare, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>

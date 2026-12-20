@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 542</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -143,66 +143,66 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/joanonline1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joanonline1987/topogun"><b>joanonline1987/topogun</b></a><br><sub>Topogun is a retopology and baking tool for 3D artists on Windows. Includes polygon retopology, map baking and high-pol…</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/Mupati.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mupati/laravel-video-chat"><b>Mupati/laravel-video-chat</b></a><br><sub>A Collection of Demo Applications with Laravel + WebRTC - &lt;&lt;Just for Learning and Experimentation&gt;&gt;&gt;</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">90</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/mclintprojects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mclintprojects/actioncable-vue"><b>mclintprojects/actioncable-vue</b></a><br><sub>A Vue plugin that makes integrating Rails Action Cable dead-easy.</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">37</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/otatechie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/otatechie/guacpanel-tailwind"><b>otatechie/guacpanel-tailwind</b></a><br><sub>An opinionated Laravel starter kit built with Vue.js, Inertia.js, and Tailwind CSS including authentication, admin dash…</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/saviour123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saviour123/japa-or-remote"><b>saviour123/japa-or-remote</b></a><br><sub>This repository house companies who are known to hire directly from Africa and support remote culture or relocation</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">50</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/Williano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Williano/django-bona-blog"><b>Williano/django-bona-blog</b></a><br><sub>A Django blog app with features of a standard blogging platform.</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">54</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/locationpicker"><b>blackmann/locationpicker</b></a><br><sub>Location picker for Flutter.</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">172</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/Flet-todo-app-Tutorials"><b>1mrnewton/Flet-todo-app-Tutorials</b></a></td>
 <td align="right"><b>170</b></td>
 <td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/fortharris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fortharris/Pcode"><b>fortharris/Pcode</b></a><br><sub>Python 3 IDE</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">20</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/joanonline1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joanonline1987/topogun"><b>joanonline1987/topogun</b></a><br><sub>Topogun is a retopology and baking tool for 3D artists on Windows. Includes polygon retopology, map baking and high-pol…</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -741,7 +741,7 @@
 | Java | 7 | ███▎ | 828 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
 | CSS | 4 | █▉ | 244 | #44 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | C++ | 3 | █▍ | 395 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
-| Rust | 3 | █▍ | 321 | #26 <a href="https://github.com/joanonline1987/topogun">joanonline1987/topogun</a> |
+| Rust | 3 | █▍ | 341 | #18 <a href="https://github.com/joanonline1987/topogun">joanonline1987/topogun</a> |
 | Go | 3 | █▍ | 317 | #29 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
 | C# | 2 | █ | 180 | #32 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
 | HTML | 2 | █ | 180 | #36 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |

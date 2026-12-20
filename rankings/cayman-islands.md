@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Abstract-Foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abstract-Foundation/examples"><b>Abstract-Foundation/examples</b></a><br><sub>Cloneable starter templates &amp; example repos to help kickstart your next project on Abstract.</sub></td>
 <td align="right"><b>165</b></td>
-<td align="right">79</td>
+<td align="right">80</td>
 <td>TypeScript</td>
 </tr>
 <tr>

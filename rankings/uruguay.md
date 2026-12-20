@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 474</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;69k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;69k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UY.json">JSON</a>
 
 </div>
 
@@ -661,23 +661,23 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/celador.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/celador/ForceCode"><b>celador/ForceCode</b></a><br><sub>ForceCode is a Visual Studio Code extension for Salesforce development</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">66</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><img src="https://github.com/pln-fing-udelar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pln-fing-udelar/fast-krippendorff"><b>pln-fing-udelar/fast-krippendorff</b></a><br><sub>Fast computation of Krippendorff&#39;s alpha agreement measure in Python.</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ionicthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionicthemes/ionic-forms-and-validations"><b>ionicthemes/ionic-forms-and-validations</b></a><br><sub>📝 Ionic Tutorial - Learn to use Forms and Validations in Ionic Angular apps. Get a FREE Ionic 5 Forms Starter App and…</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">102</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/celador.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/celador/ForceCode"><b>celador/ForceCode</b></a><br><sub>ForceCode is a Visual Studio Code extension for Salesforce development</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">66</td>
 <td>TypeScript</td>
 </tr>
 <tr>

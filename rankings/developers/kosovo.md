@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/sallmin"><img src="https://avatars.githubusercontent.com/u/20702820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sallmin"><b>Sallmin Rexha</b></a><br><sub>&#64;sallmin</sub></td>
-<td align="right"><b>99</b></td>
+<td align="right"><b>97</b></td>
 <td align="right">17</td>
 <td><sub>Prizren, Kosovo</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/lirimkrosa"><img src="https://avatars.githubusercontent.com/u/25111860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirimkrosa"><b>Lirim Krosa</b></a><br><sub>&#64;lirimkrosa</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">13</td>
 <td><sub>Kosovo</sub></td>
 </tr>
@@ -409,37 +409,37 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/kushtrimh"><img src="https://avatars.githubusercontent.com/u/10431227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kushtrimh"><b>Kushtrim Hajrizi</b></a><br><sub>&#64;kushtrimh</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">26</td>
+<td><sub>Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/gjon-h"><img src="https://avatars.githubusercontent.com/u/62395120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gjon-h"><b>Gjon Hajdari</b></a><br><sub>&#64;gjon-h</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">19</td>
 <td><sub>Prishtinë, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/partini"><img src="https://avatars.githubusercontent.com/u/7932995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/partini"><b>Partin Imeri</b></a><br><sub>&#64;partini</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">12</td>
 <td><sub>Prishtine, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Korabi-dev"><img src="https://avatars.githubusercontent.com/u/69105206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Korabi-dev"><b>Korab Arifi</b></a><br><sub>&#64;Korabi-dev</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">5</td>
 <td><sub>Gjilan, Kosovo.</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/IbrahimGerbiqi"><img src="https://avatars.githubusercontent.com/u/34714009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbrahimGerbiqi"><b>Ibrahim Gerbiqi</b></a><br><sub>&#64;IbrahimGerbiqi</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
-<td><sub>Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/kushtrimh"><img src="https://avatars.githubusercontent.com/u/10431227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kushtrimh"><b>Kushtrim Hajrizi</b></a><br><sub>&#64;kushtrimh</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">26</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
@@ -528,31 +528,31 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/kreshnnikgashi"><img src="https://avatars.githubusercontent.com/u/45063811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kreshnnikgashi"><b>Kreshnik Gashi</b></a><br><sub>&#64;kreshnnikgashi</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">3</td>
-<td><sub>Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/biantsh"><img src="https://avatars.githubusercontent.com/u/94078217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biantsh"><b>Biant Shkololli</b></a><br><sub>&#64;biantsh</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">19</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/albanelshani"><img src="https://avatars.githubusercontent.com/u/7142379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albanelshani"><b>Alban Elshani</b></a><br><sub>&#64;albanelshani</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">12</td>
 <td><sub>Kosovo, Republic of</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/bashkimhashani"><img src="https://avatars.githubusercontent.com/u/149383216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashkimhashani"><b>Bashkim</b></a><br><sub>&#64;bashkimhashani</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">11</td>
 <td><sub>Kosovo/Kamenice</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/kreshnnikgashi"><img src="https://avatars.githubusercontent.com/u/45063811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kreshnnikgashi"><b>Kreshnik Gashi</b></a><br><sub>&#64;kreshnnikgashi</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">3</td>
+<td><sub>Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><a href="https://github.com/endritv"><img src="https://avatars.githubusercontent.com/u/43518990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/endritv"><b>Endrit Veseli</b></a><br><sub>&#64;endritv</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">3</td>
+<td align="right">2</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
@@ -737,12 +737,12 @@
 | 103 | [Avdyl Krasniqi](https://github.com/AvdylKrasniqi) <sub>&#64;AvdylKrasniqi</sub> | **17** | 31 | <sub>Pristina, Kosovo</sub> |
 | 104 | [Bernard Doci](https://github.com/bernarddoci) <sub>&#64;bernarddoci</sub> | **17** | 28 | <sub>Pristina, Kosovo</sub> |
 | 105 | [Miran Mustafa](https://github.com/MiranMustafa) <sub>&#64;MiranMustafa</sub> | **17** | 18 | <sub>Kosova</sub> |
-| 106 | [Jeton R.](https://github.com/jetonr) <sub>&#64;jetonr</sub> | **17** | 15 | <sub>Prishtina, Kosovo</sub> |
-| 107 | [Durim Kryeziu](https://github.com/durimkryeziu) <sub>&#64;durimkryeziu</sub> | **17** | 14 | <sub>Kosovo</sub> |
-| 108 | [Denat Hoxha](https://github.com/denat) <sub>&#64;denat</sub> | **17** | 12 | <sub>Prishtina, Kosovo</sub> |
-| 109 | [Rexhep Berlajolli](https://github.com/rexhepberlajolli) <sub>&#64;rexhepberlajolli</sub> | **17** | 10 | <sub>Pristina, Kosovo</sub> |
-| 110 | [Dion Gashi](https://github.com/Diongashi09) <sub>&#64;Diongashi09</sub> | **17** | 3 | <sub>Prishtinë, Kosovo</sub> |
-| 111 | [Ardian Ahmeti](https://github.com/ardianahmeti) <sub>&#64;ardianahmeti</sub> | **17** | 2 | <sub>Pristina</sub> |
+| 106 | [Durim Kryeziu](https://github.com/durimkryeziu) <sub>&#64;durimkryeziu</sub> | **17** | 14 | <sub>Kosovo</sub> |
+| 107 | [Denat Hoxha](https://github.com/denat) <sub>&#64;denat</sub> | **17** | 12 | <sub>Prishtina, Kosovo</sub> |
+| 108 | [Rexhep Berlajolli](https://github.com/rexhepberlajolli) <sub>&#64;rexhepberlajolli</sub> | **17** | 10 | <sub>Pristina, Kosovo</sub> |
+| 109 | [Dion Gashi](https://github.com/Diongashi09) <sub>&#64;Diongashi09</sub> | **17** | 3 | <sub>Prishtinë, Kosovo</sub> |
+| 110 | [Ardian Ahmeti](https://github.com/ardianahmeti) <sub>&#64;ardianahmeti</sub> | **17** | 2 | <sub>Pristina</sub> |
+| 111 | [Jeton R.](https://github.com/jetonr) <sub>&#64;jetonr</sub> | **16** | 15 | <sub>Prishtina, Kosovo</sub> |
 | 112 | [Ali Tafaj](https://github.com/A-tafaj) <sub>&#64;A-tafaj</sub> | **16** | 13 | <sub>Kosovo</sub> |
 | 113 | [melos](https://github.com/m-bobi) <sub>&#64;m-bobi</sub> | **16** | 12 | <sub>Kosovo</sub> |
 | 114 | [Shyqeri Gashi](https://github.com/shyqerigashi) <sub>&#64;shyqerigashi</sub> | **16** | 12 | <sub>Pristina Kosovo</sub> |
@@ -758,7 +758,7 @@
 | 124 | [Eroll Maxhuni](https://github.com/341) <sub>&#64;341</sub> | **15** | 26 | <sub>Kosovo</sub> |
 | 125 | [Dorron Zherka](https://github.com/dorronzherka) <sub>&#64;dorronzherka</sub> | **15** | 22 | <sub>Kosovo</sub> |
 | 126 | [aarifi.eth](https://github.com/aarifi) <sub>&#64;aarifi</sub> | **15** | 17 | <sub>Pristina,Kosovo</sub> |
-| 127 | [Afron Orana](https://github.com/afronorana) <sub>&#64;afronorana</sub> | **15** | 15 | <sub>Prishtina, Kosovo</sub> |
+| 127 | [Afron Orana](https://github.com/afronorana) <sub>&#64;afronorana</sub> | **15** | 16 | <sub>Prishtina, Kosovo</sub> |
 | 128 | [Albese Matoshi](https://github.com/AlbeseMatoshi) <sub>&#64;AlbeseMatoshi</sub> | **15** | 14 | <sub>Pristina, Kosovo</sub> |
 | 129 | [Albos Hajdari](https://github.com/AlbosHajdari) <sub>&#64;AlbosHajdari</sub> | **15** | 14 | <sub>Fushë Kosovë, Kosovo</sub> |
 | 130 | [Freskim Veliu](https://github.com/tnt-freskim-veliu) <sub>&#64;tnt-freskim-veliu</sub> | **15** | 8 | <sub>Pristina, Kosovo</sub> |
@@ -777,22 +777,22 @@
 | 143 | [Blerim Rexha](https://github.com/blerimrexha) <sub>&#64;blerimrexha</sub> | **14** | 5 | <sub>Kosovo</sub> |
 | 144 | [Jeart Thaqi](https://github.com/Jertt) <sub>&#64;Jertt</sub> | **14** | 4 | <sub>Pristina, Kosovo</sub> |
 | 145 | [Ekrem Hajredini](https://github.com/ehajredini) <sub>&#64;ehajredini</sub> | **14** | 1 | <sub>Prishtina, Kosovo</sub> |
-| 146 | [Enis Tara](https://github.com/enistara) <sub>&#64;enistara</sub> | **14** | 1 | <sub>Prishtina, Kosovo</sub> |
-| 147 | [Gent Thaçi](https://github.com/gent) <sub>&#64;gent</sub> | **14** | 0 | <sub>Prishtina, Kosovo</sub> |
-| 148 | [OsmanBytyqi](https://github.com/OsmanBytyqi) <sub>&#64;OsmanBytyqi</sub> | **13** | 33 | <sub>Kosovo</sub> |
-| 149 | [Sami Maxhuni](https://github.com/samushi) <sub>&#64;samushi</sub> | **13** | 30 | <sub>Mitrovice, Kosovo</sub> |
-| 150 | [Gazi](https://github.com/gazmorabdiu) <sub>&#64;gazmorabdiu</sub> | **13** | 25 | <sub>Kosovo</sub> |
-| 151 | [Drilon Ibrahimi](https://github.com/drilonibrahimi) <sub>&#64;drilonibrahimi</sub> | **13** | 18 | <sub>Kosova 🇽🇰</sub> |
-| 152 | [Sibora Berisha](https://github.com/siboraberishaa) <sub>&#64;siboraberishaa</sub> | **13** | 18 | <sub>Prizren, Kosovo</sub> |
-| 153 | [Lindrit Krasniqi](https://github.com/lindritkrasniqi) <sub>&#64;lindritkrasniqi</sub> | **13** | 17 | <sub>Kosovo</sub> |
-| 154 | [Gravitas LLC](https://github.com/gravitasllc) <sub>&#64;gravitasllc</sub> | **13** | 12 | <sub>Pristina, Kosovo</sub> |
-| 155 | [Shuajb Mema](https://github.com/shuajbmemaa) <sub>&#64;shuajbmemaa</sub> | **13** | 12 | <sub>Kosovo</sub> |
-| 156 | [Driton Gashi](https://github.com/Driton-Gashi) <sub>&#64;Driton-Gashi</sub> | **13** | 11 | <sub>Prishtina, Kosovo</sub> |
-| 157 | [Drin Vitia](https://github.com/DrinVitia) <sub>&#64;DrinVitia</sub> | **13** | 6 | <sub>Kosovo</sub> |
-| 158 | [Gentrit Halili](https://github.com/gentrithalili1) <sub>&#64;gentrithalili1</sub> | **13** | 6 | <sub>Pristina, Kosovo</sub> |
-| 159 | [Bleona Jashari](https://github.com/bleonajashari) <sub>&#64;bleonajashari</sub> | **13** | 5 | <sub>Kosovo</sub> |
-| 160 | [Driton Jasiqi](https://github.com/dritonjasiqi) <sub>&#64;dritonjasiqi</sub> | **13** | 4 | <sub>Kosovo</sub> |
-| 161 | [Rijad Bivolaku](https://github.com/rijadbivolaku) <sub>&#64;rijadbivolaku</sub> | **13** | 4 | <sub>Kosovo</sub> |
+| 146 | [Gent Thaçi](https://github.com/gent) <sub>&#64;gent</sub> | **14** | 0 | <sub>Prishtina, Kosovo</sub> |
+| 147 | [OsmanBytyqi](https://github.com/OsmanBytyqi) <sub>&#64;OsmanBytyqi</sub> | **13** | 33 | <sub>Kosovo</sub> |
+| 148 | [Sami Maxhuni](https://github.com/samushi) <sub>&#64;samushi</sub> | **13** | 30 | <sub>Mitrovice, Kosovo</sub> |
+| 149 | [Gazi](https://github.com/gazmorabdiu) <sub>&#64;gazmorabdiu</sub> | **13** | 25 | <sub>Kosovo</sub> |
+| 150 | [Drilon Ibrahimi](https://github.com/drilonibrahimi) <sub>&#64;drilonibrahimi</sub> | **13** | 18 | <sub>Kosova 🇽🇰</sub> |
+| 151 | [Sibora Berisha](https://github.com/siboraberishaa) <sub>&#64;siboraberishaa</sub> | **13** | 18 | <sub>Prizren, Kosovo</sub> |
+| 152 | [Lindrit Krasniqi](https://github.com/lindritkrasniqi) <sub>&#64;lindritkrasniqi</sub> | **13** | 17 | <sub>Kosovo</sub> |
+| 153 | [Gravitas LLC](https://github.com/gravitasllc) <sub>&#64;gravitasllc</sub> | **13** | 12 | <sub>Pristina, Kosovo</sub> |
+| 154 | [Shuajb Mema](https://github.com/shuajbmemaa) <sub>&#64;shuajbmemaa</sub> | **13** | 12 | <sub>Kosovo</sub> |
+| 155 | [Driton Gashi](https://github.com/Driton-Gashi) <sub>&#64;Driton-Gashi</sub> | **13** | 11 | <sub>Prishtina, Kosovo</sub> |
+| 156 | [Drin Vitia](https://github.com/DrinVitia) <sub>&#64;DrinVitia</sub> | **13** | 6 | <sub>Kosovo</sub> |
+| 157 | [Gentrit Halili](https://github.com/gentrithalili1) <sub>&#64;gentrithalili1</sub> | **13** | 6 | <sub>Pristina, Kosovo</sub> |
+| 158 | [Bleona Jashari](https://github.com/bleonajashari) <sub>&#64;bleonajashari</sub> | **13** | 5 | <sub>Kosovo</sub> |
+| 159 | [Driton Jasiqi](https://github.com/dritonjasiqi) <sub>&#64;dritonjasiqi</sub> | **13** | 4 | <sub>Kosovo</sub> |
+| 160 | [Rijad Bivolaku](https://github.com/rijadbivolaku) <sub>&#64;rijadbivolaku</sub> | **13** | 4 | <sub>Kosovo</sub> |
+| 161 | [Enis Tara](https://github.com/enistara) <sub>&#64;enistara</sub> | **13** | 1 | <sub>Prishtina, Kosovo</sub> |
 | 162 | [Shpetim Selaci](https://github.com/shpetimselaci) <sub>&#64;shpetimselaci</sub> | **12** | 37 | <sub>Kosovo</sub> |
 | 163 | [Zuma](https://github.com/zymrytekabashi) <sub>&#64;zymrytekabashi</sub> | **12** | 26 | <sub>Kosovo</sub> |
 | 164 | [Enis Halimi](https://github.com/EnisHalimi) <sub>&#64;EnisHalimi</sub> | **12** | 19 | <sub>Kosovo</sub> |
@@ -1669,7 +1669,7 @@
 | Prishtina | 130 | ████████ | #1 <a href="https://github.com/vjanz">&#64;vjanz</a> |
 | Pristina | 108 | ██████▋ | #21 <a href="https://github.com/altinukshini">&#64;altinukshini</a> |
 | Kosova | 53 | ███▎ | #45 <a href="https://github.com/ValmirHazeri">&#64;ValmirHazeri</a> |
-| Prishtine | 35 | ██▏ | #57 <a href="https://github.com/partini">&#64;partini</a> |
+| Prishtine | 35 | ██▏ | #58 <a href="https://github.com/partini">&#64;partini</a> |
 | Prizren | 27 | █▋ | #9 <a href="https://github.com/sallmin">&#64;sallmin</a> |
 | Gjilan | 27 | █▋ | #42 <a href="https://github.com/albeniskerqeli10">&#64;albeniskerqeli10</a> |
 | Ferizaj | 20 | █▎ | #70 <a href="https://github.com/prolazydev">&#64;prolazydev</a> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,403 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 46 of 54 in round 1.
+- **Location discovery:** term 49 of 54 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

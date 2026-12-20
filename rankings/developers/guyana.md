@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/ktappdev"><img src="https://avatars.githubusercontent.com/u/66100652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ktappdev"><b>Ken Andrew Taylor</b></a><br><sub>&#64;ktappdev</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">139</td>
+<td align="right">140</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>

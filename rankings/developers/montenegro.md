@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 413</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/M1ck0"><img src="https://avatars.githubusercontent.com/u/19279947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M1ck0"><b>Mileta Dulović</b></a><br><sub>&#64;M1ck0</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">32</td>
-<td><sub>Podgorica, Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/albshady"><img src="https://avatars.githubusercontent.com/u/32803823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albshady"><b>Albert Shaidullin</b></a><br><sub>&#64;albshady</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">21</td>
 <td><sub>Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/M1ck0"><img src="https://avatars.githubusercontent.com/u/19279947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M1ck0"><b>Mileta Dulović</b></a><br><sub>&#64;M1ck0</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">32</td>
+<td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>

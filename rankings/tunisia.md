@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 488</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 493</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,80 +430,80 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/michaelhenderson49.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelhenderson49/dassault-geovia-gems-2024"><b>michaelhenderson49/dassault-geovia-gems-2024</b></a><br><sub>Models geology and mining operations with drillhole, block and pit design tools in the Windows desktop suite Dassault G…</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/grtcdr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grtcdr/startpages"><b>grtcdr/startpages</b></a> <sub>archived</sub><br><sub>A collection of startpages for your favorite browser.</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">26</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/harounchebbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harounchebbi/Mern-Stack-Crud-App"><b>harounchebbi/Mern-Stack-Crud-App</b></a><br><sub>Starter project using the MERN Stack. ⚛️</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">82</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/becem-gharbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/becem-gharbi/nuxt-naiveui"><b>becem-gharbi/nuxt-naiveui</b></a><br><sub>Unofficial Naive UI module for Nuxt</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">20</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
+<td><img src="https://github.com/Ramewr3698.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ramewr3698/autodesk-flowdesign-2024"><b>Ramewr3698/autodesk-flowdesign-2024</b></a><br><sub>Autodesk Flowdesign 2024 is Autodesk&#39;s virtual wind tunnel for Windows, letting designers run aerodynamic simulations a…</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/anis-marrouchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anis-marrouchi/chatpdf-gpt"><b>anis-marrouchi/chatpdf-gpt</b></a><br><sub>ChatPDF-GPT is an innovative chat interface application powered by LangChain and OpenAI, allowing users to upload and c…</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">37</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><img src="https://github.com/MohamedNourTN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedNourTN/Terminator"><b>MohamedNourTN/Terminator</b></a><br><sub>Terminator metasploit payload generator</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">62</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/node-api-postgres"><b>JawherKl/node-api-postgres</b></a><br><sub>This is a modern RESTful API built with Node.js and Express, designed to interact with a PostgreSQL database.</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">46</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/SkillPrompts"><b>Ademking/SkillPrompts</b></a><br><sub>A browser extension to create, organize, and reuse customizable AI prompts across multiple AI chat platforms for faster…</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/use-nemo"><b>Ademking/use-nemo</b></a><br><sub>Custom React directives</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/quasar"><b>Cyb0r9/quasar</b></a><br><sub>Quasar : An Information Gathering Framework For Lazy Penetration Testers</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">48</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/Ramewr3698.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ramewr3698/autodesk-flowdesign-2024"><b>Ramewr3698/autodesk-flowdesign-2024</b></a><br><sub>Autodesk Flowdesign 2024 is Autodesk&#39;s virtual wind tunnel for Windows, letting designers run aerodynamic simulations a…</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/michaelhenderson49.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelhenderson49/dassault-geovia-gems-2024"><b>michaelhenderson49/dassault-geovia-gems-2024</b></a><br><sub>Models geology and mining operations with drillhole, block and pit design tools in the Windows desktop suite Dassault G…</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/mn-youssef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mn-youssef/state-municipality-tunisia"><b>mn-youssef/state-municipality-tunisia</b></a></td>
-<td align="right"><b>163</b></td>
-<td align="right">56</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/postagga"><b>turbopape/postagga</b></a><br><sub>A Library to parse natural language in pure Clojure and ClojureScript</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">15</td>
 <td>Clojure</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/mn-youssef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mn-youssef/state-municipality-tunisia"><b>mn-youssef/state-municipality-tunisia</b></a></td>
+<td align="right"><b>162</b></td>
+<td align="right">56</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -738,12 +738,12 @@
 | Shell | 8 | ████▋ | 6.5k | #5 <a href="https://github.com/Cyb0r9/SocialBox">Cyb0r9/SocialBox</a> |
 | Dart | 7 | ████ | 1.4k | #24 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
 | Kotlin | 6 | ███▍ | 5.7k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
-| Rust | 6 | ███▍ | 5.4k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
+| Rust | 6 | ███▍ | 5.5k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
 | Java | 6 | ███▍ | 2.8k | #13 <a href="https://github.com/ahmedmani/pairipfix">ahmedmani/pairipfix</a> |
 | PHP | 6 | ███▍ | 1.6k | #28 <a href="https://github.com/miled/wordpress-social-login">miled/wordpress-social-login</a> |
 | No language detected | 4 | ██▎ | 1.2k | #14 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
 | Jupyter Notebook | 3 | █▊ | 541 | #44 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
-| Clojure | 3 | █▊ | 429 | #72 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |
+| Clojure | 3 | █▊ | 429 | #71 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |
 | C# | 2 | █▏ | 5.8k | #1 <a href="https://github.com/rayenghanmi/RyTuneX">rayenghanmi/RyTuneX</a> |
 | HTML | 2 | █▏ | 869 | #17 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
 | Svelte | 2 | █▏ | 380 | #49 <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte">RiadhAdrani/slick-portfolio-svelte</a> |
@@ -752,7 +752,7 @@
 | Visual Basic .NET | 1 | ▋ | 374 | #34 <a href="https://github.com/X-SLAYER/Website-Cloner">X-SLAYER/Website-Cloner</a> |
 | CSS | 1 | ▋ | 349 | #38 <a href="https://github.com/Safouene1/support-palestine-banner">Safouene1/support-palestine-banner</a> |
 | C++ | 1 | ▋ | 317 | #39 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
-| Vue | 1 | ▋ | 185 | #61 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
+| Vue | 1 | ▋ | 185 | #62 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
 | Dockerfile | 1 | ▋ | 153 | #75 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
 | Astro | 1 | ▋ | 124 | #95 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |
 

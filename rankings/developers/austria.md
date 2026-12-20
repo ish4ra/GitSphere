@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 682</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 690</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/asjadnaqvi"><img src="https://avatars.githubusercontent.com/u/38498046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asjadnaqvi"><b>Asjad Naqvi</b></a><br><sub>&#64;asjadnaqvi</sub></td>
-<td align="right"><b>905</b></td>
+<td align="right"><b>906</b></td>
 <td align="right">57</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/mrothauer"><img src="https://avatars.githubusercontent.com/u/527787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrothauer"><b>Mario Rothauer</b></a><br><sub>&#64;mrothauer</sub></td>
-<td align="right"><b>680</b></td>
+<td align="right"><b>686</b></td>
 <td align="right">16</td>
 <td><sub>Scharnstein, Austria</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/alenfour"><img src="https://avatars.githubusercontent.com/u/21028029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alenfour"><b>Alenfour</b></a><br><sub>&#64;alenfour</sub></td>
-<td align="right"><b>660</b></td>
+<td align="right"><b>665</b></td>
 <td align="right">32</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/adokhugi"><img src="https://avatars.githubusercontent.com/u/49327712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adokhugi"><b>Claus Volko</b></a><br><sub>&#64;adokhugi</sub></td>
+<td align="right"><b>594</b></td>
+<td align="right">21</td>
+<td><sub>Vienna, Austria, Europe</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/triska"><img src="https://avatars.githubusercontent.com/u/7482140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/triska"><b>Markus Triska</b></a><br><sub>&#64;triska</sub></td>
 <td align="right"><b>594</b></td>
 <td align="right">17</td>
 <td><sub>Vienna</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/adokhugi"><img src="https://avatars.githubusercontent.com/u/49327712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adokhugi"><b>Claus Volko</b></a><br><sub>&#64;adokhugi</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">21</td>
-<td><sub>Vienna, Austria, Europe</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -814,8 +814,8 @@
 | 180 | [Thomas Leitner](https://github.com/gettalong) <sub>&#64;gettalong</sub> | **242** | 29 | <sub>Austria</sub> |
 | 181 | [Kevin Kern](https://github.com/regenrek) <sub>&#64;regenrek</sub> | **240** | 20 | <sub>Austria</sub> |
 | 182 | [Samuel Gratzl](https://github.com/sgratzl) <sub>&#64;sgratzl</sub> | **238** | 74 | <sub>Austria</sub> |
-| 183 | [Renato Rocha Souza](https://github.com/rsouza) <sub>&#64;rsouza</sub> | **237** | 91 | <sub>Vienna</sub> |
-| 184 | [Erik Frits](https://github.com/ErikFrits) <sub>&#64;ErikFrits</sub> | **237** | 7 | <sub>Vienna, Austria.</sub> |
+| 183 | [Erik Frits](https://github.com/ErikFrits) <sub>&#64;ErikFrits</sub> | **238** | 7 | <sub>Vienna, Austria.</sub> |
+| 184 | [Renato Rocha Souza](https://github.com/rsouza) <sub>&#64;rsouza</sub> | **237** | 91 | <sub>Vienna</sub> |
 | 185 | [Manoel Aranda Neto](https://github.com/marandaneto) <sub>&#64;marandaneto</sub> | **236** | 63 | <sub>Vienna - Austria</sub> |
 | 186 | [Benjamin Aster](https://github.com/BenjaminAster) <sub>&#64;BenjaminAster</sub> | **233** | 83 | <sub>Austria</sub> |
 | 187 | [Christoph Hochstrasser](https://github.com/CHH) <sub>&#64;CHH</sub> | **231** | 115 | <sub>Austria</sub> |
@@ -1215,10 +1215,10 @@
 | 565 | [Dominik Sumer](https://github.com/dsumer) <sub>&#64;dsumer</sub> | **94** | 45 | <sub>Vienna, Austria</sub> |
 | 566 | [Martin Lang](https://github.com/gitmachtl) <sub>&#64;gitmachtl</sub> | **94** | 45 | <sub>Austria</sub> |
 | 567 | [Jana Lasser](https://github.com/JanaLasser) <sub>&#64;JanaLasser</sub> | **94** | 31 | <sub>Austria</sub> |
-| 568 | [Oleh Aloshkin](https://github.com/AleshaOleg) <sub>&#64;AleshaOleg</sub> | **94** | 19 | <sub>Vienna, Austria</sub> |
-| 569 | [Esmaeil Bahrani Fard](https://github.com/esmaeilbahrani) <sub>&#64;esmaeilbahrani</sub> | **94** | 15 | <sub>Austria</sub> |
-| 570 | [Robert Ladstätter](https://github.com/rladstaetter) <sub>&#64;rladstaetter</sub> | **93** | 68 | <sub>Graz, Austria</sub> |
-| 571 | [Christoph Neumüller](https://github.com/discostu105) <sub>&#64;discostu105</sub> | **93** | 67 | <sub>Linz, Austria</sub> |
+| 568 | [Esmaeil Bahrani Fard](https://github.com/esmaeilbahrani) <sub>&#64;esmaeilbahrani</sub> | **94** | 15 | <sub>Austria</sub> |
+| 569 | [Robert Ladstätter](https://github.com/rladstaetter) <sub>&#64;rladstaetter</sub> | **93** | 68 | <sub>Graz, Austria</sub> |
+| 570 | [Christoph Neumüller](https://github.com/discostu105) <sub>&#64;discostu105</sub> | **93** | 67 | <sub>Linz, Austria</sub> |
+| 571 | [Oleh Aloshkin](https://github.com/AleshaOleg) <sub>&#64;AleshaOleg</sub> | **93** | 19 | <sub>Vienna, Austria</sub> |
 | 572 | [Alfred Bach](https://github.com/alfbach) <sub>&#64;alfbach</sub> | **93** | 11 | <sub>Langenrohr / Austria</sub> |
 | 573 | [Christian Langreiter](https://github.com/chl) <sub>&#64;chl</sub> | **93** | 7 | <sub>Austria</sub> |
 | 574 | [Chris Smith](https://github.com/chrisroadmap) <sub>&#64;chrisroadmap</sub> | **92** | 117 | <sub>Vienna, Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,121 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,140 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Musbi8788"><img src="https://avatars.githubusercontent.com/u/187058040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Musbi8788"><b>Musa Jawo</b></a><br><sub>&#64;Musbi8788</sub></td>
-<td align="right"><b>40</b></td>
+<td align="right"><b>42</b></td>
 <td align="right">99</td>
 <td><sub>The Gambia</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/harunaabaldeh"><img src="https://avatars.githubusercontent.com/u/49987952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harunaabaldeh"><b>Haruna A Baldeh</b></a><br><sub>&#64;harunaabaldeh</sub></td>
-<td align="right"><b>23</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">95</td>
 <td><sub>Banjul</sub></td>
 </tr>

@@ -63,10 +63,10 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/raggi"><img src="https://avatars.githubusercontent.com/u/348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raggi"><b>James Tucker</b></a><br><sub>&#64;raggi · 911 followers</sub></td>
-<td align="right"><b>727</b></td>
-<td align="right">259</td>
-<td align="right">250</td>
-<td align="right">160</td>
+<td align="right"><b>763</b></td>
+<td align="right">281</td>
+<td align="right">261</td>
+<td align="right">164</td>
 <td align="right">37</td>
 </tr>
 <tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/colinbate"><img src="https://avatars.githubusercontent.com/u/1060912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colinbate"><b>Colin Bate</b></a><br><sub>&#64;colinbate · 22 followers</sub></td>
-<td align="right"><b>451</b></td>
-<td align="right">432</td>
+<td align="right"><b>472</b></td>
+<td align="right">452</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -207,11 +207,11 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey · 90 followers</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">10</td>
+<td align="right"><b>82</b></td>
+<td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -809,7 +809,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mark N](https://github.com/louie1066) <sub>&#64;louie1066</sub> | **468** | #4 |
-| 🥈 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **250** | #5 |
+| 🥈 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **261** | #5 |
 | 🥉 | [Dauriel](https://github.com/Dauriel) <sub>&#64;Dauriel</sub> | **120** | #8 |
 | 4 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **54** | #11 |
 | 5 | [djrarky](https://github.com/djrarky) <sub>&#64;djrarky</sub> | **43** | #17 |
@@ -826,7 +826,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **160** | #5 |
+| 🥇 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **164** | #5 |
 | 🥈 | [Augusto Proiete](https://github.com/augustoproiete) <sub>&#64;augustoproiete</sub> | **14** | #34 |
 | 🥉 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **11** | #11 |
 | 4 | [DesktopECHO](https://github.com/DesktopECHO) <sub>&#64;DesktopECHO</sub> | **1** | #3 |

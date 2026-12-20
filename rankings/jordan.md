@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 369</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,59 +248,59 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/firehillsnow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firehillsnow/strongdm"><b>firehillsnow/strongdm</b></a><br><sub>StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy with…</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/al-swaiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/al-swaiti/ComfyUI-OllamaGemini"><b>al-swaiti/ComfyUI-OllamaGemini</b></a><br><sub>AI-api text generation</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/Ti-03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ti-03/MacDirStat"><b>Ti-03/MacDirStat</b></a><br><sub>See where your disk space went</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">9</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/rakanalh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakanalh/scheduler"><b>rakanalh/scheduler</b></a> <sub>archived</sub><br><sub>Task scheduler for Golang</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">49</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/bilalsammour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bilalsammour/DobList"><b>bilalsammour/DobList</b></a><br><sub>DobLis is an Open Source Android library that provides to ListView adding ProgressBar (or any view) to the footer of Li…</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">35</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/saleh2001k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saleh2001k/react-native-nitro-theme-transition"><b>saleh2001k/react-native-nitro-theme-transition</b></a><br><sub>Native theme transitions for React Native with Nitro Modules</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><img src="https://github.com/rakanalh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakanalh/pocket-cli"><b>rakanalh/pocket-cli</b></a> <sub>archived</sub><br><sub>A terminal application for Pocket</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">16</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">39</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/Antoine"><b>NSAntoine/Antoine</b></a><br><sub>System Log UI for iOS</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">17</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/firehillsnow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firehillsnow/strongdm"><b>firehillsnow/strongdm</b></a><br><sub>StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy with…</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">0</td>
-<td>Rust</td>
+<td><img src="https://github.com/rakanalh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakanalh/pocket-cli"><b>rakanalh/pocket-cli</b></a> <sub>archived</sub><br><sub>A terminal application for Pocket</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">16</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -741,7 +741,7 @@
 | No language detected | 6 | ███ | 918 | #15 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Jupyter Notebook | 4 | ██ | 295 | #61 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
 | Go | 3 | █▌ | 455 | #30 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
-| Rust | 2 | █ | 459 | #17 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
+| Rust | 2 | █ | 479 | #17 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
 | C++ | 2 | █ | 273 | #47 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
 | Kotlin | 2 | █ | 267 | #43 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | Ruby | 2 | █ | 199 | #53 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |

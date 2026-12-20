@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 392</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 397</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">13</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/Dreamersoul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dreamersoul/administrate-field-active_storage"><b>Dreamersoul/administrate-field-active&#95;storage</b></a><br><sub>support active storage in administrate</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">57</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">13</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -735,7 +735,7 @@
 | C# | 26 | ████████ | 5.9k | #3 <a href="https://github.com/NYAN-x-CAT/AsyncRAT-C-Sharp">NYAN-x-CAT/AsyncRAT-C-Sharp</a> |
 | Python | 11 | ███▍ | 2.5k | #7 <a href="https://github.com/arabcoders/ytptube">arabcoders/ytptube</a> |
 | Java | 7 | ██▏ | 1.3k | #8 <a href="https://github.com/telly/MrVector">telly/MrVector</a> |
-| Swift | 7 | ██▏ | 426 | #29 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
+| Swift | 7 | ██▏ | 432 | #28 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
 | TypeScript | 6 | █▉ | 5.3k | #1 <a href="https://github.com/obytes/react-native-template-obytes">obytes/react-native-template-obytes</a> |
 | JavaScript | 6 | █▉ | 679 | #22 <a href="https://github.com/iZaL/real-estate-app-ui">iZaL/real-estate-app-ui</a> |
 | No language detected | 4 | █▎ | 301 | #30 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
@@ -750,7 +750,7 @@
 | Elixir | 1 | ▎ | 1.4k | #5 <a href="https://github.com/aesmail/kaffy">aesmail/kaffy</a> |
 | Assembly | 1 | ▎ | 258 | #16 <a href="https://github.com/MaaSTaaR/539kernel">MaaSTaaR/539kernel</a> |
 | CSS | 1 | ▎ | 175 | #27 <a href="https://github.com/smokeme/airstrike">smokeme/airstrike</a> |
-| Ruby | 1 | ▎ | 169 | #28 <a href="https://github.com/Dreamersoul/administrate-field-active_storage">Dreamersoul/administrate-field-active&#95;s…</a> |
+| Ruby | 1 | ▎ | 169 | #29 <a href="https://github.com/Dreamersoul/administrate-field-active_storage">Dreamersoul/administrate-field-active&#95;s…</a> |
 | VBScript | 1 | ▎ | 118 | #36 <a href="https://github.com/NYAN-x-CAT/Bypass-Windows-Defender-VBS">NYAN-x-CAT/Bypass-Windows-Defender-VBS</a> |
 | Rust | 1 | ▎ | 83 | #47 <a href="https://github.com/moalhaddar/docx-to-pdf">moalhaddar/docx-to-pdf</a> |
 | PowerShell | 1 | ▎ | 64 | #55 <a href="https://github.com/NYAN-x-CAT/MalwareShell">NYAN-x-CAT/MalwareShell</a> |
