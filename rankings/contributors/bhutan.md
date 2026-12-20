@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/sangayt1997"><img src="https://avatars.githubusercontent.com/u/59992112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangayt1997"><b>Sangay Thinley</b></a><br><sub>&#64;sangayt1997 · 33 followers</sub></td>
+<td><a href="https://github.com/sangayt1997"><img src="https://avatars.githubusercontent.com/u/59992112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangayt1997"><b>Sangay Thinley</b></a><br><sub>&#64;sangayt1997 · 32 followers</sub></td>
 <td align="right"><b>1,173</b></td>
 <td align="right">864</td>
 <td align="right">230</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/KN-Thinley"><img src="https://avatars.githubusercontent.com/u/107961944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KN-Thinley"><b>Kinley Norbu Thinley</b></a><br><sub>&#64;KN-Thinley · 11 followers</sub></td>
+<td><a href="https://github.com/KN-Thinley"><img src="https://avatars.githubusercontent.com/u/107961944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KN-Thinley"><b>Kinley Norbu Thinley</b></a><br><sub>&#64;KN-Thinley · 13 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">110</td>
 <td align="right">0</td>
@@ -351,8 +351,8 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Art-sys-86"><img src="https://avatars.githubusercontent.com/u/209493092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Art-sys-86"><b>Art</b></a><br><sub>&#64;Art-sys-86 · 1 followers</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">93</td>
+<td align="right"><b>96</b></td>
+<td align="right">91</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -977,22 +977,22 @@
 | 141 | [Ngawang Zepa](https://github.com/nzepatdb) <sub>&#64;nzepatdb</sub> | **15** | 12 | 3 | 0 | 0 |
 | 142 | [Pema Dorji](https://github.com/Payjri) <sub>&#64;Payjri</sub> | **15** | 11 | 1 | 0 | 0 |
 | 143 | [kesab pokrel](https://github.com/Kesabpokrel) <sub>&#64;Kesabpokrel</sub> | **15** | 8 | 0 | 0 | 0 |
-| 144 | [Anushia Subba](https://github.com/anushia56) <sub>&#64;anushia56</sub> | **14** | 12 | 0 | 0 | 0 |
-| 145 | [Fox Kong](https://github.com/Foxkongshoyoo) <sub>&#64;Foxkongshoyoo</sub> | **14** | 11 | 1 | 0 | 0 |
-| 146 | [KINZANG DORJI](https://github.com/kinzang2003) <sub>&#64;kinzang2003</sub> | **14** | 10 | 0 | 0 | 0 |
-| 147 | [Pema Thinley](https://github.com/pemathinley13) <sub>&#64;pemathinley13</sub> | **14** | 10 | 0 | 0 | 0 |
-| 148 | [Bhuwan Gurung](https://github.com/bhuwang279) <sub>&#64;bhuwang279</sub> | **13** | 12 | 0 | 0 | 0 |
-| 149 | [NAVIN KAFLAY](https://github.com/webnuk) <sub>&#64;webnuk</sub> | **13** | 12 | 0 | 0 | 0 |
-| 150 | [Pema Galey](https://github.com/pemagaley) <sub>&#64;pemagaley</sub> | **13** | 10 | 0 | 0 | 0 |
-| 151 | [Tenzin Chophel](https://github.com/chopheltenzin36) <sub>&#64;chopheltenzin36</sub> | **13** | 8 | 0 | 0 | 0 |
-| 152 | [Asish Khandal](https://github.com/Asish-khandal) <sub>&#64;Asish-khandal</sub> | **13** | 7 | 0 | 3 | 0 |
-| 153 | [Tshering Gyeltshen](https://github.com/TsheringGyeltshenNDI) <sub>&#64;TsheringGyeltshenNDI</sub> | **13** | 6 | 2 | 0 | 1 |
-| 154 | [Rinchen Wangmo](https://github.com/10203000129) <sub>&#64;10203000129</sub> | **13** | 5 | 0 | 0 | 0 |
-| 155 | [Tshering Dendup](https://github.com/tsheringdendup77) <sub>&#64;tsheringdendup77</sub> | **12** | 10 | 0 | 0 | 0 |
-| 156 | [Arpana&#95;P](https://github.com/arpanapradhan62-design) <sub>&#64;arpanapradhan62-design</sub> | **12** | 8 | 0 | 0 | 0 |
-| 157 | [Gautam Sunuwar](https://github.com/sunofwar2323) <sub>&#64;sunofwar2323</sub> | **12** | 4 | 0 | 0 | 0 |
-| 158 | [Sangay Thinley](https://github.com/WhoisSangay) <sub>&#64;WhoisSangay</sub> | **11** | 7 | 0 | 0 | 0 |
-| 159 | [ugyen choden](https://github.com/ugyenchoden) <sub>&#64;ugyenchoden</sub> | **11** | 6 | 0 | 0 | 0 |
+| 144 | [Fox Kong](https://github.com/Foxkongshoyoo) <sub>&#64;Foxkongshoyoo</sub> | **14** | 11 | 1 | 0 | 0 |
+| 145 | [KINZANG DORJI](https://github.com/kinzang2003) <sub>&#64;kinzang2003</sub> | **14** | 10 | 0 | 0 | 0 |
+| 146 | [Pema Thinley](https://github.com/pemathinley13) <sub>&#64;pemathinley13</sub> | **14** | 10 | 0 | 0 | 0 |
+| 147 | [Bhuwan Gurung](https://github.com/bhuwang279) <sub>&#64;bhuwang279</sub> | **13** | 12 | 0 | 0 | 0 |
+| 148 | [NAVIN KAFLAY](https://github.com/webnuk) <sub>&#64;webnuk</sub> | **13** | 12 | 0 | 0 | 0 |
+| 149 | [Pema Galey](https://github.com/pemagaley) <sub>&#64;pemagaley</sub> | **13** | 10 | 0 | 0 | 0 |
+| 150 | [Tenzin Chophel](https://github.com/chopheltenzin36) <sub>&#64;chopheltenzin36</sub> | **13** | 8 | 0 | 0 | 0 |
+| 151 | [Asish Khandal](https://github.com/Asish-khandal) <sub>&#64;Asish-khandal</sub> | **13** | 7 | 0 | 3 | 0 |
+| 152 | [Tshering Gyeltshen](https://github.com/TsheringGyeltshenNDI) <sub>&#64;TsheringGyeltshenNDI</sub> | **13** | 6 | 2 | 0 | 1 |
+| 153 | [Rinchen Wangmo](https://github.com/10203000129) <sub>&#64;10203000129</sub> | **13** | 5 | 0 | 0 | 0 |
+| 154 | [Tshering Dendup](https://github.com/tsheringdendup77) <sub>&#64;tsheringdendup77</sub> | **12** | 10 | 0 | 0 | 0 |
+| 155 | [Arpana&#95;P](https://github.com/arpanapradhan62-design) <sub>&#64;arpanapradhan62-design</sub> | **12** | 8 | 0 | 0 | 0 |
+| 156 | [Gautam Sunuwar](https://github.com/sunofwar2323) <sub>&#64;sunofwar2323</sub> | **12** | 4 | 0 | 0 | 0 |
+| 157 | [Sangay Thinley](https://github.com/WhoisSangay) <sub>&#64;WhoisSangay</sub> | **11** | 7 | 0 | 0 | 0 |
+| 158 | [ugyen choden](https://github.com/ugyenchoden) <sub>&#64;ugyenchoden</sub> | **11** | 6 | 0 | 0 | 0 |
+| 159 | [Anushia Subba](https://github.com/anushia56) <sub>&#64;anushia56</sub> | **10** | 8 | 0 | 0 | 0 |
 | 160 | [Ugyen Thinley Dorjee](https://github.com/UT01000100) <sub>&#64;UT01000100</sub> | **10** | 7 | 1 | 0 | 0 |
 | 161 | [Sangay-Tenzin](https://github.com/sangayt411-netizen) <sub>&#64;sangayt411-netizen</sub> | **10** | 7 | 0 | 0 | 0 |
 | 162 | [Gaysar Namgay Doya](https://github.com/gaysarnam) <sub>&#64;gaysarnam</sub> | **10** | 5 | 0 | 0 | 0 |
@@ -1190,7 +1190,7 @@
 | 6 | [SALIM PRADHAN](https://github.com/salim-bt) <sub>&#64;salim-bt</sub> | **13** | #82 |
 | 7 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **4** | #40 |
 | 8 | [Joi Ito](https://github.com/Joi) <sub>&#64;Joi</sub> | **3** | #3 |
-| 9 | [Asish Khandal](https://github.com/Asish-khandal) <sub>&#64;Asish-khandal</sub> | **3** | #152 |
+| 9 | [Asish Khandal](https://github.com/Asish-khandal) <sub>&#64;Asish-khandal</sub> | **3** | #151 |
 | 10 | [Eshan Basnet](https://github.com/EshanB101) <sub>&#64;EshanB101</sub> | **3** | #167 |
 
 </details>
@@ -1217,7 +1217,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 728 of 790 discovered developers (62 awaiting measurement).
+- **Measured:** 732 of 790 discovered developers (58 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

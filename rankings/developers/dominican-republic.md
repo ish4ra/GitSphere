@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 549</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 550</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/rmariuzzo"><img src="https://avatars.githubusercontent.com/u/439839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmariuzzo"><b>Rubens Mariuzzo</b></a><br><sub>&#64;rmariuzzo</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">197</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>

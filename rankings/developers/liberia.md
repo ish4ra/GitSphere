@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 895</sub> | <a href="../contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 325</sub></a> |
+| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 895</sub> | <a href="../contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 326</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -735,7 +735,7 @@
 | 101 | [Roland Zogbay](https://github.com/Rolandzogbay) <sub>&#64;Rolandzogbay</sub> | **2** | 23 | <sub>Paynesville City, Monrovia Libe…</sub> |
 | 102 | [Isaac Doe](https://github.com/DoeIsaac) <sub>&#64;DoeIsaac</sub> | **2** | 19 | <sub>Monrovia, Liberia</sub> |
 | 103 | [Tokpah V. Sanjue](https://github.com/tokpahsanjue) <sub>&#64;tokpahsanjue</sub> | **2** | 19 | <sub>17th Street, Sinkor, Monrovia,…</sub> |
-| 104 | [Morris B. Kamara](https://github.com/Morrisicode) <sub>&#64;Morrisicode</sub> | **2** | 13 | <sub>Montserrado County, Republic of…</sub> |
+| 104 | [Morris B. Kamara](https://github.com/Morrisicode) <sub>&#64;Morrisicode</sub> | **2** | 14 | <sub>Montserrado County, Republic of…</sub> |
 | 105 | [Archie Quewon](https://github.com/que-won) <sub>&#64;que-won</sub> | **2** | 13 | <sub>Liberia</sub> |
 | 106 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **2** | 11 | <sub>Liberia</sub> |
 | 107 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **2** | 10 | <sub>Liberia</sub> |

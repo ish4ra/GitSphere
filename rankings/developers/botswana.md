@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
+| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/alakanani"><img src="https://avatars.githubusercontent.com/u/22003428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alakanani"><b>Alakanani Itireleng</b></a><br><sub>&#64;alakanani</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">5</td>
-<td><sub>Botswana</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/snglenote"><img src="https://avatars.githubusercontent.com/u/77485946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snglenote"><b>Calvin Akoonyatse</b></a><br><sub>&#64;snglenote</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">16</td>
 <td><sub>Gaborone, Botswana</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/alakanani"><img src="https://avatars.githubusercontent.com/u/22003428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alakanani"><b>Alakanani Itireleng</b></a><br><sub>&#64;alakanani</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">5</td>
+<td><sub>Botswana</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>

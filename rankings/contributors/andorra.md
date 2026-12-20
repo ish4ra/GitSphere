@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 290 followers</sub></td>
+<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 291 followers</sub></td>
 <td align="right"><b>59,717</b></td>
 <td align="right">59,205</td>
 <td align="right">495</td>
@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/znat"><img src="https://avatars.githubusercontent.com/u/3694634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/znat"><b>Nathan Zylbersztejn</b></a><br><sub>&#64;znat · 53 followers</sub></td>
-<td align="right"><b>1,284</b></td>
-<td align="right">790</td>
-<td align="right">437</td>
+<td align="right"><b>1,357</b></td>
+<td align="right">844</td>
+<td align="right">457</td>
 <td align="right">1</td>
-<td align="right">45</td>
+<td align="right">44</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -350,21 +350,21 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/damarnez"><img src="https://avatars.githubusercontent.com/u/1387222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damarnez"><b>Dani Martin Jimenez</b></a><br><sub>&#64;damarnez · 108 followers</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">92</td>
-<td align="right">8</td>
-<td align="right">35</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/AlexAltea"><img src="https://avatars.githubusercontent.com/u/5306886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexAltea"><b>Alexandro Sanchez Bach</b></a><br><sub>&#64;AlexAltea · 955 followers</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">141</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/damarnez"><img src="https://avatars.githubusercontent.com/u/1387222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damarnez"><b>Dani Martin Jimenez</b></a><br><sub>&#64;damarnez · 108 followers</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">92</td>
+<td align="right">8</td>
+<td align="right">35</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1069,8 +1069,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **570** | #3 |
 | 🥈 | [Eric Risco de la Torre](https://github.com/ericrisco) <sub>&#64;ericrisco</sub> | **495** | #1 |
-| 🥉 | [Albert Castellana](https://github.com/acastellana) <sub>&#64;acastellana</sub> | **440** | #6 |
-| 4 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **437** | #4 |
+| 🥉 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **457** | #4 |
+| 4 | [Albert Castellana](https://github.com/acastellana) <sub>&#64;acastellana</sub> | **440** | #6 |
 | 5 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **276** | #5 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **211** | #8 |
 | 7 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **199** | #10 |
@@ -1089,7 +1089,7 @@
 | 🥈 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **308** | #12 |
 | 🥉 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **190** | #3 |
 | 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **118** | #22 |
-| 5 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #37 |
+| 5 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #38 |
 | 6 | [Mykola Marzhan](https://github.com/delgod) <sub>&#64;delgod</sub> | **32** | #48 |
 | 7 | [George Agapov](https://github.com/georgeee) <sub>&#64;georgeee</sub> | **29** | #29 |
 | 8 | [Salvador Gironès Gil](https://github.com/sgirones) <sub>&#64;sgirones</sub> | **28** | #47 |
@@ -1107,7 +1107,7 @@
 | 🥈 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **231** | #5 |
 | 🥉 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **146** | #27 |
 | 4 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **139** | #10 |
-| 5 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **45** | #4 |
+| 5 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **44** | #4 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **40** | #8 |
 | 7 | [estemobs](https://github.com/Estemobs) <sub>&#64;Estemobs</sub> | **25** | #9 |
 | 8 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #15 |

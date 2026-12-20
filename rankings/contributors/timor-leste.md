@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/joshbrooks"><img src="https://avatars.githubusercontent.com/u/4409570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshbrooks"><b>Joshua Brooks</b></a><br><sub>&#64;joshbrooks · 6 followers</sub></td>
-<td align="right"><b>1,316</b></td>
-<td align="right">679</td>
-<td align="right">387</td>
+<td align="right"><b>1,517</b></td>
+<td align="right">814</td>
+<td align="right">445</td>
 <td align="right">13</td>
-<td align="right">234</td>
+<td align="right">242</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/marobo"><img src="https://avatars.githubusercontent.com/u/12780301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marobo"><b>Onorio de Jesus Afonso</b></a><br><sub>&#64;marobo · 1 followers</sub></td>
-<td align="right"><b>286</b></td>
-<td align="right">241</td>
-<td align="right">36</td>
+<td align="right"><b>235</b></td>
+<td align="right">193</td>
+<td align="right">34</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -736,12 +736,12 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **387** | #4 |
+| 🥇 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **445** | #4 |
 | 🥈 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **335** | #1 |
 | 🥉 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **173** | #3 |
 | 4 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **171** | #5 |
 | 5 | [Florentino Pinto](https://github.com/Floren-pinto) <sub>&#64;Floren-pinto</sub> | **38** | #12 |
-| 6 | [Onorio de Jesus Afonso](https://github.com/marobo) <sub>&#64;marobo</sub> | **36** | #8 |
+| 6 | [Onorio de Jesus Afonso](https://github.com/marobo) <sub>&#64;marobo</sub> | **34** | #8 |
 | 7 | [Hugo Moniz do Rego](https://github.com/hugomonizdorego) <sub>&#64;hugomonizdorego</sub> | **32** | #15 |
 | 8 | [Geovannio Frederico de Jesus Vinhas](https://github.com/zemalay) <sub>&#64;zemalay</sub> | **30** | #9 |
 | 9 | [Onósio Aleixo da Conceição](https://github.com/Odoly23) <sub>&#64;Odoly23</sub> | **30** | #13 |
@@ -766,7 +766,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **234** | #4 |
+| 🥇 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **242** | #4 |
 | 🥈 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **126** | #3 |
 | 🥉 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **53** | #5 |
 | 4 | [Aersida](https://github.com/aersida) <sub>&#64;aersida</sub> | **10** | #20 |

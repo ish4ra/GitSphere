@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 442</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/cloudmark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudmark/cats-actors"><b>cloudmark/cats-actors</b></a><br><sub>Cats Actors framework for building apps which are reactive. Cats actors uses a conceptual actor model as a higher level…</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">18</td>
 <td>Scala</td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/zeelog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeelog/android_device_xiaomi_mido"><b>zeelog/android&#95;device&#95;xiaomi&#95;mido</b></a><br><sub>Xiaomi Mido - Device Tree</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">100</td>
 <td>C++</td>
 </tr>
@@ -752,7 +752,7 @@
 | Objective-C | 1 | ▌ | 204 | #38 <a href="https://github.com/zammitjames/JZStackedView">zammitjames/JZStackedView</a> |
 | Haskell | 1 | ▌ | 170 | #47 <a href="https://github.com/mbj/stratosphere">mbj/stratosphere</a> |
 | AutoHotkey | 1 | ▌ | 156 | #51 <a href="https://github.com/Stefan-Z-Camilleri-zz/Windows-Cursor-Hider">Stefan-Z-Camilleri-zz/Windows-Cursor-Hi…</a> |
-| Scala | 1 | ▌ | 146 | #53 <a href="https://github.com/cloudmark/cats-actors">cloudmark/cats-actors</a> |
+| Scala | 1 | ▌ | 147 | #53 <a href="https://github.com/cloudmark/cats-actors">cloudmark/cats-actors</a> |
 | Nix | 1 | ▌ | 129 | #61 <a href="https://github.com/schembriaiden/helium-browser-nix-flake">schembriaiden/helium-browser-nix-flake</a> |
 | HCL | 1 | ▌ | 69 | #99 <a href="https://github.com/dfroberg/cluster">dfroberg/cluster</a> |
 

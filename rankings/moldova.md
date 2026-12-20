@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 464</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/madorin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madorin/fibplus"><b>madorin/fibplus</b></a><br><sub>FIBPlus Library for Delphi and C++Builder. Data access components for Firebird &amp; Interbase.</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">63</td>
 <td>Pascal</td>
 </tr>
@@ -742,7 +742,7 @@
 | C# | 5 | ██▍ | 2.4k | #10 <a href="https://github.com/AddictedCS/soundfingerprinting">AddictedCS/soundfingerprinting</a> |
 | Swift | 3 | █▍ | 448 | #39 <a href="https://github.com/andrei-zgirvaci/expo-stable-diffusion">andrei-zgirvaci/expo-stable-diffusion</a> |
 | Ruby | 2 | █ | 389 | #19 <a href="https://github.com/alisnic/nyny">alisnic/nyny</a> |
-| Pascal | 2 | █ | 294 | #41 <a href="https://github.com/madorin/fibplus">madorin/fibplus</a> |
+| Pascal | 2 | █ | 295 | #41 <a href="https://github.com/madorin/fibplus">madorin/fibplus</a> |
 | No language detected | 2 | █ | 211 | #55 <a href="https://github.com/gregurco/jobeet-tutorial">gregurco/jobeet-tutorial</a> |
 | C++ | 2 | █ | 163 | #71 <a href="https://github.com/face-hh/galaxy">face-hh/galaxy</a> |
 | Vala | 2 | █ | 158 | #77 <a href="https://github.com/PlugaruT/wingpanel-indicator-sys-monitor">PlugaruT/wingpanel-indicator-sys-monitor</a> |

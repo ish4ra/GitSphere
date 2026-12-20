@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/haiti.md">👥<br><sub>Developers</sub><br><sub>🟡 780</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 306</sub> |
+| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/haiti.md">👥<br><sub>Developers</sub><br><sub>🟡 780</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 307</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>306</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>307</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HT.json">JSON</a>
 
 </div>
 
@@ -152,19 +152,19 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/dolphfi"><img src="https://avatars.githubusercontent.com/u/101019163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dolphfi"><b>Fidele Delon Phayendy Rodolph</b></a><br><sub>&#64;dolphfi · 22 followers</sub></td>
-<td align="right"><b>304</b></td>
-<td align="right">300</td>
-<td align="right">0</td>
+<td><a href="https://github.com/odilson-dev"><img src="https://avatars.githubusercontent.com/u/109919684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/odilson-dev"><b>Odilson W. Italis</b></a><br><sub>&#64;odilson-dev · 57 followers</sub></td>
+<td align="right"><b>299</b></td>
+<td align="right">246</td>
+<td align="right">42</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/odilson-dev"><img src="https://avatars.githubusercontent.com/u/109919684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/odilson-dev"><b>Odilson W. Italis</b></a><br><sub>&#64;odilson-dev · 57 followers</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">246</td>
-<td align="right">42</td>
+<td><a href="https://github.com/dolphfi"><img src="https://avatars.githubusercontent.com/u/101019163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dolphfi"><b>Fidele Delon Phayendy Rodolph</b></a><br><sub>&#64;dolphfi · 22 followers</sub></td>
+<td align="right"><b>296</b></td>
+<td align="right">292</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/AD0791"><img src="https://avatars.githubusercontent.com/u/32604741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AD0791"><b>Alexandro Disla</b></a><br><sub>&#64;AD0791 · 39 followers</sub></td>
+<td><a href="https://github.com/AD0791"><img src="https://avatars.githubusercontent.com/u/32604741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AD0791"><b>Alexandro Disla</b></a><br><sub>&#64;AD0791 · 37 followers</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">203</td>
 <td align="right">14</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–306
+### Ranks 101–307
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–306</b></summary>
+<summary><b>Ranks 251–307</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1142,12 +1142,13 @@
 | 298 | [Frantz-Lee Jean-Pierre](https://github.com/frantzlee44-dev) <sub>&#64;frantzlee44-dev</sub> | **1** | 0 | 0 | 0 | 0 |
 | 299 | [BANB](https://github.com/herbytnd2-ui) <sub>&#64;herbytnd2-ui</sub> | **1** | 0 | 0 | 0 | 0 |
 | 300 | [Harry Lindor](https://github.com/hlindor-sys) <sub>&#64;hlindor-sys</sub> | **1** | 0 | 0 | 0 | 0 |
-| 301 | [affection](https://github.com/jimputer) <sub>&#64;jimputer</sub> | **1** | 0 | 0 | 0 | 0 |
-| 302 | [Josias Raphael](https://github.com/josirap) <sub>&#64;josirap</sub> | **1** | 0 | 0 | 0 | 0 |
-| 303 | [Eberson Jean](https://github.com/mrcode1-sys) <sub>&#64;mrcode1-sys</sub> | **1** | 0 | 0 | 0 | 0 |
-| 304 | [Freédéric Florville](https://github.com/Rikymarley) <sub>&#64;Rikymarley</sub> | **1** | 0 | 0 | 0 | 0 |
-| 305 | [edromedia](https://github.com/sironel) <sub>&#64;sironel</sub> | **1** | 0 | 0 | 0 | 0 |
-| 306 | [Wildy Jean](https://github.com/wildyjean) <sub>&#64;wildyjean</sub> | **1** | 0 | 1 | 0 | 0 |
+| 301 | [Insidenss Group](https://github.com/InsidenssGroup) <sub>&#64;InsidenssGroup</sub> | **1** | 0 | 0 | 0 | 0 |
+| 302 | [affection](https://github.com/jimputer) <sub>&#64;jimputer</sub> | **1** | 0 | 0 | 0 | 0 |
+| 303 | [Josias Raphael](https://github.com/josirap) <sub>&#64;josirap</sub> | **1** | 0 | 0 | 0 | 0 |
+| 304 | [Eberson Jean](https://github.com/mrcode1-sys) <sub>&#64;mrcode1-sys</sub> | **1** | 0 | 0 | 0 | 0 |
+| 305 | [Freédéric Florville](https://github.com/Rikymarley) <sub>&#64;Rikymarley</sub> | **1** | 0 | 0 | 0 | 0 |
+| 306 | [edromedia](https://github.com/sironel) <sub>&#64;sironel</sub> | **1** | 0 | 0 | 0 | 0 |
+| 307 | [Wildy Jean](https://github.com/wildyjean) <sub>&#64;wildyjean</sub> | **1** | 0 | 1 | 0 | 0 |
 
 </details>
 
@@ -1164,7 +1165,7 @@
 | 4 | [Pierre Robentz CASSION](https://github.com/thecassion) <sub>&#64;thecassion</sub> | **61** | #17 |
 | 5 | [Louis Midson Lajeanty](https://github.com/midsonlajeanty) <sub>&#64;midsonlajeanty</sub> | **58** | #2 |
 | 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **53** | #13 |
-| 7 | [Odilson W. Italis](https://github.com/odilson-dev) <sub>&#64;odilson-dev</sub> | **42** | #16 |
+| 7 | [Odilson W. Italis](https://github.com/odilson-dev) <sub>&#64;odilson-dev</sub> | **42** | #15 |
 | 8 | [Beaudry Jean Sauvenel](https://github.com/jsbeaudry) <sub>&#64;jsbeaudry</sub> | **34** | #30 |
 | 9 | [Bendy SERVILUS](https://github.com/bendy2509) <sub>&#64;bendy2509</sub> | **32** | #19 |
 | 10 | [Jean-Paul Louidor](https://github.com/louidorjp) <sub>&#64;louidorjp</sub> | **27** | #44 |
@@ -1207,7 +1208,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 688 of 780 discovered developers (92 awaiting measurement).
+- **Measured:** 692 of 780 discovered developers (88 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 87 of 92 in round 1.

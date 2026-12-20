@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 458</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/somastllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somastllc/nov-nlp-for-machine-learning-bootcamp"><b>somastllc/nov-nlp-for-machine-learning-bootcamp</b></a><br><sub>NLP for Machine Learning Bootcamp.</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">66</td>
+<td align="right"><b>125</b></td>
+<td align="right">65</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | No language detected | 17 | ███████▏ | 574 | #5 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
 | TypeScript | 13 | █████▌ | 284 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
 | Dart | 13 | █████▌ | 174 | #19 <a href="https://github.com/BigO-Moha/Telegram-DropperRat">BigO-Moha/Telegram-DropperRat</a> |
-| Python | 12 | █████ | 713 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
+| Python | 12 | █████ | 714 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
 | Rust | 9 | ███▊ | 561 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
 | Jupyter Notebook | 4 | █▋ | 408 | #4 <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026">somastllc/Jun-ds-ml-bootcamp-2026</a> |
 | HTML | 3 | █▎ | 26 | #62 <a href="https://github.com/khalidhussein957/Header">khalidhussein957/Header</a> |

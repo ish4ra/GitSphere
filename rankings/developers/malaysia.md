@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 572</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 576</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/ziinede"><img src="https://avatars.githubusercontent.com/u/256926105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ziinede"><b>hijo</b></a><br><sub>&#64;ziinede</sub></td>
-<td align="right"><b>268</b></td>
+<td align="right"><b>275</b></td>
 <td align="right">9</td>
 <td><sub>Malaysia, Sarawak</sub></td>
 </tr>
@@ -612,38 +612,38 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/zishaan1911"><img src="https://avatars.githubusercontent.com/u/180066371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zishaan1911"><b>Zishaan Ahmed</b></a><br><sub>&#64;zishaan1911</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">49</td>
+<td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/mostafizur1997"><img src="https://avatars.githubusercontent.com/u/52290406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostafizur1997"><b>MD Mostafizur Rahman Masud</b></a><br><sub>&#64;mostafizur1997</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">37</td>
 <td><sub>xb1, kdoj ,skudai, johor bahru, Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/InspectorGadget"><img src="https://avatars.githubusercontent.com/u/20971020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InspectorGadget"><b>RTG™</b></a><br><sub>&#64;InspectorGadget</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">252</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/kuanhoong"><img src="https://avatars.githubusercontent.com/u/2316456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuanhoong"><b>Kuan Hoong</b></a><br><sub>&#64;kuanhoong</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">174</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/od3n"><img src="https://avatars.githubusercontent.com/u/156899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/od3n"><b>Salahuddin Hairai</b></a><br><sub>&#64;od3n</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">323</td>
 <td><sub>Johor Bahru, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/zishaan1911"><img src="https://avatars.githubusercontent.com/u/180066371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zishaan1911"><b>Zishaan Ahmed</b></a><br><sub>&#64;zishaan1911</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">49</td>
-<td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,100 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,116 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

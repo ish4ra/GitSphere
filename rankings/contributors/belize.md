@@ -81,7 +81,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Iceman2050"><img src="https://avatars.githubusercontent.com/u/250391065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iceman2050"><b>Ingenious AI</b></a><br><sub>&#64;Iceman2050 · 0 followers</sub></td>
-<td align="right"><b>590</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">435</td>
 <td align="right">19</td>
 <td align="right">0</td>
@@ -476,18 +476,18 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/hubertdomagalaa"><img src="https://avatars.githubusercontent.com/u/141171501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hubertdomagalaa"><b>HD</b></a><br><sub>&#64;hubertdomagalaa · 10 followers</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">9</td>
+<td><a href="https://github.com/Carlosm99"><img src="https://avatars.githubusercontent.com/u/67027331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carlosm99"><b>Carlos Monterrosa</b></a><br><sub>&#64;Carlosm99 · 4 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/Carlosm99"><img src="https://avatars.githubusercontent.com/u/67027331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carlosm99"><b>Carlos Monterrosa</b></a><br><sub>&#64;Carlosm99 · 4 followers</sub></td>
+<td><a href="https://github.com/hubertdomagalaa"><img src="https://avatars.githubusercontent.com/u/141171501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hubertdomagalaa"><b>HD</b></a><br><sub>&#64;hubertdomagalaa · 10 followers</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">13</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

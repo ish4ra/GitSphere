@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ragnarok22"><img src="https://avatars.githubusercontent.com/u/8838803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ragnarok22"><b>Reinier Hernández</b></a><br><sub>&#64;ragnarok22 · 118 followers</sub></td>
-<td align="right"><b>3,020</b></td>
-<td align="right">2,738</td>
-<td align="right">122</td>
+<td align="right"><b>3,195</b></td>
+<td align="right">2,846</td>
+<td align="right">156</td>
 <td align="right">2</td>
-<td align="right">120</td>
+<td align="right">148</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -197,21 +197,21 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/Fuseteam"><img src="https://avatars.githubusercontent.com/u/10421851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fuseteam"><b>Rahammetoela Toekiman</b></a><br><sub>&#64;Fuseteam · 37 followers</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">53</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/shenayasitaldien-creator"><img src="https://avatars.githubusercontent.com/u/254823125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shenayasitaldien-creator"><b>papaya</b></a><br><sub>&#64;shenayasitaldien-creator · 1 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">55</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/Fuseteam"><img src="https://avatars.githubusercontent.com/u/10421851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fuseteam"><b>Rahammetoela Toekiman</b></a><br><sub>&#64;Fuseteam · 37 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">49</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Karel95"><img src="https://avatars.githubusercontent.com/u/162202243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karel95"><b>Karel Hernández</b></a><br><sub>&#64;Karel95 · 34 followers</sub></td>
+<td><a href="https://github.com/Karel95"><img src="https://avatars.githubusercontent.com/u/162202243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karel95"><b>Karel Hernández</b></a><br><sub>&#64;Karel95 · 33 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">26</td>
 <td align="right">0</td>
@@ -863,15 +863,15 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **3,583** | #1 |
-| 🥈 | [SuriRent N.V.](https://github.com/SuriRent) <sub>&#64;SuriRent</sub> | **142** | #4 |
-| 🥉 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **122** | #2 |
+| 🥈 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **156** | #2 |
+| 🥉 | [SuriRent N.V.](https://github.com/SuriRent) <sub>&#64;SuriRent</sub> | **142** | #4 |
 | 4 | [Maya Parbhoe](https://github.com/MeABzZz) <sub>&#64;MeABzZz</sub> | **79** | #10 |
 | 5 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **32** | #9 |
 | 6 | [Gianni Sanrochman](https://github.com/giannisanni) <sub>&#64;giannisanni</sub> | **21** | #5 |
 | 7 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **20** | #8 |
 | 8 | [Nikhcodes](https://github.com/Nikhcodes) <sub>&#64;Nikhcodes</sub> | **11** | #11 |
 | 9 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **11** | #25 |
-| 10 | [papaya](https://github.com/shenayasitaldien-creator) <sub>&#64;shenayasitaldien-creator</sub> | **9** | #20 |
+| 10 | [papaya](https://github.com/shenayasitaldien-creator) <sub>&#64;shenayasitaldien-creator</sub> | **9** | #21 |
 
 </details>
 
@@ -897,9 +897,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mario S.](https://github.com/SynoSoftware) <sub>&#64;SynoSoftware</sub> | **798** | #3 |
 | 🥈 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **369** | #1 |
-| 🥉 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **120** | #2 |
+| 🥉 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **148** | #2 |
 | 4 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **33** | #8 |
-| 5 | [Rahammetoela Toekiman](https://github.com/Fuseteam) <sub>&#64;Fuseteam</sub> | **10** | #21 |
+| 5 | [Rahammetoela Toekiman](https://github.com/Fuseteam) <sub>&#64;Fuseteam</sub> | **9** | #20 |
 | 6 | [Gianni Sanrochman](https://github.com/giannisanni) <sub>&#64;giannisanni</sub> | **8** | #5 |
 | 7 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **8** | #25 |
 | 8 | [Karel Donk](https://github.com/kareldonk) <sub>&#64;kareldonk</sub> | **7** | #55 |

@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/sangayt1997"><img src="https://avatars.githubusercontent.com/u/59992112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangayt1997"><b>Sangay Thinley</b></a><br><sub>&#64;sangayt1997</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">49</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
@@ -290,37 +290,37 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/KN-Thinley"><img src="https://avatars.githubusercontent.com/u/107961944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KN-Thinley"><b>Kinley Norbu Thinley</b></a><br><sub>&#64;KN-Thinley</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">52</td>
+<td><sub>Thimphu, Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/Bomjan"><img src="https://avatars.githubusercontent.com/u/194883756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bomjan"><b>Sundra Builds</b></a><br><sub>&#64;Bomjan</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">35</td>
 <td><sub>Thimphu</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/tshewang-rinzin"><img src="https://avatars.githubusercontent.com/u/6223163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tshewang-rinzin"><b>Tshewang Rinzin</b></a><br><sub>&#64;tshewang-rinzin</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">19</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/lakikishorsubba"><img src="https://avatars.githubusercontent.com/u/162299802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakikishorsubba"><b>Laki Kishor Subba</b></a><br><sub>&#64;lakikishorsubba</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">26</td>
 <td><sub>Thimphu,Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/ktyangden"><img src="https://avatars.githubusercontent.com/u/78788104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ktyangden"><b>Karma T.</b></a><br><sub>&#64;ktyangden</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
-<td><sub>Thimphu, Bhutan</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/KN-Thinley"><img src="https://avatars.githubusercontent.com/u/107961944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KN-Thinley"><b>Kinley Norbu Thinley</b></a><br><sub>&#64;KN-Thinley</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">53</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>

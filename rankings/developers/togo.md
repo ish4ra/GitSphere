@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 510</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -881,7 +881,7 @@
 | 247 | [Jean-Christ BODJONA](https://github.com/jean-chr) <sub>&#64;jean-chr</sub> | **6** | 50 | <sub>Togo</sub> |
 | 248 | [Michel&#95;DJREKE](https://github.com/Michel-DJREKE) <sub>&#64;Michel-DJREKE</sub> | **6** | 50 | <sub>Togo &#124; GMT+0</sub> |
 | 249 | [ditoma KEGDIGOMA](https://github.com/rigo1999) <sub>&#64;rigo1999</sub> | **6** | 50 | <sub>Lomé Togo</sub> |
-| 250 | [HOGNON](https://github.com/KDAVID9h) <sub>&#64;KDAVID9h</sub> | **6** | 44 | <sub>Lomé, Togo</sub> |
+| 250 | [HOGNON](https://github.com/KDAVID9h) <sub>&#64;KDAVID9h</sub> | **6** | 45 | <sub>Lomé, Togo</sub> |
 
 </details>
 

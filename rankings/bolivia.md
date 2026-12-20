@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 572</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/pablonoya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pablonoya/awesomewm-configuration"><b>pablonoya/awesomewm-configuration</b></a> <sub>archived</sub><br><sub>My personal AwesomeWM configuration</sub></td>
 <td align="right"><b>129</b></td>
-<td align="right">9</td>
+<td align="right">8</td>
 <td>Lua</td>
 </tr>
 <tr>

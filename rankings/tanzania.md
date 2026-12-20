@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 486</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;24k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;24k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TZ.json">JSON</a>
 
 </div>
 
@@ -255,24 +255,24 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/plandev"><b>NASA-AMMOS/plandev</b></a><br><sub>PlanDev - A software framework for modeling spacecraft.</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">35</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/apidemic"><b>gernest/apidemic</b></a> <sub>archived</sub><br><sub>Fake JSON response server</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">7</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/Yassin994.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yassin994/YESSER-MD"><b>Yassin994/YESSER-MD</b></a><br><sub>Introduction of simple power full bot.....First fork and star🌟 my repo.. and follow my YouTube channel for more update…</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">429</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/plandev"><b>NASA-AMMOS/plandev</b></a><br><sub>PlanDev - A software framework for modeling spacecraft.</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">35</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -735,7 +735,7 @@
 | JavaScript | 27 | ████████ | 9.1k | #1 <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS">NASA-AMMOS/3DTilesRendererJS</a> |
 | Python | 26 | ███████▊ | 3.9k | #7 <a href="https://github.com/yezyilomo/django-restql">yezyilomo/django-restql</a> |
 | Go | 13 | ███▉ | 5.9k | #2 <a href="https://github.com/gernest/utron">gernest/utron</a> |
-| Java | 5 | █▌ | 305 | #36 <a href="https://github.com/NASA-AMMOS/plandev">NASA-AMMOS/plandev</a> |
+| Java | 5 | █▌ | 307 | #34 <a href="https://github.com/NASA-AMMOS/plandev">NASA-AMMOS/plandev</a> |
 | Kotlin | 4 | █▏ | 306 | #45 <a href="https://github.com/ApimorLabs/Reluct">ApimorLabs/Reluct</a> |
 | PHP | 3 | ▉ | 667 | #9 <a href="https://github.com/ringlesoft/laravel-process-approval">ringlesoft/laravel-process-approval</a> |
 | HTML | 3 | ▉ | 348 | #23 <a href="https://github.com/cybermsouth-oss/nova-tv-config">cybermsouth-oss/nova-tv-config</a> |

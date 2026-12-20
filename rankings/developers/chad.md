@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helionux"><b>Deoule-Allah Madjitoloum Heliodore</b></a><br><sub>&#64;Helionux</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">62</td>
 <td><sub>Tchad</sub></td>
 </tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/Djerade"><img src="https://avatars.githubusercontent.com/u/70259653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djerade"><b>Djeradé Golbé Parfait</b></a><br><sub>&#64;Djerade</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><sub>Chad</sub></td>
 </tr>
 <tr>

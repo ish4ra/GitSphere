@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;22k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;22k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AZ.json">JSON</a>
 
 </div>
 
@@ -164,66 +164,66 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/lisastepanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lisastepanov/east-west-silk-world"><b>lisastepanov/east-west-silk-world</b></a><br><sub>East West Silk World; sample library for the Windows desktop; silk road instrument phrases, loop-based textures, and mu…</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/lopezgalina21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lopezgalina21/sqlwave-12"><b>lopezgalina21/sqlwave-12</b></a><br><sub>Sqlwave 12 is a SQL database management and query tool for Windows. Includes a visual query builder, schema comparison…</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/Devlaner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devlaner/devlane"><b>Devlaner/devlane</b></a><br><sub>Open-source Jira, Linear, Monday, ClickUp and Plane alternative. Devlane is a modern project management platform to man…</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">68</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/DataNova"><b>mearashadowfax/DataNova</b></a><br><sub>Open-source Astro website template with TailwindCSS, Keystatic CMS, and Astro DB support</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">29</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/nicefaa6waa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicefaa6waa/genshin-sddm-theme"><b>nicefaa6waa/genshin-sddm-theme</b></a><br><sub>Animated Genshin Log in screen theme for SDMM</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">12</td>
 <td>QML</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/aghayeffemin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aghayeffemin/aspnetcore.ntier"><b>aghayeffemin/aspnetcore.ntier</b></a><br><sub>.NET Core N-Tier architecture Web Api sample project.</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">35</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/skills"><b>kamranbekirovyz/skills</b></a><br><sub>🤖 Agentic skills for building beautiful Flutter apps</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/RasulOs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RasulOs/deki"><b>RasulOs/deki</b></a><br><sub>ML model (or several models) to describe the contents of the UI screen</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">12</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/clevis"><b>nazarli-shabnam/clevis</b></a><br><sub>Self-hosted GitHub security dashboard — tracks org security checks (MFA, branch protection, scanning) with score trends…</sub></td>
 <td align="right"><b>133</b></td>
-<td align="right">110</td>
+<td align="right">112</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/Nijat-Hamid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater"><b>Nijat-Hamid/Debloatfy-Android&#95;App&#95;Debloater</b></a><br><sub>A minimalist macOS app built with SwiftUI for file transfers and app management between macOS and Android devices via A…</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">0</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -734,20 +734,20 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 25 | ████████ | 5.7k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
 | TypeScript | 10 | ███▎ | 7.1k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
-| No language detected | 8 | ██▌ | 871 | #16 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
+| No language detected | 8 | ██▌ | 872 | #16 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
 | C# | 8 | ██▌ | 846 | #12 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | Dart | 8 | ██▌ | 816 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
 | JavaScript | 8 | ██▌ | 412 | #49 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
-| Swift | 6 | █▉ | 556 | #29 <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater">Nijat-Hamid/Debloatfy-Android&#95;App&#95;Deblo…</a> |
+| Swift | 5 | █▋ | 430 | #31 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
+| Rust | 4 | █▎ | 1.1k | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
 | Go | 4 | █▎ | 990 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | Kotlin | 4 | █▎ | 519 | #15 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Astro | 3 | █ | 1.8k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
-| Rust | 3 | █ | 876 | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
 | Java | 3 | █ | 319 | #17 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
 | C | 3 | █ | 228 | #35 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | HTML | 2 | ▋ | 340 | #14 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
 | PHP | 1 | ▍ | 387 | #10 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
-| QML | 1 | ▍ | 165 | #24 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
+| QML | 1 | ▍ | 165 | #25 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
 | CSS | 1 | ▍ | 63 | #61 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
 | Shell | 1 | ▍ | 57 | #69 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
 | EJS | 1 | ▍ | 52 | #81 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |
@@ -759,7 +759,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 40 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 40 stars; 149 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/gvdr"><img src="https://avatars.githubusercontent.com/u/4627111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gvdr"><b>Giulio Valentino Dalla Riva</b></a><br><sub>&#64;gvdr · 56 followers</sub></td>
-<td align="right"><b>1,283</b></td>
-<td align="right">929</td>
-<td align="right">330</td>
+<td align="right"><b>1,414</b></td>
+<td align="right">979</td>
+<td align="right">359</td>
 <td align="right">8</td>
-<td align="right">6</td>
+<td align="right">58</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/PLStenger"><img src="https://avatars.githubusercontent.com/u/16536974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PLStenger"><b>Pierre-Louis Stenger</b></a><br><sub>&#64;PLStenger · 7 followers</sub></td>
-<td align="right"><b>441</b></td>
-<td align="right">429</td>
+<td align="right"><b>439</b></td>
+<td align="right">428</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -513,14 +513,23 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/pmietlicki"><img src="https://avatars.githubusercontent.com/u/6612042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmietlicki"><b>Pascal MIETLICKI</b></a><br><sub>&#64;pmietlicki · 18 followers</sub></td>
-<td align="right"><b>23</b></td>
+<td align="right"><b>24</b></td>
 <td align="right">6</td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/Saimoen"><img src="https://avatars.githubusercontent.com/u/87112706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saimoen"><b>Grégory</b></a><br><sub>&#64;Saimoen · 2 followers</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/f-k-z"><img src="https://avatars.githubusercontent.com/u/2404347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f-k-z"><b>François</b></a><br><sub>&#64;f-k-z · 3 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">19</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/AdnCdr"><img src="https://avatars.githubusercontent.com/u/188503404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdnCdr"><b>AdnCdr</b></a><br><sub>&#64;AdnCdr · 1 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">14</td>
@@ -538,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/morgancarre"><img src="https://avatars.githubusercontent.com/u/113399166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morgancarre"><b>CARRE</b></a><br><sub>&#64;morgancarre · 3 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">17</td>
@@ -547,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/6pheR"><img src="https://avatars.githubusercontent.com/u/26140030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6pheR"><b>CipheR&#95;</b></a><br><sub>&#64;6pheR · 8 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">14</td>
@@ -556,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/bpouzet"><img src="https://avatars.githubusercontent.com/u/1146675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpouzet"><b>Benoît Pouzet</b></a><br><sub>&#64;bpouzet · 2 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">11</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Anth-Rak"><img src="https://avatars.githubusercontent.com/u/274680046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anth-Rak"><b>Anth-Rak</b></a><br><sub>&#64;Anth-Rak · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">16</td>
@@ -574,19 +583,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/fitnessbg"><img src="https://avatars.githubusercontent.com/u/72287887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitnessbg"><b>Solana on chain trading tool for retail</b></a><br><sub>&#64;fitnessbg · 0 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/Saimoen"><img src="https://avatars.githubusercontent.com/u/87112706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saimoen"><b>Grégory</b></a><br><sub>&#64;Saimoen · 1 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -982,7 +982,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **2,523** | #1 |
 | 🥈 | [Clément Filisetti](https://github.com/NAVIGUIDE-for-Berry-Mappemonde) <sub>&#64;NAVIGUIDE-for-Berry-Mappemonde</sub> | **634** | #2 |
-| 🥉 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **330** | #6 |
+| 🥉 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **359** | #6 |
 | 4 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **302** | #3 |
 | 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **230** | #7 |
 | 6 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **136** | #11 |
@@ -1019,13 +1019,13 @@
 | 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **414** | #1 |
 | 🥈 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **293** | #3 |
 | 🥉 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **246** | #7 |
-| 4 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **39** | #12 |
-| 5 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #19 |
-| 6 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **19** | #9 |
-| 7 | [Peter Ellis](https://github.com/ellisp) <sub>&#64;ellisp</sub> | **16** | #18 |
-| 8 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **14** | #38 |
-| 9 | [Julien](https://github.com/Julien-Fruteau) <sub>&#64;Julien-Fruteau</sub> | **11** | #24 |
-| 10 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **6** | #6 |
+| 4 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **58** | #6 |
+| 5 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **39** | #12 |
+| 6 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #19 |
+| 7 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **19** | #9 |
+| 8 | [Peter Ellis](https://github.com/ellisp) <sub>&#64;ellisp</sub> | **16** | #18 |
+| 9 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **14** | #38 |
+| 10 | [Julien](https://github.com/Julien-Fruteau) <sub>&#64;Julien-Fruteau</sub> | **11** | #24 |
 
 </details>
 

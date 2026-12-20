@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 603</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 606</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -741,7 +741,7 @@
 | 107 | [Mike Polinowski](https://github.com/mpolinowski) <sub>&#64;mpolinowski</sub> | **318** | 340 | <sub>Shenzhen/Hongkong</sub> |
 | 108 | [Alan Ho](https://github.com/alanho) <sub>&#64;alanho</sub> | **318** | 69 | <sub>Hong Kong</sub> |
 | 109 | [Jiabin Tang](https://github.com/tjb-tech) <sub>&#64;tjb-tech</sub> | **318** | 68 | <sub>Hong Kong</sub> |
-| 110 | [Tobias Büschel](https://github.com/tobiasbueschel) <sub>&#64;tobiasbueschel</sub> | **318** | 57 | <sub>Hong Kong</sub> |
+| 110 | [Tobias Büschel](https://github.com/tobiasbueschel) <sub>&#64;tobiasbueschel</sub> | **317** | 57 | <sub>Hong Kong</sub> |
 | 111 | [zrguo](https://github.com/LarFii) <sub>&#64;LarFii</sub> | **317** | 9 | <sub>Hong Kong</sub> |
 | 112 | [T00ls.Com](https://github.com/T00lsCom) <sub>&#64;T00lsCom</sub> | **314** | 9 | <sub>HongKong</sub> |
 | 113 | [Ben Lau](https://github.com/yanpanlau) <sub>&#64;yanpanlau</sub> | **309** | 9 | <sub>Hong Kong</sub> |
@@ -756,8 +756,8 @@
 | 122 | [Ruibang Luo](https://github.com/aquaskyline) <sub>&#64;aquaskyline</sub> | **293** | 16 | <sub>Hong Kong</sub> |
 | 123 | [Huan Yin](https://github.com/HuanYin94) <sub>&#64;HuanYin94</sub> | **291** | 58 | <sub>Hong Kong SAR</sub> |
 | 124 | [PEMapModder](https://github.com/PEMapModder) <sub>&#64;PEMapModder</sub> | **290** | 69 | <sub>Hong Kong</sub> |
-| 125 | [MakerJackie](https://github.com/makerjackie) <sub>&#64;makerjackie</sub> | **287** | 184 | <sub>Hongkong</sub> |
-| 126 | [Mofarigano](https://github.com/ThreshoLdnnis) <sub>&#64;ThreshoLdnnis</sub> | **285** | 48 | <sub>Hong Kong</sub> |
+| 125 | [Mofarigano](https://github.com/ThreshoLdnnis) <sub>&#64;ThreshoLdnnis</sub> | **289** | 48 | <sub>Hong Kong</sub> |
+| 126 | [MakerJackie](https://github.com/makerjackie) <sub>&#64;makerjackie</sub> | **287** | 184 | <sub>Hongkong</sub> |
 | 127 | [HOU Yuenan](https://github.com/cardwing) <sub>&#64;cardwing</sub> | **283** | 16 | <sub>Hong Kong</sub> |
 | 128 | [&#95;WXY](https://github.com/andrewwxy) <sub>&#64;andrewwxy</sub> | **283** | 7 | <sub>Hong Kong</sub> |
 | 129 | [Mart van de Ven](https://github.com/tijptjik) <sub>&#64;tijptjik</sub> | **282** | 42 | <sub>Hong Kong</sub> |
@@ -814,7 +814,7 @@
 | 180 | [David Liu](https://github.com/davidkhala) <sub>&#64;davidkhala</sub> | **215** | 207 | <sub>HongKong</sub> |
 | 181 | [Yulong Ming](https://github.com/myl7) <sub>&#64;myl7</sub> | **214** | 134 | <sub>Hong Kong</sub> |
 | 182 | [Sunriver](https://github.com/frontsunriver) <sub>&#64;frontsunriver</sub> | **214** | 112 | <sub>Hong Kong</sub> |
-| 183 | [lostleaf](https://github.com/lostleaf) <sub>&#64;lostleaf</sub> | **214** | 83 | <sub>Hong Kong</sub> |
+| 183 | [lostleaf](https://github.com/lostleaf) <sub>&#64;lostleaf</sub> | **214** | 82 | <sub>Hong Kong</sub> |
 | 184 | [Billy Chan](https://github.com/billy1624) <sub>&#64;billy1624</sub> | **214** | 51 | <sub>Hong Kong</sub> |
 | 185 | [Jiajun Qin](https://github.com/HobbitQia) <sub>&#64;HobbitQia</sub> | **213** | 24 | <sub>Hong Kong, SAR</sub> |
 | 186 | [Kerrick Chan](https://github.com/kerrickchan) <sub>&#64;kerrickchan</sub> | **212** | 219 | <sub>Asia/Hong&#95;Kong</sub> |
@@ -1035,12 +1035,12 @@
 | 393 | [Poker Bot AI](https://github.com/PokerBotAI) <sub>&#64;PokerBotAI</sub> | **112** | 9 | <sub>Hong Kong</sub> |
 | 394 | [Zac Wellmer](https://github.com/zacwellmer) <sub>&#64;zacwellmer</sub> | **112** | 8 | <sub>Hong Kong</sub> |
 | 395 | [WANG,JIANLIN](https://github.com/wjl110) <sub>&#64;wjl110</sub> | **111** | 179 | <sub>HongKong</sub> |
-| 396 | [Leo Wu](https://github.com/leokwsw) <sub>&#64;leokwsw</sub> | **111** | 82 | <sub>Hong Kong</sub> |
-| 397 | [Mirco Bauer](https://github.com/meebey) <sub>&#64;meebey</sub> | **111** | 47 | <sub>Hong Kong</sub> |
-| 398 | [Shaohua Li](https://github.com/shao-hua-li) <sub>&#64;shao-hua-li</sub> | **111** | 38 | <sub>Hong Kong</sub> |
-| 399 | [Ben Dai](https://github.com/statmlben) <sub>&#64;statmlben</sub> | **111** | 17 | <sub>Hong Kong SAR</sub> |
-| 400 | [Dr. Martin Choy](https://github.com/mtchoy) <sub>&#64;mtchoy</sub> | **111** | 11 | <sub>Hong Kong</sub> |
-| 401 | [Kongduino](https://github.com/Kongduino) <sub>&#64;Kongduino</sub> | **110** | 251 | <sub>Hong Kong</sub> |
+| 396 | [Mirco Bauer](https://github.com/meebey) <sub>&#64;meebey</sub> | **111** | 47 | <sub>Hong Kong</sub> |
+| 397 | [Shaohua Li](https://github.com/shao-hua-li) <sub>&#64;shao-hua-li</sub> | **111** | 38 | <sub>Hong Kong</sub> |
+| 398 | [Ben Dai](https://github.com/statmlben) <sub>&#64;statmlben</sub> | **111** | 17 | <sub>Hong Kong SAR</sub> |
+| 399 | [Dr. Martin Choy](https://github.com/mtchoy) <sub>&#64;mtchoy</sub> | **111** | 11 | <sub>Hong Kong</sub> |
+| 400 | [Kongduino](https://github.com/Kongduino) <sub>&#64;Kongduino</sub> | **110** | 251 | <sub>Hong Kong</sub> |
+| 401 | [Leo Wu](https://github.com/leokwsw) <sub>&#64;leokwsw</sub> | **110** | 82 | <sub>Hong Kong</sub> |
 | 402 | [Ma Chang](https://github.com/chang-github-00) <sub>&#64;chang-github-00</sub> | **110** | 52 | <sub>Hong Kong</sub> |
 | 403 | [Chao YIN (尹超)](https://github.com/PointCloudYC) <sub>&#64;PointCloudYC</sub> | **109** | 196 | <sub>Hong Kong</sub> |
 | 404 | [Wong Hoi Sing Edison](https://github.com/hswong3i) <sub>&#64;hswong3i</sub> | **109** | 49 | <sub>Hong Kong</sub> |

@@ -368,15 +368,6 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/wandilemawelela"><img src="https://avatars.githubusercontent.com/u/37802607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wandilemawelela"><b>Wandile Mawelela</b></a><br><sub>&#64;wandilemawelela · 194 followers</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">38</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/siko13-bot"><img src="https://avatars.githubusercontent.com/u/79026954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siko13-bot"><b>202101251</b></a><br><sub>&#64;siko13-bot · 1 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">39</td>
@@ -385,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/MduForCa"><img src="https://avatars.githubusercontent.com/u/302420546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MduForCa"><b>Mduduzi</b></a><br><sub>&#64;MduForCa · 0 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">35</td>
@@ -394,11 +385,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/jaydenzjaydot"><img src="https://avatars.githubusercontent.com/u/147808153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaydenzjaydot"><b>Thabo Zwane</b></a><br><sub>&#64;jaydenzjaydot · 0 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">31</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/wandilemawelela"><img src="https://avatars.githubusercontent.com/u/37802607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wandilemawelela"><b>Wandile Mawelela</b></a><br><sub>&#64;wandilemawelela · 193 followers</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">35</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

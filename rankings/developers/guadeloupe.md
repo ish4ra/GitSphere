@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/macojaune"><img src="https://avatars.githubusercontent.com/u/5950142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macojaune"><b>macojaune</b></a><br><sub>&#64;macojaune</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 545</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/YaserZarifi"><img src="https://avatars.githubusercontent.com/u/109222371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaserZarifi"><b>Yaser Zarifi</b></a><br><sub>&#64;YaserZarifi</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">65</td>
 <td><sub>Kabul</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/jaweid123"><img src="https://avatars.githubusercontent.com/u/203692190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaweid123"><b>Jaweid Moraadi</b></a><br><sub>&#64;jaweid123</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>279</b></td>
 <td align="right">17</td>
 <td><sub>Kabul province</sub></td>
 </tr>

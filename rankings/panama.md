@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 434</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 436</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PA.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/Mkv-Quicklook"><b>Oil3/Mkv-Quicklook</b></a><br><sub>Update November 3rd 2025: free macOS plugin to play mkv movies in Quick Look Preview.</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
@@ -738,7 +738,7 @@
 | C++ | 8 | ███ | 250 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
 | Java | 8 | ███ | 217 | #28 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
 | PHP | 7 | ██▋ | 602 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |
-| C | 6 | ██▎ | 298 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
+| C | 6 | ██▎ | 300 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
 | Python | 4 | █▌ | 210 | #18 <a href="https://github.com/muniter/halinuxcompanion">muniter/halinuxcompanion</a> |
 | Rust | 3 | █▏ | 114 | #24 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |
 | Swift | 2 | ▊ | 358 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
@@ -768,7 +768,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
-- **Location discovery:** term 29 of 81 in round 1.
+- **Location discovery:** term 32 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/macojaune"><img src="https://avatars.githubusercontent.com/u/5950142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macojaune"><b>macojaune</b></a><br><sub>&#64;macojaune · 15 followers</sub></td>
+<td align="right"><b>702</b></td>
+<td align="right">410</td>
+<td align="right">283</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/Sion971"><img src="https://avatars.githubusercontent.com/u/291319994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sion971"><b>Selbonne</b></a><br><sub>&#64;Sion971 · 1 followers</sub></td>
 <td align="right"><b>612</b></td>
 <td align="right">601</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/macojaune"><img src="https://avatars.githubusercontent.com/u/5950142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macojaune"><b>macojaune</b></a><br><sub>&#64;macojaune · 15 followers</sub></td>
-<td align="right"><b>607</b></td>
-<td align="right">358</td>
-<td align="right">241</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -792,7 +792,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **1,927** | #1 |
 | 🥈 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **500** | #2 |
-| 🥉 | [macojaune](https://github.com/macojaune) <sub>&#64;macojaune</sub> | **241** | #6 |
+| 🥉 | [macojaune](https://github.com/macojaune) <sub>&#64;macojaune</sub> | **283** | #5 |
 | 4 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **237** | #8 |
 | 5 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **112** | #7 |
 | 6 | [Nobody](https://github.com/TearsOfCloud) <sub>&#64;TearsOfCloud</sub> | **110** | #11 |
@@ -831,7 +831,7 @@
 | 7 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **2** | #8 |
 | 8 | [Romain LAURENT](https://github.com/RomainLAU) <sub>&#64;RomainLAU</sub> | **2** | #23 |
 | 9 | [FWICSS](https://github.com/FWICSS) <sub>&#64;FWICSS</sub> | **1** | #4 |
-| 10 | [Selbonne](https://github.com/Sion971) <sub>&#64;Sion971</sub> | **1** | #5 |
+| 10 | [Selbonne](https://github.com/Sion971) <sub>&#64;Sion971</sub> | **1** | #6 |
 
 </details>
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../poland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 606</sub></a> |
+| <a href="../poland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 610</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/mrexodia"><img src="https://avatars.githubusercontent.com/u/2458265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrexodia"><b>Duncan Ogilvie</b></a><br><sub>&#64;mrexodia</sub></td>
-<td align="right"><b>4,079</b></td>
+<td align="right"><b>4,080</b></td>
 <td align="right">709</td>
 <td><sub>Poland</sub></td>
 </tr>
@@ -874,11 +874,11 @@
 | 240 | [Marek Siarkowicz](https://github.com/serathius) <sub>&#64;serathius</sub> | **322** | 82 | <sub>Warsaw</sub> |
 | 241 | [Marcos Bérgamo](https://github.com/thebergamo) <sub>&#64;thebergamo</sub> | **321** | 211 | <sub>Gdansk, Poland</sub> |
 | 242 | [Publii](https://github.com/GetPublii) <sub>&#64;GetPublii</sub> | **321** | 5 | <sub>Poland</sub> |
-| 243 | [Stefan Maroń](https://github.com/StefanMaron) <sub>&#64;StefanMaron</sub> | **320** | 76 | <sub>Olesno, Poland</sub> |
-| 244 | [barteksc](https://github.com/barteksc) <sub>&#64;barteksc</sub> | **320** | 28 | <sub>Poland</sub> |
-| 245 | [Piotr Findeisen](https://github.com/findepi) <sub>&#64;findepi</sub> | **319** | 165 | <sub>Poland</sub> |
-| 246 | [Julian.io](https://github.com/juliancwirko) <sub>&#64;juliancwirko</sub> | **317** | 100 | <sub>Poland</sub> |
-| 247 | [Zbigniew Jędrzejewski-Szmek](https://github.com/keszybz) <sub>&#64;keszybz</sub> | **316** | 204 | <sub>Warsaw</sub> |
+| 243 | [barteksc](https://github.com/barteksc) <sub>&#64;barteksc</sub> | **320** | 28 | <sub>Poland</sub> |
+| 244 | [Piotr Findeisen](https://github.com/findepi) <sub>&#64;findepi</sub> | **319** | 165 | <sub>Poland</sub> |
+| 245 | [Stefan Maroń](https://github.com/StefanMaron) <sub>&#64;StefanMaron</sub> | **319** | 76 | <sub>Olesno, Poland</sub> |
+| 246 | [Zbigniew Jędrzejewski-Szmek](https://github.com/keszybz) <sub>&#64;keszybz</sub> | **317** | 204 | <sub>Warsaw</sub> |
+| 247 | [Julian.io](https://github.com/juliancwirko) <sub>&#64;juliancwirko</sub> | **317** | 100 | <sub>Poland</sub> |
 | 248 | [Maciej Szulik](https://github.com/soltysh) <sub>&#64;soltysh</sub> | **312** | 145 | <sub>Poland</sub> |
 | 249 | [Rafał Pocztarski](https://github.com/rsp) <sub>&#64;rsp</sub> | **311** | 301 | <sub>Warsaw, Poland</sub> |
 | 250 | [Marcin Gębala](https://github.com/maarcingebala) <sub>&#64;maarcingebala</sub> | **311** | 9 | <sub>Wrocław</sub> |
@@ -893,16 +893,16 @@
 | 251 | [Dariusz Jędrzejczyk](https://github.com/chemicL) <sub>&#64;chemicL</sub> | **308** | 44 | <sub>Krakow, PL</sub> |
 | 252 | [Szymon Tworkowski](https://github.com/syzymon) <sub>&#64;syzymon</sub> | **307** | 26 | <sub>Warsaw, Poland</sub> |
 | 253 | [Greg Ziółkowski](https://github.com/gziolo) <sub>&#64;gziolo</sub> | **307** | 10 | <sub>Oleśnica, Poland</sub> |
-| 254 | [Piotr Kulpinski](https://github.com/piotrkulpinski) <sub>&#64;piotrkulpinski</sub> | **304** | 48 | <sub>Krakow, Poland</sub> |
+| 254 | [Piotr Kulpinski](https://github.com/piotrkulpinski) <sub>&#64;piotrkulpinski</sub> | **303** | 48 | <sub>Krakow, Poland</sub> |
 | 255 | [Adam](https://github.com/donadigo) <sub>&#64;donadigo</sub> | **302** | 40 | <sub>Poland</sub> |
-| 256 | [Andriy Plokhotnyuk](https://github.com/plokhotnyuk) <sub>&#64;plokhotnyuk</sub> | **299** | 159 | <sub>Kraków, Poland</sub> |
+| 256 | [Andriy Plokhotnyuk](https://github.com/plokhotnyuk) <sub>&#64;plokhotnyuk</sub> | **300** | 159 | <sub>Kraków, Poland</sub> |
 | 257 | [krypton](https://github.com/Ace-Krypton) <sub>&#64;Ace-Krypton</sub> | **299** | 35 | <sub>Warsaw, Poland</sub> |
 | 258 | [Michał Dudak](https://github.com/michaldudak) <sub>&#64;michaldudak</sub> | **299** | 35 | <sub>Silesia, Poland</sub> |
-| 259 | [Denys Rozdolskyi](https://github.com/Denys0808) <sub>&#64;Denys0808</sub> | **299** | 5 | <sub>Poland</sub> |
+| 259 | [Denys Rozdolskyi](https://github.com/Denys0808) <sub>&#64;Denys0808</sub> | **298** | 5 | <sub>Poland</sub> |
 | 260 | [Jakub Narębski](https://github.com/jnareb) <sub>&#64;jnareb</sub> | **295** | 32 | <sub>Poland</sub> |
 | 261 | [Cezary Piątek](https://github.com/cezarypiatek) <sub>&#64;cezarypiatek</sub> | **293** | 108 | <sub>Poland</sub> |
 | 262 | [Marcin Kuthan](https://github.com/mkuthan) <sub>&#64;mkuthan</sub> | **292** | 72 | <sub>Poland</sub> |
-| 263 | [Dash](https://github.com/rr-) <sub>&#64;rr-</sub> | **291** | 47 | <sub>Poland</sub> |
+| 263 | [Dash](https://github.com/rr-) <sub>&#64;rr-</sub> | **291** | 48 | <sub>Poland</sub> |
 | 264 | [Szymon Kapała](https://github.com/Szymon20000) <sub>&#64;Szymon20000</sub> | **291** | 21 | <sub>Poland</sub> |
 | 265 | [Maciej Winnicki](https://github.com/mthenw) <sub>&#64;mthenw</sub> | **290** | 28 | <sub>Poznań, Poland</sub> |
 | 266 | [Adam Zieliński](https://github.com/adamziel) <sub>&#64;adamziel</sub> | **289** | 174 | <sub>Wrocław, Poland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,264 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,281 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

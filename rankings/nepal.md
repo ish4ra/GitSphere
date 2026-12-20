@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 582</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -563,164 +563,164 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/nicholasn63.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicholasn63/embarcadero-rapid-sql-2024"><b>nicholasn63/embarcadero-rapid-sql-2024</b></a><br><sub>For database developers, Embarcadero Rapid SQL 2024 is the Windows IDE that writes and debugs SQL across major database…</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/RaymondHenderson04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaymondHenderson04/videocopilot-element-3d"><b>RaymondHenderson04/videocopilot-element-3d</b></a><br><sub>Element 3D; 3D animation plugin for the Windows desktop; extruded text, 3D models, material presets. Motion graphics an…</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/ThinamXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThinamXx/66Days__NaturalLanguageProcessing"><b>ThinamXx/66Days&#95;&#95;NaturalLanguageProcessing</b></a><br><sub>I am sharing my Journey of 66DaysofData in Natural Language Processing.</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">61</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
+<td><img src="https://github.com/jing-carvalho110.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jing-carvalho110/pulseview-sigrok"><b>jing-carvalho110/pulseview-sigrok</b></a><br><sub>Pulseview is a sigrok signal analyzer GUI that displays and decodes logic analyzer captures from oscilloscopes and othe…</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/MaheshRibeiro65.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaheshRibeiro65/audiobro-modern-scoring-strings"><b>MaheshRibeiro65/audiobro-modern-scoring-strings</b></a><br><sub>Audiobro Modern Scoring Strings; sampled string library for the Windows desktop; divisi sections, legato articulation a…</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/ThinamXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThinamXx/ML..Interview..Preparation"><b>ThinamXx/ML..Interview..Preparation</b></a><br><sub>Preparation for Machine Learning Interview</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">50</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">84</td>
+<td><img src="https://github.com/freerockbranch40.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freerockbranch40/araxis-merge"><b>freerockbranch40/araxis-merge</b></a><br><sub>Araxis Merge; file comparison and merge tool for the Windows desktop; three-way merge, folder sync and byte-level diff.…</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">86</td>
+<td><img src="https://github.com/romansantoso34.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romansantoso34/antares-throat"><b>romansantoso34/antares-throat</b></a><br><sub>Detects and quantizes pitch, formants and breath modulation for vocal synthesis in the Windows app Antares Throat.</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/yarsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarsa/nepal-compliance"><b>yarsa/nepal-compliance</b></a><br><sub>Open source ERP for Nepal with HR, Payroll &amp; Accounting compliance, based on ERPNext by Frappe Technologies.</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">95</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">88</td>
 <td><img src="https://github.com/NestCrafts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NestCrafts/nestjs-easyconfig"><b>NestCrafts/nestjs-easyconfig</b></a><br><sub>Manage nestjs configs on the go 🔥</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">89</td>
+<td><img src="https://github.com/tolgashukla80.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tolgashukla80/orchestral-tools-berlin-percussion"><b>tolgashukla80/orchestral-tools-berlin-percussion</b></a><br><sub>Orchestral Tools Berlin Percussion is a sampled percussion library for film and orchestral scoring. Includes 60+ instru…</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/chopracuong1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chopracuong1/pixar-renderman"><b>chopracuong1/pixar-renderman</b></a><br><sub>Pixar RenderMan is a professional 3D rendering software suite for VFX and animation. Supports path tracing, RIS and XPU…</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/vijaythapa333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaythapa333/food-order-website-php"><b>vijaythapa333/food-order-website-php</b></a><br><sub>Course - Food Order Website with PHP programming language and MySQL database.</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">83</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">92</td>
 <td><img src="https://github.com/lohanidamodar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lohanidamodar/flutter_audiobooks_app"><b>lohanidamodar/flutter&#95;audiobooks&#95;app</b></a><br><sub>Now runs on Flutter 3 - An audiobook downloader and player in flutter using librivox api</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">56</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Nabinji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nabinji/Flutter-App-Design"><b>Nabinji/Flutter-App-Design</b></a><br><sub>Flutter ui design tutorial source code.</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">75</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">94</td>
 <td><img src="https://github.com/isDipesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isDipesh/gnome-shell-extension-sensors"><b>isDipesh/gnome-shell-extension-sensors</b></a><br><sub>Gnome shell extension: Shows CPU temperature, HDD temperature, voltage and fan RPM</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">164</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">95</td>
 <td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/telegramForwarder"><b>adityathebe/telegramForwarder</b></a> <sub>archived</sub><br><sub>Telegram bot to forward messages</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">111</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">96</td>
 <td><img src="https://github.com/nodebeats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodebeats/nodebeats"><b>nodebeats/nodebeats</b></a><br><sub>An Open Source Content Management System built using MEAN Framework</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">65</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">97</td>
 <td><img src="https://github.com/exendahal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exendahal/ecommerce_maui"><b>exendahal/ecommerce&#95;maui</b></a><br><sub>An e-commerce UI sample built with .NET MAUI on .NET 11. Explore how to build shopping screens with C#, XAML and MVVM u…</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">56</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">98</td>
 <td><img src="https://github.com/sunil9813.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunil9813/Education-Website-Using-ReactJS"><b>sunil9813/Education-Website-Using-ReactJS</b></a></td>
 <td align="right"><b>167</b></td>
 <td align="right">136</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Bishalsarang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bishalsarang/Leetcode-Questions-Scraper"><b>Bishalsarang/Leetcode-Questions-Scraper</b></a><br><sub>Scrape Algorithm Questions from leetcode and generate html and epub file</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">47</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">100</td>
 <td><img src="https://github.com/TimilsinaBimal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimilsinaBimal/Watchly"><b>TimilsinaBimal/Watchly</b></a><br><sub>Stremio and Nuvio addon for movie and series recommendation</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">36</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/evolutionSimulator"><b>adityathebe/evolutionSimulator</b></a><br><sub>Evolution Simulator with Box2D</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">17</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/vijaydwivedi75.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaydwivedi75/lrgb"><b>vijaydwivedi75/lrgb</b></a><br><sub>Long Range Graph Benchmark, NeurIPS 2022 Track on D&amp;B</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">25</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Azathothas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azathothas/Toolpacks"><b>Azathothas/Toolpacks</b></a> <sub>archived</sub><br><sub>Moved to:: https://github.com/pkgforge/soarpkgs</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">18</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/neplexlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplexlabs/commandkit"><b>neplexlabs/commandkit</b></a><br><sub>The discord.js meta-framework with features such as AI-powered command handler, analytics, feature flags, and more</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">24</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Subash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Subash/mkcert"><b>Subash/mkcert</b></a><br><sub>Create self signed tls certificates without OpenSSL</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">15</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/rowheat02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rowheat02/osm-gpt"><b>rowheat02/osm-gpt</b></a></td>
-<td align="right"><b>160</b></td>
-<td align="right">30</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/bimsina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bimsina/reWalls"><b>bimsina/reWalls</b></a><br><sub>Fetch Wallpapers from your favorite subreddits.</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">35</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Sls0n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sls0n/Prismify"><b>Sls0n/Prismify</b></a><br><sub>🔮 Quick shots, Timeless beauty!</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">25</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,24 +733,24 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 18 | ████████ | 15k | #2 <a href="https://github.com/casualsnek/waydroid_script">casualsnek/waydroid&#95;script</a> |
-| JavaScript | 16 | ███████▏ | 5.3k | #8 <a href="https://github.com/Subash/Prepros">Subash/Prepros</a> |
-| Dart | 15 | ██████▋ | 12k | #1 <a href="https://github.com/lohanidamodar/flutter_ui_challenges">lohanidamodar/flutter&#95;ui&#95;challenges</a> |
-| TypeScript | 12 | █████▍ | 8.4k | #4 <a href="https://github.com/codse/animata">codse/animata</a> |
-| No language detected | 11 | ████▉ | 5.1k | #10 <a href="https://github.com/bishwaghimire/ai-learning-roadmaps">bishwaghimire/ai-learning-roadmaps</a> |
+| JavaScript | 15 | ██████▋ | 5.1k | #8 <a href="https://github.com/Subash/Prepros">Subash/Prepros</a> |
+| Dart | 14 | ██████▎ | 12k | #1 <a href="https://github.com/lohanidamodar/flutter_ui_challenges">lohanidamodar/flutter&#95;ui&#95;challenges</a> |
+| Rust | 11 | ████▉ | 2.5k | #33 <a href="https://github.com/AbhishekBarali/SpeakoFlow">AbhishekBarali/SpeakoFlow</a> |
+| No language detected | 10 | ████▌ | 4.9k | #10 <a href="https://github.com/bishwaghimire/ai-learning-roadmaps">bishwaghimire/ai-learning-roadmaps</a> |
+| TypeScript | 8 | ███▌ | 7.8k | #4 <a href="https://github.com/codse/animata">codse/animata</a> |
 | Kotlin | 4 | █▊ | 3.8k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
 | HTML | 4 | █▊ | 1.4k | #25 <a href="https://github.com/NischalDawadi/Hyprlust">NischalDawadi/Hyprlust</a> |
 | Java | 3 | █▍ | 1.1k | #32 <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example">gtiwari333/spring-boot-real-world-web-a…</a> |
-| Rust | 3 | █▍ | 1.0k | #33 <a href="https://github.com/AbhishekBarali/SpeakoFlow">AbhishekBarali/SpeakoFlow</a> |
 | PHP | 3 | █▍ | 731 | #42 <a href="https://github.com/TheBinitGhimire/Web-Shells">TheBinitGhimire/Web-Shells</a> |
 | Go | 2 | ▉ | 966 | #24 <a href="https://github.com/dipeshdulal/clean-gin">dipeshdulal/clean-gin</a> |
-| Jupyter Notebook | 2 | ▉ | 899 | #18 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
 | Shell | 1 | ▌ | 1.1k | #11 <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough">QaidVoid/Complete-Single-GPU-Passthrough</a> |
 | Blade | 1 | ▌ | 1.0k | #12 <a href="https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10">Prajwal100/Complete-Ecommerce-in-larave…</a> |
+| Jupyter Notebook | 1 | ▌ | 734 | #18 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
 | PowerShell | 1 | ▌ | 447 | #26 <a href="https://github.com/shishir0x/GoogleUnlimited">shishir0x/GoogleUnlimited</a> |
 | Svelte | 1 | ▌ | 434 | #30 <a href="https://github.com/friendofsvelte/tipex">friendofsvelte/tipex</a> |
 | CSS | 1 | ▌ | 218 | #70 <a href="https://github.com/roopaish/CSS-RoadMap">roopaish/CSS-RoadMap</a> |
 | Zig | 1 | ▌ | 207 | #73 <a href="https://github.com/prajwalch/yazap">prajwalch/yazap</a> |
-| C# | 1 | ▌ | 172 | #89 <a href="https://github.com/exendahal/ecommerce_maui">exendahal/ecommerce&#95;maui</a> |
+| C# | 1 | ▌ | 172 | #97 <a href="https://github.com/exendahal/ecommerce_maui">exendahal/ecommerce&#95;maui</a> |
 
 </details>
 
@@ -759,7 +759,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 155 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 166 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

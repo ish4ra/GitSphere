@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ftd6435"><img src="https://avatars.githubusercontent.com/u/89343482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ftd6435"><b>Pathé PK Diallo</b></a><br><sub>&#64;ftd6435 · 2 followers</sub></td>
-<td align="right"><b>408</b></td>
-<td align="right">361</td>
+<td align="right"><b>407</b></td>
+<td align="right">360</td>
 <td align="right">18</td>
 <td align="right">10</td>
 <td align="right">0</td>

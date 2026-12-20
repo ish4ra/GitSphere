@@ -44,18 +44,18 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Sanusihassan"><img src="https://avatars.githubusercontent.com/u/60857931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanusihassan"><b>Sanusi Hassan</b></a><br><sub>&#64;Sanusihassan · 6 followers</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">356</td>
+<td><a href="https://github.com/yayayou47"><img src="https://avatars.githubusercontent.com/u/251191616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yayayou47"><b>Yaya Youssouf Yaya</b></a><br><sub>&#64;yayayou47 · 1 followers</sub></td>
+<td align="right"><b>355</b></td>
+<td align="right">345</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/yayayou47"><img src="https://avatars.githubusercontent.com/u/251191616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yayayou47"><b>Yaya Youssouf Yaya</b></a><br><sub>&#64;yayayou47 · 1 followers</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">345</td>
+<td><a href="https://github.com/Sanusihassan"><img src="https://avatars.githubusercontent.com/u/60857931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanusihassan"><b>Sanusi Hassan</b></a><br><sub>&#64;Sanusihassan · 6 followers</sub></td>
+<td align="right"><b>291</b></td>
+<td align="right">291</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -116,8 +116,8 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helionux"><b>Deoule-Allah Madjitoloum Heliodore</b></a><br><sub>&#64;Helionux · 219 followers</sub></td>
-<td align="right"><b>181</b></td>
+<td><a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helionux"><b>Deoule-Allah Madjitoloum Heliodore</b></a><br><sub>&#64;Helionux · 224 followers</sub></td>
+<td align="right"><b>179</b></td>
 <td align="right">152</td>
 <td align="right">5</td>
 <td align="right">0</td>
@@ -199,8 +199,8 @@
 <td align="right">20</td>
 <td><a href="https://github.com/Djerade"><img src="https://avatars.githubusercontent.com/u/70259653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djerade"><b>Djeradé Golbé Parfait</b></a><br><sub>&#64;Djerade · 8 followers</sub></td>
 <td align="right"><b>89</b></td>
-<td align="right">74</td>
-<td align="right">4</td>
+<td align="right">73</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mohameden19961"><img src="https://avatars.githubusercontent.com/u/205305118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohameden19961"><b>abdy mohameden</b></a><br><sub>&#64;mohameden19961 · 11 followers</sub></td>
-<td align="right"><b>4,154</b></td>
-<td align="right">3,918</td>
-<td align="right">160</td>
+<td align="right"><b>4,179</b></td>
+<td align="right">3,945</td>
+<td align="right">161</td>
 <td align="right">0</td>
 <td align="right">23</td>
 </tr>
@@ -440,19 +440,19 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Hamoud-md"><img src="https://avatars.githubusercontent.com/u/211356644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamoud-md"><b>hamoud-md</b></a><br><sub>&#64;Hamoud-md · 2 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">61</td>
-<td align="right">1</td>
+<td><a href="https://github.com/drBenanyMM"><img src="https://avatars.githubusercontent.com/u/9400070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drBenanyMM"><b>Dr. EL BENANY Mohamed Mahmoud</b></a><br><sub>&#64;drBenanyMM · 19 followers</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">33</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/drBenanyMM"><img src="https://avatars.githubusercontent.com/u/9400070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drBenanyMM"><b>Dr. EL BENANY Mohamed Mahmoud</b></a><br><sub>&#64;drBenanyMM · 19 followers</sub></td>
+<td><a href="https://github.com/Hamoud-md"><img src="https://avatars.githubusercontent.com/u/211356644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamoud-md"><b>hamoud-md</b></a><br><sub>&#64;Hamoud-md · 2 followers</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">30</td>
-<td align="right">0</td>
+<td align="right">61</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1115,7 +1115,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Elhadj Malick Ndiaye](https://github.com/Th3-attacker) <sub>&#64;Th3-attacker</sub> | **382** | #2 |
 | 🥈 | [Oussama Teyib](https://github.com/OussamaTeyib) <sub>&#64;OussamaTeyib</sub> | **199** | #6 |
-| 🥉 | [abdy mohameden](https://github.com/mohameden19961) <sub>&#64;mohameden19961</sub> | **160** | #1 |
+| 🥉 | [abdy mohameden](https://github.com/mohameden19961) <sub>&#64;mohameden19961</sub> | **161** | #1 |
 | 4 | [BABA AHMED EL BEKAY](https://github.com/TheRootBaba) <sub>&#64;TheRootBaba</sub> | **97** | #4 |
 | 5 | [Amar](https://github.com/amarjedou1993) <sub>&#64;amarjedou1993</sub> | **61** | #19 |
 | 6 | [Amar](https://github.com/aadeina) <sub>&#64;aadeina</sub> | **37** | #28 |

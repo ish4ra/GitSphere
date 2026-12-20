@@ -72,7 +72,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/RaisinBread42"><img src="https://avatars.githubusercontent.com/u/16444113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaisinBread42"><b>Shannon Williams</b></a><br><sub>&#64;RaisinBread42 · 2 followers</sub></td>
-<td align="right"><b>649</b></td>
+<td align="right"><b>647</b></td>
 <td align="right">322</td>
 <td align="right">160</td>
 <td align="right">0</td>
@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/crenaz"><img src="https://avatars.githubusercontent.com/u/2199620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crenaz"><b>crenaz</b></a><br><sub>&#64;crenaz · 2 followers</sub></td>
-<td align="right"><b>345</b></td>
-<td align="right">333</td>
+<td align="right"><b>349</b></td>
+<td align="right">337</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -368,21 +368,21 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/nodersteam"><img src="https://avatars.githubusercontent.com/u/94483941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nodersteam"><b>&#91;NODERS&#93;TEAM</b></a><br><sub>&#64;nodersteam · 154 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">8</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/LeanderBell"><img src="https://avatars.githubusercontent.com/u/224525079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeanderBell"><b>Leander</b></a><br><sub>&#64;LeanderBell · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">16</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/nodersteam"><img src="https://avatars.githubusercontent.com/u/94483941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nodersteam"><b>&#91;NODERS&#93;TEAM</b></a><br><sub>&#64;nodersteam · 154 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">7</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">41</td>

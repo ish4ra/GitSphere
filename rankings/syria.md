@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 509</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/arakium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arakium/IRST-VMD-Drivers"><b>arakium/IRST-VMD-Drivers</b></a><br><sub>Raw Intel Rapid Storage Technology (RST) VMD drivers for Windows installation on 8th-15th Gen Intel platforms. Useful f…</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>

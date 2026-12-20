@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 406</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 408</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -749,7 +749,7 @@
 | 115 | [Jon](https://github.com/pakmee) <sub>&#64;pakmee</sub> | **17** | 25 | <sub>Mauritius</sub> |
 | 116 | [Raza Pirbhai](https://github.com/lazyrayza) <sub>&#64;lazyrayza</sub> | **17** | 22 | <sub>Mauritius, Dubai, London &amp; Dar-…</sub> |
 | 117 | [Hyder B](https://github.com/youhackme) <sub>&#64;youhackme</sub> | **17** | 21 | <sub>Mauritius</sub> |
-| 118 | [Duksh Koonjoobeeharry](https://github.com/duksh) <sub>&#64;duksh</sub> | **16** | 184 | <sub>Mauritius</sub> |
+| 118 | [Duksh Koonjoobeeharry](https://github.com/duksh) <sub>&#64;duksh</sub> | **16** | 186 | <sub>Mauritius</sub> |
 | 119 | [Francis Kikulwe](https://github.com/Franc15) <sub>&#64;Franc15</sub> | **16** | 116 | <sub>Pamplemousses, Mauritius</sub> |
 | 120 | [Anubhavsingh Sawdagur](https://github.com/Anu-bhav) <sub>&#64;Anu-bhav</sub> | **16** | 59 | <sub>Mauritius</sub> |
 | 121 | [Kheshav Sewnundun](https://github.com/kheshav) <sub>&#64;kheshav</sub> | **16** | 45 | <sub>Mauritius</sub> |
@@ -867,7 +867,7 @@
 | 233 | [Kaishley](https://github.com/Kaishley) <sub>&#64;Kaishley</sub> | **8** | 3 | <sub>Mauritius</sub> |
 | 234 | [Sahil Roy](https://github.com/sahilroy) <sub>&#64;sahilroy</sub> | **8** | 1 | <sub>Mauritius</sub> |
 | 235 | [Alexandre Mohamudally](https://github.com/alx-m24) <sub>&#64;alx-m24</sub> | **7** | 36 | <sub>Mauritius</sub> |
-| 236 | [Joomun Noor](https://github.com/joomun) <sub>&#64;joomun</sub> | **7** | 31 | <sub>Mauritius</sub> |
+| 236 | [Joomun Noor](https://github.com/joomun) <sub>&#64;joomun</sub> | **7** | 32 | <sub>Mauritius</sub> |
 | 237 | [Abuhuraira Abubakar](https://github.com/Abuhurairaa) <sub>&#64;Abuhurairaa</sub> | **7** | 22 | <sub>Mauritius</sub> |
 | 238 | [Arbaaz Mowlabucus](https://github.com/arbxz) <sub>&#64;arbxz</sub> | **7** | 20 | <sub>Mauritius</sub> |
 | 239 | [Suleiman Omeiza](https://github.com/Omeiza17) <sub>&#64;Omeiza17</sub> | **7** | 20 | <sub>Mauritius</sub> |
@@ -918,10 +918,10 @@
 | 276 | [Isalotra RAKOTONIAINA](https://github.com/isalotra) <sub>&#64;isalotra</sub> | **6** | 7 | <sub>Mauritius</sub> |
 | 277 | [Yasir Auleear](https://github.com/yasirmx) <sub>&#64;yasirmx</sub> | **6** | 7 | <sub>Mauritius</sub> |
 | 278 | [Shane](https://github.com/ShaneRamiah) <sub>&#64;ShaneRamiah</sub> | **6** | 6 | <sub>Mauritius</sub> |
-| 279 | [Pranav Seewoodharry](https://github.com/Bigorno12) <sub>&#64;Bigorno12</sub> | **6** | 4 | <sub>Mauritius</sub> |
-| 280 | [Khalid Joomun](https://github.com/khalid-joomun) <sub>&#64;khalid-joomun</sub> | **6** | 4 | <sub>Mauritius</sub> |
-| 281 | [RANDRIA-MANALINA Koloina Magalie](https://github.com/magalierandria) <sub>&#64;magalierandria</sub> | **6** | 4 | <sub>Mauritius</sub> |
-| 282 | [Matthieu Gaudet](https://github.com/Matthieu-MG) <sub>&#64;Matthieu-MG</sub> | **6** | 4 | <sub>Mauritius</sub> |
+| 279 | [Khalid Joomun](https://github.com/khalid-joomun) <sub>&#64;khalid-joomun</sub> | **6** | 4 | <sub>Mauritius</sub> |
+| 280 | [RANDRIA-MANALINA Koloina Magalie](https://github.com/magalierandria) <sub>&#64;magalierandria</sub> | **6** | 4 | <sub>Mauritius</sub> |
+| 281 | [Matthieu Gaudet](https://github.com/Matthieu-MG) <sub>&#64;Matthieu-MG</sub> | **6** | 4 | <sub>Mauritius</sub> |
+| 282 | [Pranav Seewoodharry](https://github.com/PranavSeew) <sub>&#64;PranavSeew</sub> | **6** | 4 | <sub>Mauritius</sub> |
 | 283 | [Shaun Maurer Masson](https://github.com/R-C137) <sub>&#64;R-C137</sub> | **6** | 4 | <sub>Mauritius</sub> |
 | 284 | [Akheel Kariman](https://github.com/akheelk) <sub>&#64;akheelk</sub> | **6** | 3 | <sub>Mauritius</sub> |
 | 285 | [Nielsen Aurmoogum](https://github.com/Nielsen-Aurmoogum) <sub>&#64;Nielsen-Aurmoogum</sub> | **6** | 3 | <sub>Mauritius</sub> |

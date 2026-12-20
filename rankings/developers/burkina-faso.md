@@ -795,7 +795,7 @@
 | 161 | [Consulting company](https://github.com/evaristekb) <sub>&#64;evaristekb</sub> | **5** | 2 | <sub>Ouagadougou Burkina Faso</sub> |
 | 162 | [Sanfo Mahamadi](https://github.com/mahamadi5458) <sub>&#64;mahamadi5458</sub> | **5** | 2 | <sub>Burkina Faso</sub> |
 | 163 | [Emile Napon](https://github.com/EmileNapon) <sub>&#64;EmileNapon</sub> | **4** | 73 | <sub>Burkina Faso</sub> |
-| 164 | [lougue franck](https://github.com/fanetech) <sub>&#64;fanetech</sub> | **4** | 68 | <sub>burkina faso</sub> |
+| 164 | [lougue franck](https://github.com/fanetech) <sub>&#64;fanetech</sub> | **4** | 69 | <sub>burkina faso</sub> |
 | 165 | [ZIDA Joseph](https://github.com/zidajoseph) <sub>&#64;zidajoseph</sub> | **4** | 46 | <sub>Burkina faso</sub> |
 | 166 | [Harouna Kinda](https://github.com/hkatoze) <sub>&#64;hkatoze</sub> | **4** | 44 | <sub>Burkina Faso , Ouagadougou</sub> |
 | 167 | [ouedraogo](https://github.com/sidiki123) <sub>&#64;sidiki123</sub> | **4** | 33 | <sub>Burkina Faso</sub> |
@@ -1018,9 +1018,9 @@
 | 376 | [Mamadou ZO](https://github.com/bigzo241) <sub>&#64;bigzo241</sub> | **1** | 17 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 377 | [KONE M&#39;Pié Aïman Khalis Rakine](https://github.com/KhalisKone) <sub>&#64;KhalisKone</sub> | **1** | 17 | <sub>Burkina Faso</sub> |
 | 378 | [MALO Otis](https://github.com/MALO-Otis) <sub>&#64;MALO-Otis</sub> | **1** | 17 | <sub>BURKINA FASO / KOUDOUGOU / SECT…</sub> |
-| 379 | [Design Wend](https://github.com/Wendlac) <sub>&#64;Wendlac</sub> | **1** | 17 | <sub>Ouagadougou</sub> |
-| 380 | [elrabtwine](https://github.com/GandemaAR) <sub>&#64;GandemaAR</sub> | **1** | 16 | <sub>Ouagadougou</sub> |
-| 381 | [Mohamine GNAMBRE](https://github.com/Mohamine226) <sub>&#64;Mohamine226</sub> | **1** | 16 | <sub>Burkina Faso</sub> |
+| 379 | [Mohamine GNAMBRE](https://github.com/Mohamine226) <sub>&#64;Mohamine226</sub> | **1** | 17 | <sub>Burkina Faso</sub> |
+| 380 | [Design Wend](https://github.com/Wendlac) <sub>&#64;Wendlac</sub> | **1** | 17 | <sub>Ouagadougou</sub> |
+| 381 | [elrabtwine](https://github.com/GandemaAR) <sub>&#64;GandemaAR</sub> | **1** | 16 | <sub>Ouagadougou</sub> |
 | 382 | [Sogo Armel Emmanuel](https://github.com/Sogo95) <sub>&#64;Sogo95</sub> | **1** | 16 | <sub>Burkina Faso</sub> |
 | 383 | [Alimatou Héma](https://github.com/ahema-88) <sub>&#64;ahema-88</sub> | **1** | 15 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 384 | [Ido Elisée](https://github.com/elidpremier) <sub>&#64;elidpremier</sub> | **1** | 15 | <sub>Ouagadougou</sub> |

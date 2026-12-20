@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 364</sub></a> |
+| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 366</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -94,23 +94,23 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/Johnblesson"><img src="https://avatars.githubusercontent.com/u/106766947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johnblesson"><b>John Blesson-Rowe</b></a><br><sub>&#64;Johnblesson</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">125</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/eponkratova"><img src="https://avatars.githubusercontent.com/u/11039207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eponkratova"><b>Eka Ponkratova</b></a><br><sub>&#64;eponkratova</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">82</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/stElmitchay"><img src="https://avatars.githubusercontent.com/u/106969604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stElmitchay"><b>Mitch</b></a><br><sub>&#64;stElmitchay</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">40</td>
-<td><sub>Sierra Leone</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Johnblesson"><img src="https://avatars.githubusercontent.com/u/106766947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johnblesson"><b>John Blesson-Rowe</b></a><br><sub>&#64;Johnblesson</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">125</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>

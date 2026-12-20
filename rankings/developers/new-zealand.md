@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 592</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 596</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/passcod"><img src="https://avatars.githubusercontent.com/u/155787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/passcod"><b>Félix Saparelli</b></a><br><sub>&#64;passcod</sub></td>
 <td align="right"><b>317</b></td>
-<td align="right">296</td>
+<td align="right">297</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><a href="https://github.com/alanrsoares"><img src="https://avatars.githubusercontent.com/u/273334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alanrsoares"><b>Alan</b></a><br><sub>&#64;alanrsoares</sub></td>
 <td align="right"><b>316</b></td>
-<td align="right">182</td>
+<td align="right">183</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
 <tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/JonathanGiles"><img src="https://avatars.githubusercontent.com/u/1427840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonathanGiles"><b>Jonathan Giles</b></a><br><sub>&#64;JonathanGiles</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>303</b></td>
 <td align="right">67</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -839,11 +839,11 @@
 | 205 | [Olesia](https://github.com/olesiaMartushkanova) <sub>&#64;olesiaMartushkanova</sub> | **147** | 15 | <sub>Auckland, NZ</sub> |
 | 206 | [Craig Ringer](https://github.com/ringerc) <sub>&#64;ringerc</sub> | **146** | 126 | <sub>Wellington, New Zealand</sub> |
 | 207 | [Rob Bygrave](https://github.com/rbygrave) <sub>&#64;rbygrave</sub> | **146** | 48 | <sub>Aotearoa New Zealand</sub> |
-| 208 | [Deivid Fortuna](https://github.com/deividfortuna) <sub>&#64;deividfortuna</sub> | **146** | 31 | <sub>Auckland, New Zealand</sub> |
-| 209 | [Igor Costa](https://github.com/igorcosta) <sub>&#64;igorcosta</sub> | **145** | 364 | <sub>New Zealand</sub> |
-| 210 | [Hengzhe Zhang](https://github.com/hengzhe-zhang) <sub>&#64;hengzhe-zhang</sub> | **145** | 77 | <sub>New-Zealand</sub> |
-| 211 | [Sean Cassiere](https://github.com/SeanCassiere) <sub>&#64;SeanCassiere</sub> | **145** | 40 | <sub>Wellington, New Zealand</sub> |
-| 212 | [Artem Novitckii](https://github.com/artemnovitckii) <sub>&#64;artemnovitckii</sub> | **143** | 32 | <sub>Auckland, New Zealand</sub> |
+| 208 | [Artem Novitckii](https://github.com/artemnovitckii) <sub>&#64;artemnovitckii</sub> | **146** | 32 | <sub>Auckland, New Zealand</sub> |
+| 209 | [Deivid Fortuna](https://github.com/deividfortuna) <sub>&#64;deividfortuna</sub> | **146** | 31 | <sub>Auckland, New Zealand</sub> |
+| 210 | [Igor Costa](https://github.com/igorcosta) <sub>&#64;igorcosta</sub> | **145** | 364 | <sub>New Zealand</sub> |
+| 211 | [Hengzhe Zhang](https://github.com/hengzhe-zhang) <sub>&#64;hengzhe-zhang</sub> | **145** | 77 | <sub>New-Zealand</sub> |
+| 212 | [Sean Cassiere](https://github.com/SeanCassiere) <sub>&#64;SeanCassiere</sub> | **145** | 40 | <sub>Wellington, New Zealand</sub> |
 | 213 | [Shane Mulligan](https://github.com/mullikine) <sub>&#64;mullikine</sub> | **143** | 0 | <sub>Dunedin, NZ</sub> |
 | 214 | [Lee Penkman](https://github.com/lee101) <sub>&#64;lee101</sub> | **141** | 794 | <sub>New Zealand</sub> |
 | 215 | [Sam](https://github.com/pigeonhands) <sub>&#64;pigeonhands</sub> | **141** | 56 | <sub>New Zealand</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,085 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,102 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

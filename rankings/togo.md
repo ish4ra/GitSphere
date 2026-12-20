@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 510</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -220,24 +220,24 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/nyawuwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyawuwe/williams"><b>nyawuwe/williams</b></a><br><sub>Williams : un buste lumineux qui donne un visage à vos conversations. Page statique, sans dépendance.</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">1</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/Paskod121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paskod121/C2P-Python-Essentiel"><b>Paskod121/C2P-Python-Essentiel</b></a><br><sub>&gt; Un espace ouvert pour apprendre Python à partir de zéro, avec des projets, des défis, des cours et des ressources pra…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Paskod121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paskod121/relais"><b>Paskod121/relais</b></a><br><sub>Checks npm packages before you, or your AI agent, install them: invented names, fresh releases, known malware, lookalik…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/nyawuwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyawuwe/williams"><b>nyawuwe/williams</b></a><br><sub>Williams : un buste lumineux qui donne un visage à vos conversations. Page statique, sans dépendance.</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">1</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -738,7 +738,7 @@
 | Python | 12 | █████▋ | 293 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
 | TypeScript | 6 | ██▉ | 126 | #16 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
 | C++ | 6 | ██▉ | 77 | #28 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |
-| Java | 4 | █▉ | 109 | #6 <a href="https://github.com/HackermanMe/spring-flashapi">HackermanMe/spring-flashapi</a> |
+| Java | 4 | █▉ | 110 | #6 <a href="https://github.com/HackermanMe/spring-flashapi">HackermanMe/spring-flashapi</a> |
 | HTML | 4 | █▉ | 99 | #10 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |
 | Kotlin | 4 | █▉ | 60 | #14 <a href="https://github.com/Godark14/coroutine-leak-detector">Godark14/coroutine-leak-detector</a> |
 | Go | 4 | █▉ | 47 | #44 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |

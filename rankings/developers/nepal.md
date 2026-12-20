@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 582</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -311,24 +311,24 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/Sanish73"><img src="https://avatars.githubusercontent.com/u/61194194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanish73"><b>Sanish Thapa</b></a><br><sub>&#64;Sanish73</sub></td>
+<td><a href="https://github.com/raijin-asr"><img src="https://avatars.githubusercontent.com/u/97660344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raijin-asr"><b>Ameer Sampang Rai</b></a><br><sub>&#64;raijin-asr</sub></td>
 <td align="right"><b>288</b></td>
+<td align="right">78</td>
+<td><sub>Kathmandu, Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/Sanish73"><img src="https://avatars.githubusercontent.com/u/61194194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanish73"><b>Sanish Thapa</b></a><br><sub>&#64;Sanish73</sub></td>
+<td align="right"><b>287</b></td>
 <td align="right">30</td>
 <td><sub>KTM, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/swikars1"><img src="https://avatars.githubusercontent.com/u/20171676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swikars1"><b>Swikar Sharma</b></a><br><sub>&#64;swikars1</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">105</td>
 <td><sub>Narayangarh, Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/raijin-asr"><img src="https://avatars.githubusercontent.com/u/97660344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raijin-asr"><b>Ameer Sampang Rai</b></a><br><sub>&#64;raijin-asr</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">78</td>
-<td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/Sujan-shrestha7"><img src="https://avatars.githubusercontent.com/u/69748127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sujan-shrestha7"><b>Sujan Shrestha</b></a><br><sub>&#64;Sujan-shrestha7</sub></td>
-<td align="right"><b>206</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">42</td>
 <td><sub>kathmandu, Nepal</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,149 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,164 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

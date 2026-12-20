@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>80</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>80</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;9.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
 
 </div>
 
@@ -71,15 +71,6 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/wilsonwolf"><img src="https://avatars.githubusercontent.com/u/9029443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilsonwolf"><b>wilsonwolf</b></a><br><sub>&#64;wilsonwolf · 5 followers</sub></td>
-<td align="right"><b>667</b></td>
-<td align="right">650</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/k-alphonse"><img src="https://avatars.githubusercontent.com/u/236825907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-alphonse"><b>Kaitlyn Alphonse</b></a><br><sub>&#64;k-alphonse · 1 followers</sub></td>
 <td align="right"><b>457</b></td>
 <td align="right">177</td>
@@ -88,7 +79,7 @@
 <td align="right">111</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/n0dal"><img src="https://avatars.githubusercontent.com/u/81403084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n0dal"><b>H</b></a><br><sub>&#64;n0dal · 3 followers</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">345</td>
@@ -97,7 +88,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/cmbengue-ec-intl"><img src="https://avatars.githubusercontent.com/u/97647866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmbengue-ec-intl"><b>Cheikh Mbengue</b></a><br><sub>&#64;cmbengue-ec-intl · 13 followers</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">41</td>
@@ -106,7 +97,7 @@
 <td align="right">26</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/Mac-Nishiura"><img src="https://avatars.githubusercontent.com/u/136400151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mac-Nishiura"><b>Mac-Nishiura</b></a><br><sub>&#64;Mac-Nishiura · 0 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">216</td>
@@ -115,7 +106,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><a href="https://github.com/fontius"><img src="https://avatars.githubusercontent.com/u/19306760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fontius"><b>fontius</b></a><br><sub>&#64;fontius · 2 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">79</td>
@@ -124,7 +115,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/Ojasva77"><img src="https://avatars.githubusercontent.com/u/205378595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ojasva77"><b>Ojasva Pandey</b></a><br><sub>&#64;Ojasva77 · 0 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">111</td>
@@ -133,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/dortizbarrientos"><img src="https://avatars.githubusercontent.com/u/12888901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dortizbarrientos"><b>Daniel Ortiz-Barrientos</b></a><br><sub>&#64;dortizbarrientos · 2 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">93</td>
@@ -142,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Pendu1699"><img src="https://avatars.githubusercontent.com/u/122589312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pendu1699"><b>Angad Singh</b></a><br><sub>&#64;Pendu1699 · 1 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">59</td>
@@ -151,8 +142,8 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">15</td>
-<td><a href="https://github.com/johnsBeharry"><img src="https://avatars.githubusercontent.com/u/183140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsBeharry"><b>Johns Beharry</b></a><br><sub>&#64;johnsBeharry · 141 followers</sub></td>
+<td align="right">14</td>
+<td><a href="https://github.com/johnsBeharry"><img src="https://avatars.githubusercontent.com/u/183140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsBeharry"><b>Johns Beharry</b></a><br><sub>&#64;johnsBeharry · 139 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">53</td>
 <td align="right">9</td>
@@ -160,7 +151,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/EdselEdward"><img src="https://avatars.githubusercontent.com/u/324449400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdselEdward"><b>Edsel Glen Edward</b></a><br><sub>&#64;EdselEdward · 0 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">51</td>
@@ -169,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/Paganets"><img src="https://avatars.githubusercontent.com/u/26026486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paganets"><b>Alex</b></a><br><sub>&#64;Paganets · 0 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">42</td>
@@ -178,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/UVLabs"><img src="https://avatars.githubusercontent.com/u/10324144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UVLabs"><b>Uriahs Victor</b></a><br><sub>&#64;UVLabs · 48 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">41</td>
@@ -187,11 +178,20 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Calixte-Williams"><img src="https://avatars.githubusercontent.com/u/19271947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Calixte-Williams"><b>Calixte</b></a><br><sub>&#64;Calixte-Williams · 5 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">43</td>
 <td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/wilsonwolf"><img src="https://avatars.githubusercontent.com/u/9029443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilsonwolf"><b>wilsonwolf</b></a><br><sub>&#64;wilsonwolf · 5 followers</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">29</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -755,14 +755,14 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **537** | #1 |
-| 🥈 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **165** | #7 |
-| 🥉 | [fontius](https://github.com/fontius) <sub>&#64;fontius</sub> | **62** | #11 |
-| 4 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **39** | #9 |
-| 5 | [Angad Singh](https://github.com/Pendu1699) <sub>&#64;Pendu1699</sub> | **9** | #14 |
-| 6 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **9** | #15 |
-| 7 | [Calixte](https://github.com/Calixte-Williams) <sub>&#64;Calixte-Williams</sub> | **8** | #19 |
-| 8 | [wilsonwolf](https://github.com/wilsonwolf) <sub>&#64;wilsonwolf</sub> | **5** | #6 |
-| 9 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **4** | #18 |
+| 🥈 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **165** | #6 |
+| 🥉 | [fontius](https://github.com/fontius) <sub>&#64;fontius</sub> | **62** | #10 |
+| 4 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **39** | #8 |
+| 5 | [Angad Singh](https://github.com/Pendu1699) <sub>&#64;Pendu1699</sub> | **9** | #13 |
+| 6 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **9** | #14 |
+| 7 | [Calixte](https://github.com/Calixte-Williams) <sub>&#64;Calixte-Williams</sub> | **8** | #18 |
+| 8 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **4** | #17 |
+| 9 | [wilsonwolf](https://github.com/wilsonwolf) <sub>&#64;wilsonwolf</sub> | **2** | #19 |
 | 10 | [Lidia St](https://github.com/granges0storage) <sub>&#64;granges0storage</sub> | **2** | #34 |
 
 </details>
@@ -772,10 +772,10 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **161** | #9 |
+| 🥇 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **161** | #8 |
 | 🥈 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **9** | #1 |
-| 🥉 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **4** | #7 |
-| 4 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **4** | #15 |
+| 🥉 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **4** | #6 |
+| 4 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **4** | #14 |
 
 </details>
 
@@ -784,13 +784,13 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **111** | #7 |
+| 🥇 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **111** | #6 |
 | 🥈 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **45** | #1 |
-| 🥉 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **26** | #9 |
-| 4 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **8** | #18 |
-| 5 | [H](https://github.com/n0dal) <sub>&#64;n0dal</sub> | **2** | #8 |
+| 🥉 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **26** | #8 |
+| 4 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **8** | #17 |
+| 5 | [H](https://github.com/n0dal) <sub>&#64;n0dal</sub> | **2** | #7 |
 | 6 | [Lidia St](https://github.com/granges0storage) <sub>&#64;granges0storage</sub> | **2** | #34 |
-| 7 | [Angad Singh](https://github.com/Pendu1699) <sub>&#64;Pendu1699</sub> | **1** | #14 |
+| 7 | [Angad Singh](https://github.com/Pendu1699) <sub>&#64;Pendu1699</sub> | **1** | #13 |
 | 8 | [jarnickae](https://github.com/jarnickae) <sub>&#64;jarnickae</sub> | **1** | #46 |
 | 9 | [Danny Adrian 最偉剣坐™ Hannon Leonce](https://github.com/itoikenza) <sub>&#64;itoikenza</sub> | **1** | #66 |
 | 10 | [Joshua Hartmann](https://github.com/uqjohart) <sub>&#64;uqjohart</sub> | **1** | #76 |

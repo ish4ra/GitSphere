@@ -107,9 +107,9 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/Coyas"><img src="https://avatars.githubusercontent.com/u/8118827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coyas"><b>Ailton Duarte</b></a><br><sub>&#64;Coyas · 12 followers</sub></td>
-<td align="right"><b>521</b></td>
-<td align="right">507</td>
+<td><a href="https://github.com/Coyas"><img src="https://avatars.githubusercontent.com/u/8118827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coyas"><b>Ailton Duarte</b></a><br><sub>&#64;Coyas · 13 followers</sub></td>
+<td align="right"><b>527</b></td>
+<td align="right">513</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -539,15 +539,6 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/wladitavar"><img src="https://avatars.githubusercontent.com/u/2279836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wladitavar"><b>Wladimir Tavares</b></a><br><sub>&#64;wladitavar · 2 followers</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/MNobreCV"><img src="https://avatars.githubusercontent.com/u/336963067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MNobreCV"><b>Mauro Nobre</b></a><br><sub>&#64;MNobreCV · 0 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">50</td>
@@ -556,13 +547,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/ZezitoSilva"><img src="https://avatars.githubusercontent.com/u/222190968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZezitoSilva"><b>Zezito silva</b></a><br><sub>&#64;ZezitoSilva · 0 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">51</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/wladitavar"><img src="https://avatars.githubusercontent.com/u/2279836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wladitavar"><b>Wladimir Tavares</b></a><br><sub>&#64;wladitavar · 2 followers</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/pinheiroanifa5"><img src="https://avatars.githubusercontent.com/u/63198620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinheiroanifa5"><b>Anifa Pinheiro</b></a><br><sub>&#64;pinheiroanifa5 · 22 followers</sub></td>
+<td><a href="https://github.com/pinheiroanifa5"><img src="https://avatars.githubusercontent.com/u/63198620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinheiroanifa5"><b>Anifa Pinheiro</b></a><br><sub>&#64;pinheiroanifa5 · 23 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">14</td>
 <td align="right">0</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>444</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>444</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CV.json">JSON</a>
 
 </div>
 
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/Pavankunchala"><img src="https://avatars.githubusercontent.com/u/39479635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pavankunchala"><b>Pavan Kunchala</b></a><br><sub>&#64;Pavankunchala</sub></td>
 <td align="right"><b>291</b></td>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><sub>SF, CA</sub></td>
 </tr>
 <tr>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/pinheiroanifa5"><img src="https://avatars.githubusercontent.com/u/63198620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinheiroanifa5"><b>Anifa Pinheiro</b></a><br><sub>&#64;pinheiroanifa5</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">66</td>
+<td><sub>cabo verde</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/lauro-silva44"><img src="https://avatars.githubusercontent.com/u/81446578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauro-silva44"><b>Lauro Silva</b></a><br><sub>&#64;lauro-silva44</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">59</td>
 <td><sub>Cabo Verde</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/pinheiroanifa5"><img src="https://avatars.githubusercontent.com/u/63198620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinheiroanifa5"><b>Anifa Pinheiro</b></a><br><sub>&#64;pinheiroanifa5</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">66</td>
-<td><sub>cabo verde</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -535,24 +535,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/Coyas"><img src="https://avatars.githubusercontent.com/u/8118827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coyas"><b>Ailton Duarte</b></a><br><sub>&#64;Coyas</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">63</td>
+<td><sub>Praia, Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/rcostadev"><img src="https://avatars.githubusercontent.com/u/61021602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcostadev"><b>Ricardo Costa</b></a><br><sub>&#64;rcostadev</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">17</td>
 <td><sub>Cabo verde</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Elvix10"><img src="https://avatars.githubusercontent.com/u/62935403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elvix10"><b>Elvix10</b></a><br><sub>&#64;Elvix10</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">14</td>
 <td><sub>cape verde, praia</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/Coyas"><img src="https://avatars.githubusercontent.com/u/8118827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coyas"><b>Ailton Duarte</b></a><br><sub>&#64;Coyas</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">63</td>
-<td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>

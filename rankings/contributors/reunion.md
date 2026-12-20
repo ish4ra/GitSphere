@@ -71,10 +71,10 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/elmarco"><img src="https://avatars.githubusercontent.com/u/9381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmarco"><b>Marc-André Lureau</b></a><br><sub>&#64;elmarco · 97 followers</sub></td>
-<td align="right"><b>1,207</b></td>
-<td align="right">1,089</td>
-<td align="right">72</td>
+<td><a href="https://github.com/elmarco"><img src="https://avatars.githubusercontent.com/u/9381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmarco"><b>Marc-André Lureau</b></a><br><sub>&#64;elmarco · 96 followers</sub></td>
+<td align="right"><b>1,211</b></td>
+<td align="right">1,091</td>
+<td align="right">74</td>
 <td align="right">6</td>
 <td align="right">10</td>
 </tr>
@@ -117,10 +117,10 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/pquentin"><img src="https://avatars.githubusercontent.com/u/42327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pquentin"><b>Quentin Pradet</b></a><br><sub>&#64;pquentin · 191 followers</sub></td>
-<td align="right"><b>624</b></td>
-<td align="right">153</td>
-<td align="right">188</td>
-<td align="right">272</td>
+<td align="right"><b>617</b></td>
+<td align="right">156</td>
+<td align="right">183</td>
+<td align="right">267</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -486,8 +486,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/frozar"><img src="https://avatars.githubusercontent.com/u/1025244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frozar"><b>ROZAR Fabien</b></a><br><sub>&#64;frozar · 9 followers</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">80</td>
+<td align="right"><b>94</b></td>
+<td align="right">82</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1035,13 +1035,13 @@
 | 🥇 | [Julien Metral](https://github.com/jubasse) <sub>&#64;jubasse</sub> | **830** | #3 |
 | 🥈 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **533** | #1 |
 | 🥉 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **266** | #2 |
-| 4 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **188** | #11 |
-| 5 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **183** | #9 |
+| 4 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **183** | #9 |
+| 5 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **183** | #11 |
 | 6 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **139** | #7 |
 | 7 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **127** | #20 |
 | 8 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **120** | #5 |
 | 9 | [Alwyn974](https://github.com/alwyn974) <sub>&#64;alwyn974</sub> | **76** | #4 |
-| 10 | [Marc-André Lureau](https://github.com/elmarco) <sub>&#64;elmarco</sub> | **72** | #6 |
+| 10 | [Marc-André Lureau](https://github.com/elmarco) <sub>&#64;elmarco</sub> | **74** | #6 |
 
 </details>
 
@@ -1050,7 +1050,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **272** | #11 |
+| 🥇 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **267** | #11 |
 | 🥈 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **115** | #23 |
 | 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **48** | #19 |
 | 4 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **40** | #1 |

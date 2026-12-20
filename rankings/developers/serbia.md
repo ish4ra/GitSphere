@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/proffesor-for-testing"><img src="https://avatars.githubusercontent.com/u/214853444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/proffesor-for-testing"><b>Dragan Spiridonov</b></a><br><sub>&#64;proffesor-for-testing</sub></td>
-<td align="right"><b>320</b></td>
+<td align="right"><b>321</b></td>
 <td align="right">31</td>
 <td><sub>Petrovaradin, Serbia</sub></td>
 </tr>
@@ -291,14 +291,14 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/dusanrsc"><img src="https://avatars.githubusercontent.com/u/149257819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusanrsc"><b>Dušan Rosić</b></a><br><sub>&#64;dusanrsc</sub></td>
-<td align="right"><b>298</b></td>
-<td align="right">30</td>
+<td align="right"><b>304</b></td>
+<td align="right">31</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/morhetz"><img src="https://avatars.githubusercontent.com/u/554231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morhetz"><b>Pavel Pertsev</b></a><br><sub>&#64;morhetz</sub></td>
-<td align="right"><b>296</b></td>
+<td align="right"><b>297</b></td>
 <td align="right">23</td>
 <td><sub>Serbia, Belgrade</sub></td>
 </tr>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/wiresock"><img src="https://avatars.githubusercontent.com/u/20592735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiresock"><b>Vadim Smirnov</b></a><br><sub>&#64;wiresock</sub></td>
 <td align="right"><b>279</b></td>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><sub>Zlatibor</sub></td>
 </tr>
 <tr>
@@ -776,15 +776,15 @@
 | 142 | [Dragan Gavrić](https://github.com/NotixOfficial) <sub>&#64;NotixOfficial</sub> | **113** | 20 | <sub>Novi Sad, Serbia</sub> |
 | 143 | [Djordje Nedic](https://github.com/DNedic) <sub>&#64;DNedic</sub> | **113** | 15 | <sub>Belgrade</sub> |
 | 144 | [Anca Kovach](https://github.com/anca-ferro) <sub>&#64;anca-ferro</sub> | **113** | 1 | <sub>Beograd, Serbia</sub> |
-| 145 | [Sergei Fedorov](https://github.com/zmij) <sub>&#64;zmij</sub> | **112** | 55 | <sub>Belgrade, Serbia</sub> |
-| 146 | [Slavko Mirkovic](https://github.com/slavkomirkovic-1) <sub>&#64;slavkomirkovic-1</sub> | **112** | 0 | <sub>Novi Sad, Serbia</sub> |
-| 147 | [Vanja Paunović](https://github.com/dzimiks) <sub>&#64;dzimiks</sub> | **111** | 77 | <sub>Belgrade, Serbia</sub> |
-| 148 | [Arthur Ginzburg](https://github.com/artginzburg) <sub>&#64;artginzburg</sub> | **111** | 45 | <sub>Belgrade, Serbia</sub> |
-| 149 | [Stefan Bogdanović](https://github.com/CerealKiller97) <sub>&#64;CerealKiller97</sub> | **111** | 40 | <sub>🇷🇸 Belgrade, Serbia</sub> |
-| 150 | [Vladimir Petrzhikovskii](https://github.com/0xdeafbeef) <sub>&#64;0xdeafbeef</sub> | **110** | 153 | <sub>Belgrade</sub> |
-| 151 | [Nenad Palinkasevic](https://github.com/yippee-ki-yay) <sub>&#64;yippee-ki-yay</sub> | **110** | 58 | <sub>Serbia</sub> |
-| 152 | [Stefan Mohenski](https://github.com/stefanelli990) <sub>&#64;stefanelli990</sub> | **110** | 15 | <sub>Niš, Serbia</sub> |
-| 153 | [Bojan Janjatović](https://github.com/orange-dot) <sub>&#64;orange-dot</sub> | **109** | 188 | <sub>Kikinda</sub> |
+| 145 | [Bojan Janjatović](https://github.com/orange-dot) <sub>&#64;orange-dot</sub> | **112** | 188 | <sub>Kikinda</sub> |
+| 146 | [Sergei Fedorov](https://github.com/zmij) <sub>&#64;zmij</sub> | **112** | 55 | <sub>Belgrade, Serbia</sub> |
+| 147 | [Slavko Mirkovic](https://github.com/slavkomirkovic-1) <sub>&#64;slavkomirkovic-1</sub> | **112** | 0 | <sub>Novi Sad, Serbia</sub> |
+| 148 | [Vanja Paunović](https://github.com/dzimiks) <sub>&#64;dzimiks</sub> | **111** | 77 | <sub>Belgrade, Serbia</sub> |
+| 149 | [Arthur Ginzburg](https://github.com/artginzburg) <sub>&#64;artginzburg</sub> | **111** | 45 | <sub>Belgrade, Serbia</sub> |
+| 150 | [Stefan Bogdanović](https://github.com/CerealKiller97) <sub>&#64;CerealKiller97</sub> | **111** | 40 | <sub>🇷🇸 Belgrade, Serbia</sub> |
+| 151 | [Vladimir Petrzhikovskii](https://github.com/0xdeafbeef) <sub>&#64;0xdeafbeef</sub> | **110** | 153 | <sub>Belgrade</sub> |
+| 152 | [Nenad Palinkasevic](https://github.com/yippee-ki-yay) <sub>&#64;yippee-ki-yay</sub> | **110** | 58 | <sub>Serbia</sub> |
+| 153 | [Stefan Mohenski](https://github.com/stefanelli990) <sub>&#64;stefanelli990</sub> | **110** | 15 | <sub>Niš, Serbia</sub> |
 | 154 | [vaske](https://github.com/vvaske) <sub>&#64;vvaske</sub> | **109** | 54 | <sub>Serbia</sub> |
 | 155 | [Filip Dunđer](https://github.com/fdundjer) <sub>&#64;fdundjer</sub> | **109** | 15 | <sub>Novi Sad</sub> |
 | 156 | [Kivooeo](https://github.com/Kivooeo) <sub>&#64;Kivooeo</sub> | **107** | 47 | <sub>Serbia, Novi Sad</sub> |
@@ -876,12 +876,12 @@
 | 242 | [Milan Tair](https://github.com/Milantex) <sub>&#64;Milantex</sub> | **71** | 13 | <sub>Serbia</sub> |
 | 243 | [Eduard Kazakov](https://github.com/eduard-kazakov) <sub>&#64;eduard-kazakov</sub> | **70** | 44 | <sub>Novi Sad, Serbia</sub> |
 | 244 | [Mirko Mimić](https://github.com/mirkomimic) <sub>&#64;mirkomimic</sub> | **70** | 35 | <sub>Belgrade, Serbia</sub> |
-| 245 | [Krtolica Vujadin](https://github.com/vujadin) <sub>&#64;vujadin</sub> | **70** | 23 | <sub>Belgrade, Serbia</sub> |
-| 246 | [Zarko Stankovic](https://github.com/ManInTheBox) <sub>&#64;ManInTheBox</sub> | **70** | 21 | <sub>Belgrade, Serbia</sub> |
-| 247 | [Marko Sanković](https://github.com/markosankovic) <sub>&#64;markosankovic</sub> | **69** | 37 | <sub>Belgrade, Serbia</sub> |
-| 248 | [Valery Krasnoselsky](https://github.com/vtr0n) <sub>&#64;vtr0n</sub> | **69** | 24 | <sub>Belgrage, Serbia</sub> |
-| 249 | [Stefan Markovic](https://github.com/stefansjfw) <sub>&#64;stefansjfw</sub> | **69** | 17 | <sub>Belgrade, Serbia</sub> |
-| 250 | [Velimir Radlovački](https://github.com/radlovacki) <sub>&#64;radlovacki</sub> | **69** | 14 | <sub>Vrsac, Serbia</sub> |
+| 245 | [Zarko Stankovic](https://github.com/ManInTheBox) <sub>&#64;ManInTheBox</sub> | **70** | 21 | <sub>Belgrade, Serbia</sub> |
+| 246 | [Marko Sanković](https://github.com/markosankovic) <sub>&#64;markosankovic</sub> | **69** | 37 | <sub>Belgrade, Serbia</sub> |
+| 247 | [Valery Krasnoselsky](https://github.com/vtr0n) <sub>&#64;vtr0n</sub> | **69** | 24 | <sub>Belgrage, Serbia</sub> |
+| 248 | [Stefan Markovic](https://github.com/stefansjfw) <sub>&#64;stefansjfw</sub> | **69** | 17 | <sub>Belgrade, Serbia</sub> |
+| 249 | [Velimir Radlovački](https://github.com/radlovacki) <sub>&#64;radlovacki</sub> | **69** | 14 | <sub>Vrsac, Serbia</sub> |
+| 250 | [Andrew Kulakov](https://github.com/Andrew8xx8) <sub>&#64;Andrew8xx8</sub> | **68** | 94 | <sub>Belgrade, Serbia</sub> |
 
 </details>
 
@@ -890,8 +890,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Andrew Kulakov](https://github.com/Andrew8xx8) <sub>&#64;Andrew8xx8</sub> | **68** | 94 | <sub>Belgrade, Serbia</sub> |
-| 252 | [Ognjen Jevremović](https://github.com/ognjenjevremovic) <sub>&#64;ognjenjevremovic</sub> | **68** | 55 | <sub>Belgrade, Serbia</sub> |
+| 251 | [Ognjen Jevremović](https://github.com/ognjenjevremovic) <sub>&#64;ognjenjevremovic</sub> | **68** | 55 | <sub>Belgrade, Serbia</sub> |
+| 252 | [Krtolica Vujadin](https://github.com/vujadin) <sub>&#64;vujadin</sub> | **68** | 23 | <sub>Belgrade, Serbia</sub> |
 | 253 | [Dmitriy Rudakov](https://github.com/DmitriyRud) <sub>&#64;DmitriyRud</sub> | **68** | 17 | <sub>Serbia</sub> |
 | 254 | [Nikola Djurkovic](https://github.com/skitala) <sub>&#64;skitala</sub> | **68** | 12 | <sub>Belgrade, Serbia</sub> |
 | 255 | [Ivan Jovanovic](https://github.com/IvanJov) <sub>&#64;IvanJov</sub> | **67** | 53 | <sub>Belgrade, Serbia</sub> |
@@ -901,10 +901,10 @@
 | 259 | [Nikolay Matrosov](https://github.com/nikolaymatrosov) <sub>&#64;nikolaymatrosov</sub> | **66** | 118 | <sub>Serbia, Belgrade</sub> |
 | 260 | [Dragan Bajcic](https://github.com/kodi) <sub>&#64;kodi</sub> | **66** | 62 | <sub>Belgrade, Serbia</sub> |
 | 261 | [Aleksandar Skrbic](https://github.com/aleksandarskrbic) <sub>&#64;aleksandarskrbic</sub> | **66** | 50 | <sub>Novi Sad, Serbia</sub> |
-| 262 | [Stanislav Deviatov](https://github.com/stn1slv) <sub>&#64;stn1slv</sub> | **65** | 75 | <sub>Novi Sad, Serbia</sub> |
-| 263 | [Aleksandar Dezelin](https://github.com/dezelin) <sub>&#64;dezelin</sub> | **65** | 4 | <sub>Novi Sad, Serbia</sub> |
-| 264 | [Sergey Vladimirov](https://github.com/vlsergey) <sub>&#64;vlsergey</sub> | **65** | 0 | <sub>Belgrade</sub> |
-| 265 | [Nikola Stamatović](https://github.com/stamat) <sub>&#64;stamat</sub> | **64** | 85 | <sub>Belgrade, Serbia</sub> |
+| 262 | [Nikola Stamatović](https://github.com/stamat) <sub>&#64;stamat</sub> | **65** | 85 | <sub>Belgrade, Serbia</sub> |
+| 263 | [Stanislav Deviatov](https://github.com/stn1slv) <sub>&#64;stn1slv</sub> | **65** | 75 | <sub>Novi Sad, Serbia</sub> |
+| 264 | [Aleksandar Dezelin](https://github.com/dezelin) <sub>&#64;dezelin</sub> | **65** | 4 | <sub>Novi Sad, Serbia</sub> |
+| 265 | [Sergey Vladimirov](https://github.com/vlsergey) <sub>&#64;vlsergey</sub> | **65** | 0 | <sub>Belgrade</sub> |
 | 266 | [Dragan Novakovic](https://github.com/dragan-novakovic) <sub>&#64;dragan-novakovic</sub> | **64** | 45 | <sub>Serbia</sub> |
 | 267 | [Vladimir Mitrović](https://github.com/vl4dimir) <sub>&#64;vl4dimir</sub> | **64** | 15 | <sub>Belgrade</sub> |
 | 268 | [Vuk Perović](https://github.com/vuk1011) <sub>&#64;vuk1011</sub> | **64** | 10 | <sub>Belgrade, Serbia</sub> |
@@ -1674,7 +1674,7 @@
 | Niš | 10 | ▎ | #2 <a href="https://github.com/m-jovanovic">&#64;m-jovanovic</a> |
 | Subotica | 6 | ▏ | #34 <a href="https://github.com/kristijanhusak">&#64;kristijanhusak</a> |
 | Kragujevac | 6 | ▏ | #159 <a href="https://github.com/alkanoidev">&#64;alkanoidev</a> |
-| Kikinda | 3 | ▏ | #153 <a href="https://github.com/orange-dot">&#64;orange-dot</a> |
+| Kikinda | 3 | ▏ | #145 <a href="https://github.com/orange-dot">&#64;orange-dot</a> |
 | Belgrade Serbia | 3 | ▏ | #824 <a href="https://github.com/Binsr">&#64;Binsr</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,093 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,114 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

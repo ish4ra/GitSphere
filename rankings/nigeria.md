@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 617</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 621</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/grigorybutler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grigorybutler/casparcg"><b>grigorybutler/casparcg</b></a><br><sub>CasparCG is an open source broadcast graphics platform from the CasparCG community, used for real-time video playout wi…</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/codehakase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codehakase/golang-gin"><b>codehakase/golang-gin</b></a><br><sub>Build a Golang app with the Gin framework, and authenticate with Auth0 + JWT</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">63</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/bolorundurowb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolorundurowb/Open-Exam-Suite"><b>bolorundurowb/Open-Exam-Suite</b></a><br><sub>🎓 Open-source exam creator &amp; simulator - design, build, and take computer-based practice tests. A free alternative to…</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">56</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ayodelekehinde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayodelekehinde/Kicks"><b>ayodelekehinde/Kicks</b></a><br><sub>A Kotlin Multiplatform Mobile simple music streaming app</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">10</td>
-<td>Kotlin</td>
 </tr>
 </tbody>
 </table>
@@ -738,17 +738,17 @@
 | PHP | 10 | ████▊ | 15k | #3 <a href="https://github.com/tennc/webshell">tennc/webshell</a> |
 | Python | 9 | ████▎ | 4.6k | #19 <a href="https://github.com/FeezyHendrix/Insta-mass-account-creator">FeezyHendrix/Insta-mass-account-creator</a> |
 | Go | 8 | ███▊ | 44k | #1 <a href="https://github.com/abiosoft/colima">abiosoft/colima</a> |
+| Rust | 7 | ███▎ | 21k | #2 <a href="https://github.com/libracoder/kiri">libracoder/kiri</a> |
 | HTML | 7 | ███▎ | 7.0k | #8 <a href="https://github.com/calistus-igwilo/nitda-blockchain-scholarship">calistus-igwilo/nitda-blockchain-schola…</a> |
-| Rust | 6 | ██▉ | 21k | #2 <a href="https://github.com/libracoder/kiri">libracoder/kiri</a> |
 | C# | 5 | ██▍ | 1.9k | #25 <a href="https://github.com/IzyPro/WatchDog">IzyPro/WatchDog</a> |
 | Shell | 3 | █▍ | 1.4k | #26 <a href="https://github.com/abiosoft/caddy-docker">abiosoft/caddy-docker</a> |
 | C | 2 | █ | 519 | #65 <a href="https://github.com/4g3nt47/Striker">4g3nt47/Striker</a> |
-| Kotlin | 2 | █ | 386 | #93 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
 | Dart | 1 | ▌ | 482 | #43 <a href="https://github.com/cscoderr/flutter_advanced">cscoderr/flutter&#95;advanced</a> |
 | Vue | 1 | ▌ | 346 | #58 <a href="https://github.com/Godofbrowser/vuejs-dialog">Godofbrowser/vuejs-dialog</a> |
 | Assembly | 1 | ▌ | 275 | #70 <a href="https://github.com/Xor-el/HashLib4Pascal">Xor-el/HashLib4Pascal</a> |
 | Pascal | 1 | ▌ | 269 | #72 <a href="https://github.com/Xor-el/CryptoLib4Pascal">Xor-el/CryptoLib4Pascal</a> |
 | Java | 1 | ▌ | 240 | #83 <a href="https://github.com/timigod/android-chat-ui">timigod/android-chat-ui</a> |
+| Kotlin | 1 | ▌ | 205 | #93 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
 
 </details>
 

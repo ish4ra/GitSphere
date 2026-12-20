@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Fenicio"><img src="https://avatars.githubusercontent.com/u/3343187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fenicio"><b>Guillermo G C</b></a><br><sub>&#64;Fenicio</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">33</td>
 <td><sub>Gibraltar</sub></td>
 </tr>

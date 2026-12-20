@@ -942,11 +942,11 @@
 | 106 | [GARANE Farida Anne Kevine](https://github.com/farida-garane) <sub>&#64;farida-garane</sub> | **96** | 82 | 0 | 0 | 0 |
 | 107 | [Tadashi&#95;Hamada](https://github.com/SergeAlain96) <sub>&#64;SergeAlain96</sub> | **95** | 84 | 0 | 0 | 0 |
 | 108 | [OUEDRAOGO Abdoul Nassirou Freddy](https://github.com/OUEDRAOGOFred) <sub>&#64;OUEDRAOGOFred</sub> | **95** | 70 | 4 | 2 | 0 |
-| 109 | [ERIC OUANGRAWA](https://github.com/OUANGRAWA226) <sub>&#64;OUANGRAWA226</sub> | **92** | 88 | 0 | 0 | 0 |
-| 110 | [Frank Baowendsom KABORE](https://github.com/KABORE-DEV) <sub>&#64;KABORE-DEV</sub> | **91** | 80 | 2 | 0 | 0 |
-| 111 | [TRAORE L.A Ségolène](https://github.com/segolenetraore) <sub>&#64;segolenetraore</sub> | **90** | 88 | 0 | 0 | 0 |
-| 112 | [Alain GANSONRE](https://github.com/Linho226) <sub>&#64;Linho226</sub> | **90** | 83 | 2 | 0 | 0 |
-| 113 | [Mohamine GNAMBRE](https://github.com/Mohamine226) <sub>&#64;Mohamine226</sub> | **89** | 73 | 0 | 0 | 0 |
+| 109 | [Mohamine GNAMBRE](https://github.com/Mohamine226) <sub>&#64;Mohamine226</sub> | **94** | 77 | 0 | 0 | 0 |
+| 110 | [ERIC OUANGRAWA](https://github.com/OUANGRAWA226) <sub>&#64;OUANGRAWA226</sub> | **92** | 88 | 0 | 0 | 0 |
+| 111 | [Frank Baowendsom KABORE](https://github.com/KABORE-DEV) <sub>&#64;KABORE-DEV</sub> | **91** | 80 | 2 | 0 | 0 |
+| 112 | [TRAORE L.A Ségolène](https://github.com/segolenetraore) <sub>&#64;segolenetraore</sub> | **90** | 88 | 0 | 0 | 0 |
+| 113 | [Alain GANSONRE](https://github.com/Linho226) <sub>&#64;Linho226</sub> | **90** | 83 | 2 | 0 | 0 |
 | 114 | [Clovis S.J Onadja](https://github.com/faso-dev) <sub>&#64;faso-dev</sub> | **89** | 48 | 41 | 0 | 0 |
 | 115 | [Otniel TAMINI](https://github.com/otniel-tamini) <sub>&#64;otniel-tamini</sub> | **88** | 76 | 1 | 0 | 0 |
 | 116 | [Franck Marie Ghislain Sawadogo](https://github.com/FranckSAWADOGO099) <sub>&#64;FranckSAWADOGO099</sub> | **86** | 81 | 0 | 0 | 0 |
@@ -1394,7 +1394,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 724 of 1,056 discovered developers (332 awaiting measurement).
+- **Measured:** 728 of 1,056 discovered developers (328 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 82 of 115 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 326</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 327</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/Screen-Translate"><b>mucsbr/Screen-Translate</b></a><br><sub>屏幕、区域实时翻译，支持openai格式</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 23 | ████████ | 598 | #4 <a href="https://github.com/mucsbr/amq2api">mucsbr/amq2api</a> |
+| Python | 23 | ████████ | 599 | #4 <a href="https://github.com/mucsbr/amq2api">mucsbr/amq2api</a> |
 | C# | 16 | █████▋ | 249 | #9 <a href="https://github.com/188867052/MatrixAdmin">188867052/MatrixAdmin</a> |
 | TypeScript | 9 | ███▏ | 82 | #22 <a href="https://github.com/rht-fsang/ai-blog-public">rht-fsang/ai-blog-public</a> |
 | No language detected | 9 | ███▏ | 64 | #33 <a href="https://github.com/JonGates/infobright">JonGates/infobright</a> |

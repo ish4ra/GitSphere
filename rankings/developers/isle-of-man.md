@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>365</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>365</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IM.json">JSON</a>
 
 </div>
 
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/AdamDIOM"><img src="https://avatars.githubusercontent.com/u/66436400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdamDIOM"><b>Adam Cameron Drummond</b></a><br><sub>&#64;AdamDIOM</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">51</td>
 <td><sub>Isle of Man</sub></td>
 </tr>

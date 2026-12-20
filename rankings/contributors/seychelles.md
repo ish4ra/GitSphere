@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SeychellesDev"><img src="https://avatars.githubusercontent.com/u/70610958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeychellesDev"><b>Seychelles</b></a><br><sub>&#64;SeychellesDev · 8 followers</sub></td>
-<td align="right"><b>345</b></td>
-<td align="right">342</td>
-<td align="right">1</td>
+<td align="right"><b>353</b></td>
+<td align="right">349</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/bobnautic"><img src="https://avatars.githubusercontent.com/u/42992676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobnautic"><b>Spartan117</b></a><br><sub>&#64;bobnautic · 12 followers</sub></td>
+<td><a href="https://github.com/bobnautic"><img src="https://avatars.githubusercontent.com/u/42992676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobnautic"><b>Spartan117</b></a><br><sub>&#64;bobnautic · 11 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">22</td>
 <td align="right">20</td>
@@ -528,8 +528,8 @@
 | 6 | [Garry Mounac](https://github.com/Attica-oss) <sub>&#64;Attica-oss</sub> | **5** | #7 |
 | 7 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **3** | #20 |
 | 8 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **3** | #22 |
-| 9 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
-| 10 | [VertEXchange.pro - Crypto Exchange](https://github.com/vertexchange-pro) <sub>&#64;vertexchange-pro</sub> | **2** | #34 |
+| 9 | [Seychelles](https://github.com/SeychellesDev) <sub>&#64;SeychellesDev</sub> | **2** | #4 |
+| 10 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
 
 </details>
 

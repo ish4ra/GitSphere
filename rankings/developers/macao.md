@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 465</sub></a> |
+| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -311,23 +311,23 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/LockedFlysher"><img src="https://avatars.githubusercontent.com/u/84385418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LockedFlysher"><b>SunnyPea</b></a><br><sub>&#64;LockedFlysher</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">22</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/disanda"><img src="https://avatars.githubusercontent.com/u/30787939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/disanda"><b>DiAi</b></a><br><sub>&#64;disanda</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">95</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/simoniong"><img src="https://avatars.githubusercontent.com/u/131174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simoniong"><b>Simon Iong</b></a><br><sub>&#64;simoniong</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">35</td>
+<td><sub>Macau</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/LockedFlysher"><img src="https://avatars.githubusercontent.com/u/84385418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LockedFlysher"><b>SunnyPea</b></a><br><sub>&#64;LockedFlysher</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">22</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
@@ -360,37 +360,37 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/DwHz"><img src="https://avatars.githubusercontent.com/u/65460144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DwHz"><b>HzDuo</b></a><br><sub>&#64;DwHz</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">27</td>
+<td><a href="https://github.com/HaroldHuanrongLIU"><img src="https://avatars.githubusercontent.com/u/83053555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaroldHuanrongLIU"><b>HaroldHuanrongLIU</b></a><br><sub>&#64;HaroldHuanrongLIU</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">382</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/DwHz"><img src="https://avatars.githubusercontent.com/u/65460144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DwHz"><b>HzDuo</b></a><br><sub>&#64;DwHz</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">27</td>
+<td><sub>Macau</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/rebeccaeexu"><img src="https://avatars.githubusercontent.com/u/50696797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebeccaeexu"><b>Shuning Xu</b></a><br><sub>&#64;rebeccaeexu</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">5</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/sh06y"><img src="https://avatars.githubusercontent.com/u/47583852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sh06y"><b>Elena</b></a><br><sub>&#64;sh06y</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">35</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/umgeotech"><img src="https://avatars.githubusercontent.com/u/90248714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umgeotech"><b>umgeotech</b></a><br><sub>&#64;umgeotech</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/HaroldHuanrongLIU"><img src="https://avatars.githubusercontent.com/u/83053555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaroldHuanrongLIU"><b>HaroldHuanrongLIU</b></a><br><sub>&#64;HaroldHuanrongLIU</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">379</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>

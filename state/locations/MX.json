@@ -6,9 +6,9 @@
 "terms": {"count":153,"fingerprint":"153:ffae17a9"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Mexico","kind":"users","queue":[{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:28.864Z","stats":{"splits":30,"leaves":30,"pages":156}},
+"active": {"term":"Mexico","kind":"users","queue":[{"metric":[5,5],"created":["2017-04-27T18:25:45Z","2026-11-23T12:51:28Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[5,5],"created":["2007-10-01T00:00:00Z","2017-04-27T18:25:44Z"],"cursor":null,"page":1},{"metric":[3,4],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:28.864Z","stats":{"splits":33,"leaves":30,"pages":159}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":186,"pages":156,"accounts":6583},
+"stats": {"requests":192,"pages":159,"accounts":6733},
 "updatedAt": "2026-11-23T12:51:28.864Z"
 }

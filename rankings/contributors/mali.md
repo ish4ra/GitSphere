@@ -476,15 +476,6 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/abs-223"><img src="https://avatars.githubusercontent.com/u/177324232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abs-223"><b>Amadou Batié Sidibé</b></a><br><sub>&#64;abs-223 · 6 followers</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">87</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/devle-coder"><img src="https://avatars.githubusercontent.com/u/238921746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devle-coder"><b>Devle</b></a><br><sub>&#64;devle-coder · 0 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">79</td>
@@ -493,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Cheickne-Kanoute"><img src="https://avatars.githubusercontent.com/u/192629817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cheickne-Kanoute"><b>Cheickne Kanoute</b></a><br><sub>&#64;Cheickne-Kanoute · 2 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">52</td>
@@ -502,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/devBakary"><img src="https://avatars.githubusercontent.com/u/107038338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devBakary"><b>devBakary</b></a><br><sub>&#64;devBakary · 9 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">91</td>
@@ -511,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/dinegamer"><img src="https://avatars.githubusercontent.com/u/77587917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dinegamer"><b>Chamsoudine THIENTA (Shams) SH☀MSI</b></a><br><sub>&#64;dinegamer · 4 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">72</td>
@@ -520,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/touredri"><img src="https://avatars.githubusercontent.com/u/112565844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/touredri"><b>Drissa</b></a><br><sub>&#64;touredri · 32 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">91</td>
@@ -529,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/koneboi"><img src="https://avatars.githubusercontent.com/u/59954260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koneboi"><b>Boï Kone</b></a><br><sub>&#64;koneboi · 2 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">71</td>
@@ -538,12 +529,21 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/crafto-dnk"><img src="https://avatars.githubusercontent.com/u/99532146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crafto-dnk"><b>Hamady Danioko</b></a><br><sub>&#64;crafto-dnk · 8 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">83</td>
 <td align="right">1</td>
 <td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/abs-223"><img src="https://avatars.githubusercontent.com/u/177324232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abs-223"><b>Amadou Batié Sidibé</b></a><br><sub>&#64;abs-223 · 7 followers</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">81</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -566,21 +566,21 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/Noum684"><img src="https://avatars.githubusercontent.com/u/146142662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noum684"><b>Noumouténè Traoré</b></a><br><sub>&#64;Noum684 · 1 followers</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">65</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/bamatic"><img src="https://avatars.githubusercontent.com/u/58629011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bamatic"><b>Victor ZUGADI</b></a><br><sub>&#64;bamatic · 4 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">16</td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">46</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/Noum684"><img src="https://avatars.githubusercontent.com/u/146142662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noum684"><b>Noumouténè Traoré</b></a><br><sub>&#64;Noum684 · 1 followers</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">63</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -1148,23 +1148,23 @@
 | 304 | [Malamine Diabira](https://github.com/Malamine-Diabira) <sub>&#64;Malamine-Diabira</sub> | **2** | 0 | 0 | 0 | 0 |
 | 305 | [Aliou Semega](https://github.com/aSEMEGA) <sub>&#64;aSEMEGA</sub> | **2** | 0 | 0 | 0 | 0 |
 | 306 | [fofmart](https://github.com/fofmart) <sub>&#64;fofmart</sub> | **2** | 0 | 0 | 0 | 0 |
-| 307 | [Moussa Samina](https://github.com/moussasamina) <sub>&#64;moussasamina</sub> | **2** | 0 | 0 | 0 | 0 |
-| 308 | [Bytes Labs Technologie](https://github.com/byteslabstechnologie-hue) <sub>&#64;byteslabstechnologie-hue</sub> | **2** | 0 | 0 | 0 | 0 |
-| 309 | [Big Market](https://github.com/bigmarketgroup) <sub>&#64;bigmarketgroup</sub> | **2** | 0 | 0 | 0 | 2 |
-| 310 | [hollis87gtp](https://github.com/hollis87gtp) <sub>&#64;hollis87gtp</sub> | **2** | 0 | 0 | 0 | 0 |
-| 311 | [ibiKeita](https://github.com/ibrahimfkeita-bit) <sub>&#64;ibrahimfkeita-bit</sub> | **2** | 0 | 0 | 0 | 0 |
-| 312 | [Lamine SAMATE](https://github.com/lsamate) <sub>&#64;lsamate</sub> | **2** | 0 | 0 | 0 | 0 |
-| 313 | [Boubakar Diallo](https://github.com/nashzm5zvmn) <sub>&#64;nashzm5zvmn</sub> | **2** | 0 | 0 | 0 | 0 |
-| 314 | [Oury](https://github.com/Oury-03) <sub>&#64;Oury-03</sub> | **2** | 0 | 0 | 0 | 0 |
-| 315 | [SAM](https://github.com/ThePrimeSam) <sub>&#64;ThePrimeSam</sub> | **2** | 0 | 0 | 0 | 0 |
-| 316 | [Ethan Boubacar](https://github.com/yorke34mv4) <sub>&#64;yorke34mv4</sub> | **2** | 0 | 0 | 0 | 0 |
-| 317 | [Ballo Ibrahima](https://github.com/BalloIbrahima) <sub>&#64;BalloIbrahima</sub> | **1** | 1 | 0 | 0 | 0 |
-| 318 | [Samba Daou](https://github.com/daouSam) <sub>&#64;daouSam</sub> | **1** | 0 | 0 | 0 | 0 |
-| 319 | [Amadou Diadie Coulibaly](https://github.com/AmadouDiadie95) <sub>&#64;AmadouDiadie95</sub> | **1** | 0 | 0 | 0 | 1 |
-| 320 | [Brehima MALLE](https://github.com/MALLEDOSSONI) <sub>&#64;MALLEDOSSONI</sub> | **1** | 0 | 1 | 0 | 0 |
-| 321 | [Oumar MAURET](https://github.com/Barou93) <sub>&#64;Barou93</sub> | **1** | 0 | 0 | 0 | 0 |
-| 322 | [Mahamadou Kredjo Ouattara](https://github.com/kredjocodeur) <sub>&#64;kredjocodeur</sub> | **1** | 0 | 0 | 0 | 1 |
-| 323 | [Ousmane Fané](https://github.com/OusmaneFane) <sub>&#64;OusmaneFane</sub> | **1** | 0 | 0 | 0 | 0 |
+| 307 | [Ousmane Fané](https://github.com/OusmaneFane) <sub>&#64;OusmaneFane</sub> | **2** | 0 | 0 | 0 | 0 |
+| 308 | [Moussa Samina](https://github.com/moussasamina) <sub>&#64;moussasamina</sub> | **2** | 0 | 0 | 0 | 0 |
+| 309 | [Bytes Labs Technologie](https://github.com/byteslabstechnologie-hue) <sub>&#64;byteslabstechnologie-hue</sub> | **2** | 0 | 0 | 0 | 0 |
+| 310 | [Big Market](https://github.com/bigmarketgroup) <sub>&#64;bigmarketgroup</sub> | **2** | 0 | 0 | 0 | 2 |
+| 311 | [hollis87gtp](https://github.com/hollis87gtp) <sub>&#64;hollis87gtp</sub> | **2** | 0 | 0 | 0 | 0 |
+| 312 | [ibiKeita](https://github.com/ibrahimfkeita-bit) <sub>&#64;ibrahimfkeita-bit</sub> | **2** | 0 | 0 | 0 | 0 |
+| 313 | [Lamine SAMATE](https://github.com/lsamate) <sub>&#64;lsamate</sub> | **2** | 0 | 0 | 0 | 0 |
+| 314 | [Boubakar Diallo](https://github.com/nashzm5zvmn) <sub>&#64;nashzm5zvmn</sub> | **2** | 0 | 0 | 0 | 0 |
+| 315 | [Oury](https://github.com/Oury-03) <sub>&#64;Oury-03</sub> | **2** | 0 | 0 | 0 | 0 |
+| 316 | [SAM](https://github.com/ThePrimeSam) <sub>&#64;ThePrimeSam</sub> | **2** | 0 | 0 | 0 | 0 |
+| 317 | [Ethan Boubacar](https://github.com/yorke34mv4) <sub>&#64;yorke34mv4</sub> | **2** | 0 | 0 | 0 | 0 |
+| 318 | [Ballo Ibrahima](https://github.com/BalloIbrahima) <sub>&#64;BalloIbrahima</sub> | **1** | 1 | 0 | 0 | 0 |
+| 319 | [Samba Daou](https://github.com/daouSam) <sub>&#64;daouSam</sub> | **1** | 0 | 0 | 0 | 0 |
+| 320 | [Amadou Diadie Coulibaly](https://github.com/AmadouDiadie95) <sub>&#64;AmadouDiadie95</sub> | **1** | 0 | 0 | 0 | 1 |
+| 321 | [Brehima MALLE](https://github.com/MALLEDOSSONI) <sub>&#64;MALLEDOSSONI</sub> | **1** | 0 | 1 | 0 | 0 |
+| 322 | [Oumar MAURET](https://github.com/Barou93) <sub>&#64;Barou93</sub> | **1** | 0 | 0 | 0 | 0 |
+| 323 | [Mahamadou Kredjo Ouattara](https://github.com/kredjocodeur) <sub>&#64;kredjocodeur</sub> | **1** | 0 | 0 | 0 | 1 |
 | 324 | [Zoumana Almamy Coulibaly](https://github.com/zoualmamy) <sub>&#64;zoualmamy</sub> | **1** | 0 | 0 | 0 | 1 |
 | 325 | [Arouna Sangaré](https://github.com/arounas3) <sub>&#64;arounas3</sub> | **1** | 0 | 0 | 0 | 0 |
 | 326 | [Bah Aly](https://github.com/bahaly) <sub>&#64;bahaly</sub> | **1** | 0 | 0 | 0 | 0 |
@@ -1234,7 +1234,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [rgaudin](https://github.com/rgaudin) <sub>&#64;rgaudin</sub> | **262** | #5 |
 | 🥈 | [Dioman Keïta](https://github.com/Dioman-Keita) <sub>&#64;Dioman-Keita</sub> | **46** | #3 |
-| 🥉 | [Victor ZUGADI](https://github.com/bamatic) <sub>&#64;bamatic</sub> | **46** | #62 |
+| 🥉 | [Victor ZUGADI](https://github.com/bamatic) <sub>&#64;bamatic</sub> | **46** | #61 |
 | 4 | [Asuno](https://github.com/Asunoke) <sub>&#64;Asunoke</sub> | **41** | #6 |
 | 5 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **27** | #4 |
 | 6 | [fantome](https://github.com/fantome2025) <sub>&#64;fantome2025</sub> | **21** | #132 |
@@ -1249,7 +1249,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 660 of 778 discovered developers (118 awaiting measurement).
+- **Measured:** 664 of 778 discovered developers (114 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

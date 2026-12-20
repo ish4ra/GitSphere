@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 443</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/floriankunushevci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/floriankunushevci/rang3r"><b>floriankunushevci/rang3r</b></a><br><sub>rang3r &#124; Multi Thread IP + Port Scanner</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">32</td>
 <td>Python</td>
 </tr>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/majlindavdylaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majlindavdylaj/ChatAppTutorial"><b>majlindavdylaj/ChatAppTutorial</b></a></td>
 <td align="right"><b>126</b></td>
-<td align="right">97</td>
+<td align="right">98</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/arditbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arditbe/UltronAI"><b>arditbe/UltronAI</b></a><br><sub>ULTRON: an AI that lives in your Mac. It hears you, watches through your webcam, takes over your apps and unlocks your…</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/Eltion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eltion/Messenger-SSL-Pinning-Bypass"><b>Eltion/Messenger-SSL-Pinning-Bypass</b></a><br><sub>Bypass Messenger SSL pinning on Android devices.</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">20</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/arditbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arditbe/UltronAI"><b>arditbe/UltronAI</b></a><br><sub>ULTRON: an AI that lives in your Mac. It hears you, watches through your webcam, takes over your apps and unlocks your…</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -735,7 +735,7 @@
 | Python | 19 | ████████ | 1.3k | #5 <a href="https://github.com/godd0t/django-docker-quickstart">godd0t/django-docker-quickstart</a> |
 | TypeScript | 11 | ████▋ | 583 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
 | PHP | 9 | ███▊ | 1.0k | #3 <a href="https://github.com/kutia-software-company/larafirebase">kutia-software-company/larafirebase</a> |
-| JavaScript | 8 | ███▍ | 478 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
+| JavaScript | 8 | ███▍ | 480 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
 | C# | 7 | ███ | 283 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
 | Java | 6 | ██▌ | 242 | #14 <a href="https://github.com/majlindavdylaj/ChatAppTutorial">majlindavdylaj/ChatAppTutorial</a> |
 | Swift | 6 | ██▌ | 195 | #33 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |

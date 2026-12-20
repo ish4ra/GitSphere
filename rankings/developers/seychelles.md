@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>195</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;469 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>195</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;468 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
 
 </div>
 
@@ -73,24 +73,24 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/bobnautic"><img src="https://avatars.githubusercontent.com/u/42992676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobnautic"><b>Spartan117</b></a><br><sub>&#64;bobnautic</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">38</td>
-<td><sub>Seychelles</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/leabernard"><img src="https://avatars.githubusercontent.com/u/70693222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leabernard"><b>learico&#95;</b></a><br><sub>&#64;leabernard</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">30</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/pukkamex"><img src="https://avatars.githubusercontent.com/u/47826257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pukkamex"><b>pukkamex</b></a><br><sub>&#64;pukkamex</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td><sub>seychelles</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/bobnautic"><img src="https://avatars.githubusercontent.com/u/42992676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobnautic"><b>Spartan117</b></a><br><sub>&#64;bobnautic</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">38</td>
+<td><sub>Seychelles</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>

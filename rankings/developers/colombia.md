@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 622</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 625</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/arcibyte"><img src="https://avatars.githubusercontent.com/u/71716787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arcibyte"><b>Jhon Arciniegas</b></a><br><sub>&#64;arcibyte</sub></td>
-<td align="right"><b>317</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">24</td>
 <td><sub>🇨🇴</sub></td>
 </tr>
@@ -416,24 +416,24 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/jgomezpe"><img src="https://avatars.githubusercontent.com/u/10710521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgomezpe"><b>Jonatan Gomez Perdomo</b></a><br><sub>&#64;jgomezpe</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">39</td>
-<td><sub>Bogota, Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/marcos-rg"><img src="https://avatars.githubusercontent.com/u/138086115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcos-rg"><b>Marcos Reyes</b></a><br><sub>&#64;marcos-rg</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">8</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/CarlosMendez1997Col"><img src="https://avatars.githubusercontent.com/u/132113522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlosMendez1997Col"><b>Carlos Mendez</b></a><br><sub>&#64;CarlosMendez1997Col</sub></td>
-<td align="right"><b>292</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">24</td>
 <td><sub>Bogotá, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/jgomezpe"><img src="https://avatars.githubusercontent.com/u/10710521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgomezpe"><b>Jonatan Gomez Perdomo</b></a><br><sub>&#64;jgomezpe</sub></td>
+<td align="right"><b>294</b></td>
+<td align="right">39</td>
+<td><sub>Bogota, Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/AnderssonProgramming"><img src="https://avatars.githubusercontent.com/u/158221956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnderssonProgramming"><b>ander-ECI</b></a><br><sub>&#64;AnderssonProgramming</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>283</b></td>
 <td align="right">85</td>
 <td><sub>Bogotá</sub></td>
 </tr>
@@ -948,14 +948,14 @@
 | 306 | [Moisés Cantillo](https://github.com/moicanbas) <sub>&#64;moicanbas</sub> | **101** | 35 | <sub>Barranquilla</sub> |
 | 307 | [Daniel Valencia](https://github.com/dafevara) <sub>&#64;dafevara</sub> | **101** | 14 | <sub>Colombia</sub> |
 | 308 | [William Held](https://github.com/Helw150) <sub>&#64;Helw150</sub> | **100** | 95 | <sub>ATL/MPK</sub> |
-| 309 | [Fredy Mena Andrade](https://github.com/xfry) <sub>&#64;xfry</sub> | **100** | 67 | <sub>Quibdó-Colombia</sub> |
-| 310 | [Armando Ríos Gallego](https://github.com/armando555) <sub>&#64;armando555</sub> | **100** | 35 | <sub>Medellín, CO</sub> |
-| 311 | [Fabián Barrera Prieto](https://github.com/FBarreraP) <sub>&#64;FBarreraP</sub> | **100** | 21 | <sub>Bogotá, Colombia</sub> |
-| 312 | [David Arias Fuentes](https://github.com/david4tech) <sub>&#64;david4tech</sub> | **100** | 17 | <sub>Medellín</sub> |
-| 313 | [JA&#95;DevAndGames](https://github.com/jadevandgames8518) <sub>&#64;jadevandgames8518</sub> | **100** | 13 | <sub>Bogota</sub> |
-| 314 | [Alex Ramirez](https://github.com/RamirezAlex) <sub>&#64;RamirezAlex</sub> | **99** | 78 | <sub>Medellin, Colombia</sub> |
-| 315 | [Johann Perez E](https://github.com/johannpereze) <sub>&#64;johannpereze</sub> | **99** | 59 | <sub>Medellín. Colombia</sub> |
-| 316 | [YanethMejiaRendon](https://github.com/YanethM) <sub>&#64;YanethM</sub> | **98** | 72 | <sub>Manizales, Caldas. Colombia</sub> |
+| 309 | [Armando Ríos Gallego](https://github.com/armando555) <sub>&#64;armando555</sub> | **100** | 35 | <sub>Medellín, CO</sub> |
+| 310 | [Fabián Barrera Prieto](https://github.com/FBarreraP) <sub>&#64;FBarreraP</sub> | **100** | 21 | <sub>Bogotá, Colombia</sub> |
+| 311 | [David Arias Fuentes](https://github.com/david4tech) <sub>&#64;david4tech</sub> | **100** | 17 | <sub>Medellín</sub> |
+| 312 | [JA&#95;DevAndGames](https://github.com/jadevandgames8518) <sub>&#64;jadevandgames8518</sub> | **100** | 13 | <sub>Bogota</sub> |
+| 313 | [Alex Ramirez](https://github.com/RamirezAlex) <sub>&#64;RamirezAlex</sub> | **99** | 78 | <sub>Medellin, Colombia</sub> |
+| 314 | [Johann Perez E](https://github.com/johannpereze) <sub>&#64;johannpereze</sub> | **99** | 59 | <sub>Medellín. Colombia</sub> |
+| 315 | [YanethMejiaRendon](https://github.com/YanethM) <sub>&#64;YanethM</sub> | **98** | 72 | <sub>Manizales, Caldas. Colombia</sub> |
+| 316 | [Fredy Mena Andrade](https://github.com/xfry) <sub>&#64;xfry</sub> | **98** | 67 | <sub>Quibdó-Colombia</sub> |
 | 317 | [Hector Triana](https://github.com/ht1204) <sub>&#64;ht1204</sub> | **97** | 174 | <sub>Cartagena de Indias, Colombia</sub> |
 | 318 | [José Antonio Chio](https://github.com/imagentleman) <sub>&#64;imagentleman</sub> | **97** | 49 | <sub>Colombia</sub> |
 | 319 | [Mgldvd](https://github.com/Mgldvd) <sub>&#64;Mgldvd</sub> | **97** | 27 | <sub>Colombia</sub> |

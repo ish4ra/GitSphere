@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 507</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 509</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -374,30 +374,30 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/7ussainnabeel"><img src="https://avatars.githubusercontent.com/u/46519970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7ussainnabeel"><b>Hussain Nabeel Dhahi</b></a><br><sub>&#64;7ussainnabeel</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">20</td>
-<td><sub>Bahrain</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/rizwanellahi"><img src="https://avatars.githubusercontent.com/u/12427458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizwanellahi"><b>Rizwan Ellahi</b></a><br><sub>&#64;rizwanellahi</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/ov-tron"><img src="https://avatars.githubusercontent.com/u/48655846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ov-tron"><b>ov - Tron</b></a><br><sub>&#64;ov-tron</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td><sub>Amwaj, Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/NOT-LT"><img src="https://avatars.githubusercontent.com/u/70060562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NOT-LT"><b>Taha Aljamri</b></a><br><sub>&#64;NOT-LT</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">23</td>
+<td><sub>Bahrain</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/7ussainnabeel"><img src="https://avatars.githubusercontent.com/u/46519970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7ussainnabeel"><b>Hussain Nabeel Dhahi</b></a><br><sub>&#64;7ussainnabeel</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">21</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>

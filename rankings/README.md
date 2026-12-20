@@ -63,7 +63,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 10 | 🇨🇲 [Cameroon](./cameroon.md) | 🟡 100 | 18k | <sub>ln-dev7/circle · ★ 4.8k</sub> |
 | 11 | 🇸🇳 [Senegal](./senegal.md) | 🟡 100 | 17k | <sub>iib0011/omni-tools · ★ 11k</sub> |
 | 12 | 🇧🇯 [Benin](./benin.md) | 🟡 100 | 15k | <sub>JideGuru/FlutterEbookApp · ★ 3.3k</sub> |
-| 13 | 🇬🇭 [Ghana](./ghana.md) | 🟡 100 | 14k | <sub>emonney/QuickApp · ★ 1.4k</sub> |
+| 13 | 🇬🇭 [Ghana](./ghana.md) | 🟡 100 | 15k | <sub>emonney/QuickApp · ★ 1.4k</sub> |
 | 14 | 🇺🇬 [Uganda](./uganda.md) | 🟡 100 | 12k | <sub>has2k1/plotnine · ★ 4.8k</sub> |
 | 15 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟡 100 | 11k | <sub>samccone/bundle-buddy · ★ 2.9k</sub> |
 | 16 | 🇲🇺 [Mauritius](./mauritius.md) | 🟡 100 | 10k | <sub>rahul-thakoor/balena-rpiplay · ★ 1.4k</sub> |
@@ -72,7 +72,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 19 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 100 | 8.4k | <sub>blockcypher/explorer · ★ 1.2k</sub> |
 | 20 | 🇿🇲 [Zambia](./zambia.md) | 🟡 100 | 7.7k | <sub>malgamves/CommunityWriterPrograms · ★ 4.2k</sub> |
 | 21 | 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟡 100 | 7.5k | <sub>MalvinTechInfo/MALVIN-XD · ★ 1.6k</sub> |
-| 22 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 100 | 6.8k | <sub>DivinPrince/quickinbox · ★ 445</sub> |
+| 22 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 100 | 7.2k | <sub>DivinPrince/quickinbox · ★ 445</sub> |
 | 23 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 100 | 5.6k | <sub>DandelionSprout/adfilt · ★ 2.3k</sub> |
 | 24 | 🇳🇦 [Namibia](./namibia.md) | 🟡 100 | 4.3k | <sub>dolotech/ebook · ★ 2.1k</sub> |
 | 25 | 🇸🇴 [Somalia](./somalia.md) | 🟡 100 | 3.6k | <sub>Cabdulahi/pish · ★ 263</sub> |
@@ -288,7 +288,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 4 | 🇵🇪 [Peru](./peru.md) | 🟢 100 | 73k | <sub>hpneo/gmaps · ★ 7.0k</sub> |
 | 5 | 🇺🇾 [Uruguay](./uruguay.md) | 🟢 100 | 69k | <sub>diegomura/react-pdf · ★ 17k</sub> |
 | 6 | 🇨🇱 [Chile](./chile.md) | 🟢 100 | 68k | <sub>chaskiq/chaskiq · ★ 3.6k</sub> |
-| 7 | 🇪🇨 [Ecuador](./ecuador.md) | 🟢 100 | 52k | <sub>eythaann/Seelen-UI · ★ 19k</sub> |
+| 7 | 🇪🇨 [Ecuador](./ecuador.md) | 🟢 100 | 53k | <sub>eythaann/Seelen-UI · ★ 19k</sub> |
 | 8 | 🇵🇾 [Paraguay](./paraguay.md) | 🟡 100 | 32k | <sub>PavelDoGreat/WebGL-Fluid-Simulation · ★ 17k</sub> |
 | 9 | 🇻🇪 [Venezuela](./venezuela.md) | 🟡 100 | 30k | <sub>lusaxweb/vuesax · ★ 5.6k</sub> |
 | 10 | 🇧🇴 [Bolivia](./bolivia.md) | 🟡 100 | 16k | <sub>ospfranco/sol · ★ 3.3k</sub> |

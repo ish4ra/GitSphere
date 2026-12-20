@@ -171,14 +171,23 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/parsamd1"><img src="https://avatars.githubusercontent.com/u/123897802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/parsamd1"><b>Parsa</b></a><br><sub>&#64;parsamd1 · 0 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">54</td>
+<td align="right"><b>64</b></td>
+<td align="right">63</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/Nelson-Cheung"><img src="https://avatars.githubusercontent.com/u/48144250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nelson-Cheung"><b>Nelson Cheung</b></a><br><sub>&#64;Nelson-Cheung · 89 followers</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">58</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/grottski"><img src="https://avatars.githubusercontent.com/u/198843879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grottski"><b>grottski</b></a><br><sub>&#64;grottski · 0 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">45</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Jiiks"><img src="https://avatars.githubusercontent.com/u/1470024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jiiks"><b>Alexei Stukov</b></a><br><sub>&#64;Jiiks · 295 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">41</td>
@@ -196,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/FurosImage"><img src="https://avatars.githubusercontent.com/u/200148835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FurosImage"><b>Marc Fussing Rosbach</b></a><br><sub>&#64;FurosImage · 0 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">31</td>
@@ -205,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/MiniScoob"><img src="https://avatars.githubusercontent.com/u/55055972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiniScoob"><b>Brede Jørgensen</b></a><br><sub>&#64;MiniScoob · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">15</td>
@@ -214,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/larpSTATGL"><img src="https://avatars.githubusercontent.com/u/14994906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larpSTATGL"><b>Lars Pedersen</b></a><br><sub>&#64;larpSTATGL · 12 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">19</td>
@@ -223,7 +232,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/AllanFinnich"><img src="https://avatars.githubusercontent.com/u/10040553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllanFinnich"><b>Allan Finnich</b></a><br><sub>&#64;AllanFinnich · 2 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">20</td>
@@ -232,19 +241,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Lamtipul"><img src="https://avatars.githubusercontent.com/u/196826531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamtipul"><b>Lâm</b></a><br><sub>&#64;Lamtipul · 1 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/Nelson-Cheung"><img src="https://avatars.githubusercontent.com/u/48144250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nelson-Cheung"><b>Nelson Cheung</b></a><br><sub>&#64;Nelson-Cheung · 89 followers</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -507,7 +507,7 @@
 | 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **60** | #6 |
 | 4 | [SimonLM](https://github.com/masalaempire) <sub>&#64;masalaempire</sub> | **28** | #5 |
 | 5 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **25** | #8 |
-| 6 | [Brede Jørgensen](https://github.com/MiniScoob) <sub>&#64;MiniScoob</sub> | **17** | #21 |
+| 6 | [Brede Jørgensen](https://github.com/MiniScoob) <sub>&#64;MiniScoob</sub> | **17** | #22 |
 | 7 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **13** | #15 |
 | 8 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **11** | #7 |
 | 9 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **9** | #9 |
@@ -533,7 +533,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **18** | #8 |
-| 🥈 | [Lars Pedersen](https://github.com/larpSTATGL) <sub>&#64;larpSTATGL</sub> | **13** | #22 |
+| 🥈 | [Lars Pedersen](https://github.com/larpSTATGL) <sub>&#64;larpSTATGL</sub> | **13** | #23 |
 | 🥉 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **9** | #1 |
 | 4 | [Daniel Estévez-Barcia](https://github.com/DaniEstevezBarcia) <sub>&#64;DaniEstevezBarcia</sub> | **6** | #32 |
 | 5 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **5** | #9 |

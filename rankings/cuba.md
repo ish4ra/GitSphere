@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 569</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 572</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,23 +402,23 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/syalia-srl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syalia-srl/aegis"><b>syalia-srl/aegis</b></a><br><sub>The meta-harness that brings real agentic collaboration as a first-class citizen</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">8</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/gia-uh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gia-uh/argo"><b>gia-uh/argo</b></a> <sub>archived</sub><br><sub>Agent-based Reasoning, Governance, and Orchestration</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/stdevPavelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stdevPavelmc/rflh"><b>stdevPavelmc/rflh</b></a><br><sub>A python3 tool to take a 360 degree survey of the RF spectrum (hamlib + rotctld + RTL-SDR/HackRF)</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">3</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/syalia-srl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syalia-srl/aegis"><b>syalia-srl/aegis</b></a><br><sub>The meta-harness that brings real agentic collaboration as a first-class citizen</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>

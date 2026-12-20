@@ -90,10 +90,10 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/archham"><img src="https://avatars.githubusercontent.com/u/166602325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/archham"><b>Nicolas Eberle</b></a><br><sub>&#64;archham · 10 followers</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">291</td>
+<td align="right"><b>466</b></td>
+<td align="right">292</td>
 <td align="right">11</td>
-<td align="right">126</td>
+<td align="right">127</td>
 <td align="right">7</td>
 </tr>
 <tr>
@@ -117,11 +117,11 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/FeeJai"><img src="https://avatars.githubusercontent.com/u/520214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FeeJai"><b>Felix Jankowski</b></a><br><sub>&#64;FeeJai · 32 followers</sub></td>
-<td align="right"><b>301</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">272</td>
 <td align="right">23</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -395,20 +395,20 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/SubmitCode"><img src="https://avatars.githubusercontent.com/u/1572916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SubmitCode"><b>Wilhelm Fritsche</b></a><br><sub>&#64;SubmitCode · 4 followers</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">13</td>
-<td align="right">1</td>
-<td align="right">2</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/BigRicArc"><img src="https://avatars.githubusercontent.com/u/82987098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BigRicArc"><b>Marcus Zann</b></a><br><sub>&#64;BigRicArc · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/SubmitCode"><img src="https://avatars.githubusercontent.com/u/1572916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SubmitCode"><b>Wilhelm Fritsche</b></a><br><sub>&#64;SubmitCode · 4 followers</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">13</td>
+<td align="right">1</td>
+<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -966,7 +966,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Nicolas Eberle](https://github.com/archham) <sub>&#64;archham</sub> | **126** | #8 |
+| 🥇 | [Nicolas Eberle](https://github.com/archham) <sub>&#64;archham</sub> | **127** | #8 |
 | 🥈 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **101** | #9 |
 | 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **76** | #5 |
 | 4 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **20** | #2 |
@@ -974,7 +974,7 @@
 | 6 | [IronWallet-admin](https://github.com/ironwallet-admin) <sub>&#64;ironwallet-admin</sub> | **7** | #28 |
 | 7 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **2** | #3 |
 | 8 | [anon.li](https://github.com/anondotli) <sub>&#64;anondotli</sub> | **2** | #6 |
-| 9 | [Wilhelm Fritsche](https://github.com/SubmitCode) <sub>&#64;SubmitCode</sub> | **2** | #42 |
+| 9 | [Wilhelm Fritsche](https://github.com/SubmitCode) <sub>&#64;SubmitCode</sub> | **2** | #43 |
 | 10 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **1** | #19 |
 
 </details>

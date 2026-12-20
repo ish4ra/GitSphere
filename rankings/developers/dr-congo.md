@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 556</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 560</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -801,13 +801,13 @@
 | 167 | [Osee Oscar Mukaya](https://github.com/mukaya) <sub>&#64;mukaya</sub> | **15** | 58 | <sub>Kinshasa - DRC</sub> |
 | 168 | [Peter Ndengo](https://github.com/Frdrcpeter007) <sub>&#64;Frdrcpeter007</sub> | **15** | 40 | <sub>Kinshasa</sub> |
 | 169 | [Jonathan Monkila](https://github.com/JoeM1990) <sub>&#64;JoeM1990</sub> | **15** | 36 | <sub>kinshasa,RDC</sub> |
-| 170 | [Rebecca Tshikadile](https://github.com/beckyo6) <sub>&#64;beckyo6</sub> | **15** | 10 | <sub>DRC</sub> |
-| 171 | [Bienv VASIMA](https://github.com/bienv-007) <sub>&#64;bienv-007</sub> | **15** | 8 | <sub>Butembo, DRC</sub> |
-| 172 | [felicien mukamba](https://github.com/felicienmukamba) <sub>&#64;felicienmukamba</sub> | **14** | 117 | <sub>bukavu</sub> |
-| 173 | [Ben Kanku Barthélemy](https://github.com/VirgoCoachman) <sub>&#64;VirgoCoachman</sub> | **14** | 68 | <sub>Lubumbashi, Haut-Katanga, DRC</sub> |
-| 174 | [docre](https://github.com/docre170) <sub>&#64;docre170</sub> | **14** | 39 | <sub>kinshasa/RDC</sub> |
-| 175 | [Exousia KASEKA](https://github.com/duc243) <sub>&#64;duc243</sub> | **14** | 39 | <sub>Kinshasa - DRC</sub> |
-| 176 | [&#95;tegrakmd](https://github.com/tegrakmd) <sub>&#64;tegrakmd</sub> | **14** | 34 | <sub>DRC 🇨🇩</sub> |
+| 170 | [&#95;tegrakmd](https://github.com/tegrakmd) <sub>&#64;tegrakmd</sub> | **15** | 34 | <sub>DRC 🇨🇩</sub> |
+| 171 | [Rebecca Tshikadile](https://github.com/beckyo6) <sub>&#64;beckyo6</sub> | **15** | 10 | <sub>DRC</sub> |
+| 172 | [Bienv VASIMA](https://github.com/bienv-007) <sub>&#64;bienv-007</sub> | **15** | 8 | <sub>Butembo, DRC</sub> |
+| 173 | [felicien mukamba](https://github.com/felicienmukamba) <sub>&#64;felicienmukamba</sub> | **14** | 117 | <sub>bukavu</sub> |
+| 174 | [Ben Kanku Barthélemy](https://github.com/VirgoCoachman) <sub>&#64;VirgoCoachman</sub> | **14** | 68 | <sub>Lubumbashi, Haut-Katanga, DRC</sub> |
+| 175 | [docre](https://github.com/docre170) <sub>&#64;docre170</sub> | **14** | 39 | <sub>kinshasa/RDC</sub> |
+| 176 | [Exousia KASEKA](https://github.com/duc243) <sub>&#64;duc243</sub> | **14** | 39 | <sub>Kinshasa - DRC</sub> |
 | 177 | [Credo Kanumbedi](https://github.com/Credok12) <sub>&#64;Credok12</sub> | **14** | 21 | <sub>Democratic Republic of the Congo</sub> |
 | 178 | [Stéphane Ngoyi](https://github.com/StindCo) <sub>&#64;StindCo</sub> | **14** | 20 | <sub>Kinshasa</sub> |
 | 179 | [Youri Mukaz](https://github.com/yourimukaz) <sub>&#64;yourimukaz</sub> | **14** | 11 | <sub>Haut Katanga/ Lubumbashi</sub> |

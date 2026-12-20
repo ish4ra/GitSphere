@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/athphane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/athphane/userbot"><b>athphane/userbot</b></a><br><sub>Telegram Userbot built with Pyrogram</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">118</td>
 <td>Python</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 30 | ████████ | 864 | #7 <a href="https://github.com/athphane/userbot">athphane/userbot</a> |
+| Python | 30 | ████████ | 865 | #7 <a href="https://github.com/athphane/userbot">athphane/userbot</a> |
 | PHP | 21 | █████▋ | 1.0k | #4 <a href="https://github.com/Z3d0X/filament-logger">Z3d0X/filament-logger</a> |
 | TypeScript | 11 | ██▉ | 14k | #1 <a href="https://github.com/seerr-team/seerr">seerr-team/seerr</a> |
 | JavaScript | 7 | █▉ | 329 | #6 <a href="https://github.com/raftalks/ravel">raftalks/ravel</a> |

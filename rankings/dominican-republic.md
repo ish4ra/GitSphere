@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 549</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 550</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/gavilanch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gavilanch/BlazorMovies"><b>gavilanch/BlazorMovies</b></a></td>
 <td align="right"><b>142</b></td>
-<td align="right">117</td>
+<td align="right">116</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/cesarParra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesarParra/apexdocs"><b>cesarParra/apexdocs</b></a><br><sub>Generate documentation for your Salesforce Apex Classes.</sub></td>
 <td align="right"><b>140</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>

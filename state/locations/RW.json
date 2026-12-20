@@ -6,9 +6,9 @@
 "terms": {"count":36,"fingerprint":"36:10b669c6"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Rwanda","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-20T05:13:10.801Z","stats":{"pages":5}},
+"active": {"term":"Rwanda","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-20T05:13:10.801Z","stats":{"pages":11}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":185,"pages":154,"accounts":6494},
+"stats": {"requests":191,"pages":160,"accounts":6794},
 "updatedAt": "2026-12-20T05:13:10.801Z"
 }

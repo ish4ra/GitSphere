@@ -805,12 +805,12 @@
 | 171 | [Swenzy](https://github.com/Swenzyim) <sub>&#64;Swenzyim</sub> | **55** | 21 | <sub>Azerbaijan</sub> |
 | 172 | [Abdulaziz Karimli](https://github.com/Abdulaziz930) <sub>&#64;Abdulaziz930</sub> | **55** | 12 | <sub>Baku, Azerbaijan</sub> |
 | 173 | [Könül](https://github.com/konulguliyeva) <sub>&#64;konulguliyeva</sub> | **55** | 0 | <sub>Baku, Azerbaijan</sub> |
-| 174 | [Karam K. Afandi](https://github.com/karamlyy) <sub>&#64;karamlyy</sub> | **54** | 102 | <sub>Azerbaijan</sub> |
-| 175 | [Ləman Miriyeva](https://github.com/lemanmiriyeva) <sub>&#64;lemanmiriyeva</sub> | **54** | 56 | <sub>Baku,Azerbaijan</sub> |
-| 176 | [Aphar Magaramova](https://github.com/aaphar) <sub>&#64;aaphar</sub> | **54** | 26 | <sub>Azerbaijan, Baku</sub> |
-| 177 | [Yasin Ughur (Uğur)](https://github.com/ysnghr) <sub>&#64;ysnghr</sub> | **54** | 14 | <sub>Baku, Azerbaijan</sub> |
-| 178 | [Suleiman Hajizadeh](https://github.com/SuleimanHajizadeh) <sub>&#64;SuleimanHajizadeh</sub> | **54** | 10 | <sub>Azerbaijan, Baku</sub> |
-| 179 | [Rasul Osmanbayli](https://github.com/RasulOs) <sub>&#64;RasulOs</sub> | **54** | 0 | <sub>Baku</sub> |
+| 174 | [Rasul Osmanbayli](https://github.com/RasulOs) <sub>&#64;RasulOs</sub> | **55** | 0 | <sub>Baku</sub> |
+| 175 | [Karam K. Afandi](https://github.com/karamlyy) <sub>&#64;karamlyy</sub> | **54** | 102 | <sub>Azerbaijan</sub> |
+| 176 | [Ləman Miriyeva](https://github.com/lemanmiriyeva) <sub>&#64;lemanmiriyeva</sub> | **54** | 56 | <sub>Baku,Azerbaijan</sub> |
+| 177 | [Aphar Magaramova](https://github.com/aaphar) <sub>&#64;aaphar</sub> | **54** | 26 | <sub>Azerbaijan, Baku</sub> |
+| 178 | [Yasin Ughur (Uğur)](https://github.com/ysnghr) <sub>&#64;ysnghr</sub> | **54** | 14 | <sub>Baku, Azerbaijan</sub> |
+| 179 | [Suleiman Hajizadeh](https://github.com/SuleimanHajizadeh) <sub>&#64;SuleimanHajizadeh</sub> | **54** | 10 | <sub>Azerbaijan, Baku</sub> |
 | 180 | [Chingiz Mammadov](https://github.com/chz) <sub>&#64;chz</sub> | **53** | 109 | <sub>Azerbaijan, Baku</sub> |
 | 181 | [Sabuhi Sariyev](https://github.com/Prestgg1) <sub>&#64;Prestgg1</sub> | **53** | 68 | <sub>Azerbaijan</sub> |
 | 182 | [Narmin Shivakhanova](https://github.com/NarminSH) <sub>&#64;NarminSH</sub> | **53** | 15 | <sub>Baku, Azerbaijan</sub> |

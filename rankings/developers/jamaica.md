@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 384</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/javaniecampbell"><img src="https://avatars.githubusercontent.com/u/1676496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javaniecampbell"><b>Javanie Campbell</b></a><br><sub>&#64;javaniecampbell</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">151</td>
-<td><sub>Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/chenshuiluke"><img src="https://avatars.githubusercontent.com/u/7980284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenshuiluke"><b>Luke Chen Shui</b></a><br><sub>&#64;chenshuiluke</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">56</td>
 <td><sub>Kingston, Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/javaniecampbell"><img src="https://avatars.githubusercontent.com/u/1676496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javaniecampbell"><b>Javanie Campbell</b></a><br><sub>&#64;javaniecampbell</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">151</td>
+<td><sub>Jamaica</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -990,7 +990,7 @@
 | 348 | [Ca-Jaye Clarke](https://github.com/Cajaye) <sub>&#64;Cajaye</sub> | **3** | 41 | <sub>Montego Bay, Jamaica</sub> |
 | 349 | [Jason Robinson](https://github.com/Jaso-N7) <sub>&#64;Jaso-N7</sub> | **3** | 40 | <sub>Jamaica</sub> |
 | 350 | [JeVaughn Ferguson](https://github.com/adrianneg) <sub>&#64;adrianneg</sub> | **3** | 38 | <sub>Jamaica</sub> |
-| 351 | [Keneil Samms](https://github.com/keneil2) <sub>&#64;keneil2</sub> | **3** | 35 | <sub>jamaica</sub> |
+| 351 | [Keneil Samms](https://github.com/keneil2) <sub>&#64;keneil2</sub> | **3** | 36 | <sub>jamaica</sub> |
 | 352 | [Kowayne Wynter](https://github.com/ksmylz) <sub>&#64;ksmylz</sub> | **3** | 33 | <sub>Jamaica</sub> |
 | 353 | [Brendon Sadler](https://github.com/sadlerb) <sub>&#64;sadlerb</sub> | **3** | 32 | <sub>Jamaica</sub> |
 | 354 | [Lewis (aka God&#39;s Gift)](https://github.com/amberstudentneika) <sub>&#64;amberstudentneika</sub> | **3** | 30 | <sub>Jamaica</sub> |

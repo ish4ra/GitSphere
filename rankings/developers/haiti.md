@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 780</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 306</sub></a> |
+| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 780</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/AD0791"><img src="https://avatars.githubusercontent.com/u/32604741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AD0791"><b>Alexandro Disla</b></a><br><sub>&#64;AD0791</sub></td>
-<td align="right"><b>39</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">409</td>
 <td><sub>Haiti</sub></td>
 </tr>
@@ -339,31 +339,31 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/Saimplice1234"><img src="https://avatars.githubusercontent.com/u/69945589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saimplice1234"><b>Saimplice Ruud Christopher</b></a><br><sub>&#64;Saimplice1234</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">44</td>
+<td><sub>Haiti,Port-Au-Prince</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/bleuscyther"><img src="https://avatars.githubusercontent.com/u/2999487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bleuscyther"><b>jeffrey n. carre</b></a><br><sub>&#64;bleuscyther</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">43</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Lkerry"><img src="https://avatars.githubusercontent.com/u/8962932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lkerry"><b>Anne Kerrie LEVEILLE</b></a><br><sub>&#64;Lkerry</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">19</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/midjens"><img src="https://avatars.githubusercontent.com/u/152634186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/midjens"><b>Charles Midjens Dawing</b></a><br><sub>&#64;midjens</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
 <td><sub>Gonaïves</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/Saimplice1234"><img src="https://avatars.githubusercontent.com/u/69945589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saimplice1234"><b>Saimplice Ruud Christopher</b></a><br><sub>&#64;Saimplice1234</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">44</td>
-<td><sub>Haiti,Port-Au-Prince</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -1458,7 +1458,7 @@
 | Limonade | 4 | ▎ | #303 <a href="https://github.com/lanovatechnologie-a11y">&#64;lanovatechnologie-a11y</a> |
 | Port-au-prince - Haiti | 3 | ▎ | #13 <a href="https://github.com/Lemayzeur">&#64;Lemayzeur</a> |
 | Haiti Port-au-Prince | 3 | ▎ | #45 <a href="https://github.com/GilTorch">&#64;GilTorch</a> |
-| Gonaïves | 3 | ▎ | #48 <a href="https://github.com/midjens">&#64;midjens</a> |
+| Gonaïves | 3 | ▎ | #49 <a href="https://github.com/midjens">&#64;midjens</a> |
 | Mirebalais | 3 | ▎ | #185 <a href="https://github.com/ZOKOU-M">&#64;ZOKOU-M</a> |
 | Carrefour | 3 | ▎ | #333 <a href="https://github.com/Rithlerlaguerre">&#64;Rithlerlaguerre</a> |
 

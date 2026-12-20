@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/p4cm4n972"><img src="https://avatars.githubusercontent.com/u/22406456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p4cm4n972"><b>Manuel ADELE</b></a><br><sub>&#64;p4cm4n972</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>

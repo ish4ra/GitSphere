@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 496</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 497</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,38 +556,38 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/kewingJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kewingJ/whatsapp-dental-clinic-bot"><b>kewingJ/whatsapp-dental-clinic-bot</b></a><br><sub>AI-powered WhatsApp assistant for dental clinics: books, reschedules and cancels appointments using OpenAI function cal…</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/qianjinhao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qianjinhao/3D-face-papers"><b>qianjinhao/3D-face-papers</b></a><br><sub>Hello! Here is a collection of 3d face related papers and code implementations. Welcome to contribute.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/eliabjselvacruz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliabjselvacruz/svelteApp"><b>eliabjselvacruz/svelteApp</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/narencastellon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/narencastellon/Python"><b>narencastellon/Python</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">11</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/UnknownDev2018.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UnknownDev2018/DNSTT_Custom_Server"><b>UnknownDev2018/DNSTT&#95;Custom&#95;Server</b></a><br><sub>DNSTT Custom Server JaqueMate</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">8</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/kewingJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kewingJ/whatsapp-dental-clinic-bot"><b>kewingJ/whatsapp-dental-clinic-bot</b></a><br><sub>AI-powered WhatsApp assistant for dental clinics: books, reschedules and cancels appointments using OpenAI function cal…</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">6</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 11 stars; 150 attributed candidates are tracked.
 - 87 multi-repository owners are queued for expansion.
-- **Location discovery:** term 35 of 112 in round 1.
+- **Location discovery:** term 38 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

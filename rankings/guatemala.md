@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 507</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -388,24 +388,24 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/andrsrxn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrsrxn/icons"><b>andrsrxn/icons</b></a><br><sub>Duotone icon library with 3,000+ UI icons and 250+ minimal flags. Smooth, RTL-aware, and optimized.</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/JosiasVasquez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JosiasVasquez/itgrarte"><b>JosiasVasquez/itgrarte</b></a><br><sub>Repositorio de los cursos que imparto en fundación ITGRARTE.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">25</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/felipechoy1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/felipechoy1/PWF2021"><b>felipechoy1/PWF2021</b></a><br><sub>Official Repository for Machine Learning class - Physics Without Frontiers 2021</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">14</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/andrsrxn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrsrxn/icons"><b>andrsrxn/icons</b></a><br><sub>Duotone icon library with 3,000+ UI icons and 250+ minimal flags. Smooth, RTL-aware, and optimized.</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -738,7 +738,7 @@
 | Java | 6 | ███▍ | 241 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
 | Shell | 5 | ██▉ | 157 | #47 <a href="https://github.com/JoseLorenzana272/fortress-in-a-box">JoseLorenzana272/fortress-in-a-box</a> |
 | Swift | 4 | ██▎ | 2.4k | #2 <a href="https://github.com/josejuanqm/docky">josejuanqm/docky</a> |
-| TypeScript | 4 | ██▎ | 842 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
+| TypeScript | 4 | ██▎ | 843 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
 | PHP | 4 | ██▎ | 395 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
 | C# | 4 | ██▎ | 254 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
 | C++ | 4 | ██▎ | 197 | #35 <a href="https://github.com/siidney/Cpp-How-To-Program-9E">siidney/Cpp-How-To-Program-9E</a> |
