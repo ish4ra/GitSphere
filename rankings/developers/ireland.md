@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 578</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 583</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/damienmaguire"><img src="https://avatars.githubusercontent.com/u/9742117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damienmaguire"><b>Damien Maguire</b></a><br><sub>&#64;damienmaguire</sub></td>
-<td align="right"><b>1,109</b></td>
+<td align="right"><b>1,110</b></td>
 <td align="right">114</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -1031,14 +1031,14 @@
 | 389 | [Volodymyr B.](https://github.com/sakrist) <sub>&#64;sakrist</sub> | **105** | 45 | <sub>Dublin</sub> |
 | 390 | [Artyom Zorin](https://github.com/ArtyomZorin) <sub>&#64;ArtyomZorin</sub> | **105** | 18 | <sub>Dublin, Ireland</sub> |
 | 391 | [Hosein Emrani](https://github.com/HoseinEmrani) <sub>&#64;HoseinEmrani</sub> | **105** | 4 | <sub>Dublin, Ireland</sub> |
-| 392 | [Thomas Cullen](https://github.com/thomascullen) <sub>&#64;thomascullen</sub> | **104** | 59 | <sub>Ireland</sub> |
-| 393 | [Chris Hegarty](https://github.com/ChrisHegarty) <sub>&#64;ChrisHegarty</sub> | **104** | 56 | <sub>Dublin, Ireland</sub> |
-| 394 | [EROUI Abdelaziz](https://github.com/Eroui) <sub>&#64;Eroui</sub> | **104** | 45 | <sub>Dublin, Ireland</sub> |
-| 395 | [Nisarg Gogate](https://github.com/nisarg0) <sub>&#64;nisarg0</sub> | **104** | 34 | <sub>Dublin</sub> |
-| 396 | [Mark Deegan](https://github.com/markdeegan) <sub>&#64;markdeegan</sub> | **104** | 32 | <sub>Dublin</sub> |
-| 397 | [Alexey Alter-Pesotskiy](https://github.com/testableapple) <sub>&#64;testableapple</sub> | **104** | 24 | <sub>Ireland</sub> |
-| 398 | [William R. Fernandes](https://github.com/globsecure) <sub>&#64;globsecure</sub> | **104** | 7 | <sub>Longford, Co. Longford, Ireland</sub> |
-| 399 | [Lais Carvalho](https://github.com/laisbsc) <sub>&#64;laisbsc</sub> | **103** | 89 | <sub>Dublin, Ireland</sub> |
+| 392 | [Lais Carvalho](https://github.com/laisbsc) <sub>&#64;laisbsc</sub> | **104** | 89 | <sub>Dublin, Ireland</sub> |
+| 393 | [Thomas Cullen](https://github.com/thomascullen) <sub>&#64;thomascullen</sub> | **104** | 59 | <sub>Ireland</sub> |
+| 394 | [Chris Hegarty](https://github.com/ChrisHegarty) <sub>&#64;ChrisHegarty</sub> | **104** | 56 | <sub>Dublin, Ireland</sub> |
+| 395 | [EROUI Abdelaziz](https://github.com/Eroui) <sub>&#64;Eroui</sub> | **104** | 45 | <sub>Dublin, Ireland</sub> |
+| 396 | [Nisarg Gogate](https://github.com/nisarg0) <sub>&#64;nisarg0</sub> | **104** | 34 | <sub>Dublin</sub> |
+| 397 | [Mark Deegan](https://github.com/markdeegan) <sub>&#64;markdeegan</sub> | **104** | 32 | <sub>Dublin</sub> |
+| 398 | [Alexey Alter-Pesotskiy](https://github.com/testableapple) <sub>&#64;testableapple</sub> | **104** | 24 | <sub>Ireland</sub> |
+| 399 | [William R. Fernandes](https://github.com/globsecure) <sub>&#64;globsecure</sub> | **104** | 7 | <sub>Longford, Co. Longford, Ireland</sub> |
 | 400 | [Siddhant Sadangi](https://github.com/SiddhantSadangi) <sub>&#64;SiddhantSadangi</sub> | **103** | 47 | <sub>Dublin, Ireland</sub> |
 | 401 | [Manab Kumar Biswas](https://github.com/manab-kb) <sub>&#64;manab-kb</sub> | **103** | 40 | <sub>Dublin, Ireland</sub> |
 | 402 | [Dr. Shane Wilson](https://github.com/Docmilo) <sub>&#64;Docmilo</sub> | **103** | 18 | <sub>Ireland</sub> |
@@ -1330,18 +1330,18 @@
 | 680 | [Mick Crosse](https://github.com/mickcrosse) <sub>&#64;mickcrosse</sub> | **62** | 12 | <sub>Dublin, Ireland</sub> |
 | 681 | [Jake Farrell](https://github.com/CheeseLad) <sub>&#64;CheeseLad</sub> | **61** | 102 | <sub>Dublin, Ireland</sub> |
 | 682 | [Lucas Reinaldo de Melo](https://github.com/LucasReinaldo) <sub>&#64;LucasReinaldo</sub> | **61** | 96 | <sub>Dublin, Ireland</sub> |
-| 683 | [Declan Naughton](https://github.com/declann) <sub>&#64;declann</sub> | **61** | 71 | <sub>Ireland</sub> |
-| 684 | [Rohan Jaswal](https://github.com/rohanjaswal2507) <sub>&#64;rohanjaswal2507</sub> | **61** | 71 | <sub>Dublin, Ireland</sub> |
-| 685 | [Érchegyi Dávid](https://github.com/Gilqamesh) <sub>&#64;Gilqamesh</sub> | **61** | 46 | <sub>Dublin, Ireland</sub> |
-| 686 | [Halim Bouguedra](https://github.com/halimb) <sub>&#64;halimb</sub> | **61** | 41 | <sub>Dublin, Ireland</sub> |
-| 687 | [Shaun O&#39;Neill](https://github.com/realshaunoneill) <sub>&#64;realshaunoneill</sub> | **61** | 32 | <sub>Dublin, Ireland</sub> |
-| 688 | [Hamed](https://github.com/HamedJafarzadeh) <sub>&#64;HamedJafarzadeh</sub> | **61** | 27 | <sub>Cork,Ireland</sub> |
-| 689 | [Paul C. Scharf](https://github.com/paulcscharf) <sub>&#64;paulcscharf</sub> | **61** | 26 | <sub>Ireland</sub> |
-| 690 | [Ciaran Lee](https://github.com/ciaranlee) <sub>&#64;ciaranlee</sub> | **61** | 24 | <sub>Dublin, Ireland</sub> |
-| 691 | [Anfaz Edakkavil Aboobakar](https://github.com/ft-anfaaz) <sub>&#64;ft-anfaaz</sub> | **61** | 10 | <sub>Cork, Ireland</sub> |
-| 692 | [Jean-Alexis Aufauvre](https://github.com/jaaufauvre) <sub>&#64;jaaufauvre</sub> | **61** | 7 | <sub>Greater Dublin, Ireland</sub> |
-| 693 | [Andrea Zucchini](https://github.com/zucchinidev) <sub>&#64;zucchinidev</sub> | **60** | 97 | <sub>Cork, Ireland</sub> |
-| 694 | [Jack O&#39;Sullivan](https://github.com/devplayer0) <sub>&#64;devplayer0</sub> | **60** | 94 | <sub>Dublin, Ireland</sub> |
+| 683 | [Rohan Jaswal](https://github.com/rohanjaswal2507) <sub>&#64;rohanjaswal2507</sub> | **61** | 71 | <sub>Dublin, Ireland</sub> |
+| 684 | [Érchegyi Dávid](https://github.com/Gilqamesh) <sub>&#64;Gilqamesh</sub> | **61** | 46 | <sub>Dublin, Ireland</sub> |
+| 685 | [Halim Bouguedra](https://github.com/halimb) <sub>&#64;halimb</sub> | **61** | 41 | <sub>Dublin, Ireland</sub> |
+| 686 | [Shaun O&#39;Neill](https://github.com/realshaunoneill) <sub>&#64;realshaunoneill</sub> | **61** | 32 | <sub>Dublin, Ireland</sub> |
+| 687 | [Hamed](https://github.com/HamedJafarzadeh) <sub>&#64;HamedJafarzadeh</sub> | **61** | 27 | <sub>Cork,Ireland</sub> |
+| 688 | [Paul C. Scharf](https://github.com/paulcscharf) <sub>&#64;paulcscharf</sub> | **61** | 26 | <sub>Ireland</sub> |
+| 689 | [Ciaran Lee](https://github.com/ciaranlee) <sub>&#64;ciaranlee</sub> | **61** | 24 | <sub>Dublin, Ireland</sub> |
+| 690 | [Anfaz Edakkavil Aboobakar](https://github.com/ft-anfaaz) <sub>&#64;ft-anfaaz</sub> | **61** | 10 | <sub>Cork, Ireland</sub> |
+| 691 | [Jean-Alexis Aufauvre](https://github.com/jaaufauvre) <sub>&#64;jaaufauvre</sub> | **61** | 7 | <sub>Greater Dublin, Ireland</sub> |
+| 692 | [Andrea Zucchini](https://github.com/zucchinidev) <sub>&#64;zucchinidev</sub> | **60** | 97 | <sub>Cork, Ireland</sub> |
+| 693 | [Jack O&#39;Sullivan](https://github.com/devplayer0) <sub>&#64;devplayer0</sub> | **60** | 94 | <sub>Dublin, Ireland</sub> |
+| 694 | [Declan Naughton](https://github.com/declann) <sub>&#64;declann</sub> | **60** | 71 | <sub>Ireland</sub> |
 | 695 | [Scott Condron](https://github.com/scottire) <sub>&#64;scottire</sub> | **60** | 65 | <sub>Dublin, Ireland</sub> |
 | 696 | [Alexandre Lopes](https://github.com/alexlopesbr) <sub>&#64;alexlopesbr</sub> | **60** | 55 | <sub>Ireland</sub> |
 | 697 | [George Dyrrahitis](https://github.com/gdyrrahitis) <sub>&#64;gdyrrahitis</sub> | **60** | 54 | <sub>Dublin, Ireland</sub> |

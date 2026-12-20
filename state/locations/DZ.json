@@ -6,9 +6,9 @@
 "terms": {"count":154,"fingerprint":"154:d51c2bc5"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Algeria","kind":"users","queue":[{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:44Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:28.921Z","stats":{"splits":30,"leaves":29,"pages":145}},
+"active": {"term":"Algeria","kind":"users","queue":[{"metric":[0,0],"created":["2026-04-18T09:22:08Z","2026-11-22T22:03:28Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2025-09-11T20:40:46Z","2026-04-18T09:22:07Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-01T19:18:03Z","2025-09-11T20:40:45Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T16:32:37Z","2024-07-01T19:18:02Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:01:45Z","2022-02-08T16:32:36Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:28.921Z","stats":{"splits":35,"leaves":30,"pages":146}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":175,"pages":145,"accounts":6120},
+"stats": {"requests":181,"pages":146,"accounts":6155},
 "updatedAt": "2026-11-22T22:03:28.920Z"
 }

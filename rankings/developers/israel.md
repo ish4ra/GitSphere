@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 572</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -877,9 +877,9 @@
 | 243 | [Rami Yushuvaev](https://github.com/ramiy) <sub>&#64;ramiy</sub> | **108** | 160 | <sub>Israel</sub> |
 | 244 | [Alexey Korolev](https://github.com/Pulimet) <sub>&#64;Pulimet</sub> | **108** | 77 | <sub>Israel</sub> |
 | 245 | [Matanya](https://github.com/matfish2) <sub>&#64;matfish2</sub> | **107** | 37 | <sub>Israel</sub> |
-| 246 | [Daniel Shemesh](https://github.com/DanielShemesh) <sub>&#64;DanielShemesh</sub> | **107** | 3 | <sub>Israel</sub> |
-| 247 | [Adam Klein](https://github.com/adamkleingit) <sub>&#64;adamkleingit</sub> | **106** | 68 | <sub>Tel Aviv</sub> |
-| 248 | [Daniel Wroblewski](https://github.com/thecodester) <sub>&#64;thecodester</sub> | **106** | 44 | <sub>Raanana, Israel</sub> |
+| 246 | [Adam Klein](https://github.com/adamkleingit) <sub>&#64;adamkleingit</sub> | **106** | 68 | <sub>Tel Aviv</sub> |
+| 247 | [Daniel Wroblewski](https://github.com/thecodester) <sub>&#64;thecodester</sub> | **106** | 44 | <sub>Raanana, Israel</sub> |
+| 248 | [Daniel Shemesh](https://github.com/DanielShemesh) <sub>&#64;DanielShemesh</sub> | **106** | 3 | <sub>Israel</sub> |
 | 249 | [Kobi Shasha](https://github.com/KobiShashs) <sub>&#64;KobiShashs</sub> | **105** | 155 | <sub>Tel Aviv</sub> |
 | 250 | [Maor Friedman](https://github.com/maorfr) <sub>&#64;maorfr</sub> | **105** | 122 | <sub>Israel</sub> |
 
@@ -1437,7 +1437,7 @@
 | 779 | [Yaniv Kaul](https://github.com/mykaul) <sub>&#64;mykaul</sub> | **36** | 102 | <sub>Israel</sub> |
 | 780 | [Gil Amran](https://github.com/gilamran) <sub>&#64;gilamran</sub> | **36** | 77 | <sub>Israel</sub> |
 | 781 | [Michoel Samuels](https://github.com/AnalyzePlatypus) <sub>&#64;AnalyzePlatypus</sub> | **36** | 65 | <sub>Jerusalem, Israel</sub> |
-| 782 | [Gal Tashma](https://github.com/bitterbit) <sub>&#64;bitterbit</sub> | **36** | 62 | <sub>Israel</sub> |
+| 782 | [Gal Tashma](https://github.com/bitterbit) <sub>&#64;bitterbit</sub> | **36** | 63 | <sub>Israel</sub> |
 | 783 | [Alex Shtof](https://github.com/alexshtf) <sub>&#64;alexshtf</sub> | **36** | 48 | <sub>Israel</sub> |
 | 784 | [Daniel Appel](https://github.com/appeldaniel1998) <sub>&#64;appeldaniel1998</sub> | **36** | 44 | <sub>Israel</sub> |
 | 785 | [Omri Har-Shemesh](https://github.com/omrihar) <sub>&#64;omrihar</sub> | **36** | 41 | <sub>Tsukim, Israel</sub> |

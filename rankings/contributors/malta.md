@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 424</sub> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 425</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>424</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;118k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>425</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;118k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MT.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–424
+### Ranks 101–425
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–424</b></summary>
+<summary><b>Ranks 251–425</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1257,15 +1257,16 @@
 | 413 | [Johann Mifsud](https://github.com/JowiM) <sub>&#64;JowiM</sub> | **1** | 0 | 0 | 1 | 0 |
 | 414 | [Yassa Salib](https://github.com/yassaasalib) <sub>&#64;yassaasalib</sub> | **1** | 0 | 0 | 0 | 0 |
 | 415 | [Weslley](https://github.com/weslleybarboza) <sub>&#64;weslleybarboza</sub> | **1** | 0 | 0 | 0 | 0 |
-| 416 | [Dipesh Chaudhari](https://github.com/dipeshchaudhari2908) <sub>&#64;dipeshchaudhari2908</sub> | **1** | 0 | 0 | 0 | 0 |
-| 417 | [Sean Powell](https://github.com/Sean-Powell) <sub>&#64;Sean-Powell</sub> | **1** | 0 | 0 | 0 | 0 |
-| 418 | [Clive Ciappara](https://github.com/ciappara) <sub>&#64;ciappara</sub> | **1** | 0 | 0 | 0 | 0 |
-| 419 | [Jonathan A.](https://github.com/Jonathanmzd) <sub>&#64;Jonathanmzd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 420 | [Jonathan Mallia](https://github.com/jonimatix) <sub>&#64;jonimatix</sub> | **1** | 0 | 0 | 0 | 0 |
-| 421 | [Alexander Mifsud](https://github.com/Knave-De-Coeur) <sub>&#64;Knave-De-Coeur</sub> | **1** | 0 | 0 | 0 | 0 |
-| 422 | [Cosmin Paul Gherghel](https://github.com/cosmingherghel) <sub>&#64;cosmingherghel</sub> | **1** | 0 | 0 | 0 | 0 |
-| 423 | [Freddy Rivera](https://github.com/gotenlica) <sub>&#64;gotenlica</sub> | **1** | 0 | 0 | 0 | 0 |
-| 424 | [rtpoz](https://github.com/rtpoz) <sub>&#64;rtpoz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 416 | [Nathan Portelli](https://github.com/NathanPortelli) <sub>&#64;NathanPortelli</sub> | **1** | 0 | 1 | 0 | 0 |
+| 417 | [Dipesh Chaudhari](https://github.com/dipeshchaudhari2908) <sub>&#64;dipeshchaudhari2908</sub> | **1** | 0 | 0 | 0 | 0 |
+| 418 | [Sean Powell](https://github.com/Sean-Powell) <sub>&#64;Sean-Powell</sub> | **1** | 0 | 0 | 0 | 0 |
+| 419 | [Clive Ciappara](https://github.com/ciappara) <sub>&#64;ciappara</sub> | **1** | 0 | 0 | 0 | 0 |
+| 420 | [Jonathan A.](https://github.com/Jonathanmzd) <sub>&#64;Jonathanmzd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 421 | [Jonathan Mallia](https://github.com/jonimatix) <sub>&#64;jonimatix</sub> | **1** | 0 | 0 | 0 | 0 |
+| 422 | [Alexander Mifsud](https://github.com/Knave-De-Coeur) <sub>&#64;Knave-De-Coeur</sub> | **1** | 0 | 0 | 0 | 0 |
+| 423 | [Cosmin Paul Gherghel](https://github.com/cosmingherghel) <sub>&#64;cosmingherghel</sub> | **1** | 0 | 0 | 0 | 0 |
+| 424 | [Freddy Rivera](https://github.com/gotenlica) <sub>&#64;gotenlica</sub> | **1** | 0 | 0 | 0 | 0 |
+| 425 | [rtpoz](https://github.com/rtpoz) <sub>&#64;rtpoz</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1329,7 +1330,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 624 of 1,652 discovered developers (1,028 awaiting measurement).
+- **Measured:** 630 of 1,652 discovered developers (1,022 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 27 of 104 in round 1.

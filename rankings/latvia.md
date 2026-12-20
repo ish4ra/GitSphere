@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 490</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/server"><b>ONLYOFFICE/server</b></a><br><sub>The backend server software layer which is the part of ONLYOFFICE Document Server and is the base for all other compone…</sub></td>
 <td align="right"><b>278</b></td>
-<td align="right">375</td>
+<td align="right">376</td>
 <td>JavaScript</td>
 </tr>
 <tr>

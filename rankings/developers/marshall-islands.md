@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Naville"><img src="https://avatars.githubusercontent.com/u/5205699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naville"><b>Zhang</b></a><br><sub>&#64;Naville</sub></td>
-<td align="right"><b>1,316</b></td>
+<td align="right"><b>1,314</b></td>
 <td align="right">23</td>
 <td><sub>lib/Analysis</sub></td>
 </tr>

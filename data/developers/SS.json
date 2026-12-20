@@ -51,7 +51,7 @@
   {"rank":42,"id":"U_kgDOB4aBgg","login":"SCAD24","name":"Simon Chao","url":"https://github.com/SCAD24","avatarUrl":"https://avatars.githubusercontent.com/u/126255490?s=80&v=4","followers":7,"publicRepos":11,"location":"South Sudan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":43,"id":"MDQ6VXNlcjQ5NDM5ODYz","login":"kuzcokou1","name":"Kuzco Kou","url":"https://github.com/kuzcokou1","avatarUrl":"https://avatars.githubusercontent.com/u/49439863?s=80&v=4","followers":7,"publicRepos":8,"location":"Juba, South Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":44,"id":"MDQ6VXNlcjc2MTg1NDY3","login":"mtmy1990","name":"Mohammed Tarig yousif","url":"https://github.com/mtmy1990","avatarUrl":"https://avatars.githubusercontent.com/u/76185467?s=80&v=4","followers":6,"publicRepos":10,"location":"South Sudan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
-  {"rank":45,"id":"U_kgDOBz6XgQ","login":"Rockavella99","name":"Nobel K Wani","url":"https://github.com/Rockavella99","avatarUrl":"https://avatars.githubusercontent.com/u/121542529?s=80&v=4","followers":6,"publicRepos":1,"location":"Juba, South Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
+  {"rank":45,"id":"U_kgDOBz6XgQ","login":"Rockavella99","name":"Nobel K Wani","url":"https://github.com/Rockavella99","avatarUrl":"https://avatars.githubusercontent.com/u/121542529?s=80&v=4","followers":6,"publicRepos":1,"location":"Juba, South Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":46,"id":"MDQ6VXNlcjM5MDc4MTY5","login":"deng-joe","name":"Joe","url":"https://github.com/deng-joe","avatarUrl":"https://avatars.githubusercontent.com/u/39078169?s=80&v=4","followers":5,"publicRepos":51,"location":"Juba, CE, South Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":47,"id":"U_kgDOBvxsxA","login":"SanMajur","name":"Santino Majur Malong","url":"https://github.com/SanMajur","avatarUrl":"https://avatars.githubusercontent.com/u/117206212?s=80&v=4","followers":5,"publicRepos":36,"location":"Juba, South Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":48,"id":"U_kgDODFgzug","login":"jameswol-ai","name":"James Wol","url":"https://github.com/jameswol-ai","avatarUrl":"https://avatars.githubusercontent.com/u/207107002?s=80&v=4","followers":5,"publicRepos":11,"location":"Juba, South Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
@@ -396,8 +396,8 @@
   {"rank":387,"id":"U_kgDOBfMBQA","login":"xgaldik","name":"Jonatan Miazga","url":"https://github.com/xgaldik","avatarUrl":"https://avatars.githubusercontent.com/u/99811648?s=80&v=4","followers":0,"publicRepos":0,"location":"South Sudan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":388,"id":"U_kgDODVz7DQ","login":"XtionJerry405","name":"Xtion Jerry","url":"https://github.com/XtionJerry405","avatarUrl":"https://avatars.githubusercontent.com/u/224197389?s=80&v=4","followers":0,"publicRepos":0,"location":"South sudan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "d5d9d546f9207ffc",
-"updatedAt": "2026-12-19T21:28:03.178Z",
+"contentHash": "559fdd4587a6deff",
+"updatedAt": "2026-12-20T00:33:17.553Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-19T21:28:03.178Z"
+"generatedAt": "2026-12-20T00:33:17.553Z"
 }

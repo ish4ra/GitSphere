@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 289 followers</sub></td>
+<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 290 followers</sub></td>
 <td align="right"><b>59,717</b></td>
 <td align="right">59,205</td>
 <td align="right">495</td>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/imnotquasar"><img src="https://avatars.githubusercontent.com/u/91174081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imnotquasar"><b>ImNotQuasar</b></a><br><sub>&#64;imnotquasar · 109 followers</sub></td>
+<td><a href="https://github.com/imnotquasar"><img src="https://avatars.githubusercontent.com/u/91174081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imnotquasar"><b>ImNotQuasar</b></a><br><sub>&#64;imnotquasar · 108 followers</sub></td>
 <td align="right"><b>588</b></td>
 <td align="right">583</td>
 <td align="right">0</td>

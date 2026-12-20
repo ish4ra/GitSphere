@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/MrM8BRH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrM8BRH/Interview-Questions"><b>MrM8BRH/Interview-Questions</b></a> <sub>archived</sub><br><sub>A curated awesome list of lists of interview questions. Feel free to contribute!</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>35</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
@@ -535,49 +535,49 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/MrM8BRH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrM8BRH/Defensive-Security-Hub"><b>MrM8BRH/Defensive-Security-Hub</b></a><br><sub>A curated collection of essential resources, tools, and references for Security Operations Center (SOC) analysts.</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/iMumd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iMumd/mcicons"><b>iMumd/mcicons</b></a> <sub>archived</sub><br><sub>Minecraft UI icon set — 1300+ PNG icons with CSS classes. Laravel-ready and Composer-installable.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/MohammedShaat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohammedShaat/story-thumbnail"><b>MohammedShaat/story-thumbnail</b></a><br><sub>A library to create a thumbnail for a story. Built using Jetpack Compose</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/shaaa4t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shaaa4t/food_app"><b>shaaa4t/food&#95;app</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">13</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/FarisStack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FarisStack/Correspondence-Management-System"><b>FarisStack/Correspondence-Management-System</b></a><br><sub>Correspondence Management System (Email Workflow Tracking with Instant Messaging Channels)</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/khetamHamdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khetamHamdy/laravel-payment-gateway-series"><b>khetamHamdy/laravel-payment-gateway-series</b></a><br><sub>A professional Laravel series demonstrating integration of multiple payment gateways with REST API. Educational, practi…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/jadrsamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jadrsamara/mac-arabic-123-pc"><b>jadrsamara/mac-arabic-123-pc</b></a><br><sub>An Arabic - PC layout with English numbers.</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">4</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">80</td>
-<td><img src="https://github.com/MrM8BRH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrM8BRH/Defensive-Security-Hub"><b>MrM8BRH/Defensive-Security-Hub</b></a><br><sub>A curated collection of essential resources, tools, and references for Security Operations Center (SOC) analysts.</sub></td>
+<td><img src="https://github.com/jadrsamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jadrsamara/mac-arabic-123-pc"><b>jadrsamara/mac-arabic-123-pc</b></a><br><sub>An Arabic - PC layout with English numbers.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">4</td>
 <td>—</td>
@@ -735,7 +735,7 @@
 | JavaScript | 14 | ████████ | 541 | #21 <a href="https://github.com/Nazeh-Taha/react-responsive-animate-navbar">Nazeh-Taha/react-responsive-animate-nav…</a> |
 | Python | 13 | ███████▍ | 1.0k | #5 <a href="https://github.com/blshaer/python-by-example">blshaer/python-by-example</a> |
 | TypeScript | 12 | ██████▉ | 1.7k | #1 <a href="https://github.com/skmail/responsive-viewer">skmail/responsive-viewer</a> |
-| No language detected | 9 | █████▏ | 407 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
+| No language detected | 9 | █████▏ | 409 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
 | Dart | 7 | ████ | 475 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
 | Kotlin | 7 | ████ | 198 | #28 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
 | Jupyter Notebook | 6 | ███▍ | 309 | #8 <a href="https://github.com/obadakhalili/tinygrad-tensor-puzzles">obadakhalili/tinygrad-tensor-puzzles</a> |

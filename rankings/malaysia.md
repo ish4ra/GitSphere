@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 542</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 547</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/rklyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rklyz/MyRice"><b>rklyz/MyRice</b></a><br><sub>:rice: Beras</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">24</td>
 <td>Lua</td>
 </tr>
@@ -753,7 +753,7 @@
 | Ruby | 2 | █▋ | 1.1k | #36 <a href="https://github.com/mkhairi/materialize-sass">mkhairi/materialize-sass</a> |
 | Rust | 2 | █▋ | 947 | #49 <a href="https://github.com/Amjad50/plastic">Amjad50/plastic</a> |
 | C | 2 | █▋ | 836 | #53 <a href="https://github.com/kaiserfarrell/malware">kaiserfarrell/malware</a> |
-| Lua | 2 | █▋ | 713 | #70 <a href="https://github.com/Blacksuan19/init.nvim">Blacksuan19/init.nvim</a> |
+| Lua | 2 | █▋ | 714 | #70 <a href="https://github.com/Blacksuan19/init.nvim">Blacksuan19/init.nvim</a> |
 | Odin | 1 | ▊ | 3.1k | #6 <a href="https://github.com/pluk-inc/markdown-preview">pluk-inc/markdown-preview</a> |
 | Go | 1 | ▊ | 874 | #30 <a href="https://github.com/kha7iq/pingme">kha7iq/pingme</a> |
 | SCSS | 1 | ▊ | 527 | #56 <a href="https://github.com/heiswayi/the-plain">heiswayi/the-plain</a> |

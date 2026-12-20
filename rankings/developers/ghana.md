@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 533</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -764,20 +764,20 @@
 | 130 | [voidrakh](https://github.com/laudarch) <sub>&#64;laudarch</sub> | **111** | 1,411 | <sub>Accra Ghana</sub> |
 | 131 | [Emmanuel Baidoo](https://github.com/Khoby-790) <sub>&#64;Khoby-790</sub> | **111** | 143 | <sub>Accra, Ghana</sub> |
 | 132 | [Jeron](https://github.com/jeronasiedu) <sub>&#64;jeronasiedu</sub> | **111** | 79 | <sub>Ghana</sub> |
-| 133 | [Antwi Isaac Benoah](https://github.com/iykex) <sub>&#64;iykex</sub> | **110** | 311 | <sub>Accra-Ghana, Africa</sub> |
-| 134 | [Matilda Esenam Gbeve](https://github.com/gemgeek) <sub>&#64;gemgeek</sub> | **110** | 88 | <sub>Ghana</sub> |
+| 133 | [Matilda Esenam Gbeve](https://github.com/gemgeek) <sub>&#64;gemgeek</sub> | **110** | 88 | <sub>Ghana</sub> |
+| 134 | [Antwi Isaac Benoah](https://github.com/iykex) <sub>&#64;iykex</sub> | **109** | 312 | <sub>Accra-Ghana, Africa</sub> |
 | 135 | [Divine Niiquaye Ibok](https://github.com/divineniiquaye) <sub>&#64;divineniiquaye</sub> | **109** | 74 | <sub>Accra, Ghana.</sub> |
 | 136 | [Papa](https://github.com/papamarfo) <sub>&#64;papamarfo</sub> | **109** | 25 | <sub>Accra, Ghana</sub> |
 | 137 | [Nonydev](https://github.com/nonydev27) <sub>&#64;nonydev27</sub> | **108** | 74 | <sub>Accra, Ghana</sub> |
 | 138 | [Dominic Bluawofogbe](https://github.com/Dominic2000code) <sub>&#64;Dominic2000code</sub> | **107** | 57 | <sub>Accra, Ghana</sub> |
-| 139 | [Siaw A. Nicholas](https://github.com/ayequill) <sub>&#64;ayequill</sub> | **107** | 23 | <sub>Tema, Ghana</sub> |
+| 139 | [David Selorm Walker](https://github.com/davidselorm) <sub>&#64;davidselorm</sub> | **107** | 49 | <sub>Ghana</sub> |
 | 140 | [Racheal Kuranchie](https://github.com/Racheal777) <sub>&#64;Racheal777</sub> | **106** | 114 | <sub>Accra, Ghana</sub> |
-| 141 | [Benneth Yankey](https://github.com/papayankey) <sub>&#64;papayankey</sub> | **106** | 56 | <sub>Ghana</sub> |
-| 142 | [David Selorm Walker](https://github.com/davidselorm) <sub>&#64;davidselorm</sub> | **106** | 49 | <sub>Ghana</sub> |
+| 141 | [Christian Agyapong](https://github.com/ChristianAgyapong) <sub>&#64;ChristianAgyapong</sub> | **106** | 61 | <sub>Accra Newtown, Greater Accra, G…</sub> |
+| 142 | [Benneth Yankey](https://github.com/papayankey) <sub>&#64;papayankey</sub> | **106** | 56 | <sub>Ghana</sub> |
 | 143 | [Joel Adjetey Komieter](https://github.com/JKomieter) <sub>&#64;JKomieter</sub> | **106** | 43 | <sub>Ghana</sub> |
 | 144 | [Jephthah Essel](https://github.com/jevisexcell024) <sub>&#64;jevisexcell024</sub> | **106** | 25 | <sub>Ghana Accra</sub> |
-| 145 | [Austin Bediako](https://github.com/austinbediako) <sub>&#64;austinbediako</sub> | **105** | 82 | <sub>Accra, Ghana</sub> |
-| 146 | [Christian Agyapong](https://github.com/ChristianAgyapong) <sub>&#64;ChristianAgyapong</sub> | **105** | 61 | <sub>Accra Newtown, Greater Accra, G…</sub> |
+| 145 | [Siaw A. Nicholas](https://github.com/ayequill) <sub>&#64;ayequill</sub> | **106** | 23 | <sub>Tema, Ghana</sub> |
+| 146 | [Austin Bediako](https://github.com/austinbediako) <sub>&#64;austinbediako</sub> | **105** | 82 | <sub>Accra, Ghana</sub> |
 | 147 | [Developer Majesty](https://github.com/majestyjnr) <sub>&#64;majestyjnr</sub> | **105** | 45 | <sub>Accra, Ghana.</sub> |
 | 148 | [Richard Nii Lante Lawson](https://github.com/niilante) <sub>&#64;niilante</sub> | **103** | 2,286 | <sub>Accra, Ghana</sub> |
 | 149 | [Samuel Twumasi](https://github.com/samtuga1) <sub>&#64;samtuga1</sub> | **103** | 106 | <sub>Ghana</sub> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 440</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 444</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZW.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/AyuGram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyuGram/AyuGramDocs"><b>AyuGram/AyuGramDocs</b></a><br><sub>Simple documentation. Powered by retype.</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>289</b></td>
 <td align="right">45</td>
 <td>—</td>
 </tr>
@@ -735,7 +735,7 @@
 | JavaScript | 29 | ████████ | 3.4k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
 | TypeScript | 28 | ███████▊ | 1.1k | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
 | Python | 12 | ███▎ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
-| No language detected | 10 | ██▊ | 935 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
+| No language detected | 10 | ██▊ | 938 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
 | HTML | 5 | █▍ | 216 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
 | Dart | 4 | █▏ | 164 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
 | Java | 3 | ▉ | 62 | #89 <a href="https://github.com/paynow/Paynow-Java-SDK">paynow/Paynow-Java-SDK</a> |

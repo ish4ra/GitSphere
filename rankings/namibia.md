@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 374</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 376</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/francoleff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francoleff/Hermes-x-Google"><b>francoleff/Hermes-x-Google</b></a><br><sub>A plugin to bring your Google work into Hermes Agent !</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/To_Do_List"><b>Lucas-Erkana/To&#95;Do&#95;List</b></a><br><sub>This is educational project is a tool that helps to organize your day. It simply lists the things that you need to do a…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/francoleff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francoleff/Hermes-x-Google"><b>francoleff/Hermes-x-Google</b></a><br><sub>A plugin to bring your Google work into Hermes Agent !</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 21 | ████████ | 261 | #18 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
 | TypeScript | 16 | ██████▏ | 219 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
-| Python | 13 | █████ | 579 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
+| Python | 13 | █████ | 580 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
 | Ruby | 11 | ████▎ | 87 | #39 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
 | HTML | 8 | ███ | 235 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
 | CSS | 8 | ███ | 102 | #13 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |

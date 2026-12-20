@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 457</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 462</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1306,7 +1306,7 @@
 | 656 | [Pluto](https://github.com/Pluto-3) <sub>&#64;Pluto-3</sub> | **10** | 38 | <sub>Tanzania</sub> |
 | 657 | [DANIEL ELIAS MGAYA](https://github.com/wartwasg) <sub>&#64;wartwasg</sub> | **10** | 38 | <sub>Dodoma,Tanzania</sub> |
 | 658 | [Arnold Mosha](https://github.com/Arnoldmosha60) <sub>&#64;Arnoldmosha60</sub> | **10** | 37 | <sub>Dar es salaam, Tanzania</sub> |
-| 659 | [cylvenda](https://github.com/Cylvenda) <sub>&#64;Cylvenda</sub> | **10** | 33 | <sub>📍 Dar es Salaam, Tanzania 🇹🇿</sub> |
+| 659 | [cylvenda](https://github.com/Cylvenda) <sub>&#64;Cylvenda</sub> | **10** | 35 | <sub>📍 Dar es Salaam, Tanzania 🇹🇿</sub> |
 | 660 | [Ignas Bangi](https://github.com/igba98) <sub>&#64;igba98</sub> | **10** | 31 | <sub>Dar es salaam, Tanzania</sub> |
 | 661 | [Gerald Allay](https://github.com/allayGerald) <sub>&#64;allayGerald</sub> | **10** | 30 | <sub>Tanzania</sub> |
 | 662 | [John Kilima](https://github.com/kilimaj) <sub>&#64;kilimaj</sub> | **10** | 30 | <sub>Tanzania</sub> |

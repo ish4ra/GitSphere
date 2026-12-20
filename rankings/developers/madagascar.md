@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 538</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsirysndr"><b>Tsiry Sandratraina</b></a><br><sub>&#64;tsirysndr</sub></td>
-<td align="right"><b>614</b></td>
+<td align="right"><b>615</b></td>
 <td align="right">352</td>
 <td><sub>Antananarivo / Madagascar</sub></td>
 </tr>
@@ -178,16 +178,16 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/luckasRanarison"><img src="https://avatars.githubusercontent.com/u/101930730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luckasRanarison"><b>Luckas</b></a><br><sub>&#64;luckasRanarison</sub></td>
+<td><a href="https://github.com/LizkaRyan"><img src="https://avatars.githubusercontent.com/u/168926850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LizkaRyan"><b>Ryan</b></a><br><sub>&#64;LizkaRyan</sub></td>
 <td align="right"><b>141</b></td>
-<td align="right">79</td>
+<td align="right">25</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/LizkaRyan"><img src="https://avatars.githubusercontent.com/u/168926850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LizkaRyan"><b>Ryan</b></a><br><sub>&#64;LizkaRyan</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">25</td>
+<td><a href="https://github.com/luckasRanarison"><img src="https://avatars.githubusercontent.com/u/101930730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luckasRanarison"><b>Luckas</b></a><br><sub>&#64;luckasRanarison</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">79</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/HairanRins"><img src="https://avatars.githubusercontent.com/u/159486391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HairanRins"><b>H. Rino</b></a><br><sub>&#64;HairanRins</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">65</td>
 <td><sub>Madagascar</sub></td>
 </tr>

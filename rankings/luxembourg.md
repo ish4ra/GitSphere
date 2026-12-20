@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 489</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 495</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;105k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;105k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LU.json">JSON</a>
 
 </div>
 
@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/prowide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prowide/prowide-core"><b>prowide/prowide-core</b></a><br><sub>Model and parsers for all SWIFT MT (FIN) messages</sub></td>
 <td align="right"><b>296</b></td>
-<td align="right">128</td>
+<td align="right">127</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><img src="https://github.com/0xastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xastro/fmcw-RADAR"><b>0xastro/fmcw-RADAR</b></a><br><sub>&#91;mmWave based fmcw radar design files&#93; based on AWR1843 chip operating at 76-GHz to 81-GHz.</sub></td>
 <td align="right"><b>193</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td>C</td>
 </tr>
 <tr>

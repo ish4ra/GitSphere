@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 491</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 496</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -465,24 +465,24 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/aiiddqd"><img src="https://avatars.githubusercontent.com/u/1852897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aiiddqd"><b>Antony I</b></a><br><sub>&#64;aiiddqd</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">80</td>
-<td><sub>KZ</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/termi"><img src="https://avatars.githubusercontent.com/u/973643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/termi"><b>Егор Халимоненко</b></a><br><sub>&#64;termi</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">53</td>
 <td><sub>Astana</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/weeebdev"><img src="https://avatars.githubusercontent.com/u/48881444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weeebdev"><b>Adil Akhmetov</b></a><br><sub>&#64;weeebdev</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">104</td>
 <td><sub>Almaty</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/aiiddqd"><img src="https://avatars.githubusercontent.com/u/1852897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aiiddqd"><b>Antony I</b></a><br><sub>&#64;aiiddqd</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">80</td>
+<td><sub>KZ</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>

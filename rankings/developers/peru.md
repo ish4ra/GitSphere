@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 491</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 495</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/enzoftware"><img src="https://avatars.githubusercontent.com/u/22333076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enzoftware"><b>Enzo Lizama Paredes</b></a><br><sub>&#64;enzoftware</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>303</b></td>
 <td align="right">76</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>
@@ -801,10 +801,10 @@
 | 167 | [Ruben Paz Chuspe](https://github.com/rubenpazch) <sub>&#64;rubenpazch</sub> | **85** | 132 | <sub>Peru, Cusco</sub> |
 | 168 | [Jose L. Corazao](https://github.com/Jose-pe) <sub>&#64;Jose-pe</sub> | **85** | 27 | <sub>Cusco - Peru</sub> |
 | 169 | [Abraham Zamudio Chauca](https://github.com/robintux) <sub>&#64;robintux</sub> | **84** | 449 | <sub>Lima - Peru</sub> |
-| 170 | [Romell D.Z. 福笛](https://github.com/romellfudi) <sub>&#64;romellfudi</sub> | **83** | 0 | <sub>Lima, Perú</sub> |
-| 171 | [John Caballero Terrazos](https://github.com/john-caballero) <sub>&#64;john-caballero</sub> | **82** | 15 | <sub>Peru</sub> |
-| 172 | [Nelson Andrea](https://github.com/SanAndr3) <sub>&#64;SanAndr3</sub> | **82** | 6 | <sub>Peru</sub> |
-| 173 | [Leví Arista](https://github.com/leviarista) <sub>&#64;leviarista</sub> | **82** | 0 | <sub>Perú</sub> |
+| 170 | [John Caballero Terrazos](https://github.com/john-caballero) <sub>&#64;john-caballero</sub> | **82** | 15 | <sub>Peru</sub> |
+| 171 | [Nelson Andrea](https://github.com/SanAndr3) <sub>&#64;SanAndr3</sub> | **82** | 6 | <sub>Peru</sub> |
+| 172 | [Leví Arista](https://github.com/leviarista) <sub>&#64;leviarista</sub> | **82** | 0 | <sub>Perú</sub> |
+| 173 | [Romell D.Z. 福笛](https://github.com/romellfudi) <sub>&#64;romellfudi</sub> | **82** | 0 | <sub>Lima, Perú</sub> |
 | 174 | [Xenda](https://github.com/xenda) <sub>&#64;xenda</sub> | **81** | 122 | <sub>Lima, Peru</sub> |
 | 175 | [Sʜᴇʏʟᴀ Pᴏᴢᴏ](https://github.com/sheylaPozo) <sub>&#64;sheylaPozo</sub> | **81** | 90 | <sub>Tacna, Peru</sub> |
 | 176 | [Roger Natividad](https://github.com/RogerNatividad) <sub>&#64;RogerNatividad</sub> | **81** | 56 | <sub>Lima, Peru</sub> |

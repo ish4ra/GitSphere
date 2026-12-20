@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TD.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/rust-book-es"><b>RustLangES/rust-book-es</b></a><br><sub>Libro oficial de Rust en traducido al Español por la comunidad!</sub></td>
 <td align="right"><b>185</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td>Rust</td>
 </tr>
 <tr>

@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/classy-watch-pack"><b>0x4f53/classy-watch-pack</b></a><br><sub>Classy watchfaces for Wear OS 3.0 devices.</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/norksec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norksec/torcrack"><b>norksec/torcrack</b></a><br><sub>A simple Tor enabled, multi-process SSH dictionary attack in Python3.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">7</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/classy-watch-pack"><b>0x4f53/classy-watch-pack</b></a><br><sub>Classy watchfaces for Wear OS 3.0 devices.</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">3</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 27 | ████████ | 7.3k | #1 <a href="https://github.com/EwingYangs/awesome-open-gpt">EwingYangs/awesome-open-gpt</a> |
-| No language detected | 16 | ████▊ | 925 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
+| No language detected | 16 | ████▊ | 927 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
 | Go | 10 | ███ | 860 | #2 <a href="https://github.com/AmbitiousJun/go-emby2openlist">AmbitiousJun/go-emby2openlist</a> |
 | Java | 6 | █▊ | 34 | #36 <a href="https://github.com/0x4f53/GetPerms">0x4f53/GetPerms</a> |
 | JavaScript | 5 | █▌ | 46 | #26 <a href="https://github.com/kimjongum/FuckMinZhengTong">kimjongum/FuckMinZhengTong</a> |

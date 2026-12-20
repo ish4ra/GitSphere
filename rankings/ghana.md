@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 533</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/MusheAbdulHakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MusheAbdulHakim/Pharmacy-management-system"><b>MusheAbdulHakim/Pharmacy-management-system</b></a><br><sub>A complete pharmacy management system with Laravel 8 for small businesses.</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">96</td>
+<td align="right"><b>195</b></td>
+<td align="right">97</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/saviour123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saviour123/japa-or-remote"><b>saviour123/japa-or-remote</b></a><br><sub>This repository house companies who are known to hire directly from Africa and support remote culture or relocation</sub></td>
-<td align="right"><b>179</b></td>
+<td align="right"><b>180</b></td>
 <td align="right">50</td>
 <td>—</td>
 </tr>
@@ -736,7 +736,7 @@
 | Dart | 15 | ███████ | 2.2k | #4 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
 | TypeScript | 12 | █████▋ | 2.5k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
 | PHP | 11 | █████▏ | 1.5k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
-| No language detected | 8 | ███▊ | 892 | #12 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
+| No language detected | 8 | ███▊ | 893 | #12 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
 | Python | 7 | ███▎ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
 | Java | 7 | ███▎ | 828 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
 | CSS | 4 | █▉ | 244 | #44 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |

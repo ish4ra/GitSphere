@@ -6,9 +6,9 @@
 "terms": {"count":159,"fingerprint":"159:26efe37e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Belarus","kind":"users","queue":[{"metric":[1,1],"created":["2019-09-18T06:48:25Z","2022-02-08T08:10:05Z"],"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[1,1],"created":["2017-04-27T05:26:44Z","2019-09-18T06:48:24Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T05:26:43Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:53:26.126Z","stats":{"splits":34,"leaves":31,"pages":146}},
+"active": {"term":"Belarus","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-27T05:26:44Z","2019-09-18T06:48:24Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T05:26:43Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:53:26.126Z","stats":{"splits":34,"leaves":32,"pages":152}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":180,"pages":146,"accounts":6043},
+"stats": {"requests":186,"pages":152,"accounts":6304},
 "updatedAt": "2026-11-22T10:53:26.126Z"
 }

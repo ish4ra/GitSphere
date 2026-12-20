@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 489</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 495</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qdm12"><b>Quentin McGaw</b></a><br><sub>&#64;qdm12</sub></td>
-<td align="right"><b>861</b></td>
+<td align="right"><b>862</b></td>
 <td align="right">72</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -1593,8 +1593,8 @@
 | 935 | [Zakaria Akil](https://github.com/zakil-02) <sub>&#64;zakil-02</sub> | **5** | 28 | <sub>Luxembourg</sub> |
 | 936 | [Inder Pal Singh](https://github.com/indersingh17188) <sub>&#64;indersingh17188</sub> | **5** | 26 | <sub>Luxembourg</sub> |
 | 937 | [Joseph Longworth, PhD](https://github.com/JosephLongworth) <sub>&#64;JosephLongworth</sub> | **5** | 26 | <sub>Luxembourg</sub> |
-| 938 | [Gregory Kieffer](https://github.com/bwets) <sub>&#64;bwets</sub> | **5** | 23 | <sub>Luxembourg</sub> |
-| 939 | [Evgeny Zotov](https://github.com/EZotoff) <sub>&#64;EZotoff</sub> | **5** | 23 | <sub>Luxembourg</sub> |
+| 938 | [Evgeny Zotov](https://github.com/EZotoff) <sub>&#64;EZotoff</sub> | **5** | 25 | <sub>Luxembourg</sub> |
+| 939 | [Gregory Kieffer](https://github.com/bwets) <sub>&#64;bwets</sub> | **5** | 24 | <sub>Luxembourg</sub> |
 | 940 | [Julien Antony](https://github.com/SeriousJul) <sub>&#64;SeriousJul</sub> | **5** | 22 | <sub>Luxembourg</sub> |
 | 941 | [Saifeddine Mahjoub](https://github.com/smahjoub) <sub>&#64;smahjoub</sub> | **5** | 22 | <sub>Luxembourg</sub> |
 | 942 | [drash-course](https://github.com/drash-course) <sub>&#64;drash-course</sub> | **5** | 21 | <sub>Luxembourg</sub> |

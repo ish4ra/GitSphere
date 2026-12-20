@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 376</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1063,8 +1063,8 @@
 | 421 | [Egor](https://github.com/gamers4everlasting) <sub>&#64;gamers4everlasting</sub> | **9** | 28 | <sub>Kyrgyzstan</sub> |
 | 422 | [Yryskeldi](https://github.com/YryskeldiCore) <sub>&#64;YryskeldiCore</sub> | **9** | 28 | <sub>Kyrgyzstan</sub> |
 | 423 | [Nurdin Ulanov](https://github.com/ulanov-nurdin) <sub>&#64;ulanov-nurdin</sub> | **9** | 26 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 424 | [Ramazan](https://github.com/NurgazievichR) <sub>&#64;NurgazievichR</sub> | **9** | 24 | <sub>Kyrgyzstan</sub> |
-| 425 | [Kubanychbek](https://github.com/ktalipov) <sub>&#64;ktalipov</sub> | **9** | 23 | <sub>Kyrgyzstan</sub> |
+| 424 | [Kubanychbek](https://github.com/ktalipov) <sub>&#64;ktalipov</sub> | **9** | 25 | <sub>Kyrgyzstan</sub> |
+| 425 | [Ramazan](https://github.com/NurgazievichR) <sub>&#64;NurgazievichR</sub> | **9** | 24 | <sub>Kyrgyzstan</sub> |
 | 426 | [Zhaina](https://github.com/zhainaalmaz) <sub>&#64;zhainaalmaz</sub> | **9** | 23 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 427 | [Altynbek Alymzhanov](https://github.com/altynalym) <sub>&#64;altynalym</sub> | **9** | 22 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 428 | [Nurmuhammet Altybaev](https://github.com/Joaninnn) <sub>&#64;Joaninnn</sub> | **9** | 22 | <sub>Bishkek,Kyrgyzstan</sub> |

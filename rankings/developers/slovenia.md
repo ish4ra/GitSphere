@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 514</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 519</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -410,30 +410,30 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/DavidKarlas"><img src="https://avatars.githubusercontent.com/u/774791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidKarlas"><b>David Karlaš</b></a><br><sub>&#64;DavidKarlas</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">109</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/pavlin-policar"><img src="https://avatars.githubusercontent.com/u/5758119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavlin-policar"><b>Pavlin Poličar</b></a><br><sub>&#64;pavlin-policar</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">55</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/KrofDrakula"><img src="https://avatars.githubusercontent.com/u/112161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrofDrakula"><b>Klemen Slavič</b></a><br><sub>&#64;KrofDrakula</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">32</td>
-<td><sub>Ljubljana, SI</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/bmihelac"><img src="https://avatars.githubusercontent.com/u/13813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmihelac"><b>Bojan Mihelac</b></a><br><sub>&#64;bmihelac</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">176</td>
 <td><sub>Ljubljana, Slovenija</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/KrofDrakula"><img src="https://avatars.githubusercontent.com/u/112161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrofDrakula"><b>Klemen Slavič</b></a><br><sub>&#64;KrofDrakula</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">32</td>
+<td><sub>Ljubljana, SI</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>

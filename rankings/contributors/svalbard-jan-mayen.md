@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/PrinsFrank"><img src="https://avatars.githubusercontent.com/u/25006490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinsFrank"><b>PrinsFrank</b></a><br><sub>&#64;PrinsFrank · 108 followers</sub></td>
+<td><a href="https://github.com/PrinsFrank"><img src="https://avatars.githubusercontent.com/u/25006490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinsFrank"><b>PrinsFrank</b></a><br><sub>&#64;PrinsFrank · 107 followers</sub></td>
 <td align="right"><b>1,485</b></td>
 <td align="right">883</td>
 <td align="right">502</td>

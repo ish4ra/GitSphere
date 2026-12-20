@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 437</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/AleksaMCode"><img src="https://avatars.githubusercontent.com/u/23129943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleksaMCode"><b>Aleksa Majkić</b></a><br><sub>&#64;AleksaMCode</sub></td>
 <td align="right"><b>106</b></td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
@@ -1649,13 +1649,13 @@
 | 991 | [Belmin Salkica](https://github.com/BelminSalkica) <sub>&#64;BelminSalkica</sub> | **2** | 2 | <sub>Travnik, Bosnia and Herzegovina</sub> |
 | 992 | [Benjamin](https://github.com/BrodersGuard) <sub>&#64;BrodersGuard</sub> | **2** | 2 | <sub>Bosnia and Herzegovina</sub> |
 | 993 | [Konstantin M.](https://github.com/cocodix) <sub>&#64;cocodix</sub> | **2** | 2 | <sub>Bosnia and Herzegovina</sub> |
-| 994 | [Daris Filovic](https://github.com/darisfilovic) <sub>&#64;darisfilovic</sub> | **2** | 2 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 995 | [Zejd](https://github.com/delicze7) <sub>&#64;delicze7</sub> | **2** | 2 | <sub>Prijedor, Bosnia And Herzegovina</sub> |
-| 996 | [Fejza](https://github.com/fejzzza) <sub>&#64;fejzzza</sub> | **2** | 2 | <sub>Bosnia and Herzegovina</sub> |
-| 997 | [Irfan Maric](https://github.com/irfanmaric) <sub>&#64;irfanmaric</sub> | **2** | 2 | <sub>Mostar, Bosnia and Herzegowina</sub> |
-| 998 | [Josip Saric](https://github.com/josipsaric) <sub>&#64;josipsaric</sub> | **2** | 2 | <sub>Mostar, Bosnia and Herzegowina</sub> |
-| 999 | [Nebojša Ožegović](https://github.com/Nebojsa02) <sub>&#64;Nebojsa02</sub> | **2** | 2 | <sub>Bosnia &amp; Herzegovina</sub> |
-| 1000 | [Denis Karalic](https://github.com/offba) <sub>&#64;offba</sub> | **2** | 2 | <sub>Bosnia</sub> |
+| 994 | [Zejd](https://github.com/delicze7) <sub>&#64;delicze7</sub> | **2** | 2 | <sub>Prijedor, Bosnia And Herzegovina</sub> |
+| 995 | [Fejza](https://github.com/fejzzza) <sub>&#64;fejzzza</sub> | **2** | 2 | <sub>Bosnia and Herzegovina</sub> |
+| 996 | [Irfan Maric](https://github.com/irfanmaric) <sub>&#64;irfanmaric</sub> | **2** | 2 | <sub>Mostar, Bosnia and Herzegowina</sub> |
+| 997 | [Josip Saric](https://github.com/josipsaric) <sub>&#64;josipsaric</sub> | **2** | 2 | <sub>Mostar, Bosnia and Herzegowina</sub> |
+| 998 | [Nebojša Ožegović](https://github.com/Nebojsa02) <sub>&#64;Nebojsa02</sub> | **2** | 2 | <sub>Bosnia &amp; Herzegovina</sub> |
+| 999 | [Denis Karalic](https://github.com/offba) <sub>&#64;offba</sub> | **2** | 2 | <sub>Bosnia</sub> |
+| 1000 | [OmarKprogramming](https://github.com/OmarKprogramming) <sub>&#64;OmarKprogramming</sub> | **2** | 2 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 
 </details>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,575 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,601 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 1 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

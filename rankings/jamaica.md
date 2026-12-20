@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 362</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;21k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;21k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JM.json">JSON</a>
 
 </div>
 
@@ -599,8 +599,8 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/HotelListing-API-dotnet5"><b>trevoirwilliams/HotelListing-API-dotnet5</b></a> <sub>archived</sub><br><sub>An Educational Web API built using .NET Core 5.0. We look at REST principles, connecting to a database, using swagger a…</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">41</td>
+<td align="right"><b>46</b></td>
+<td align="right">40</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/tiannaparris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiannaparris/PortfolioProjects"><b>tiannaparris/PortfolioProjects</b></a></td>
-<td align="right"><b>36</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">20</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -737,7 +737,7 @@
 | Python | 10 | ████▎ | 795 | #26 <a href="https://github.com/0xNslabs/CanaryTokenScanner">0xNslabs/CanaryTokenScanner</a> |
 | GDScript | 8 | ███▍ | 894 | #8 <a href="https://github.com/SIsilicon/Godot-Volumetrics-Plugin">SIsilicon/Godot-Volumetrics-Plugin</a> |
 | TypeScript | 7 | ███ | 1.2k | #6 <a href="https://github.com/SIsilicon/WorldEdit-BE">SIsilicon/WorldEdit-BE</a> |
-| Jupyter Notebook | 6 | ██▌ | 545 | #20 <a href="https://github.com/profConradi/eigenfish">profConradi/eigenfish</a> |
+| Jupyter Notebook | 6 | ██▌ | 546 | #20 <a href="https://github.com/profConradi/eigenfish">profConradi/eigenfish</a> |
 | HTML | 4 | █▋ | 1.4k | #3 <a href="https://github.com/marchof/java-almanac">marchof/java-almanac</a> |
 | Go | 4 | █▋ | 550 | #12 <a href="https://github.com/JonCooperWorks/judas">JonCooperWorks/judas</a> |
 | Shell | 3 | █▎ | 703 | #7 <a href="https://github.com/Gr1mmie/sumrecon">Gr1mmie/sumrecon</a> |

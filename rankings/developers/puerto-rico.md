@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 368</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -838,25 +838,25 @@
 | 204 | [Tino Kiviharju](https://github.com/tkharju) <sub>&#64;tkharju</sub> | **13** | 15 | <sub>Puerto Rico</sub> |
 | 205 | [Luis Rivera Rivera](https://github.com/riiveraluis) <sub>&#64;riiveraluis</sub> | **13** | 14 | <sub>Puerto Rico</sub> |
 | 206 | [Yamil Avila](https://github.com/yamilavila) <sub>&#64;yamilavila</sub> | **13** | 13 | <sub>Puerto Rico</sub> |
-| 207 | [Jan K. Faris García](https://github.com/janfaris) <sub>&#64;janfaris</sub> | **13** | 11 | <sub>San Juan, Puerto Rico</sub> |
-| 208 | [Jasiel Rivera](https://github.com/jasielrt95) <sub>&#64;jasielrt95</sub> | **13** | 11 | <sub>Puerto Rico</sub> |
-| 209 | [Yisel Naomi Rosario-Chang](https://github.com/YiselRosario) <sub>&#64;YiselRosario</sub> | **13** | 10 | <sub>Puerto Rico</sub> |
-| 210 | [Songiemar Garcia](https://github.com/sxngie) <sub>&#64;sxngie</sub> | **13** | 5 | <sub>Puerto Rico</sub> |
-| 211 | [Angel David Santiago Nieves](https://github.com/Angeldava10) <sub>&#64;Angeldava10</sub> | **13** | 3 | <sub>Puerto Rico</sub> |
-| 212 | [MarkWardBro](https://github.com/MarkWardBro) <sub>&#64;MarkWardBro</sub> | **13** | 1 | <sub>FL / Puerto Rico</sub> |
-| 213 | [Joseph Anglada](https://github.com/fluorine) <sub>&#64;fluorine</sub> | **12** | 49 | <sub>Puerto Rico</sub> |
-| 214 | [Gabriel Fernandez](https://github.com/GABETROLL) <sub>&#64;GABETROLL</sub> | **12** | 46 | <sub>Puerto Rico</sub> |
-| 215 | [Abdiel Aviles](https://github.com/abdielou) <sub>&#64;abdielou</sub> | **12** | 43 | <sub>Puerto Rico</sub> |
-| 216 | [Jose J. Mendez Rodriguez](https://github.com/jjmendezrodriguez) <sub>&#64;jjmendezrodriguez</sub> | **12** | 38 | <sub>Puerto Rico</sub> |
-| 217 | [Pedro Lorenzo Rosario](https://github.com/PALR-DEV) <sub>&#64;PALR-DEV</sub> | **12** | 38 | <sub>Puerto Rico</sub> |
-| 218 | [Yadiel Abner Rodríguez Jorge](https://github.com/neokuze) <sub>&#64;neokuze</sub> | **12** | 28 | <sub>Puerto Rico</sub> |
-| 219 | [María E. Ramos Morales](https://github.com/meramos) <sub>&#64;meramos</sub> | **12** | 25 | <sub>San Juan, Puerto Rico</sub> |
-| 220 | [Anthony Encarnacion](https://github.com/AntEncarnacion) <sub>&#64;AntEncarnacion</sub> | **12** | 23 | <sub>Puerto Rico</sub> |
-| 221 | [Elio Ramos](https://github.com/elioramospr) <sub>&#64;elioramospr</sub> | **12** | 20 | <sub>Puerto Rico</sub> |
-| 222 | [griselizr](https://github.com/griselizr) <sub>&#64;griselizr</sub> | **12** | 18 | <sub>San Juan, Puerto Rico</sub> |
-| 223 | [Jay Cui](https://github.com/shilongjaycui) <sub>&#64;shilongjaycui</sub> | **12** | 18 | <sub>San Juan, Puerto Rico</sub> |
-| 224 | [Porygon Axolotl](https://github.com/Porygon-Axolotl) <sub>&#64;Porygon-Axolotl</sub> | **12** | 12 | <sub>Puerto Rico</sub> |
-| 225 | [Derek Diaz Correa](https://github.com/derek-diaz) <sub>&#64;derek-diaz</sub> | **12** | 11 | <sub>Caguas, PR</sub> |
+| 207 | [Jasiel Rivera](https://github.com/jasielrt95) <sub>&#64;jasielrt95</sub> | **13** | 11 | <sub>Puerto Rico</sub> |
+| 208 | [Yisel Naomi Rosario-Chang](https://github.com/YiselRosario) <sub>&#64;YiselRosario</sub> | **13** | 10 | <sub>Puerto Rico</sub> |
+| 209 | [Songiemar Garcia](https://github.com/sxngie) <sub>&#64;sxngie</sub> | **13** | 5 | <sub>Puerto Rico</sub> |
+| 210 | [Angel David Santiago Nieves](https://github.com/Angeldava10) <sub>&#64;Angeldava10</sub> | **13** | 3 | <sub>Puerto Rico</sub> |
+| 211 | [MarkWardBro](https://github.com/MarkWardBro) <sub>&#64;MarkWardBro</sub> | **13** | 1 | <sub>FL / Puerto Rico</sub> |
+| 212 | [Joseph Anglada](https://github.com/fluorine) <sub>&#64;fluorine</sub> | **12** | 49 | <sub>Puerto Rico</sub> |
+| 213 | [Gabriel Fernandez](https://github.com/GABETROLL) <sub>&#64;GABETROLL</sub> | **12** | 46 | <sub>Puerto Rico</sub> |
+| 214 | [Abdiel Aviles](https://github.com/abdielou) <sub>&#64;abdielou</sub> | **12** | 43 | <sub>Puerto Rico</sub> |
+| 215 | [Jose J. Mendez Rodriguez](https://github.com/jjmendezrodriguez) <sub>&#64;jjmendezrodriguez</sub> | **12** | 38 | <sub>Puerto Rico</sub> |
+| 216 | [Pedro Lorenzo Rosario](https://github.com/PALR-DEV) <sub>&#64;PALR-DEV</sub> | **12** | 38 | <sub>Puerto Rico</sub> |
+| 217 | [Yadiel Abner Rodríguez Jorge](https://github.com/neokuze) <sub>&#64;neokuze</sub> | **12** | 28 | <sub>Puerto Rico</sub> |
+| 218 | [María E. Ramos Morales](https://github.com/meramos) <sub>&#64;meramos</sub> | **12** | 25 | <sub>San Juan, Puerto Rico</sub> |
+| 219 | [Anthony Encarnacion](https://github.com/AntEncarnacion) <sub>&#64;AntEncarnacion</sub> | **12** | 23 | <sub>Puerto Rico</sub> |
+| 220 | [Elio Ramos](https://github.com/elioramospr) <sub>&#64;elioramospr</sub> | **12** | 20 | <sub>Puerto Rico</sub> |
+| 221 | [griselizr](https://github.com/griselizr) <sub>&#64;griselizr</sub> | **12** | 18 | <sub>San Juan, Puerto Rico</sub> |
+| 222 | [Jay Cui](https://github.com/shilongjaycui) <sub>&#64;shilongjaycui</sub> | **12** | 18 | <sub>San Juan, Puerto Rico</sub> |
+| 223 | [Porygon Axolotl](https://github.com/Porygon-Axolotl) <sub>&#64;Porygon-Axolotl</sub> | **12** | 12 | <sub>Puerto Rico</sub> |
+| 224 | [Derek Diaz Correa](https://github.com/derek-diaz) <sub>&#64;derek-diaz</sub> | **12** | 11 | <sub>Caguas, PR</sub> |
+| 225 | [Jan K. Faris García](https://github.com/janfaris) <sub>&#64;janfaris</sub> | **12** | 11 | <sub>San Juan, Puerto Rico</sub> |
 | 226 | [Dionel Martinez](https://github.com/dionel-martinez) <sub>&#64;dionel-martinez</sub> | **12** | 7 | <sub>Aguadilla, PR</sub> |
 | 227 | [Planetary Habitability Laboratory](https://github.com/planetaryhablab) <sub>&#64;planetaryhablab</sub> | **12** | 5 | <sub>Arecibo, Puerto Rico</sub> |
 | 228 | [Andros Rosa Llop](https://github.com/androsj) <sub>&#64;androsj</sub> | **12** | 2 | <sub>Puerto Rico</sub> |

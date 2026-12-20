@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 423</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 427</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;135k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;135k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BY.json">JSON</a>
 
 </div>
 
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/github-contributions"><b>BEPb/github-contributions</b></a><br><sub>If you want to beautify your GitHub activity history</sub></td>
-<td align="right"><b>277</b></td>
+<td align="right"><b>276</b></td>
 <td align="right">34</td>
 <td>HTML</td>
 </tr>
@@ -550,14 +550,14 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/EldarMuradau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EldarMuradau/EraEngine"><b>EldarMuradau/EraEngine</b></a><br><sub>Open source C++ 3D game engine</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">17</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/indiesoftby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/indiesoftby/defold-scene3d"><b>indiesoftby/defold-scene3d</b></a><br><sub>Scene3D is a collection of scripts, materials and tools to help you develop 3D games with the Defold game engine.</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">12</td>
 <td>Lua</td>
 </tr>
@@ -742,7 +742,7 @@
 | Swift | 4 | ██▋ | 7.0k | #3 <a href="https://github.com/dillidon/alerts-and-pickers">dillidon/alerts-and-pickers</a> |
 | Shell | 4 | ██▋ | 4.0k | #5 <a href="https://github.com/BEPb/BEPb">BEPb/BEPb</a> |
 | TypeScript | 4 | ██▋ | 1.5k | #21 <a href="https://github.com/xbsoftware/enjoyhint">xbsoftware/enjoyhint</a> |
-| HTML | 4 | ██▋ | 754 | #51 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
+| HTML | 4 | ██▋ | 753 | #51 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
 | PHP | 3 | ██ | 4.3k | #14 <a href="https://github.com/barbushin/php-imap">barbushin/php-imap</a> |
 | Java | 3 | ██ | 1.0k | #32 <a href="https://github.com/SEVA77/circuitjs1">SEVA77/circuitjs1</a> |
 | Rust | 2 | █▍ | 2.6k | #6 <a href="https://github.com/zhiburt/tabled">zhiburt/tabled</a> |
@@ -757,7 +757,7 @@
 | Objective-C | 1 | ▋ | 242 | #60 <a href="https://github.com/BasheerSience/BROptionsButton">BasheerSience/BROptionsButton</a> |
 | Ren&#39;Py | 1 | ▋ | 209 | #69 <a href="https://github.com/SecondThundeR/DokiDoki-RenPy">SecondThundeR/DokiDoki-RenPy</a> |
 | Pascal | 1 | ▋ | 202 | #74 <a href="https://github.com/Cooler2/ApusGameEngine">Cooler2/ApusGameEngine</a> |
-| Lua | 1 | ▋ | 192 | #77 <a href="https://github.com/indiesoftby/defold-scene3d">indiesoftby/defold-scene3d</a> |
+| Lua | 1 | ▋ | 191 | #77 <a href="https://github.com/indiesoftby/defold-scene3d">indiesoftby/defold-scene3d</a> |
 | Haskell | 1 | ▋ | 181 | #80 <a href="https://github.com/therepanic/openleetcode">therepanic/openleetcode</a> |
 | TeX | 1 | ▋ | 181 | #79 <a href="https://github.com/yzh44yzh/elixir_course">yzh44yzh/elixir&#95;course</a> |
 | ASL | 1 | ▋ | 162 | #92 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |

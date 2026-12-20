@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 521</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Darkmux"><img src="https://avatars.githubusercontent.com/u/61121158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darkmux"><b>Darkmux</b></a><br><sub>&#64;Darkmux</sub></td>
-<td align="right"><b>1,549</b></td>
+<td align="right"><b>1,550</b></td>
 <td align="right">48</td>
 <td><sub>Ecuador</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/GataNina-Li"><img src="https://avatars.githubusercontent.com/u/96250885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GataNina-Li"><b>Gata Dios</b></a><br><sub>&#64;GataNina-Li</sub></td>
-<td align="right"><b>590</b></td>
+<td align="right"><b>591</b></td>
 <td align="right">14</td>
 <td><sub>Ecuador</sub></td>
 </tr>
@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/devrchancay"><img src="https://avatars.githubusercontent.com/u/4138285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devrchancay"><b>Ramón Chancay Ortega</b></a><br><sub>&#64;devrchancay</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">90</td>
-<td><sub>Guayaquil, Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/see-ecuador"><img src="https://avatars.githubusercontent.com/u/59750518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/see-ecuador"><b>see-ecuador</b></a><br><sub>&#64;see-ecuador</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">33</td>
 <td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/devrchancay"><img src="https://avatars.githubusercontent.com/u/4138285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devrchancay"><b>Ramón Chancay Ortega</b></a><br><sub>&#64;devrchancay</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">90</td>
+<td><sub>Guayaquil, Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -972,7 +972,7 @@
 | 330 | [vivi&#95;uwu](https://github.com/Codaya007) <sub>&#64;Codaya007</sub> | **22** | 81 | <sub>Ecuador</sub> |
 | 331 | [Johao Perlaza](https://github.com/JohaoDev) <sub>&#64;JohaoDev</sub> | **22** | 63 | <sub>Quito, Ecuador</sub> |
 | 332 | [Sebastian Alvarez](https://github.com/listerineh) <sub>&#64;listerineh</sub> | **22** | 58 | <sub>Quito - Ecuador</sub> |
-| 333 | [Carlos Viteri](https://github.com/c4rlosviteri) <sub>&#64;c4rlosviteri</sub> | **22** | 51 | <sub>Quito, Ecuador</sub> |
+| 333 | [Carlos Viteri](https://github.com/c4rlosviteri) <sub>&#64;c4rlosviteri</sub> | **22** | 52 | <sub>Quito, Ecuador</sub> |
 | 334 | [Pablo Pincay Alvarez](https://github.com/Savecoders) <sub>&#64;Savecoders</sub> | **22** | 42 | <sub>Guayaquil - Ecuador</sub> |
 | 335 | [Bryan Alexis Lechon](https://github.com/balechon) <sub>&#64;balechon</sub> | **22** | 36 | <sub>Cayambe - Ecuador</sub> |
 | 336 | [Geovanny Rojas Lindao](https://github.com/iGioRojas) <sub>&#64;iGioRojas</sub> | **22** | 32 | <sub>Guayaquil,Ecuador</sub> |
@@ -1050,7 +1050,7 @@
 | 408 | [Diego Reyes](https://github.com/yeyodev1) <sub>&#64;yeyodev1</sub> | **18** | 74 | <sub>Guayaquil, Ecuador</sub> |
 | 409 | [Jorge López Vargas](https://github.com/jorgaf) <sub>&#64;jorgaf</sub> | **18** | 59 | <sub>Loja, Ecuador</sub> |
 | 410 | [Fernando Saldaña](https://github.com/fasaldana) <sub>&#64;fasaldana</sub> | **18** | 56 | <sub>Loja, Ecuador</sub> |
-| 411 | [Thony](https://github.com/AnThony69x) <sub>&#64;AnThony69x</sub> | **18** | 51 | <sub>Ecuador/Manta</sub> |
+| 411 | [Thony](https://github.com/AnThony69x) <sub>&#64;AnThony69x</sub> | **18** | 50 | <sub>Ecuador/Manta</sub> |
 | 412 | [Andrés Alejandro Coronel Rodrigues](https://github.com/ACR1209) <sub>&#64;ACR1209</sub> | **18** | 48 | <sub>Quito, Ecuador</sub> |
 | 413 | [Iván Manzaba](https://github.com/IvanM9) <sub>&#64;IvanM9</sub> | **18** | 41 | <sub>Ecuador</sub> |
 | 414 | [Andrea Campaña](https://github.com/acampanaa) <sub>&#64;acampanaa</sub> | **18** | 38 | <sub>Manabí, Ecuador</sub> |
@@ -1134,7 +1134,7 @@
 | 492 | [Diego Balseiro](https://github.com/dbalseiro) <sub>&#64;dbalseiro</sub> | **15** | 65 | <sub>Quito, Ecuador</sub> |
 | 493 | [Jordan Murillo](https://github.com/jmurillov1) <sub>&#64;jmurillov1</sub> | **15** | 65 | <sub>Cuenca, Ecuador</sub> |
 | 494 | [gonzalo ruiz](https://github.com/gonzaruiz) <sub>&#64;gonzaruiz</sub> | **15** | 64 | <sub>ecuador</sub> |
-| 495 | [Gabriel Tumbaco](https://github.com/Gatumbac) <sub>&#64;Gatumbac</sub> | **15** | 51 | <sub>Ecuador</sub> |
+| 495 | [Gabriel Tumbaco](https://github.com/Gatumbac) <sub>&#64;Gatumbac</sub> | **15** | 52 | <sub>Ecuador</sub> |
 | 496 | [Carlos Santín](https://github.com/kabala) <sub>&#64;kabala</sub> | **15** | 51 | <sub>Quito, Ecuador</sub> |
 | 497 | [David Francisco Dávila Ortega, MSc.-Eng.](https://github.com/dfdavila) <sub>&#64;dfdavila</sub> | **15** | 44 | <sub>Quito, Ecuador</sub> |
 | 498 | [luisRiofrio](https://github.com/lriofrio915) <sub>&#64;lriofrio915</sub> | **15** | 41 | <sub>Ecuador</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,080 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,087 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

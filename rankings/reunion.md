@@ -374,73 +374,73 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/whatsapp-mcp"><b>edouard-claude/whatsapp-mcp</b></a><br><sub>Full-featured WhatsApp MCP server: Rust MCP server + Go whatsmeow bridge. 39 tools, resources, prompts, live notificati…</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">2</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/neil-the-nice-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neil-the-nice-dev/Crypto-data-downloader"><b>neil-the-nice-dev/Crypto-data-downloader</b></a><br><sub>This repository contains a Python script that allows users to fetch historical OHLCV (Open, High, Low, Close, Volume) d…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/theo-futol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theo-futol/xImpots"><b>theo-futol/xImpots</b></a> <sub>archived</sub><br><sub>Script d&#39;impôts opti 0.00ms.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/0x346e3730.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x346e3730/DayZ-BigBrother"><b>0x346e3730/DayZ-BigBrother</b></a><br><sub>Discord bot that reports DayZ admin logs to a specific text channel</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/instagram-bot"><b>edouard-claude/instagram-bot</b></a><br><sub>Another Instagram Bot to increase your followers in Golang</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/SquirrelMobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SquirrelMobile/generator-titpl"><b>SquirrelMobile/generator-titpl</b></a><br><sub>Template Application Axway Appcelerator Titanium Mobile SDK</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/PhilDL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilDL/epic-stack-monorepo"><b>PhilDL/epic-stack-monorepo</b></a><br><sub>Epic Stack Monorepo (pnpm)</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Yato97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yato97/Yato97"><b>Yato97/Yato97</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/frozar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frozar/gdrive-tree"><b>frozar/gdrive-tree</b></a><br><sub>Tree structure interface for Google Drive</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/DSIMB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DSIMB/ICARUS"><b>DSIMB/ICARUS</b></a><br><sub>Flexible protein structural alignment based on Protein Units</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Perl</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/whatsapp-mcp"><b>edouard-claude/whatsapp-mcp</b></a><br><sub>Full-featured WhatsApp MCP server: Rust MCP server + Go whatsmeow bridge. 39 tools, resources, prompts, live notificati…</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">2</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -746,7 +746,7 @@
 | Perl | 3 | █▊ | 44 | #18 <a href="https://github.com/DSIMB/SWORD2">DSIMB/SWORD2</a> |
 | Jupyter Notebook | 3 | █▊ | 31 | #24 <a href="https://github.com/DSIMB/PoincareMSA">DSIMB/PoincareMSA</a> |
 | C | 3 | █▊ | 20 | #37 <a href="https://github.com/elmarco/coolkey">elmarco/coolkey</a> |
-| Rust | 3 | █▊ | 17 | #47 <a href="https://github.com/elmarco/freerdp-rs">elmarco/freerdp-rs</a> |
+| Rust | 3 | █▊ | 18 | #47 <a href="https://github.com/elmarco/freerdp-rs">elmarco/freerdp-rs</a> |
 | SCSS | 1 | ▋ | 157 | #4 <a href="https://github.com/fvsch/remarkdown">fvsch/remarkdown</a> |
 | C++ | 1 | ▋ | 100 | #8 <a href="https://github.com/m1cr0lab-esp32/esp-now-network-and-wifi-gateway">m1cr0lab-esp32/esp-now-network-and-wifi…</a> |
 | Astro | 1 | ▋ | 62 | #12 <a href="https://github.com/PhilDL/astro-starter-ghost">PhilDL/astro-starter-ghost</a> |

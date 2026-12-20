@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 525</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/PavolUlicny"><img src="https://avatars.githubusercontent.com/u/200281279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PavolUlicny"><b>Pavol Ulicny</b></a><br><sub>&#64;PavolUlicny</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>Bratislava</sub></td>
 </tr>
 <tr>
@@ -736,8 +736,8 @@
 | 102 | [Andrej Shadura](https://github.com/andrewshadura) <sub>&#64;andrewshadura</sub> | **80** | 197 | <sub>Bratislava, Slovakia</sub> |
 | 103 | [Peter Javorsky](https://github.com/tekk) <sub>&#64;tekk</sub> | **79** | 157 | <sub>Banska Bystrica, Slovakia</sub> |
 | 104 | [Boris](https://github.com/oreqizer) <sub>&#64;oreqizer</sub> | **79** | 65 | <sub>Slovakia</sub> |
-| 105 | [Jozef Butko](https://github.com/jbutko) <sub>&#64;jbutko</sub> | **79** | 25 | <sub>Slovakia</sub> |
-| 106 | [Ján Trenčanský](https://github.com/j91321) <sub>&#64;j91321</sub> | **78** | 37 | <sub>Slovakia</sub> |
+| 105 | [Ján Trenčanský](https://github.com/j91321) <sub>&#64;j91321</sub> | **78** | 37 | <sub>Slovakia</sub> |
+| 106 | [Jozef Butko](https://github.com/jbutko) <sub>&#64;jbutko</sub> | **78** | 25 | <sub>Slovakia</sub> |
 | 107 | [adrianmihalko](https://github.com/adrianmihalko) <sub>&#64;adrianmihalko</sub> | **75** | 51 | <sub>Slovakia</sub> |
 | 108 | [Lubomir Carik](https://github.com/horar) <sub>&#64;horar</sub> | **75** | 28 | <sub>Slovakia</sub> |
 | 109 | [Ivan Sotnikov](https://github.com/defshift) <sub>&#64;defshift</sub> | **75** | 12 | <sub>Bratislava, Slovakia</sub> |

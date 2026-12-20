@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 552</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 557</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/florinpop17"><img src="https://avatars.githubusercontent.com/u/6692364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florinpop17"><b>Florin Pop</b></a><br><sub>&#64;florinpop17</sub></td>
-<td align="right"><b>15,995</b></td>
+<td align="right"><b>15,996</b></td>
 <td align="right">100</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/valinet"><img src="https://avatars.githubusercontent.com/u/6503598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valinet"><b>Valentin Radu</b></a><br><sub>&#64;valinet</sub></td>
-<td align="right"><b>1,707</b></td>
+<td align="right"><b>1,711</b></td>
 <td align="right">62</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -834,8 +834,8 @@
 | 200 | [Razvan Dinu](https://github.com/drazvan) <sub>&#64;drazvan</sub> | **111** | 6 | <sub>Bucharest, Romania</sub> |
 | 201 | [Andrei Nitescu](https://github.com/andreinitescu) <sub>&#64;andreinitescu</sub> | **110** | 165 | <sub>Bucharest, Romania</sub> |
 | 202 | [Adrian M. Peticila](https://github.com/adrianpeticila) <sub>&#64;adrianpeticila</sub> | **110** | 42 | <sub>Bucharest, Romania</sub> |
-| 203 | [Alin Climente](https://github.com/ClimenteA) <sub>&#64;ClimenteA</sub> | **109** | 67 | <sub>Romania, Iasi</sub> |
-| 204 | [József Sallai](https://github.com/jozsefsallai) <sub>&#64;jozsefsallai</sub> | **108** | 153 | <sub>Marosvásárhely, RO</sub> |
+| 203 | [József Sallai](https://github.com/jozsefsallai) <sub>&#64;jozsefsallai</sub> | **108** | 153 | <sub>Marosvásárhely, RO</sub> |
+| 204 | [Alin Climente](https://github.com/ClimenteA) <sub>&#64;ClimenteA</sub> | **108** | 67 | <sub>Romania, Iasi</sub> |
 | 205 | [Denis-Adrian Cristea](https://github.com/didinele) <sub>&#64;didinele</sub> | **108** | 29 | <sub>Bucharest, Romania</sub> |
 | 206 | [Andrei Silviu Dragnea](https://github.com/andreisilviudragnea) <sub>&#64;andreisilviudragnea</sub> | **107** | 119 | <sub>Bucharest, Romania</sub> |
 | 207 | [Kuran Kaname](https://github.com/celtare21) <sub>&#64;celtare21</sub> | **107** | 102 | <sub>Romania</sub> |
@@ -933,9 +933,9 @@
 | 291 | [Flavius Matis](https://github.com/flaviusmatis) <sub>&#64;flaviusmatis</sub> | **81** | 7 | <sub>Cluj-Napoca, Romania</sub> |
 | 292 | [Timotei Dolean](https://github.com/timotei) <sub>&#64;timotei</sub> | **80** | 55 | <sub>Romania</sub> |
 | 293 | [Andrei Toma](https://github.com/andreitoma8) <sub>&#64;andreitoma8</sub> | **80** | 51 | <sub>Romania</sub> |
-| 294 | [Mihai Olteanu](https://github.com/mihaiolteanu) <sub>&#64;mihaiolteanu</sub> | **80** | 25 | <sub>Cluj-Napoca / Romania</sub> |
-| 295 | [Mihnea-Octavian Manolache](https://github.com/mihneamanolache) <sub>&#64;mihneamanolache</sub> | **80** | 0 | <sub>Bucharest, RO</sub> |
-| 296 | [Radu Ursache](https://github.com/rursache) <sub>&#64;rursache</sub> | **79** | 61 | <sub>Romania</sub> |
+| 294 | [Mihnea-Octavian Manolache](https://github.com/mihneamanolache) <sub>&#64;mihneamanolache</sub> | **80** | 0 | <sub>Bucharest, RO</sub> |
+| 295 | [Radu Ursache](https://github.com/rursache) <sub>&#64;rursache</sub> | **79** | 61 | <sub>Romania</sub> |
+| 296 | [Mihai Olteanu](https://github.com/mihaiolteanu) <sub>&#64;mihaiolteanu</sub> | **79** | 25 | <sub>Cluj-Napoca / Romania</sub> |
 | 297 | [EndreEndi](https://github.com/EndreEndi) <sub>&#64;EndreEndi</sub> | **78** | 102 | <sub>Bucharest, Romania</sub> |
 | 298 | [Florinel Chis](https://github.com/florinel-chis) <sub>&#64;florinel-chis</sub> | **78** | 85 | <sub>Bucharest, Romania</sub> |
 | 299 | [Motea Marius](https://github.com/mariusmotea) <sub>&#64;mariusmotea</sub> | **78** | 24 | <sub>Romania</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 484</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 490</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1356,7 +1356,7 @@
 | 706 | [mO3t&#64;z.J](https://github.com/mo3tazJ) <sub>&#64;mo3tazJ</sub> | **3** | 20 | <sub>Syria</sub> |
 | 707 | [Mohammad Bakkar](https://github.com/mohammad89080) <sub>&#64;mohammad89080</sub> | **3** | 20 | <sub>aleppo</sub> |
 | 708 | [Alissar Kousa](https://github.com/alissar583) <sub>&#64;alissar583</sub> | **3** | 19 | <sub>damascus-syria</sub> |
-| 709 | [diaa aldin drak alsebai](https://github.com/diaa07) <sub>&#64;diaa07</sub> | **3** | 18 | <sub>Homs , Syria</sub> |
+| 709 | [diaa aldin drak alsebai](https://github.com/diaa07) <sub>&#64;diaa07</sub> | **3** | 19 | <sub>Homs , Syria</sub> |
 | 710 | [khder16](https://github.com/khder16) <sub>&#64;khder16</sub> | **3** | 18 | <sub>Syria</sub> |
 | 711 | [Taher halabi](https://github.com/taher123508) <sub>&#64;taher123508</sub> | **3** | 18 | <sub>Syria, Idlib</sub> |
 | 712 | [Yazan Unis](https://github.com/yazanunis) <sub>&#64;yazanunis</sub> | **3** | 18 | <sub>Syria</sub> |

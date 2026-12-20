@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/ika"><b>DesktopECHO/ika</b></a><br><sub>Android 16 Desktop/TV with GPU acceleration for x86-64 and Apple Silicon. Ika-build creates a LineageOS VM from source…</sub></td>
-<td align="right"><b>186</b></td>
+<td align="right"><b>187</b></td>
 <td align="right">7</td>
 <td>C++</td>
 </tr>
@@ -640,84 +640,84 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/rcraid-nvme"><b>DesktopECHO/rcraid-nvme</b></a><br><sub>AMD RAIDXpert2 drivers (rcraid 9.3.3.302) for Linux on Ryzen APUs</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/object_protocol"><b>raggi/object&#95;protocol</b></a><br><sub>An Object Protocol for ruby.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/stunnel_generator"><b>raggi/stunnel&#95;generator</b></a><br><sub>A minimal but handy generator for configuring basic stunnel networks</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/yahoo_upcoming"><b>raggi/yahoo&#95;upcoming</b></a><br><sub>A ruby interface for the Yahoo Upcoming API</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/vim-color-raggi"><b>raggi/vim-color-raggi</b></a><br><sub>A lightweight white background grayscale theme with bold keywords. Good in the sun.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/amypeniston.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amypeniston/data-science-toolbox"><b>amypeniston/data-science-toolbox</b></a><br><sub>Data science Python notebooks: Machine Learning (Scikit-Learn), Deep learning (Keras, TensorFlow), big data (Spark), da…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Pear1y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pear1y/JNDIExploit"><b>Pear1y/JNDIExploit</b></a><br><sub>Optimization of feihong-cs/JNDIExploit project.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/2048li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2048li/AboutTrustZone"><b>2048li/AboutTrustZone</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/AddinX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AddinX/AddinX.WPF"><b>AddinX/AddinX.WPF</b></a><br><sub>WPF helper method to ease the usage of WPF with Excel-DNA</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/djrarky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djrarky/netbird-unifi"><b>djrarky/netbird-unifi</b></a><br><sub>Run NetBird on your UniFi OS device</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/filter_chain"><b>raggi/filter&#95;chain</b></a><br><sub>Experimental - filter chains for text</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/raggi_rake_generic"><b>raggi/raggi&#95;rake&#95;generic</b></a><br><sub>A generic set of rake tasks built out of rake built-ins. To be platform safe, and generally agnostic, but succinct.</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>Ruby</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/sized_header_protocol"><b>raggi/sized&#95;header&#95;protocol</b></a><br><sub>A simple chainable implementation of a basic sized header protocol.</sub></td>
+<td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/raggi_rake_generic"><b>raggi/raggi&#95;rake&#95;generic</b></a><br><sub>A generic set of rake tasks built out of rake built-ins. To be platform safe, and generally agnostic, but succinct.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
@@ -728,18 +728,18 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by Ruby (13 repositories)</summary>
+<summary><b>22 languages</b> — led by C# (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Ruby | 13 | ████████ | 700 | #6 <a href="https://github.com/raggi/async_sinatra">raggi/async&#95;sinatra</a> |
 | C# | 13 | ████████ | 339 | #16 <a href="https://github.com/augustoproiete/EmptyLicensesLicx">augustoproiete/EmptyLicensesLicx</a> |
+| Ruby | 12 | ███████▍ | 695 | #6 <a href="https://github.com/raggi/async_sinatra">raggi/async&#95;sinatra</a> |
 | No language detected | 11 | ██████▊ | 839 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
-| Shell | 7 | ████▎ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
+| Shell | 8 | ████▉ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
 | Python | 7 | ████▎ | 287 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
 | Java | 6 | ███▊ | 557 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
 | Batchfile | 5 | ███▏ | 1.1k | #5 <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1">DesktopECHO/Pi-Hole-for-WSL1</a> |
-| C++ | 5 | ███▏ | 312 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
+| C++ | 5 | ███▏ | 313 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
 | R | 5 | ███▏ | 222 | #14 <a href="https://github.com/nvelden/geneviewer">nvelden/geneviewer</a> |
 | HTML | 5 | ███▏ | 82 | #34 <a href="https://github.com/OwshenNetwork/OwshenNetwork.github.io">OwshenNetwork/OwshenNetwork.github.io</a> |
 | C | 4 | ██▌ | 506 | #4 <a href="https://github.com/404name/winter">404name/winter</a> |
@@ -752,8 +752,8 @@
 | Squirrel | 1 | ▋ | 80 | #18 <a href="https://github.com/Tsuey/L4D2-Community-Update">Tsuey/L4D2-Community-Update</a> |
 | Swift | 1 | ▋ | 40 | #32 <a href="https://github.com/gabriel-jones/iOS-Animated-Waveform-in-Swift">gabriel-jones/iOS-Animated-Waveform-in-…</a> |
 | GLSL | 1 | ▋ | 19 | #49 <a href="https://github.com/littleblack111/dotfiles">littleblack111/dotfiles</a> |
-| Jupyter Notebook | 1 | ▋ | 5 | #93 <a href="https://github.com/amypeniston/data-science-toolbox">amypeniston/data-science-toolbox</a> |
-| Vim Script | 1 | ▋ | 5 | #92 <a href="https://github.com/raggi/vim-color-raggi">raggi/vim-color-raggi</a> |
+| Jupyter Notebook | 1 | ▋ | 5 | #94 <a href="https://github.com/amypeniston/data-science-toolbox">amypeniston/data-science-toolbox</a> |
+| Vim Script | 1 | ▋ | 5 | #93 <a href="https://github.com/raggi/vim-color-raggi">raggi/vim-color-raggi</a> |
 
 </details>
 

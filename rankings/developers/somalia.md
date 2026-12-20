@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 434</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 438</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/saiid20k"><img src="https://avatars.githubusercontent.com/u/77093838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saiid20k"><b>سعيد عبدالله</b></a><br><sub>&#64;saiid20k</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">48</td>
 <td><sub>somalia</sub></td>
 </tr>
@@ -1166,9 +1166,9 @@
 | 516 | [Nuh Ali Ibrahim](https://github.com/cigeke) <sub>&#64;cigeke</sub> | **3** | 13 | <sub>Mogadishu, Somalia</sub> |
 | 517 | [Abdijamal Gedi](https://github.com/abdiJamalDev) <sub>&#64;abdiJamalDev</sub> | **3** | 11 | <sub>Mogadishu Somalia</sub> |
 | 518 | [Ayub Abdirashid](https://github.com/AyubAbdirashid) <sub>&#64;AyubAbdirashid</sub> | **3** | 11 | <sub>Bosaso, Somalia</sub> |
-| 519 | [Ahmetweli](https://github.com/Ahmettdev) <sub>&#64;Ahmettdev</sub> | **3** | 10 | <sub>muqdishu , somalia</sub> |
-| 520 | [Hamdani Sharafdin](https://github.com/hamdanisharafdin) <sub>&#64;hamdanisharafdin</sub> | **3** | 10 | <sub>Mogadishu, Somalia</sub> |
-| 521 | [SAKARIYE JAMA](https://github.com/sakijama) <sub>&#64;sakijama</sub> | **3** | 10 | <sub>Somalia</sub> |
+| 519 | [SAKARIYE JAMA](https://github.com/sakijama) <sub>&#64;sakijama</sub> | **3** | 11 | <sub>Somalia</sub> |
+| 520 | [Ahmetweli](https://github.com/Ahmettdev) <sub>&#64;Ahmettdev</sub> | **3** | 10 | <sub>muqdishu , somalia</sub> |
+| 521 | [Hamdani Sharafdin](https://github.com/hamdanisharafdin) <sub>&#64;hamdanisharafdin</sub> | **3** | 10 | <sub>Mogadishu, Somalia</sub> |
 | 522 | [cabdinaasir mohamed](https://github.com/cabdinaasir124) <sub>&#64;cabdinaasir124</sub> | **3** | 9 | <sub>mogadishu somalia</sub> |
 | 523 | [Abdisamad Mahamed](https://github.com/samadi59-dev) <sub>&#64;samadi59-dev</sub> | **3** | 9 | <sub>Somalia</sub> |
 | 524 | [Abdishakur Hussain Ali](https://github.com/Shakrahus88) <sub>&#64;Shakrahus88</sub> | **3** | 9 | <sub>Mogadishu , Somali</sub> |

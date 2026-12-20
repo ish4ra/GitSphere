@@ -5,7 +5,7 @@
 "country": {"code":"AM","name":"Armenia","slug":"armenia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":7,"candidates":2017,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":135,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":7,"candidates":2043,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":135,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBevZQw","login":"Robi2810","name":"Rodion","url":"https://github.com/Robi2810","avatarUrl":"https://avatars.githubusercontent.com/u/99342659?s=80&v=4","followers":1794,"publicRepos":31,"location":"Yerevan","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjIyNzc0NzI3","login":"alkhachatryan","name":"Alexey","url":"https://github.com/alkhachatryan","avatarUrl":"https://avatars.githubusercontent.com/u/22774727?s=80&v=4","followers":1169,"publicRepos":38,"location":"Erevan","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
@@ -70,8 +70,8 @@
   {"rank":61,"id":"MDQ6VXNlcjE5MDQ0OA==","login":"ivan4th","name":"Ivan Shvedunov","url":"https://github.com/ivan4th","avatarUrl":"https://avatars.githubusercontent.com/u/190448?s=80&v=4","followers":110,"publicRepos":101,"location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":62,"id":"MDQ6VXNlcjE1MjQ5ODg=","login":"g4s8","name":"Kirill","url":"https://github.com/g4s8","avatarUrl":"https://avatars.githubusercontent.com/u/1524988?s=80&v=4","followers":110,"publicRepos":57,"location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":63,"id":"U_kgDOBqzmNQ","login":"holikyan","name":"Taron","url":"https://github.com/holikyan","avatarUrl":"https://avatars.githubusercontent.com/u/111994421?s=80&v=4","followers":110,"publicRepos":7,"location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
-  {"rank":64,"id":"MDQ6VXNlcjE1ODEyOTc4","login":"Ggayane","name":"Gayane","url":"https://github.com/Ggayane","avatarUrl":"https://avatars.githubusercontent.com/u/15812978?s=80&v=4","followers":109,"publicRepos":36,"location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
-  {"rank":65,"id":"MDQ6VXNlcjQzNjgwMDQ=","login":"mehdiraized","name":"Mehdi Rezaei","url":"https://github.com/mehdiraized","avatarUrl":"https://avatars.githubusercontent.com/u/4368004?s=80&v=4","followers":104,"publicRepos":203,"location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
+  {"rank":64,"id":"MDQ6VXNlcjE1ODEyOTc4","login":"Ggayane","name":"Gayane","url":"https://github.com/Ggayane","avatarUrl":"https://avatars.githubusercontent.com/u/15812978?s=80&v=4","followers":109,"publicRepos":36,"location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
+  {"rank":65,"id":"MDQ6VXNlcjQzNjgwMDQ=","login":"mehdiraized","name":"Mehdi Rezaei","url":"https://github.com/mehdiraized","avatarUrl":"https://avatars.githubusercontent.com/u/4368004?s=80&v=4","followers":105,"publicRepos":203,"location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":66,"id":"MDQ6VXNlcjE3ODgyNDU=","login":"isnifer","name":"Anton Kuznetsov","url":"https://github.com/isnifer","avatarUrl":"https://avatars.githubusercontent.com/u/1788245?s=80&v=4","followers":104,"publicRepos":164,"location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":67,"id":"MDQ6VXNlcjYyNjM4NTY=","login":"arturdev","name":"Artur Mkrtchyan","url":"https://github.com/arturdev","avatarUrl":"https://avatars.githubusercontent.com/u/6263856?s=80&v=4","followers":104,"publicRepos":44,"location":"Yerevan","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":68,"id":"MDQ6VXNlcjM3NjEyMDE0","login":"mfvanek","name":"Ivan Vakhrushev","url":"https://github.com/mfvanek","avatarUrl":"https://avatars.githubusercontent.com/u/37612014?s=80&v=4","followers":103,"publicRepos":18,"location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjYzMjI4MDEx","login":"JamalSanei","name":"Jamal Sanei","url":"https://github.com/JamalSanei","avatarUrl":"https://avatars.githubusercontent.com/u/63228011?s=80&v=4","followers":7,"publicRepos":12,"location":"Armenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"U_kgDOCprOaA","login":"merdiofriviaisherebitch","name":"Antevolt","url":"https://github.com/merdiofriviaisherebitch","avatarUrl":"https://avatars.githubusercontent.com/u/177917544?s=80&v=4","followers":7,"publicRepos":12,"location":"Armenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "9b691d661957e99f",
-"updatedAt": "2026-12-19T21:28:03.178Z",
+"contentHash": "f73eb5fa8013a986",
+"updatedAt": "2026-12-20T00:33:17.553Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-19T21:28:03.178Z"
+"generatedAt": "2026-12-20T00:33:17.553Z"
 }

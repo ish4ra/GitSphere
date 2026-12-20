@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>63</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;369 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>63</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;368 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SJ.json">JSON</a>
 
 </div>
 
@@ -24,17 +24,17 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/PrinsFrank"><img src="https://avatars.githubusercontent.com/u/25006490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinsFrank"><b>PrinsFrank</b></a><br><sub>&#64;PrinsFrank</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">101</td>
-<td><sub>Haarlem, Netherlands &amp; Longyearbyen, Svalbard</sub></td>
-</tr>
-<tr>
-<td align="right">🥈</td>
 <td><a href="https://github.com/10d9e"><img src="https://avatars.githubusercontent.com/u/1556714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/10d9e"><b>lodge</b></a><br><sub>&#64;10d9e</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">117</td>
 <td><sub>Svalbard</sub></td>
+</tr>
+<tr>
+<td align="right">🥈</td>
+<td><a href="https://github.com/PrinsFrank"><img src="https://avatars.githubusercontent.com/u/25006490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinsFrank"><b>PrinsFrank</b></a><br><sub>&#64;PrinsFrank</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">101</td>
+<td><sub>Haarlem, Netherlands &amp; Longyearbyen, Svalbard</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -473,7 +473,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Svalbard | 32 | ████████ | #2 <a href="https://github.com/10d9e">&#64;10d9e</a> |
+| Svalbard | 32 | ████████ | #1 <a href="https://github.com/10d9e">&#64;10d9e</a> |
 | Longyearbyen | 18 | ████▌ | #5 <a href="https://github.com/JennyJohnsby">&#64;JennyJohnsby</a> |
 | Svalbard &amp; Jan Mayen (SJ) | 3 | ▊ | #32 <a href="https://github.com/frombillyjoe">&#64;frombillyjoe</a> |
 

@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/ai-incident-copilot"><b>rahulwagh/ai-incident-copilot</b></a><br><sub>AI Incident Copilot — local RAG agent on Oracle 26ai + LangChain + Llama 3.1 (Ollama).</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>

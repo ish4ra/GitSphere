@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 362</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/michaelmior"><img src="https://avatars.githubusercontent.com/u/82501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelmior"><b>Michael Mior</b></a><br><sub>&#64;michaelmior</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">256</td>
 <td><sub>Penfield, New York</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">134</td>
 <td><sub>kingston, JM</sub></td>
 </tr>
@@ -1563,24 +1563,24 @@
 | 905 | [Apion](https://github.com/apionjm) <sub>&#64;apionjm</sub> | **0** | 8 | <sub>Spanish Town, Jamaica</sub> |
 | 906 | [Dejaunae Clue](https://github.com/DejaunaeC) <sub>&#64;DejaunaeC</sub> | **0** | 8 | <sub>Jamaica</sub> |
 | 907 | [dre](https://github.com/dreDeVApp) <sub>&#64;dreDeVApp</sub> | **0** | 8 | <sub>Jamaica</sub> |
-| 908 | [Daniel Leith](https://github.com/elixerprince) <sub>&#64;elixerprince</sub> | **0** | 8 | <sub>Jamaica</sub> |
-| 909 | [Hugh Henry](https://github.com/hughieDev) <sub>&#64;hughieDev</sub> | **0** | 8 | <sub>Kingston, Jamaica</sub> |
-| 910 | [iamrxheem](https://github.com/iamrxheem) <sub>&#64;iamrxheem</sub> | **0** | 8 | <sub>Jamaica</sub> |
-| 911 | [Jadan Spencer](https://github.com/JadanSpencer) <sub>&#64;JadanSpencer</sub> | **0** | 8 | <sub>Jamaica</sub> |
-| 912 | [Luechen Christopher](https://github.com/luechenchris) <sub>&#64;luechenchris</sub> | **0** | 8 | <sub>Jamaica</sub> |
-| 913 | [Hartnell Campbell](https://github.com/MadPanta) <sub>&#64;MadPanta</sub> | **0** | 8 | <sub>Jamaica</sub> |
-| 914 | [Mitchk](https://github.com/Mitchk2020) <sub>&#64;Mitchk2020</sub> | **0** | 8 | <sub>Jamaica</sub> |
-| 915 | [Ougaba Gray 2405837](https://github.com/OugabaGray) <sub>&#64;OugabaGray</sub> | **0** | 8 | <sub>Jamaica</sub> |
-| 916 | [Rayon Morgan](https://github.com/rayonmorgan) <sub>&#64;rayonmorgan</sub> | **0** | 8 | <sub>Jamaica</sub> |
-| 917 | [Damian Chambers](https://github.com/reachdamian) <sub>&#64;reachdamian</sub> | **0** | 8 | <sub>Jamaica</sub> |
-| 918 | [shem6603](https://github.com/shem6603) <sub>&#64;shem6603</sub> | **0** | 8 | <sub>Jamaica</sub> |
-| 919 | [AlexJarrett](https://github.com/ApexSpecPro) <sub>&#64;ApexSpecPro</sub> | **0** | 7 | <sub>Jamaica</sub> |
-| 920 | [Ayanna Wizzard](https://github.com/AyannaW08) <sub>&#64;AyannaW08</sub> | **0** | 7 | <sub>Jamaica</sub> |
-| 921 | [Az4ez3l](https://github.com/Az4ez3l) <sub>&#64;Az4ez3l</sub> | **0** | 7 | <sub>Jamaica</sub> |
-| 922 | [Christopher Derrell](https://github.com/CDerrell-ADT) <sub>&#64;CDerrell-ADT</sub> | **0** | 7 | <sub>Kingston, Jamaica</sub> |
-| 923 | [Chad Cain](https://github.com/chadcocain) <sub>&#64;chadcocain</sub> | **0** | 7 | <sub>Jamaica</sub> |
-| 924 | [Daniel Leith](https://github.com/daniel-leith) <sub>&#64;daniel-leith</sub> | **0** | 7 | <sub>Jamaica</sub> |
-| 925 | [Socialkon10](https://github.com/dsutherland23) <sub>&#64;dsutherland23</sub> | **0** | 7 | <sub>Jamaica</sub> |
+| 908 | [Socialkon10](https://github.com/dsutherland23) <sub>&#64;dsutherland23</sub> | **0** | 8 | <sub>Jamaica</sub> |
+| 909 | [Daniel Leith](https://github.com/elixerprince) <sub>&#64;elixerprince</sub> | **0** | 8 | <sub>Jamaica</sub> |
+| 910 | [Hugh Henry](https://github.com/hughieDev) <sub>&#64;hughieDev</sub> | **0** | 8 | <sub>Kingston, Jamaica</sub> |
+| 911 | [iamrxheem](https://github.com/iamrxheem) <sub>&#64;iamrxheem</sub> | **0** | 8 | <sub>Jamaica</sub> |
+| 912 | [Jadan Spencer](https://github.com/JadanSpencer) <sub>&#64;JadanSpencer</sub> | **0** | 8 | <sub>Jamaica</sub> |
+| 913 | [Luechen Christopher](https://github.com/luechenchris) <sub>&#64;luechenchris</sub> | **0** | 8 | <sub>Jamaica</sub> |
+| 914 | [Hartnell Campbell](https://github.com/MadPanta) <sub>&#64;MadPanta</sub> | **0** | 8 | <sub>Jamaica</sub> |
+| 915 | [Mitchk](https://github.com/Mitchk2020) <sub>&#64;Mitchk2020</sub> | **0** | 8 | <sub>Jamaica</sub> |
+| 916 | [Ougaba Gray 2405837](https://github.com/OugabaGray) <sub>&#64;OugabaGray</sub> | **0** | 8 | <sub>Jamaica</sub> |
+| 917 | [Rayon Morgan](https://github.com/rayonmorgan) <sub>&#64;rayonmorgan</sub> | **0** | 8 | <sub>Jamaica</sub> |
+| 918 | [Damian Chambers](https://github.com/reachdamian) <sub>&#64;reachdamian</sub> | **0** | 8 | <sub>Jamaica</sub> |
+| 919 | [shem6603](https://github.com/shem6603) <sub>&#64;shem6603</sub> | **0** | 8 | <sub>Jamaica</sub> |
+| 920 | [AlexJarrett](https://github.com/ApexSpecPro) <sub>&#64;ApexSpecPro</sub> | **0** | 7 | <sub>Jamaica</sub> |
+| 921 | [Ayanna Wizzard](https://github.com/AyannaW08) <sub>&#64;AyannaW08</sub> | **0** | 7 | <sub>Jamaica</sub> |
+| 922 | [Az4ez3l](https://github.com/Az4ez3l) <sub>&#64;Az4ez3l</sub> | **0** | 7 | <sub>Jamaica</sub> |
+| 923 | [Christopher Derrell](https://github.com/CDerrell-ADT) <sub>&#64;CDerrell-ADT</sub> | **0** | 7 | <sub>Kingston, Jamaica</sub> |
+| 924 | [Chad Cain](https://github.com/chadcocain) <sub>&#64;chadcocain</sub> | **0** | 7 | <sub>Jamaica</sub> |
+| 925 | [Daniel Leith](https://github.com/daniel-leith) <sub>&#64;daniel-leith</sub> | **0** | 7 | <sub>Jamaica</sub> |
 | 926 | [Omar McLeod](https://github.com/eljagg) <sub>&#64;eljagg</sub> | **0** | 7 | <sub>Jamaica</sub> |
 | 927 | [O&#39;Dane Brissett](https://github.com/Enado95) <sub>&#64;Enado95</sub> | **0** | 7 | <sub>Jamaica</sub> |
 | 928 | [Melissa Grant](https://github.com/grantmelissa92-gif) <sub>&#64;grantmelissa92-gif</sub> | **0** | 7 | <sub>Jamaica</sub> |

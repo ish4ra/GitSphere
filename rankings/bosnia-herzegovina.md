@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 437</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/AleksaMCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AleksaMCode/Preferred-Network-List-Sniffer"><b>AleksaMCode/Preferred-Network-List-Sniffer</b></a><br><sub>A reconnaissance tool for capturing and displaying SSIDs from device&#39;s Preferred Network List.</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
@@ -741,7 +741,7 @@
 | PHP | 5 | ██ | 1.7k | #13 <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site">mrakodol/Laravel-5-Bootstrap-3-Starter-…</a> |
 | Dart | 5 | ██ | 589 | #51 <a href="https://github.com/BenjaminMahmic/collapsible_drawer">BenjaminMahmic/collapsible&#95;drawer</a> |
 | No language detected | 3 | █▎ | 9.2k | #2 <a href="https://github.com/inputsh/awesome-linux">inputsh/awesome-linux</a> |
-| Python | 3 | █▎ | 390 | #50 <a href="https://github.com/AleksaMCode/Preferred-Network-List-Sniffer">AleksaMCode/Preferred-Network-List-Snif…</a> |
+| Python | 3 | █▎ | 389 | #50 <a href="https://github.com/AleksaMCode/Preferred-Network-List-Sniffer">AleksaMCode/Preferred-Network-List-Snif…</a> |
 | HTML | 3 | █▎ | 352 | #46 <a href="https://github.com/MS-WEB-BN/c41n">MS-WEB-BN/c41n</a> |
 | Lua | 2 | ▊ | 1.8k | #10 <a href="https://github.com/marko-cerovac/material.nvim">marko-cerovac/material.nvim</a> |
 | Rust | 2 | ▊ | 917 | #14 <a href="https://github.com/adnanademovic/rosrust">adnanademovic/rosrust</a> |

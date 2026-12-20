@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 538</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/bsdkrun"><b>tsirysndr/bsdkrun</b></a><br><sub>Instant MicroVMs/Unikernels for macOS and Linux</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">2</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><img src="https://github.com/Red-Eric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Eric/ChessHv3"><b>Red-Eric/ChessHv3</b></a></td>
 <td align="right"><b>44</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/bsdkrun"><b>tsirysndr/bsdkrun</b></a><br><sub>Instant MicroVMs/Unikernels for macOS and Linux</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">2</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/rocksky"><b>tsirysndr/rocksky</b></a><br><sub>A decentralized music tracking and discovery platform built on AT Protocol 🎵</sub></td>
-<td align="right"><b>40</b></td>
+<td align="right"><b>39</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>

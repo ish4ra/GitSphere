@@ -36,7 +36,7 @@
   {"rank":27,"id":"U_kgDOCxAG3A","login":"MXD-K1","name":"Mohammed Al-Shugaa","url":"https://github.com/MXD-K1","avatarUrl":"https://avatars.githubusercontent.com/u/185599708?s=80&v=4","followers":114,"publicRepos":11,"location":"Yemen, Sana'a","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":28,"id":"MDQ6VXNlcjQ4Mjg2Mjg4","login":"halqupati","name":"Hussien_Alqupati","url":"https://github.com/halqupati","avatarUrl":"https://avatars.githubusercontent.com/u/48286288?s=80&v=4","followers":110,"publicRepos":44,"location":"Sana'a-Yemen","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":29,"id":"MDQ6VXNlcjUzNTU4NzE2","login":"AladdinAlhazmi","name":"Aladdin Alhazmi","url":"https://github.com/AladdinAlhazmi","avatarUrl":"https://avatars.githubusercontent.com/u/53558716?s=80&v=4","followers":110,"publicRepos":20,"location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
-  {"rank":30,"id":"MDQ6VXNlcjQ2MDkwNTgx","login":"akramghaleb","name":"Akram Ghaleb","url":"https://github.com/akramghaleb","avatarUrl":"https://avatars.githubusercontent.com/u/46090581?s=80&v=4","followers":106,"publicRepos":223,"location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
+  {"rank":30,"id":"MDQ6VXNlcjQ2MDkwNTgx","login":"akramghaleb","name":"Akram Ghaleb","url":"https://github.com/akramghaleb","avatarUrl":"https://avatars.githubusercontent.com/u/46090581?s=80&v=4","followers":106,"publicRepos":223,"location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":31,"id":"U_kgDOBiEIDg","login":"Osama-Alathwari","name":"Osama Alathwari","url":"https://github.com/Osama-Alathwari","avatarUrl":"https://avatars.githubusercontent.com/u/102828046?s=80&v=4","followers":103,"publicRepos":16,"location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":32,"id":"U_kgDODoNr9w","login":"puppi011","name":"puppi , andrew.","url":"https://github.com/puppi011","avatarUrl":"https://avatars.githubusercontent.com/u/243493879?s=80&v=4","followers":100,"publicRepos":1,"location":"i am diagnosed with bipolar 1 / adhd","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":33,"id":"U_kgDODUiagQ","login":"AbdulmalekDev","name":"Abdulmalek Hatem","url":"https://github.com/AbdulmalekDev","avatarUrl":"https://avatars.githubusercontent.com/u/222861953?s=80&v=4","followers":87,"publicRepos":13,"location":"Sana'a, Yemen 🇾🇪","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjgwOTY1Mzk=","login":"hakemhakemy","name":"hakemhakemy","url":"https://github.com/hakemhakemy","avatarUrl":"https://avatars.githubusercontent.com/u/8096539?s=80&v=4","followers":2,"publicRepos":5,"location":"yemen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":1000,"id":"MDQ6VXNlcjcyODE2NDkz","login":"humran","name":"Dr. Mohammed Ali Humran","url":"https://github.com/humran","avatarUrl":"https://avatars.githubusercontent.com/u/72816493?s=80&v=4","followers":2,"publicRepos":5,"location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "654a4bc4147ad6f9",
-"updatedAt": "2026-12-19T21:28:03.178Z",
+"contentHash": "adb3ddd0c76449d1",
+"updatedAt": "2026-12-20T00:33:17.553Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-19T21:28:03.178Z"
+"generatedAt": "2026-12-20T00:33:17.553Z"
 }

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
 
 </div>
 
@@ -775,24 +775,24 @@
 | 141 | [Mazina Davy Arcel](https://github.com/amazedarc) <sub>&#64;amazedarc</sub> | **5** | 21 | <sub>Burundi</sub> |
 | 142 | [NIMPAGARITSE Leandre](https://github.com/Leandros98) <sub>&#64;Leandros98</sub> | **5** | 17 | <sub>Bujumbura</sub> |
 | 143 | [Gustave Nzitunga](https://github.com/GunziThanzo) <sub>&#64;GunziThanzo</sub> | **5** | 16 | <sub>Burundi</sub> |
-| 144 | [Kweli](https://github.com/abdoulncuti14-ai) <sub>&#64;abdoulncuti14-ai</sub> | **5** | 12 | <sub>Burundi,Bujumbura</sub> |
-| 145 | [Chryssie Irishura](https://github.com/Ira-chryssie) <sub>&#64;Ira-chryssie</sub> | **5** | 11 | <sub>Bujumbura ,Burundi</sub> |
-| 146 | [Alain Joel Kenese](https://github.com/joebdi) <sub>&#64;joebdi</sub> | **5** | 9 | <sub>bujumbura burundi</sub> |
-| 147 | [ELOGE](https://github.com/meloge1) <sub>&#64;meloge1</sub> | **5** | 8 | <sub>BURUNDI</sub> |
-| 148 | [Nihezagire Yvan](https://github.com/niyvan) <sub>&#64;niyvan</sub> | **5** | 8 | <sub>Burundi</sub> |
-| 149 | [Salim Ally Njopeka](https://github.com/salimnjopeka) <sub>&#64;salimnjopeka</sub> | **5** | 8 | <sub>Bujumbura-Burundi</sub> |
-| 150 | [Junior M Richard](https://github.com/Junior-M-Richard) <sub>&#64;Junior-M-Richard</sub> | **5** | 7 | <sub>Bujumbura/ Burundi</sub> |
-| 151 | [Edidja-Michelle](https://github.com/CodedInChrist) <sub>&#64;CodedInChrist</sub> | **5** | 6 | <sub>Bujumbura-Burundi</sub> |
-| 152 | [LUSUNZO DOD](https://github.com/dodbkt) <sub>&#64;dodbkt</sub> | **5** | 6 | <sub>BURUNDI</sub> |
-| 153 | [Mike Kwizera](https://github.com/mikekwizera) <sub>&#64;mikekwizera</sub> | **5** | 4 | <sub>Bujumbura</sub> |
-| 154 | [Alain Veron](https://github.com/ManirambonaAlainVeron) <sub>&#64;ManirambonaAlainVeron</sub> | **4** | 28 | <sub>Burundi</sub> |
-| 155 | [XP TOOLS](https://github.com/XPTOOLS) <sub>&#64;XPTOOLS</sub> | **4** | 28 | <sub>Burundi</sub> |
-| 156 | [Billy juste](https://github.com/Billyjux) <sub>&#64;Billyjux</sub> | **4** | 20 | <sub>Burundi</sub> |
-| 157 | [XXIII](https://github.com/darksq13) <sub>&#64;darksq13</sub> | **4** | 16 | <sub>Burundi</sub> |
-| 158 | [Ma-San-Chan](https://github.com/MaSanChan) <sub>&#64;MaSanChan</sub> | **4** | 16 | <sub>Burundi</sub> |
-| 159 | [JOSUE BYAMUNGU](https://github.com/JOSUEBYAMUNGU) <sub>&#64;JOSUEBYAMUNGU</sub> | **4** | 13 | <sub>BURUNDI</sub> |
-| 160 | [MuhireMax](https://github.com/MuhireMax) <sub>&#64;MuhireMax</sub> | **4** | 13 | <sub>Bujumbura</sub> |
-| 161 | [Souverain joseph](https://github.com/Souverain08) <sub>&#64;Souverain08</sub> | **4** | 13 | <sub>Burundi/ Bujumbura</sub> |
+| 144 | [Souverain joseph](https://github.com/Souverain08) <sub>&#64;Souverain08</sub> | **5** | 13 | <sub>Burundi/ Bujumbura</sub> |
+| 145 | [Kweli](https://github.com/abdoulncuti14-ai) <sub>&#64;abdoulncuti14-ai</sub> | **5** | 12 | <sub>Burundi,Bujumbura</sub> |
+| 146 | [Chryssie Irishura](https://github.com/Ira-chryssie) <sub>&#64;Ira-chryssie</sub> | **5** | 11 | <sub>Bujumbura ,Burundi</sub> |
+| 147 | [Alain Joel Kenese](https://github.com/joebdi) <sub>&#64;joebdi</sub> | **5** | 9 | <sub>bujumbura burundi</sub> |
+| 148 | [ELOGE](https://github.com/meloge1) <sub>&#64;meloge1</sub> | **5** | 8 | <sub>BURUNDI</sub> |
+| 149 | [Nihezagire Yvan](https://github.com/niyvan) <sub>&#64;niyvan</sub> | **5** | 8 | <sub>Burundi</sub> |
+| 150 | [Salim Ally Njopeka](https://github.com/salimnjopeka) <sub>&#64;salimnjopeka</sub> | **5** | 8 | <sub>Bujumbura-Burundi</sub> |
+| 151 | [Junior M Richard](https://github.com/Junior-M-Richard) <sub>&#64;Junior-M-Richard</sub> | **5** | 7 | <sub>Bujumbura/ Burundi</sub> |
+| 152 | [Edidja-Michelle](https://github.com/CodedInChrist) <sub>&#64;CodedInChrist</sub> | **5** | 6 | <sub>Bujumbura-Burundi</sub> |
+| 153 | [LUSUNZO DOD](https://github.com/dodbkt) <sub>&#64;dodbkt</sub> | **5** | 6 | <sub>BURUNDI</sub> |
+| 154 | [Mike Kwizera](https://github.com/mikekwizera) <sub>&#64;mikekwizera</sub> | **5** | 4 | <sub>Bujumbura</sub> |
+| 155 | [Alain Veron](https://github.com/ManirambonaAlainVeron) <sub>&#64;ManirambonaAlainVeron</sub> | **4** | 28 | <sub>Burundi</sub> |
+| 156 | [XP TOOLS](https://github.com/XPTOOLS) <sub>&#64;XPTOOLS</sub> | **4** | 28 | <sub>Burundi</sub> |
+| 157 | [Billy juste](https://github.com/Billyjux) <sub>&#64;Billyjux</sub> | **4** | 20 | <sub>Burundi</sub> |
+| 158 | [XXIII](https://github.com/darksq13) <sub>&#64;darksq13</sub> | **4** | 16 | <sub>Burundi</sub> |
+| 159 | [Ma-San-Chan](https://github.com/MaSanChan) <sub>&#64;MaSanChan</sub> | **4** | 16 | <sub>Burundi</sub> |
+| 160 | [JOSUE BYAMUNGU](https://github.com/JOSUEBYAMUNGU) <sub>&#64;JOSUEBYAMUNGU</sub> | **4** | 13 | <sub>BURUNDI</sub> |
+| 161 | [MuhireMax](https://github.com/MuhireMax) <sub>&#64;MuhireMax</sub> | **4** | 13 | <sub>Bujumbura</sub> |
 | 162 | [Giscard-Kubuya](https://github.com/Giscard-Kubuya) <sub>&#64;Giscard-Kubuya</sub> | **4** | 12 | <sub>Burundi</sub> |
 | 163 | [Bruce Stone](https://github.com/nduwima) <sub>&#64;nduwima</sub> | **4** | 9 | <sub>Burundi bujumbura</sub> |
 | 164 | [Wilfrid CUBAHIRO](https://github.com/Wilfrid-Web-Pro) <sub>&#64;Wilfrid-Web-Pro</sub> | **4** | 9 | <sub>Gitega Burundi</sub> |
