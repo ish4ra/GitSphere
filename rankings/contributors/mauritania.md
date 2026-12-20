@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/AymanMady"><img src="https://avatars.githubusercontent.com/u/126827455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AymanMady"><b>Bechir Mady</b></a><br><sub>&#64;AymanMady · 156 followers</sub></td>
+<td><a href="https://github.com/AymanMady"><img src="https://avatars.githubusercontent.com/u/126827455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AymanMady"><b>Bechir Mady</b></a><br><sub>&#64;AymanMady · 157 followers</sub></td>
 <td align="right"><b>466</b></td>
 <td align="right">429</td>
 <td align="right">11</td>

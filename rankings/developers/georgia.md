@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 471</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -858,12 +858,12 @@
 | 224 | [Dmitrii Shelomentsev](https://github.com/shelomentsevd) <sub>&#64;shelomentsevd</sub> | **40** | 47 | <sub>Tbilisi</sub> |
 | 225 | [Giorgi Gagoshidze](https://github.com/ggagosh) <sub>&#64;ggagosh</sub> | **40** | 22 | <sub>Tbilisi</sub> |
 | 226 | [Nikita Melentev](https://github.com/pohmelie) <sub>&#64;pohmelie</sub> | **39** | 95 | <sub>Tbilisi, Georgia</sub> |
-| 227 | [Ivan Dmitriev](https://github.com/idmitriev) <sub>&#64;idmitriev</sub> | **39** | 16 | <sub>Tbilisi</sub> |
-| 228 | [Nika Ergemlidze](https://github.com/nikaergemlidze1) <sub>&#64;nikaergemlidze1</sub> | **39** | 11 | <sub>Tbilisi, Georgia</sub> |
-| 229 | [George Machitidze](https://github.com/GioMac) <sub>&#64;GioMac</sub> | **39** | 7 | <sub>Tbilisi, Georgia</sub> |
-| 230 | [dorokhin](https://github.com/dorokhin) <sub>&#64;dorokhin</sub> | **38** | 150 | <sub>Tbilisi GE</sub> |
-| 231 | [(Alik) Giorgi Gvimradze](https://github.com/litehacker) <sub>&#64;litehacker</sub> | **38** | 65 | <sub>Tbilisi</sub> |
-| 232 | [Luka Mamukashvili](https://github.com/USLTD) <sub>&#64;USLTD</sub> | **38** | 48 | <sub>Tbilisi, GE</sub> |
+| 227 | [Luka Mamukashvili](https://github.com/USLTD) <sub>&#64;USLTD</sub> | **39** | 48 | <sub>Tbilisi, GE</sub> |
+| 228 | [Ivan Dmitriev](https://github.com/idmitriev) <sub>&#64;idmitriev</sub> | **39** | 16 | <sub>Tbilisi</sub> |
+| 229 | [Nika Ergemlidze](https://github.com/nikaergemlidze1) <sub>&#64;nikaergemlidze1</sub> | **39** | 11 | <sub>Tbilisi, Georgia</sub> |
+| 230 | [George Machitidze](https://github.com/GioMac) <sub>&#64;GioMac</sub> | **39** | 7 | <sub>Tbilisi, Georgia</sub> |
+| 231 | [dorokhin](https://github.com/dorokhin) <sub>&#64;dorokhin</sub> | **38** | 150 | <sub>Tbilisi GE</sub> |
+| 232 | [(Alik) Giorgi Gvimradze](https://github.com/litehacker) <sub>&#64;litehacker</sub> | **38** | 65 | <sub>Tbilisi</sub> |
 | 233 | [Rostom Matchavariani](https://github.com/RostoRM) <sub>&#64;RostoRM</sub> | **38** | 33 | <sub>Tbilisi,Georgia</sub> |
 | 234 | [Goga Patarkatsishvili](https://github.com/entGriff) <sub>&#64;entGriff</sub> | **38** | 20 | <sub>Tbilisi, Georgia</sub> |
 | 235 | [Lev Poznyakov](https://github.com/levochkaa) <sub>&#64;levochkaa</sub> | **38** | 14 | <sub>Tbilisi, Georgia</sub> |

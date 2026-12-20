@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 510</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 516</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -213,16 +213,16 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Kingbryden"><img src="https://avatars.githubusercontent.com/u/97206481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kingbryden"><b>Brian vicent kessy</b></a><br><sub>&#64;Kingbryden</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">14</td>
+<td><a href="https://github.com/cleven12"><img src="https://avatars.githubusercontent.com/u/168540659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cleven12"><b>cleven</b></a><br><sub>&#64;cleven12</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">73</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/cleven12"><img src="https://avatars.githubusercontent.com/u/168540659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cleven12"><b>cleven</b></a><br><sub>&#64;cleven12</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">73</td>
+<td><a href="https://github.com/Kingbryden"><img src="https://avatars.githubusercontent.com/u/97206481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kingbryden"><b>Brian vicent kessy</b></a><br><sub>&#64;Kingbryden</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">14</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>

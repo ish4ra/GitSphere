@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/AymanMady"><img src="https://avatars.githubusercontent.com/u/126827455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AymanMady"><b>Bechir Mady</b></a><br><sub>&#64;AymanMady</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">37</td>
+<td align="right"><b>157</b></td>
+<td align="right">38</td>
 <td><sub>Nouakchott Mauritania</sub></td>
 </tr>
 <tr>

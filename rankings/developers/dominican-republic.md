@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 575</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 583</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1272,7 +1272,7 @@
 | 622 | [Juan Ramon Montilla Sanchez](https://github.com/JuanMontillaTech) <sub>&#64;JuanMontillaTech</sub> | **11** | 41 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 623 | [Enmanuel Reynoso](https://github.com/EnmanuelReynoso23) <sub>&#64;EnmanuelReynoso23</sub> | **11** | 33 | <sub>Dominican Republic</sub> |
 | 624 | [Jorge L, Morla](https://github.com/jmorla) <sub>&#64;jmorla</sub> | **11** | 33 | <sub>Dominican Republic</sub> |
-| 625 | [Pablo Ferreira](https://github.com/FerreiraPablo) <sub>&#64;FerreiraPablo</sub> | **11** | 28 | <sub>Dominican Republic</sub> |
+| 625 | [Pablo Ferreira](https://github.com/FerreiraPablo) <sub>&#64;FerreiraPablo</sub> | **11** | 30 | <sub>Dominican Republic</sub> |
 | 626 | [Juan Addiel Leonardo](https://github.com/JuanAddiel) <sub>&#64;JuanAddiel</sub> | **11** | 28 | <sub>Dominican Republic</sub> |
 | 627 | [Alfredo Polanco](https://github.com/AlfredPolanco) <sub>&#64;AlfredPolanco</sub> | **11** | 26 | <sub>Dominican Republic</sub> |
 | 628 | [Marcos Placencio](https://github.com/MarcosPD3008) <sub>&#64;MarcosPD3008</sub> | **11** | 26 | <sub>Dominican Republic</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 458</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -783,7 +783,7 @@
 | 149 | [Emir Salazar](https://github.com/NeaSTDL) <sub>&#64;NeaSTDL</sub> | **12** | 12 | <sub>Panama</sub> |
 | 150 | [Anyelo Benavides](https://github.com/Dev-Anyelo) <sub>&#64;Dev-Anyelo</sub> | **12** | 11 | <sub>Panama</sub> |
 | 151 | [Erin Dillon](https://github.com/erinmdillon) <sub>&#64;erinmdillon</sub> | **12** | 10 | <sub>Panama City, Panama</sub> |
-| 152 | [Enson Barker](https://github.com/ensonb) <sub>&#64;ensonb</sub> | **12** | 8 | <sub>panama</sub> |
+| 152 | [Enson Barker](https://github.com/ensonb) <sub>&#64;ensonb</sub> | **12** | 9 | <sub>panama</sub> |
 | 153 | [Natália Palombo](https://github.com/nataliapalombo) <sub>&#64;nataliapalombo</sub> | **12** | 7 | <sub>Panama City, Panama</sub> |
 | 154 | [Josué Artaud](https://github.com/jartaud) <sub>&#64;jartaud</sub> | **11** | 53 | <sub>Panama</sub> |
 | 155 | [Emerson Cedeño](https://github.com/ecedenyo) <sub>&#64;ecedenyo</sub> | **11** | 40 | <sub>Panama City, Panama</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
+| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 629</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/nilbuild"><img src="https://avatars.githubusercontent.com/u/4921183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nilbuild"><b>Kamran Ahmed</b></a><br><sub>&#64;nilbuild</sub></td>
-<td align="right"><b>41,677</b></td>
+<td align="right"><b>41,678</b></td>
 <td align="right">124</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/whitequark"><img src="https://avatars.githubusercontent.com/u/54771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whitequark"><b>Catherine</b></a><br><sub>&#64;whitequark</sub></td>
-<td align="right"><b>2,943</b></td>
+<td align="right"><b>2,944</b></td>
 <td align="right">197</td>
 <td><sub>UK</sub></td>
 </tr>
@@ -760,7 +760,7 @@
 | 126 | [Mark J. Price](https://github.com/markjprice) <sub>&#64;markjprice</sub> | **1,921** | 39 | <sub>Brighton, United Kingdom</sub> |
 | 127 | [Rob Allen](https://github.com/akrabat) <sub>&#64;akrabat</sub> | **1,899** | 260 | <sub>Worcester, UK</sub> |
 | 128 | [David S. Miller](https://github.com/davem330) <sub>&#64;davem330</sub> | **1,898** | 4 | <sub>London, UK</sub> |
-| 129 | [Kieron Quinn](https://github.com/KieronQuinn) <sub>&#64;KieronQuinn</sub> | **1,896** | 38 | <sub>Salford, UK</sub> |
+| 129 | [Kieron Quinn](https://github.com/KieronQuinn) <sub>&#64;KieronQuinn</sub> | **1,897** | 38 | <sub>Salford, UK</sub> |
 | 130 | [Nicholas Jackson](https://github.com/nicholasjackson) <sub>&#64;nicholasjackson</sub> | **1,892** | 325 | <sub>London</sub> |
 | 131 | [Rachel Andrew](https://github.com/rachelandrew) <sub>&#64;rachelandrew</sub> | **1,884** | 46 | <sub>UK</sub> |
 | 132 | [eva](https://github.com/xyzeva) <sub>&#64;xyzeva</sub> | **1,883** | 8 | <sub>the internet, but sometimes the…</sub> |
@@ -1244,9 +1244,9 @@
 | 594 | [Cheuk Ting Ho](https://github.com/Cheukting) <sub>&#64;Cheukting</sub> | **594** | 151 | <sub>London</sub> |
 | 595 | [David González](https://github.com/malmstein) <sub>&#64;malmstein</sub> | **594** | 88 | <sub>London</sub> |
 | 596 | [David Darnes](https://github.com/daviddarnes) <sub>&#64;daviddarnes</sub> | **594** | 67 | <sub>Bristol, UK</sub> |
-| 597 | [Tech EFX Tv](https://github.com/efxtv) <sub>&#64;efxtv</sub> | **592** | 77 | <sub>London</sub> |
-| 598 | [luca mezzalira](https://github.com/lucamezzalira) <sub>&#64;lucamezzalira</sub> | **592** | 75 | <sub>London</sub> |
-| 599 | [Jiaxun Yang](https://github.com/FlyGoat) <sub>&#64;FlyGoat</sub> | **591** | 203 | <sub>Edinburgh, United Kingdom</sub> |
+| 597 | [luca mezzalira](https://github.com/lucamezzalira) <sub>&#64;lucamezzalira</sub> | **592** | 75 | <sub>London</sub> |
+| 598 | [Jiaxun Yang](https://github.com/FlyGoat) <sub>&#64;FlyGoat</sub> | **591** | 203 | <sub>Edinburgh, United Kingdom</sub> |
+| 599 | [Tech EFX Tv](https://github.com/efxtv) <sub>&#64;efxtv</sub> | **591** | 77 | <sub>London</sub> |
 | 600 | [Luke Downing](https://github.com/lukeraymonddowning) <sub>&#64;lukeraymonddowning</sub> | **590** | 68 | <sub>United Kingdom</sub> |
 | 601 | [Amish Shah](https://github.com/amishshah) <sub>&#64;amishshah</sub> | **590** | 49 | <sub>London, United Kingdom</sub> |
 | 602 | [Ben (CMNatic)](https://github.com/CMNatic) <sub>&#64;CMNatic</sub> | **589** | 56 | <sub>London, United KIngdom</sub> |
@@ -1356,8 +1356,8 @@
 | 706 | [Antonio Feregrino](https://github.com/fferegrino) <sub>&#64;fferegrino</sub> | **516** | 206 | <sub>London, UK</sub> |
 | 707 | [David Winterbottom](https://github.com/codeinthehole) <sub>&#64;codeinthehole</sub> | **516** | 109 | <sub>London</sub> |
 | 708 | [Darwinex Labs](https://github.com/darwinex) <sub>&#64;darwinex</sub> | **516** | 12 | <sub>United Kingdom</sub> |
-| 709 | [Moses M](https://github.com/mosesmawuru) <sub>&#64;mosesmawuru</sub> | **515** | 61 | <sub>Milton Keynes, United Kingdom</sub> |
-| 710 | [Chong-U](https://github.com/chongdashu) <sub>&#64;chongdashu</sub> | **514** | 145 | <sub>London, United Kingdom</sub> |
+| 709 | [Chong-U](https://github.com/chongdashu) <sub>&#64;chongdashu</sub> | **515** | 145 | <sub>London, United Kingdom</sub> |
+| 710 | [Moses M](https://github.com/mosesmawuru) <sub>&#64;mosesmawuru</sub> | **515** | 61 | <sub>Milton Keynes, United Kingdom</sub> |
 | 711 | [Ayah Ramahi](https://github.com/AyahRamahi) <sub>&#64;AyahRamahi</sub> | **514** | 42 | <sub>London</sub> |
 | 712 | [Andy Clarke](https://github.com/malarkey) <sub>&#64;malarkey</sub> | **514** | 27 | <sub>Gwaenysgor, Wales</sub> |
 | 713 | [Vikash Singh](https://github.com/vi3k6i5) <sub>&#64;vi3k6i5</sub> | **513** | 42 | <sub>London, UK</sub> |
@@ -1424,8 +1424,8 @@
 | 766 | [Wietze](https://github.com/wietze) <sub>&#64;wietze</sub> | **485** | 33 | <sub>London, United Kingdom</sub> |
 | 767 | [Andrew Baisden](https://github.com/andrewbaisden) <sub>&#64;andrewbaisden</sub> | **484** | 70 | <sub>London</sub> |
 | 768 | [Farah Ibrar](https://github.com/FarahIbrar) <sub>&#64;FarahIbrar</sub> | **484** | 8 | <sub>London</sub> |
-| 769 | [Mark Woan](https://github.com/woanware) <sub>&#64;woanware</sub> | **483** | 56 | <sub>UK</sub> |
-| 770 | [Brady Johnston](https://github.com/BradyAJohnston) <sub>&#64;BradyAJohnston</sub> | **482** | 130 | <sub>Edinburgh, Scotland</sub> |
+| 769 | [Brady Johnston](https://github.com/BradyAJohnston) <sub>&#64;BradyAJohnston</sub> | **483** | 130 | <sub>Edinburgh, Scotland</sub> |
+| 770 | [Mark Woan](https://github.com/woanware) <sub>&#64;woanware</sub> | **483** | 56 | <sub>UK</sub> |
 | 771 | [Nico Burns](https://github.com/nicoburns) <sub>&#64;nicoburns</sub> | **482** | 124 | <sub>United Kingdom</sub> |
 | 772 | [Callum McDougall](https://github.com/callummcdougall) <sub>&#64;callummcdougall</sub> | **482** | 30 | <sub>London</sub> |
 | 773 | [Luke Harries](https://github.com/lharries) <sub>&#64;lharries</sub> | **481** | 39 | <sub>London</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,361 attributed developers are tracked; the cutoff is 386 followers.
+- Organizations are excluded. 2,365 attributed developers are tracked; the cutoff is 386 followers.
 - **Location discovery:** term 0 of 192 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

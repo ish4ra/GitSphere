@@ -66,7 +66,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/damieng-zx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng-zx/DiskImageManager"><b>damieng-zx/DiskImageManager</b></a><br><sub>Visual tool for .dsk Spectrum/Amstrad/Einstein images</sub></td>
+<td><img src="https://github.com/damieng-zx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng-zx/DiskImageManager"><b>damieng-zx/DiskImageManager</b></a><br><sub>Graphical tool for Spectrum/Amstrad/Einstein/SAM/MSX disk images</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">7</td>
 <td>Pascal</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 485</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 490</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -353,38 +353,38 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/xfreebird"><img src="https://avatars.githubusercontent.com/u/201351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xfreebird"><b>Nicolae Ghimbovschi</b></a><br><sub>&#64;xfreebird</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">0</td>
+<td><sub>Chisinau</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/vitaliel"><img src="https://avatars.githubusercontent.com/u/995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitaliel"><b>Vitalie Lazu</b></a><br><sub>&#64;vitaliel</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">95</td>
 <td><sub>Moldova, Chisinau</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/PlugaruT"><img src="https://avatars.githubusercontent.com/u/6437932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PlugaruT"><b>Tudor Plugaru</b></a><br><sub>&#64;PlugaruT</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">87</td>
 <td><sub>Republic of Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/iliebabcenco"><img src="https://avatars.githubusercontent.com/u/57109578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iliebabcenco"><b>Ilie Babcenco</b></a><br><sub>&#64;iliebabcenco</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">64</td>
 <td><sub>Republic of Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/wanoo21"><img src="https://avatars.githubusercontent.com/u/6537167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wanoo21"><b>Ion Prodan</b></a><br><sub>&#64;wanoo21</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">40</td>
 <td><sub>Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/xfreebird"><img src="https://avatars.githubusercontent.com/u/201351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xfreebird"><b>Nicolae Ghimbovschi</b></a><br><sub>&#64;xfreebird</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">0</td>
-<td><sub>Chisinau</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>

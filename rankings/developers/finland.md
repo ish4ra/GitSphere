@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 670</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 679</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -862,13 +862,13 @@
 | 228 | [Jan Ekström](https://github.com/jeeb) <sub>&#64;jeeb</sub> | **165** | 88 | <sub>Finland</sub> |
 | 229 | [Francesco Iapicca](https://github.com/iapicca) <sub>&#64;iapicca</sub> | **165** | 57 | <sub>Rovaniemi</sub> |
 | 230 | [Fatih Karaca](https://github.com/Fathkrc) <sub>&#64;Fathkrc</sub> | **165** | 14 | <sub>Espoo</sub> |
-| 231 | [Bekir Kasan](https://github.com/Bskasan) <sub>&#64;Bskasan</sub> | **164** | 82 | <sub>Espoo, Finland</sub> |
-| 232 | [Trung Ngo](https://github.com/lewtds) <sub>&#64;lewtds</sub> | **164** | 52 | <sub>Helsinki, Finland</sub> |
-| 233 | [Erik Jansson](https://github.com/CaffeineViking) <sub>&#64;CaffeineViking</sub> | **164** | 18 | <sub>Espoo, Finland</sub> |
+| 231 | [Trung Ngo](https://github.com/lewtds) <sub>&#64;lewtds</sub> | **164** | 52 | <sub>Helsinki, Finland</sub> |
+| 232 | [Erik Jansson](https://github.com/CaffeineViking) <sub>&#64;CaffeineViking</sub> | **164** | 18 | <sub>Espoo, Finland</sub> |
+| 233 | [Bekir Kasan](https://github.com/Bskasan) <sub>&#64;Bskasan</sub> | **163** | 82 | <sub>Espoo, Finland</sub> |
 | 234 | [Dag Ågren](https://github.com/DagAgren) <sub>&#64;DagAgren</sub> | **162** | 20 | <sub>Finland</sub> |
 | 235 | [Asko Soukka](https://github.com/datakurre) <sub>&#64;datakurre</sub> | **161** | 305 | <sub>Jyväskylä, Finland</sub> |
-| 236 | [Alexander D. Kanevskiy](https://github.com/kad) <sub>&#64;kad</sub> | **160** | 86 | <sub>Finland, Espoo</sub> |
-| 237 | [Baris DINC](https://github.com/barisdinc) <sub>&#64;barisdinc</sub> | **160** | 79 | <sub>Espoo, Finland</sub> |
+| 236 | [Baris DINC](https://github.com/barisdinc) <sub>&#64;barisdinc</sub> | **160** | 80 | <sub>Espoo, Finland</sub> |
+| 237 | [Alexander D. Kanevskiy](https://github.com/kad) <sub>&#64;kad</sub> | **159** | 86 | <sub>Finland, Espoo</sub> |
 | 238 | [Mohsen Esmaeili](https://github.com/m-esm) <sub>&#64;m-esm</sub> | **158** | 42 | <sub>Helsinki, Finland</sub> |
 | 239 | [Erik Härkönen](https://github.com/harskish) <sub>&#64;harskish</sub> | **156** | 51 | <sub>Helsinki, Finland</sub> |
 | 240 | [Vesa Vänskä](https://github.com/vesan) <sub>&#64;vesan</sub> | **155** | 86 | <sub>Helsinki, Finland</sub> |

@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"global-follower-scan","cutoffFollowers":229,"candidates":2336,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":162,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjExMjQ3MDk5","login":"antfu","name":"Anthony Fu","url":"https://github.com/antfu","avatarUrl":"https://avatars.githubusercontent.com/u/11247099?s=80&v=4","followers":41058,"publicRepos":390,"location":"Gifu, Japan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
+  {"rank":1,"id":"MDQ6VXNlcjExMjQ3MDk5","login":"antfu","name":"Anthony Fu","url":"https://github.com/antfu","avatarUrl":"https://avatars.githubusercontent.com/u/11247099?s=80&v=4","followers":41059,"publicRepos":390,"location":"Gifu, Japan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":2,"id":"MDQ6VXNlcjM0MzkzNg==","login":"keijiro","name":"Keijiro Takahashi","url":"https://github.com/keijiro","avatarUrl":"https://avatars.githubusercontent.com/u/343936?s=80&v=4","followers":24009,"publicRepos":965,"location":"Japan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":3,"id":"MDQ6VXNlcjI2MDU0MDE=","login":"kenjinote","name":"kenji","url":"https://github.com/kenjinote","avatarUrl":"https://avatars.githubusercontent.com/u/2605401?s=80&v=4","followers":23778,"publicRepos":680,"location":"Japan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":4,"id":"MDQ6VXNlcjEwMTEx","login":"mattn","name":"mattn","url":"https://github.com/mattn","avatarUrl":"https://avatars.githubusercontent.com/u/10111?s=80&v=4","followers":13532,"publicRepos":2261,"location":"Osaka, Japan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjIwODk2ODEw","login":"ObuchiYuki","name":"ObuchiYuki","url":"https://github.com/ObuchiYuki","avatarUrl":"https://avatars.githubusercontent.com/u/20896810?s=80&v=4","followers":229,"publicRepos":115,"location":"Tokyo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-20"},
   {"rank":1000,"id":"MDQ6VXNlcjIwMzA0Ng==","login":"onk","name":"Takafumi ONAKA","url":"https://github.com/onk","avatarUrl":"https://avatars.githubusercontent.com/u/203046?s=80&v=4","followers":229,"publicRepos":105,"location":"Kyoto, Japan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "776657df2109b917",
-"updatedAt": "2026-12-20T20:42:57.522Z",
+"contentHash": "2f82bea3e855e79d",
+"updatedAt": "2026-12-20T21:24:31.689Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-20T20:42:57.522Z"
+"generatedAt": "2026-12-20T21:24:31.689Z"
 }

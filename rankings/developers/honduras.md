@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 498</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -775,7 +775,7 @@
 | 141 | [Ing. César Alejandro Rodriguez](https://github.com/hondurasopen) <sub>&#64;hondurasopen</sub> | **14** | 29 | <sub>Honduras</sub> |
 | 142 | [Andrés Nuila](https://github.com/enuila1325) <sub>&#64;enuila1325</sub> | **14** | 27 | <sub>Tegucigalpa, Honduras</sub> |
 | 143 | [Mario Mejia](https://github.com/Termtime) <sub>&#64;Termtime</sub> | **14** | 17 | <sub>San Pedro Sula, Cortés, Honduras</sub> |
-| 144 | [Carlos Sorto](https://github.com/SortOmega) <sub>&#64;SortOmega</sub> | **14** | 15 | <sub>Santa Bárbara, Honduras</sub> |
+| 144 | [Carlos Sorto](https://github.com/SortOmega) <sub>&#64;SortOmega</sub> | **14** | 16 | <sub>Santa Bárbara, Honduras</sub> |
 | 145 | [Ana Evelin Hernández Martínez](https://github.com/its-anaehm) <sub>&#64;its-anaehm</sub> | **14** | 14 | <sub>Tegucigalpa - Honduras</sub> |
 | 146 | [Daniel Arteaga](https://github.com/itsdddaniel) <sub>&#64;itsdddaniel</sub> | **14** | 13 | <sub>Tegucigalpa, Honduras</sub> |
 | 147 | [Jorge Francisco Paz](https://github.com/jorgefranciscopaz) <sub>&#64;jorgefranciscopaz</sub> | **14** | 10 | <sub>San Pedro Sula</sub> |

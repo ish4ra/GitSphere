@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 557</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 565</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/ever1509"><img src="https://avatars.githubusercontent.com/u/2957653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ever1509"><b>Ever Orellana</b></a><br><sub>&#64;ever1509</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">31</td>
+<td><sub>El Salvador</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/chepecarlos"><img src="https://avatars.githubusercontent.com/u/1410988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chepecarlos"><b>Jose Carlos Garcia Diaz</b></a><br><sub>&#64;chepecarlos</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">79</td>
 <td><sub>San Miguel, El Salvador</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/ever1509"><img src="https://avatars.githubusercontent.com/u/2957653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ever1509"><b>Ever Orellana</b></a><br><sub>&#64;ever1509</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">31</td>
-<td><sub>El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -1671,7 +1671,7 @@
 | Santa Ana | 22 | █▋ | #158 <a href="https://github.com/hopechan">&#64;hopechan</a> |
 | San Francisco | 14 | █ | #3 <a href="https://github.com/Androz2091">&#64;Androz2091</a> |
 | Sonsonate | 11 | ▉ | #271 <a href="https://github.com/Tec-Mirna">&#64;Tec-Mirna</a> |
-| San Miguel | 9 | ▋ | #31 <a href="https://github.com/chepecarlos">&#64;chepecarlos</a> |
+| San Miguel | 9 | ▋ | #32 <a href="https://github.com/chepecarlos">&#64;chepecarlos</a> |
 | Virginia | 7 | ▌ | #28 <a href="https://github.com/grempe">&#64;grempe</a> |
 | La Libertad | 7 | ▌ | #122 <a href="https://github.com/dashfuentes">&#64;dashfuentes</a> |
 | Santa Tecla | 5 | ▍ | #78 <a href="https://github.com/deviantfero">&#64;deviantfero</a> |

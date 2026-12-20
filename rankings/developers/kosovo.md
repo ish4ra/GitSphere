@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 461</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 466</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1037,9 +1037,9 @@
 | 395 | [Eduard Jaha](https://github.com/EduardJaha) <sub>&#64;EduardJaha</sub> | **5** | 7 | <sub>Pristina</sub> |
 | 396 | [Bukhat](https://github.com/3q5i) <sub>&#64;3q5i</sub> | **5** | 6 | <sub>Kosovo</sub> |
 | 397 | [Anjeza Gllareva](https://github.com/anjezagllareva) <sub>&#64;anjezagllareva</sub> | **5** | 6 | <sub>Prishtina,Kosovo</sub> |
-| 398 | [Eron Rexha](https://github.com/Eron-Rexha) <sub>&#64;Eron-Rexha</sub> | **5** | 6 | <sub>Kosovo</sub> |
-| 399 | [AltinBajrami](https://github.com/AltinBajrami) <sub>&#64;AltinBajrami</sub> | **5** | 5 | <sub>Kosovo</sub> |
-| 400 | [Dion Vogliqi](https://github.com/dionvogliqi) <sub>&#64;dionvogliqi</sub> | **5** | 5 | <sub>Kosovo</sub> |
+| 398 | [Dion Vogliqi](https://github.com/dionvogliqi) <sub>&#64;dionvogliqi</sub> | **5** | 6 | <sub>Kosovo</sub> |
+| 399 | [Eron Rexha](https://github.com/Eron-Rexha) <sub>&#64;Eron-Rexha</sub> | **5** | 6 | <sub>Kosovo</sub> |
+| 400 | [AltinBajrami](https://github.com/AltinBajrami) <sub>&#64;AltinBajrami</sub> | **5** | 5 | <sub>Kosovo</sub> |
 | 401 | [Edona Ukaj](https://github.com/edonaDev) <sub>&#64;edonaDev</sub> | **5** | 5 | <sub>Prishtina, Kosovo</sub> |
 | 402 | [Erin Dragusha](https://github.com/Erin-Dragusha) <sub>&#64;Erin-Dragusha</sub> | **5** | 5 | <sub>Kosovo</sub> |
 | 403 | [lisihasaj](https://github.com/lisihasaj) <sub>&#64;lisihasaj</sub> | **5** | 5 | <sub>Prishtina, Kosovo</sub> |

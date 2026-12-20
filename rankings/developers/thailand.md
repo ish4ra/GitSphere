@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 608</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 616</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -787,10 +787,10 @@
 | 153 | [David Whitlock](https://github.com/riverrun) <sub>&#64;riverrun</sub> | **165** | 32 | <sub>Chiang Mai, Thailand</sub> |
 | 154 | [Wasinthorn Suksri](https://github.com/SteveKunG) <sub>&#64;SteveKunG</sub> | **164** | 83 | <sub>Bangkok, Thailand</sub> |
 | 155 | [Suthep Chanchuphol](https://github.com/rootEnginear) <sub>&#64;rootEnginear</sub> | **164** | 60 | <sub>Thailand</sub> |
-| 156 | [TatyanaSD](https://github.com/AlpacaLayer2) <sub>&#64;AlpacaLayer2</sub> | **163** | 44 | <sub>Bangkok</sub> |
+| 156 | [TatyanaSD](https://github.com/AlpacaLayer2) <sub>&#64;AlpacaLayer2</sub> | **162** | 44 | <sub>Bangkok</sub> |
 | 157 | [Murat Kasimov](https://github.com/iokasimov) <sub>&#64;iokasimov</sub> | **161** | 68 | <sub>เชียงใหม่</sub> |
-| 158 | [Eak Netpanya](https://github.com/ilmsg) <sub>&#64;ilmsg</sub> | **159** | 244 | <sub>thailand</sub> |
-| 159 | [Ben](https://github.com/zfben) <sub>&#64;zfben</sub> | **159** | 101 | <sub>Bangkok, Thailand</sub> |
+| 158 | [Eak Netpanya](https://github.com/ilmsg) <sub>&#64;ilmsg</sub> | **158** | 245 | <sub>thailand</sub> |
+| 159 | [Ben](https://github.com/zfben) <sub>&#64;zfben</sub> | **158** | 101 | <sub>Bangkok, Thailand</sub> |
 | 160 | [Ye Lwin Oo](https://github.com/YeLwinOo-Steve) <sub>&#64;YeLwinOo-Steve</sub> | **157** | 68 | <sub>Thailand</sub> |
 | 161 | [Juk - Chukkrit V.](https://github.com/jukbot) <sub>&#64;jukbot</sub> | **156** | 245 | <sub>Bangkok, Thailand</sub> |
 | 162 | [Prawee Wongsa](https://github.com/prawee) <sub>&#64;prawee</sub> | **155** | 439 | <sub>LakSi , Bangkok , Thailand</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 656</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 664</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -772,14 +772,14 @@
 | 138 | [Brayan Diaz C](https://github.com/brayandiazc) <sub>&#64;brayandiazc</sub> | **163** | 33 | <sub>Barranquilla, Colombia</sub> |
 | 139 | [Jaime Zapata](https://github.com/jaimezzapata) <sub>&#64;jaimezzapata</sub> | **163** | 19 | <sub>Medellin</sub> |
 | 140 | [Jose Felipe Duarte Coronado](https://github.com/josefdc) <sub>&#64;josefdc</sub> | **162** | 80 | <sub>Pereira, Colombia</sub> |
-| 141 | [Christian W.](https://github.com/CWCorrea) <sub>&#64;CWCorrea</sub> | **162** | 13 | <sub>Medellin, Colombia</sub> |
-| 142 | [Miguel Useche](https://github.com/Skatox) <sub>&#64;Skatox</sub> | **161** | 21 | <sub>Medellin, Colombia</sub> |
+| 141 | [Miguel Useche](https://github.com/Skatox) <sub>&#64;Skatox</sub> | **161** | 21 | <sub>Medellin, Colombia</sub> |
+| 142 | [Christian W.](https://github.com/CWCorrea) <sub>&#64;CWCorrea</sub> | **161** | 13 | <sub>Medellin, Colombia</sub> |
 | 143 | [Javier Ortegon](https://github.com/javierortegon) <sub>&#64;javierortegon</sub> | **161** | 4 | <sub>Bogotá - Colombia</sub> |
 | 144 | [Gustavo Ramirez](https://github.com/Areshkew) <sub>&#64;Areshkew</sub> | **159** | 38 | <sub>Colombia</sub> |
 | 145 | [Cristiam Diaz](https://github.com/cdiaz) <sub>&#64;cdiaz</sub> | **157** | 36 | <sub>Florencia, Caquetá, Colombia</sub> |
 | 146 | [Brayan Torres](https://github.com/BrayanTorres2) <sub>&#64;BrayanTorres2</sub> | **156** | 68 | <sub>Bogotá</sub> |
-| 147 | [felipe](https://github.com/dataf3l) <sub>&#64;dataf3l</sub> | **155** | 87 | <sub>bogota</sub> |
-| 148 | [Daniel Guillermo Romero](https://github.com/danielromeroauk) <sub>&#64;danielromeroauk</sub> | **154** | 131 | <sub>Arauca, Colombia</sub> |
+| 147 | [Daniel Guillermo Romero](https://github.com/danielromeroauk) <sub>&#64;danielromeroauk</sub> | **154** | 131 | <sub>Arauca, Colombia</sub> |
+| 148 | [felipe](https://github.com/dataf3l) <sub>&#64;dataf3l</sub> | **154** | 87 | <sub>bogota</sub> |
 | 149 | [Andres Hernandez](https://github.com/Gothsec) <sub>&#64;Gothsec</sub> | **153** | 16 | <sub>Colombia</sub> |
 | 150 | [Sebastian Valle](https://github.com/Subv) <sub>&#64;Subv</sub> | **152** | 98 | <sub>Barranquilla, Colombia</sub> |
 | 151 | [Santiago Carrillo](https://github.com/sancarbar) <sub>&#64;sancarbar</sub> | **152** | 63 | <sub>Bogota</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,341 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,368 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

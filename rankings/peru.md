@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 539</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/phpeitor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpeitor/xintra-elephpant"><b>phpeitor/xintra-elephpant</b></a><br><sub>Ticket User Interface (TUI)</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/jpsca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpsca/sqla-wrapper"><b>jpsca/sqla-wrapper</b></a> <sub>archived</sub><br><sub>A friendly wrapper for modern SQLAlchemy and Alembic</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">32</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/next-nprogress"><b>sergiodxa/next-nprogress</b></a> <sub>archived</sub><br><sub>Next.js HOC to integrate NProgress inside your app</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/rcjuancarlosuwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcjuancarlosuwu/flutter_movie_ticket"><b>rcjuancarlosuwu/flutter&#95;movie&#95;ticket</b></a><br><sub>Flutter Movie Tickets App with Animations</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">40</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/phpeitor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpeitor/xintra-elephpant"><b>phpeitor/xintra-elephpant</b></a><br><sub>Ticket User Interface (TUI)</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">0</td>
-<td>CSS</td>
 </tr>
 </tbody>
 </table>

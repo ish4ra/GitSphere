@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 613</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/PrinceSanguan"><img src="https://avatars.githubusercontent.com/u/132465461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinceSanguan"><b>Prince Sanguan</b></a><br><sub>&#64;PrinceSanguan</sub></td>
+<td align="right"><b>491</b></td>
+<td align="right">102</td>
+<td><sub>Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/aldrin112602"><img src="https://avatars.githubusercontent.com/u/76159577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldrin112602"><b>Aldrin Caballero</b></a><br><sub>&#64;aldrin112602</sub></td>
 <td align="right"><b>489</b></td>
 <td align="right">172</td>
 <td><sub>Sampaloc, Tanay, Rizal, Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/PrinceSanguan"><img src="https://avatars.githubusercontent.com/u/132465461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinceSanguan"><b>Prince Sanguan</b></a><br><sub>&#64;PrinceSanguan</sub></td>
-<td align="right"><b>487</b></td>
-<td align="right">102</td>
-<td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -805,7 +805,7 @@
 | 171 | [Aj Dumanhug](https://github.com/ajdumanhug) <sub>&#64;ajdumanhug</sub> | **169** | 41 | <sub>Manila, Philippines</sub> |
 | 172 | [Ting](https://github.com/ting-prado) <sub>&#64;ting-prado</sub> | **168** | 30 | <sub>Gingoog City, Philippines</sub> |
 | 173 | [Martin](https://github.com/JM-creater) <sub>&#64;JM-creater</sub> | **167** | 26 | <sub>Cebu City</sub> |
-| 174 | [Pochi](https://github.com/starkfire) <sub>&#64;starkfire</sub> | **165** | 30 | <sub>Philippines</sub> |
+| 174 | [Pochi](https://github.com/starkfire) <sub>&#64;starkfire</sub> | **164** | 30 | <sub>Philippines</sub> |
 | 175 | [Erna-kristi Martinez](https://github.com/emartinezUBaguio) <sub>&#64;emartinezUBaguio</sub> | **164** | 7 | <sub>Baguio City, Philippines</sub> |
 | 176 | [Earl Willan](https://github.com/EARL146) <sub>&#64;EARL146</sub> | **162** | 28 | <sub>New bataan Davao de oro</sub> |
 | 177 | [Joshua Solidum](https://github.com/vmmandalorian) <sub>&#64;vmmandalorian</sub> | **162** | 9 | <sub>Philippines</sub> |

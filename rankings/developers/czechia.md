@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 712</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -825,8 +825,8 @@
 | 191 | [Dana Janoskova](https://github.com/DJanoskova) <sub>&#64;DJanoskova</sub> | **168** | 46 | <sub>Czech Republic</sub> |
 | 192 | [Jaromír](https://github.com/jaromiru) <sub>&#64;jaromiru</sub> | **167** | 20 | <sub>Czech Republic</sub> |
 | 193 | [Štěpán Hofmann](https://github.com/neonek26) <sub>&#64;neonek26</sub> | **167** | 4 | <sub>Czech Republic</sub> |
-| 194 | [Marek Safar](https://github.com/marek-safar) <sub>&#64;marek-safar</sub> | **166** | 34 | <sub>Prague</sub> |
-| 195 | [Jakub Steiner](https://github.com/jimmac) <sub>&#64;jimmac</sub> | **165** | 50 | <sub>Liberec</sub> |
+| 194 | [Jakub Steiner](https://github.com/jimmac) <sub>&#64;jimmac</sub> | **165** | 50 | <sub>Liberec</sub> |
+| 195 | [Marek Safar](https://github.com/marek-safar) <sub>&#64;marek-safar</sub> | **165** | 34 | <sub>Prague</sub> |
 | 196 | [Martin Liška](https://github.com/marxin) <sub>&#64;marxin</sub> | **164** | 251 | <sub>Prague, Czech Republic</sub> |
 | 197 | [Alicja Kario](https://github.com/tomato42) <sub>&#64;tomato42</sub> | **164** | 85 | <sub>Brno, Czech Republic</sub> |
 | 198 | [Filip Němeček](https://github.com/nemecek-filip) <sub>&#64;nemecek-filip</sub> | **164** | 35 | <sub>Pardubice, Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,014 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,071 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

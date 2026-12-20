@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../martinique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 180</sub> | <a href="../contributors/martinique.md">🔥<br><sub>Contributors</sub><br><sub>🟢 80</sub></a> |
+| <a href="../martinique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 181</sub> | <a href="../contributors/martinique.md">🔥<br><sub>Contributors</sub><br><sub>🟢 81</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>180</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;436 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>181</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;436 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MQ.json">JSON</a>
 
 </div>
 
@@ -725,10 +725,10 @@
 </tbody>
 </table>
 
-### Ranks 101–180
+### Ranks 101–181
 
 <details>
-<summary><b>Ranks 101–180</b></summary>
+<summary><b>Ranks 101–181</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -759,59 +759,60 @@
 | 125 | [Jean-Sébastien Avrila](https://github.com/JSavrila) <sub>&#64;JSavrila</sub> | **0** | 1 | <sub>Martinique</sub> |
 | 126 | [Karyne](https://github.com/Karyne-fwi) <sub>&#64;Karyne-fwi</sub> | **0** | 1 | <sub>Martinique</sub> |
 | 127 | [Laurent](https://github.com/laurent-keeny) <sub>&#64;laurent-keeny</sub> | **0** | 1 | <sub>Martinique</sub> |
-| 128 | [Loic-HEROGUER](https://github.com/Loic-HEROGUER) <sub>&#64;Loic-HEROGUER</sub> | **0** | 1 | <sub>Martinique</sub> |
-| 129 | [Matthieu SAINT-PRIX](https://github.com/MatthieuSP58) <sub>&#64;MatthieuSP58</sub> | **0** | 1 | <sub>Martinique</sub> |
-| 130 | [Meditsh](https://github.com/Meditsh) <sub>&#64;Meditsh</sub> | **0** | 1 | <sub>Martinique</sub> |
-| 131 | [Benoit Loyez](https://github.com/mopawa) <sub>&#64;mopawa</sub> | **0** | 1 | <sub>Martinique</sub> |
-| 132 | [&#91;Oneprofileproject972&#93;](https://github.com/Oneprofileproject972) <sub>&#64;Oneprofileproject972</sub> | **0** | 1 | <sub>Martinique</sub> |
-| 133 | [Yazidat OURO-SAMA](https://github.com/ourosama-yazidat) <sub>&#64;ourosama-yazidat</sub> | **0** | 1 | <sub>Schœlcher, Martinique, France</sub> |
-| 134 | [Paty972](https://github.com/Paty972) <sub>&#64;Paty972</sub> | **0** | 1 | <sub>Martinique</sub> |
-| 135 | [Guillaume RIEUX](https://github.com/Rxvision) <sub>&#64;Rxvision</sub> | **0** | 1 | <sub>Martinique</sub> |
-| 136 | [nediyaaa](https://github.com/seasalts) <sub>&#64;seasalts</sub> | **0** | 1 | <sub>Martinique</sub> |
-| 137 | [SuzuKube (Otakugame.fr)](https://github.com/SuzuKube) <sub>&#64;SuzuKube</sub> | **0** | 1 | <sub>Martinique</sub> |
-| 138 | [VINCENT Sabrina Kelly](https://github.com/VINCENTSabrinaKelly) <sub>&#64;VINCENTSabrinaKelly</sub> | **0** | 1 | <sub>Schoelcher,MARTINIQUE</sub> |
-| 139 | [Yvanavy286](https://github.com/Yvanavy28) <sub>&#64;Yvanavy28</sub> | **0** | 1 | <sub>Martinique</sub> |
-| 140 | [ÉDÉRIQUE Jean-Marc](https://github.com/972salem) <sub>&#64;972salem</sub> | **0** | 0 | <sub>martinique</sub> |
-| 141 | [cosmoimai](https://github.com/adacardano) <sub>&#64;adacardano</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 142 | [Dom](https://github.com/ADominique) <sub>&#64;ADominique</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 143 | [Alrick](https://github.com/Alrick972) <sub>&#64;Alrick972</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 144 | [ATOM IMPACT](https://github.com/atomimpactdesign) <sub>&#64;atomimpactdesign</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 145 | [aucecours](https://github.com/aucecours) <sub>&#64;aucecours</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 146 | [BeeCee](https://github.com/beecee-mq) <sub>&#64;beecee-mq</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 147 | [Xavier](https://github.com/beecee-xsi) <sub>&#64;beecee-xsi</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 148 | [LCP FORMATION](https://github.com/contactlcpformation-spec) <sub>&#64;contactlcpformation-spec</sub> | **0** | 0 | <sub>mARTINIQUE</sub> |
-| 149 | [Dylan Munier](https://github.com/dylanmunier1995-ship-it) <sub>&#64;dylanmunier1995-ship-it</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 150 | [password](https://github.com/emmanuelmarville-a11y) <sub>&#64;emmanuelmarville-a11y</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 151 | [Epika972](https://github.com/Epika972) <sub>&#64;Epika972</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 152 | [Frederic ACHEEN](https://github.com/fredericacheen) <sub>&#64;fredericacheen</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 153 | [PAUL MICHAUD](https://github.com/FRMICHAUDPAUL) <sub>&#64;FRMICHAUDPAUL</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 154 | [fs-easiboot](https://github.com/fs-easiboot) <sub>&#64;fs-easiboot</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 155 | [Thierry GONIER](https://github.com/GoThi972) <sub>&#64;GoThi972</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 156 | [Ironbl4cktv](https://github.com/Ironbl4cktv) <sub>&#64;Ironbl4cktv</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 157 | [One Framework](https://github.com/Jsainterose) <sub>&#64;Jsainterose</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 158 | [Kimi LÉNÉRAND](https://github.com/kimilenerand) <sub>&#64;kimilenerand</sub> | **0** | 0 | <sub>Martinique (972)</sub> |
-| 159 | [Claude](https://github.com/KlodywanKenobi) <sub>&#64;KlodywanKenobi</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 160 | [KoKoFuze](https://github.com/KokoFuze) <sub>&#64;KokoFuze</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 161 | [Christian Hibade](https://github.com/krazykrys) <sub>&#64;krazykrys</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 162 | [Valery HELENON](https://github.com/krisalianne) <sub>&#64;krisalianne</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 163 | [Lætitia Georges](https://github.com/laetitiageorges) <sub>&#64;laetitiageorges</sub> | **0** | 0 | <sub>Fort-de-France</sub> |
-| 164 | [laurentlt](https://github.com/laurentlt) <sub>&#64;laurentlt</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 165 | [Leiz972](https://github.com/Leiz972) <sub>&#64;Leiz972</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 166 | [MADFACE](https://github.com/MADFACE972) <sub>&#64;MADFACE972</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 167 | [Maël Emonides](https://github.com/maelemnd) <sub>&#64;maelemnd</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 168 | [KAYJDE IMMO](https://github.com/miimiicosmeticscontact-droid) <sub>&#64;miimiicosmeticscontact-droid</sub> | **0** | 0 | <sub>Fort-de-france</sub> |
-| 169 | [Nazaky](https://github.com/Nazaky) <sub>&#64;Nazaky</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 170 | [MR JEAN NOTRY](https://github.com/Notry-jpg-shit-it) <sub>&#64;Notry-jpg-shit-it</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 171 | [Olivier Goudron](https://github.com/ogoudron) <sub>&#64;ogoudron</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 172 | [Sonia JACQUOT](https://github.com/pascaleJ) <sub>&#64;pascaleJ</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 173 | [Dom](https://github.com/phd97) <sub>&#64;phd97</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 174 | [PPHIL972](https://github.com/PPHIL972) <sub>&#64;PPHIL972</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 175 | [Rene-Andre](https://github.com/reneandre) <sub>&#64;reneandre</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 176 | [Sébastien](https://github.com/sebastienr972) <sub>&#64;sebastienr972</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 177 | [sir-dev77](https://github.com/sir-dev77) <sub>&#64;sir-dev77</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 178 | [SABRINA R.](https://github.com/stux972) <sub>&#64;stux972</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 179 | [SynepHub](https://github.com/synephub) <sub>&#64;synephub</sub> | **0** | 0 | <sub>Martinique</sub> |
-| 180 | [Valentin DUCHAMP](https://github.com/vduchamp) <sub>&#64;vduchamp</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 128 | [Mahuna Jean-Léonardi DJOSSOU, M.D.](https://github.com/leonardi19) <sub>&#64;leonardi19</sub> | **0** | 1 | <sub>Fort-de-France, Martinique · Pa…</sub> |
+| 129 | [Loic-HEROGUER](https://github.com/Loic-HEROGUER) <sub>&#64;Loic-HEROGUER</sub> | **0** | 1 | <sub>Martinique</sub> |
+| 130 | [Matthieu SAINT-PRIX](https://github.com/MatthieuSP58) <sub>&#64;MatthieuSP58</sub> | **0** | 1 | <sub>Martinique</sub> |
+| 131 | [Meditsh](https://github.com/Meditsh) <sub>&#64;Meditsh</sub> | **0** | 1 | <sub>Martinique</sub> |
+| 132 | [Benoit Loyez](https://github.com/mopawa) <sub>&#64;mopawa</sub> | **0** | 1 | <sub>Martinique</sub> |
+| 133 | [&#91;Oneprofileproject972&#93;](https://github.com/Oneprofileproject972) <sub>&#64;Oneprofileproject972</sub> | **0** | 1 | <sub>Martinique</sub> |
+| 134 | [Yazidat OURO-SAMA](https://github.com/ourosama-yazidat) <sub>&#64;ourosama-yazidat</sub> | **0** | 1 | <sub>Schœlcher, Martinique, France</sub> |
+| 135 | [Paty972](https://github.com/Paty972) <sub>&#64;Paty972</sub> | **0** | 1 | <sub>Martinique</sub> |
+| 136 | [Guillaume RIEUX](https://github.com/Rxvision) <sub>&#64;Rxvision</sub> | **0** | 1 | <sub>Martinique</sub> |
+| 137 | [nediyaaa](https://github.com/seasalts) <sub>&#64;seasalts</sub> | **0** | 1 | <sub>Martinique</sub> |
+| 138 | [SuzuKube (Otakugame.fr)](https://github.com/SuzuKube) <sub>&#64;SuzuKube</sub> | **0** | 1 | <sub>Martinique</sub> |
+| 139 | [VINCENT Sabrina Kelly](https://github.com/VINCENTSabrinaKelly) <sub>&#64;VINCENTSabrinaKelly</sub> | **0** | 1 | <sub>Schoelcher,MARTINIQUE</sub> |
+| 140 | [Yvanavy286](https://github.com/Yvanavy28) <sub>&#64;Yvanavy28</sub> | **0** | 1 | <sub>Martinique</sub> |
+| 141 | [ÉDÉRIQUE Jean-Marc](https://github.com/972salem) <sub>&#64;972salem</sub> | **0** | 0 | <sub>martinique</sub> |
+| 142 | [cosmoimai](https://github.com/adacardano) <sub>&#64;adacardano</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 143 | [Dom](https://github.com/ADominique) <sub>&#64;ADominique</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 144 | [Alrick](https://github.com/Alrick972) <sub>&#64;Alrick972</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 145 | [ATOM IMPACT](https://github.com/atomimpactdesign) <sub>&#64;atomimpactdesign</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 146 | [aucecours](https://github.com/aucecours) <sub>&#64;aucecours</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 147 | [BeeCee](https://github.com/beecee-mq) <sub>&#64;beecee-mq</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 148 | [Xavier](https://github.com/beecee-xsi) <sub>&#64;beecee-xsi</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 149 | [LCP FORMATION](https://github.com/contactlcpformation-spec) <sub>&#64;contactlcpformation-spec</sub> | **0** | 0 | <sub>mARTINIQUE</sub> |
+| 150 | [Dylan Munier](https://github.com/dylanmunier1995-ship-it) <sub>&#64;dylanmunier1995-ship-it</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 151 | [password](https://github.com/emmanuelmarville-a11y) <sub>&#64;emmanuelmarville-a11y</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 152 | [Epika972](https://github.com/Epika972) <sub>&#64;Epika972</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 153 | [Frederic ACHEEN](https://github.com/fredericacheen) <sub>&#64;fredericacheen</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 154 | [PAUL MICHAUD](https://github.com/FRMICHAUDPAUL) <sub>&#64;FRMICHAUDPAUL</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 155 | [fs-easiboot](https://github.com/fs-easiboot) <sub>&#64;fs-easiboot</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 156 | [Thierry GONIER](https://github.com/GoThi972) <sub>&#64;GoThi972</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 157 | [Ironbl4cktv](https://github.com/Ironbl4cktv) <sub>&#64;Ironbl4cktv</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 158 | [One Framework](https://github.com/Jsainterose) <sub>&#64;Jsainterose</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 159 | [Kimi LÉNÉRAND](https://github.com/kimilenerand) <sub>&#64;kimilenerand</sub> | **0** | 0 | <sub>Martinique (972)</sub> |
+| 160 | [Claude](https://github.com/KlodywanKenobi) <sub>&#64;KlodywanKenobi</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 161 | [KoKoFuze](https://github.com/KokoFuze) <sub>&#64;KokoFuze</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 162 | [Christian Hibade](https://github.com/krazykrys) <sub>&#64;krazykrys</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 163 | [Valery HELENON](https://github.com/krisalianne) <sub>&#64;krisalianne</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 164 | [Lætitia Georges](https://github.com/laetitiageorges) <sub>&#64;laetitiageorges</sub> | **0** | 0 | <sub>Fort-de-France</sub> |
+| 165 | [laurentlt](https://github.com/laurentlt) <sub>&#64;laurentlt</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 166 | [Leiz972](https://github.com/Leiz972) <sub>&#64;Leiz972</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 167 | [MADFACE](https://github.com/MADFACE972) <sub>&#64;MADFACE972</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 168 | [Maël Emonides](https://github.com/maelemnd) <sub>&#64;maelemnd</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 169 | [KAYJDE IMMO](https://github.com/miimiicosmeticscontact-droid) <sub>&#64;miimiicosmeticscontact-droid</sub> | **0** | 0 | <sub>Fort-de-france</sub> |
+| 170 | [Nazaky](https://github.com/Nazaky) <sub>&#64;Nazaky</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 171 | [MR JEAN NOTRY](https://github.com/Notry-jpg-shit-it) <sub>&#64;Notry-jpg-shit-it</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 172 | [Olivier Goudron](https://github.com/ogoudron) <sub>&#64;ogoudron</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 173 | [Sonia JACQUOT](https://github.com/pascaleJ) <sub>&#64;pascaleJ</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 174 | [Dom](https://github.com/phd97) <sub>&#64;phd97</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 175 | [PPHIL972](https://github.com/PPHIL972) <sub>&#64;PPHIL972</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 176 | [Rene-Andre](https://github.com/reneandre) <sub>&#64;reneandre</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 177 | [Sébastien](https://github.com/sebastienr972) <sub>&#64;sebastienr972</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 178 | [sir-dev77](https://github.com/sir-dev77) <sub>&#64;sir-dev77</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 179 | [SABRINA R.](https://github.com/stux972) <sub>&#64;stux972</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 180 | [SynepHub](https://github.com/synephub) <sub>&#64;synephub</sub> | **0** | 0 | <sub>Martinique</sub> |
+| 181 | [Valentin DUCHAMP](https://github.com/vduchamp) <sub>&#64;vduchamp</sub> | **0** | 0 | <sub>Martinique</sub> |
 
 </details>
 
@@ -822,8 +823,8 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Fort-de-France | 11 | ████████ | #5 <a href="https://github.com/bcsirt">&#64;bcsirt</a> |
-| Fort de France | 4 | ██▉ | #42 <a href="https://github.com/MaslowCorporation">&#64;MaslowCorporation</a> |
+| Fort-de-France | 12 | ████████ | #5 <a href="https://github.com/bcsirt">&#64;bcsirt</a> |
+| Fort de France | 4 | ██▋ | #42 <a href="https://github.com/MaslowCorporation">&#64;MaslowCorporation</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -834,7 +835,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 180 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 181 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

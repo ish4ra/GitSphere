@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 629</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/BorisGautier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BorisGautier/aestheticDialogs"><b>BorisGautier/aestheticDialogs</b></a><br><sub>📱 Flutter Plugin for 💫fluid, 😍beautiful, 🎨custom Dialogs</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">3</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/JeffreyYAJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JeffreyYAJ/ykali-zsh"><b>JeffreyYAJ/ykali-zsh</b></a><br><sub>Zsh theme built specially for kali linux users</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/django-invoice"><b>donaldte/django-invoice</b></a><br><sub>django-invoice system</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">41</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/iws3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iws3/generative-Ai-with-interview-questions"><b>iws3/generative-Ai-with-interview-questions</b></a><br><sub>Generative AI Exercises – Building Intelligent Endpoints with FastAPI</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">20</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -734,8 +734,8 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 22 | ████████ | 8.5k | #1 <a href="https://github.com/ln-dev7/circle">ln-dev7/circle</a> |
 | JavaScript | 17 | ██████▏ | 1.1k | #15 <a href="https://github.com/andrewcoelho/react-text-editor">andrewcoelho/react-text-editor</a> |
-| Python | 14 | █████▏ | 1.4k | #5 <a href="https://github.com/RMPR/atbswp">RMPR/atbswp</a> |
-| Dart | 8 | ██▉ | 602 | #24 <a href="https://github.com/yunweneric/flutter-widgethub">yunweneric/flutter-widgethub</a> |
+| Python | 13 | ████▊ | 1.4k | #5 <a href="https://github.com/RMPR/atbswp">RMPR/atbswp</a> |
+| Dart | 9 | ███▎ | 626 | #24 <a href="https://github.com/yunweneric/flutter-widgethub">yunweneric/flutter-widgethub</a> |
 | PHP | 6 | ██▏ | 1.8k | #2 <a href="https://github.com/Blair2004/NexoPOS">Blair2004/NexoPOS</a> |
 | HTML | 5 | █▉ | 645 | #12 <a href="https://github.com/ln-dev7/logos-apps">ln-dev7/logos-apps</a> |
 | Java | 3 | █▏ | 358 | #29 <a href="https://github.com/CodeBoy722/ViewPager2_Transformers">CodeBoy722/ViewPager2&#95;Transformers</a> |
@@ -755,7 +755,7 @@
 | Rust | 1 | ▍ | 27 | #87 <a href="https://github.com/orust-org/orust-OS">orust-org/orust-OS</a> |
 | Vue | 1 | ▍ | 27 | #85 <a href="https://github.com/osscameroon/jobsika">osscameroon/jobsika</a> |
 | Jupyter Notebook | 1 | ▍ | 25 | #90 <a href="https://github.com/iws3/MarkGPT">iws3/MarkGPT</a> |
-| Shell | 1 | ▍ | 24 | #98 <a href="https://github.com/JeffreyYAJ/ykali-zsh">JeffreyYAJ/ykali-zsh</a> |
+| Shell | 1 | ▍ | 24 | #99 <a href="https://github.com/JeffreyYAJ/ykali-zsh">JeffreyYAJ/ykali-zsh</a> |
 
 </details>
 
@@ -765,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 23 stars; 150 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 2 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

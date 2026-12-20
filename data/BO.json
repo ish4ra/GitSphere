@@ -5,7 +5,7 @@
 "country": {"code":"BO","name":"Bolivia","slug":"bolivia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":21,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":86,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":2,"terms":125,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":21,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":86,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":5,"terms":125,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGr3TSA","name":"sol","nameWithOwner":"ospfranco/sol","url":"https://github.com/ospfranco/sol","description":"MacOS launcher & command palette","stars":3257,"forks":201,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-01-16T19:08:40Z","pushedAt":"2026-12-01T10:31:49Z","archived":false,"owner":{"login":"ospfranco","name":"Oscar Franco","type":"User","url":"https://github.com/ospfranco","location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODYzMjgxODY=","name":"qobuz-dl","nameWithOwner":"vitiko98/qobuz-dl","url":"https://github.com/vitiko98/qobuz-dl","description":"A complete Lossless and Hi-Res music downloader for Qobuz","stars":2447,"forks":318,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-08-09T22:39:40Z","pushedAt":"2025-07-19T03:04:07Z","archived":false,"owner":{"login":"vitiko98","name":"Vitiko","type":"User","url":"https://github.com/vitiko98","location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOVb3o6g","name":"TekkenTagDecomp","nameWithOwner":"adanft/TekkenTagDecomp","url":"https://github.com/adanft/TekkenTagDecomp","description":"Matching decompilation and native PC port of Tekken Tag Tournament (PS2). Contains no game data.","stars":21,"forks":3,"primaryLanguage":"C","license":{"spdxId":"AGPL-3.0"},"createdAt":"2026-10-29T14:09:21Z","pushedAt":"2026-12-13T16:49:04Z","archived":false,"owner":{"login":"adanft","name":"Adan Franco Toledo","type":"User","url":"https://github.com/adanft","location":"Cochabamba, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-19"},
   {"rank":100,"id":"R_kgDONShcrQ","name":"book_summary_app","nameWithOwner":"paolojoaquinp/book_summary_app","url":"https://github.com/paolojoaquinp/book_summary_app","description":null,"stars":21,"forks":1,"primaryLanguage":"Dart","license":null,"createdAt":"2024-11-21T03:26:23Z","pushedAt":"2024-12-17T21:54:57Z","archived":false,"owner":{"login":"paolojoaquinp","name":"Paolo Joaquin Pinto","type":"User","url":"https://github.com/paolojoaquinp","location":"La Paz, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "421e9bf4da1e39c7",
-"updatedAt": "2026-12-20T20:42:57.522Z",
+"contentHash": "60ac410b70edd303",
+"updatedAt": "2026-12-20T21:24:31.689Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-20T20:42:57.522Z"
+"generatedAt": "2026-12-20T21:24:31.689Z"
 }

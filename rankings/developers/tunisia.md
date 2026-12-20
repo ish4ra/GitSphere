@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 524</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 529</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl</sub></td>
-<td align="right"><b>3,269</b></td>
+<td align="right"><b>3,270</b></td>
 <td align="right">97</td>
 <td><sub>Tunis</sub></td>
 </tr>
@@ -612,44 +612,44 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Nessrine88"><img src="https://avatars.githubusercontent.com/u/127935111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nessrine88"><b>Nessrine Macherki</b></a><br><sub>&#64;Nessrine88</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">97</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/malekkadri"><img src="https://avatars.githubusercontent.com/u/93520204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malekkadri"><b>Malek Kadri</b></a><br><sub>&#64;malekkadri</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">66</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
 <tr>
+<td align="right">86</td>
+<td><a href="https://github.com/Nessrine88"><img src="https://avatars.githubusercontent.com/u/127935111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nessrine88"><b>Nessrine Macherki</b></a><br><sub>&#64;Nessrine88</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">97</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
 <td align="right">87</td>
+<td><a href="https://github.com/medaminefh"><img src="https://avatars.githubusercontent.com/u/37845480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medaminefh"><b>Mohamed Amine Fh</b></a><br><sub>&#64;medaminefh</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">122</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/doctorcode9"><img src="https://avatars.githubusercontent.com/u/56220506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doctorcode9"><b>Mouheb Boucherb</b></a><br><sub>&#64;doctorcode9</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">44</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/omarbenfathallah"><img src="https://avatars.githubusercontent.com/u/58521576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarbenfathallah"><b>Omar Ben Fathallah</b></a><br><sub>&#64;omarbenfathallah</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">22</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/TalelMejri"><img src="https://avatars.githubusercontent.com/u/96019025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TalelMejri"><b>Talel Mejri</b></a><br><sub>&#64;TalelMejri</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">138</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/medaminefh"><img src="https://avatars.githubusercontent.com/u/37845480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medaminefh"><b>Mohamed Amine Fh</b></a><br><sub>&#64;medaminefh</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">122</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>

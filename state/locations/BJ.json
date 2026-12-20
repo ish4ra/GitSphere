@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:51:30.735Z",
 "terms": {"count":86,"fingerprint":"86:2f9cacc1"},
-"termIndex": 19,
+"termIndex": 20,
 "specIndex": 0,
-"active": {"term":"Abomey-Calavi","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-20T11:48:34.982Z","stats":{"pages":1}},
+"active": {"term":"Parakou","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-20T21:00:35.363Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":198,"pages":147,"accounts":3337},
-"updatedAt": "2026-12-20T11:48:34.982Z"
+"stats": {"requests":204,"pages":153,"accounts":3548},
+"updatedAt": "2026-12-20T21:00:35.363Z"
 }

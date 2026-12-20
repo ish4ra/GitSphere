@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/QODIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QODIO/selectator"><b>QODIO/selectator</b></a> <sub>archived</sub><br><sub>Selectator is a jQuery-based replacement for select boxes</sub></td>
 <td align="right"><b>87</b></td>
-<td align="right">43</td>
+<td align="right">42</td>
 <td>JavaScript</td>
 </tr>
 <tr>

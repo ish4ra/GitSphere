@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 567</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 573</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1620,8 +1620,8 @@
 | 962 | [Matic Lukežič](https://github.com/mlukee) <sub>&#64;mlukee</sub> | **7** | 28 | <sub>Ptuj/Maribor, Slovenia</sub> |
 | 963 | [Ana Poklukar](https://github.com/anapoklukar) <sub>&#64;anapoklukar</sub> | **7** | 27 | <sub>slovenia</sub> |
 | 964 | [Jan Ferme](https://github.com/th0r88) <sub>&#64;th0r88</sub> | **7** | 27 | <sub>Slovenia</sub> |
-| 965 | [Aleks Marinič](https://github.com/Linux-Alex) <sub>&#64;Linux-Alex</sub> | **7** | 26 | <sub>Slovenia</sub> |
-| 966 | [Vidar Karlsen](https://github.com/vkarlsen) <sub>&#64;vkarlsen</sub> | **7** | 26 | <sub>Slovenia</sub> |
+| 965 | [Vidar Karlsen](https://github.com/vkarlsen) <sub>&#64;vkarlsen</sub> | **7** | 26 | <sub>Slovenia</sub> |
+| 966 | [Aleks Marinič](https://github.com/Linux-Alex) <sub>&#64;Linux-Alex</sub> | **7** | 25 | <sub>Slovenia</sub> |
 | 967 | [David Bašelj](https://github.com/davidbaselj) <sub>&#64;davidbaselj</sub> | **7** | 24 | <sub>Ljubljana, Slovenia</sub> |
 | 968 | [Erik Ušaj](https://github.com/erikusaj) <sub>&#64;erikusaj</sub> | **7** | 24 | <sub>Ljubljana, Slovenia</sub> |
 | 969 | [Andrej Čop](https://github.com/copandrej) <sub>&#64;copandrej</sub> | **7** | 23 | <sub>Slovenia</sub> |
