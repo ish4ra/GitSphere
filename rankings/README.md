@@ -92,7 +92,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 39 | 🇹🇩 [Chad](./chad.md) | 🟡 100 | 1.4k | <sub>RustLangES/rust-book-es · ★ 185</sub> |
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟡 100 | 1.0k | <sub>Ziyadsk/scc · ★ 123</sub> |
 | 41 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟡 100 | 891 | <sub>gokoururi/homepage · ★ 132</sub> |
-| 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 757 | <sub>kodjodevf/d4rt · ★ 77</sub> |
+| 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 758 | <sub>kodjodevf/d4rt · ★ 77</sub> |
 | 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 669 | <sub>ntu-aris/MMAUD · ★ 302</sub> |
 | 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 625 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
@@ -218,7 +218,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 41 | 🇦🇩 [Andorra](./andorra.md) | 🟡 100 | 20k | <sub>John-Lluch/SWRevealViewController · ★ 4.5k</sub> |
 | 42 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟡 100 | 11k | <sub>TokenMarketNet/smart-contracts · ★ 1.3k</sub> |
 | 43 | 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟡 100 | 8.0k | <sub>msanft/CVE-2025-55182 · ★ 1.4k</sub> |
-| 44 | 🇽🇰 [Kosovo](./kosovo.md) | 🟡 100 | 7.3k | <sub>arddluma/awesome-list-rpc-nodes-pro… · ★ 917</sub> |
+| 44 | 🇽🇰 [Kosovo](./kosovo.md) | 🟡 100 | 7.4k | <sub>arddluma/awesome-list-rpc-nodes-pro… · ★ 917</sub> |
 | 45 | 🇯🇪 [Jersey](./jersey.md) | 🟡 100 | 6.5k | <sub>structurizr/java · ★ 1.1k</sub> |
 | 46 | 🇬🇬 [Guernsey](./guernsey.md) | 🟡 100 | 3.2k | <sub>tris203/precognition.nvim · ★ 1.4k</sub> |
 | 47 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟡 100 | 2.8k | <sub>mayabot/mynlp · ★ 683</sub> |
@@ -294,7 +294,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 10 | 🇧🇴 [Bolivia](./bolivia.md) | 🟡 100 | 16k | <sub>ospfranco/sol · ★ 3.3k</sub> |
 | 11 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟢 100 | 3.4k | <sub>Equim-chan/Mortal · ★ 1.7k</sub> |
 | 12 | 🇬🇾 [Guyana](./guyana.md) | 🟡 100 | 1.5k | <sub>LUCKYS1NGHH/ChillPill-Shell · ★ 246</sub> |
-| 13 | 🇸🇷 [Suriname](./suriname.md) | 🟡 100 | 1.2k | <sub>giannisanni/pulsar · ★ 243</sub> |
+| 13 | 🇸🇷 [Suriname](./suriname.md) | 🟡 100 | 1.2k | <sub>giannisanni/pulsar · ★ 244</sub> |
 | 14 | 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟢 51 | 8 | <sub>hewn-py/hewn · ★ 2</sub> |
 
 ### 🌏 Oceania

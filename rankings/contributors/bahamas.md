@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Johndiddles"><img src="https://avatars.githubusercontent.com/u/48492384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johndiddles"><b>Johndiddles</b></a><br><sub>&#64;Johndiddles · 37 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">84</td>
+<td align="right"><b>83</b></td>
+<td align="right">77</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

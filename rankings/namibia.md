@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 382</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/rigred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rigred/kicad-retro"><b>rigred/kicad-retro</b></a><br><sub>Collection of KiCad symbols and Footprints for retro hardware</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
@@ -738,7 +738,7 @@
 | Ruby | 11 | ████▎ | 87 | #39 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
 | HTML | 8 | ███ | 235 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
 | CSS | 8 | ███ | 102 | #13 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |
-| No language detected | 7 | ██▋ | 166 | #14 <a href="https://github.com/rigred/sandsifter-tests">rigred/sandsifter-tests</a> |
+| No language detected | 7 | ██▋ | 167 | #14 <a href="https://github.com/rigred/sandsifter-tests">rigred/sandsifter-tests</a> |
 | PHP | 4 | █▌ | 80 | #15 <a href="https://github.com/namibia/eHealth-Portal">namibia/eHealth-Portal</a> |
 | Shell | 3 | █▏ | 46 | #25 <a href="https://github.com/evertvorster/dualfisheye2equirectangular_ffmpeg_remap">evertvorster/dualfisheye2equirectangula…</a> |
 | Vue | 2 | ▊ | 90 | #6 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
@@ -757,7 +757,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
 - 122 multi-repository owners are queued for expansion.
-- **Location discovery:** term 47 of 91 in round 1.
+- **Location discovery:** term 50 of 91 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

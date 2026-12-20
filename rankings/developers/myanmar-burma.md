@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 466</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,16 +150,16 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/trhura"><img src="https://avatars.githubusercontent.com/u/420541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trhura"><b>Thura Hlaing</b></a><br><sub>&#64;trhura</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">74</td>
+<td><a href="https://github.com/tharhtetsan"><img src="https://avatars.githubusercontent.com/u/25545264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tharhtetsan"><b>Thar Htet San</b></a><br><sub>&#64;tharhtetsan</sub></td>
+<td align="right"><b>264</b></td>
+<td align="right">88</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/tharhtetsan"><img src="https://avatars.githubusercontent.com/u/25545264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tharhtetsan"><b>Thar Htet San</b></a><br><sub>&#64;tharhtetsan</sub></td>
+<td><a href="https://github.com/trhura"><img src="https://avatars.githubusercontent.com/u/420541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trhura"><b>Thura Hlaing</b></a><br><sub>&#64;trhura</sub></td>
 <td align="right"><b>264</b></td>
-<td align="right">88</td>
+<td align="right">74</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
@@ -743,10 +743,10 @@
 | 109 | [Mg Chit](https://github.com/mgchit-coding) <sub>&#64;mgchit-coding</sub> | **49** | 23 | <sub>Yangon, Myanmar</sub> |
 | 110 | [SiThuTun](https://github.com/SiThuTuntimehacker) <sub>&#64;SiThuTuntimehacker</sub> | **48** | 26 | <sub>Myanmar</sub> |
 | 111 | [Zay Yar Lin Tun](https://github.com/Zayar-12) <sub>&#64;Zayar-12</sub> | **48** | 25 | <sub>Taunggyi, Shan State , Myanmar</sub> |
-| 112 | [Yan Aung Hein](https://github.com/yaunghein) <sub>&#64;yaunghein</sub> | **47** | 48 | <sub>Myanmar</sub> |
-| 113 | [Htet Pyie Phyoe Maung](https://github.com/htetpyie) <sub>&#64;htetpyie</sub> | **47** | 41 | <sub>Yangon, Myanmar</sub> |
-| 114 | [Kaung Min Htet](https://github.com/kgk-dev) <sub>&#64;kgk-dev</sub> | **47** | 18 | <sub>Yangon, Myanmar</sub> |
-| 115 | [zxn](https://github.com/MrZXN777) <sub>&#64;MrZXN777</sub> | **46** | 58 | <sub>myanmar</sub> |
+| 112 | [zxn](https://github.com/MrZXN777) <sub>&#64;MrZXN777</sub> | **47** | 58 | <sub>myanmar</sub> |
+| 113 | [Yan Aung Hein](https://github.com/yaunghein) <sub>&#64;yaunghein</sub> | **47** | 48 | <sub>Myanmar</sub> |
+| 114 | [Htet Pyie Phyoe Maung](https://github.com/htetpyie) <sub>&#64;htetpyie</sub> | **47** | 41 | <sub>Yangon, Myanmar</sub> |
+| 115 | [Kaung Min Htet](https://github.com/kgk-dev) <sub>&#64;kgk-dev</sub> | **47** | 18 | <sub>Yangon, Myanmar</sub> |
 | 116 | [thelapyae](https://github.com/thelapyae) <sub>&#64;thelapyae</sub> | **46** | 27 | <sub>Myanmar</sub> |
 | 117 | [Htet Wai Yan](https://github.com/gyiptgyipt) <sub>&#64;gyiptgyipt</sub> | **45** | 140 | <sub>Myanmar</sub> |
 | 118 | [thetpainghtut](https://github.com/thetpainghtut) <sub>&#64;thetpainghtut</sub> | **45** | 76 | <sub>Yangon, Myanmar</sub> |

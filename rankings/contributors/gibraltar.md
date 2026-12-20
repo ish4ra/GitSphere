@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/miohtama"><img src="https://avatars.githubusercontent.com/u/49922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miohtama"><b>Mikko Ohtamaa</b></a><br><sub>&#64;miohtama · 572 followers</sub></td>
-<td align="right"><b>6,349</b></td>
-<td align="right">4,082</td>
-<td align="right">2,224</td>
+<td align="right"><b>6,363</b></td>
+<td align="right">4,086</td>
+<td align="right">2,234</td>
 <td align="right">7</td>
 <td align="right">33</td>
 </tr>
@@ -745,7 +745,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **2,224** | #1 |
+| 🥇 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **2,234** | #1 |
 | 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **1,219** | #3 |
 | 🥉 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **743** | #2 |
 | 4 | [Harry Northam](https://github.com/harrynortham) <sub>&#64;harrynortham</sub> | **541** | #4 |

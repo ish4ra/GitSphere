@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/0xpanicError"><img src="https://avatars.githubusercontent.com/u/107622640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xpanicError"><b>Yash Saraswat</b></a><br><sub>&#64;0xpanicError</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">38</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>

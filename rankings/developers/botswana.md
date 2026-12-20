@@ -957,8 +957,8 @@
 | 315 | [Deirdre G. Mmolotsa](https://github.com/Deirdre24) <sub>&#64;Deirdre24</sub> | **2** | 18 | <sub>Botswana</sub> |
 | 316 | [Chandapiwa Malema](https://github.com/Chanda5) <sub>&#64;Chanda5</sub> | **2** | 17 | <sub>Gaborone, Botswana</sub> |
 | 317 | [Lastie Jason Pule](https://github.com/lpule) <sub>&#64;lpule</sub> | **2** | 17 | <sub>Gaborone, Botswana</sub> |
-| 318 | [Tsaone Wangu Bejile](https://github.com/tsaonehh) <sub>&#64;tsaonehh</sub> | **2** | 16 | <sub>Gaborone, Botswana</sub> |
-| 319 | [Wangu Phillip](https://github.com/Wangu-Phillip) <sub>&#64;Wangu-Phillip</sub> | **2** | 16 | <sub>Botswana</sub> |
+| 318 | [Wangu Phillip](https://github.com/Wangu-Phillip) <sub>&#64;Wangu-Phillip</sub> | **2** | 17 | <sub>Botswana</sub> |
+| 319 | [Tsaone Wangu Bejile](https://github.com/tsaonehh) <sub>&#64;tsaonehh</sub> | **2** | 16 | <sub>Gaborone, Botswana</sub> |
 | 320 | [Mubure Terrance Takudzwa](https://github.com/mubureterrance) <sub>&#64;mubureterrance</sub> | **2** | 15 | <sub>Botswana, Gaborone</sub> |
 | 321 | [Phineous Koketso Sebopelo](https://github.com/Phinnydngo) <sub>&#64;Phinnydngo</sub> | **2** | 15 | <sub>Gaborone, Botswana</sub> |
 | 322 | [DippsDev](https://github.com/DippsDev) <sub>&#64;DippsDev</sub> | **2** | 14 | <sub>Botswana</sub> |

@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/henck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henck/trizbort"><b>henck/trizbort</b></a><br><sub>This is a browser implementation of the Trizbort adventure game mapping and code generation software.</sub></td>
-<td align="right"><b>44</b></td>
+<td align="right"><b>45</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | PHP | 11 | ████████ | 339 | #6 <a href="https://github.com/henck/rtf-html-php">henck/rtf-html-php</a> |
-| TypeScript | 11 | ████████ | 292 | #7 <a href="https://github.com/Uanela/arkos">Uanela/arkos</a> |
+| TypeScript | 11 | ████████ | 293 | #7 <a href="https://github.com/Uanela/arkos">Uanela/arkos</a> |
 | HTML | 11 | ████████ | 208 | #8 <a href="https://github.com/isneezy/open-weather-icons">isneezy/open-weather-icons</a> |
 | Go | 10 | ███████▎ | 227 | #10 <a href="https://github.com/GraHms/govinci">GraHms/govinci</a> |
 | JavaScript | 9 | ██████▌ | 160 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |

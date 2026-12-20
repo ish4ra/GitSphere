@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 498</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 499</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -255,255 +255,255 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Fast, exact inference for mixture-of-experts models bigger than your GPU: experts split across VRAM, RAM and SSD, at 4…</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">5</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/sreyasaju.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sreyasaju/harmonize"><b>sreyasaju/harmonize</b></a><br><sub>A Python app that converts vocal recordings into MIDI files. Transform your singing into digital music!</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/f-9t9it.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f-9t9it/WMS"><b>f-9t9it/WMS</b></a><br><sub>Warehouse Management APP for ERPNext</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/AbRahman-ra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbRahman-ra/zatca-api-guideline"><b>AbRahman-ra/zatca-api-guideline</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/LonelyIDA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LonelyIDA/Pegasus-C2"><b>LonelyIDA/Pegasus-C2</b></a><br><sub>Pegasus Is A Tool Wich Has 9 Functions. Pegasus Uses Discord as C2.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/0xRar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRar/VT-CLI"><b>0xRar/VT-CLI</b></a><br><sub>A virustotal command line script to scan/analyze suspicious files and url&#39;s.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/manal312.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manal312/ml-library-from-scratch"><b>manal312/ml-library-from-scratch</b></a><br><sub>A machine learning library from scratch.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/iret33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iret33/deepseek-ha-integration"><b>iret33/deepseek-ha-integration</b></a><br><sub>Community Home Assistant integration for the DeepSeek AI API — conversation agent + deepseek.generate service. Not affi…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/sayedather.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sayedather/bootimg_tools"><b>sayedather/bootimg&#95;tools</b></a><br><sub>unpack, repack, ramdisk</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">6</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/alinoaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alinoaimi/multighost"><b>alinoaimi/multighost</b></a><br><sub>A GUI for Multipass</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/xCuzSkillz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xCuzSkillz/MusicBot-Premium-Website"><b>xCuzSkillz/MusicBot-Premium-Website</b></a><br><sub>Discord Music bot premium website</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">9</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/XGENO.COVIDTracker"><b>naweed/XGENO.COVIDTracker</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/WDI-SEA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WDI-SEA/css-airbnb"><b>WDI-SEA/css-airbnb</b></a><br><sub>Creating Airbnb&#39;s card layout in CSS &#91;css&#93;</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">956</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/MauiSamples"><b>naweed/MauiSamples</b></a><br><sub>MauiSamples</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/Maui.Device-Specific-Views-Sample"><b>naweed/Maui.Device-Specific-Views-Sample</b></a><br><sub>In this tutorial, we will see how we can implement device specific views for mobile and desktop using #dotnetmaui.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/FnrDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FnrDev/premium-creator"><b>FnrDev/premium-creator</b></a><br><sub>this code allows you to create multiple discord bots</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/0xRar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRar/SecNotes"><b>0xRar/SecNotes</b></a><br><sub>cyber security notes for your consumption.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/ExTBH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ExTBH/01StudentTester"><b>ExTBH/01StudentTester</b></a><br><sub>A simple local tester for https://learn.reboot01.com 01 school</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/ihamadfuad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI"><b>ihamadfuad/AppStoreReviewsAPI</b></a><br><sub>Retrieve customer reviews for your app and display most helpful reviews.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/HusnainTaseer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HusnainTaseer/QPanel-for-FreePBX"><b>HusnainTaseer/QPanel-for-FreePBX</b></a><br><sub>QPanel is a wonderful Queue statistics dashboard designed by Rodrigo Ramírez, which can be integrated with asterisk and…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/ExTBH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ExTBH/BenefitPay-tweak"><b>ExTBH/BenefitPay-tweak</b></a><br><sub>Bypassing Benefit&#39;s jailbreak detection</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/ExTBH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ExTBH/iOS14-fix-apple-pay"><b>ExTBH/iOS14-fix-apple-pay</b></a><br><sub>Making Apple Wallet work again on iOS 14</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/WDI-SEA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WDI-SEA/notes"><b>WDI-SEA/notes</b></a><br><sub>Gitbook Notes</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">71</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/FnrDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FnrDev/staff-application"><b>FnrDev/staff-application</b></a><br><sub>A discord bot for staff application using modal</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/ahmadrzaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmadrzaa/Tally-clone"><b>ahmadrzaa/Tally-clone</b></a><br><sub>📘 Tally Clone – Accounting Software (React + SQLite Local Setup) This is a Tally-inspired accounting application, buil…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/eslam-allam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eslam-allam/spring-initializer-go"><b>eslam-allam/spring-initializer-go</b></a><br><sub>Create new SpringBoot projects from the comfort of your terminal!</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/yousefelsonbaty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yousefelsonbaty/emobrace"><b>yousefelsonbaty/emobrace</b></a><br><sub>EmoBrace: A mobile application that was developed using Flutter &amp; Firebase to detect and display user&#39;s emotions.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/WDI-SEA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WDI-SEA/express-pokedex"><b>WDI-SEA/express-pokedex</b></a><br><sub>Create a Pokedex using the PokeAPI + Express &#91;express, node, sql&#93;</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">509</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/fairbird.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fairbird/openpli-dreambox-oe-core"><b>fairbird/openpli-dreambox-oe-core</b></a><br><sub>Build-environment for DreamBox Only with Python 3</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">17</td>
 <td>BitBake</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/FnrDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FnrDev/dashboard"><b>FnrDev/dashboard</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
 <td>EJS</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
+<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/ShiftCalendar"><b>iTroy0/ShiftCalendar</b></a><br><sub>Free shift calendar for Android. Pick your rotation (2-2-2, 4-on 4-off, Panama, DuPont, Continental and more) and see e…</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/FlutterTubePlayer"><b>naweed/FlutterTubePlayer</b></a><br><sub>FlutterTubePlayer</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><img src="https://github.com/xCuzSkillz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xCuzSkillz/Discord-Dashboard-Using-React"><b>xCuzSkillz/Discord-Dashboard-Using-React</b></a><br><sub>First React Project For Me Hope You Like It ;)</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/FnrDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FnrDev/workers"><b>FnrDev/workers</b></a><br><sub>Simple discord bot template using cloudflare workers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
-<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Fast, exact inference for mixture-of-experts models bigger than your GPU: experts split across VRAM, RAM and SSD, at 4…</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">3</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/ov-tron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ov-tron/altV-Manager"><b>ov-tron/altV-Manager</b></a><br><sub>Automated alt:V server manager w/ Multi resource/categorization support</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/FnrDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FnrDev/role-components"><b>FnrDev/role-components</b></a><br><sub>An easy bot to create discord buttons &amp; select menu components.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/ShiftCalendar"><b>iTroy0/ShiftCalendar</b></a><br><sub>Free shift calendar for Android. Pick your rotation (2-2-2, 4-on 4-off, Panama, DuPont, Continental and more) and see e…</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -738,21 +738,21 @@
 | No language detected | 11 | ████▍ | 3.1k | #2 <a href="https://github.com/venomous0x/WhatsAPI">venomous0x/WhatsAPI</a> |
 | Dart | 5 | ██ | 70 | #33 <a href="https://github.com/sayed3li97/Flutter-Firestore-CRUD">sayed3li97/Flutter-Firestore-CRUD</a> |
 | PHP | 4 | █▋ | 81 | #25 <a href="https://github.com/iamohd-zz/laravel-settings">iamohd-zz/laravel-settings</a> |
-| HTML | 4 | █▋ | 49 | #43 <a href="https://github.com/xCuzSkillz/MusicBot-Premium-Website">xCuzSkillz/MusicBot-Premium-Website</a> |
+| HTML | 4 | █▋ | 49 | #44 <a href="https://github.com/xCuzSkillz/MusicBot-Premium-Website">xCuzSkillz/MusicBot-Premium-Website</a> |
 | Shell | 3 | █▎ | 4.7k | #1 <a href="https://github.com/walidshaari/Kubernetes-Certified-Administrator">walidshaari/Kubernetes-Certified-Admini…</a> |
 | C++ | 3 | █▎ | 241 | #6 <a href="https://github.com/a7md0/WakeOnLan">a7md0/WakeOnLan</a> |
 | C | 3 | █▎ | 94 | #24 <a href="https://github.com/sfoulad/midad-by-foulad">sfoulad/midad-by-foulad</a> |
 | Objective-C | 3 | █▎ | 83 | #15 <a href="https://github.com/ExTBH/JodelEmproved">ExTBH/JodelEmproved</a> |
-| Swift | 3 | █▎ | 30 | #51 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |
-| TypeScript | 2 | ▊ | 17 | #69 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
+| Swift | 3 | █▎ | 30 | #52 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |
+| TypeScript | 2 | ▊ | 18 | #64 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
 | AGS Script | 1 | ▍ | 2.1k | #3 <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist">walidshaari/Certified-Kubernetes-Securi…</a> |
 | Java | 1 | ▍ | 47 | #22 <a href="https://github.com/a7madev/AndroidGlobalUtils">a7madev/AndroidGlobalUtils</a> |
 | Solidity | 1 | ▍ | 22 | #32 <a href="https://github.com/nomanhaq/ReadingMaterial">nomanhaq/ReadingMaterial</a> |
-| Perl | 1 | ▍ | 16 | #41 <a href="https://github.com/sayedather/bootimg_tools">sayedather/bootimg&#95;tools</a> |
-| Go | 1 | ▍ | 12 | #58 <a href="https://github.com/eslam-allam/spring-initializer-go">eslam-allam/spring-initializer-go</a> |
-| BitBake | 1 | ▍ | 11 | #61 <a href="https://github.com/fairbird/openpli-dreambox-oe-core">fairbird/openpli-dreambox-oe-core</a> |
-| EJS | 1 | ▍ | 11 | #62 <a href="https://github.com/FnrDev/dashboard">FnrDev/dashboard</a> |
-| Rust | 1 | ▍ | 11 | #66 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
+| Rust | 1 | ▍ | 21 | #34 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
+| Perl | 1 | ▍ | 16 | #42 <a href="https://github.com/sayedather/bootimg_tools">sayedather/bootimg&#95;tools</a> |
+| Go | 1 | ▍ | 12 | #59 <a href="https://github.com/eslam-allam/spring-initializer-go">eslam-allam/spring-initializer-go</a> |
+| BitBake | 1 | ▍ | 11 | #62 <a href="https://github.com/fairbird/openpli-dreambox-oe-core">fairbird/openpli-dreambox-oe-core</a> |
+| EJS | 1 | ▍ | 11 | #63 <a href="https://github.com/FnrDev/dashboard">FnrDev/dashboard</a> |
 | Dockerfile | 1 | ▍ | 10 | #73 <a href="https://github.com/AliYusuf95/manager.io">AliYusuf95/manager.io</a> |
 | Kotlin | 1 | ▍ | 10 | #70 <a href="https://github.com/sayed3li97/Chat-Gemini-Native-Android">sayed3li97/Chat-Gemini-Native-Android</a> |
 | AutoHotkey | 1 | ▍ | 8 | #88 <a href="https://github.com/a7md0/InstagramDMCleaner">a7md0/InstagramDMCleaner</a> |

@@ -1065,16 +1065,16 @@
 | 229 | [Kalinda Siaminwe](https://github.com/kalindasiaminwe) <sub>&#64;kalindasiaminwe</sub> | **46** | 41 | 0 | 0 | 0 |
 | 230 | [Harry Banda](https://github.com/harrybanda) <sub>&#64;harrybanda</sub> | **46** | 40 | 0 | 0 | 0 |
 | 231 | [Mayamiko Z Mendamenda](https://github.com/Zoonadi) <sub>&#64;Zoonadi</sub> | **46** | 38 | 0 | 0 | 2 |
-| 232 | [🚀 Siame:#&gt;](https://github.com/chriftech) <sub>&#64;chriftech</sub> | **45** | 40 | 4 | 0 | 0 |
-| 233 | [KALENGA MUMA](https://github.com/kalengamuma) <sub>&#64;kalengamuma</sub> | **45** | 29 | 0 | 0 | 0 |
-| 234 | [Basswell Mbilima](https://github.com/Basswell234) <sub>&#64;Basswell234</sub> | **44** | 37 | 0 | 0 | 0 |
-| 235 | [Aubrey Zulu](https://github.com/aubreyzulu) <sub>&#64;aubreyzulu</sub> | **44** | 29 | 9 | 1 | 0 |
-| 236 | [Malumbo Sinkamba](https://github.com/Malumbo21) <sub>&#64;Malumbo21</sub> | **44** | 0 | 0 | 0 | 0 |
-| 237 | [Chibuta Sam](https://github.com/chibuta) <sub>&#64;chibuta</sub> | **43** | 43 | 0 | 0 | 0 |
-| 238 | [Mike Mambwe](https://github.com/aeprodigy) <sub>&#64;aeprodigy</sub> | **43** | 35 | 7 | 0 | 0 |
-| 239 | [Claytone Sikasote](https://github.com/csikasote) <sub>&#64;csikasote</sub> | **43** | 30 | 2 | 1 | 1 |
-| 240 | [Chibwe Chungu Musendeka](https://github.com/Chibs5) <sub>&#64;Chibs5</sub> | **42** | 37 | 0 | 0 | 0 |
-| 241 | [calvin muchenyura](https://github.com/muchenyuracalvin892-dev) <sub>&#64;muchenyuracalvin892-dev</sub> | **42** | 33 | 0 | 0 | 0 |
+| 232 | [KALENGA MUMA](https://github.com/kalengamuma) <sub>&#64;kalengamuma</sub> | **45** | 29 | 0 | 0 | 0 |
+| 233 | [Basswell Mbilima](https://github.com/Basswell234) <sub>&#64;Basswell234</sub> | **44** | 37 | 0 | 0 | 0 |
+| 234 | [Aubrey Zulu](https://github.com/aubreyzulu) <sub>&#64;aubreyzulu</sub> | **44** | 29 | 9 | 1 | 0 |
+| 235 | [Malumbo Sinkamba](https://github.com/Malumbo21) <sub>&#64;Malumbo21</sub> | **44** | 0 | 0 | 0 | 0 |
+| 236 | [Chibuta Sam](https://github.com/chibuta) <sub>&#64;chibuta</sub> | **43** | 43 | 0 | 0 | 0 |
+| 237 | [Mike Mambwe](https://github.com/aeprodigy) <sub>&#64;aeprodigy</sub> | **43** | 35 | 7 | 0 | 0 |
+| 238 | [Claytone Sikasote](https://github.com/csikasote) <sub>&#64;csikasote</sub> | **43** | 30 | 2 | 1 | 1 |
+| 239 | [Chibwe Chungu Musendeka](https://github.com/Chibs5) <sub>&#64;Chibs5</sub> | **42** | 37 | 0 | 0 | 0 |
+| 240 | [calvin muchenyura](https://github.com/muchenyuracalvin892-dev) <sub>&#64;muchenyuracalvin892-dev</sub> | **42** | 33 | 0 | 0 | 0 |
+| 241 | [🚀 Siame:#&gt;](https://github.com/chriftech) <sub>&#64;chriftech</sub> | **41** | 37 | 3 | 0 | 0 |
 | 242 | [David Mwelwa](https://github.com/davidjrphp) <sub>&#64;davidjrphp</sub> | **41** | 31 | 7 | 0 | 0 |
 | 243 | [Mapalo Burton Nkomanga](https://github.com/Mapalo1114) <sub>&#64;Mapalo1114</sub> | **41** | 26 | 0 | 0 | 0 |
 | 244 | [Douglas Harrington Muhone](https://github.com/theeomm) <sub>&#64;theeomm</sub> | **40** | 38 | 1 | 0 | 0 |
@@ -1133,13 +1133,13 @@
 | 289 | [Mizeck Victor Tembo](https://github.com/Mizeck) <sub>&#64;Mizeck</sub> | **22** | 21 | 0 | 0 | 0 |
 | 290 | [Desmond Moonga](https://github.com/DezMoon) <sub>&#64;DezMoon</sub> | **22** | 18 | 0 | 0 | 0 |
 | 291 | [Malaika Musonda](https://github.com/maxmusomm) <sub>&#64;maxmusomm</sub> | **22** | 15 | 1 | 0 | 0 |
-| 292 | [Jae](https://github.com/RedcodeInk) <sub>&#64;RedcodeInk</sub> | **22** | 14 | 1 | 0 | 0 |
-| 293 | [Babi Mumba](https://github.com/BabiMumba) <sub>&#64;BabiMumba</sub> | **22** | 12 | 2 | 0 | 0 |
-| 294 | [RICHARD-SIKAONGA](https://github.com/richie1988) <sub>&#64;richie1988</sub> | **22** | 4 | 2 | 0 | 0 |
-| 295 | [Cathbert Busiku](https://github.com/Cathbert-Busiku) <sub>&#64;Cathbert-Busiku</sub> | **21** | 20 | 0 | 0 | 0 |
-| 296 | [jabulani sinkala](https://github.com/jabu325) <sub>&#64;jabu325</sub> | **21** | 15 | 0 | 0 | 0 |
-| 297 | [Kondwani Mwale](https://github.com/Kemo8965) <sub>&#64;Kemo8965</sub> | **20** | 16 | 0 | 0 | 0 |
-| 298 | [Kwaleyela Musilizo Ikafa](https://github.com/Kwaleyela-Ikafa) <sub>&#64;Kwaleyela-Ikafa</sub> | **20** | 15 | 5 | 0 | 0 |
+| 292 | [Babi Mumba](https://github.com/BabiMumba) <sub>&#64;BabiMumba</sub> | **22** | 12 | 2 | 0 | 0 |
+| 293 | [RICHARD-SIKAONGA](https://github.com/richie1988) <sub>&#64;richie1988</sub> | **22** | 4 | 2 | 0 | 0 |
+| 294 | [Cathbert Busiku](https://github.com/Cathbert-Busiku) <sub>&#64;Cathbert-Busiku</sub> | **21** | 20 | 0 | 0 | 0 |
+| 295 | [jabulani sinkala](https://github.com/jabu325) <sub>&#64;jabu325</sub> | **21** | 15 | 0 | 0 | 0 |
+| 296 | [Kondwani Mwale](https://github.com/Kemo8965) <sub>&#64;Kemo8965</sub> | **20** | 16 | 0 | 0 | 0 |
+| 297 | [Kwaleyela Musilizo Ikafa](https://github.com/Kwaleyela-Ikafa) <sub>&#64;Kwaleyela-Ikafa</sub> | **20** | 15 | 5 | 0 | 0 |
+| 298 | [Jae](https://github.com/RedcodeInk) <sub>&#64;RedcodeInk</sub> | **20** | 14 | 0 | 0 | 0 |
 | 299 | [Mukanzu Royd](https://github.com/MUKANZUJR) <sub>&#64;MUKANZUJR</sub> | **20** | 12 | 0 | 0 | 0 |
 | 300 | [Ack-Mawé 🐥](https://github.com/ackmawe) <sub>&#64;ackmawe</sub> | **20** | 11 | 0 | 0 | 1 |
 | 301 | [Daniel Madalitso Phiri](https://github.com/malgamves) <sub>&#64;malgamves</sub> | **19** | 14 | 2 | 0 | 0 |
@@ -1377,7 +1377,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 598 of 1,615 discovered developers (1,017 awaiting measurement).
+- **Measured:** 599 of 1,615 discovered developers (1,016 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 15 of 83 in round 1.

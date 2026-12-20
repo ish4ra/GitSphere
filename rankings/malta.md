@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/mccxiv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mccxiv/torrent-web"><b>mccxiv/torrent-web</b></a><br><sub>Stream and download torrents directly over http with a web UI</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">263</td>
 <td>JavaScript</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 69 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 27 of 104 in round 1.
+- **Location discovery:** term 30 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

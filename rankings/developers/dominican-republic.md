@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 535</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/alanhamlett"><img src="https://avatars.githubusercontent.com/u/522344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alanhamlett"><b>Alan Hamlett</b></a><br><sub>&#64;alanhamlett</sub></td>
-<td align="right"><b>5,137</b></td>
+<td align="right"><b>5,139</b></td>
 <td align="right">123</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/johansitoweb"><img src="https://avatars.githubusercontent.com/u/147890607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johansitoweb"><b>Johan Antonio</b></a><br><sub>&#64;johansitoweb</sub></td>
-<td align="right"><b>937</b></td>
+<td align="right"><b>939</b></td>
 <td align="right">1,024</td>
 <td><sub>Dominican republic</sub></td>
 </tr>
@@ -353,16 +353,16 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/wm3ndez"><img src="https://avatars.githubusercontent.com/u/342813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wm3ndez"><b>Williams Mendez</b></a><br><sub>&#64;wm3ndez</sub></td>
+<td><a href="https://github.com/dualra1n"><img src="https://avatars.githubusercontent.com/u/85508740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dualra1n"><b>dualra1n</b></a><br><sub>&#64;dualra1n</sub></td>
 <td align="right"><b>88</b></td>
-<td align="right">60</td>
+<td align="right">2</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/dualra1n"><img src="https://avatars.githubusercontent.com/u/85508740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dualra1n"><b>dualra1n</b></a><br><sub>&#64;dualra1n</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">2</td>
+<td><a href="https://github.com/wm3ndez"><img src="https://avatars.githubusercontent.com/u/342813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wm3ndez"><b>Williams Mendez</b></a><br><sub>&#64;wm3ndez</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">60</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>

@@ -353,164 +353,164 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/swcstudiospace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swcstudiospace/PumpGrok"><b>swcstudiospace/PumpGrok</b></a><br><sub>Memecoin &amp; Crypto Trading Desk for Grok Bot</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">94</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/pancake-swap-periphery"><b>pancakeswap/pancake-swap-periphery</b></a></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">453</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/mesqme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesqme/infinite-terrain"><b>mesqme/infinite-terrain</b></a><br><sub>Infinite golf field</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">46</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/projectbluefin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/projectbluefin/dakota"><b>projectbluefin/dakota</b></a><br><sub>The buildstream for making Bluefin.</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/stddoc.c"><b>r-lyeh/stddoc.c</b></a><br><sub>Tiny documentation generator for 60 programming languages. Using Markdeep.</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">10</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/pancake-swap-sdk"><b>pancakeswap/pancake-swap-sdk</b></a></td>
 <td align="right"><b>207</b></td>
 <td align="right">458</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/DenzelPenzel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DenzelPenzel/fn"><b>DenzelPenzel/fn</b></a><br><sub>Type-safe functional programming primitives for Go</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">12</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/cosmic"><b>ublue-os/cosmic</b></a> <sub>archived</sub><br><sub>A Fedora Atomic based OSTree Image with the COSMIC desktop environment. Thanks to Drakulix for initial image.</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">18</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/cryptostorm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptostorm/cryptostorm_client_configuration_files"><b>cryptostorm/cryptostorm&#95;client&#95;configuration&#95;files</b></a><br><sub>cryptostorm client configs</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">55</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/BlueMystical.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlueMystical/Dark-Mode-Forms"><b>BlueMystical/Dark-Mode-Forms</b></a><br><sub>Apply Dark Mode to all Controls in a Form &#91;WinForms&#93;</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">28</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/stdstring.h"><b>r-lyeh/stdstring.h</b></a> <sub>archived</sub><br><sub>C string utils library (STB style, header-only).</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">16</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/backbone-hq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/backbone-hq/minibone"><b>backbone-hq/minibone</b></a><br><sub>🔐 Singleplayer end-to-end encryption library for the web</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/StoreDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StoreDev/StoreLib"><b>StoreDev/StoreLib</b></a> <sub>archived</sub><br><sub>Storelib is a DotNet library that provides APIs to interact with the various Microsoft Store endpoints.</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">63</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/hwe"><b>ublue-os/hwe</b></a> <sub>archived</sub><br><sub>Fedora variants with support for ASUS devices, Nvidia devices, and Surface laptops</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">36</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/kura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kura/vagrant-bash-completion"><b>kura/vagrant-bash-completion</b></a> <sub>archived</sub><br><sub>Add autocomplete for Vagrant to bash completion</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">33</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/toolboxes"><b>ublue-os/toolboxes</b></a><br><sub>Centralized repository of containers designed for Toolbox/Distrobox</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">31</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite-arch"><b>ublue-os/bazzite-arch</b></a> <sub>archived</sub><br><sub>A ready-to-game Arch Linux based OCI designed for use exclusively in distrobox.</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">22</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/moneropay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneropay/moneropay"><b>moneropay/moneropay</b></a><br><sub>Standalone Monero payment processor for incoming and outgoing transactions.</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">14</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/enriquephl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enriquephl/QuantumultX_config"><b>enriquephl/QuantumultX&#95;config</b></a><br><sub>Personal use. Just serve my purpose.</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">9</td>
 <td>Vim Snippet</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/curveresearch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curveresearch/curvesim"><b>curveresearch/curvesim</b></a><br><sub>Simulates Curve Finance pools</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">33</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kromgo"><b>home-operations/kromgo</b></a><br><sub>Build badges and graphs from PromQL and share them in your READMEs</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">8</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/flate"><b>home-operations/flate</b></a><br><sub>Inflate, validate, and diff Flux resources ⇄</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">27</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kopiur"><b>home-operations/kopiur</b></a><br><sub>A Kopia-native Kubernetes backup operator written in Rust</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">15</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/swcstudiospace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swcstudiospace/PumpGrok"><b>swcstudiospace/PumpGrok</b></a><br><sub>Memecoin &amp; Crypto Trading Desk for Grok Bot</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">61</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Shell | 12 | ████████ | 5.4k | #8 <a href="https://github.com/ublue-os/bluefin">ublue-os/bluefin</a> |
-| Python | 10 | ██████▋ | 4.0k | #12 <a href="https://github.com/nvk/llm-wiki">nvk/llm-wiki</a> |
+| Python | 10 | ██████▋ | 4.1k | #12 <a href="https://github.com/nvk/llm-wiki">nvk/llm-wiki</a> |
 | Go | 9 | ██████ | 2.6k | #19 <a href="https://github.com/ublue-os/fleek">ublue-os/fleek</a> |
 | TypeScript | 8 | █████▍ | 16k | #4 <a href="https://github.com/FxEmbed/FxEmbed">FxEmbed/FxEmbed</a> |
 | C# | 8 | █████▍ | 2.8k | #13 <a href="https://github.com/Washi1337/AsmResolver">Washi1337/AsmResolver</a> |
@@ -746,12 +746,12 @@
 | Rust | 3 | ██ | 6.4k | #5 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
 | Ruby | 3 | ██ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
 | C++ | 2 | █▍ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
-| Solidity | 2 | █▍ | 355 | #48 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
-| HTML | 2 | █▍ | 295 | #66 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
+| Solidity | 2 | █▍ | 356 | #49 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
+| HTML | 2 | █▍ | 295 | #67 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
 | Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
 | Assembly | 1 | ▋ | 412 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
 | Perl | 1 | ▋ | 320 | #40 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |
-| Vim Snippet | 1 | ▋ | 167 | #65 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |
+| Vim Snippet | 1 | ▋ | 167 | #66 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |
 | CSS | 1 | ▋ | 126 | #87 <a href="https://github.com/nvk/walletsrecovery.org">nvk/walletsrecovery.org</a> |
 | Swift | 1 | ▋ | 121 | #90 <a href="https://github.com/Cement-Labs/MelodicStampPrototype">Cement-Labs/MelodicStampPrototype</a> |
 

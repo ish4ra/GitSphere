@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 479</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 480</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/COUNTRY-HUMANS"><img src="https://avatars.githubusercontent.com/u/191070696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COUNTRY-HUMANS"><b>⎯ EVELEEN.⠀⭐</b></a><br><sub>&#64;COUNTRY-HUMANS</sub></td>
-<td align="right"><b>6,375</b></td>
+<td align="right"><b>6,385</b></td>
 <td align="right">16</td>
 <td><sub>──★ ˙☀ SAFE SERV ONLY, my tree or island(rarely…</sub></td>
 </tr>
@@ -901,8 +901,8 @@
 | 259 | [Vitalii Filiuchkov](https://github.com/philyuchkoff) <sub>&#64;philyuchkoff</sub> | **36** | 68 | <sub>Bering Island - Kamchatka - Mos…</sub> |
 | 260 | [Steinn Eldjárn Sigurðarson](https://github.com/steinnes) <sub>&#64;steinnes</sub> | **36** | 66 | <sub>Reykjavik, Iceland</sub> |
 | 261 | [Björn Þór Jónsson](https://github.com/bthj) <sub>&#64;bthj</sub> | **36** | 63 | <sub>Reykjavík, Iceland</sub> |
-| 262 | [Hjörvar Ingi](https://github.com/Hjorvar) <sub>&#64;Hjorvar</sub> | **36** | 28 | <sub>Iceland</sub> |
-| 263 | [Arthur Brugière](https://github.com/RoiArthurB) <sub>&#64;RoiArthurB</sub> | **35** | 61 | <sub>Null Island</sub> |
+| 262 | [Arthur Brugière](https://github.com/RoiArthurB) <sub>&#64;RoiArthurB</sub> | **36** | 61 | <sub>Null Island</sub> |
+| 263 | [Hjörvar Ingi](https://github.com/Hjorvar) <sub>&#64;Hjorvar</sub> | **36** | 28 | <sub>Iceland</sub> |
 | 264 | [Aidil Baihaqi](https://github.com/aidilbaihaqi) <sub>&#64;aidilbaihaqi</sub> | **35** | 53 | <sub>Bintan, Riau Island</sub> |
 | 265 | [Sofa](https://github.com/SlumberDemon) <sub>&#64;SlumberDemon</sub> | **35** | 42 | <sub>Sofa Island</sub> |
 | 266 | [Cameron Rye](https://github.com/cameronrye) <sub>&#64;cameronrye</sub> | **35** | 30 | <sub>Null Island</sub> |

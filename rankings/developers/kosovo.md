@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Leart2003"><img src="https://avatars.githubusercontent.com/u/113311081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leart2003"><b>Leart Maloku</b></a><br><sub>&#64;Leart2003</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">16</td>
 <td><sub>Republic of Kosovo</sub></td>
 </tr>

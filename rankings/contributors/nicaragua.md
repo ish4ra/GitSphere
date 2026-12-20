@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz · 2,053 followers</sub></td>
+<td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz · 2,059 followers</sub></td>
 <td align="right"><b>499</b></td>
 <td align="right">302</td>
 <td align="right">112</td>
@@ -1287,9 +1287,9 @@
 | 443 | [Allan Ramirez](https://github.com/ahrherrera) <sub>&#64;ahrherrera</sub> | **2** | 1 | 0 | 0 | 0 |
 | 444 | [Endersson Alonso Mendoza Muñoz](https://github.com/endermendoza24) <sub>&#64;endermendoza24</sub> | **2** | 1 | 0 | 0 | 0 |
 | 445 | [Hendell Jonathan](https://github.com/NT5) <sub>&#64;NT5</sub> | **2** | 1 | 0 | 0 | 0 |
-| 446 | [Jasser Alonso Gutiérrez López](https://github.com/elshazer) <sub>&#64;elshazer</sub> | **2** | 1 | 0 | 0 | 0 |
-| 447 | [Reynaldo Antonio Castano Ruiz](https://github.com/ReyAntonio12) <sub>&#64;ReyAntonio12</sub> | **2** | 1 | 0 | 0 | 0 |
-| 448 | [Engelbert Juárez](https://github.com/EFJB) <sub>&#64;EFJB</sub> | **2** | 1 | 0 | 0 | 0 |
+| 446 | [Reynaldo Antonio Castano Ruiz](https://github.com/ReyAntonio12) <sub>&#64;ReyAntonio12</sub> | **2** | 1 | 0 | 0 | 0 |
+| 447 | [Engelbert Juárez](https://github.com/EFJB) <sub>&#64;EFJB</sub> | **2** | 1 | 0 | 0 | 0 |
+| 448 | [Jasser Alonso Gutiérrez López](https://github.com/elshazer) <sub>&#64;elshazer</sub> | **2** | 1 | 0 | 0 | 0 |
 | 449 | [FidelMaster](https://github.com/FidelMaster) <sub>&#64;FidelMaster</sub> | **2** | 1 | 0 | 0 | 0 |
 | 450 | [Carlos Vega](https://github.com/Cvga) <sub>&#64;Cvga</sub> | **2** | 0 | 0 | 0 | 0 |
 | 451 | [Miaru3d](https://github.com/miaru3d) <sub>&#64;miaru3d</sub> | **2** | 0 | 0 | 0 | 0 |
@@ -1391,10 +1391,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 634 of 1,596 discovered developers (962 awaiting measurement).
+- **Measured:** 635 of 1,599 discovered developers (964 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 32 of 112 in round 1.
+- **Location discovery:** term 35 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

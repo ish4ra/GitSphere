@@ -269,7 +269,7 @@
   {"rank":260,"id":"U_kgDOC0SnoA","login":"trigger-sys","name":"Innocent KOULNAN","url":"https://github.com/trigger-sys","avatarUrl":"https://avatars.githubusercontent.com/u/189048736?s=80&v=4","followers":0,"publicRepos":2,"location":"N'DJAMENA - TCHAD","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":261,"id":"U_kgDOEvGmwA","login":"waladiibrahimmahamat-sys","name":"Ibrahim Mahamat waladi","url":"https://github.com/waladiibrahimmahamat-sys","avatarUrl":"https://avatars.githubusercontent.com/u/317826752?s=80&v=4","followers":0,"publicRepos":2,"location":"تشاد","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":262,"id":"U_kgDODxnB8w","login":"yayasouquitouka-atk","name":"yayasouguitouka","url":"https://github.com/yayasouquitouka-atk","avatarUrl":"https://avatars.githubusercontent.com/u/253346291?s=80&v=4","followers":0,"publicRepos":2,"location":"Tchad-Mongo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
-  {"rank":263,"id":"U_kgDOCIIqVA","login":"01Hassa","name":"Hassa","url":"https://github.com/01Hassa","avatarUrl":"https://avatars.githubusercontent.com/u/142748244?s=80&v=4","followers":0,"publicRepos":1,"location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":263,"id":"U_kgDOCIIqVA","login":"01Hassa","name":"Hassa","url":"https://github.com/01Hassa","avatarUrl":"https://avatars.githubusercontent.com/u/142748244?s=80&v=4","followers":0,"publicRepos":1,"location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":264,"id":"U_kgDODZrUiA","login":"256355","name":null,"url":"https://github.com/256355","avatarUrl":"https://avatars.githubusercontent.com/u/228250760?s=80&v=4","followers":0,"publicRepos":1,"location":"N'djamena - 8 ème Arrd - Njayri","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-15"},
   {"rank":265,"id":"U_kgDOE1F0PA","login":"Abbaprestige","name":"Abba prestige décor","url":"https://github.com/Abbaprestige","avatarUrl":"https://avatars.githubusercontent.com/u/324105276?s=80&v=4","followers":0,"publicRepos":1,"location":"N'djamena","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-15"},
   {"rank":266,"id":"U_kgDOEkiG1Q","login":"abdoulayeibniabdoulayemahamat","name":"Abdoulaye Ibni Abdoulaye Mahamat","url":"https://github.com/abdoulayeibniabdoulayemahamat","avatarUrl":"https://avatars.githubusercontent.com/u/306742997?s=80&v=4","followers":0,"publicRepos":1,"location":"N'djamena , chad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
@@ -346,8 +346,8 @@
   {"rank":337,"id":"U_kgDOCx1EJA","login":"Youssoufsalehyoussouf","name":"Youssouf Saleh Youssouf","url":"https://github.com/Youssoufsalehyoussouf","avatarUrl":"https://avatars.githubusercontent.com/u/186467364?s=80&v=4","followers":0,"publicRepos":0,"location":"Guinebor, Ndjamena - Tchad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":338,"id":"U_kgDOCppc1g","login":"ZaraZsa","name":"Zara_Saleh","url":"https://github.com/ZaraZsa","avatarUrl":"https://avatars.githubusercontent.com/u/177888470?s=80&v=4","followers":0,"publicRepos":0,"location":"Ndjamena, Tchad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "6c1ba2f64541b031",
-"updatedAt": "2026-12-19T21:28:03.178Z",
+"contentHash": "ae6771e369d9c5b6",
+"updatedAt": "2026-12-20T05:36:26.983Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-19T21:28:03.178Z"
+"generatedAt": "2026-12-20T05:36:26.983Z"
 }

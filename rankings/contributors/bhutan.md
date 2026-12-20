@@ -431,15 +431,6 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/kinleydorji872"><img src="https://avatars.githubusercontent.com/u/228159390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinleydorji872"><b>Kinley Dorji</b></a><br><sub>&#64;kinleydorji872 · 0 followers</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">68</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/tashi-iu"><img src="https://avatars.githubusercontent.com/u/25773716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tashi-iu"><b>Tashi Tobgay Dakpa</b></a><br><sub>&#64;tashi-iu · 35 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">62</td>
@@ -448,11 +439,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/Puru54"><img src="https://avatars.githubusercontent.com/u/141397564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Puru54"><b>caffinecoder</b></a><br><sub>&#64;Puru54 · 14 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">43</td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/kinleydorji872"><img src="https://avatars.githubusercontent.com/u/228159390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinleydorji872"><b>Kinley Dorji</b></a><br><sub>&#64;kinleydorji872 · 0 followers</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">62</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1213,7 +1213,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 709 of 790 discovered developers (81 awaiting measurement).
+- **Measured:** 710 of 790 discovered developers (80 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

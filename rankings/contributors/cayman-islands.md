@@ -62,11 +62,11 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/0xpanicError"><img src="https://avatars.githubusercontent.com/u/107622640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xpanicError"><b>Yash Saraswat</b></a><br><sub>&#64;0xpanicError · 84 followers</sub></td>
-<td align="right"><b>739</b></td>
+<td><a href="https://github.com/0xpanicError"><img src="https://avatars.githubusercontent.com/u/107622640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xpanicError"><b>Yash Saraswat</b></a><br><sub>&#64;0xpanicError · 86 followers</sub></td>
+<td align="right"><b>744</b></td>
 <td align="right">620</td>
-<td align="right">77</td>
-<td align="right">39</td>
+<td align="right">81</td>
+<td align="right">40</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -848,7 +848,7 @@
 | 🥈 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **313** | #1 |
 | 🥉 | [Shannon Williams](https://github.com/RaisinBread42) <sub>&#64;RaisinBread42</sub> | **160** | #6 |
 | 4 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **99** | #2 |
-| 5 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **77** | #5 |
+| 5 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **81** | #5 |
 | 6 | [Mohit Talniya](https://github.com/SuperMohit) <sub>&#64;SuperMohit</sub> | **65** | #20 |
 | 7 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **59** | #7 |
 | 8 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **37** | #17 |
@@ -864,7 +864,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **167** | #4 |
 | 🥈 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **48** | #7 |
-| 🥉 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **39** | #5 |
+| 🥉 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **40** | #5 |
 | 4 | [André Ogle](https://github.com/andreogle) <sub>&#64;andreogle</sub> | **10** | #11 |
 | 5 | [Paras Jain](https://github.com/shinchann221) <sub>&#64;shinchann221</sub> | **9** | #32 |
 | 6 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **7** | #17 |

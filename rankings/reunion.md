@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/alwyn974.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alwyn974/MyEpitechExt"><b>alwyn974/MyEpitechExt</b></a><br><sub>Restore the old design of my.epitech.eu/myresults.epitest.eu (aka percentage)</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">3</td>
+<td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>

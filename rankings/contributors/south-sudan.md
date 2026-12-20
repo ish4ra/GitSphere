@@ -324,8 +324,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/samccone"><img src="https://avatars.githubusercontent.com/u/883126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samccone"><b>Sam Saccone</b></a><br><sub>&#64;samccone · 2,264 followers</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">36</td>
+<td align="right"><b>72</b></td>
+<td align="right">42</td>
 <td align="right">19</td>
 <td align="right">1</td>
 <td align="right">0</td>

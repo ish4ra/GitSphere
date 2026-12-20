@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 590</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 591</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/tashfeenahmed"><img src="https://avatars.githubusercontent.com/u/9307356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tashfeenahmed"><b>Tashfeen</b></a><br><sub>&#64;tashfeenahmed</sub></td>
-<td align="right"><b>2,707</b></td>
+<td align="right"><b>2,726</b></td>
 <td align="right">44</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/MunGell"><img src="https://avatars.githubusercontent.com/u/812976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MunGell"><b>Shmavon Gazanchyan</b></a><br><sub>&#64;MunGell</sub></td>
-<td align="right"><b>2,405</b></td>
+<td align="right"><b>2,404</b></td>
 <td align="right">143</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/lmammino"><img src="https://avatars.githubusercontent.com/u/205629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmammino"><b>Luciano Mammino</b></a><br><sub>&#64;lmammino</sub></td>
-<td align="right"><b>1,635</b></td>
+<td align="right"><b>1,634</b></td>
 <td align="right">359</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/stephenfewer"><img src="https://avatars.githubusercontent.com/u/1172185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephenfewer"><b>Stephen Fewer</b></a><br><sub>&#64;stephenfewer</sub></td>
-<td align="right"><b>1,137</b></td>
+<td align="right"><b>1,138</b></td>
 <td align="right">13</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -145,13 +145,13 @@
 <td align="right">18</td>
 <td><a href="https://github.com/damienmaguire"><img src="https://avatars.githubusercontent.com/u/9742117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damienmaguire"><b>Damien Maguire</b></a><br><sub>&#64;damienmaguire</sub></td>
 <td align="right"><b>1,110</b></td>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><sub>Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/arp242"><img src="https://avatars.githubusercontent.com/u/1032692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arp242"><b>Martin Tournoij</b></a><br><sub>&#64;arp242</sub></td>
-<td align="right"><b>1,059</b></td>
+<td align="right"><b>1,060</b></td>
 <td align="right">141</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/sadlil"><img src="https://avatars.githubusercontent.com/u/5103096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadlil"><b>Sadlil Rhythom Kazi</b></a><br><sub>&#64;sadlil</sub></td>
-<td align="right"><b>516</b></td>
-<td align="right">28</td>
-<td><sub>Dublin, Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/ned14"><img src="https://avatars.githubusercontent.com/u/230408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ned14"><b>Niall Douglas</b></a><br><sub>&#64;ned14</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">110</td>
 <td><sub>Cork, Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/sadlil"><img src="https://avatars.githubusercontent.com/u/5103096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadlil"><b>Sadlil Rhythom Kazi</b></a><br><sub>&#64;sadlil</sub></td>
+<td align="right"><b>514</b></td>
+<td align="right">28</td>
+<td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>

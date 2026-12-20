@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 479</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 480</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/RoiArthurB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoiArthurB/Side-Auto_Sci-Hub"><b>RoiArthurB/Side-Auto&#95;Sci-Hub</b></a><br><sub>Cross-Browser Plugin to open Sci-Hub 🗝 page with the article from your current tab</sub></td>
+<td align="right"><b>246</b></td>
+<td align="right">15</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/application-research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/application-research/estuary"><b>application-research/estuary</b></a><br><sub>A custom IPFS/Filecoin node that makes it easy to pin IPFS content and make Filecoin deals.</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">64</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/RoiArthurB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoiArthurB/Side-Auto_Sci-Hub"><b>RoiArthurB/Side-Auto&#95;Sci-Hub</b></a><br><sub>Cross-Browser Plugin to open Sci-Hub 🗝 page with the article from your current tab</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">15</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">76</td>

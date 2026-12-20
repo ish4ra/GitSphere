@@ -801,8 +801,8 @@
 | 167 | [Sidi Mohamed Sid El Mokhtar](https://github.com/SidiMohamed009) <sub>&#64;SidiMohamed009</sub> | **3** | 2 | <sub>Nouakchott, Mauritania</sub> |
 | 168 | [Khalil Khalef](https://github.com/Khalil-khalef) <sub>&#64;Khalil-khalef</sub> | **3** | 0 | <sub>Mauritania</sub> |
 | 169 | [SIDI HMETY](https://github.com/sidihmety) <sub>&#64;sidihmety</sub> | **3** | 0 | <sub>Nouakchott</sub> |
-| 170 | [FamaDev](https://github.com/FatimataAliouSall) <sub>&#64;FatimataAliouSall</sub> | **2** | 52 | <sub>Nouakchott</sub> |
-| 171 | [ahmed ismail](https://github.com/12ahm-c) <sub>&#64;12ahm-c</sub> | **2** | 49 | <sub>Mauritania</sub> |
+| 170 | [ahmed ismail](https://github.com/12ahm-c) <sub>&#64;12ahm-c</sub> | **2** | 52 | <sub>Mauritania</sub> |
+| 171 | [FamaDev](https://github.com/FatimataAliouSall) <sub>&#64;FatimataAliouSall</sub> | **2** | 52 | <sub>Nouakchott</sub> |
 | 172 | [Hamady](https://github.com/H7amady) <sub>&#64;H7amady</sub> | **2** | 41 | <sub>Mauritania</sub> |
 | 173 | [hamoud-md](https://github.com/Hamoud-md) <sub>&#64;Hamoud-md</sub> | **2** | 21 | <sub>nouakchott</sub> |
 | 174 | [Nidal](https://github.com/nidal-ai) <sub>&#64;nidal-ai</sub> | **2** | 17 | <sub>Mauritanie</sub> |
@@ -1145,7 +1145,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 473 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 83 of 104 in round 1.
+- **Location discovery:** term 86 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/allyelvis"><img src="https://avatars.githubusercontent.com/u/155692151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allyelvis"><b>Ally Elvis Nzeyimana</b></a><br><sub>&#64;allyelvis · 16 followers</sub></td>
-<td align="right"><b>526</b></td>
-<td align="right">72</td>
-<td align="right">438</td>
+<td align="right"><b>509</b></td>
+<td align="right">66</td>
+<td align="right">427</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1180,7 +1180,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ally Elvis Nzeyimana](https://github.com/allyelvis) <sub>&#64;allyelvis</sub> | **438** | #6 |
+| 🥇 | [Ally Elvis Nzeyimana](https://github.com/allyelvis) <sub>&#64;allyelvis</sub> | **427** | #6 |
 | 🥈 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **85** | #8 |
 | 🥉 | [Fleury](https://github.com/butofleury) <sub>&#64;butofleury</sub> | **54** | #7 |
 | 4 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **34** | #5 |

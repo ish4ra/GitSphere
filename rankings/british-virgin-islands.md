@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/hot-dao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hot-dao/kit"><b>hot-dao/kit</b></a><br><sub>HOT Connector + Omni assets = Wibe3 (very simple tool even for vibe coders)</sub></td>
-<td align="right"><b>11</b></td>
+<td align="right"><b>12</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 27 | ████████ | 418 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
+| TypeScript | 27 | ████████ | 419 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
 | JavaScript | 16 | ████▊ | 1.0k | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
 | Rust | 13 | ███▉ | 325 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
 | No language detected | 9 | ██▋ | 268 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |

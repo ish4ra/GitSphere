@@ -5,7 +5,7 @@
 "country": {"code":"PK","name":"Pakistan","slug":"pakistan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":597,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":115,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":597,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":114,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQM0_hQ","name":"claude-code-best-practice","nameWithOwner":"shanraisshan/claude-code-best-practice","url":"https://github.com/shanraisshan/claude-code-best-practice","description":"from vibe coding to agentic engineering - practice makes claude perfect","stars":73422,"forks":7137,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2025-10-31T14:15:28Z","pushedAt":"2026-12-18T06:33:30Z","archived":false,"owner":{"login":"shanraisshan","name":"Shayan Rais","type":"User","url":"https://github.com/shanraisshan","location":"Karachi, Pakistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOI0jS4A","name":"90DaysOfCyberSecurity","nameWithOwner":"farhanashrafdev/90DaysOfCyberSecurity","url":"https://github.com/farhanashrafdev/90DaysOfCyberSecurity","description":"This repository contains a 90-day cybersecurity study plan, along with resources and materials for learning various cybersecurity concepts and technologies. Th…","stars":22251,"forks":2686,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2023-01-22T14:42:29Z","pushedAt":"2026-09-06T13:02:09Z","archived":false,"owner":{"login":"farhanashrafdev","name":"Farhan Ashraf","type":"User","url":"https://github.com/farhanashrafdev","location":"Lahore, Pakistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOVkBM5g","name":"WatchPointer","nameWithOwner":"umarz317/WatchPointer","url":"https://github.com/umarz317/WatchPointer","description":"Use your Apple Watch as a pointer for your Mac. Point to move, tap to click, hold to drag.","stars":609,"forks":51,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2026-11-05T13:45:36Z","pushedAt":"2026-11-07T17:04:29Z","archived":false,"owner":{"login":"umarz317","name":"Umar","type":"User","url":"https://github.com/umarz317","location":"Pakistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-18"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyOTEwNzA5NTM=","name":"Python-Projects","nameWithOwner":"Shahrayar123/Python-Projects","url":"https://github.com/Shahrayar123/Python-Projects","description":"A comprehensive list of Python projects","stars":597,"forks":443,"primaryLanguage":"Python","license":null,"createdAt":"2020-08-28T14:44:45Z","pushedAt":"2026-09-17T06:48:44Z","archived":false,"owner":{"login":"Shahrayar123","name":"Muhammad Shahrayar","type":"User","url":"https://github.com/Shahrayar123","location":"Pakistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "c543f508aa0e3151",
-"updatedAt": "2026-12-19T07:35:19.130Z",
+"contentHash": "b5702bc748424639",
+"updatedAt": "2026-12-20T05:36:26.983Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-19T07:35:19.130Z"
+"generatedAt": "2026-12-20T05:36:26.983Z"
 }

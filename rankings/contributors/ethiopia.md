@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/game-ale"><img src="https://avatars.githubusercontent.com/u/186712687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/game-ale"><b>Gemechu Alemu Bedasa</b></a><br><sub>&#64;game-ale · 1,635 followers</sub></td>
+<td><a href="https://github.com/game-ale"><img src="https://avatars.githubusercontent.com/u/186712687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/game-ale"><b>Gemechu Alemu Bedasa</b></a><br><sub>&#64;game-ale · 1,640 followers</sub></td>
 <td align="right"><b>2,565</b></td>
 <td align="right">2,351</td>
 <td align="right">166</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/yonana-sahile"><img src="https://avatars.githubusercontent.com/u/196822720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yonana-sahile"><b>Yonas Sahile Weldetsadik</b></a><br><sub>&#64;yonana-sahile · 3,458 followers</sub></td>
+<td><a href="https://github.com/yonana-sahile"><img src="https://avatars.githubusercontent.com/u/196822720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yonana-sahile"><b>Yonas Sahile Weldetsadik</b></a><br><sub>&#64;yonana-sahile · 3,461 followers</sub></td>
 <td align="right"><b>1,438</b></td>
 <td align="right">1,408</td>
 <td align="right">9</td>
@@ -485,6 +485,15 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/tewa0121"><img src="https://avatars.githubusercontent.com/u/245376859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tewa0121"><b>tewachew melaku</b></a><br><sub>&#64;tewa0121 · 239 followers</sub></td>
+<td align="right"><b>1,060</b></td>
+<td align="right">804</td>
+<td align="right">238</td>
+<td align="right">1</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/YosephSE"><img src="https://avatars.githubusercontent.com/u/88291669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YosephSE"><b>Yoseph Kedir</b></a><br><sub>&#64;YosephSE · 370 followers</sub></td>
 <td align="right"><b>1,026</b></td>
 <td align="right">990</td>
@@ -493,22 +502,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/HabtamuTesafaye"><img src="https://avatars.githubusercontent.com/u/126651482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HabtamuTesafaye"><b>Habtamu Tesfaye</b></a><br><sub>&#64;HabtamuTesafaye · 13 followers</sub></td>
 <td align="right"><b>1,003</b></td>
 <td align="right">956</td>
 <td align="right">30</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/tewa0121"><img src="https://avatars.githubusercontent.com/u/245376859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tewa0121"><b>tewachew melaku</b></a><br><sub>&#64;tewa0121 · 238 followers</sub></td>
-<td align="right"><b>1,001</b></td>
-<td align="right">764</td>
-<td align="right">218</td>
-<td align="right">1</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -1309,17 +1309,17 @@
 | 465 | [Aleazar yilma](https://github.com/Agetuni) <sub>&#64;Agetuni</sub> | **19** | 14 | 0 | 0 | 0 |
 | 466 | [Mohammed Kasim](https://github.com/Mohammed-kj) <sub>&#64;Mohammed-kj</sub> | **19** | 4 | 13 | 0 | 0 |
 | 467 | [Yohannes Mekonnen](https://github.com/Yohannes90) <sub>&#64;Yohannes90</sub> | **18** | 16 | 0 | 0 | 0 |
-| 468 | [olyad mulugeta](https://github.com/oli-mac) <sub>&#64;oli-mac</sub> | **18** | 15 | 0 | 0 | 0 |
-| 469 | [Sentayhu berhanu](https://github.com/sentayhu19) <sub>&#64;sentayhu19</sub> | **17** | 16 | 0 | 0 | 0 |
-| 470 | [Yonatan](https://github.com/Biyuktul) <sub>&#64;Biyuktul</sub> | **17** | 13 | 0 | 0 | 0 |
-| 471 | [Henok Addis](https://github.com/henok-projects) <sub>&#64;henok-projects</sub> | **17** | 13 | 0 | 0 | 0 |
-| 472 | [Bashir Mohamed Ali](https://github.com/BashirMohamedAli) <sub>&#64;BashirMohamedAli</sub> | **17** | 11 | 0 | 0 | 0 |
-| 473 | [Juhar Yimer](https://github.com/juaryimami) <sub>&#64;juaryimami</sub> | **17** | 8 | 0 | 0 | 0 |
-| 474 | [Yordanos Temesgen](https://github.com/Yordinia) <sub>&#64;Yordinia</sub> | **16** | 15 | 0 | 0 | 0 |
-| 475 | [b0y403](https://github.com/b0y-hunt403) <sub>&#64;b0y-hunt403</sub> | **16** | 9 | 1 | 0 | 0 |
-| 476 | [Miliyon Ayalew](https://github.com/Miliyonayalew) <sub>&#64;Miliyonayalew</sub> | **16** | 3 | 0 | 0 | 0 |
-| 477 | [Mukerem Ali](https://github.com/mukerem) <sub>&#64;mukerem</sub> | **15** | 15 | 0 | 0 | 0 |
-| 478 | [Eyobi Abebe](https://github.com/eyobiabebe) <sub>&#64;eyobiabebe</sub> | **15** | 12 | 0 | 0 | 0 |
+| 468 | [Eyobi Abebe](https://github.com/eyobiabebe) <sub>&#64;eyobiabebe</sub> | **18** | 15 | 0 | 0 | 0 |
+| 469 | [olyad mulugeta](https://github.com/oli-mac) <sub>&#64;oli-mac</sub> | **18** | 15 | 0 | 0 | 0 |
+| 470 | [Sentayhu berhanu](https://github.com/sentayhu19) <sub>&#64;sentayhu19</sub> | **17** | 16 | 0 | 0 | 0 |
+| 471 | [Yonatan](https://github.com/Biyuktul) <sub>&#64;Biyuktul</sub> | **17** | 13 | 0 | 0 | 0 |
+| 472 | [Henok Addis](https://github.com/henok-projects) <sub>&#64;henok-projects</sub> | **17** | 13 | 0 | 0 | 0 |
+| 473 | [Bashir Mohamed Ali](https://github.com/BashirMohamedAli) <sub>&#64;BashirMohamedAli</sub> | **17** | 11 | 0 | 0 | 0 |
+| 474 | [Juhar Yimer](https://github.com/juaryimami) <sub>&#64;juaryimami</sub> | **17** | 8 | 0 | 0 | 0 |
+| 475 | [Yordanos Temesgen](https://github.com/Yordinia) <sub>&#64;Yordinia</sub> | **16** | 15 | 0 | 0 | 0 |
+| 476 | [b0y403](https://github.com/b0y-hunt403) <sub>&#64;b0y-hunt403</sub> | **16** | 9 | 1 | 0 | 0 |
+| 477 | [Miliyon Ayalew](https://github.com/Miliyonayalew) <sub>&#64;Miliyonayalew</sub> | **16** | 3 | 0 | 0 | 0 |
+| 478 | [Mukerem Ali](https://github.com/mukerem) <sub>&#64;mukerem</sub> | **15** | 15 | 0 | 0 | 0 |
 | 479 | [Habtamu Girum](https://github.com/HabibiGirum) <sub>&#64;HabibiGirum</sub> | **15** | 12 | 0 | 0 | 0 |
 | 480 | [Temesgen Endakmew Lenegere](https://github.com/temesgenendakmew) <sub>&#64;temesgenendakmew</sub> | **15** | 10 | 0 | 0 | 0 |
 | 481 | [Abdulhamid Mussa](https://github.com/abdimussa87) <sub>&#64;abdimussa87</sub> | **15** | 8 | 3 | 0 | 0 |
@@ -1449,7 +1449,7 @@
 | 7 | [Dagim](https://github.com/dagimgetaw) <sub>&#64;dagimgetaw</sub> | **273** | #44 |
 | 8 | [Muktar Iberahim](https://github.com/muktar11) <sub>&#64;muktar11</sub> | **257** | #86 |
 | 9 | [Natnael Eyuel](https://github.com/nateyuel) <sub>&#64;nateyuel</sub> | **244** | #23 |
-| 10 | [yared aregayehu](https://github.com/yared2124) <sub>&#64;yared2124</sub> | **220** | #3 |
+| 10 | [tewachew melaku](https://github.com/tewa0121) <sub>&#64;tewa0121</sub> | **238** | #52 |
 
 </details>
 
@@ -1493,7 +1493,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 678 of 2,074 discovered developers (1,396 awaiting measurement).
+- **Measured:** 679 of 2,074 discovered developers (1,395 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

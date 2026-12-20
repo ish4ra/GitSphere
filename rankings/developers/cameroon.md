@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 572</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 573</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/JOELNATHAN544"><img src="https://avatars.githubusercontent.com/u/180976964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOELNATHAN544"><b>Joel Nathan Wanko</b></a><br><sub>&#64;JOELNATHAN544</sub></td>
-<td align="right"><b>1,395</b></td>
+<td align="right"><b>1,403</b></td>
 <td align="right">49</td>
 <td><sub>Cameroon, Bangangté</sub></td>
 </tr>
@@ -763,12 +763,12 @@
 | 129 | [Malik Chu](https://github.com/Chu29) <sub>&#64;Chu29</sub> | **42** | 59 | <sub>Yaounde, Cameroon</sub> |
 | 130 | [Christian Romuald MOMO TONFACK](https://github.com/momo-87) <sub>&#64;momo-87</sub> | **42** | 55 | <sub>Cameroon - Yaounde</sub> |
 | 131 | [Yvan Brunel](https://github.com/YBTopaz8) <sub>&#64;YBTopaz8</sub> | **42** | 40 | <sub>Douala, Cameroon</sub> |
-| 132 | [Rash](https://github.com/RashJrEdmund) <sub>&#64;RashJrEdmund</sub> | **41** | 97 | <sub>Yaounde, Cameroon</sub> |
-| 133 | [Chia Carlyle](https://github.com/carlylechia) <sub>&#64;carlylechia</sub> | **41** | 81 | <sub>Douala, Cameroon</sub> |
-| 134 | [mbongoelvis](https://github.com/mbongoelvis) <sub>&#64;mbongoelvis</sub> | **41** | 80 | <sub>cameroon</sub> |
-| 135 | [Yvan Julius KANA](https://github.com/Yvan2XEro) <sub>&#64;Yvan2XEro</sub> | **41** | 67 | <sub>Dschang, Cameroon</sub> |
-| 136 | [Daniel Kombou](https://github.com/Danielkombou) <sub>&#64;Danielkombou</sub> | **41** | 35 | <sub>Cameroon - Yaounde</sub> |
-| 137 | [Clément BOUNI](https://github.com/clementbouni-arch) <sub>&#64;clementbouni-arch</sub> | **41** | 14 | <sub>Yaounde, Cameroon</sub> |
+| 132 | [Clément BOUNI](https://github.com/clementbouni-arch) <sub>&#64;clementbouni-arch</sub> | **42** | 14 | <sub>Yaounde, Cameroon</sub> |
+| 133 | [Rash](https://github.com/RashJrEdmund) <sub>&#64;RashJrEdmund</sub> | **41** | 97 | <sub>Yaounde, Cameroon</sub> |
+| 134 | [Chia Carlyle](https://github.com/carlylechia) <sub>&#64;carlylechia</sub> | **41** | 81 | <sub>Douala, Cameroon</sub> |
+| 135 | [mbongoelvis](https://github.com/mbongoelvis) <sub>&#64;mbongoelvis</sub> | **41** | 80 | <sub>cameroon</sub> |
+| 136 | [Yvan Julius KANA](https://github.com/Yvan2XEro) <sub>&#64;Yvan2XEro</sub> | **41** | 67 | <sub>Dschang, Cameroon</sub> |
+| 137 | [Daniel Kombou](https://github.com/Danielkombou) <sub>&#64;Danielkombou</sub> | **41** | 35 | <sub>Cameroon - Yaounde</sub> |
 | 138 | [Menekam Kenmogne Rudy](https://github.com/Rudy-Menekam) <sub>&#64;Rudy-Menekam</sub> | **40** | 107 | <sub>Yaounde, Cameroon</sub> |
 | 139 | [Ndorrh Oswald Ebu](https://github.com/ndorrh) <sub>&#64;ndorrh</sub> | **40** | 63 | <sub>Douala, Cameroon</sub> |
 | 140 | [Daniel Djakam](https://github.com/danieldjakam) <sub>&#64;danieldjakam</sub> | **40** | 27 | <sub>Douala - Cameroon</sub> |
@@ -1680,7 +1680,7 @@
 | Buea-Cameroon | 5 | ▍ | #166 <a href="https://github.com/yaya-mamoudou">&#64;yaya-mamoudou</a> |
 | Maroua | 5 | ▍ | #640 <a href="https://github.com/bounyamine">&#64;bounyamine</a> |
 | West | 4 | ▎ | #16 <a href="https://github.com/revbukola">&#64;revbukola</a> |
-| Dschang | 4 | ▎ | #135 <a href="https://github.com/Yvan2XEro">&#64;Yvan2XEro</a> |
+| Dschang | 4 | ▎ | #136 <a href="https://github.com/Yvan2XEro">&#64;Yvan2XEro</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

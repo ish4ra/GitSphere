@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 600</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 601</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/victorcodess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/victorcodess/folio-v1"><b>victorcodess/folio-v1</b></a><br><sub>The first version of my portfolio website. Launched in March, 2023.</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">36</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><img src="https://github.com/amirsanni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amirsanni/Video-Call-App"><b>amirsanni/Video-Call-App</b></a><br><sub>A text, audio and video chat application built with webRTC and Ratchet (PHP WebSocket)</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">140</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/victorcodess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/victorcodess/folio-v1"><b>victorcodess/folio-v1</b></a><br><sub>The first version of my portfolio website. Launched in March, 2023.</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">36</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -612,16 +612,16 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/FreeAccHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FreeAccHub/qaa-airtype"><b>FreeAccHub/qaa-airtype</b></a><br><sub>QAA AirType 是一个轻量级的局域网输入板，让你可以通过手机端的输入法（如豆包语音输入）来实现电脑端的文字输入（与Agent对话）。</sub></td>
+<td><img src="https://github.com/TheNoobInventor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheNoobInventor/lidarbot"><b>TheNoobInventor/lidarbot</b></a><br><sub>A differential drive robot is controlled using ROS2 Jazzy running on a Raspberry Pi 4 (running Ubuntu Server 24.04). Th…</sub></td>
 <td align="right"><b>238</b></td>
-<td align="right">2</td>
+<td align="right">36</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/TheNoobInventor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheNoobInventor/lidarbot"><b>TheNoobInventor/lidarbot</b></a><br><sub>A differential drive robot is controlled using ROS2 Jazzy running on a Raspberry Pi 4 (running Ubuntu Server 24.04). Th…</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">36</td>
+<td><img src="https://github.com/FreeAccHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FreeAccHub/qaa-airtype"><b>FreeAccHub/qaa-airtype</b></a><br><sub>QAA AirType 是一个轻量级的局域网输入板，让你可以通过手机端的输入法（如豆包语音输入）来实现电脑端的文字输入（与Agent对话）。</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>

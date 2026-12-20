@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Crazynotdev"><img src="https://avatars.githubusercontent.com/u/186198574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crazynotdev"><b>ZynXx</b></a><br><sub>&#64;Crazynotdev · 16 followers</sub></td>
-<td align="right"><b>755</b></td>
-<td align="right">699</td>
-<td align="right">4</td>
+<td align="right"><b>697</b></td>
+<td align="right">644</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

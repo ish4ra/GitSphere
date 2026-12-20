@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 581</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 582</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/goldbergyoni"><img src="https://avatars.githubusercontent.com/u/8571500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goldbergyoni"><b>Yoni Goldberg</b></a><br><sub>&#64;goldbergyoni</sub></td>
-<td align="right"><b>4,946</b></td>
+<td align="right"><b>4,947</b></td>
 <td align="right">38</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/yairm210"><img src="https://avatars.githubusercontent.com/u/8366208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yairm210"><b>Yair Morgenstern</b></a><br><sub>&#64;yairm210</sub></td>
-<td align="right"><b>2,453</b></td>
+<td align="right"><b>2,456</b></td>
 <td align="right">41</td>
 <td><sub>Kerem Re&#39;im, Israel</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Alaev"><img src="https://avatars.githubusercontent.com/u/3925474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alaev"><b>Michael Alaev</b></a><br><sub>&#64;Alaev</sub></td>
-<td align="right"><b>1,430</b></td>
+<td align="right"><b>1,431</b></td>
 <td align="right">118</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/benjamingr"><img src="https://avatars.githubusercontent.com/u/1315533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benjamingr"><b>Benjamin Gruenbaum</b></a><br><sub>&#64;benjamingr</sub></td>
-<td align="right"><b>1,067</b></td>
+<td align="right"><b>1,066</b></td>
 <td align="right">208</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/alexander-akait"><img src="https://avatars.githubusercontent.com/u/4567934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexander-akait"><b>Alexander Akait</b></a><br><sub>&#64;alexander-akait</sub></td>
 <td align="right"><b>1,059</b></td>
-<td align="right">197</td>
+<td align="right">198</td>
 <td><sub>Israel, Tel-Aviv</sub></td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/Michaelliv"><img src="https://avatars.githubusercontent.com/u/13676242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Michaelliv"><b>Michael</b></a><br><sub>&#64;Michaelliv</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">73</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaypal5"><b>Shay Palachy-Affek</b></a><br><sub>&#64;shaypal5</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">74</td>
 <td><sub>Israel</sub></td>
 </tr>

@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Dwaynemaster007"><img src="https://avatars.githubusercontent.com/u/174906480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dwaynemaster007"><b>Thubelihle Dlamini</b></a><br><sub>&#64;Dwaynemaster007 · 11 followers</sub></td>
-<td align="right"><b>641</b></td>
+<td align="right"><b>644</b></td>
 <td align="right">547</td>
-<td align="right">30</td>
+<td align="right">33</td>
 <td align="right">28</td>
 <td align="right">19</td>
 </tr>
@@ -996,7 +996,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **919** | #1 |
 | 🥈 | [Mayo](https://github.com/mayo23-06-02) <sub>&#64;mayo23-06-02</sub> | **36** | #5 |
-| 🥉 | [Thubelihle Dlamini](https://github.com/Dwaynemaster007) <sub>&#64;Dwaynemaster007</sub> | **30** | #4 |
+| 🥉 | [Thubelihle Dlamini](https://github.com/Dwaynemaster007) <sub>&#64;Dwaynemaster007</sub> | **33** | #4 |
 | 4 | [Mpumelelo Mancoba Dlamini](https://github.com/mpumelelo810) <sub>&#64;mpumelelo810</sub> | **21** | #6 |
 | 5 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **12** | #23 |
 | 6 | [Mr NeverUndermine](https://github.com/Thando-M448) <sub>&#64;Thando-M448</sub> | **11** | #30 |

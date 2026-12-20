@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/vasilirigels"><img src="https://avatars.githubusercontent.com/u/50117809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasilirigels"><b>Vasili Rigels</b></a><br><sub>&#64;vasilirigels</sub></td>
-<td align="right"><b>3,820</b></td>
+<td align="right"><b>3,819</b></td>
 <td align="right">139</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/gutogalego"><img src="https://avatars.githubusercontent.com/u/31139680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gutogalego"><b>Augusto Miranda Galego</b></a><br><sub>&#64;gutogalego</sub></td>
-<td align="right"><b>1,179</b></td>
+<td align="right"><b>1,180</b></td>
 <td align="right">30</td>
 <td><sub>CET</sub></td>
 </tr>

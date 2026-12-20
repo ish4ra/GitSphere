@@ -1093,10 +1093,10 @@
 | 451 | [Diyar Seisov](https://github.com/casusD) <sub>&#64;casusD</sub> | **1** | 16 | <sub>Turkmenistan</sub> |
 | 452 | [Şemşat Aynazarowa](https://github.com/Shemshat8085) <sub>&#64;Shemshat8085</sub> | **1** | 16 | <sub>Turkmenıstan, Ashgabat</sub> |
 | 453 | [Alex Carter](https://github.com/alex-carter-mobdev) <sub>&#64;alex-carter-mobdev</sub> | **1** | 14 | <sub>Ashgabat/Turkmenistan</sub> |
-| 454 | [Dowran Rowshenow](https://github.com/DowranRowshenow) <sub>&#64;DowranRowshenow</sub> | **1** | 14 | <sub>Turkmenistan</sub> |
-| 455 | [Yhlasbek Yusupow](https://github.com/Yhlasbek02) <sub>&#64;Yhlasbek02</sub> | **1** | 14 | <sub>Ashgabat, Turkmenistan</sub> |
-| 456 | [Osman](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **1** | 13 | <sub>Turkmenistan</sub> |
-| 457 | [adidarich](https://github.com/adidarich) <sub>&#64;adidarich</sub> | **1** | 12 | <sub>Ashgabat, Turkmenistan</sub> |
+| 454 | [Yhlasbek Yusupow](https://github.com/Yhlasbek02) <sub>&#64;Yhlasbek02</sub> | **1** | 14 | <sub>Ashgabat, Turkmenistan</sub> |
+| 455 | [Osman](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **1** | 13 | <sub>Turkmenistan</sub> |
+| 456 | [adidarich](https://github.com/adidarich) <sub>&#64;adidarich</sub> | **1** | 12 | <sub>Ashgabat, Turkmenistan</sub> |
+| 457 | [Dowran Rowshenow](https://github.com/DowranRowshenow) <sub>&#64;DowranRowshenow</sub> | **1** | 12 | <sub>Turkmenistan</sub> |
 | 458 | [Dovlet Komekov](https://github.com/dowletos) <sub>&#64;dowletos</sub> | **1** | 11 | <sub>Turkmenistan</sub> |
 | 459 | [Hemrayev Dovletgeldi](https://github.com/Hemrayev) <sub>&#64;Hemrayev</sub> | **1** | 11 | <sub>Mary</sub> |
 | 460 | [Meylis Atamyradov](https://github.com/meylisatamuradov) <sub>&#64;meylisatamuradov</sub> | **1** | 11 | <sub>Turkmenistan, Mary</sub> |

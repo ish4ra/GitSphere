@@ -170,15 +170,6 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/AHaldner"><img src="https://avatars.githubusercontent.com/u/88372994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHaldner"><b>Andrin Haldner</b></a><br><sub>&#64;AHaldner · 5 followers</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">110</td>
-<td align="right">17</td>
-<td align="right">1</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/MahsaChoop"><img src="https://avatars.githubusercontent.com/u/113856629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahsaChoop"><b>Mahsa Choopannezhad Najafabadi</b></a><br><sub>&#64;MahsaChoop · 4 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">124</td>
@@ -187,13 +178,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/d0dge-dev"><img src="https://avatars.githubusercontent.com/u/82679714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d0dge-dev"><b>David</b></a><br><sub>&#64;d0dge-dev · 6 followers</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">124</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/AHaldner"><img src="https://avatars.githubusercontent.com/u/88372994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHaldner"><b>Andrin Haldner</b></a><br><sub>&#64;AHaldner · 5 followers</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">99</td>
+<td align="right">16</td>
+<td align="right">1</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -956,8 +956,8 @@
 | 6 | [anon.li](https://github.com/anondotli) <sub>&#64;anondotli</sub> | **58** | #6 |
 | 7 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **52** | #9 |
 | 8 | [Felix Jankowski](https://github.com/FeeJai) <sub>&#64;FeeJai</sub> | **23** | #11 |
-| 9 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **17** | #17 |
-| 10 | [Raphael Seiler](https://github.com/Raphael-Seiler) <sub>&#64;Raphael-Seiler</sub> | **17** | #20 |
+| 9 | [Raphael Seiler](https://github.com/Raphael-Seiler) <sub>&#64;Raphael-Seiler</sub> | **17** | #20 |
+| 10 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **16** | #19 |
 
 </details>
 
@@ -975,7 +975,7 @@
 | 7 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **2** | #3 |
 | 8 | [anon.li](https://github.com/anondotli) <sub>&#64;anondotli</sub> | **2** | #6 |
 | 9 | [Wilhelm Fritsche](https://github.com/SubmitCode) <sub>&#64;SubmitCode</sub> | **2** | #42 |
-| 10 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **1** | #17 |
+| 10 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **1** | #19 |
 
 </details>
 

@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/12ahm-c"><img src="https://avatars.githubusercontent.com/u/206128620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/12ahm-c"><b>ahmed ismail</b></a><br><sub>&#64;12ahm-c · 2 followers</sub></td>
-<td align="right"><b>351</b></td>
-<td align="right">310</td>
+<td align="right"><b>353</b></td>
+<td align="right">309</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1167,7 +1167,7 @@
 - **Measured:** 473 of 473 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 83 of 104 in round 1.
+- **Location discovery:** term 86 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

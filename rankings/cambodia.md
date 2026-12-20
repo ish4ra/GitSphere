@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 567</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -598,16 +598,16 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-chat-demo"><b>Chensokheng/next-chat-demo</b></a></td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/supa-auth"><b>Chensokheng/supa-auth</b></a></td>
 <td align="right"><b>49</b></td>
-<td align="right">21</td>
+<td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/supa-auth"><b>Chensokheng/supa-auth</b></a></td>
-<td align="right"><b>49</b></td>
-<td align="right">10</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-chat-demo"><b>Chensokheng/next-chat-demo</b></a></td>
+<td align="right"><b>48</b></td>
+<td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -654,38 +654,38 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-firebase-boilerplate"><b>Chensokheng/next-firebase-boilerplate</b></a></td>
-<td align="right"><b>44</b></td>
-<td align="right">18</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><img src="https://github.com/Sovichea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sovichea/avr-i2c-library"><b>Sovichea/avr-i2c-library</b></a><br><sub>This library is the implementation of TWI on AVR microcontrollers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">9</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/mrrtmob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrrtmob/kiri-ocr"><b>mrrtmob/kiri-ocr</b></a><br><sub>Kiri OCR is a lightweight, OCR library for English and Khmer documents.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/rin-yato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rin-yato/opencode-simulator"><b>rin-yato/opencode-simulator</b></a><br><sub>An OpenCode Desktop plugin that embeds a live iOS Simulator and gives agents tools to drive it.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/VannetNang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VannetNang/pos-system"><b>VannetNang/pos-system</b></a><br><sub>A modern Point of Sale (POS) system built with Laravel 12 and NEXT JS. This system supports seamless payment processing…</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-firebase-boilerplate"><b>Chensokheng/next-firebase-boilerplate</b></a></td>
+<td align="right"><b>43</b></td>
+<td align="right">18</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">96</td>

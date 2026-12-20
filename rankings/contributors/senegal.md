@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/seydinalimamoulayeyade"><img src="https://avatars.githubusercontent.com/u/109959995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seydinalimamoulayeyade"><b>Seydina Limamou Laye Yade</b></a><br><sub>&#64;seydinalimamoulayeyade · 13 followers</sub></td>
+<td align="right"><b>1,269</b></td>
+<td align="right">982</td>
+<td align="right">158</td>
+<td align="right">0</td>
+<td align="right">115</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/nangui"><img src="https://avatars.githubusercontent.com/u/27294266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nangui"><b>Adonai Elohim</b></a><br><sub>&#64;nangui · 21 followers</sub></td>
 <td align="right"><b>1,230</b></td>
 <td align="right">1,154</td>
@@ -160,7 +169,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/soszaboss"><img src="https://avatars.githubusercontent.com/u/111649198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soszaboss"><b>Moustoifa Ben Kamal Moussa</b></a><br><sub>&#64;soszaboss · 8 followers</sub></td>
 <td align="right"><b>1,204</b></td>
 <td align="right">1,029</td>
@@ -169,7 +178,7 @@
 <td align="right">16</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/SeydinaBANE"><img src="https://avatars.githubusercontent.com/u/114364616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeydinaBANE"><b>Seydina Mouhamet BANE</b></a><br><sub>&#64;SeydinaBANE · 10 followers</sub></td>
 <td align="right"><b>1,154</b></td>
 <td align="right">997</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/supermalang"><img src="https://avatars.githubusercontent.com/u/16578860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/supermalang"><b>Elhadji Malang</b></a><br><sub>&#64;supermalang · 17 followers</sub></td>
 <td align="right"><b>1,144</b></td>
 <td align="right">855</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/RBen19"><img src="https://avatars.githubusercontent.com/u/182371830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RBen19"><b>Rosinard Beni</b></a><br><sub>&#64;RBen19 · 4 followers</sub></td>
 <td align="right"><b>1,056</b></td>
 <td align="right">965</td>
@@ -196,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Mouhamed-B"><img src="https://avatars.githubusercontent.com/u/56826765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mouhamed-B"><b>Mouhamed Bakhoum</b></a><br><sub>&#64;Mouhamed-B · 16 followers</sub></td>
 <td align="right"><b>1,034</b></td>
 <td align="right">934</td>
@@ -205,7 +214,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/saliouseck2009"><img src="https://avatars.githubusercontent.com/u/39632390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saliouseck2009"><b>ckroot</b></a><br><sub>&#64;saliouseck2009 · 21 followers</sub></td>
 <td align="right"><b>992</b></td>
 <td align="right">794</td>
@@ -214,7 +223,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/sokhnaFaaty"><img src="https://avatars.githubusercontent.com/u/216004500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokhnaFaaty"><b>nexuusDev</b></a><br><sub>&#64;sokhnaFaaty · 5 followers</sub></td>
 <td align="right"><b>975</b></td>
 <td align="right">645</td>
@@ -223,22 +232,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/Dar-rius"><img src="https://avatars.githubusercontent.com/u/81871519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dar-rius"><b>0xDar&#95;rius</b></a><br><sub>&#64;Dar-rius · 29 followers</sub></td>
 <td align="right"><b>909</b></td>
 <td align="right">786</td>
 <td align="right">104</td>
 <td align="right">3</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/seydinalimamoulayeyade"><img src="https://avatars.githubusercontent.com/u/109959995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seydinalimamoulayeyade"><b>Seydina Limamou Laye Yade</b></a><br><sub>&#64;seydinalimamoulayeyade · 12 followers</sub></td>
-<td align="right"><b>829</b></td>
-<td align="right">710</td>
-<td align="right">77</td>
-<td align="right">0</td>
-<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/joe-pierre"><img src="https://avatars.githubusercontent.com/u/72039609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joe-pierre"><b>Joe Pierre</b></a><br><sub>&#64;joe-pierre · 28 followers</sub></td>
+<td><a href="https://github.com/joe-pierre"><img src="https://avatars.githubusercontent.com/u/72039609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joe-pierre"><b>Joe Pierre</b></a><br><sub>&#64;joe-pierre · 29 followers</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">256</td>
 <td align="right">0</td>
@@ -1104,11 +1104,11 @@
 | 260 | [Meissa (Papi) Mbaye](https://github.com/PapiHack) <sub>&#64;PapiHack</sub> | **41** | 31 | 1 | 0 | 0 |
 | 261 | [ElhadjiSow](https://github.com/elhazsow) <sub>&#64;elhazsow</sub> | **39** | 35 | 0 | 0 | 0 |
 | 262 | [Pappa laity](https://github.com/PappaLaity) <sub>&#64;PappaLaity</sub> | **39** | 27 | 1 | 0 | 0 |
-| 263 | [Mahomed CISSOKHO](https://github.com/MahomedCissokho) <sub>&#64;MahomedCissokho</sub> | **39** | 25 | 5 | 0 | 0 |
-| 264 | [papa matar fall](https://github.com/PaM02) <sub>&#64;PaM02</sub> | **38** | 36 | 0 | 0 | 0 |
-| 265 | [Moussa Ndour DSI at INTech Group](https://github.com/touskar) <sub>&#64;touskar</sub> | **38** | 34 | 0 | 0 | 0 |
-| 266 | [opentech221](https://github.com/opentech221) <sub>&#64;opentech221</sub> | **38** | 34 | 0 | 0 | 0 |
-| 267 | [Ousmane Diop](https://github.com/odiop88) <sub>&#64;odiop88</sub> | **38** | 32 | 0 | 0 | 1 |
+| 263 | [papa matar fall](https://github.com/PaM02) <sub>&#64;PaM02</sub> | **38** | 36 | 0 | 0 | 0 |
+| 264 | [Moussa Ndour DSI at INTech Group](https://github.com/touskar) <sub>&#64;touskar</sub> | **38** | 34 | 0 | 0 | 0 |
+| 265 | [opentech221](https://github.com/opentech221) <sub>&#64;opentech221</sub> | **38** | 34 | 0 | 0 | 0 |
+| 266 | [Ousmane Diop](https://github.com/odiop88) <sub>&#64;odiop88</sub> | **38** | 32 | 0 | 0 | 1 |
+| 267 | [Mahomed CISSOKHO](https://github.com/MahomedCissokho) <sub>&#64;MahomedCissokho</sub> | **38** | 25 | 5 | 0 | 0 |
 | 268 | [Maodo DIOP](https://github.com/kharmaodo) <sub>&#64;kharmaodo</sub> | **38** | 25 | 3 | 1 | 0 |
 | 269 | [Coding Team](https://github.com/codingtuto) <sub>&#64;codingtuto</sub> | **37** | 36 | 0 | 0 | 0 |
 | 270 | [Ndéné SENE](https://github.com/NdeneSENE) <sub>&#64;NdeneSENE</sub> | **37** | 36 | 0 | 0 | 0 |
@@ -1348,8 +1348,8 @@
 | 🥈 | [ZOUBEIR IBRAHIMA](https://github.com/Zoubeir23) <sub>&#64;Zoubeir23</sub> | **413** | #3 |
 | 🥉 | [JEAN CLAUDE](https://github.com/blufa) <sub>&#64;blufa</sub> | **404** | #11 |
 | 4 | [Souleymane Sidibe](https://github.com/soulesidibe) <sub>&#64;soulesidibe</sub> | **288** | #5 |
-| 5 | [Elhadji Malang](https://github.com/supermalang) <sub>&#64;supermalang</sub> | **285** | #18 |
-| 6 | [nexuusDev](https://github.com/sokhnaFaaty) <sub>&#64;sokhnaFaaty</sub> | **282** | #22 |
+| 5 | [Elhadji Malang](https://github.com/supermalang) <sub>&#64;supermalang</sub> | **285** | #19 |
+| 6 | [nexuusDev](https://github.com/sokhnaFaaty) <sub>&#64;sokhnaFaaty</sub> | **282** | #23 |
 | 7 | [Seydina](https://github.com/crybaby050) <sub>&#64;crybaby050</sub> | **240** | #12 |
 | 8 | [MOUSSA THIOR](https://github.com/LordPhenixDeNetra) <sub>&#64;LordPhenixDeNetra</sub> | **223** | #13 |
 | 9 | [Mame Ngoné Diagne](https://github.com/Ngone060104) <sub>&#64;Ngone060104</sub> | **190** | #46 |
@@ -1383,13 +1383,13 @@
 | 🥇 | [Souleymane Sidibe](https://github.com/soulesidibe) <sub>&#64;soulesidibe</sub> | **266** | #5 |
 | 🥈 | [Elias Waly Ba](https://github.com/elias-ba) <sub>&#64;elias-ba</sub> | **220** | #25 |
 | 🥉 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **125** | #1 |
-| 4 | [Vincent Diégane Faye](https://github.com/vincediegane) <sub>&#64;vincediegane</sub> | **87** | #79 |
-| 5 | [ZOUBEIR IBRAHIMA](https://github.com/Zoubeir23) <sub>&#64;Zoubeir23</sub> | **75** | #3 |
-| 6 | [Ibrahima Gabar Diop](https://github.com/Gblack98) <sub>&#64;Gblack98</sub> | **65** | #36 |
-| 7 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **52** | #2 |
-| 8 | [Abdou TOP](https://github.com/abdotop) <sub>&#64;abdotop</sub> | **47** | #63 |
-| 9 | [Ibrahima G. Coulibaly](https://github.com/iib0011) <sub>&#64;iib0011</sub> | **35** | #6 |
-| 10 | [dofbi.eth](https://github.com/dofbi) <sub>&#64;dofbi</sub> | **35** | #35 |
+| 4 | [Seydina Limamou Laye Yade](https://github.com/seydinalimamoulayeyade) <sub>&#64;seydinalimamoulayeyade</sub> | **115** | #15 |
+| 5 | [Vincent Diégane Faye](https://github.com/vincediegane) <sub>&#64;vincediegane</sub> | **87** | #79 |
+| 6 | [ZOUBEIR IBRAHIMA](https://github.com/Zoubeir23) <sub>&#64;Zoubeir23</sub> | **75** | #3 |
+| 7 | [Ibrahima Gabar Diop](https://github.com/Gblack98) <sub>&#64;Gblack98</sub> | **65** | #36 |
+| 8 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **52** | #2 |
+| 9 | [Abdou TOP](https://github.com/abdotop) <sub>&#64;abdotop</sub> | **47** | #63 |
+| 10 | [Ibrahima G. Coulibaly](https://github.com/iib0011) <sub>&#64;iib0011</sub> | **35** | #6 |
 
 </details>
 
@@ -1397,7 +1397,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 625 of 1,621 discovered developers (996 awaiting measurement).
+- **Measured:** 626 of 1,621 discovered developers (995 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 8 of 124 in round 1.

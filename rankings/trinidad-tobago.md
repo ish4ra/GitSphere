@@ -640,31 +640,31 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-mason"><b>triniwiz/nativescript-mason</b></a><br><sub>Web layout for NativeScript: flexbox, grid and HTML-like native elements on iOS, Android, Windows and Linux, powered by…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">6</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/KevinGirardx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevinGirardx/kevin-storageunits"><b>KevinGirardx/kevin-storageunits</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">3</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/capacitor-downloader"><b>triniwiz/capacitor-downloader</b></a></td>
 <td align="right"><b>24</b></td>
 <td align="right">19</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/JadeOfMaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JadeOfMaar/SterlingSystems"><b>JadeOfMaar/SterlingSystems</b></a><br><sub>A very large KSP mod. Similar scope to Far Future Tech or KSP Interstellar</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">9</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-mason"><b>triniwiz/nativescript-mason</b></a><br><sub>Web layout for NativeScript: flexbox, grid and HTML-like native elements on iOS, Android, Windows and Linux, powered by…</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">6</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -756,7 +756,7 @@
 | Elixir | 1 | ▌ | 62 | #50 <a href="https://github.com/matteing/opal">matteing/opal</a> |
 | Solidity | 1 | ▌ | 31 | #78 <a href="https://github.com/itstargetconfirmed/flash-loan-sample">itstargetconfirmed/flash-loan-sample</a> |
 | PHP | 1 | ▌ | 25 | #87 <a href="https://github.com/wyntonfranklin/simple-file-server">wyntonfranklin/simple-file-server</a> |
-| Rust | 1 | ▌ | 24 | #92 <a href="https://github.com/triniwiz/nativescript-mason">triniwiz/nativescript-mason</a> |
+| Rust | 1 | ▌ | 25 | #89 <a href="https://github.com/triniwiz/nativescript-mason">triniwiz/nativescript-mason</a> |
 
 </details>
 

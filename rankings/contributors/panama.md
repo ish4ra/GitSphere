@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/demogar"><img src="https://avatars.githubusercontent.com/u/94550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demogar"><b>Demostenes Garcia G.</b></a><br><sub>&#64;demogar · 65 followers</sub></td>
+<td><a href="https://github.com/demogar"><img src="https://avatars.githubusercontent.com/u/94550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demogar"><b>Demostenes Garcia G.</b></a><br><sub>&#64;demogar · 66 followers</sub></td>
 <td align="right"><b>877</b></td>
 <td align="right">422</td>
 <td align="right">294</td>
@@ -986,19 +986,19 @@
 | 150 | [KARCOR](https://github.com/KARCOR) <sub>&#64;KARCOR</sub> | **88** | 79 | 0 | 0 | 0 |
 | 151 | [Luis Francisco Martinez](https://github.com/luismartinez205) <sub>&#64;luismartinez205</sub> | **88** | 73 | 1 | 0 | 0 |
 | 152 | [Kevin Carcache](https://github.com/kevincarcache) <sub>&#64;kevincarcache</sub> | **87** | 70 | 4 | 0 | 3 |
-| 153 | [Abiel Jesrrel (Relly) Delgado Lee](https://github.com/rellytechgame) <sub>&#64;rellytechgame</sub> | **86** | 79 | 0 | 0 | 0 |
-| 154 | [Winston Franco](https://github.com/wfranco09) <sub>&#64;wfranco09</sub> | **86** | 71 | 0 | 0 | 0 |
-| 155 | [Anthony Fonseca](https://github.com/afonseca2501) <sub>&#64;afonseca2501</sub> | **85** | 83 | 0 | 0 | 0 |
-| 156 | [Juan Bedoya (Bedoya Dev)](https://github.com/Extibax) <sub>&#64;Extibax</sub> | **85** | 76 | 0 | 0 | 0 |
-| 157 | [Fernando Dember](https://github.com/fdemberla) <sub>&#64;fdemberla</sub> | **85** | 76 | 7 | 0 | 0 |
-| 158 | [Alvaro Martin Caballero](https://github.com/alvIndieDevelop) <sub>&#64;alvIndieDevelop</sub> | **85** | 68 | 15 | 0 | 0 |
-| 159 | [Miguel Veces](https://github.com/28veces) <sub>&#64;28veces</sub> | **84** | 70 | 9 | 0 | 2 |
-| 160 | [abdielLopez.py](https://github.com/abdielLopezpy) <sub>&#64;abdielLopezpy</sub> | **83** | 79 | 3 | 0 | 0 |
-| 161 | [Dr Lolwat](https://github.com/drlolwat) <sub>&#64;drlolwat</sub> | **82** | 60 | 0 | 0 | 0 |
-| 162 | [Martin Vega](https://github.com/Mjr4) <sub>&#64;Mjr4</sub> | **81** | 77 | 1 | 0 | 0 |
-| 163 | [JorgeLopezUIP](https://github.com/JorgeLopezUIP) <sub>&#64;JorgeLopezUIP</sub> | **81** | 69 | 4 | 0 | 0 |
-| 164 | [Jonathan Ortega](https://github.com/Jhony0311) <sub>&#64;Jhony0311</sub> | **81** | 42 | 22 | 3 | 14 |
-| 165 | [Erin Dillon](https://github.com/erinmdillon) <sub>&#64;erinmdillon</sub> | **80** | 77 | 1 | 0 | 0 |
+| 153 | [Winston Franco](https://github.com/wfranco09) <sub>&#64;wfranco09</sub> | **86** | 71 | 0 | 0 | 0 |
+| 154 | [Anthony Fonseca](https://github.com/afonseca2501) <sub>&#64;afonseca2501</sub> | **85** | 83 | 0 | 0 | 0 |
+| 155 | [Juan Bedoya (Bedoya Dev)](https://github.com/Extibax) <sub>&#64;Extibax</sub> | **85** | 76 | 0 | 0 | 0 |
+| 156 | [Fernando Dember](https://github.com/fdemberla) <sub>&#64;fdemberla</sub> | **85** | 76 | 7 | 0 | 0 |
+| 157 | [Alvaro Martin Caballero](https://github.com/alvIndieDevelop) <sub>&#64;alvIndieDevelop</sub> | **85** | 68 | 15 | 0 | 0 |
+| 158 | [Miguel Veces](https://github.com/28veces) <sub>&#64;28veces</sub> | **84** | 70 | 9 | 0 | 2 |
+| 159 | [abdielLopez.py](https://github.com/abdielLopezpy) <sub>&#64;abdielLopezpy</sub> | **83** | 79 | 3 | 0 | 0 |
+| 160 | [Dr Lolwat](https://github.com/drlolwat) <sub>&#64;drlolwat</sub> | **82** | 60 | 0 | 0 | 0 |
+| 161 | [Martin Vega](https://github.com/Mjr4) <sub>&#64;Mjr4</sub> | **81** | 77 | 1 | 0 | 0 |
+| 162 | [JorgeLopezUIP](https://github.com/JorgeLopezUIP) <sub>&#64;JorgeLopezUIP</sub> | **81** | 69 | 4 | 0 | 0 |
+| 163 | [Jonathan Ortega](https://github.com/Jhony0311) <sub>&#64;Jhony0311</sub> | **81** | 42 | 22 | 3 | 14 |
+| 164 | [Erin Dillon](https://github.com/erinmdillon) <sub>&#64;erinmdillon</sub> | **80** | 77 | 1 | 0 | 0 |
+| 165 | [Abiel Jesrrel (Relly) Delgado Lee](https://github.com/rellytechgame) <sub>&#64;rellytechgame</sub> | **80** | 75 | 0 | 0 | 0 |
 | 166 | [FernandoJ](https://github.com/fernandojjq) <sub>&#64;fernandojjq</sub> | **80** | 71 | 0 | 0 | 0 |
 | 167 | [Jorge Bernuil Serrano](https://github.com/AcTiV-Project) <sub>&#64;AcTiV-Project</sub> | **79** | 69 | 0 | 0 | 0 |
 | 168 | [Adrián Perez](https://github.com/AdriP-maker) <sub>&#64;AdriP-maker</sub> | **78** | 44 | 19 | 1 | 0 |
@@ -1330,10 +1330,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 632 of 1,513 discovered developers (881 awaiting measurement).
+- **Measured:** 633 of 1,514 discovered developers (881 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 26 of 81 in round 1.
+- **Location discovery:** term 29 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

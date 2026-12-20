@@ -62,6 +62,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/Natanael-Exe"><img src="https://avatars.githubusercontent.com/u/42002702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Natanael-Exe"><b>Exe Natanael</b></a><br><sub>&#64;Natanael-Exe · 4 followers</sub></td>
+<td align="right"><b>697</b></td>
+<td align="right">582</td>
+<td align="right">111</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/lanovatechnologie-a11y"><img src="https://avatars.githubusercontent.com/u/241510884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lanovatechnologie-a11y"><b>Lota</b></a><br><sub>&#64;lanovatechnologie-a11y · 1 followers</sub></td>
 <td align="right"><b>656</b></td>
 <td align="right">650</td>
@@ -70,7 +79,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/christopherantoine773-prog"><img src="https://avatars.githubusercontent.com/u/243007646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christopherantoine773-prog"><b>Christopher Antoine</b></a><br><sub>&#64;christopherantoine773-prog · 0 followers</sub></td>
 <td align="right"><b>508</b></td>
 <td align="right">479</td>
@@ -79,7 +88,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/ritchartconcept"><img src="https://avatars.githubusercontent.com/u/93392448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchartconcept"><b>Fritzner Richard</b></a><br><sub>&#64;ritchartconcept · 1 followers</sub></td>
 <td align="right"><b>441</b></td>
 <td align="right">437</td>
@@ -88,7 +97,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/jecode93"><img src="https://avatars.githubusercontent.com/u/45808742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jecode93"><b>Jean Emmanuel Cadet</b></a><br><sub>&#64;jecode93 · 28 followers</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">220</td>
@@ -97,7 +106,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/CeloHaiTiFreClean"><img src="https://avatars.githubusercontent.com/u/225712036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CeloHaiTiFreClean"><b>Celo-HaiTi &amp; FreClean</b></a><br><sub>&#64;CeloHaiTiFreClean · 7 followers</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">331</td>
@@ -106,7 +115,7 @@
 <td align="right">68</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/FoundationAAKLAMActionede509"><img src="https://avatars.githubusercontent.com/u/290597575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FoundationAAKLAMActionede509"><b>FoundationAAKLAMActionede509</b></a><br><sub>&#64;FoundationAAKLAMActionede509 · 0 followers</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">331</td>
@@ -115,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/samoentrepreneur"><img src="https://avatars.githubusercontent.com/u/235780786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samoentrepreneur"><b>samoentrepreneur</b></a><br><sub>&#64;samoentrepreneur · 1 followers</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">320</td>
@@ -124,22 +133,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Feddy509"><img src="https://avatars.githubusercontent.com/u/210743359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Feddy509"><b>Fednel&#95;Charite</b></a><br><sub>&#64;Feddy509 · 0 followers</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">235</td>
 <td align="right">53</td>
 <td align="right">0</td>
 <td align="right">21</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Natanael-Exe"><img src="https://avatars.githubusercontent.com/u/42002702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Natanael-Exe"><b>Exe Natanael</b></a><br><sub>&#64;Natanael-Exe · 4 followers</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">261</td>
-<td align="right">59</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -656,21 +656,21 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/le-isshiki"><img src="https://avatars.githubusercontent.com/u/140211228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/le-isshiki"><b>Jouby Mathias</b></a><br><sub>&#64;le-isshiki · 0 followers</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">28</td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/kario-13"><img src="https://avatars.githubusercontent.com/u/307812739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kario-13"><b>Florus Kario</b></a><br><sub>&#64;kario-13 · 0 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">47</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/le-isshiki"><img src="https://avatars.githubusercontent.com/u/140211228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/le-isshiki"><b>Jouby Mathias</b></a><br><sub>&#64;le-isshiki · 0 followers</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">28</td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -1157,10 +1157,10 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **1,451** | #1 |
 | 🥈 | [Blondel Mondesir](https://github.com/deldesir) <sub>&#64;deldesir</sub> | **730** | #4 |
-| 🥉 | [Pierre Robentz CASSION](https://github.com/thecassion) <sub>&#64;thecassion</sub> | **61** | #17 |
-| 4 | [Exe Natanael](https://github.com/Natanael-Exe) <sub>&#64;Natanael-Exe</sub> | **59** | #13 |
+| 🥉 | [Exe Natanael](https://github.com/Natanael-Exe) <sub>&#64;Natanael-Exe</sub> | **111** | #5 |
+| 4 | [Pierre Robentz CASSION](https://github.com/thecassion) <sub>&#64;thecassion</sub> | **61** | #17 |
 | 5 | [Louis Midson Lajeanty](https://github.com/midsonlajeanty) <sub>&#64;midsonlajeanty</sub> | **58** | #2 |
-| 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **53** | #12 |
+| 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **53** | #13 |
 | 7 | [Odilson W. Italis](https://github.com/odilson-dev) <sub>&#64;odilson-dev</sub> | **42** | #16 |
 | 8 | [Beaudry Jean Sauvenel](https://github.com/jsbeaudry) <sub>&#64;jsbeaudry</sub> | **34** | #30 |
 | 9 | [Bendy SERVILUS](https://github.com/bendy2509) <sub>&#64;bendy2509</sub> | **32** | #19 |
@@ -1173,7 +1173,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Jean Emmanuel Cadet](https://github.com/jecode93) <sub>&#64;jecode93</sub> | **201** | #8 |
+| 🥇 | [Jean Emmanuel Cadet](https://github.com/jecode93) <sub>&#64;jecode93</sub> | **201** | #9 |
 | 🥈 | [Jean-Paul Louidor](https://github.com/louidorjp) <sub>&#64;louidorjp</sub> | **17** | #44 |
 | 🥉 | [Blondel Mondesir](https://github.com/deldesir) <sub>&#64;deldesir</sub> | **12** | #4 |
 | 4 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **10** | #1 |
@@ -1188,11 +1188,11 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Blondel Mondesir](https://github.com/deldesir) <sub>&#64;deldesir</sub> | **93** | #4 |
-| 🥈 | [Celo-HaiTi &amp; FreClean](https://github.com/CeloHaiTiFreClean) <sub>&#64;CeloHaiTiFreClean</sub> | **68** | #9 |
+| 🥈 | [Celo-HaiTi &amp; FreClean](https://github.com/CeloHaiTiFreClean) <sub>&#64;CeloHaiTiFreClean</sub> | **68** | #10 |
 | 🥉 | [Alexandro Disla](https://github.com/AD0791) <sub>&#64;AD0791</sub> | **50** | #18 |
 | 4 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **44** | #1 |
-| 5 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **21** | #12 |
-| 6 | [Florus Kario](https://github.com/kario-13) <sub>&#64;kario-13</sub> | **5** | #71 |
+| 5 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **21** | #13 |
+| 6 | [Florus Kario](https://github.com/kario-13) <sub>&#64;kario-13</sub> | **5** | #72 |
 | 7 | [Jyvor Slaadel Mortimer](https://github.com/antifugazis) <sub>&#64;antifugazis</sub> | **4** | #25 |
 | 8 | [Mc](https://github.com/Cmackeydev) <sub>&#64;Cmackeydev</sub> | **3** | #56 |
 | 9 | [ELISE , DUFRENE boss CRYPTO](https://github.com/elisedufrene275-glitch) <sub>&#64;elisedufrene275-glitch</sub> | **3** | #217 |
@@ -1204,7 +1204,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 669 of 780 discovered developers (111 awaiting measurement).
+- **Measured:** 670 of 780 discovered developers (110 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 84 of 92 in round 1.

@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/carlosf"><img src="https://avatars.githubusercontent.com/u/979478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosf"><b>Carlos Ferreira</b></a><br><sub>&#64;carlosf · 15 followers</sub></td>
+<td><a href="https://github.com/carlosf"><img src="https://avatars.githubusercontent.com/u/979478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosf"><b>Carlos Ferreira</b></a><br><sub>&#64;carlosf · 14 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">8</td>
 <td align="right">3</td>
@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey · 86 followers</sub></td>
+<td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey · 90 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">10</td>
 <td align="right">0</td>

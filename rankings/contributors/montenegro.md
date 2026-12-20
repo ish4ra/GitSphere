@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 413</sub> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 413</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/stefashkaa"><img src="https://avatars.githubusercontent.com/u/17688105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefashkaa"><b>Stefan Popov</b></a><br><sub>&#64;stefashkaa · 45 followers</sub></td>
+<td align="right"><b>2,065</b></td>
+<td align="right">1,708</td>
+<td align="right">227</td>
+<td align="right">58</td>
+<td align="right">68</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/Xaaalera"><img src="https://avatars.githubusercontent.com/u/10559079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xaaalera"><b>Roman Maslennikov</b></a><br><sub>&#64;Xaaalera · 3 followers</sub></td>
 <td align="right"><b>2,058</b></td>
 <td align="right">1,936</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/artempartos"><img src="https://avatars.githubusercontent.com/u/1943859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artempartos"><b>Artem Petrov</b></a><br><sub>&#64;artempartos · 27 followers</sub></td>
 <td align="right"><b>1,984</b></td>
 <td align="right">1,318</td>
@@ -169,22 +178,13 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/histrio"><img src="https://avatars.githubusercontent.com/u/650369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/histrio"><b>Rinat Sabitov</b></a><br><sub>&#64;histrio · 30 followers</sub></td>
 <td align="right"><b>1,967</b></td>
 <td align="right">1,936</td>
 <td align="right">18</td>
 <td align="right">2</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/stefashkaa"><img src="https://avatars.githubusercontent.com/u/17688105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefashkaa"><b>Stefan Popov</b></a><br><sub>&#64;stefashkaa · 45 followers</sub></td>
-<td align="right"><b>1,889</b></td>
-<td align="right">1,575</td>
-<td align="right">187</td>
-<td align="right">56</td>
-<td align="right">67</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -1272,7 +1272,7 @@
 | 5 | [SashaRX](https://github.com/SashaRX) <sub>&#64;SashaRX</sub> | **1,046** | #12 |
 | 6 | [Константин Зивенко](https://github.com/KonstZiv) <sub>&#64;KonstZiv</sub> | **820** | #8 |
 | 7 | [Stevan Bogosavljević](https://github.com/stevyhacker) <sub>&#64;stevyhacker</sub> | **626** | #10 |
-| 8 | [Artem Petrov](https://github.com/artempartos) <sub>&#64;artempartos</sub> | **623** | #16 |
+| 8 | [Artem Petrov](https://github.com/artempartos) <sub>&#64;artempartos</sub> | **623** | #17 |
 | 9 | [Yuriy Bakhtin](https://github.com/yurabakhtin) <sub>&#64;yurabakhtin</sub> | **623** | #21 |
 | 10 | [Yurii Motov](https://github.com/YuriiMotov) <sub>&#64;YuriiMotov</sub> | **394** | #20 |
 
@@ -1291,7 +1291,7 @@
 | 6 | [SondreB](https://github.com/sondreb) <sub>&#64;sondreb</sub> | **113** | #5 |
 | 7 | [Aleks Petrov](https://github.com/alekspetrov) <sub>&#64;alekspetrov</sub> | **93** | #1 |
 | 8 | [Vadim Laletin](https://github.com/ruscoder) <sub>&#64;ruscoder</sub> | **87** | #33 |
-| 9 | [Stefan Popov](https://github.com/stefashkaa) <sub>&#64;stefashkaa</sub> | **56** | #18 |
+| 9 | [Stefan Popov](https://github.com/stefashkaa) <sub>&#64;stefashkaa</sub> | **58** | #15 |
 | 10 | [Ilya Topilskii](https://github.com/iatopilskii) <sub>&#64;iatopilskii</sub> | **45** | #64 |
 
 </details>
@@ -1318,10 +1318,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 639 of 1,351 discovered developers (712 awaiting measurement).
+- **Measured:** 640 of 1,351 discovered developers (711 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 43 of 44 in round 1.
+- **Location discovery:** round completed 20 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

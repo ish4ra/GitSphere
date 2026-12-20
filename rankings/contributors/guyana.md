@@ -108,10 +108,10 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/codedbychavez"><img src="https://avatars.githubusercontent.com/u/74829200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codedbychavez"><b>Chavez Harris</b></a><br><sub>&#64;codedbychavez · 34 followers</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">193</td>
-<td align="right">48</td>
-<td align="right">1</td>
+<td align="right"><b>246</b></td>
+<td align="right">192</td>
+<td align="right">49</td>
+<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -954,7 +954,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Sando George](https://github.com/sandogeorge) <sub>&#64;sandogeorge</sub> | **516** | #2 |
 | 🥈 | [Rayon Hunte](https://github.com/rayonhunte) <sub>&#64;rayonhunte</sub> | **59** | #11 |
-| 🥉 | [Chavez Harris](https://github.com/codedbychavez) <sub>&#64;codedbychavez</sub> | **48** | #10 |
+| 🥉 | [Chavez Harris](https://github.com/codedbychavez) <sub>&#64;codedbychavez</sub> | **49** | #10 |
 | 4 | [Jason Barnwell](https://github.com/barnwell) <sub>&#64;barnwell</sub> | **36** | #8 |
 | 5 | [Chris Tulsi](https://github.com/christulsi) <sub>&#64;christulsi</sub> | **17** | #22 |
 | 6 | [Craig Sullivan](https://github.com/craig-sul) <sub>&#64;craig-sul</sub> | **16** | #16 |
@@ -972,7 +972,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Ezra Minty](https://github.com/xbze3) <sub>&#64;xbze3</sub> | **4** | #5 |
 | 🥈 | [Jason Barnwell](https://github.com/barnwell) <sub>&#64;barnwell</sub> | **2** | #8 |
-| 🥉 | [Chavez Harris](https://github.com/codedbychavez) <sub>&#64;codedbychavez</sub> | **1** | #10 |
+| 🥉 | [Chavez Harris](https://github.com/codedbychavez) <sub>&#64;codedbychavez</sub> | **2** | #10 |
 | 4 | [Rayon Hunte](https://github.com/rayonhunte) <sub>&#64;rayonhunte</sub> | **1** | #11 |
 | 5 | [Craig Sullivan](https://github.com/craig-sul) <sub>&#64;craig-sul</sub> | **1** | #16 |
 

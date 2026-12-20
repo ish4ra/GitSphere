@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Spartanlasergun"><img src="https://avatars.githubusercontent.com/u/71204349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Spartanlasergun"><b>Narendra Singh</b></a><br><sub>&#64;Spartanlasergun</sub></td>
-<td align="right"><b>1,598</b></td>
+<td align="right"><b>1,596</b></td>
 <td align="right">11</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>

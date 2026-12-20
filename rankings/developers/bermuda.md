@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey</sub></td>
-<td align="right"><b>86</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">289</td>
 <td><sub>Bermuda</sub></td>
 </tr>
@@ -143,30 +143,30 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/carlosf"><img src="https://avatars.githubusercontent.com/u/979478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosf"><b>Carlos Ferreira</b></a><br><sub>&#64;carlosf</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">459</td>
-<td><sub>Bermuda</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/aryrk"><img src="https://avatars.githubusercontent.com/u/74758565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aryrk"><b>aryrk</b></a><br><sub>&#64;aryrk</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">27</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Vaibhav-S-Gowda"><img src="https://avatars.githubusercontent.com/u/162559841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vaibhav-S-Gowda"><b>Vaibhav S Gowda</b></a><br><sub>&#64;Vaibhav-S-Gowda</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">23</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/blancobercial"><img src="https://avatars.githubusercontent.com/u/48219176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blancobercial"><b>Leocadio Blanco-Bercial</b></a><br><sub>&#64;blancobercial</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">11</td>
+<td><sub>Bermuda</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/carlosf"><img src="https://avatars.githubusercontent.com/u/979478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosf"><b>Carlos Ferreira</b></a><br><sub>&#64;carlosf</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">460</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>

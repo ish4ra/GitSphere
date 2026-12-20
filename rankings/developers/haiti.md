@@ -1361,7 +1361,7 @@
 | 711 | [Amitie Ashley](https://github.com/linvincible) <sub>&#64;linvincible</sub> | **0** | 0 | <sub>Haiti</sub> |
 | 712 | [kiki](https://github.com/lolalive) <sub>&#64;lolalive</sub> | **0** | 0 | <sub>haiti</sub> |
 | 713 | [Luckenley Borelus](https://github.com/luckenleyborelus-dev) <sub>&#64;luckenleyborelus-dev</sub> | **0** | 0 | <sub>HAITI</sub> |
-| 714 | [Lydigital Media &amp; Tech](https://github.com/Lydigital-Media-Tech) <sub>&#64;Lydigital-Media-Tech</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 714 | [Lydigital Media &amp; Tech](https://github.com/lydigitalmediatech) <sub>&#64;lydigitalmediatech</sub> | **0** | 0 | <sub>Haiti</sub> |
 | 715 | [Machannkay](https://github.com/Machannkay) <sub>&#64;Machannkay</sub> | **0** | 0 | <sub>Port-au prince, Haiti</sub> |
 | 716 | [ACADY TECH](https://github.com/makenleyachile018-hue) <sub>&#64;makenleyachile018-hue</sub> | **0** | 0 | <sub>Haiti, Ouanaminthe, Cité La lum…</sub> |
 | 717 | [Max Antoine Jean Baptiste](https://github.com/maxjeanbaptiste) <sub>&#64;maxjeanbaptiste</sub> | **0** | 0 | <sub>Petion-Ville,Haiti</sub> |

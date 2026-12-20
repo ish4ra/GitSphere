@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ip681"><img src="https://avatars.githubusercontent.com/u/48838737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ip681"><b>Ivo Petkov</b></a><br><sub>&#64;ip681</sub></td>
-<td align="right"><b>7,448</b></td>
+<td align="right"><b>7,446</b></td>
 <td align="right">20</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/curiousily"><img src="https://avatars.githubusercontent.com/u/150327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curiousily"><b>Venelin Valkov</b></a><br><sub>&#64;curiousily</sub></td>
-<td align="right"><b>2,012</b></td>
+<td align="right"><b>2,011</b></td>
 <td align="right">74</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ivailopapazov"><img src="https://avatars.githubusercontent.com/u/6164175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivailopapazov"><b>Ivaylo Papazov</b></a><br><sub>&#64;ivailopapazov</sub></td>
-<td align="right"><b>1,063</b></td>
+<td align="right"><b>1,062</b></td>
 <td align="right">69</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/gsamokovarov"><img src="https://avatars.githubusercontent.com/u/604618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsamokovarov"><b>Genadi Samokovarov</b></a><br><sub>&#64;gsamokovarov</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>382</b></td>
 <td align="right">192</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/ivo0509"><img src="https://avatars.githubusercontent.com/u/55908650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivo0509"><b>Ivan Yordanov</b></a><br><sub>&#64;ivo0509</sub></td>
+<td align="right"><b>352</b></td>
+<td align="right">28</td>
+<td><sub>Plovdiv,Bulgaria</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/sebaxakerhtc"><img src="https://avatars.githubusercontent.com/u/32651506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebaxakerhtc"><b>sebaxakerhtc</b></a><br><sub>&#64;sebaxakerhtc</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">47</td>
 <td><sub>Bulgaria</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/ivo0509"><img src="https://avatars.githubusercontent.com/u/55908650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivo0509"><b>Ivan Yordanov</b></a><br><sub>&#64;ivo0509</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">28</td>
-<td><sub>Plovdiv,Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -710,16 +710,16 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/alehander92"><img src="https://avatars.githubusercontent.com/u/830715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alehander92"><b>Alexander Ivanov</b></a><br><sub>&#64;alehander92</sub></td>
+<td><a href="https://github.com/NoHomey"><img src="https://avatars.githubusercontent.com/u/8791438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoHomey"><b>Ivo Stratev</b></a><br><sub>&#64;NoHomey</sub></td>
 <td align="right"><b>182</b></td>
-<td align="right">214</td>
+<td align="right">124</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/NoHomey"><img src="https://avatars.githubusercontent.com/u/8791438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoHomey"><b>Ivo Stratev</b></a><br><sub>&#64;NoHomey</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">124</td>
+<td><a href="https://github.com/alehander92"><img src="https://avatars.githubusercontent.com/u/830715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alehander92"><b>Alexander Ivanov</b></a><br><sub>&#64;alehander92</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">214</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 </tbody>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Sofia | 506 | ████████ | #1 <a href="https://github.com/ggerganov">&#64;ggerganov</a> |
 | Varna | 54 | ▉ | #29 <a href="https://github.com/braboj">&#64;braboj</a> |
-| Plovdiv | 43 | ▋ | #45 <a href="https://github.com/ivo0509">&#64;ivo0509</a> |
+| Plovdiv | 43 | ▋ | #44 <a href="https://github.com/ivo0509">&#64;ivo0509</a> |
 | Burgas | 12 | ▎ | #224 <a href="https://github.com/petko-todorov">&#64;petko-todorov</a> |
 | Sliven | 6 | ▏ | #25 <a href="https://github.com/bobeff">&#64;bobeff</a> |
 | Veliko Tarnovo | 6 | ▏ | #51 <a href="https://github.com/martin-g">&#64;martin-g</a> |

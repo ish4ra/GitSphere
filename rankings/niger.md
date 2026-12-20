@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;757 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;758 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NE.json">JSON</a>
 
 </div>
 
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/kodjodevf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kodjodevf/js_interpreter"><b>kodjodevf/js&#95;interpreter</b></a><br><sub>A comprehensive, pure Dart JavaScript interpreter supporting ES6+ features. Perfect for embedding JavaScript execution…</sub></td>
-<td align="right"><b>18</b></td>
+<td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 79 | #32 <a href="https://github.com/Mahamadou-Nouridine/leaderboard">Mahamadou-Nouridine/leaderboard</a> |
 | PHP | 17 | ███████▏ | 121 | #5 <a href="https://github.com/petrozavodsky/ImageProxy">petrozavodsky/ImageProxy</a> |
-| Dart | 13 | █████▌ | 233 | #1 <a href="https://github.com/kodjodevf/d4rt">kodjodevf/d4rt</a> |
+| Dart | 13 | █████▌ | 234 | #1 <a href="https://github.com/kodjodevf/d4rt">kodjodevf/d4rt</a> |
 | HTML | 8 | ███▍ | 44 | #14 <a href="https://github.com/Richouf95/QueryIQ">Richouf95/QueryIQ</a> |
 | Python | 7 | ███ | 67 | #2 <a href="https://github.com/dpnspn/aiomax">dpnspn/aiomax</a> |
 | No language detected | 7 | ███ | 33 | #20 <a href="https://github.com/Mahamadou-Nouridine/Mahamadou-Nouridine">Mahamadou-Nouridine/Mahamadou-Nouridine</a> |

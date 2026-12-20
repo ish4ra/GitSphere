@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/99syukhi"><img src="https://avatars.githubusercontent.com/u/218496615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/99syukhi"><b>Jo-Melly Amatbahrowi</b></a><br><sub>&#64;99syukhi</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">6</td>
+<td><sub>Suriname</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/muskaanm4"><img src="https://avatars.githubusercontent.com/u/152725917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muskaanm4"><b>Muskaan Mahabier</b></a><br><sub>&#64;muskaanm4</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Suriname, Paramaribo</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/99syukhi"><img src="https://avatars.githubusercontent.com/u/218496615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/99syukhi"><b>Jo-Melly Amatbahrowi</b></a><br><sub>&#64;99syukhi</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Suriname</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>

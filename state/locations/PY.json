@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:07:53.474Z",
 "terms": {"count":113,"fingerprint":"113:9144086"},
-"termIndex": 11,
-"specIndex": 0,
-"active": {"term":"Asuncion","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-19T12:59:10.433Z","stats":{"pages":9}},
+"termIndex": 13,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":180,"pages":150,"accounts":5223},
-"updatedAt": "2026-12-19T12:59:10.433Z"
+"stats": {"requests":186,"pages":156,"accounts":5333},
+"updatedAt": "2026-12-20T05:12:18.894Z"
 }

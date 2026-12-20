@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Qoyyuum"><img src="https://avatars.githubusercontent.com/u/971309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qoyyuum"><b>Abdul Qoyyuum</b></a><br><sub>&#64;Qoyyuum · 53 followers</sub></td>
-<td align="right"><b>349</b></td>
-<td align="right">257</td>
-<td align="right">37</td>
+<td align="right"><b>378</b></td>
+<td align="right">284</td>
+<td align="right">38</td>
 <td align="right">4</td>
-<td align="right">27</td>
+<td align="right">28</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -959,7 +959,7 @@
 | 5 | [Amirul Menjeni](https://github.com/amirulmenjeni) <sub>&#64;amirulmenjeni</sub> | **58** | #5 |
 | 6 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **44** | #11 |
 | 7 | [Timothy Lim](https://github.com/thewheat) <sub>&#64;thewheat</sub> | **42** | #23 |
-| 8 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **37** | #6 |
+| 8 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **38** | #6 |
 | 9 | [Daniel Ridzwan Bin Mohamad](https://github.com/DannyRidz) <sub>&#64;DannyRidz</sub> | **29** | #4 |
 | 10 | [Arjay Bernardo](https://github.com/yajragit06) <sub>&#64;yajragit06</sub> | **22** | #22 |
 
@@ -984,7 +984,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **27** | #6 |
+| 🥇 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **28** | #6 |
 | 🥈 | [Amirul Menjeni](https://github.com/amirulmenjeni) <sub>&#64;amirulmenjeni</sub> | **23** | #5 |
 | 🥉 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **12** | #20 |
 | 4 | [Badli Al Rashid](https://github.com/theothernighttheotherday) <sub>&#64;theothernighttheotherday</sub> | **10** | #61 |

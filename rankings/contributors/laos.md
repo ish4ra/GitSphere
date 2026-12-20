@@ -134,21 +134,21 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/douangtavanh"><img src="https://avatars.githubusercontent.com/u/32052391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/douangtavanh"><b>Douangtavanh Kongphaly</b></a><br><sub>&#64;douangtavanh · 4 followers</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">378</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/maxontorres"><img src="https://avatars.githubusercontent.com/u/228872386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxontorres"><b>Maxon Torres</b></a><br><sub>&#64;maxontorres · 3 followers</sub></td>
 <td align="right"><b>380</b></td>
 <td align="right">348</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/douangtavanh"><img src="https://avatars.githubusercontent.com/u/32052391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/douangtavanh"><b>Douangtavanh Kongphaly</b></a><br><sub>&#64;douangtavanh · 4 followers</sub></td>
+<td align="right"><b>377</b></td>
+<td align="right">375</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -908,18 +908,18 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/kris-lx"><img src="https://avatars.githubusercontent.com/u/16919206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kris-lx"><b>kris</b></a><br><sub>&#64;kris-lx · 6 followers</sub></td>
+<td><a href="https://github.com/sompong59"><img src="https://avatars.githubusercontent.com/u/102735484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sompong59"><b>Sompong</b></a><br><sub>&#64;sompong59 · 3 followers</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">22</td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/sompong59"><img src="https://avatars.githubusercontent.com/u/102735484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sompong59"><b>Sompong</b></a><br><sub>&#64;sompong59 · 3 followers</sub></td>
+<td><a href="https://github.com/utechnext"><img src="https://avatars.githubusercontent.com/u/143824161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utechnext"><b>utechnext</b></a><br><sub>&#64;utechnext · 15 followers</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">16</td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -934,11 +934,11 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [utechnext](https://github.com/utechnext) <sub>&#64;utechnext</sub> | **26** | 13 | 0 | 0 | 0 |
-| 102 | [Born svc](https://github.com/Bornsvc) <sub>&#64;Bornsvc</sub> | **24** | 23 | 0 | 0 | 0 |
-| 103 | [Siliphong Lathsavong](https://github.com/ramzt3) <sub>&#64;ramzt3</sub> | **24** | 22 | 0 | 0 | 0 |
-| 104 | [van0105SONE](https://github.com/van0105SONE) <sub>&#64;van0105SONE</sub> | **24** | 21 | 0 | 0 | 0 |
-| 105 | [ChanhSouk TONXANAXAI](https://github.com/souk1125) <sub>&#64;souk1125</sub> | **24** | 20 | 0 | 0 | 0 |
+| 101 | [Born svc](https://github.com/Bornsvc) <sub>&#64;Bornsvc</sub> | **24** | 23 | 0 | 0 | 0 |
+| 102 | [Siliphong Lathsavong](https://github.com/ramzt3) <sub>&#64;ramzt3</sub> | **24** | 22 | 0 | 0 | 0 |
+| 103 | [van0105SONE](https://github.com/van0105SONE) <sub>&#64;van0105SONE</sub> | **24** | 21 | 0 | 0 | 0 |
+| 104 | [ChanhSouk TONXANAXAI](https://github.com/souk1125) <sub>&#64;souk1125</sub> | **24** | 20 | 0 | 0 | 0 |
+| 105 | [kris](https://github.com/kris-lx) <sub>&#64;kris-lx</sub> | **23** | 21 | 0 | 0 | 0 |
 | 106 | [nousuaher](https://github.com/nujsuahawj) <sub>&#64;nujsuahawj</sub> | **23** | 19 | 0 | 0 | 0 |
 | 107 | [nick2001-chai](https://github.com/nick2001-chai) <sub>&#64;nick2001-chai</sub> | **23** | 17 | 0 | 0 | 0 |
 | 108 | [khampaserth XAYYAVONG](https://github.com/mindset-tt) <sub>&#64;mindset-tt</sub> | **22** | 15 | 2 | 0 | 0 |
@@ -1179,7 +1179,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 651 of 696 discovered developers (45 awaiting measurement).
+- **Measured:** 652 of 696 discovered developers (44 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 83 of 112 in round 1.

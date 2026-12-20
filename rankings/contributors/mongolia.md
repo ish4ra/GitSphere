@@ -1032,11 +1032,11 @@
 | 196 | [Dembereltseren](https://github.com/DembereltserenD) <sub>&#64;DembereltserenD</sub> | **47** | 39 | 1 | 1 | 0 |
 | 197 | [Batmunkh Kharchin](https://github.com/batmunkh8969) <sub>&#64;batmunkh8969</sub> | **47** | 39 | 0 | 0 | 0 |
 | 198 | [Munkhuu James](https://github.com/munkherdenex) <sub>&#64;munkherdenex</sub> | **46** | 40 | 2 | 0 | 0 |
-| 199 | [Anu-Ujin Bat-Ulzii](https://github.com/Anu-Ujin) <sub>&#64;Anu-Ujin</sub> | **46** | 29 | 17 | 0 | 0 |
-| 200 | [Dulbayar Galbadrakh](https://github.com/Dulbayar) <sub>&#64;Dulbayar</sub> | **45** | 38 | 1 | 0 | 0 |
-| 201 | [Begu](https://github.com/begunew) <sub>&#64;begunew</sub> | **45** | 29 | 0 | 0 | 4 |
-| 202 | [Nyambuyan](https://github.com/Nyambuyan) <sub>&#64;Nyambuyan</sub> | **45** | 21 | 21 | 0 | 0 |
-| 203 | [Sergelen Nyamdorj](https://github.com/Cafet007) <sub>&#64;Cafet007</sub> | **44** | 40 | 0 | 0 | 0 |
+| 199 | [Dulbayar Galbadrakh](https://github.com/Dulbayar) <sub>&#64;Dulbayar</sub> | **45** | 38 | 1 | 0 | 0 |
+| 200 | [Begu](https://github.com/begunew) <sub>&#64;begunew</sub> | **45** | 29 | 0 | 0 | 4 |
+| 201 | [Nyambuyan](https://github.com/Nyambuyan) <sub>&#64;Nyambuyan</sub> | **45** | 21 | 21 | 0 | 0 |
+| 202 | [Sergelen Nyamdorj](https://github.com/Cafet007) <sub>&#64;Cafet007</sub> | **44** | 40 | 0 | 0 | 0 |
+| 203 | [Anu-Ujin Bat-Ulzii](https://github.com/Anu-Ujin) <sub>&#64;Anu-Ujin</sub> | **44** | 27 | 17 | 0 | 0 |
 | 204 | [Batsoyombo Khishigbaatar](https://github.com/batsoyombo-dev) <sub>&#64;batsoyombo-dev</sub> | **43** | 39 | 0 | 0 | 0 |
 | 205 | [Z.Jamsran](https://github.com/Jamsran-FS) <sub>&#64;Jamsran-FS</sub> | **43** | 38 | 0 | 0 | 0 |
 | 206 | [Балжинням](https://github.com/bekk1029) <sub>&#64;bekk1029</sub> | **43** | 19 | 13 | 0 | 5 |
@@ -1323,10 +1323,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 639 of 1,369 discovered developers (730 awaiting measurement).
+- **Measured:** 640 of 1,369 discovered developers (729 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 35 of 152 in round 1.
+- **Location discovery:** term 38 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

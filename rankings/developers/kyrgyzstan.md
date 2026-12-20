@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 386</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/temirovazat"><img src="https://avatars.githubusercontent.com/u/79245174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temirovazat"><b>Temirov Azat</b></a><br><sub>&#64;temirovazat</sub></td>
-<td align="right"><b>2,212</b></td>
+<td align="right"><b>2,211</b></td>
 <td align="right">18</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/kadishmal"><img src="https://avatars.githubusercontent.com/u/978004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kadishmal"><b>Esen Sagynov</b></a><br><sub>&#64;kadishmal</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">18</td>
-<td><sub>Bishkek, Kyrgyzstan</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/paradigmajs"><img src="https://avatars.githubusercontent.com/u/39859826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paradigmajs"><b>paradigma&#95;js</b></a><br><sub>&#64;paradigmajs</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">80</td>
 <td><sub>Bishkek/Kyrgyzstan</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/kadishmal"><img src="https://avatars.githubusercontent.com/u/978004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kadishmal"><b>Esen Sagynov</b></a><br><sub>&#64;kadishmal</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">18</td>
+<td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

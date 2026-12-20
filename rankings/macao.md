@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/HeCC928.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeCC928/shanghai-strategy-lab"><b>HeCC928/shanghai-strategy-lab</b></a><br><sub>&#96;&#96;&#96;text Interactive A-share strategy research with staged entries, walk-forward validation, trade-level explanations an…</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><img src="https://github.com/Ruiyang-061X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruiyang-061X/Awesome-Search-RL"><b>Ruiyang-061X/Awesome-Search-RL</b></a></td>
 <td align="right"><b>42</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/Spatial-Intelligence-Handbook"><b>sou350121/Spatial-Intelligence-Handbook</b></a><br><sub>空間智能的跨 embodiment 手冊 —— 把 SLAM / VIO / 3D 表徵 / 感測器堆疊 / 部署坑 在 機械臂 / 無人機 / 自駕 / 人形 / 水下 之間橫向比較，底層共用 3DGS / VGGT / depth f…</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Awesome-Phenotypic-Drug-Discovery"><b>Boom5426/Awesome-Phenotypic-Drug-Discovery</b></a><br><sub>PDD: Awesome Phenotypic Drug Discovery</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/UM-Tao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UM-Tao/ADFCNN-MI"><b>UM-Tao/ADFCNN-MI</b></a></td>
 <td align="right"><b>41</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/IMRL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMRL/UMAD"><b>IMRL/UMAD</b></a><br><sub>&#91;IROS 2024&#93; UMAD: University of Macau Anomaly Detection Benchmark Dataset</sub></td>
 <td align="right"><b>41</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/nodejs-cron-job-must-know"><b>wahengchang/nodejs-cron-job-must-know</b></a><br><sub>it is an example of running node.js script with every certain period(cron job)</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">16</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Shihang-Wang-58.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shihang-Wang-58/DeepSA"><b>Shihang-Wang-58/DeepSA</b></a><br><sub>A Deep-learning Driven Predictor of Compound Synthesis Accessibility</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/MOCSCTF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MOCSCTF/CTF-Write-UP"><b>MOCSCTF/CTF-Write-UP</b></a><br><sub>澳門網絡安全暨奪旗競賽協會(Macau Cyber Security and Capture The Flag Association)MOCSCTF/MOCTF</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/awesome-FMCW-LiDAR"><b>DoongLi/awesome-FMCW-LiDAR</b></a><br><sub>A curated list of FMCW-LiDAR papers and resources.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/yangfengzzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yangfengzzz/DigitalVox3"><b>yangfengzzz/DigitalVox3</b></a> <sub>archived</sub><br><sub>Entity-Component Based Graphics Engine rendered by Metal</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Ruiyang-061X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruiyang-061X/LiSe"><b>Ruiyang-061X/LiSe</b></a><br><sub>&#91;ECCV&#39;24&#93; Approaching Outside: Scaling Unsupervised 3D Object Detection from 2D Scene</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">4</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">100</td>
-<td><img src="https://github.com/igarashikenshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igarashikenshin/AMD-RX-Series-VBIOS-macOS"><b>igarashikenshin/AMD-RX-Series-VBIOS-macOS</b></a> <sub>archived</sub><br><sub>VBIOS for macOS AMD Native Graphics Card</sub></td>
+<td align="right">99</td>
+<td><img src="https://github.com/doesprintfwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doesprintfwork/MakeInstallmacOS"><b>doesprintfwork/MakeInstallmacOS</b></a><br><sub>For packing macOS Installer</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">21</td>
-<td>C#</td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/Shihang-Wang-58.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shihang-Wang-58/papers_for_molecular_representation"><b>Shihang-Wang-58/papers&#95;for&#95;molecular&#95;representation</b></a><br><sub>Collection of papers for Molecular Representation using AI</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">7</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,19 +728,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by No language detected (24 repositories)</summary>
+<summary><b>17 languages</b> — led by No language detected (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 24 | ████████ | 4.9k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
-| Python | 24 | ████████ | 2.8k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
-| JavaScript | 13 | ████▍ | 1.5k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
-| Shell | 8 | ██▋ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
-| C++ | 8 | ██▋ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
-| Jupyter Notebook | 4 | █▍ | 329 | #24 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
-| C# | 4 | █▍ | 202 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
+| No language detected | 25 | ████████ | 4.9k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
+| Python | 24 | ███████▋ | 2.8k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
+| JavaScript | 13 | ████▏ | 1.5k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
+| Shell | 8 | ██▌ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
+| C++ | 8 | ██▌ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
+| Jupyter Notebook | 4 | █▎ | 329 | #24 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
 | HTML | 3 | █ | 1.7k | #4 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
 | TypeScript | 3 | █ | 328 | #25 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
+| C# | 3 | █ | 163 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | Rust | 2 | ▋ | 861 | #6 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
 | TeX | 1 | ▍ | 175 | #22 <a href="https://github.com/dainachiba/RiichiBooks">dainachiba/RiichiBooks</a> |
 | MATLAB | 1 | ▍ | 83 | #49 <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications">ken0225/Framework-of-Robust-Transmissio…</a> |

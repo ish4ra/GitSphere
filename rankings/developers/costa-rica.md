@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 516</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,16 +332,16 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/rebagliatte"><img src="https://avatars.githubusercontent.com/u/669889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebagliatte"><b>Vero Rebagliatte</b></a><br><sub>&#64;rebagliatte</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">12</td>
+<td><a href="https://github.com/FvD"><img src="https://avatars.githubusercontent.com/u/2441145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FvD"><b>Frans van Dunné</b></a><br><sub>&#64;FvD</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">178</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/FvD"><img src="https://avatars.githubusercontent.com/u/2441145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FvD"><b>Frans van Dunné</b></a><br><sub>&#64;FvD</sub></td>
+<td><a href="https://github.com/rebagliatte"><img src="https://avatars.githubusercontent.com/u/669889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebagliatte"><b>Vero Rebagliatte</b></a><br><sub>&#64;rebagliatte</sub></td>
 <td align="right"><b>80</b></td>
-<td align="right">178</td>
+<td align="right">12</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
@@ -416,30 +416,30 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/josoroma-zz"><img src="https://avatars.githubusercontent.com/u/69951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josoroma-zz"><b>Josoroma</b></a><br><sub>&#64;josoroma-zz</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">34</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/jvillalobos"><img src="https://avatars.githubusercontent.com/u/62568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jvillalobos"><b>Jorge Villalobos (he/him)</b></a><br><sub>&#64;jvillalobos</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">32</td>
 <td><sub>San José, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/randall-romero"><img src="https://avatars.githubusercontent.com/u/3473965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/randall-romero"><b>randall-romero</b></a><br><sub>&#64;randall-romero</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">17</td>
 <td><sub>San José, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/fabian7593"><img src="https://avatars.githubusercontent.com/u/13343461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabian7593"><b>Arcane Coder</b></a><br><sub>&#64;fabian7593</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">295</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/josoroma-zz"><img src="https://avatars.githubusercontent.com/u/69951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josoroma-zz"><b>Josoroma</b></a><br><sub>&#64;josoroma-zz</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">34</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>

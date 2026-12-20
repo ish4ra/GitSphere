@@ -629,19 +629,19 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/Couldosh"><img src="https://avatars.githubusercontent.com/u/12744665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Couldosh"><b>Fabrice</b></a><br><sub>&#64;Couldosh · 1 followers</sub></td>
+<td><a href="https://github.com/120dev"><img src="https://avatars.githubusercontent.com/u/4286701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/120dev"><b>120</b></a><br><sub>&#64;120dev · 3 followers</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">9</td>
-<td align="right">4</td>
+<td align="right">10</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/120dev"><img src="https://avatars.githubusercontent.com/u/4286701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/120dev"><b>120</b></a><br><sub>&#64;120dev · 3 followers</sub></td>
-<td align="right"><b>13</b></td>
+<td><a href="https://github.com/Couldosh"><img src="https://avatars.githubusercontent.com/u/12744665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Couldosh"><b>Fabrice</b></a><br><sub>&#64;Couldosh · 1 followers</sub></td>
+<td align="right"><b>14</b></td>
 <td align="right">9</td>
-<td align="right">0</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -76,7 +76,7 @@
 <td><a href="https://github.com/sitatec"><img src="https://avatars.githubusercontent.com/u/62622509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitatec"><b>Sita Bérété</b></a><br><sub>&#64;sitatec</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">98</td>
-<td><sub>Conakry, Guinea</sub></td>
+<td><sub>Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -1190,7 +1190,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Conakry | 190 | ████████ | #3 <a href="https://github.com/camara94">&#64;camara94</a> |
+| Conakry | 189 | ████████ | #3 <a href="https://github.com/camara94">&#64;camara94</a> |
 | Guinée | 33 | █▍ | #1 <a href="https://github.com/SouleymaneSy7">&#64;SouleymaneSy7</a> |
 | Guinée Conakry | 33 | █▍ | #33 <a href="https://github.com/kourouma1">&#64;kourouma1</a> |
 | Guinee | 24 | █ | #79 <a href="https://github.com/elhadjmamadou">&#64;elhadjmamadou</a> |

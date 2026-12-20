@@ -116,15 +116,6 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/Captain-iiro"><img src="https://avatars.githubusercontent.com/u/104092245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Captain-iiro"><b>Captain iiro (Abdourahman)</b></a><br><sub>&#64;Captain-iiro · 26 followers</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">39</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/moustapha-aden"><img src="https://avatars.githubusercontent.com/u/168269942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moustapha-aden"><b>MOUSTAPHA ADEN DIRIYEH</b></a><br><sub>&#64;moustapha-aden · 11 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">58</td>
@@ -133,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/dayib77"><img src="https://avatars.githubusercontent.com/u/50323375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dayib77"><b>Dayib Osman</b></a><br><sub>&#64;dayib77 · 1 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">68</td>
@@ -142,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/sammed384"><img src="https://avatars.githubusercontent.com/u/182732033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammed384"><b>Samatar Mohamed Ali</b></a><br><sub>&#64;sammed384 · 4 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">64</td>
@@ -151,13 +142,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/nassir-cybersan"><img src="https://avatars.githubusercontent.com/u/278711846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nassir-cybersan"><b>ABDELNASSIR</b></a><br><sub>&#64;nassir-cybersan · 0 followers</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">68</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/Captain-iiro"><img src="https://avatars.githubusercontent.com/u/104092245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Captain-iiro"><b>Captain iiro (Abdourahman)</b></a><br><sub>&#64;Captain-iiro · 27 followers</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">23</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -825,7 +825,7 @@
 | 6 | [Mohamed Cheikh](https://github.com/jibo-zz) <sub>&#64;jibo-zz</sub> | **9** | #10 |
 | 7 | [Ahmed Mohamed Ismael](https://github.com/AhmedMedIsmael) <sub>&#64;AhmedMedIsmael</sub> | **4** | #46 |
 | 8 | [Abdihakim Mohamed](https://github.com/Abdoul-Hakim101) <sub>&#64;Abdoul-Hakim101</sub> | **2** | #7 |
-| 9 | [MOUSTAPHA ADEN DIRIYEH](https://github.com/moustapha-aden) <sub>&#64;moustapha-aden</sub> | **2** | #12 |
+| 9 | [MOUSTAPHA ADEN DIRIYEH](https://github.com/moustapha-aden) <sub>&#64;moustapha-aden</sub> | **2** | #11 |
 | 10 | [Abdoulrazak](https://github.com/Obelisk999) <sub>&#64;Obelisk999</sub> | **1** | #4 |
 
 </details>
@@ -847,8 +847,8 @@
 | 🥇 | [Mohamed Cheikh](https://github.com/jibo-zz) <sub>&#64;jibo-zz</sub> | **5** | #10 |
 | 🥈 | [Abdourahman A.Daher](https://github.com/LuxusIX) <sub>&#64;LuxusIX</sub> | **4** | #28 |
 | 🥉 | [Hamoud Abass](https://github.com/hamoudabass) <sub>&#64;hamoudabass</sub> | **2** | #3 |
-| 4 | [Captain iiro (Abdourahman)](https://github.com/Captain-iiro) <sub>&#64;Captain-iiro</sub> | **2** | #11 |
-| 5 | [YAHYA IDRISS IBRAHIM](https://github.com/yahyaidrissibrahim-cell) <sub>&#64;yahyaidrissibrahim-cell</sub> | **2** | #33 |
+| 4 | [YAHYA IDRISS IBRAHIM](https://github.com/yahyaidrissibrahim-cell) <sub>&#64;yahyaidrissibrahim-cell</sub> | **2** | #33 |
+| 5 | [Captain iiro (Abdourahman)](https://github.com/Captain-iiro) <sub>&#64;Captain-iiro</sub> | **1** | #15 |
 | 6 | [Yacoub Ibrahim](https://github.com/yacoubibrahim0979-lang) <sub>&#64;yacoubibrahim0979-lang</sub> | **1** | #52 |
 
 </details>

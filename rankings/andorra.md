@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/web3bothub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/web3bothub/soniclabs-arcade-bot"><b>web3bothub/soniclabs-arcade-bot</b></a> <sub>archived</sub><br><sub>soniclabs arcade bot for daily tasks</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">14</td>
+<td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
