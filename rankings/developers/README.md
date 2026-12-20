@@ -9,9 +9,9 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **167,934** developers ranked
+**250** countries and territories · **167,938** developers ranked
 
-<sub>🟢 118 published · 🟡 132 provisional</sub>
+<sub>🟢 119 published · 🟡 131 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -113,7 +113,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🌏 Asia
 
-<sub>51 countries and territories · 51 with results · 🟢 13 published · 🟡 38 provisional · <a href="../regions/asia.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>51 countries and territories · 51 with results · 🟢 14 published · 🟡 37 provisional · <a href="../regions/asia.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -154,7 +154,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 35 | 🇶🇦 [Qatar](./qatar.md) | 🟡 1,000 | 13k | <sub>&#64;mrpaziresh · 3.1k</sub> |
 | 36 | 🇰🇭 [Cambodia](./cambodia.md) | 🟡 1,000 | 12k | <sub>&#64;DJ-Raven · 1.2k</sub> |
 | 37 | 🇰🇬 [Kyrgyzstan](./kyrgyzstan.md) | 🟡 1,000 | 9.8k | <sub>&#64;temirovazat · 2.2k</sub> |
-| 38 | 🇰🇼 [Kuwait](./kuwait.md) | 🟡 1,000 | 9.3k | <sub>&#64;NYAN-x-CAT · 3.2k</sub> |
+| 38 | 🇰🇼 [Kuwait](./kuwait.md) | 🟢 1,000 | 9.3k | <sub>&#64;NYAN-x-CAT · 3.2k</sub> |
 | 39 | 🇴🇲 [Oman](./oman.md) | 🟡 1,000 | 8.9k | <sub>&#64;Aslemammad · 894</sub> |
 | 40 | 🇸🇾 [Syria](./syria.md) | 🟡 1,000 | 8.5k | <sub>&#64;meory101 · 728</sub> |
 | 41 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 1,000 | 7.4k | <sub>&#64;tortuvshin · 1.7k</sub> |
@@ -217,7 +217,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 40 | 🇲🇪 [Montenegro](./montenegro.md) | 🟡 1,000 | 7.6k | <sub>&#64;therustmonk · 797</sub> |
 | 41 | 🇦🇩 [Andorra](./andorra.md) | 🟢 498 | 5.6k | <sub>&#64;AlexAltea · 955</sub> |
 | 42 | 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟢 365 | 4.3k | <sub>&#64;jackmoore · 1.9k</sub> |
-| 43 | 🇯🇪 [Jersey](./jersey.md) | 🟡 335 | 3.4k | <sub>&#64;digitalbuddha · 791</sub> |
+| 43 | 🇯🇪 [Jersey](./jersey.md) | 🟡 339 | 3.4k | <sub>&#64;digitalbuddha · 791</sub> |
 | 44 | 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟢 288 | 1.4k | <sub>&#64;mrmotchy · 334</sub> |
 | 45 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟢 272 | 1.3k | <sub>&#64;miohtama · 572</sub> |
 | 46 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 135 | 1.3k | <sub>&#64;rahulwagh · 633</sub> |

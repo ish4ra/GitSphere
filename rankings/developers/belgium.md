@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 642</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 651</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1220,23 +1220,23 @@
 | 570 | [xurei](https://github.com/xurei) <sub>&#64;xurei</sub> | **80** | 0 | <sub>Brussels</sub> |
 | 571 | [Fabien Franzen](https://github.com/fabien) <sub>&#64;fabien</sub> | **79** | 198 | <sub>Belgium</sub> |
 | 572 | [Niels Dequeker](https://github.com/Voles) <sub>&#64;Voles</sub> | **79** | 143 | <sub>Belgium</sub> |
-| 573 | [Ian Channing](https://github.com/ianchanning) <sub>&#64;ianchanning</sub> | **79** | 101 | <sub>Lier, Belgium</sub> |
-| 574 | [Gertjan &quot;GJ&quot; De Wilde](https://github.com/Gdewilde) <sub>&#64;Gdewilde</sub> | **79** | 65 | <sub>Belgium</sub> |
-| 575 | [Ovi Trif](https://github.com/ovitrif) <sub>&#64;ovitrif</sub> | **79** | 55 | <sub>Flemish region, Belgium</sub> |
-| 576 | [Michiel De Backker](https://github.com/backkem) <sub>&#64;backkem</sub> | **79** | 42 | <sub>Belgium</sub> |
-| 577 | [Elio](https://github.com/Eliovp) <sub>&#64;Eliovp</sub> | **79** | 34 | <sub>Belgium</sub> |
-| 578 | [Yannick Reekmans](https://github.com/YannickRe) <sub>&#64;YannickRe</sub> | **79** | 22 | <sub>Belgium</sub> |
-| 579 | [0BuRner](https://github.com/0BuRner) <sub>&#64;0BuRner</sub> | **79** | 16 | <sub>Belgium</sub> |
-| 580 | [Xavier H.](https://github.com/xvrh) <sub>&#64;xvrh</sub> | **78** | 145 | <sub>Belgium</sub> |
-| 581 | [iooner](https://github.com/iooner) <sub>&#64;iooner</sub> | **78** | 90 | <sub>Belgium</sub> |
-| 582 | [Maxim Berge](https://github.com/GraphtyLove) <sub>&#64;GraphtyLove</sub> | **78** | 40 | <sub>Bruxelles</sub> |
-| 583 | [Hannes Lowette](https://github.com/Belenar) <sub>&#64;Belenar</sub> | **78** | 34 | <sub>Mol, Belgium</sub> |
-| 584 | [Joeri Sebrechts](https://github.com/jsebrech) <sub>&#64;jsebrech</sub> | **78** | 34 | <sub>Blankenberge, Belgium</sub> |
-| 585 | [Chanukya Patnaik](https://github.com/chanukyapatnaik) <sub>&#64;chanukyapatnaik</sub> | **78** | 17 | <sub>Leuven, Belgium</sub> |
-| 586 | [Cédric De Craim](https://github.com/cedec1985) <sub>&#64;cedec1985</sub> | **78** | 12 | <sub>Belgium</sub> |
-| 587 | [WazaBe](https://github.com/ChristopheVersieux) <sub>&#64;ChristopheVersieux</sub> | **78** | 4 | <sub>Belgium</sub> |
-| 588 | [Muhammed Sarı](https://github.com/mabdullahsari) <sub>&#64;mabdullahsari</sub> | **78** | 1 | <sub>Belgium, Ghent</sub> |
-| 589 | [Jeroen Thora](https://github.com/acrobat) <sub>&#64;acrobat</sub> | **77** | 106 | <sub>Belgium</sub> |
+| 573 | [Gertjan &quot;GJ&quot; De Wilde](https://github.com/Gdewilde) <sub>&#64;Gdewilde</sub> | **79** | 65 | <sub>Belgium</sub> |
+| 574 | [Ovi Trif](https://github.com/ovitrif) <sub>&#64;ovitrif</sub> | **79** | 55 | <sub>Flemish region, Belgium</sub> |
+| 575 | [Michiel De Backker](https://github.com/backkem) <sub>&#64;backkem</sub> | **79** | 42 | <sub>Belgium</sub> |
+| 576 | [Elio](https://github.com/Eliovp) <sub>&#64;Eliovp</sub> | **79** | 34 | <sub>Belgium</sub> |
+| 577 | [Yannick Reekmans](https://github.com/YannickRe) <sub>&#64;YannickRe</sub> | **79** | 22 | <sub>Belgium</sub> |
+| 578 | [0BuRner](https://github.com/0BuRner) <sub>&#64;0BuRner</sub> | **79** | 16 | <sub>Belgium</sub> |
+| 579 | [Xavier H.](https://github.com/xvrh) <sub>&#64;xvrh</sub> | **78** | 145 | <sub>Belgium</sub> |
+| 580 | [iooner](https://github.com/iooner) <sub>&#64;iooner</sub> | **78** | 90 | <sub>Belgium</sub> |
+| 581 | [Maxim Berge](https://github.com/GraphtyLove) <sub>&#64;GraphtyLove</sub> | **78** | 40 | <sub>Bruxelles</sub> |
+| 582 | [Hannes Lowette](https://github.com/Belenar) <sub>&#64;Belenar</sub> | **78** | 34 | <sub>Mol, Belgium</sub> |
+| 583 | [Joeri Sebrechts](https://github.com/jsebrech) <sub>&#64;jsebrech</sub> | **78** | 34 | <sub>Blankenberge, Belgium</sub> |
+| 584 | [Chanukya Patnaik](https://github.com/chanukyapatnaik) <sub>&#64;chanukyapatnaik</sub> | **78** | 17 | <sub>Leuven, Belgium</sub> |
+| 585 | [Cédric De Craim](https://github.com/cedec1985) <sub>&#64;cedec1985</sub> | **78** | 12 | <sub>Belgium</sub> |
+| 586 | [WazaBe](https://github.com/ChristopheVersieux) <sub>&#64;ChristopheVersieux</sub> | **78** | 4 | <sub>Belgium</sub> |
+| 587 | [Muhammed Sarı](https://github.com/mabdullahsari) <sub>&#64;mabdullahsari</sub> | **78** | 1 | <sub>Belgium, Ghent</sub> |
+| 588 | [Jeroen Thora](https://github.com/acrobat) <sub>&#64;acrobat</sub> | **77** | 106 | <sub>Belgium</sub> |
+| 589 | [Ian Channing](https://github.com/ianchanning) <sub>&#64;ianchanning</sub> | **77** | 101 | <sub>Lier, Belgium</sub> |
 | 590 | [Tom Janssens](https://github.com/ToJans) <sub>&#64;ToJans</sub> | **77** | 94 | <sub>Zottegem, Belgium</sub> |
 | 591 | [Jan Collijs](https://github.com/visibilityspots) <sub>&#64;visibilityspots</sub> | **77** | 76 | <sub>Belgium</sub> |
 | 592 | [Ken](https://github.com/KenN7) <sub>&#64;KenN7</sub> | **77** | 46 | <sub>Brussels</sub> |

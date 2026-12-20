@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1457,8 +1457,8 @@
 | 799 | [brian theuma](https://github.com/briantheuma) <sub>&#64;briantheuma</sub> | **2** | 11 | <sub>Malta</sub> |
 | 800 | [Kazuma Morishita](https://github.com/kazuma007) <sub>&#64;kazuma007</sub> | **2** | 11 | <sub>Malta</sub> |
 | 801 | [Matthew Vella](https://github.com/MatthewVella98) <sub>&#64;MatthewVella98</sub> | **2** | 11 | <sub>Malta</sub> |
-| 802 | [Stephen Buttigieg](https://github.com/sbuttigieg) <sub>&#64;sbuttigieg</sub> | **2** | 11 | <sub>Malta</sub> |
-| 803 | [Ryan Gosden](https://github.com/RyanGosden) <sub>&#64;RyanGosden</sub> | **2** | 10 | <sub>Malta</sub> |
+| 802 | [Ryan Gosden](https://github.com/RyanGosden) <sub>&#64;RyanGosden</sub> | **2** | 11 | <sub>Malta</sub> |
+| 803 | [Stephen Buttigieg](https://github.com/sbuttigieg) <sub>&#64;sbuttigieg</sub> | **2** | 11 | <sub>Malta</sub> |
 | 804 | [Stephen Agius](https://github.com/saagius) <sub>&#64;saagius</sub> | **2** | 10 | <sub>Gzira, Malta</sub> |
 | 805 | [Stefano](https://github.com/StefanoBenkai) <sub>&#64;StefanoBenkai</sub> | **2** | 10 | <sub>Malta</sub> |
 | 806 | [Yaroslav M.](https://github.com/doublepair) <sub>&#64;doublepair</sub> | **2** | 9 | <sub>Malta</sub> |

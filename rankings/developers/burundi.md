@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
 
 </div>
 
@@ -171,24 +171,24 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/Venasetabo"><img src="https://avatars.githubusercontent.com/u/165334672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Venasetabo"><b>Rashidi Etabo</b></a><br><sub>&#64;Venasetabo</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">15</td>
-<td><sub>bujumbura/cibitoke</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/tertcoder"><img src="https://avatars.githubusercontent.com/u/82041184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tertcoder"><b>Bon Tertius Tuyishimire</b></a><br><sub>&#64;tertcoder</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">86</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/mudjaycker"><img src="https://avatars.githubusercontent.com/u/85109753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mudjaycker"><b>MARYIMANA BUTOYI</b></a><br><sub>&#64;mudjaycker</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">24</td>
 <td><sub>Bujumbura/BURUNDI</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/Venasetabo"><img src="https://avatars.githubusercontent.com/u/165334672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Venasetabo"><b>Rashidi Etabo</b></a><br><sub>&#64;Venasetabo</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">15</td>
+<td><sub>bujumbura/cibitoke</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>

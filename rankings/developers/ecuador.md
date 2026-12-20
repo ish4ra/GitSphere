@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1135,7 +1135,7 @@
 | 493 | [Jordan Murillo](https://github.com/jmurillov1) <sub>&#64;jmurillov1</sub> | **15** | 65 | <sub>Cuenca, Ecuador</sub> |
 | 494 | [gonzalo ruiz](https://github.com/gonzaruiz) <sub>&#64;gonzaruiz</sub> | **15** | 64 | <sub>ecuador</sub> |
 | 495 | [Gabriel Tumbaco](https://github.com/Gatumbac) <sub>&#64;Gatumbac</sub> | **15** | 52 | <sub>Ecuador</sub> |
-| 496 | [Carlos Santín](https://github.com/kabala) <sub>&#64;kabala</sub> | **15** | 51 | <sub>Quito, Ecuador</sub> |
+| 496 | [Carlos Santín](https://github.com/kabala) <sub>&#64;kabala</sub> | **15** | 52 | <sub>Quito, Ecuador</sub> |
 | 497 | [David Francisco Dávila Ortega, MSc.-Eng.](https://github.com/dfdavila) <sub>&#64;dfdavila</sub> | **15** | 44 | <sub>Quito, Ecuador</sub> |
 | 498 | [luisRiofrio](https://github.com/lriofrio915) <sub>&#64;lriofrio915</sub> | **15** | 41 | <sub>Ecuador</sub> |
 | 499 | [Lorena Guartazaca](https://github.com/lorenaggs) <sub>&#64;lorenaggs</sub> | **15** | 35 | <sub>Quito, Ecuador</sub> |

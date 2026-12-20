@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 590</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 600</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/Sophiadong1993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sophiadong1993/cinesamples-cinestrings"><b>Sophiadong1993/cinesamples-cinestrings</b></a><br><sub>Cinesamples Cinestrings is a sampled string orchestra library for film scoring that runs in Native Instruments Kontakt…</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/codehakase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codehakase/golang-gin"><b>codehakase/golang-gin</b></a><br><sub>Build a Golang app with the Gin framework, and authenticate with Auth0 + JWT</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">63</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/bolorundurowb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolorundurowb/Open-Exam-Suite"><b>bolorundurowb/Open-Exam-Suite</b></a><br><sub>🎓 Open-source exam creator &amp; simulator - design, build, and take computer-based practice tests. A free alternative to…</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">56</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ayodelekehinde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayodelekehinde/Kicks"><b>ayodelekehinde/Kicks</b></a><br><sub>A Kotlin Multiplatform Mobile simple music streaming app</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">10</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/stephenjude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenjude/filament-jetstream"><b>stephenjude/filament-jetstream</b></a><br><sub>A Laravel starter kit built with Filament inspired by Jetstream.</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">33</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -735,11 +735,11 @@
 | TypeScript | 17 | ████████ | 13k | #7 <a href="https://github.com/AIEraDev/Clypra">AIEraDev/Clypra</a> |
 | No language detected | 13 | ██████▏ | 19k | #4 <a href="https://github.com/appcypher/awesome-mcp-servers">appcypher/awesome-mcp-servers</a> |
 | JavaScript | 13 | ██████▏ | 6.3k | #13 <a href="https://github.com/panshak/accountill">panshak/accountill</a> |
-| PHP | 11 | █████▏ | 15k | #3 <a href="https://github.com/tennc/webshell">tennc/webshell</a> |
+| PHP | 10 | ████▊ | 15k | #3 <a href="https://github.com/tennc/webshell">tennc/webshell</a> |
 | Python | 9 | ████▎ | 4.6k | #19 <a href="https://github.com/FeezyHendrix/Insta-mass-account-creator">FeezyHendrix/Insta-mass-account-creator</a> |
 | Go | 8 | ███▊ | 44k | #1 <a href="https://github.com/abiosoft/colima">abiosoft/colima</a> |
 | HTML | 7 | ███▎ | 7.0k | #8 <a href="https://github.com/calistus-igwilo/nitda-blockchain-scholarship">calistus-igwilo/nitda-blockchain-schola…</a> |
-| Rust | 5 | ██▍ | 21k | #2 <a href="https://github.com/libracoder/kiri">libracoder/kiri</a> |
+| Rust | 6 | ██▉ | 21k | #2 <a href="https://github.com/libracoder/kiri">libracoder/kiri</a> |
 | C# | 5 | ██▍ | 1.9k | #25 <a href="https://github.com/IzyPro/WatchDog">IzyPro/WatchDog</a> |
 | Shell | 3 | █▍ | 1.4k | #26 <a href="https://github.com/abiosoft/caddy-docker">abiosoft/caddy-docker</a> |
 | C | 2 | █ | 519 | #65 <a href="https://github.com/4g3nt47/Striker">4g3nt47/Striker</a> |
@@ -757,7 +757,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 178 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 181 stars; 150 attributed candidates are tracked.
 - 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

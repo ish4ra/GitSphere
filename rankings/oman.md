@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/X0D4N.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X0D4N/Open-Essential"><b>X0D4N/Open-Essential</b></a><br><sub>Local-first Android capture space with on-device AI for voice notes, screenshots, documents and links.</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">5</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/pymlconf"><b>pylover/pymlconf</b></a><br><sub>Python high level configuration library</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">10</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/X0D4N.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X0D4N/Open-Essential"><b>X0D4N/Open-Essential</b></a><br><sub>Local-first Android capture space with on-device AI for voice notes, screenshots, documents and links.</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">4</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -430,38 +430,38 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/X0D4N.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X0D4N/Bmax"><b>X0D4N/Bmax</b></a><br><sub>A native Android app that makes tiny single-task models from Cactus and Desert Ant ready to use on your phone - for dev…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">3</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/zidhuss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zidhuss/dotfiles"><b>zidhuss/dotfiles</b></a><br><sub>Some files that may or may not start with a dot</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/habibalmawali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibalmawali/ionic5-movie-app-ui"><b>habibalmawali/ionic5-movie-app-ui</b></a><br><sub>ionic 5 Movies Application UI User Interface Using Ionic with Angular Framework.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/sanjeed5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanjeed5/new-mac-setup"><b>sanjeed5/new-mac-setup</b></a><br><sub>Easily backup and install your setup on your new mac in minutes</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/modal_flux_lora_toolbox"><b>prp-e/modal&#95;flux&#95;lora&#95;toolbox</b></a></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/X0D4N.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X0D4N/Bmax"><b>X0D4N/Bmax</b></a><br><sub>A native Android app that makes tiny single-task models from Cactus and Desert Ant ready to use on your phone - for dev…</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">3</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -753,7 +753,7 @@
 | QML | 1 | ▍ | 59 | #27 <a href="https://github.com/foxoman/pdftoword">foxoman/pdftoword</a> |
 | Tree-sitter Query | 1 | ▍ | 53 | #29 <a href="https://github.com/foxoman/zed-nim">foxoman/zed-nim</a> |
 | Java | 1 | ▍ | 36 | #38 <a href="https://github.com/sweelam/api-design-and-management-talk">sweelam/api-design-and-management-talk</a> |
-| Shell | 1 | ▍ | 24 | #61 <a href="https://github.com/sanjeed5/new-mac-setup">sanjeed5/new-mac-setup</a> |
+| Shell | 1 | ▍ | 24 | #62 <a href="https://github.com/sanjeed5/new-mac-setup">sanjeed5/new-mac-setup</a> |
 | PLpgSQL | 1 | ▍ | 21 | #71 <a href="https://github.com/heydardsm/topn">heydardsm/topn</a> |
 | Dart | 1 | ▍ | 16 | #96 <a href="https://github.com/abom-me/Lockit">abom-me/Lockit</a> |
 | GDScript | 1 | ▍ | 16 | #99 <a href="https://github.com/OmarQurashi868/a-star-hex-grid-2d">OmarQurashi868/a-star-hex-grid-2d</a> |

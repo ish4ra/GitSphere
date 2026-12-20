@@ -952,18 +952,18 @@
 | 116 | [Christian MBAZUMUTIMA](https://github.com/mbachris) <sub>&#64;mbachris</sub> | **25** | 23 | 0 | 0 | 0 |
 | 117 | [Havyarimana Olly Jocks](https://github.com/havyarimanaollyjocks123-cmyk) <sub>&#64;havyarimanaollyjocks123-cmyk</sub> | **25** | 17 | 0 | 0 | 0 |
 | 118 | [Vital Zagabe Neophite](https://github.com/Ir-vital) <sub>&#64;Ir-vital</sub> | **25** | 0 | 12 | 2 | 0 |
-| 119 | [Olivier HAKIZIMANA](https://github.com/hakiza1) <sub>&#64;hakiza1</sub> | **23** | 21 | 0 | 0 | 0 |
-| 120 | [Devtech](https://github.com/DEVTECH-KR) <sub>&#64;DEVTECH-KR</sub> | **23** | 20 | 0 | 0 | 0 |
-| 121 | [epaDev](https://github.com/epa5) <sub>&#64;epa5</sub> | **23** | 19 | 0 | 0 | 0 |
-| 122 | [LUSUNZO DOD](https://github.com/dodbkt) <sub>&#64;dodbkt</sub> | **23** | 16 | 1 | 0 | 0 |
-| 123 | [Rashidi Etabo](https://github.com/Venasetabo) <sub>&#64;Venasetabo</sub> | **23** | 14 | 0 | 0 | 0 |
-| 124 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **23** | 12 | 0 | 0 | 2 |
+| 119 | [Audace Irivuzimana](https://github.com/Audaby) <sub>&#64;Audaby</sub> | **24** | 21 | 0 | 0 | 0 |
+| 120 | [Olivier HAKIZIMANA](https://github.com/hakiza1) <sub>&#64;hakiza1</sub> | **23** | 21 | 0 | 0 | 0 |
+| 121 | [Devtech](https://github.com/DEVTECH-KR) <sub>&#64;DEVTECH-KR</sub> | **23** | 20 | 0 | 0 | 0 |
+| 122 | [epaDev](https://github.com/epa5) <sub>&#64;epa5</sub> | **23** | 19 | 0 | 0 | 0 |
+| 123 | [LUSUNZO DOD](https://github.com/dodbkt) <sub>&#64;dodbkt</sub> | **23** | 16 | 1 | 0 | 0 |
+| 124 | [Rashidi Etabo](https://github.com/Venasetabo) <sub>&#64;Venasetabo</sub> | **23** | 14 | 0 | 0 | 0 |
 | 125 | [liberatrice bayizere](https://github.com/liberatricebaizer) <sub>&#64;liberatricebaizer</sub> | **22** | 22 | 0 | 0 | 0 |
 | 126 | [Jodick Ndayisenga](https://github.com/Jodick-Ndayisenga) <sub>&#64;Jodick-Ndayisenga</sub> | **22** | 20 | 0 | 0 | 0 |
 | 127 | [James Amuli](https://github.com/jamesamuli) <sub>&#64;jamesamuli</sub> | **22** | 20 | 0 | 0 | 0 |
-| 128 | [Audace Irivuzimana](https://github.com/Audaby) <sub>&#64;Audaby</sub> | **22** | 19 | 0 | 0 | 0 |
-| 129 | [MUKAMBA MWAMI Albert](https://github.com/Albert68-al) <sub>&#64;Albert68-al</sub> | **22** | 18 | 0 | 0 | 0 |
-| 130 | [Ruphin Deluna](https://github.com/Ruphin406) <sub>&#64;Ruphin406</sub> | **22** | 15 | 0 | 0 | 0 |
+| 128 | [MUKAMBA MWAMI Albert](https://github.com/Albert68-al) <sub>&#64;Albert68-al</sub> | **22** | 18 | 0 | 0 | 0 |
+| 129 | [Ruphin Deluna](https://github.com/Ruphin406) <sub>&#64;Ruphin406</sub> | **22** | 15 | 0 | 0 | 0 |
+| 130 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **22** | 12 | 0 | 0 | 2 |
 | 131 | [WorkSmart Technology](https://github.com/Calvinawa) <sub>&#64;Calvinawa</sub> | **21** | 17 | 3 | 0 | 0 |
 | 132 | [NTWARI Siempre](https://github.com/ntwari-siempre) <sub>&#64;ntwari-siempre</sub> | **20** | 18 | 0 | 0 | 0 |
 | 133 | [Emeric Mugiraneza](https://github.com/emerick-pro) <sub>&#64;emerick-pro</sub> | **20** | 17 | 0 | 0 | 0 |
@@ -972,10 +972,10 @@
 | 136 | [Desos&#95;Wajos](https://github.com/Desire1990) <sub>&#64;Desire1990</sub> | **19** | 17 | 0 | 0 | 0 |
 | 137 | [gaudev](https://github.com/gaudev-pro) <sub>&#64;gaudev-pro</sub> | **19** | 16 | 0 | 0 | 0 |
 | 138 | [Franck Junior MURERANTWARI](https://github.com/franckj-hub) <sub>&#64;franckj-hub</sub> | **19** | 15 | 0 | 0 | 0 |
-| 139 | [Dev-AKWANINE-Didier](https://github.com/Dev-AKWANINE-Didier) <sub>&#64;Dev-AKWANINE-Didier</sub> | **19** | 13 | 0 | 0 | 0 |
-| 140 | [JOSUE BYAMUNGU](https://github.com/JOSUEBYAMUNGU) <sub>&#64;JOSUEBYAMUNGU</sub> | **19** | 12 | 0 | 0 | 0 |
-| 141 | [Dany-Duran NZIGAMASABO](https://github.com/DANY-DURAND) <sub>&#64;DANY-DURAND</sub> | **18** | 15 | 1 | 0 | 0 |
-| 142 | [peter-ISSA](https://github.com/peter-ISSA) <sub>&#64;peter-ISSA</sub> | **18** | 13 | 2 | 0 | 0 |
+| 139 | [JOSUE BYAMUNGU](https://github.com/JOSUEBYAMUNGU) <sub>&#64;JOSUEBYAMUNGU</sub> | **19** | 12 | 0 | 0 | 0 |
+| 140 | [Dany-Duran NZIGAMASABO](https://github.com/DANY-DURAND) <sub>&#64;DANY-DURAND</sub> | **18** | 15 | 1 | 0 | 0 |
+| 141 | [peter-ISSA](https://github.com/peter-ISSA) <sub>&#64;peter-ISSA</sub> | **18** | 13 | 2 | 0 | 0 |
+| 142 | [Dev-AKWANINE-Didier](https://github.com/Dev-AKWANINE-Didier) <sub>&#64;Dev-AKWANINE-Didier</sub> | **18** | 12 | 0 | 0 | 0 |
 | 143 | [Ndorere Jésus Marie](https://github.com/ndorerejesusmarie07) <sub>&#64;ndorerejesusmarie07</sub> | **18** | 12 | 0 | 0 | 0 |
 | 144 | [albin tabara](https://github.com/albin488) <sub>&#64;albin488</sub> | **17** | 16 | 0 | 0 | 0 |
 | 145 | [IRISA Jakin](https://github.com/jakin6) <sub>&#64;jakin6</sub> | **17** | 6 | 0 | 0 | 0 |
@@ -1221,7 +1221,7 @@
 | 🥉 | [Trésor Muco](https://github.com/muco-rolle) <sub>&#64;muco-rolle</sub> | **11** | #95 |
 | 4 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **6** | #20 |
 | 5 | [MrSimon](https://github.com/SI-tech-bit) <sub>&#64;SI-tech-bit</sub> | **2** | #105 |
-| 6 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **2** | #124 |
+| 6 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **2** | #130 |
 | 7 | [ALi Golden](https://github.com/danichatup-stack) <sub>&#64;danichatup-stack</sub> | **2** | #198 |
 | 8 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **1** | #8 |
 | 9 | [Janeiro Hurley](https://github.com/Janeirohurley) <sub>&#64;Janeirohurley</sub> | **1** | #9 |

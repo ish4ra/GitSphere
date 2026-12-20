@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 566</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 572</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1119,11 +1119,11 @@
 | 477 | [Nfor Nde Nyambi](https://github.com/ndenyambi) <sub>&#64;ndenyambi</sub> | **11** | 42 | <sub>Buea, Cameroon</sub> |
 | 478 | [Djifack daril](https://github.com/Dadv-a11y) <sub>&#64;Dadv-a11y</sub> | **11** | 41 | <sub>Douala , cameroon</sub> |
 | 479 | [Rodrick Nfinyoh M](https://github.com/mernxl) <sub>&#64;mernxl</sub> | **11** | 40 | <sub>Bamenda, Cameroon</sub> |
-| 480 | [Bimme Audrey Zun](https://github.com/Bimme2audrey) <sub>&#64;Bimme2audrey</sub> | **11** | 36 | <sub>Yaoundé -Cameroon</sub> |
-| 481 | [MrNNB](https://github.com/nynganini) <sub>&#64;nynganini</sub> | **11** | 36 | <sub>Cameroon</sub> |
-| 482 | [KUEPPO](https://github.com/tcheukueppo) <sub>&#64;tcheukueppo</sub> | **11** | 36 | <sub>Africa, Cameroon</sub> |
-| 483 | [Misori Simon](https://github.com/Misori-simon) <sub>&#64;Misori-simon</sub> | **11** | 35 | <sub>Cameroon</sub> |
-| 484 | [rouftom](https://github.com/rouftom) <sub>&#64;rouftom</sub> | **11** | 35 | <sub>Douala, Cameroon</sub> |
+| 480 | [rouftom](https://github.com/rouftom) <sub>&#64;rouftom</sub> | **11** | 39 | <sub>Douala, Cameroon</sub> |
+| 481 | [Bimme Audrey Zun](https://github.com/Bimme2audrey) <sub>&#64;Bimme2audrey</sub> | **11** | 36 | <sub>Yaoundé -Cameroon</sub> |
+| 482 | [MrNNB](https://github.com/nynganini) <sub>&#64;nynganini</sub> | **11** | 36 | <sub>Cameroon</sub> |
+| 483 | [KUEPPO](https://github.com/tcheukueppo) <sub>&#64;tcheukueppo</sub> | **11** | 36 | <sub>Africa, Cameroon</sub> |
+| 484 | [Misori Simon](https://github.com/Misori-simon) <sub>&#64;Misori-simon</sub> | **11** | 35 | <sub>Cameroon</sub> |
 | 485 | [Christian Kamdem](https://github.com/Christian-Kamdem) <sub>&#64;Christian-Kamdem</sub> | **11** | 31 | <sub>Cameroon</sub> |
 | 486 | [TAMIF](https://github.com/dontman-tech) <sub>&#64;dontman-tech</sub> | **11** | 31 | <sub>Cameroon</sub> |
 | 487 | [Butlar](https://github.com/Ngumbutlar) <sub>&#64;Ngumbutlar</sub> | **11** | 29 | <sub>Bamenda, Cameroon</sub> |

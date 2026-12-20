@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 480</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 486</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/JezerM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JezerM/nody-greeter"><b>JezerM/nody-greeter</b></a><br><sub>LightDM greeter that allows to create wonderful themes with web technologies. Made in Node.js</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
@@ -735,7 +735,7 @@
 | HTML | 16 | ████████ | 648 | #4 <a href="https://github.com/gdgmanagua/jekyll-mdl">gdgmanagua/jekyll-mdl</a> |
 | JavaScript | 14 | ███████ | 342 | #11 <a href="https://github.com/paulomcnally/youtube-node">paulomcnally/youtube-node</a> |
 | Python | 10 | █████ | 1.4k | #1 <a href="https://github.com/miaru3d/FacebookBot">miaru3d/FacebookBot</a> |
-| TypeScript | 10 | █████ | 557 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
+| TypeScript | 10 | █████ | 558 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
 | No language detected | 9 | ████▌ | 166 | #19 <a href="https://github.com/Izanami1618/AdultChannels">Izanami1618/AdultChannels</a> |
 | GDScript | 7 | ███▌ | 379 | #7 <a href="https://github.com/dannygaray60/toziuha-night-oota">dannygaray60/toziuha-night-oota</a> |
 | Dart | 4 | ██ | 143 | #20 <a href="https://github.com/NoScopeDevs/flutter_jokes">NoScopeDevs/flutter&#95;jokes</a> |

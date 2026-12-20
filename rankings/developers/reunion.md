@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Stirito"><img src="https://avatars.githubusercontent.com/u/61700320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stirito"><b>Benoit Ferrere</b></a><br><sub>&#64;Stirito</sub></td>
-<td align="right"><b>31</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">18</td>
 <td><sub>La Réunion</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 509</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1045,45 +1045,45 @@
 | 403 | [ParvizHajili](https://github.com/ParvizHajili) <sub>&#64;ParvizHajili</sub> | **29** | 47 | <sub>Azerbaijan,Baku</sub> |
 | 404 | [themuku](https://github.com/themuku) <sub>&#64;themuku</sub> | **29** | 47 | <sub>Baku, Azerbaijan</sub> |
 | 405 | [Pervin Pashazade](https://github.com/pervinpashazade) <sub>&#64;pervinpashazade</sub> | **29** | 44 | <sub>Baku, Azerbaijan</sub> |
-| 406 | [Mahabbat Zakariyayev](https://github.com/mahabbatzakariyayev) <sub>&#64;mahabbatzakariyayev</sub> | **29** | 39 | <sub>Baku, Azerbaijan</sub> |
-| 407 | [Ilkin Zilfiyev](https://github.com/ilkin944) <sub>&#64;ilkin944</sub> | **29** | 32 | <sub>Baku, Azerbaijan</sub> |
-| 408 | [Mahammad](https://github.com/magaNasib) <sub>&#64;magaNasib</sub> | **29** | 31 | <sub>Azerbaijan</sub> |
-| 409 | [Bizhe Orkhan](https://github.com/bizhe) <sub>&#64;bizhe</sub> | **29** | 28 | <sub>Baku, Azerbaijan</sub> |
-| 410 | [Ləman](https://github.com/LyamanNva) <sub>&#64;LyamanNva</sub> | **29** | 25 | <sub>Baku,Azerbaijan</sub> |
-| 411 | [Abilhasan](https://github.com/HighL0ad) <sub>&#64;HighL0ad</sub> | **29** | 19 | <sub>Azerbaijan/Baku</sub> |
-| 412 | [Ebulfez Mahmudzade](https://github.com/EbulfezMahmudzade) <sub>&#64;EbulfezMahmudzade</sub> | **29** | 17 | <sub>Baku, Azerbaijan</sub> |
-| 413 | [Imran Jabrayilov](https://github.com/imran-jabrayil) <sub>&#64;imran-jabrayil</sub> | **29** | 16 | <sub>Azerbaijan, Baku</sub> |
-| 414 | [Murad Agamedov](https://github.com/MuradAgamedov) <sub>&#64;MuradAgamedov</sub> | **29** | 16 | <sub>Baku, Azerbaijan</sub> |
-| 415 | [Aitaj Gahraman](https://github.com/aitajghrmn) <sub>&#64;aitajghrmn</sub> | **29** | 13 | <sub>Azerbaijan</sub> |
-| 416 | [Firuza Mammadova](https://github.com/firuzamammadova) <sub>&#64;firuzamammadova</sub> | **29** | 13 | <sub>Baku , Azerbaijan</sub> |
-| 417 | [Elnur Mammadli](https://github.com/elnur-mammadli) <sub>&#64;elnur-mammadli</sub> | **29** | 10 | <sub>Baku, Azerbaijan</sub> |
-| 418 | [Reshad Rzayev](https://github.com/reshadrzayev) <sub>&#64;reshadrzayev</sub> | **29** | 9 | <sub>Baku, Azerbaijan</sub> |
-| 419 | [Qamet Mammadli](https://github.com/qametmammadli) <sub>&#64;qametmammadli</sub> | **29** | 8 | <sub>Baku, Azerbaijan</sub> |
-| 420 | [Hilal Hesenli](https://github.com/HasanliHilal) <sub>&#64;HasanliHilal</sub> | **29** | 6 | <sub>Azerbaijan</sub> |
-| 421 | [Orkhan Abbasli](https://github.com/OrkhanAbbasli) <sub>&#64;OrkhanAbbasli</sub> | **29** | 5 | <sub>Baku,Azerbaijan</sub> |
-| 422 | [Asim](https://github.com/AsimSafarli) <sub>&#64;AsimSafarli</sub> | **28** | 150 | <sub>Azerbaijan , Baku</sub> |
-| 423 | [Murad Narimanli](https://github.com/murad-narimanli) <sub>&#64;murad-narimanli</sub> | **28** | 58 | <sub>Baku Azerbaijan</sub> |
-| 424 | [Baba Ibrahimov](https://github.com/babaibrahimov) <sub>&#64;babaibrahimov</sub> | **28** | 39 | <sub>Baku, Azerbaijan</sub> |
-| 425 | [Fuad Memmedov](https://github.com/fuadpro) <sub>&#64;fuadpro</sub> | **28** | 33 | <sub>Azerbaijan, Baku</sub> |
-| 426 | [Rafael Mammadli](https://github.com/rafaelmamedli) <sub>&#64;rafaelmamedli</sub> | **28** | 29 | <sub>Azerbaijan, Baku</sub> |
-| 427 | [Gunay Samadli](https://github.com/gunaysamadli) <sub>&#64;gunaysamadli</sub> | **28** | 26 | <sub>Baku, Azerbaijan</sub> |
-| 428 | [Ilkin Mammadli](https://github.com/ilkinm03) <sub>&#64;ilkinm03</sub> | **28** | 26 | <sub>Baku, Azerbaijan</sub> |
-| 429 | [KHajili98](https://github.com/KHajili98) <sub>&#64;KHajili98</sub> | **28** | 23 | <sub>Azerbaijan, Baku</sub> |
-| 430 | [Anar Asgarli](https://github.com/Anrsgrl) <sub>&#64;Anrsgrl</sub> | **28** | 22 | <sub>Azerbaijan</sub> |
-| 431 | [Hikmat Abdukhaligov](https://github.com/Abdukhaligov) <sub>&#64;Abdukhaligov</sub> | **28** | 19 | <sub>Azerbaijan</sub> |
-| 432 | [Yusif](https://github.com/yusifiz) <sub>&#64;yusifiz</sub> | **28** | 19 | <sub>Azerbaijan, Sumgait</sub> |
-| 433 | [Rashad Aliyev](https://github.com/rasad2k) <sub>&#64;rasad2k</sub> | **28** | 18 | <sub>Azerbaijan, Baku</sub> |
-| 434 | [Amiraslan Bakhshili](https://github.com/emiraslan) <sub>&#64;emiraslan</sub> | **28** | 16 | <sub>Baku, Azerbaijan</sub> |
-| 435 | [Miri Zulfugar](https://github.com/Miri92) <sub>&#64;Miri92</sub> | **28** | 12 | <sub>Azerbaijan, Baku</sub> |
-| 436 | [Ramil Najafaliyev](https://github.com/RamilNajaf) <sub>&#64;RamilNajaf</sub> | **28** | 10 | <sub>Baku,Azerbaijan</sub> |
-| 437 | [Maryam Alakbarova](https://github.com/maary020) <sub>&#64;maary020</sub> | **28** | 5 | <sub>Baku,Azerbaijan</sub> |
-| 438 | [Hasan Aliyev](https://github.com/hasanaliyev) <sub>&#64;hasanaliyev</sub> | **28** | 3 | <sub>Baku, Azerbaijan</sub> |
-| 439 | [Qurban Haciyev](https://github.com/haciyeff03) <sub>&#64;haciyeff03</sub> | **28** | 1 | <sub>Azerbaijan</sub> |
-| 440 | [Elcan](https://github.com/shalanoveljan) <sub>&#64;shalanoveljan</sub> | **27** | 108 | <sub>Azerbaijan,Baku</sub> |
-| 441 | [Vusal Rahimov](https://github.com/vusalrahimov) <sub>&#64;vusalrahimov</sub> | **27** | 72 | <sub>Baku, Azerbaijan</sub> |
-| 442 | [Vagif Rasulzade](https://github.com/vagifrasulzade) <sub>&#64;vagifrasulzade</sub> | **27** | 60 | <sub>Azerbaijan,Baku</sub> |
-| 443 | [Rustam](https://github.com/rustemmanafov) <sub>&#64;rustemmanafov</sub> | **27** | 53 | <sub>Baku, Azerbaijan</sub> |
-| 444 | [Elvin](https://github.com/Elvin-Mammadli) <sub>&#64;Elvin-Mammadli</sub> | **27** | 44 | <sub>Azerbaijan</sub> |
+| 406 | [Ilkin Zilfiyev](https://github.com/ilkin944) <sub>&#64;ilkin944</sub> | **29** | 32 | <sub>Baku, Azerbaijan</sub> |
+| 407 | [Mahammad](https://github.com/magaNasib) <sub>&#64;magaNasib</sub> | **29** | 31 | <sub>Azerbaijan</sub> |
+| 408 | [Bizhe Orkhan](https://github.com/bizhe) <sub>&#64;bizhe</sub> | **29** | 28 | <sub>Baku, Azerbaijan</sub> |
+| 409 | [Ləman](https://github.com/LyamanNva) <sub>&#64;LyamanNva</sub> | **29** | 25 | <sub>Baku,Azerbaijan</sub> |
+| 410 | [Abilhasan](https://github.com/HighL0ad) <sub>&#64;HighL0ad</sub> | **29** | 19 | <sub>Azerbaijan/Baku</sub> |
+| 411 | [Ebulfez Mahmudzade](https://github.com/EbulfezMahmudzade) <sub>&#64;EbulfezMahmudzade</sub> | **29** | 17 | <sub>Baku, Azerbaijan</sub> |
+| 412 | [Imran Jabrayilov](https://github.com/imran-jabrayil) <sub>&#64;imran-jabrayil</sub> | **29** | 16 | <sub>Azerbaijan, Baku</sub> |
+| 413 | [Murad Agamedov](https://github.com/MuradAgamedov) <sub>&#64;MuradAgamedov</sub> | **29** | 16 | <sub>Baku, Azerbaijan</sub> |
+| 414 | [Aitaj Gahraman](https://github.com/aitajghrmn) <sub>&#64;aitajghrmn</sub> | **29** | 13 | <sub>Azerbaijan</sub> |
+| 415 | [Firuza Mammadova](https://github.com/firuzamammadova) <sub>&#64;firuzamammadova</sub> | **29** | 13 | <sub>Baku , Azerbaijan</sub> |
+| 416 | [Elnur Mammadli](https://github.com/elnur-mammadli) <sub>&#64;elnur-mammadli</sub> | **29** | 10 | <sub>Baku, Azerbaijan</sub> |
+| 417 | [Reshad Rzayev](https://github.com/reshadrzayev) <sub>&#64;reshadrzayev</sub> | **29** | 9 | <sub>Baku, Azerbaijan</sub> |
+| 418 | [Qamet Mammadli](https://github.com/qametmammadli) <sub>&#64;qametmammadli</sub> | **29** | 8 | <sub>Baku, Azerbaijan</sub> |
+| 419 | [Hilal Hesenli](https://github.com/HasanliHilal) <sub>&#64;HasanliHilal</sub> | **29** | 6 | <sub>Azerbaijan</sub> |
+| 420 | [Orkhan Abbasli](https://github.com/OrkhanAbbasli) <sub>&#64;OrkhanAbbasli</sub> | **29** | 5 | <sub>Baku,Azerbaijan</sub> |
+| 421 | [Asim](https://github.com/AsimSafarli) <sub>&#64;AsimSafarli</sub> | **28** | 150 | <sub>Azerbaijan , Baku</sub> |
+| 422 | [Murad Narimanli](https://github.com/murad-narimanli) <sub>&#64;murad-narimanli</sub> | **28** | 58 | <sub>Baku Azerbaijan</sub> |
+| 423 | [Mahabbat Zakariyayev](https://github.com/mahabbatzakariyayev) <sub>&#64;mahabbatzakariyayev</sub> | **28** | 39 | <sub>Baku, Azerbaijan</sub> |
+| 424 | [Fuad Memmedov](https://github.com/fuadpro) <sub>&#64;fuadpro</sub> | **28** | 33 | <sub>Azerbaijan, Baku</sub> |
+| 425 | [Rafael Mammadli](https://github.com/rafaelmamedli) <sub>&#64;rafaelmamedli</sub> | **28** | 29 | <sub>Azerbaijan, Baku</sub> |
+| 426 | [Gunay Samadli](https://github.com/gunaysamadli) <sub>&#64;gunaysamadli</sub> | **28** | 26 | <sub>Baku, Azerbaijan</sub> |
+| 427 | [Ilkin Mammadli](https://github.com/ilkinm03) <sub>&#64;ilkinm03</sub> | **28** | 26 | <sub>Baku, Azerbaijan</sub> |
+| 428 | [KHajili98](https://github.com/KHajili98) <sub>&#64;KHajili98</sub> | **28** | 23 | <sub>Azerbaijan, Baku</sub> |
+| 429 | [Anar Asgarli](https://github.com/Anrsgrl) <sub>&#64;Anrsgrl</sub> | **28** | 22 | <sub>Azerbaijan</sub> |
+| 430 | [Hikmat Abdukhaligov](https://github.com/Abdukhaligov) <sub>&#64;Abdukhaligov</sub> | **28** | 19 | <sub>Azerbaijan</sub> |
+| 431 | [Yusif](https://github.com/yusifiz) <sub>&#64;yusifiz</sub> | **28** | 19 | <sub>Azerbaijan, Sumgait</sub> |
+| 432 | [Rashad Aliyev](https://github.com/rasad2k) <sub>&#64;rasad2k</sub> | **28** | 18 | <sub>Azerbaijan, Baku</sub> |
+| 433 | [Amiraslan Bakhshili](https://github.com/emiraslan) <sub>&#64;emiraslan</sub> | **28** | 16 | <sub>Baku, Azerbaijan</sub> |
+| 434 | [Miri Zulfugar](https://github.com/Miri92) <sub>&#64;Miri92</sub> | **28** | 12 | <sub>Azerbaijan, Baku</sub> |
+| 435 | [Ramil Najafaliyev](https://github.com/RamilNajaf) <sub>&#64;RamilNajaf</sub> | **28** | 10 | <sub>Baku,Azerbaijan</sub> |
+| 436 | [Maryam Alakbarova](https://github.com/maary020) <sub>&#64;maary020</sub> | **28** | 5 | <sub>Baku,Azerbaijan</sub> |
+| 437 | [Hasan Aliyev](https://github.com/hasanaliyev) <sub>&#64;hasanaliyev</sub> | **28** | 3 | <sub>Baku, Azerbaijan</sub> |
+| 438 | [Qurban Haciyev](https://github.com/haciyeff03) <sub>&#64;haciyeff03</sub> | **28** | 1 | <sub>Azerbaijan</sub> |
+| 439 | [Elcan](https://github.com/shalanoveljan) <sub>&#64;shalanoveljan</sub> | **27** | 108 | <sub>Azerbaijan,Baku</sub> |
+| 440 | [Vusal Rahimov](https://github.com/vusalrahimov) <sub>&#64;vusalrahimov</sub> | **27** | 72 | <sub>Baku, Azerbaijan</sub> |
+| 441 | [Vagif Rasulzade](https://github.com/vagifrasulzade) <sub>&#64;vagifrasulzade</sub> | **27** | 60 | <sub>Azerbaijan,Baku</sub> |
+| 442 | [Rustam](https://github.com/rustemmanafov) <sub>&#64;rustemmanafov</sub> | **27** | 53 | <sub>Baku, Azerbaijan</sub> |
+| 443 | [Elvin](https://github.com/Elvin-Mammadli) <sub>&#64;Elvin-Mammadli</sub> | **27** | 44 | <sub>Azerbaijan</sub> |
+| 444 | [Baba Ibrahimov](https://github.com/babaibrahimov) <sub>&#64;babaibrahimov</sub> | **27** | 39 | <sub>Baku, Azerbaijan</sub> |
 | 445 | [Nigar She](https://github.com/Nigar2) <sub>&#64;Nigar2</sub> | **27** | 29 | <sub>Baku,Azerbaijan</sub> |
 | 446 | [Aziz Nadirov](https://github.com/AzizNadirov) <sub>&#64;AzizNadirov</sub> | **27** | 27 | <sub>Azerbaijan</sub> |
 | 447 | [Amil Alizada](https://github.com/amilalizada) <sub>&#64;amilalizada</sub> | **27** | 26 | <sub>Baku/Azerbaijan</sub> |

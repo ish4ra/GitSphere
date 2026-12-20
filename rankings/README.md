@@ -143,8 +143,8 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 24 | 🇳🇵 [Nepal](./nepal.md) | 🟢 100 | 59k | <sub>lohanidamodar/flutter&#95;ui&#95;challenges · ★ 4.7k</sub> |
 | 25 | 🇸🇦 [Saudi Arabia](./saudi-arabia.md) | 🟢 100 | 44k | <sub>orangci/walls-catppuccin-mocha · ★ 3.0k</sub> |
 | 26 | 🇺🇿 [Uzbekistan](./uzbekistan.md) | 🟢 100 | 34k | <sub>keylase/nvidia-patch · ★ 4.9k</sub> |
-| 27 | 🇰🇼 [Kuwait](./kuwait.md) | 🟡 100 | 27k | <sub>obytes/react-native-template-obytes · ★ 4.4k</sub> |
-| 28 | 🇴🇲 [Oman](./oman.md) | 🟡 100 | 27k | <sub>shihabal3amri/DiPlay · ★ 15k</sub> |
+| 27 | 🇴🇲 [Oman](./oman.md) | 🟡 100 | 27k | <sub>shihabal3amri/DiPlay · ★ 15k</sub> |
+| 28 | 🇰🇼 [Kuwait](./kuwait.md) | 🟡 100 | 27k | <sub>obytes/react-native-template-obytes · ★ 4.4k</sub> |
 | 29 | 🇮🇶 [Iraq](./iraq.md) | 🟡 100 | 27k | <sub>PawanOsman/OpenCursor · ★ 6.1k</sub> |
 | 30 | 🇲🇴 [Macao](./macao.md) | 🟡 100 | 25k | <sub>spiritLHLS/ecs · ★ 7.4k</sub> |
 | 31 | 🇦🇿 [Azerbaijan](./azerbaijan.md) | 🟡 100 | 22k | <sub>al1abb/invoify · ★ 6.4k</sub> |

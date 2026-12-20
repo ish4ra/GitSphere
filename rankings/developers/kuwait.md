@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 385</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 391</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KW.json">JSON</a>
 
 </div>
 
@@ -735,13 +735,13 @@
 | 101 | [Mohamad Bo-Hamad](https://github.com/mohjb) <sub>&#64;mohjb</sub> | **15** | 17 | <sub>Kuwait</sub> |
 | 102 | [Yahya Rashwan Abduljawwad](https://github.com/trezeguet74) <sub>&#64;trezeguet74</sub> | **15** | 11 | <sub>Kuwait City, Kuwait</sub> |
 | 103 | [NourTech](https://github.com/NourMeshal) <sub>&#64;NourMeshal</sub> | **15** | 8 | <sub>Kuwait</sub> |
-| 104 | [Adel Ak](https://github.com/adel-ak) <sub>&#64;adel-ak</sub> | **15** | 6 | <sub>kuwait</sub> |
-| 105 | [Suleman Ali](https://github.com/SulemanAli303) <sub>&#64;SulemanAli303</sub> | **14** | 275 | <sub>Kuwait City,Kuwait</sub> |
-| 106 | [Royston Akash Dsouza](https://github.com/roystondz) <sub>&#64;roystondz</sub> | **14** | 67 | <sub>Kuwait</sub> |
-| 107 | [Mohammed Mansour](https://github.com/MohammedMansour64) <sub>&#64;MohammedMansour64</sub> | **14** | 57 | <sub>Kuwait</sub> |
-| 108 | [Ahmed Safaa](https://github.com/Mello21century) <sub>&#64;Mello21century</sub> | **14** | 39 | <sub>Kuwait</sub> |
-| 109 | [Naser Alqimlas](https://github.com/NaserAlqimlas) <sub>&#64;NaserAlqimlas</sub> | **14** | 36 | <sub>Kuwait</sub> |
-| 110 | [Ehtesham](https://github.com/Ehtesham599) <sub>&#64;Ehtesham599</sub> | **14** | 16 | <sub>Kuwait</sub> |
+| 104 | [Suleman Ali](https://github.com/SulemanAli303) <sub>&#64;SulemanAli303</sub> | **14** | 275 | <sub>Kuwait City,Kuwait</sub> |
+| 105 | [Royston Akash Dsouza](https://github.com/roystondz) <sub>&#64;roystondz</sub> | **14** | 67 | <sub>Kuwait</sub> |
+| 106 | [Mohammed Mansour](https://github.com/MohammedMansour64) <sub>&#64;MohammedMansour64</sub> | **14** | 57 | <sub>Kuwait</sub> |
+| 107 | [Ahmed Safaa](https://github.com/Mello21century) <sub>&#64;Mello21century</sub> | **14** | 39 | <sub>Kuwait</sub> |
+| 108 | [Naser Alqimlas](https://github.com/NaserAlqimlas) <sub>&#64;NaserAlqimlas</sub> | **14** | 36 | <sub>Kuwait</sub> |
+| 109 | [Ehtesham](https://github.com/Ehtesham599) <sub>&#64;Ehtesham599</sub> | **14** | 16 | <sub>Kuwait</sub> |
+| 110 | [Adel Ak](https://github.com/adel-ak) <sub>&#64;adel-ak</sub> | **14** | 6 | <sub>kuwait</sub> |
 | 111 | [Mohammad Khajah](https://github.com/mmkhajah) <sub>&#64;mmkhajah</sub> | **14** | 4 | <sub>Kuwait</sub> |
 | 112 | [Yusuf Alnasiri](https://github.com/D-Yusuf) <sub>&#64;D-Yusuf</sub> | **13** | 78 | <sub>Kuwait</sub> |
 | 113 | [Adnan Ebrahimi](https://github.com/adnanebrahimi) <sub>&#64;adnanebrahimi</sub> | **13** | 60 | <sub>Kuwait</sub> |
@@ -833,11 +833,11 @@
 | 199 | [Yashica](https://github.com/Yashica7) <sub>&#64;Yashica7</sub> | **7** | 11 | <sub>Kuwait</sub> |
 | 200 | [Yokesh Ezumalai](https://github.com/yokeshezumalai) <sub>&#64;yokeshezumalai</sub> | **7** | 10 | <sub>Kuwait</sub> |
 | 201 | [Abdulwahab Al-Saleh](https://github.com/Abe-2) <sub>&#64;Abe-2</sub> | **7** | 9 | <sub>Kuwait</sub> |
-| 202 | [Fajer Aldousari](https://github.com/fajer-ald27) <sub>&#64;fajer-ald27</sub> | **7** | 8 | <sub>Kuwait</sub> |
-| 203 | [Osama Kassem](https://github.com/Osama-Kassem) <sub>&#64;Osama-Kassem</sub> | **7** | 8 | <sub>Kuwait</sub> |
-| 204 | [Fatemah Husain](https://github.com/Fatemah-Husain) <sub>&#64;Fatemah-Husain</sub> | **7** | 7 | <sub>Kuwait</sub> |
-| 205 | [Kalyan Sannedhi](https://github.com/ksannedhi) <sub>&#64;ksannedhi</sub> | **7** | 7 | <sub>Kuwait</sub> |
-| 206 | [Tsukiziro](https://github.com/tsukiziro) <sub>&#64;tsukiziro</sub> | **7** | 6 | <sub>Kuwait</sub> |
+| 202 | [Tsukiziro](https://github.com/tsukiziro) <sub>&#64;tsukiziro</sub> | **7** | 9 | <sub>Kuwait</sub> |
+| 203 | [Fajer Aldousari](https://github.com/fajer-ald27) <sub>&#64;fajer-ald27</sub> | **7** | 8 | <sub>Kuwait</sub> |
+| 204 | [Osama Kassem](https://github.com/Osama-Kassem) <sub>&#64;Osama-Kassem</sub> | **7** | 8 | <sub>Kuwait</sub> |
+| 205 | [Fatemah Husain](https://github.com/Fatemah-Husain) <sub>&#64;Fatemah-Husain</sub> | **7** | 7 | <sub>Kuwait</sub> |
+| 206 | [Kalyan Sannedhi](https://github.com/ksannedhi) <sub>&#64;ksannedhi</sub> | **7** | 7 | <sub>Kuwait</sub> |
 | 207 | [Webymaster](https://github.com/webymaster) <sub>&#64;webymaster</sub> | **7** | 4 | <sub>Kuwait</sub> |
 | 208 | [Salman Ahmad Bakhsh](https://github.com/SalmanBakhsh) <sub>&#64;SalmanBakhsh</sub> | **7** | 2 | <sub>Kuwait</sub> |
 | 209 | [Fahad](https://github.com/FHD2N) <sub>&#64;FHD2N</sub> | **7** | 0 | <sub>Kuwait</sub> |
@@ -1676,10 +1676,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
 - Organizations are excluded. 1,444 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 30 of 32 in round 1.
+- **Location discovery:** round completed 20 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

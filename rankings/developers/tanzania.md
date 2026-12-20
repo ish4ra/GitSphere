@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 462</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -808,9 +808,9 @@
 | 174 | [&#95;running&#95;program](https://github.com/KaReeeeeeeeEM) <sub>&#64;KaReeeeeeeeEM</sub> | **41** | 73 | <sub>Dar-es-salaam, Tanzania</sub> |
 | 175 | [Michael Hudson Nkotagu](https://github.com/m453h) <sub>&#64;m453h</sub> | **41** | 46 | <sub>Tanzania</sub> |
 | 176 | [Medson Naftali](https://github.com/devmedtz) <sub>&#64;devmedtz</sub> | **41** | 45 | <sub>Tanzania</sub> |
-| 177 | [Noel Makubi](https://github.com/noelmakubi) <sub>&#64;noelmakubi</sub> | **41** | 32 | <sub>Tanzania</sub> |
-| 178 | [Brayan Ngowi](https://github.com/master-bry) <sub>&#64;master-bry</sub> | **41** | 26 | <sub>Tanzania,Dodoma</sub> |
-| 179 | [Demetrius Cyprian](https://github.com/Ndibale) <sub>&#64;Ndibale</sub> | **41** | 3 | <sub>United Republic of Tanzania</sub> |
+| 177 | [Brayan Ngowi](https://github.com/master-bry) <sub>&#64;master-bry</sub> | **41** | 26 | <sub>Tanzania,Dodoma</sub> |
+| 178 | [Demetrius Cyprian](https://github.com/Ndibale) <sub>&#64;Ndibale</sub> | **41** | 3 | <sub>United Republic of Tanzania</sub> |
+| 179 | [Noel Makubi](https://github.com/noelmakubi) <sub>&#64;noelmakubi</sub> | **40** | 32 | <sub>Tanzania</sub> |
 | 180 | [Ibrahim Wickama](https://github.com/ibrahimwickama) <sub>&#64;ibrahimwickama</sub> | **40** | 18 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 181 | [Dr. Juma Lungo](https://github.com/jlungo) <sub>&#64;jlungo</sub> | **40** | 16 | <sub>Dar-es-Salaam, Tanzania</sub> |
 | 182 | [James Sinkala](https://github.com/xinnks) <sub>&#64;xinnks</sub> | **39** | 142 | <sub>Tanzania</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/mn-youssef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mn-youssef/tn-municipality-api"><b>mn-youssef/tn-municipality-api</b></a></td>
+<td align="right"><b>147</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/design-patterns-in-multiple-languages"><b>JawherKl/design-patterns-in-multiple-languages</b></a><br><sub>In this project, I will provide examples of all major design patterns and demonstrate how they are implemented in PHP,…</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">24</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/mn-youssef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mn-youssef/tn-municipality-api"><b>mn-youssef/tn-municipality-api</b></a></td>
-<td align="right"><b>146</b></td>
-<td align="right">10</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">82</td>

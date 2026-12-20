@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 556</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 563</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -875,7 +875,7 @@
 | 241 | [Shayan Malinda](https://github.com/shayanmalinda) <sub>&#64;shayanmalinda</sub> | **102** | 68 | <sub>Sri Lanka</sub> |
 | 242 | [Adithya S Narasinghe](https://github.com/nmasnadithya) <sub>&#64;nmasnadithya</sub> | **102** | 54 | <sub>Sri Lanka</sub> |
 | 243 | [Thanura Silva](https://github.com/ThanuraSilva) <sub>&#64;ThanuraSilva</sub> | **102** | 23 | <sub>Colombo &#124; Panadura - Sri Lanka</sub> |
-| 244 | [Achintha Kaushalya](https://github.com/kaushalyaherathcs) <sub>&#64;kaushalyaherathcs</sub> | **102** | 2 | <sub>Sri Lanka</sub> |
+| 244 | [Achintha Kaushalya](https://github.com/kaushalyaherathcs) <sub>&#64;kaushalyaherathcs</sub> | **102** | 3 | <sub>Sri Lanka</sub> |
 | 245 | [Chamath Palihawadana](https://github.com/chamathpali) <sub>&#64;chamathpali</sub> | **101** | 84 | <sub>Dundee, UK and Colombo, Sri Lan…</sub> |
 | 246 | [Yasiru Chamuditha](https://github.com/yasiruchamuditha) <sub>&#64;yasiruchamuditha</sub> | **101** | 27 | <sub>Sri Lanka</sub> |
 | 247 | [Samidu Kaushalaya](https://github.com/samidukushalaya) <sub>&#64;samidukushalaya</sub> | **101** | 13 | <sub>sri lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,157 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,169 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

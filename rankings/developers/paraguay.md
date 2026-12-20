@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 497</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -115,24 +115,24 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/skyvanguard"><img src="https://avatars.githubusercontent.com/u/237478962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyvanguard"><b>skyvanguard</b></a><br><sub>&#64;skyvanguard</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">26</td>
+<td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/geosynapse"><img src="https://avatars.githubusercontent.com/u/5288943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geosynapse"><b>𒅐</b></a><br><sub>&#64;geosynapse</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">4</td>
 <td><sub>Cosmos</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/abdelp"><img src="https://avatars.githubusercontent.com/u/24982811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelp"><b>Abdel Pérez Téllez</b></a><br><sub>&#64;abdelp</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">82</td>
 <td><sub>Asunción, Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/skyvanguard"><img src="https://avatars.githubusercontent.com/u/237478962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyvanguard"><b>skyvanguard</b></a><br><sub>&#64;skyvanguard</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">26</td>
-<td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -1573,8 +1573,8 @@
 | 915 | [Juan Bernal](https://github.com/juazcode) <sub>&#64;juazcode</sub> | **5** | 28 | <sub>San lorenzo - Paraguay</sub> |
 | 916 | [Franbenz](https://github.com/franbenz) <sub>&#64;franbenz</sub> | **5** | 27 | <sub>Asunción, Paraguay</sub> |
 | 917 | [Alex](https://github.com/gersonalex) <sub>&#64;gersonalex</sub> | **5** | 27 | <sub>Fernando de la Mora - Paraguay</sub> |
-| 918 | [Adolfo La Torre](https://github.com/latorreadolfo) <sub>&#64;latorreadolfo</sub> | **5** | 23 | <sub>Paraguay</sub> |
-| 919 | [Junior](https://github.com/prahzera) <sub>&#64;prahzera</sub> | **5** | 23 | <sub>Paraguay</sub> |
+| 918 | [Junior](https://github.com/prahzera) <sub>&#64;prahzera</sub> | **5** | 24 | <sub>Paraguay</sub> |
+| 919 | [Adolfo La Torre](https://github.com/latorreadolfo) <sub>&#64;latorreadolfo</sub> | **5** | 23 | <sub>Paraguay</sub> |
 | 920 | [Samhamsam](https://github.com/Samhamsam) <sub>&#64;Samhamsam</sub> | **5** | 23 | <sub>Paraguay</sub> |
 | 921 | [Guillermo Sanchez](https://github.com/Guille-Sanchez) <sub>&#64;Guille-Sanchez</sub> | **5** | 22 | <sub>Paraguay</sub> |
 | 922 | [Mauricio López](https://github.com/Maurilopez04) <sub>&#64;Maurilopez04</sub> | **5** | 22 | <sub>Paraguay</sub> |

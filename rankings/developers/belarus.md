@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 427</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/feschenko"><img src="https://avatars.githubusercontent.com/u/57315983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feschenko"><b>Kirill Feschenko</b></a><br><sub>&#64;feschenko</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">10</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -735,10 +735,10 @@
 | 101 | [Artsiom](https://github.com/Kvakyshka123) <sub>&#64;Kvakyshka123</sub> | **55** | 0 | <sub>Belarus</sub> |
 | 102 | [Pathologic](https://github.com/Pathologic) <sub>&#64;Pathologic</sub> | **53** | 98 | <sub>Minsk, Belarus</sub> |
 | 103 | [Raman Pauliuts](https://github.com/RamanPauliuts) <sub>&#64;RamanPauliuts</sub> | **52** | 53 | <sub>Belarus, Minsk</sub> |
-| 104 | [Сергей Чевдарь](https://github.com/StarkElessar) <sub>&#64;StarkElessar</sub> | **51** | 91 | <sub>Minsk</sub> |
-| 105 | [Vladislav Sidlyarevich](https://github.com/vlsidlyarevich) <sub>&#64;vlsidlyarevich</sub> | **51** | 54 | <sub>Belarus</sub> |
-| 106 | [zloi&#95;bosse](https://github.com/zloibosse) <sub>&#64;zloibosse</sub> | **51** | 21 | <sub>Belarus</sub> |
-| 107 | [Alexey Olendor](https://github.com/Lolendor) <sub>&#64;Lolendor</sub> | **51** | 17 | <sub>Belarus, Brest</sub> |
+| 104 | [Alexey Olendor](https://github.com/Lolendor) <sub>&#64;Lolendor</sub> | **52** | 17 | <sub>Belarus, Brest</sub> |
+| 105 | [Сергей Чевдарь](https://github.com/StarkElessar) <sub>&#64;StarkElessar</sub> | **51** | 91 | <sub>Minsk</sub> |
+| 106 | [Vladislav Sidlyarevich](https://github.com/vlsidlyarevich) <sub>&#64;vlsidlyarevich</sub> | **51** | 54 | <sub>Belarus</sub> |
+| 107 | [zloi&#95;bosse](https://github.com/zloibosse) <sub>&#64;zloibosse</sub> | **51** | 21 | <sub>Belarus</sub> |
 | 108 | [falke](https://github.com/falkebtw) <sub>&#64;falkebtw</sub> | **51** | 12 | <sub>belarus</sub> |
 | 109 | [Yakov Tereshenkov](https://github.com/tereshenkov29) <sub>&#64;tereshenkov29</sub> | **50** | 16 | <sub>Minsk, Belarus</sub> |
 | 110 | [Cyneprepou4uk](https://github.com/cyneprepou4uk) <sub>&#64;cyneprepou4uk</sub> | **50** | 7 | <sub>Minsk, Belarus</sub> |

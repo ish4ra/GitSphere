@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 566</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 576</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ageron"><img src="https://avatars.githubusercontent.com/u/76661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ageron"><b>Aurélien Geron</b></a><br><sub>&#64;ageron</sub></td>
-<td align="right"><b>18,092</b></td>
+<td align="right"><b>18,093</b></td>
 <td align="right">111</td>
 <td><sub>Auckland</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/RichardLitt"><img src="https://avatars.githubusercontent.com/u/910753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichardLitt"><b>Richard Littauer</b></a><br><sub>&#64;RichardLitt</sub></td>
-<td align="right"><b>3,548</b></td>
+<td align="right"><b>3,549</b></td>
 <td align="right">817</td>
 <td><sub>Pōneke Wellington, Aotearoa New Zealand</sub></td>
 </tr>
@@ -843,13 +843,13 @@
 | 209 | [Igor Costa](https://github.com/igorcosta) <sub>&#64;igorcosta</sub> | **145** | 364 | <sub>New Zealand</sub> |
 | 210 | [Hengzhe Zhang](https://github.com/hengzhe-zhang) <sub>&#64;hengzhe-zhang</sub> | **145** | 77 | <sub>New-Zealand</sub> |
 | 211 | [Sean Cassiere](https://github.com/SeanCassiere) <sub>&#64;SeanCassiere</sub> | **145** | 40 | <sub>Wellington, New Zealand</sub> |
-| 212 | [Shane Mulligan](https://github.com/mullikine) <sub>&#64;mullikine</sub> | **143** | 0 | <sub>Dunedin, NZ</sub> |
-| 213 | [Lee Penkman](https://github.com/lee101) <sub>&#64;lee101</sub> | **141** | 794 | <sub>New Zealand</sub> |
-| 214 | [Sam](https://github.com/pigeonhands) <sub>&#64;pigeonhands</sub> | **141** | 56 | <sub>New Zealand</sub> |
-| 215 | [Ian Gallagher](https://github.com/craSH) <sub>&#64;craSH</sub> | **140** | 66 | <sub>New Zealand</sub> |
-| 216 | [Philip Lamb](https://github.com/philip-lamb) <sub>&#64;philip-lamb</sub> | **140** | 22 | <sub>Christchurch, New Zealand</sub> |
-| 217 | [tbotnz](https://github.com/tbotnz) <sub>&#64;tbotnz</sub> | **139** | 85 | <sub>New Zealand</sub> |
-| 218 | [Artem Novitckii](https://github.com/artemnovitckii) <sub>&#64;artemnovitckii</sub> | **139** | 32 | <sub>Auckland, New Zealand</sub> |
+| 212 | [Artem Novitckii](https://github.com/artemnovitckii) <sub>&#64;artemnovitckii</sub> | **143** | 32 | <sub>Auckland, New Zealand</sub> |
+| 213 | [Shane Mulligan](https://github.com/mullikine) <sub>&#64;mullikine</sub> | **143** | 0 | <sub>Dunedin, NZ</sub> |
+| 214 | [Lee Penkman](https://github.com/lee101) <sub>&#64;lee101</sub> | **141** | 794 | <sub>New Zealand</sub> |
+| 215 | [Sam](https://github.com/pigeonhands) <sub>&#64;pigeonhands</sub> | **141** | 56 | <sub>New Zealand</sub> |
+| 216 | [Ian Gallagher](https://github.com/craSH) <sub>&#64;craSH</sub> | **140** | 66 | <sub>New Zealand</sub> |
+| 217 | [Philip Lamb](https://github.com/philip-lamb) <sub>&#64;philip-lamb</sub> | **140** | 22 | <sub>Christchurch, New Zealand</sub> |
+| 218 | [tbotnz](https://github.com/tbotnz) <sub>&#64;tbotnz</sub> | **139** | 85 | <sub>New Zealand</sub> |
 | 219 | [Emanuel Rabina](https://github.com/ultraq) <sub>&#64;ultraq</sub> | **138** | 65 | <sub>New Zealand</sub> |
 | 220 | [Simon Swain](https://github.com/simonswain) <sub>&#64;simonswain</sub> | **138** | 43 | <sub>New Zealand</sub> |
 | 221 | [Tony Li](https://github.com/crazytonyli) <sub>&#64;crazytonyli</sub> | **137** | 37 | <sub>Wellington, New Zealand</sub> |

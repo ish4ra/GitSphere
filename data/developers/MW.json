@@ -31,8 +31,8 @@
   {"rank":22,"id":"MDQ6VXNlcjY4MjgyMDcx","login":"chikondikamwendo","name":"Chikondi Kamwendo","url":"https://github.com/chikondikamwendo","avatarUrl":"https://avatars.githubusercontent.com/u/68282071?s=80&v=4","followers":120,"publicRepos":6,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":23,"id":"U_kgDODB8fCg","login":"lapfoxtrax","name":"⦻ 𝐉𝐔𝐃𝐀𝐒 𝐕𝐀𝐋 ⦻","url":"https://github.com/lapfoxtrax","avatarUrl":"https://avatars.githubusercontent.com/u/203366154?s=80&v=4","followers":108,"publicRepos":2,"location":"Sinyala • #1 Evan lover<33","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-20"},
   {"rank":24,"id":"MDQ6VXNlcjYyNjMwMzM4","login":"darlingson","name":"Darlingson Makuwila","url":"https://github.com/darlingson","avatarUrl":"https://avatars.githubusercontent.com/u/62630338?s=80&v=4","followers":104,"publicRepos":132,"location":"Chilomoni, Blantyre","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-20"},
-  {"rank":25,"id":"U_kgDOBcsMTA","login":"VincentBanda010","name":"Vincent Banda","url":"https://github.com/VincentBanda010","avatarUrl":"https://avatars.githubusercontent.com/u/97193036?s=80&v=4","followers":101,"publicRepos":11,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
-  {"rank":26,"id":"U_kgDOBeMC7w","login":"Kimberley-saka","name":"Kimberley saka","url":"https://github.com/Kimberley-saka","avatarUrl":"https://avatars.githubusercontent.com/u/98763503?s=80&v=4","followers":100,"publicRepos":30,"location":"Lilongwe, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
+  {"rank":25,"id":"U_kgDOBcsMTA","login":"VincentBanda010","name":"Vincent Banda","url":"https://github.com/VincentBanda010","avatarUrl":"https://avatars.githubusercontent.com/u/97193036?s=80&v=4","followers":102,"publicRepos":11,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":26,"id":"U_kgDOBeMC7w","login":"Kimberley-saka","name":"Kimberley saka","url":"https://github.com/Kimberley-saka","avatarUrl":"https://avatars.githubusercontent.com/u/98763503?s=80&v=4","followers":100,"publicRepos":30,"location":"Lilongwe, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":27,"id":"MDQ6VXNlcjQ5NzMxODg=","login":"jmziya","name":"Jacob Mziya","url":"https://github.com/jmziya","avatarUrl":"https://avatars.githubusercontent.com/u/4973188?s=80&v=4","followers":100,"publicRepos":4,"location":"Blantyre, Malawi, Central Africa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":28,"id":"MDQ6VXNlcjM4NjU0NDA3","login":"Pitson3","name":"Pitson Mwakabila","url":"https://github.com/Pitson3","avatarUrl":"https://avatars.githubusercontent.com/u/38654407?s=80&v=4","followers":99,"publicRepos":80,"location":"Lilongwe","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":29,"id":"U_kgDOBc2jkw","login":"Cod3ddy","name":"Edward Chirwa","url":"https://github.com/Cod3ddy","avatarUrl":"https://avatars.githubusercontent.com/u/97362835?s=80&v=4","followers":99,"publicRepos":33,"location":"Mzuzu Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDODbLTLA","login":"qorebanSystems","name":"QOREBAN SYSTEMS MW LTD","url":"https://github.com/qorebanSystems","avatarUrl":"https://avatars.githubusercontent.com/u/229823276?s=80&v=4","followers":1,"publicRepos":0,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"U_kgDOClWKNA","login":"Qubix-Robotics","name":"Qubix Robotics","url":"https://github.com/Qubix-Robotics","avatarUrl":"https://avatars.githubusercontent.com/u/173378100?s=80&v=4","followers":1,"publicRepos":0,"location":"Malawi, Africa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "776a3740242ab08a",
-"updatedAt": "2026-12-20T00:33:17.553Z",
+"contentHash": "93a16969fb0f4deb",
+"updatedAt": "2026-12-20T01:13:31.215Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-20T00:33:17.553Z"
+"generatedAt": "2026-12-20T01:13:31.215Z"
 }

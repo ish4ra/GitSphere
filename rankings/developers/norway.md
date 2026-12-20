@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 582</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 592</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1055,7 +1055,7 @@
 | 413 | [Francesco Frassinelli](https://github.com/frafra) <sub>&#64;frafra</sub> | **103** | 147 | <sub>Trondheim, Norway</sub> |
 | 414 | [Øyvind Raddum Berg](https://github.com/oyvindberg) <sub>&#64;oyvindberg</sub> | **103** | 86 | <sub>Oslo, Norway</sub> |
 | 415 | [Marek Magdziak](https://github.com/mkmarek) <sub>&#64;mkmarek</sub> | **103** | 29 | <sub>Oslo, Norway</sub> |
-| 416 | [Amund Tveit](https://github.com/atveit) <sub>&#64;atveit</sub> | **102** | 172 | <sub>Trondheim, Norway</sub> |
+| 416 | [Amund Tveit](https://github.com/atveit) <sub>&#64;atveit</sub> | **102** | 173 | <sub>Trondheim, Norway</sub> |
 | 417 | [Trond Hindenes](https://github.com/trondhindenes) <sub>&#64;trondhindenes</sub> | **102** | 152 | <sub>Norway</sub> |
 | 418 | [Einar Ingebrigtsen](https://github.com/einari) <sub>&#64;einari</sub> | **102** | 149 | <sub>Sandefjord, Norway</sub> |
 | 419 | [Sigurd Gartmann](https://github.com/sigurdga) <sub>&#64;sigurdga</sub> | **102** | 53 | <sub>Trondheim, Norway</sub> |
@@ -1067,11 +1067,11 @@
 | 425 | [Martin](https://github.com/mhaagens) <sub>&#64;mhaagens</sub> | **101** | 49 | <sub>Oslo, Norway</sub> |
 | 426 | [Herman Bremnes](https://github.com/bernes1) <sub>&#64;bernes1</sub> | **101** | 31 | <sub>Norway</sub> |
 | 427 | [Emir Cem Gezer](https://github.com/incebellipipo) <sub>&#64;incebellipipo</sub> | **100** | 93 | <sub>Trondheim, Norway</sub> |
-| 428 | [Kenneth Lynne](https://github.com/kennethlynne) <sub>&#64;kennethlynne</sub> | **100** | 72 | <sub>Norway</sub> |
-| 429 | [Jonas Amundsen](https://github.com/badeball) <sub>&#64;badeball</sub> | **100** | 57 | <sub>Oslo, Norway</sub> |
-| 430 | [Sindre Moen](https://github.com/sindrenm) <sub>&#64;sindrenm</sub> | **100** | 40 | <sub>Oslo, Norway</sub> |
-| 431 | [Brian Stock](https://github.com/brianstock) <sub>&#64;brianstock</sub> | **100** | 16 | <sub>Flødevigen, Norway</sub> |
-| 432 | [Mike Long](https://github.com/meekrosoft) <sub>&#64;meekrosoft</sub> | **99** | 82 | <sub>Mostly in Oslo, Norway</sub> |
+| 428 | [Jonas Amundsen](https://github.com/badeball) <sub>&#64;badeball</sub> | **100** | 57 | <sub>Oslo, Norway</sub> |
+| 429 | [Sindre Moen](https://github.com/sindrenm) <sub>&#64;sindrenm</sub> | **100** | 40 | <sub>Oslo, Norway</sub> |
+| 430 | [Brian Stock](https://github.com/brianstock) <sub>&#64;brianstock</sub> | **100** | 16 | <sub>Flødevigen, Norway</sub> |
+| 431 | [Mike Long](https://github.com/meekrosoft) <sub>&#64;meekrosoft</sub> | **99** | 82 | <sub>Mostly in Oslo, Norway</sub> |
+| 432 | [Kenneth Lynne](https://github.com/kennethlynne) <sub>&#64;kennethlynne</sub> | **99** | 72 | <sub>Norway</sub> |
 | 433 | [Roshan Rajaratnam](https://github.com/roshanrajaratnam) <sub>&#64;roshanrajaratnam</sub> | **99** | 12 | <sub>Kristiansand</sub> |
 | 434 | [Egil Möller](https://github.com/redhog) <sub>&#64;redhog</sub> | **98** | 146 | <sub>Norway</sub> |
 | 435 | [TatriX](https://github.com/TatriX) <sub>&#64;TatriX</sub> | **98** | 75 | <sub>Oslo</sub> |

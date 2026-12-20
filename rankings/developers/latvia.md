@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 490</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 497</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -374,24 +374,24 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/reinismx"><img src="https://avatars.githubusercontent.com/u/11248241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reinismx"><b>Reinis</b></a><br><sub>&#64;reinismx</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">10</td>
-<td><sub>Riga</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/Marcisbee"><img src="https://avatars.githubusercontent.com/u/16621507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcisbee"><b>Marcis Bergmanis</b></a><br><sub>&#64;Marcisbee</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">92</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/DEgITx"><img src="https://avatars.githubusercontent.com/u/207785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEgITx"><b>Alexey Kasyanchuk</b></a><br><sub>&#64;DEgITx</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">33</td>
 <td><sub>Riga, Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/reinismx"><img src="https://avatars.githubusercontent.com/u/11248241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reinismx"><b>Reinis</b></a><br><sub>&#64;reinismx</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">10</td>
+<td><sub>Riga</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,963 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,965 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

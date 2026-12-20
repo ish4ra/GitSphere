@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 497</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -549,24 +549,24 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/skyvanguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyvanguard/Kryon"><b>skyvanguard/Kryon</b></a><br><sub>Autonomous offensive-security agent: recon, authorized pentest, vuln hunting, DFIR &amp; multi-framework compliance from a…</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/wikipedia"><b>matiasinsaurralde/wikipedia</b></a><br><sub>Tool for extracting plain text from wikipedia data</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">4</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/prolic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prolic/HumusAmqpModule"><b>prolic/HumusAmqpModule</b></a><br><sub>AMQP module for Zend Framework 2 to integrate RabbitMQ</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">13</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/skyvanguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyvanguard/Kryon"><b>skyvanguard/Kryon</b></a><br><sub>Autonomous offensive-security agent: recon, authorized pentest, vuln hunting, DFIR &amp; multi-framework compliance from a…</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">5</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -748,7 +748,7 @@
 | Swift | 2 | █ | 159 | #23 <a href="https://github.com/AppsBoulevard/ABVideoRangeSlider">AppsBoulevard/ABVideoRangeSlider</a> |
 | Lua | 2 | █ | 136 | #29 <a href="https://github.com/olrtg/nvim-emmet">olrtg/nvim-emmet</a> |
 | No language detected | 2 | █ | 119 | #40 <a href="https://github.com/NodesBlocks/NodesBlocks">NodesBlocks/NodesBlocks</a> |
-| Ruby | 2 | █ | 53 | #76 <a href="https://github.com/matiasinsaurralde/wikipedia">matiasinsaurralde/wikipedia</a> |
+| Ruby | 2 | █ | 53 | #77 <a href="https://github.com/matiasinsaurralde/wikipedia">matiasinsaurralde/wikipedia</a> |
 | Roff | 1 | ▌ | 1.3k | #4 <a href="https://github.com/matiasinsaurralde/facebook-tunnel">matiasinsaurralde/facebook-tunnel</a> |
 | HLSL | 1 | ▌ | 1.1k | #5 <a href="https://github.com/PavelDoGreat/Super-Blur">PavelDoGreat/Super-Blur</a> |
 | Zig | 1 | ▌ | 85 | #34 <a href="https://github.com/PavelDoGreat/Fluid-Simulation">PavelDoGreat/Fluid-Simulation</a> |

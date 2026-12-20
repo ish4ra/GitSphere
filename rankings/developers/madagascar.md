@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 538</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 545</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,16 +430,16 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/alain-nambi"><img src="https://avatars.githubusercontent.com/u/82823217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alain-nambi"><b>Alain Nambi</b></a><br><sub>&#64;alain-nambi</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">55</td>
+<td><a href="https://github.com/gigasandwich"><img src="https://avatars.githubusercontent.com/u/155570344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gigasandwich"><b>Yvan Noah</b></a><br><sub>&#64;gigasandwich</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">20</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/gigasandwich"><img src="https://avatars.githubusercontent.com/u/155570344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gigasandwich"><b>Yvan Noah</b></a><br><sub>&#64;gigasandwich</sub></td>
+<td><a href="https://github.com/alain-nambi"><img src="https://avatars.githubusercontent.com/u/82823217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alain-nambi"><b>Alain Nambi</b></a><br><sub>&#64;alain-nambi</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">20</td>
+<td align="right">55</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>

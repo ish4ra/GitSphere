@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 429</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1290,13 +1290,13 @@
 | 640 | [Ardit Haklaj](https://github.com/ArditHaklaj) <sub>&#64;ArditHaklaj</sub> | **2** | 7 | <sub>Prishtinë, Republika e Kosovës</sub> |
 | 641 | [Bardh Krasniqi](https://github.com/bardhkrasniqi) <sub>&#64;bardhkrasniqi</sub> | **2** | 7 | <sub>Kosovo</sub> |
 | 642 | [Daorss](https://github.com/Daorss) <sub>&#64;Daorss</sub> | **2** | 7 | <sub>Prishtina, Kosovo</sub> |
-| 643 | [Getoar Arifaj](https://github.com/garifaj) <sub>&#64;garifaj</sub> | **2** | 7 | <sub>Kosovo</sub> |
-| 644 | [A3em](https://github.com/A3em) <sub>&#64;A3em</sub> | **2** | 6 | <sub>Ferizaj , kosovo</sub> |
-| 645 | [alb0z32](https://github.com/alb0z32) <sub>&#64;alb0z32</sub> | **2** | 6 | <sub>Istog,Kosovo</sub> |
-| 646 | [Anid Mehmeti](https://github.com/AnidMehmeti) <sub>&#64;AnidMehmeti</sub> | **2** | 6 | <sub>Kosovo</sub> |
-| 647 | [ArdianF](https://github.com/ArdianFejzulli) <sub>&#64;ArdianFejzulli</sub> | **2** | 6 | <sub>Prishtine, Kosovo</sub> |
-| 648 | [Artë Kabashi](https://github.com/ArteKabashi) <sub>&#64;ArteKabashi</sub> | **2** | 6 | <sub>Kosovo</sub> |
-| 649 | [Faton Sopa](https://github.com/fatonsopa) <sub>&#64;fatonsopa</sub> | **2** | 6 | <sub>Kosovo</sub> |
+| 643 | [Faton Sopa](https://github.com/fatonsopa) <sub>&#64;fatonsopa</sub> | **2** | 7 | <sub>Kosovo</sub> |
+| 644 | [Getoar Arifaj](https://github.com/garifaj) <sub>&#64;garifaj</sub> | **2** | 7 | <sub>Kosovo</sub> |
+| 645 | [A3em](https://github.com/A3em) <sub>&#64;A3em</sub> | **2** | 6 | <sub>Ferizaj , kosovo</sub> |
+| 646 | [alb0z32](https://github.com/alb0z32) <sub>&#64;alb0z32</sub> | **2** | 6 | <sub>Istog,Kosovo</sub> |
+| 647 | [Anid Mehmeti](https://github.com/AnidMehmeti) <sub>&#64;AnidMehmeti</sub> | **2** | 6 | <sub>Kosovo</sub> |
+| 648 | [ArdianF](https://github.com/ArdianFejzulli) <sub>&#64;ArdianFejzulli</sub> | **2** | 6 | <sub>Prishtine, Kosovo</sub> |
+| 649 | [Artë Kabashi](https://github.com/ArteKabashi) <sub>&#64;ArteKabashi</sub> | **2** | 6 | <sub>Kosovo</sub> |
 | 650 | [Rexhep](https://github.com/rexhep) <sub>&#64;rexhep</sub> | **2** | 6 | <sub>Pristina</sub> |
 | 651 | [Albert Spahiu](https://github.com/albertspahiu) <sub>&#64;albertspahiu</sub> | **2** | 5 | <sub>Kosovo</sub> |
 | 652 | [Diart Bytyqi](https://github.com/diart-hdp) <sub>&#64;diart-hdp</sub> | **2** | 5 | <sub>Kosovo</sub> |

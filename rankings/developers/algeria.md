@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 575</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 582</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -795,9 +795,9 @@
 | 161 | [Elaziz Dhia eddine](https://github.com/dhiaa00) <sub>&#64;dhiaa00</sub> | **104** | 28 | <sub>Algeria</sub> |
 | 162 | [GATTAL Hamza](https://github.com/hmzgtl16) <sub>&#64;hmzgtl16</sub> | **104** | 27 | <sub>Tebessa - Algeria</sub> |
 | 163 | [hiba NEHILI](https://github.com/hibounashi) <sub>&#64;hibounashi</sub> | **103** | 33 | <sub>Algeria , Skikda &#124; Bejaia</sub> |
-| 164 | [Mohamed El Mehdi Khalfoun](https://github.com/useCallback) <sub>&#64;useCallback</sub> | **102** | 46 | <sub>Algeria</sub> |
-| 165 | [Hanene Maafi](https://github.com/MaafiHanene) <sub>&#64;MaafiHanene</sub> | **101** | 71 | <sub>Algeria</sub> |
-| 166 | [Aicha Aid](https://github.com/GitTeaching) <sub>&#64;GitTeaching</sub> | **101** | 62 | <sub>Algiers, Algeria</sub> |
+| 164 | [Hanene Maafi](https://github.com/MaafiHanene) <sub>&#64;MaafiHanene</sub> | **101** | 71 | <sub>Algeria</sub> |
+| 165 | [Aicha Aid](https://github.com/GitTeaching) <sub>&#64;GitTeaching</sub> | **101** | 62 | <sub>Algiers, Algeria</sub> |
+| 166 | [Mohamed El Mehdi Khalfoun](https://github.com/useCallback) <sub>&#64;useCallback</sub> | **101** | 46 | <sub>Algeria</sub> |
 | 167 | [Mohamed Yamani](https://github.com/yamanidev) <sub>&#64;yamanidev</sub> | **100** | 51 | <sub>Algeria</sub> |
 | 168 | [Abdessamed Britah](https://github.com/abdessamed-britah) <sub>&#64;abdessamed-britah</sub> | **100** | 13 | <sub>Algeria</sub> |
 | 169 | [Bechar Walid](https://github.com/edaywalid) <sub>&#64;edaywalid</sub> | **100** | 10 | <sub>Algeria</sub> |

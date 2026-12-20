@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
+| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 457</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -283,16 +283,16 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/jarvisaoieong"><img src="https://avatars.githubusercontent.com/u/195635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarvisaoieong"><b>Jarvis Ao Ieong</b></a><br><sub>&#64;jarvisaoieong</sub></td>
+<td><a href="https://github.com/kinman0224"><img src="https://avatars.githubusercontent.com/u/22775665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinman0224"><b>Kinman Lei</b></a><br><sub>&#64;kinman0224</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">92</td>
+<td align="right">16</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/kinman0224"><img src="https://avatars.githubusercontent.com/u/22775665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinman0224"><b>Kinman Lei</b></a><br><sub>&#64;kinman0224</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">16</td>
+<td><a href="https://github.com/jarvisaoieong"><img src="https://avatars.githubusercontent.com/u/195635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarvisaoieong"><b>Jarvis Ao Ieong</b></a><br><sub>&#64;jarvisaoieong</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">92</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>

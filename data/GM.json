@@ -5,7 +5,7 @@
 "country": {"code":"GM","name":"Gambia","slug":"gambia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":115,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":85,"terms":108,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":115,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":88,"terms":108,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOSHEg8w","name":"plan-and-build","nameWithOwner":"jattanjie21/plan-and-build","url":"https://github.com/jattanjie21/plan-and-build","description":"A Claude Code skill that turns a vague feature idea or bug report into working, tested code.","stars":18,"forks":7,"primaryLanguage":"Shell","license":null,"createdAt":"2026-04-19T20:37:45Z","pushedAt":"2026-10-15T07:25:48Z","archived":false,"owner":{"login":"jattanjie21","name":"Modou Lamin","type":"User","url":"https://github.com/jattanjie21","location":"The Gambia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOViz5kA","name":"FutureClient-v3.1","nameWithOwner":"turkbull/FutureClient-v3.1","url":"https://github.com/turkbull/FutureClient-v3.1","description":null,"stars":18,"forks":2,"primaryLanguage":"GLSL","license":null,"createdAt":"2026-11-04T14:43:34Z","pushedAt":"2026-12-13T12:47:06Z","archived":false,"owner":{"login":"turkbull","name":"RingoTheBeatle","type":"User","url":"https://github.com/turkbull","location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOK3HaXQ","name":"clean_architecture","nameWithOwner":"sheriff-gaye/clean_architecture","url":"https://github.com/sheriff-gaye/clean_architecture","description":null,"stars":2,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2023-12-07T22:44:57Z","pushedAt":"2024-01-24T21:44:43Z","archived":false,"owner":{"login":"sheriff-gaye","name":"Sheriff Gaye","type":"User","url":"https://github.com/sheriff-gaye","location":"The Gambia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDON4uthA","name":"digital_musuem","nameWithOwner":"sheriff-gaye/digital_musuem","url":"https://github.com/sheriff-gaye/digital_musuem","description":null,"stars":2,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-02-13T03:20:20Z","pushedAt":"2025-02-13T03:22:49Z","archived":false,"owner":{"login":"sheriff-gaye","name":"Sheriff Gaye","type":"User","url":"https://github.com/sheriff-gaye","location":"The Gambia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "445c7f29eb0871ad",
-"updatedAt": "2026-12-19T17:40:08.253Z",
+"contentHash": "d2d0174a34fa1cb6",
+"updatedAt": "2026-12-20T01:13:31.215Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-19T17:40:08.253Z"
+"generatedAt": "2026-12-20T01:13:31.215Z"
 }

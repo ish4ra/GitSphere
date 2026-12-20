@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 484</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 492</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -97,7 +97,7 @@
 <td><a href="https://github.com/brian-rainard"><img src="https://avatars.githubusercontent.com/u/252242288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brian-rainard"><b>📡 — noah.</b></a><br><sub>&#64;brian-rainard</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">0</td>
-<td><sub>chilling nearby docks / mafia / rping — code &lt;d…</sub></td>
+<td><sub>chilling nearby docks / mafia / rping</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>

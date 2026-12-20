@@ -8,7 +8,7 @@
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":320,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":65,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjExOTU4MzU5","login":"AkiraLaine","name":"Akira Laine","url":"https://github.com/AkiraLaine","avatarUrl":"https://avatars.githubusercontent.com/u/11958359?s=80&v=4","followers":263,"publicRepos":45,"location":"Noumea, New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
-  {"rank":2,"id":"MDQ6VXNlcjU3NDA1NzA=","login":"ellisp","name":"Peter Ellis","url":"https://github.com/ellisp","avatarUrl":"https://avatars.githubusercontent.com/u/5740570?s=80&v=4","followers":236,"publicRepos":74,"location":"Nouméa, Nouvelle-Calédonie","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
+  {"rank":2,"id":"MDQ6VXNlcjU3NDA1NzA=","login":"ellisp","name":"Peter Ellis","url":"https://github.com/ellisp","avatarUrl":"https://avatars.githubusercontent.com/u/5740570?s=80&v=4","followers":236,"publicRepos":74,"location":"Nouméa, Nouvelle-Calédonie","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":3,"id":"MDQ6VXNlcjUyNDc2OQ==","login":"a-thomas","name":"Alexandre THOMAS","url":"https://github.com/a-thomas","avatarUrl":"https://avatars.githubusercontent.com/u/524769?s=80&v=4","followers":99,"publicRepos":29,"location":"Nouvelle-Calédonie","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":4,"id":"MDQ6VXNlcjUyMzUxMjc=","login":"adriens","name":"SALES","url":"https://github.com/adriens","avatarUrl":"https://avatars.githubusercontent.com/u/5235127?s=80&v=4","followers":82,"publicRepos":306,"location":"Nouméa, New-Caledonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":5,"id":"MDQ6VXNlcjEzNjY4Nw==","login":"loxK","name":"Laurent Dinclaux","url":"https://github.com/loxK","avatarUrl":"https://avatars.githubusercontent.com/u/136687?s=80&v=4","followers":57,"publicRepos":57,"location":"New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -328,8 +328,8 @@
   {"rank":319,"id":"MDQ6VXNlcjEwMDEzOTc2","login":"Y-anon","name":"Yoann Nouveau","url":"https://github.com/Y-anon","avatarUrl":"https://avatars.githubusercontent.com/u/10013976?s=80&v=4","followers":0,"publicRepos":0,"location":"Nouméa, New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":320,"id":"MDQ6VXNlcjYwOTA5MTQz","login":"Yoan-VDNnc","name":"Yoan-VDN.nc","url":"https://github.com/Yoan-VDNnc","avatarUrl":"https://avatars.githubusercontent.com/u/60909143?s=80&v=4","followers":0,"publicRepos":0,"location":"New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "20cf5208b7622d0a",
-"updatedAt": "2026-12-19T21:28:03.178Z",
+"contentHash": "82d4261e4b71b2c6",
+"updatedAt": "2026-12-20T01:13:31.215Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-19T21:28:03.178Z"
+"generatedAt": "2026-12-20T01:13:31.215Z"
 }

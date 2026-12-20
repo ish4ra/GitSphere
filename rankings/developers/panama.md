@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,31 +535,31 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/leidyz"><img src="https://avatars.githubusercontent.com/u/132456552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leidyz"><b>Leidy Zhang</b></a><br><sub>&#64;leidyz</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">9</td>
+<td><sub>Panama</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/ramxv"><img src="https://avatars.githubusercontent.com/u/121623609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramxv"><b>Ram Singh</b></a><br><sub>&#64;ramxv</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td><sub>Panama, Panama City</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/TheCryptoChad"><img src="https://avatars.githubusercontent.com/u/82548857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheCryptoChad"><b>Adham</b></a><br><sub>&#64;TheCryptoChad</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">24</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/manuelf18"><img src="https://avatars.githubusercontent.com/u/36085610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuelf18"><b>Manuel Fernandez</b></a><br><sub>&#64;manuelf18</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">12</td>
 <td><sub>Panama City, Panama</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/leidyz"><img src="https://avatars.githubusercontent.com/u/132456552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leidyz"><b>Leidy Zhang</b></a><br><sub>&#64;leidyz</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">9</td>
-<td><sub>Panama</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>

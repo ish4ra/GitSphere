@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 455</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 462</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/hadiidbouk"><img src="https://avatars.githubusercontent.com/u/19314956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadiidbouk"><b>Hadi Dbouk</b></a><br><sub>&#64;hadiidbouk</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">74</td>
 <td><sub>Lebanon</sub></td>
 </tr>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/omarchouman"><img src="https://avatars.githubusercontent.com/u/72022461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarchouman"><b>Omar Chouman</b></a><br><sub>&#64;omarchouman</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">40</td>
+<td><sub>Beirut, Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/ITAXBOX"><img src="https://avatars.githubusercontent.com/u/116486366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ITAXBOX"><b>Ali Itawi</b></a><br><sub>&#64;ITAXBOX</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">31</td>
 <td><sub>Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/omarchouman"><img src="https://avatars.githubusercontent.com/u/72022461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarchouman"><b>Omar Chouman</b></a><br><sub>&#64;omarchouman</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">40</td>
-<td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/18jad"><img src="https://avatars.githubusercontent.com/u/74220144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/18jad"><b>Jad Yahya</b></a><br><sub>&#64;18jad</sub></td>
+<td><a href="https://github.com/1homsi"><img src="https://avatars.githubusercontent.com/u/65892600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1homsi"><b>Mohamad Homsi</b></a><br><sub>&#64;1homsi</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">33</td>
+<td align="right">38</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Mohamadaliibrahim"><img src="https://avatars.githubusercontent.com/u/160900734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamadaliibrahim"><b>Mohammad Ali Ibrahim</b></a><br><sub>&#64;Mohamadaliibrahim</sub></td>
+<td><a href="https://github.com/18jad"><img src="https://avatars.githubusercontent.com/u/74220144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/18jad"><b>Jad Yahya</b></a><br><sub>&#64;18jad</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">21</td>
-<td><sub>Lebanon/Beirut</sub></td>
+<td align="right">33</td>
+<td><sub>Lebanon</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Othman Al-Moussawel](https://github.com/osman-developer) <sub>&#64;osman-developer</sub> | **32** | 44 | <sub>Lebanon</sub> |
-| 102 | [Mohamad Homsi](https://github.com/1homsi) <sub>&#64;1homsi</sub> | **32** | 38 | <sub>Lebanon</sub> |
+| 101 | [Mohammad Ali Ibrahim](https://github.com/Mohamadaliibrahim) <sub>&#64;Mohamadaliibrahim</sub> | **33** | 21 | <sub>Lebanon/Beirut</sub> |
+| 102 | [Othman Al-Moussawel](https://github.com/osman-developer) <sub>&#64;osman-developer</sub> | **32** | 44 | <sub>Lebanon</sub> |
 | 103 | [Alaa Shouman](https://github.com/alaa-shouman) <sub>&#64;alaa-shouman</sub> | **32** | 31 | <sub>Beirut - Lebanon</sub> |
 | 104 | [AL](https://github.com/AAVision) <sub>&#64;AAVision</sub> | **31** | 49 | <sub>Lebanon</sub> |
 | 105 | [Miled issa](https://github.com/M677871) <sub>&#64;M677871</sub> | **31** | 22 | <sub>Lebanon</sub> |

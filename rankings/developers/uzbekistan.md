@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 475</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1011,7 +1011,7 @@
 | 369 | [Rahmatullo Qosimov](https://github.com/byStrange) <sub>&#64;byStrange</sub> | **40** | 143 | <sub>Uzbekistan</sub> |
 | 370 | [Mironshoh Asadov](https://github.com/Mironshoh1603) <sub>&#64;Mironshoh1603</sub> | **40** | 133 | <sub>Tashkent,Uzbekistan</sub> |
 | 371 | [hamzaatmaca](https://github.com/hamzaatmaca) <sub>&#64;hamzaatmaca</sub> | **40** | 91 | <sub>Tashkent/Uzbekistan</sub> |
-| 372 | [Asliddinbek Azizovich](https://github.com/abdivasiyev) <sub>&#64;abdivasiyev</sub> | **40** | 65 | <sub>Uzbekistan, Tashkent</sub> |
+| 372 | [Asliddinbek Azizovich](https://github.com/abdivasiyev) <sub>&#64;abdivasiyev</sub> | **40** | 66 | <sub>Uzbekistan, Tashkent</sub> |
 | 373 | [Sardorbek](https://github.com/Sardorbek-Kuvondikov) <sub>&#64;Sardorbek-Kuvondikov</sub> | **40** | 57 | <sub>Tashkent, Uzbekistan</sub> |
 | 374 | [Sharapat Kalabaev](https://github.com/sharapat) <sub>&#64;sharapat</sub> | **40** | 26 | <sub>Tashkent, Uzbekistan</sub> |
 | 375 | [Nizomjon Nasullayev](https://github.com/nizomnasullayev) <sub>&#64;nizomnasullayev</sub> | **40** | 18 | <sub>Uzbekistan</sub> |

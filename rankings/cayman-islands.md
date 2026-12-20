@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/etherfi-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etherfi-protocol/cash-v3"><b>etherfi-protocol/cash-v3</b></a></td>
+<td align="right"><b>19</b></td>
+<td align="right">19</td>
+<td>Solidity</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/xxfoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xxfoundation/xxchain"><b>xxfoundation/xxchain</b></a><br><sub>xx network Substrate based blockchain node</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">12</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/grant-hub"><b>gitcoinco/grant-hub</b></a> <sub>archived</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">8</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -734,9 +734,9 @@
 | :-- | --: | :-- | --: | :-- |
 | Go | 20 | ████████ | 1.9k | #3 <a href="https://github.com/berachain/polaris">berachain/polaris</a> |
 | JavaScript | 17 | ██████▊ | 2.6k | #1 <a href="https://github.com/gitcoinco/web">gitcoinco/web</a> |
-| TypeScript | 17 | ██████▊ | 2.2k | #5 <a href="https://github.com/superfluid-org/protocol-monorepo">superfluid-org/protocol-monorepo</a> |
 | No language detected | 16 | ██████▍ | 2.2k | #4 <a href="https://github.com/gitcoinco/gitcoinco">gitcoinco/gitcoinco</a> |
-| Solidity | 7 | ██▊ | 599 | #18 <a href="https://github.com/berachain/offchain-sdk">berachain/offchain-sdk</a> |
+| TypeScript | 16 | ██████▍ | 2.2k | #5 <a href="https://github.com/superfluid-org/protocol-monorepo">superfluid-org/protocol-monorepo</a> |
+| Solidity | 8 | ███▎ | 618 | #18 <a href="https://github.com/berachain/offchain-sdk">berachain/offchain-sdk</a> |
 | Python | 6 | ██▍ | 680 | #11 <a href="https://github.com/gitcoinco/kudosbadges">gitcoinco/kudosbadges</a> |
 | Rust | 4 | █▋ | 1.3k | #2 <a href="https://github.com/paean-ai/deeptide">paean-ai/deeptide</a> |
 | C++ | 2 | ▊ | 498 | #8 <a href="https://github.com/OceanTroop/orca-one">OceanTroop/orca-one</a> |
