@@ -877,7 +877,7 @@
   {"rank":868,"id":"U_kgDOD6IHzg","login":"Soun44","name":"Soun","url":"https://github.com/Soun44","avatarUrl":"https://avatars.githubusercontent.com/u/262277070?s=80&v=4","followers":0,"publicRepos":2,"location":"Namibia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":869,"id":"U_kgDOE2sSDA","login":"SuomaNuunyango","name":"Suoma Panduleni Nuunyango","url":"https://github.com/SuomaNuunyango","avatarUrl":"https://avatars.githubusercontent.com/u/325784076?s=80&v=4","followers":0,"publicRepos":2,"location":"Windhoek","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":870,"id":"MDQ6VXNlcjMzODMyOTEx","login":"SymonNyalugwe2017","name":"Symon F Nyalugwe","url":"https://github.com/SymonNyalugwe2017","avatarUrl":"https://avatars.githubusercontent.com/u/33832911?s=80&v=4","followers":0,"publicRepos":2,"location":"Namibia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":871,"id":"U_kgDODS2vxQ","login":"Tangy77","name":"Tangi Haule","url":"https://github.com/Tangy77","avatarUrl":"https://avatars.githubusercontent.com/u/221097925?s=80&v=4","followers":0,"publicRepos":2,"location":"Ongwediva","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
+  {"rank":871,"id":"U_kgDODS2vxQ","login":"Tangy77","name":"Tangi Haule","url":"https://github.com/Tangy77","avatarUrl":"https://avatars.githubusercontent.com/u/221097925?s=80&v=4","followers":0,"publicRepos":2,"location":"Ongwediva","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":872,"id":"U_kgDOE6Qurg","login":"tnsbsnss-prog","name":"Tresia Shiweva Ndinelago","url":"https://github.com/tnsbsnss-prog","avatarUrl":"https://avatars.githubusercontent.com/u/329526958?s=80&v=4","followers":0,"publicRepos":2,"location":"Windhoek","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":873,"id":"MDQ6VXNlcjYxMTYyMzky","login":"trojanomaly","name":"Ricardo Avelinos","url":"https://github.com/trojanomaly","avatarUrl":"https://avatars.githubusercontent.com/u/61162392?s=80&v=4","followers":0,"publicRepos":2,"location":"Walvis bay","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":874,"id":"MDQ6VXNlcjI1NzcwOTM2","login":"UchihaMadala","name":"Hanganee Hamunyela","url":"https://github.com/UchihaMadala","avatarUrl":"https://avatars.githubusercontent.com/u/25770936?s=80&v=4","followers":0,"publicRepos":2,"location":"Windhoek Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE4NTczMTU2","login":"mathew7ate9","name":"Tembisa","url":"https://github.com/mathew7ate9","avatarUrl":"https://avatars.githubusercontent.com/u/18573156?s=80&v=4","followers":0,"publicRepos":1,"location":"Windhoek, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"U_kgDOBo0ieQ","login":"Max-Johnson-19","name":"Max Johnson","url":"https://github.com/Max-Johnson-19","avatarUrl":"https://avatars.githubusercontent.com/u/109912697?s=80&v=4","followers":0,"publicRepos":1,"location":"Windhoek, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "451ca57b5b13ff1d",
-"updatedAt": "2026-12-21T15:47:16.222Z",
+"contentHash": "ad2c43a0586b0b0b",
+"updatedAt": "2026-12-21T16:29:29.906Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-21T15:47:16.222Z"
+"generatedAt": "2026-12-21T16:29:29.906Z"
 }

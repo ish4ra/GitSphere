@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 854</sub> | <a href="../contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
+| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 854</sub> | <a href="../contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 305</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/callmenick"><img src="https://avatars.githubusercontent.com/u/2130125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/callmenick"><b>Nick Salloum</b></a><br><sub>&#64;callmenick</sub></td>
-<td align="right"><b>686</b></td>
+<td align="right"><b>685</b></td>
 <td align="right">92</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 560</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 561</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1647,8 +1647,8 @@
 | 989 | [Selenium Academy](https://github.com/seleniumcurso) <sub>&#64;seleniumcurso</sub> | **10** | 18 | <sub>Uruguay</sub> |
 | 990 | [Alejandro](https://github.com/alejandr088) <sub>&#64;alejandr088</sub> | **10** | 17 | <sub>Montevideo, Uruguay</sub> |
 | 991 | [Francisco Bongiovanni](https://github.com/Frantss) <sub>&#64;Frantss</sub> | **10** | 17 | <sub>Montevideo, Uruguay</sub> |
-| 992 | [Nicolás Fornasari](https://github.com/fornasari12) <sub>&#64;fornasari12</sub> | **10** | 16 | <sub>Uruguay</sub> |
-| 993 | [Guilherme Castro](https://github.com/guil2k7) <sub>&#64;guil2k7</sub> | **10** | 16 | <sub>Uruguay</sub> |
+| 992 | [Guilherme Castro](https://github.com/guil2k7) <sub>&#64;guil2k7</sub> | **10** | 17 | <sub>Uruguay</sub> |
+| 993 | [Nicolás Fornasari](https://github.com/fornasari12) <sub>&#64;fornasari12</sub> | **10** | 16 | <sub>Uruguay</sub> |
 | 994 | [Aníbal Pacheco](https://github.com/anibalpacheco) <sub>&#64;anibalpacheco</sub> | **10** | 15 | <sub>Uruguay</sub> |
 | 995 | [&lt;MaykDev97/&gt;](https://github.com/MaykDev97) <sub>&#64;MaykDev97</sub> | **10** | 15 | <sub>Montevideo, Uruguay</sub> |
 | 996 | [Reynaldo Rodriguez](https://github.com/ReyRod) <sub>&#64;ReyRod</sub> | **10** | 15 | <sub>Montevideo, Uruguay</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,068 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,085 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

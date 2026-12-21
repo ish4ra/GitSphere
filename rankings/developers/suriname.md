@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/MeABzZz"><img src="https://avatars.githubusercontent.com/u/73040345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeABzZz"><b>Maya Parbhoe</b></a><br><sub>&#64;MeABzZz</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">20</td>
+<td align="right">22</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>

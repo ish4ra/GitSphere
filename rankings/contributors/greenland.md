@@ -306,11 +306,11 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/DaniEstevezBarcia"><img src="https://avatars.githubusercontent.com/u/73343340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaniEstevezBarcia"><b>Daniel Estévez-Barcia</b></a><br><sub>&#64;DaniEstevezBarcia · 8 followers</sub></td>
-<td align="right"><b>9</b></td>
+<td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">6</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -535,8 +535,8 @@
 | 🥇 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **18** | #8 |
 | 🥈 | [Lars Pedersen](https://github.com/larpSTATGL) <sub>&#64;larpSTATGL</sub> | **13** | #23 |
 | 🥉 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **9** | #1 |
-| 4 | [Daniel Estévez-Barcia](https://github.com/DaniEstevezBarcia) <sub>&#64;DaniEstevezBarcia</sub> | **6** | #32 |
-| 5 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **5** | #9 |
+| 4 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **5** | #9 |
+| 5 | [Daniel Estévez-Barcia](https://github.com/DaniEstevezBarcia) <sub>&#64;DaniEstevezBarcia</sub> | **5** | #32 |
 | 6 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **4** | #6 |
 | 7 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **2** | #7 |
 | 8 | [Filze](https://github.com/filzehoka) <sub>&#64;filzehoka</sub> | **1** | #2 |

@@ -717,7 +717,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Sunhaha520"><img src="https://avatars.githubusercontent.com/u/67938343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sunhaha520"><b>Sunhaha520</b></a><br><sub>&#64;Sunhaha520</sub></td>
+<td><a href="https://github.com/hheei"><img src="https://avatars.githubusercontent.com/u/13113076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hheei"><b>hheei</b></a><br><sub>&#64;hheei</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">58</td>
 <td><sub>Macau</sub></td>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [hheei](https://github.com/hheei) <sub>&#64;hheei</sub> | **13** | 56 | <sub>Macau</sub> |
+| 101 | [Sunhaha520](https://github.com/Sunhaha520) <sub>&#64;Sunhaha520</sub> | **13** | 58 | <sub>Macau</sub> |
 | 102 | [Thomas Leong](https://github.com/rootadminWalker) <sub>&#64;rootadminWalker</sub> | **13** | 26 | <sub>Macao</sub> |
 | 103 | [550W&#95;Plus](https://github.com/XilinGuo) <sub>&#64;XilinGuo</sub> | **13** | 26 | <sub>Macao</sub> |
 | 104 | [Ron](https://github.com/zerong7777-boop) <sub>&#64;zerong7777-boop</sub> | **13** | 24 | <sub>Macau</sub> |

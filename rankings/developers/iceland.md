@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 566</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 569</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/eggchann"><img src="https://avatars.githubusercontent.com/u/228252054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eggchann"><b>eggchann</b></a><br><sub>&#64;eggchann</sub></td>
-<td align="right"><b>801</b></td>
+<td align="right"><b>812</b></td>
 <td align="right">0</td>
 <td><sub>docks / party island / pmoon area</sub></td>
 </tr>
@@ -766,8 +766,8 @@
 | 132 | [Sverrir Sigmundarson](https://github.com/sverrirs) <sub>&#64;sverrirs</sub> | **76** | 31 | <sub>Reykjavík, Iceland</sub> |
 | 133 | [arnorhs](https://github.com/arnorhs) <sub>&#64;arnorhs</sub> | **75** | 82 | <sub>Iceland</sub> |
 | 134 | [Regina Ragnarsdottir](https://github.com/rragnarsd) <sub>&#64;rragnarsd</sub> | **75** | 36 | <sub>Iceland</sub> |
-| 135 | [Gudjon](https://github.com/gaui) <sub>&#64;gaui</sub> | **75** | 15 | <sub>Reykjavik, Iceland</sub> |
-| 136 | [Vilhjalmur Thorsteinsson](https://github.com/vthorsteinsson) <sub>&#64;vthorsteinsson</sub> | **75** | 10 | <sub>Reykjavik, Iceland</sub> |
+| 135 | [Vilhjalmur Thorsteinsson](https://github.com/vthorsteinsson) <sub>&#64;vthorsteinsson</sub> | **75** | 10 | <sub>Reykjavik, Iceland</sub> |
+| 136 | [Gudjon](https://github.com/gaui) <sub>&#64;gaui</sub> | **74** | 15 | <sub>Reykjavik, Iceland</sub> |
 | 137 | [♡《 Nerd](https://github.com/Nerd-1plus1) <sub>&#64;Nerd-1plus1</sub> | **74** | 0 | <sub>Mostly above docks or on Island…</sub> |
 | 138 | [Arie Brainware](https://github.com/ariebrainware) <sub>&#64;ariebrainware</sub> | **73** | 149 | <sub>Riau Island</sub> |
 | 139 | [katana&#39;s left toe](https://github.com/shoto-azot-chen) <sub>&#64;shoto-azot-chen</sub> | **73** | 3 | <sub>island, docks, bakery or wherev…</sub> |

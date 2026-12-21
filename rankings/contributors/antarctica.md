@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 452</sub> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 453</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>452</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;73k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>453</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;73k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
 
 </div>
 
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Sup2point0"><img src="https://avatars.githubusercontent.com/u/102817779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a><br><sub>&#64;Sup2point0 · 30 followers</sub></td>
+<td><a href="https://github.com/Sup2point0"><img src="https://avatars.githubusercontent.com/u/102817779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a><br><sub>&#64;Sup2point0 · 29 followers</sub></td>
 <td align="right"><b>4,817</b></td>
 <td align="right">4,796</td>
 <td align="right">4</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–452
+### Ranks 101–453
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–452</b></summary>
+<summary><b>Ranks 251–453</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1213,87 +1213,88 @@
 | 369 | [大咪](https://github.com/LiuAndre05) <sub>&#64;LiuAndre05</sub> | **4** | 0 | 0 | 0 | 0 |
 | 370 | [IceIsFrozen](https://github.com/IceIsFrozen) <sub>&#64;IceIsFrozen</sub> | **4** | 0 | 0 | 0 | 3 |
 | 371 | [Simon Cornelius P. Umacob](https://github.com/simoncpu) <sub>&#64;simoncpu</sub> | **3** | 3 | 0 | 0 | 0 |
-| 372 | [Richard Zhang](https://github.com/juanfuooo) <sub>&#64;juanfuooo</sub> | **3** | 2 | 0 | 0 | 0 |
-| 373 | [Epimenidis Voutsakis](https://github.com/pimenas) <sub>&#64;pimenas</sub> | **3** | 2 | 1 | 0 | 0 |
-| 374 | [icecube](https://github.com/icecubedotwtf) <sub>&#64;icecubedotwtf</sub> | **3** | 2 | 0 | 0 | 0 |
-| 375 | [BurburHere](https://github.com/BurburHere) <sub>&#64;BurburHere</sub> | **3** | 2 | 0 | 0 | 0 |
-| 376 | [HoloTape](https://github.com/HoloTape) <sub>&#64;HoloTape</sub> | **3** | 2 | 0 | 0 | 0 |
-| 377 | [Maks1725](https://github.com/Maks1725) <sub>&#64;Maks1725</sub> | **3** | 2 | 0 | 0 | 0 |
-| 378 | [Moon](https://github.com/MoonENs) <sub>&#64;MoonENs</sub> | **3** | 2 | 0 | 0 | 0 |
-| 379 | [Yulianto P](https://github.com/pevensey) <sub>&#64;pevensey</sub> | **3** | 1 | 0 | 0 | 0 |
-| 380 | [Allysht](https://github.com/Allysht) <sub>&#64;Allysht</sub> | **3** | 1 | 0 | 0 | 0 |
-| 381 | [Maximilian David Eipper](https://github.com/meipp) <sub>&#64;meipp</sub> | **3** | 1 | 2 | 0 | 0 |
-| 382 | [logan](https://github.com/logurt1) <sub>&#64;logurt1</sub> | **3** | 1 | 0 | 0 | 0 |
-| 383 | [Viper.txt](https://github.com/Viper-txt) <sub>&#64;Viper-txt</sub> | **3** | 1 | 0 | 0 | 0 |
-| 384 | [Nemo](https://github.com/nemo-i) <sub>&#64;nemo-i</sub> | **3** | 1 | 0 | 0 | 0 |
-| 385 | [tguertin33](https://github.com/tguertin33) <sub>&#64;tguertin33</sub> | **3** | 1 | 0 | 0 | 1 |
-| 386 | [天寻Game](https://github.com/tianxunup) <sub>&#64;tianxunup</sub> | **3** | 1 | 1 | 0 | 0 |
-| 387 | [IAmNotSimon](https://github.com/IAmNotSimon) <sub>&#64;IAmNotSimon</sub> | **3** | 1 | 1 | 0 | 0 |
-| 388 | [Aleshkigali](https://github.com/kxalesh) <sub>&#64;kxalesh</sub> | **3** | 1 | 0 | 1 | 0 |
-| 389 | [RW](https://github.com/realwigger) <sub>&#64;realwigger</sub> | **3** | 1 | 0 | 0 | 0 |
-| 390 | [lastsky](https://github.com/lastsky) <sub>&#64;lastsky</sub> | **3** | 0 | 1 | 0 | 0 |
-| 391 | [Michal Krzysztofowicz](https://github.com/mkrzysztofowicz) <sub>&#64;mkrzysztofowicz</sub> | **3** | 0 | 0 | 0 | 0 |
-| 392 | [CloveBird](https://github.com/CloveBird) <sub>&#64;CloveBird</sub> | **3** | 0 | 0 | 0 | 0 |
-| 393 | [Little&#95;Fish](https://github.com/MartinaZ666) <sub>&#64;MartinaZ666</sub> | **3** | 0 | 0 | 0 | 0 |
-| 394 | [Adwait Athale](https://github.com/adwait1290) <sub>&#64;adwait1290</sub> | **2** | 2 | 0 | 0 | 0 |
-| 395 | [Marc Stremciuc](https://github.com/InstantiatedHeartbreak) <sub>&#64;InstantiatedHeartbreak</sub> | **2** | 2 | 0 | 0 | 0 |
-| 396 | [TernaryFortress](https://github.com/TernaryFortress) <sub>&#64;TernaryFortress</sub> | **2** | 2 | 0 | 0 | 0 |
-| 397 | [Leet](https://github.com/leetfin) <sub>&#64;leetfin</sub> | **2** | 1 | 0 | 0 | 0 |
-| 398 | [Pan Di](https://github.com/LaplacianSpell) <sub>&#64;LaplacianSpell</sub> | **2** | 1 | 0 | 0 | 0 |
-| 399 | [iLifetruth](https://github.com/iLifetruth) <sub>&#64;iLifetruth</sub> | **2** | 1 | 0 | 0 | 0 |
-| 400 | [kaido](https://github.com/orta-afk) <sub>&#64;orta-afk</sub> | **2** | 1 | 0 | 0 | 0 |
-| 401 | [Jake :3](https://github.com/FurryJake) <sub>&#64;FurryJake</sub> | **2** | 1 | 0 | 0 | 0 |
-| 402 | [Ctrl](https://github.com/ctrlcn) <sub>&#64;ctrlcn</sub> | **2** | 1 | 1 | 0 | 0 |
-| 403 | [JosephMurrow](https://github.com/JosephMurrow) <sub>&#64;JosephMurrow</sub> | **2** | 1 | 0 | 0 | 0 |
-| 404 | [panda](https://github.com/CaichaoGitHub) <sub>&#64;CaichaoGitHub</sub> | **2** | 0 | 0 | 0 | 0 |
-| 405 | [whipslashcd](https://github.com/whiplashcd) <sub>&#64;whiplashcd</sub> | **2** | 0 | 0 | 0 | 0 |
-| 406 | [Afterlight](https://github.com/afterthelight) <sub>&#64;afterthelight</sub> | **2** | 0 | 0 | 0 | 0 |
-| 407 | [Reimei Sky](https://github.com/ReimeiSky) <sub>&#64;ReimeiSky</sub> | **2** | 0 | 0 | 0 | 2 |
-| 408 | [SixChicks](https://github.com/SixChicks-0) <sub>&#64;SixChicks-0</sub> | **2** | 0 | 0 | 0 | 0 |
-| 409 | [bemb1x](https://github.com/bemb1x) <sub>&#64;bemb1x</sub> | **2** | 0 | 0 | 0 | 0 |
-| 410 | [DerkMorris](https://github.com/DerkMorris) <sub>&#64;DerkMorris</sub> | **2** | 0 | 0 | 0 | 0 |
-| 411 | [K](https://github.com/keconomi) <sub>&#64;keconomi</sub> | **2** | 0 | 0 | 0 | 0 |
-| 412 | [explosive man](https://github.com/magic2k1o) <sub>&#64;magic2k1o</sub> | **2** | 0 | 0 | 0 | 0 |
-| 413 | [Sphinx](https://github.com/Oxibe21) <sub>&#64;Oxibe21</sub> | **2** | 0 | 0 | 0 | 0 |
-| 414 | [Sivnerof](https://github.com/Sivnerof) <sub>&#64;Sivnerof</sub> | **1** | 1 | 0 | 0 | 0 |
-| 415 | [Build Bot](https://github.com/BuildBot42) <sub>&#64;BuildBot42</sub> | **1** | 1 | 0 | 0 | 0 |
-| 416 | [Programmer Penguin](https://github.com/Programmer-Penguin) <sub>&#64;Programmer-Penguin</sub> | **1** | 1 | 0 | 0 | 0 |
-| 417 | [dylanbmcc](https://github.com/dylanbmcc) <sub>&#64;dylanbmcc</sub> | **1** | 1 | 0 | 0 | 0 |
-| 418 | [MEH4231](https://github.com/MEH4231) <sub>&#64;MEH4231</sub> | **1** | 1 | 0 | 0 | 0 |
-| 419 | [pluutoon](https://github.com/pluutoon) <sub>&#64;pluutoon</sub> | **1** | 1 | 0 | 0 | 0 |
-| 420 | [Holly](https://github.com/theparadoxxdev) <sub>&#64;theparadoxxdev</sub> | **1** | 1 | 0 | 0 | 0 |
-| 421 | [NMTheSock](https://github.com/NMTheSock) <sub>&#64;NMTheSock</sub> | **1** | 1 | 0 | 0 | 0 |
-| 422 | [OptimisticSide](https://github.com/optimisticside) <sub>&#64;optimisticside</sub> | **1** | 0 | 1 | 0 | 0 |
-| 423 | [Ruige Lee](https://github.com/whutddk) <sub>&#64;whutddk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 424 | [Jef Spaleta](https://github.com/jspaleta) <sub>&#64;jspaleta</sub> | **1** | 0 | 0 | 0 | 1 |
-| 425 | [Angus](https://github.com/Angus-C-git) <sub>&#64;Angus-C-git</sub> | **1** | 0 | 0 | 0 | 0 |
-| 426 | [kiwi](https://github.com/kiwitwo) <sub>&#64;kiwitwo</sub> | **1** | 0 | 0 | 0 | 1 |
-| 427 | [user](https://github.com/iD-An) <sub>&#64;iD-An</sub> | **1** | 0 | 0 | 0 | 0 |
-| 428 | [Sergey Boltushkin](https://github.com/bscoder) <sub>&#64;bscoder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 429 | [JayneMudder](https://github.com/JayneMudder) <sub>&#64;JayneMudder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 430 | [lasczki](https://github.com/lasczki) <sub>&#64;lasczki</sub> | **1** | 0 | 0 | 1 | 0 |
-| 431 | [Stephen Barrack](https://github.com/sbarrack2) <sub>&#64;sbarrack2</sub> | **1** | 0 | 0 | 0 | 0 |
-| 432 | [Mike](https://github.com/libxmike) <sub>&#64;libxmike</sub> | **1** | 0 | 0 | 0 | 0 |
-| 433 | [OhayoLoad34](https://github.com/Load34) <sub>&#64;Load34</sub> | **1** | 0 | 0 | 0 | 1 |
-| 434 | [MustafaFiser](https://github.com/MustafaFiser) <sub>&#64;MustafaFiser</sub> | **1** | 0 | 0 | 0 | 0 |
-| 435 | [Abner](https://github.com/Abner-inner) <sub>&#64;Abner-inner</sub> | **1** | 0 | 0 | 0 | 0 |
-| 436 | [Jin Haoxian](https://github.com/jackjinhx) <sub>&#64;jackjinhx</sub> | **1** | 0 | 0 | 0 | 0 |
-| 437 | [estriene](https://github.com/estriene) <sub>&#64;estriene</sub> | **1** | 0 | 0 | 0 | 1 |
-| 438 | [Grand-Laborer](https://github.com/Grand-Laborer) <sub>&#64;Grand-Laborer</sub> | **1** | 0 | 0 | 0 | 0 |
-| 439 | [Daniil Barklon](https://github.com/ls-daniil) <sub>&#64;ls-daniil</sub> | **1** | 0 | 0 | 0 | 0 |
-| 440 | [RosieMcCattail](https://github.com/RosieMcCattail) <sub>&#64;RosieMcCattail</sub> | **1** | 0 | 0 | 0 | 1 |
-| 441 | [The-Emperor10](https://github.com/The-Emperor10) <sub>&#64;The-Emperor10</sub> | **1** | 0 | 0 | 0 | 1 |
-| 442 | [DamI](https://github.com/0DamI0) <sub>&#64;0DamI0</sub> | **1** | 0 | 0 | 0 | 0 |
-| 443 | [EclipseFever](https://github.com/EclipseFever) <sub>&#64;EclipseFever</sub> | **1** | 0 | 0 | 0 | 0 |
-| 444 | [Ensatum](https://github.com/ensatum) <sub>&#64;ensatum</sub> | **1** | 0 | 0 | 0 | 0 |
-| 445 | [Jialin77777](https://github.com/Jialin77777) <sub>&#64;Jialin77777</sub> | **1** | 0 | 0 | 0 | 0 |
-| 446 | [moneriko](https://github.com/moneriko) <sub>&#64;moneriko</sub> | **1** | 0 | 0 | 0 | 0 |
-| 447 | [monsteroflove](https://github.com/monsteroflove) <sub>&#64;monsteroflove</sub> | **1** | 0 | 0 | 0 | 1 |
-| 448 | [VPS](https://github.com/Repoxitory) <sub>&#64;Repoxitory</sub> | **1** | 0 | 0 | 0 | 0 |
-| 449 | [Lapse](https://github.com/SekwangCity) <sub>&#64;SekwangCity</sub> | **1** | 0 | 0 | 0 | 0 |
-| 450 | [smitt](https://github.com/Smittual) <sub>&#64;Smittual</sub> | **1** | 0 | 0 | 0 | 1 |
-| 451 | [Switz](https://github.com/switz14) <sub>&#64;switz14</sub> | **1** | 0 | 0 | 0 | 0 |
-| 452 | [Zekken117](https://github.com/Zekken117) <sub>&#64;Zekken117</sub> | **1** | 0 | 0 | 0 | 0 |
+| 372 | [kullen](https://github.com/hule369) <sub>&#64;hule369</sub> | **3** | 3 | 0 | 0 | 0 |
+| 373 | [Richard Zhang](https://github.com/juanfuooo) <sub>&#64;juanfuooo</sub> | **3** | 2 | 0 | 0 | 0 |
+| 374 | [Epimenidis Voutsakis](https://github.com/pimenas) <sub>&#64;pimenas</sub> | **3** | 2 | 1 | 0 | 0 |
+| 375 | [icecube](https://github.com/icecubedotwtf) <sub>&#64;icecubedotwtf</sub> | **3** | 2 | 0 | 0 | 0 |
+| 376 | [BurburHere](https://github.com/BurburHere) <sub>&#64;BurburHere</sub> | **3** | 2 | 0 | 0 | 0 |
+| 377 | [HoloTape](https://github.com/HoloTape) <sub>&#64;HoloTape</sub> | **3** | 2 | 0 | 0 | 0 |
+| 378 | [Maks1725](https://github.com/Maks1725) <sub>&#64;Maks1725</sub> | **3** | 2 | 0 | 0 | 0 |
+| 379 | [Moon](https://github.com/MoonENs) <sub>&#64;MoonENs</sub> | **3** | 2 | 0 | 0 | 0 |
+| 380 | [Yulianto P](https://github.com/pevensey) <sub>&#64;pevensey</sub> | **3** | 1 | 0 | 0 | 0 |
+| 381 | [Allysht](https://github.com/Allysht) <sub>&#64;Allysht</sub> | **3** | 1 | 0 | 0 | 0 |
+| 382 | [Maximilian David Eipper](https://github.com/meipp) <sub>&#64;meipp</sub> | **3** | 1 | 2 | 0 | 0 |
+| 383 | [logan](https://github.com/logurt1) <sub>&#64;logurt1</sub> | **3** | 1 | 0 | 0 | 0 |
+| 384 | [Viper.txt](https://github.com/Viper-txt) <sub>&#64;Viper-txt</sub> | **3** | 1 | 0 | 0 | 0 |
+| 385 | [Nemo](https://github.com/nemo-i) <sub>&#64;nemo-i</sub> | **3** | 1 | 0 | 0 | 0 |
+| 386 | [tguertin33](https://github.com/tguertin33) <sub>&#64;tguertin33</sub> | **3** | 1 | 0 | 0 | 1 |
+| 387 | [天寻Game](https://github.com/tianxunup) <sub>&#64;tianxunup</sub> | **3** | 1 | 1 | 0 | 0 |
+| 388 | [IAmNotSimon](https://github.com/IAmNotSimon) <sub>&#64;IAmNotSimon</sub> | **3** | 1 | 1 | 0 | 0 |
+| 389 | [Aleshkigali](https://github.com/kxalesh) <sub>&#64;kxalesh</sub> | **3** | 1 | 0 | 1 | 0 |
+| 390 | [RW](https://github.com/realwigger) <sub>&#64;realwigger</sub> | **3** | 1 | 0 | 0 | 0 |
+| 391 | [lastsky](https://github.com/lastsky) <sub>&#64;lastsky</sub> | **3** | 0 | 1 | 0 | 0 |
+| 392 | [Michal Krzysztofowicz](https://github.com/mkrzysztofowicz) <sub>&#64;mkrzysztofowicz</sub> | **3** | 0 | 0 | 0 | 0 |
+| 393 | [CloveBird](https://github.com/CloveBird) <sub>&#64;CloveBird</sub> | **3** | 0 | 0 | 0 | 0 |
+| 394 | [Little&#95;Fish](https://github.com/MartinaZ666) <sub>&#64;MartinaZ666</sub> | **3** | 0 | 0 | 0 | 0 |
+| 395 | [Adwait Athale](https://github.com/adwait1290) <sub>&#64;adwait1290</sub> | **2** | 2 | 0 | 0 | 0 |
+| 396 | [Marc Stremciuc](https://github.com/InstantiatedHeartbreak) <sub>&#64;InstantiatedHeartbreak</sub> | **2** | 2 | 0 | 0 | 0 |
+| 397 | [TernaryFortress](https://github.com/TernaryFortress) <sub>&#64;TernaryFortress</sub> | **2** | 2 | 0 | 0 | 0 |
+| 398 | [Leet](https://github.com/leetfin) <sub>&#64;leetfin</sub> | **2** | 1 | 0 | 0 | 0 |
+| 399 | [Pan Di](https://github.com/LaplacianSpell) <sub>&#64;LaplacianSpell</sub> | **2** | 1 | 0 | 0 | 0 |
+| 400 | [iLifetruth](https://github.com/iLifetruth) <sub>&#64;iLifetruth</sub> | **2** | 1 | 0 | 0 | 0 |
+| 401 | [kaido](https://github.com/orta-afk) <sub>&#64;orta-afk</sub> | **2** | 1 | 0 | 0 | 0 |
+| 402 | [Jake :3](https://github.com/FurryJake) <sub>&#64;FurryJake</sub> | **2** | 1 | 0 | 0 | 0 |
+| 403 | [Ctrl](https://github.com/ctrlcn) <sub>&#64;ctrlcn</sub> | **2** | 1 | 1 | 0 | 0 |
+| 404 | [JosephMurrow](https://github.com/JosephMurrow) <sub>&#64;JosephMurrow</sub> | **2** | 1 | 0 | 0 | 0 |
+| 405 | [panda](https://github.com/CaichaoGitHub) <sub>&#64;CaichaoGitHub</sub> | **2** | 0 | 0 | 0 | 0 |
+| 406 | [whipslashcd](https://github.com/whiplashcd) <sub>&#64;whiplashcd</sub> | **2** | 0 | 0 | 0 | 0 |
+| 407 | [Afterlight](https://github.com/afterthelight) <sub>&#64;afterthelight</sub> | **2** | 0 | 0 | 0 | 0 |
+| 408 | [Reimei Sky](https://github.com/ReimeiSky) <sub>&#64;ReimeiSky</sub> | **2** | 0 | 0 | 0 | 2 |
+| 409 | [SixChicks](https://github.com/SixChicks-0) <sub>&#64;SixChicks-0</sub> | **2** | 0 | 0 | 0 | 0 |
+| 410 | [bemb1x](https://github.com/bemb1x) <sub>&#64;bemb1x</sub> | **2** | 0 | 0 | 0 | 0 |
+| 411 | [DerkMorris](https://github.com/DerkMorris) <sub>&#64;DerkMorris</sub> | **2** | 0 | 0 | 0 | 0 |
+| 412 | [K](https://github.com/keconomi) <sub>&#64;keconomi</sub> | **2** | 0 | 0 | 0 | 0 |
+| 413 | [explosive man](https://github.com/magic2k1o) <sub>&#64;magic2k1o</sub> | **2** | 0 | 0 | 0 | 0 |
+| 414 | [Sphinx](https://github.com/Oxibe21) <sub>&#64;Oxibe21</sub> | **2** | 0 | 0 | 0 | 0 |
+| 415 | [Sivnerof](https://github.com/Sivnerof) <sub>&#64;Sivnerof</sub> | **1** | 1 | 0 | 0 | 0 |
+| 416 | [Build Bot](https://github.com/BuildBot42) <sub>&#64;BuildBot42</sub> | **1** | 1 | 0 | 0 | 0 |
+| 417 | [Programmer Penguin](https://github.com/Programmer-Penguin) <sub>&#64;Programmer-Penguin</sub> | **1** | 1 | 0 | 0 | 0 |
+| 418 | [dylanbmcc](https://github.com/dylanbmcc) <sub>&#64;dylanbmcc</sub> | **1** | 1 | 0 | 0 | 0 |
+| 419 | [MEH4231](https://github.com/MEH4231) <sub>&#64;MEH4231</sub> | **1** | 1 | 0 | 0 | 0 |
+| 420 | [pluutoon](https://github.com/pluutoon) <sub>&#64;pluutoon</sub> | **1** | 1 | 0 | 0 | 0 |
+| 421 | [Holly](https://github.com/theparadoxxdev) <sub>&#64;theparadoxxdev</sub> | **1** | 1 | 0 | 0 | 0 |
+| 422 | [NMTheSock](https://github.com/NMTheSock) <sub>&#64;NMTheSock</sub> | **1** | 1 | 0 | 0 | 0 |
+| 423 | [OptimisticSide](https://github.com/optimisticside) <sub>&#64;optimisticside</sub> | **1** | 0 | 1 | 0 | 0 |
+| 424 | [Ruige Lee](https://github.com/whutddk) <sub>&#64;whutddk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 425 | [Jef Spaleta](https://github.com/jspaleta) <sub>&#64;jspaleta</sub> | **1** | 0 | 0 | 0 | 1 |
+| 426 | [Angus](https://github.com/Angus-C-git) <sub>&#64;Angus-C-git</sub> | **1** | 0 | 0 | 0 | 0 |
+| 427 | [kiwi](https://github.com/kiwitwo) <sub>&#64;kiwitwo</sub> | **1** | 0 | 0 | 0 | 1 |
+| 428 | [user](https://github.com/iD-An) <sub>&#64;iD-An</sub> | **1** | 0 | 0 | 0 | 0 |
+| 429 | [Sergey Boltushkin](https://github.com/bscoder) <sub>&#64;bscoder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 430 | [JayneMudder](https://github.com/JayneMudder) <sub>&#64;JayneMudder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 431 | [lasczki](https://github.com/lasczki) <sub>&#64;lasczki</sub> | **1** | 0 | 0 | 1 | 0 |
+| 432 | [Stephen Barrack](https://github.com/sbarrack2) <sub>&#64;sbarrack2</sub> | **1** | 0 | 0 | 0 | 0 |
+| 433 | [Mike](https://github.com/libxmike) <sub>&#64;libxmike</sub> | **1** | 0 | 0 | 0 | 0 |
+| 434 | [OhayoLoad34](https://github.com/Load34) <sub>&#64;Load34</sub> | **1** | 0 | 0 | 0 | 1 |
+| 435 | [MustafaFiser](https://github.com/MustafaFiser) <sub>&#64;MustafaFiser</sub> | **1** | 0 | 0 | 0 | 0 |
+| 436 | [Abner](https://github.com/Abner-inner) <sub>&#64;Abner-inner</sub> | **1** | 0 | 0 | 0 | 0 |
+| 437 | [Jin Haoxian](https://github.com/jackjinhx) <sub>&#64;jackjinhx</sub> | **1** | 0 | 0 | 0 | 0 |
+| 438 | [estriene](https://github.com/estriene) <sub>&#64;estriene</sub> | **1** | 0 | 0 | 0 | 1 |
+| 439 | [Grand-Laborer](https://github.com/Grand-Laborer) <sub>&#64;Grand-Laborer</sub> | **1** | 0 | 0 | 0 | 0 |
+| 440 | [Daniil Barklon](https://github.com/ls-daniil) <sub>&#64;ls-daniil</sub> | **1** | 0 | 0 | 0 | 0 |
+| 441 | [RosieMcCattail](https://github.com/RosieMcCattail) <sub>&#64;RosieMcCattail</sub> | **1** | 0 | 0 | 0 | 1 |
+| 442 | [The-Emperor10](https://github.com/The-Emperor10) <sub>&#64;The-Emperor10</sub> | **1** | 0 | 0 | 0 | 1 |
+| 443 | [DamI](https://github.com/0DamI0) <sub>&#64;0DamI0</sub> | **1** | 0 | 0 | 0 | 0 |
+| 444 | [EclipseFever](https://github.com/EclipseFever) <sub>&#64;EclipseFever</sub> | **1** | 0 | 0 | 0 | 0 |
+| 445 | [Ensatum](https://github.com/ensatum) <sub>&#64;ensatum</sub> | **1** | 0 | 0 | 0 | 0 |
+| 446 | [Jialin77777](https://github.com/Jialin77777) <sub>&#64;Jialin77777</sub> | **1** | 0 | 0 | 0 | 0 |
+| 447 | [moneriko](https://github.com/moneriko) <sub>&#64;moneriko</sub> | **1** | 0 | 0 | 0 | 0 |
+| 448 | [monsteroflove](https://github.com/monsteroflove) <sub>&#64;monsteroflove</sub> | **1** | 0 | 0 | 0 | 1 |
+| 449 | [VPS](https://github.com/Repoxitory) <sub>&#64;Repoxitory</sub> | **1** | 0 | 0 | 0 | 0 |
+| 450 | [Lapse](https://github.com/SekwangCity) <sub>&#64;SekwangCity</sub> | **1** | 0 | 0 | 0 | 0 |
+| 451 | [smitt](https://github.com/Smittual) <sub>&#64;Smittual</sub> | **1** | 0 | 0 | 0 | 1 |
+| 452 | [Switz](https://github.com/switz14) <sub>&#64;switz14</sub> | **1** | 0 | 0 | 0 | 0 |
+| 453 | [Zekken117](https://github.com/Zekken117) <sub>&#64;Zekken117</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1357,7 +1358,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 849 of 1,133 discovered developers (284 awaiting measurement).
+- **Measured:** 852 of 1,133 discovered developers (281 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

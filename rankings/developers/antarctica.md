@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 452</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 453</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><a href="https://github.com/codes-by-utkarsh"><img src="https://avatars.githubusercontent.com/u/148378279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codes-by-utkarsh"><b>Utkarsh Srivastava</b></a><br><sub>&#64;codes-by-utkarsh</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">52</td>
+<td align="right">54</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -395,24 +395,24 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Sup2point0"><img src="https://avatars.githubusercontent.com/u/102817779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a><br><sub>&#64;Sup2point0</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">48</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/BlueMystical"><img src="https://avatars.githubusercontent.com/u/10116951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlueMystical"><b>BlueMystic</b></a><br><sub>&#64;BlueMystical</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">21</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/jspaleta"><img src="https://avatars.githubusercontent.com/u/39937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jspaleta"><b>Jef Spaleta</b></a><br><sub>&#64;jspaleta</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">134</td>
 <td><sub>Somewhere in Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/Sup2point0"><img src="https://avatars.githubusercontent.com/u/102817779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a><br><sub>&#64;Sup2point0</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">48</td>
+<td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -743,13 +743,13 @@
 | 109 | [Bran](https://github.com/wubran) <sub>&#64;wubran</sub> | **12** | 26 | <sub>antarctica</sub> |
 | 110 | [K](https://github.com/blipk) <sub>&#64;blipk</sub> | **12** | 24 | <sub>Antarctica</sub> |
 | 111 | [253153](https://github.com/253153) <sub>&#64;253153</sub> | **12** | 8 | <sub>Antarctica</sub> |
-| 112 | [CodexSec](https://github.com/CodexTech0X) <sub>&#64;CodexTech0X</sub> | **11** | 52 | <sub>antarctica</sub> |
-| 113 | [phanijsp](https://github.com/phanijsp) <sub>&#64;phanijsp</sub> | **11** | 48 | <sub>Antarctica</sub> |
-| 114 | [hazel](https://github.com/sentiensilencx) <sub>&#64;sentiensilencx</sub> | **11** | 35 | <sub>Earth, Antarctica</sub> |
-| 115 | [Maximilian David Eipper](https://github.com/meipp) <sub>&#64;meipp</sub> | **11** | 19 | <sub>Antarctica</sub> |
-| 116 | [Qi Zhang](https://github.com/Vermillion-de) <sub>&#64;Vermillion-de</sub> | **11** | 8 | <sub>Antarctica</sub> |
-| 117 | [FOLLOW ME ON GITHUB LUL](https://github.com/yolo360swagscope) <sub>&#64;yolo360swagscope</sub> | **11** | 3 | <sub>Penguin Village, Antarctica</sub> |
-| 118 | [v0g3lSec](https://github.com/v0g3lSec) <sub>&#64;v0g3lSec</sub> | **11** | 1 | <sub>Antarctica</sub> |
+| 112 | [phanijsp](https://github.com/phanijsp) <sub>&#64;phanijsp</sub> | **11** | 48 | <sub>Antarctica</sub> |
+| 113 | [hazel](https://github.com/sentiensilencx) <sub>&#64;sentiensilencx</sub> | **11** | 35 | <sub>Earth, Antarctica</sub> |
+| 114 | [Maximilian David Eipper](https://github.com/meipp) <sub>&#64;meipp</sub> | **11** | 19 | <sub>Antarctica</sub> |
+| 115 | [Qi Zhang](https://github.com/Vermillion-de) <sub>&#64;Vermillion-de</sub> | **11** | 8 | <sub>Antarctica</sub> |
+| 116 | [FOLLOW ME ON GITHUB LUL](https://github.com/yolo360swagscope) <sub>&#64;yolo360swagscope</sub> | **11** | 3 | <sub>Penguin Village, Antarctica</sub> |
+| 117 | [v0g3lSec](https://github.com/v0g3lSec) <sub>&#64;v0g3lSec</sub> | **11** | 1 | <sub>Antarctica</sub> |
+| 118 | [CodexSec](https://github.com/CodexTech0X) <sub>&#64;CodexTech0X</sub> | **10** | 52 | <sub>antarctica</sub> |
 | 119 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **10** | 38 | <sub>Antarctica</sub> |
 | 120 | [Zerogoki00](https://github.com/Zerogoki00) <sub>&#64;Zerogoki00</sub> | **10** | 18 | <sub>Antarctica</sub> |
 | 121 | [Samir Shahid](https://github.com/Sam772) <sub>&#64;Sam772</sub> | **10** | 15 | <sub>Antarctica</sub> |
@@ -1671,7 +1671,7 @@
 | Antártida | 5 | █████ | #143 <a href="https://github.com/MarioTamargo">&#64;MarioTamargo</a> |
 | Antarktika | 5 | █████ | #574 <a href="https://github.com/novexiusone">&#64;novexiusone</a> |
 | McMurdo Station | 4 | ████ | #1 <a href="https://github.com/Washi1337">&#64;Washi1337</a> |
-| Somewhere in Antarctica | 4 | ████ | #56 <a href="https://github.com/jspaleta">&#64;jspaleta</a> |
+| Somewhere in Antarctica | 4 | ████ | #55 <a href="https://github.com/jspaleta">&#64;jspaleta</a> |
 | Antartide | 4 | ████ | #127 <a href="https://github.com/NextrackFrozen">&#64;NextrackFrozen</a> |
 | Antarctique | 3 | ███ | #462 <a href="https://github.com/Saw6">&#64;Saw6</a> |
 | Antarctica (AQ) | 3 | ███ | #546 <a href="https://github.com/mussocherly">&#64;mussocherly</a> |

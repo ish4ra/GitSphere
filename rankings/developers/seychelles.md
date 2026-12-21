@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/gacphillips"><img src="https://avatars.githubusercontent.com/u/62413401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gacphillips"><b>Genevieve Phillips</b></a><br><sub>&#64;gacphillips</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">5</td>
+<td align="right">4</td>
 <td><sub>Victoria, Seychelles</sub></td>
 </tr>
 <tr>

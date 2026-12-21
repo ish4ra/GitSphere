@@ -45,15 +45,15 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jubasse"><img src="https://avatars.githubusercontent.com/u/9433110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jubasse"><b>Julien Metral</b></a><br><sub>&#64;jubasse · 3 followers</sub></td>
-<td align="right"><b>2,491</b></td>
+<td align="right"><b>2,516</b></td>
 <td align="right">1,647</td>
-<td align="right">830</td>
+<td align="right">855</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/alwyn974"><img src="https://avatars.githubusercontent.com/u/47529956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alwyn974"><b>Alwyn974</b></a><br><sub>&#64;alwyn974 · 51 followers</sub></td>
+<td><a href="https://github.com/alwyn974"><img src="https://avatars.githubusercontent.com/u/47529956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alwyn974"><b>Alwyn974</b></a><br><sub>&#64;alwyn974 · 52 followers</sub></td>
 <td align="right"><b>1,641</b></td>
 <td align="right">1,550</td>
 <td align="right">90</td>
@@ -1032,7 +1032,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Julien Metral](https://github.com/jubasse) <sub>&#64;jubasse</sub> | **830** | #3 |
+| 🥇 | [Julien Metral](https://github.com/jubasse) <sub>&#64;jubasse</sub> | **855** | #3 |
 | 🥈 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **533** | #1 |
 | 🥉 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **268** | #2 |
 | 4 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **183** | #9 |

@@ -53,12 +53,12 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/FadelMamar"><img src="https://avatars.githubusercontent.com/u/52602628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FadelMamar"><b>Fadel</b></a><br><sub>&#64;FadelMamar · 11 followers</sub></td>
-<td align="right"><b>969</b></td>
-<td align="right">923</td>
+<td><a href="https://github.com/FadelMamar"><img src="https://avatars.githubusercontent.com/u/52602628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FadelMamar"><b>Fadel</b></a><br><sub>&#64;FadelMamar · 12 followers</sub></td>
+<td align="right"><b>938</b></td>
+<td align="right">895</td>
 <td align="right">40</td>
 <td align="right">0</td>
-<td align="right">3</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Kounou25"><img src="https://avatars.githubusercontent.com/u/126075768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kounou25"><b>Kounou Gilbert</b></a><br><sub>&#64;Kounou25 · 6 followers</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">195</td>
+<td align="right"><b>210</b></td>
+<td align="right">196</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1118,8 +1118,8 @@
 | 6 | [Epiphane Nicoue Omar](https://github.com/Epiphane-code) <sub>&#64;Epiphane-code</sub> | **5** | #21 |
 | 7 | [pirazzz](https://github.com/pirazz12) <sub>&#64;pirazz12</sub> | **4** | #32 |
 | 8 | [Pint](https://github.com/redactedontop) <sub>&#64;redactedontop</sub> | **4** | #57 |
-| 9 | [Fadel](https://github.com/FadelMamar) <sub>&#64;FadelMamar</sub> | **3** | #4 |
-| 10 | [Abdel Kader Younoussi Saley](https://github.com/AbdelkaderYS) <sub>&#64;AbdelkaderYS</sub> | **3** | #14 |
+| 9 | [Abdel Kader Younoussi Saley](https://github.com/AbdelkaderYS) <sub>&#64;AbdelkaderYS</sub> | **3** | #14 |
+| 10 | [saturn is hell.. 🪐](https://github.com/enfp7w6) <sub>&#64;enfp7w6</sub> | **2** | #41 |
 
 </details>
 

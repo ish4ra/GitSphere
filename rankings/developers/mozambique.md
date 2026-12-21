@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 531</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/ctivir"><img src="https://avatars.githubusercontent.com/u/14822477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ctivir"><b>&#64;jaguar</b></a><br><sub>&#64;ctivir</sub></td>
+<td><a href="https://github.com/Uss-Momas"><img src="https://avatars.githubusercontent.com/u/89344441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uss-Momas"><b>Ussumane Momade</b></a><br><sub>&#64;Uss-Momas</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">66</td>
-<td><sub>Matola, Mozambique</sub></td>
+<td align="right">65</td>
+<td><sub>Maputo, Mozambique</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Ussumane Momade](https://github.com/Uss-Momas) <sub>&#64;Uss-Momas</sub> | **31** | 65 | <sub>Maputo, Mozambique</sub> |
-| 102 | [Alfredo Sebastiao](https://github.com/alfredosebastiao) <sub>&#64;alfredosebastiao</sub> | **31** | 25 | <sub>Mozambique, Maputo</sub> |
-| 103 | [Denilson Tivane](https://github.com/denilson-dxt) <sub>&#64;denilson-dxt</sub> | **31** | 22 | <sub>Mozambique</sub> |
-| 104 | [Carlos Maemo](https://github.com/carlosmaemo) <sub>&#64;carlosmaemo</sub> | **31** | 6 | <sub>Tete, Moçambique 2300</sub> |
+| 101 | [Alfredo Sebastiao](https://github.com/alfredosebastiao) <sub>&#64;alfredosebastiao</sub> | **31** | 25 | <sub>Mozambique, Maputo</sub> |
+| 102 | [Denilson Tivane](https://github.com/denilson-dxt) <sub>&#64;denilson-dxt</sub> | **31** | 22 | <sub>Mozambique</sub> |
+| 103 | [Carlos Maemo](https://github.com/carlosmaemo) <sub>&#64;carlosmaemo</sub> | **31** | 6 | <sub>Tete, Moçambique 2300</sub> |
+| 104 | [&#64;jaguar](https://github.com/ctivir) <sub>&#64;ctivir</sub> | **30** | 66 | <sub>Matola, Mozambique</sub> |
 | 105 | [Ercilio Marques](https://github.com/ErcilioMarques) <sub>&#64;ErcilioMarques</sub> | **30** | 51 | <sub>Mozambique</sub> |
 | 106 | [Eugénio Nhampossa](https://github.com/EugenioNhampossa) <sub>&#64;EugenioNhampossa</sub> | **30** | 36 | <sub>Maputo, Mozambique</sub> |
 | 107 | [Alexander van Oostenrijk](https://github.com/henck) <sub>&#64;henck</sub> | **30** | 22 | <sub>Maputo, Mozambique</sub> |
@@ -1674,7 +1674,7 @@
 | Matola | 11 | ▎ | #15 <a href="https://github.com/ltsaiete">&#64;ltsaiete</a> |
 | Nampula | 7 | ▏ | #25 <a href="https://github.com/EMEDE2014">&#64;EMEDE2014</a> |
 | Maputo Mozambique | 7 | ▏ | #332 <a href="https://github.com/Denilson87">&#64;Denilson87</a> |
-| Tete | 5 | ▏ | #104 <a href="https://github.com/carlosmaemo">&#64;carlosmaemo</a> |
+| Tete | 5 | ▏ | #103 <a href="https://github.com/carlosmaemo">&#64;carlosmaemo</a> |
 | Maputo - Moçambique | 5 | ▏ | #160 <a href="https://github.com/juliomrafael">&#64;juliomrafael</a> |
 | Mozambique - Maputo | 5 | ▏ | #569 <a href="https://github.com/CauaAlfa">&#64;CauaAlfa</a> |
 | Quelimane | 4 | ▏ | #10 <a href="https://github.com/jose-bone">&#64;jose-bone</a> |

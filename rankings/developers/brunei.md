@@ -751,10 +751,10 @@
 | 117 | [Mohammad Omar bin Haji Ibrahim](https://github.com/OmarIbrahimDymk) <sub>&#64;OmarIbrahimDymk</sub> | **1** | 20 | <sub>Brunei</sub> |
 | 118 | [Azizi Keffli](https://github.com/ZeeyKhm) <sub>&#64;ZeeyKhm</sub> | **1** | 18 | <sub>Brunei Darussalam</sub> |
 | 119 | [najib-r](https://github.com/najib-r) <sub>&#64;najib-r</sub> | **1** | 16 | <sub>Brunei</sub> |
-| 120 | [devbalth](https://github.com/devbalth) <sub>&#64;devbalth</sub> | **1** | 11 | <sub>Brunei</sub> |
-| 121 | [Mintong](https://github.com/mintongli0125) <sub>&#64;mintongli0125</sub> | **1** | 11 | <sub>Brunei</sub> |
-| 122 | [Oreki Kyou](https://github.com/orekikyou) <sub>&#64;orekikyou</sub> | **1** | 11 | <sub>Brunei Darussalam</sub> |
-| 123 | [Zul](https://github.com/Hifdzullah) <sub>&#64;Hifdzullah</sub> | **1** | 10 | <sub>Brunei</sub> |
+| 120 | [Mintong](https://github.com/mintongli0125) <sub>&#64;mintongli0125</sub> | **1** | 12 | <sub>Brunei</sub> |
+| 121 | [devbalth](https://github.com/devbalth) <sub>&#64;devbalth</sub> | **1** | 11 | <sub>Brunei</sub> |
+| 122 | [Zul](https://github.com/Hifdzullah) <sub>&#64;Hifdzullah</sub> | **1** | 11 | <sub>Brunei</sub> |
+| 123 | [Oreki Kyou](https://github.com/orekikyou) <sub>&#64;orekikyou</sub> | **1** | 11 | <sub>Brunei Darussalam</sub> |
 | 124 | [Syahmi Rahim](https://github.com/syahmirahims) <sub>&#64;syahmirahims</sub> | **1** | 10 | <sub>Brunei</sub> |
 | 125 | [Arif Salleh](https://github.com/arifdev67) <sub>&#64;arifdev67</sub> | **1** | 8 | <sub>Brunei</sub> |
 | 126 | [Muhammad Syahmi](https://github.com/MuhdSyahmi1) <sub>&#64;MuhdSyahmi1</sub> | **1** | 7 | <sub>Brunei Darussalam</sub> |

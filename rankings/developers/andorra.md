@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/castrolem"><img src="https://avatars.githubusercontent.com/u/1833858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/castrolem"><b>Luis Castro</b></a><br><sub>&#64;castrolem</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">22</td>
 <td><sub>Andorra la Vella, Andorra</sub></td>
 </tr>
@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><a href="https://github.com/paupenin"><img src="https://avatars.githubusercontent.com/u/7164261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paupenin"><b>Pau Penin</b></a><br><sub>&#64;paupenin</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Andorra, Europe</sub></td>
 </tr>
 <tr>

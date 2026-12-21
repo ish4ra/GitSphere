@@ -44,9 +44,9 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Dylan-io"><img src="https://avatars.githubusercontent.com/u/270315390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan-io"><b>Ardy Dylan</b></a><br><sub>&#64;Dylan-io · 9 followers</sub></td>
-<td align="right"><b>1,030</b></td>
-<td align="right">992</td>
+<td><a href="https://github.com/Dylan-io"><img src="https://avatars.githubusercontent.com/u/270315390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan-io"><b>Ardy Dylan</b></a><br><sub>&#64;Dylan-io · 10 followers</sub></td>
+<td align="right"><b>1,043</b></td>
+<td align="right">1,005</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>

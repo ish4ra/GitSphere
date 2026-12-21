@@ -35,10 +35,10 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/Naeemalis"><img src="https://avatars.githubusercontent.com/u/43855018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naeemalis"><b>Naeemali</b></a><br><sub>&#64;Naeemalis · 11 followers</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">275</td>
-<td align="right">28</td>
+<td><a href="https://github.com/Naeemalis"><img src="https://avatars.githubusercontent.com/u/43855018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naeemalis"><b>Naeemali</b></a><br><sub>&#64;Naeemalis · 10 followers</sub></td>
+<td align="right"><b>312</b></td>
+<td align="right">277</td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -819,7 +819,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Djama Ali Houssein](https://github.com/djama77) <sub>&#64;djama77</sub> | **108** | #1 |
 | 🥈 | [Amadou Bah](https://github.com/Ama-dou) <sub>&#64;Ama-dou</sub> | **36** | #22 |
-| 🥉 | [Naeemali](https://github.com/Naeemalis) <sub>&#64;Naeemalis</sub> | **28** | #2 |
+| 🥉 | [Naeemali](https://github.com/Naeemalis) <sub>&#64;Naeemalis</sub> | **29** | #2 |
 | 4 | [YACIN YOUSSOUF](https://github.com/YACIN-DEV-100) <sub>&#64;YACIN-DEV-100</sub> | **22** | #25 |
 | 5 | [fathia abdourahman mohamed](https://github.com/fathia09) <sub>&#64;fathia09</sub> | **15** | #18 |
 | 6 | [Mohamed Cheikh](https://github.com/jibo-zz) <sub>&#64;jibo-zz</sub> | **9** | #10 |

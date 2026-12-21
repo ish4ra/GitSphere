@@ -825,8 +825,8 @@
 | 191 | [Thato Rammoko](https://github.com/Technifyaf) <sub>&#64;Technifyaf</sub> | **0** | 31 | <sub>Maseru, Lesotho</sub> |
 | 192 | [Khalapa Lauren Qokolo](https://github.com/DevnProgg) <sub>&#64;DevnProgg</sub> | **0** | 30 | <sub>Maseru, Lesotho</sub> |
 | 193 | [Thulo](https://github.com/LocalLso) <sub>&#64;LocalLso</sub> | **0** | 30 | <sub>Maseru, Lesotho</sub> |
-| 194 | [Rets&#39;elisitsoe Nelson Mathebeng](https://github.com/Nelson5614) <sub>&#64;Nelson5614</sub> | **0** | 26 | <sub>Lesotho, Maseru</sub> |
-| 195 | [Nkhekhe Innovations](https://github.com/NkhekheRepository) <sub>&#64;NkhekheRepository</sub> | **0** | 26 | <sub>Maseru</sub> |
+| 194 | [Nkhekhe Innovations](https://github.com/NkhekheRepository) <sub>&#64;NkhekheRepository</sub> | **0** | 27 | <sub>Maseru</sub> |
+| 195 | [Rets&#39;elisitsoe Nelson Mathebeng](https://github.com/Nelson5614) <sub>&#64;Nelson5614</sub> | **0** | 26 | <sub>Lesotho, Maseru</sub> |
 | 196 | [Itumeleng Mphoso](https://github.com/Itumphoso) <sub>&#64;Itumphoso</sub> | **0** | 25 | <sub>Maresu Lesotho</sub> |
 | 197 | [Kat&#95;LS](https://github.com/platinumkat213) <sub>&#64;platinumkat213</sub> | **0** | 25 | <sub>Lesotho</sub> |
 | 198 | [Monaheng Ramokhoro](https://github.com/JiGGie145) <sub>&#64;JiGGie145</sub> | **0** | 24 | <sub>Lesotho</sub> |

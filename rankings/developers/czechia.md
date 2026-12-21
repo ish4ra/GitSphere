@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 785</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 787</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/janko"><img src="https://avatars.githubusercontent.com/u/795488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janko"><b>Janko Marohnić</b></a><br><sub>&#64;janko</sub></td>
-<td align="right"><b>815</b></td>
+<td align="right"><b>814</b></td>
 <td align="right">200</td>
 <td><sub>Brno, Czechia</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/hrosicka"><img src="https://avatars.githubusercontent.com/u/121038274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrosicka"><b>Hana Robovska</b></a><br><sub>&#64;hrosicka</sub></td>
-<td align="right"><b>727</b></td>
+<td align="right"><b>733</b></td>
 <td align="right">62</td>
 <td><sub>Czech Republic</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Lomien007"><img src="https://avatars.githubusercontent.com/u/64428641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lomien007"><b>Roman Hudec</b></a><br><sub>&#64;Lomien007</sub></td>
-<td align="right"><b>683</b></td>
+<td align="right"><b>688</b></td>
 <td align="right">30</td>
 <td><sub>Brno, Czech Republic</sub></td>
 </tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/dqbd"><img src="https://avatars.githubusercontent.com/u/1443449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dqbd"><b>David Duong</b></a><br><sub>&#64;dqbd</sub></td>
 <td align="right"><b>657</b></td>
-<td align="right">117</td>
+<td align="right">116</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/Marvisak"><img src="https://avatars.githubusercontent.com/u/60314886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marvisak"><b>Marvis</b></a><br><sub>&#64;Marvisak</sub></td>
-<td align="right"><b>637</b></td>
+<td align="right"><b>636</b></td>
 <td align="right">32</td>
 <td><sub>Czech Republic</sub></td>
 </tr>

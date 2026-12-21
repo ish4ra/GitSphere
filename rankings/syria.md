@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 592</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 593</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/syrianzone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syrianzone/syrianzone"><b>syrianzone/syrianzone</b></a><br><sub>جهد تعاوني مفتوح المصدر يهدف إلى توفير أدوات وموارد متنوعة تتعلق بالشأن السوري. يهدف المشروع إلى أن يكون مساحة للمشاريع…</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">26</td>
+<td align="right">28</td>
 <td>TypeScript</td>
 </tr>
 <tr>

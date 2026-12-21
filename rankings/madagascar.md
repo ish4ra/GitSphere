@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 650</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 653</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/netZoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netZoo/netZooPy"><b>netZoo/netZooPy</b></a><br><sub>netZooPy is a network biology package implemented in Python.</sub></td>
-<td align="right"><b>98</b></td>
+<td align="right"><b>99</b></td>
 <td align="right">41</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -741,7 +741,7 @@
 | Lua | 4 | █▌ | 989 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
 | JavaScript | 3 | █▏ | 141 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
 | PureScript | 2 | ▊ | 164 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
-| Jupyter Notebook | 2 | ▊ | 143 | #15 <a href="https://github.com/netZoo/netZooPy">netZoo/netZooPy</a> |
+| Jupyter Notebook | 2 | ▊ | 144 | #15 <a href="https://github.com/netZoo/netZooPy">netZoo/netZooPy</a> |
 | Java | 2 | ▊ | 78 | #36 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |
 | Dart | 2 | ▊ | 41 | #83 <a href="https://github.com/josoavj/lvlmindapp">josoavj/lvlmindapp</a> |
 | Shell | 1 | ▍ | 158 | #7 <a href="https://github.com/Ublimjo/Termux-login">Ublimjo/Termux-login</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 643</sub></a> |
+| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 645</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -164,16 +164,16 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/DevOam"><img src="https://avatars.githubusercontent.com/u/114288376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevOam"><b>mohamed reda lakouas</b></a><br><sub>&#64;DevOam</sub></td>
-<td align="right"><b>811</b></td>
-<td align="right">107</td>
+<td><a href="https://github.com/MohammedHarmouche"><img src="https://avatars.githubusercontent.com/u/56594992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedHarmouche"><b>Mohammed Harmouche</b></a><br><sub>&#64;MohammedHarmouche</sub></td>
+<td align="right"><b>818</b></td>
+<td align="right">9</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/MohammedHarmouche"><img src="https://avatars.githubusercontent.com/u/56594992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedHarmouche"><b>Mohammed Harmouche</b></a><br><sub>&#64;MohammedHarmouche</sub></td>
-<td align="right"><b>810</b></td>
-<td align="right">9</td>
+<td><a href="https://github.com/DevOam"><img src="https://avatars.githubusercontent.com/u/114288376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevOam"><b>mohamed reda lakouas</b></a><br><sub>&#64;DevOam</sub></td>
+<td align="right"><b>809</b></td>
+<td align="right">107</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/hyper-ayoub"><img src="https://avatars.githubusercontent.com/u/133155846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hyper-ayoub"><b>ayoub bouagna</b></a><br><sub>&#64;hyper-ayoub</sub></td>
-<td align="right"><b>730</b></td>
-<td align="right">39</td>
-<td><sub>From Casablanca, Morocco – exploring, creating,…</sub></td>
+<td><a href="https://github.com/yassnemo"><img src="https://avatars.githubusercontent.com/u/97001899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yassnemo"><b>Yassine Erradouani</b></a><br><sub>&#64;yassnemo</sub></td>
+<td align="right"><b>741</b></td>
+<td align="right">27</td>
+<td><sub>Casablanca, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/yassnemo"><img src="https://avatars.githubusercontent.com/u/97001899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yassnemo"><b>Yassine Erradouani</b></a><br><sub>&#64;yassnemo</sub></td>
-<td align="right"><b>727</b></td>
-<td align="right">27</td>
-<td><sub>Casablanca, Morocco</sub></td>
+<td><a href="https://github.com/hyper-ayoub"><img src="https://avatars.githubusercontent.com/u/133155846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hyper-ayoub"><b>ayoub bouagna</b></a><br><sub>&#64;hyper-ayoub</sub></td>
+<td align="right"><b>738</b></td>
+<td align="right">39</td>
+<td><sub>From Casablanca, Morocco – exploring, creating,…</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/ali-eljerrari"><img src="https://avatars.githubusercontent.com/u/33126685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali-eljerrari"><b>Ali&#95;Eljerrari</b></a><br><sub>&#64;ali-eljerrari</sub></td>
-<td align="right"><b>595</b></td>
+<td align="right"><b>600</b></td>
 <td align="right">344</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><a href="https://github.com/mohammedhrima"><img src="https://avatars.githubusercontent.com/u/71414472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammedhrima"><b>mohammed hrima</b></a><br><sub>&#64;mohammedhrima</sub></td>
 <td align="right"><b>316</b></td>
-<td align="right">49</td>
+<td align="right">56</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>

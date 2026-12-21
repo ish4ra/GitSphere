@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/TadesseAsrie"><img src="https://avatars.githubusercontent.com/u/223765537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadesseAsrie"><b>Tadesse Asrie</b></a><br><sub>&#64;TadesseAsrie</sub></td>
-<td align="right"><b>688</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">48</td>
 <td><sub>Addis Ababa Ethiopia</sub></td>
 </tr>
@@ -124,21 +124,21 @@
 <td align="right">15</td>
 <td><a href="https://github.com/frectonz"><img src="https://avatars.githubusercontent.com/u/53809656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frectonz"><b>Fraol Lemecha</b></a><br><sub>&#64;frectonz</sub></td>
 <td align="right"><b>684</b></td>
-<td align="right">209</td>
+<td align="right">210</td>
 <td><sub>Ethiopia, Addis Abeba</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/melaku2402"><img src="https://avatars.githubusercontent.com/u/200127809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melaku2402"><b>Melaku Adane</b></a><br><sub>&#64;melaku2402</sub></td>
-<td align="right"><b>638</b></td>
+<td align="right"><b>648</b></td>
 <td align="right">27</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ashnafi1426"><img src="https://avatars.githubusercontent.com/u/201331839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashnafi1426"><b>Ashenafi sileshi</b></a><br><sub>&#64;ashnafi1426</sub></td>
-<td align="right"><b>630</b></td>
-<td align="right">64</td>
+<td align="right"><b>628</b></td>
+<td align="right">65</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>

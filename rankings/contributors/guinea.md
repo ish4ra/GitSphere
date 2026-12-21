@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>246</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>246</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/sudomarc"><img src="https://avatars.githubusercontent.com/u/177128114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudomarc"><b>marco&#95;</b></a><br><sub>&#64;sudomarc · 14 followers</sub></td>
-<td align="right"><b>2,907</b></td>
-<td align="right">2,161</td>
-<td align="right">628</td>
+<td align="right"><b>3,350</b></td>
+<td align="right">2,443</td>
+<td align="right">716</td>
 <td align="right">10</td>
-<td align="right">91</td>
+<td align="right">161</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/ouberete"><img src="https://avatars.githubusercontent.com/u/64087892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouberete"><b>Oumar BERETE</b></a><br><sub>&#64;ouberete · 7 followers</sub></td>
+<td align="right"><b>293</b></td>
+<td align="right">290</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/DialloYoussef"><img src="https://avatars.githubusercontent.com/u/127842379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DialloYoussef"><b>Youssouf</b></a><br><sub>&#64;DialloYoussef · 6 followers</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">250</td>
@@ -160,20 +169,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/koulibalyamadou10"><img src="https://avatars.githubusercontent.com/u/175713981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koulibalyamadou10"><b>Koulibaly</b></a><br><sub>&#64;koulibalyamadou10 · 13 followers</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">247</td>
 <td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/ouberete"><img src="https://avatars.githubusercontent.com/u/64087892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouberete"><b>Oumar BERETE</b></a><br><sub>&#64;ouberete · 7 followers</sub></td>
-<td align="right"><b>258</b></td>
-<td align="right">255</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1090,7 +1090,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **628** | #1 |
+| 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **716** | #1 |
 | 🥈 | [Pricemou Cece Djibril](https://github.com/Cecedjibrilpricemou) <sub>&#64;Cecedjibrilpricemou</sub> | **395** | #4 |
 | 🥉 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **257** | #3 |
 | 4 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **125** | #8 |
@@ -1121,7 +1121,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **91** | #1 |
+| 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **161** | #1 |
 | 🥈 | [Gideon Zozingao](https://github.com/gideonzozingao) <sub>&#64;gideonzozingao</sub> | **8** | #41 |
 | 🥉 | [Mamoudou Diallo](https://github.com/moudjames23) <sub>&#64;moudjames23</sub> | **8** | #62 |
 | 4 | [Sita Bérété](https://github.com/sitatec) <sub>&#64;sitatec</sub> | **6** | #5 |

@@ -6,9 +6,9 @@
 "terms": {"count":134,"fingerprint":"134:8ed7d82e"},
 "termIndex": 19,
 "specIndex": 0,
-"active": {"term":"Luanda","kind":"users","queue":[{"metric":[50000001,100000000],"created":null,"cursor":null,"page":1},{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T08:35:12.309Z","stats":{"splits":1}},
+"active": {"term":"Luanda","kind":"users","queue":[{"metric":[6250001,12500000],"created":null,"cursor":null,"page":1},{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T08:35:12.309Z","stats":{"splits":4,"leaves":3,"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":216,"pages":184,"accounts":6286},
+"stats": {"requests":222,"pages":187,"accounts":6286},
 "updatedAt": "2026-12-21T08:35:12.309Z"
 }

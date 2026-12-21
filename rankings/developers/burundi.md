@@ -612,31 +612,31 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/Dylan-io"><img src="https://avatars.githubusercontent.com/u/270315390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan-io"><b>Ardy Dylan</b></a><br><sub>&#64;Dylan-io</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">33</td>
+<td><sub>Bujumbura, Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/ntazelo"><img src="https://avatars.githubusercontent.com/u/52507134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntazelo"><b>Ntazama Eloi</b></a><br><sub>&#64;ntazelo</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">25</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Irakozemasenge"><img src="https://avatars.githubusercontent.com/u/119837757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Irakozemasenge"><b>Irakoze jean de Dieu</b></a><br><sub>&#64;Irakozemasenge</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">22</td>
 <td><sub>Bujumbura, Kiriri</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/SI-tech-bit"><img src="https://avatars.githubusercontent.com/u/152068299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SI-tech-bit"><b>MrSimon</b></a><br><sub>&#64;SI-tech-bit</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
 <td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/Dylan-io"><img src="https://avatars.githubusercontent.com/u/270315390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan-io"><b>Ardy Dylan</b></a><br><sub>&#64;Dylan-io</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">33</td>
-<td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -737,7 +737,7 @@
 | 103 | [MUGISHA Pacifique](https://github.com/Pacifique257) <sub>&#64;Pacifique257</sub> | **8** | 5 | <sub>GITEGA, BURUNDI</sub> |
 | 104 | [benny ikona](https://github.com/bennywiz) <sub>&#64;bennywiz</sub> | **8** | 4 | <sub>Bujumbura - Burundi</sub> |
 | 105 | [Gahebeye aboubakar](https://github.com/agahebeye) <sub>&#64;agahebeye</sub> | **8** | 1 | <sub>Burundi, bujumbura</sub> |
-| 106 | [Eddy Poli](https://github.com/Evran0) <sub>&#64;Evran0</sub> | **7** | 123 | <sub>Bujumbura, Burundi</sub> |
+| 106 | [Eddy Poli](https://github.com/Evran0) <sub>&#64;Evran0</sub> | **7** | 150 | <sub>Bujumbura, Burundi</sub> |
 | 107 | [IRISA Jakin](https://github.com/jakin6) <sub>&#64;jakin6</sub> | **7** | 92 | <sub>Burundi-Bujumbura</sub> |
 | 108 | [Daniel ciroy](https://github.com/DanielCiroy) <sub>&#64;DanielCiroy</sub> | **7** | 70 | <sub>bujumbura</sub> |
 | 109 | [Ericsson ISHAKA](https://github.com/ericsson048) <sub>&#64;ericsson048</sub> | **7** | 68 | <sub>Bujumbura</sub> |

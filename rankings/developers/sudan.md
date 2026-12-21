@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 415</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 417</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -311,24 +311,24 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/wali-eldin-hassan"><img src="https://avatars.githubusercontent.com/u/45886981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wali-eldin-hassan"><b>Wali Eldin</b></a><br><sub>&#64;wali-eldin-hassan</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">44</td>
-<td><sub>Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/jemankhalifa"><img src="https://avatars.githubusercontent.com/u/22844518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jemankhalifa"><b>Eman Khalifa</b></a><br><sub>&#64;jemankhalifa</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">9</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/munzir1996"><img src="https://avatars.githubusercontent.com/u/22343486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munzir1996"><b>M.Mukhtar96</b></a><br><sub>&#64;munzir1996</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">70</td>
 <td><sub>Khartoum-Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/wali-eldin-hassan"><img src="https://avatars.githubusercontent.com/u/45886981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wali-eldin-hassan"><b>Wali Eldin</b></a><br><sub>&#64;wali-eldin-hassan</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">44</td>
+<td><sub>Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Khartoum | 201 | ████████ | #4 <a href="https://github.com/semicode-ltd">&#64;semicode-ltd</a> |
 | Khartoum - Sudan | 20 | ▊ | #49 <a href="https://github.com/OxSama">&#64;OxSama</a> |
-| Khartoum-Sudan | 18 | ▊ | #44 <a href="https://github.com/munzir1996">&#64;munzir1996</a> |
+| Khartoum-Sudan | 18 | ▊ | #43 <a href="https://github.com/munzir1996">&#64;munzir1996</a> |
 | Khartoum Sudan | 17 | ▋ | #194 <a href="https://github.com/abualshosh">&#64;abualshosh</a> |
 | Sudan-Khartoum | 15 | ▋ | #35 <a href="https://github.com/Moe-Baker">&#64;Moe-Baker</a> |
 | Sudan - Khartoum | 13 | ▌ | #15 <a href="https://github.com/MohdMuslim92">&#64;MohdMuslim92</a> |
@@ -1689,8 +1689,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,515 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 44 of 106 in round 1.
+- Organizations are excluded. 1,516 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 47 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

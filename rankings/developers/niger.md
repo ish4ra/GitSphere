@@ -255,37 +255,37 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/FadelMamar"><img src="https://avatars.githubusercontent.com/u/52602628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FadelMamar"><b>Fadel</b></a><br><sub>&#64;FadelMamar</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">25</td>
+<td><sub>Niger</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/addamou"><img src="https://avatars.githubusercontent.com/u/59279657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/addamou"><b>Adamou Halidou Soumaila</b></a><br><sub>&#64;addamou</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">49</td>
 <td><sub>Niamey</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Beellal"><img src="https://avatars.githubusercontent.com/u/98529296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Beellal"><b>Beellal-00</b></a><br><sub>&#64;Beellal</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">47</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/elmagnifiko"><img src="https://avatars.githubusercontent.com/u/121030644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmagnifiko"><b>Abdoul Razak</b></a><br><sub>&#64;elmagnifiko</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">46</td>
 <td><sub>Niamey</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/tchiffaMed"><img src="https://avatars.githubusercontent.com/u/57947729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchiffaMed"><b>Tchiffamed</b></a><br><sub>&#64;tchiffaMed</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">39</td>
-<td><sub>Niger</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/FadelMamar"><img src="https://avatars.githubusercontent.com/u/52602628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FadelMamar"><b>Fadel</b></a><br><sub>&#64;FadelMamar</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">25</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>

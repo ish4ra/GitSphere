@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 539</sub> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 540</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>539</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;409k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>540</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;409k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
 
 </div>
 
@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/shihabal3amri"><img src="https://avatars.githubusercontent.com/u/42039842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihabal3amri"><b>Shihab</b></a><br><sub>&#64;shihabal3amri · 748 followers</sub></td>
+<td><a href="https://github.com/shihabal3amri"><img src="https://avatars.githubusercontent.com/u/42039842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihabal3amri"><b>Shihab</b></a><br><sub>&#64;shihabal3amri · 750 followers</sub></td>
 <td align="right"><b>2,137</b></td>
 <td align="right">1,728</td>
 <td align="right">170</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–539
+### Ranks 101–540
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1017,25 +1017,25 @@
 | 181 | [Madhusudan Amoli](https://github.com/msd-amoli) <sub>&#64;msd-amoli</sub> | **126** | 98 | 0 | 0 | 23 |
 | 182 | [Maymoona Al Balushi](https://github.com/MaymoonaAlBoloshi) <sub>&#64;MaymoonaAlBoloshi</sub> | **124** | 82 | 0 | 0 | 34 |
 | 183 | [Mohammad Adineh](https://github.com/Adineh55) <sub>&#64;Adineh55</sub> | **123** | 110 | 2 | 0 | 3 |
-| 184 | [Mahdi Sahebi](https://github.com/mahdi-sahebi) <sub>&#64;mahdi-sahebi</sub> | **119** | 57 | 54 | 1 | 3 |
-| 185 | [Muneeb Nasir](https://github.com/muneebdev7) <sub>&#64;muneebdev7</sub> | **118** | 106 | 7 | 0 | 0 |
-| 186 | [Homauon](https://github.com/Homauon1992) <sub>&#64;Homauon1992</sub> | **116** | 94 | 0 | 0 | 0 |
-| 187 | [Mohammed Al kharusi](https://github.com/mokrosi) <sub>&#64;mokrosi</sub> | **114** | 102 | 2 | 0 | 1 |
-| 188 | [SultanBuilds](https://github.com/SultanMuqimi) <sub>&#64;SultanMuqimi</sub> | **109** | 70 | 12 | 2 | 1 |
-| 189 | [smartboy223](https://github.com/smartboy223) <sub>&#64;smartboy223</sub> | **105** | 87 | 1 | 0 | 0 |
-| 190 | [Faisal Al Busaidi](https://github.com/Faisal-Abdo) <sub>&#64;Faisal-Abdo</sub> | **104** | 102 | 0 | 0 | 0 |
-| 191 | [Salwa Yaqoob](https://github.com/Salwa36S) <sub>&#64;Salwa36S</sub> | **102** | 80 | 0 | 0 | 0 |
-| 192 | [Shatha AlKharusi](https://github.com/shathaalkharusi) <sub>&#64;shathaalkharusi</sub> | **102** | 73 | 2 | 0 | 0 |
-| 193 | [ABHAY A](https://github.com/ABHAY1937) <sub>&#64;ABHAY1937</sub> | **100** | 79 | 0 | 0 | 5 |
-| 194 | [Mohammad Bagher Abiyat](https://github.com/Aslemammad) <sub>&#64;Aslemammad</sub> | **100** | 46 | 7 | 46 | 0 |
-| 195 | [Ali Atashinbar](https://github.com/atashinbar) <sub>&#64;atashinbar</sub> | **99** | 73 | 23 | 0 | 0 |
-| 196 | [Manar Mohammed Albreiki](https://github.com/manar-albreiki) <sub>&#64;manar-albreiki</sub> | **99** | 61 | 6 | 0 | 0 |
-| 197 | [Sweelam](https://github.com/sweelam) <sub>&#64;sweelam</sub> | **98** | 88 | 3 | 1 | 1 |
-| 198 | [Abdul Zafer](https://github.com/abdulzaferdevops) <sub>&#64;abdulzaferdevops</sub> | **97** | 83 | 3 | 0 | 0 |
-| 199 | [Mohammad Faizan Shaikh](https://github.com/faizan2301) <sub>&#64;faizan2301</sub> | **97** | 59 | 10 | 1 | 0 |
-| 200 | [Juhaina AlBadi](https://github.com/JuhainaAlbadi) <sub>&#64;JuhainaAlbadi</sub> | **95** | 84 | 0 | 0 | 0 |
-| 201 | [Abdulaziz Al-gharbi](https://github.com/Abdulaziz-algharbi) <sub>&#64;Abdulaziz-algharbi</sub> | **94** | 89 | 0 | 0 | 0 |
-| 202 | [Usama Al Darwashi](https://github.com/udarwashi) <sub>&#64;udarwashi</sub> | **94** | 86 | 4 | 0 | 0 |
+| 184 | [Usama Al Darwashi](https://github.com/udarwashi) <sub>&#64;udarwashi</sub> | **123** | 107 | 12 | 0 | 0 |
+| 185 | [Mahdi Sahebi](https://github.com/mahdi-sahebi) <sub>&#64;mahdi-sahebi</sub> | **119** | 57 | 54 | 1 | 3 |
+| 186 | [Muneeb Nasir](https://github.com/muneebdev7) <sub>&#64;muneebdev7</sub> | **118** | 106 | 7 | 0 | 0 |
+| 187 | [Homauon](https://github.com/Homauon1992) <sub>&#64;Homauon1992</sub> | **116** | 94 | 0 | 0 | 0 |
+| 188 | [Mohammed Al kharusi](https://github.com/mokrosi) <sub>&#64;mokrosi</sub> | **114** | 102 | 2 | 0 | 1 |
+| 189 | [SultanBuilds](https://github.com/SultanMuqimi) <sub>&#64;SultanMuqimi</sub> | **109** | 70 | 12 | 2 | 1 |
+| 190 | [smartboy223](https://github.com/smartboy223) <sub>&#64;smartboy223</sub> | **105** | 87 | 1 | 0 | 0 |
+| 191 | [Faisal Al Busaidi](https://github.com/Faisal-Abdo) <sub>&#64;Faisal-Abdo</sub> | **104** | 102 | 0 | 0 | 0 |
+| 192 | [Salwa Yaqoob](https://github.com/Salwa36S) <sub>&#64;Salwa36S</sub> | **102** | 80 | 0 | 0 | 0 |
+| 193 | [Shatha AlKharusi](https://github.com/shathaalkharusi) <sub>&#64;shathaalkharusi</sub> | **102** | 73 | 2 | 0 | 0 |
+| 194 | [ABHAY A](https://github.com/ABHAY1937) <sub>&#64;ABHAY1937</sub> | **100** | 79 | 0 | 0 | 5 |
+| 195 | [Mohammad Bagher Abiyat](https://github.com/Aslemammad) <sub>&#64;Aslemammad</sub> | **100** | 46 | 7 | 46 | 0 |
+| 196 | [Ali Atashinbar](https://github.com/atashinbar) <sub>&#64;atashinbar</sub> | **99** | 73 | 23 | 0 | 0 |
+| 197 | [Manar Mohammed Albreiki](https://github.com/manar-albreiki) <sub>&#64;manar-albreiki</sub> | **99** | 61 | 6 | 0 | 0 |
+| 198 | [Sweelam](https://github.com/sweelam) <sub>&#64;sweelam</sub> | **98** | 88 | 3 | 1 | 1 |
+| 199 | [Abdul Zafer](https://github.com/abdulzaferdevops) <sub>&#64;abdulzaferdevops</sub> | **97** | 83 | 3 | 0 | 0 |
+| 200 | [Mohammad Faizan Shaikh](https://github.com/faizan2301) <sub>&#64;faizan2301</sub> | **97** | 59 | 10 | 1 | 0 |
+| 201 | [Juhaina AlBadi](https://github.com/JuhainaAlbadi) <sub>&#64;JuhainaAlbadi</sub> | **95** | 84 | 0 | 0 | 0 |
+| 202 | [Abdulaziz Al-gharbi](https://github.com/Abdulaziz-algharbi) <sub>&#64;Abdulaziz-algharbi</sub> | **94** | 89 | 0 | 0 | 0 |
 | 203 | [Abdulmunem Al-Buraiki](https://github.com/Abdulmnom) <sub>&#64;Abdulmnom</sub> | **92** | 74 | 3 | 1 | 0 |
 | 204 | [Hossein Basafa](https://github.com/hbasafa) <sub>&#64;hbasafa</sub> | **92** | 73 | 18 | 1 | 0 |
 | 205 | [Ahmed Saleh](https://github.com/alfooriahmed) <sub>&#64;alfooriahmed</sub> | **91** | 69 | 3 | 0 | 7 |
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–539</b></summary>
+<summary><b>Ranks 501–540</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1384,11 +1384,12 @@
 | 532 | [Ali Sultan](https://github.com/ajas91) <sub>&#64;ajas91</sub> | **1** | 0 | 0 | 0 | 0 |
 | 533 | [ابوهيثم الحسون](https://github.com/M19913) <sub>&#64;M19913</sub> | **1** | 0 | 0 | 0 | 0 |
 | 534 | [ruheil](https://github.com/ruheil) <sub>&#64;ruheil</sub> | **1** | 0 | 0 | 0 | 0 |
-| 535 | [Suly](https://github.com/Suly98) <sub>&#64;Suly98</sub> | **1** | 0 | 0 | 0 | 0 |
-| 536 | [Maryam](https://github.com/maryam-d) <sub>&#64;maryam-d</sub> | **1** | 0 | 0 | 0 | 0 |
-| 537 | [Rashid Al-Yahyai](https://github.com/rashidalyahyai) <sub>&#64;rashidalyahyai</sub> | **1** | 0 | 0 | 0 | 0 |
-| 538 | [Sanket Mistry](https://github.com/sanketmistry) <sub>&#64;sanketmistry</sub> | **1** | 0 | 0 | 0 | 0 |
-| 539 | [Tamadhir Alhabsi](https://github.com/Tamadhir10) <sub>&#64;Tamadhir10</sub> | **1** | 0 | 0 | 0 | 0 |
+| 535 | [Fatema Khalfan](https://github.com/ftm120333) <sub>&#64;ftm120333</sub> | **1** | 0 | 0 | 0 | 0 |
+| 536 | [Suly](https://github.com/Suly98) <sub>&#64;Suly98</sub> | **1** | 0 | 0 | 0 | 0 |
+| 537 | [Maryam](https://github.com/maryam-d) <sub>&#64;maryam-d</sub> | **1** | 0 | 0 | 0 | 0 |
+| 538 | [Rashid Al-Yahyai](https://github.com/rashidalyahyai) <sub>&#64;rashidalyahyai</sub> | **1** | 0 | 0 | 0 | 0 |
+| 539 | [Sanket Mistry](https://github.com/sanketmistry) <sub>&#64;sanketmistry</sub> | **1** | 0 | 0 | 0 | 0 |
+| 540 | [Tamadhir Alhabsi](https://github.com/Tamadhir10) <sub>&#64;Tamadhir10</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1452,7 +1453,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 757 of 1,537 discovered developers (780 awaiting measurement).
+- **Measured:** 759 of 1,537 discovered developers (778 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 35 of 46 in round 2.

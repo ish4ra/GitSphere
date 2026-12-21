@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>500</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;87k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>500</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;87k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MO.json">JSON</a>
 
 </div>
 
@@ -1038,38 +1038,38 @@
 | 202 | [Lucas0217](https://github.com/Lucas2016127) <sub>&#64;Lucas2016127</sub> | **28** | 25 | 0 | 0 | 0 |
 | 203 | [stanley1028](https://github.com/stanley-1028) <sub>&#64;stanley-1028</sub> | **28** | 2 | 3 | 0 | 17 |
 | 204 | [QIU JIAYUE](https://github.com/drunkprogrammer) <sub>&#64;drunkprogrammer</sub> | **27** | 26 | 0 | 0 | 0 |
-| 205 | [Xavier](https://github.com/ArdenteX) <sub>&#64;ArdenteX</sub> | **27** | 25 | 0 | 0 | 1 |
-| 206 | [Harries](https://github.com/zhhyl) <sub>&#64;zhhyl</sub> | **27** | 1 | 0 | 0 | 4 |
-| 207 | [Ka Ian](https://github.com/kaian9804) <sub>&#64;kaian9804</sub> | **26** | 25 | 0 | 0 | 0 |
-| 208 | [S. Wei](https://github.com/PeonyMuds) <sub>&#64;PeonyMuds</sub> | **26** | 21 | 0 | 0 | 0 |
-| 209 | [Elena](https://github.com/sh06y) <sub>&#64;sh06y</sub> | **26** | 16 | 3 | 0 | 1 |
-| 210 | [Jing Ning,Xie](https://github.com/tele-boy) <sub>&#64;tele-boy</sub> | **26** | 14 | 3 | 0 | 1 |
-| 211 | [Wyane](https://github.com/HuaienYao) <sub>&#64;HuaienYao</sub> | **26** | 3 | 0 | 0 | 0 |
-| 212 | [Qingbiao Li](https://github.com/QingbiaoLi) <sub>&#64;QingbiaoLi</sub> | **25** | 23 | 0 | 0 | 0 |
-| 213 | [Ceebo](https://github.com/CheeseBoo) <sub>&#64;CheeseBoo</sub> | **25** | 22 | 0 | 0 | 0 |
-| 214 | [&#95;space&#95;junk&#95;](https://github.com/Zhao-Qiao) <sub>&#64;Zhao-Qiao</sub> | **25** | 22 | 1 | 0 | 0 |
-| 215 | [Simon CHEN](https://github.com/umsimonchen) <sub>&#64;umsimonchen</sub> | **25** | 22 | 0 | 0 | 2 |
-| 216 | [Karl Tang](https://github.com/ZeppelinSCB) <sub>&#64;ZeppelinSCB</sub> | **25** | 20 | 2 | 0 | 0 |
-| 217 | [初冬酒](https://github.com/awsl5714) <sub>&#64;awsl5714</sub> | **25** | 17 | 0 | 0 | 0 |
-| 218 | [Thomas Wu](https://github.com/thomaswlh) <sub>&#64;thomaswlh</sub> | **25** | 11 | 8 | 0 | 1 |
-| 219 | [Vanessa Lam](https://github.com/vanlmlam) <sub>&#64;vanlmlam</sub> | **24** | 20 | 0 | 0 | 0 |
-| 220 | [Ruibin Liu](https://github.com/ruibinliu) <sub>&#64;ruibinliu</sub> | **24** | 16 | 0 | 0 | 0 |
-| 221 | [James](https://github.com/DrFermion) <sub>&#64;DrFermion</sub> | **24** | 11 | 1 | 1 | 6 |
-| 222 | [Xelio Cheong](https://github.com/Xelio) <sub>&#64;Xelio</sub> | **24** | 2 | 14 | 0 | 1 |
-| 223 | [HzDuo](https://github.com/DwHz) <sub>&#64;DwHz</sub> | **24** | 0 | 4 | 0 | 0 |
-| 224 | [eesooong](https://github.com/Sestunnwed) <sub>&#64;Sestunnwed</sub> | **23** | 17 | 2 | 0 | 2 |
-| 225 | [LenkMat&#95;临空牧野](https://github.com/Lenkmat) <sub>&#64;Lenkmat</sub> | **23** | 13 | 1 | 0 | 1 |
-| 226 | [Jarvis Ao Ieong](https://github.com/jarvisaoieong) <sub>&#64;jarvisaoieong</sub> | **23** | 2 | 2 | 0 | 14 |
-| 227 | [Ray Lao](https://github.com/raylao925) <sub>&#64;raylao925</sub> | **22** | 18 | 1 | 0 | 0 |
-| 228 | [LIN YANZHEN](https://github.com/AWSDJIKL) <sub>&#64;AWSDJIKL</sub> | **22** | 15 | 0 | 0 | 4 |
-| 229 | [Kenis Chu](https://github.com/kenischu) <sub>&#64;kenischu</sub> | **21** | 20 | 0 | 0 | 0 |
-| 230 | [Ivan Vong](https://github.com/YoshiiHiro) <sub>&#64;YoshiiHiro</sub> | **21** | 19 | 0 | 0 | 0 |
-| 231 | [Xi Liu](https://github.com/cpig) <sub>&#64;cpig</sub> | **21** | 18 | 0 | 0 | 0 |
-| 232 | [Ian Borres](https://github.com/ironshieldph26) <sub>&#64;ironshieldph26</sub> | **20** | 17 | 1 | 0 | 0 |
-| 233 | [Wang Cui](https://github.com/wangcui92) <sub>&#64;wangcui92</sub> | **20** | 16 | 0 | 0 | 0 |
-| 234 | [ZHANG CONGQUAN](https://github.com/CongquanZhang) <sub>&#64;CongquanZhang</sub> | **20** | 15 | 0 | 0 | 0 |
-| 235 | [Wei JianNan](https://github.com/weijiannan-Nikos) <sub>&#64;weijiannan-Nikos</sub> | **20** | 7 | 0 | 1 | 8 |
-| 236 | [JOSE FERREIRA PINTO](https://github.com/PINTOMACAU) <sub>&#64;PINTOMACAU</sub> | **19** | 18 | 0 | 0 | 0 |
+| 205 | [Harries](https://github.com/zhhyl) <sub>&#64;zhhyl</sub> | **27** | 1 | 0 | 0 | 4 |
+| 206 | [Ka Ian](https://github.com/kaian9804) <sub>&#64;kaian9804</sub> | **26** | 25 | 0 | 0 | 0 |
+| 207 | [S. Wei](https://github.com/PeonyMuds) <sub>&#64;PeonyMuds</sub> | **26** | 21 | 0 | 0 | 0 |
+| 208 | [Elena](https://github.com/sh06y) <sub>&#64;sh06y</sub> | **26** | 16 | 3 | 0 | 1 |
+| 209 | [Jing Ning,Xie](https://github.com/tele-boy) <sub>&#64;tele-boy</sub> | **26** | 14 | 3 | 0 | 1 |
+| 210 | [Wyane](https://github.com/HuaienYao) <sub>&#64;HuaienYao</sub> | **26** | 3 | 0 | 0 | 0 |
+| 211 | [Qingbiao Li](https://github.com/QingbiaoLi) <sub>&#64;QingbiaoLi</sub> | **25** | 23 | 0 | 0 | 0 |
+| 212 | [Ceebo](https://github.com/CheeseBoo) <sub>&#64;CheeseBoo</sub> | **25** | 22 | 0 | 0 | 0 |
+| 213 | [&#95;space&#95;junk&#95;](https://github.com/Zhao-Qiao) <sub>&#64;Zhao-Qiao</sub> | **25** | 22 | 1 | 0 | 0 |
+| 214 | [Simon CHEN](https://github.com/umsimonchen) <sub>&#64;umsimonchen</sub> | **25** | 22 | 0 | 0 | 2 |
+| 215 | [Karl Tang](https://github.com/ZeppelinSCB) <sub>&#64;ZeppelinSCB</sub> | **25** | 20 | 2 | 0 | 0 |
+| 216 | [初冬酒](https://github.com/awsl5714) <sub>&#64;awsl5714</sub> | **25** | 17 | 0 | 0 | 0 |
+| 217 | [Thomas Wu](https://github.com/thomaswlh) <sub>&#64;thomaswlh</sub> | **25** | 11 | 8 | 0 | 1 |
+| 218 | [Vanessa Lam](https://github.com/vanlmlam) <sub>&#64;vanlmlam</sub> | **24** | 20 | 0 | 0 | 0 |
+| 219 | [Ruibin Liu](https://github.com/ruibinliu) <sub>&#64;ruibinliu</sub> | **24** | 16 | 0 | 0 | 0 |
+| 220 | [James](https://github.com/DrFermion) <sub>&#64;DrFermion</sub> | **24** | 11 | 1 | 1 | 6 |
+| 221 | [Xelio Cheong](https://github.com/Xelio) <sub>&#64;Xelio</sub> | **24** | 2 | 14 | 0 | 1 |
+| 222 | [HzDuo](https://github.com/DwHz) <sub>&#64;DwHz</sub> | **24** | 0 | 4 | 0 | 0 |
+| 223 | [eesooong](https://github.com/Sestunnwed) <sub>&#64;Sestunnwed</sub> | **23** | 17 | 2 | 0 | 2 |
+| 224 | [LenkMat&#95;临空牧野](https://github.com/Lenkmat) <sub>&#64;Lenkmat</sub> | **23** | 13 | 1 | 0 | 1 |
+| 225 | [Jarvis Ao Ieong](https://github.com/jarvisaoieong) <sub>&#64;jarvisaoieong</sub> | **23** | 2 | 2 | 0 | 14 |
+| 226 | [Ray Lao](https://github.com/raylao925) <sub>&#64;raylao925</sub> | **22** | 18 | 1 | 0 | 0 |
+| 227 | [LIN YANZHEN](https://github.com/AWSDJIKL) <sub>&#64;AWSDJIKL</sub> | **22** | 15 | 0 | 0 | 4 |
+| 228 | [Kenis Chu](https://github.com/kenischu) <sub>&#64;kenischu</sub> | **21** | 20 | 0 | 0 | 0 |
+| 229 | [Ivan Vong](https://github.com/YoshiiHiro) <sub>&#64;YoshiiHiro</sub> | **21** | 19 | 0 | 0 | 0 |
+| 230 | [Xi Liu](https://github.com/cpig) <sub>&#64;cpig</sub> | **21** | 18 | 0 | 0 | 0 |
+| 231 | [Ian Borres](https://github.com/ironshieldph26) <sub>&#64;ironshieldph26</sub> | **20** | 17 | 1 | 0 | 0 |
+| 232 | [Wang Cui](https://github.com/wangcui92) <sub>&#64;wangcui92</sub> | **20** | 16 | 0 | 0 | 0 |
+| 233 | [ZHANG CONGQUAN](https://github.com/CongquanZhang) <sub>&#64;CongquanZhang</sub> | **20** | 15 | 0 | 0 | 0 |
+| 234 | [Wei JianNan](https://github.com/weijiannan-Nikos) <sub>&#64;weijiannan-Nikos</sub> | **20** | 7 | 0 | 1 | 8 |
+| 235 | [JOSE FERREIRA PINTO](https://github.com/PINTOMACAU) <sub>&#64;PINTOMACAU</sub> | **19** | 18 | 0 | 0 | 0 |
+| 236 | [Xavier](https://github.com/ArdenteX) <sub>&#64;ArdenteX</sub> | **19** | 17 | 0 | 0 | 1 |
 | 237 | [YAO HONGBIN](https://github.com/yaohongbin-um) <sub>&#64;yaohongbin-um</sub> | **19** | 16 | 0 | 0 | 0 |
 | 238 | [ZEXUAN BIAN](https://github.com/zaxon-b) <sub>&#64;zaxon-b</sub> | **19** | 15 | 0 | 0 | 1 |
 | 239 | [YANG QIANYU(杨芊钰）](https://github.com/Daphne-1747) <sub>&#64;Daphne-1747</sub> | **19** | 15 | 1 | 0 | 0 |
@@ -1405,7 +1405,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 772 of 1,120 discovered developers (348 awaiting measurement).
+- **Measured:** 775 of 1,120 discovered developers (345 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

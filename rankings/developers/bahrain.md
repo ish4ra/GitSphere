@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/akhaled01"><img src="https://avatars.githubusercontent.com/u/138540696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akhaled01"><b>Abdulrahman Idrees</b></a><br><sub>&#64;akhaled01</sub></td>
-<td align="right"><b>43</b></td>
+<td align="right"><b>42</b></td>
 <td align="right">42</td>
 <td><sub>Manama, Bahrain</sub></td>
 </tr>

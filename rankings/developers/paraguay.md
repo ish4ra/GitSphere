@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 580</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 582</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/biagiola"><img src="https://avatars.githubusercontent.com/u/41311088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biagiola"><b>David Biagiola</b></a><br><sub>&#64;biagiola</sub></td>
-<td align="right"><b>590</b></td>
-<td align="right">103</td>
+<td align="right"><b>593</b></td>
+<td align="right">104</td>
 <td><sub>Asunción</sub></td>
 </tr>
 <tr>
@@ -255,24 +255,24 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/PAULINO100"><img src="https://avatars.githubusercontent.com/u/36364455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PAULINO100"><b>Educatech AI</b></a><br><sub>&#64;PAULINO100</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">65</td>
-<td><sub>Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/deniswou"><img src="https://avatars.githubusercontent.com/u/33464344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deniswou"><b>Denis Chávez</b></a><br><sub>&#64;deniswou</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">31</td>
 <td><sub>Asunción-Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/pA1nD"><img src="https://avatars.githubusercontent.com/u/8961100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pA1nD"><b>Björn Schmidtke</b></a><br><sub>&#64;pA1nD</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">59</td>
 <td><sub>Asunción, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/PAULINO100"><img src="https://avatars.githubusercontent.com/u/36364455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PAULINO100"><b>Educatech AI</b></a><br><sub>&#64;PAULINO100</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">65</td>
+<td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -353,24 +353,24 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/dschulz"><img src="https://avatars.githubusercontent.com/u/36960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dschulz"><b>Diego Schulz</b></a><br><sub>&#64;dschulz</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">50</td>
-<td><sub>Hohenau, Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/mbaez"><img src="https://avatars.githubusercontent.com/u/642307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbaez"><b>Maximiliano Báez González</b></a><br><sub>&#64;mbaez</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">44</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/carloslugoo"><img src="https://avatars.githubusercontent.com/u/112581880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carloslugoo"><b>Carlos Lugo</b></a><br><sub>&#64;carloslugoo</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">19</td>
 <td><sub>Encarnación, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/dschulz"><img src="https://avatars.githubusercontent.com/u/36960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dschulz"><b>Diego Schulz</b></a><br><sub>&#64;dschulz</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">50</td>
+<td><sub>Hohenau, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -1670,13 +1670,13 @@
 | Asuncion | 92 | ████▉ | #31 <a href="https://github.com/replay">&#64;replay</a> |
 | Asunción - Paraguay | 31 | █▋ | #19 <a href="https://github.com/garyservin">&#64;garyservin</a> |
 | Ciudad del Este | 21 | █▏ | #28 <a href="https://github.com/leodufer">&#64;leodufer</a> |
-| Encarnación | 15 | ▊ | #50 <a href="https://github.com/carloslugoo">&#64;carloslugoo</a> |
+| Encarnación | 15 | ▊ | #49 <a href="https://github.com/carloslugoo">&#64;carloslugoo</a> |
 | Cosmos | 11 | ▋ | #2 <a href="https://github.com/PavelDoGreat">&#64;PavelDoGreat</a> |
 | Luque | 11 | ▋ | #150 <a href="https://github.com/MatiasLGonzalez">&#64;MatiasLGonzalez</a> |
 | Asuncion - Paraguay | 10 | ▌ | #101 <a href="https://github.com/PyCeciliaReyes">&#64;PyCeciliaReyes</a> |
 | Encarnación - Paraguay | 9 | ▌ | #26 <a href="https://github.com/juancarlosmiranda">&#64;juancarlosmiranda</a> |
 | Ciudad del Este - Paraguay | 9 | ▌ | #59 <a href="https://github.com/rorogarcete">&#64;rorogarcete</a> |
-| Asunción-Paraguay | 8 | ▍ | #35 <a href="https://github.com/deniswou">&#64;deniswou</a> |
+| Asunción-Paraguay | 8 | ▍ | #34 <a href="https://github.com/deniswou">&#64;deniswou</a> |
 | San Lorenzo | 8 | ▍ | #147 <a href="https://github.com/Eldonratzlaff">&#64;Eldonratzlaff</a> |
 | Fernando de la Mora | 5 | ▎ | #25 <a href="https://github.com/ramirezsebas">&#64;ramirezsebas</a> |
 | San Lorenzo - Paraguay | 5 | ▎ | #144 <a href="https://github.com/diegostaPy">&#64;diegostaPy</a> |

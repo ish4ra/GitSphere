@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/CarlBugeja"><img src="https://avatars.githubusercontent.com/u/49536529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlBugeja"><b>Carl Bugeja</b></a><br><sub>&#64;CarlBugeja</sub></td>
-<td align="right"><b>662</b></td>
+<td align="right"><b>663</b></td>
 <td align="right">14</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/nothingismagick"><img src="https://avatars.githubusercontent.com/u/35242872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nothingismagick"><b>nothingismagick</b></a><br><sub>&#64;nothingismagick</sub></td>
-<td align="right"><b>609</b></td>
+<td align="right"><b>608</b></td>
 <td align="right">113</td>
 <td><sub>Malta</sub></td>
 </tr>

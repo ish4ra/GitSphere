@@ -305,20 +305,20 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Kevan123"><img src="https://avatars.githubusercontent.com/u/12705871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kevan123"><b>Kevan Rajaram</b></a><br><sub>&#64;Kevan123 · 2 followers</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">53</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/intricate"><img src="https://avatars.githubusercontent.com/u/19835357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/intricate"><b>Luke</b></a><br><sub>&#64;intricate · 20 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">45</td>
 <td align="right">10</td>
 <td align="right">4</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/Kevan123"><img src="https://avatars.githubusercontent.com/u/12705871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kevan123"><b>Kevan Rajaram</b></a><br><sub>&#64;Kevan123 · 2 followers</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">53</td>
+<td align="right">2</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1003,7 +1003,7 @@
 | 🥇 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **163** | #3 |
 | 🥈 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **53** | #8 |
 | 🥉 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **4** | #26 |
-| 4 | [Luke](https://github.com/intricate) <sub>&#64;intricate</sub> | **4** | #33 |
+| 4 | [Luke](https://github.com/intricate) <sub>&#64;intricate</sub> | **4** | #32 |
 | 5 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **3** | #7 |
 | 6 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **1** | #11 |
 | 7 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **1** | #15 |

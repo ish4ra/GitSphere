@@ -297,7 +297,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/iam-wuisman"><img src="https://avatars.githubusercontent.com/u/194212277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iam-wuisman"><b>Wuisman Ramirez</b></a><br><sub>&#64;iam-wuisman · 1 followers</sub></td>
-<td align="right"><b>41</b></td>
+<td align="right"><b>42</b></td>
 <td align="right">30</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -314,6 +314,15 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/revworxai"><img src="https://avatars.githubusercontent.com/u/13527039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revworxai"><b>Dale Smith</b></a><br><sub>&#64;revworxai · 2 followers</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">11</td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/FranceCawich"><img src="https://avatars.githubusercontent.com/u/72179627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranceCawich"><b>Francis Cawich</b></a><br><sub>&#64;FranceCawich · 5 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">16</td>
@@ -322,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/fragmentsofhope"><img src="https://avatars.githubusercontent.com/u/282100088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fragmentsofhope"><b>Fragments of Hope</b></a><br><sub>&#64;fragmentsofhope · 0 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">31</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/AsherDMckoy"><img src="https://avatars.githubusercontent.com/u/47760625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsherDMckoy"><b>Asher D. Mckoy</b></a><br><sub>&#64;AsherDMckoy · 0 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">28</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/HungOnCode"><img src="https://avatars.githubusercontent.com/u/148939231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HungOnCode"><b>Dr. Daniel Hung</b></a><br><sub>&#64;HungOnCode · 12 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">16</td>
@@ -349,7 +358,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/amodevinc"><img src="https://avatars.githubusercontent.com/u/100158968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amodevinc"><b>Alain Morris</b></a><br><sub>&#64;amodevinc · 4 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">18</td>
@@ -358,22 +367,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Dmartinbz"><img src="https://avatars.githubusercontent.com/u/70300963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dmartinbz"><b>Devan Martinez</b></a><br><sub>&#64;Dmartinbz · 4 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">12</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/revworxai"><img src="https://avatars.githubusercontent.com/u/13527039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revworxai"><b>Dale Smith</b></a><br><sub>&#64;revworxai · 2 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">5</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/jorgenordonez"><img src="https://avatars.githubusercontent.com/u/85005637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgenordonez"><b>Jorgen Ordonez</b></a><br><sub>&#64;jorgenordonez · 1 followers</sub></td>
+<td><a href="https://github.com/jorgenordonez"><img src="https://avatars.githubusercontent.com/u/85005637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgenordonez"><b>Jorgen Ordonez</b></a><br><sub>&#64;jorgenordonez · 2 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
 <td align="right">1</td>

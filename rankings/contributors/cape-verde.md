@@ -215,18 +215,18 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/kjunior-dev"><img src="https://avatars.githubusercontent.com/u/115954924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kjunior-dev"><b>Kevin Developer</b></a><br><sub>&#64;kjunior-dev · 3 followers</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">147</td>
+<td><a href="https://github.com/KevenFonseca"><img src="https://avatars.githubusercontent.com/u/106703639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenFonseca"><b>Keven Fonseca</b></a><br><sub>&#64;KevenFonseca · 1 followers</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">139</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/KevenFonseca"><img src="https://avatars.githubusercontent.com/u/106703639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenFonseca"><b>Keven Fonseca</b></a><br><sub>&#64;KevenFonseca · 1 followers</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">139</td>
+<td><a href="https://github.com/kjunior-dev"><img src="https://avatars.githubusercontent.com/u/115954924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kjunior-dev"><b>Kevin Developer</b></a><br><sub>&#64;kjunior-dev · 3 followers</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">144</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -486,8 +486,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/DenisSMorais2"><img src="https://avatars.githubusercontent.com/u/210998317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DenisSMorais2"><b>Dénis Morais</b></a><br><sub>&#64;DenisSMorais2 · 3 followers</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">62</td>
+<td align="right"><b>75</b></td>
+<td align="right">63</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -495,8 +495,8 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/victorrony"><img src="https://avatars.githubusercontent.com/u/116307260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victorrony"><b>Victor Rony Pereira Fernandes</b></a><br><sub>&#64;victorrony · 0 followers</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">65</td>
+<td align="right"><b>66</b></td>
+<td align="right">62</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

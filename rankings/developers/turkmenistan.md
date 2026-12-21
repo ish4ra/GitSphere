@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 793</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 793</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 400</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -863,8 +863,8 @@
 | 229 | [Lachyn](https://github.com/Lachyn1811) <sub>&#64;Lachyn1811</sub> | **6** | 0 | <sub>Ashgabat Turkmenistan</sub> |
 | 230 | [Dessan Hemrayev](https://github.com/dessanhemrayev) <sub>&#64;dessanhemrayev</sub> | **5** | 116 | <sub>Gazojak</sub> |
 | 231 | [Arslanmyrat Torayev](https://github.com/garagoz) <sub>&#64;garagoz</sub> | **5** | 31 | <sub>Turkmenistan</sub> |
-| 232 | [Hanaly Hanalyyev](https://github.com/Hanaly-dev) <sub>&#64;Hanaly-dev</sub> | **5** | 21 | <sub>Ashgabat, Turkmenistan</sub> |
-| 233 | [Kиро.Kрика](https://github.com/Goshko812) <sub>&#64;Goshko812</sub> | **5** | 19 | <sub>Turkmenistan</sub> |
+| 232 | [Kиро.Kрика](https://github.com/Goshko812) <sub>&#64;Goshko812</sub> | **5** | 21 | <sub>Turkmenistan</sub> |
+| 233 | [Hanaly Hanalyyev](https://github.com/Hanaly-dev) <sub>&#64;Hanaly-dev</sub> | **5** | 21 | <sub>Ashgabat, Turkmenistan</sub> |
 | 234 | [Kerim](https://github.com/Kerim002) <sub>&#64;Kerim002</sub> | **5** | 19 | <sub>Ashgabat, Turkmenistan</sub> |
 | 235 | [Perman Hudaynazarov](https://github.com/Petya2603) <sub>&#64;Petya2603</sub> | **5** | 18 | <sub>Turkmenistan/Ashgabat</sub> |
 | 236 | [Farhat Baymuradov](https://github.com/al-fara-bi) <sub>&#64;al-fara-bi</sub> | **5** | 17 | <sub>Ashgabat, Turkmenistan</sub> |
@@ -1482,7 +1482,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 793 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 73 of 132 in round 2.
+- **Location discovery:** term 76 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

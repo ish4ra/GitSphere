@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>374</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;645 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>374</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;646 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BZ.json">JSON</a>
 
 </div>
 
@@ -437,107 +437,107 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/jorgenordonez"><img src="https://avatars.githubusercontent.com/u/85005637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgenordonez"><b>Jorgen Ordonez</b></a><br><sub>&#64;jorgenordonez</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">12</td>
+<td><sub>Belize</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/AdeleRamos"><img src="https://avatars.githubusercontent.com/u/21288554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdeleRamos"><b>Adele Ramos</b></a><br><sub>&#64;AdeleRamos</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td><sub>Belize City, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/daphnestewart"><img src="https://avatars.githubusercontent.com/u/95184352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daphnestewart"><b>Daphne Stewart</b></a><br><sub>&#64;daphnestewart</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/raymondcob"><img src="https://avatars.githubusercontent.com/u/161396458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raymondcob"><b>Raymond Cob</b></a><br><sub>&#64;raymondcob</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Memegemtoken"><img src="https://avatars.githubusercontent.com/u/213112394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Memegemtoken"><b>memegemtoken</b></a><br><sub>&#64;Memegemtoken</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/cawich"><img src="https://avatars.githubusercontent.com/u/5796636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cawich"><b>France</b></a><br><sub>&#64;cawich</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Andrew-Shal"><img src="https://avatars.githubusercontent.com/u/16155396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrew-Shal"><b>Andrew Shal</b></a><br><sub>&#64;Andrew-Shal</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Ahmadkiani"><img src="https://avatars.githubusercontent.com/u/103936062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadkiani"><b>Ahmad kiani</b></a><br><sub>&#64;Ahmadkiani</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Belmopan</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/compot-dev"><img src="https://avatars.githubusercontent.com/u/328990203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/compot-dev"><b>Compot Developer</b></a><br><sub>&#64;compot-dev</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Belmopan, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/JAlpuche"><img src="https://avatars.githubusercontent.com/u/25831964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAlpuche"><b>Jamir</b></a><br><sub>&#64;JAlpuche</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/RolandBulleyeFounder"><img src="https://avatars.githubusercontent.com/u/238330608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RolandBulleyeFounder"><b>Roland Attenborough</b></a><br><sub>&#64;RolandBulleyeFounder</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/YuanMiku"><img src="https://avatars.githubusercontent.com/u/15206093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuanMiku"><b>Yuan</b></a><br><sub>&#64;YuanMiku</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Belmopan, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/keenanbernard"><img src="https://avatars.githubusercontent.com/u/75641148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keenanbernard"><b>Keenan Bernard</b></a><br><sub>&#64;keenanbernard</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">25</td>
 <td><sub>Belize City, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/PolyBTC"><img src="https://avatars.githubusercontent.com/u/105975980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PolyBTC"><b>PolyBTC</b></a><br><sub>&#64;PolyBTC</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">17</td>
 <td><sub>Belize City</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/BitcoinCopy"><img src="https://avatars.githubusercontent.com/u/110499914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BitcoinCopy"><b>BitcoinCopy</b></a><br><sub>&#64;BitcoinCopy</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">16</td>
-<td><sub>Belize</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/jorgenordonez"><img src="https://avatars.githubusercontent.com/u/85005637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgenordonez"><b>Jorgen Ordonez</b></a><br><sub>&#64;jorgenordonez</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">12</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
@@ -549,17 +549,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/iam-wuisman"><img src="https://avatars.githubusercontent.com/u/194212277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iam-wuisman"><b>Wuisman Ramirez</b></a><br><sub>&#64;iam-wuisman</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">11</td>
+<td><sub>Belize</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/Kx96xx"><img src="https://avatars.githubusercontent.com/u/69074246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kx96xx"><b>Karl Hulse</b></a><br><sub>&#64;Kx96xx</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">11</td>
 <td><sub>Belize City, Belize</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/iam-wuisman"><img src="https://avatars.githubusercontent.com/u/194212277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iam-wuisman"><b>Wuisman Ramirez</b></a><br><sub>&#64;iam-wuisman</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">10</td>
-<td><sub>Belize</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>

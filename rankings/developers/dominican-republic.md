@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 632</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 635</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,24 +423,24 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/chrisvasqm"><img src="https://avatars.githubusercontent.com/u/8799179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisvasqm"><b>Christian Vasquez</b></a><br><sub>&#64;chrisvasqm</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">43</td>
-<td><sub>Santo Domingo, Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/vivgui"><img src="https://avatars.githubusercontent.com/u/7389358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vivgui"><b>Vivian Guillen</b></a><br><sub>&#64;vivgui</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">57</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/carlosrod723"><img src="https://avatars.githubusercontent.com/u/161622234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosrod723"><b>Carlos Rodriguez</b></a><br><sub>&#64;carlosrod723</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">49</td>
 <td><sub>Santo Domingo, Dominican Republic 🇩🇴</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/chrisvasqm"><img src="https://avatars.githubusercontent.com/u/8799179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisvasqm"><b>Christian Vasquez</b></a><br><sub>&#64;chrisvasqm</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">43</td>
+<td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -844,17 +844,17 @@
 | 210 | [Raul Montero](https://github.com/RaulMonteroC) <sub>&#64;RaulMonteroC</sub> | **28** | 23 | <sub>Dominican Republic</sub> |
 | 211 | [Elis Javier Mendez Perez](https://github.com/elix545) <sub>&#64;elix545</sub> | **28** | 19 | <sub>Dominican Republic</sub> |
 | 212 | [SDev](https://github.com/ShiibaDev) <sub>&#64;ShiibaDev</sub> | **28** | 14 | <sub>Dominican Republic</sub> |
-| 213 | [Max](https://github.com/maxalmonte14) <sub>&#64;maxalmonte14</sub> | **28** | 0 | <sub>República Dominicana</sub> |
-| 214 | [Gauris Javier](https://github.com/gauris26) <sub>&#64;gauris26</sub> | **27** | 54 | <sub>Dominican Republic</sub> |
-| 215 | [José Alberto Román Infante](https://github.com/JRoman2018) <sub>&#64;JRoman2018</sub> | **27** | 47 | <sub>Dominican Republic</sub> |
-| 216 | [Yordi Ogando](https://github.com/Yordi23) <sub>&#64;Yordi23</sub> | **27** | 39 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 217 | [CalvoDev](https://github.com/CalvoDevs) <sub>&#64;CalvoDevs</sub> | **27** | 36 | <sub>Dominican Republic</sub> |
-| 218 | [Pedro Infante](https://github.com/peck0) <sub>&#64;peck0</sub> | **27** | 35 | <sub>Dominican Republic</sub> |
-| 219 | [Christopher Ventura](https://github.com/venturachrisdev) <sub>&#64;venturachrisdev</sub> | **27** | 32 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 220 | [Onil](https://github.com/OnilPereyra) <sub>&#64;OnilPereyra</sub> | **27** | 29 | <sub>Dominican Republic</sub> |
-| 221 | [Elias Pujols](https://github.com/xamiell) <sub>&#64;xamiell</sub> | **27** | 18 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 222 | [.Randy](https://github.com/RandyPJ) <sub>&#64;RandyPJ</sub> | **27** | 14 | <sub>Dominican Republic</sub> |
-| 223 | [intellisys](https://github.com/intellisys) <sub>&#64;intellisys</sub> | **27** | 3 | <sub>Santiago De Los Caballeros, Dom…</sub> |
+| 213 | [Gauris Javier](https://github.com/gauris26) <sub>&#64;gauris26</sub> | **27** | 54 | <sub>Dominican Republic</sub> |
+| 214 | [José Alberto Román Infante](https://github.com/JRoman2018) <sub>&#64;JRoman2018</sub> | **27** | 47 | <sub>Dominican Republic</sub> |
+| 215 | [Yordi Ogando](https://github.com/Yordi23) <sub>&#64;Yordi23</sub> | **27** | 39 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 216 | [CalvoDev](https://github.com/CalvoDevs) <sub>&#64;CalvoDevs</sub> | **27** | 36 | <sub>Dominican Republic</sub> |
+| 217 | [Pedro Infante](https://github.com/peck0) <sub>&#64;peck0</sub> | **27** | 35 | <sub>Dominican Republic</sub> |
+| 218 | [Christopher Ventura](https://github.com/venturachrisdev) <sub>&#64;venturachrisdev</sub> | **27** | 32 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 219 | [Onil](https://github.com/OnilPereyra) <sub>&#64;OnilPereyra</sub> | **27** | 29 | <sub>Dominican Republic</sub> |
+| 220 | [Elias Pujols](https://github.com/xamiell) <sub>&#64;xamiell</sub> | **27** | 18 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 221 | [.Randy](https://github.com/RandyPJ) <sub>&#64;RandyPJ</sub> | **27** | 14 | <sub>Dominican Republic</sub> |
+| 222 | [intellisys](https://github.com/intellisys) <sub>&#64;intellisys</sub> | **27** | 3 | <sub>Santiago De Los Caballeros, Dom…</sub> |
+| 223 | [Max](https://github.com/maxalmonte14) <sub>&#64;maxalmonte14</sub> | **27** | 0 | <sub>República Dominicana</sub> |
 | 224 | [Raffy Rodriguez](https://github.com/RaffyRod) <sub>&#64;RaffyRod</sub> | **26** | 140 | <sub>Dominican Republic</sub> |
 | 225 | [Miguel](https://github.com/miguel550) <sub>&#64;miguel550</sub> | **26** | 105 | <sub>Dominican Republic</sub> |
 | 226 | [Fermin Perdomo](https://github.com/masterfermin02) <sub>&#64;masterfermin02</sub> | **26** | 85 | <sub>Dominican Republic</sub> |

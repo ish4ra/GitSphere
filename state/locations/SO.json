@@ -6,9 +6,9 @@
 "terms": {"count":99,"fingerprint":"99:b17c3f7e"},
 "termIndex": 32,
 "specIndex": 0,
-"active": {"term":"Mogadishu","kind":"users","queue":[{"metric":[0,23],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-19T06:29:37.315Z","stats":{"splits":22,"leaves":22,"pages":23}},
+"active": {"term":"Mogadishu","kind":"users","queue":[{"metric":[0,23],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-19T06:29:37.315Z","stats":{"splits":22,"leaves":22,"pages":29}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":210,"pages":159,"accounts":2666},
+"stats": {"requests":216,"pages":165,"accounts":2966},
 "updatedAt": "2026-12-19T06:29:37.315Z"
 }

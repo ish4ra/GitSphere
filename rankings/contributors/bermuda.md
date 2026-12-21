@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/gabriel-jones"><img src="https://avatars.githubusercontent.com/u/11369361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-jones"><b>Gabriel Jones</b></a><br><sub>&#64;gabriel-jones · 10 followers</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">157</td>
+<td align="right"><b>165</b></td>
+<td align="right">162</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -161,21 +161,21 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/sondaismith"><img src="https://avatars.githubusercontent.com/u/9113766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sondaismith"><b>Sondai Smith</b></a><br><sub>&#64;sondaismith · 0 followers</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">88</td>
-<td align="right">34</td>
+<td><a href="https://github.com/djrarky"><img src="https://avatars.githubusercontent.com/u/10834935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djrarky"><b>djrarky</b></a><br><sub>&#64;djrarky · 2 followers</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">98</td>
+<td align="right">43</td>
 <td align="right">0</td>
-<td align="right">31</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/djrarky"><img src="https://avatars.githubusercontent.com/u/10834935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djrarky"><b>djrarky</b></a><br><sub>&#64;djrarky · 2 followers</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">94</td>
-<td align="right">43</td>
+<td><a href="https://github.com/sondaismith"><img src="https://avatars.githubusercontent.com/u/9113766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sondaismith"><b>Sondai Smith</b></a><br><sub>&#64;sondaismith · 0 followers</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">77</td>
+<td align="right">34</td>
 <td align="right">0</td>
-<td align="right">3</td>
+<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -812,10 +812,10 @@
 | 🥈 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **261** | #5 |
 | 🥉 | [Dauriel](https://github.com/Dauriel) <sub>&#64;Dauriel</sub> | **120** | #9 |
 | 4 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **54** | #11 |
-| 5 | [djrarky](https://github.com/djrarky) <sub>&#64;djrarky</sub> | **43** | #17 |
+| 5 | [djrarky](https://github.com/djrarky) <sub>&#64;djrarky</sub> | **43** | #16 |
 | 6 | [nvelden](https://github.com/nvelden) <sub>&#64;nvelden</sub> | **40** | #2 |
 | 7 | [Vaibhav S Gowda](https://github.com/Vaibhav-S-Gowda) <sub>&#64;Vaibhav-S-Gowda</sub> | **39** | #1 |
-| 8 | [Sondai Smith](https://github.com/sondaismith) <sub>&#64;sondaismith</sub> | **34** | #16 |
+| 8 | [Sondai Smith](https://github.com/sondaismith) <sub>&#64;sondaismith</sub> | **34** | #17 |
 | 9 | [Calvin Taylor](https://github.com/kolvin) <sub>&#64;kolvin</sub> | **22** | #22 |
 | 10 | [littleblack111](https://github.com/littleblack111) <sub>&#64;littleblack111</sub> | **21** | #8 |
 
@@ -842,7 +842,7 @@
 | 🥇 | [nvelden](https://github.com/nvelden) <sub>&#64;nvelden</sub> | **79** | #2 |
 | 🥈 | [Dauriel](https://github.com/Dauriel) <sub>&#64;Dauriel</sub> | **38** | #9 |
 | 🥉 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **37** | #5 |
-| 4 | [Sondai Smith](https://github.com/sondaismith) <sub>&#64;sondaismith</sub> | **31** | #16 |
+| 4 | [Sondai Smith](https://github.com/sondaismith) <sub>&#64;sondaismith</sub> | **31** | #17 |
 | 5 | [James Robinson](https://github.com/etothepii) <sub>&#64;etothepii</sub> | **13** | #19 |
 | 6 | [littleblack111](https://github.com/littleblack111) <sub>&#64;littleblack111</sub> | **10** | #8 |
 | 7 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **9** | #11 |

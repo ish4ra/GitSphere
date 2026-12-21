@@ -89,6 +89,15 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/MeABzZz"><img src="https://avatars.githubusercontent.com/u/73040345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeABzZz"><b>Maya Parbhoe</b></a><br><sub>&#64;MeABzZz · 7 followers</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">110</td>
+<td align="right">107</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/Wir2494"><img src="https://avatars.githubusercontent.com/u/43324412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wir2494"><b>Wiraash</b></a><br><sub>&#64;Wir2494 · 0 followers</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">150</td>
@@ -97,21 +106,12 @@
 <td align="right">33</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/pawiromitchel"><img src="https://avatars.githubusercontent.com/u/11035568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pawiromitchel"><b>Mitchel</b></a><br><sub>&#64;pawiromitchel · 92 followers</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">154</td>
 <td align="right">32</td>
 <td align="right">2</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/MeABzZz"><img src="https://avatars.githubusercontent.com/u/73040345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeABzZz"><b>Maya Parbhoe</b></a><br><sub>&#64;MeABzZz · 7 followers</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">82</td>
-<td align="right">79</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/JoshKarta"><img src="https://avatars.githubusercontent.com/u/100480986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshKarta"><b>Josh K</b></a><br><sub>&#64;JoshKarta · 10 followers</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">65</td>
+<td align="right"><b>73</b></td>
+<td align="right">69</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -865,10 +865,10 @@
 | 🥇 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **4,511** | #1 |
 | 🥈 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **156** | #2 |
 | 🥉 | [SuriRent N.V.](https://github.com/SuriRent) <sub>&#64;SuriRent</sub> | **142** | #4 |
-| 4 | [Maya Parbhoe](https://github.com/MeABzZz) <sub>&#64;MeABzZz</sub> | **79** | #10 |
-| 5 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **32** | #9 |
+| 4 | [Maya Parbhoe](https://github.com/MeABzZz) <sub>&#64;MeABzZz</sub> | **107** | #8 |
+| 5 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **32** | #10 |
 | 6 | [Gianni Sanrochman](https://github.com/giannisanni) <sub>&#64;giannisanni</sub> | **21** | #5 |
-| 7 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **20** | #8 |
+| 7 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **20** | #9 |
 | 8 | [Nikhcodes](https://github.com/Nikhcodes) <sub>&#64;Nikhcodes</sub> | **11** | #11 |
 | 9 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **11** | #25 |
 | 10 | [Danick Toikromo](https://github.com/Danteh3-lab) <sub>&#64;Danteh3-lab</sub> | **9** | #6 |
@@ -883,7 +883,7 @@
 | 🥇 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **11** | #1 |
 | 🥈 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **2** | #2 |
 | 🥉 | [Danick Toikromo](https://github.com/Danteh3-lab) <sub>&#64;Danteh3-lab</sub> | **2** | #6 |
-| 4 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **2** | #9 |
+| 4 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **2** | #10 |
 | 5 | [Kenny Hoft](https://github.com/Beefy-py) <sub>&#64;Beefy-py</sub> | **1** | #16 |
 | 6 | [DeviousSiddy](https://github.com/DeviousSiddy) <sub>&#64;DeviousSiddy</sub> | **1** | #23 |
 | 7 | [Nathanielx3rd](https://github.com/nathaniel123x3rd) <sub>&#64;nathaniel123x3rd</sub> | **1** | #29 |
@@ -899,7 +899,7 @@
 | 🥇 | [Mario S.](https://github.com/SynoSoftware) <sub>&#64;SynoSoftware</sub> | **798** | #3 |
 | 🥈 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **371** | #1 |
 | 🥉 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **148** | #2 |
-| 4 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **33** | #8 |
+| 4 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **33** | #9 |
 | 5 | [Rahammetoela Toekiman](https://github.com/Fuseteam) <sub>&#64;Fuseteam</sub> | **9** | #20 |
 | 6 | [Gianni Sanrochman](https://github.com/giannisanni) <sub>&#64;giannisanni</sub> | **8** | #5 |
 | 7 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **8** | #25 |

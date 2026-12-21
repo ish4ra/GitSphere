@@ -72,7 +72,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/TomkerDev"><img src="https://avatars.githubusercontent.com/u/168757921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomkerDev"><b>TOMTE Hassane</b></a><br><sub>&#64;TomkerDev · 3 followers</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">241</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/AliAttyallahAli"><img src="https://avatars.githubusercontent.com/u/101755510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliAttyallahAli"><b>Ali Attyallah Ali</b></a><br><sub>&#64;AliAttyallahAli · 13 followers</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">159</td>
+<td align="right"><b>176</b></td>
+<td align="right">160</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

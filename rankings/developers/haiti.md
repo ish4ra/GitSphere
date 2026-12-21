@@ -915,7 +915,7 @@
 | 273 | [Vsevolod Maryansky](https://github.com/wideflex) <sub>&#64;wideflex</sub> | **2** | 0 | <sub>Haiti</sub> |
 | 274 | [William Boamson BRUMAIRE](https://github.com/williamboamsonbrumaire) <sub>&#64;williamboamsonbrumaire</sub> | **2** | 0 | <sub>Haiti</sub> |
 | 275 | [ismael joseph](https://github.com/ismaeljoseph) <sub>&#64;ismaeljoseph</sub> | **1** | 66 | <sub>Haiti</sub> |
-| 276 | [Dawine Pierre](https://github.com/pdawine) <sub>&#64;pdawine</sub> | **1** | 43 | <sub>Haiti</sub> |
+| 276 | [Dawine Pierre](https://github.com/pdawine) <sub>&#64;pdawine</sub> | **1** | 44 | <sub>Haiti</sub> |
 | 277 | [Desilias Dimitry](https://github.com/Desilias) <sub>&#64;Desilias</sub> | **1** | 28 | <sub>Haiti</sub> |
 | 278 | [Stephane Etienne](https://github.com/Stephen707) <sub>&#64;Stephen707</sub> | **1** | 27 | <sub>Port-au-Prince, Haiti</sub> |
 | 279 | [Blessed Wing Technology](https://github.com/blessedwingtech) <sub>&#64;blessedwingtech</sub> | **1** | 25 | <sub>Haiti</sub> |

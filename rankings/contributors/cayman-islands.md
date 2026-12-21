@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Adedamola18"><img src="https://avatars.githubusercontent.com/u/242042713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adedamola18"><b>Damola Olutoke</b></a><br><sub>&#64;Adedamola18 · 2 followers</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">266</td>
+<td align="right"><b>335</b></td>
+<td align="right">282</td>
 <td align="right">33</td>
 <td align="right">3</td>
 <td align="right">1</td>
@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Gise345"><img src="https://avatars.githubusercontent.com/u/165144397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gise345"><b>Giselle Johnson</b></a><br><sub>&#64;Gise345 · 1 followers</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">249</td>
+<td align="right"><b>250</b></td>
+<td align="right">248</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -269,18 +269,18 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/keVIMena98"><img src="https://avatars.githubusercontent.com/u/87163557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keVIMena98"><b>Kevin Ramirez</b></a><br><sub>&#64;keVIMena98 · 4 followers</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">43</td>
+<td><a href="https://github.com/kiorq"><img src="https://avatars.githubusercontent.com/u/23644557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiorq"><b>Kirk Douglas Jr</b></a><br><sub>&#64;kiorq · 5 followers</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">49</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/kiorq"><img src="https://avatars.githubusercontent.com/u/23644557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiorq"><b>Kirk Douglas Jr</b></a><br><sub>&#64;kiorq · 5 followers</sub></td>
+<td><a href="https://github.com/keVIMena98"><img src="https://avatars.githubusercontent.com/u/87163557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keVIMena98"><b>Kevin Ramirez</b></a><br><sub>&#64;keVIMena98 · 4 followers</sub></td>
 <td align="right"><b>51</b></td>
-<td align="right">49</td>
+<td align="right">42</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

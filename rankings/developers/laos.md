@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/esticrayon"><img src="https://avatars.githubusercontent.com/u/179394853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esticrayon"><b>. 𝒚𝟑𝒐𝒉𝒘𝒂𝟕 ๑</b></a><br><sub>&#64;esticrayon</sub></td>
-<td align="right"><b>615</b></td>
+<td align="right"><b>616</b></td>
 <td align="right">2</td>
 <td><sub>𝚟𝚒𝚎𝚝&gt;𝚜𝚊𝚏𝚎; 𝚙𝚕𝚜 𝚍𝚘𝚗𝚝 𝚌𝚘𝚙𝚢 𝚖�…</sub></td>
 </tr>
@@ -808,7 +808,7 @@
 | 174 | [Phonekham](https://github.com/Phonekham) <sub>&#64;Phonekham</sub> | **3** | 103 | <sub>Vientiane/Laos</sub> |
 | 175 | [Nanthavath Vongsouna](https://github.com/Nanthavath) <sub>&#64;Nanthavath</sub> | **3** | 52 | <sub>Laos</sub> |
 | 176 | [Khampasith Chanthavong](https://github.com/mounoydev) <sub>&#64;mounoydev</sub> | **3** | 47 | <sub>Laos,Vientiane</sub> |
-| 177 | [blurhyun](https://github.com/blurhyun) <sub>&#64;blurhyun</sub> | **3** | 39 | <sub>Laos</sub> |
+| 177 | [blurhyun](https://github.com/blurhyun) <sub>&#64;blurhyun</sub> | **3** | 41 | <sub>Laos</sub> |
 | 178 | [Kicks Me](https://github.com/Kicks-Me) <sub>&#64;Kicks-Me</sub> | **3** | 38 | <sub>Laos</sub> |
 | 179 | [Korivsed YOTSAIY](https://github.com/korvised) <sub>&#64;korvised</sub> | **3** | 33 | <sub>Vientiane, LAOS</sub> |
 | 180 | [Maxon Torres](https://github.com/maxontorres) <sub>&#64;maxontorres</sub> | **3** | 30 | <sub>Vientiane, Laos</sub> |

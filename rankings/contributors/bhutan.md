@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/lakikishorsubba"><img src="https://avatars.githubusercontent.com/u/162299802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakikishorsubba"><b>Laki Kishor Subba</b></a><br><sub>&#64;lakikishorsubba · 12 followers</sub></td>
-<td align="right"><b>273</b></td>
-<td align="right">249</td>
-<td align="right">12</td>
-<td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/tsheringphuntsho18"><img src="https://avatars.githubusercontent.com/u/141105612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsheringphuntsho18"><b>Tshering Phuntsho</b></a><br><sub>&#64;tsheringphuntsho18 · 0 followers</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">239</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/lakikishorsubba"><img src="https://avatars.githubusercontent.com/u/162299802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakikishorsubba"><b>Laki Kishor Subba</b></a><br><sub>&#64;lakikishorsubba · 12 followers</sub></td>
+<td align="right"><b>260</b></td>
+<td align="right">237</td>
+<td align="right">11</td>
+<td align="right">1</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/Ugyen00"><img src="https://avatars.githubusercontent.com/u/61900463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ugyen00"><b>Ugyen00</b></a><br><sub>&#64;Ugyen00 · 7 followers</sub></td>
+<td><a href="https://github.com/Ugyen00"><img src="https://avatars.githubusercontent.com/u/61900463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ugyen00"><b>Ugyen00</b></a><br><sub>&#64;Ugyen00 · 8 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">37</td>
 <td align="right">0</td>

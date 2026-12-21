@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 478</sub></a> |
+| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 479</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Raymacmillan"><img src="https://avatars.githubusercontent.com/u/102867482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raymacmillan"><b>Ryodevv</b></a><br><sub>&#64;Raymacmillan</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>83</b></td>
 <td align="right">43</td>
 <td><sub>Botswana</sub></td>
 </tr>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Kgosi Oankgoga Motlogelwa](https://github.com/Kgosi-Motlogelwa) <sub>&#64;Kgosi-Motlogelwa</sub> | **8** | 50 | <sub>Botswana</sub> |
-| 102 | [Mehdi Acho](https://github.com/mehdiacho) <sub>&#64;mehdiacho</sub> | **8** | 49 | <sub>Botswana</sub> |
+| 101 | [Mehdi Acho](https://github.com/mehdiacho) <sub>&#64;mehdiacho</sub> | **8** | 52 | <sub>Botswana</sub> |
+| 102 | [Kgosi Oankgoga Motlogelwa](https://github.com/Kgosi-Motlogelwa) <sub>&#64;Kgosi-Motlogelwa</sub> | **8** | 50 | <sub>Botswana</sub> |
 | 103 | [Lefika Moalosi](https://github.com/Bugitoy) <sub>&#64;Bugitoy</sub> | **8** | 25 | <sub>Gaborone</sub> |
 | 104 | [Samson Mabetho](https://github.com/samsonmabetho) <sub>&#64;samsonmabetho</sub> | **8** | 25 | <sub>Botswana</sub> |
 | 105 | [Kgosi Ruri Molebatsi](https://github.com/kgosiruri) <sub>&#64;kgosiruri</sub> | **8** | 23 | <sub>Gaborone, Botswana</sub> |

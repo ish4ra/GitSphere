@@ -5,7 +5,7 @@
 "country": {"code":"BF","name":"Burkina Faso","slug":"burkina-faso"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":94,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":97,"terms":115,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2MTU3ODI2","name":"Jumper","nameWithOwner":"Yonaba/Jumper","url":"https://github.com/Yonaba/Jumper","description":"Fast, lightweight and easy-to-use pathfinding library for grid-based games","stars":655,"forks":129,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2012-10-10T13:34:13Z","pushedAt":"2022-10-21T09:02:33Z","archived":false,"owner":{"login":"Yonaba","name":"Roland","type":"User","url":"https://github.com/Yonaba","location":"Ouagadougou (Burkina Faso)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk1MTYzMTgw","name":"Moses","nameWithOwner":"Yonaba/Moses","url":"https://github.com/Yonaba/Moses","description":"Utility library for functional programming in Lua","stars":654,"forks":102,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2012-07-24T08:42:19Z","pushedAt":"2019-12-18T02:39:18Z","archived":false,"owner":{"login":"Yonaba","name":"Roland","type":"User","url":"https://github.com/Yonaba","location":"Ouagadougou (Burkina Faso)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDORVjfUg","name":"WebGpu","nameWithOwner":"Masterchief-07/WebGpu","url":"https://github.com/Masterchief-07/WebGpu","description":"Learning webGpu using Dawn and cpp23","stars":4,"forks":0,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2026-02-21T16:52:02Z","pushedAt":"2026-02-23T14:27:38Z","archived":false,"owner":{"login":"Masterchief-07","name":"KIENDREBEOGO JONATHAN","type":"User","url":"https://github.com/Masterchief-07","location":"BURKINAFASO/OUAGADOUGOU","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOTnp49A","name":"KeySafe","nameWithOwner":"ouedraogojudicael227-blip/KeySafe","url":"https://github.com/ouedraogojudicael227-blip/KeySafe","description":"KeySafe is a secure and lightweight local password manager built with Python. It allows users to store, organize, and manage their login credentials directly o…","stars":4,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2026-07-29T23:36:50Z","pushedAt":"2026-07-29T23:52:55Z","archived":false,"owner":{"login":"ouedraogojudicael227-blip","name":"Judicaël OUEDRAOGO","type":"User","url":"https://github.com/ouedraogojudicael227-blip","location":"Ouagadougou, Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "266383b01f78baa8",
-"updatedAt": "2026-12-21T15:47:16.222Z",
+"contentHash": "d12fc746cb3d2f06",
+"updatedAt": "2026-12-21T16:29:29.906Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-21T15:47:16.222Z"
+"generatedAt": "2026-12-21T16:29:29.906Z"
 }

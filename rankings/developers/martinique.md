@@ -605,31 +605,31 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/morgan2023972"><img src="https://avatars.githubusercontent.com/u/139392246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morgan2023972"><b>Yann Morgan</b></a><br><sub>&#64;morgan2023972</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">10</td>
+<td><sub>MARTINIQUE</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/senegal972"><img src="https://avatars.githubusercontent.com/u/66283432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senegal972"><b>FRANCK FIDI</b></a><br><sub>&#64;senegal972</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>martinique</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><a href="https://github.com/morgan2023972"><img src="https://avatars.githubusercontent.com/u/139392246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morgan2023972"><b>Yann Morgan</b></a><br><sub>&#64;morgan2023972</sub></td>
+<td align="right">86</td>
+<td><a href="https://github.com/CeliaLRND"><img src="https://avatars.githubusercontent.com/u/22422897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CeliaLRND"><b>CeliaLRND</b></a><br><sub>&#64;CeliaLRND</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>MARTINIQUE</sub></td>
+<td align="right">8</td>
+<td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/margueritekennenga"><img src="https://avatars.githubusercontent.com/u/37291260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/margueritekennenga"><b>Emelyne MARGUERITE KENNENGA</b></a><br><sub>&#64;margueritekennenga</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Bordeaux/Martinique</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><a href="https://github.com/CeliaLRND"><img src="https://avatars.githubusercontent.com/u/22422897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CeliaLRND"><b>CeliaLRND</b></a><br><sub>&#64;CeliaLRND</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Martinique</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>

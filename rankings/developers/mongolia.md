@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 485</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1008,10 +1008,10 @@
 | 366 | [Zolboo](https://github.com/zolboo) <sub>&#64;zolboo</sub> | **4** | 5 | <sub>Mongolia</sub> |
 | 367 | [Allblue](https://github.com/0xallblue0x) <sub>&#64;0xallblue0x</sub> | **4** | 4 | <sub>mongolia</sub> |
 | 368 | [Jay](https://github.com/axinss) <sub>&#64;axinss</sub> | **4** | 4 | <sub>China Inner Mongolia</sub> |
-| 369 | [István](https://github.com/FIstvan09) <sub>&#64;FIstvan09</sub> | **4** | 4 | <sub>Mongolia</sub> |
-| 370 | [Enkhtugs](https://github.com/signal451) <sub>&#64;signal451</sub> | **4** | 4 | <sub>Mongolia</sub> |
-| 371 | [Erdenetulga Bat](https://github.com/tulga870911) <sub>&#64;tulga870911</sub> | **4** | 4 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 372 | [DogFoxX](https://github.com/DogFoxX) <sub>&#64;DogFoxX</sub> | **4** | 3 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 369 | [DogFoxX](https://github.com/DogFoxX) <sub>&#64;DogFoxX</sub> | **4** | 4 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 370 | [István](https://github.com/FIstvan09) <sub>&#64;FIstvan09</sub> | **4** | 4 | <sub>Mongolia</sub> |
+| 371 | [Enkhtugs](https://github.com/signal451) <sub>&#64;signal451</sub> | **4** | 4 | <sub>Mongolia</sub> |
+| 372 | [Erdenetulga Bat](https://github.com/tulga870911) <sub>&#64;tulga870911</sub> | **4** | 4 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 373 | [Enkhtugs](https://github.com/just-tugsuu) <sub>&#64;just-tugsuu</sub> | **4** | 3 | <sub>Mongolia</sub> |
 | 374 | [AustiSeppo](https://github.com/AustiSeppo) <sub>&#64;AustiSeppo</sub> | **4** | 2 | <sub>Mongolia</sub> |
 | 375 | [Bilguun Batkhuyag](https://github.com/b1lguun) <sub>&#64;b1lguun</sub> | **4** | 2 | <sub>Ulan-Bator, Mongolia</sub> |

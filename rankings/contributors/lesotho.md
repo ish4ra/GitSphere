@@ -89,18 +89,18 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/tefol-hub"><img src="https://avatars.githubusercontent.com/u/107562868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tefol-hub"><b>Tefo Leche</b></a><br><sub>&#64;tefol-hub · 4 followers</sub></td>
-<td align="right"><b>247</b></td>
-<td align="right">241</td>
+<td><a href="https://github.com/dev-penniel"><img src="https://avatars.githubusercontent.com/u/80741566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-penniel"><b>Penniel Mothae</b></a><br><sub>&#64;dev-penniel · 2 followers</sub></td>
+<td align="right"><b>259</b></td>
+<td align="right">246</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/dev-penniel"><img src="https://avatars.githubusercontent.com/u/80741566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-penniel"><b>Penniel Mothae</b></a><br><sub>&#64;dev-penniel · 2 followers</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">220</td>
+<td><a href="https://github.com/tefol-hub"><img src="https://avatars.githubusercontent.com/u/107562868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tefol-hub"><b>Tefo Leche</b></a><br><sub>&#64;tefol-hub · 4 followers</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">241</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -539,18 +539,18 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/zmalefane377"><img src="https://avatars.githubusercontent.com/u/233960649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zmalefane377"><b>EVEINNOVATORSCLUB</b></a><br><sub>&#64;zmalefane377 · 0 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">41</td>
+<td><a href="https://github.com/NkhekheRepository"><img src="https://avatars.githubusercontent.com/u/268200193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NkhekheRepository"><b>Nkhekhe Innovations</b></a><br><sub>&#64;NkhekheRepository · 0 followers</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/NkhekheRepository"><img src="https://avatars.githubusercontent.com/u/268200193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NkhekheRepository"><b>Nkhekhe Innovations</b></a><br><sub>&#64;NkhekheRepository · 0 followers</sub></td>
+<td><a href="https://github.com/zmalefane377"><img src="https://avatars.githubusercontent.com/u/233960649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zmalefane377"><b>EVEINNOVATORSCLUB</b></a><br><sub>&#64;zmalefane377 · 0 followers</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">16</td>
+<td align="right">41</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

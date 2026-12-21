@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/lavrentious"><img src="https://avatars.githubusercontent.com/u/78731332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavrentious"><b>lavrent</b></a><br><sub>&#64;lavrentious</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>Democratic People&#39;s Republic of Korea</sub></td>
 </tr>
 <tr>

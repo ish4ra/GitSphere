@@ -125,19 +125,19 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/tjagithub"><img src="https://avatars.githubusercontent.com/u/11947730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tjagithub"><b>TJ. Appleby</b></a><br><sub>&#64;tjagithub · 2 followers</sub></td>
-<td align="right"><b>343</b></td>
-<td align="right">323</td>
-<td align="right">4</td>
+<td><a href="https://github.com/jamesharrison2005"><img src="https://avatars.githubusercontent.com/u/170635632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesharrison2005"><b>James Harrison</b></a><br><sub>&#64;jamesharrison2005 · 2 followers</sub></td>
+<td align="right"><b>344</b></td>
+<td align="right">299</td>
+<td align="right">31</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/jamesharrison2005"><img src="https://avatars.githubusercontent.com/u/170635632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesharrison2005"><b>James Harrison</b></a><br><sub>&#64;jamesharrison2005 · 2 followers</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">294</td>
-<td align="right">31</td>
+<td><a href="https://github.com/tjagithub"><img src="https://avatars.githubusercontent.com/u/11947730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tjagithub"><b>TJ. Appleby</b></a><br><sub>&#64;tjagithub · 2 followers</sub></td>
+<td align="right"><b>343</b></td>
+<td align="right">323</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -243,29 +243,29 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/gabriel-fortin"><img src="https://avatars.githubusercontent.com/u/3948267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-fortin"><b>Gabriel Fortin</b></a><br><sub>&#64;gabriel-fortin · 7 followers</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">161</td>
+<td align="right"><b>176</b></td>
+<td align="right">158</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">5</td>
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/lukawarren"><img src="https://avatars.githubusercontent.com/u/24510135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukawarren"><b>Luka Warren</b></a><br><sub>&#64;lukawarren · 16 followers</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">163</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/iDigitalFlame"><img src="https://avatars.githubusercontent.com/u/12568617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iDigitalFlame"><b>iDigitalFlame</b></a><br><sub>&#64;iDigitalFlame · 86 followers</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">163</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/lukawarren"><img src="https://avatars.githubusercontent.com/u/24510135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukawarren"><b>Luka Warren</b></a><br><sub>&#64;lukawarren · 15 followers</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">158</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">28</td>

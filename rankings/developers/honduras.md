@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 543</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 545</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Siumauricio"><img src="https://avatars.githubusercontent.com/u/47042324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siumauricio"><b>Mauricio Siu</b></a><br><sub>&#64;Siumauricio</sub></td>
-<td align="right"><b>630</b></td>
+<td align="right"><b>631</b></td>
 <td align="right">94</td>
 <td><sub>Honduras, San Pedro Sula</sub></td>
 </tr>
@@ -164,16 +164,16 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/galexbh"><img src="https://avatars.githubusercontent.com/u/37647434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galexbh"><b>Gabriel Barrientos</b></a><br><sub>&#64;galexbh</sub></td>
+<td><a href="https://github.com/SoyMauricioDeveloper"><img src="https://avatars.githubusercontent.com/u/4789849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoyMauricioDeveloper"><b>Mauricio Developer</b></a><br><sub>&#64;SoyMauricioDeveloper</sub></td>
 <td align="right"><b>55</b></td>
-<td align="right">41</td>
+<td align="right">1</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/SoyMauricioDeveloper"><img src="https://avatars.githubusercontent.com/u/4789849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoyMauricioDeveloper"><b>Mauricio Developer</b></a><br><sub>&#64;SoyMauricioDeveloper</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">1</td>
+<td><a href="https://github.com/galexbh"><img src="https://avatars.githubusercontent.com/u/37647434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galexbh"><b>Gabriel Barrientos</b></a><br><sub>&#64;galexbh</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">41</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>314</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>314</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
 
 </div>
 
@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/rudoq007"><img src="https://avatars.githubusercontent.com/u/62269969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rudoq007"><b>WanixRSGIS</b></a><br><sub>&#64;rudoq007 · 3 followers</sub></td>
-<td align="right"><b>637</b></td>
-<td align="right">631</td>
+<td align="right"><b>647</b></td>
+<td align="right">641</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Learnx-Admin"><img src="https://avatars.githubusercontent.com/u/262115368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Learnx-Admin"><b>PowerX</b></a><br><sub>&#64;Learnx-Admin · 1 followers</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">209</td>
-<td align="right">134</td>
+<td align="right"><b>395</b></td>
+<td align="right">232</td>
+<td align="right">158</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1167,7 +1167,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Neo Malesa](https://github.com/n30dyn4m1c) <sub>&#64;n30dyn4m1c</sub> | **288** | #3 |
-| 🥈 | [PowerX](https://github.com/Learnx-Admin) <sub>&#64;Learnx-Admin</sub> | **134** | #8 |
+| 🥈 | [PowerX](https://github.com/Learnx-Admin) <sub>&#64;Learnx-Admin</sub> | **158** | #8 |
 | 🥉 | [Jimmy Moses](https://github.com/jm0535) <sub>&#64;jm0535</sub> | **61** | #4 |
 | 4 | [Seth Sam](https://github.com/Sethsam675) <sub>&#64;Sethsam675</sub> | **56** | #11 |
 | 5 | [Melky Warinak](https://github.com/myitsolutionspg) <sub>&#64;myitsolutionspg</sub> | **45** | #2 |

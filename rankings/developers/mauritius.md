@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ</sub></td>
-<td align="right"><b>729</b></td>
+<td align="right"><b>730</b></td>
 <td align="right">455</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -758,7 +758,7 @@
 | 124 | [Bilkiss Dulloo](https://github.com/Bilkiss) <sub>&#64;Bilkiss</sub> | **16** | 21 | <sub>Mauritius</sub> |
 | 125 | [Muhammad Yusuf](https://github.com/fluxynet) <sub>&#64;fluxynet</sub> | **16** | 14 | <sub>Mauritius</sub> |
 | 126 | [Fakeermahamood Zaffar](https://github.com/Zaffar2201) <sub>&#64;Zaffar2201</sub> | **16** | 12 | <sub>Mauritius</sub> |
-| 127 | [Oliver Oxenham](https://github.com/oliverox) <sub>&#64;oliverox</sub> | **15** | 66 | <sub>Mauritius</sub> |
+| 127 | [Oliver Oxenham](https://github.com/oliverox) <sub>&#64;oliverox</sub> | **15** | 68 | <sub>Mauritius</sub> |
 | 128 | [Khavish Anshudass Bhundoo](https://github.com/khavishbhundoo) <sub>&#64;khavishbhundoo</sub> | **15** | 45 | <sub>Mauritius</sub> |
 | 129 | [Xavier](https://github.com/xaviercoiffic) <sub>&#64;xaviercoiffic</sub> | **15** | 18 | <sub>Mauritius</sub> |
 | 130 | [ZNeBur](https://github.com/Benzy-Louis) <sub>&#64;Benzy-Louis</sub> | **15** | 15 | <sub>Mauritius</sub> |

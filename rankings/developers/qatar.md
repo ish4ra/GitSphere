@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 531</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1101,10 +1101,10 @@
 | 459 | [Amos kipkirui](https://github.com/Amoskipkirui) <sub>&#64;Amoskipkirui</sub> | **3** | 44 | <sub>Doha, Qatar</sub> |
 | 460 | [Ranvir Rana](https://github.com/ranvir-rana) <sub>&#64;ranvir-rana</sub> | **3** | 44 | <sub>Doha, Qatar</sub> |
 | 461 | [Muhammad Hamza Khalid](https://github.com/m-hamzak) <sub>&#64;m-hamzak</sub> | **3** | 43 | <sub>Doha, Qatar</sub> |
-| 462 | [Ahmed Almostafa Omer](https://github.com/almostafa0338) <sub>&#64;almostafa0338</sub> | **3** | 40 | <sub>Qatar, Doha</sub> |
-| 463 | [Amr Kedra](https://github.com/amrkedra) <sub>&#64;amrkedra</sub> | **3** | 40 | <sub>Qatar</sub> |
-| 464 | [Daazee](https://github.com/Daazee) <sub>&#64;Daazee</sub> | **3** | 40 | <sub>Qatar</sub> |
-| 465 | [Idriss](https://github.com/Idris7umed) <sub>&#64;Idris7umed</sub> | **3** | 40 | <sub>Qatar</sub> |
+| 462 | [Idriss](https://github.com/Idris7umed) <sub>&#64;Idris7umed</sub> | **3** | 41 | <sub>Qatar</sub> |
+| 463 | [Ahmed Almostafa Omer](https://github.com/almostafa0338) <sub>&#64;almostafa0338</sub> | **3** | 40 | <sub>Qatar, Doha</sub> |
+| 464 | [Amr Kedra](https://github.com/amrkedra) <sub>&#64;amrkedra</sub> | **3** | 40 | <sub>Qatar</sub> |
+| 465 | [Daazee](https://github.com/Daazee) <sub>&#64;Daazee</sub> | **3** | 40 | <sub>Qatar</sub> |
 | 466 | [Cristhian Polania](https://github.com/polaniavera) <sub>&#64;polaniavera</sub> | **3** | 38 | <sub>Qatar</sub> |
 | 467 | [Mohammed Khamis Amro](https://github.com/mamro) <sub>&#64;mamro</sub> | **3** | 36 | <sub>Qatar</sub> |
 | 468 | [Ahmad Bassam El Bizri](https://github.com/1ahmadbassam) <sub>&#64;1ahmadbassam</sub> | **3** | 35 | <sub>Qatar</sub> |
