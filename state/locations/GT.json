@@ -6,9 +6,9 @@
 "terms": {"count":115,"fingerprint":"115:cd3195a0"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Guatemala","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T13:29:33Z","2019-09-18T16:51:55Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:29:32Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:59:04.702Z","stats":{"splits":35,"leaves":34,"pages":169}},
+"active": {"term":"Guatemala","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:29:32Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:59:04.702Z","stats":{"splits":35,"leaves":35,"pages":175}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":204,"pages":169,"accounts":7067},
+"stats": {"requests":210,"pages":175,"accounts":7367},
 "updatedAt": "2026-11-23T02:59:04.702Z"
 }

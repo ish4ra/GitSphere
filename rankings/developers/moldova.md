@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 502</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1157,9 +1157,9 @@
 | 507 | [vlad909](https://github.com/vlad909) <sub>&#64;vlad909</sub> | **6** | 20 | <sub>Moldova, Chișinău</sub> |
 | 508 | [Miron Cristian-Catalin](https://github.com/ccmyron) <sub>&#64;ccmyron</sub> | **6** | 19 | <sub>Moldova</sub> |
 | 509 | [Maxim&#95;Pavliuc](https://github.com/maximpavliuc) <sub>&#64;maximpavliuc</sub> | **6** | 19 | <sub>Moldova, Balți</sub> |
-| 510 | [Denis Cuciuc](https://github.com/deniscuciuc) <sub>&#64;deniscuciuc</sub> | **6** | 18 | <sub>Moldova</sub> |
-| 511 | [Erast Stinca](https://github.com/JuniorRick) <sub>&#64;JuniorRick</sub> | **6** | 18 | <sub>Moldova</sub> |
-| 512 | [Semikin Nikita](https://github.com/nightrunner91) <sub>&#64;nightrunner91</sub> | **6** | 18 | <sub>Moldova, Chisinau</sub> |
+| 510 | [Semikin Nikita](https://github.com/nightrunner91) <sub>&#64;nightrunner91</sub> | **6** | 19 | <sub>Moldova, Chisinau</sub> |
+| 511 | [Denis Cuciuc](https://github.com/deniscuciuc) <sub>&#64;deniscuciuc</sub> | **6** | 18 | <sub>Moldova</sub> |
+| 512 | [Erast Stinca](https://github.com/JuniorRick) <sub>&#64;JuniorRick</sub> | **6** | 18 | <sub>Moldova</sub> |
 | 513 | [Alexander Seriously](https://github.com/seriouslych) <sub>&#64;seriouslych</sub> | **6** | 18 | <sub>Moldova, Republic of</sub> |
 | 514 | [Angroys](https://github.com/Angroys) <sub>&#64;Angroys</sub> | **6** | 17 | <sub>Chisinau, Moldova</sub> |
 | 515 | [Tkhorik](https://github.com/javasetraining) <sub>&#64;javasetraining</sub> | **6** | 17 | <sub>Moldova, Chisinau</sub> |
@@ -1236,10 +1236,10 @@
 | 586 | [Ion Obreja](https://github.com/joSecret) <sub>&#64;joSecret</sub> | **5** | 22 | <sub>Moldova, Chisinau</sub> |
 | 587 | [Dan Hariton](https://github.com/haritondan) <sub>&#64;haritondan</sub> | **5** | 21 | <sub>Chisinau, Moldova</sub> |
 | 588 | [Stanislav Polesciuc](https://github.com/spolesciuc) <sub>&#64;spolesciuc</sub> | **5** | 21 | <sub>Republic of Moldova</sub> |
-| 589 | [Igor](https://github.com/igor-danilov1994) <sub>&#64;igor-danilov1994</sub> | **5** | 20 | <sub>Moldova</sub> |
-| 590 | [Evgheni Gorobet](https://github.com/mrDeadLinez) <sub>&#64;mrDeadLinez</sub> | **5** | 20 | <sub>Moldova, Chisinau</sub> |
-| 591 | [Dmitriy Bulgar](https://github.com/DanxilL) <sub>&#64;DanxilL</sub> | **5** | 19 | <sub>Republic of Moldova</sub> |
-| 592 | [Daniel Frunză](https://github.com/danu9622) <sub>&#64;danu9622</sub> | **5** | 18 | <sub>Moldova</sub> |
+| 589 | [Daniel Frunză](https://github.com/danu9622) <sub>&#64;danu9622</sub> | **5** | 20 | <sub>Moldova</sub> |
+| 590 | [Igor](https://github.com/igor-danilov1994) <sub>&#64;igor-danilov1994</sub> | **5** | 20 | <sub>Moldova</sub> |
+| 591 | [Evgheni Gorobet](https://github.com/mrDeadLinez) <sub>&#64;mrDeadLinez</sub> | **5** | 20 | <sub>Moldova, Chisinau</sub> |
+| 592 | [Dmitriy Bulgar](https://github.com/DanxilL) <sub>&#64;DanxilL</sub> | **5** | 19 | <sub>Republic of Moldova</sub> |
 | 593 | [Eugenia](https://github.com/eugenia-vitinschii) <sub>&#64;eugenia-vitinschii</sub> | **5** | 17 | <sub>Moldova</sub> |
 | 594 | [Marcus](https://github.com/MarcusAdauge) <sub>&#64;MarcusAdauge</sub> | **5** | 17 | <sub>Moldova</sub> |
 | 595 | [Evghenii Goncearov](https://github.com/oldPadavan) <sub>&#64;oldPadavan</sub> | **5** | 16 | <sub>Moldova</sub> |

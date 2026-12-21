@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/puoch1of1"><img src="https://avatars.githubusercontent.com/u/136756243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puoch1of1"><b>Puoch Mabor Makuei</b></a><br><sub>&#64;puoch1of1 · 8 followers</sub></td>
-<td align="right"><b>563</b></td>
-<td align="right">490</td>
+<td align="right"><b>561</b></td>
+<td align="right">488</td>
 <td align="right">56</td>
 <td align="right">4</td>
 <td align="right">1</td>
@@ -126,10 +126,10 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/WANI12"><img src="https://avatars.githubusercontent.com/u/26743344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WANI12"><b>wani geoffrey</b></a><br><sub>&#64;WANI12 · 11 followers</sub></td>
-<td align="right"><b>474</b></td>
-<td align="right">309</td>
-<td align="right">153</td>
-<td align="right">1</td>
+<td align="right"><b>486</b></td>
+<td align="right">314</td>
+<td align="right">159</td>
+<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -152,8 +152,8 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/SanMajur"><img src="https://avatars.githubusercontent.com/u/117206212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SanMajur"><b>Santino Majur Malong</b></a><br><sub>&#64;SanMajur · 5 followers</sub></td>
-<td align="right"><b>344</b></td>
+<td><a href="https://github.com/uojai"><img src="https://avatars.githubusercontent.com/u/141369370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uojai"><b>UoJ Artificial Intelligence</b></a><br><sub>&#64;uojai · 33 followers</sub></td>
+<td align="right"><b>338</b></td>
 <td align="right">334</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -161,9 +161,9 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/uojai"><img src="https://avatars.githubusercontent.com/u/141369370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uojai"><b>UoJ Artificial Intelligence</b></a><br><sub>&#64;uojai · 33 followers</sub></td>
+<td><a href="https://github.com/SanMajur"><img src="https://avatars.githubusercontent.com/u/117206212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SanMajur"><b>Santino Majur Malong</b></a><br><sub>&#64;SanMajur · 5 followers</sub></td>
 <td align="right"><b>338</b></td>
-<td align="right">334</td>
+<td align="right">329</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -225,8 +225,8 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Drago-cod"><img src="https://avatars.githubusercontent.com/u/264761673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Drago-cod"><b>Drago Samuel Jared</b></a><br><sub>&#64;Drago-cod · 13 followers</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">137</td>
+<td align="right"><b>200</b></td>
+<td align="right">170</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -1021,7 +1021,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **1,665** | #4 |
 | 🥈 | [Stephen Victor](https://github.com/stephen-morlex) <sub>&#64;stephen-morlex</sub> | **177** | #9 |
-| 🥉 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **153** | #12 |
+| 🥉 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **159** | #12 |
 | 4 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **82** | #7 |
 | 5 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **56** | #10 |
 | 6 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **19** | #34 |
@@ -1040,7 +1040,7 @@
 | 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **9** | #4 |
 | 🥈 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **4** | #10 |
 | 🥉 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **3** | #7 |
-| 4 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **1** | #12 |
+| 4 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **2** | #12 |
 | 5 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **1** | #34 |
 | 6 | [Riak Isaac](https://github.com/riakizo) <sub>&#64;riakizo</sub> | **1** | #99 |
 | 7 | [Africano-Mande-Foundation](https://github.com/African-Mande-Foundation) <sub>&#64;African-Mande-Foundation</sub> | **1** | #127 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
+| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/manman4"><img src="https://avatars.githubusercontent.com/u/7023566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manman4"><b>manman4</b></a><br><sub>&#64;manman4</sub></td>
-<td align="right"><b>6,533</b></td>
+<td align="right"><b>6,536</b></td>
 <td align="right">42</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -794,11 +794,11 @@
 | 160 | [Francisco Presencia](https://github.com/franciscop) <sub>&#64;franciscop</sub> | **881** | 95 | <sub>Tokyo, Japan</sub> |
 | 161 | [Tatsuya Fujisaki](https://github.com/tatsuyafujisaki) <sub>&#64;tatsuyafujisaki</sub> | **877** | 54 | <sub>Japan</sub> |
 | 162 | [九条 春(Kujo Haru)](https://github.com/harukujo227) <sub>&#64;harukujo227</sub> | **877** | 33 | <sub>静岡, 日本</sub> |
-| 163 | [kenji yoshida](https://github.com/xuwei-k) <sub>&#64;xuwei-k</sub> | **866** | 1,208 | <sub>Tokyo</sub> |
-| 164 | [Masaaki Goshima](https://github.com/goccy) <sub>&#64;goccy</sub> | **864** | 106 | <sub>Japan</sub> |
+| 163 | [Masaaki Goshima](https://github.com/goccy) <sub>&#64;goccy</sub> | **867** | 106 | <sub>Japan</sub> |
+| 164 | [kenji yoshida](https://github.com/xuwei-k) <sub>&#64;xuwei-k</sub> | **866** | 1,208 | <sub>Tokyo</sub> |
 | 165 | [Yuki Hattori](https://github.com/yhatt) <sub>&#64;yhatt</sub> | **864** | 34 | <sub>Japan</sub> |
 | 166 | [Robo](https://github.com/deepak1556) <sub>&#64;deepak1556</sub> | **862** | 193 | <sub>Japan</sub> |
-| 167 | [Kosuke Adachi](https://github.com/foostan) <sub>&#64;foostan</sub> | **861** | 125 | <sub>Tokyo</sub> |
+| 167 | [Kosuke Adachi](https://github.com/foostan) <sub>&#64;foostan</sub> | **862** | 125 | <sub>Tokyo</sub> |
 | 168 | [Ryuta Kamizono](https://github.com/kamipo) <sub>&#64;kamipo</sub> | **857** | 104 | <sub>Tokyo, Japan</sub> |
 | 169 | [ogaclejapan](https://github.com/ogaclejapan) <sub>&#64;ogaclejapan</sub> | **854** | 41 | <sub>Japan</sub> |
 | 170 | [Yosuke Ishikawa](https://github.com/ishkawa) <sub>&#64;ishkawa</sub> | **853** | 110 | <sub>Tokyo, Japan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,363 attributed developers are tracked; the cutoff is 229 followers.
+- Organizations are excluded. 2,365 attributed developers are tracked; the cutoff is 229 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

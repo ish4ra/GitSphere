@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 549</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 553</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -318,15 +318,15 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/einars"><img src="https://avatars.githubusercontent.com/u/38091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/einars"><b>Einar Lielmanis</b></a><br><sub>&#64;einars</sub></td>
+<td><a href="https://github.com/cappelnord"><img src="https://avatars.githubusercontent.com/u/116519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cappelnord"><b>Patrick Borgeat</b></a><br><sub>&#64;cappelnord</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">45</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/cappelnord"><img src="https://avatars.githubusercontent.com/u/116519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cappelnord"><b>Patrick Borgeat</b></a><br><sub>&#64;cappelnord</sub></td>
-<td align="right"><b>118</b></td>
+<td><a href="https://github.com/einars"><img src="https://avatars.githubusercontent.com/u/38091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/einars"><b>Einar Lielmanis</b></a><br><sub>&#64;einars</sub></td>
+<td align="right"><b>119</b></td>
 <td align="right">45</td>
 <td><sub>Latvia</sub></td>
 </tr>

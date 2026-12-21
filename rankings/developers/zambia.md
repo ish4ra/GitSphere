@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 528</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -101,24 +101,24 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">60</td>
+<td><sub>Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElijahMwambazi"><b>Elijahhhh</b></a><br><sub>&#64;ElijahMwambazi</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">26</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/geraldmaboshe"><img src="https://avatars.githubusercontent.com/u/41299580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geraldmaboshe"><b>Gerald Maboshe</b></a><br><sub>&#64;geraldmaboshe</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">94</td>
 <td><sub>Lusaka, Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">60</td>
-<td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>

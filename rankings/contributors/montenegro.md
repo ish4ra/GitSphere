@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 456</sub> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 457</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>456</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;132k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>457</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;132k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–456
+### Ranks 101–457
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–456</b></summary>
+<summary><b>Ranks 251–457</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1273,31 +1273,32 @@
 | 429 | [Stanislav Mursaev](https://github.com/stas-mursaev) <sub>&#64;stas-mursaev</sub> | **1** | 1 | 0 | 0 | 0 |
 | 430 | [Yaroslav Paslavskiy](https://github.com/YariSPB) <sub>&#64;YariSPB</sub> | **1** | 1 | 0 | 0 | 0 |
 | 431 | [Aleksandr](https://github.com/agsafronenko) <sub>&#64;agsafronenko</sub> | **1** | 1 | 0 | 0 | 0 |
-| 432 | [Maksim Zosimov](https://github.com/Mksm3000) <sub>&#64;Mksm3000</sub> | **1** | 1 | 0 | 0 | 0 |
-| 433 | [Alexander Parshin](https://github.com/aparshin) <sub>&#64;aparshin</sub> | **1** | 0 | 0 | 0 | 1 |
-| 434 | [Stevan Šandi](https://github.com/sstevan) <sub>&#64;sstevan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 435 | [Danil Perevalov](https://github.com/princeparadoxes) <sub>&#64;princeparadoxes</sub> | **1** | 0 | 0 | 0 | 0 |
-| 436 | [Anton Musatov](https://github.com/avmusatov) <sub>&#64;avmusatov</sub> | **1** | 0 | 0 | 0 | 0 |
-| 437 | [Radoman Milos](https://github.com/MilosFe) <sub>&#64;MilosFe</sub> | **1** | 0 | 0 | 0 | 0 |
-| 438 | [Dinara Khazhipova](https://github.com/Dinara2020) <sub>&#64;Dinara2020</sub> | **1** | 0 | 0 | 0 | 0 |
-| 439 | [Nora606](https://github.com/IT-centipede) <sub>&#64;IT-centipede</sub> | **1** | 0 | 0 | 0 | 0 |
-| 440 | [Luka Maraš](https://github.com/luka-maras) <sub>&#64;luka-maras</sub> | **1** | 0 | 0 | 0 | 0 |
-| 441 | [Ognjen Vujičić](https://github.com/OgnjenVujicic) <sub>&#64;OgnjenVujicic</sub> | **1** | 0 | 0 | 0 | 0 |
-| 442 | [Vladan Sarac](https://github.com/vladansaracpv) <sub>&#64;vladansaracpv</sub> | **1** | 0 | 0 | 0 | 0 |
-| 443 | [Nikola](https://github.com/NikolaDevMne) <sub>&#64;NikolaDevMne</sub> | **1** | 0 | 0 | 0 | 0 |
-| 444 | [snttlover](https://github.com/snttlover) <sub>&#64;snttlover</sub> | **1** | 0 | 0 | 0 | 0 |
-| 445 | [Tasha](https://github.com/Aone77) <sub>&#64;Aone77</sub> | **1** | 0 | 0 | 0 | 0 |
-| 446 | [Nikita Kirdiapin](https://github.com/kirdiapin-n) <sub>&#64;kirdiapin-n</sub> | **1** | 0 | 0 | 1 | 0 |
-| 447 | [Andrija](https://github.com/barskiii) <sub>&#64;barskiii</sub> | **1** | 0 | 0 | 0 | 0 |
-| 448 | [Bergamut](https://github.com/bergamut) <sub>&#64;bergamut</sub> | **1** | 0 | 0 | 0 | 0 |
-| 449 | [Aleks Bogdanov](https://github.com/bogdanovap) <sub>&#64;bogdanovap</sub> | **1** | 0 | 0 | 0 | 0 |
-| 450 | [Alexander](https://github.com/iFunnyMan520) <sub>&#64;iFunnyMan520</sub> | **1** | 0 | 0 | 0 | 0 |
-| 451 | [NenadN22](https://github.com/NikcevicN) <sub>&#64;NikcevicN</sub> | **1** | 0 | 0 | 0 | 0 |
-| 452 | [Sergei Bliudenov](https://github.com/SABlyu) <sub>&#64;SABlyu</sub> | **1** | 0 | 0 | 0 | 1 |
-| 453 | [Savo Lekovic](https://github.com/savolekovic) <sub>&#64;savolekovic</sub> | **1** | 0 | 0 | 0 | 0 |
-| 454 | [Maxim Shevchenko](https://github.com/shev3599) <sub>&#64;shev3599</sub> | **1** | 0 | 0 | 0 | 0 |
-| 455 | [Petr Rostokin](https://github.com/SubLieDie) <sub>&#64;SubLieDie</sub> | **1** | 0 | 0 | 0 | 0 |
-| 456 | [toth3stars](https://github.com/toth3stars) <sub>&#64;toth3stars</sub> | **1** | 0 | 0 | 0 | 0 |
+| 432 | [Svetlana Ageeva](https://github.com/Alphyra) <sub>&#64;Alphyra</sub> | **1** | 1 | 0 | 0 | 0 |
+| 433 | [Maksim Zosimov](https://github.com/Mksm3000) <sub>&#64;Mksm3000</sub> | **1** | 1 | 0 | 0 | 0 |
+| 434 | [Alexander Parshin](https://github.com/aparshin) <sub>&#64;aparshin</sub> | **1** | 0 | 0 | 0 | 1 |
+| 435 | [Stevan Šandi](https://github.com/sstevan) <sub>&#64;sstevan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 436 | [Danil Perevalov](https://github.com/princeparadoxes) <sub>&#64;princeparadoxes</sub> | **1** | 0 | 0 | 0 | 0 |
+| 437 | [Anton Musatov](https://github.com/avmusatov) <sub>&#64;avmusatov</sub> | **1** | 0 | 0 | 0 | 0 |
+| 438 | [Radoman Milos](https://github.com/MilosFe) <sub>&#64;MilosFe</sub> | **1** | 0 | 0 | 0 | 0 |
+| 439 | [Dinara Khazhipova](https://github.com/Dinara2020) <sub>&#64;Dinara2020</sub> | **1** | 0 | 0 | 0 | 0 |
+| 440 | [Nora606](https://github.com/IT-centipede) <sub>&#64;IT-centipede</sub> | **1** | 0 | 0 | 0 | 0 |
+| 441 | [Luka Maraš](https://github.com/luka-maras) <sub>&#64;luka-maras</sub> | **1** | 0 | 0 | 0 | 0 |
+| 442 | [Ognjen Vujičić](https://github.com/OgnjenVujicic) <sub>&#64;OgnjenVujicic</sub> | **1** | 0 | 0 | 0 | 0 |
+| 443 | [Vladan Sarac](https://github.com/vladansaracpv) <sub>&#64;vladansaracpv</sub> | **1** | 0 | 0 | 0 | 0 |
+| 444 | [Nikola](https://github.com/NikolaDevMne) <sub>&#64;NikolaDevMne</sub> | **1** | 0 | 0 | 0 | 0 |
+| 445 | [snttlover](https://github.com/snttlover) <sub>&#64;snttlover</sub> | **1** | 0 | 0 | 0 | 0 |
+| 446 | [Tasha](https://github.com/Aone77) <sub>&#64;Aone77</sub> | **1** | 0 | 0 | 0 | 0 |
+| 447 | [Nikita Kirdiapin](https://github.com/kirdiapin-n) <sub>&#64;kirdiapin-n</sub> | **1** | 0 | 0 | 1 | 0 |
+| 448 | [Andrija](https://github.com/barskiii) <sub>&#64;barskiii</sub> | **1** | 0 | 0 | 0 | 0 |
+| 449 | [Bergamut](https://github.com/bergamut) <sub>&#64;bergamut</sub> | **1** | 0 | 0 | 0 | 0 |
+| 450 | [Aleks Bogdanov](https://github.com/bogdanovap) <sub>&#64;bogdanovap</sub> | **1** | 0 | 0 | 0 | 0 |
+| 451 | [Alexander](https://github.com/iFunnyMan520) <sub>&#64;iFunnyMan520</sub> | **1** | 0 | 0 | 0 | 0 |
+| 452 | [NenadN22](https://github.com/NikcevicN) <sub>&#64;NikcevicN</sub> | **1** | 0 | 0 | 0 | 0 |
+| 453 | [Sergei Bliudenov](https://github.com/SABlyu) <sub>&#64;SABlyu</sub> | **1** | 0 | 0 | 0 | 1 |
+| 454 | [Savo Lekovic](https://github.com/savolekovic) <sub>&#64;savolekovic</sub> | **1** | 0 | 0 | 0 | 0 |
+| 455 | [Maxim Shevchenko](https://github.com/shev3599) <sub>&#64;shev3599</sub> | **1** | 0 | 0 | 0 | 0 |
+| 456 | [Petr Rostokin](https://github.com/SubLieDie) <sub>&#64;SubLieDie</sub> | **1** | 0 | 0 | 0 | 0 |
+| 457 | [toth3stars](https://github.com/toth3stars) <sub>&#64;toth3stars</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1361,7 +1362,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 720 of 1,351 discovered developers (631 awaiting measurement).
+- **Measured:** 727 of 1,351 discovered developers (624 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 603</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -269,45 +269,45 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/tommycontreras11"><img src="https://avatars.githubusercontent.com/u/50777319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommycontreras11"><b>Tommy Grullón Contreras</b></a><br><sub>&#64;tommycontreras11</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">89</td>
-<td><sub>Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/adonyssantos"><img src="https://avatars.githubusercontent.com/u/58638286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adonyssantos"><b>Adonys Santos</b></a><br><sub>&#64;adonyssantos</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">51</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/sperezm97"><img src="https://avatars.githubusercontent.com/u/26904782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sperezm97"><b>Sebastian Perez</b></a><br><sub>&#64;sperezm97</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">44</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
-<td><a href="https://github.com/fraineralex"><img src="https://avatars.githubusercontent.com/u/89224196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fraineralex"><b>Frainer Encarnación</b></a><br><sub>&#64;fraineralex</sub></td>
+<td align="right">38</td>
+<td><a href="https://github.com/tommycontreras11"><img src="https://avatars.githubusercontent.com/u/50777319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommycontreras11"><b>Tommy Grullón Contreras</b></a><br><sub>&#64;tommycontreras11</sub></td>
 <td align="right"><b>93</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/RaptorX"><img src="https://avatars.githubusercontent.com/u/328761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaptorX"><b>Isaias Baez</b></a><br><sub>&#64;RaptorX</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">52</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/eduardoejp"><img src="https://avatars.githubusercontent.com/u/245700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eduardoejp"><b>Eduardo Julián</b></a><br><sub>&#64;eduardoejp</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">22</td>
 <td><sub>Santo Domingo, Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/fraineralex"><img src="https://avatars.githubusercontent.com/u/89224196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fraineralex"><b>Frainer Encarnación</b></a><br><sub>&#64;fraineralex</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">88</td>
+<td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -367,24 +367,24 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/jeasoft"><img src="https://avatars.githubusercontent.com/u/424073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeasoft"><b>Jearel Alcantara</b></a><br><sub>&#64;jeasoft</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">70</td>
-<td><sub>Santo Domingo, Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/kaioken"><img src="https://avatars.githubusercontent.com/u/118385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaioken"><b>Max Castro</b></a><br><sub>&#64;kaioken</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">17</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/anthonyGarciaa"><img src="https://avatars.githubusercontent.com/u/170729847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonyGarciaa"><b>Anthony</b></a><br><sub>&#64;anthonyGarciaa</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">3</td>
 <td><sub>Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/jeasoft"><img src="https://avatars.githubusercontent.com/u/424073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeasoft"><b>Jearel Alcantara</b></a><br><sub>&#64;jeasoft</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">70</td>
+<td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>

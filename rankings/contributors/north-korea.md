@@ -152,9 +152,9 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/VisionVerse"><img src="https://avatars.githubusercontent.com/u/154716884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VisionVerse"><b>Vision Verse</b></a><br><sub>&#64;VisionVerse · 15 followers</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">186</td>
+<td><a href="https://github.com/VisionVerse"><img src="https://avatars.githubusercontent.com/u/154716884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VisionVerse"><b>Vision Verse</b></a><br><sub>&#64;VisionVerse · 16 followers</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">187</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -207,9 +207,9 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/andrewlee1807"><img src="https://avatars.githubusercontent.com/u/63452676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewlee1807"><b>Andrew</b></a><br><sub>&#64;andrewlee1807 · 5 followers</sub></td>
-<td align="right"><b>150</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">126</td>
-<td align="right">23</td>
+<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1055,7 +1055,7 @@
 | 4 | [ShrimpScript](https://github.com/ShrimpScript) <sub>&#64;ShrimpScript</sub> | **61** | #10 |
 | 5 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **30** | #24 |
 | 6 | [ℙ𝕒𝕣𝕜 𝕁𝕚𝕟 ℍ𝕪𝕠𝕜 🥷 (景星勳章).](https://github.com/parkjin-hyok) <sub>&#64;parkjin-hyok</sub> | **26** | #17 |
-| 7 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **23** | #21 |
+| 7 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **22** | #21 |
 | 8 | [cowboy](https://github.com/youcodecowboy) <sub>&#64;youcodecowboy</sub> | **16** | #27 |
 | 9 | [1zumiSagiri](https://github.com/1zumiSagiri) <sub>&#64;1zumiSagiri</sub> | **16** | #35 |
 | 10 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **15** | #55 |

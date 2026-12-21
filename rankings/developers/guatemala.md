@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 553</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/euqueme"><img src="https://avatars.githubusercontent.com/u/52209067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/euqueme"><b>Maria Eugenia Quemé Peña</b></a><br><sub>&#64;euqueme</sub></td>
 <td align="right"><b>74</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/jorgeAML"><img src="https://avatars.githubusercontent.com/u/20332148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgeAML"><b>Jorge aml</b></a><br><sub>&#64;jorgeAML</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">53</td>
 <td><sub>Guatemala</sub></td>
 </tr>
@@ -1684,7 +1684,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,037 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,066 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

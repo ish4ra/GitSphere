@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/PetteriAimonen"><img src="https://avatars.githubusercontent.com/u/922265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PetteriAimonen"><b>Petteri Aimonen</b></a><br><sub>&#64;PetteriAimonen</sub></td>
-<td align="right"><b>373</b></td>
+<td align="right"><b>374</b></td>
 <td align="right">82</td>
 <td><sub>Jyväskylä, Finland</sub></td>
 </tr>
@@ -960,7 +960,7 @@
 | 318 | [Arseniy Graur](https://github.com/argraur) <sub>&#64;argraur</sub> | **120** | 157 | <sub>Lappeenranta, Finland</sub> |
 | 319 | [Marko Klemetti](https://github.com/mrako) <sub>&#64;mrako</sub> | **120** | 141 | <sub>Espoo, Finland</sub> |
 | 320 | [Tino Thamjarat](https://github.com/vtno) <sub>&#64;vtno</sub> | **120** | 88 | <sub>Helsinki, Finland</sub> |
-| 321 | [Karyna](https://github.com/KarynaMisnik) <sub>&#64;KarynaMisnik</sub> | **120** | 35 | <sub>Finland</sub> |
+| 321 | [Karyna](https://github.com/KarynaMisnik) <sub>&#64;KarynaMisnik</sub> | **120** | 34 | <sub>Finland</sub> |
 | 322 | [Matias Korhonen](https://github.com/matiaskorhonen) <sub>&#64;matiaskorhonen</sub> | **119** | 107 | <sub>Helsinki</sub> |
 | 323 | [Richard Lewis](https://github.com/richrd) <sub>&#64;richrd</sub> | **119** | 66 | <sub>Helsinki, Finland</sub> |
 | 324 | [Mark](https://github.com/markveligod) <sub>&#64;markveligod</sub> | **119** | 37 | <sub>Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,222 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,240 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 587</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -395,16 +395,16 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/davequinta"><img src="https://avatars.githubusercontent.com/u/11913893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davequinta"><b>David Quintanilla</b></a><br><sub>&#64;davequinta</sub></td>
+<td><a href="https://github.com/hherzl"><img src="https://avatars.githubusercontent.com/u/7959805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hherzl"><b>HH</b></a><br><sub>&#64;hherzl</sub></td>
 <td align="right"><b>95</b></td>
-<td align="right">99</td>
+<td align="right">36</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/hherzl"><img src="https://avatars.githubusercontent.com/u/7959805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hherzl"><b>HH</b></a><br><sub>&#64;hherzl</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">36</td>
+<td><a href="https://github.com/davequinta"><img src="https://avatars.githubusercontent.com/u/11913893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davequinta"><b>David Quintanilla</b></a><br><sub>&#64;davequinta</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">100</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>

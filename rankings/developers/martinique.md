@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>181</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;436 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>181</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;438 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MQ.json">JSON</a>
 
 </div>
 
@@ -101,45 +101,45 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/R3tr8"><img src="https://avatars.githubusercontent.com/u/39610870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R3tr8"><b>Franck-Emmanuel</b></a><br><sub>&#64;R3tr8</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">18</td>
+<td><sub>Martinique</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/kylian97"><img src="https://avatars.githubusercontent.com/u/103132638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kylian97"><b>kylian&#95;b</b></a><br><sub>&#64;kylian97</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">12</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/glefait"><img src="https://avatars.githubusercontent.com/u/7490317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glefait"><b>Guillem Lefait</b></a><br><sub>&#64;glefait</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">63</td>
 <td><sub>Fort-de-France, Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/kdichon"><img src="https://avatars.githubusercontent.com/u/77813321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdichon"><b>Kdichon</b></a><br><sub>&#64;kdichon</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">28</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/WestleyB"><img src="https://avatars.githubusercontent.com/u/22403106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WestleyB"><b>Wez</b></a><br><sub>&#64;WestleyB</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">27</td>
 <td><sub>Paris - Martinique - London</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/ohendev"><img src="https://avatars.githubusercontent.com/u/38585040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ohendev"><b>Ohen</b></a><br><sub>&#64;ohendev</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td><sub>French Martinique</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/R3tr8"><img src="https://avatars.githubusercontent.com/u/39610870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R3tr8"><b>Franck-Emmanuel</b></a><br><sub>&#64;R3tr8</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">18</td>
-<td><sub>Martinique</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

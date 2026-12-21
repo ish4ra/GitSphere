@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 536</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">7</td>
 <td>Swift</td>
 </tr>
@@ -755,7 +755,7 @@
 | PLpgSQL | 1 | ▎ | 185 | #41 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
 | MDX | 1 | ▎ | 143 | #54 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |
 | Erlang | 1 | ▎ | 130 | #61 <a href="https://github.com/selectel/yawndb">selectel/yawndb</a> |
-| Swift | 1 | ▎ | 122 | #63 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
+| Swift | 1 | ▎ | 124 | #63 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
 | Objective-C | 1 | ▎ | 118 | #66 <a href="https://github.com/Shamsiddin/SHMultipleSelect">Shamsiddin/SHMultipleSelect</a> |
 | C | 1 | ▎ | 86 | #82 <a href="https://github.com/Andrey0189/dwm-gruvbox">Andrey0189/dwm-gruvbox</a> |
 

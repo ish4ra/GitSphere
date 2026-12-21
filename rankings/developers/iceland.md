@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 539</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 544</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -564,30 +564,30 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/YexuanXiao"><img src="https://avatars.githubusercontent.com/u/20025591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YexuanXiao"><b>Yexuan Xiao</b></a><br><sub>&#64;YexuanXiao</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">89</td>
 <td><sub>Nykz Island</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/wiebug"><img src="https://avatars.githubusercontent.com/u/179768794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiebug"><b>Wie 🍀🌙 &#91;◣▲◢&#93;</b></a><br><sub>&#64;wiebug</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">4</td>
-<td><sub>Usually spawn, island, DW, or phighting 🥬 Alwa…</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/zhaoce"><img src="https://avatars.githubusercontent.com/u/16445113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhaoce"><b>zhaoce</b></a><br><sub>&#64;zhaoce</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">0</td>
 <td><sub>Null Island</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/linenoise"><img src="https://avatars.githubusercontent.com/u/18333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linenoise"><b>Danne Stayskal</b></a><br><sub>&#64;linenoise</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">44</td>
 <td><sub>Orcas Island, WA</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/wiebug"><img src="https://avatars.githubusercontent.com/u/179768794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiebug"><b>Wie 🍀🌙 &#91;◣▲◢&#93;</b></a><br><sub>&#64;wiebug</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">4</td>
+<td><sub>Usually spawn, island, DW, or phighting 🥬 Alwa…</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -763,8 +763,8 @@
 | 129 | [Matt Riggott](https://github.com/flother) <sub>&#64;flother</sub> | **78** | 45 | <sub>Reykjavík, Iceland</sub> |
 | 130 | [Cherishao](https://github.com/Cherishao) <sub>&#64;Cherishao</sub> | **78** | 0 | <sub>Ísland</sub> |
 | 131 | [Ragnar Þór Valgeirsson](https://github.com/rthor) <sub>&#64;rthor</sub> | **76** | 83 | <sub>Reykjavik, Iceland</sub> |
-| 132 | [arnorhs](https://github.com/arnorhs) <sub>&#64;arnorhs</sub> | **76** | 82 | <sub>Iceland</sub> |
-| 133 | [Sverrir Sigmundarson](https://github.com/sverrirs) <sub>&#64;sverrirs</sub> | **76** | 31 | <sub>Reykjavík, Iceland</sub> |
+| 132 | [Sverrir Sigmundarson](https://github.com/sverrirs) <sub>&#64;sverrirs</sub> | **76** | 31 | <sub>Reykjavík, Iceland</sub> |
+| 133 | [arnorhs](https://github.com/arnorhs) <sub>&#64;arnorhs</sub> | **75** | 82 | <sub>Iceland</sub> |
 | 134 | [Regina Ragnarsdottir](https://github.com/rragnarsd) <sub>&#64;rragnarsd</sub> | **75** | 36 | <sub>Iceland</sub> |
 | 135 | [Gudjon](https://github.com/gaui) <sub>&#64;gaui</sub> | **75** | 15 | <sub>Reykjavik, Iceland</sub> |
 | 136 | [Vilhjalmur Thorsteinsson](https://github.com/vthorsteinsson) <sub>&#64;vthorsteinsson</sub> | **75** | 10 | <sub>Reykjavik, Iceland</sub> |

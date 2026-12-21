@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/augustoproiete"><img src="https://avatars.githubusercontent.com/u/177608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/augustoproiete"><b>Augusto Proiete</b></a><br><sub>&#64;augustoproiete</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">24</td>
 <td><sub>Bermuda</sub></td>
 </tr>
@@ -353,80 +353,80 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/brianerdelyi"><img src="https://avatars.githubusercontent.com/u/10991944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianerdelyi"><b>Brian Erdelyi</b></a><br><sub>&#64;brianerdelyi</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">21</td>
+<td><sub>Bermuda</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/emmatrain"><img src="https://avatars.githubusercontent.com/u/74253143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmatrain"><b>Emma Train</b></a><br><sub>&#64;emmatrain</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/mrsolo404"><img src="https://avatars.githubusercontent.com/u/131768385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrsolo404"><b>mrsolo404</b></a><br><sub>&#64;mrsolo404</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td><sub>Deceiver Cave, Bermuda Triangle, North Atlantic…</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/rickyno"><img src="https://avatars.githubusercontent.com/u/12403902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rickyno"><b>Richard Naud</b></a><br><sub>&#64;rickyno</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/tinashe404"><img src="https://avatars.githubusercontent.com/u/69275762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinashe404"><b>Tinashe</b></a><br><sub>&#64;tinashe404</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/jianwei1123"><img src="https://avatars.githubusercontent.com/u/52775771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jianwei1123"><b>Javce V</b></a><br><sub>&#64;jianwei1123</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Inkiy"><img src="https://avatars.githubusercontent.com/u/32448767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Inkiy"><b>Inkiy</b></a><br><sub>&#64;Inkiy</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/etothepii"><img src="https://avatars.githubusercontent.com/u/2609402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/etothepii"><b>James Robinson</b></a><br><sub>&#64;etothepii</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">53</td>
 <td><sub>Pembroke, Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/DenisPitcher"><img src="https://avatars.githubusercontent.com/u/1757400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DenisPitcher"><b>Denis Pitcher</b></a><br><sub>&#64;DenisPitcher</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">36</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/RuneDance"><img src="https://avatars.githubusercontent.com/u/12854586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuneDance"><b>V™</b></a><br><sub>&#64;RuneDance</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">25</td>
 <td><sub>百慕大</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/lbrgriffith"><img src="https://avatars.githubusercontent.com/u/16267420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lbrgriffith"><b>L. B. Ricardo Griffith</b></a><br><sub>&#64;lbrgriffith</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">24</td>
 <td><sub>Hamilton, Bermuda</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/brianerdelyi"><img src="https://avatars.githubusercontent.com/u/10991944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianerdelyi"><b>Brian Erdelyi</b></a><br><sub>&#64;brianerdelyi</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">21</td>
-<td><sub>Bermuda</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>

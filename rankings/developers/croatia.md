@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 602</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/mgrubisic"><img src="https://avatars.githubusercontent.com/u/10792254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgrubisic"><b>Marin Grubišić</b></a><br><sub>&#64;mgrubisic</sub></td>
 <td align="right"><b>122</b></td>
-<td align="right">408</td>
+<td align="right">409</td>
 <td><sub>Osijek, Croatia</sub></td>
 </tr>
 <tr>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/tonyiboy"><img src="https://avatars.githubusercontent.com/u/126675750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonyiboy"><b>Antonio</b></a><br><sub>&#64;tonyiboy</sub></td>
 <td align="right"><b>119</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,080 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,106 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

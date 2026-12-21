@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/Drago-cod"><img src="https://avatars.githubusercontent.com/u/264761673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Drago-cod"><b>Drago Samuel Jared</b></a><br><sub>&#64;Drago-cod</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">24</td>
+<td align="right">27</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>

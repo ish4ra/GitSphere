@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 612</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 619</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/protesilaos"><img src="https://avatars.githubusercontent.com/u/12828033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/protesilaos"><b>Protesilaos</b></a><br><sub>&#64;protesilaos</sub></td>
-<td align="right"><b>1,394</b></td>
+<td align="right"><b>1,395</b></td>
 <td align="right">161</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -445,14 +445,14 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/asenabeshiktepeli"><img src="https://avatars.githubusercontent.com/u/241377981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asenabeshiktepeli"><b>Asena Beshiktepeli</b></a><br><sub>&#64;asenabeshiktepeli</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">25</td>
 <td><sub>Kyrenia, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/larixer"><img src="https://avatars.githubusercontent.com/u/1259926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larixer"><b>Victor Vlasenko</b></a><br><sub>&#64;larixer</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">46</td>
 <td><sub>Paphos</sub></td>
 </tr>
@@ -853,12 +853,12 @@
 | 219 | [Alexander A. Kropotin](https://github.com/ololx) <sub>&#64;ololx</sub> | **38** | 38 | <sub>Paphos, Cyprus</sub> |
 | 220 | [Pavel Savinov](https://github.com/swapii) <sub>&#64;swapii</sub> | **38** | 29 | <sub>Cyprus, Nicosia</sub> |
 | 221 | [Thomas Witt](https://github.com/thomaswitt) <sub>&#64;thomaswitt</sub> | **38** | 28 | <sub>Cyprus</sub> |
-| 222 | [Oleg](https://github.com/ffeast) <sub>&#64;ffeast</sub> | **38** | 24 | <sub>Cyprus</sub> |
-| 223 | [Viktor Grushevskii](https://github.com/Viktorianec) <sub>&#64;Viktorianec</sub> | **38** | 13 | <sub>Limassol, Cyprus</sub> |
-| 224 | [Ayodeji Adesola](https://github.com/deji12) <sub>&#64;deji12</sub> | **37** | 84 | <sub>Cyprus</sub> |
-| 225 | [Andrei Antropov](https://github.com/Laiff) <sub>&#64;Laiff</sub> | **37** | 62 | <sub>Nicosia, Cyprus</sub> |
-| 226 | [Egor Kolesnikov](https://github.com/freethinkel) <sub>&#64;freethinkel</sub> | **37** | 58 | <sub>Larnaca, Cyprus</sub> |
-| 227 | [Andrey K](https://github.com/rock88) <sub>&#64;rock88</sub> | **37** | 38 | <sub>Cyprus</sub> |
+| 222 | [Viktor Grushevskii](https://github.com/Viktorianec) <sub>&#64;Viktorianec</sub> | **38** | 13 | <sub>Limassol, Cyprus</sub> |
+| 223 | [Ayodeji Adesola](https://github.com/deji12) <sub>&#64;deji12</sub> | **37** | 84 | <sub>Cyprus</sub> |
+| 224 | [Andrei Antropov](https://github.com/Laiff) <sub>&#64;Laiff</sub> | **37** | 62 | <sub>Nicosia, Cyprus</sub> |
+| 225 | [Egor Kolesnikov](https://github.com/freethinkel) <sub>&#64;freethinkel</sub> | **37** | 58 | <sub>Larnaca, Cyprus</sub> |
+| 226 | [Andrey K](https://github.com/rock88) <sub>&#64;rock88</sub> | **37** | 38 | <sub>Cyprus</sub> |
+| 227 | [Oleg](https://github.com/ffeast) <sub>&#64;ffeast</sub> | **37** | 24 | <sub>Cyprus</sub> |
 | 228 | [Kiyarash](https://github.com/kiarash-nazari) <sub>&#64;kiarash-nazari</sub> | **37** | 18 | <sub>cyprus</sub> |
 | 229 | [Alexandra Bashkirova](https://github.com/ABashkirova) <sub>&#64;ABashkirova</sub> | **37** | 12 | <sub>Limassol, Cyprus</sub> |
 | 230 | [Denis Otkidach](https://github.com/ods) <sub>&#64;ods</sub> | **36** | 63 | <sub>Cyprus</sub> |

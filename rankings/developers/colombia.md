@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 679</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 686</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -865,8 +865,8 @@
 | 231 | [Alejandro Estrada](https://github.com/estrada9166) <sub>&#64;estrada9166</sub> | **120** | 56 | <sub>Medellin, Colombia</sub> |
 | 232 | [Zhengping Zhou](https://github.com/zhengpingzhou) <sub>&#64;zhengpingzhou</sub> | **120** | 32 | <sub>Meta</sub> |
 | 233 | [FrederickSalazar](https://github.com/fredericksalazar) <sub>&#64;fredericksalazar</sub> | **120** | 28 | <sub>Colombia</sub> |
-| 234 | [Sebasvelace](https://github.com/sebastianvelace) <sub>&#64;sebastianvelace</sub> | **120** | 16 | <sub>Bogota colombia</sub> |
-| 235 | [Geovanny Alzate Sandoval](https://github.com/vany0114) <sub>&#64;vany0114</sub> | **119** | 31 | <sub>Colombia, Medellín</sub> |
+| 234 | [Geovanny Alzate Sandoval](https://github.com/vany0114) <sub>&#64;vany0114</sub> | **119** | 31 | <sub>Colombia, Medellín</sub> |
+| 235 | [Sebasvelace](https://github.com/sebastianvelace) <sub>&#64;sebastianvelace</sub> | **119** | 16 | <sub>Bogota colombia</sub> |
 | 236 | [Alejandro Ramírez](https://github.com/soyalejoramirez) <sub>&#64;soyalejoramirez</sub> | **119** | 14 | <sub>Medellín, Colombia</sub> |
 | 237 | [Felipe Gonzalez Roldan](https://github.com/fegonzalez7) <sub>&#64;fegonzalez7</sub> | **118** | 60 | <sub>Bogota, Colombia</sub> |
 | 238 | [Heidi](https://github.com/heidir27) <sub>&#64;heidir27</sub> | **118** | 4 | <sub>Bogotá</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,368 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,392 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

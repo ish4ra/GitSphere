@@ -117,26 +117,26 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/NunoLima10"><img src="https://avatars.githubusercontent.com/u/84800684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NunoLima10"><b>Nuno Lima</b></a><br><sub>&#64;NunoLima10 · 79 followers</sub></td>
-<td align="right"><b>509</b></td>
-<td align="right">356</td>
-<td align="right">144</td>
+<td align="right"><b>513</b></td>
+<td align="right">359</td>
+<td align="right">145</td>
 <td align="right">1</td>
 <td align="right">5</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/cnnmon"><img src="https://avatars.githubusercontent.com/u/20329981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cnnmon"><b>tiffany</b></a><br><sub>&#64;cnnmon · 149 followers</sub></td>
-<td align="right"><b>426</b></td>
-<td align="right">419</td>
+<td align="right"><b>411</b></td>
+<td align="right">405</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/jotap1101"><img src="https://avatars.githubusercontent.com/u/101819753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jotap1101"><b>João</b></a><br><sub>&#64;jotap1101 · 65 followers</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">328</td>
+<td><a href="https://github.com/jotap1101"><img src="https://avatars.githubusercontent.com/u/101819753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jotap1101"><b>João</b></a><br><sub>&#64;jotap1101 · 75 followers</sub></td>
+<td align="right"><b>349</b></td>
+<td align="right">337</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Kowts"><img src="https://avatars.githubusercontent.com/u/10500335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kowts"><b>Joselito Lima Coutinho</b></a><br><sub>&#64;Kowts · 30 followers</sub></td>
+<td><a href="https://github.com/Kowts"><img src="https://avatars.githubusercontent.com/u/10500335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kowts"><b>Joselito Lima Coutinho</b></a><br><sub>&#64;Kowts · 31 followers</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">158</td>
 <td align="right">0</td>
@@ -244,10 +244,10 @@
 <td align="right">25</td>
 <td><a href="https://github.com/Siqsuruq"><img src="https://avatars.githubusercontent.com/u/1771692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siqsuruq"><b>Maksym Zinchenko</b></a><br><sub>&#64;Siqsuruq · 8 followers</sub></td>
 <td align="right"><b>151</b></td>
-<td align="right">143</td>
+<td align="right">142</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1062,7 +1062,7 @@
 | 🥈 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **815** | #2 |
 | 🥉 | [Alexsander Hamir](https://github.com/AlexsanderHamir) <sub>&#64;AlexsanderHamir</sub> | **590** | #1 |
 | 4 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **179** | #6 |
-| 5 | [Nuno Lima](https://github.com/NunoLima10) <sub>&#64;NunoLima10</sub> | **144** | #11 |
+| 5 | [Nuno Lima](https://github.com/NunoLima10) <sub>&#64;NunoLima10</sub> | **145** | #11 |
 | 6 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **84** | #4 |
 | 7 | [Brocy Centeio](https://github.com/Brocy) <sub>&#64;Brocy</sub> | **74** | #14 |
 | 8 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **71** | #7 |
@@ -1114,7 +1114,7 @@
 - **Measured:** 444 of 444 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 96 of 120 in round 1.
+- **Location discovery:** term 99 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

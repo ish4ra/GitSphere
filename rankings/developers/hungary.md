@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 660</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 664</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Jones-6199"><img src="https://avatars.githubusercontent.com/u/225714054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jones-6199"><b>𝐘𝐨𝐮𝐧𝐞𝐬 𝐁𝐄𝐍𝐙𝐈𝐀𝐍𝐄</b></a><br><sub>&#64;Jones-6199</sub></td>
-<td align="right"><b>5,476</b></td>
+<td align="right"><b>5,482</b></td>
 <td align="right">132</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -743,15 +743,15 @@
 | 109 | [András Polgár](https://github.com/azazdeaz) <sub>&#64;azazdeaz</sub> | **122** | 101 | <sub>Budapest, Hungary</sub> |
 | 110 | [Attila Bagossy](https://github.com/battila7) <sub>&#64;battila7</sub> | **119** | 79 | <sub>Hungary</sub> |
 | 111 | [Timur Kristóf](https://github.com/Venemo) <sub>&#64;Venemo</sub> | **119** | 26 | <sub>Budapest, Hungary</sub> |
-| 112 | [Laszlo Fogas](https://github.com/laszlocph) <sub>&#64;laszlocph</sub> | **117** | 108 | <sub>Budapest</sub> |
-| 113 | [Raffy E.](https://github.com/Raffy27) <sub>&#64;Raffy27</sub> | **117** | 20 | <sub>Hungary</sub> |
-| 114 | [Péter Magyar](https://github.com/Relintai) <sub>&#64;Relintai</sub> | **115** | 120 | <sub>Hungary</sub> |
-| 115 | [Márk Magyar](https://github.com/xHeaven) <sub>&#64;xHeaven</sub> | **115** | 56 | <sub>Budapest, Hungary</sub> |
-| 116 | [Ömer Halit Cinar](https://github.com/omerhalid) <sub>&#64;omerhalid</sub> | **114** | 67 | <sub>Budapest</sub> |
-| 117 | [Englert Ervin Brunó](https://github.com/englert) <sub>&#64;englert</sub> | **113** | 141 | <sub>Budapest</sub> |
-| 118 | [Gábor Vecsei](https://github.com/gaborvecsei) <sub>&#64;gaborvecsei</sub> | **111** | 80 | <sub>Budapest</sub> |
-| 119 | [ImreSamu](https://github.com/ImreSamu) <sub>&#64;ImreSamu</sub> | **111** | 70 | <sub>Budapest, Hungary</sub> |
-| 120 | [Szujó János](https://github.com/Szujo-Janos) <sub>&#64;Szujo-Janos</sub> | **111** | 16 | <sub>Hungary</sub> |
+| 112 | [Szujó János](https://github.com/Szujo-Janos) <sub>&#64;Szujo-Janos</sub> | **119** | 16 | <sub>Hungary</sub> |
+| 113 | [Laszlo Fogas](https://github.com/laszlocph) <sub>&#64;laszlocph</sub> | **117** | 108 | <sub>Budapest</sub> |
+| 114 | [Raffy E.](https://github.com/Raffy27) <sub>&#64;Raffy27</sub> | **117** | 20 | <sub>Hungary</sub> |
+| 115 | [Péter Magyar](https://github.com/Relintai) <sub>&#64;Relintai</sub> | **115** | 120 | <sub>Hungary</sub> |
+| 116 | [Márk Magyar](https://github.com/xHeaven) <sub>&#64;xHeaven</sub> | **115** | 56 | <sub>Budapest, Hungary</sub> |
+| 117 | [Ömer Halit Cinar](https://github.com/omerhalid) <sub>&#64;omerhalid</sub> | **114** | 67 | <sub>Budapest</sub> |
+| 118 | [Englert Ervin Brunó](https://github.com/englert) <sub>&#64;englert</sub> | **113** | 141 | <sub>Budapest</sub> |
+| 119 | [Gábor Vecsei](https://github.com/gaborvecsei) <sub>&#64;gaborvecsei</sub> | **111** | 80 | <sub>Budapest</sub> |
+| 120 | [ImreSamu](https://github.com/ImreSamu) <sub>&#64;ImreSamu</sub> | **111** | 70 | <sub>Budapest, Hungary</sub> |
 | 121 | [Dávid Csákvári](https://github.com/dodie) <sub>&#64;dodie</sub> | **109** | 72 | <sub>Hungary</sub> |
 | 122 | [Milan Toth](https://github.com/milgra) <sub>&#64;milgra</sub> | **109** | 42 | <sub>Szeged, Hungary</sub> |
 | 123 | [Domonkos P. Tomcsanyi](https://github.com/domi007) <sub>&#64;domi007</sub> | **109** | 22 | <sub>Budapest, HU</sub> |
@@ -808,10 +808,10 @@
 | 174 | [Istvan Viczian](https://github.com/vicziani) <sub>&#64;vicziani</sub> | **82** | 129 | <sub>Páty, Hungary</sub> |
 | 175 | [Ernő Horváth](https://github.com/horverno) <sub>&#64;horverno</sub> | **82** | 59 | <sub>Hungary</sub> |
 | 176 | [Rbel12b](https://github.com/Rbel12b) <sub>&#64;Rbel12b</sub> | **82** | 34 | <sub>Hungary</sub> |
-| 177 | [Csaba Tuncsik](https://github.com/cstuncsik) <sub>&#64;cstuncsik</sub> | **81** | 97 | <sub>Biatorbágy, Hungary</sub> |
-| 178 | [Gábor Egyed](https://github.com/1ed) <sub>&#64;1ed</sub> | **81** | 89 | <sub>Budapest, Hungary</sub> |
-| 179 | [Arnold Gálovics](https://github.com/galovics) <sub>&#64;galovics</sub> | **81** | 50 | <sub>Budapest, Hungary</sub> |
-| 180 | [BoyC](https://github.com/BoyC) <sub>&#64;BoyC</sub> | **81** | 8 | <sub>Budapest</sub> |
+| 177 | [Gábor Egyed](https://github.com/1ed) <sub>&#64;1ed</sub> | **81** | 89 | <sub>Budapest, Hungary</sub> |
+| 178 | [Arnold Gálovics](https://github.com/galovics) <sub>&#64;galovics</sub> | **81** | 50 | <sub>Budapest, Hungary</sub> |
+| 179 | [BoyC](https://github.com/BoyC) <sub>&#64;BoyC</sub> | **81** | 8 | <sub>Budapest</sub> |
+| 180 | [Csaba Tuncsik](https://github.com/cstuncsik) <sub>&#64;cstuncsik</sub> | **80** | 97 | <sub>Biatorbágy, Hungary</sub> |
 | 181 | [poky1084](https://github.com/poky1084) <sub>&#64;poky1084</sub> | **80** | 41 | <sub>Hungary</sub> |
 | 182 | [Lóránt Pintér](https://github.com/lptr) <sub>&#64;lptr</sub> | **79** | 124 | <sub>Hungary</sub> |
 | 183 | [László Bácsi](https://github.com/lackac) <sub>&#64;lackac</sub> | **79** | 121 | <sub>Gárdony, Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,143 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,167 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

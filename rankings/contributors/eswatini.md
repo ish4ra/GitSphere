@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/BhutiiMlamuli"><img src="https://avatars.githubusercontent.com/u/128972665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BhutiiMlamuli"><b>Mlamuli Sibandze</b></a><br><sub>&#64;BhutiiMlamuli · 10 followers</sub></td>
+<td><a href="https://github.com/BhutiiMlamuli"><img src="https://avatars.githubusercontent.com/u/128972665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BhutiiMlamuli"><b>Mlamuli Sibandze</b></a><br><sub>&#64;BhutiiMlamuli · 9 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">52</td>
 <td align="right">0</td>
@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/Sizasutfu"><img src="https://avatars.githubusercontent.com/u/132141354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sizasutfu"><b>Siza Mndzawe</b></a><br><sub>&#64;Sizasutfu · 0 followers</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/phume03"><img src="https://avatars.githubusercontent.com/u/96667636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phume03"><b>Phumelela Mdluli</b></a><br><sub>&#64;phume03 · 30 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">10</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/wnxumalo"><img src="https://avatars.githubusercontent.com/u/6726409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wnxumalo"><b>wnxumalo</b></a><br><sub>&#64;wnxumalo · 5 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">17</td>
@@ -448,28 +457,19 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><a href="https://github.com/Sizasutfu"><img src="https://avatars.githubusercontent.com/u/132141354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sizasutfu"><b>Siza Mndzawe</b></a><br><sub>&#64;Sizasutfu · 0 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">49</td>
-<td><a href="https://github.com/BrianMsane"><img src="https://avatars.githubusercontent.com/u/154548195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrianMsane"><b>Brian Msane</b></a><br><sub>&#64;BrianMsane · 15 followers</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">20</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/Nompumelelo-Sithole"><img src="https://avatars.githubusercontent.com/u/287236946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nompumelelo-Sithole"><b>Nompumelelo Sithole</b></a><br><sub>&#64;Nompumelelo-Sithole · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">14</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/BrianMsane"><img src="https://avatars.githubusercontent.com/u/154548195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrianMsane"><b>Brian Msane</b></a><br><sub>&#64;BrianMsane · 15 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1017,7 +1017,7 @@
 | 🥉 | [Mpumelelo Mancoba Dlamini](https://github.com/mpumelelo810) <sub>&#64;mpumelelo810</sub> | **1** | #6 |
 | 4 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **1** | #24 |
 | 5 | [Sandile Dlamini](https://github.com/sandiledlaminia) <sub>&#64;sandiledlaminia</sub> | **1** | #37 |
-| 6 | [Phumelela Mdluli](https://github.com/phume03) <sub>&#64;phume03</sub> | **1** | #46 |
+| 6 | [Phumelela Mdluli](https://github.com/phume03) <sub>&#64;phume03</sub> | **1** | #47 |
 
 </details>
 
@@ -1030,12 +1030,11 @@
 | 🥈 | [Thubelihle Dlamini](https://github.com/Dwaynemaster007) <sub>&#64;Dwaynemaster007</sub> | **19** | #4 |
 | 🥉 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **12** | #24 |
 | 4 | [Nigel Johnson](https://github.com/nigeljohnson73) <sub>&#64;nigeljohnson73</sub> | **3** | #18 |
-| 5 | [wnxumalo](https://github.com/wnxumalo) <sub>&#64;wnxumalo</sub> | **3** | #47 |
-| 6 | [Brian Msane](https://github.com/BrianMsane) <sub>&#64;BrianMsane</sub> | **2** | #49 |
-| 7 | [Charles Bartaria](https://github.com/CBahtaria) <sub>&#64;CBahtaria</sub> | **1** | #3 |
-| 8 | [Thembela Mthimkhulu](https://github.com/Thembela4K) <sub>&#64;Thembela4K</sub> | **1** | #16 |
-| 9 | [Ciniso Msibi](https://github.com/Ciniso) <sub>&#64;Ciniso</sub> | **1** | #125 |
-| 10 | [ZitoMbowa](https://github.com/ZitoMbowa) <sub>&#64;ZitoMbowa</sub> | **1** | #135 |
+| 5 | [wnxumalo](https://github.com/wnxumalo) <sub>&#64;wnxumalo</sub> | **3** | #48 |
+| 6 | [Charles Bartaria](https://github.com/CBahtaria) <sub>&#64;CBahtaria</sub> | **1** | #3 |
+| 7 | [Thembela Mthimkhulu](https://github.com/Thembela4K) <sub>&#64;Thembela4K</sub> | **1** | #16 |
+| 8 | [Ciniso Msibi](https://github.com/Ciniso) <sub>&#64;Ciniso</sub> | **1** | #125 |
+| 9 | [ZitoMbowa](https://github.com/ZitoMbowa) <sub>&#64;ZitoMbowa</sub> | **1** | #135 |
 
 </details>
 

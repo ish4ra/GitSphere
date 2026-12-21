@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>195</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;468 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>195</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;469 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
 
 </div>
 
@@ -213,44 +213,44 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/ChrKo1"><img src="https://avatars.githubusercontent.com/u/8571010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrKo1"><b>Christoph Konrad</b></a><br><sub>&#64;ChrKo1</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">8</td>
+<td><sub>Seychelles</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/manuchassot"><img src="https://avatars.githubusercontent.com/u/37631314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuchassot"><b>manu CHASSOT</b></a><br><sub>&#64;manuchassot</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Infinit001"><img src="https://avatars.githubusercontent.com/u/109748224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Infinit001"><b>Gabriel</b></a><br><sub>&#64;Infinit001</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/mirianJesus"><img src="https://avatars.githubusercontent.com/u/32983858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirianJesus"><b>Mirian Andrew</b></a><br><sub>&#64;mirianJesus</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/codex4732"><img src="https://avatars.githubusercontent.com/u/18171125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codex4732"><b>Julian Chetty</b></a><br><sub>&#64;codex4732</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">31</td>
 <td><sub>Victoria, Mahe. Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/robin-lee-hamaty"><img src="https://avatars.githubusercontent.com/u/128592137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robin-lee-hamaty"><b>Robin Lee Hamaty</b></a><br><sub>&#64;robin-lee-hamaty</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
-<td><sub>Seychelles</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/ChrKo1"><img src="https://avatars.githubusercontent.com/u/8571010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrKo1"><b>Christoph Konrad</b></a><br><sub>&#64;ChrKo1</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>

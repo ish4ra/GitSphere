@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 602</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 609</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/NzolaKiampava"><img src="https://avatars.githubusercontent.com/u/81561091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NzolaKiampava"><b>Nzola Kiampava</b></a><br><sub>&#64;NzolaKiampava</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">118</td>
+<td><sub>Luanda, Angola</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/tavaresevaristo"><img src="https://avatars.githubusercontent.com/u/118382424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tavaresevaristo"><b>Tavares Evaristo</b></a><br><sub>&#64;tavaresevaristo</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">3</td>
 <td><sub>Angola - Luanda</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/NzolaKiampava"><img src="https://avatars.githubusercontent.com/u/81561091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NzolaKiampava"><b>Nzola Kiampava</b></a><br><sub>&#64;NzolaKiampava</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">118</td>
-<td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -311,31 +311,31 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/Antoniopedromuteka"><img src="https://avatars.githubusercontent.com/u/90418160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antoniopedromuteka"><b>Pedro Muteka</b></a><br><sub>&#64;Antoniopedromuteka</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">74</td>
+<td><sub>Luanda/Angola</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/ZeferinoDias"><img src="https://avatars.githubusercontent.com/u/77049561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeferinoDias"><b>Zeferino Dias</b></a><br><sub>&#64;ZeferinoDias</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">2</td>
 <td><sub>Angola-Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/jsilva23"><img src="https://avatars.githubusercontent.com/u/60812100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsilva23"><b>José da Silva</b></a><br><sub>&#64;jsilva23</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">80</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/france00mf"><img src="https://avatars.githubusercontent.com/u/45715924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/france00mf"><b>France!</b></a><br><sub>&#64;france00mf</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">77</td>
 <td><sub>Angola, África</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/Antoniopedromuteka"><img src="https://avatars.githubusercontent.com/u/90418160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antoniopedromuteka"><b>Pedro Muteka</b></a><br><sub>&#64;Antoniopedromuteka</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">74</td>
-<td><sub>Luanda/Angola</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/efeeseao"><img src="https://avatars.githubusercontent.com/u/39916301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/efeeseao"><b>Fernando dos Santos</b></a><br><sub>&#64;efeeseao</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">51</td>
-<td><sub>Angola/Luanda</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/joeln356"><img src="https://avatars.githubusercontent.com/u/217451241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joeln356"><b>Joel</b></a><br><sub>&#64;joeln356</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">22</td>
 <td><sub>Angola Africa</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/efeeseao"><img src="https://avatars.githubusercontent.com/u/39916301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/efeeseao"><b>Fernando dos Santos</b></a><br><sub>&#64;efeeseao</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">52</td>
+<td><sub>Angola/Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -1670,7 +1670,7 @@
 | Luanda-Angola | 40 | ▉ | #30 <a href="https://github.com/Antonio-Gabriel">&#64;Antonio-Gabriel</a> |
 | Luanda - Angola | 30 | ▊ | #1 <a href="https://github.com/ismaely">&#64;ismaely</a> |
 | Angola-Luanda | 28 | ▋ | #39 <a href="https://github.com/DVS2000">&#64;DVS2000</a> |
-| Angola - Luanda | 18 | ▍ | #25 <a href="https://github.com/tavaresevaristo">&#64;tavaresevaristo</a> |
+| Angola - Luanda | 18 | ▍ | #26 <a href="https://github.com/tavaresevaristo">&#64;tavaresevaristo</a> |
 | Luanda Angola | 11 | ▎ | #35 <a href="https://github.com/matiasdev30">&#64;matiasdev30</a> |
 | Benguela | 10 | ▎ | #189 <a href="https://github.com/juliaokataleko">&#64;juliaokataleko</a> |
 | Talatona | 6 | ▏ | #57 <a href="https://github.com/Silvano-Paulino">&#64;Silvano-Paulino</a> |

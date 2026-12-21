@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 438</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1096,8 +1096,8 @@
 | 454 | [Mugisha Eric](https://github.com/mugisha-eric) <sub>&#64;mugisha-eric</sub> | **2** | 38 | <sub>Pamplemousses - Mauritius</sub> |
 | 455 | [Wakeel Bauboorally](https://github.com/Wakeel03) <sub>&#64;Wakeel03</sub> | **2** | 32 | <sub>Mauritius</sub> |
 | 456 | [Hanish Ramdin](https://github.com/hramdin28) <sub>&#64;hramdin28</sub> | **2** | 29 | <sub>Mauritius</sub> |
-| 457 | [Ashfaaq Dulloo](https://github.com/Ashfaaq-cmd) <sub>&#64;Ashfaaq-cmd</sub> | **2** | 26 | <sub>Mauritius</sub> |
-| 458 | [kesaven](https://github.com/kesaven8) <sub>&#64;kesaven8</sub> | **2** | 26 | <sub>Mauritius</sub> |
+| 457 | [kesaven](https://github.com/kesaven8) <sub>&#64;kesaven8</sub> | **2** | 27 | <sub>Mauritius</sub> |
+| 458 | [Ashfaaq Dulloo](https://github.com/Ashfaaq-cmd) <sub>&#64;Ashfaaq-cmd</sub> | **2** | 26 | <sub>Mauritius</sub> |
 | 459 | [Uteehacks](https://github.com/Utee) <sub>&#64;Utee</sub> | **2** | 26 | <sub>mauritius</sub> |
 | 460 | [Taurah Sai Prithvisingh](https://github.com/TaurahSP) <sub>&#64;TaurahSP</sub> | **2** | 24 | <sub>Mauritius</sub> |
 | 461 | [Yvette Tuyambaze](https://github.com/Yvettetuyambaze) <sub>&#64;Yvettetuyambaze</sub> | **2** | 24 | <sub>Mauritius</sub> |

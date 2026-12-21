@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,22 +486,22 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/Myat-kyawthu"><img src="https://avatars.githubusercontent.com/u/172248357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Myat-kyawthu"><b>Myat Kyaw Thu</b></a><br><sub>&#64;Myat-kyawthu</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">4</td>
-<td><sub>Yangon, Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/naybala"><img src="https://avatars.githubusercontent.com/u/61843418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naybala"><b>Nay Ba La</b></a><br><sub>&#64;naybala</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">111</td>
 <td><sub>Ayayarwady , Myanmar</sub></td>
 </tr>
 <tr>
+<td align="right">68</td>
+<td><a href="https://github.com/Myat-kyawthu"><img src="https://avatars.githubusercontent.com/u/172248357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Myat-kyawthu"><b>Myat Kyaw Thu</b></a><br><sub>&#64;Myat-kyawthu</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">4</td>
+<td><sub>Yangon, Myanmar</sub></td>
+</tr>
+<tr>
 <td align="right">69</td>
 <td><a href="https://github.com/DragonVirus"><img src="https://avatars.githubusercontent.com/u/1311765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DragonVirus"><b>Li Jia Li</b></a><br><sub>&#64;DragonVirus</sub></td>
-<td align="right"><b>78</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">24</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -1217,7 +1217,7 @@
 | 567 | [Hein Thu Ya](https://github.com/Hein-Thu-Ya) <sub>&#64;Hein-Thu-Ya</sub> | **9** | 30 | <sub>Yangon, Myanmar</sub> |
 | 568 | [MinThantKo](https://github.com/MinThantKo365) <sub>&#64;MinThantKo365</sub> | **9** | 27 | <sub>Yangon, Myanmar</sub> |
 | 569 | [Suanh Sawm Tung (Augustine)](https://github.com/suanhsawmtung) <sub>&#64;suanhsawmtung</sub> | **9** | 27 | <sub>Yangon, Myanmar</sub> |
-| 570 | [Ryan](https://github.com/Ryan-Athan) <sub>&#64;Ryan-Athan</sub> | **9** | 25 | <sub>Myanmar, Nay Pyi Taw</sub> |
+| 570 | [Ryan](https://github.com/Ryan-Athan) <sub>&#64;Ryan-Athan</sub> | **9** | 26 | <sub>Myanmar, Nay Pyi Taw</sub> |
 | 571 | [Sanda Pyae Sone](https://github.com/Ryanmrgo) <sub>&#64;Ryanmrgo</sub> | **9** | 25 | <sub>Mandalay,Myanmar</sub> |
 | 572 | [Min Nyi That Tant (မင်းညီသက်တံ့)](https://github.com/MinNyiThatTant) <sub>&#64;MinNyiThatTant</sub> | **9** | 23 | <sub>Myanmar</sub> |
 | 573 | [Kaung Htet Lin](https://github.com/KaungHtetLin) <sub>&#64;KaungHtetLin</sub> | **9** | 22 | <sub>Yangon Myanmar</sub> |

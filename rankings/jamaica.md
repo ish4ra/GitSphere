@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 410</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 411</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -465,24 +465,24 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/PathwayCommons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PathwayCommons/cytoscape-sbgn-stylesheet"><b>PathwayCommons/cytoscape-sbgn-stylesheet</b></a><br><sub>View biological networks via Cytoscape.js and sbgn-ml</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">34</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/MicrosoftDomains"><b>HotCakeX/MicrosoftDomains</b></a><br><sub>This repository lists all active Microsoft domains &#124; no URLs and no sub-domains &#124; for the purpose of Whitelisting in va…</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>69</b></td>
 <td align="right">11</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><img src="https://github.com/gitclone-url.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitclone-url/Boot-img-flasher"><b>gitclone-url/Boot-img-flasher</b></a><br><sub>A standalone tool for flashing boot/init&#95;boot images on any android devices.</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>69</b></td>
 <td align="right">10</td>
 <td>Shell</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/PathwayCommons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PathwayCommons/cytoscape-sbgn-stylesheet"><b>PathwayCommons/cytoscape-sbgn-stylesheet</b></a><br><sub>View biological networks via Cytoscape.js and sbgn-ml</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">34</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -740,10 +740,10 @@
 | Jupyter Notebook | 6 | ██▌ | 546 | #20 <a href="https://github.com/profConradi/eigenfish">profConradi/eigenfish</a> |
 | HTML | 4 | █▋ | 1.4k | #3 <a href="https://github.com/marchof/java-almanac">marchof/java-almanac</a> |
 | Go | 4 | █▋ | 551 | #12 <a href="https://github.com/JonCooperWorks/judas">JonCooperWorks/judas</a> |
-| Shell | 3 | █▎ | 703 | #7 <a href="https://github.com/Gr1mmie/sumrecon">Gr1mmie/sumrecon</a> |
+| Shell | 3 | █▎ | 704 | #7 <a href="https://github.com/Gr1mmie/sumrecon">Gr1mmie/sumrecon</a> |
 | No language detected | 3 | █▎ | 375 | #10 <a href="https://github.com/tiannaparris/Data-Analysis-Portfolio">tiannaparris/Data-Analysis-Portfolio</a> |
 | C | 3 | █▎ | 291 | #30 <a href="https://github.com/lab11/polypoint">lab11/polypoint</a> |
-| PowerShell | 3 | █▎ | 211 | #50 <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization">HotCakeX/Privacy-Anonymity-Compartmenta…</a> |
+| PowerShell | 3 | █▎ | 212 | #50 <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization">HotCakeX/Privacy-Anonymity-Compartmenta…</a> |
 | C++ | 2 | ▉ | 1.0k | #4 <a href="https://github.com/njbrown/texturelab">njbrown/texturelab</a> |
 | PHP | 2 | ▉ | 264 | #18 <a href="https://github.com/michaelmior/zotero-remarkable">michaelmior/zotero-remarkable</a> |
 | Rust | 2 | ▉ | 179 | #39 <a href="https://github.com/HotCakeX/Official-IANA-IP-blocks">HotCakeX/Official-IANA-IP-blocks</a> |

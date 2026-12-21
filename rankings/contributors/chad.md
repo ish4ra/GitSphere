@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
 
 </div>
 
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/koubra-gaby"><img src="https://avatars.githubusercontent.com/u/164637552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koubra-gaby"><b>Koubra Gaby</b></a><br><sub>&#64;koubra-gaby · 4 followers</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">151</td>
+<td align="right"><b>161</b></td>
+<td align="right">158</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -260,15 +260,6 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Abdelkerim516"><img src="https://avatars.githubusercontent.com/u/165716982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdelkerim516"><b>ABDEL&#95;ABBO</b></a><br><sub>&#64;Abdelkerim516 · 126 followers</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">38</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/Muffinlavania"><img src="https://avatars.githubusercontent.com/u/93288617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muffinlavania"><b>Cristian S</b></a><br><sub>&#64;Muffinlavania · 3 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">60</td>
@@ -277,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Makoundji"><img src="https://avatars.githubusercontent.com/u/121180126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makoundji"><b>Makoundji Francis Diakoundila</b></a><br><sub>&#64;Makoundji · 5 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">47</td>
@@ -286,16 +277,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/chupacker"><img src="https://avatars.githubusercontent.com/u/91909231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chupacker"><b>chu pack</b></a><br><sub>&#64;chupacker · 9 followers</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">44</td>
+<td align="right"><b>54</b></td>
+<td align="right">45</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Ahlam-Brahim"><img src="https://avatars.githubusercontent.com/u/186453443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahlam-Brahim"><b>Ahlam Brahim</b></a><br><sub>&#64;Ahlam-Brahim · 3 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">44</td>
@@ -304,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/papouabbaibrahim-gsa"><img src="https://avatars.githubusercontent.com/u/245301280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papouabbaibrahim-gsa"><b>&#91;email&#93;</b></a><br><sub>&#64;papouabbaibrahim-gsa · 2 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">43</td>
@@ -313,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Debeing"><img src="https://avatars.githubusercontent.com/u/193218149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Debeing"><b>MBAITEL-AM MBAINAISSEM ERIC</b></a><br><sub>&#64;Debeing · 2 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">34</td>
@@ -322,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/steveyandev"><img src="https://avatars.githubusercontent.com/u/142183898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steveyandev"><b>Steve Yanyara</b></a><br><sub>&#64;steveyandev · 4 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">30</td>
@@ -331,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/hassantymahamat"><img src="https://avatars.githubusercontent.com/u/254752912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassantymahamat"><b>Oumar Hassanty MAHAMAT</b></a><br><sub>&#64;hassantymahamat · 1 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">33</td>
@@ -340,13 +331,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/DariusUlrich"><img src="https://avatars.githubusercontent.com/u/195497372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DariusUlrich"><b>Ahmat Adoum Assoudi</b></a><br><sub>&#64;DariusUlrich · 0 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">27</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/Abdelkerim516"><img src="https://avatars.githubusercontent.com/u/165716982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdelkerim516"><b>ABDEL&#95;ABBO</b></a><br><sub>&#64;Abdelkerim516 · 126 followers</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">20</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1004,11 +1004,11 @@
 | 🥇 | [Emmanuel Adoum](https://github.com/adoumouangnamouemmanuel) <sub>&#64;adoumouangnamouemmanuel</sub> | **16** | #1 |
 | 🥈 | [Black Roland](https://github.com/black-roland) <sub>&#64;black-roland</sub> | **11** | #2 |
 | 🥉 | [Robert Djondene](https://github.com/neorobert) <sub>&#64;neorobert</sub> | **11** | #18 |
-| 4 | [Steve Yanyara](https://github.com/steveyandev) <sub>&#64;steveyandev</sub> | **10** | #34 |
+| 4 | [Steve Yanyara](https://github.com/steveyandev) <sub>&#64;steveyandev</sub> | **10** | #33 |
 | 5 | [Betan Gildas Ongbaye](https://github.com/Solid2017) <sub>&#64;Solid2017</sub> | **7** | #13 |
 | 6 | [Deoule-Allah Madjitoloum Heliodore](https://github.com/Helionux) <sub>&#64;Helionux</sub> | **5** | #11 |
 | 7 | [MAHAMAT HAMID](https://github.com/Wusa01) <sub>&#64;Wusa01</sub> | **5** | #15 |
-| 8 | [MBAITEL-AM MBAINAISSEM ERIC](https://github.com/Debeing) <sub>&#64;Debeing</sub> | **5** | #33 |
+| 8 | [MBAITEL-AM MBAINAISSEM ERIC](https://github.com/Debeing) <sub>&#64;Debeing</sub> | **5** | #32 |
 | 9 | [Faure-dev](https://github.com/faure235) <sub>&#64;faure235</sub> | **5** | #46 |
 | 10 | [MBAIRAM BENJAMIN BEASSOUM](https://github.com/BenjosMB235) <sub>&#64;BenjosMB235</sub> | **4** | #19 |
 
@@ -1037,10 +1037,10 @@
 | 🥉 | [Rosa Demaye](https://github.com/Rosa-Demaye) <sub>&#64;Rosa-Demaye</sub> | **5** | #45 |
 | 4 | [𝑴𝑮𝑹&#95;𝑩𝑶𝑼𝑹✪☠](https://github.com/alkhaliousmane142-svg) <sub>&#64;alkhaliousmane142-svg</sub> | **3** | #52 |
 | 5 | [Nassir Idriss ADAM](https://github.com/n140289) <sub>&#64;n140289</sub> | **3** | #106 |
-| 6 | [Ahmat Adoum Assoudi](https://github.com/DariusUlrich) <sub>&#64;DariusUlrich</sub> | **2** | #36 |
+| 6 | [Ahmat Adoum Assoudi](https://github.com/DariusUlrich) <sub>&#64;DariusUlrich</sub> | **2** | #35 |
 | 7 | [mittb1g](https://github.com/mittb1g) <sub>&#64;mittb1g</sub> | **2** | #55 |
-| 8 | [ABDEL&#95;ABBO](https://github.com/Abdelkerim516) <sub>&#64;Abdelkerim516</sub> | **1** | #27 |
-| 9 | [chu pack](https://github.com/chupacker) <sub>&#64;chupacker</sub> | **1** | #30 |
+| 8 | [chu pack](https://github.com/chupacker) <sub>&#64;chupacker</sub> | **1** | #29 |
+| 9 | [ABDEL&#95;ABBO](https://github.com/Abdelkerim516) <sub>&#64;Abdelkerim516</sub> | **1** | #36 |
 | 10 | [Guiswe Vincent yaassala](https://github.com/gyaassala-lang) <sub>&#64;gyaassala-lang</sub> | **1** | #116 |
 
 </details>

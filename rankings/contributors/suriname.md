@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>92</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;45k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>92</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;46k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SR.json">JSON</a>
 
 </div>
 
@@ -72,10 +72,10 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Danteh3-lab"><img src="https://avatars.githubusercontent.com/u/218010540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danteh3-lab"><b>Danick Toikromo</b></a><br><sub>&#64;Danteh3-lab · 0 followers</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">227</td>
-<td align="right">6</td>
-<td align="right">0</td>
+<td align="right"><b>341</b></td>
+<td align="right">311</td>
+<td align="right">9</td>
+<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/nerkarso"><img src="https://avatars.githubusercontent.com/u/25533683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nerkarso"><b>Ner Karso</b></a><br><sub>&#64;nerkarso · 41 followers</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">103</td>
+<td align="right"><b>117</b></td>
+<td align="right">107</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -269,21 +269,21 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/nathaniel123x3rd"><img src="https://avatars.githubusercontent.com/u/81175228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathaniel123x3rd"><b>Nathanielx3rd</b></a><br><sub>&#64;nathaniel123x3rd · 8 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">52</td>
-<td align="right">0</td>
-<td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/Arnvvch"><img src="https://avatars.githubusercontent.com/u/72463249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnvvch"><b>Arnvvch</b></a><br><sub>&#64;Arnvvch · 3 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">46</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/nathaniel123x3rd"><img src="https://avatars.githubusercontent.com/u/81175228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathaniel123x3rd"><b>Nathanielx3rd</b></a><br><sub>&#64;nathaniel123x3rd · 8 followers</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">46</td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -404,6 +404,15 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/Ramon-Wong"><img src="https://avatars.githubusercontent.com/u/4106226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ramon-Wong"><b>RCN Wong</b></a><br><sub>&#64;Ramon-Wong · 4 followers</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/TechCheetah"><img src="https://avatars.githubusercontent.com/u/172773573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TechCheetah"><b>Eugenio Díaz</b></a><br><sub>&#64;TechCheetah · 1 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
@@ -412,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/saifbechan"><img src="https://avatars.githubusercontent.com/u/211370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saifbechan"><b>Saif Bechan</b></a><br><sub>&#64;saifbechan · 9 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">9</td>
@@ -421,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/mkoendjbiharie"><img src="https://avatars.githubusercontent.com/u/23731234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkoendjbiharie"><b>Marlon Winston Koendjbiharie</b></a><br><sub>&#64;mkoendjbiharie · 5 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
@@ -430,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/FL7W"><img src="https://avatars.githubusercontent.com/u/143213016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FL7W"><b>Darren Danoe</b></a><br><sub>&#64;FL7W · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">8</td>
@@ -439,19 +448,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/kawiesh"><img src="https://avatars.githubusercontent.com/u/66632913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kawiesh"><b>Kawiesh</b></a><br><sub>&#64;kawiesh · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/Ramon-Wong"><img src="https://avatars.githubusercontent.com/u/4106226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ramon-Wong"><b>RCN Wong</b></a><br><sub>&#64;Ramon-Wong · 4 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -871,7 +871,7 @@
 | 7 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **20** | #8 |
 | 8 | [Nikhcodes](https://github.com/Nikhcodes) <sub>&#64;Nikhcodes</sub> | **11** | #11 |
 | 9 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **11** | #25 |
-| 10 | [papaya](https://github.com/shenayasitaldien-creator) <sub>&#64;shenayasitaldien-creator</sub> | **9** | #21 |
+| 10 | [Danick Toikromo](https://github.com/Danteh3-lab) <sub>&#64;Danteh3-lab</sub> | **9** | #6 |
 
 </details>
 
@@ -882,11 +882,12 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **11** | #1 |
 | 🥈 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **2** | #2 |
-| 🥉 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **2** | #9 |
-| 4 | [Kenny Hoft](https://github.com/Beefy-py) <sub>&#64;Beefy-py</sub> | **1** | #16 |
-| 5 | [DeviousSiddy](https://github.com/DeviousSiddy) <sub>&#64;DeviousSiddy</sub> | **1** | #23 |
-| 6 | [Nathanielx3rd](https://github.com/nathaniel123x3rd) <sub>&#64;nathaniel123x3rd</sub> | **1** | #28 |
-| 7 | [Travis Betterson](https://github.com/Travis-9) <sub>&#64;Travis-9</sub> | **1** | #63 |
+| 🥉 | [Danick Toikromo](https://github.com/Danteh3-lab) <sub>&#64;Danteh3-lab</sub> | **2** | #6 |
+| 4 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **2** | #9 |
+| 5 | [Kenny Hoft](https://github.com/Beefy-py) <sub>&#64;Beefy-py</sub> | **1** | #16 |
+| 6 | [DeviousSiddy](https://github.com/DeviousSiddy) <sub>&#64;DeviousSiddy</sub> | **1** | #23 |
+| 7 | [Nathanielx3rd](https://github.com/nathaniel123x3rd) <sub>&#64;nathaniel123x3rd</sub> | **1** | #29 |
+| 8 | [Travis Betterson](https://github.com/Travis-9) <sub>&#64;Travis-9</sub> | **1** | #63 |
 
 </details>
 

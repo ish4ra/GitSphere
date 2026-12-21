@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/Ramon-Wong"><img src="https://avatars.githubusercontent.com/u/4106226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ramon-Wong"><b>RCN Wong</b></a><br><sub>&#64;Ramon-Wong</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Paramaribo</sub></td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 | 129 | [Ryan Soemodihardjo](https://github.com/resvevo) <sub>&#64;resvevo</sub> | **1** | 0 | <sub>Suriname, South America</sub> |
 | 130 | [Sandrina Ramdhani](https://github.com/SandrinaRamdhani) <sub>&#64;SandrinaRamdhani</sub> | **1** | 0 | <sub>Suriname</sub> |
 | 131 | [inovatec suriname](https://github.com/silentonecodes) <sub>&#64;silentonecodes</sub> | **0** | 57 | <sub>suriname</sub> |
-| 132 | [Danick Toikromo](https://github.com/Danteh3-lab) <sub>&#64;Danteh3-lab</sub> | **0** | 24 | <sub>Suriname</sub> |
+| 132 | [Danick Toikromo](https://github.com/Danteh3-lab) <sub>&#64;Danteh3-lab</sub> | **0** | 26 | <sub>Suriname</sub> |
 | 133 | [hepimen](https://github.com/hepimen) <sub>&#64;hepimen</sub> | **0** | 21 | <sub>Suriname</sub> |
 | 134 | [Shiva Widjesh Bhaggan](https://github.com/widjesh) <sub>&#64;widjesh</sub> | **0** | 20 | <sub>Suriname</sub> |
 | 135 | [Zakkur Lie-A-Ling](https://github.com/Zakkur17) <sub>&#64;Zakkur17</sub> | **0** | 14 | <sub>Suriname</sub> |

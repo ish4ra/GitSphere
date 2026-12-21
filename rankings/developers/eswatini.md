@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;846 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;845 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
 
 </div>
 
@@ -129,24 +129,24 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/BhutiiMlamuli"><img src="https://avatars.githubusercontent.com/u/128972665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BhutiiMlamuli"><b>Mlamuli Sibandze</b></a><br><sub>&#64;BhutiiMlamuli</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">17</td>
-<td><sub>Swaziland</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/mitchkun"><img src="https://avatars.githubusercontent.com/u/19870627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitchkun"><b>Mitchell Dube</b></a><br><sub>&#64;mitchkun</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">70</td>
 <td><sub>Mbabane, Swaziland</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/SakhileMamba"><img src="https://avatars.githubusercontent.com/u/45123864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SakhileMamba"><b>Sakhile Mamba</b></a><br><sub>&#64;SakhileMamba</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">54</td>
 <td><sub>Eswatini</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/BhutiiMlamuli"><img src="https://avatars.githubusercontent.com/u/128972665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BhutiiMlamuli"><b>Mlamuli Sibandze</b></a><br><sub>&#64;BhutiiMlamuli</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">17</td>
+<td><sub>Swaziland</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -768,10 +768,10 @@
 | 134 | [Khaqan Khan Mian Tabish](https://github.com/Tabish1511) <sub>&#64;Tabish1511</sub> | **0** | 56 | <sub>Matsapha, Eswatini</sub> |
 | 135 | [Melusi Lazarus Gumbi](https://github.com/lazarus-gumbi) <sub>&#64;lazarus-gumbi</sub> | **0** | 46 | <sub>eSwatini</sub> |
 | 136 | [Mkhuleko Shongwe](https://github.com/mayibongweshongwe) <sub>&#64;mayibongweshongwe</sub> | **0** | 31 | <sub>Mbabane, Eswatini</sub> |
-| 137 | [Sandilem10](https://github.com/Sandilem10) <sub>&#64;Sandilem10</sub> | **0** | 23 | <sub>Mbabane, Eswatini</sub> |
-| 138 | [Mbuso Machawe Shongwe](https://github.com/Machawe) <sub>&#64;Machawe</sub> | **0** | 22 | <sub>Eswatini</sub> |
+| 137 | [Mbuso Machawe Shongwe](https://github.com/Machawe) <sub>&#64;Machawe</sub> | **0** | 23 | <sub>Eswatini</sub> |
+| 138 | [Sandilem10](https://github.com/Sandilem10) <sub>&#64;Sandilem10</sub> | **0** | 23 | <sub>Mbabane, Eswatini</sub> |
 | 139 | [Khayalethu Welcome Myeni](https://github.com/khayalethu-code) <sub>&#64;khayalethu-code</sub> | **0** | 21 | <sub>Swaziland</sub> |
-| 140 | [Siza Mndzawe](https://github.com/Sizasutfu) <sub>&#64;Sizasutfu</sub> | **0** | 17 | <sub>eswatini</sub> |
+| 140 | [Siza Mndzawe](https://github.com/Sizasutfu) <sub>&#64;Sizasutfu</sub> | **0** | 19 | <sub>eswatini</sub> |
 | 141 | [Ricardo](https://github.com/mkhiwa) <sub>&#64;mkhiwa</sub> | **0** | 16 | <sub>Swaziland</sub> |
 | 142 | [Temalangeni Minenhle Dlamini](https://github.com/minenhledlamini12) <sub>&#64;minenhledlamini12</sub> | **0** | 15 | <sub>Manzini</sub> |
 | 143 | [Celumusa Thusi](https://github.com/celothusi) <sub>&#64;celothusi</sub> | **0** | 13 | <sub>Eswatini</sub> |

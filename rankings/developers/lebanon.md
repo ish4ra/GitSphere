@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 518</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,30 +276,30 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/Ghamza-Jd"><img src="https://avatars.githubusercontent.com/u/26389705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghamza-Jd"><b>Hamza Jadid</b></a><br><sub>&#64;Ghamza-Jd</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">36</td>
+<td><sub>Beirut, Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/Bassel17"><img src="https://avatars.githubusercontent.com/u/37274596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bassel17"><b>Bassel Kanso</b></a><br><sub>&#64;Bassel17</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">13</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Moemen12"><img src="https://avatars.githubusercontent.com/u/99843903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moemen12"><b>moemen saadeh</b></a><br><sub>&#64;Moemen12</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">70</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/HaidarZ"><img src="https://avatars.githubusercontent.com/u/10701454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaidarZ"><b>Haidar Zeineddine</b></a><br><sub>&#64;HaidarZ</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">55</td>
-<td><sub>Beirut, Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/Ghamza-Jd"><img src="https://avatars.githubusercontent.com/u/26389705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghamza-Jd"><b>Hamza Jadid</b></a><br><sub>&#64;Ghamza-Jd</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">36</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>

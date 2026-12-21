@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/kebba-philip"><img src="https://avatars.githubusercontent.com/u/191925900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kebba-philip"><b>KEBBA NJIE</b></a><br><sub>&#64;kebba-philip · 5 followers</sub></td>
+<td><a href="https://github.com/kebba-philip"><img src="https://avatars.githubusercontent.com/u/191925900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kebba-philip"><b>KEBBA NJIE</b></a><br><sub>&#64;kebba-philip · 6 followers</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">333</td>
 <td align="right">4</td>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/khanmomodou101"><img src="https://avatars.githubusercontent.com/u/125766896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khanmomodou101"><b>Momodou khan</b></a><br><sub>&#64;khanmomodou101 · 4 followers</sub></td>
-<td align="right"><b>280</b></td>
-<td align="right">250</td>
+<td align="right"><b>281</b></td>
+<td align="right">251</td>
 <td align="right">26</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -161,19 +161,19 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/YunusaBah"><img src="https://avatars.githubusercontent.com/u/268981761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YunusaBah"><b>Yunusa Bah</b></a><br><sub>&#64;YunusaBah · 0 followers</sub></td>
+<td><a href="https://github.com/Juniorbarry26"><img src="https://avatars.githubusercontent.com/u/165874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juniorbarry26"><b>Alsainey Barry</b></a><br><sub>&#64;Juniorbarry26 · 10 followers</sub></td>
 <td align="right"><b>215</b></td>
-<td align="right">144</td>
-<td align="right">61</td>
+<td align="right">160</td>
+<td align="right">45</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Juniorbarry26"><img src="https://avatars.githubusercontent.com/u/165874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juniorbarry26"><b>Alsainey Barry</b></a><br><sub>&#64;Juniorbarry26 · 9 followers</sub></td>
-<td align="right"><b>212</b></td>
-<td align="right">158</td>
-<td align="right">44</td>
+<td><a href="https://github.com/YunusaBah"><img src="https://avatars.githubusercontent.com/u/268981761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YunusaBah"><b>Yunusa Bah</b></a><br><sub>&#64;YunusaBah · 0 followers</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">144</td>
+<td align="right">61</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Ass-Gaye"><img src="https://avatars.githubusercontent.com/u/204865216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ass-Gaye"><b>Ass&#95;Gaye</b></a><br><sub>&#64;Ass-Gaye · 3 followers</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">174</td>
+<td align="right"><b>196</b></td>
+<td align="right">171</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/solomon344"><img src="https://avatars.githubusercontent.com/u/98554795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomon344"><b>Solomon Williams</b></a><br><sub>&#64;solomon344 · 2 followers</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">159</td>
+<td align="right"><b>177</b></td>
+<td align="right">162</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -215,15 +215,6 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/GCose"><img src="https://avatars.githubusercontent.com/u/131573201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GCose"><b>Goodness Adewuyi</b></a><br><sub>&#64;GCose · 3 followers</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">138</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/Kinterious69"><img src="https://avatars.githubusercontent.com/u/188312123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kinterious69"><b>sulayman kinteh</b></a><br><sub>&#64;Kinterious69 · 0 followers</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">139</td>
@@ -232,13 +223,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Degoot-AM"><img src="https://avatars.githubusercontent.com/u/19929487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Degoot-AM"><b>Abdoelnaser M Degoot</b></a><br><sub>&#64;Degoot-AM · 8 followers</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">114</td>
 <td align="right">14</td>
 <td align="right">11</td>
 <td align="right">8</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/GCose"><img src="https://avatars.githubusercontent.com/u/131573201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GCose"><b>Goodness Adewuyi</b></a><br><sub>&#64;GCose · 3 followers</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">126</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -1032,8 +1032,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Saul Zayn](https://github.com/ZaynSaul) <sub>&#64;ZaynSaul</sub> | **196** | #3 |
 | 🥈 | [Joofy JOOF](https://github.com/sansa) <sub>&#64;sansa</sub> | **80** | #15 |
-| 🥉 | [Yunusa Bah](https://github.com/YunusaBah) <sub>&#64;YunusaBah</sub> | **61** | #16 |
-| 4 | [Alsainey Barry](https://github.com/Juniorbarry26) <sub>&#64;Juniorbarry26</sub> | **44** | #17 |
+| 🥉 | [Yunusa Bah](https://github.com/YunusaBah) <sub>&#64;YunusaBah</sub> | **61** | #17 |
+| 4 | [Alsainey Barry](https://github.com/Juniorbarry26) <sub>&#64;Juniorbarry26</sub> | **45** | #16 |
 | 5 | [ebrima touray](https://github.com/touraye) <sub>&#64;touraye</sub> | **42** | #11 |
 | 6 | [Musa Jawo](https://github.com/Musbi8788) <sub>&#64;Musbi8788</sub> | **32** | #18 |
 | 7 | [Ubah Delight Godson Okechukwu](https://github.com/delightverse) <sub>&#64;delightverse</sub> | **29** | #35 |
@@ -1049,7 +1049,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Saul Zayn](https://github.com/ZaynSaul) <sub>&#64;ZaynSaul</sub> | **437** | #3 |
-| 🥈 | [Abdoelnaser M Degoot](https://github.com/Degoot-AM) <sub>&#64;Degoot-AM</sub> | **11** | #24 |
+| 🥈 | [Abdoelnaser M Degoot](https://github.com/Degoot-AM) <sub>&#64;Degoot-AM</sub> | **11** | #23 |
 | 🥉 | [Karim MANE](https://github.com/Karim-Mane) <sub>&#64;Karim-Mane</sub> | **8** | #51 |
 | 4 | [ebrima touray](https://github.com/touraye) <sub>&#64;touraye</sub> | **4** | #11 |
 | 5 | [Ebrima S Jallow](https://github.com/C-Jalloh) <sub>&#64;C-Jalloh</sub> | **2** | #12 |
@@ -1069,7 +1069,7 @@
 | 🥇 | [Joofy JOOF](https://github.com/sansa) <sub>&#64;sansa</sub> | **57** | #15 |
 | 🥈 | [Lamin Saidy](https://github.com/lamal-debug) <sub>&#64;lamal-debug</sub> | **19** | #77 |
 | 🥉 | [Karamo](https://github.com/pabicamz) <sub>&#64;pabicamz</sub> | **8** | #13 |
-| 4 | [Abdoelnaser M Degoot](https://github.com/Degoot-AM) <sub>&#64;Degoot-AM</sub> | **8** | #24 |
+| 4 | [Abdoelnaser M Degoot](https://github.com/Degoot-AM) <sub>&#64;Degoot-AM</sub> | **8** | #23 |
 | 5 | [Touray Mahammed](https://github.com/medmaha) <sub>&#64;medmaha</sub> | **5** | #9 |
 | 6 | [Papatrawally](https://github.com/papadambelly524-cloud) <sub>&#64;papadambelly524-cloud</sub> | **3** | #145 |
 | 7 | [Ansu](https://github.com/ansuofficial) <sub>&#64;ansuofficial</sub> | **2** | #38 |
@@ -1086,7 +1086,7 @@
 - **Measured:** 442 of 442 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 97 of 108 in round 1.
+- **Location discovery:** term 100 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

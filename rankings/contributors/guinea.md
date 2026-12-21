@@ -260,18 +260,18 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Skjnior"><img src="https://avatars.githubusercontent.com/u/62359852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skjnior"><b>Rj&#95;45</b></a><br><sub>&#64;Skjnior · 3 followers</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">107</td>
+<td><a href="https://github.com/Abel-sangare"><img src="https://avatars.githubusercontent.com/u/184323200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abel-sangare"><b>Abel-sangare</b></a><br><sub>&#64;Abel-sangare · 1 followers</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">114</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Abel-sangare"><img src="https://avatars.githubusercontent.com/u/184323200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abel-sangare"><b>Abel-sangare</b></a><br><sub>&#64;Abel-sangare · 1 followers</sub></td>
+<td><a href="https://github.com/Skjnior"><img src="https://avatars.githubusercontent.com/u/62359852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skjnior"><b>Rj&#95;45</b></a><br><sub>&#64;Skjnior · 3 followers</sub></td>
 <td align="right"><b>116</b></td>
-<td align="right">114</td>
+<td align="right">105</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -405,7 +405,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/BekoSagno"><img src="https://avatars.githubusercontent.com/u/174546579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BekoSagno"><b>BekoSagno</b></a><br><sub>&#64;BekoSagno · 1 followers</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">57</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -621,7 +621,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/seriadiallo"><img src="https://avatars.githubusercontent.com/u/46747970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seriadiallo"><b>Sadialiou Diallo</b></a><br><sub>&#64;seriadiallo · 10 followers</sub></td>
-<td align="right"><b>36</b></td>
+<td align="right"><b>35</b></td>
 <td align="right">34</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1141,7 +1141,7 @@
 - **Measured:** 531 of 531 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 67 of 76 in round 2.
+- **Location discovery:** term 70 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

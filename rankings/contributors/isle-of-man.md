@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/craigiswayne"><img src="https://avatars.githubusercontent.com/u/5500952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craigiswayne"><b>Craig Wayne</b></a><br><sub>&#64;craigiswayne · 13 followers</sub></td>
-<td align="right"><b>648</b></td>
-<td align="right">556</td>
+<td align="right"><b>650</b></td>
+<td align="right">558</td>
 <td align="right">84</td>
 <td align="right">4</td>
 <td align="right">1</td>

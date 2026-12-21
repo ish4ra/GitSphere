@@ -227,24 +227,24 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/Juniorbarry26"><img src="https://avatars.githubusercontent.com/u/165874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juniorbarry26"><b>Alsainey Barry</b></a><br><sub>&#64;Juniorbarry26</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">32</td>
+<td><sub>Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/Mamadou8bah"><img src="https://avatars.githubusercontent.com/u/167534888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamadou8bah"><b>Mamadou Bah</b></a><br><sub>&#64;Mamadou8bah</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">29</td>
 <td><sub>Lamin Kerewan, Western Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/ModouLaminJagne"><img src="https://avatars.githubusercontent.com/u/89850614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ModouLaminJagne"><b>Modou Lamin Jagne</b></a><br><sub>&#64;ModouLaminJagne</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">83</td>
 <td><sub>The Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/Juniorbarry26"><img src="https://avatars.githubusercontent.com/u/165874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juniorbarry26"><b>Alsainey Barry</b></a><br><sub>&#64;Juniorbarry26</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">31</td>
-<td><sub>Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -339,52 +339,52 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/kebba-philip"><img src="https://avatars.githubusercontent.com/u/191925900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kebba-philip"><b>KEBBA NJIE</b></a><br><sub>&#64;kebba-philip</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">29</td>
+<td><sub>Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/ZaynSaul"><img src="https://avatars.githubusercontent.com/u/61361210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZaynSaul"><b>Saul Zayn</b></a><br><sub>&#64;ZaynSaul</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">17</td>
 <td><sub>Gambia/Banjul</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/hassanjallow"><img src="https://avatars.githubusercontent.com/u/6446663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassanjallow"><b>Hassan Y Jallow</b></a><br><sub>&#64;hassanjallow</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">15</td>
 <td><sub>Kotu West Layout, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/AjiFama8"><img src="https://avatars.githubusercontent.com/u/54692725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AjiFama8"><b>Aji Fama Jobe</b></a><br><sub>&#64;AjiFama8</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">12</td>
 <td><sub>Banjul, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Amadou-Jallow"><img src="https://avatars.githubusercontent.com/u/60195765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amadou-Jallow"><b>Amadou S Jallow</b></a><br><sub>&#64;Amadou-Jallow</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">12</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/turkbull"><img src="https://avatars.githubusercontent.com/u/217206167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turkbull"><b>RingoTheBeatle</b></a><br><sub>&#64;turkbull</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">7</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/ebrimasamba"><img src="https://avatars.githubusercontent.com/u/54450380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebrimasamba"><b>Ebrima Samba</b></a><br><sub>&#64;ebrimasamba</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">31</td>
 <td><sub>Manjai Kunda, The Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/kebba-philip"><img src="https://avatars.githubusercontent.com/u/191925900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kebba-philip"><b>KEBBA NJIE</b></a><br><sub>&#64;kebba-philip</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">29</td>
-<td><sub>Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><a href="https://github.com/Ass-Gaye"><img src="https://avatars.githubusercontent.com/u/204865216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ass-Gaye"><b>Ass&#95;Gaye</b></a><br><sub>&#64;Ass-Gaye</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Nema Nasir, The Gambia</sub></td>
 </tr>
 <tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/solomon344"><img src="https://avatars.githubusercontent.com/u/98554795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomon344"><b>Solomon Williams</b></a><br><sub>&#64;solomon344</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><sub>Serekunda, The Gambia, West Africa.</sub></td>
 </tr>
 <tr>
@@ -1118,7 +1118,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 442 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 97 of 108 in round 1.
+- **Location discovery:** term 100 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

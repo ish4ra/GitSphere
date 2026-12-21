@@ -162,9 +162,9 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/pmozdzynski"><img src="https://avatars.githubusercontent.com/u/7669923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmozdzynski"><b>P.S. Mozdzynski</b></a><br><sub>&#64;pmozdzynski · 2 followers</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">69</td>
-<td align="right">1</td>
+<td align="right"><b>78</b></td>
+<td align="right">68</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -341,6 +341,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/vishco"><img src="https://avatars.githubusercontent.com/u/209035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vishco"><b>Vishal Patel</b></a><br><sub>&#64;vishco · 11 followers</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">5</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/CaiLiKun-x"><img src="https://avatars.githubusercontent.com/u/102935253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CaiLiKun-x"><b>CaiLiKun-x</b></a><br><sub>&#64;CaiLiKun-x · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/riffdr"><img src="https://avatars.githubusercontent.com/u/4801218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riffdr"><b>riffdr</b></a><br><sub>&#64;riffdr · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
@@ -358,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Fenicio"><img src="https://avatars.githubusercontent.com/u/3343187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fenicio"><b>Guillermo G C</b></a><br><sub>&#64;Fenicio · 31 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">6</td>
@@ -367,22 +376,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/TechyTroublez"><img src="https://avatars.githubusercontent.com/u/161016389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TechyTroublez"><b>Dean Hoile</b></a><br><sub>&#64;TechyTroublez · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/vishco"><img src="https://avatars.githubusercontent.com/u/209035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vishco"><b>Vishal Patel</b></a><br><sub>&#64;vishco · 11 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">41</td>

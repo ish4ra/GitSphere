@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Choedra"><img src="https://avatars.githubusercontent.com/u/152841104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Choedra"><b>Choedra Gyamtsho</b></a><br><sub>&#64;Choedra · 4 followers</sub></td>
-<td align="right"><b>556</b></td>
-<td align="right">429</td>
+<td align="right"><b>628</b></td>
+<td align="right">498</td>
 <td align="right">126</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/kinleyrabgay"><img src="https://avatars.githubusercontent.com/u/128965756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinleyrabgay"><b>Kinley Rabgay</b></a><br><sub>&#64;kinleyrabgay · 138 followers</sub></td>
-<td align="right"><b>417</b></td>
-<td align="right">398</td>
-<td align="right">0</td>
+<td align="right"><b>424</b></td>
+<td align="right">403</td>
+<td align="right">3</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/bugloper"><img src="https://avatars.githubusercontent.com/u/92887110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugloper"><b>Nima Yonten</b></a><br><sub>&#64;bugloper · 40 followers</sub></td>
+<td><a href="https://github.com/bugloper"><img src="https://avatars.githubusercontent.com/u/92887110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugloper"><b>Nima Yonten</b></a><br><sub>&#64;bugloper · 39 followers</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">257</td>
 <td align="right">6</td>
@@ -162,7 +162,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Rabtens"><img src="https://avatars.githubusercontent.com/u/141105659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rabtens"><b>Kuenzang Rabten</b></a><br><sub>&#64;Rabtens · 0 followers</sub></td>
-<td align="right"><b>259</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">206</td>
 <td align="right">10</td>
 <td align="right">0</td>
@@ -216,14 +216,23 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/JigmeZ"><img src="https://avatars.githubusercontent.com/u/175584446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JigmeZ"><b>JigmeZ</b></a><br><sub>&#64;JigmeZ · 1 followers</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">132</td>
+<td align="right"><b>177</b></td>
+<td align="right">131</td>
 <td align="right">20</td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">2</td>
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/sonam-yoezer"><img src="https://avatars.githubusercontent.com/u/152840729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sonam-yoezer"><b>Sonam Jigme Yoezer</b></a><br><sub>&#64;sonam-yoezer · 5 followers</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">116</td>
+<td align="right">54</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/emozee"><img src="https://avatars.githubusercontent.com/u/149260535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emozee"><b>Nima Yoezer</b></a><br><sub>&#64;emozee · 0 followers</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">121</td>
@@ -232,20 +241,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/jigmetnamgyal"><img src="https://avatars.githubusercontent.com/u/48254704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jigmetnamgyal"><b>Jigme Namgyal</b></a><br><sub>&#64;jigmetnamgyal · 43 followers</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">109</td>
 <td align="right">40</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/sonam-yoezer"><img src="https://avatars.githubusercontent.com/u/152840729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sonam-yoezer"><b>Sonam Jigme Yoezer</b></a><br><sub>&#64;sonam-yoezer · 5 followers</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">98</td>
-<td align="right">45</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1178,9 +1178,9 @@
 | 4 | [Sangay Thinley](https://github.com/sangayt1997) <sub>&#64;sangayt1997</sub> | **140** | #7 |
 | 5 | [Choedra Gyamtsho](https://github.com/Choedra) <sub>&#64;Choedra</sub> | **126** | #8 |
 | 6 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **65** | #12 |
-| 7 | [Sonam Jigme Yoezer](https://github.com/sonam-yoezer) <sub>&#64;sonam-yoezer</sub> | **45** | #25 |
+| 7 | [Sonam Jigme Yoezer](https://github.com/sonam-yoezer) <sub>&#64;sonam-yoezer</sub> | **54** | #23 |
 | 8 | [Tenzin Tobgay](https://github.com/Tenzin-06) <sub>&#64;Tenzin-06</sub> | **40** | #19 |
-| 9 | [Jigme Namgyal](https://github.com/jigmetnamgyal) <sub>&#64;jigmetnamgyal</sub> | **40** | #24 |
+| 9 | [Jigme Namgyal](https://github.com/jigmetnamgyal) <sub>&#64;jigmetnamgyal</sub> | **40** | #25 |
 | 10 | [Karma Wangchuk Titung](https://github.com/karma96-WT) <sub>&#64;karma96-WT</sub> | **35** | #26 |
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 557</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 564</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Eng-Hasan-Hajjar"><img src="https://avatars.githubusercontent.com/u/110938732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Hasan-Hajjar"><b>Eng Hasan Hajjar</b></a><br><sub>&#64;Eng-Hasan-Hajjar</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">167</td>
+<td align="right"><b>123</b></td>
+<td align="right">168</td>
 <td><sub>Aleppo - Syria</sub></td>
 </tr>
 <tr>
@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/YaraGh22-engs"><img src="https://avatars.githubusercontent.com/u/50365379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaraGh22-engs"><b>Yara M Esmaiel</b></a><br><sub>&#64;YaraGh22-engs</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">49</td>
-<td><sub>Syria</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/AhmadKharfan"><img src="https://avatars.githubusercontent.com/u/181328636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadKharfan"><b>Ahmad Kharfan</b></a><br><sub>&#64;AhmadKharfan</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">15</td>
 <td><sub>Syria, Damascus</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/YaraGh22-engs"><img src="https://avatars.githubusercontent.com/u/50365379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaraGh22-engs"><b>Yara M Esmaiel</b></a><br><sub>&#64;YaraGh22-engs</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">49</td>
+<td><sub>Syria</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1361,10 +1361,10 @@
 | 711 | [Yazan Unis](https://github.com/yazanunis) <sub>&#64;yazanunis</sub> | **3** | 18 | <sub>Syria</sub> |
 | 712 | [Abdalmalk kasem](https://github.com/Abdalmalk-kasem) <sub>&#64;Abdalmalk-kasem</sub> | **3** | 17 | <sub>Syria, Homs</sub> |
 | 713 | [Aboud Khalaf](https://github.com/Aboud-KHalaf) <sub>&#64;Aboud-KHalaf</sub> | **3** | 17 | <sub>Damascuse, Syria</sub> |
-| 714 | [Hamza Ammar](https://github.com/HamzaSamirAmmar) <sub>&#64;HamzaSamirAmmar</sub> | **3** | 17 | <sub>Damascuse, Syria</sub> |
-| 715 | [Mekdad Ghazal](https://github.com/MekdadGhazal) <sub>&#64;MekdadGhazal</sub> | **3** | 17 | <sub>Syria</sub> |
-| 716 | [MR Code](https://github.com/Ayhammaster) <sub>&#64;Ayhammaster</sub> | **3** | 16 | <sub>Syria-Homs</sub> |
-| 717 | [bashar aldaher](https://github.com/bashar-aldaher) <sub>&#64;bashar-aldaher</sub> | **3** | 16 | <sub>syria,homs</sub> |
+| 714 | [bashar aldaher](https://github.com/bashar-aldaher) <sub>&#64;bashar-aldaher</sub> | **3** | 17 | <sub>syria,homs</sub> |
+| 715 | [Hamza Ammar](https://github.com/HamzaSamirAmmar) <sub>&#64;HamzaSamirAmmar</sub> | **3** | 17 | <sub>Damascuse, Syria</sub> |
+| 716 | [Mekdad Ghazal](https://github.com/MekdadGhazal) <sub>&#64;MekdadGhazal</sub> | **3** | 17 | <sub>Syria</sub> |
+| 717 | [MR Code](https://github.com/Ayhammaster) <sub>&#64;Ayhammaster</sub> | **3** | 16 | <sub>Syria-Homs</sub> |
 | 718 | [Osama Doage](https://github.com/osama784) <sub>&#64;osama784</sub> | **3** | 16 | <sub>Damascus, Syria</sub> |
 | 719 | [Wassem Mjarkesh](https://github.com/wassemmj) <sub>&#64;wassemmj</sub> | **3** | 16 | <sub>Syria</sub> |
 | 720 | [CoderX](https://github.com/AndreiAbd) <sub>&#64;AndreiAbd</sub> | **3** | 15 | <sub>Syria</sub> |

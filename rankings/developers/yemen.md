@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 521</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mbahomaid"><img src="https://avatars.githubusercontent.com/u/178747862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbahomaid"><b>Mustafa Bahomaid</b></a><br><sub>&#64;mbahomaid</sub></td>
-<td align="right"><b>7,496</b></td>
+<td align="right"><b>7,494</b></td>
 <td align="right">75</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/halqupati"><img src="https://avatars.githubusercontent.com/u/48286288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halqupati"><b>Hussien&#95;Alqupati</b></a><br><sub>&#64;halqupati</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">44</td>
+<td><sub>Sana&#39;a-Yemen</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/MXD-K1"><img src="https://avatars.githubusercontent.com/u/185599708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MXD-K1"><b>Mohammed Al-Shugaa</b></a><br><sub>&#64;MXD-K1</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">11</td>
 <td><sub>Yemen, Sana&#39;a</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/halqupati"><img src="https://avatars.githubusercontent.com/u/48286288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halqupati"><b>Hussien&#95;Alqupati</b></a><br><sub>&#64;halqupati</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">44</td>
-<td><sub>Sana&#39;a-Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Dylan245-droid"><img src="https://avatars.githubusercontent.com/u/67437542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan245-droid"><b>Dylan ONDO</b></a><br><sub>&#64;Dylan245-droid</sub></td>
-<td align="right"><b>22</b></td>
+<td align="right"><b>20</b></td>
 <td align="right">38</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
@@ -227,37 +227,37 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/eversDevMbini280"><img src="https://avatars.githubusercontent.com/u/173162292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eversDevMbini280"><b>Evers D MBINI</b></a><br><sub>&#64;eversDevMbini280</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">30</td>
-<td><sub>Gabon/Estuaire/Libreville</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/El-Georges97"><img src="https://avatars.githubusercontent.com/u/4569381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/El-Georges97"><b>El Georges William Rausenfeld</b></a><br><sub>&#64;El-Georges97</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td><sub>Gabon - Libreville</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/waly2020"><img src="https://avatars.githubusercontent.com/u/73435658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waly2020"><b>waly le dev</b></a><br><sub>&#64;waly2020</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">68</td>
 <td><sub>Gabon (Libreville)</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/EbenEzer-MOMBO"><img src="https://avatars.githubusercontent.com/u/120035192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EbenEzer-MOMBO"><b>MOMBO Eben</b></a><br><sub>&#64;EbenEzer-MOMBO</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">34</td>
 <td><sub>Gabon</sub></td>
 </tr>
 <tr>
+<td align="right">33</td>
+<td><a href="https://github.com/eversDevMbini280"><img src="https://avatars.githubusercontent.com/u/173162292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eversDevMbini280"><b>Evers D MBINI</b></a><br><sub>&#64;eversDevMbini280</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">30</td>
+<td><sub>Gabon/Estuaire/Libreville</sub></td>
+</tr>
+<tr>
 <td align="right">34</td>
 <td><a href="https://github.com/Lichtensteiner"><img src="https://avatars.githubusercontent.com/u/132758588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lichtensteiner"><b>Lichtensteiner Stawikowski</b></a><br><sub>&#64;Lichtensteiner</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><sub>Libreville Gabon</sub></td>
 </tr>
 <tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glennNTM"><b>Glenn Ntoutoume</b></a><br><sub>&#64;glennNTM</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><sub>Libreville - Gabon</sub></td>
 </tr>
 <tr>

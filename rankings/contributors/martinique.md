@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/b1nj"><img src="https://avatars.githubusercontent.com/u/1835874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b1nj"><b>B1nj</b></a><br><sub>&#64;b1nj · 10 followers</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">199</td>
+<td align="right"><b>201</b></td>
+<td align="right">198</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/R3tr8"><img src="https://avatars.githubusercontent.com/u/39610870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R3tr8"><b>Franck-Emmanuel</b></a><br><sub>&#64;R3tr8 · 7 followers</sub></td>
+<td><a href="https://github.com/R3tr8"><img src="https://avatars.githubusercontent.com/u/39610870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R3tr8"><b>Franck-Emmanuel</b></a><br><sub>&#64;R3tr8 · 9 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td align="right">0</td>

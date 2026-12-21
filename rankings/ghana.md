@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 612</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/GhanaTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GhanaTechLab/Familicious-App"><b>GhanaTechLab/Familicious-App</b></a><br><sub>A social media app made with Flutter and Firebase</sub></td>
 <td align="right"><b>68</b></td>
-<td align="right">21</td>
+<td align="right">20</td>
 <td>Dart</td>
 </tr>
 <tr>

@@ -197,15 +197,6 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/mk-btc0"><img src="https://avatars.githubusercontent.com/u/181074464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mk-btc0"><b>???</b></a><br><sub>&#64;mk-btc0 · 0 followers</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">55</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/sesjaphp"><img src="https://avatars.githubusercontent.com/u/79427973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sesjaphp"><b>sesjaphp</b></a><br><sub>&#64;sesjaphp · 2 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">46</td>
@@ -214,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/AlmarchaQuentin"><img src="https://avatars.githubusercontent.com/u/177768354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlmarchaQuentin"><b>Quentin ALMARCHA</b></a><br><sub>&#64;AlmarchaQuentin · 1 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">44</td>
@@ -223,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/Faooel"><img src="https://avatars.githubusercontent.com/u/70144155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faooel"><b>Benoit G</b></a><br><sub>&#64;Faooel · 2 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">45</td>
@@ -232,11 +223,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/ameliefar"><img src="https://avatars.githubusercontent.com/u/47567810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameliefar"><b>Amélie Fargevieille</b></a><br><sub>&#64;ameliefar · 1 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">44</td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/mk-btc0"><img src="https://avatars.githubusercontent.com/u/181074464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mk-btc0"><b>???</b></a><br><sub>&#64;mk-btc0 · 0 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">40</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

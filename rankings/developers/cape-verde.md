@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/HOMESTUCKK"><img src="https://avatars.githubusercontent.com/u/292070665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HOMESTUCKK"><b>Bry!</b></a><br><sub>&#64;HOMESTUCKK</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">0</td>
 <td><sub>Xoxo🩵</sub></td>
 </tr>
@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/jotap1101"><img src="https://avatars.githubusercontent.com/u/101819753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jotap1101"><b>João</b></a><br><sub>&#64;jotap1101</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">42</td>
+<td><sub>Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/raphaelvigee"><img src="https://avatars.githubusercontent.com/u/6249491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelvigee"><b>Raphaël Vigée</b></a><br><sub>&#64;raphaelvigee</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">33</td>
 <td><sub>SF / Paris</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/jotap1101"><img src="https://avatars.githubusercontent.com/u/101819753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jotap1101"><b>João</b></a><br><sub>&#64;jotap1101</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">42</td>
-<td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/Kowts"><img src="https://avatars.githubusercontent.com/u/10500335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kowts"><b>Joselito Lima Coutinho</b></a><br><sub>&#64;Kowts</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">36</td>
+<td><sub>Praia, Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/Sengeki1"><img src="https://avatars.githubusercontent.com/u/106749775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sengeki1"><b>Marco Soares</b></a><br><sub>&#64;Sengeki1</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">89</td>
 <td><sub>Cape Verde</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/Kowts"><img src="https://avatars.githubusercontent.com/u/10500335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kowts"><b>Joselito Lima Coutinho</b></a><br><sub>&#64;Kowts</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">36</td>
-<td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1094,7 +1094,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Cabo Verde | 126 | ████████ | #23 <a href="https://github.com/jotap1101">&#64;jotap1101</a> |
+| Cabo Verde | 126 | ████████ | #22 <a href="https://github.com/jotap1101">&#64;jotap1101</a> |
 | Praia | 79 | █████ | #24 <a href="https://github.com/fabio-cv">&#64;fabio-cv</a> |
 | Mindelo | 42 | ██▋ | #21 <a href="https://github.com/NunoLima10">&#64;NunoLima10</a> |
 | SF | 18 | █▏ | #2 <a href="https://github.com/tinabyte">&#64;tinabyte</a> |
@@ -1117,7 +1117,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 444 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 96 of 120 in round 1.
+- **Location discovery:** term 99 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

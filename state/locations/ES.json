@@ -6,9 +6,9 @@
 "terms": {"count":125,"fingerprint":"125:83db622c"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Spain","kind":"users","queue":[{"metric":[12,17],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:21.437Z","stats":{"splits":31,"leaves":30,"pages":173}},
+"active": {"term":"Spain","kind":"users","queue":[{"metric":[17,17],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[15,16],"created":null,"cursor":null,"page":1},{"metric":[12,14],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:21.437Z","stats":{"splits":33,"leaves":30,"pages":177}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":204,"pages":173,"accounts":7536},
+"stats": {"requests":210,"pages":177,"accounts":7736},
 "updatedAt": "2026-11-22T22:04:21.437Z"
 }

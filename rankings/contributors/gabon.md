@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glennNTM"><b>Glenn Ntoutoume</b></a><br><sub>&#64;glennNTM · 8 followers</sub></td>
-<td align="right"><b>363</b></td>
-<td align="right">303</td>
+<td align="right"><b>362</b></td>
+<td align="right">301</td>
 <td align="right">41</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -116,6 +116,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/Lichtensteiner"><img src="https://avatars.githubusercontent.com/u/132758588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lichtensteiner"><b>Lichtensteiner Stawikowski</b></a><br><sub>&#64;Lichtensteiner · 10 followers</sub></td>
+<td align="right"><b>262</b></td>
+<td align="right">239</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/OkeBenoitHub"><img src="https://avatars.githubusercontent.com/u/74135034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OkeBenoitHub"><b>Presly Benoit Ndong Oke</b></a><br><sub>&#64;OkeBenoitHub · 1 followers</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">258</td>
@@ -124,20 +133,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/DoX-Develop"><img src="https://avatars.githubusercontent.com/u/268625932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoX-Develop"><b>DoX</b></a><br><sub>&#64;DoX-Develop · 15 followers</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">163</td>
 <td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Lichtensteiner"><img src="https://avatars.githubusercontent.com/u/132758588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lichtensteiner"><b>Lichtensteiner Stawikowski</b></a><br><sub>&#64;Lichtensteiner · 10 followers</sub></td>
-<td align="right"><b>243</b></td>
-<td align="right">221</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -152,9 +152,9 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Dylan245-droid"><img src="https://avatars.githubusercontent.com/u/67437542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan245-droid"><b>Dylan ONDO</b></a><br><sub>&#64;Dylan245-droid · 22 followers</sub></td>
-<td align="right"><b>235</b></td>
-<td align="right">214</td>
+<td><a href="https://github.com/Dylan245-droid"><img src="https://avatars.githubusercontent.com/u/67437542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan245-droid"><b>Dylan ONDO</b></a><br><sub>&#64;Dylan245-droid · 20 followers</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">210</td>
 <td align="right">10</td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -287,21 +287,21 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/Mantas-2155X"><img src="https://avatars.githubusercontent.com/u/13873974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mantas-2155X"><b>2155X</b></a><br><sub>&#64;Mantas-2155X · 109 followers</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">104</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/bugtronik"><img src="https://avatars.githubusercontent.com/u/38461911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugtronik"><b>Aly</b></a><br><sub>&#64;bugtronik · 1 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">99</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/Mantas-2155X"><img src="https://avatars.githubusercontent.com/u/13873974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mantas-2155X"><b>2155X</b></a><br><sub>&#64;Mantas-2155X · 109 followers</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">99</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -395,9 +395,9 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/eversDevMbini280"><img src="https://avatars.githubusercontent.com/u/173162292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eversDevMbini280"><b>Evers D MBINI</b></a><br><sub>&#64;eversDevMbini280 · 12 followers</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">42</td>
+<td><a href="https://github.com/eversDevMbini280"><img src="https://avatars.githubusercontent.com/u/173162292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eversDevMbini280"><b>Evers D MBINI</b></a><br><sub>&#64;eversDevMbini280 · 11 followers</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">40</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1057,7 +1057,7 @@
 | 6 | [Auclair Arnold](https://github.com/SHOOMY-241) <sub>&#64;SHOOMY-241</sub> | **2** | #105 |
 | 7 | [Michel NGWA AYI](https://github.com/Kezayi) <sub>&#64;Kezayi</sub> | **1** | #2 |
 | 8 | [Youssouf ⚜️](https://github.com/Yusufibin) <sub>&#64;Yusufibin</sub> | **1** | #14 |
-| 9 | [2155X](https://github.com/Mantas-2155X) <sub>&#64;Mantas-2155X</sub> | **1** | #30 |
+| 9 | [2155X](https://github.com/Mantas-2155X) <sub>&#64;Mantas-2155X</sub> | **1** | #31 |
 | 10 | [Cedric Megnie N.](https://github.com/stoneC0der) <sub>&#64;stoneC0der</sub> | **1** | #45 |
 
 </details>

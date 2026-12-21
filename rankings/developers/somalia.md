@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 490</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 495</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,24 +150,24 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/saiid20k"><img src="https://avatars.githubusercontent.com/u/77093838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saiid20k"><b>سعيد عبدالله</b></a><br><sub>&#64;saiid20k</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">48</td>
+<td><sub>somalia</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/hanad124"><img src="https://avatars.githubusercontent.com/u/77287775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hanad124"><b>Hanad Mohamed Dahir</b></a><br><sub>&#64;hanad124</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">68</td>
 <td><sub>Mogadishu &#124; Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Manka-Mohamet"><img src="https://avatars.githubusercontent.com/u/112868742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manka-Mohamet"><b>عبد الرحمان محمد</b></a><br><sub>&#64;Manka-Mohamet</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">7</td>
 <td><sub>Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/saiid20k"><img src="https://avatars.githubusercontent.com/u/77093838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saiid20k"><b>سعيد عبدالله</b></a><br><sub>&#64;saiid20k</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">48</td>
-<td><sub>somalia</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -875,7 +875,7 @@
 | 241 | [Eng. Abdallah](https://github.com/Abdallah-64) <sub>&#64;Abdallah-64</sub> | **9** | 11 | <sub>somalia</sub> |
 | 242 | [Fardowso nuur](https://github.com/Fardowsanuur) <sub>&#64;Fardowsanuur</sub> | **9** | 8 | <sub>mogdishu/somalia</sub> |
 | 243 | [Ibraahim Ahmed Mohamud](https://github.com/IbraahimLab) <sub>&#64;IbraahimLab</sub> | **8** | 94 | <sub>Mogdisho ,Somalia</sub> |
-| 244 | [mohamed-hassan1234](https://github.com/mohamed-hassan1234) <sub>&#64;mohamed-hassan1234</sub> | **8** | 91 | <sub>Somalia</sub> |
+| 244 | [mohamed-hassan1234](https://github.com/mohamed-hassan1234) <sub>&#64;mohamed-hassan1234</sub> | **8** | 92 | <sub>Somalia</sub> |
 | 245 | [Nasir Gaayte](https://github.com/Nasir-gaayte) <sub>&#64;Nasir-gaayte</sub> | **8** | 67 | <sub>bosaso-somalia</sub> |
 | 246 | [Ismail Abdifadil](https://github.com/Diinsaalow) <sub>&#64;Diinsaalow</sub> | **8** | 65 | <sub>Mogadishu,Somalia</sub> |
 | 247 | [Zancaani](https://github.com/Hamse-Zancaani) <sub>&#64;Hamse-Zancaani</sub> | **8** | 50 | <sub>Somalia</sub> |
@@ -1039,8 +1039,8 @@
 | 397 | [Abdikhaliq Mohamoud](https://github.com/theAbdikhaliq) <sub>&#64;theAbdikhaliq</sub> | **5** | 10 | <sub>Hargeisa, Somalia</sub> |
 | 398 | [Abdu-Rahman](https://github.com/Abdirahman57) <sub>&#64;Abdirahman57</sub> | **5** | 9 | <sub>Garowe, Puntland Somalia</sub> |
 | 399 | [fr3g0nass](https://github.com/fr3g0nass) <sub>&#64;fr3g0nass</sub> | **5** | 8 | <sub>Barcelona, Somalia</sub> |
-| 400 | [Abdijabbaar](https://github.com/abdijabbarahmed-abdulahi) <sub>&#64;abdijabbarahmed-abdulahi</sub> | **5** | 7 | <sub>Somalia</sub> |
-| 401 | [Sultan.Gabaxey](https://github.com/Gabaxey) <sub>&#64;Gabaxey</sub> | **5** | 7 | <sub>Somalia</sub> |
+| 400 | [Sultan.Gabaxey](https://github.com/Gabaxey) <sub>&#64;Gabaxey</sub> | **5** | 7 | <sub>Somalia</sub> |
+| 401 | [Abdijabbaar](https://github.com/abdijabbarahmed-abdulahi) <sub>&#64;abdijabbarahmed-abdulahi</sub> | **5** | 6 | <sub>Somalia</sub> |
 | 402 | [Abdullahi Ismail Ali](https://github.com/AbdullahiIsmail04) <sub>&#64;AbdullahiIsmail04</sub> | **5** | 6 | <sub>Mogadishu, Somalia</sub> |
 | 403 | [Abdiwali ALi Beceeye](https://github.com/Beceeye) <sub>&#64;Beceeye</sub> | **5** | 6 | <sub>Somalia</sub> |
 | 404 | [Eng:Abdirahman Ahmed Yusuf](https://github.com/dalmar-Bile) <sub>&#64;dalmar-Bile</sub> | **5** | 6 | <sub>Bosaso-Puntland-Somalia</sub> |

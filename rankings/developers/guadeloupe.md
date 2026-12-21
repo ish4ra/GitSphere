@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>273</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;781 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>273</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;779 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GP.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/khalil-tabbal"><img src="https://avatars.githubusercontent.com/u/417641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalil-tabbal"><b>Khalil TABBAL</b></a><br><sub>&#64;khalil-tabbal</sub></td>
-<td align="right"><b>38</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">9</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>

@@ -741,8 +741,8 @@
 | 107 | [IRISA Jakin](https://github.com/jakin6) <sub>&#64;jakin6</sub> | **7** | 92 | <sub>Burundi-Bujumbura</sub> |
 | 108 | [Daniel ciroy](https://github.com/DanielCiroy) <sub>&#64;DanielCiroy</sub> | **7** | 70 | <sub>bujumbura</sub> |
 | 109 | [Ericsson ISHAKA](https://github.com/ericsson048) <sub>&#64;ericsson048</sub> | **7** | 68 | <sub>Bujumbura</sub> |
-| 110 | [Clever Creative](https://github.com/clevercreativeofficial) <sub>&#64;clevercreativeofficial</sub> | **7** | 54 | <sub>Burundi</sub> |
-| 111 | [Urbain](https://github.com/urbain32) <sub>&#64;urbain32</sub> | **7** | 48 | <sub>Burundi, Bujumbura</sub> |
+| 110 | [Urbain](https://github.com/urbain32) <sub>&#64;urbain32</sub> | **7** | 48 | <sub>Burundi, Bujumbura</sub> |
+| 111 | [Clever Creative](https://github.com/clevercreativeofficial) <sub>&#64;clevercreativeofficial</sub> | **7** | 44 | <sub>Burundi</sub> |
 | 112 | [Bonheur Chris S. ISHIMWE](https://github.com/Leseul0-1) <sub>&#64;Leseul0-1</sub> | **7** | 39 | <sub>bujumbura</sub> |
 | 113 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **7** | 24 | <sub>burundi</sub> |
 | 114 | [ArthurMwingwa](https://github.com/arthurb613) <sub>&#64;arthurb613</sub> | **7** | 9 | <sub>Bujumbura</sub> |
@@ -811,7 +811,7 @@
 | 177 | [christian belly NIMPAYE](https://github.com/NIMPAYE) <sub>&#64;NIMPAYE</sub> | **4** | 1 | <sub>Burundi</sub> |
 | 178 | [ciza Wells](https://github.com/Cizawells) <sub>&#64;Cizawells</sub> | **3** | 69 | <sub>Burundi</sub> |
 | 179 | [IdrissM](https://github.com/IdrissMulenga) <sub>&#64;IdrissMulenga</sub> | **3** | 50 | <sub>Burundi</sub> |
-| 180 | [Aimé Arnauld IRANKUNDA](https://github.com/Arnauld-dev) <sub>&#64;Arnauld-dev</sub> | **3** | 39 | <sub>Bujumbura</sub> |
+| 180 | [Aimé Arnauld IRANKUNDA](https://github.com/Arnauld-dev) <sub>&#64;Arnauld-dev</sub> | **3** | 40 | <sub>Bujumbura</sub> |
 | 181 | [Wilfried ARAKAZA](https://github.com/wilfriedpapt89) <sub>&#64;wilfriedpapt89</sub> | **3** | 33 | <sub>Bujumbura</sub> |
 | 182 | [Eric Ndihokubwayo](https://github.com/ndieric) <sub>&#64;ndieric</sub> | **3** | 26 | <sub>Bujumbura, Burundi</sub> |
 | 183 | [Mercy Plaisir](https://github.com/mercyplaisir) <sub>&#64;mercyplaisir</sub> | **3** | 24 | <sub>Burundi</sub> |

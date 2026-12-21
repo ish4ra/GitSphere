@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/vishco"><img src="https://avatars.githubusercontent.com/u/209035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vishco"><b>Vishal Patel</b></a><br><sub>&#64;vishco</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
@@ -332,16 +332,16 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/thebaubau"><img src="https://avatars.githubusercontent.com/u/18289629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thebaubau"><b>Daniel Fintinariu</b></a><br><sub>&#64;thebaubau</sub></td>
+<td><a href="https://github.com/TomHowarth"><img src="https://avatars.githubusercontent.com/u/18209389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomHowarth"><b>Tom Howarth</b></a><br><sub>&#64;TomHowarth</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">20</td>
+<td align="right">33</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/TomHowarth"><img src="https://avatars.githubusercontent.com/u/18209389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomHowarth"><b>Tom Howarth</b></a><br><sub>&#64;TomHowarth</sub></td>
+<td><a href="https://github.com/thebaubau"><img src="https://avatars.githubusercontent.com/u/18289629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thebaubau"><b>Daniel Fintinariu</b></a><br><sub>&#64;thebaubau</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">17</td>
+<td align="right">20</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>

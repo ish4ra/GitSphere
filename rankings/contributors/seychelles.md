@@ -188,21 +188,21 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/ChrKo1"><img src="https://avatars.githubusercontent.com/u/8571010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrKo1"><b>Christoph Konrad</b></a><br><sub>&#64;ChrKo1 · 3 followers</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">24</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/airseychellesroblox"><img src="https://avatars.githubusercontent.com/u/263137830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/airseychellesroblox"><b>Air Seychelles Roblox</b></a><br><sub>&#64;airseychellesroblox · 0 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/ChrKo1"><img src="https://avatars.githubusercontent.com/u/8571010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrKo1"><b>Christoph Konrad</b></a><br><sub>&#64;ChrKo1 · 2 followers</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">19</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -526,7 +526,7 @@
 | 4 | [Julien Lebranchu](https://github.com/JulienLebranchu) <sub>&#64;JulienLebranchu</sub> | **12** | #12 |
 | 5 | [Olivier Cornu](https://github.com/ocornu) <sub>&#64;ocornu</sub> | **8** | #18 |
 | 6 | [Garry Mounac](https://github.com/Attica-oss) <sub>&#64;Attica-oss</sub> | **5** | #7 |
-| 7 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **3** | #20 |
+| 7 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **3** | #19 |
 | 8 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **3** | #22 |
 | 9 | [Seychelles](https://github.com/SeychellesDev) <sub>&#64;SeychellesDev</sub> | **2** | #3 |
 | 10 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
@@ -553,7 +553,7 @@
 | 🥈 | [Interra](https://github.com/InterraMedia) <sub>&#64;InterraMedia</sub> | **19** | #21 |
 | 🥉 | [Olivier Cornu](https://github.com/ocornu) <sub>&#64;ocornu</sub> | **11** | #18 |
 | 4 | [Julien Lebranchu](https://github.com/JulienLebranchu) <sub>&#64;JulienLebranchu</sub> | **8** | #12 |
-| 5 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **4** | #20 |
+| 5 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **4** | #19 |
 | 6 | [nidhogg-1](https://github.com/nidhogg-1) <sub>&#64;nidhogg-1</sub> | **4** | #37 |
 | 7 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
 | 8 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **2** | #22 |

@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/0xKryptonian"><img src="https://avatars.githubusercontent.com/u/101751723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xKryptonian"><b>Kryptonian</b></a><br><sub>&#64;0xKryptonian · 2 followers</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">207</td>
+<td align="right"><b>211</b></td>
+<td align="right">192</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">10</td>
@@ -215,19 +215,19 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/NazgulT"><img src="https://avatars.githubusercontent.com/u/29123182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazgulT"><b>Nazgul Sagatova</b></a><br><sub>&#64;NazgulT · 4 followers</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">93</td>
-<td align="right">1</td>
+<td><a href="https://github.com/Ch-E"><img src="https://avatars.githubusercontent.com/u/44103601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ch-E"><b>Charl Esterhuysen</b></a><br><sub>&#64;Ch-E · 1 followers</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">87</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/Ch-E"><img src="https://avatars.githubusercontent.com/u/44103601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ch-E"><b>Charl Esterhuysen</b></a><br><sub>&#64;Ch-E · 1 followers</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">87</td>
-<td align="right">0</td>
+<td><a href="https://github.com/NazgulT"><img src="https://avatars.githubusercontent.com/u/29123182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazgulT"><b>Nazgul Sagatova</b></a><br><sub>&#64;NazgulT · 4 followers</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">77</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

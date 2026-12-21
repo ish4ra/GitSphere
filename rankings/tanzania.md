@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 535</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,31 +402,31 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/ebrahimHakimuddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebrahimHakimuddin/aniview"><b>ebrahimHakimuddin/aniview</b></a></td>
+<td align="right"><b>70</b></td>
+<td align="right">7</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/kidando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kidando/gkanban"><b>kidando/gkanban</b></a><br><sub>A Kanban project/task management tool for the Godot Editor</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">7</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/image-to-sound-python-"><b>Kalebu/image-to-sound-python-</b></a><br><sub>A python project for converting an Image into audible sound using OCR and speech synthesis</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/ita"><b>gernest/ita</b></a><br><sub>Go(Golang) library that provides a clean API for dynamically calling structs methods</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">5</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/ebrahimHakimuddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebrahimHakimuddin/aniview"><b>ebrahimHakimuddin/aniview</b></a></td>
-<td align="right"><b>68</b></td>
-<td align="right">7</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -748,8 +748,8 @@
 | Rust | 1 | ▎ | 284 | #16 <a href="https://github.com/MaarifaMaarifa/series-troxide">MaarifaMaarifa/series-troxide</a> |
 | C# | 1 | ▎ | 253 | #18 <a href="https://github.com/NASA-AMMOS/Unity3DTiles">NASA-AMMOS/Unity3DTiles</a> |
 | Shell | 1 | ▎ | 75 | #53 <a href="https://github.com/yusuphwickama/wickerscripts">yusuphwickama/wickerscripts</a> |
-| GDScript | 1 | ▎ | 70 | #55 <a href="https://github.com/kidando/gkanban">kidando/gkanban</a> |
-| Dart | 1 | ▎ | 68 | #58 <a href="https://github.com/ebrahimHakimuddin/aniview">ebrahimHakimuddin/aniview</a> |
+| Dart | 1 | ▎ | 70 | #55 <a href="https://github.com/ebrahimHakimuddin/aniview">ebrahimHakimuddin/aniview</a> |
+| GDScript | 1 | ▎ | 70 | #56 <a href="https://github.com/kidando/gkanban">kidando/gkanban</a> |
 | C++ | 1 | ▎ | 37 | #92 <a href="https://github.com/mtangoo/wxDatabase">mtangoo/wxDatabase</a> |
 | Jupyter Notebook | 1 | ▎ | 32 | #100 <a href="https://github.com/Davisy/Deploy-NLP-Model-with-FastAPI">Davisy/Deploy-NLP-Model-with-FastAPI</a> |
 
