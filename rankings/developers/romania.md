@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/vladmihalcea"><img src="https://avatars.githubusercontent.com/u/5571399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladmihalcea"><b>Vlad Mihalcea</b></a><br><sub>&#64;vladmihalcea</sub></td>
-<td align="right"><b>4,249</b></td>
+<td align="right"><b>4,250</b></td>
 <td align="right">48</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
 </tr>
@@ -95,21 +95,21 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/AringoldX"><img src="https://avatars.githubusercontent.com/u/15697781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AringoldX"><b>Aringold</b></a><br><sub>&#64;AringoldX</sub></td>
-<td align="right"><b>1,471</b></td>
+<td align="right"><b>1,476</b></td>
 <td align="right">121</td>
 <td><sub>Bacău, Rumania</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/0xcryptosei"><img src="https://avatars.githubusercontent.com/u/26324340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xcryptosei"><b>S.E.I</b></a><br><sub>&#64;0xcryptosei</sub></td>
-<td align="right"><b>1,461</b></td>
+<td align="right"><b>1,466</b></td>
 <td align="right">48</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/RomulusMirauta"><img src="https://avatars.githubusercontent.com/u/181910713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomulusMirauta"><b>Romulus Mirăuță</b></a><br><sub>&#64;RomulusMirauta</sub></td>
-<td align="right"><b>1,207</b></td>
+<td align="right"><b>1,214</b></td>
 <td align="right">58</td>
 <td><sub>Iasi, Romania</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,238 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,266 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>665</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;311k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>665</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;311k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MY.json">JSON</a>
 
 </div>
 
@@ -1280,15 +1280,15 @@
 | 436 | [RK Zahid Hassan Dipu](https://github.com/rkzahidhassandipu) <sub>&#64;rkzahidhassandipu</sub> | **38** | 20 | 4 | 0 | 0 |
 | 437 | [Mohamad Fadhil](https://github.com/sdil) <sub>&#64;sdil</sub> | **38** | 11 | 9 | 5 | 4 |
 | 438 | [Mohd Hafiz](https://github.com/xmhafiz) <sub>&#64;xmhafiz</sub> | **37** | 31 | 0 | 0 | 0 |
-| 439 | [Heiswayi Nrird](https://github.com/heiswayi) <sub>&#64;heiswayi</sub> | **37** | 24 | 0 | 0 | 0 |
-| 440 | [Fakhruddin Saupe](https://github.com/Fakhruddin90) <sub>&#64;Fakhruddin90</sub> | **37** | 17 | 0 | 0 | 0 |
-| 441 | [Peter SC](https://github.com/treeWater) <sub>&#64;treeWater</sub> | **37** | 15 | 0 | 0 | 0 |
-| 442 | [kkjusdoit](https://github.com/kkjusdoit) <sub>&#64;kkjusdoit</sub> | **37** | 14 | 2 | 0 | 0 |
-| 443 | [meangczac](https://github.com/meangczac) <sub>&#64;meangczac</sub> | **36** | 30 | 0 | 1 | 0 |
-| 444 | [Nine Chen](https://github.com/chenhuaizhe) <sub>&#64;chenhuaizhe</sub> | **36** | 24 | 2 | 0 | 3 |
-| 445 | [Muhammad Laziem Shafie](https://github.com/muhdlaziem) <sub>&#64;muhdlaziem</sub> | **36** | 18 | 18 | 0 | 0 |
-| 446 | [Athran Rahman](https://github.com/AliceCengal) <sub>&#64;AliceCengal</sub> | **35** | 33 | 0 | 0 | 0 |
-| 447 | [Julian Foo Siang Sen](https://github.com/julianfssen) <sub>&#64;julianfssen</sub> | **35** | 31 | 0 | 1 | 1 |
+| 439 | [Fakhruddin Saupe](https://github.com/Fakhruddin90) <sub>&#64;Fakhruddin90</sub> | **37** | 17 | 0 | 0 | 0 |
+| 440 | [Peter SC](https://github.com/treeWater) <sub>&#64;treeWater</sub> | **37** | 15 | 0 | 0 | 0 |
+| 441 | [kkjusdoit](https://github.com/kkjusdoit) <sub>&#64;kkjusdoit</sub> | **37** | 14 | 2 | 0 | 0 |
+| 442 | [meangczac](https://github.com/meangczac) <sub>&#64;meangczac</sub> | **36** | 30 | 0 | 1 | 0 |
+| 443 | [Nine Chen](https://github.com/chenhuaizhe) <sub>&#64;chenhuaizhe</sub> | **36** | 24 | 2 | 0 | 3 |
+| 444 | [Muhammad Laziem Shafie](https://github.com/muhdlaziem) <sub>&#64;muhdlaziem</sub> | **36** | 18 | 18 | 0 | 0 |
+| 445 | [Athran Rahman](https://github.com/AliceCengal) <sub>&#64;AliceCengal</sub> | **35** | 33 | 0 | 0 | 0 |
+| 446 | [Julian Foo Siang Sen](https://github.com/julianfssen) <sub>&#64;julianfssen</sub> | **35** | 31 | 0 | 1 | 1 |
+| 447 | [Heiswayi Nrird](https://github.com/heiswayi) <sub>&#64;heiswayi</sub> | **35** | 24 | 0 | 0 | 0 |
 | 448 | [Ali Ilman](https://github.com/thealiilman) <sub>&#64;thealiilman</sub> | **34** | 31 | 0 | 0 | 0 |
 | 449 | [Zhamri Che Ani](https://github.com/zhamri) <sub>&#64;zhamri</sub> | **34** | 22 | 0 | 0 | 1 |
 | 450 | [hecongqing](https://github.com/hecongqing) <sub>&#64;hecongqing</sub> | **34** | 22 | 6 | 1 | 1 |
@@ -1578,7 +1578,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 771 of 2,163 discovered developers (1,392 awaiting measurement).
+- **Measured:** 771 of 2,192 discovered developers (1,421 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

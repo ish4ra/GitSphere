@@ -1094,17 +1094,17 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 251 | [Tommy Han](https://github.com/tommyming) <sub>&#64;tommyming</sub> | **254** | 187 | 16 | 2 | 17 |
 | 252 | [Jeffery To](https://github.com/jefferyto) <sub>&#64;jefferyto</sub> | **250** | 194 | 15 | 1 | 28 |
-| 253 | [Herman &#124; CZ Group](https://github.com/platoba) <sub>&#64;platoba</sub> | **249** | 154 | 2 | 0 | 2 |
-| 254 | [Dick Tang](https://github.com/dictcp) <sub>&#64;dictcp</sub> | **249** | 150 | 75 | 2 | 4 |
-| 255 | [martin chan](https://github.com/siutin) <sub>&#64;siutin</sub> | **241** | 221 | 13 | 0 | 0 |
-| 256 | [Hunain Ahmed](https://github.com/hunxjunedo) <sub>&#64;hunxjunedo</sub> | **236** | 213 | 9 | 0 | 2 |
-| 257 | [Gordon Cheng](https://github.com/trgordonb) <sub>&#64;trgordonb</sub> | **235** | 217 | 5 | 0 | 0 |
-| 258 | [kennytm](https://github.com/kennytm) <sub>&#64;kennytm</sub> | **230** | 75 | 29 | 74 | 46 |
-| 259 | [Edward](https://github.com/edyou25) <sub>&#64;edyou25</sub> | **228** | 195 | 1 | 0 | 0 |
-| 260 | [Guangyu (Gary) HU](https://github.com/Gy-Hu) <sub>&#64;Gy-Hu</sub> | **227** | 171 | 18 | 0 | 4 |
-| 261 | [lostleaf](https://github.com/lostleaf) <sub>&#64;lostleaf</sub> | **226** | 186 | 3 | 0 | 29 |
-| 262 | [Anorak](https://github.com/AnorakAdrianyc) <sub>&#64;AnorakAdrianyc</sub> | **224** | 142 | 8 | 3 | 1 |
-| 263 | [KINO](https://github.com/HViktorTsoi) <sub>&#64;HViktorTsoi</sub> | **224** | 121 | 92 | 0 | 0 |
+| 253 | [KINO](https://github.com/HViktorTsoi) <sub>&#64;HViktorTsoi</sub> | **250** | 134 | 105 | 0 | 0 |
+| 254 | [Herman &#124; CZ Group](https://github.com/platoba) <sub>&#64;platoba</sub> | **249** | 154 | 2 | 0 | 2 |
+| 255 | [Dick Tang](https://github.com/dictcp) <sub>&#64;dictcp</sub> | **249** | 150 | 75 | 2 | 4 |
+| 256 | [martin chan](https://github.com/siutin) <sub>&#64;siutin</sub> | **241** | 221 | 13 | 0 | 0 |
+| 257 | [Hunain Ahmed](https://github.com/hunxjunedo) <sub>&#64;hunxjunedo</sub> | **236** | 213 | 9 | 0 | 2 |
+| 258 | [Gordon Cheng](https://github.com/trgordonb) <sub>&#64;trgordonb</sub> | **235** | 217 | 5 | 0 | 0 |
+| 259 | [kennytm](https://github.com/kennytm) <sub>&#64;kennytm</sub> | **230** | 75 | 29 | 74 | 46 |
+| 260 | [Edward](https://github.com/edyou25) <sub>&#64;edyou25</sub> | **228** | 195 | 1 | 0 | 0 |
+| 261 | [Guangyu (Gary) HU](https://github.com/Gy-Hu) <sub>&#64;Gy-Hu</sub> | **227** | 171 | 18 | 0 | 4 |
+| 262 | [lostleaf](https://github.com/lostleaf) <sub>&#64;lostleaf</sub> | **226** | 186 | 3 | 0 | 29 |
+| 263 | [Anorak](https://github.com/AnorakAdrianyc) <sub>&#64;AnorakAdrianyc</sub> | **224** | 142 | 8 | 3 | 1 |
 | 264 | [VansonLeung](https://github.com/VansonLeung) <sub>&#64;VansonLeung</sub> | **218** | 156 | 3 | 0 | 1 |
 | 265 | [sum2012](https://github.com/sum2012) <sub>&#64;sum2012</sub> | **214** | 145 | 54 | 0 | 9 |
 | 266 | [Yueheng Zeng](https://github.com/DreamWalkerXZ) <sub>&#64;DreamWalkerXZ</sub> | **213** | 159 | 5 | 0 | 39 |
@@ -1612,7 +1612,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 794 of 2,275 discovered developers (1,481 awaiting measurement).
+- **Measured:** 794 of 2,276 discovered developers (1,482 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

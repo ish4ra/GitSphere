@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/OsamaAlmamri"><img src="https://avatars.githubusercontent.com/u/43526628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsamaAlmamri"><b>Osama Al-mamari</b></a><br><sub>&#64;OsamaAlmamri</sub></td>
-<td align="right"><b>930</b></td>
+<td align="right"><b>929</b></td>
 <td align="right">131</td>
 <td><sub>Sana&#39;a ,Yemen</sub></td>
 </tr>

@@ -81,10 +81,10 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/guibranco"><img src="https://avatars.githubusercontent.com/u/3362854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guibranco"><b>Guilherme Branco Stracini</b></a><br><sub>&#64;guibranco · 928 followers</sub></td>
-<td align="right"><b>12,776</b></td>
-<td align="right">3,560</td>
-<td align="right">1,320</td>
-<td align="right">7,635</td>
+<td align="right"><b>12,892</b></td>
+<td align="right">3,589</td>
+<td align="right">1,346</td>
+<td align="right">7,694</td>
 <td align="right">238</td>
 </tr>
 <tr>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/conorluddy"><img src="https://avatars.githubusercontent.com/u/846373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conorluddy"><b>Conor</b></a><br><sub>&#64;conorluddy · 145 followers</sub></td>
+<td><a href="https://github.com/conorluddy"><img src="https://avatars.githubusercontent.com/u/846373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conorluddy"><b>Conor</b></a><br><sub>&#64;conorluddy · 144 followers</sub></td>
 <td align="right"><b>2,023</b></td>
 <td align="right">1,153</td>
 <td align="right">625</td>
@@ -1565,7 +1565,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Guilherme Branco Stracini](https://github.com/guibranco) <sub>&#64;guibranco</sub> | **7,635** | #7 |
+| 🥇 | [Guilherme Branco Stracini](https://github.com/guibranco) <sub>&#64;guibranco</sub> | **7,694** | #7 |
 | 🥈 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **3,888** | #9 |
 | 🥉 | [Emanuele Stoppa](https://github.com/ematipico) <sub>&#64;ematipico</sub> | **2,375** | #19 |
 | 4 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **2,250** | #11 |

@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/richxcame"><img src="https://avatars.githubusercontent.com/u/76844818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richxcame"><b>Baygeldi Cholukov</b></a><br><sub>&#64;richxcame</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">42</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>

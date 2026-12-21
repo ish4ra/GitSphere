@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/kalemadaniel"><img src="https://avatars.githubusercontent.com/u/51014164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalemadaniel"><b>Kalema Daniel Jonathan</b></a><br><sub>&#64;kalemadaniel</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>Democratic Republic of the Congo, Goma</sub></td>
 </tr>
 <tr>
@@ -1220,12 +1220,12 @@
 | 570 | [Disidi](https://github.com/Joel-Lavia) <sub>&#64;Joel-Lavia</sub> | **2** | 42 | <sub>Kinshasa, DRC</sub> |
 | 571 | [10Glo](https://github.com/10Glo) <sub>&#64;10Glo</sub> | **2** | 38 | <sub>Kinshasa - DRC</sub> |
 | 572 | [Mardoxhée Luviki](https://github.com/Mardoxhee) <sub>&#64;Mardoxhee</sub> | **2** | 37 | <sub>Kinshasa/RDC</sub> |
-| 573 | [J.Kamanda](https://github.com/JunKamanda) <sub>&#64;JunKamanda</sub> | **2** | 34 | <sub>DRC</sub> |
-| 574 | [kanyinda-grace](https://github.com/kanyinda-grace) <sub>&#64;kanyinda-grace</sub> | **2** | 34 | <sub>kinshasa DRC</sub> |
-| 575 | [Jason Gachaba](https://github.com/jasonsheria) <sub>&#64;jasonsheria</sub> | **2** | 33 | <sub>KINSHASA, DRC</sub> |
-| 576 | [Beni Bimpula](https://github.com/BenDevweb) <sub>&#64;BenDevweb</sub> | **2** | 32 | <sub>Kinshasa</sub> |
-| 577 | [jeremie lodi](https://github.com/jeremielodi) <sub>&#64;jeremielodi</sub> | **2** | 32 | <sub>Democratic Republic of the Congo</sub> |
-| 578 | [MBULINYOLO EDDY](https://github.com/TheMbuli) <sub>&#64;TheMbuli</sub> | **2** | 32 | <sub>DRC/GOMA</sub> |
+| 573 | [MBULINYOLO EDDY](https://github.com/TheMbuli) <sub>&#64;TheMbuli</sub> | **2** | 35 | <sub>DRC/GOMA</sub> |
+| 574 | [J.Kamanda](https://github.com/JunKamanda) <sub>&#64;JunKamanda</sub> | **2** | 34 | <sub>DRC</sub> |
+| 575 | [kanyinda-grace](https://github.com/kanyinda-grace) <sub>&#64;kanyinda-grace</sub> | **2** | 34 | <sub>kinshasa DRC</sub> |
+| 576 | [Jason Gachaba](https://github.com/jasonsheria) <sub>&#64;jasonsheria</sub> | **2** | 33 | <sub>KINSHASA, DRC</sub> |
+| 577 | [jeremie lodi](https://github.com/jeremielodi) <sub>&#64;jeremielodi</sub> | **2** | 33 | <sub>Democratic Republic of the Congo</sub> |
+| 578 | [Beni Bimpula](https://github.com/BenDevweb) <sub>&#64;BenDevweb</sub> | **2** | 32 | <sub>Kinshasa</sub> |
 | 579 | [Barth Lungele](https://github.com/AxeBart) <sub>&#64;AxeBart</sub> | **2** | 31 | <sub>kinshasa</sub> |
 | 580 | [Moise Makoso](https://github.com/Maks-moses) <sub>&#64;Maks-moses</sub> | **2** | 29 | <sub>Congo DRC Kinshasa</sub> |
 | 581 | [Ephraim Yaba](https://github.com/ephraim-25) <sub>&#64;ephraim-25</sub> | **2** | 28 | <sub>Kinshasa</sub> |

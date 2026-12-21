@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/lyushher"><img src="https://avatars.githubusercontent.com/u/77115759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lyushher"><b>Firdevs Akbayır</b></a><br><sub>&#64;lyushher</sub></td>
-<td align="right"><b>1,066</b></td>
+<td align="right"><b>1,072</b></td>
 <td align="right">43</td>
 <td><sub>Northern Cyprus</sub></td>
 </tr>
@@ -787,7 +787,7 @@
 | 153 | [Ilya Kitaev](https://github.com/mbg033) <sub>&#64;mbg033</sub> | **53** | 31 | <sub>Cyprus</sub> |
 | 154 | [Maria](https://github.com/marsty5) <sub>&#64;marsty5</sub> | **52** | 21 | <sub>Cyprus, London, Barcelona</sub> |
 | 155 | [Mr. Code (&#64;mymakarim)](https://github.com/mymakarim) <sub>&#64;mymakarim</sub> | **51** | 37 | <sub>Nicosia, Cyprus</sub> |
-| 156 | [Sergey Yakovlev](https://github.com/selfuryon) <sub>&#64;selfuryon</sub> | **51** | 32 | <sub>Cyprus</sub> |
+| 156 | [Sergey Yakovlev](https://github.com/selfuryon) <sub>&#64;selfuryon</sub> | **51** | 33 | <sub>Cyprus</sub> |
 | 157 | [Barış Parlan](https://github.com/bparlan) <sub>&#64;bparlan</sub> | **51** | 29 | <sub>Cyprus</sub> |
 | 158 | [Evgeny Goncharov](https://github.com/Saradey) <sub>&#64;Saradey</sub> | **51** | 23 | <sub>Cyprus</sub> |
 | 159 | [Sergei Peshalov](https://github.com/desfpc) <sub>&#64;desfpc</sub> | **51** | 20 | <sub>Cyprus, Limassol</sub> |

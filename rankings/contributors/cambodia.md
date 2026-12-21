@@ -1057,8 +1057,8 @@
 | 221 | [Bunleap](https://github.com/bunleaps) <sub>&#64;bunleaps</sub> | **182** | 164 | 0 | 0 | 0 |
 | 222 | [Va Eric](https://github.com/ericva01) <sub>&#64;ericva01</sub> | **181** | 151 | 10 | 0 | 0 |
 | 223 | [TANG Vannyou](https://github.com/TVYDev) <sub>&#64;TVYDev</sub> | **181** | 139 | 37 | 0 | 0 |
-| 224 | [Phat Liza](https://github.com/Ly-z-sa) <sub>&#64;Ly-z-sa</sub> | **179** | 154 | 3 | 0 | 0 |
-| 225 | [Kon](https://github.com/not-Phana) <sub>&#64;not-Phana</sub> | **179** | 130 | 16 | 0 | 1 |
+| 224 | [Kon](https://github.com/not-Phana) <sub>&#64;not-Phana</sub> | **180** | 131 | 16 | 0 | 1 |
+| 225 | [Phat Liza](https://github.com/Ly-z-sa) <sub>&#64;Ly-z-sa</sub> | **179** | 154 | 3 | 0 | 0 |
 | 226 | [Song Kimleangchhay](https://github.com/Leangchhay1523) <sub>&#64;Leangchhay1523</sub> | **177** | 146 | 10 | 9 | 1 |
 | 227 | [Hiro](https://github.com/KanSovichai) <sub>&#64;KanSovichai</sub> | **177** | 139 | 16 | 3 | 0 |
 | 228 | [Kakada CHHEANG](https://github.com/kakada) <sub>&#64;kakada</sub> | **176** | 38 | 1 | 129 | 5 |

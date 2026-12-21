@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ET.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ET.json">JSON</a>
 
 </div>
 
@@ -507,52 +507,52 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/Manuel-heav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manuel-heav/built"><b>Manuel-heav/built</b></a><br><sub>Built is a platform tailored for developers looking to showcase their amazing projects. Whether you&#39;re creating innovat…</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/abmusi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abmusi/Knoppix_OS_Project"><b>abmusi/Knoppix&#95;OS&#95;Project</b></a><br><sub>Academic project covering Knoppix OS installation in a virtual machine and system call implementation.</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
+<td><img src="https://github.com/YafetGetu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YafetGetu/Chat-Application-CPP"><b>YafetGetu/Chat-Application-CPP</b></a><br><sub>A multi-room chat application in C++ using Winsock. Supports real-time messaging, private chats, undo/redo, history, an…</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/temesgeny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/temesgeny/ppsx-file-generator"><b>temesgeny/ppsx-file-generator</b></a><br><sub>ppsx file generator for cve-2017-8570 (based on bhdresh/cve-2017-8570)</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">53</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/Manuel-heav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manuel-heav/built"><b>Manuel-heav/built</b></a><br><sub>Built is a platform tailored for developers looking to showcase their amazing projects. Whether you&#39;re creating innovat…</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">8</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/SamAsEnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamAsEnd/laravel-needs-auto-rehash"><b>SamAsEnd/laravel-needs-auto-rehash</b></a> <sub>archived</sub><br><sub>Automates the common password &#96;Hash::needsRehash&#96; routine by hooking into the built-in event system.</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/amanuel1221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amanuel1221/Parrot-operating-system-documentations"><b>amanuel1221/Parrot-operating-system-documentations</b></a><br><sub>This is parrot os installation and documentation part of my assignment submission</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/abmusi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abmusi/abmusi"><b>abmusi/abmusi</b></a></td>
 <td align="right"><b>66</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/YafetGetu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YafetGetu/Chat-Application-CPP"><b>YafetGetu/Chat-Application-CPP</b></a><br><sub>A multi-room chat application in C++ using Winsock. Supports real-time messaging, private chats, undo/redo, history, an…</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -605,31 +605,31 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/hmhard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmhard/ethiopian-books"><b>hmhard/ethiopian-books</b></a><br><sub>Ethiopian books pdf</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">27</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/MelakuDemeke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MelakuDemeke/kenat"><b>MelakuDemeke/kenat</b></a><br><sub>https://www.npmjs.com/package/kenat</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">13</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/Jerrymesfin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jerrymesfin/Fedora-Operating-System-"><b>Jerrymesfin/Fedora-Operating-System-</b></a></td>
 <td align="right"><b>62</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><img src="https://github.com/hmhard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmhard/ethiopian-books"><b>hmhard/ethiopian-books</b></a><br><sub>Ethiopian books pdf</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">26</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Fashion-App-UI"><b>devefy/Flutter-Fashion-App-UI</b></a></td>
 <td align="right"><b>61</b></td>
 <td align="right">23</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/MelakuDemeke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MelakuDemeke/kenat"><b>MelakuDemeke/kenat</b></a><br><sub>https://www.npmjs.com/package/kenat</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">12</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -712,13 +712,13 @@
 <td align="right">99</td>
 <td><img src="https://github.com/balewgize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balewgize/background-remover"><b>balewgize/background-remover</b></a><br><sub>Remove background from images using pre-trained ML models.</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/yaredow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaredow/next-starter"><b>yaredow/next-starter</b></a><br><sub>A feature rich Next.js starter template</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
@@ -739,7 +739,7 @@
 | TypeScript | 10 | █████▍ | 1.1k | #13 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
 | Rust | 9 | ████▊ | 6.1k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | No language detected | 8 | ████▎ | 742 | #16 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
-| C++ | 5 | ██▋ | 314 | #76 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
+| C++ | 5 | ██▋ | 316 | #72 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | JavaScript | 4 | ██▏ | 367 | #23 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █▏ | 943 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █▏ | 192 | #36 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
@@ -749,7 +749,7 @@
 | Go | 1 | ▌ | 92 | #43 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
 | Elm | 1 | ▌ | 89 | #45 <a href="https://github.com/frectonz/octopod">frectonz/octopod</a> |
 | HTML | 1 | ▌ | 77 | #55 <a href="https://github.com/Ab-Abu-21/OSSP_Project">Ab-Abu-21/OSSP&#95;Project</a> |
-| Shell | 1 | ▌ | 61 | #85 <a href="https://github.com/hmhard/ethiopian-books">hmhard/ethiopian-books</a> |
+| Shell | 1 | ▌ | 62 | #84 <a href="https://github.com/hmhard/ethiopian-books">hmhard/ethiopian-books</a> |
 | SCSS | 1 | ▌ | 58 | #96 <a href="https://github.com/Chapa-Et/ethiopianlogos">Chapa-Et/ethiopianlogos</a> |
 
 </details>
@@ -759,7 +759,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 57 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 56 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

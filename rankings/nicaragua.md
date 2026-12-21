@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/WillZek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WillZek/CrowBot-ST"><b>WillZek/CrowBot-ST</b></a><br><sub>🍷 rᥱ⍴᥆sі𝗍᥆rі᥆ ᥆𝖿іᥴіᥲᥣ ძᥱ ᥴr᥆ᥕᑲ᥆𝗍 🍭 ᥙᥒ ᥴ᥆m⍴r᥆mіs᥆ ᥲ mᥱȷ᥆rᥲr ᥴᥲძᥲ ძіᥲ, ძᥱȷᥲᥒ᥆s 𝗍ᥙs ᥱs𝗍rᥱᥣᥣі𝗍ᥲ 🌟 ⍴ᥲrᥲ sᥲᑲᥱr 𝗊ᥙᥱ…</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | HTML | 16 | ████████ | 648 | #4 <a href="https://github.com/gdgmanagua/jekyll-mdl">gdgmanagua/jekyll-mdl</a> |
-| JavaScript | 14 | ███████ | 342 | #11 <a href="https://github.com/paulomcnally/youtube-node">paulomcnally/youtube-node</a> |
+| JavaScript | 14 | ███████ | 343 | #11 <a href="https://github.com/paulomcnally/youtube-node">paulomcnally/youtube-node</a> |
 | Python | 10 | █████ | 1.4k | #1 <a href="https://github.com/miaru3d/FacebookBot">miaru3d/FacebookBot</a> |
 | TypeScript | 10 | █████ | 558 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
 | No language detected | 9 | ████▌ | 166 | #19 <a href="https://github.com/Izanami1618/AdultChannels">Izanami1618/AdultChannels</a> |
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 11 stars; 150 attributed candidates are tracked.
 - 87 multi-repository owners are queued for expansion.
-- **Location discovery:** term 47 of 112 in round 1.
+- **Location discovery:** term 50 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

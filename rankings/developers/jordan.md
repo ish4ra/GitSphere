@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/waelodeh98"><img src="https://avatars.githubusercontent.com/u/170369524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waelodeh98"><b>Wael Samer &#124; Software Engineer</b></a><br><sub>&#64;waelodeh98</sub></td>
-<td align="right"><b>1,142</b></td>
+<td align="right"><b>1,151</b></td>
 <td align="right">8</td>
 <td><sub>Amman , Jordan</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Natshah"><img src="https://avatars.githubusercontent.com/u/1641992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Natshah"><b>Rajab Natshah</b></a><br><sub>&#64;Natshah</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">33</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
@@ -535,24 +535,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/samertall"><img src="https://avatars.githubusercontent.com/u/52387110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samertall"><b>Samer Tallauze</b></a><br><sub>&#64;samertall</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">65</td>
+<td><sub>Amman, Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/DefinetlyNotAI"><img src="https://avatars.githubusercontent.com/u/150605201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DefinetlyNotAI"><b>Shahm Najeeb</b></a><br><sub>&#64;DefinetlyNotAI</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">53</td>
 <td><sub>Jordan, Amman</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Ahmad-Sawalqeh"><img src="https://avatars.githubusercontent.com/u/53290785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmad-Sawalqeh"><b>Ahmad Sawalqeh</b></a><br><sub>&#64;Ahmad-Sawalqeh</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">111</td>
 <td><sub>Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/samertall"><img src="https://avatars.githubusercontent.com/u/52387110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samertall"><b>Samer Tallauze</b></a><br><sub>&#64;samertall</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">65</td>
-<td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>

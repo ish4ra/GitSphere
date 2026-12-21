@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/qf-studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qf-studio/grom"><b>qf-studio/grom</b></a><br><sub>btop-style terminal dashboards for Prometheus &amp; Grafana.</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">6</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/krottv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krottv/compose-sliders"><b>krottv/compose-sliders</b></a><br><sub>Sliders for compose with custom styles</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">6</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/qf-studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qf-studio/grom"><b>qf-studio/grom</b></a><br><sub>btop-style terminal dashboards for Prometheus &amp; Grafana.</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">6</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">59</td>

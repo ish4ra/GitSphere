@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>728</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;827k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>728</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;827k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IT.json">JSON</a>
 
 </div>
 
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/rennf93"><img src="https://avatars.githubusercontent.com/u/45401804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rennf93"><b>Renzo Franceschini</b></a><br><sub>&#64;rennf93 · 1,394 followers</sub></td>
+<td><a href="https://github.com/rennf93"><img src="https://avatars.githubusercontent.com/u/45401804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rennf93"><b>Renzo Franceschini</b></a><br><sub>&#64;rennf93 · 1,398 followers</sub></td>
 <td align="right"><b>9,949</b></td>
 <td align="right">5,949</td>
 <td align="right">2,980</td>
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/danog"><img src="https://avatars.githubusercontent.com/u/7339644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danog"><b>Daniil Gentili</b></a><br><sub>&#64;danog · 913 followers</sub></td>
+<td><a href="https://github.com/danog"><img src="https://avatars.githubusercontent.com/u/7339644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danog"><b>Daniil Gentili</b></a><br><sub>&#64;danog · 912 followers</sub></td>
 <td align="right"><b>6,954</b></td>
 <td align="right">5,630</td>
 <td align="right">1,233</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/0xdea"><img src="https://avatars.githubusercontent.com/u/30093440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xdea"><b>raptor</b></a><br><sub>&#64;0xdea · 1,163 followers</sub></td>
+<td><a href="https://github.com/0xdea"><img src="https://avatars.githubusercontent.com/u/30093440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xdea"><b>raptor</b></a><br><sub>&#64;0xdea · 1,164 followers</sub></td>
 <td align="right"><b>2,888</b></td>
 <td align="right">2,547</td>
 <td align="right">39</td>
@@ -1161,10 +1161,10 @@
 | 317 | [Zelda](https://github.com/Ichicoro) <sub>&#64;Ichicoro</sub> | **445** | 414 | 6 | 0 | 5 |
 | 318 | [Rosario Borgesi](https://github.com/rosarioborgesi) <sub>&#64;rosarioborgesi</sub> | **431** | 416 | 0 | 0 | 0 |
 | 319 | [Emanuele Ballarin](https://github.com/emaballarin) <sub>&#64;emaballarin</sub> | **431** | 406 | 3 | 0 | 0 |
-| 320 | [Tommaso Fontana](https://github.com/zommiommy) <sub>&#64;zommiommy</sub> | **426** | 359 | 41 | 6 | 1 |
-| 321 | [Hafiz Ahmad Hassan](https://github.com/HafizAhmadHassan) <sub>&#64;HafizAhmadHassan</sub> | **420** | 388 | 0 | 0 | 0 |
-| 322 | [Lorenzo Battilocchi](https://github.com/XeroHero) <sub>&#64;XeroHero</sub> | **417** | 364 | 22 | 0 | 13 |
-| 323 | [mauronofrio matarrese](https://github.com/mauronofrio) <sub>&#64;mauronofrio</sub> | **416** | 405 | 0 | 0 | 1 |
+| 320 | [mauronofrio matarrese](https://github.com/mauronofrio) <sub>&#64;mauronofrio</sub> | **428** | 416 | 0 | 0 | 1 |
+| 321 | [Tommaso Fontana](https://github.com/zommiommy) <sub>&#64;zommiommy</sub> | **426** | 359 | 41 | 6 | 1 |
+| 322 | [Hafiz Ahmad Hassan](https://github.com/HafizAhmadHassan) <sub>&#64;HafizAhmadHassan</sub> | **420** | 388 | 0 | 0 | 0 |
+| 323 | [Lorenzo Battilocchi](https://github.com/XeroHero) <sub>&#64;XeroHero</sub> | **417** | 364 | 22 | 0 | 13 |
 | 324 | [Alessandro Chitolina](https://github.com/alekitto) <sub>&#64;alekitto</sub> | **412** | 406 | 1 | 1 | 1 |
 | 325 | [Giorgio Comai](https://github.com/giocomai) <sub>&#64;giocomai</sub> | **411** | 397 | 1 | 0 | 9 |
 | 326 | [Michele GIUGLIANO](https://github.com/mgiugliano) <sub>&#64;mgiugliano</sub> | **409** | 375 | 0 | 2 | 6 |

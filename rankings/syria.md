@@ -262,7 +262,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/nihaocami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nihaocami/ai-tool-maker"><b>nihaocami/ai-tool-maker</b></a><br><sub>Generate AI SDK Tools from OpenAPI specs</sub></td>
+<td><img src="https://github.com/nihaocami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nihaocami/ai-tool-maker"><b>nihaocami/ai-tool-maker</b></a><br><sub>Generate AI SDK/Mastra Tools from OpenAPI specs</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>

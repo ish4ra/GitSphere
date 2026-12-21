@@ -152,13 +152,13 @@
 <td align="right">19</td>
 <td><a href="https://github.com/erikdubois"><img src="https://avatars.githubusercontent.com/u/10594806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erikdubois"><b>Erik Dubois</b></a><br><sub>&#64;erikdubois</sub></td>
 <td align="right"><b>1,203</b></td>
-<td align="right">397</td>
+<td align="right">399</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/hazexone"><img src="https://avatars.githubusercontent.com/u/33762985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hazexone"><b>Haze</b></a><br><sub>&#64;hazexone</sub></td>
-<td align="right"><b>1,187</b></td>
+<td align="right"><b>1,186</b></td>
 <td align="right">4</td>
 <td><sub>Brussels</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/GillCleeren"><img src="https://avatars.githubusercontent.com/u/3843413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GillCleeren"><b>Gill Cleeren</b></a><br><sub>&#64;GillCleeren</sub></td>
-<td align="right"><b>1,052</b></td>
+<td align="right"><b>1,054</b></td>
 <td align="right">76</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/MichaelDeBoey"><img src="https://avatars.githubusercontent.com/u/6643991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelDeBoey"><b>Michaël De Boey</b></a><br><sub>&#64;MichaelDeBoey</sub></td>
-<td align="right"><b>987</b></td>
+<td align="right"><b>988</b></td>
 <td align="right">132</td>
 <td><sub>Sint-Niklaas, Belgium</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/elifbilgep"><img src="https://avatars.githubusercontent.com/u/58171409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elifbilgep"><b>Elif Bilge Parlak</b></a><br><sub>&#64;elifbilgep</sub></td>
-<td align="right"><b>948</b></td>
+<td align="right"><b>947</b></td>
 <td align="right">48</td>
 <td><sub>Antwerp, Belgium</sub></td>
 </tr>
@@ -974,8 +974,8 @@
 | 332 | [Steve Degosserie](https://github.com/stiiifff) <sub>&#64;stiiifff</sub> | **130** | 84 | <sub>Belgium</sub> |
 | 333 | [Bruno Wernimont](https://github.com/brunow) <sub>&#64;brunow</sub> | **130** | 62 | <sub>Belgium</sub> |
 | 334 | [Adam Helinski](https://github.com/helins) <sub>&#64;helins</sub> | **130** | 58 | <sub>Brussels, Belgium</sub> |
-| 335 | [Frank Pepermans](https://github.com/frankpepermans) <sub>&#64;frankpepermans</sub> | **129** | 39 | <sub>Antwerp, Belgium</sub> |
-| 336 | [ElNiak](https://github.com/ElNiak) <sub>&#64;ElNiak</sub> | **128** | 93 | <sub>Belgium</sub> |
+| 335 | [ElNiak](https://github.com/ElNiak) <sub>&#64;ElNiak</sub> | **129** | 93 | <sub>Belgium</sub> |
+| 336 | [Frank Pepermans](https://github.com/frankpepermans) <sub>&#64;frankpepermans</sub> | **129** | 39 | <sub>Antwerp, Belgium</sub> |
 | 337 | [Sven Van Caekenberghe](https://github.com/svenvc) <sub>&#64;svenvc</sub> | **127** | 79 | <sub>Hasselt, Belgium</sub> |
 | 338 | [Konstantin](https://github.com/kkostov) <sub>&#64;kkostov</sub> | **127** | 68 | <sub>Belgium</sub> |
 | 339 | [Irakoze Darlo](https://github.com/massirr) <sub>&#64;massirr</sub> | **127** | 37 | <sub>Brussels</sub> |

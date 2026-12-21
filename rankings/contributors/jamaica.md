@@ -943,14 +943,14 @@
 | 107 | [Tahjay Ulett](https://github.com/Ikarudo) <sub>&#64;Ikarudo</sub> | **91** | 87 | 0 | 0 | 0 |
 | 108 | [Adrian Thompson](https://github.com/emperorjm) <sub>&#64;emperorjm</sub> | **90** | 63 | 19 | 3 | 1 |
 | 109 | [Shaun Davis](https://github.com/ShaunDavis1) <sub>&#64;ShaunDavis1</sub> | **89** | 80 | 1 | 0 | 0 |
-| 110 | [Delano Bailey](https://github.com/delavago) <sub>&#64;delavago</sub> | **88** | 82 | 0 | 0 | 0 |
-| 111 | [Antoinne Stewart](https://github.com/AntoinneS) <sub>&#64;AntoinneS</sub> | **88** | 72 | 12 | 0 | 0 |
-| 112 | [Jonathan](https://github.com/xxJoJoxx) <sub>&#64;xxJoJoxx</sub> | **88** | 52 | 11 | 2 | 0 |
-| 113 | [David Thompson](https://github.com/dav-thompson77) <sub>&#64;dav-thompson77</sub> | **87** | 75 | 2 | 0 | 0 |
-| 114 | [Sharlmagne Henry](https://github.com/Sharlmagne) <sub>&#64;Sharlmagne</sub> | **86** | 83 | 0 | 0 | 0 |
-| 115 | [Suneil England](https://github.com/adastra-react) <sub>&#64;adastra-react</sub> | **86** | 75 | 5 | 0 | 0 |
-| 116 | [Roujel Williams](https://github.com/SIsilicon) <sub>&#64;SIsilicon</sub> | **86** | 70 | 6 | 8 | 1 |
-| 117 | [Davyan Honeyghan](https://github.com/Davyan) <sub>&#64;Davyan</sub> | **85** | 82 | 0 | 0 | 0 |
+| 110 | [Antoinne Stewart](https://github.com/AntoinneS) <sub>&#64;AntoinneS</sub> | **88** | 72 | 12 | 0 | 0 |
+| 111 | [Jonathan](https://github.com/xxJoJoxx) <sub>&#64;xxJoJoxx</sub> | **88** | 52 | 11 | 2 | 0 |
+| 112 | [David Thompson](https://github.com/dav-thompson77) <sub>&#64;dav-thompson77</sub> | **87** | 75 | 2 | 0 | 0 |
+| 113 | [Sharlmagne Henry](https://github.com/Sharlmagne) <sub>&#64;Sharlmagne</sub> | **86** | 83 | 0 | 0 | 0 |
+| 114 | [Suneil England](https://github.com/adastra-react) <sub>&#64;adastra-react</sub> | **86** | 75 | 5 | 0 | 0 |
+| 115 | [Roujel Williams](https://github.com/SIsilicon) <sub>&#64;SIsilicon</sub> | **86** | 70 | 6 | 8 | 1 |
+| 116 | [Davyan Honeyghan](https://github.com/Davyan) <sub>&#64;Davyan</sub> | **85** | 82 | 0 | 0 | 0 |
+| 117 | [Delano Bailey](https://github.com/delavago) <sub>&#64;delavago</sub> | **84** | 79 | 0 | 0 | 0 |
 | 118 | [Tyrese Morgan](https://github.com/The-Azure-Coder) <sub>&#64;The-Azure-Coder</sub> | **84** | 57 | 21 | 0 | 0 |
 | 119 | [Nathan Fargo](https://github.com/ntfargo) <sub>&#64;ntfargo</sub> | **82** | 79 | 0 | 0 | 0 |
 | 120 | [Tahj-Rojae](https://github.com/r-giov) <sub>&#64;r-giov</sub> | **82** | 71 | 3 | 0 | 0 |

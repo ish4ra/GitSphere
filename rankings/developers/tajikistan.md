@@ -935,9 +935,9 @@
 | 293 | [r0kid3v](https://github.com/roki200) <sub>&#64;roki200</sub> | **7** | 19 | <sub>Tajikistan, Isfara</sub> |
 | 294 | [Alisher](https://github.com/caulfield27) <sub>&#64;caulfield27</sub> | **7** | 18 | <sub>Dushanbe</sub> |
 | 295 | [Jovid Nurov](https://github.com/JovidYnwa) <sub>&#64;JovidYnwa</sub> | **7** | 18 | <sub>Dushanbe</sub> |
-| 296 | [Gamel](https://github.com/MMII0220) <sub>&#64;MMII0220</sub> | **7** | 17 | <sub>Tajikistan</sub> |
-| 297 | [Mukhammad. M. Z](https://github.com/mukhammad-mz) <sub>&#64;mukhammad-mz</sub> | **7** | 17 | <sub>Tajikistan</sub> |
-| 298 | [Anushervon](https://github.com/AnushervonKhidirov) <sub>&#64;AnushervonKhidirov</sub> | **7** | 16 | <sub>Dushanbe, Tajikistan</sub> |
+| 296 | [Anushervon](https://github.com/AnushervonKhidirov) <sub>&#64;AnushervonKhidirov</sub> | **7** | 17 | <sub>Dushanbe, Tajikistan</sub> |
+| 297 | [Gamel](https://github.com/MMII0220) <sub>&#64;MMII0220</sub> | **7** | 17 | <sub>Tajikistan</sub> |
+| 298 | [Mukhammad. M. Z](https://github.com/mukhammad-mz) <sub>&#64;mukhammad-mz</sub> | **7** | 17 | <sub>Tajikistan</sub> |
 | 299 | [Shuhrat](https://github.com/shuhrat-shoimardonov) <sub>&#64;shuhrat-shoimardonov</sub> | **7** | 13 | <sub>Tajikistan</sub> |
 | 300 | [azizconi](https://github.com/azizconi) <sub>&#64;azizconi</sub> | **7** | 12 | <sub>Dushanbe, Tajikistan</sub> |
 | 301 | [ShoevRustam](https://github.com/ShoevRustam) <sub>&#64;ShoevRustam</sub> | **7** | 12 | <sub>Tajikistan, Dushanbe</sub> |

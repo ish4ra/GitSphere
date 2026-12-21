@@ -87,16 +87,16 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/carribus"><img src="https://avatars.githubusercontent.com/u/214218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carribus"><b>Peter Mares</b></a><br><sub>&#64;carribus</sub></td>
+<td><a href="https://github.com/ileghlam"><img src="https://avatars.githubusercontent.com/u/22321477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ileghlam"><b>Leghlam Ishak</b></a><br><sub>&#64;ileghlam</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">39</td>
+<td align="right">16</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/ileghlam"><img src="https://avatars.githubusercontent.com/u/22321477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ileghlam"><b>Leghlam Ishak</b></a><br><sub>&#64;ileghlam</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">16</td>
+<td><a href="https://github.com/carribus"><img src="https://avatars.githubusercontent.com/u/214218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carribus"><b>Peter Mares</b></a><br><sub>&#64;carribus</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">39</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/kierennicolas"><img src="https://avatars.githubusercontent.com/u/80259320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kierennicolas"><b>Kieren</b></a><br><sub>&#64;kierennicolas</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">11</td>
+<td><sub>Gibraltar, Gibraltar</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/fonziemedia"><img src="https://avatars.githubusercontent.com/u/9273990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fonziemedia"><b>Fonziemedia</b></a><br><sub>&#64;fonziemedia</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td><sub>Gibraltar</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/kierennicolas"><img src="https://avatars.githubusercontent.com/u/80259320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kierennicolas"><b>Kieren</b></a><br><sub>&#64;kierennicolas</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">10</td>
-<td><sub>Gibraltar, Gibraltar</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>

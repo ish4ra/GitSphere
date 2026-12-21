@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>383</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;991 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>383</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;992 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
 
 </div>
 
@@ -206,16 +206,16 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/alekzandev"><img src="https://avatars.githubusercontent.com/u/35435216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alekzandev"><b>Aleksandr Vallejo-Sánchez</b></a><br><sub>&#64;alekzandev</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">60</td>
+<td><a href="https://github.com/giraudremi92"><img src="https://avatars.githubusercontent.com/u/61706260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giraudremi92"><b>Rémi</b></a><br><sub>&#64;giraudremi92</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">15</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/giraudremi92"><img src="https://avatars.githubusercontent.com/u/61706260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giraudremi92"><b>Rémi</b></a><br><sub>&#64;giraudremi92</sub></td>
+<td><a href="https://github.com/alekzandev"><img src="https://avatars.githubusercontent.com/u/35435216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alekzandev"><b>Aleksandr Vallejo-Sánchez</b></a><br><sub>&#64;alekzandev</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">15</td>
+<td align="right">60</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>

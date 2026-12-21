@@ -137,23 +137,23 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/mig1023"><img src="https://avatars.githubusercontent.com/u/45512128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mig1023"><b>mig1023</b></a><br><sub>&#64;mig1023</sub></td>
-<td align="right"><b>1,524</b></td>
+<td align="right"><b>1,529</b></td>
 <td align="right">20</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/tsyganovvv"><img src="https://avatars.githubusercontent.com/u/153202831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsyganovvv"><b>Vladimir Tsyganov</b></a><br><sub>&#64;tsyganovvv</sub></td>
+<td align="right"><b>1,512</b></td>
+<td align="right">19</td>
+<td><sub>Krasnoyarsk</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/Good4lien"><img src="https://avatars.githubusercontent.com/u/54048747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Good4lien"><b>Roman</b></a><br><sub>&#64;Good4lien</sub></td>
 <td align="right"><b>1,507</b></td>
 <td align="right">17</td>
 <td><sub>Moscow, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/tsyganovvv"><img src="https://avatars.githubusercontent.com/u/153202831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsyganovvv"><b>Vladimir Tsyganov</b></a><br><sub>&#64;tsyganovvv</sub></td>
-<td align="right"><b>1,505</b></td>
-<td align="right">19</td>
-<td><sub>Krasnoyarsk</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/Dmitriy-Vas"><img src="https://avatars.githubusercontent.com/u/48634525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dmitriy-Vas"><b>Dmitriy</b></a><br><sub>&#64;Dmitriy-Vas</sub></td>
-<td align="right"><b>1,338</b></td>
-<td align="right">23</td>
-<td><sub>Russia</sub></td>
+<td><a href="https://github.com/PHPTCloud"><img src="https://avatars.githubusercontent.com/u/63997331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PHPTCloud"><b>Yudov Alexei</b></a><br><sub>&#64;PHPTCloud</sub></td>
+<td align="right"><b>1,340</b></td>
+<td align="right">7</td>
+<td><sub>Moscow</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/PHPTCloud"><img src="https://avatars.githubusercontent.com/u/63997331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PHPTCloud"><b>Yudov Alexei</b></a><br><sub>&#64;PHPTCloud</sub></td>
-<td align="right"><b>1,338</b></td>
-<td align="right">7</td>
-<td><sub>Moscow</sub></td>
+<td><a href="https://github.com/Dmitriy-Vas"><img src="https://avatars.githubusercontent.com/u/48634525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dmitriy-Vas"><b>Dmitriy</b></a><br><sub>&#64;Dmitriy-Vas</sub></td>
+<td align="right"><b>1,339</b></td>
+<td align="right">23</td>
+<td><sub>Russia</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Sega757"><img src="https://avatars.githubusercontent.com/u/110115549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sega757"><b>Sega</b></a><br><sub>&#64;Sega757</sub></td>
-<td align="right"><b>1,199</b></td>
+<td align="right"><b>1,205</b></td>
 <td align="right">31</td>
 <td><sub>Russia</sub></td>
 </tr>
@@ -242,14 +242,14 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/RomanK2311"><img src="https://avatars.githubusercontent.com/u/134511491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomanK2311"><b>Roman Kunshin</b></a><br><sub>&#64;RomanK2311</sub></td>
-<td align="right"><b>1,077</b></td>
-<td align="right">3,006</td>
+<td align="right"><b>1,086</b></td>
+<td align="right">3,007</td>
 <td><sub>Russian Federation, Republic of Udmurtia</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/antonkomarev"><img src="https://avatars.githubusercontent.com/u/1849174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonkomarev"><b>Anton Komarev</b></a><br><sub>&#64;antonkomarev</sub></td>
-<td align="right"><b>1,057</b></td>
+<td align="right"><b>1,059</b></td>
 <td align="right">27</td>
 <td><sub>Mother Russia</sub></td>
 </tr>
@@ -263,22 +263,22 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/swabird"><img src="https://avatars.githubusercontent.com/u/2717140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swabird"><b>Maksim Viazovski</b></a><br><sub>&#64;swabird</sub></td>
-<td align="right"><b>961</b></td>
+<td align="right"><b>962</b></td>
 <td align="right">78</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/Prototik"><img src="https://avatars.githubusercontent.com/u/1416030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prototik"><b>Sergey Shatunov</b></a><br><sub>&#64;Prototik</sub></td>
-<td align="right"><b>926</b></td>
+<td align="right"><b>924</b></td>
 <td align="right">45</td>
 <td><sub>Krasnoyarsk (Russia)</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/1t1sCooL"><img src="https://avatars.githubusercontent.com/u/137305666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1t1sCooL"><b>Mikhail Alabugin</b></a><br><sub>&#64;1t1sCooL</sub></td>
-<td align="right"><b>890</b></td>
-<td align="right">178</td>
+<td align="right"><b>892</b></td>
+<td align="right">179</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
@@ -1674,7 +1674,7 @@
 | Yekaterinburg | 10 | ▎ | #39 <a href="https://github.com/nsf">&#64;nsf</a> |
 | Kazan | 9 | ▎ | #34 <a href="https://github.com/NeilAlishev">&#64;NeilAlishev</a> |
 | Krasnodar | 8 | ▎ | #64 <a href="https://github.com/Kamil665">&#64;Kamil665</a> |
-| Krasnoyarsk | 6 | ▏ | #19 <a href="https://github.com/tsyganovvv">&#64;tsyganovvv</a> |
+| Krasnoyarsk | 6 | ▏ | #18 <a href="https://github.com/tsyganovvv">&#64;tsyganovvv</a> |
 | Nizhny Novgorod | 6 | ▏ | #52 <a href="https://github.com/dkurt">&#64;dkurt</a> |
 | Россия | 6 | ▏ | #95 <a href="https://github.com/Maximoff">&#64;Maximoff</a> |
 | Санкт-Петербург | 5 | ▏ | #109 <a href="https://github.com/JavaOPs">&#64;JavaOPs</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,408 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,430 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -479,44 +479,44 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/JeanStephDev"><img src="https://avatars.githubusercontent.com/u/204237544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeanStephDev"><b>JEAN STEPHANE ELIEL</b></a><br><sub>&#64;JeanStephDev</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">34</td>
+<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/mdjaman"><img src="https://avatars.githubusercontent.com/u/803262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdjaman"><b>Marcel Djaman</b></a><br><sub>&#64;mdjaman</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">71</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/malickshola"><img src="https://avatars.githubusercontent.com/u/11226956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malickshola"><b>Malick Shola</b></a><br><sub>&#64;malickshola</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">69</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/JowellDev"><img src="https://avatars.githubusercontent.com/u/81807502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JowellDev"><b>Joël Ephraïm Digbeu</b></a><br><sub>&#64;JowellDev</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">41</td>
 <td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/adrielzimbril"><img src="https://avatars.githubusercontent.com/u/109924237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrielzimbril"><b>Adriel Zimbril</b></a><br><sub>&#64;adrielzimbril</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">37</td>
 <td><sub>Abidjan, Ivory Coast</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/mooosmad"><img src="https://avatars.githubusercontent.com/u/48191764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mooosmad"><b>Shikasmadu</b></a><br><sub>&#64;mooosmad</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">37</td>
-<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/JeanStephDev"><img src="https://avatars.githubusercontent.com/u/204237544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeanStephDev"><b>JEAN-STEPH DEV</b></a><br><sub>&#64;JeanStephDev</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">34</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>

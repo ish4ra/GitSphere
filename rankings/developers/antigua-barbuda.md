@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;282 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;281 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AG.json">JSON</a>
 
 </div>
 
@@ -157,136 +157,136 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/1stLauxus"><img src="https://avatars.githubusercontent.com/u/143189422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1stLauxus"><b>Jake Edwards</b></a><br><sub>&#64;1stLauxus</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Antigua &amp; Barbuda</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/taikigz"><img src="https://avatars.githubusercontent.com/u/182965603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taikigz"><b>Taikigz</b></a><br><sub>&#64;taikigz</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Antigua y Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Dkson15"><img src="https://avatars.githubusercontent.com/u/68134808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dkson15"><b>Roy Keithley Jarvis</b></a><br><sub>&#64;Dkson15</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Antigua &amp; Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/Gesille"><img src="https://avatars.githubusercontent.com/u/123176172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gesille"><b>Giselle Georges</b></a><br><sub>&#64;Gesille</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">23</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/CasperJasper"><img src="https://avatars.githubusercontent.com/u/115446979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CasperJasper"><b>Kemier F. FRANCIS</b></a><br><sub>&#64;CasperJasper</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/lam61"><img src="https://avatars.githubusercontent.com/u/15035483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lam61"><b>Luther Mills</b></a><br><sub>&#64;lam61</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Javonte268"><img src="https://avatars.githubusercontent.com/u/77419624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Javonte268"><b>Javonte J. ANTHONY</b></a><br><sub>&#64;Javonte268</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Rickysue"><img src="https://avatars.githubusercontent.com/u/67427063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rickysue"><b>Rickysue</b></a><br><sub>&#64;Rickysue</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>19267 ,MacGyver Key ,North Jamalbury ,Massachus…</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/mgilkes"><img src="https://avatars.githubusercontent.com/u/6433533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgilkes"><b>Michael Gilkes</b></a><br><sub>&#64;mgilkes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/sixEightSeven"><img src="https://avatars.githubusercontent.com/u/7935897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sixEightSeven"><b>sixEightSeven</b></a><br><sub>&#64;sixEightSeven</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/AkeemGit"><img src="https://avatars.githubusercontent.com/u/181169312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkeemGit"><b>Akeem Richards</b></a><br><sub>&#64;AkeemGit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Antigua &amp; Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/FaraPatton"><img src="https://avatars.githubusercontent.com/u/137045169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FaraPatton"><b>Citizen&#95;97</b></a><br><sub>&#64;FaraPatton</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/berkeidoiwant"><img src="https://avatars.githubusercontent.com/u/182679040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berkeidoiwant"><b>berkeidoiwant</b></a><br><sub>&#64;berkeidoiwant</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Antigua en Barbuda (AG)</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/bridgbenladen"><img src="https://avatars.githubusercontent.com/u/183140867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bridgbenladen"><b>bridgbenladen</b></a><br><sub>&#64;bridgbenladen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Antigua en Barbuda (AG)</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/dariusscotland"><img src="https://avatars.githubusercontent.com/u/155107405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dariusscotland"><b>Darius Scotland</b></a><br><sub>&#64;dariusscotland</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/mistersexcombe"><img src="https://avatars.githubusercontent.com/u/182673295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mistersexcombe"><b>mistersexcombe</b></a><br><sub>&#64;mistersexcombe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Antigua en Barbuda (AG)</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/AlexsArchakov"><img src="https://avatars.githubusercontent.com/u/95367035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexsArchakov"><b>RoobaX</b></a><br><sub>&#64;AlexsArchakov</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/olefirenkoannaa"><img src="https://avatars.githubusercontent.com/u/154737742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olefirenkoannaa"><b>oldtestamentt</b></a><br><sub>&#64;olefirenkoannaa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/sundayndubuisi"><img src="https://avatars.githubusercontent.com/u/10173432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sundayndubuisi"><b>sunday ndubuisi george</b></a><br><sub>&#64;sundayndubuisi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Antigua and Barbuda</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/1stLauxus"><img src="https://avatars.githubusercontent.com/u/143189422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1stLauxus"><b>Jake Edwards</b></a><br><sub>&#64;1stLauxus</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Antigua &amp; Barbuda</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -460,7 +460,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Antigua and Barbuda | 30 | ████████ | #3 <a href="https://github.com/MeshaMakes">&#64;MeshaMakes</a> |
-| Antigua en Barbuda (AG) | 5 | █▍ | #32 <a href="https://github.com/berkeidoiwant">&#64;berkeidoiwant</a> |
+| Antigua en Barbuda (AG) | 5 | █▍ | #31 <a href="https://github.com/berkeidoiwant">&#64;berkeidoiwant</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/sake92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sake92/nand2tetris"><b>sake92/nand2tetris</b></a><br><sub>Nand2Tetris course solutions</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">27</td>
+<td>Scala</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/goranefbl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goranefbl/wpgens-wordpress-react-admin-panel"><b>goranefbl/wpgens-wordpress-react-admin-panel</b></a><br><sub>Beautiful WordPress Plugin Admin Panel in React and REST API. Simple to use.</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/miroslavpopovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miroslavpopovic/aspnetcore-workshop"><b>miroslavpopovic/aspnetcore-workshop</b></a><br><sub>A sample code and instructions for ASP.NET Core 3.0 workshop</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">16</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/sake92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sake92/nand2tetris"><b>sake92/nand2tetris</b></a><br><sub>Nand2Tetris course solutions</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">26</td>
-<td>Scala</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -746,7 +746,7 @@
 | Lua | 2 | ▊ | 1.8k | #10 <a href="https://github.com/marko-cerovac/material.nvim">marko-cerovac/material.nvim</a> |
 | Rust | 2 | ▊ | 917 | #14 <a href="https://github.com/adnanademovic/rosrust">adnanademovic/rosrust</a> |
 | Swift | 2 | ▊ | 571 | #26 <a href="https://github.com/amerhukic/AHDownloadButton">amerhukic/AHDownloadButton</a> |
-| Scala | 2 | ▊ | 189 | #70 <a href="https://github.com/sake92/hepek">sake92/hepek</a> |
+| Scala | 2 | ▊ | 190 | #70 <a href="https://github.com/sake92/hepek">sake92/hepek</a> |
 | PowerShell | 1 | ▍ | 612 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |
 | Kotlin | 1 | ▍ | 558 | #21 <a href="https://github.com/xiprox/ErrorView">xiprox/ErrorView</a> |
 | CSS | 1 | ▍ | 304 | #37 <a href="https://github.com/ribice/kiss">ribice/kiss</a> |

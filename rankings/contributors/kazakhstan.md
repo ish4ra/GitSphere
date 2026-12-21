@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>601</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;265k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>601</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;265k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KZ.json">JSON</a>
 
 </div>
 
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/D00mch"><img src="https://avatars.githubusercontent.com/u/14236531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D00mch"><b>Artur Dumchev</b></a><br><sub>&#64;D00mch · 71 followers</sub></td>
+<td><a href="https://github.com/D00mch"><img src="https://avatars.githubusercontent.com/u/14236531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D00mch"><b>Artur Dumchev</b></a><br><sub>&#64;D00mch · 70 followers</sub></td>
 <td align="right"><b>1,675</b></td>
 <td align="right">786</td>
 <td align="right">446</td>

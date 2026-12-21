@@ -200,21 +200,21 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/cw1997"><img src="https://avatars.githubusercontent.com/u/11588555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cw1997"><b>Chang Wei</b></a><br><sub>&#64;cw1997</sub></td>
-<td align="right"><b>1,236</b></td>
+<td align="right"><b>1,237</b></td>
 <td align="right">204</td>
 <td><sub>No. 9, Shida Rd., Da&#39;an Dist., Taipei City 1063…</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/uranusjr"><img src="https://avatars.githubusercontent.com/u/605277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uranusjr"><b>Tzu-ping Chung</b></a><br><sub>&#64;uranusjr</sub></td>
-<td align="right"><b>1,235</b></td>
+<td align="right"><b>1,236</b></td>
 <td align="right">180</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/CurtisChou-51"><img src="https://avatars.githubusercontent.com/u/71554373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CurtisChou-51"><b>Curtis</b></a><br><sub>&#64;CurtisChou-51</sub></td>
-<td align="right"><b>1,157</b></td>
+<td align="right"><b>1,165</b></td>
 <td align="right">22</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/KohakuBlueleaf"><img src="https://avatars.githubusercontent.com/u/59680068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KohakuBlueleaf"><b>Kohaku-Blueleaf</b></a><br><sub>&#64;KohakuBlueleaf</sub></td>
 <td align="right"><b>1,097</b></td>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><sub>Hsinchu, Taiwan</sub></td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/qazbnm456"><img src="https://avatars.githubusercontent.com/u/6451933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qazbnm456"><b>Syue Siang Su</b></a><br><sub>&#64;qazbnm456</sub></td>
-<td align="right"><b>1,086</b></td>
+<td align="right"><b>1,087</b></td>
 <td align="right">142</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -277,15 +277,15 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/r97221004"><img src="https://avatars.githubusercontent.com/u/79312588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r97221004"><b>Matt Chang</b></a><br><sub>&#64;r97221004</sub></td>
-<td align="right"><b>924</b></td>
+<td align="right"><b>933</b></td>
 <td align="right">11</td>
 <td><sub>Taipei, Taichung</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/strategist922"><img src="https://avatars.githubusercontent.com/u/2128570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strategist922"><b>James Chang</b></a><br><sub>&#64;strategist922</sub></td>
-<td align="right"><b>918</b></td>
-<td align="right">9,354</td>
+<td align="right"><b>920</b></td>
+<td align="right">9,358</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/yuaanlin"><img src="https://avatars.githubusercontent.com/u/21105863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuaanlin"><b>Yuanlin Lin</b></a><br><sub>&#64;yuaanlin</sub></td>
-<td align="right"><b>810</b></td>
+<td align="right"><b>811</b></td>
 <td align="right">89</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -953,8 +953,8 @@
 | 311 | [Eason Lin](https://github.com/easonlin404) <sub>&#64;easonlin404</sub> | **208** | 95 | <sub>Taiwan</sub> |
 | 312 | [Rplus](https://github.com/Rplus) <sub>&#64;Rplus</sub> | **207** | 105 | <sub>Taipei, Taiwan</sub> |
 | 313 | [Mike Huang](https://github.com/wellwind) <sub>&#64;wellwind</sub> | **206** | 211 | <sub>Taipei, Taiwan</sub> |
-| 314 | [Jason Wu](https://github.com/Jasonnor) <sub>&#64;Jasonnor</sub> | **206** | 37 | <sub>Taiwan</sub> |
-| 315 | [Ming-der Wang](https://github.com/mingderwang) <sub>&#64;mingderwang</sub> | **205** | 1,483 | <sub>Taipei, Taiwan</sub> |
+| 314 | [Ming-der Wang](https://github.com/mingderwang) <sub>&#64;mingderwang</sub> | **205** | 1,483 | <sub>Taipei, Taiwan</sub> |
+| 315 | [Jason Wu](https://github.com/Jasonnor) <sub>&#64;Jasonnor</sub> | **205** | 37 | <sub>Taiwan</sub> |
 | 316 | [Chia-Chi Chang](https://github.com/c3h3) <sub>&#64;c3h3</sub> | **204** | 279 | <sub>Taipei</sub> |
 | 317 | [Johnson Sun](https://github.com/j3soon) <sub>&#64;j3soon</sub> | **204** | 206 | <sub>Taiwan</sub> |
 | 318 | [kevingo](https://github.com/kevingo) <sub>&#64;kevingo</sub> | **204** | 133 | <sub>Taiwan</sub> |

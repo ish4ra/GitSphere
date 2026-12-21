@@ -386,21 +386,21 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/vincentwongmax"><img src="https://avatars.githubusercontent.com/u/61440757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincentwongmax"><b>vincentwongmax</b></a><br><sub>&#64;vincentwongmax · 5 followers</sub></td>
+<td align="right"><b>276</b></td>
+<td align="right">273</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/ken0225"><img src="https://avatars.githubusercontent.com/u/61583324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken0225"><b>Ke&quot;Ken&quot;WANG</b></a><br><sub>&#64;ken0225 · 428 followers</sub></td>
 <td align="right"><b>273</b></td>
 <td align="right">270</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/vincentwongmax"><img src="https://avatars.githubusercontent.com/u/61440757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincentwongmax"><b>vincentwongmax</b></a><br><sub>&#64;vincentwongmax · 5 followers</sub></td>
-<td align="right"><b>261</b></td>
-<td align="right">258</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -467,15 +467,6 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/Max-YUAN-22"><img src="https://avatars.githubusercontent.com/u/173641483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Max-YUAN-22"><b>Tianzuo Yuan</b></a><br><sub>&#64;Max-YUAN-22 · 4 followers</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">205</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/K4Lok"><img src="https://avatars.githubusercontent.com/u/82365010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K4Lok"><b>KaLok Sam</b></a><br><sub>&#64;K4Lok · 19 followers</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">172</td>
@@ -484,7 +475,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/WindoC"><img src="https://avatars.githubusercontent.com/u/10722906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WindoC"><b>Antonio Cheong</b></a><br><sub>&#64;WindoC · 5 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">149</td>
@@ -493,11 +484,20 @@
 <td align="right">38</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/nintreesssss"><img src="https://avatars.githubusercontent.com/u/254861706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nintreesssss"><b>nintreesssss</b></a><br><sub>&#64;nintreesssss · 7 followers</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">200</td>
 <td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/Max-YUAN-22"><img src="https://avatars.githubusercontent.com/u/173641483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Max-YUAN-22"><b>Tianzuo Yuan</b></a><br><sub>&#64;Max-YUAN-22 · 4 followers</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">199</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1371,7 +1371,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Elder Ryan](https://github.com/RyanKung) <sub>&#64;RyanKung</sub> | **54** | #3 |
-| 🥈 | [KaLok Sam](https://github.com/K4Lok) <sub>&#64;K4Lok</sub> | **15** | #51 |
+| 🥈 | [KaLok Sam](https://github.com/K4Lok) <sub>&#64;K4Lok</sub> | **15** | #50 |
 | 🥉 | [Lemon Lam](https://github.com/alemonmk) <sub>&#64;alemonmk</sub> | **11** | #31 |
 | 4 | [Bai Lujia](https://github.com/LumiaBlack51) <sub>&#64;LumiaBlack51</sub> | **7** | #21 |
 | 5 | [Rimuru](https://github.com/RimuruTempest0417) <sub>&#64;RimuruTempest0417</sub> | **5** | #18 |
@@ -1395,7 +1395,7 @@
 | 5 | [hheei](https://github.com/hheei) <sub>&#64;hheei</sub> | **59** | #8 |
 | 6 | [zayn](https://github.com/DSYZayn) <sub>&#64;DSYZayn</sub> | **43** | #40 |
 | 7 | [Peng](https://github.com/mugpeng) <sub>&#64;mugpeng</sub> | **38** | #6 |
-| 8 | [Antonio Cheong](https://github.com/WindoC) <sub>&#64;WindoC</sub> | **38** | #52 |
+| 8 | [Antonio Cheong](https://github.com/WindoC) <sub>&#64;WindoC</sub> | **38** | #51 |
 | 9 | [Chinge Yang](https://github.com/ygqygq2) <sub>&#64;ygqygq2</sub> | **30** | #24 |
 | 10 | [Emily Chan](https://github.com/emilyykchan) <sub>&#64;emilyykchan</sub> | **30** | #48 |
 
@@ -1405,7 +1405,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 772 of 1,121 discovered developers (349 awaiting measurement).
+- **Measured:** 772 of 1,120 discovered developers (348 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

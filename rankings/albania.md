@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/edenkollcinaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edenkollcinaku/ExpressiveUI"><b>edenkollcinaku/ExpressiveUI</b></a><br><sub>Material 3 Expressive components for SwiftUI</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
@@ -360,31 +360,31 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/pieroboseta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pieroboseta/APOCALYPSE"><b>pieroboseta/APOCALYPSE</b></a><br><sub>A 100% free curated collection of essential books and encyclopedias covering survival, medicine, science, history, geog…</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/orgito1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orgito1015/free-cybersecurity-certifications"><b>orgito1015/free-cybersecurity-certifications</b></a><br><sub>In this repository, you will find a collection of free cybersecurity courses, each offering a certificate upon completi…</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/Instagram-Multi-Feature-Bot"><b>redianmarku/Instagram-Multi-Feature-Bot</b></a><br><sub>A python instagram selenium bot that can scrape most recents posts, usernames, send DMs or comment on these posts.</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
-<td><img src="https://github.com/pieroboseta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pieroboseta/APOCALYPSE"><b>pieroboseta/APOCALYPSE</b></a><br><sub>A 100% free curated collection of essential books and encyclopedias covering survival, medicine, science, history, geog…</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">6</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/adamyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamyi/notes_to_keep"><b>adamyi/notes&#95;to&#95;keep</b></a><br><sub>Export all your Apple iCloud Notes to your Google Keep.</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">5</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/orgito1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orgito1015/free-cybersecurity-certifications"><b>orgito1015/free-cybersecurity-certifications</b></a><br><sub>In this repository, you will find a collection of free cybersecurity courses, each offering a certificate upon completi…</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">5</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -737,14 +737,14 @@
 | Python | 15 | ███████ | 1.2k | #18 <a href="https://github.com/redianmarku/Django-Twitter-Clone">redianmarku/Django-Twitter-Clone</a> |
 | PHP | 9 | ████▎ | 1.9k | #4 <a href="https://github.com/banago/PHPloy">banago/PHPloy</a> |
 | Shell | 6 | ██▉ | 2.0k | #3 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |
-| No language detected | 6 | ██▉ | 383 | #30 <a href="https://github.com/Leeway-95/TSA-TSQA-with-LLMs">Leeway-95/TSA-TSQA-with-LLMs</a> |
+| No language detected | 6 | ██▉ | 387 | #30 <a href="https://github.com/Leeway-95/TSA-TSQA-with-LLMs">Leeway-95/TSA-TSQA-with-LLMs</a> |
 | Go | 4 | █▉ | 815 | #9 <a href="https://github.com/satellity/satellity">satellity/satellity</a> |
 | HTML | 3 | █▍ | 603 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
 | CSS | 3 | █▍ | 441 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
 | C# | 3 | █▍ | 86 | #83 <a href="https://github.com/nertilpoci/PeopleCounter">nertilpoci/PeopleCounter</a> |
 | C++ | 2 | █ | 709 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
 | C | 2 | █ | 594 | #10 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
-| Swift | 2 | █ | 540 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
+| Swift | 2 | █ | 541 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
 | Java | 2 | █ | 115 | #39 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
 | Makefile | 2 | █ | 79 | #60 <a href="https://github.com/redispade/device_xiaomi_grus-twrp">redispade/device&#95;xiaomi&#95;grus-twrp</a> |
 | Kotlin | 1 | ▌ | 12k | #1 <a href="https://github.com/deniscerri/ytdlnis">deniscerri/ytdlnis</a> |

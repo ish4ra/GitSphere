@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/n6617x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n6617x/Fortnitebuilds"><b>n6617x/Fortnitebuilds</b></a><br><sub>The largest Fortnite Builds archive.</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">98</td>
 <td>—</td>
 </tr>
@@ -767,7 +767,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 48 stars; 150 attributed candidates are tracked.
 - 116 multi-repository owners are queued for expansion.
-- **Location discovery:** term 40 of 84 in round 1.
+- **Location discovery:** term 43 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

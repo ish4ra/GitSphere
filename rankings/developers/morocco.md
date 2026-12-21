@@ -67,21 +67,21 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ILyasZobair"><img src="https://avatars.githubusercontent.com/u/136468474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ILyasZobair"><b>ILyas Zobair</b></a><br><sub>&#64;ILyasZobair</sub></td>
-<td align="right"><b>1,501</b></td>
+<td align="right"><b>1,503</b></td>
 <td align="right">66</td>
 <td><sub>Tangier, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/zakarialaoui10"><img src="https://avatars.githubusercontent.com/u/63521765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakarialaoui10"><b>ZAKARIA ELALAOUI</b></a><br><sub>&#64;zakarialaoui10</sub></td>
-<td align="right"><b>1,395</b></td>
+<td align="right"><b>1,393</b></td>
 <td align="right">55</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Abdellahsyani"><img src="https://avatars.githubusercontent.com/u/133210126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdellahsyani"><b>Abdellah</b></a><br><sub>&#64;Abdellahsyani</sub></td>
-<td align="right"><b>1,336</b></td>
+<td align="right"><b>1,345</b></td>
 <td align="right">50</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/yjose"><img src="https://avatars.githubusercontent.com/u/11137944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjose"><b>Youssouf EL AZIZI</b></a><br><sub>&#64;yjose</sub></td>
-<td align="right"><b>1,133</b></td>
+<td align="right"><b>1,134</b></td>
 <td align="right">94</td>
 <td><sub>Casablanca, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/MrMDrX"><img src="https://avatars.githubusercontent.com/u/106492427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrMDrX"><b>Med</b></a><br><sub>&#64;MrMDrX</sub></td>
-<td align="right"><b>1,079</b></td>
+<td align="right"><b>1,082</b></td>
 <td align="right">37</td>
 <td><sub>Morocco, Earth</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Safae26"><img src="https://avatars.githubusercontent.com/u/149904770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Safae26"><b>Safae ERAJI</b></a><br><sub>&#64;Safae26</sub></td>
-<td align="right"><b>1,023</b></td>
+<td align="right"><b>1,035</b></td>
 <td align="right">40</td>
 <td><sub>Meknes, Morocco</sub></td>
 </tr>
@@ -144,14 +144,14 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/yezz123"><img src="https://avatars.githubusercontent.com/u/52716203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yezz123"><b>Yasser Tahiri</b></a><br><sub>&#64;yezz123</sub></td>
-<td align="right"><b>919</b></td>
+<td align="right"><b>920</b></td>
 <td align="right">51</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/walidbosso"><img src="https://avatars.githubusercontent.com/u/121355412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walidbosso"><b>Walid BOUSSOU</b></a><br><sub>&#64;walidbosso</sub></td>
-<td align="right"><b>855</b></td>
+<td align="right"><b>862</b></td>
 <td align="right">30</td>
 <td><sub>Tetouan, Morocco.</sub></td>
 </tr>
@@ -556,30 +556,30 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/Ayoub-Benramdane"><img src="https://avatars.githubusercontent.com/u/145620173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoub-Benramdane"><b>Ayoub Benrmadane</b></a><br><sub>&#64;Ayoub-Benramdane</sub></td>
+<td align="right"><b>304</b></td>
+<td align="right">50</td>
+<td><sub>Morocco</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/MrMugiwara"><img src="https://avatars.githubusercontent.com/u/7062695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrMugiwara"><b>Soufiane Boussali</b></a><br><sub>&#64;MrMugiwara</sub></td>
 <td align="right"><b>303</b></td>
 <td align="right">745</td>
 <td><sub>Casablanca</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/salahmanaa"><img src="https://avatars.githubusercontent.com/u/168567916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahmanaa"><b>salaheddine manaa</b></a><br><sub>&#64;salahmanaa</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">19</td>
 <td><sub>tanger , morocco</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/bashichda"><img src="https://avatars.githubusercontent.com/u/96314125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashichda"><b>Youssef Ichda</b></a><br><sub>&#64;bashichda</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">21</td>
-<td><sub>Morocco</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/Ayoub-Benramdane"><img src="https://avatars.githubusercontent.com/u/145620173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoub-Benramdane"><b>Ayoub Benrmadane</b></a><br><sub>&#64;Ayoub-Benramdane</sub></td>
-<td align="right"><b>298</b></td>
-<td align="right">50</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,334 attributed developers are tracked; the cutoff is 41 followers.
+- Organizations are excluded. 2,348 attributed developers are tracked; the cutoff is 41 followers.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -1330,18 +1330,18 @@
 | 486 | [Abdirashid kheyre](https://github.com/kheyrem) <sub>&#64;kheyrem</sub> | **2** | 1 | 0 | 0 | 0 |
 | 487 | [Abdirisak Mohamed](https://github.com/halac) <sub>&#64;halac</sub> | **2** | 0 | 1 | 0 | 0 |
 | 488 | [Ahmed&#95;hefow](https://github.com/hefow) <sub>&#64;hefow</sub> | **2** | 0 | 0 | 0 | 0 |
-| 489 | [foosi morris](https://github.com/morris54) <sub>&#64;morris54</sub> | **2** | 0 | 0 | 0 | 0 |
-| 490 | [Yonis Elmi Nur](https://github.com/YonisElmi) <sub>&#64;YonisElmi</sub> | **2** | 0 | 0 | 0 | 0 |
-| 491 | [Hussein Ahmed Mahad](https://github.com/amhusseinahmed) <sub>&#64;amhusseinahmed</sub> | **2** | 0 | 0 | 0 | 0 |
-| 492 | [Abdihakiin Adan afrah](https://github.com/xakiin66) <sub>&#64;xakiin66</sub> | **2** | 0 | 0 | 0 | 0 |
-| 493 | [Izadine alpha](https://github.com/izadin33) <sub>&#64;izadin33</sub> | **2** | 0 | 0 | 0 | 0 |
-| 494 | [Bile Mahamed](https://github.com/mjanagale) <sub>&#64;mjanagale</sub> | **2** | 0 | 0 | 0 | 0 |
-| 495 | [Zakaria Sultan](https://github.com/Zakariye-suldaan) <sub>&#64;Zakariye-suldaan</sub> | **2** | 0 | 0 | 0 | 0 |
-| 496 | [Nasro Muuse](https://github.com/Nasrah-muse) <sub>&#64;Nasrah-muse</sub> | **1** | 1 | 0 | 0 | 0 |
-| 497 | [Mohamed Abdullahi Hassan](https://github.com/zayidmohamedy) <sub>&#64;zayidmohamedy</sub> | **1** | 1 | 0 | 0 | 0 |
-| 498 | [Mohamed Muhudin](https://github.com/Haashimi) <sub>&#64;Haashimi</sub> | **1** | 1 | 0 | 0 | 0 |
-| 499 | [Abdirahman Dirie](https://github.com/AbdirahmanDirie) <sub>&#64;AbdirahmanDirie</sub> | **1** | 1 | 0 | 0 | 0 |
-| 500 | [Mohamed Salad Mohamed](https://github.com/moha-salad64) <sub>&#64;moha-salad64</sub> | **1** | 1 | 0 | 0 | 0 |
+| 489 | [Yonis Elmi Nur](https://github.com/YonisElmi) <sub>&#64;YonisElmi</sub> | **2** | 0 | 0 | 0 | 0 |
+| 490 | [Hussein Ahmed Mahad](https://github.com/amhusseinahmed) <sub>&#64;amhusseinahmed</sub> | **2** | 0 | 0 | 0 | 0 |
+| 491 | [Abdihakiin Adan afrah](https://github.com/xakiin66) <sub>&#64;xakiin66</sub> | **2** | 0 | 0 | 0 | 0 |
+| 492 | [Izadine alpha](https://github.com/izadin33) <sub>&#64;izadin33</sub> | **2** | 0 | 0 | 0 | 0 |
+| 493 | [Bile Mahamed](https://github.com/mjanagale) <sub>&#64;mjanagale</sub> | **2** | 0 | 0 | 0 | 0 |
+| 494 | [Zakaria Sultan](https://github.com/Zakariye-suldaan) <sub>&#64;Zakariye-suldaan</sub> | **2** | 0 | 0 | 0 | 0 |
+| 495 | [Nasro Muuse](https://github.com/Nasrah-muse) <sub>&#64;Nasrah-muse</sub> | **1** | 1 | 0 | 0 | 0 |
+| 496 | [Mohamed Abdullahi Hassan](https://github.com/zayidmohamedy) <sub>&#64;zayidmohamedy</sub> | **1** | 1 | 0 | 0 | 0 |
+| 497 | [Mohamed Muhudin](https://github.com/Haashimi) <sub>&#64;Haashimi</sub> | **1** | 1 | 0 | 0 | 0 |
+| 498 | [Abdirahman Dirie](https://github.com/AbdirahmanDirie) <sub>&#64;AbdirahmanDirie</sub> | **1** | 1 | 0 | 0 | 0 |
+| 499 | [Mohamed Salad Mohamed](https://github.com/moha-salad64) <sub>&#64;moha-salad64</sub> | **1** | 1 | 0 | 0 | 0 |
+| 500 | [Suhayb Abdikariim Osman](https://github.com/Zuhayb-Gardaf) <sub>&#64;Zuhayb-Gardaf</sub> | **1** | 1 | 0 | 0 | 0 |
 
 </details>
 
@@ -1350,15 +1350,15 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [Suhayb Abdikariim Osman](https://github.com/Zuhayb-Gardaf) <sub>&#64;Zuhayb-Gardaf</sub> | **1** | 1 | 0 | 0 | 0 |
-| 502 | [Abdiwakil Adan](https://github.com/bukhaari) <sub>&#64;bukhaari</sub> | **1** | 1 | 0 | 0 | 0 |
-| 503 | [Abdirahman Mohamoud](https://github.com/Bro-Maankah) <sub>&#64;Bro-Maankah</sub> | **1** | 0 | 0 | 0 | 0 |
-| 504 | [Fahad M. A. Albasrawie](https://github.com/fahad-albasrawie) <sub>&#64;fahad-albasrawie</sub> | **1** | 0 | 0 | 0 | 0 |
-| 505 | [amein abdi](https://github.com/ameinabdi) <sub>&#64;ameinabdi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 506 | [Abdilaahi Mowliid Dhaqane](https://github.com/Dhaqane-00) <sub>&#64;Dhaqane-00</sub> | **1** | 0 | 0 | 0 | 0 |
-| 507 | [Hinda-Abdullahi](https://github.com/HindaAbdullahi) <sub>&#64;HindaAbdullahi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 508 | [Fatima Hassan Mohamed](https://github.com/FatymaHassan) <sub>&#64;FatymaHassan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 509 | [Hassan Ali](https://github.com/HassAlli) <sub>&#64;HassAlli</sub> | **1** | 0 | 0 | 0 | 0 |
+| 501 | [Abdiwakil Adan](https://github.com/bukhaari) <sub>&#64;bukhaari</sub> | **1** | 1 | 0 | 0 | 0 |
+| 502 | [Abdirahman Mohamoud](https://github.com/Bro-Maankah) <sub>&#64;Bro-Maankah</sub> | **1** | 0 | 0 | 0 | 0 |
+| 503 | [Fahad M. A. Albasrawie](https://github.com/fahad-albasrawie) <sub>&#64;fahad-albasrawie</sub> | **1** | 0 | 0 | 0 | 0 |
+| 504 | [amein abdi](https://github.com/ameinabdi) <sub>&#64;ameinabdi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 505 | [Abdilaahi Mowliid Dhaqane](https://github.com/Dhaqane-00) <sub>&#64;Dhaqane-00</sub> | **1** | 0 | 0 | 0 | 0 |
+| 506 | [Hinda-Abdullahi](https://github.com/HindaAbdullahi) <sub>&#64;HindaAbdullahi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 507 | [Fatima Hassan Mohamed](https://github.com/FatymaHassan) <sub>&#64;FatymaHassan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 508 | [Hassan Ali](https://github.com/HassAlli) <sub>&#64;HassAlli</sub> | **1** | 0 | 0 | 0 | 0 |
+| 509 | [foosi morris](https://github.com/morris54) <sub>&#64;morris54</sub> | **1** | 0 | 0 | 0 | 0 |
 | 510 | [Abdirahman Hassan Mohamed](https://github.com/Abdirahmaan-Hassan) <sub>&#64;Abdirahmaan-Hassan</sub> | **1** | 0 | 0 | 0 | 0 |
 | 511 | [Eng Ducaale Adam](https://github.com/ducaaleyare) <sub>&#64;ducaaleyare</sub> | **1** | 0 | 0 | 0 | 1 |
 | 512 | [Ayub Abdirashid](https://github.com/AyubAbdirashid) <sub>&#64;AyubAbdirashid</sub> | **1** | 0 | 0 | 0 | 0 |
@@ -1429,7 +1429,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 738 of 1,378 discovered developers (640 awaiting measurement).
+- **Measured:** 738 of 1,377 discovered developers (639 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 32 of 99 in round 1.

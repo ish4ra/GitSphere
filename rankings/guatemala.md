@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GT.json">JSON</a>
 
 </div>
 
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/ricardious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricardious/liquid-glass-sandbox"><b>ricardious/liquid-glass-sandbox</b></a></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">0</td>
 <td>Astro</td>
 </tr>
@@ -744,7 +744,7 @@
 | C++ | 4 | ██▎ | 197 | #35 <a href="https://github.com/siidney/Cpp-How-To-Program-9E">siidney/Cpp-How-To-Program-9E</a> |
 | Dart | 3 | █▊ | 1.7k | #1 <a href="https://github.com/robertodevs/flutter_ecommerce_template">robertodevs/flutter&#95;ecommerce&#95;template</a> |
 | Objective-C | 3 | █▊ | 567 | #9 <a href="https://github.com/deivuh/DODropletManager-OSX">deivuh/DODropletManager-OSX</a> |
-| Astro | 3 | █▊ | 326 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
+| Astro | 3 | █▊ | 327 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
 | HTML | 3 | █▊ | 208 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |
 | Vim Script | 2 | █▏ | 570 | #13 <a href="https://github.com/wuelnerdotexe/vim-enfocado">wuelnerdotexe/vim-enfocado</a> |
 | Rust | 2 | █▏ | 517 | #10 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |

@@ -782,6 +782,15 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/Donald179"><img src="https://avatars.githubusercontent.com/u/203954864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donald179"><b>Donald179</b></a><br><sub>&#64;Donald179 · 8 followers</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">113</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/codebadolo"><img src="https://avatars.githubusercontent.com/u/122725139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codebadolo"><b>Badolo Geofroy</b></a><br><sub>&#64;codebadolo · 119 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">121</td>
@@ -790,7 +799,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Mohamed-236"><img src="https://avatars.githubusercontent.com/u/157816772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-236"><b>Mohamed OUEDRAOGO</b></a><br><sub>&#64;Mohamed-236 · 1 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">115</td>
@@ -799,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/tikayere"><img src="https://avatars.githubusercontent.com/u/205467650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tikayere"><b>Pourou Tikayere Dominique</b></a><br><sub>&#64;tikayere · 0 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">98</td>
@@ -808,7 +817,7 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Wendlac"><img src="https://avatars.githubusercontent.com/u/44574616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wendlac"><b>Design Wend</b></a><br><sub>&#64;Wendlac · 1 followers</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">122</td>
@@ -817,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Abdine24"><img src="https://avatars.githubusercontent.com/u/115940661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdine24"><b>Abdine NIKIEMA</b></a><br><sub>&#64;Abdine24 · 3 followers</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">114</td>
@@ -826,7 +835,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/kulturman"><img src="https://avatars.githubusercontent.com/u/11850979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulturman"><b>Arnaud Bakyono</b></a><br><sub>&#64;kulturman · 37 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">106</td>
@@ -835,7 +844,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/haroemmanuel"><img src="https://avatars.githubusercontent.com/u/212970395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haroemmanuel"><b>HARO Emmanuel</b></a><br><sub>&#64;haroemmanuel · 1 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">122</td>
@@ -844,19 +853,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Giova03"><img src="https://avatars.githubusercontent.com/u/88984310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giova03"><b>BAMOGO Pingdwendé Giovanni</b></a><br><sub>&#64;Giova03 · 0 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">115</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/Donald179"><img src="https://avatars.githubusercontent.com/u/203954864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donald179"><b>Donald179</b></a><br><sub>&#64;Donald179 · 8 followers</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">106</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

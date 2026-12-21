@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/marjanovicbrane"><img src="https://avatars.githubusercontent.com/u/61464267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marjanovicbrane"><b>Brane Marjanovic</b></a><br><sub>&#64;marjanovicbrane</sub></td>
-<td align="right"><b>970</b></td>
+<td align="right"><b>969</b></td>
 <td align="right">17</td>
 <td><sub>Banja Luka, Serb Republic</sub></td>
 </tr>
@@ -1348,7 +1348,7 @@
 | 698 | [Hajrić Mirza](https://github.com/Iris94) <sub>&#64;Iris94</sub> | **3** | 29 | <sub>Bosnia and Herzegovina</sub> |
 | 699 | [Enver Balalic](https://github.com/Enverbalalic) <sub>&#64;Enverbalalic</sub> | **3** | 27 | <sub>Bosnia and Herzegovina, Mostar</sub> |
 | 700 | [Nedim Tokić](https://github.com/nedimtokic) <sub>&#64;nedimtokic</sub> | **3** | 25 | <sub>Tuzla Bosnia and Herzegovina</sub> |
-| 701 | [Omar Petričević](https://github.com/OPetricevic) <sub>&#64;OPetricevic</sub> | **3** | 24 | <sub>Tuzla, Bosnia &amp; Herzegovina</sub> |
+| 701 | [Omar Petričević](https://github.com/OPetricevic) <sub>&#64;OPetricevic</sub> | **3** | 25 | <sub>Tuzla, Bosnia &amp; Herzegovina</sub> |
 | 702 | [Ahmed Kucuk](https://github.com/ahmedkucuk23) <sub>&#64;ahmedkucuk23</sub> | **3** | 23 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 703 | [zelimirmaletic](https://github.com/zelimirmaletic) <sub>&#64;zelimirmaletic</sub> | **3** | 21 | <sub>Banja Luka, Republic of Srpska,…</sub> |
 | 704 | [Muhamed Huseinbašić](https://github.com/demahum) <sub>&#64;demahum</sub> | **3** | 20 | <sub>Bosnia and Herzegovina</sub> |

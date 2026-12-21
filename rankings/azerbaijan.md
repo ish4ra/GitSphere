@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/rafosw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafosw/APKdevastate"><b>rafosw/APKdevastate</b></a><br><sub>Advanced analysis software for APK payloads created by RATs.</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">10</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/ufazien"><b>martian56/ufazien</b></a><br><sub>Student platform for UFAZ: GPA and average calculators, blog, community with real-time chat, web hosting for student pr…</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/rafosw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafosw/APKdevastate"><b>rafosw/APKdevastate</b></a><br><sub>Advanced analysis software for APK payloads created by RATs.</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">10</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -409,29 +409,29 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/ismatBabirli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismatBabirli/pelmet"><b>ismatBabirli/pelmet</b></a><br><sub>Reclaim the macOS menu bar icons your MacBook notch hides. Pelmet is a free, open-source, permission-free menu bar orga…</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">1</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/tessery"><b>martian56/tessery</b></a><br><sub>Self-hosted platform to design software systems visually, generate their code and deploy them from development to produ…</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">22</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/versionarte"><b>kamranbekirovyz/versionarte</b></a><br><sub>🔢 Force update your Flutter apps with a few lines of code</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">14</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">57</td>
-<td><img src="https://github.com/ismatBabirli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismatBabirli/pelmet"><b>ismatBabirli/pelmet</b></a><br><sub>Reclaim the macOS menu bar icons your MacBook notch hides. Pelmet is a free, open-source, permission-free menu bar orga…</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">1</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/tessery"><b>martian56/tessery</b></a><br><sub>Self-hosted platform to design software systems visually, generate their code and deploy them from development to produ…</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">22</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">59</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/venx"><b>martian56/venx</b></a><br><sub>Wifi cracking, pentesting tool. Pre-connection and Post-connection attacks. Capturing handshakes and cracking existing…</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
@@ -735,10 +735,10 @@
 | Python | 25 | ████████ | 5.7k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
 | TypeScript | 10 | ███▎ | 7.1k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
 | No language detected | 8 | ██▌ | 873 | #16 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
-| C# | 8 | ██▌ | 846 | #12 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
+| C# | 8 | ██▌ | 848 | #12 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | Dart | 8 | ██▌ | 816 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
 | JavaScript | 8 | ██▌ | 412 | #49 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
-| Swift | 5 | █▋ | 430 | #31 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
+| Swift | 5 | █▋ | 431 | #31 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
 | Rust | 4 | █▎ | 1.1k | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
 | Go | 4 | █▎ | 990 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | Kotlin | 4 | █▎ | 519 | #15 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |

@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/sergiornelas"><img src="https://avatars.githubusercontent.com/u/42797252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiornelas"><b>Sergio Ornelas</b></a><br><sub>&#64;sergiornelas</sub></td>
-<td align="right"><b>1,467</b></td>
+<td align="right"><b>1,475</b></td>
 <td align="right">26</td>
 <td><sub>Guadalajara, Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/doguedogue"><img src="https://avatars.githubusercontent.com/u/23409026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doguedogue"><b>Rafael Vilches</b></a><br><sub>&#64;doguedogue</sub></td>
-<td align="right"><b>1,357</b></td>
+<td align="right"><b>1,363</b></td>
 <td align="right">89</td>
 <td><sub>Mexico City</sub></td>
 </tr>
@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/condabeta"><img src="https://avatars.githubusercontent.com/u/61369488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/condabeta"><b>condabeta</b></a><br><sub>&#64;condabeta</sub></td>
-<td align="right"><b>874</b></td>
+<td align="right"><b>873</b></td>
 <td align="right">26</td>
 <td><sub>Mexico city</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/pepeangell5"><img src="https://avatars.githubusercontent.com/u/117491715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pepeangell5"><b>PepeAngell</b></a><br><sub>&#64;pepeangell5</sub></td>
-<td align="right"><b>856</b></td>
+<td align="right"><b>857</b></td>
 <td align="right">25</td>
 <td><sub>Los Mochis, Sinaloa, México</sub></td>
 </tr>
@@ -798,14 +798,14 @@
 | 164 | [Código IoT](https://github.com/codigo-iot) <sub>&#64;codigo-iot</sub> | **205** | 110 | <sub>CDMX</sub> |
 | 165 | [p0pc0rninj4](https://github.com/hackermexico) <sub>&#64;hackermexico</sub> | **204** | 149 | <sub>México</sub> |
 | 166 | [Nhomar &#91;Vauxoo&#93;](https://github.com/nhomar) <sub>&#64;nhomar</sub> | **202** | 73 | <sub>Colima - México</sub> |
-| 167 | [Edgar Ramírez Mondragón](https://github.com/edgarrmondragon) <sub>&#64;edgarrmondragon</sub> | **200** | 58 | <sub>Mexico</sub> |
-| 168 | [Kyle King](https://github.com/KyleKing) <sub>&#64;KyleKing</sub> | **199** | 96 | <sub>Mexico CIty</sub> |
-| 169 | [Oscar Javier Blancarte Iturralde](https://github.com/oscarjb1) <sub>&#64;oscarjb1</sub> | **198** | 37 | <sub>Mexico City</sub> |
-| 170 | [klozz (TeamMEX)](https://github.com/Klozz) <sub>&#64;Klozz</sub> | **197** | 737 | <sub>Michoacán , México</sub> |
-| 171 | [Jorge Barba](https://github.com/barba99) <sub>&#64;barba99</sub> | **197** | 64 | <sub>México</sub> |
-| 172 | [J. Christian Romero Hernández](https://github.com/jcromerohdz) <sub>&#64;jcromerohdz</sub> | **196** | 275 | <sub>Tijuana, Baja California, México</sub> |
-| 173 | [. ୨୧ ݁⠀᥎꫶ׁׅᥱᥒㅤׄ ׅ !!](https://github.com/angelizd) <sub>&#64;angelizd</sub> | **195** | 1 | <sub>⭒ lurking or off-tab, w2i. ( ੭…</sub> |
-| 174 | [Rodolfo González González](https://github.com/rgglez) <sub>&#64;rgglez</sub> | **194** | 100 | <sub>México</sub> |
+| 167 | [Rodolfo González González](https://github.com/rgglez) <sub>&#64;rgglez</sub> | **200** | 101 | <sub>México</sub> |
+| 168 | [Edgar Ramírez Mondragón](https://github.com/edgarrmondragon) <sub>&#64;edgarrmondragon</sub> | **200** | 58 | <sub>Mexico</sub> |
+| 169 | [Kyle King](https://github.com/KyleKing) <sub>&#64;KyleKing</sub> | **199** | 96 | <sub>Mexico CIty</sub> |
+| 170 | [Oscar Javier Blancarte Iturralde](https://github.com/oscarjb1) <sub>&#64;oscarjb1</sub> | **198** | 37 | <sub>Mexico City</sub> |
+| 171 | [klozz (TeamMEX)](https://github.com/Klozz) <sub>&#64;Klozz</sub> | **197** | 737 | <sub>Michoacán , México</sub> |
+| 172 | [Jorge Barba](https://github.com/barba99) <sub>&#64;barba99</sub> | **197** | 64 | <sub>México</sub> |
+| 173 | [J. Christian Romero Hernández](https://github.com/jcromerohdz) <sub>&#64;jcromerohdz</sub> | **196** | 275 | <sub>Tijuana, Baja California, México</sub> |
+| 174 | [. ୨୧ ݁⠀᥎꫶ׁׅᥱᥒㅤׄ ׅ !!](https://github.com/angelizd) <sub>&#64;angelizd</sub> | **195** | 1 | <sub>⭒ lurking or off-tab, w2i. ( ੭…</sub> |
 | 175 | [Abe Estrada](https://github.com/AbeEstrada) <sub>&#64;AbeEstrada</sub> | **194** | 61 | <sub>México</sub> |
 | 176 | [Angel Santiago Jaime Zavala](https://github.com/AnhellO) <sub>&#64;AnhellO</sub> | **191** | 69 | <sub>Coahuila, México</sub> |
 | 177 | [Maria Teresa Ortiz](https://github.com/tereom) <sub>&#64;tereom</sub> | **191** | 68 | <sub>Mexico</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,274 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,288 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

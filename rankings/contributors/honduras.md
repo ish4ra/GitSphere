@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>543</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>543</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HN.json">JSON</a>
 
 </div>
 
@@ -941,11 +941,11 @@
 | 105 | [César Morgan](https://github.com/TheXDS) <sub>&#64;TheXDS</sub> | **191** | 190 | 1 | 0 | 0 |
 | 106 | [Ricardo Araque](https://github.com/reussy) <sub>&#64;reussy</sub> | **190** | 190 | 0 | 0 | 0 |
 | 107 | [Jared Garcia](https://github.com/DjGarcia4) <sub>&#64;DjGarcia4</sub> | **190** | 189 | 0 | 0 | 0 |
-| 108 | [Orlin Gomez](https://github.com/5ares7) <sub>&#64;5ares7</sub> | **188** | 19 | 73 | 3 | 3 |
-| 109 | [Orlando Umanzor](https://github.com/OrlandoU) <sub>&#64;OrlandoU</sub> | **187** | 174 | 7 | 0 | 0 |
-| 110 | [Ángel Carias](https://github.com/aescarias) <sub>&#64;aescarias</sub> | **187** | 169 | 15 | 0 | 1 |
-| 111 | [Hector Aguilar Herdocia](https://github.com/Haguilar91) <sub>&#64;Haguilar91</sub> | **177** | 163 | 8 | 0 | 0 |
-| 112 | [Alexander Suazo](https://github.com/Alexanderjms) <sub>&#64;Alexanderjms</sub> | **176** | 161 | 5 | 0 | 0 |
+| 108 | [Alexander Suazo](https://github.com/Alexanderjms) <sub>&#64;Alexanderjms</sub> | **190** | 175 | 5 | 0 | 0 |
+| 109 | [Orlin Gomez](https://github.com/5ares7) <sub>&#64;5ares7</sub> | **188** | 19 | 73 | 3 | 3 |
+| 110 | [Orlando Umanzor](https://github.com/OrlandoU) <sub>&#64;OrlandoU</sub> | **187** | 174 | 7 | 0 | 0 |
+| 111 | [Ángel Carias](https://github.com/aescarias) <sub>&#64;aescarias</sub> | **187** | 169 | 15 | 0 | 1 |
+| 112 | [Hector Aguilar Herdocia](https://github.com/Haguilar91) <sub>&#64;Haguilar91</sub> | **177** | 163 | 8 | 0 | 0 |
 | 113 | [Thais Alvarenga](https://github.com/ThaisAlvarenga) <sub>&#64;ThaisAlvarenga</sub> | **174** | 126 | 6 | 0 | 36 |
 | 114 | [Allan Villatoro](https://github.com/allanvillatoro) <sub>&#64;allanvillatoro</sub> | **173** | 141 | 31 | 0 | 0 |
 | 115 | [Oscar Coello](https://github.com/oacoello) <sub>&#64;oacoello</sub> | **173** | 137 | 15 | 2 | 0 |

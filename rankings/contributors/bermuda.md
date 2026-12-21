@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/DeclanJM"><img src="https://avatars.githubusercontent.com/u/82425277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeclanJM"><b>Declan McLaughlin</b></a><br><sub>&#64;DeclanJM · 9 followers</sub></td>
+<td><a href="https://github.com/DeclanJM"><img src="https://avatars.githubusercontent.com/u/82425277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeclanJM"><b>Declan McLaughlin</b></a><br><sub>&#64;DeclanJM · 8 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td align="right">0</td>

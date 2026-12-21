@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/AhmadTigress"><img src="https://avatars.githubusercontent.com/u/139285648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadTigress"><b>AhmadTigress</b></a><br><sub>&#64;AhmadTigress</sub></td>
-<td align="right"><b>1,558</b></td>
+<td align="right"><b>1,564</b></td>
 <td align="right">34</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Ayokanmi-Adejola"><img src="https://avatars.githubusercontent.com/u/191106326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayokanmi-Adejola"><b>Ayokanmi Adejola</b></a><br><sub>&#64;Ayokanmi-Adejola</sub></td>
-<td align="right"><b>1,539</b></td>
+<td align="right"><b>1,537</b></td>
 <td align="right">129</td>
 <td><sub>Ikeja, Lagos, Nigeria</sub></td>
 </tr>
@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Brainydaps"><img src="https://avatars.githubusercontent.com/u/41041115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brainydaps"><b>Adedapo Adeniran</b></a><br><sub>&#64;Brainydaps</sub></td>
-<td align="right"><b>1,455</b></td>
-<td align="right">23</td>
-<td><sub>Nigeria</sub></td>
+<td><a href="https://github.com/jojoamanie"><img src="https://avatars.githubusercontent.com/u/241281450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jojoamanie"><b>JoJo Amanie</b></a><br><sub>&#64;jojoamanie</sub></td>
+<td align="right"><b>1,457</b></td>
+<td align="right">2</td>
+<td><sub>Benin Edo State Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/jojoamanie"><img src="https://avatars.githubusercontent.com/u/241281450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jojoamanie"><b>JoJo Amanie</b></a><br><sub>&#64;jojoamanie</sub></td>
-<td align="right"><b>1,453</b></td>
-<td align="right">2</td>
-<td><sub>Benin Edo State Nigeria</sub></td>
+<td><a href="https://github.com/Brainydaps"><img src="https://avatars.githubusercontent.com/u/41041115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brainydaps"><b>Adedapo Adeniran</b></a><br><sub>&#64;Brainydaps</sub></td>
+<td align="right"><b>1,454</b></td>
+<td align="right">23</td>
+<td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/engripaye"><img src="https://avatars.githubusercontent.com/u/155247530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engripaye"><b>Engr. Ipaye Babatunde</b></a><br><sub>&#64;engripaye</sub></td>
-<td align="right"><b>1,134</b></td>
+<td align="right"><b>1,138</b></td>
 <td align="right">180</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/godstime-dev"><img src="https://avatars.githubusercontent.com/u/250816403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godstime-dev"><b>Godstime</b></a><br><sub>&#64;godstime-dev</sub></td>
-<td align="right"><b>1,023</b></td>
+<td align="right"><b>1,027</b></td>
 <td align="right">7</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/danieledjang1-jpg"><img src="https://avatars.githubusercontent.com/u/305431150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieledjang1-jpg"><b>Daniel Edjang</b></a><br><sub>&#64;danieledjang1-jpg</sub></td>
-<td align="right"><b>946</b></td>
+<td align="right"><b>945</b></td>
 <td align="right">31</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -1159,13 +1159,13 @@
 | 509 | [Nathaniel Nosa](https://github.com/nathanielnosa) <sub>&#64;nathanielnosa</sub> | **118** | 159 | <sub>Lagos, Nigeria</sub> |
 | 510 | [Dahud Yusuf Ishola](https://github.com/yusfate4) <sub>&#64;yusfate4</sub> | **118** | 147 | <sub>Nigeria</sub> |
 | 511 | [Bright Robert](https://github.com/guruskid) <sub>&#64;guruskid</sub> | **118** | 127 | <sub>Port Harcourt</sub> |
-| 512 | [nedy udombat](https://github.com/NedyUdombat) <sub>&#64;NedyUdombat</sub> | **118** | 109 | <sub>Lagos, Nigeria</sub> |
-| 513 | [MX-DEV](https://github.com/Iyamokuma) <sub>&#64;Iyamokuma</sub> | **118** | 74 | <sub>Lagos</sub> |
-| 514 | [Oluwatosin Sunday Adeogun](https://github.com/hephsat) <sub>&#64;hephsat</sub> | **118** | 0 | <sub>Nigeria</sub> |
-| 515 | [Qoosim AbdulGhaniyy](https://github.com/Qoosim) <sub>&#64;Qoosim</sub> | **117** | 276 | <sub>Nigeria</sub> |
-| 516 | [Michael Nwogu](https://github.com/codesmiles) <sub>&#64;codesmiles</sub> | **117** | 199 | <sub>Lagos Nigeria</sub> |
-| 517 | [Stephen Emmanuel](https://github.com/steph-crown) <sub>&#64;steph-crown</sub> | **117** | 152 | <sub>Lagos</sub> |
-| 518 | [Emmanuel Jolugbo](https://github.com/Thermiee) <sub>&#64;Thermiee</sub> | **117** | 124 | <sub>Lagos, Nigeria</sub> |
+| 512 | [Emmanuel Jolugbo](https://github.com/Thermiee) <sub>&#64;Thermiee</sub> | **118** | 124 | <sub>Lagos, Nigeria</sub> |
+| 513 | [nedy udombat](https://github.com/NedyUdombat) <sub>&#64;NedyUdombat</sub> | **118** | 109 | <sub>Lagos, Nigeria</sub> |
+| 514 | [MX-DEV](https://github.com/Iyamokuma) <sub>&#64;Iyamokuma</sub> | **118** | 74 | <sub>Lagos</sub> |
+| 515 | [Oluwatosin Sunday Adeogun](https://github.com/hephsat) <sub>&#64;hephsat</sub> | **118** | 0 | <sub>Nigeria</sub> |
+| 516 | [Qoosim AbdulGhaniyy](https://github.com/Qoosim) <sub>&#64;Qoosim</sub> | **117** | 276 | <sub>Nigeria</sub> |
+| 517 | [Michael Nwogu](https://github.com/codesmiles) <sub>&#64;codesmiles</sub> | **117** | 199 | <sub>Lagos Nigeria</sub> |
+| 518 | [Stephen Emmanuel](https://github.com/steph-crown) <sub>&#64;steph-crown</sub> | **117** | 152 | <sub>Lagos</sub> |
 | 519 | [Damola Adegbite](https://github.com/dax-side) <sub>&#64;dax-side</sub> | **117** | 117 | <sub>Nigeria (Open to remote)</sub> |
 | 520 | [Bello Gbadebo](https://github.com/Gbahdeyboh) <sub>&#64;Gbahdeyboh</sub> | **117** | 78 | <sub>Lagos, Nigeria</sub> |
 | 521 | [Ubogun Divine-Favour](https://github.com/Dee-nDee) <sub>&#64;Dee-nDee</sub> | **117** | 12 | <sub>Nigeria</sub> |

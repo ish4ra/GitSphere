@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/phoscoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phoscoder/uncle-spufus"><b>phoscoder/uncle-spufus</b></a><br><sub>A tool that automates MAC address and hostname spoofing</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">14</td>
 <td>Shell</td>
 </tr>
@@ -743,7 +743,7 @@
 | Jupyter Notebook | 2 | ▌ | 47 | #58 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
 | PHP | 1 | ▎ | 210 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |
 | 1C Enterprise | 1 | ▎ | 116 | #14 <a href="https://github.com/ivanov660/TestingTool-3">ivanov660/TestingTool-3</a> |
-| Shell | 1 | ▎ | 61 | #25 <a href="https://github.com/phoscoder/uncle-spufus">phoscoder/uncle-spufus</a> |
+| Shell | 1 | ▎ | 60 | #25 <a href="https://github.com/phoscoder/uncle-spufus">phoscoder/uncle-spufus</a> |
 | C# | 1 | ▎ | 48 | #31 <a href="https://github.com/dubezOniner/Deep-QLearning-Demo-csharp">dubezOniner/Deep-QLearning-Demo-csharp</a> |
 | CSS | 1 | ▎ | 27 | #66 <a href="https://github.com/tonderaikawere/shaldeen-portfolio">tonderaikawere/shaldeen-portfolio</a> |
 | C++ | 1 | ▎ | 20 | #96 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |

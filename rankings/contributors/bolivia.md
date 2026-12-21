@@ -958,10 +958,10 @@
 | 122 | [Ariel Javier Felix Murillo De La Barra](https://github.com/ArielM457) <sub>&#64;ArielM457</sub> | **283** | 246 | 14 | 0 | 1 |
 | 123 | [Arturo Silva](https://github.com/dasilvabalautaro) <sub>&#64;dasilvabalautaro</sub> | **280** | 270 | 0 | 0 | 0 |
 | 124 | [Diego Zambrana](https://github.com/diegozambrana) <sub>&#64;diegozambrana</sub> | **279** | 215 | 60 | 0 | 0 |
-| 125 | [ed4r](https://github.com/EdsonAP1) <sub>&#64;EdsonAP1</sub> | **277** | 248 | 2 | 0 | 1 |
-| 126 | [JorgeLuisTorrezGarcia](https://github.com/JorgeLuisTorrezGarcia) <sub>&#64;JorgeLuisTorrezGarcia</sub> | **276** | 254 | 2 | 0 | 0 |
-| 127 | [Gustavo Pinedo](https://github.com/gus-pi) <sub>&#64;gus-pi</sub> | **276** | 221 | 39 | 0 | 0 |
-| 128 | [Yerko](https://github.com/YerkoQT) <sub>&#64;YerkoQT</sub> | **275** | 178 | 0 | 0 | 90 |
+| 125 | [Yerko](https://github.com/YerkoQT) <sub>&#64;YerkoQT</sub> | **279** | 182 | 0 | 0 | 90 |
+| 126 | [ed4r](https://github.com/EdsonAP1) <sub>&#64;EdsonAP1</sub> | **277** | 248 | 2 | 0 | 1 |
+| 127 | [JorgeLuisTorrezGarcia](https://github.com/JorgeLuisTorrezGarcia) <sub>&#64;JorgeLuisTorrezGarcia</sub> | **276** | 254 | 2 | 0 | 0 |
+| 128 | [Gustavo Pinedo](https://github.com/gus-pi) <sub>&#64;gus-pi</sub> | **276** | 221 | 39 | 0 | 0 |
 | 129 | [Leonardo Mogiano Gutierrez](https://github.com/LeoMogiano) <sub>&#64;LeoMogiano</sub> | **272** | 250 | 16 | 0 | 0 |
 | 130 | [AndyQdev](https://github.com/AndyQdev) <sub>&#64;AndyQdev</sub> | **271** | 263 | 0 | 0 | 0 |
 | 131 | [Mario Guzmán (makroz)](https://github.com/makroz) <sub>&#64;makroz</sub> | **270** | 158 | 78 | 22 | 0 |
@@ -1560,7 +1560,7 @@
 | 7 | [Nicolas Molina Monroy](https://github.com/nicobytes) <sub>&#64;nicobytes</sub> | **160** | #20 |
 | 8 | [Álvaro Salinas Dockar](https://github.com/Gordex2014) <sub>&#64;Gordex2014</sub> | **145** | #22 |
 | 9 | [BaluChop](https://github.com/SaulChoque) <sub>&#64;SaulChoque</sub> | **126** | #38 |
-| 10 | [Yerko](https://github.com/YerkoQT) <sub>&#64;YerkoQT</sub> | **90** | #128 |
+| 10 | [Yerko](https://github.com/YerkoQT) <sub>&#64;YerkoQT</sub> | **90** | #125 |
 
 </details>
 

@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,263</b></td>
-<td align="right">231</td>
+<td align="right"><b>1,275</b></td>
+<td align="right">232</td>
 <td><sub>Tallinn</sub></td>
 </tr>
 <tr>

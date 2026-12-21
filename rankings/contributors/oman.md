@@ -872,21 +872,21 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/ham7a311"><img src="https://avatars.githubusercontent.com/u/184682032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ham7a311"><b>Hamza Al-Bulushi</b></a><br><sub>&#64;ham7a311 · 4 followers</sub></td>
-<td align="right"><b>312</b></td>
-<td align="right">282</td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">5</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/irfandossani2025"><img src="https://avatars.githubusercontent.com/u/201975270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irfandossani2025"><b>Irfan Shiraj Dossani</b></a><br><sub>&#64;irfandossani2025 · 0 followers</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">277</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/ham7a311"><img src="https://avatars.githubusercontent.com/u/184682032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ham7a311"><b>Hamza Al-Bulushi</b></a><br><sub>&#64;ham7a311 · 4 followers</sub></td>
+<td align="right"><b>311</b></td>
+<td align="right">281</td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -1455,7 +1455,7 @@
 - **Measured:** 757 of 1,537 discovered developers (780 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 32 of 46 in round 2.
+- **Location discovery:** term 35 of 46 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

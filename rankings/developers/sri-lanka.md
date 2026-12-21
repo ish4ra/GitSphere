@@ -60,21 +60,21 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mnpsnuwan"><img src="https://avatars.githubusercontent.com/u/13162846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnpsnuwan"><b>Nuwan Samarasinghe</b></a><br><sub>&#64;mnpsnuwan</sub></td>
-<td align="right"><b>1,232</b></td>
+<td align="right"><b>1,243</b></td>
 <td align="right">31</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/zyferlink"><img src="https://avatars.githubusercontent.com/u/184507786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zyferlink"><b>Rajitha / Zyfer</b></a><br><sub>&#64;zyferlink</sub></td>
-<td align="right"><b>1,224</b></td>
+<td align="right"><b>1,225</b></td>
 <td align="right">31</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerasw"><b>sameerasw.com</b></a><br><sub>&#64;sameerasw</sub></td>
-<td align="right"><b>1,141</b></td>
+<td align="right"><b>1,147</b></td>
 <td align="right">135</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/ThiroshMadhusha"><img src="https://avatars.githubusercontent.com/u/79472177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThiroshMadhusha"><b>Thirosh Madhusha</b></a><br><sub>&#64;ThiroshMadhusha</sub></td>
-<td align="right"><b>1,130</b></td>
+<td align="right"><b>1,131</b></td>
 <td align="right">97</td>
 <td><sub>Colombo 02, Sri Lanka</sub></td>
 </tr>
@@ -102,28 +102,28 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/sanjayadanushka712"><img src="https://avatars.githubusercontent.com/u/345766647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjayadanushka712"><b>Dev Whale</b></a><br><sub>&#64;sanjayadanushka712</sub></td>
-<td align="right"><b>1,011</b></td>
+<td align="right"><b>1,009</b></td>
 <td align="right">30</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/SadeeshaJayaweera"><img src="https://avatars.githubusercontent.com/u/132116738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SadeeshaJayaweera"><b>Sadeesha Jayaweera</b></a><br><sub>&#64;SadeeshaJayaweera</sub></td>
-<td align="right"><b>1,002</b></td>
+<td align="right"><b>999</b></td>
 <td align="right">94</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/sasmithx"><img src="https://avatars.githubusercontent.com/u/139888024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sasmithx"><b>Sasmith Manawadu</b></a><br><sub>&#64;sasmithx</sub></td>
-<td align="right"><b>972</b></td>
+<td align="right"><b>971</b></td>
 <td align="right">33</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Sanjaya-Danushka"><img src="https://avatars.githubusercontent.com/u/62214882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanjaya-Danushka"><b>sanjaya-Hobby-Profile</b></a><br><sub>&#64;Sanjaya-Danushka</sub></td>
-<td align="right"><b>967</b></td>
+<td align="right"><b>970</b></td>
 <td align="right">141</td>
 <td><sub>sri lanka</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/lynx7843"><img src="https://avatars.githubusercontent.com/u/133533535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynx7843"><b>Dilan Amantha</b></a><br><sub>&#64;lynx7843</sub></td>
-<td align="right"><b>924</b></td>
+<td align="right"><b>927</b></td>
 <td align="right">36</td>
 <td><sub>Gampaha</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,245 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,257 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

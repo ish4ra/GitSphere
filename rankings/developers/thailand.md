@@ -67,15 +67,15 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ludo53"><img src="https://avatars.githubusercontent.com/u/97764715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ludo53"><b>Ludo</b></a><br><sub>&#64;ludo53</sub></td>
-<td align="right"><b>1,473</b></td>
+<td align="right"><b>1,470</b></td>
 <td align="right">167</td>
 <td><sub>Bangkok</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoomSmart"><b>Thatchapon Unprasert</b></a><br><sub>&#64;PoomSmart</sub></td>
-<td align="right"><b>1,325</b></td>
-<td align="right">365</td>
+<td align="right"><b>1,326</b></td>
+<td align="right">366</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/UncleEngineer"><img src="https://avatars.githubusercontent.com/u/9037936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UncleEngineer"><b>Uncle Engineer</b></a><br><sub>&#64;UncleEngineer</sub></td>
-<td align="right"><b>1,056</b></td>
+<td align="right"><b>1,055</b></td>
 <td align="right">284</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -117,14 +117,14 @@
 <td align="right">14</td>
 <td><a href="https://github.com/ohmiler"><img src="https://avatars.githubusercontent.com/u/11663259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ohmiler"><b>miler</b></a><br><sub>&#64;ohmiler</sub></td>
 <td align="right"><b>961</b></td>
-<td align="right">434</td>
+<td align="right">436</td>
 <td><sub>Bangkok Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/up1"><img src="https://avatars.githubusercontent.com/u/25113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/up1"><b>Somkiat Puisungnoen</b></a><br><sub>&#64;up1</sub></td>
 <td align="right"><b>957</b></td>
-<td align="right">2,887</td>
+<td align="right">2,890</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/bflatastic"><img src="https://avatars.githubusercontent.com/u/46063141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bflatastic"><b>BFlat</b></a><br><sub>&#64;bflatastic</sub></td>
-<td align="right"><b>870</b></td>
+<td align="right"><b>872</b></td>
 <td align="right">9</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -766,8 +766,8 @@
 | 132 | [Wiput Pootong](https://github.com/wiput1999) <sub>&#64;wiput1999</sub> | **181** | 173 | <sub>Bangkok, Thailand</sub> |
 | 133 | [Oleg Proskurin](https://github.com/usulpro) <sub>&#64;usulpro</sub> | **181** | 122 | <sub>Glob, Thailand, Remote</sub> |
 | 134 | [Chakrit Wichian](https://github.com/chakrit) <sub>&#64;chakrit</sub> | **179** | 189 | <sub>Bangkok, Thailand</sub> |
-| 135 | [Sathit Seethaphon](https://github.com/dixonsatit) <sub>&#64;dixonsatit</sub> | **179** | 108 | <sub>Khon Kaen Thailand</sub> |
-| 136 | [Dan Stein / DJ Fresh](https://github.com/happy-machine) <sub>&#64;happy-machine</sub> | **179** | 25 | <sub>Bangkok, Thailand</sub> |
+| 135 | [Dan Stein / DJ Fresh](https://github.com/happy-machine) <sub>&#64;happy-machine</sub> | **179** | 25 | <sub>Bangkok, Thailand</sub> |
+| 136 | [Sathit Seethaphon](https://github.com/dixonsatit) <sub>&#64;dixonsatit</sub> | **178** | 108 | <sub>Khon Kaen Thailand</sub> |
 | 137 | [Supakrit Chuchatwannakul](https://github.com/SupTarr) <sub>&#64;SupTarr</sub> | **178** | 54 | <sub>Songkhla, Thailand</sub> |
 | 138 | [Thanabodee Charoenpiriyakij](https://github.com/wingyplus) <sub>&#64;wingyplus</sub> | **177** | 564 | <sub>Bangkok Thailand</sub> |
 | 139 | [Rati Wannapanop](https://github.com/ratiw) <sub>&#64;ratiw</sub> | **177** | 75 | <sub>Nonthaburi, Thailand</sub> |

@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/AliAttyallahAli"><img src="https://avatars.githubusercontent.com/u/101755510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliAttyallahAli"><b>Ali Attyallah Ali</b></a><br><sub>&#64;AliAttyallahAli</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><sub>Ndjaména/Tchad</sub></td>
 </tr>
 <tr>

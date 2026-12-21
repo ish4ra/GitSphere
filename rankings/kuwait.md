@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/SuFxGIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SuFxGIT/whatseerr"><b>SuFxGIT/whatseerr</b></a><br><sub>WhatsApp bot for Seerr that allows users to search and request media via WhatsApp messages</sub></td>
 <td align="right"><b>59</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>

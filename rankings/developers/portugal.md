@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 673</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/guithepc"><img src="https://avatars.githubusercontent.com/u/77997696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guithepc"><b>Guilherme Pessoa</b></a><br><sub>&#64;guithepc</sub></td>
-<td align="right"><b>1,514</b></td>
+<td align="right"><b>1,515</b></td>
 <td align="right">11</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/dpgaspar"><img src="https://avatars.githubusercontent.com/u/4025227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpgaspar"><b>Daniel Vaz Gaspar</b></a><br><sub>&#64;dpgaspar</sub></td>
-<td align="right"><b>1,442</b></td>
+<td align="right"><b>1,443</b></td>
 <td align="right">39</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/otaviojava"><img src="https://avatars.githubusercontent.com/u/863011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/otaviojava"><b>Otávio Santana</b></a><br><sub>&#64;otaviojava</sub></td>
 <td align="right"><b>1,322</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
@@ -166,99 +166,99 @@
 <td align="right">21</td>
 <td><a href="https://github.com/wbnns"><img src="https://avatars.githubusercontent.com/u/1130872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wbnns"><b>Will Binns</b></a><br><sub>&#64;wbnns</sub></td>
 <td align="right"><b>1,219</b></td>
-<td align="right">208</td>
+<td align="right">209</td>
 <td><sub>Azores, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/jokeyhter"><img src="https://avatars.githubusercontent.com/u/16211337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jokeyhter"><b>Joke</b></a><br><sub>&#64;jokeyhter</sub></td>
-<td align="right"><b>1,141</b></td>
+<td align="right"><b>1,139</b></td>
 <td align="right">65</td>
 <td><sub>Azores</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/searadacunha"><img src="https://avatars.githubusercontent.com/u/224324153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/searadacunha"><b>🐸 ☕</b></a><br><sub>&#64;searadacunha</sub></td>
+<td align="right"><b>1,093</b></td>
+<td align="right">8</td>
+<td><sub>Miami Beach / Cascais, Portugal</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/Pedromdsn"><img src="https://avatars.githubusercontent.com/u/57453260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pedromdsn"><b>Pedro Nogueira</b></a><br><sub>&#64;Pedromdsn</sub></td>
-<td align="right"><b>1,068</b></td>
+<td align="right"><b>1,069</b></td>
 <td align="right">54</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/pgte"><img src="https://avatars.githubusercontent.com/u/47910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pgte"><b>Pedro Teixeira</b></a><br><sub>&#64;pgte</sub></td>
 <td align="right"><b>1,060</b></td>
 <td align="right">222</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/brocaar"><img src="https://avatars.githubusercontent.com/u/165497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brocaar"><b>Orne Brocaar</b></a><br><sub>&#64;brocaar</sub></td>
 <td align="right"><b>1,045</b></td>
 <td align="right">73</td>
 <td><sub>Aljezur, Algarve, Portugal</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
+<td><a href="https://github.com/diogocarrola"><img src="https://avatars.githubusercontent.com/u/94233657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diogocarrola"><b>Diogo Carrola</b></a><br><sub>&#64;diogocarrola</sub></td>
+<td align="right"><b>1,038</b></td>
+<td align="right">53</td>
+<td><sub>Porto, Portugal</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/pedrouid"><img src="https://avatars.githubusercontent.com/u/10136079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrouid"><b>Pedro Gomes</b></a><br><sub>&#64;pedrouid</sub></td>
 <td align="right"><b>1,029</b></td>
 <td align="right">253</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
-<td><a href="https://github.com/diogocarrola"><img src="https://avatars.githubusercontent.com/u/94233657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diogocarrola"><b>Diogo Carrola</b></a><br><sub>&#64;diogocarrola</sub></td>
-<td align="right"><b>1,027</b></td>
-<td align="right">53</td>
-<td><sub>Porto, Portugal</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/elizabetdev"><img src="https://avatars.githubusercontent.com/u/2750668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elizabetdev"><b>Elizabet Oliveira</b></a><br><sub>&#64;elizabetdev</sub></td>
 <td align="right"><b>1,025</b></td>
 <td align="right">59</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/franciscofranco"><img src="https://avatars.githubusercontent.com/u/792248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franciscofranco"><b>Francisco Franco</b></a><br><sub>&#64;franciscofranco</sub></td>
 <td align="right"><b>1,020</b></td>
 <td align="right">44</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
-<td><a href="https://github.com/RuiSantosdotme"><img src="https://avatars.githubusercontent.com/u/6280520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuiSantosdotme"><b>Rui Santos</b></a><br><sub>&#64;RuiSantosdotme</sub></td>
-<td align="right"><b>994</b></td>
-<td align="right">76</td>
-<td><sub>Portugal</sub></td>
-</tr>
-<tr>
 <td align="right">31</td>
 <td><a href="https://github.com/honeydatax"><img src="https://avatars.githubusercontent.com/u/16432726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honeydatax"><b>Honeydatax</b></a><br><sub>&#64;honeydatax</sub></td>
-<td align="right"><b>971</b></td>
+<td align="right"><b>1,015</b></td>
 <td align="right">161</td>
 <td><sub>lisbon portugal</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/marciofelicioo"><img src="https://avatars.githubusercontent.com/u/94942168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marciofelicioo"><b>Márcio Felício</b></a><br><sub>&#64;marciofelicioo</sub></td>
-<td align="right"><b>970</b></td>
+<td align="right"><b>996</b></td>
 <td align="right">16</td>
 <td><sub>🇵🇹 8900-335</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/RuiSantosdotme"><img src="https://avatars.githubusercontent.com/u/6280520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuiSantosdotme"><b>Rui Santos</b></a><br><sub>&#64;RuiSantosdotme</sub></td>
+<td align="right"><b>994</b></td>
+<td align="right">76</td>
+<td><sub>Portugal</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/gabrieldejesus"><img src="https://avatars.githubusercontent.com/u/59370348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabrieldejesus"><b>Gabriel de Jesus</b></a><br><sub>&#64;gabrieldejesus</sub></td>
 <td align="right"><b>959</b></td>
 <td align="right">99</td>
 <td><sub>Lisbon, Portugal</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/searadacunha"><img src="https://avatars.githubusercontent.com/u/224324153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/searadacunha"><b>🐸 ☕</b></a><br><sub>&#64;searadacunha</sub></td>
-<td align="right"><b>955</b></td>
-<td align="right">8</td>
-<td><sub>Miami Beach / Cascais, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/rcarmo"><img src="https://avatars.githubusercontent.com/u/392683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcarmo"><b>Rui Carmo</b></a><br><sub>&#64;rcarmo</sub></td>
-<td align="right"><b>728</b></td>
+<td align="right"><b>727</b></td>
 <td align="right">441</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,263 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,284 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

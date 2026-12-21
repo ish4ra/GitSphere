@@ -74,28 +74,28 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Yonatankinfe"><img src="https://avatars.githubusercontent.com/u/158090444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yonatankinfe"><b>Yonatan Kinfe</b></a><br><sub>&#64;Yonatankinfe</sub></td>
-<td align="right"><b>1,173</b></td>
+<td align="right"><b>1,180</b></td>
 <td align="right">70</td>
 <td><sub>Ethiopia/Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/bayisagit"><img src="https://avatars.githubusercontent.com/u/162313260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayisagit"><b>Bayisa Daba</b></a><br><sub>&#64;bayisagit</sub></td>
-<td align="right"><b>1,116</b></td>
+<td align="right"><b>1,117</b></td>
 <td align="right">50</td>
 <td><sub>Addis Ababa Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/jossym17"><img src="https://avatars.githubusercontent.com/u/161704496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jossym17"><b>Yosef Mulugeta</b></a><br><sub>&#64;jossym17</sub></td>
-<td align="right"><b>1,099</b></td>
+<td align="right"><b>1,098</b></td>
 <td align="right">19</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Nathanage3"><img src="https://avatars.githubusercontent.com/u/118963179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nathanage3"><b>Nathan Hailu</b></a><br><sub>&#64;Nathanage3</sub></td>
-<td align="right"><b>1,087</b></td>
+<td align="right"><b>1,085</b></td>
 <td align="right">43</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/Rabo27"><img src="https://avatars.githubusercontent.com/u/248130636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rabo27"><b>REBIRA</b></a><br><sub>&#64;Rabo27</sub></td>
+<td align="right"><b>267</b></td>
+<td align="right">4</td>
+<td><sub>Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/yofabr"><img src="https://avatars.githubusercontent.com/u/169093816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yofabr"><b>Yoftahe Abraham</b></a><br><sub>&#64;yofabr</sub></td>
 <td align="right"><b>256</b></td>
 <td align="right">53</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/Rabo27"><img src="https://avatars.githubusercontent.com/u/248130636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rabo27"><b>REBIRA</b></a><br><sub>&#64;Rabo27</sub></td>
-<td align="right"><b>256</b></td>
-<td align="right">4</td>
-<td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,084 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,086 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

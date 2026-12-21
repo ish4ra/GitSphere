@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/bmaxtar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bmaxtar/nextzy"><b>bmaxtar/nextzy</b></a><br><sub>Minimal ecommerce store built with Next.js, inspired by yeezy.com.</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td>TypeScript</td>
 </tr>
 <tr>

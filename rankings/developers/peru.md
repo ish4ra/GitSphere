@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 600</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 599</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/matedor159"><img src="https://avatars.githubusercontent.com/u/63132120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matedor159"><b>Gonzalo Moreno Villalobos</b></a><br><sub>&#64;matedor159</sub></td>
-<td align="right"><b>1,275</b></td>
+<td align="right"><b>1,272</b></td>
 <td align="right">18</td>
 <td><sub>Perú</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/hexed-AAL1X"><img src="https://avatars.githubusercontent.com/u/205622515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hexed-AAL1X"><b>AAL1X</b></a><br><sub>&#64;hexed-AAL1X</sub></td>
-<td align="right"><b>828</b></td>
+<td align="right"><b>836</b></td>
 <td align="right">30</td>
 <td><sub>Perú/Lima</sub></td>
 </tr>
@@ -1535,8 +1535,8 @@
 | 877 | [Lino Cruz](https://github.com/LinoCruz) <sub>&#64;LinoCruz</sub> | **11** | 34 | <sub>Peru</sub> |
 | 878 | [Yerson Sanchez](https://github.com/sogeking-pixel) <sub>&#64;sogeking-pixel</sub> | **11** | 34 | <sub>La Libertad, Peru</sub> |
 | 879 | [Reynaldo](https://github.com/REYNALDOz) <sub>&#64;REYNALDOz</sub> | **11** | 31 | <sub>Peru</sub> |
-| 880 | [Williams M. Torres](https://github.com/williamscafdev) <sub>&#64;williamscafdev</sub> | **11** | 27 | <sub>Lima - Peru</sub> |
-| 881 | [Victor Hugo Huallpa Huahuacondori](https://github.com/victor-huallpa) <sub>&#64;victor-huallpa</sub> | **11** | 26 | <sub>peru</sub> |
+| 880 | [Victor Hugo Huallpa Huahuacondori](https://github.com/victor-huallpa) <sub>&#64;victor-huallpa</sub> | **11** | 28 | <sub>peru</sub> |
+| 881 | [Williams M. Torres](https://github.com/williamscafdev) <sub>&#64;williamscafdev</sub> | **11** | 27 | <sub>Lima - Peru</sub> |
 | 882 | [Jose Carlos Pazos](https://github.com/jcpazos) <sub>&#64;jcpazos</sub> | **11** | 25 | <sub>Lima, Peru</sub> |
 | 883 | [viasoluciones ®](https://github.com/viasoluciones) <sub>&#64;viasoluciones</sub> | **11** | 25 | <sub>Lima, PERU</sub> |
 | 884 | [Jesus Cama Raymundo](https://github.com/JesusCamaRay) <sub>&#64;JesusCamaRay</sub> | **11** | 24 | <sub>Lima, Peru (UTC-5)</sub> |
@@ -1647,8 +1647,8 @@
 | 989 | [Diego Diestra](https://github.com/ddiestra) <sub>&#64;ddiestra</sub> | **10** | 9 | <sub>Peru</sub> |
 | 990 | [Enrique Aliaga](https://github.com/der-computerist) <sub>&#64;der-computerist</sub> | **10** | 8 | <sub>Lima, Peru</sub> |
 | 991 | [PEDRO ELIAS ACOSTA GUERRA](https://github.com/Pupixo) <sub>&#64;Pupixo</sub> | **10** | 8 | <sub>Lima - PERU</sub> |
-| 992 | [Marycielo Pariona Bernaola](https://github.com/MarycieloParionaBernaola) <sub>&#64;MarycieloParionaBernaola</sub> | **10** | 7 | <sub>Peru</sub> |
-| 993 | [Juan Camilo](https://github.com/jclema) <sub>&#64;jclema</sub> | **10** | 6 | <sub>Lima, Peru</sub> |
+| 992 | [Juan Camilo](https://github.com/jclema) <sub>&#64;jclema</sub> | **10** | 7 | <sub>Lima, Peru</sub> |
+| 993 | [Marycielo Pariona Bernaola](https://github.com/MarycieloParionaBernaola) <sub>&#64;MarycieloParionaBernaola</sub> | **10** | 7 | <sub>Peru</sub> |
 | 994 | [JHS-Sama24](https://github.com/JHS-Sama24) <sub>&#64;JHS-Sama24</sub> | **10** | 5 | <sub>Peru</sub> |
 | 995 | [Nicolas Combe](https://github.com/NicolasCombe5555) <sub>&#64;NicolasCombe5555</sub> | **10** | 4 | <sub>Lima, Peru</sub> |
 | 996 | [Ivan Cordova](https://github.com/IvanCord) <sub>&#64;IvanCord</sub> | **10** | 2 | <sub>Lima, Peru</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,011 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,027 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

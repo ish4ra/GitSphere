@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>399</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;45k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>399</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;45k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
 
 </div>
 
@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/richxcame"><img src="https://avatars.githubusercontent.com/u/76844818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richxcame"><b>Baygeldi Cholukov</b></a><br><sub>&#64;richxcame · 85 followers</sub></td>
+<td><a href="https://github.com/richxcame"><img src="https://avatars.githubusercontent.com/u/76844818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richxcame"><b>Baygeldi Cholukov</b></a><br><sub>&#64;richxcame · 86 followers</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">230</td>
 <td align="right">1</td>

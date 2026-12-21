@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;30k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;30k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IM.json">JSON</a>
 
 </div>
 
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/DanAnkers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanAnkers/WsprryPi"><b>DanAnkers/WsprryPi</b></a><br><sub>Bareback LF/MF WSPR transmitter using a Raspberry Pi</sub></td>
 <td align="right"><b>67</b></td>
-<td align="right">136</td>
+<td align="right">135</td>
 <td>C</td>
 </tr>
 <tr>

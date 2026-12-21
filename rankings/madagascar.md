@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/piratebay"><b>tsirysndr/piratebay</b></a><br><sub>A command-line tool written in Rust for searching and downloading torrents from the piratebay, , Nyaa, Bitsearch, LimeT…</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">9</td>
 <td>Rust</td>
 </tr>

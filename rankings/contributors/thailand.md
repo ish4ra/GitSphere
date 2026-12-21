@@ -991,11 +991,11 @@
 | 155 | [Suphakit P.](https://github.com/dethMastery) <sub>&#64;dethMastery</sub> | **608** | 587 | 14 | 0 | 0 |
 | 156 | [Tom Hale](https://github.com/HaleTom) <sub>&#64;HaleTom</sub> | **603** | 48 | 107 | 6 | 401 |
 | 157 | [Bachkukkik](https://github.com/bachkukkik) <sub>&#64;bachkukkik</sub> | **597** | 308 | 187 | 0 | 60 |
-| 158 | [Sathit Seethaphon](https://github.com/dixonsatit) <sub>&#64;dixonsatit</sub> | **595** | 592 | 1 | 0 | 0 |
-| 159 | [Thammarong Glomjai](https://github.com/thammarongg) <sub>&#64;thammarongg</sub> | **593** | 508 | 9 | 0 | 13 |
-| 160 | [Santi Lertsumran](https://github.com/unclequin) <sub>&#64;unclequin</sub> | **584** | 353 | 134 | 2 | 89 |
-| 161 | [Sirawat Pitaksarit](https://github.com/5argon) <sub>&#64;5argon</sub> | **575** | 570 | 2 | 0 | 1 |
-| 162 | [Sawit Koseeyaumporn](https://github.com/Celesca) <sub>&#64;Celesca</sub> | **565** | 486 | 42 | 2 | 0 |
+| 158 | [Thammarong Glomjai](https://github.com/thammarongg) <sub>&#64;thammarongg</sub> | **593** | 508 | 9 | 0 | 13 |
+| 159 | [Santi Lertsumran](https://github.com/unclequin) <sub>&#64;unclequin</sub> | **584** | 353 | 134 | 2 | 89 |
+| 160 | [Sirawat Pitaksarit](https://github.com/5argon) <sub>&#64;5argon</sub> | **575** | 570 | 2 | 0 | 1 |
+| 161 | [Sawit Koseeyaumporn](https://github.com/Celesca) <sub>&#64;Celesca</sub> | **565** | 486 | 42 | 2 | 0 |
+| 162 | [Sathit Seethaphon](https://github.com/dixonsatit) <sub>&#64;dixonsatit</sub> | **562** | 560 | 1 | 0 | 0 |
 | 163 | [Chanakan Moongthin](https://github.com/Chanakan5591) <sub>&#64;Chanakan5591</sub> | **559** | 512 | 19 | 17 | 1 |
 | 164 | [nuttakit.rs](https://github.com/NuttakitDW) <sub>&#64;NuttakitDW</sub> | **554** | 471 | 12 | 0 | 20 |
 | 165 | [Aaron Reisman](https://github.com/lifeiscontent) <sub>&#64;lifeiscontent</sub> | **543** | 343 | 124 | 5 | 38 |
@@ -1013,7 +1013,7 @@
 | 177 | [Damrongwit Nusuk](https://github.com/smilexth) <sub>&#64;smilexth</sub> | **490** | 279 | 170 | 0 | 11 |
 | 178 | [Sirinart Khongyadee](https://github.com/sirinartk) <sub>&#64;sirinartk</sub> | **484** | 0 | 484 | 0 | 0 |
 | 179 | [Kittisak Pharaphan](https://github.com/kungpotato) <sub>&#64;kungpotato</sub> | **482** | 467 | 0 | 0 | 0 |
-| 180 | [Sirisak Lueangsaksri](https://github.com/spywhere) <sub>&#64;spywhere</sub> | **480** | 466 | 7 | 0 | 4 |
+| 180 | [Sirisak Lueangsaksri](https://github.com/spywhere) <sub>&#64;spywhere</sub> | **479** | 465 | 7 | 0 | 4 |
 | 181 | [Sagore Sarker](https://github.com/sagoresarker) <sub>&#64;sagoresarker</sub> | **478** | 423 | 18 | 2 | 20 |
 | 182 | [Virachai Wongsena](https://github.com/virachai) <sub>&#64;virachai</sub> | **475** | 428 | 2 | 0 | 0 |
 | 183 | [Sahil Muthoo](https://github.com/sahilm) <sub>&#64;sahilm</sub> | **473** | 382 | 77 | 7 | 3 |

@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Raph049.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raph049/Raph049"><b>Raph049/Raph049</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>59</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 25 | ████████ | 668 | #6 <a href="https://github.com/chandachewe10/loan-management-system">chandachewe10/loan-management-system</a> |
-| Python | 20 | ██████▍ | 1.0k | #4 <a href="https://github.com/ritchiemwewa/oxdork">ritchiemwewa/oxdork</a> |
+| Python | 20 | ██████▍ | 1.1k | #4 <a href="https://github.com/ritchiemwewa/oxdork">ritchiemwewa/oxdork</a> |
 | No language detected | 13 | ████▏ | 4.7k | #1 <a href="https://github.com/malgamves/CommunityWriterPrograms">malgamves/CommunityWriterPrograms</a> |
 | TypeScript | 8 | ██▌ | 226 | #12 <a href="https://github.com/Marktawa/blog-strapi">Marktawa/blog-strapi</a> |
 | Dart | 5 | █▋ | 173 | #9 <a href="https://github.com/dhmgroup/dart-wp">dhmgroup/dart-wp</a> |

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Chensokheng"><img src="https://avatars.githubusercontent.com/u/52232579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chensokheng"><b>Chensokheng</b></a><br><sub>&#64;Chensokheng</sub></td>
-<td align="right"><b>964</b></td>
+<td align="right"><b>963</b></td>
 <td align="right">129</td>
 <td><sub>Cambodia</sub></td>
 </tr>

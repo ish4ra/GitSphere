@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/majudhu"><img src="https://avatars.githubusercontent.com/u/19705475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majudhu"><b>Majudhu</b></a><br><sub>&#64;majudhu</sub></td>
-<td align="right"><b>35</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">48</td>
 <td><sub>Maldives</sub></td>
 </tr>
@@ -479,16 +479,16 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/D3CRYPT360"><img src="https://avatars.githubusercontent.com/u/70775520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D3CRYPT360"><b>D3</b></a><br><sub>&#64;D3CRYPT360</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">24</td>
+<td><a href="https://github.com/aish8la"><img src="https://avatars.githubusercontent.com/u/64914670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aish8la"><b>Aish Waheed</b></a><br><sub>&#64;aish8la</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">16</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/aish8la"><img src="https://avatars.githubusercontent.com/u/64914670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aish8la"><b>Aish Waheed</b></a><br><sub>&#64;aish8la</sub></td>
+<td><a href="https://github.com/D3CRYPT360"><img src="https://avatars.githubusercontent.com/u/70775520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D3CRYPT360"><b>D3</b></a><br><sub>&#64;D3CRYPT360</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">16</td>
+<td align="right">24</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -747,18 +747,18 @@
 | 113 | [Ahmed Shan](https://github.com/thaanu) <sub>&#64;thaanu</sub> | **9** | 37 | <sub>Male&#39;, Maldives</sub> |
 | 114 | [esmyl](https://github.com/rocketscientist911) <sub>&#64;rocketscientist911</sub> | **9** | 31 | <sub>Maldives</sub> |
 | 115 | [Asham Sabir](https://github.com/ashamnx) <sub>&#64;ashamnx</sub> | **9** | 18 | <sub>Maldives</sub> |
-| 116 | [Iyadh Ali](https://github.com/iyadhali) <sub>&#64;iyadhali</sub> | **9** | 10 | <sub>Maldives</sub> |
-| 117 | [Mohamed Sameen Firaq](https://github.com/samynmhd) <sub>&#64;samynmhd</sub> | **9** | 6 | <sub>Maldives</sub> |
-| 118 | [Mohamed Akram](https://github.com/Akw82) <sub>&#64;Akw82</sub> | **9** | 4 | <sub>Maldives</sub> |
-| 119 | [Shafiu](https://github.com/Husainshafiu) <sub>&#64;Husainshafiu</sub> | **9** | 1 | <sub>Maldives</sub> |
-| 120 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **9** | 1 | <sub>Maldives</sub> |
-| 121 | [Leewaan](https://github.com/shad0wcrypt) <sub>&#64;shad0wcrypt</sub> | **9** | 1 | <sub>Maldives</sub> |
-| 122 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **8** | 31 | <sub>Maldives</sub> |
-| 123 | [Nahil](https://github.com/nahil1) <sub>&#64;nahil1</sub> | **8** | 27 | <sub>Male&#39;, Maldives</sub> |
-| 124 | [adhham](https://github.com/adhhamofficial) <sub>&#64;adhhamofficial</sub> | **8** | 24 | <sub>Maldives</sub> |
-| 125 | [Sammu Mufeed](https://github.com/shamoonis) <sub>&#64;shamoonis</sub> | **8** | 21 | <sub>Maldives</sub> |
-| 126 | [mushfau saeed](https://github.com/mushfau) <sub>&#64;mushfau</sub> | **8** | 18 | <sub>Addu, Maldives</sub> |
-| 127 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **8** | 16 | <sub>Maldives</sub> |
+| 116 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **9** | 16 | <sub>Maldives</sub> |
+| 117 | [Iyadh Ali](https://github.com/iyadhali) <sub>&#64;iyadhali</sub> | **9** | 10 | <sub>Maldives</sub> |
+| 118 | [Mohamed Sameen Firaq](https://github.com/samynmhd) <sub>&#64;samynmhd</sub> | **9** | 6 | <sub>Maldives</sub> |
+| 119 | [Mohamed Akram](https://github.com/Akw82) <sub>&#64;Akw82</sub> | **9** | 4 | <sub>Maldives</sub> |
+| 120 | [Shafiu](https://github.com/Husainshafiu) <sub>&#64;Husainshafiu</sub> | **9** | 1 | <sub>Maldives</sub> |
+| 121 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **9** | 1 | <sub>Maldives</sub> |
+| 122 | [Leewaan](https://github.com/shad0wcrypt) <sub>&#64;shad0wcrypt</sub> | **9** | 1 | <sub>Maldives</sub> |
+| 123 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **8** | 31 | <sub>Maldives</sub> |
+| 124 | [Nahil](https://github.com/nahil1) <sub>&#64;nahil1</sub> | **8** | 27 | <sub>Male&#39;, Maldives</sub> |
+| 125 | [adhham](https://github.com/adhhamofficial) <sub>&#64;adhhamofficial</sub> | **8** | 24 | <sub>Maldives</sub> |
+| 126 | [Sammu Mufeed](https://github.com/shamoonis) <sub>&#64;shamoonis</sub> | **8** | 21 | <sub>Maldives</sub> |
+| 127 | [mushfau saeed](https://github.com/mushfau) <sub>&#64;mushfau</sub> | **8** | 18 | <sub>Addu, Maldives</sub> |
 | 128 | [Mohamed Isaan](https://github.com/icernn03) <sub>&#64;icernn03</sub> | **8** | 14 | <sub>Male,Maldives</sub> |
 | 129 | [Ibrahim Shareef](https://github.com/ihshareef) <sub>&#64;ihshareef</sub> | **8** | 14 | <sub>Maldives</sub> |
 | 130 | [Yoonus Shazeel](https://github.com/y0onus) <sub>&#64;y0onus</sub> | **8** | 13 | <sub>Maldives</sub> |
@@ -1564,7 +1564,7 @@
 | Male&#39; City | 5 | ▊ | #224 <a href="https://github.com/Yaniu09">&#64;Yaniu09</a> |
 | мальдивы | 5 | ▊ | #400 <a href="https://github.com/KONISkuni1703">&#64;KONISkuni1703</a> |
 | Maldives (MV) | 4 | ▋ | #453 <a href="https://github.com/drongoodfrag">&#64;drongoodfrag</a> |
-| Addu | 3 | ▌ | #126 <a href="https://github.com/mushfau">&#64;mushfau</a> |
+| Addu | 3 | ▌ | #127 <a href="https://github.com/mushfau">&#64;mushfau</a> |
 | Hulhumale&#39; | 3 | ▌ | #279 <a href="https://github.com/mazin6341">&#64;mazin6341</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

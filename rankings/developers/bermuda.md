@@ -276,24 +276,24 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/DeclanJM"><img src="https://avatars.githubusercontent.com/u/82425277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeclanJM"><b>Declan McLaughlin</b></a><br><sub>&#64;DeclanJM</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">12</td>
-<td><sub>Bermuda Triangle</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/gchiaramonte"><img src="https://avatars.githubusercontent.com/u/416412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gchiaramonte"><b>Gene Chiaramonte</b></a><br><sub>&#64;gchiaramonte</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">12</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/ThomasBatistaidk"><img src="https://avatars.githubusercontent.com/u/260696448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThomasBatistaidk"><b>Thomas</b></a><br><sub>&#64;ThomasBatistaidk</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">29</td>
 <td><sub>Bermudas</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/DeclanJM"><img src="https://avatars.githubusercontent.com/u/82425277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeclanJM"><b>Declan McLaughlin</b></a><br><sub>&#64;DeclanJM</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">12</td>
+<td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -928,7 +928,7 @@
 | Bermuda Triangle | 63 | ████████ | #2 <a href="https://github.com/OwshenNetwork">&#64;OwshenNetwork</a> |
 | Hamilton | 17 | ██▏ | #4 <a href="https://github.com/DesktopECHO">&#64;DesktopECHO</a> |
 | 百慕大 | 4 | ▌ | #31 <a href="https://github.com/Lemonjay">&#64;Lemonjay</a> |
-| Bermudas | 3 | ▍ | #39 <a href="https://github.com/ThomasBatistaidk">&#64;ThomasBatistaidk</a> |
+| Bermudas | 3 | ▍ | #38 <a href="https://github.com/ThomasBatistaidk">&#64;ThomasBatistaidk</a> |
 | Bermuda (BM) | 3 | ▍ | #129 <a href="https://github.com/binvitaminekcz">&#64;binvitaminekcz</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

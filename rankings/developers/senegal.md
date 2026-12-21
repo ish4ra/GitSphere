@@ -556,52 +556,52 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/ouzdeville"><img src="https://avatars.githubusercontent.com/u/3715761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouzdeville"><b>ouzdeville</b></a><br><sub>&#64;ouzdeville</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">92</td>
-<td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/aliounedia"><img src="https://avatars.githubusercontent.com/u/198002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliounedia"><b>aliounedia</b></a><br><sub>&#64;aliounedia</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">62</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/ngorseckframework"><img src="https://avatars.githubusercontent.com/u/36154368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngorseckframework"><b>SamaneMVC Framework</b></a><br><sub>&#64;ngorseckframework</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">2</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/EdgarEmmanuel"><img src="https://avatars.githubusercontent.com/u/65301551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdgarEmmanuel"><b>Emmanuel Edgar</b></a><br><sub>&#64;EdgarEmmanuel</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">148</td>
 <td><sub>Dakar, Senegal , Africa</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Aziz-TheDarkCode"><img src="https://avatars.githubusercontent.com/u/68601529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-TheDarkCode"><b>Abdou Aziz Ndiaye</b></a><br><sub>&#64;Aziz-TheDarkCode</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">52</td>
 <td><sub>Dakar , Sénégal</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Atinkene"><img src="https://avatars.githubusercontent.com/u/121758831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atinkene"><b>massina</b></a><br><sub>&#64;Atinkene</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">42</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/MdCode002"><img src="https://avatars.githubusercontent.com/u/111018812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MdCode002"><b>Mouhamed Diouf</b></a><br><sub>&#64;MdCode002</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">39</td>
 <td><sub>Senegal-Dakar</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/ouzdeville"><img src="https://avatars.githubusercontent.com/u/3715761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouzdeville"><b>ouzdeville</b></a><br><sub>&#64;ouzdeville</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">92</td>
+<td><sub>Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -820,14 +820,14 @@
 | 186 | [moussa sow dieme](https://github.com/Mafieuu) <sub>&#64;Mafieuu</sub> | **26** | 18 | <sub>senegal</sub> |
 | 187 | [Moussalydev](https://github.com/Moussalydev) <sub>&#64;Moussalydev</sub> | **26** | 16 | <sub>Dakar</sub> |
 | 188 | [ReddingCode](https://github.com/asseBadiane) <sub>&#64;asseBadiane</sub> | **25** | 112 | <sub>Senegal</sub> |
-| 189 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **25** | 106 | <sub>Senegal</sub> |
-| 190 | [Thierno](https://github.com/TiDev00) <sub>&#64;TiDev00</sub> | **25** | 71 | <sub>Dakar, Senegal</sub> |
-| 191 | [Cheikh Seck](https://github.com/kheuch2018) <sub>&#64;kheuch2018</sub> | **25** | 67 | <sub>Dakar, Senegal</sub> |
-| 192 | [Babacar NDONG](https://github.com/babstrap) <sub>&#64;babstrap</sub> | **25** | 43 | <sub>Dakar, Sénégal</sub> |
-| 193 | [Ousmane SAMBA](https://github.com/ousmaneo) <sub>&#64;ousmaneo</sub> | **25** | 38 | <sub>Dakar</sub> |
-| 194 | [Pablo Genius](https://github.com/Pabocha) <sub>&#64;Pabocha</sub> | **25** | 14 | <sub>Dakar, Liberté 6</sub> |
-| 195 | [Abdoulaye Diallo](https://github.com/Vonewman) <sub>&#64;Vonewman</sub> | **24** | 175 | <sub>Dakar</sub> |
-| 196 | [Mahmoud Barry](https://github.com/Mahmoud-Barry) <sub>&#64;Mahmoud-Barry</sub> | **24** | 120 | <sub>Dakar</sub> |
+| 189 | [Thierno](https://github.com/TiDev00) <sub>&#64;TiDev00</sub> | **25** | 71 | <sub>Dakar, Senegal</sub> |
+| 190 | [Cheikh Seck](https://github.com/kheuch2018) <sub>&#64;kheuch2018</sub> | **25** | 67 | <sub>Dakar, Senegal</sub> |
+| 191 | [Babacar NDONG](https://github.com/babstrap) <sub>&#64;babstrap</sub> | **25** | 43 | <sub>Dakar, Sénégal</sub> |
+| 192 | [Ousmane SAMBA](https://github.com/ousmaneo) <sub>&#64;ousmaneo</sub> | **25** | 38 | <sub>Dakar</sub> |
+| 193 | [Pablo Genius](https://github.com/Pabocha) <sub>&#64;Pabocha</sub> | **25** | 14 | <sub>Dakar, Liberté 6</sub> |
+| 194 | [Abdoulaye Diallo](https://github.com/Vonewman) <sub>&#64;Vonewman</sub> | **24** | 175 | <sub>Dakar</sub> |
+| 195 | [Mahmoud Barry](https://github.com/Mahmoud-Barry) <sub>&#64;Mahmoud-Barry</sub> | **24** | 120 | <sub>Dakar</sub> |
+| 196 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **24** | 107 | <sub>Senegal</sub> |
 | 197 | [Mouhamadou Moustapha CAMARA](https://github.com/mmkmou) <sub>&#64;mmkmou</sub> | **24** | 90 | <sub>Dakar</sub> |
 | 198 | [M. NELSON](https://github.com/MenendezON) <sub>&#64;MenendezON</sub> | **24** | 61 | <sub>Dakar, Sénégal</sub> |
 | 199 | [Abdoulaye Sadio](https://github.com/Elpastore) <sub>&#64;Elpastore</sub> | **24** | 46 | <sub>Dakar/Sénégal</sub> |

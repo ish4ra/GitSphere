@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/sethuaung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sethuaung/ITIL_V4_Materials"><b>sethuaung/ITIL&#95;V4&#95;Materials</b></a><br><sub>ITIL Foundation is for anyone who needs to understand the key concepts of IT and digital service delivery, and who is i…</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -591,38 +591,38 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/ninjastrikers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ninjastrikers/nexus-nodes"><b>ninjastrikers/nexus-nodes</b></a><br><sub>A fully automated V2Ray subscription aggregator. This repository collects, cleans, and sorts configurations from variou…</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/MinSiThu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MinSiThu/MyanmarGPT"><b>MinSiThu/MyanmarGPT</b></a><br><sub>The very first and largest Burmese GPT in Myanmar</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/SaPhyoThuHtet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaPhyoThuHtet/myanmar-nlp-tool"><b>SaPhyoThuHtet/myanmar-nlp-tool</b></a><br><sub>Natural Language Processing Tool</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/javascript-book"><b>eimg/javascript-book</b></a><br><sub>Code samples for JavaScript Book written by Ei Maung</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">15</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/naingyeminn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naingyeminn/mm-kb"><b>naingyeminn/mm-kb</b></a><br><sub>Myanmar Keyboards for Ubuntu</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">13</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/ninjastrikers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ninjastrikers/nexus-nodes"><b>ninjastrikers/nexus-nodes</b></a><br><sub>A fully automated V2Ray subscription aggregator. This repository collects, cleans, and sorts configurations from variou…</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">11</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 18 | ████████ | 1.4k | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
 | TypeScript | 13 | █████▊ | 1.1k | #13 <a href="https://github.com/channyeintun/next-editor">channyeintun/next-editor</a> |
-| Python | 12 | █████▍ | 801 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
+| Python | 12 | █████▍ | 802 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
 | JavaScript | 10 | ████▌ | 1.5k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
 | C | 7 | ███▏ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
 | PHP | 7 | ███▏ | 726 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 31 stars; 150 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
-- **Location discovery:** term 15 of 161 in round 1.
+- **Location discovery:** term 18 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

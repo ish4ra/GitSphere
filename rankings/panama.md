@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PA.json">JSON</a>
 
 </div>
 
@@ -227,16 +227,16 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/backendskills"><b>globalmpc/backendskills</b></a><br><sub>Skills that stop AI agents from writing backend code that passes the demo and breaks in production. Critical mistakes:…</sub></td>
+<td><img src="https://github.com/sigmaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaco/rwsrc-v3.7.0.2"><b>sigmaco/rwsrc-v3.7.0.2</b></a><br><sub>RenderWare (Graphics) 3.7.0.2 — PC-Windows</sub></td>
 <td align="right"><b>65</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
+<td align="right">18</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/vibe-bill"><b>globalmpc/vibe-bill</b></a><br><sub>Claude Code skill that estimates what your vibe-coded app will cost to run at 100 / 1k / 10k / 100k users, flags code p…</sub></td>
+<td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/backendskills"><b>globalmpc/backendskills</b></a><br><sub>Skills that stop AI agents from writing backend code that passes the demo and breaks in production. Critical mistakes:…</sub></td>
 <td align="right"><b>65</b></td>
-<td align="right">1</td>
+<td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -248,10 +248,10 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/sigmaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaco/rwsrc-v3.7.0.2"><b>sigmaco/rwsrc-v3.7.0.2</b></a><br><sub>RenderWare (Graphics) 3.7.0.2 — PC-Windows</sub></td>
+<td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/vibe-bill"><b>globalmpc/vibe-bill</b></a><br><sub>Claude Code skill that estimates what your vibe-coded app will cost to run at 100 / 1k / 10k / 100k users, flags code p…</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">18</td>
-<td>C</td>
+<td align="right">1</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -738,7 +738,7 @@
 | C++ | 8 | ███ | 250 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
 | Java | 8 | ███ | 217 | #28 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
 | PHP | 7 | ██▋ | 602 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |
-| C | 6 | ██▎ | 300 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
+| C | 6 | ██▎ | 301 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
 | Python | 4 | █▌ | 210 | #18 <a href="https://github.com/muniter/halinuxcompanion">muniter/halinuxcompanion</a> |
 | Rust | 3 | █▏ | 114 | #24 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |
 | Swift | 2 | ▊ | 358 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
@@ -768,7 +768,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
-- **Location discovery:** term 41 of 81 in round 1.
+- **Location discovery:** term 44 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

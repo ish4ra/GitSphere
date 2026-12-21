@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/midrovo"><img src="https://avatars.githubusercontent.com/u/108381738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/midrovo"><b>Mauricio Idrovo Macias</b></a><br><sub>&#64;midrovo</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">23</td>
-<td><sub>Guayaquil/Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/jreyes33"><img src="https://avatars.githubusercontent.com/u/117723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jreyes33"><b>Jonathan Reyes</b></a><br><sub>&#64;jreyes33</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">37</td>
 <td><sub>Quito, Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/midrovo"><img src="https://avatars.githubusercontent.com/u/108381738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/midrovo"><b>Mauricio Idrovo Macias</b></a><br><sub>&#64;midrovo</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">23</td>
+<td><sub>Guayaquil/Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>

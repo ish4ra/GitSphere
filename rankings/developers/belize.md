@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/revworxai"><img src="https://avatars.githubusercontent.com/u/13527039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revworxai"><b>Dale Smith</b></a><br><sub>&#64;revworxai</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>

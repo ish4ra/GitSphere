@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/wizardforcel"><img src="https://avatars.githubusercontent.com/u/5080126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizardforcel"><b>布客飞龙</b></a><br><sub>&#64;wizardforcel · 10,438 followers</sub></td>
+<td><a href="https://github.com/wizardforcel"><img src="https://avatars.githubusercontent.com/u/5080126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizardforcel"><b>布客飞龙</b></a><br><sub>&#64;wizardforcel · 10,439 followers</sub></td>
 <td align="right"><b>50,654</b></td>
 <td align="right">50,524</td>
 <td align="right">5</td>
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai · 24,392 followers</sub></td>
+<td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai · 24,395 followers</sub></td>
 <td align="right"><b>38,587</b></td>
 <td align="right">35,415</td>
 <td align="right">2,699</td>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/ZigaoWang"><img src="https://avatars.githubusercontent.com/u/102006756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZigaoWang"><b>Zigao Wang</b></a><br><sub>&#64;ZigaoWang · 1,547 followers</sub></td>
+<td><a href="https://github.com/ZigaoWang"><img src="https://avatars.githubusercontent.com/u/102006756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZigaoWang"><b>Zigao Wang</b></a><br><sub>&#64;ZigaoWang · 1,546 followers</sub></td>
 <td align="right"><b>11,724</b></td>
 <td align="right">11,403</td>
 <td align="right">5</td>
@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,201 followers</sub></td>
+<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,204 followers</sub></td>
 <td align="right"><b>9,336</b></td>
 <td align="right">7,130</td>
 <td align="right">1,655</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Simon-He95"><img src="https://avatars.githubusercontent.com/u/57086651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simon-He95"><b>Simon He</b></a><br><sub>&#64;Simon-He95 · 1,050 followers</sub></td>
+<td><a href="https://github.com/Simon-He95"><img src="https://avatars.githubusercontent.com/u/57086651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simon-He95"><b>Simon He</b></a><br><sub>&#64;Simon-He95 · 1,051 followers</sub></td>
 <td align="right"><b>7,383</b></td>
 <td align="right">5,902</td>
 <td align="right">762</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/theowenyoung"><img src="https://avatars.githubusercontent.com/u/62473795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theowenyoung"><b>Owen</b></a><br><sub>&#64;theowenyoung · 975 followers</sub></td>
+<td><a href="https://github.com/theowenyoung"><img src="https://avatars.githubusercontent.com/u/62473795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theowenyoung"><b>Owen</b></a><br><sub>&#64;theowenyoung · 974 followers</sub></td>
 <td align="right"><b>2,731</b></td>
 <td align="right">2,624</td>
 <td align="right">75</td>
@@ -1566,7 +1566,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 719 of 2,500 discovered developers (1,781 awaiting measurement).
+- **Measured:** 719 of 2,499 discovered developers (1,780 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 195 in round 1.

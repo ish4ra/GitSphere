@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ · 723 followers</sub></td>
+<td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ · 729 followers</sub></td>
 <td align="right"><b>1,663</b></td>
 <td align="right">1,392</td>
 <td align="right">230</td>
@@ -252,9 +252,9 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/rragoomundun"><img src="https://avatars.githubusercontent.com/u/15065784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rragoomundun"><b>Raphael Ragoomundun</b></a><br><sub>&#64;rragoomundun · 1 followers</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">638</td>
-<td align="right">50</td>
+<td align="right"><b>688</b></td>
+<td align="right">632</td>
+<td align="right">49</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
@@ -1359,10 +1359,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 766 of 1,345 discovered developers (579 awaiting measurement).
+- **Measured:** 766 of 1,344 discovered developers (578 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 57 of 94 in round 1.
+- **Location discovery:** term 60 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

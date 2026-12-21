@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/Rainexn0b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rainexn0b/keyRGB"><b>Rainexn0b/keyRGB</b></a><br><sub>Linux tray app + per-key RGB editor for mostly tongfang/ITE-based laptop keyboards/chassis lighting</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/evertvorster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evertvorster/dualfisheye2equirectangular_ffmpeg_remap"><b>evertvorster/dualfisheye2equirectangular&#95;ffmpeg&#95;remap</b></a><br><sub>ffmpeg remap filters to remap samsung gear 360 video to equirectangular format</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">3</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/Rainexn0b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rainexn0b/keyRGB"><b>Rainexn0b/keyRGB</b></a><br><sub>Linux tray app + per-key RGB editor for mostly tongfang/ITE-based laptop keyboards/chassis lighting</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -734,13 +734,13 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 21 | ████████ | 261 | #18 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
 | TypeScript | 16 | ██████▏ | 219 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
-| Python | 13 | █████ | 580 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
+| Python | 13 | █████ | 581 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
 | Ruby | 11 | ████▎ | 87 | #39 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
 | HTML | 8 | ███ | 235 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
 | CSS | 8 | ███ | 102 | #13 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |
 | No language detected | 7 | ██▋ | 167 | #14 <a href="https://github.com/rigred/sandsifter-tests">rigred/sandsifter-tests</a> |
 | PHP | 4 | █▌ | 80 | #15 <a href="https://github.com/namibia/eHealth-Portal">namibia/eHealth-Portal</a> |
-| Shell | 3 | █▏ | 46 | #25 <a href="https://github.com/evertvorster/dualfisheye2equirectangular_ffmpeg_remap">evertvorster/dualfisheye2equirectangula…</a> |
+| Shell | 3 | █▏ | 46 | #26 <a href="https://github.com/evertvorster/dualfisheye2equirectangular_ffmpeg_remap">evertvorster/dualfisheye2equirectangula…</a> |
 | Vue | 2 | ▊ | 90 | #6 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
 | C++ | 2 | ▊ | 54 | #12 <a href="https://github.com/rigred/SPD">rigred/SPD</a> |
 | Java | 2 | ▊ | 37 | #20 <a href="https://github.com/Fox520/pushyy">Fox520/pushyy</a> |
@@ -757,7 +757,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
 - 122 multi-repository owners are queued for expansion.
-- **Location discovery:** term 62 of 91 in round 1.
+- **Location discovery:** term 65 of 91 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sannlynnhtun-coding"><b>Sann Lynn Htun</b></a><br><sub>&#64;sannlynnhtun-coding · 1,086 followers</sub></td>
+<td><a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sannlynnhtun-coding"><b>Sann Lynn Htun</b></a><br><sub>&#64;sannlynnhtun-coding · 1,087 followers</sub></td>
 <td align="right"><b>2,711</b></td>
 <td align="right">2,593</td>
 <td align="right">36</td>
@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/retrouser955"><img src="https://avatars.githubusercontent.com/u/70205403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/retrouser955"><b>Retro</b></a><br><sub>&#64;retrouser955 · 24 followers</sub></td>
+<td><a href="https://github.com/retrouser955"><img src="https://avatars.githubusercontent.com/u/70205403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/retrouser955"><b>Retro</b></a><br><sub>&#64;retrouser955 · 25 followers</sub></td>
 <td align="right"><b>343</b></td>
 <td align="right">309</td>
 <td align="right">11</td>
@@ -1459,10 +1459,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 761 of 1,876 discovered developers (1,115 awaiting measurement).
+- **Measured:** 761 of 1,882 discovered developers (1,121 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 15 of 161 in round 1.
+- **Location discovery:** term 18 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

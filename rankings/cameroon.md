@@ -437,7 +437,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/ababdotai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ababdotai/AlitaOpen"><b>ababdotai/AlitaOpen</b></a><br><sub>Alita invents weapons for herself, to minimize control &amp; maximize intelligence</sub></td>
+<td><img src="https://github.com/ababdotai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ababdotai/open_alita"><b>ababdotai/open&#95;alita</b></a><br><sub>Alita invents weapons for herself, to minimize control &amp; maximize intelligence</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">2</td>
 <td>Python</td>

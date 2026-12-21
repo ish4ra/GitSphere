@@ -84,7 +84,7 @@
   {"rank":75,"id":"U_kgDODoIXgw","login":"muslimbarut","name":"Muslim Barut","url":"https://github.com/muslimbarut","avatarUrl":"https://avatars.githubusercontent.com/u/243406723?s=80&v=4","followers":12,"publicRepos":7,"location":"Burundi 🇧🇮","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":76,"id":"MDQ6VXNlcjcwMzcxNDQx","login":"sagintel","name":"sagintel","url":"https://github.com/sagintel","avatarUrl":"https://avatars.githubusercontent.com/u/70371441?s=80&v=4","followers":11,"publicRepos":128,"location":"Bujumbura","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":77,"id":"U_kgDOBl1Sxg","login":"NiBienvenu","name":"Bienvenu Nicimpaye","url":"https://github.com/NiBienvenu","avatarUrl":"https://avatars.githubusercontent.com/u/106779334?s=80&v=4","followers":11,"publicRepos":47,"location":"Bujumbura","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
-  {"rank":78,"id":"MDQ6VXNlcjU1MDc5MzA2","login":"Desire1990","name":"Desos_Wajos","url":"https://github.com/Desire1990","avatarUrl":"https://avatars.githubusercontent.com/u/55079306?s=80&v=4","followers":11,"publicRepos":37,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
+  {"rank":78,"id":"MDQ6VXNlcjU1MDc5MzA2","login":"Desire1990","name":"Desos_Wajos","url":"https://github.com/Desire1990","avatarUrl":"https://avatars.githubusercontent.com/u/55079306?s=80&v=4","followers":11,"publicRepos":37,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":79,"id":"U_kgDOBiVoAw","login":"TuyisengeEdgar","name":"Tuyisenge Edgar","url":"https://github.com/TuyisengeEdgar","avatarUrl":"https://avatars.githubusercontent.com/u/103114755?s=80&v=4","followers":11,"publicRepos":25,"location":"BURUNDI","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":80,"id":"MDQ6VXNlcjYwOTQyMTI5","login":"dorian257","name":"Rev. Dorian NIYONGABO","url":"https://github.com/dorian257","avatarUrl":"https://avatars.githubusercontent.com/u/60942129?s=80&v=4","followers":11,"publicRepos":12,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":81,"id":"U_kgDOB___wg","login":"JubuNiyokoDev","name":"Jubu Niyoko Dev","url":"https://github.com/JubuNiyokoDev","avatarUrl":"https://avatars.githubusercontent.com/u/134217666?s=80&v=4","followers":10,"publicRepos":59,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -689,8 +689,8 @@
   {"rank":680,"id":"MDQ6VXNlcjg2MzQxMzYx","login":"Zebulonkuzo","name":"Zebulon KUZORYIMANA","url":"https://github.com/Zebulonkuzo","avatarUrl":"https://avatars.githubusercontent.com/u/86341361?s=80&v=4","followers":0,"publicRepos":0,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":681,"id":"U_kgDOBjEqSw","login":"ZEREFsky","name":"Mary Sanek","url":"https://github.com/ZEREFsky","avatarUrl":"https://avatars.githubusercontent.com/u/103885387?s=80&v=4","followers":0,"publicRepos":0,"location":"Bubanza","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-19"}
 ],
-"contentHash": "96c81efba592e8d0",
-"updatedAt": "2026-12-21T09:00:04.530Z",
+"contentHash": "a139d9c83abc18ed",
+"updatedAt": "2026-12-21T15:47:16.222Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-21T09:00:04.530Z"
+"generatedAt": "2026-12-21T15:47:16.222Z"
 }

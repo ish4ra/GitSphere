@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-13T04:01:49.190Z",
 "terms": {"count":126,"fingerprint":"126:363186cc"},
-"termIndex": 16,
-"specIndex": 1,
-"active": null,
+"termIndex": 19,
+"specIndex": 0,
+"active": {"term":"Chișinău","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T15:19:26.589Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":168,"pages":139,"accounts":4188},
-"updatedAt": "2026-12-21T07:15:26.665Z"
+"stats": {"requests":174,"pages":145,"accounts":4242},
+"updatedAt": "2026-12-21T15:19:26.589Z"
 }

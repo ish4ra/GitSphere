@@ -153,11 +153,11 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/andgineer"><img src="https://avatars.githubusercontent.com/u/1568089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andgineer"><b>Andrey Sorokin</b></a><br><sub>&#64;andgineer · 54 followers</sub></td>
-<td align="right"><b>4,631</b></td>
-<td align="right">4,503</td>
-<td align="right">5</td>
+<td align="right"><b>4,909</b></td>
+<td align="right">4,774</td>
+<td align="right">13</td>
 <td align="right">0</td>
-<td align="right">114</td>
+<td align="right">113</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -485,21 +485,21 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/osipxd"><img src="https://avatars.githubusercontent.com/u/3684355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osipxd"><b>Osip Fatkullin</b></a><br><sub>&#64;osipxd · 91 followers</sub></td>
+<td align="right"><b>1,421</b></td>
+<td align="right">791</td>
+<td align="right">257</td>
+<td align="right">310</td>
+<td align="right">58</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/dzaja123"><img src="https://avatars.githubusercontent.com/u/44314786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dzaja123"><b>Nikola Džajević</b></a><br><sub>&#64;dzaja123 · 12 followers</sub></td>
 <td align="right"><b>1,401</b></td>
 <td align="right">1,388</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/osipxd"><img src="https://avatars.githubusercontent.com/u/3684355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osipxd"><b>Osip Fatkullin</b></a><br><sub>&#64;osipxd · 91 followers</sub></td>
-<td align="right"><b>1,385</b></td>
-<td align="right">769</td>
-<td align="right">243</td>
-<td align="right">313</td>
-<td align="right">55</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/kerryjanes"><img src="https://avatars.githubusercontent.com/u/217045730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kerryjanes"><b>Kerry</b></a><br><sub>&#64;kerryjanes · 1,131 followers</sub></td>
+<td><a href="https://github.com/kerryjanes"><img src="https://avatars.githubusercontent.com/u/217045730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kerryjanes"><b>Kerry</b></a><br><sub>&#64;kerryjanes · 1,141 followers</sub></td>
 <td align="right"><b>803</b></td>
 <td align="right">684</td>
 <td align="right">61</td>
@@ -1516,7 +1516,7 @@
 | 6 | [Serg Eroshe](https://github.com/itechmeat) <sub>&#64;itechmeat</sub> | **397** | #19 |
 | 7 | [Milos Dzepina](https://github.com/milosh86) <sub>&#64;milosh86</sub> | **395** | #79 |
 | 8 | [Aleksandar Nikolić](https://github.com/alexandair) <sub>&#64;alexandair</sub> | **322** | #126 |
-| 9 | [Osip Fatkullin](https://github.com/osipxd) <sub>&#64;osipxd</sub> | **313** | #53 |
+| 9 | [Osip Fatkullin](https://github.com/osipxd) <sub>&#64;osipxd</sub> | **310** | #52 |
 | 10 | [Nemanja Mikic](https://github.com/n0tl3ss) <sub>&#64;n0tl3ss</sub> | **294** | #59 |
 
 </details>
@@ -1543,7 +1543,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 744 of 2,202 discovered developers (1,458 awaiting measurement).
+- **Measured:** 744 of 2,228 discovered developers (1,484 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 148 in round 2.

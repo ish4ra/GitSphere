@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/HawaKallon"><img src="https://avatars.githubusercontent.com/u/97176661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HawaKallon"><b>Hawa Kallon</b></a><br><sub>&#64;HawaKallon</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>

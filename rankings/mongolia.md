@@ -129,23 +129,23 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/shinebayar-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shinebayar-g/kube-ts"><b>shinebayar-g/kube-ts</b></a><br><sub>Write Kubernetes manifests in TypeScript.</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">7</td>
+<td><img src="https://github.com/boldbat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boldbat/image-test"><b>boldbat/image-test</b></a></td>
+<td align="right"><b>66</b></td>
+<td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ByamB4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByamB4/find-cve-agent"><b>ByamB4/find-cve-agent</b></a><br><sub>CVE hunting harness for Claude Code - 20 skills, 5-agent team, systematic vulnerability research with false positive el…</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/boldbat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boldbat/image-test"><b>boldbat/image-test</b></a></td>
-<td align="right"><b>64</b></td>
-<td align="right">0</td>
+<td><img src="https://github.com/shinebayar-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shinebayar-g/kube-ts"><b>shinebayar-g/kube-ts</b></a><br><sub>Write Kubernetes manifests in TypeScript.</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 15 | ████████ | 1.7k | #4 <a href="https://github.com/intelligo-dev/intelligo">intelligo-dev/intelligo</a> |
-| JavaScript | 15 | ████████ | 526 | #10 <a href="https://github.com/tortuvshin/neuro">tortuvshin/neuro</a> |
+| JavaScript | 15 | ████████ | 527 | #10 <a href="https://github.com/tortuvshin/neuro">tortuvshin/neuro</a> |
 | Dart | 13 | ██████▉ | 1.1k | #2 <a href="https://github.com/flow-mn/flow">flow-mn/flow</a> |
 | Java | 13 | ██████▉ | 792 | #3 <a href="https://github.com/clearflask/clearflask">clearflask/clearflask</a> |
 | PHP | 6 | ███▎ | 183 | #13 <a href="https://github.com/tortuvshin/boxshop">tortuvshin/boxshop</a> |

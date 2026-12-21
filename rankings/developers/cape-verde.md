@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Shipow"><img src="https://avatars.githubusercontent.com/u/976175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shipow"><b>Kevin Granger</b></a><br><sub>&#64;Shipow</sub></td>
-<td align="right"><b>899</b></td>
+<td align="right"><b>900</b></td>
 <td align="right">161</td>
 <td><sub>Paris – SF</sub></td>
 </tr>
@@ -772,7 +772,7 @@
 | 138 | [Rolando Sanches](https://github.com/blimundo) <sub>&#64;blimundo</sub> | **4** | 1 | <sub>Cidade da Praia, Cabo Verde</sub> |
 | 139 | [Jair Almeida Oliveira](https://github.com/ceifeirocv) <sub>&#64;ceifeirocv</sub> | **3** | 42 | <sub>Tarrafal de Santiago, Cabo Verde</sub> |
 | 140 | [Edmilson](https://github.com/Edmilson-999) <sub>&#64;Edmilson-999</sub> | **3** | 36 | <sub>Mindelo, São Vicente - Cape Ver…</sub> |
-| 141 | [Dénis Morais](https://github.com/DenisSMorais2) <sub>&#64;DenisSMorais2</sub> | **3** | 32 | <sub>Cabo Verde</sub> |
+| 141 | [Dénis Morais](https://github.com/DenisSMorais2) <sub>&#64;DenisSMorais2</sub> | **3** | 33 | <sub>Cabo Verde</sub> |
 | 142 | [Kevin Developer](https://github.com/kjunior-dev) <sub>&#64;kjunior-dev</sub> | **3** | 31 | <sub>Cabo Verde - Praia</sub> |
 | 143 | [Edilson Lopes](https://github.com/edilsonynad) <sub>&#64;edilsonynad</sub> | **3** | 21 | <sub>Cabo Verde</sub> |
 | 144 | [Leonardo](https://github.com/Leoxznn) <sub>&#64;Leoxznn</sub> | **3** | 20 | <sub>Mindelo, Cabo Verde</sub> |
