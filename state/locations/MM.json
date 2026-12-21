@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:49:00.735Z",
 "terms": {"count":161,"fingerprint":"161:151a06d9"},
-"termIndex": 12,
-"specIndex": 1,
-"active": null,
+"termIndex": 15,
+"specIndex": 0,
+"active": {"term":"Bago","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T07:15:43.946Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":204,"pages":173,"accounts":6212},
-"updatedAt": "2026-12-21T00:26:57.274Z"
+"stats": {"requests":210,"pages":179,"accounts":6263},
+"updatedAt": "2026-12-21T07:15:43.946Z"
 }

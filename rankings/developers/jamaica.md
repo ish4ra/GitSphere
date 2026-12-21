@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 411</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 415</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/dimitriharding"><img src="https://avatars.githubusercontent.com/u/12203794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimitriharding"><b>Dimitri Harding</b></a><br><sub>&#64;dimitriharding</sub></td>
-<td align="right"><b>40</b></td>
+<td align="right"><b>39</b></td>
 <td align="right">76</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
@@ -1687,8 +1687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,329 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 54 of 70 in round 1.
+- Organizations are excluded. 1,330 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 57 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

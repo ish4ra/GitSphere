@@ -747,8 +747,8 @@
 | 113 | [Pycon Senegambia](https://github.com/pyconsenegambia) <sub>&#64;pyconsenegambia</sub> | **2** | 0 | <sub>The Gambia</sub> |
 | 114 | [sulayman bah](https://github.com/bahsulayman689-hash) <sub>&#64;bahsulayman689-hash</sub> | **1** | 65 | <sub>Banjul</sub> |
 | 115 | [Jordan Nwabuike](https://github.com/Jordanlopez546) <sub>&#64;Jordanlopez546</sub> | **1** | 49 | <sub>Gambia</sub> |
-| 116 | [Lamin Jawneh](https://github.com/fiture99) <sub>&#64;fiture99</sub> | **1** | 31 | <sub>Banjul, Gambia</sub> |
-| 117 | [Momodou Jarju](https://github.com/asembereng) <sub>&#64;asembereng</sub> | **1** | 30 | <sub>The Gambia</sub> |
+| 116 | [Momodou Jarju](https://github.com/asembereng) <sub>&#64;asembereng</sub> | **1** | 31 | <sub>The Gambia</sub> |
+| 117 | [Lamin Jawneh](https://github.com/fiture99) <sub>&#64;fiture99</sub> | **1** | 31 | <sub>Banjul, Gambia</sub> |
 | 118 | [kawsu](https://github.com/suskeboy) <sub>&#64;suskeboy</sub> | **1** | 28 | <sub>Gambia</sub> |
 | 119 | [Musa Joof](https://github.com/musajoof) <sub>&#64;musajoof</sub> | **1** | 27 | <sub>Brikama, Busura</sub> |
 | 120 | [Ebrima Singhateh](https://github.com/singhateh3) <sub>&#64;singhateh3</sub> | **1** | 24 | <sub>The Gambia</sub> |

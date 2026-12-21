@@ -917,9 +917,9 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/thinkermsandi"><img src="https://avatars.githubusercontent.com/u/30494888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thinkermsandi"><b>Sandile Dlamini</b></a><br><sub>&#64;thinkermsandi · 6 followers</sub></td>
+<td><a href="https://github.com/Machawe"><img src="https://avatars.githubusercontent.com/u/54229543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Machawe"><b>Mbuso Machawe Shongwe</b></a><br><sub>&#64;Machawe · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -934,12 +934,12 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Linda Dube](https://github.com/LindaDubeCodes) <sub>&#64;LindaDubeCodes</sub> | **4** | 0 | 4 | 0 | 0 |
-| 102 | [Lindelwa Hlawe](https://github.com/tzitondza) <sub>&#64;tzitondza</sub> | **3** | 2 | 0 | 0 | 0 |
-| 103 | [Zweli](https://github.com/Zweli-Sa) <sub>&#64;Zweli-Sa</sub> | **3** | 2 | 0 | 0 | 0 |
-| 104 | [Senzo Dlamini](https://github.com/dlaminiss) <sub>&#64;dlaminiss</sub> | **3** | 2 | 0 | 0 | 0 |
-| 105 | [bongiswashabangu12-collab](https://github.com/bongiswashabangu12-collab) <sub>&#64;bongiswashabangu12-collab</sub> | **3** | 1 | 0 | 0 | 0 |
-| 106 | [Mbuso Machawe Shongwe](https://github.com/Machawe) <sub>&#64;Machawe</sub> | **3** | 1 | 0 | 0 | 0 |
+| 101 | [Sandile Dlamini](https://github.com/thinkermsandi) <sub>&#64;thinkermsandi</sub> | **4** | 0 | 0 | 0 | 0 |
+| 102 | [Linda Dube](https://github.com/LindaDubeCodes) <sub>&#64;LindaDubeCodes</sub> | **4** | 0 | 4 | 0 | 0 |
+| 103 | [Lindelwa Hlawe](https://github.com/tzitondza) <sub>&#64;tzitondza</sub> | **3** | 2 | 0 | 0 | 0 |
+| 104 | [Zweli](https://github.com/Zweli-Sa) <sub>&#64;Zweli-Sa</sub> | **3** | 2 | 0 | 0 | 0 |
+| 105 | [Senzo Dlamini](https://github.com/dlaminiss) <sub>&#64;dlaminiss</sub> | **3** | 2 | 0 | 0 | 0 |
+| 106 | [bongiswashabangu12-collab](https://github.com/bongiswashabangu12-collab) <sub>&#64;bongiswashabangu12-collab</sub> | **3** | 1 | 0 | 0 | 0 |
 | 107 | [Sandile Wednesday Masilela](https://github.com/masilelawednesdaysandile-crypto) <sub>&#64;masilelawednesdaysandile-crypto</sub> | **3** | 1 | 0 | 0 | 0 |
 | 108 | [Maxwell Shongwe](https://github.com/MlungisiMaxwellShongwe) <sub>&#64;MlungisiMaxwellShongwe</sub> | **3** | 1 | 0 | 0 | 0 |
 | 109 | [www.mpumalanga-legacy-investments](https://github.com/nkhabanhlenxumalo-a11y) <sub>&#64;nkhabanhlenxumalo-a11y</sub> | **3** | 1 | 0 | 0 | 0 |

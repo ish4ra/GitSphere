@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 558</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 564</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -739,10 +739,10 @@
 | 105 | [nmrr](https://github.com/nmrr) <sub>&#64;nmrr</sub> | **52** | 17 | <sub>Luxembourg</sub> |
 | 106 | [had](https://github.com/hadhub) <sub>&#64;hadhub</sub> | **52** | 8 | <sub>Luxembourg</sub> |
 | 107 | [Stéphane Este-Gracias](https://github.com/sestegra) <sub>&#64;sestegra</sub> | **51** | 159 | <sub>Luxembourg</sub> |
-| 108 | [Carlos Luis](https://github.com/carlosluis) <sub>&#64;carlosluis</sub> | **51** | 10 | <sub>Luxembourg</sub> |
-| 109 | [Alain Mauer](https://github.com/awall9999) <sub>&#64;awall9999</sub> | **51** | 0 | <sub>Luxemburg</sub> |
-| 110 | [Metourni Noureddine](https://github.com/Metourni) <sub>&#64;Metourni</sub> | **50** | 39 | <sub>Luxembourg</sub> |
-| 111 | [Eugeniu Costetchi](https://github.com/costezki) <sub>&#64;costezki</sub> | **50** | 26 | <sub>Luxembourg</sub> |
+| 108 | [Alain Mauer](https://github.com/awall9999) <sub>&#64;awall9999</sub> | **51** | 0 | <sub>Luxemburg</sub> |
+| 109 | [Metourni Noureddine](https://github.com/Metourni) <sub>&#64;Metourni</sub> | **50** | 39 | <sub>Luxembourg</sub> |
+| 110 | [Eugeniu Costetchi](https://github.com/costezki) <sub>&#64;costezki</sub> | **50** | 26 | <sub>Luxembourg</sub> |
+| 111 | [Carlos Luis](https://github.com/carlosluis) <sub>&#64;carlosluis</sub> | **50** | 10 | <sub>Luxembourg</sub> |
 | 112 | [WEI Yufei](https://github.com/WeiYufei) <sub>&#64;WeiYufei</sub> | **50** | 2 | <sub>Cessange, Luxembourg</sub> |
 | 113 | [Parsa Akbari](https://github.com/iparsrc) <sub>&#64;iparsrc</sub> | **49** | 16 | <sub>Luxembourg</sub> |
 | 114 | [Thierry Nicola](https://github.com/littleiffel) <sub>&#64;littleiffel</sub> | **49** | 16 | <sub>Luxembourg</sub> |
@@ -1680,8 +1680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,701 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 0 of 144 in round 1.
+- Organizations are excluded. 1,702 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 2 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

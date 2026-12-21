@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 544</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 547</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/ttempestinateacup"><img src="https://avatars.githubusercontent.com/u/154295982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttempestinateacup"><b>VINNIE / MAL ⦻</b></a><br><sub>&#64;ttempestinateacup</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">1</td>
 <td><sub>mostly with friends at docks / in rp / at islan…</sub></td>
 </tr>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><a href="https://github.com/HermannBjorgvin"><img src="https://avatars.githubusercontent.com/u/5817854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HermannBjorgvin"><b>Hermann Björgvin</b></a><br><sub>&#64;HermannBjorgvin</sub></td>
 <td align="right"><b>116</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
 <tr>
@@ -647,17 +647,17 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/GR0WLBITE"><img src="https://avatars.githubusercontent.com/u/185728358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GR0WLBITE"><b>＊✩&#42;˚ 𝑮𝑹𝑶𝑾𝑳! &lt;𝟑 .・° •</b></a><br><sub>&#64;GR0WLBITE</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">1</td>
+<td><sub>︴usually roleplaying at upper docks or party is…</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/Spiderlov3rr"><img src="https://avatars.githubusercontent.com/u/176604285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Spiderlov3rr"><b>×◁~ ゞSpidey-Boiゞ ~▷×</b></a><br><sub>&#64;Spiderlov3rr</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">2</td>
 <td><sub>The Cat island!!</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/GR0WLBITE"><img src="https://avatars.githubusercontent.com/u/185728358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GR0WLBITE"><b>＊✩&#42;˚ 𝑮𝑹𝑶𝑾𝑳! &lt;𝟑 .・° •</b></a><br><sub>&#64;GR0WLBITE</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">1</td>
-<td><sub>︴usually roleplaying at upper docks or party is…</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -733,8 +733,8 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Phil Cockfield](https://github.com/philcockfield) <sub>&#64;philcockfield</sub> | **96** | 145 | <sub>island( waiheke( nz ))</sub> |
-| 102 | [Haukur Páll Hallvarðsson](https://github.com/hph) <sub>&#64;hph</sub> | **94** | 76 | <sub>Reykjavík, Iceland</sub> |
-| 103 | [Eddie Welker](https://github.com/edwelker) <sub>&#64;edwelker</sub> | **94** | 73 | <sub>Maryland or Long Island</sub> |
+| 102 | [Eddie Welker](https://github.com/edwelker) <sub>&#64;edwelker</sub> | **94** | 73 | <sub>Maryland or Long Island</sub> |
+| 103 | [Haukur Páll Hallvarðsson](https://github.com/hph) <sub>&#64;hph</sub> | **93** | 76 | <sub>Reykjavík, Iceland</sub> |
 | 104 | [Zai Santillan](https://github.com/plskz) <sub>&#64;plskz</sub> | **93** | 34 | <sub>Raccoon Island</sub> |
 | 105 | [(●’∇’)](https://github.com/architectfishh) <sub>&#64;architectfishh</sub> | **93** | 1 | <sub>mostly on mcyt area , my island…</sub> |
 | 106 | [Amele](https://github.com/Amealdeal) <sub>&#64;Amealdeal</sub> | **92** | 1 | <sub>➤perpetually at the SP area or…</sub> |
@@ -778,7 +778,7 @@
 | 144 | [RON !!](https://github.com/site12guardian) <sub>&#64;site12guardian</sub> | **71** | 2 | <sub>party island, docks, sometimes…</sub> |
 | 145 | [clark](https://github.com/twinked) <sub>&#64;twinked</sub> | **70** | 3 | <sub>18+/safe, party island, or wher…</sub> |
 | 146 | [.𝐀ncient.𝐟ossil.﹌﹌ᥬᩤ﹌﹌](https://github.com/RoseVienn) <sub>&#64;RoseVienn</sub> | **70** | 1 | <sub>· Mostly near Forsaken Area/Isl…</sub> |
-| 147 | [Þorvaldur Tumi Baldursson](https://github.com/ofurtumi) <sub>&#64;ofurtumi</sub> | **69** | 80 | <sub>Iceland</sub> |
+| 147 | [Þorvaldur Tumi Baldursson](https://github.com/ofurtumi) <sub>&#64;ofurtumi</sub> | **69** | 81 | <sub>Iceland</sub> |
 | 148 | [Kristinn Örn Sigurðsson](https://github.com/kristinn) <sub>&#64;kristinn</sub> | **69** | 72 | <sub>Iceland</sub> |
 | 149 | [Tryggvi Björgvinsson](https://github.com/trickvi) <sub>&#64;trickvi</sub> | **69** | 58 | <sub>Iceland</sub> |
 | 150 | [✚ ᛪ༙ KICHI ࿐ྂ。 ๋](https://github.com/KOKICHI0UMA) <sub>&#64;KOKICHI0UMA</sub> | **69** | 1 | <sub>Mainly DR area or island</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,873 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 1,915 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 2 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

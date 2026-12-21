@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 639</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 646</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1064,7 +1064,7 @@
 | 422 | [Oleksii Shtanko](https://github.com/ashtanko) <sub>&#64;ashtanko</sub> | **115** | 35 | <sub>Lisbon, Portugal</sub> |
 | 423 | [João Conde](https://github.com/joao-conde) <sub>&#64;joao-conde</sub> | **115** | 32 | <sub>Porto, Portugal</sub> |
 | 424 | [Christopher Moura](https://github.com/christophermoura) <sub>&#64;christophermoura</sub> | **114** | 355 | <sub>Porto, Portugal</sub> |
-| 425 | [Daniel Serrano](https://github.com/dnlserrano) <sub>&#64;dnlserrano</sub> | **114** | 54 | <sub>Lisbon, Portugal</sub> |
+| 425 | [Daniel Serrano](https://github.com/dnlserrano) <sub>&#64;dnlserrano</sub> | **114** | 55 | <sub>Lisbon, Portugal</sub> |
 | 426 | [João Cardoso](https://github.com/Jaliborc) <sub>&#64;Jaliborc</sub> | **114** | 54 | <sub>Coimbra, Portugal</sub> |
 | 427 | [Malik Piara](https://github.com/malikpiara) <sub>&#64;malikpiara</sub> | **114** | 48 | <sub>Lisboa, Portugal</sub> |
 | 428 | [Mike Gelfand](https://github.com/mikedld) <sub>&#64;mikedld</sub> | **114** | 32 | <sub>Lisbon, Portugal</sub> |
@@ -1081,10 +1081,10 @@
 | 439 | [Michael Brown](https://github.com/mluisbrown) <sub>&#64;mluisbrown</sub> | **112** | 59 | <sub>Lisbon, Portugal</sub> |
 | 440 | [Marcelo Abbadia](https://github.com/marceloabbadia) <sub>&#64;marceloabbadia</sub> | **112** | 54 | <sub>Lisboa, Portugal</sub> |
 | 441 | [Sergey Nebolsin](https://github.com/nebolsin) <sub>&#64;nebolsin</sub> | **112** | 47 | <sub>Lisbon, Portugal</sub> |
-| 442 | [brunolee](https://github.com/brunolee-GIT) <sub>&#64;brunolee-GIT</sub> | **112** | 5 | <sub>Portugal</sub> |
-| 443 | [Jeff Andrade](https://github.com/jersobh) <sub>&#64;jersobh</sub> | **111** | 122 | <sub>Lisbon, Portugal</sub> |
-| 444 | [Carlos Ricardo Santos](https://github.com/crsantos) <sub>&#64;crsantos</sub> | **111** | 85 | <sub>Porto, Portugal</sub> |
-| 445 | [PauloASilva](https://github.com/PauloASilva) <sub>&#64;PauloASilva</sub> | **111** | 45 | <sub>Portugal</sub> |
+| 442 | [PauloASilva](https://github.com/PauloASilva) <sub>&#64;PauloASilva</sub> | **112** | 45 | <sub>Portugal</sub> |
+| 443 | [brunolee](https://github.com/brunolee-GIT) <sub>&#64;brunolee-GIT</sub> | **112** | 5 | <sub>Portugal</sub> |
+| 444 | [Jeff Andrade](https://github.com/jersobh) <sub>&#64;jersobh</sub> | **111** | 122 | <sub>Lisbon, Portugal</sub> |
+| 445 | [Carlos Ricardo Santos](https://github.com/crsantos) <sub>&#64;crsantos</sub> | **111** | 85 | <sub>Porto, Portugal</sub> |
 | 446 | [Filipe Manana](https://github.com/fdmanana) <sub>&#64;fdmanana</sub> | **111** | 36 | <sub>Portugal</sub> |
 | 447 | [André Marques](https://github.com/thealmarques) <sub>&#64;thealmarques</sub> | **111** | 35 | <sub>Remote in Lisbon, Portugal</sub> |
 | 448 | [Keuller Magalhães](https://github.com/keuller) <sub>&#64;keuller</sub> | **110** | 73 | <sub>Fafe, Portugal</sub> |

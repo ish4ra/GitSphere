@@ -19,7 +19,7 @@
   {"rank":10,"id":"MDQ6VXNlcjE4MzU4NzQ=","login":"b1nj","name":"B1nj","url":"https://github.com/b1nj","avatarUrl":"https://avatars.githubusercontent.com/u/1835874?s=80&v=4","followers":10,"publicRepos":10,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":11,"id":"U_kgDOBaT98Q","login":"nadlgit","name":"Nadine","url":"https://github.com/nadlgit","avatarUrl":"https://avatars.githubusercontent.com/u/94698993?s=80&v=4","followers":9,"publicRepos":27,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":12,"id":"MDQ6VXNlcjM5NjEwODcw","login":"R3tr8","name":"Franck-Emmanuel","url":"https://github.com/R3tr8","avatarUrl":"https://avatars.githubusercontent.com/u/39610870?s=80&v=4","followers":9,"publicRepos":18,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":13,"id":"U_kgDOBiWt3g","login":"kylian97","name":"kylian_b","url":"https://github.com/kylian97","avatarUrl":"https://avatars.githubusercontent.com/u/103132638?s=80&v=4","followers":9,"publicRepos":12,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":13,"id":"U_kgDOBiWt3g","login":"kylian97","name":"kylian_b","url":"https://github.com/kylian97","avatarUrl":"https://avatars.githubusercontent.com/u/103132638?s=80&v=4","followers":9,"publicRepos":12,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":14,"id":"MDQ6VXNlcjc0OTAzMTc=","login":"glefait","name":"Guillem Lefait","url":"https://github.com/glefait","avatarUrl":"https://avatars.githubusercontent.com/u/7490317?s=80&v=4","followers":7,"publicRepos":63,"location":"Fort-de-France, Martinique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":15,"id":"MDQ6VXNlcjc3ODEzMzIx","login":"kdichon","name":"Kdichon","url":"https://github.com/kdichon","avatarUrl":"https://avatars.githubusercontent.com/u/77813321?s=80&v=4","followers":7,"publicRepos":28,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":16,"id":"MDQ6VXNlcjIyNDAzMTA2","login":"WestleyB","name":"Wez","url":"https://github.com/WestleyB","avatarUrl":"https://avatars.githubusercontent.com/u/22403106?s=80&v=4","followers":7,"publicRepos":27,"location":"Paris - Martinique - London","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
@@ -189,8 +189,8 @@
   {"rank":180,"id":"U_kgDOBr9wtg","login":"synephub","name":"SynepHub","url":"https://github.com/synephub","avatarUrl":"https://avatars.githubusercontent.com/u/113209526?s=80&v=4","followers":0,"publicRepos":0,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":181,"id":"U_kgDOEmRNWQ","login":"vduchamp","name":"Valentin DUCHAMP","url":"https://github.com/vduchamp","avatarUrl":"https://avatars.githubusercontent.com/u/308563289?s=80&v=4","followers":0,"publicRepos":0,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "35456ea16da9e8f1",
-"updatedAt": "2026-12-21T06:55:51.373Z",
+"contentHash": "f02d171c00f8ccab",
+"updatedAt": "2026-12-21T07:38:06.331Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-21T06:55:51.373Z"
+"generatedAt": "2026-12-21T07:38:06.331Z"
 }

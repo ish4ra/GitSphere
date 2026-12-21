@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/OgJAkFy8"><img src="https://avatars.githubusercontent.com/u/7261888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OgJAkFy8"><b>Erik JA</b></a><br><sub>&#64;OgJAkFy8</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Navassa Island</sub></td>
 </tr>
 <tr>

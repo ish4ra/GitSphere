@@ -287,18 +287,18 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/mathyeoyel"><img src="https://avatars.githubusercontent.com/u/103266724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathyeoyel"><b>Mathew Yelose</b></a><br><sub>&#64;mathyeoyel · 8 followers</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">84</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Joshua2108-dev"><img src="https://avatars.githubusercontent.com/u/319206212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joshua2108-dev"><b>Joshua Justin</b></a><br><sub>&#64;Joshua2108-dev · 0 followers</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">56</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Joshua2108-dev"><img src="https://avatars.githubusercontent.com/u/319206212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joshua2108-dev"><b>Joshua Justin</b></a><br><sub>&#64;Joshua2108-dev · 0 followers</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">54</td>
+<td><a href="https://github.com/mathyeoyel"><img src="https://avatars.githubusercontent.com/u/103266724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathyeoyel"><b>Mathew Yelose</b></a><br><sub>&#64;mathyeoyel · 8 followers</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">84</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

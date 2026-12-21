@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 666</sub></a> |
+| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 674</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/krishnaik06"><img src="https://avatars.githubusercontent.com/u/20041231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krishnaik06"><b>Krish C Naik</b></a><br><sub>&#64;krishnaik06</sub></td>
-<td align="right"><b>43,590</b></td>
+<td align="right"><b>43,589</b></td>
 <td align="right">348</td>
 <td><sub>Bangalore</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/iam-veeramalla"><img src="https://avatars.githubusercontent.com/u/43399466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iam-veeramalla"><b>Abhishek Veeramalla</b></a><br><sub>&#64;iam-veeramalla</sub></td>
-<td align="right"><b>35,291</b></td>
+<td align="right"><b>35,296</b></td>
 <td align="right">115</td>
 <td><sub>Hyderabad, India</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/rahuloraj"><img src="https://avatars.githubusercontent.com/u/119727688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahuloraj"><b>Rahul Raj</b></a><br><sub>&#64;rahuloraj</sub></td>
-<td align="right"><b>9,025</b></td>
+<td align="right"><b>9,027</b></td>
 <td align="right">40</td>
 <td><sub>Delhi,India</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/riti2409"><img src="https://avatars.githubusercontent.com/u/65703138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riti2409"><b>Riti Kumari</b></a><br><sub>&#64;riti2409</sub></td>
-<td align="right"><b>5,330</b></td>
+<td align="right"><b>5,329</b></td>
 <td align="right">69</td>
 <td><sub>Jharkhand India</sub></td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/callicoder"><img src="https://avatars.githubusercontent.com/u/8003566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/callicoder"><b>Rajeev Singh</b></a><br><sub>&#64;callicoder</sub></td>
-<td align="right"><b>2,470</b></td>
+<td align="right"><b>2,471</b></td>
 <td align="right">71</td>
 <td><sub>Bangalore, India</sub></td>
 </tr>
@@ -817,7 +817,7 @@
 | 183 | [Avi Aryan](https://github.com/aviaryan) <sub>&#64;aviaryan</sub> | **1,423** | 145 | <sub>New Delhi, India</sub> |
 | 184 | [Kanav Bansal](https://github.com/bansalkanav) <sub>&#64;bansalkanav</sub> | **1,423** | 48 | <sub>India</sub> |
 | 185 | [Kunal Verma](https://github.com/verma-kunal) <sub>&#64;verma-kunal</sub> | **1,420** | 109 | <sub>India</sub> |
-| 186 | [Vishwa Gaurav](https://github.com/VishwaGauravIn) <sub>&#64;VishwaGauravIn</sub> | **1,416** | 58 | <sub>India</sub> |
+| 186 | [Vishwa Gaurav](https://github.com/VishwaGauravIn) <sub>&#64;VishwaGauravIn</sub> | **1,415** | 58 | <sub>India</sub> |
 | 187 | [Parixit Sutariya](https://github.com/Bhai4You) <sub>&#64;Bhai4You</sub> | **1,415** | 57 | <sub>Gujarat</sub> |
 | 188 | [Kushal Shingote](https://github.com/Kushal334) <sub>&#64;Kushal334</sub> | **1,414** | 334 | <sub>Mumbai, Maharashtra</sub> |
 | 189 | [B Jyothi Swaroop](https://github.com/BJSwaroop) <sub>&#64;BJSwaroop</sub> | **1,407** | 68 | <sub>Bangalore</sub> |
@@ -1046,16 +1046,16 @@
 | 404 | [Najir H.](https://github.com/najirh) <sub>&#64;najirh</sub> | **810** | 61 | <sub>Gurgaon</sub> |
 | 405 | [Anushka Gupta](https://github.com/anushka23g) <sub>&#64;anushka23g</sub> | **810** | 22 | <sub>India</sub> |
 | 406 | [Soaeb Hasan](https://github.com/soaebhasan12) <sub>&#64;soaebhasan12</sub> | **806** | 50 | <sub>India</sub> |
-| 407 | [Ronit Gupta](https://github.com/ronitgupta138) <sub>&#64;ronitgupta138</sub> | **801** | 22 | <sub>India</sub> |
-| 408 | [Pranjay Poddar](https://github.com/pranjay-poddar) <sub>&#64;pranjay-poddar</sub> | **800** | 91 | <sub>Bangalore, India</sub> |
-| 409 | [Sumeet Sharma](https://github.com/sumeet-srknec) <sub>&#64;sumeet-srknec</sub> | **800** | 37 | <sub>Bengaluru</sub> |
-| 410 | [Rohit Jain](https://github.com/Rohit19060) <sub>&#64;Rohit19060</sub> | **796** | 79 | <sub>Rajgarh, Rajasthan, INDIA</sub> |
-| 411 | [Arvind Ravulavaru](https://github.com/arvindr21) <sub>&#64;arvindr21</sub> | **794** | 312 | <sub>Hyderabad, India</sub> |
-| 412 | [Sagar Tamang](https://github.com/SAGAR-TAMANG) <sub>&#64;SAGAR-TAMANG</sub> | **794** | 122 | <sub>Bangalore, Karnataka, India</sub> |
-| 413 | [Bhautik Dudhat](https://github.com/bhautikpatel21) <sub>&#64;bhautikpatel21</sub> | **792** | 22 | <sub>india</sub> |
-| 414 | [Akhil Narang](https://github.com/akhilnarang) <sub>&#64;akhilnarang</sub> | **790** | 64 | <sub>India</sub> |
-| 415 | [Abhishek Sharma](https://github.com/black-shadows) <sub>&#64;black-shadows</sub> | **786** | 11 | <sub>Bengaluru, India</sub> |
-| 416 | [Alagappan SP](https://github.com/alagappan567) <sub>&#64;alagappan567</sub> | **785** | 33 | <sub>Bengaluru</sub> |
+| 407 | [Alagappan SP](https://github.com/alagappan567) <sub>&#64;alagappan567</sub> | **803** | 33 | <sub>Bengaluru</sub> |
+| 408 | [Ronit Gupta](https://github.com/ronitgupta138) <sub>&#64;ronitgupta138</sub> | **801** | 22 | <sub>India</sub> |
+| 409 | [Pranjay Poddar](https://github.com/pranjay-poddar) <sub>&#64;pranjay-poddar</sub> | **800** | 91 | <sub>Bangalore, India</sub> |
+| 410 | [Sumeet Sharma](https://github.com/sumeet-srknec) <sub>&#64;sumeet-srknec</sub> | **800** | 37 | <sub>Bengaluru</sub> |
+| 411 | [Rohit Jain](https://github.com/Rohit19060) <sub>&#64;Rohit19060</sub> | **796** | 79 | <sub>Rajgarh, Rajasthan, INDIA</sub> |
+| 412 | [Arvind Ravulavaru](https://github.com/arvindr21) <sub>&#64;arvindr21</sub> | **794** | 312 | <sub>Hyderabad, India</sub> |
+| 413 | [Sagar Tamang](https://github.com/SAGAR-TAMANG) <sub>&#64;SAGAR-TAMANG</sub> | **794** | 122 | <sub>Bangalore, Karnataka, India</sub> |
+| 414 | [Bhautik Dudhat](https://github.com/bhautikpatel21) <sub>&#64;bhautikpatel21</sub> | **792** | 22 | <sub>india</sub> |
+| 415 | [Akhil Narang](https://github.com/akhilnarang) <sub>&#64;akhilnarang</sub> | **790** | 64 | <sub>India</sub> |
+| 416 | [Abhishek Sharma](https://github.com/black-shadows) <sub>&#64;black-shadows</sub> | **786** | 11 | <sub>Bengaluru, India</sub> |
 | 417 | [Dhruv Manilawala](https://github.com/dhruvmanila) <sub>&#64;dhruvmanila</sub> | **784** | 68 | <sub>Surat, India</sub> |
 | 418 | [Gaurav Baweja](https://github.com/bawejagb) <sub>&#64;bawejagb</sub> | **777** | 19 | <sub>Chandigarh, India</sub> |
 | 419 | [Manoj Vivek](https://github.com/manojVivek) <sub>&#64;manojVivek</sub> | **776** | 53 | <sub>Coimbatore, India</sub> |

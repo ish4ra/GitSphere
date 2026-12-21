@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 491</sub></a> |
+| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 493</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/marcoleong"><img src="https://avatars.githubusercontent.com/u/119320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcoleong"><b>Marco Leong</b></a><br><sub>&#64;marcoleong</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>

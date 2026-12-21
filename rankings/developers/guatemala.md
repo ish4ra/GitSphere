@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 553</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 557</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1424,7 +1424,7 @@
 | 766 | [JuanPineda115](https://github.com/JuanPineda115) <sub>&#64;JuanPineda115</sub> | **8** | 45 | <sub>Guatemala</sub> |
 | 767 | [David Cuspoca](https://github.com/poca852) <sub>&#64;poca852</sub> | **8** | 45 | <sub>Petén, Guatemala</sub> |
 | 768 | [Carlos Elias Tzoy](https://github.com/Velasco-c) <sub>&#64;Velasco-c</sub> | **8** | 45 | <sub>Guatemala</sub> |
-| 769 | [Juan Francisco Montenegro Aguirre](https://github.com/24750Montenegro) <sub>&#64;24750Montenegro</sub> | **8** | 42 | <sub>Guatemala</sub> |
+| 769 | [Juan Francisco Montenegro Aguirre](https://github.com/24750Montenegro) <sub>&#64;24750Montenegro</sub> | **8** | 41 | <sub>Guatemala</sub> |
 | 770 | [Kinan Turman](https://github.com/kinant) <sub>&#64;kinant</sub> | **8** | 40 | <sub>Guatemala</sub> |
 | 771 | [pcalitod&#95;11](https://github.com/pablo-calito) <sub>&#64;pablo-calito</sub> | **8** | 39 | <sub>Guatemala, Amatitlan</sub> |
 | 772 | [Ricardo Guevara](https://github.com/hayyrs66) <sub>&#64;hayyrs66</sub> | **8** | 38 | <sub>Guatemala</sub> |

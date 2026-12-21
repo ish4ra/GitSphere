@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 526</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/wiseaidotdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiseaidotdev/autogpt"><b>wiseaidotdev/autogpt</b></a><br><sub>🦀 A Pure Rust Framework For Building AGI.</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">18</td>
 <td>Rust</td>
 </tr>
@@ -740,7 +740,7 @@
 | PHP | 6 | ███▍ | 850 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▉ | 335 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
 | HTML | 4 | ██▎ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
-| Rust | 4 | ██▎ | 410 | #15 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
+| Rust | 4 | ██▎ | 411 | #15 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
 | C | 4 | ██▎ | 310 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |
 | Jupyter Notebook | 4 | ██▎ | 213 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |
 | Swift | 3 | █▊ | 745 | #6 <a href="https://github.com/RaffiKian/RKCalendar">RaffiKian/RKCalendar</a> |
@@ -766,7 +766,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 37 stars; 150 attributed candidates are tracked.
 - 82 multi-repository owners are queued for expansion.
-- **Location discovery:** term 9 of 61 in round 1.
+- **Location discovery:** term 12 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -612,8 +612,8 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/asembereng"><img src="https://avatars.githubusercontent.com/u/62030115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asembereng"><b>Momodou Jarju</b></a><br><sub>&#64;asembereng · 1 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">26</td>
+<td align="right"><b>42</b></td>
+<td align="right">28</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -960,9 +960,9 @@
 | 124 | [Sowepullo](https://github.com/alisowe4-web) <sub>&#64;alisowe4-web</sub> | **8** | 6 | 0 | 0 | 0 |
 | 125 | [Jallow Amadou Tijan](https://github.com/Amadou1700) <sub>&#64;Amadou1700</sub> | **8** | 5 | 0 | 0 | 1 |
 | 126 | [Abubacarr Sinera](https://github.com/abubacarrsinera) <sub>&#64;abubacarrsinera</sub> | **8** | 4 | 0 | 0 | 0 |
-| 127 | [Omar Jasseh](https://github.com/jassehomar) <sub>&#64;jassehomar</sub> | **7** | 6 | 0 | 0 | 0 |
-| 128 | [Muhammed](https://github.com/Agent957) <sub>&#64;Agent957</sub> | **7** | 5 | 0 | 0 | 0 |
-| 129 | [Amie Camara](https://github.com/amiecamara) <sub>&#64;amiecamara</sub> | **7** | 3 | 0 | 0 | 0 |
+| 127 | [Muhammed](https://github.com/Agent957) <sub>&#64;Agent957</sub> | **7** | 5 | 0 | 0 | 0 |
+| 128 | [Amie Camara](https://github.com/amiecamara) <sub>&#64;amiecamara</sub> | **7** | 3 | 0 | 0 | 0 |
+| 129 | [Omar Jasseh](https://github.com/jassehomar) <sub>&#64;jassehomar</sub> | **6** | 5 | 0 | 0 | 0 |
 | 130 | [Assan Faal](https://github.com/assanfaal) <sub>&#64;assanfaal</sub> | **6** | 5 | 0 | 0 | 0 |
 | 131 | [Haruna Kongiz](https://github.com/kongiz) <sub>&#64;kongiz</sub> | **6** | 5 | 0 | 0 | 0 |
 | 132 | [Alieu Ndimbalane](https://github.com/ndimzKM) <sub>&#64;ndimzKM</sub> | **6** | 3 | 0 | 0 | 0 |

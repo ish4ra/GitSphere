@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 373</sub></a> |
+| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 375</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/Emmie-B"><img src="https://avatars.githubusercontent.com/u/66854736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmie-B"><b>Emmanuel Osman Bangura</b></a><br><sub>&#64;Emmie-B</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>

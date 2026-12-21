@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,16 +248,16 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Uranbold"><img src="https://avatars.githubusercontent.com/u/1425854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uranbold"><b>Убо</b></a><br><sub>&#64;Uranbold</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">52</td>
+<td><a href="https://github.com/hurelhuyag"><img src="https://avatars.githubusercontent.com/u/1059242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hurelhuyag"><b>Khurelkhuyag</b></a><br><sub>&#64;hurelhuyag</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">92</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/hurelhuyag"><img src="https://avatars.githubusercontent.com/u/1059242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hurelhuyag"><b>Khurelkhuyag</b></a><br><sub>&#64;hurelhuyag</sub></td>
+<td><a href="https://github.com/Uranbold"><img src="https://avatars.githubusercontent.com/u/1425854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uranbold"><b>Убо</b></a><br><sub>&#64;Uranbold</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">92</td>
+<td align="right">53</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 658</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 665</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -846,11 +846,11 @@
 | 212 | [Nikitas I/O](https://github.com/Nikitas-io) <sub>&#64;Nikitas-io</sub> | **117** | 37 | <sub>Greece</sub> |
 | 213 | [Andy](https://github.com/AAndyProgram) <sub>&#64;AAndyProgram</sub> | **117** | 6 | <sub>Greece</sub> |
 | 214 | [George Kargiotakis](https://github.com/kargig) <sub>&#64;kargig</sub> | **116** | 43 | <sub>Athens, Greece</sub> |
-| 215 | [Demetri Efffthimiou](https://github.com/dftm) <sub>&#64;dftm</sub> | **116** | 22 | <sub>Athens, GR</sub> |
-| 216 | [Kirouane Ayoub](https://github.com/Kirouane-Ayoub) <sub>&#64;Kirouane-Ayoub</sub> | **115** | 143 | <sub>Greece</sub> |
-| 217 | [Orfeas Zafeiris](https://github.com/OrfeasZ) <sub>&#64;OrfeasZ</sub> | **115** | 100 | <sub>Greece</sub> |
-| 218 | [Papapetrou Patroklos](https://github.com/ppapapetrou76) <sub>&#64;ppapapetrou76</sub> | **115** | 70 | <sub>Thessaloniki, Greece</sub> |
-| 219 | [Ioannis Tsakpinis](https://github.com/Spasi) <sub>&#64;Spasi</sub> | **115** | 7 | <sub>Greece</sub> |
+| 215 | [Kirouane Ayoub](https://github.com/Kirouane-Ayoub) <sub>&#64;Kirouane-Ayoub</sub> | **115** | 143 | <sub>Greece</sub> |
+| 216 | [Orfeas Zafeiris](https://github.com/OrfeasZ) <sub>&#64;OrfeasZ</sub> | **115** | 100 | <sub>Greece</sub> |
+| 217 | [Papapetrou Patroklos](https://github.com/ppapapetrou76) <sub>&#64;ppapapetrou76</sub> | **115** | 70 | <sub>Thessaloniki, Greece</sub> |
+| 218 | [Demetri Efffthimiou](https://github.com/dftm) <sub>&#64;dftm</sub> | **115** | 22 | <sub>Athens, GR</sub> |
+| 219 | [Ioannis Tsakpinis](https://github.com/Spasi) <sub>&#64;Spasi</sub> | **114** | 7 | <sub>Greece</sub> |
 | 220 | [Oskar Mathieu Gewalli](https://github.com/wallymathieu) <sub>&#64;wallymathieu</sub> | **113** | 225 | <sub>Greece</sub> |
 | 221 | [Michael Kolesidis](https://github.com/michaelkolesidis) <sub>&#64;michaelkolesidis</sub> | **113** | 127 | <sub>Greece</sub> |
 | 222 | [John Deliyiannis](https://github.com/johndel) <sub>&#64;johndel</sub> | **113** | 28 | <sub>Athens, Greece</sub> |

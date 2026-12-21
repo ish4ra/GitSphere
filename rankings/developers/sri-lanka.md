@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 637</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 644</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -834,21 +834,21 @@
 | 200 | [Tharindu Jayawardhana](https://github.com/TheTharz) <sub>&#64;TheTharz</sub> | **115** | 140 | <sub>Horana,Kalutara,Sri Lanka</sub> |
 | 201 | [Sumedhe Dissanayake](https://github.com/sumedhe) <sub>&#64;sumedhe</sub> | **115** | 134 | <sub>Colombo, Sri Lanka</sub> |
 | 202 | [Lakshan Chamoditha Perera](https://github.com/Lakshan-Chamoditha-Perera) <sub>&#64;Lakshan-Chamoditha-Perera</sub> | **115** | 57 | <sub>Panadura</sub> |
-| 203 | [Prasath](https://github.com/prasath95) <sub>&#64;prasath95</sub> | **115** | 47 | <sub>Jaffna</sub> |
-| 204 | [Hashan Shalitha](https://github.com/shalithadev) <sub>&#64;shalithadev</sub> | **115** | 47 | <sub>Galle, Sri Lanka</sub> |
-| 205 | [nipuna&#95;piyumal](https://github.com/PiyumalNipuna60) <sub>&#64;PiyumalNipuna60</sub> | **114** | 123 | <sub>galle,sri lanka</sub> |
-| 206 | [Kushan Gayantha](https://github.com/Kushan2k) <sub>&#64;Kushan2k</sub> | **114** | 79 | <sub>Kurunegala</sub> |
-| 207 | [Tiroshan Madushanka](https://github.com/tiroshanm) <sub>&#64;tiroshanm</sub> | **114** | 50 | <sub>Colombo, Sri Lanka</sub> |
-| 208 | [Sachini Dissanayaka](https://github.com/ChathurikaDissanayaka) <sub>&#64;ChathurikaDissanayaka</sub> | **112** | 81 | <sub>Sri Lanka</sub> |
-| 209 | [TKW Arachchige](https://github.com/kawodyaarachchige) <sub>&#64;kawodyaarachchige</sub> | **111** | 83 | <sub>Matara , Sri Lanka</sub> |
-| 210 | [Dasun Thamash](https://github.com/dasunthamsh) <sub>&#64;dasunthamsh</sub> | **111** | 27 | <sub>Srilanka,galle</sub> |
-| 211 | [Gunarakulan Gunaretnam](https://github.com/gunarakulangunaretnam) <sub>&#64;gunarakulangunaretnam</sub> | **110** | 73 | <sub>Sri Lanka</sub> |
-| 212 | [Rasanjali Herath](https://github.com/RasanjaliHerath) <sub>&#64;RasanjaliHerath</sub> | **110** | 54 | <sub>Nuwara-Eliya, Sri Lanka</sub> |
-| 213 | [Onaliy Vinukiy Jayawardana](https://github.com/OnaliyVinukiy) <sub>&#64;OnaliyVinukiy</sub> | **109** | 65 | <sub>Sri Lanka</sub> |
-| 214 | [Posandu Mapa](https://github.com/Posandu) <sub>&#64;Posandu</sub> | **109** | 65 | <sub>Sri Lanka</sub> |
-| 215 | [Sewvandi Promodya Wickramasinghe](https://github.com/Sewvandiii) <sub>&#64;Sewvandiii</sub> | **108** | 79 | <sub>Galle, Sri Lanka</sub> |
-| 216 | [Navod Peiris](https://github.com/NavodPeiris) <sub>&#64;NavodPeiris</sub> | **108** | 63 | <sub>Colombo, Sri Lanka</sub> |
-| 217 | [Adhishtanaka Kulasooriya](https://github.com/Adhishtanaka) <sub>&#64;Adhishtanaka</sub> | **108** | 48 | <sub>Sri Lanka</sub> |
+| 203 | [Adhishtanaka Kulasooriya](https://github.com/Adhishtanaka) <sub>&#64;Adhishtanaka</sub> | **115** | 48 | <sub>Sri Lanka</sub> |
+| 204 | [Prasath](https://github.com/prasath95) <sub>&#64;prasath95</sub> | **115** | 47 | <sub>Jaffna</sub> |
+| 205 | [Hashan Shalitha](https://github.com/shalithadev) <sub>&#64;shalithadev</sub> | **115** | 47 | <sub>Galle, Sri Lanka</sub> |
+| 206 | [nipuna&#95;piyumal](https://github.com/PiyumalNipuna60) <sub>&#64;PiyumalNipuna60</sub> | **114** | 123 | <sub>galle,sri lanka</sub> |
+| 207 | [Kushan Gayantha](https://github.com/Kushan2k) <sub>&#64;Kushan2k</sub> | **114** | 79 | <sub>Kurunegala</sub> |
+| 208 | [Tiroshan Madushanka](https://github.com/tiroshanm) <sub>&#64;tiroshanm</sub> | **114** | 50 | <sub>Colombo, Sri Lanka</sub> |
+| 209 | [Sachini Dissanayaka](https://github.com/ChathurikaDissanayaka) <sub>&#64;ChathurikaDissanayaka</sub> | **112** | 81 | <sub>Sri Lanka</sub> |
+| 210 | [Rasanjali Herath](https://github.com/RasanjaliHerath) <sub>&#64;RasanjaliHerath</sub> | **112** | 54 | <sub>Nuwara-Eliya, Sri Lanka</sub> |
+| 211 | [TKW Arachchige](https://github.com/kawodyaarachchige) <sub>&#64;kawodyaarachchige</sub> | **111** | 83 | <sub>Matara , Sri Lanka</sub> |
+| 212 | [Dasun Thamash](https://github.com/dasunthamsh) <sub>&#64;dasunthamsh</sub> | **111** | 27 | <sub>Srilanka,galle</sub> |
+| 213 | [Gunarakulan Gunaretnam](https://github.com/gunarakulangunaretnam) <sub>&#64;gunarakulangunaretnam</sub> | **110** | 73 | <sub>Sri Lanka</sub> |
+| 214 | [Onaliy Vinukiy Jayawardana](https://github.com/OnaliyVinukiy) <sub>&#64;OnaliyVinukiy</sub> | **109** | 65 | <sub>Sri Lanka</sub> |
+| 215 | [Posandu Mapa](https://github.com/Posandu) <sub>&#64;Posandu</sub> | **109** | 65 | <sub>Sri Lanka</sub> |
+| 216 | [Sewvandi Promodya Wickramasinghe](https://github.com/Sewvandiii) <sub>&#64;Sewvandiii</sub> | **108** | 79 | <sub>Galle, Sri Lanka</sub> |
+| 217 | [Navod Peiris](https://github.com/NavodPeiris) <sub>&#64;NavodPeiris</sub> | **108** | 63 | <sub>Colombo, Sri Lanka</sub> |
 | 218 | [DarkCyberPrekash](https://github.com/Prekarshamaxx123) <sub>&#64;Prekarshamaxx123</sub> | **108** | 42 | <sub>Sri lanka</sub> |
 | 219 | [Kaveesha Gimhana](https://github.com/KaveeshaG) <sub>&#64;KaveeshaG</sub> | **106** | 70 | <sub>Sri Lanka , Colombo.</sub> |
 | 220 | [Pawara Samarawickrama](https://github.com/pawara-mmns) <sub>&#64;pawara-mmns</sub> | **106** | 60 | <sub>Colombo,Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,234 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,245 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

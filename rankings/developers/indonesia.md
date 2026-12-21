@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../indonesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 677</sub></a> |
+| <a href="../indonesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 685</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/novalagung"><img src="https://avatars.githubusercontent.com/u/982868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novalagung"><b>Noval Agung Prayogo</b></a><br><sub>&#64;novalagung</sub></td>
+<td align="right"><b>2,568</b></td>
+<td align="right">59</td>
+<td><sub>Malang, Indonesia</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/mazipan"><img src="https://avatars.githubusercontent.com/u/7221389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mazipan"><b>Irfan Maulana</b></a><br><sub>&#64;mazipan</sub></td>
 <td align="right"><b>2,567</b></td>
 <td align="right">135</td>
 <td><sub>Jakarta, Indonesia</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/novalagung"><img src="https://avatars.githubusercontent.com/u/982868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novalagung"><b>Noval Agung Prayogo</b></a><br><sub>&#64;novalagung</sub></td>
-<td align="right"><b>2,567</b></td>
-<td align="right">59</td>
-<td><sub>Malang, Indonesia</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/zuramai"><img src="https://avatars.githubusercontent.com/u/45036724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuramai"><b>Saugi</b></a><br><sub>&#64;zuramai</sub></td>
-<td align="right"><b>1,630</b></td>
+<td align="right"><b>1,631</b></td>
 <td align="right">225</td>
 <td><sub>Indonesia</sub></td>
 </tr>
@@ -1672,7 +1672,7 @@
 | Surabaya | 27 | █▌ | #33 <a href="https://github.com/wahyudesu">&#64;wahyudesu</a> |
 | Bali | 19 | █▏ | #14 <a href="https://github.com/Melvynx">&#64;Melvynx</a> |
 | Bogor | 16 | ▉ | #39 <a href="https://github.com/nauvalazhar">&#64;nauvalazhar</a> |
-| Malang | 14 | ▊ | #9 <a href="https://github.com/novalagung">&#64;novalagung</a> |
+| Malang | 14 | ▊ | #8 <a href="https://github.com/novalagung">&#64;novalagung</a> |
 | Semarang | 13 | ▊ | #73 <a href="https://github.com/kumpulanremaja">&#64;kumpulanremaja</a> |
 | Bekasi | 11 | ▋ | #67 <a href="https://github.com/fauzan1892">&#64;fauzan1892</a> |
 | Medan | 10 | ▋ | #198 <a href="https://github.com/CoderJava">&#64;CoderJava</a> |

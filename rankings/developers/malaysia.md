@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 633</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 640</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -789,18 +789,18 @@
 | 155 | [anonoz](https://github.com/anonoz) <sub>&#64;anonoz</sub> | **119** | 36 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 156 | [Faisal Fs ⚔️](https://github.com/faisalfs10x) <sub>&#64;faisalfs10x</sub> | **118** | 110 | <sub>Malaysia</sub> |
 | 157 | [Hazqeel Afyq](https://github.com/Hazqeel09) <sub>&#64;Hazqeel09</sub> | **118** | 42 | <sub>Malaysia</sub> |
-| 158 | [Josep Curto](https://github.com/josepcurto) <sub>&#64;josepcurto</sub> | **118** | 16 | <sub>Malaysia</sub> |
-| 159 | [Nuriman Quddus](https://github.com/nrmnqdds) <sub>&#64;nrmnqdds</sub> | **117** | 88 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 160 | [Darwis Shathibi](https://github.com/darwishathibi) <sub>&#64;darwishathibi</sub> | **117** | 37 | <sub>Malaysia</sub> |
-| 161 | [Nafiez](https://github.com/nafiez) <sub>&#64;nafiez</sub> | **117** | 29 | <sub>Malaysia</sub> |
+| 158 | [Nuriman Quddus](https://github.com/nrmnqdds) <sub>&#64;nrmnqdds</sub> | **117** | 88 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 159 | [Darwis Shathibi](https://github.com/darwishathibi) <sub>&#64;darwishathibi</sub> | **117** | 37 | <sub>Malaysia</sub> |
+| 160 | [Nafiez](https://github.com/nafiez) <sub>&#64;nafiez</sub> | **117** | 29 | <sub>Malaysia</sub> |
+| 161 | [Josep Curto](https://github.com/josepcurto) <sub>&#64;josepcurto</sub> | **117** | 16 | <sub>Malaysia</sub> |
 | 162 | [AqFad](https://github.com/AqFad2811) <sub>&#64;AqFad2811</sub> | **117** | 11 | <sub>Malaysia</sub> |
-| 163 | [Fathul Fahmy](https://github.com/fathulfahmy) <sub>&#64;fathulfahmy</sub> | **115** | 30 | <sub>Malaysia</sub> |
+| 163 | [Fathul Fahmy](https://github.com/fathulfahmy) <sub>&#64;fathulfahmy</sub> | **116** | 27 | <sub>Malaysia</sub> |
 | 164 | [Lars Boegild Thomsen](https://github.com/lbthomsen) <sub>&#64;lbthomsen</sub> | **114** | 354 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 165 | [Melvin Chia](https://github.com/melvinchia3636) <sub>&#64;melvinchia3636</sub> | **114** | 228 | <sub>Johor, Malaysia</sub> |
+| 165 | [Melvin Chia](https://github.com/melvinchia3636) <sub>&#64;melvinchia3636</sub> | **114** | 230 | <sub>Johor, Malaysia</sub> |
 | 166 | [Wan Zulkarnain](https://github.com/wzul) <sub>&#64;wzul</sub> | **114** | 122 | <sub>Malaysia</sub> |
 | 167 | [soulchild](https://github.com/cupnoodle) <sub>&#64;cupnoodle</sub> | **114** | 114 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 168 | [Hafiq](https://github.com/afiqiqmal) <sub>&#64;afiqiqmal</sub> | **114** | 106 | <sub>Malaysia</sub> |
-| 169 | [Jawish Hameed](https://github.com/jawish) <sub>&#64;jawish</sub> | **113** | 62 | <sub>Malaysia</sub> |
+| 168 | [Hafiq](https://github.com/afiqiqmal) <sub>&#64;afiqiqmal</sub> | **114** | 110 | <sub>Malaysia</sub> |
+| 169 | [Jawish Hameed](https://github.com/jawish) <sub>&#64;jawish</sub> | **113** | 63 | <sub>Malaysia</sub> |
 | 170 | [Sugakesshaa](https://github.com/bheatleyyy) <sub>&#64;bheatleyyy</sub> | **113** | 56 | <sub>Malaysia</sub> |
 | 171 | [Tarmizi Adam](https://github.com/tarmiziAdam2005) <sub>&#64;tarmiziAdam2005</sub> | **112** | 83 | <sub>Malaysia</sub> |
 | 172 | [Irfan Ismail](https://github.com/irfancoder) <sub>&#64;irfancoder</sub> | **112** | 49 | <sub>Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,138 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,163 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 480</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 485</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1356,14 +1356,14 @@
 | 706 | [Kiryl](https://github.com/vvvvvvvesna) <sub>&#64;vvvvvvvesna</sub> | **11** | 30 | <sub>Belarus</sub> |
 | 707 | [Kirill](https://github.com/kkkirill) <sub>&#64;kkkirill</sub> | **11** | 28 | <sub>Minsk, Belarus</sub> |
 | 708 | [Andrei](https://github.com/MinskLeo) <sub>&#64;MinskLeo</sub> | **11** | 28 | <sub>Belarus, Minsk</sub> |
-| 709 | [VlaDDOS](https://github.com/PigStep) <sub>&#64;PigStep</sub> | **11** | 27 | <sub>Belarus, Minsk</sub> |
+| 709 | [VlaDDOS](https://github.com/PigStep) <sub>&#64;PigStep</sub> | **11** | 28 | <sub>Belarus, Minsk</sub> |
 | 710 | [Viktar](https://github.com/viteo) <sub>&#64;viteo</sub> | **11** | 27 | <sub>Belarus</sub> |
 | 711 | [Alina Punko](https://github.com/AlinaPunko) <sub>&#64;AlinaPunko</sub> | **11** | 25 | <sub>Minsk, Belarus</sub> |
-| 712 | [Daniel](https://github.com/dandeeee) <sub>&#64;dandeeee</sub> | **11** | 24 | <sub>Minsk, Belarus</sub> |
-| 713 | [Ivan Saranchonkau](https://github.com/saranchonkau) <sub>&#64;saranchonkau</sub> | **11** | 24 | <sub>Minsk, Belarus</sub> |
-| 714 | [Kiryl Sapieha](https://github.com/wydentis) <sub>&#64;wydentis</sub> | **11** | 24 | <sub>Minsk, Belarus</sub> |
-| 715 | [Dmitry Serzhputovski](https://github.com/dedserch) <sub>&#64;dedserch</sub> | **11** | 23 | <sub>Minsk, Belarus</sub> |
-| 716 | [Yaroslav Syed](https://github.com/Senkoslav) <sub>&#64;Senkoslav</sub> | **11** | 23 | <sub>Belarus, Minsk</sub> |
+| 712 | [Yaroslav Syed](https://github.com/Senkoslav) <sub>&#64;Senkoslav</sub> | **11** | 25 | <sub>Belarus, Minsk</sub> |
+| 713 | [Daniel](https://github.com/dandeeee) <sub>&#64;dandeeee</sub> | **11** | 24 | <sub>Minsk, Belarus</sub> |
+| 714 | [Ivan Saranchonkau](https://github.com/saranchonkau) <sub>&#64;saranchonkau</sub> | **11** | 24 | <sub>Minsk, Belarus</sub> |
+| 715 | [Kiryl Sapieha](https://github.com/wydentis) <sub>&#64;wydentis</sub> | **11** | 24 | <sub>Minsk, Belarus</sub> |
+| 716 | [Dmitry Serzhputovski](https://github.com/dedserch) <sub>&#64;dedserch</sub> | **11** | 23 | <sub>Minsk, Belarus</sub> |
 | 717 | [Uladzislau Kviatkouski](https://github.com/wladyslawkrz) <sub>&#64;wladyslawkrz</sub> | **11** | 23 | <sub>Minsk, Belarus</sub> |
 | 718 | [Savely Savianok](https://github.com/Lisoveliy) <sub>&#64;Lisoveliy</sub> | **11** | 22 | <sub>Belarus</sub> |
 | 719 | [Loša Ceviel](https://github.com/MrTorex) <sub>&#64;MrTorex</sub> | **11** | 22 | <sub>Minsk, Belarus</sub> |

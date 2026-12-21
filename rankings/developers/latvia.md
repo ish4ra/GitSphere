@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 553</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 559</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1543,13 +1543,13 @@
 | 885 | [Martins](https://github.com/martins-jansevskis) <sub>&#64;martins-jansevskis</sub> | **6** | 27 | <sub>Latvia</sub> |
 | 886 | [Francis Owusu](https://github.com/FransDroid) <sub>&#64;FransDroid</sub> | **6** | 26 | <sub>Latvia</sub> |
 | 887 | [Vladislav Nikolayev](https://github.com/luxemate) <sub>&#64;luxemate</sub> | **6** | 26 | <sub>Latvia</sub> |
-| 888 | [Andrew Garbuzov](https://github.com/andrewright) <sub>&#64;andrewright</sub> | **6** | 25 | <sub>Riga, Latvia</sub> |
-| 889 | [antichris](https://github.com/antichris) <sub>&#64;antichris</sub> | **6** | 25 | <sub>Riga, Latvia</sub> |
-| 890 | [Ernests Kečko](https://github.com/banesto) <sub>&#64;banesto</sub> | **6** | 25 | <sub>Riga, Latvia</sub> |
-| 891 | [Daniils Loputevs](https://github.com/DaniilsLoputevs) <sub>&#64;DaniilsLoputevs</sub> | **6** | 25 | <sub>Latvia</sub> |
-| 892 | [Leons Aleksandrovs](https://github.com/Skrazzo) <sub>&#64;Skrazzo</sub> | **6** | 25 | <sub>Latvia</sub> |
-| 893 | [Alexey](https://github.com/alexxxxey) <sub>&#64;alexxxxey</sub> | **6** | 24 | <sub>Latvia, Riga</sub> |
-| 894 | [Viktors Baikers](https://github.com/ViktorsBaikers) <sub>&#64;ViktorsBaikers</sub> | **6** | 24 | <sub>Latvia</sub> |
+| 888 | [Viktors Baikers](https://github.com/ViktorsBaikers) <sub>&#64;ViktorsBaikers</sub> | **6** | 26 | <sub>Latvia</sub> |
+| 889 | [Andrew Garbuzov](https://github.com/andrewright) <sub>&#64;andrewright</sub> | **6** | 25 | <sub>Riga, Latvia</sub> |
+| 890 | [antichris](https://github.com/antichris) <sub>&#64;antichris</sub> | **6** | 25 | <sub>Riga, Latvia</sub> |
+| 891 | [Ernests Kečko](https://github.com/banesto) <sub>&#64;banesto</sub> | **6** | 25 | <sub>Riga, Latvia</sub> |
+| 892 | [Daniils Loputevs](https://github.com/DaniilsLoputevs) <sub>&#64;DaniilsLoputevs</sub> | **6** | 25 | <sub>Latvia</sub> |
+| 893 | [Leons Aleksandrovs](https://github.com/Skrazzo) <sub>&#64;Skrazzo</sub> | **6** | 25 | <sub>Latvia</sub> |
+| 894 | [Alexey](https://github.com/alexxxxey) <sub>&#64;alexxxxey</sub> | **6** | 24 | <sub>Latvia, Riga</sub> |
 | 895 | [Marts Priežčiekurs](https://github.com/markpinecone) <sub>&#64;markpinecone</sub> | **6** | 23 | <sub>Riga, Latvia</sub> |
 | 896 | [Vital Belikov](https://github.com/Brick85) <sub>&#64;Brick85</sub> | **6** | 22 | <sub>Latvia, Riga</sub> |
 | 897 | [Ričards Dzelme](https://github.com/DzelmeRichards) <sub>&#64;DzelmeRichards</sub> | **6** | 22 | <sub>Rīga, Latvia</sub> |

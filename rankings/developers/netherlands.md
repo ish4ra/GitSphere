@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 690</sub></a> |
+| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 698</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/frenck"><img src="https://avatars.githubusercontent.com/u/195327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frenck"><b>Franck Nijhof</b></a><br><sub>&#64;frenck</sub></td>
-<td align="right"><b>5,284</b></td>
+<td align="right"><b>5,285</b></td>
 <td align="right">1,032</td>
 <td><sub>Enschede, The Netherlands</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/SaiUpadhyayula"><img src="https://avatars.githubusercontent.com/u/4116717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaiUpadhyayula"><b>Sai Subramanyam Upadhyayula</b></a><br><sub>&#64;SaiUpadhyayula</sub></td>
-<td align="right"><b>2,204</b></td>
+<td align="right"><b>2,205</b></td>
 <td align="right">91</td>
 <td><sub>Rotterdam, Netherlands</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/EgeBalci"><img src="https://avatars.githubusercontent.com/u/17179401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EgeBalci"><b>Ege Balcı</b></a><br><sub>&#64;EgeBalci</sub></td>
-<td align="right"><b>1,807</b></td>
+<td align="right"><b>1,808</b></td>
 <td align="right">290</td>
 <td><sub>Den Haag, Netherlands</sub></td>
 </tr>
@@ -952,8 +952,8 @@
 | 310 | [Gökay Gürcan](https://github.com/gokaygurcan) <sub>&#64;gokaygurcan</sub> | **358** | 173 | <sub>The Netherlands</sub> |
 | 311 | [David Grs](https://github.com/david-grs) <sub>&#64;david-grs</sub> | **358** | 44 | <sub>Amsterdam, Netherlands</sub> |
 | 312 | [Felipe Arruda Pontes](https://github.com/arruda) <sub>&#64;arruda</sub> | **357** | 172 | <sub>Maastricht - Netherlands</sub> |
-| 313 | [william light](https://github.com/wrl) <sub>&#64;wrl</sub> | **357** | 39 | <sub>Rotterdam, NL</sub> |
-| 314 | [Anne Ogborn](https://github.com/Anniepoo) <sub>&#64;Anniepoo</sub> | **356** | 118 | <sub>Enschede, Netherlands</sub> |
+| 313 | [Anne Ogborn](https://github.com/Anniepoo) <sub>&#64;Anniepoo</sub> | **357** | 118 | <sub>Enschede, Netherlands</sub> |
+| 314 | [william light](https://github.com/wrl) <sub>&#64;wrl</sub> | **357** | 39 | <sub>Rotterdam, NL</sub> |
 | 315 | [Bruno Schaatsbergen](https://github.com/bschaatsbergen) <sub>&#64;bschaatsbergen</sub> | **355** | 159 | <sub>Amsterdam, the Netherlands</sub> |
 | 316 | [Marcel van der Veldt](https://github.com/marcelveldt) <sub>&#64;marcelveldt</sub> | **354** | 19 | <sub>Rosmalen, The Netherlands</sub> |
 | 317 | [John Mair](https://github.com/banister) <sub>&#64;banister</sub> | **353** | 77 | <sub>The Hague, Netherlands</sub> |
@@ -1342,17 +1342,17 @@
 | 692 | [Michel de Rooij](https://github.com/michelderooij) <sub>&#64;michelderooij</sub> | **189** | 41 | <sub>The Netherlands</sub> |
 | 693 | [Maurice de Beijer](https://github.com/mauricedb) <sub>&#64;mauricedb</sub> | **188** | 305 | <sub>Zoetermeer, the Netherlands</sub> |
 | 694 | [Harm Veenstra](https://github.com/HarmVeenstra) <sub>&#64;HarmVeenstra</sub> | **188** | 2 | <sub>Netherlands</sub> |
-| 695 | [Christiaan Bloemendaal](https://github.com/Thundernerd) <sub>&#64;Thundernerd</sub> | **187** | 141 | <sub>Netherlands</sub> |
-| 696 | [Willem Meints](https://github.com/wmeints) <sub>&#64;wmeints</sub> | **187** | 108 | <sub>Veenendaal</sub> |
-| 697 | [Arie Bovenberg](https://github.com/ariebovenberg) <sub>&#64;ariebovenberg</sub> | **187** | 50 | <sub>Delft, The Netherlands</sub> |
-| 698 | [Robin van der Vleuten](https://github.com/robinvdvleuten) <sub>&#64;robinvdvleuten</sub> | **187** | 40 | <sub>The Netherlands</sub> |
-| 699 | [Veerle van Leemput](https://github.com/hypebright) <sub>&#64;hypebright</sub> | **187** | 34 | <sub>the Netherlands</sub> |
-| 700 | [CodeWithDennis](https://github.com/CodeWithDennis) <sub>&#64;CodeWithDennis</sub> | **187** | 30 | <sub>Netherlands</sub> |
-| 701 | [Erfan Zare Chavoshi](https://github.com/erfanzar) <sub>&#64;erfanzar</sub> | **187** | 28 | <sub>Amsterdam, Netherlands</sub> |
-| 702 | [Sander van Rossen](https://github.com/LogicalError) <sub>&#64;LogicalError</sub> | **187** | 24 | <sub>Rotterdam, The Netherlands</sub> |
-| 703 | [zooi](https://github.com/mestiez) <sub>&#64;mestiez</sub> | **187** | 23 | <sub>Nederland</sub> |
-| 704 | [Stefan Vermaas](https://github.com/stefanvermaas) <sub>&#64;stefanvermaas</sub> | **187** | 22 | <sub>Enschede, The Netherlands</sub> |
-| 705 | [Walter Huf](https://github.com/hufman) <sub>&#64;hufman</sub> | **186** | 156 | <sub>The Hague, The Netherlands</sub> |
+| 695 | [Walter Huf](https://github.com/hufman) <sub>&#64;hufman</sub> | **187** | 156 | <sub>The Hague, The Netherlands</sub> |
+| 696 | [Christiaan Bloemendaal](https://github.com/Thundernerd) <sub>&#64;Thundernerd</sub> | **187** | 141 | <sub>Netherlands</sub> |
+| 697 | [Willem Meints](https://github.com/wmeints) <sub>&#64;wmeints</sub> | **187** | 108 | <sub>Veenendaal</sub> |
+| 698 | [Arie Bovenberg](https://github.com/ariebovenberg) <sub>&#64;ariebovenberg</sub> | **187** | 50 | <sub>Delft, The Netherlands</sub> |
+| 699 | [Robin van der Vleuten](https://github.com/robinvdvleuten) <sub>&#64;robinvdvleuten</sub> | **187** | 40 | <sub>The Netherlands</sub> |
+| 700 | [Veerle van Leemput](https://github.com/hypebright) <sub>&#64;hypebright</sub> | **187** | 34 | <sub>the Netherlands</sub> |
+| 701 | [CodeWithDennis](https://github.com/CodeWithDennis) <sub>&#64;CodeWithDennis</sub> | **187** | 30 | <sub>Netherlands</sub> |
+| 702 | [Erfan Zare Chavoshi](https://github.com/erfanzar) <sub>&#64;erfanzar</sub> | **187** | 28 | <sub>Amsterdam, Netherlands</sub> |
+| 703 | [Sander van Rossen](https://github.com/LogicalError) <sub>&#64;LogicalError</sub> | **187** | 24 | <sub>Rotterdam, The Netherlands</sub> |
+| 704 | [zooi](https://github.com/mestiez) <sub>&#64;mestiez</sub> | **187** | 23 | <sub>Nederland</sub> |
+| 705 | [Stefan Vermaas](https://github.com/stefanvermaas) <sub>&#64;stefanvermaas</sub> | **187** | 22 | <sub>Enschede, The Netherlands</sub> |
 | 706 | [Arian Stolwijk](https://github.com/arian) <sub>&#64;arian</sub> | **186** | 152 | <sub>Amersfoort, The Netherlands</sub> |
 | 707 | [Arnold Schrijver](https://github.com/aschrijver) <sub>&#64;aschrijver</sub> | **186** | 76 | <sub>The Netherlands</sub> |
 | 708 | [Bernat Font](https://github.com/b-fg) <sub>&#64;b-fg</sub> | **186** | 43 | <sub>Delft, Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,301 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,314 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

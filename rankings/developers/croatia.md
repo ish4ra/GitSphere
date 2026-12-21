@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 602</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 610</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -758,11 +758,11 @@
 | 124 | [Radan Skorić](https://github.com/radanskoric) <sub>&#64;radanskoric</sub> | **75** | 67 | <sub>Zagreb, Croatia</sub> |
 | 125 | [Daniel Bratulić](https://github.com/danchyy) <sub>&#64;danchyy</sub> | **75** | 22 | <sub>Croatia</sub> |
 | 126 | [Nikola](https://github.com/jurkovic-nikola) <sub>&#64;jurkovic-nikola</sub> | **75** | 11 | <sub>Croatia</sub> |
-| 127 | [Kosta Korenkov](https://github.com/troggy) <sub>&#64;troggy</sub> | **74** | 105 | <sub>Croatia</sub> |
-| 128 | [Marin Peko](https://github.com/m-peko) <sub>&#64;m-peko</sub> | **74** | 17 | <sub>Croatia</sub> |
-| 129 | [Filip Krajcar](https://github.com/fkrajcar) <sub>&#64;fkrajcar</sub> | **74** | 9 | <sub>Croatia</sub> |
-| 130 | [Tomislav Grospić](https://github.com/tgrospic) <sub>&#64;tgrospic</sub> | **73** | 125 | <sub>Zagreb, Croatia</sub> |
-| 131 | [Ivan Voras](https://github.com/ivoras) <sub>&#64;ivoras</sub> | **73** | 116 | <sub>Croatia</sub> |
+| 127 | [Marin Peko](https://github.com/m-peko) <sub>&#64;m-peko</sub> | **74** | 17 | <sub>Croatia</sub> |
+| 128 | [Filip Krajcar](https://github.com/fkrajcar) <sub>&#64;fkrajcar</sub> | **74** | 9 | <sub>Croatia</sub> |
+| 129 | [Tomislav Grospić](https://github.com/tgrospic) <sub>&#64;tgrospic</sub> | **73** | 125 | <sub>Zagreb, Croatia</sub> |
+| 130 | [Ivan Voras](https://github.com/ivoras) <sub>&#64;ivoras</sub> | **73** | 116 | <sub>Croatia</sub> |
+| 131 | [Kosta Korenkov](https://github.com/troggy) <sub>&#64;troggy</sub> | **73** | 105 | <sub>Croatia</sub> |
 | 132 | [Sven Skender](https://github.com/sskender) <sub>&#64;sskender</sub> | **73** | 87 | <sub>Croatia</sub> |
 | 133 | [Željko Prša](https://github.com/zeljkoprsa) <sub>&#64;zeljkoprsa</sub> | **73** | 77 | <sub>Osijek, Croatia</sub> |
 | 134 | [Dorian Urem](https://github.com/dodoburner) <sub>&#64;dodoburner</sub> | **71** | 65 | <sub>Croatia</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 613</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 621</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/alvarlaigna"><img src="https://avatars.githubusercontent.com/u/216535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarlaigna"><b>Alvar Laigna</b></a><br><sub>&#64;alvarlaigna</sub></td>
 <td align="right"><b>116</b></td>
-<td align="right">2,094</td>
+<td align="right">2,095</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -998,15 +998,15 @@
 | 356 | [Allan Laal](https://github.com/allanlaal) <sub>&#64;allanlaal</sub> | **35** | 191 | <sub>Tallinn, Estonia</sub> |
 | 357 | [Jürno Ader](https://github.com/Jyrno42) <sub>&#64;Jyrno42</sub> | **35** | 117 | <sub>Estonia, Tallinn</sub> |
 | 358 | [Adewale OLAMIDE Adesoba](https://github.com/OLAMIDE100) <sub>&#64;OLAMIDE100</sub> | **35** | 63 | <sub>Estonia</sub> |
-| 359 | [Alexey Mikhaylov](https://github.com/take-five) <sub>&#64;take-five</sub> | **35** | 60 | <sub>Tartu, Estonia</sub> |
-| 360 | [Tanel Tammik](https://github.com/keevitaja) <sub>&#64;keevitaja</sub> | **35** | 23 | <sub>Tallinn, Estonia</sub> |
-| 361 | [Abdurrahman Işık](https://github.com/abdurrahman) <sub>&#64;abdurrahman</sub> | **35** | 20 | <sub>Tallinn, Estonia</sub> |
-| 362 | [Manuel Hohmann](https://github.com/xenos1984) <sub>&#64;xenos1984</sub> | **35** | 18 | <sub>Tartu, Estonia</sub> |
-| 363 | [Shegby, Inc.](https://github.com/shegby) <sub>&#64;shegby</sub> | **35** | 2 | <sub>Tallinn, Estonia</sub> |
-| 364 | [Kourosh Tafreshi](https://github.com/ktaf) <sub>&#64;ktaf</sub> | **34** | 203 | <sub>Tallinn, Estonia</sub> |
-| 365 | [Toomas Vahter](https://github.com/laevandus) <sub>&#64;laevandus</sub> | **34** | 102 | <sub>Estonia</sub> |
-| 366 | [Eduardo Vital Alencar Cunha](https://github.com/vital-edu) <sub>&#64;vital-edu</sub> | **34** | 87 | <sub>Tallinn, Estonia</sub> |
-| 367 | [Nikolas Laus](https://github.com/blinchk) <sub>&#64;blinchk</sub> | **34** | 85 | <sub>Tallinn, Estonia</sub> |
+| 359 | [Tanel Tammik](https://github.com/keevitaja) <sub>&#64;keevitaja</sub> | **35** | 23 | <sub>Tallinn, Estonia</sub> |
+| 360 | [Abdurrahman Işık](https://github.com/abdurrahman) <sub>&#64;abdurrahman</sub> | **35** | 20 | <sub>Tallinn, Estonia</sub> |
+| 361 | [Manuel Hohmann](https://github.com/xenos1984) <sub>&#64;xenos1984</sub> | **35** | 18 | <sub>Tartu, Estonia</sub> |
+| 362 | [Shegby, Inc.](https://github.com/shegby) <sub>&#64;shegby</sub> | **35** | 2 | <sub>Tallinn, Estonia</sub> |
+| 363 | [Kourosh Tafreshi](https://github.com/ktaf) <sub>&#64;ktaf</sub> | **34** | 203 | <sub>Tallinn, Estonia</sub> |
+| 364 | [Toomas Vahter](https://github.com/laevandus) <sub>&#64;laevandus</sub> | **34** | 102 | <sub>Estonia</sub> |
+| 365 | [Eduardo Vital Alencar Cunha](https://github.com/vital-edu) <sub>&#64;vital-edu</sub> | **34** | 87 | <sub>Tallinn, Estonia</sub> |
+| 366 | [Nikolas Laus](https://github.com/blinchk) <sub>&#64;blinchk</sub> | **34** | 85 | <sub>Tallinn, Estonia</sub> |
+| 367 | [Alexey Mikhaylov](https://github.com/take-five) <sub>&#64;take-five</sub> | **34** | 60 | <sub>Tartu, Estonia</sub> |
 | 368 | [Pedro Henrique](https://github.com/ibotirama) <sub>&#64;ibotirama</sub> | **34** | 44 | <sub>Tallinn, Estonia</sub> |
 | 369 | [Kaur Palang](https://github.com/kpalang) <sub>&#64;kpalang</sub> | **34** | 42 | <sub>Estonia</sub> |
 | 370 | [Marko Tomik](https://github.com/mvrque) <sub>&#64;mvrque</sub> | **34** | 22 | <sub>Estonia, Tallinn</sub> |

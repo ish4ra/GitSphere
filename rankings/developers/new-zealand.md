@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 648</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 653</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -914,7 +914,7 @@
 | 272 | [Luke Hardiman](https://github.com/lukesUbuntu) <sub>&#64;lukesUbuntu</sub> | **116** | 63 | <sub>Palmerston North</sub> |
 | 273 | [Ashley Schroder](https://github.com/aschroder) <sub>&#64;aschroder</sub> | **116** | 18 | <sub>Auckland</sub> |
 | 274 | [ilovemycomputr](https://github.com/ilovemycomputr) <sub>&#64;ilovemycomputr</sub> | **116** | 2 | <sub>🇳🇿</sub> |
-| 275 | [Luke Jones](https://github.com/flukejones) <sub>&#64;flukejones</sub> | **115** | 130 | <sub>New Zealand</sub> |
+| 275 | [Luke Jones](https://github.com/flukejones) <sub>&#64;flukejones</sub> | **115** | 131 | <sub>New Zealand</sub> |
 | 276 | [Nigel Sampson](https://github.com/nigel-sampson) <sub>&#64;nigel-sampson</sub> | **115** | 32 | <sub>Auckland, New Zealand</sub> |
 | 277 | [Jared Recomendable](https://github.com/JDCRecomendable) <sub>&#64;JDCRecomendable</sub> | **113** | 40 | <sub>Auckland, New Zealand</sub> |
 | 278 | [Excigma](https://github.com/Excigma) <sub>&#64;Excigma</sub> | **113** | 21 | <sub>Auckland, New Zealand</sub> |
@@ -1099,11 +1099,11 @@
 | 457 | [Juan Morais](https://github.com/timrodz) <sub>&#64;timrodz</sub> | **72** | 132 | <sub>New Zealand</sub> |
 | 458 | [Menno Finlay-Smits](https://github.com/mjs) <sub>&#64;mjs</sub> | **72** | 91 | <sub>Christchurch, New Zealand</sub> |
 | 459 | [Rob Attfield](https://github.com/rattfieldnz) <sub>&#64;rattfieldnz</sub> | **72** | 77 | <sub>Dunedin, New Zealand</sub> |
-| 460 | [Jacob Marshall](https://github.com/jmshal) <sub>&#64;jmshal</sub> | **72** | 51 | <sub>New Zealand</sub> |
-| 461 | [Nition](https://github.com/Nition) <sub>&#64;Nition</sub> | **72** | 5 | <sub>New Zealand</sub> |
-| 462 | [Michael Heuberger](https://github.com/binarykitchen) <sub>&#64;binarykitchen</sub> | **72** | 0 | <sub>Auckland</sub> |
-| 463 | [Adam Reeve](https://github.com/adamreeve) <sub>&#64;adamreeve</sub> | **71** | 93 | <sub>Auckland, New Zealand</sub> |
-| 464 | [Akamiya Chizui](https://github.com/Chizuui) <sub>&#64;Chizuui</sub> | **71** | 78 | <sub>New Zealand</sub> |
+| 460 | [Nition](https://github.com/Nition) <sub>&#64;Nition</sub> | **72** | 5 | <sub>New Zealand</sub> |
+| 461 | [Michael Heuberger](https://github.com/binarykitchen) <sub>&#64;binarykitchen</sub> | **72** | 0 | <sub>Auckland</sub> |
+| 462 | [Adam Reeve](https://github.com/adamreeve) <sub>&#64;adamreeve</sub> | **71** | 93 | <sub>Auckland, New Zealand</sub> |
+| 463 | [Akamiya Chizui](https://github.com/Chizuui) <sub>&#64;Chizuui</sub> | **71** | 78 | <sub>New Zealand</sub> |
+| 464 | [Jacob Marshall](https://github.com/jmshal) <sub>&#64;jmshal</sub> | **71** | 51 | <sub>New Zealand</sub> |
 | 465 | [Alex Z. Li](https://github.com/alex-zige) <sub>&#64;alex-zige</sub> | **71** | 35 | <sub>Wellington, New Zealand</sub> |
 | 466 | [George Rawlinson](https://github.com/grawlinson) <sub>&#64;grawlinson</sub> | **71** | 33 | <sub>New Zealand</sub> |
 | 467 | [Daniel Ballinger](https://github.com/FishOfPrey) <sub>&#64;FishOfPrey</sub> | **71** | 21 | <sub>New Zealand</sub> |

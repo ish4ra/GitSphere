@@ -944,10 +944,10 @@
 | 108 | [Thabo Lekoba](https://github.com/ThaboXiaomi) <sub>&#64;ThaboXiaomi</sub> | **13** | 2 | 10 | 0 | 0 |
 | 109 | [Dr. Lerato](https://github.com/nulmacs) <sub>&#64;nulmacs</sub> | **12** | 11 | 0 | 0 | 0 |
 | 110 | [Relebohile Js Developer](https://github.com/sekutlu) <sub>&#64;sekutlu</sub> | **12** | 10 | 0 | 0 | 0 |
-| 111 | [moshoeshoeletsie](https://github.com/moshoeshoeletsie) <sub>&#64;moshoeshoeletsie</sub> | **12** | 9 | 0 | 0 | 0 |
-| 112 | [Motlatsi Michael Pita](https://github.com/AcGunship) <sub>&#64;AcGunship</sub> | **11** | 9 | 0 | 0 | 0 |
-| 113 | [Lethole Motselebane](https://github.com/Motselebane) <sub>&#64;Motselebane</sub> | **11** | 9 | 0 | 0 | 0 |
-| 114 | [Ts&#39;epe Mosebo](https://github.com/Mosebo11) <sub>&#64;Mosebo11</sub> | **11** | 8 | 0 | 0 | 0 |
+| 111 | [Ts&#39;epe Mosebo](https://github.com/Mosebo11) <sub>&#64;Mosebo11</sub> | **12** | 9 | 0 | 0 | 0 |
+| 112 | [moshoeshoeletsie](https://github.com/moshoeshoeletsie) <sub>&#64;moshoeshoeletsie</sub> | **12** | 9 | 0 | 0 | 0 |
+| 113 | [Motlatsi Michael Pita](https://github.com/AcGunship) <sub>&#64;AcGunship</sub> | **11** | 9 | 0 | 0 | 0 |
+| 114 | [Lethole Motselebane](https://github.com/Motselebane) <sub>&#64;Motselebane</sub> | **11** | 9 | 0 | 0 | 0 |
 | 115 | [riity.101](https://github.com/Riity) <sub>&#64;Riity</sub> | **11** | 7 | 0 | 0 | 0 |
 | 116 | [Bokang Sephelane](https://github.com/Sphily) <sub>&#64;Sphily</sub> | **11** | 7 | 0 | 0 | 0 |
 | 117 | [Mosiuoa Mohobane](https://github.com/Ardyn951107) <sub>&#64;Ardyn951107</sub> | **11** | 6 | 0 | 0 | 0 |

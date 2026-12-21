@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:46:09.394Z",
 "terms": {"count":144,"fingerprint":"144:9b3d1235"},
-"termIndex": 0,
+"termIndex": 2,
 "specIndex": 1,
-"active": {"term":"Luxembourg","kind":"organizations","queue":[{"metric":[0,23],"created":null,"cursor":"Y3Vyc29yOjg1MA==","page":18,"retrieved":850,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T11:49:42.097Z","stats":{"splits":22,"leaves":22,"pages":39}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":204,"pages":153,"accounts":5454},
-"updatedAt": "2026-12-18T11:49:42.097Z"
+"stats": {"requests":210,"pages":159,"accounts":5586},
+"updatedAt": "2026-12-21T07:14:54.474Z"
 }

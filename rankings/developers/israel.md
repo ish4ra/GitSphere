@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 654</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 662</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/AnywhereSoftware"><img src="https://avatars.githubusercontent.com/u/25172535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnywhereSoftware"><b>AnywhereSoftware</b></a><br><sub>&#64;AnywhereSoftware</sub></td>
-<td align="right"><b>316</b></td>
+<td align="right"><b>315</b></td>
 <td align="right">76</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -777,8 +777,8 @@
 | 143 | [Elie Gambache](https://github.com/kdroidFilter) <sub>&#64;kdroidFilter</sub> | **162** | 92 | <sub>Jerusalem Israel</sub> |
 | 144 | [Alon Valadji](https://github.com/alonronin) <sub>&#64;alonronin</sub> | **161** | 135 | <sub>Israel</sub> |
 | 145 | [Elon Gliksberg](https://github.com/elongl) <sub>&#64;elongl</sub> | **160** | 65 | <sub>Israel</sub> |
-| 146 | [Mosh Feu](https://github.com/moshfeu) <sub>&#64;moshfeu</sub> | **159** | 181 | <sub>Israel</sub> |
-| 147 | [Emmanuel Ferdman](https://github.com/emmanuel-ferdman) <sub>&#64;emmanuel-ferdman</sub> | **159** | 28 | <sub>Israel</sub> |
+| 146 | [Emmanuel Ferdman](https://github.com/emmanuel-ferdman) <sub>&#64;emmanuel-ferdman</sub> | **160** | 28 | <sub>Israel</sub> |
+| 147 | [Mosh Feu](https://github.com/moshfeu) <sub>&#64;moshfeu</sub> | **159** | 181 | <sub>Israel</sub> |
 | 148 | [Fil Sviatoslav 🇺🇦🇮🇱](https://github.com/filsv) <sub>&#64;filsv</sub> | **159** | 28 | <sub>Tel Aviv</sub> |
 | 149 | [Omri Bahumi](https://github.com/omribahumi) <sub>&#64;omribahumi</sub> | **157** | 29 | <sub>Israel</sub> |
 | 150 | [Shaked](https://github.com/shaked6540) <sub>&#64;shaked6540</sub> | **157** | 5 | <sub>Israel</sub> |
@@ -861,11 +861,11 @@
 | 227 | [Naim A.](https://github.com/naim94a) <sub>&#64;naim94a</sub> | **115** | 16 | <sub>Israel</sub> |
 | 228 | [Antonio Zaitoun](https://github.com/Minitour) <sub>&#64;Minitour</sub> | **114** | 96 | <sub>Israel</sub> |
 | 229 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **112** | 169 | <sub>Israel</sub> |
-| 230 | [itay hubara](https://github.com/itayhubara) <sub>&#64;itayhubara</sub> | **112** | 46 | <sub>Israel</sub> |
-| 231 | [Oran Avraham](https://github.com/oranav) <sub>&#64;oranav</sub> | **112** | 24 | <sub>Israel</sub> |
-| 232 | [Samsonov Dima](https://github.com/sdima1357) <sub>&#64;sdima1357</sub> | **112** | 22 | <sub>Israel</sub> |
-| 233 | [Tom Cohen](https://github.com/TomCo2210) <sub>&#64;TomCo2210</sub> | **112** | 17 | <sub>Tel Aviv</sub> |
-| 234 | [Arianna Method](https://github.com/ariannamethod) <sub>&#64;ariannamethod</sub> | **111** | 152 | <sub>Israel</sub> |
+| 230 | [Arianna Method](https://github.com/ariannamethod) <sub>&#64;ariannamethod</sub> | **112** | 153 | <sub>Israel</sub> |
+| 231 | [itay hubara](https://github.com/itayhubara) <sub>&#64;itayhubara</sub> | **112** | 46 | <sub>Israel</sub> |
+| 232 | [Oran Avraham](https://github.com/oranav) <sub>&#64;oranav</sub> | **112** | 24 | <sub>Israel</sub> |
+| 233 | [Samsonov Dima](https://github.com/sdima1357) <sub>&#64;sdima1357</sub> | **112** | 22 | <sub>Israel</sub> |
+| 234 | [Tom Cohen](https://github.com/TomCo2210) <sub>&#64;TomCo2210</sub> | **112** | 17 | <sub>Tel Aviv</sub> |
 | 235 | [KunYuChen](https://github.com/18z) <sub>&#64;18z</sub> | **111** | 125 | <sub>Tel Aviv</sub> |
 | 236 | [Lighto](https://github.com/adirh3) <sub>&#64;adirh3</sub> | **111** | 51 | <sub>Israel</sub> |
 | 237 | [Noa Katsoer](https://github.com/noa1020) <sub>&#64;noa1020</sub> | **111** | 18 | <sub>israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,198 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,219 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

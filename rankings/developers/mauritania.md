@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/Ousmanly"><img src="https://avatars.githubusercontent.com/u/168039909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ousmanly"><b>Ousmane Ly</b></a><br><sub>&#64;Ousmanly</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">57</td>
+<td><sub>NOUAKCHOT, MAURITANIE</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/medabdellahihabib"><img src="https://avatars.githubusercontent.com/u/138921298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medabdellahihabib"><b>MED Habib</b></a><br><sub>&#64;medabdellahihabib</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">40</td>
 <td><sub>Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/abdellahiheiballa"><img src="https://avatars.githubusercontent.com/u/25929712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdellahiheiballa"><b>Abdellahi Heiballa</b></a><br><sub>&#64;abdellahiheiballa</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">38</td>
 <td><sub>Nouakchott</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/beillahi"><img src="https://avatars.githubusercontent.com/u/14348213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beillahi"><b>Sidi Mohamed Beillahi</b></a><br><sub>&#64;beillahi</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">35</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/souleymanbaba"><img src="https://avatars.githubusercontent.com/u/130310505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/souleymanbaba"><b>souleyman baba</b></a><br><sub>&#64;souleymanbaba</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">31</td>
 <td><sub>Mauritanie</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/sidi-maadh"><img src="https://avatars.githubusercontent.com/u/155539380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidi-maadh"><b>Sidi Maadh</b></a><br><sub>&#64;sidi-maadh</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">24</td>
-<td><sub>Nouakchott</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,23 +732,23 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Elybou](https://github.com/ELybou) <sub>&#64;ELybou</sub> | **5** | 16 | <sub>Nouakchott</sub> |
-| 102 | [Mohamed M&#39;bareck](https://github.com/mohamedmbareck) <sub>&#64;mohamedmbareck</sub> | **5** | 14 | <sub>Mauritania</sub> |
-| 103 | [Ousmane Gueye](https://github.com/OusmaneGueye4993) <sub>&#64;OusmaneGueye4993</sub> | **5** | 12 | <sub>Nouakchott - Nouadhibou -Maurit…</sub> |
-| 104 | [Mohamed MOHAMED SALEM](https://github.com/MohamedSalem32) <sub>&#64;MohamedSalem32</sub> | **5** | 11 | <sub>Nouakchott, Mauritania</sub> |
-| 105 | [Mohamed Ahmedou](https://github.com/mohamed-ahmedou) <sub>&#64;mohamed-ahmedou</sub> | **5** | 9 | <sub>Nouckchott-Mauritania</sub> |
-| 106 | [someone](https://github.com/manocmr) <sub>&#64;manocmr</sub> | **5** | 7 | <sub>Mauritania</sub> |
-| 107 | [YUSI](https://github.com/yusi-wr) <sub>&#64;yusi-wr</sub> | **5** | 5 | <sub>Africa/Mauritania</sub> |
-| 108 | [Fatimata Abdarrahmane Dia](https://github.com/fatimata-ad) <sub>&#64;fatimata-ad</sub> | **5** | 4 | <sub>Nouakchott, Mauritania</sub> |
-| 109 | [Mohamed Jiyed](https://github.com/NejmiSidaty) <sub>&#64;NejmiSidaty</sub> | **5** | 4 | <sub>Nouakchott, Mauritania</sub> |
-| 110 | [Dheib&#95;dhmn](https://github.com/dheib5520) <sub>&#64;dheib5520</sub> | **5** | 3 | <sub>Nouakchott-Mauritania</sub> |
-| 111 | [Fetouh Sadegh](https://github.com/fetouh-sadegh) <sub>&#64;fetouh-sadegh</sub> | **5** | 3 | <sub>Nouakchott, Mauritania</sub> |
-| 112 | [Mohamed Saleck LEBCHIR](https://github.com/medSaleckLebchir) <sub>&#64;medSaleckLebchir</sub> | **5** | 3 | <sub>Nouakchott-Mauritania</sub> |
-| 113 | [Ahmed Elkory](https://github.com/ahmed-elkory) <sub>&#64;ahmed-elkory</sub> | **5** | 2 | <sub>Mauritania</sub> |
-| 114 | [Exotev Technologies](https://github.com/exotev) <sub>&#64;exotev</sub> | **5** | 2 | <sub>Nouakchott, Mauritania</sub> |
-| 115 | [Eminoullah Hawbett](https://github.com/eminoullahh) <sub>&#64;eminoullahh</sub> | **5** | 1 | <sub>Mauritania</sub> |
-| 116 | [A La Une - Rapideinfo - Infos Mauritani…](https://github.com/Rapideinfo-Mauritanie) <sub>&#64;Rapideinfo-Mauritanie</sub> | **5** | 1 | <sub>Mauritania</sub> |
-| 117 | [Ousmane Ly](https://github.com/Ousmanly) <sub>&#64;Ousmanly</sub> | **4** | 57 | <sub>NOUAKCHOT, MAURITANIE</sub> |
+| 101 | [Sidi Maadh](https://github.com/sidi-maadh) <sub>&#64;sidi-maadh</sub> | **5** | 24 | <sub>Nouakchott</sub> |
+| 102 | [Elybou](https://github.com/ELybou) <sub>&#64;ELybou</sub> | **5** | 16 | <sub>Nouakchott</sub> |
+| 103 | [Mohamed M&#39;bareck](https://github.com/mohamedmbareck) <sub>&#64;mohamedmbareck</sub> | **5** | 14 | <sub>Mauritania</sub> |
+| 104 | [Ousmane Gueye](https://github.com/OusmaneGueye4993) <sub>&#64;OusmaneGueye4993</sub> | **5** | 12 | <sub>Nouakchott - Nouadhibou -Maurit…</sub> |
+| 105 | [Mohamed MOHAMED SALEM](https://github.com/MohamedSalem32) <sub>&#64;MohamedSalem32</sub> | **5** | 11 | <sub>Nouakchott, Mauritania</sub> |
+| 106 | [Mohamed Ahmedou](https://github.com/mohamed-ahmedou) <sub>&#64;mohamed-ahmedou</sub> | **5** | 9 | <sub>Nouckchott-Mauritania</sub> |
+| 107 | [someone](https://github.com/manocmr) <sub>&#64;manocmr</sub> | **5** | 7 | <sub>Mauritania</sub> |
+| 108 | [YUSI](https://github.com/yusi-wr) <sub>&#64;yusi-wr</sub> | **5** | 5 | <sub>Africa/Mauritania</sub> |
+| 109 | [Fatimata Abdarrahmane Dia](https://github.com/fatimata-ad) <sub>&#64;fatimata-ad</sub> | **5** | 4 | <sub>Nouakchott, Mauritania</sub> |
+| 110 | [Mohamed Jiyed](https://github.com/NejmiSidaty) <sub>&#64;NejmiSidaty</sub> | **5** | 4 | <sub>Nouakchott, Mauritania</sub> |
+| 111 | [Dheib&#95;dhmn](https://github.com/dheib5520) <sub>&#64;dheib5520</sub> | **5** | 3 | <sub>Nouakchott-Mauritania</sub> |
+| 112 | [Fetouh Sadegh](https://github.com/fetouh-sadegh) <sub>&#64;fetouh-sadegh</sub> | **5** | 3 | <sub>Nouakchott, Mauritania</sub> |
+| 113 | [Mohamed Saleck LEBCHIR](https://github.com/medSaleckLebchir) <sub>&#64;medSaleckLebchir</sub> | **5** | 3 | <sub>Nouakchott-Mauritania</sub> |
+| 114 | [Ahmed Elkory](https://github.com/ahmed-elkory) <sub>&#64;ahmed-elkory</sub> | **5** | 2 | <sub>Mauritania</sub> |
+| 115 | [Exotev Technologies](https://github.com/exotev) <sub>&#64;exotev</sub> | **5** | 2 | <sub>Nouakchott, Mauritania</sub> |
+| 116 | [Eminoullah Hawbett](https://github.com/eminoullahh) <sub>&#64;eminoullahh</sub> | **5** | 1 | <sub>Mauritania</sub> |
+| 117 | [A La Une - Rapideinfo - Infos Mauritani…](https://github.com/Rapideinfo-Mauritanie) <sub>&#64;Rapideinfo-Mauritanie</sub> | **5** | 1 | <sub>Mauritania</sub> |
 | 118 | [Cheikh Ahmedou Enaha](https://github.com/enaha76) <sub>&#64;enaha76</sub> | **4** | 40 | <sub>Nouakchott, Mauritania</sub> |
 | 119 | [Mohamed Hafedh](https://github.com/Zaki3284) <sub>&#64;Zaki3284</sub> | **4** | 36 | <sub>nouakchott</sub> |
 | 120 | [Abdoullah Sidi Aly](https://github.com/abdoul22) <sub>&#64;abdoul22</sub> | **4** | 26 | <sub>Mauritania</sub> |
@@ -1145,7 +1145,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 473 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 95 of 104 in round 1.
+- **Location discovery:** term 98 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

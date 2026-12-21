@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 595</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -811,7 +811,7 @@
 | 177 | [Jakob Maležič](https://github.com/Blarc) <sub>&#64;Blarc</sub> | **40** | 74 | <sub>Ljubljana, Slovenia</sub> |
 | 178 | [Vlada Petrović](https://github.com/VladaPetrovic) <sub>&#64;VladaPetrovic</sub> | **40** | 47 | <sub>Ptuj, Slovenia</sub> |
 | 179 | [Radovan Lozej](https://github.com/xrado) <sub>&#64;xrado</sub> | **40** | 28 | <sub>Slovenia</sub> |
-| 180 | [Rok Žitko](https://github.com/rokzitko) <sub>&#64;rokzitko</sub> | **40** | 25 | <sub>Ljubljana, Slovenia</sub> |
+| 180 | [Rok Žitko](https://github.com/rokzitko) <sub>&#64;rokzitko</sub> | **40** | 26 | <sub>Ljubljana, Slovenia</sub> |
 | 181 | [Tomaž Kovačič](https://github.com/tomazk) <sub>&#64;tomazk</sub> | **40** | 21 | <sub>Slovenia, EU</sub> |
 | 182 | [Matevž Jekovec](https://github.com/matevz) <sub>&#64;matevz</sub> | **40** | 20 | <sub>Kranj, Slovenia</sub> |
 | 183 | [Jan Guth](https://github.com/fentas) <sub>&#64;fentas</sub> | **39** | 140 | <sub>Slovenia</sub> |
@@ -894,7 +894,7 @@
 | 252 | [Adam Bielski](https://github.com/AAdamBiel) <sub>&#64;AAdamBiel</sub> | **30** | 38 | <sub>Slovenia</sub> |
 | 253 | [Alen Budimir](https://github.com/budi1200) <sub>&#64;budi1200</sub> | **30** | 36 | <sub>Slovenia</sub> |
 | 254 | [Matjaz Hirschman](https://github.com/matjazonline) <sub>&#64;matjazonline</sub> | **30** | 31 | <sub>Slovenia</sub> |
-| 255 | [Maj Soklič](https://github.com/maj113) <sub>&#64;maj113</sub> | **30** | 25 | <sub>Somewhere in Slovenia</sub> |
+| 255 | [Maj Soklič](https://github.com/maj113) <sub>&#64;maj113</sub> | **30** | 26 | <sub>Somewhere in Slovenia</sub> |
 | 256 | [Nejc Planinšek](https://github.com/nplan) <sub>&#64;nplan</sub> | **30** | 17 | <sub>Slovenia</sub> |
 | 257 | [Sunday Abasman](https://github.com/SandyAbasman) <sub>&#64;SandyAbasman</sub> | **30** | 16 | <sub>Slovenia</sub> |
 | 258 | [Andrej Grlica](https://github.com/grlicaa) <sub>&#64;grlicaa</sub> | **30** | 7 | <sub>Slovenia</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 616</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 623</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1547,71 +1547,71 @@
 | 889 | [mihigo prince jordan](https://github.com/Mihigojordan) <sub>&#64;Mihigojordan</sub> | **11** | 66 | <sub>Kigali , Rwanda</sub> |
 | 890 | [Larissa Noella Shimirwa](https://github.com/Larissanoella-05) <sub>&#64;Larissanoella-05</sub> | **11** | 63 | <sub>Kigali, Rwanda</sub> |
 | 891 | [Serge Danson Ndekezi](https://github.com/dansonserge) <sub>&#64;dansonserge</sub> | **11** | 59 | <sub>Kigali Rwanda</sub> |
-| 892 | [ary&#95;aristote](https://github.com/aryaristote) <sub>&#64;aryaristote</sub> | **11** | 58 | <sub>Kigali, Rwanda</sub> |
-| 893 | [Eliab Favor IRANKOMEJE](https://github.com/Favor-star) <sub>&#64;Favor-star</sub> | **11** | 58 | <sub>Kigali Rwanda</sub> |
-| 894 | [Zannu Julius](https://github.com/zannujulius) <sub>&#64;zannujulius</sub> | **11** | 58 | <sub>Kigali, Rwanda.</sub> |
-| 895 | [Bigizi Nduwayo Crispin](https://github.com/Bigizi) <sub>&#64;Bigizi</sub> | **11** | 54 | <sub>Rwanda, Kigali.</sub> |
-| 896 | [Gavin Boris](https://github.com/D3lt-a) <sub>&#64;D3lt-a</sub> | **11** | 53 | <sub>Kigali, Rwanda</sub> |
-| 897 | [OBOLO EMMANUEL OLUWAPELUMI](https://github.com/eobolo) <sub>&#64;eobolo</sub> | **11** | 52 | <sub>Kigali, Rwanda</sub> |
-| 898 | [Abdurahmane Sow](https://github.com/Dourasow) <sub>&#64;Dourasow</sub> | **11** | 50 | <sub>Rwanda, Kigali</sub> |
-| 899 | [Levi](https://github.com/leviGatimu) <sub>&#64;leviGatimu</sub> | **11** | 45 | <sub>Kigali, Rwanda</sub> |
-| 900 | [DUFITIMANA Theoneste](https://github.com/Theoneste-1) <sub>&#64;Theoneste-1</sub> | **11** | 45 | <sub>Gisenyi, Rubavu, Western Provin…</sub> |
-| 901 | [Gatwaza](https://github.com/Gatwaza) <sub>&#64;Gatwaza</sub> | **11** | 42 | <sub>Kigali, Rwanda</sub> |
-| 902 | [Malvyn](https://github.com/marvus-creator) <sub>&#64;marvus-creator</sub> | **11** | 42 | <sub>Kigali-Rwanda</sub> |
-| 903 | [Mugisha Bienvenue](https://github.com/wittns-ctrl) <sub>&#64;wittns-ctrl</sub> | **11** | 41 | <sub>Kigali,Rwanda</sub> |
-| 904 | [HABIMANA INGABIRE Christian](https://github.com/Kayle54187) <sub>&#64;Kayle54187</sub> | **11** | 40 | <sub>Rwanda</sub> |
-| 905 | [Michel Ange UWIZEYE](https://github.com/Angemichel12) <sub>&#64;Angemichel12</sub> | **11** | 39 | <sub>Kigali, Rwanda</sub> |
-| 906 | [Obedine Flore Nanga Fobuzie](https://github.com/Obedine-Flore) <sub>&#64;Obedine-Flore</sub> | **11** | 36 | <sub>Kigali, Rwanda</sub> |
-| 907 | [Nuruabimana](https://github.com/AbimanaNuru) <sub>&#64;AbimanaNuru</sub> | **11** | 31 | <sub>Kigali - Rwanda</sub> |
-| 908 | [Mpano Benjamin](https://github.com/bentheone) <sub>&#64;bentheone</sub> | **11** | 31 | <sub>Kigali, Rwanda</sub> |
-| 909 | [IZERE HIRWA ROGER](https://github.com/hirwaroger) <sub>&#64;hirwaroger</sub> | **11** | 31 | <sub>Rwanda</sub> |
-| 910 | [MUKUNDABANTU Mohammed](https://github.com/mkbantu) <sub>&#64;mkbantu</sub> | **11** | 31 | <sub>Kigali/Rwanda</sub> |
-| 911 | [Rebecca Karungi](https://github.com/Karbecca) <sub>&#64;Karbecca</sub> | **11** | 29 | <sub>Kigali, Rwanda</sub> |
-| 912 | [Eric NIYIKOMEYE](https://github.com/niyikomeyeeric) <sub>&#64;niyikomeyeeric</sub> | **11** | 28 | <sub>Rwanda</sub> |
-| 913 | [Tuyishimire Joyeux clement](https://github.com/joyeuxclement87) <sub>&#64;joyeuxclement87</sub> | **11** | 27 | <sub>Kigali,Rwanda</sub> |
-| 914 | [Honore IRADUKUNDA](https://github.com/honoreade) <sub>&#64;honoreade</sub> | **11** | 26 | <sub>kigali, Rwanda</sub> |
-| 915 | [Tondji Lionel](https://github.com/tondji) <sub>&#64;tondji</sub> | **11** | 26 | <sub>Kigali, Rwanda</sub> |
-| 916 | [Bizimana Eric](https://github.com/ericbizimana111-bit) <sub>&#64;ericbizimana111-bit</sub> | **11** | 24 | <sub>Rwanda - Nyabihu</sub> |
-| 917 | [mugisha steven](https://github.com/mugishastev) <sub>&#64;mugishastev</sub> | **11** | 24 | <sub>kigali , rwanda</sub> |
-| 918 | [Fiston Sano](https://github.com/FistonSphere) <sub>&#64;FistonSphere</sub> | **11** | 22 | <sub>Rwanda</sub> |
-| 919 | [Angelus](https://github.com/Angelus-1) <sub>&#64;Angelus-1</sub> | **11** | 21 | <sub>Rwanda</sub> |
-| 920 | [Minega Shyaka Patrick](https://github.com/minega25) <sub>&#64;minega25</sub> | **11** | 21 | <sub>Rwanda Kigali</sub> |
-| 921 | [KWIZERA James](https://github.com/Themarsguy) <sub>&#64;Themarsguy</sub> | **11** | 21 | <sub>kigali-Rwanda</sub> |
-| 922 | [Aleer Abdallah](https://github.com/aleerabdallah) <sub>&#64;aleerabdallah</sub> | **11** | 19 | <sub>Kigali, Rwanda</sub> |
-| 923 | [NTARINDWA Jackson](https://github.com/ntarindwabujuli) <sub>&#64;ntarindwabujuli</sub> | **11** | 19 | <sub>Kigali Rwanda</sub> |
-| 924 | [HARELIMANA Elisee Paterne](https://github.com/paternetech) <sub>&#64;paternetech</sub> | **11** | 19 | <sub>Kigali, Rwanda</sub> |
-| 925 | [Gatera Prince marvin](https://github.com/GATERA-glitch) <sub>&#64;GATERA-glitch</sub> | **11** | 18 | <sub>Kigali-Rwanda</sub> |
-| 926 | [UKOBIZABA Aimable](https://github.com/AimableUK) <sub>&#64;AimableUK</sub> | **11** | 15 | <sub>Rwanda</sub> |
-| 927 | [Iranzi Samuella](https://github.com/Irsamiii) <sub>&#64;Irsamiii</sub> | **11** | 15 | <sub>Gisenyi,Rwanda</sub> |
-| 928 | [Michelle Kinda](https://github.com/kindaa) <sub>&#64;kindaa</sub> | **11** | 14 | <sub>Kigali, Rwanda</sub> |
-| 929 | [Iris Enaelle Kineza](https://github.com/KinezaEnaelle) <sub>&#64;KinezaEnaelle</sub> | **11** | 14 | <sub>Rwanda</sub> |
-| 930 | [NSANZIMANA Esdras](https://github.com/nsanzimana250) <sub>&#64;nsanzimana250</sub> | **11** | 14 | <sub>Kigali Rwanda</sub> |
-| 931 | [Alexandre NIYIGENA](https://github.com/Alexander96779) <sub>&#64;Alexander96779</sub> | **11** | 13 | <sub>Kigali, Rwanda</sub> |
-| 932 | [Mahamat Azibert Abdelwahab](https://github.com/abdelwahab01630) <sub>&#64;abdelwahab01630</sub> | **11** | 12 | <sub>Rwanda</sub> |
-| 933 | [Umutesi Marie Aline](https://github.com/Umutesialine) <sub>&#64;Umutesialine</sub> | **11** | 12 | <sub>Rwanda</sub> |
-| 934 | [Eli Hirwa](https://github.com/Eli250) <sub>&#64;Eli250</sub> | **11** | 11 | <sub>Kigali-Rwanda</sub> |
-| 935 | [i&#95;&#95;b](https://github.com/Birereimma) <sub>&#64;Birereimma</sub> | **11** | 10 | <sub>KIGALI-RWANDA</sub> |
-| 936 | [Niyonkuru Abou-Shadadi](https://github.com/abou-shadadi) <sub>&#64;abou-shadadi</sub> | **11** | 8 | <sub>Kigali, Rwanda</sub> |
-| 937 | [Angelo Igitego](https://github.com/Angelo-Igitego) <sub>&#64;Angelo-Igitego</sub> | **11** | 7 | <sub>Kigali, Rwanda</sub> |
-| 938 | [Herve F. Ngenzi](https://github.com/hervengenzi) <sub>&#64;hervengenzi</sub> | **11** | 6 | <sub>Kigali, Rwanda</sub> |
-| 939 | [Fabrice Kwizera](https://github.com/fabricekwizera) <sub>&#64;fabricekwizera</sub> | **11** | 4 | <sub>Kigali, Rwanda</sub> |
-| 940 | [Ngabo Freddy](https://github.com/fre179) <sub>&#64;fre179</sub> | **11** | 2 | <sub>Kigali, Rwanda</sub> |
-| 941 | [Semana Divin](https://github.com/semana-divin) <sub>&#64;semana-divin</sub> | **11** | 0 | <sub>Kigali, Rwanda</sub> |
-| 942 | [MPATSWENIMANA J D&#39;amour](https://github.com/JDamour) <sub>&#64;JDamour</sub> | **10** | 244 | <sub>Kigali, Rwanda</sub> |
-| 943 | [MURASHI Hussein](https://github.com/murhussain) <sub>&#64;murhussain</sub> | **10** | 152 | <sub>Kigali - RWANDA</sub> |
-| 944 | [BYUMVUHORE Aimable](https://github.com/BYUMVUHOREAimable) <sub>&#64;BYUMVUHOREAimable</sub> | **10** | 141 | <sub>Rwanda - Kigali</sub> |
-| 945 | [Tharcissie](https://github.com/tharcissie) <sub>&#64;tharcissie</sub> | **10** | 98 | <sub>Rwanda</sub> |
-| 946 | [tony herve](https://github.com/tox-in) <sub>&#64;tox-in</sub> | **10** | 80 | <sub>Butare, Rwanda</sub> |
-| 947 | [Fabrice NZAYISENGA](https://github.com/fabrice-rw) <sub>&#64;fabrice-rw</sub> | **10** | 79 | <sub>Rwanda</sub> |
-| 948 | [Niyomwungeri Parmenide Ishimwe](https://github.com/Nide17) <sub>&#64;Nide17</sub> | **10** | 71 | <sub>Kigali-Rwanda</sub> |
-| 949 | [Yvan](https://github.com/yvanddniyo) <sub>&#64;yvanddniyo</sub> | **10** | 69 | <sub>Kigali, Rwanda</sub> |
-| 950 | [Deborah Kamikazi](https://github.com/Deborah-Kamikazi) <sub>&#64;Deborah-Kamikazi</sub> | **10** | 67 | <sub>Kigali, Rwanda</sub> |
-| 951 | [Leo Constantin](https://github.com/leconstantin) <sub>&#64;leconstantin</sub> | **10** | 66 | <sub>Kigali, Rwanda</sub> |
-| 952 | [Munezeroherman](https://github.com/KM-Herman) <sub>&#64;KM-Herman</sub> | **10** | 65 | <sub>Kigali, Rwanda</sub> |
-| 953 | [Success Ituma](https://github.com/Success85) <sub>&#64;Success85</sub> | **10** | 63 | <sub>Rwanda</sub> |
-| 954 | [Ashgan Mustafa](https://github.com/ashggan) <sub>&#64;ashggan</sub> | **10** | 61 | <sub>kigali , Rwanda</sub> |
-| 955 | [OLATUNJI Damilare Emmanuel](https://github.com/DAMILARE1012) <sub>&#64;DAMILARE1012</sub> | **10** | 59 | <sub>Kigali, Rwanda</sub> |
-| 956 | [Maurice Jules Mulisa](https://github.com/mauricejulesm) <sub>&#64;mauricejulesm</sub> | **10** | 59 | <sub>Kigali, Rwanda</sub> |
+| 892 | [Eliab Favor IRANKOMEJE](https://github.com/Favor-star) <sub>&#64;Favor-star</sub> | **11** | 58 | <sub>Kigali Rwanda</sub> |
+| 893 | [Zannu Julius](https://github.com/zannujulius) <sub>&#64;zannujulius</sub> | **11** | 58 | <sub>Kigali, Rwanda.</sub> |
+| 894 | [Bigizi Nduwayo Crispin](https://github.com/Bigizi) <sub>&#64;Bigizi</sub> | **11** | 54 | <sub>Rwanda, Kigali.</sub> |
+| 895 | [Gavin Boris](https://github.com/D3lt-a) <sub>&#64;D3lt-a</sub> | **11** | 53 | <sub>Kigali, Rwanda</sub> |
+| 896 | [OBOLO EMMANUEL OLUWAPELUMI](https://github.com/eobolo) <sub>&#64;eobolo</sub> | **11** | 52 | <sub>Kigali, Rwanda</sub> |
+| 897 | [Abdurahmane Sow](https://github.com/Dourasow) <sub>&#64;Dourasow</sub> | **11** | 50 | <sub>Rwanda, Kigali</sub> |
+| 898 | [Levi](https://github.com/leviGatimu) <sub>&#64;leviGatimu</sub> | **11** | 45 | <sub>Kigali, Rwanda</sub> |
+| 899 | [DUFITIMANA Theoneste](https://github.com/Theoneste-1) <sub>&#64;Theoneste-1</sub> | **11** | 45 | <sub>Gisenyi, Rubavu, Western Provin…</sub> |
+| 900 | [Gatwaza](https://github.com/Gatwaza) <sub>&#64;Gatwaza</sub> | **11** | 42 | <sub>Kigali, Rwanda</sub> |
+| 901 | [Malvyn](https://github.com/marvus-creator) <sub>&#64;marvus-creator</sub> | **11** | 42 | <sub>Kigali-Rwanda</sub> |
+| 902 | [Mugisha Bienvenue](https://github.com/wittns-ctrl) <sub>&#64;wittns-ctrl</sub> | **11** | 41 | <sub>Kigali,Rwanda</sub> |
+| 903 | [HABIMANA INGABIRE Christian](https://github.com/Kayle54187) <sub>&#64;Kayle54187</sub> | **11** | 40 | <sub>Rwanda</sub> |
+| 904 | [Michel Ange UWIZEYE](https://github.com/Angemichel12) <sub>&#64;Angemichel12</sub> | **11** | 39 | <sub>Kigali, Rwanda</sub> |
+| 905 | [Obedine Flore Nanga Fobuzie](https://github.com/Obedine-Flore) <sub>&#64;Obedine-Flore</sub> | **11** | 36 | <sub>Kigali, Rwanda</sub> |
+| 906 | [Nuruabimana](https://github.com/AbimanaNuru) <sub>&#64;AbimanaNuru</sub> | **11** | 31 | <sub>Kigali - Rwanda</sub> |
+| 907 | [Mpano Benjamin](https://github.com/bentheone) <sub>&#64;bentheone</sub> | **11** | 31 | <sub>Kigali, Rwanda</sub> |
+| 908 | [IZERE HIRWA ROGER](https://github.com/hirwaroger) <sub>&#64;hirwaroger</sub> | **11** | 31 | <sub>Rwanda</sub> |
+| 909 | [MUKUNDABANTU Mohammed](https://github.com/mkbantu) <sub>&#64;mkbantu</sub> | **11** | 31 | <sub>Kigali/Rwanda</sub> |
+| 910 | [Rebecca Karungi](https://github.com/Karbecca) <sub>&#64;Karbecca</sub> | **11** | 29 | <sub>Kigali, Rwanda</sub> |
+| 911 | [Eric NIYIKOMEYE](https://github.com/niyikomeyeeric) <sub>&#64;niyikomeyeeric</sub> | **11** | 28 | <sub>Rwanda</sub> |
+| 912 | [Tuyishimire Joyeux clement](https://github.com/joyeuxclement87) <sub>&#64;joyeuxclement87</sub> | **11** | 27 | <sub>Kigali,Rwanda</sub> |
+| 913 | [Honore IRADUKUNDA](https://github.com/honoreade) <sub>&#64;honoreade</sub> | **11** | 26 | <sub>kigali, Rwanda</sub> |
+| 914 | [Tondji Lionel](https://github.com/tondji) <sub>&#64;tondji</sub> | **11** | 26 | <sub>Kigali, Rwanda</sub> |
+| 915 | [Bizimana Eric](https://github.com/ericbizimana111-bit) <sub>&#64;ericbizimana111-bit</sub> | **11** | 24 | <sub>Rwanda - Nyabihu</sub> |
+| 916 | [mugisha steven](https://github.com/mugishastev) <sub>&#64;mugishastev</sub> | **11** | 24 | <sub>kigali , rwanda</sub> |
+| 917 | [Fiston Sano](https://github.com/FistonSphere) <sub>&#64;FistonSphere</sub> | **11** | 22 | <sub>Rwanda</sub> |
+| 918 | [Angelus](https://github.com/Angelus-1) <sub>&#64;Angelus-1</sub> | **11** | 21 | <sub>Rwanda</sub> |
+| 919 | [Minega Shyaka Patrick](https://github.com/minega25) <sub>&#64;minega25</sub> | **11** | 21 | <sub>Rwanda Kigali</sub> |
+| 920 | [KWIZERA James](https://github.com/Themarsguy) <sub>&#64;Themarsguy</sub> | **11** | 21 | <sub>kigali-Rwanda</sub> |
+| 921 | [Aleer Abdallah](https://github.com/aleerabdallah) <sub>&#64;aleerabdallah</sub> | **11** | 19 | <sub>Kigali, Rwanda</sub> |
+| 922 | [NTARINDWA Jackson](https://github.com/ntarindwabujuli) <sub>&#64;ntarindwabujuli</sub> | **11** | 19 | <sub>Kigali Rwanda</sub> |
+| 923 | [HARELIMANA Elisee Paterne](https://github.com/paternetech) <sub>&#64;paternetech</sub> | **11** | 19 | <sub>Kigali, Rwanda</sub> |
+| 924 | [Gatera Prince marvin](https://github.com/GATERA-glitch) <sub>&#64;GATERA-glitch</sub> | **11** | 18 | <sub>Kigali-Rwanda</sub> |
+| 925 | [UKOBIZABA Aimable](https://github.com/AimableUK) <sub>&#64;AimableUK</sub> | **11** | 15 | <sub>Rwanda</sub> |
+| 926 | [Iranzi Samuella](https://github.com/Irsamiii) <sub>&#64;Irsamiii</sub> | **11** | 15 | <sub>Gisenyi,Rwanda</sub> |
+| 927 | [Michelle Kinda](https://github.com/kindaa) <sub>&#64;kindaa</sub> | **11** | 14 | <sub>Kigali, Rwanda</sub> |
+| 928 | [Iris Enaelle Kineza](https://github.com/KinezaEnaelle) <sub>&#64;KinezaEnaelle</sub> | **11** | 14 | <sub>Rwanda</sub> |
+| 929 | [NSANZIMANA Esdras](https://github.com/nsanzimana250) <sub>&#64;nsanzimana250</sub> | **11** | 14 | <sub>Kigali Rwanda</sub> |
+| 930 | [Alexandre NIYIGENA](https://github.com/Alexander96779) <sub>&#64;Alexander96779</sub> | **11** | 13 | <sub>Kigali, Rwanda</sub> |
+| 931 | [Mahamat Azibert Abdelwahab](https://github.com/abdelwahab01630) <sub>&#64;abdelwahab01630</sub> | **11** | 12 | <sub>Rwanda</sub> |
+| 932 | [Umutesi Marie Aline](https://github.com/Umutesialine) <sub>&#64;Umutesialine</sub> | **11** | 12 | <sub>Rwanda</sub> |
+| 933 | [Eli Hirwa](https://github.com/Eli250) <sub>&#64;Eli250</sub> | **11** | 11 | <sub>Kigali-Rwanda</sub> |
+| 934 | [i&#95;&#95;b](https://github.com/Birereimma) <sub>&#64;Birereimma</sub> | **11** | 10 | <sub>KIGALI-RWANDA</sub> |
+| 935 | [Niyonkuru Abou-Shadadi](https://github.com/abou-shadadi) <sub>&#64;abou-shadadi</sub> | **11** | 8 | <sub>Kigali, Rwanda</sub> |
+| 936 | [Angelo Igitego](https://github.com/Angelo-Igitego) <sub>&#64;Angelo-Igitego</sub> | **11** | 7 | <sub>Kigali, Rwanda</sub> |
+| 937 | [Herve F. Ngenzi](https://github.com/hervengenzi) <sub>&#64;hervengenzi</sub> | **11** | 6 | <sub>Kigali, Rwanda</sub> |
+| 938 | [Fabrice Kwizera](https://github.com/fabricekwizera) <sub>&#64;fabricekwizera</sub> | **11** | 4 | <sub>Kigali, Rwanda</sub> |
+| 939 | [Ngabo Freddy](https://github.com/fre179) <sub>&#64;fre179</sub> | **11** | 2 | <sub>Kigali, Rwanda</sub> |
+| 940 | [Semana Divin](https://github.com/semana-divin) <sub>&#64;semana-divin</sub> | **11** | 0 | <sub>Kigali, Rwanda</sub> |
+| 941 | [MPATSWENIMANA J D&#39;amour](https://github.com/JDamour) <sub>&#64;JDamour</sub> | **10** | 244 | <sub>Kigali, Rwanda</sub> |
+| 942 | [MURASHI Hussein](https://github.com/murhussain) <sub>&#64;murhussain</sub> | **10** | 152 | <sub>Kigali - RWANDA</sub> |
+| 943 | [BYUMVUHORE Aimable](https://github.com/BYUMVUHOREAimable) <sub>&#64;BYUMVUHOREAimable</sub> | **10** | 141 | <sub>Rwanda - Kigali</sub> |
+| 944 | [Tharcissie](https://github.com/tharcissie) <sub>&#64;tharcissie</sub> | **10** | 98 | <sub>Rwanda</sub> |
+| 945 | [tony herve](https://github.com/tox-in) <sub>&#64;tox-in</sub> | **10** | 80 | <sub>Butare, Rwanda</sub> |
+| 946 | [Fabrice NZAYISENGA](https://github.com/fabrice-rw) <sub>&#64;fabrice-rw</sub> | **10** | 79 | <sub>Rwanda</sub> |
+| 947 | [Niyomwungeri Parmenide Ishimwe](https://github.com/Nide17) <sub>&#64;Nide17</sub> | **10** | 71 | <sub>Kigali-Rwanda</sub> |
+| 948 | [Yvan](https://github.com/yvanddniyo) <sub>&#64;yvanddniyo</sub> | **10** | 69 | <sub>Kigali, Rwanda</sub> |
+| 949 | [Deborah Kamikazi](https://github.com/Deborah-Kamikazi) <sub>&#64;Deborah-Kamikazi</sub> | **10** | 67 | <sub>Kigali, Rwanda</sub> |
+| 950 | [Leo Constantin](https://github.com/leconstantin) <sub>&#64;leconstantin</sub> | **10** | 66 | <sub>Kigali, Rwanda</sub> |
+| 951 | [Munezeroherman](https://github.com/KM-Herman) <sub>&#64;KM-Herman</sub> | **10** | 65 | <sub>Kigali, Rwanda</sub> |
+| 952 | [Success Ituma](https://github.com/Success85) <sub>&#64;Success85</sub> | **10** | 63 | <sub>Rwanda</sub> |
+| 953 | [Ashgan Mustafa](https://github.com/ashggan) <sub>&#64;ashggan</sub> | **10** | 61 | <sub>kigali , Rwanda</sub> |
+| 954 | [OLATUNJI Damilare Emmanuel](https://github.com/DAMILARE1012) <sub>&#64;DAMILARE1012</sub> | **10** | 59 | <sub>Kigali, Rwanda</sub> |
+| 955 | [Maurice Jules Mulisa](https://github.com/mauricejulesm) <sub>&#64;mauricejulesm</sub> | **10** | 59 | <sub>Kigali, Rwanda</sub> |
+| 956 | [ary&#95;aristote](https://github.com/aryaristote) <sub>&#64;aryaristote</sub> | **10** | 58 | <sub>Kigali, Rwanda</sub> |
 | 957 | [Ajok Kuech Ajok Deng](https://github.com/ajokkuechajokdeng) <sub>&#64;ajokkuechajokdeng</sub> | **10** | 56 | <sub>Rwanda</sub> |
 | 958 | [KAMAHORO Linda Kellia](https://github.com/KAMAHORO123) <sub>&#64;KAMAHORO123</sub> | **10** | 56 | <sub>Nyabihu, Rwanda</sub> |
 | 959 | [Manga Orpheus](https://github.com/mangaorphy) <sub>&#64;mangaorphy</sub> | **10** | 55 | <sub>Kigali, Rwanda</sub> |

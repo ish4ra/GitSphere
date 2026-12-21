@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/jgimeno"><img src="https://avatars.githubusercontent.com/u/4056757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgimeno"><b>Jonathan Gimeno</b></a><br><sub>&#64;jgimeno</sub></td>
-<td align="right"><b>43</b></td>
+<td align="right"><b>42</b></td>
 <td align="right">40</td>
 <td><sub>Andorra</sub></td>
 </tr>
@@ -402,30 +402,30 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/1wise"><img src="https://avatars.githubusercontent.com/u/13821744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1wise"><b>Henri W. Sirkia</b></a><br><sub>&#64;1wise</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">34</td>
-<td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/real-felix"><img src="https://avatars.githubusercontent.com/u/18555389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/real-felix"><b>Félix</b></a><br><sub>&#64;real-felix</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">31</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/MiquelOliveros"><img src="https://avatars.githubusercontent.com/u/32848581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiquelOliveros"><b>Miquel Oliveros</b></a><br><sub>&#64;MiquelOliveros</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/aseques"><img src="https://avatars.githubusercontent.com/u/555542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aseques"><b>aseques</b></a><br><sub>&#64;aseques</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">99</td>
+<td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/1wise"><img src="https://avatars.githubusercontent.com/u/13821744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1wise"><b>Henri W. Sirkia</b></a><br><sub>&#64;1wise</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">36</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

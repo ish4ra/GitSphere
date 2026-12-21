@@ -5,7 +5,7 @@
 "country": {"code":"MU","name":"Mauritius","slug":"mauritius"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":109,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":54,"terms":94,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":109,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":57,"terms":94,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzOTc2MDA3NjY=","name":"balena-rpiplay","nameWithOwner":"rahul-thakoor/balena-rpiplay","url":"https://github.com/rahul-thakoor/balena-rpiplay","description":"Turn a Raspberry Pi into an Airplay server using RPiPlay to enable screen mirroring on tvs, monitors and projectors.","stars":1422,"forks":53,"primaryLanguage":"Shell","license":null,"createdAt":"2021-08-18T12:57:05Z","pushedAt":"2022-03-28T13:05:33Z","archived":false,"owner":{"login":"rahul-thakoor","name":"Rahul Thakoor","type":"User","url":"https://github.com/rahul-thakoor","location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOGnQfxA","name":"Cybersecurity-Roadmap","nameWithOwner":"thatstraw/Cybersecurity-Roadmap","url":"https://github.com/thatstraw/Cybersecurity-Roadmap","description":null,"stars":739,"forks":66,"primaryLanguage":null,"license":{"spdxId":"GPL-2.0"},"createdAt":"2022-01-02T16:44:47Z","pushedAt":"2024-09-24T16:15:57Z","archived":false,"owner":{"login":"thatstraw","name":"Traw","type":"User","url":"https://github.com/thatstraw","location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOMPTFdQ","name":"ComfyUI-YoloNasPose-Tensorrt","nameWithOwner":"yuvraj108c/ComfyUI-YoloNasPose-Tensorrt","url":"https://github.com/yuvraj108c/ComfyUI-YoloNasPose-Tensorrt","description":"ComfyUI ultra fast (100+ FPS) pose estimation custom node","stars":19,"forks":4,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2024-06-28T10:38:35Z","pushedAt":"2025-07-29T16:09:08Z","archived":false,"owner":{"login":"yuvraj108c","name":"Yuvraj Seegolam","type":"User","url":"https://github.com/yuvraj108c","location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOGjUdSg","name":"simple-django","nameWithOwner":"confuzeus/simple-django","url":"https://github.com/confuzeus/simple-django","description":"Simple Django project template","stars":19,"forks":1,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2021-12-18T18:35:39Z","pushedAt":"2026-07-23T04:39:29Z","archived":false,"owner":{"login":"confuzeus","name":"Josh Karamuth","type":"User","url":"https://github.com/confuzeus","location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "dad41cd50d9b9739",
-"updatedAt": "2026-12-21T06:12:46.511Z",
+"contentHash": "7b5ea76c31a6dcf6",
+"updatedAt": "2026-12-21T07:38:06.331Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-21T06:12:46.511Z"
+"generatedAt": "2026-12-21T07:38:06.331Z"
 }

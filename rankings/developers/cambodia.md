@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 637</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 645</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/DJ-Raven"><img src="https://avatars.githubusercontent.com/u/58245926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DJ-Raven"><b>Raven Laing</b></a><br><sub>&#64;DJ-Raven</sub></td>
-<td align="right"><b>1,210</b></td>
+<td align="right"><b>1,211</b></td>
 <td align="right">178</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -171,38 +171,38 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/tochratana"><img src="https://avatars.githubusercontent.com/u/159990218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tochratana"><b>Toch Ratana</b></a><br><sub>&#64;tochratana</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">73</td>
+<td><sub>Phnom Penh, Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/rinabuoy"><img src="https://avatars.githubusercontent.com/u/9147160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinabuoy"><b>Rina Buoy</b></a><br><sub>&#64;rinabuoy</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">71</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/kruyvanna"><img src="https://avatars.githubusercontent.com/u/1171793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kruyvanna"><b>Kruy Vanna</b></a><br><sub>&#64;kruyvanna</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">143</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/jensendarren"><img src="https://avatars.githubusercontent.com/u/165351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jensendarren"><b>Darren Jensen</b></a><br><sub>&#64;jensendarren</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">74</td>
 <td><sub>Phnom Penh</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/TaiNgonheng"><img src="https://avatars.githubusercontent.com/u/141310795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaiNgonheng"><b>Marine</b></a><br><sub>&#64;TaiNgonheng</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">58</td>
 <td><sub>Phnom Penh</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/tochratana"><img src="https://avatars.githubusercontent.com/u/159990218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tochratana"><b>Toch Ratana</b></a><br><sub>&#64;tochratana</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">73</td>
-<td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

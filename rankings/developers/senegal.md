@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 558</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 564</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -847,7 +847,7 @@
 | 213 | [Abdoul Aziz Dione](https://github.com/221geek) <sub>&#64;221geek</sub> | **22** | 79 | <sub>Dakar</sub> |
 | 214 | [mor mbathie](https://github.com/mormbathie) <sub>&#64;mormbathie</sub> | **22** | 58 | <sub>dakar, senegal</sub> |
 | 215 | [Jules Ko Diouf](https://github.com/jkdioufy98) <sub>&#64;jkdioufy98</sub> | **22** | 48 | <sub>Dakar, Sénégal</sub> |
-| 216 | [Dame Diongue](https://github.com/baydam) <sub>&#64;baydam</sub> | **22** | 32 | <sub>Dakar</sub> |
+| 216 | [Dame Diongue](https://github.com/baydam) <sub>&#64;baydam</sub> | **22** | 33 | <sub>Dakar</sub> |
 | 217 | [Ibrahima NDIAYE](https://github.com/dabrahim) <sub>&#64;dabrahim</sub> | **22** | 11 | <sub>Dakar, Senegal</sub> |
 | 218 | [Aliou Thiam](https://github.com/aliouthx) <sub>&#64;aliouthx</sub> | **22** | 8 | <sub>Dakar</sub> |
 | 219 | [Adonai Elohim](https://github.com/nangui) <sub>&#64;nangui</sub> | **21** | 179 | <sub>Dakar, Sénégal</sub> |

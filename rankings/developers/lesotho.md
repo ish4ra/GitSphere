@@ -820,11 +820,11 @@
 | 186 | [Alpho Junior](https://github.com/Raseabi) <sub>&#64;Raseabi</sub> | **0** | 37 | <sub>Lesotho</sub> |
 | 187 | [Liau Constantinus Libetoe](https://github.com/clibetoe) <sub>&#64;clibetoe</sub> | **0** | 36 | <sub>Maseru, Lesotho</sub> |
 | 188 | [Kat Kherehloa](https://github.com/goldenkat213) <sub>&#64;goldenkat213</sub> | **0** | 34 | <sub>Lesotho Maseru</sub> |
-| 189 | [Sithembiso2002](https://github.com/Sithembiso2002) <sub>&#64;Sithembiso2002</sub> | **0** | 32 | <sub>maseru</sub> |
-| 190 | [Thato Rammoko](https://github.com/Technifyaf) <sub>&#64;Technifyaf</sub> | **0** | 31 | <sub>Maseru, Lesotho</sub> |
-| 191 | [Khalapa Lauren Qokolo](https://github.com/DevnProgg) <sub>&#64;DevnProgg</sub> | **0** | 30 | <sub>Maseru, Lesotho</sub> |
-| 192 | [Thulo](https://github.com/LocalLso) <sub>&#64;LocalLso</sub> | **0** | 30 | <sub>Maseru, Lesotho</sub> |
-| 193 | [Ts&#39;epe Mosebo](https://github.com/Mosebo11) <sub>&#64;Mosebo11</sub> | **0** | 30 | <sub>Lesotho</sub> |
+| 189 | [Ts&#39;epe Mosebo](https://github.com/Mosebo11) <sub>&#64;Mosebo11</sub> | **0** | 32 | <sub>Lesotho</sub> |
+| 190 | [Sithembiso2002](https://github.com/Sithembiso2002) <sub>&#64;Sithembiso2002</sub> | **0** | 32 | <sub>maseru</sub> |
+| 191 | [Thato Rammoko](https://github.com/Technifyaf) <sub>&#64;Technifyaf</sub> | **0** | 31 | <sub>Maseru, Lesotho</sub> |
+| 192 | [Khalapa Lauren Qokolo](https://github.com/DevnProgg) <sub>&#64;DevnProgg</sub> | **0** | 30 | <sub>Maseru, Lesotho</sub> |
+| 193 | [Thulo](https://github.com/LocalLso) <sub>&#64;LocalLso</sub> | **0** | 30 | <sub>Maseru, Lesotho</sub> |
 | 194 | [Rets&#39;elisitsoe Nelson Mathebeng](https://github.com/Nelson5614) <sub>&#64;Nelson5614</sub> | **0** | 26 | <sub>Lesotho, Maseru</sub> |
 | 195 | [Nkhekhe Innovations](https://github.com/NkhekheRepository) <sub>&#64;NkhekheRepository</sub> | **0** | 26 | <sub>Maseru</sub> |
 | 196 | [Itumeleng Mphoso](https://github.com/Itumphoso) <sub>&#64;Itumphoso</sub> | **0** | 25 | <sub>Maresu Lesotho</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 526</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -192,45 +192,45 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/hassanaboukhalil"><img src="https://avatars.githubusercontent.com/u/95862728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassanaboukhalil"><b>hassan abou khalil</b></a><br><sub>&#64;hassanaboukhalil</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">29</td>
-<td><sub>Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/teddyzeenny"><img src="https://avatars.githubusercontent.com/u/1061742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teddyzeenny"><b>Teddy Zeenny</b></a><br><sub>&#64;teddyzeenny</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">73</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/hrtsegv"><img src="https://avatars.githubusercontent.com/u/125296663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrtsegv"><b>Abdallah Aladdin</b></a><br><sub>&#64;hrtsegv</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">47</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/hibabdelk"><img src="https://avatars.githubusercontent.com/u/60704772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hibabdelk"><b>Hiba Abdel Karim</b></a><br><sub>&#64;hibabdelk</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">110</td>
 <td><sub>lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/EliasTamer"><img src="https://avatars.githubusercontent.com/u/93489117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EliasTamer"><b>Elias Tamer</b></a><br><sub>&#64;EliasTamer</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">51</td>
 <td><sub>Lebanon - Beirut</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Sahar-AbdelSamad"><img src="https://avatars.githubusercontent.com/u/87965534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sahar-AbdelSamad"><b>Sahar Abdel Samad</b></a><br><sub>&#64;Sahar-AbdelSamad</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">50</td>
 <td><sub>Beirut-Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/hassanaboukhalil"><img src="https://avatars.githubusercontent.com/u/95862728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassanaboukhalil"><b>hassan abou khalil</b></a><br><sub>&#64;hassanaboukhalil</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">29</td>
+<td><sub>Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1672,8 +1672,8 @@
 | Beirut Lebanon | 11 | ▍ | #7 <a href="https://github.com/mhdhaidarah">&#64;mhdhaidarah</a> |
 | Byblos | 8 | ▎ | #53 <a href="https://github.com/harmanani">&#64;harmanani</a> |
 | Saida | 6 | ▏ | #5 <a href="https://github.com/anasty17">&#64;anasty17</a> |
-| Beirut-Lebanon | 5 | ▏ | #30 <a href="https://github.com/Sahar-AbdelSamad">&#64;Sahar-AbdelSamad</a> |
-| Lebanon - Beirut | 4 | ▏ | #29 <a href="https://github.com/EliasTamer">&#64;EliasTamer</a> |
+| Beirut-Lebanon | 5 | ▏ | #29 <a href="https://github.com/Sahar-AbdelSamad">&#64;Sahar-AbdelSamad</a> |
+| Lebanon - Beirut | 4 | ▏ | #28 <a href="https://github.com/EliasTamer">&#64;EliasTamer</a> |
 | Tyre | 4 | ▏ | #571 <a href="https://github.com/Mohamad-Rida-Chouman">&#64;Mohamad-Rida-Chouman</a> |
 | Aley | 3 | ▏ | #109 <a href="https://github.com/maya-fakih">&#64;maya-fakih</a> |
 | Lebanon - Tripoli | 3 | ▏ | #245 <a href="https://github.com/Marwan-Kanaan">&#64;Marwan-Kanaan</a> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,004 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 9 of 61 in round 1.
+- Organizations are excluded. 2,007 attributed developers are tracked; the cutoff is 4 followers.
+- **Location discovery:** term 12 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

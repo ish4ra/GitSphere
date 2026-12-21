@@ -929,8 +929,8 @@
 | 287 | [Sourav Rai](https://github.com/souraviarrai) <sub>&#64;souraviarrai</sub> | **0** | 40 | <sub>Thimphu, Bhutan</sub> |
 | 288 | [Chetan Timsina](https://github.com/ChetanTimsina) <sub>&#64;ChetanTimsina</sub> | **0** | 39 | <sub>Tsirang Bhutan</sub> |
 | 289 | [Nidup Dorji](https://github.com/Nidup21) <sub>&#64;Nidup21</sub> | **0** | 34 | <sub>Bhutan</sub> |
-| 290 | [Choegyel](https://github.com/Choegyel-Norbu) <sub>&#64;Choegyel-Norbu</sub> | **0** | 30 | <sub>Wamrong Moshi Bhutan</sub> |
-| 291 | [Karma Wangchuk Titung](https://github.com/karma96-WT) <sub>&#64;karma96-WT</sub> | **0** | 30 | <sub>Bhutan</sub> |
+| 290 | [Karma Wangchuk Titung](https://github.com/karma96-WT) <sub>&#64;karma96-WT</sub> | **0** | 31 | <sub>Bhutan</sub> |
+| 291 | [Choegyel](https://github.com/Choegyel-Norbu) <sub>&#64;Choegyel-Norbu</sub> | **0** | 30 | <sub>Wamrong Moshi Bhutan</sub> |
 | 292 | [Dawa zangpo](https://github.com/dzangpo) <sub>&#64;dzangpo</sub> | **0** | 22 | <sub>Thimphu, Bhutan</sub> |
 | 293 | [Kinley Wangdi](https://github.com/kinley-wa) <sub>&#64;kinley-wa</sub> | **0** | 22 | <sub>Bhutan,Thimphu</sub> |
 | 294 | [Manta Laksam](https://github.com/Manta-Kumari-Laksam) <sub>&#64;Manta-Kumari-Laksam</sub> | **0** | 22 | <sub>Thimphu,Bhutan.</sub> |
