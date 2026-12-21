@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>261</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>261</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MR.json">JSON</a>
 
 </div>
 
@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/ghalass"><img src="https://avatars.githubusercontent.com/u/62627261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghalass"><b>MED SALEM GHALASS</b></a><br><sub>&#64;ghalass · 6 followers</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">214</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/abdallahisouvi"><img src="https://avatars.githubusercontent.com/u/146297467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallahisouvi"><b>Abdallahisouvi</b></a><br><sub>&#64;abdallahisouvi · 1 followers</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">200</td>
@@ -223,11 +214,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/Hexendi"><img src="https://avatars.githubusercontent.com/u/223420433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hexendi"><b>HxND</b></a><br><sub>&#64;Hexendi · 80 followers</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">196</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/ghalass"><img src="https://avatars.githubusercontent.com/u/62627261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghalass"><b>MED SALEM GHALASS</b></a><br><sub>&#64;ghalass · 6 followers</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">199</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -962,11 +962,11 @@
 | 126 | [AichaMdData](https://github.com/Aicha234) <sub>&#64;Aicha234</sub> | **20** | 16 | 0 | 0 | 0 |
 | 127 | [Mekfoule](https://github.com/MekfouleElbechir) <sub>&#64;MekfouleElbechir</sub> | **20** | 15 | 0 | 0 | 0 |
 | 128 | [bahamodou](https://github.com/hamodouba) <sub>&#64;hamodouba</sub> | **19** | 16 | 0 | 0 | 0 |
-| 129 | [Hussein Sedoum](https://github.com/HousseinSA) <sub>&#64;HousseinSA</sub> | **19** | 13 | 2 | 0 | 0 |
-| 130 | [lwelly Bah](https://github.com/Bahlwelly) <sub>&#64;Bahlwelly</sub> | **18** | 15 | 0 | 0 | 0 |
-| 131 | [mahvoud-kebrou](https://github.com/mahtech149) <sub>&#64;mahtech149</sub> | **18** | 14 | 0 | 0 | 0 |
-| 132 | [Sheikh El-Moctar](https://github.com/SheikhElMoctarG) <sub>&#64;SheikhElMoctarG</sub> | **17** | 15 | 0 | 0 | 0 |
-| 133 | [Mohamed Yahye El Joud](https://github.com/myeljoud) <sub>&#64;myeljoud</sub> | **17** | 14 | 1 | 0 | 0 |
+| 129 | [lwelly Bah](https://github.com/Bahlwelly) <sub>&#64;Bahlwelly</sub> | **18** | 15 | 0 | 0 | 0 |
+| 130 | [mahvoud-kebrou](https://github.com/mahtech149) <sub>&#64;mahtech149</sub> | **18** | 14 | 0 | 0 | 0 |
+| 131 | [Sheikh El-Moctar](https://github.com/SheikhElMoctarG) <sub>&#64;SheikhElMoctarG</sub> | **17** | 15 | 0 | 0 | 0 |
+| 132 | [Mohamed Yahye El Joud](https://github.com/myeljoud) <sub>&#64;myeljoud</sub> | **17** | 14 | 1 | 0 | 0 |
+| 133 | [Hussein Sedoum](https://github.com/HousseinSA) <sub>&#64;HousseinSA</sub> | **15** | 10 | 2 | 0 | 0 |
 | 134 | [Mohamed Ahmedou](https://github.com/mohamed-ahmedou) <sub>&#64;mohamed-ahmedou</sub> | **14** | 13 | 0 | 0 | 0 |
 | 135 | [Baye Dieng](https://github.com/bayedieng) <sub>&#64;bayedieng</sub> | **14** | 12 | 0 | 0 | 0 |
 | 136 | [Mohamed MOHAMED SALEM](https://github.com/MohamedSalem32) <sub>&#64;MohamedSalem32</sub> | **14** | 12 | 0 | 0 | 0 |

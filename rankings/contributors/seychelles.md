@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>54</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;5.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>54</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SC.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/chairmanoftheboardeg"><img src="https://avatars.githubusercontent.com/u/217366707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chairmanoftheboardeg"><b>Tyler Nicholas</b></a><br><sub>&#64;chairmanoftheboardeg · 0 followers</sub></td>
-<td align="right"><b>1,637</b></td>
-<td align="right">1,615</td>
-<td align="right">0</td>
+<td align="right"><b>1,442</b></td>
+<td align="right">1,419</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Attica-oss"><img src="https://avatars.githubusercontent.com/u/114845359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Attica-oss"><b>Garry Mounac</b></a><br><sub>&#64;Attica-oss · 3 followers</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">202</td>
+<td align="right"><b>213</b></td>
+<td align="right">199</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>

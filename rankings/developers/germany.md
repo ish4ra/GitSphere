@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 723</sub></a> |
+| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 731</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/sebastianbergmann"><img src="https://avatars.githubusercontent.com/u/25218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastianbergmann"><b>Sebastian Bergmann</b></a><br><sub>&#64;sebastianbergmann</sub></td>
-<td align="right"><b>7,681</b></td>
+<td align="right"><b>7,682</b></td>
 <td align="right">81</td>
 <td><sub>Siegburg, Germany</sub></td>
 </tr>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leonxlnx"><b>Leon Lin</b></a><br><sub>&#64;Leonxlnx</sub></td>
+<td align="right"><b>4,071</b></td>
+<td align="right">102</td>
+<td><sub>Munich</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/mpociot"><img src="https://avatars.githubusercontent.com/u/804684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mpociot"><b>Marcel Pociot</b></a><br><sub>&#64;mpociot</sub></td>
 <td align="right"><b>4,058</b></td>
 <td align="right">245</td>
 <td><sub>Germany</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leonxlnx"><b>Leon Lin</b></a><br><sub>&#64;Leonxlnx</sub></td>
-<td align="right"><b>4,058</b></td>
-<td align="right">102</td>
-<td><sub>Munich</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/nlohmann"><img src="https://avatars.githubusercontent.com/u/159488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nlohmann"><b>Niels Lohmann</b></a><br><sub>&#64;nlohmann</sub></td>
-<td align="right"><b>3,147</b></td>
+<td align="right"><b>3,148</b></td>
 <td align="right">47</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/withoutboats"><img src="https://avatars.githubusercontent.com/u/9063376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/withoutboats"><b>srrrse</b></a><br><sub>&#64;withoutboats</sub></td>
-<td align="right"><b>2,077</b></td>
+<td align="right"><b>2,078</b></td>
 <td align="right">71</td>
 <td><sub>Berlin</sub></td>
 </tr>
@@ -989,8 +989,8 @@
 | 347 | [Norbert Kozsir](https://github.com/Norbert515) <sub>&#64;Norbert515</sub> | **803** | 69 | <sub>Karlsruhe, Germany</sub> |
 | 348 | [Hani Shaif](https://github.com/Hani-Shaif) <sub>&#64;Hani-Shaif</sub> | **802** | 20 | <sub>Germany</sub> |
 | 349 | [Victor Ramos Mello](https://github.com/m0nad) <sub>&#64;m0nad</sub> | **800** | 26 | <sub>Berlin</sub> |
-| 350 | [Henri Bergius](https://github.com/bergie) <sub>&#64;bergie</sub> | **799** | 157 | <sub>Berlin, Germany</sub> |
-| 351 | [Carsten Brandt](https://github.com/cebe) <sub>&#64;cebe</sub> | **798** | 260 | <sub>Berlin / Alfeld, Germany</sub> |
+| 350 | [Carsten Brandt](https://github.com/cebe) <sub>&#64;cebe</sub> | **799** | 260 | <sub>Berlin / Alfeld, Germany</sub> |
+| 351 | [Henri Bergius](https://github.com/bergie) <sub>&#64;bergie</sub> | **799** | 157 | <sub>Berlin, Germany</sub> |
 | 352 | [SeppPenner](https://github.com/SeppPenner) <sub>&#64;SeppPenner</sub> | **793** | 1,251 | <sub>Germany</sub> |
 | 353 | [Florian Gilcher](https://github.com/skade) <sub>&#64;skade</sub> | **793** | 445 | <sub>Berlin</sub> |
 | 354 | [Chair for Sys­tems Se­cu­ri­ty](https://github.com/RUB-SysSec) <sub>&#64;RUB-SysSec</sub> | **791** | 57 | <sub>Bochum, Germany</sub> |
@@ -1241,8 +1241,8 @@
 | 591 | [ElKowar](https://github.com/elkowar) <sub>&#64;elkowar</sub> | **529** | 91 | <sub>Karlsruhe, Germany</sub> |
 | 592 | [Oliver Kopp](https://github.com/koppor) <sub>&#64;koppor</sub> | **528** | 555 | <sub>Germany</sub> |
 | 593 | [Sebastian Raff](https://github.com/hobbyquaker) <sub>&#64;hobbyquaker</sub> | **526** | 271 | <sub>Stuttgart, Germany</sub> |
-| 594 | [Soner](https://github.com/shyim) <sub>&#64;shyim</sub> | **525** | 356 | <sub>Germany</sub> |
-| 595 | [aap](https://github.com/aap) <sub>&#64;aap</sub> | **525** | 68 | <sub>Berlin</sub> |
+| 594 | [aap](https://github.com/aap) <sub>&#64;aap</sub> | **525** | 68 | <sub>Berlin</sub> |
+| 595 | [Soner](https://github.com/shyim) <sub>&#64;shyim</sub> | **524** | 356 | <sub>Germany</sub> |
 | 596 | [Nuh Koca](https://github.com/nuhkoca) <sub>&#64;nuhkoca</sub> | **524** | 132 | <sub>Berlin, Germany</sub> |
 | 597 | [Frank Bültge](https://github.com/bueltge) <sub>&#64;bueltge</sub> | **523** | 102 | <sub>Earth, Europe, Germany, Jena, S…</sub> |
 | 598 | [Reini Urban](https://github.com/rurban) <sub>&#64;rurban</sub> | **522** | 455 | <sub>Dresden, Germany</sub> |
@@ -1261,11 +1261,11 @@
 | 611 | [Jana Marie Hemsing](https://github.com/Jana-Marie) <sub>&#64;Jana-Marie</sub> | **513** | 126 | <sub>Germany</sub> |
 | 612 | [Hanno Braun](https://github.com/hannobraun) <sub>&#64;hannobraun</sub> | **512** | 89 | <sub>Michelstadt, Odenwald, Germany</sub> |
 | 613 | [René Föhring](https://github.com/rrrene) <sub>&#64;rrrene</sub> | **511** | 411 | <sub>NRW, Germany</sub> |
-| 614 | [deltax](https://github.com/deltaxflux) <sub>&#64;deltaxflux</sub> | **511** | 1 | <sub>Somewhere in Germany</sub> |
-| 615 | [Carlos Tadeu Panato Junior](https://github.com/cpanato) <sub>&#64;cpanato</sub> | **510** | 256 | <sub>Berlin</sub> |
-| 616 | [Piotr Sarnacki](https://github.com/drogus) <sub>&#64;drogus</sub> | **510** | 119 | <sub>Berlin</sub> |
-| 617 | [Kian](https://github.com/xKiian) <sub>&#64;xKiian</sub> | **510** | 23 | <sub>Germany</sub> |
-| 618 | [Shahriyar Rzayev](https://github.com/ShahriyarR) <sub>&#64;ShahriyarR</sub> | **509** | 93 | <sub>Germany</sub> |
+| 614 | [Shahriyar Rzayev](https://github.com/ShahriyarR) <sub>&#64;ShahriyarR</sub> | **511** | 93 | <sub>Germany</sub> |
+| 615 | [deltax](https://github.com/deltaxflux) <sub>&#64;deltaxflux</sub> | **511** | 1 | <sub>Somewhere in Germany</sub> |
+| 616 | [Carlos Tadeu Panato Junior](https://github.com/cpanato) <sub>&#64;cpanato</sub> | **510** | 256 | <sub>Berlin</sub> |
+| 617 | [Piotr Sarnacki](https://github.com/drogus) <sub>&#64;drogus</sub> | **510** | 119 | <sub>Berlin</sub> |
+| 618 | [Kian](https://github.com/xKiian) <sub>&#64;xKiian</sub> | **510** | 23 | <sub>Germany</sub> |
 | 619 | [Ikrum Hossain](https://github.com/ikrum) <sub>&#64;ikrum</sub> | **507** | 31 | <sub>Berlin, Germany</sub> |
 | 620 | [Florian Euchner](https://github.com/Jeija) <sub>&#64;Jeija</sub> | **506** | 79 | <sub>Nürtingen, Germany</sub> |
 | 621 | [Abhishek Choudhary](https://github.com/abhishek-ch) <sub>&#64;abhishek-ch</sub> | **506** | 67 | <sub>Berlin, Germany</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 345 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 345 followers.
 - **Location discovery:** term 0 of 137 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

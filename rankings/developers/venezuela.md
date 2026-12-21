@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 518</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -833,7 +833,7 @@
 | 199 | [Rubén](https://github.com/quiKieSamus) <sub>&#64;quiKieSamus</sub> | **39** | 20 | <sub>Maracaibo, Venezuela</sub> |
 | 200 | [Luis André Mendoza Colmenares](https://github.com/AnDev2804) <sub>&#64;AnDev2804</sub> | **39** | 4 | <sub>Venezuela, Miranda, San Antonio…</sub> |
 | 201 | [Julio Gonzalez](https://github.com/GokoshiJr) <sub>&#64;GokoshiJr</sub> | **38** | 55 | <sub>Venezuela</sub> |
-| 202 | [Leandro Araque](https://github.com/leanaraque) <sub>&#64;leanaraque</sub> | **38** | 47 | <sub>Building insight with ♥ From Ve…</sub> |
+| 202 | [Leandro Araque](https://github.com/leanaraque) <sub>&#64;leanaraque</sub> | **38** | 48 | <sub>Building insight with ♥ From Ve…</sub> |
 | 203 | [William Páez](https://github.com/willez88) <sub>&#64;willez88</sub> | **38** | 27 | <sub>Mérida, Venezuela</sub> |
 | 204 | [Manuel Guillermo Gil Bermudez](https://github.com/manuelguillegil) <sub>&#64;manuelguillegil</sub> | **38** | 26 | <sub>Caracas. Venezuela</sub> |
 | 205 | [Jesús Alfredo Reyes Vargas](https://github.com/jesusareyesv) <sub>&#64;jesusareyesv</sub> | **38** | 25 | <sub>San Cristóbal, Venezuela</sub> |

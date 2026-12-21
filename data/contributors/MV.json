@@ -5,7 +5,7 @@
 "country": {"code":"MV","name":"Maldives","slug":"maldives"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":888,"measuredAccounts":707,"measurementBacklog":181,"window":{"from":"2025-12-19T12:00:00Z","to":"2026-12-19T12:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":68,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":888,"measuredAccounts":714,"measurementBacklog":174,"window":{"from":"2025-12-19T12:00:00Z","to":"2026-12-19T12:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":68,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjUwNDE0NDcy","login":"MohammedAliSharafuddin","name":"Mohammed Ali Sharafuddin","url":"https://github.com/MohammedAliSharafuddin","avatarUrl":"https://avatars.githubusercontent.com/u/50414472?s=80&v=4","followers":3,"publicRepos":24,"location":"Malé, Maldives","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19","contributions":{"public":3337,"commits":3301,"pullRequests":10,"reviews":0,"issues":2,"repositories":23,"windowFrom":"2025-12-19T12:00:00Z","windowTo":"2026-12-19T12:00:00Z","measuredOn":"2026-12-19"}},
   {"rank":2,"id":"MDQ6VXNlcjE4NTgwNTI3","login":"mnazaal","name":"Nazaal","url":"https://github.com/mnazaal","avatarUrl":"https://avatars.githubusercontent.com/u/18580527?s=80&v=4","followers":18,"publicRepos":26,"location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":1967,"commits":1960,"pullRequests":2,"reviews":0,"issues":1,"repositories":4,"windowFrom":"2025-12-17T18:00:00Z","windowTo":"2026-12-17T18:00:00Z","measuredOn":"2026-12-17"}},
@@ -355,8 +355,8 @@
   {"rank":346,"id":"U_kgDODl0uJw","login":"wsfcp","name":"wsfcp","url":"https://github.com/wsfcp","avatarUrl":"https://avatars.githubusercontent.com/u/240987687?s=80&v=4","followers":0,"publicRepos":1,"location":"Мальдивы","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-19T17:00:00Z","windowTo":"2026-12-19T17:00:00Z","measuredOn":"2026-12-19"}},
   {"rank":347,"id":"MDQ6VXNlcjU3ODY4Mjg3","login":"xi-khan","name":"Hassan Zihan","url":"https://github.com/xi-khan","avatarUrl":"https://avatars.githubusercontent.com/u/57868287?s=80&v=4","followers":0,"publicRepos":5,"location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T13:00:00Z","windowTo":"2026-12-17T13:00:00Z","measuredOn":"2026-12-17"}}
 ],
-"contentHash": "15b7b00a991ac01d",
-"updatedAt": "2026-12-20T21:24:31.689Z",
+"contentHash": "854090efeeb94c71",
+"updatedAt": "2026-12-21T00:11:45.231Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-20T21:24:31.689Z"
+"generatedAt": "2026-12-21T00:11:45.231Z"
 }

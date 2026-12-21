@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 536</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 540</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -934,8 +934,8 @@
 | 292 | [Mogao Patrick](https://github.com/Topboy77Mp) <sub>&#64;Topboy77Mp</sub> | **5** | 41 | <sub>Lome-togo</sub> |
 | 293 | [Essomondjona Herman TCHETCHE](https://github.com/htchetchebuilds) <sub>&#64;htchetchebuilds</sub> | **5** | 39 | <sub>Lome, Togo</sub> |
 | 294 | [Amedon Roland](https://github.com/Amedon-Roland) <sub>&#64;Amedon-Roland</sub> | **5** | 36 | <sub>Togo</sub> |
-| 295 | [payene denis kombate](https://github.com/payene) <sub>&#64;payene</sub> | **5** | 35 | <sub>Togo</sub> |
-| 296 | [SETODJI Valère](https://github.com/ValereCode) <sub>&#64;ValereCode</sub> | **5** | 35 | <sub>Lome-TOGO</sub> |
+| 295 | [SETODJI Valère](https://github.com/ValereCode) <sub>&#64;ValereCode</sub> | **5** | 36 | <sub>Lome-TOGO</sub> |
+| 296 | [payene denis kombate](https://github.com/payene) <sub>&#64;payene</sub> | **5** | 35 | <sub>Togo</sub> |
 | 297 | [Esso Mèwè Jacques ASSIH](https://github.com/jacques4) <sub>&#64;jacques4</sub> | **5** | 34 | <sub>Agoè Madjikpèto Lomé-Togo</sub> |
 | 298 | [Fernand AFANOU](https://github.com/MLeorio) <sub>&#64;MLeorio</sub> | **5** | 34 | <sub>Lomé - TOGO</sub> |
 | 299 | [Dègninou Yehadji](https://github.com/degninou) <sub>&#64;degninou</sub> | **5** | 33 | <sub>Togo</sub> |
@@ -1279,16 +1279,16 @@
 | 629 | [Abigaël Elie](https://github.com/Lili08-Ab) <sub>&#64;Lili08-Ab</sub> | **1** | 9 | <sub>Lomé-TOGO</sub> |
 | 630 | [MESSAN Elom Raïssa](https://github.com/MESSAN-Raissa) <sub>&#64;MESSAN-Raissa</sub> | **1** | 9 | <sub>Lomé</sub> |
 | 631 | [Comlan Amouwotor](https://github.com/todeale) <sub>&#64;todeale</sub> | **1** | 9 | <sub>Togo</sub> |
-| 632 | [KOUGBANHOUN KOFFI ATOU](https://github.com/AtouKoffi) <sub>&#64;AtouKoffi</sub> | **1** | 8 | <sub>Lomé</sub> |
-| 633 | [KUEVI Ekoué Adelin](https://github.com/djehuti2023) <sub>&#64;djehuti2023</sub> | **1** | 8 | <sub>LOME / TOGO</sub> |
-| 634 | [Essodong Akoro](https://github.com/Esso-Tech) <sub>&#64;Esso-Tech</sub> | **1** | 8 | <sub>TOGO LOME</sub> |
-| 635 | [Gratien Ayité d&#39;ALMEIDA](https://github.com/Grt-Hub) <sub>&#64;Grt-Hub</sub> | **1** | 8 | <sub>Lomé, Togo</sub> |
-| 636 | [Adamou IDRISSOU](https://github.com/idrivano) <sub>&#64;idrivano</sub> | **1** | 8 | <sub>Lomé - TOGO</sub> |
-| 637 | [Koudjovi Emmanuel ADONKOR](https://github.com/MK228-charles) <sub>&#64;MK228-charles</sub> | **1** | 8 | <sub>Togo-Lomé</sub> |
-| 638 | [promise kalu](https://github.com/promise500) <sub>&#64;promise500</sub> | **1** | 8 | <sub>Togo</sub> |
-| 639 | [ABOU-BAKARI Rahamane](https://github.com/RahamaneAbou) <sub>&#64;RahamaneAbou</sub> | **1** | 8 | <sub>TOGO</sub> |
-| 640 | [Mawunyo Gracia ETOH](https://github.com/Agraaa0006) <sub>&#64;Agraaa0006</sub> | **1** | 7 | <sub>Lomé-Togo</sub> |
-| 641 | [Ahmad Ali Faris](https://github.com/ahmadali-faris) <sub>&#64;ahmadali-faris</sub> | **1** | 7 | <sub>Togo</sub> |
+| 632 | [Ahmad Ali Faris](https://github.com/ahmadali-faris) <sub>&#64;ahmadali-faris</sub> | **1** | 8 | <sub>Togo</sub> |
+| 633 | [KOUGBANHOUN KOFFI ATOU](https://github.com/AtouKoffi) <sub>&#64;AtouKoffi</sub> | **1** | 8 | <sub>Lomé</sub> |
+| 634 | [KUEVI Ekoué Adelin](https://github.com/djehuti2023) <sub>&#64;djehuti2023</sub> | **1** | 8 | <sub>LOME / TOGO</sub> |
+| 635 | [Essodong Akoro](https://github.com/Esso-Tech) <sub>&#64;Esso-Tech</sub> | **1** | 8 | <sub>TOGO LOME</sub> |
+| 636 | [Gratien Ayité d&#39;ALMEIDA](https://github.com/Grt-Hub) <sub>&#64;Grt-Hub</sub> | **1** | 8 | <sub>Lomé, Togo</sub> |
+| 637 | [Adamou IDRISSOU](https://github.com/idrivano) <sub>&#64;idrivano</sub> | **1** | 8 | <sub>Lomé - TOGO</sub> |
+| 638 | [Koudjovi Emmanuel ADONKOR](https://github.com/MK228-charles) <sub>&#64;MK228-charles</sub> | **1** | 8 | <sub>Togo-Lomé</sub> |
+| 639 | [promise kalu](https://github.com/promise500) <sub>&#64;promise500</sub> | **1** | 8 | <sub>Togo</sub> |
+| 640 | [ABOU-BAKARI Rahamane](https://github.com/RahamaneAbou) <sub>&#64;RahamaneAbou</sub> | **1** | 8 | <sub>TOGO</sub> |
+| 641 | [Mawunyo Gracia ETOH](https://github.com/Agraaa0006) <sub>&#64;Agraaa0006</sub> | **1** | 7 | <sub>Lomé-Togo</sub> |
 | 642 | [Annaelle NDOUNOUDJI](https://github.com/annaelle-ndounoudji) <sub>&#64;annaelle-ndounoudji</sub> | **1** | 7 | <sub>Lomé/TOGO</sub> |
 | 643 | [Armand KAYI](https://github.com/Armand-Kadev) <sub>&#64;Armand-Kadev</sub> | **1** | 7 | <sub>Lomé, TOGO</sub> |
 | 644 | [DZADU Charles](https://github.com/charly199) <sub>&#64;charly199</sub> | **1** | 7 | <sub>Togo</sub> |

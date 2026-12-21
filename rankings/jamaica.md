@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 402</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/CodeYourFuture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeYourFuture/curriculum"><b>CodeYourFuture/curriculum</b></a><br><sub>The CYF Curriculum</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">147</td>
-<td>HTML</td>
+<td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization"><b>HotCakeX/Privacy-Anonymity-Compartmentalization</b></a><br><sub>This GitHub repository explores the topics of privacy, anonymity and compartmentalization. These concepts are interrela…</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">10</td>
+<td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization"><b>HotCakeX/Privacy-Anonymity-Compartmentalization</b></a><br><sub>This GitHub repository explores the topics of privacy, anonymity and compartmentalization. These concepts are interrela…</sub></td>
+<td><img src="https://github.com/CodeYourFuture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeYourFuture/curriculum"><b>CodeYourFuture/curriculum</b></a><br><sub>The CYF Curriculum</sub></td>
 <td align="right"><b>83</b></td>
-<td align="right">10</td>
-<td>PowerShell</td>
+<td align="right">148</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -743,7 +743,7 @@
 | Shell | 3 | █▎ | 703 | #7 <a href="https://github.com/Gr1mmie/sumrecon">Gr1mmie/sumrecon</a> |
 | No language detected | 3 | █▎ | 375 | #10 <a href="https://github.com/tiannaparris/Data-Analysis-Portfolio">tiannaparris/Data-Analysis-Portfolio</a> |
 | C | 3 | █▎ | 291 | #30 <a href="https://github.com/lab11/polypoint">lab11/polypoint</a> |
-| PowerShell | 3 | █▎ | 210 | #51 <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization">HotCakeX/Privacy-Anonymity-Compartmenta…</a> |
+| PowerShell | 3 | █▎ | 211 | #50 <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization">HotCakeX/Privacy-Anonymity-Compartmenta…</a> |
 | C++ | 2 | ▉ | 1.0k | #4 <a href="https://github.com/njbrown/texturelab">njbrown/texturelab</a> |
 | PHP | 2 | ▉ | 264 | #18 <a href="https://github.com/michaelmior/zotero-remarkable">michaelmior/zotero-remarkable</a> |
 | Rust | 2 | ▉ | 179 | #39 <a href="https://github.com/HotCakeX/Official-IANA-IP-blocks">HotCakeX/Official-IANA-IP-blocks</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 34 stars; 150 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
-- **Location discovery:** term 51 of 70 in round 1.
+- **Location discovery:** term 54 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

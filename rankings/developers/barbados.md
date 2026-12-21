@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BB.json">JSON</a>
 
 </div>
 
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/ronaldwalcott"><img src="https://avatars.githubusercontent.com/u/34167625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronaldwalcott"><b>Ronald Walcott</b></a><br><sub>&#64;ronaldwalcott</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/caritechsolutions"><img src="https://avatars.githubusercontent.com/u/20524583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caritechsolutions"><b>caritechsolutions</b></a><br><sub>&#64;caritechsolutions</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
@@ -772,7 +772,7 @@
 | 138 | [Malaquias Mandiocão](https://github.com/malaquiasmandiocao69) <sub>&#64;malaquiasmandiocao69</sub> | **1** | 0 | <sub>Saint Lucy</sub> |
 | 139 | [Ricardo Ellis](https://github.com/ricardoellis) <sub>&#64;ricardoellis</sub> | **1** | 0 | <sub>Barbados</sub> |
 | 140 | [Roland Taylor](https://github.com/rtaylor-am) <sub>&#64;rtaylor-am</sub> | **1** | 0 | <sub>Barbados</sub> |
-| 141 | [Jarad Inniss](https://github.com/JaradInniss) <sub>&#64;JaradInniss</sub> | **0** | 26 | <sub>St. Joseph, Barbados</sub> |
+| 141 | [Jarad Inniss](https://github.com/JaradInniss) <sub>&#64;JaradInniss</sub> | **0** | 27 | <sub>St. Joseph, Barbados</sub> |
 | 142 | [Thomas Clarke](https://github.com/toonkii) <sub>&#64;toonkii</sub> | **0** | 24 | <sub>Barbados</sub> |
 | 143 | [Alicia A Harewood](https://github.com/theLitcyCoder) <sub>&#64;theLitcyCoder</sub> | **0** | 23 | <sub>Barbados</sub> |
 | 144 | [Scott G](https://github.com/selbourne-web) <sub>&#64;selbourne-web</sub> | **0** | 17 | <sub>Barbados</sub> |

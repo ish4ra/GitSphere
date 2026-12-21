@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 458</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/Bookkeeping"><b>abdullokhonz/Bookkeeping</b></a><br><sub>📊 Modern full-stack bookkeeping and financial control dashboard built with ASP.NET Core, Blazor, and PostgreSQL.</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>83</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
@@ -735,7 +735,7 @@
 | JavaScript | 17 | ████████ | 198 | #8 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
 | Python | 13 | ██████▏ | 485 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
 | Go | 11 | █████▏ | 171 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
-| C# | 11 | █████▏ | 162 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
+| C# | 11 | █████▏ | 163 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
 | Jupyter Notebook | 11 | █████▏ | 96 | #28 <a href="https://github.com/shukkkur/John-Snows-Ghost-Map">shukkkur/John-Snows-Ghost-Map</a> |
 | TypeScript | 6 | ██▉ | 92 | #6 <a href="https://github.com/11bit/jotai-minidb">11bit/jotai-minidb</a> |
 | No language detected | 4 | █▉ | 42 | #26 <a href="https://github.com/abdullokhonz/abdullokhonz">abdullokhonz/abdullokhonz</a> |

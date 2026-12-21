@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>186</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>186</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/silkysingz94-oss"><img src="https://avatars.githubusercontent.com/u/345361927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silkysingz94-oss"><b>Ansu Singhateh</b></a><br><sub>&#64;silkysingz94-oss · 0 followers</sub></td>
-<td align="right"><b>886</b></td>
-<td align="right">784</td>
+<td align="right"><b>891</b></td>
+<td align="right">789</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -242,6 +242,15 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/mahad8v"><img src="https://avatars.githubusercontent.com/u/59770815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahad8v"><b>Muhammed Bojang</b></a><br><sub>&#64;mahad8v · 12 followers</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">138</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/Arlantaan"><img src="https://avatars.githubusercontent.com/u/151200164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arlantaan"><b>Abdulla Alami</b></a><br><sub>&#64;Arlantaan · 0 followers</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">133</td>
@@ -250,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/ONjie"><img src="https://avatars.githubusercontent.com/u/70782172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ONjie"><b>Muhammed O Njie</b></a><br><sub>&#64;ONjie · 1 followers</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">135</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/mediscogalax-cell"><img src="https://avatars.githubusercontent.com/u/253131812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mediscogalax-cell"><b>mohamed conteh</b></a><br><sub>&#64;mediscogalax-cell · 0 followers</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">134</td>
@@ -268,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/harunaabaldeh"><img src="https://avatars.githubusercontent.com/u/49987952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harunaabaldeh"><b>Haruna A Baldeh</b></a><br><sub>&#64;harunaabaldeh · 21 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">103</td>
@@ -277,20 +286,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Rohey-Jatta"><img src="https://avatars.githubusercontent.com/u/139296236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rohey-Jatta"><b>Rho</b></a><br><sub>&#64;Rohey-Jatta · 0 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">119</td>
 <td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/mahad8v"><img src="https://avatars.githubusercontent.com/u/59770815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahad8v"><b>Muhammed Bojang</b></a><br><sub>&#64;mahad8v · 12 followers</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">124</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/stepskeita"><img src="https://avatars.githubusercontent.com/u/71987741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepskeita"><b>STEPS KEITA</b></a><br><sub>&#64;stepskeita · 31 followers</sub></td>
+<td><a href="https://github.com/stepskeita"><img src="https://avatars.githubusercontent.com/u/71987741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepskeita"><b>STEPS KEITA</b></a><br><sub>&#64;stepskeita · 30 followers</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">76</td>
 <td align="right">3</td>
@@ -965,12 +965,12 @@
 | 129 | [Amie Camara](https://github.com/amiecamara) <sub>&#64;amiecamara</sub> | **7** | 3 | 0 | 0 | 0 |
 | 130 | [Assan Faal](https://github.com/assanfaal) <sub>&#64;assanfaal</sub> | **6** | 5 | 0 | 0 | 0 |
 | 131 | [Haruna Kongiz](https://github.com/kongiz) <sub>&#64;kongiz</sub> | **6** | 5 | 0 | 0 | 0 |
-| 132 | [Ismaila Jallow](https://github.com/jallow1134) <sub>&#64;jallow1134</sub> | **6** | 3 | 0 | 0 | 0 |
-| 133 | [Demba](https://github.com/dembandow9-wq) <sub>&#64;dembandow9-wq</sub> | **6** | 2 | 0 | 0 | 0 |
-| 134 | [Amadou Barry](https://github.com/gambarry) <sub>&#64;gambarry</sub> | **6** | 0 | 0 | 0 | 0 |
-| 135 | [Ndenneh Chubu](https://github.com/ndenneh-2025) <sub>&#64;ndenneh-2025</sub> | **6** | 0 | 1 | 0 | 0 |
-| 136 | [Mustapha Dibbasey](https://github.com/mdibba) <sub>&#64;mdibba</sub> | **5** | 5 | 0 | 0 | 0 |
-| 137 | [Alieu Ndimbalane](https://github.com/ndimzKM) <sub>&#64;ndimzKM</sub> | **5** | 3 | 0 | 0 | 0 |
+| 132 | [Alieu Ndimbalane](https://github.com/ndimzKM) <sub>&#64;ndimzKM</sub> | **6** | 3 | 0 | 0 | 0 |
+| 133 | [Ismaila Jallow](https://github.com/jallow1134) <sub>&#64;jallow1134</sub> | **6** | 3 | 0 | 0 | 0 |
+| 134 | [Demba](https://github.com/dembandow9-wq) <sub>&#64;dembandow9-wq</sub> | **6** | 2 | 0 | 0 | 0 |
+| 135 | [Amadou Barry](https://github.com/gambarry) <sub>&#64;gambarry</sub> | **6** | 0 | 0 | 0 | 0 |
+| 136 | [Ndenneh Chubu](https://github.com/ndenneh-2025) <sub>&#64;ndenneh-2025</sub> | **6** | 0 | 1 | 0 | 0 |
+| 137 | [Mustapha Dibbasey](https://github.com/mdibba) <sub>&#64;mdibba</sub> | **5** | 5 | 0 | 0 | 0 |
 | 138 | [muhammed L.Daffeh](https://github.com/daffehebrahima-afk) <sub>&#64;daffehebrahima-afk</sub> | **5** | 3 | 0 | 0 | 0 |
 | 139 | [bubajammeh](https://github.com/bubajammeh676) <sub>&#64;bubajammeh676</sub> | **5** | 2 | 1 | 0 | 0 |
 | 140 | [Abdoulie Njie](https://github.com/abdounjie) <sub>&#64;abdounjie</sub> | **5** | 0 | 0 | 0 | 0 |
@@ -1039,7 +1039,7 @@
 | 7 | [Ubah Delight Godson Okechukwu](https://github.com/delightverse) <sub>&#64;delightverse</sub> | **29** | #35 |
 | 8 | [Momodou khan](https://github.com/khanmomodou101) <sub>&#64;khanmomodou101</sub> | **26** | #14 |
 | 9 | [Dawda Börje Kujabi](https://github.com/Dawdaborje) <sub>&#64;Dawdaborje</sub> | **25** | #5 |
-| 10 | [Haruna A Baldeh](https://github.com/harunaabaldeh) <sub>&#64;harunaabaldeh</sub> | **25** | #28 |
+| 10 | [Haruna A Baldeh](https://github.com/harunaabaldeh) <sub>&#64;harunaabaldeh</sub> | **25** | #29 |
 
 </details>
 
@@ -1086,7 +1086,7 @@
 - **Measured:** 442 of 442 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 94 of 108 in round 1.
+- **Location discovery:** term 97 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

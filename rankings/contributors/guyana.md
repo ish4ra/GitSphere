@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
 
 </div>
 
@@ -53,9 +53,9 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/xbze3"><img src="https://avatars.githubusercontent.com/u/155508437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xbze3"><b>Ezra Minty</b></a><br><sub>&#64;xbze3 · 230 followers</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">457</td>
+<td><a href="https://github.com/xbze3"><img src="https://avatars.githubusercontent.com/u/155508437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xbze3"><b>Ezra Minty</b></a><br><sub>&#64;xbze3 · 229 followers</sub></td>
+<td align="right"><b>511</b></td>
+<td align="right">496</td>
 <td align="right">3</td>
 <td align="right">4</td>
 <td align="right">0</td>

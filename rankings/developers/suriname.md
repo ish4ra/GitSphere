@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>267</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>267</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SR.json">JSON</a>
 
 </div>
 
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/Beefy-py"><img src="https://avatars.githubusercontent.com/u/52549888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Beefy-py"><b>Kenny Hoft</b></a><br><sub>&#64;Beefy-py</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><sub>Commwijne, Suriname</sub></td>
 </tr>
 <tr>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/JustinDouglas16"><img src="https://avatars.githubusercontent.com/u/74329413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JustinDouglas16"><b>Justin Douglas</b></a><br><sub>&#64;JustinDouglas16</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><sub>Paramaribo</sub></td>
 </tr>
 <tr>

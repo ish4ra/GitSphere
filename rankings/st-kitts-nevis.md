@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;R &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;R &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KN.json">JSON</a>
 
 </div>
 
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/cupcake"><b>cake-tech/cupcake</b></a></td>
-<td align="right"><b>83</b></td>
-<td align="right">9</td>
+<td align="right"><b>85</b></td>
+<td align="right">10</td>
 <td>Dart</td>
 </tr>
 <tr>

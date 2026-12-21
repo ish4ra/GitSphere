@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jan-jao"><img src="https://avatars.githubusercontent.com/u/18229355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jan-jao"><b>Jan Jao</b></a><br><sub>&#64;jan-jao · 43 followers</sub></td>
-<td align="right"><b>1,632</b></td>
-<td align="right">1,398</td>
-<td align="right">228</td>
+<td align="right"><b>1,695</b></td>
+<td align="right">1,451</td>
+<td align="right">238</td>
 <td align="right">0</td>
 <td align="right">5</td>
 </tr>
@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/JarnKet"><img src="https://avatars.githubusercontent.com/u/100824073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JarnKet"><b>Ketsadaphone BOUTPANYDA</b></a><br><sub>&#64;JarnKet · 14 followers</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">129</td>
-<td align="right">26</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/hiramoto"><img src="https://avatars.githubusercontent.com/u/4223173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiramoto"><b>永田彰 (Akira NAGATA)</b></a><br><sub>&#64;hiramoto · 11 followers</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">106</td>
@@ -223,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/realyah"><img src="https://avatars.githubusercontent.com/u/216000166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realyah"><b>Yah</b></a><br><sub>&#64;realyah · 2 followers</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">149</td>
@@ -232,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/noyphouthid"><img src="https://avatars.githubusercontent.com/u/52101338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noyphouthid"><b>JarnNoy</b></a><br><sub>&#64;noyphouthid · 3 followers</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">130</td>
@@ -241,13 +232,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/tibeemts"><img src="https://avatars.githubusercontent.com/u/72777657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tibeemts"><b>Tibee Bouasavanh</b></a><br><sub>&#64;tibeemts · 6 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">156</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/JarnKet"><img src="https://avatars.githubusercontent.com/u/100824073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JarnKet"><b>Ketsadaphone BOUTPANYDA</b></a><br><sub>&#64;JarnKet · 14 followers</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">130</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -941,15 +941,15 @@
 | 105 | [ChanhSouk TONXANAXAI](https://github.com/souk1125) <sub>&#64;souk1125</sub> | **24** | 20 | 0 | 0 | 0 |
 | 106 | [kris](https://github.com/kris-lx) <sub>&#64;kris-lx</sub> | **23** | 21 | 0 | 0 | 0 |
 | 107 | [nick2001-chai](https://github.com/nick2001-chai) <sub>&#64;nick2001-chai</sub> | **23** | 17 | 0 | 0 | 0 |
-| 108 | [khampaserth XAYYAVONG](https://github.com/mindset-tt) <sub>&#64;mindset-tt</sub> | **22** | 15 | 2 | 0 | 0 |
-| 109 | [Rene Niehus](https://github.com/reneniehus) <sub>&#64;reneniehus</sub> | **22** | 14 | 2 | 0 | 0 |
-| 110 | [vilasone455](https://github.com/vilasone455) <sub>&#64;vilasone455</sub> | **21** | 19 | 0 | 0 | 0 |
-| 111 | [Phonepaserd Xsp ✅](https://github.com/PhonepaserdXsp) <sub>&#64;PhonepaserdXsp</sub> | **21** | 18 | 0 | 0 | 0 |
-| 112 | [Tee](https://github.com/theech) <sub>&#64;theech</sub> | **20** | 19 | 0 | 1 | 0 |
-| 113 | [Starlight](https://github.com/bear812) <sub>&#64;bear812</sub> | **20** | 17 | 0 | 0 | 0 |
-| 114 | [BounkhongDev](https://github.com/BounkhongDev) <sub>&#64;BounkhongDev</sub> | **20** | 16 | 2 | 1 | 0 |
-| 115 | [Bounlaiy MIBOUNTHERN](https://github.com/BounlaiyGame01) <sub>&#64;BounlaiyGame01</sub> | **20** | 15 | 0 | 0 | 0 |
-| 116 | [Pong Keosithong](https://github.com/grapongz) <sub>&#64;grapongz</sub> | **19** | 19 | 0 | 0 | 0 |
+| 108 | [Pong Keosithong](https://github.com/grapongz) <sub>&#64;grapongz</sub> | **22** | 22 | 0 | 0 | 0 |
+| 109 | [khampaserth XAYYAVONG](https://github.com/mindset-tt) <sub>&#64;mindset-tt</sub> | **22** | 15 | 2 | 0 | 0 |
+| 110 | [Rene Niehus](https://github.com/reneniehus) <sub>&#64;reneniehus</sub> | **22** | 14 | 2 | 0 | 0 |
+| 111 | [vilasone455](https://github.com/vilasone455) <sub>&#64;vilasone455</sub> | **21** | 19 | 0 | 0 | 0 |
+| 112 | [Phonepaserd Xsp ✅](https://github.com/PhonepaserdXsp) <sub>&#64;PhonepaserdXsp</sub> | **21** | 18 | 0 | 0 | 0 |
+| 113 | [Tee](https://github.com/theech) <sub>&#64;theech</sub> | **20** | 19 | 0 | 1 | 0 |
+| 114 | [Starlight](https://github.com/bear812) <sub>&#64;bear812</sub> | **20** | 17 | 0 | 0 | 0 |
+| 115 | [BounkhongDev](https://github.com/BounkhongDev) <sub>&#64;BounkhongDev</sub> | **20** | 16 | 2 | 1 | 0 |
+| 116 | [Bounlaiy MIBOUNTHERN](https://github.com/BounlaiyGame01) <sub>&#64;BounlaiyGame01</sub> | **20** | 15 | 0 | 0 | 0 |
 | 117 | [Akira KUMAGAI](https://github.com/tinbotu) <sub>&#64;tinbotu</sub> | **19** | 18 | 0 | 0 | 0 |
 | 118 | [Saikeo Kavhanxay](https://github.com/Saikeo) <sub>&#64;Saikeo</sub> | **18** | 17 | 0 | 0 | 0 |
 | 119 | [La](https://github.com/lanuxos) <sub>&#64;lanuxos</sub> | **18** | 14 | 0 | 0 | 0 |
@@ -1136,15 +1136,15 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **716** | #2 |
-| 🥈 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **228** | #3 |
+| 🥈 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **238** | #3 |
 | 🥉 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **77** | #9 |
-| 4 | [永田彰 (Akira NAGATA)](https://github.com/hiramoto) <sub>&#64;hiramoto</sub> | **61** | #22 |
+| 4 | [永田彰 (Akira NAGATA)](https://github.com/hiramoto) <sub>&#64;hiramoto</sub> | **61** | #21 |
 | 5 | [Vongsi](https://github.com/Vongsi) <sub>&#64;Vongsi</sub> | **46** | #26 |
-| 6 | [Ketsadaphone BOUTPANYDA](https://github.com/JarnKet) <sub>&#64;JarnKet</sub> | **26** | #21 |
-| 7 | [JarnNoy](https://github.com/noyphouthid) <sub>&#64;noyphouthid</sub> | **26** | #24 |
-| 8 | [sophaLAO](https://github.com/sophamixay2018-eng) <sub>&#64;sophamixay2018-eng</sub> | **25** | #64 |
-| 9 | [Alex Saelao](https://github.com/iamlex01) <sub>&#64;iamlex01</sub> | **24** | #10 |
-| 10 | [Lohn Xongmixay](https://github.com/lohnxongmixay) <sub>&#64;lohnxongmixay</sub> | **24** | #46 |
+| 6 | [JarnNoy](https://github.com/noyphouthid) <sub>&#64;noyphouthid</sub> | **26** | #23 |
+| 7 | [sophaLAO](https://github.com/sophamixay2018-eng) <sub>&#64;sophamixay2018-eng</sub> | **25** | #64 |
+| 8 | [Alex Saelao](https://github.com/iamlex01) <sub>&#64;iamlex01</sub> | **24** | #10 |
+| 9 | [Lohn Xongmixay](https://github.com/lohnxongmixay) <sub>&#64;lohnxongmixay</sub> | **24** | #46 |
+| 10 | [Bobby Sills](https://github.com/bobby-sills) <sub>&#64;bobby-sills</sub> | **23** | #5 |
 
 </details>
 
@@ -1160,8 +1160,8 @@
 | 5 | [sophaLAO](https://github.com/sophamixay2018-eng) <sub>&#64;sophamixay2018-eng</sub> | **1** | #64 |
 | 6 | [tom pmls](https://github.com/SkyWalk11) <sub>&#64;SkyWalk11</sub> | **1** | #81 |
 | 7 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **1** | #95 |
-| 8 | [Tee](https://github.com/theech) <sub>&#64;theech</sub> | **1** | #112 |
-| 9 | [BounkhongDev](https://github.com/BounkhongDev) <sub>&#64;BounkhongDev</sub> | **1** | #114 |
+| 8 | [Tee](https://github.com/theech) <sub>&#64;theech</sub> | **1** | #113 |
+| 9 | [BounkhongDev](https://github.com/BounkhongDev) <sub>&#64;BounkhongDev</sub> | **1** | #115 |
 | 10 | [PHENG](https://github.com/rampheng27-byte) <sub>&#64;rampheng27-byte</sub> | **1** | #145 |
 
 </details>
@@ -1191,7 +1191,7 @@
 - **Measured:** 696 of 696 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 89 of 112 in round 1.
+- **Location discovery:** term 92 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

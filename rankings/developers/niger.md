@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>526</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>526</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NE.json">JSON</a>
 
 </div>
 
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/abass-dev"><img src="https://avatars.githubusercontent.com/u/83253804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abass-dev"><b>Mr. Abass</b></a><br><sub>&#64;abass-dev</sub></td>
-<td align="right"><b>67</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">71</td>
 <td><sub>Niamey, Niger</sub></td>
 </tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akaletekoffilevis"><b>akaletekoffilevis</b></a><br><sub>&#64;akaletekoffilevis</sub></td>
 <td align="right"><b>62</b></td>
-<td align="right">81</td>
+<td align="right">85</td>
 <td><sub>Niger / Niamey</sub></td>
 </tr>
 <tr>

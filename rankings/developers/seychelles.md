@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>195</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;468 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>195</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;468 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
 
 </div>
 
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><a href="https://github.com/chairmanoftheboardeg"><img src="https://avatars.githubusercontent.com/u/217366707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chairmanoftheboardeg"><b>Tyler Nicholas</b></a><br><sub>&#64;chairmanoftheboardeg</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Victoria, Seychelles</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 585</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1173,231 +1173,231 @@
 | 523 | [Masooma Mousavi](https://github.com/masoomamousavi) <sub>&#64;masoomamousavi</sub> | **8** | 13 | <sub>Herat, Afghanistan</sub> |
 | 524 | [Murtaza Rahimi](https://github.com/Murtaza1382) <sub>&#64;Murtaza1382</sub> | **8** | 13 | <sub>Kabul, Afghanistan</sub> |
 | 525 | [Ramin Sultanzada](https://github.com/sultanzada) <sub>&#64;sultanzada</sub> | **8** | 13 | <sub>Herat</sub> |
-| 526 | [Emranullah Rasoli](https://github.com/emranullahrasol) <sub>&#64;emranullahrasol</sub> | **8** | 12 | <sub>Kabul Afghanistan</sub> |
-| 527 | [Hussna&#95;Majidi](https://github.com/HussnaMajidi) <sub>&#64;HussnaMajidi</sub> | **8** | 12 | <sub>Afghanistan</sub> |
-| 528 | [Rohullah Amin Sarwari](https://github.com/RohullahAminSarwari) <sub>&#64;RohullahAminSarwari</sub> | **8** | 12 | <sub>Kabul, Afghanistan</sub> |
-| 529 | [Abdul Salaam](https://github.com/AbdulSalaamazimi) <sub>&#64;AbdulSalaamazimi</sub> | **8** | 11 | <sub>Herat,Afghanistan</sub> |
-| 530 | [exalted777](https://github.com/exalted777) <sub>&#64;exalted777</sub> | **8** | 11 | <sub>Afghanistan</sub> |
-| 531 | [Monika Mohammadi](https://github.com/MonikaMohammadi) <sub>&#64;MonikaMohammadi</sub> | **8** | 11 | <sub>Herat,Afghanistan</sub> |
-| 532 | [Narges Nazari](https://github.com/nargesnazari128) <sub>&#64;nargesnazari128</sub> | **8** | 11 | <sub>Kabul, Afghanistan</sub> |
-| 533 | [Nooria Ehsani](https://github.com/Nooriaehsani) <sub>&#64;Nooriaehsani</sub> | **8** | 10 | <sub>Kandahar Afghanistan</sub> |
-| 534 | [Safiullah Rahimi](https://github.com/safirahimi) <sub>&#64;safirahimi</sub> | **8** | 10 | <sub>Kabul. Afghanistan</sub> |
-| 535 | [Saghar Hazinyar](https://github.com/SagharHazinyar) <sub>&#64;SagharHazinyar</sub> | **8** | 10 | <sub>Afghanistan</sub> |
-| 536 | [Ehsanullah Ahmadzai](https://github.com/eahmadzai) <sub>&#64;eahmadzai</sub> | **8** | 9 | <sub>Afghanistan</sub> |
-| 537 | [Murtaza](https://github.com/murtaza-yaqobi) <sub>&#64;murtaza-yaqobi</sub> | **8** | 9 | <sub>Ghazni Afghanistan</sub> |
-| 538 | [Zarafshan Asghari](https://github.com/Zarafshan-Asghari) <sub>&#64;Zarafshan-Asghari</sub> | **8** | 9 | <sub>Herat Afghanistan</sub> |
-| 539 | [Asma Haidari](https://github.com/asmahaidari-dotcom) <sub>&#64;asmahaidari-dotcom</sub> | **8** | 8 | <sub>Afghanistan</sub> |
-| 540 | [Hayatullah-Zaland](https://github.com/hayatullah-zaland) <sub>&#64;hayatullah-zaland</sub> | **8** | 8 | <sub>Helmand - Lashkargah</sub> |
-| 541 | [Wahid Sabiri](https://github.com/itisWahid) <sub>&#64;itisWahid</sub> | **8** | 8 | <sub>Afghanistan</sub> |
-| 542 | [Mustafa Nabavi](https://github.com/MustafaNabavi) <sub>&#64;MustafaNabavi</sub> | **8** | 8 | <sub>Herat, Afghanistan</sub> |
-| 543 | [Sajjad Qasemi](https://github.com/SajjadQasemi) <sub>&#64;SajjadQasemi</sub> | **8** | 8 | <sub>Kabul Afghanistan</sub> |
-| 544 | [Musawer Dinzad](https://github.com/immusawer) <sub>&#64;immusawer</sub> | **8** | 7 | <sub>Afghanistan</sub> |
-| 545 | [Mohammad Ali Qurbani](https://github.com/mohamadaliqurbani) <sub>&#64;mohamadaliqurbani</sub> | **8** | 7 | <sub>Kabul Afghanistan</sub> |
-| 546 | [Musa Rasa](https://github.com/MusaRasa) <sub>&#64;MusaRasa</sub> | **8** | 7 | <sub>Afghanistan</sub> |
-| 547 | [Ali aqa Rahimi](https://github.com/A-TECH-TEAM) <sub>&#64;A-TECH-TEAM</sub> | **8** | 5 | <sub>Afghanistan</sub> |
-| 548 | [Mohammad Arif Laly](https://github.com/ArifLaly) <sub>&#64;ArifLaly</sub> | **8** | 5 | <sub>Afghanistan</sub> |
-| 549 | [Farahnaz Faryan](https://github.com/Faryan01) <sub>&#64;Faryan01</sub> | **8** | 5 | <sub>Kabul Afghanistan</sub> |
-| 550 | [Shams Sarwari](https://github.com/Shams-Sarwari) <sub>&#64;Shams-Sarwari</sub> | **8** | 5 | <sub>Kabul, Afghanistan</sub> |
-| 551 | [edrismasoomi](https://github.com/edrismasoomi) <sub>&#64;edrismasoomi</sub> | **8** | 4 | <sub>Kabul, Afghanistan</sub> |
-| 552 | [Eisa faqiri](https://github.com/eisafaqiri) <sub>&#64;eisafaqiri</sub> | **8** | 4 | <sub>Herat, Afghanistan</sub> |
-| 553 | [Mortaza Nabavi](https://github.com/MortazaNabavi) <sub>&#64;MortazaNabavi</sub> | **8** | 4 | <sub>Kabul, Afghanistan</sub> |
-| 554 | [MARSHAl RAFI](https://github.com/rafitricker) <sub>&#64;rafitricker</sub> | **8** | 4 | <sub>Herat,Afghanostan</sub> |
-| 555 | [Alimardan](https://github.com/Alimardan25) <sub>&#64;Alimardan25</sub> | **8** | 3 | <sub>Afghanistan bamyan</sub> |
-| 556 | [Morsal](https://github.com/morsalyosufi22) <sub>&#64;morsalyosufi22</sub> | **8** | 2 | <sub>Herat</sub> |
-| 557 | [Nafisa Qambari](https://github.com/nafisaqambari2-ux) <sub>&#64;nafisaqambari2-ux</sub> | **8** | 2 | <sub>Afghanistan</sub> |
-| 558 | [Abdulbasir Noorzaie](https://github.com/Noorzaie9) <sub>&#64;Noorzaie9</sub> | **8** | 2 | <sub>Afghanistan/Herat</sub> |
-| 559 | [SakinehMoradi](https://github.com/SakinehMoradi) <sub>&#64;SakinehMoradi</sub> | **8** | 2 | <sub>Herat Afghanistan</sub> |
-| 560 | [Sayed Modasir Hashimi](https://github.com/smh0x01) <sub>&#64;smh0x01</sub> | **8** | 2 | <sub>Kabul, Afghanistan</sub> |
-| 561 | [Yasin Ebrahimi](https://github.com/yasinebrahimi) <sub>&#64;yasinebrahimi</sub> | **8** | 2 | <sub>Kabul, Afghanistan</sub> |
-| 562 | [zafarshafaq](https://github.com/zafarshafaq) <sub>&#64;zafarshafaq</sub> | **8** | 2 | <sub>Afghanistan</sub> |
-| 563 | [Mo Tawab](https://github.com/Mo-TawabDev) <sub>&#64;Mo-TawabDev</sub> | **8** | 1 | <sub>Herat - AFG</sub> |
-| 564 | [Sayed Nabeel Raai](https://github.com/Nabeel-Raai) <sub>&#64;Nabeel-Raai</sub> | **8** | 1 | <sub>Afghanistan-Herat</sub> |
-| 565 | [Mahsa Omidi](https://github.com/MahsaOmidi) <sub>&#64;MahsaOmidi</sub> | **8** | 0 | <sub>Herat-Afghanistan</sub> |
-| 566 | [Said Abdullah Abid](https://github.com/SaidAbdullahAbid) <sub>&#64;SaidAbdullahAbid</sub> | **8** | 0 | <sub>Kabul, Afghanistan</sub> |
-| 567 | [Sebghat Ehsan](https://github.com/SebghatullahEhsan) <sub>&#64;SebghatullahEhsan</sub> | **8** | 0 | <sub>Kabul Afghanistan</sub> |
-| 568 | [Zevrok](https://github.com/zevrok) <sub>&#64;zevrok</sub> | **8** | 0 | <sub>Kabul, Afghanistan</sub> |
-| 569 | [Frozan Ziaee](https://github.com/Frozanziaee) <sub>&#64;Frozanziaee</sub> | **7** | 57 | <sub>Parwan Afghanistan</sub> |
-| 570 | [Shukrullah shirzad](https://github.com/Shukrullahshirzad) <sub>&#64;Shukrullahshirzad</sub> | **7** | 53 | <sub>Kabul. Afghanistan</sub> |
-| 571 | [Masuma Barati](https://github.com/MasuMa6410) <sub>&#64;MasuMa6410</sub> | **7** | 40 | <sub>Herat, Afghanistan</sub> |
-| 572 | [Muhaddesa Noori](https://github.com/Muhaddesa) <sub>&#64;Muhaddesa</sub> | **7** | 38 | <sub>Kabul, Afghanistan</sub> |
-| 573 | [Abdurrahman Noori](https://github.com/abdurrahmanoori) <sub>&#64;abdurrahmanoori</sub> | **7** | 37 | <sub>Afghanistan</sub> |
-| 574 | [Nasir Ahmad Moheb](https://github.com/nasirmoheb) <sub>&#64;nasirmoheb</sub> | **7** | 36 | <sub>Badakhshan, Afghanistan</sub> |
-| 575 | [Elyas Bromand](https://github.com/elyasbromand) <sub>&#64;elyasbromand</sub> | **7** | 35 | <sub>Kabul, Afghanistan</sub> |
-| 576 | [Masooma Mohammadi](https://github.com/MasoomaMohammadi) <sub>&#64;MasoomaMohammadi</sub> | **7** | 30 | <sub>Herat, fghanistan</sub> |
-| 577 | [Mostafa](https://github.com/mossicode) <sub>&#64;mossicode</sub> | **7** | 30 | <sub>Herat, Aghanistan</sub> |
-| 578 | [Mohammad Ashraf](https://github.com/ashrafomid) <sub>&#64;ashrafomid</sub> | **7** | 27 | <sub>Kabul - Afghanistan</sub> |
-| 579 | [Ezatullah Ghafoori](https://github.com/ezatullah-ghafoori) <sub>&#64;ezatullah-ghafoori</sub> | **7** | 26 | <sub>Herat Afghanistan</sub> |
-| 580 | [KamrAn](https://github.com/KamrAnDarmAn) <sub>&#64;KamrAnDarmAn</sub> | **7** | 25 | <sub>Afghanistan</sub> |
-| 581 | [Siawash Kasra](https://github.com/siawashkasra) <sub>&#64;siawashkasra</sub> | **7** | 25 | <sub>Afghanistan</sub> |
-| 582 | [Masoma Rezaie](https://github.com/Masoma-web) <sub>&#64;Masoma-web</sub> | **7** | 24 | <sub>Afghanistan</sub> |
-| 583 | [Baharah Rostami](https://github.com/Baharah-Rostami) <sub>&#64;Baharah-Rostami</sub> | **7** | 23 | <sub>Herat-Afghanistan</sub> |
-| 584 | [Zahra Kakkar](https://github.com/BibiZharaAbdulShukoor) <sub>&#64;BibiZharaAbdulShukoor</sub> | **7** | 23 | <sub>Kabul Afghanistan</sub> |
-| 585 | [Mansoor Anis Kochy](https://github.com/mansoorkochy) <sub>&#64;mansoorkochy</sub> | **7** | 23 | <sub>Afghanistan</sub> |
-| 586 | [Shamsullah Barak](https://github.com/shamsullah-shams) <sub>&#64;shamsullah-shams</sub> | **7** | 23 | <sub>Kandahar Afghanistan</sub> |
-| 587 | [Mustafa Arghandiwal](https://github.com/Mustafa-Arghandiwal) <sub>&#64;Mustafa-Arghandiwal</sub> | **7** | 22 | <sub>Kabul, Afghanistan</sub> |
-| 588 | [soraya](https://github.com/Soraya132) <sub>&#64;Soraya132</sub> | **7** | 21 | <sub>Afghanistan</sub> |
-| 589 | [Sirajuddin Hasand](https://github.com/SirajHasand) <sub>&#64;SirajHasand</sub> | **7** | 19 | <sub>Kabul, Afghanistan</sub> |
-| 590 | [XakiaImran Mangal](https://github.com/Zakiamangal) <sub>&#64;Zakiamangal</sub> | **7** | 17 | <sub>Pakita, Afghanistan</sub> |
-| 591 | [Dev&#95;Sayed Ashtar Reza Entezar](https://github.com/ashtarreza299-cyber) <sub>&#64;ashtarreza299-cyber</sub> | **7** | 16 | <sub>Afghanistan</sub> |
-| 592 | [Mohammad Ali Haidari](https://github.com/alihaidari079) <sub>&#64;alihaidari079</sub> | **7** | 15 | <sub>Kabul, Afghanistan</sub> |
-| 593 | [Saboor Sabzevari](https://github.com/SaboorSabzevari) <sub>&#64;SaboorSabzevari</sub> | **7** | 15 | <sub>Herat</sub> |
-| 594 | [Roohullah Ahamadzai](https://github.com/Ahmadzai533) <sub>&#64;Ahmadzai533</sub> | **7** | 14 | <sub>kabul, Afghanistan</sub> |
-| 595 | [Mohammad Zubair Ahamdi](https://github.com/zubairwardak) <sub>&#64;zubairwardak</sub> | **7** | 14 | <sub>Kabul, Afghanistan</sub> |
-| 596 | [derivallix](https://github.com/derivallix) <sub>&#64;derivallix</sub> | **7** | 13 | <sub>New Jessicamouth, Afghanistan</sub> |
-| 597 | [Faizullah Firozi](https://github.com/FaizullahFirozi) <sub>&#64;FaizullahFirozi</sub> | **7** | 12 | <sub>Afghanistan</sub> |
-| 598 | [Mohammad Ebrahimi](https://github.com/mebrahimi12) <sub>&#64;mebrahimi12</sub> | **7** | 12 | <sub>Kabul,Afghanistan</sub> |
-| 599 | [Muhammad Bilal](https://github.com/BilalZurmati) <sub>&#64;BilalZurmati</sub> | **7** | 11 | <sub>Paktia, Afghanistan</sub> |
-| 600 | [H a B i B i 🤍](https://github.com/l1nuxd) <sub>&#64;l1nuxd</sub> | **7** | 11 | <sub>Kabul, Afghanistan</sub> |
-| 601 | [Mr Af2](https://github.com/panjsher) <sub>&#64;panjsher</sub> | **7** | 11 | <sub>Afghanistan</sub> |
-| 602 | [Ahmad Erfan Yousofi](https://github.com/DeV-RAN-K020ar-an) <sub>&#64;DeV-RAN-K020ar-an</sub> | **7** | 10 | <sub>Afghanistan</sub> |
-| 603 | [Elyas Dehati](https://github.com/elyasdehati) <sub>&#64;elyasdehati</sub> | **7** | 10 | <sub>Kabul, Afghanistan</sub> |
-| 604 | [Jumah](https://github.com/jumahmohammadi) <sub>&#64;jumahmohammadi</sub> | **7** | 10 | <sub>Herat , Afghanistan</sub> |
-| 605 | [Sohail](https://github.com/sohailamini) <sub>&#64;sohailamini</sub> | **7** | 10 | <sub>Herat,afghanistan</sub> |
-| 606 | [Khalid Durrani](https://github.com/Khalid-Durrani-2024) <sub>&#64;Khalid-Durrani-2024</sub> | **7** | 9 | <sub>4th zone, Nangarhar, Afghanista…</sub> |
-| 607 | [Obaidullah Ahmadzai](https://github.com/obaidahmadzai) <sub>&#64;obaidahmadzai</sub> | **7** | 9 | <sub>Kabul, Afghanistan</sub> |
-| 608 | [Sajjad Taheri](https://github.com/sajjadtaheri071-svg) <sub>&#64;sajjadtaheri071-svg</sub> | **7** | 7 | <sub>Afghanistan</sub> |
-| 609 | [Zahra Ahmadyar](https://github.com/zahraahmadyar814-png) <sub>&#64;zahraahmadyar814-png</sub> | **7** | 7 | <sub>Kabul, Afghanistan</sub> |
-| 610 | [Abdul Hadi Afghan](https://github.com/Abdulhadiaf) <sub>&#64;Abdulhadiaf</sub> | **7** | 6 | <sub>Afghanistan</sub> |
-| 611 | [Mahdi Akbary](https://github.com/mahdi-akbary) <sub>&#64;mahdi-akbary</sub> | **7** | 6 | <sub>Kabul, Afghanistan</sub> |
-| 612 | [Salaruddin Jalal](https://github.com/salaruddin) <sub>&#64;salaruddin</sub> | **7** | 6 | <sub>Kabul, Afghanistan</sub> |
-| 613 | [Najib Hossainzadh](https://github.com/najibhossainzadh7) <sub>&#64;najibhossainzadh7</sub> | **7** | 5 | <sub>Afganistan</sub> |
-| 614 | [Rokhsar](https://github.com/Rokhsi2003) <sub>&#64;Rokhsi2003</sub> | **7** | 5 | <sub>Herat</sub> |
-| 615 | [yasar Hamidzai](https://github.com/Hamidzai456hzj) <sub>&#64;Hamidzai456hzj</sub> | **7** | 4 | <sub>Afghanistan kunduz</sub> |
-| 616 | [Ahmad Khesraw](https://github.com/ikhesraw) <sub>&#64;ikhesraw</sub> | **7** | 4 | <sub>Kabul, Afghanistan</sub> |
-| 617 | [most wanted](https://github.com/kpyacahb4uk) <sub>&#64;kpyacahb4uk</sub> | **7** | 4 | <sub>Afghanistan</sub> |
-| 618 | [Zohra](https://github.com/Zohra-Jafari) <sub>&#64;Zohra-Jafari</sub> | **7** | 3 | <sub>Herat</sub> |
-| 619 | [AhmadShahirDev](https://github.com/AhmadshahirAlizada) <sub>&#64;AhmadshahirAlizada</sub> | **7** | 2 | <sub>Kabul&#95; Afghanistan</sub> |
-| 620 | [HayatTimori](https://github.com/HayatTimori) <sub>&#64;HayatTimori</sub> | **7** | 2 | <sub>Afghanistan</sub> |
-| 621 | [Imran Osmanzai](https://github.com/imranosmanzai) <sub>&#64;imranosmanzai</sub> | **7** | 2 | <sub>Kabul, Afghanistan</sub> |
-| 622 | [Omidjan&#95;Zazai](https://github.com/Omidjanzazai) <sub>&#64;Omidjanzazai</sub> | **7** | 2 | <sub>Kabul Afghanistan</sub> |
-| 623 | [Silvia Zamani](https://github.com/SilviaZamani) <sub>&#64;SilviaZamani</sub> | **7** | 2 | <sub>Herat-Afghanistan</sub> |
-| 624 | [Stalol](https://github.com/Stalol77) <sub>&#64;Stalol77</sub> | **7** | 2 | <sub>Afghanistan, Kabul, Captured Te…</sub> |
-| 625 | [Parwiz Zebaki](https://github.com/zebaki97) <sub>&#64;zebaki97</sub> | **7** | 2 | <sub>Fizabad, Badkhshan, Afghanistan</sub> |
-| 626 | [Cyberaan](https://github.com/cyberaan) <sub>&#64;cyberaan</sub> | **7** | 1 | <sub>Kabul, Afghanistan</sub> |
-| 627 | [Naqibrahman](https://github.com/Naqibrahman) <sub>&#64;Naqibrahman</sub> | **7** | 1 | <sub>Afghanistan</sub> |
-| 628 | [Noor Jafar Mananzai](https://github.com/Noorjafar) <sub>&#64;Noorjafar</sub> | **7** | 1 | <sub>Afghanistan</sub> |
-| 629 | [Moulagul Hotak](https://github.com/Moulagul-Hotak) <sub>&#64;Moulagul-Hotak</sub> | **7** | 0 | <sub>Kabul, Afghanistan</sub> |
-| 630 | [Somayeh MD](https://github.com/SomayMD) <sub>&#64;SomayMD</sub> | **7** | 0 | <sub>Afghanistan</sub> |
-| 631 | [Karimi](https://github.com/Hurmatullah) <sub>&#64;Hurmatullah</sub> | **6** | 52 | <sub>Afghanistan</sub> |
-| 632 | [Mursal Ghori](https://github.com/MursalGhori) <sub>&#64;MursalGhori</sub> | **6** | 50 | <sub>Kabul, Afghanistan</sub> |
-| 633 | [Alireza](https://github.com/Aliareya) <sub>&#64;Aliareya</sub> | **6** | 33 | <sub>Afghanistan</sub> |
-| 634 | [Somaiya Noori](https://github.com/Somaiyanoori) <sub>&#64;Somaiyanoori</sub> | **6** | 33 | <sub>Herat</sub> |
-| 635 | [Gita Shafaq](https://github.com/Gitashafaq) <sub>&#64;Gitashafaq</sub> | **6** | 30 | <sub>Kabul Afghanistan</sub> |
-| 636 | [Shukria Sultani](https://github.com/shukria-sultani) <sub>&#64;shukria-sultani</sub> | **6** | 29 | <sub>Bamyan, Afghanistan</sub> |
-| 637 | [Mohebullah Jami](https://github.com/Mohebjami) <sub>&#64;Mohebjami</sub> | **6** | 28 | <sub>Herat , Afghanistan</sub> |
-| 638 | [Abdul Raziq Quraishi](https://github.com/raziq-quraishi) <sub>&#64;raziq-quraishi</sub> | **6** | 27 | <sub>Afghanistan</sub> |
-| 639 | [Fatana Mawlawizadeh](https://github.com/fataneh-mow) <sub>&#64;fataneh-mow</sub> | **6** | 26 | <sub>Herat, Afghanistan</sub> |
-| 640 | [Shafiullah Ramaki](https://github.com/shafiramaki) <sub>&#64;shafiramaki</sub> | **6** | 26 | <sub>kabul,afghanistan</sub> |
-| 641 | [Mehdi Ahmadi](https://github.com/mehdiahmadise) <sub>&#64;mehdiahmadise</sub> | **6** | 25 | <sub>kabul-afghanistan</sub> |
-| 642 | [Wazhma Hakimi](https://github.com/WazhmaHakimi) <sub>&#64;WazhmaHakimi</sub> | **6** | 24 | <sub>Kabul Afghanistan</sub> |
-| 643 | [Kamran Hanif](https://github.com/kamranhanif27) <sub>&#64;kamranhanif27</sub> | **6** | 21 | <sub>Herat, Afghanistan</sub> |
-| 644 | [Nazir Bahadori](https://github.com/nbahadori143) <sub>&#64;nbahadori143</sub> | **6** | 21 | <sub>Kabul, Afghanistan</sub> |
-| 645 | [Parwiz Afghan001](https://github.com/Parwizafghan) <sub>&#64;Parwizafghan</sub> | **6** | 21 | <sub>Afghanistan</sub> |
-| 646 | [Wazir Khan](https://github.com/ahmadzai) <sub>&#64;ahmadzai</sub> | **6** | 20 | <sub>Kabul, Afghanistan</sub> |
-| 647 | [wafadar](https://github.com/Bismullah) <sub>&#64;Bismullah</sub> | **6** | 20 | <sub>Afghanistan ,Kandahar</sub> |
-| 648 | [Farid Ahmad Khan](https://github.com/faridahmadkan) <sub>&#64;faridahmadkan</sub> | **6** | 20 | <sub>Kabul, Afghanistan</sub> |
-| 649 | [Ahmad Shah Habib](https://github.com/AhmadStudies) <sub>&#64;AhmadStudies</sub> | **6** | 18 | <sub>Herat Afghanistan</sub> |
-| 650 | [M.Ali Rafat](https://github.com/alirafat2024) <sub>&#64;alirafat2024</sub> | **6** | 17 | <sub>Kabul , Afghanistan</sub> |
-| 651 | [Basira Mehrzad](https://github.com/BasiraMehrzad24) <sub>&#64;BasiraMehrzad24</sub> | **6** | 17 | <sub>Afghanistan</sub> |
-| 652 | [EMn-Codes](https://github.com/Sultanzai) <sub>&#64;Sultanzai</sub> | **6** | 17 | <sub>Kabul - Afghanistan</sub> |
-| 653 | [AhmadTaji](https://github.com/AhmadTaji) <sub>&#64;AhmadTaji</sub> | **6** | 16 | <sub>Herat,Afghanistan</sub> |
-| 654 | [Moh&#95;Jaber&#95;Ziaee](https://github.com/M-Jaber-Z) <sub>&#64;M-Jaber-Z</sub> | **6** | 16 | <sub>Afghanistan, Herat</sub> |
-| 655 | [Noorulhaq Rahimi](https://github.com/noorulhaqrahimi) <sub>&#64;noorulhaqrahimi</sub> | **6** | 16 | <sub>Kabul Afghanistan</sub> |
-| 656 | [shafaqatullah zaheer](https://github.com/shafaqatullah) <sub>&#64;shafaqatullah</sub> | **6** | 16 | <sub>Kabul, Afghanistan</sub> |
-| 657 | [Sodabeh Sherzad](https://github.com/SodabehSherzad) <sub>&#64;SodabehSherzad</sub> | **6** | 16 | <sub>Herat-Afghanistan</sub> |
-| 658 | [Sadaf Popal](https://github.com/SadafPopal) <sub>&#64;SadafPopal</sub> | **6** | 15 | <sub>Herat, Afghanistan</sub> |
-| 659 | [Jamshid Khaksaar](https://github.com/jamshidkhaksaar) <sub>&#64;jamshidkhaksaar</sub> | **6** | 14 | <sub>Afghanistan</sub> |
-| 660 | [Sayed Musawer Hashimi](https://github.com/musawerhashimi) <sub>&#64;musawerhashimi</sub> | **6** | 14 | <sub>Kabul, Afghanistan</sub> |
-| 661 | [Afghan hikar](https://github.com/afghan-hickar) <sub>&#64;afghan-hickar</sub> | **6** | 12 | <sub>Afghanistan</sub> |
-| 662 | [Hasiba Ahmadi](https://github.com/hasibaahmadi) <sub>&#64;hasibaahmadi</sub> | **6** | 12 | <sub>Herat,Afg</sub> |
-| 663 | [MohammadRafi](https://github.com/RafiHasani) <sub>&#64;RafiHasani</sub> | **6** | 12 | <sub>Kabul; Afghanistan</sub> |
-| 664 | [Tariq Ahmadzai](https://github.com/TariqKingCoder) <sub>&#64;TariqKingCoder</sub> | **6** | 10 | <sub>Kabul, Afghanistan</sub> |
-| 665 | [Dawood Emran](https://github.com/dawoodemran) <sub>&#64;dawoodemran</sub> | **6** | 9 | <sub>kabul, Afghanistan</sub> |
-| 666 | [Jawed Poya](https://github.com/Jawed-Poya) <sub>&#64;Jawed-Poya</sub> | **6** | 9 | <sub>Kabul, Afghanistan</sub> |
-| 667 | [Khadija Niazi](https://github.com/khadija-dev01) <sub>&#64;khadija-dev01</sub> | **6** | 9 | <sub>Kabul Afghanistan</sub> |
-| 668 | [Amena&#95;Habibi](https://github.com/amenahabibi) <sub>&#64;amenahabibi</sub> | **6** | 8 | <sub>Kabul, Afganistan</sub> |
-| 669 | [Faridullah Jahed frotan](https://github.com/faridullahfrotan) <sub>&#64;faridullahfrotan</sub> | **6** | 8 | <sub>kabul/Afghanistan</sub> |
-| 670 | [Mohammad Jafar Saberi](https://github.com/mohammadjafarsaberi) <sub>&#64;mohammadjafarsaberi</sub> | **6** | 8 | <sub>Kabul, Afghanistan</sub> |
-| 671 | [Abbas Malikzada](https://github.com/AbbasMalikzada) <sub>&#64;AbbasMalikzada</sub> | **6** | 7 | <sub>Kabul, Afghanistan</sub> |
-| 672 | [Habib Rahmani](https://github.com/HabibRahmani) <sub>&#64;HabibRahmani</sub> | **6** | 7 | <sub>Herat , Afghanistan</sub> |
-| 673 | [Mohammad Naser Nikzad](https://github.com/naser-nikzad) <sub>&#64;naser-nikzad</sub> | **6** | 7 | <sub>Afghanistan, Herat</sub> |
-| 674 | [Noorullah Rezaie](https://github.com/Noor-Rezaie) <sub>&#64;Noor-Rezaie</sub> | **6** | 7 | <sub>Kabul, Afghanistan</sub> |
-| 675 | [Sayed Ahmad Fida](https://github.com/sayedahmadfida) <sub>&#64;sayedahmadfida</sub> | **6** | 7 | <sub>Afghanistan</sub> |
-| 676 | [Abdullah Ghulam](https://github.com/ABD-GHULAM) <sub>&#64;ABD-GHULAM</sub> | **6** | 6 | <sub>Kabul, Afghanistan</sub> |
-| 677 | [Hamida Ashna](https://github.com/hamida-ashna) <sub>&#64;hamida-ashna</sub> | **6** | 6 | <sub>Kabul, Afghanistan</sub> |
-| 678 | [ramazan&#95;ebrahimi](https://github.com/ramazanebrahimi) <sub>&#64;ramazanebrahimi</sub> | **6** | 6 | <sub>Afghanistan-kabul</sub> |
-| 679 | [Ajmal Nasiri](https://github.com/AjmalNasiri) <sub>&#64;AjmalNasiri</sub> | **6** | 5 | <sub>Kabul Afghanistan</sub> |
-| 680 | [Ali Asghar Haidari](https://github.com/aliasghar-haidari) <sub>&#64;aliasghar-haidari</sub> | **6** | 5 | <sub>Afghanistan</sub> |
-| 681 | [Sayed Farid Qattali](https://github.com/FaridQattali) <sub>&#64;FaridQattali</sub> | **6** | 5 | <sub>Herat, Afghanistan</sub> |
-| 682 | [Ghyasuddin Shahab](https://github.com/GhyasShahab) <sub>&#64;GhyasShahab</sub> | **6** | 5 | <sub>Afghanistan</sub> |
-| 683 | [Azizullah Samim](https://github.com/AzSamim) <sub>&#64;AzSamim</sub> | **6** | 4 | <sub>Kabul, Afghanistan</sub> |
-| 684 | [Ehsan Mozaffari](https://github.com/ehsan58) <sub>&#64;ehsan58</sub> | **6** | 4 | <sub>Afghanistan</sub> |
-| 685 | [Hasibullah Jami](https://github.com/Hasib-Jami) <sub>&#64;Hasib-Jami</sub> | **6** | 4 | <sub>Afghanistan &#124; Herat</sub> |
-| 686 | [Habibullah Afghan](https://github.com/Hzadran) <sub>&#64;Hzadran</sub> | **6** | 4 | <sub>Kabul, Afghanistan</sub> |
-| 687 | [Marjan SADAT](https://github.com/Marjan-SADAT) <sub>&#64;Marjan-SADAT</sub> | **6** | 4 | <sub>Kabul, Afghanistan</sub> |
-| 688 | [Zohra](https://github.com/zohraaaa) <sub>&#64;zohraaaa</sub> | **6** | 4 | <sub>Herat, Afghanistan</sub> |
-| 689 | [Milad](https://github.com/M-Ahmadi-2002) <sub>&#64;M-Ahmadi-2002</sub> | **6** | 3 | <sub>Kabul, Afghanistan</sub> |
-| 690 | [M-Faisal Hakimi](https://github.com/M-Faisal-Hakimi) <sub>&#64;M-Faisal-Hakimi</sub> | **6** | 3 | <sub>Kabul Afghanistan</sub> |
-| 691 | [Nazila Mirzaie](https://github.com/NazilaMirzaie) <sub>&#64;NazilaMirzaie</sub> | **6** | 3 | <sub>Kabul, Afghanistan</sub> |
-| 692 | [Shamsuddin Waqef](https://github.com/Waqef) <sub>&#64;Waqef</sub> | **6** | 3 | <sub>Afghanistan</sub> |
-| 693 | [Mustafa Mohammadi](https://github.com/mustafamohammadi1) <sub>&#64;mustafamohammadi1</sub> | **6** | 2 | <sub>Afghanistan</sub> |
-| 694 | [Azizullah Kazimi](https://github.com/azizullahkazimi) <sub>&#64;azizullahkazimi</sub> | **6** | 1 | <sub>Kabul Afghanistan</sub> |
-| 695 | [Habib frozesh](https://github.com/HabibFrozesh1) <sub>&#64;HabibFrozesh1</sub> | **6** | 1 | <sub>Kabul Afghanistan</sub> |
-| 696 | [Hedayat Aasy](https://github.com/HedayatAasy) <sub>&#64;HedayatAasy</sub> | **6** | 1 | <sub>Kabul, Afghanistan</sub> |
-| 697 | [MahtabNabizadah](https://github.com/MahtabNabizadah) <sub>&#64;MahtabNabizadah</sub> | **6** | 1 | <sub>Herat, Afghanistan</sub> |
-| 698 | [Mohammad Yaqoub Naikbin](https://github.com/NaikbinMohammadYaqoub) <sub>&#64;NaikbinMohammadYaqoub</sub> | **6** | 1 | <sub>Kabul, Afghanistan</sub> |
-| 699 | [Naseer Ahmad Shinwari](https://github.com/NaseerAhmadShinwari) <sub>&#64;NaseerAhmadShinwari</sub> | **6** | 1 | <sub>Kabul, Afghanistan</sub> |
-| 700 | [Pasoon Zaland](https://github.com/pasoonzaland) <sub>&#64;pasoonzaland</sub> | **6** | 1 | <sub>Nangarhar, Afghanistan</sub> |
-| 701 | [Qais Khan](https://github.com/QaisKhanFakhree) <sub>&#64;QaisKhanFakhree</sub> | **6** | 1 | <sub>Kabul, Afghanistan</sub> |
-| 702 | [Saleh Mohammad Aria](https://github.com/data30) <sub>&#64;data30</sub> | **6** | 0 | <sub>Afghanistan</sub> |
-| 703 | [Sohrab Rokhshan](https://github.com/sohrabrokhshan) <sub>&#64;sohrabrokhshan</sub> | **6** | 0 | <sub>Herat Afghanistan</sub> |
-| 704 | [Weorz](https://github.com/weorz) <sub>&#64;weorz</sub> | **6** | 0 | <sub>Afganistan</sub> |
-| 705 | [Sanaullah Shaheer](https://github.com/everythingfreee) <sub>&#64;everythingfreee</sub> | **5** | 43 | <sub>Afghanistan</sub> |
-| 706 | [khalid](https://github.com/khalid-atayee) <sub>&#64;khalid-atayee</sub> | **5** | 41 | <sub>Kabul,Afghanistan</sub> |
-| 707 | [MRX](https://github.com/MrxTeam01) <sub>&#64;MrxTeam01</sub> | **5** | 40 | <sub>Afghanistan</sub> |
-| 708 | [Abdulahmad](https://github.com/Abdulahmad-Matin) <sub>&#64;Abdulahmad-Matin</sub> | **5** | 36 | <sub>herat/afghanistan</sub> |
-| 709 | [Khalid Rahman Hanify](https://github.com/khalidrahmanhanify) <sub>&#64;khalidrahmanhanify</sub> | **5** | 36 | <sub>Afghanistan</sub> |
-| 710 | [Murtaza](https://github.com/MurtazaHoshmand) <sub>&#64;MurtazaHoshmand</sub> | **5** | 36 | <sub>Afghanistan</sub> |
-| 711 | [Samir Danial Bayat](https://github.com/SamirDanial) <sub>&#64;SamirDanial</sub> | **5** | 35 | <sub>Afghanistan</sub> |
-| 712 | [Sayed Mustafa](https://github.com/sayed-mustafa-hussaini) <sub>&#64;sayed-mustafa-hussaini</sub> | **5** | 35 | <sub>Kabul, Afghanistan</sub> |
-| 713 | [Ali Abdullah Nasiri](https://github.com/aliabdullahnasiri) <sub>&#64;aliabdullahnasiri</sub> | **5** | 34 | <sub>Kabul, Afghanistan</sub> |
-| 714 | [Noorullah Qayoumi](https://github.com/nooriallah) <sub>&#64;nooriallah</sub> | **5** | 34 | <sub>Kabul, Afghanistan</sub> |
-| 715 | [Sohrab Malikzada](https://github.com/Sohrab-Malikzada) <sub>&#64;Sohrab-Malikzada</sub> | **5** | 34 | <sub>Kabul , Afghanistan</sub> |
-| 716 | [Abdullah Hamidy](https://github.com/abdullah-hamidy) <sub>&#64;abdullah-hamidy</sub> | **5** | 33 | <sub>Kabul, Afghanistan</sub> |
-| 717 | [Muhammad Mosa Agha Jahanmal](https://github.com/MohammadMosaAghaJahanmal) <sub>&#64;MohammadMosaAghaJahanmal</sub> | **5** | 32 | <sub>Kandahar, Afghanistan</sub> |
-| 718 | [Mohammad Sharif Hussaini](https://github.com/Sharif-pilot) <sub>&#64;Sharif-pilot</sub> | **5** | 30 | <sub>Kabul,Afghanistan</sub> |
-| 719 | [Mohmmad Ozair Khurami](https://github.com/Ozair0101) <sub>&#64;Ozair0101</sub> | **5** | 26 | <sub>Kabul, Afghanistan</sub> |
-| 720 | [Ahmad Belal Mansoori](https://github.com/Belal-Ahmad-2020) <sub>&#64;Belal-Ahmad-2020</sub> | **5** | 25 | <sub>Kabul Afghanistan</sub> |
-| 721 | [Khumari Ayoub](https://github.com/marookh) <sub>&#64;marookh</sub> | **5** | 24 | <sub>Afghanistan</sub> |
-| 722 | [Abdul Rahman Sherzad](https://github.com/absherzad) <sub>&#64;absherzad</sub> | **5** | 19 | <sub>Herat, Afghanistan</sub> |
-| 723 | [Amir Shah](https://github.com/amirshah093) <sub>&#64;amirshah093</sub> | **5** | 19 | <sub>Kabul, Afghanistan</sub> |
-| 724 | [Ali Reza Habibi](https://github.com/ahabibidev) <sub>&#64;ahabibidev</sub> | **5** | 18 | <sub>Kabul, Afghanistan</sub> |
-| 725 | [&#64;SAMI](https://github.com/samiullah119) <sub>&#64;samiullah119</sub> | **5** | 18 | <sub>Afghanistan-kabul</sub> |
-| 726 | [Ali shafaie](https://github.com/Ali-shafaie) <sub>&#64;Ali-shafaie</sub> | **5** | 17 | <sub>Shari-e-naw, Kabul, Afghanistan</sub> |
-| 727 | [Fauzia](https://github.com/ffauziaa) <sub>&#64;ffauziaa</sub> | **5** | 17 | <sub>Afghanistan</sub> |
-| 728 | [Raihan O](https://github.com/RaehanO) <sub>&#64;RaehanO</sub> | **5** | 17 | <sub>Kabul, Afghanistan</sub> |
-| 729 | [Wahid Aliyar](https://github.com/Wahidaliyar) <sub>&#64;Wahidaliyar</sub> | **5** | 16 | <sub>Kabul/Afghanistan</sub> |
-| 730 | [Warhammerali](https://github.com/PurpleBracket) <sub>&#64;PurpleBracket</sub> | **5** | 15 | <sub>Afghanistan</sub> |
-| 731 | [Alina](https://github.com/Alinasarwary) <sub>&#64;Alinasarwary</sub> | **5** | 14 | <sub>Herat-Afghanistan</sub> |
-| 732 | [Esmatullah Farjad](https://github.com/Esmat-Farjad) <sub>&#64;Esmat-Farjad</sub> | **5** | 14 | <sub>Afghanistan</sub> |
-| 733 | [Sayed Ahmad Haidri](https://github.com/Sayedahmadhaidari) <sub>&#64;Sayedahmadhaidari</sub> | **5** | 14 | <sub>Afghanistan</sub> |
-| 734 | [Humaira Ahmadi](https://github.com/Humaira786-a) <sub>&#64;Humaira786-a</sub> | **5** | 13 | <sub>Kabul,Afghanistan</sub> |
-| 735 | [M.Bilal Turabi Niazai](https://github.com/bilalturabiniazi) <sub>&#64;bilalturabiniazi</sub> | **5** | 12 | <sub>kabul Afghanistan</sub> |
-| 736 | [Mahnaz Ataie](https://github.com/Mahnaz-Ataie) <sub>&#64;Mahnaz-Ataie</sub> | **5** | 12 | <sub>Herat-Afghanistan</sub> |
-| 737 | [Abdul Baes Muhammadi](https://github.com/MustafaZahaak) <sub>&#64;MustafaZahaak</sub> | **5** | 12 | <sub>Afghanistan</sub> |
-| 738 | [Rahmatullah Alizada](https://github.com/Rahmatullah2004) <sub>&#64;Rahmatullah2004</sub> | **5** | 12 | <sub>Kabul, Afghanistan</sub> |
-| 739 | [Tamana Rajabi](https://github.com/Tamana121) <sub>&#64;Tamana121</sub> | **5** | 12 | <sub>AFGHANISTAN</sub> |
-| 740 | [Amanullah Saeed](https://github.com/Aman-Saeed) <sub>&#64;Aman-Saeed</sub> | **5** | 11 | <sub>Kabul Afghanistan</sub> |
-| 741 | [Gulrahim Anzoor](https://github.com/GulrahimAnzoor) <sub>&#64;GulrahimAnzoor</sub> | **5** | 11 | <sub>Kabul , Afghanistan</sub> |
-| 742 | [Ramez A. Rayyan](https://github.com/RamezRayyan64) <sub>&#64;RamezRayyan64</sub> | **5** | 11 | <sub>Herat, Afghanistan</sub> |
-| 743 | [Saifullah Mansoori](https://github.com/SaifullahMansoori) <sub>&#64;SaifullahMansoori</sub> | **5** | 11 | <sub>Kabul Afghanistan</sub> |
-| 744 | [Zahra Ahmadi](https://github.com/zahraahmadi2025) <sub>&#64;zahraahmadi2025</sub> | **5** | 11 | <sub>Jaghori,Ghazni,Afghanistan</sub> |
-| 745 | [Abdul Basir Ebadi](https://github.com/basirebadi) <sub>&#64;basirebadi</sub> | **5** | 10 | <sub>Kabul, Afghanistan</sub> |
-| 746 | [Noor Mohammad Rahimi](https://github.com/code-lish) <sub>&#64;code-lish</sub> | **5** | 10 | <sub>Herat</sub> |
-| 747 | [Razia Sabeghi](https://github.com/rasa7585) <sub>&#64;rasa7585</sub> | **5** | 10 | <sub>Afghanistan - Herat</sub> |
-| 748 | [Ahmad Owais Raoufi](https://github.com/WaisRaoufi) <sub>&#64;WaisRaoufi</sub> | **5** | 10 | <sub>Herat</sub> |
-| 749 | [Abdulrahman raheemi](https://github.com/Abdulrahman-909) <sub>&#64;Abdulrahman-909</sub> | **5** | 9 | <sub>afghanistan</sub> |
-| 750 | [Kasib Zinar](https://github.com/Kasibzinar) <sub>&#64;Kasibzinar</sub> | **5** | 9 | <sub>Khost Afghanistan</sub> |
+| 526 | [Ali Reza Daneshyar](https://github.com/ali10460) <sub>&#64;ali10460</sub> | **8** | 12 | <sub>Kabul - Afghanistan</sub> |
+| 527 | [Emranullah Rasoli](https://github.com/emranullahrasol) <sub>&#64;emranullahrasol</sub> | **8** | 12 | <sub>Kabul Afghanistan</sub> |
+| 528 | [Hussna&#95;Majidi](https://github.com/HussnaMajidi) <sub>&#64;HussnaMajidi</sub> | **8** | 12 | <sub>Afghanistan</sub> |
+| 529 | [Rohullah Amin Sarwari](https://github.com/RohullahAminSarwari) <sub>&#64;RohullahAminSarwari</sub> | **8** | 12 | <sub>Kabul, Afghanistan</sub> |
+| 530 | [Abdul Salaam](https://github.com/AbdulSalaamazimi) <sub>&#64;AbdulSalaamazimi</sub> | **8** | 11 | <sub>Herat,Afghanistan</sub> |
+| 531 | [exalted777](https://github.com/exalted777) <sub>&#64;exalted777</sub> | **8** | 11 | <sub>Afghanistan</sub> |
+| 532 | [Monika Mohammadi](https://github.com/MonikaMohammadi) <sub>&#64;MonikaMohammadi</sub> | **8** | 11 | <sub>Herat,Afghanistan</sub> |
+| 533 | [Narges Nazari](https://github.com/nargesnazari128) <sub>&#64;nargesnazari128</sub> | **8** | 11 | <sub>Kabul, Afghanistan</sub> |
+| 534 | [Nooria Ehsani](https://github.com/Nooriaehsani) <sub>&#64;Nooriaehsani</sub> | **8** | 10 | <sub>Kandahar Afghanistan</sub> |
+| 535 | [Safiullah Rahimi](https://github.com/safirahimi) <sub>&#64;safirahimi</sub> | **8** | 10 | <sub>Kabul. Afghanistan</sub> |
+| 536 | [Saghar Hazinyar](https://github.com/SagharHazinyar) <sub>&#64;SagharHazinyar</sub> | **8** | 10 | <sub>Afghanistan</sub> |
+| 537 | [Ehsanullah Ahmadzai](https://github.com/eahmadzai) <sub>&#64;eahmadzai</sub> | **8** | 9 | <sub>Afghanistan</sub> |
+| 538 | [Murtaza](https://github.com/murtaza-yaqobi) <sub>&#64;murtaza-yaqobi</sub> | **8** | 9 | <sub>Ghazni Afghanistan</sub> |
+| 539 | [Zarafshan Asghari](https://github.com/Zarafshan-Asghari) <sub>&#64;Zarafshan-Asghari</sub> | **8** | 9 | <sub>Herat Afghanistan</sub> |
+| 540 | [Asma Haidari](https://github.com/asmahaidari-dotcom) <sub>&#64;asmahaidari-dotcom</sub> | **8** | 8 | <sub>Afghanistan</sub> |
+| 541 | [Hayatullah-Zaland](https://github.com/hayatullah-zaland) <sub>&#64;hayatullah-zaland</sub> | **8** | 8 | <sub>Helmand - Lashkargah</sub> |
+| 542 | [Wahid Sabiri](https://github.com/itisWahid) <sub>&#64;itisWahid</sub> | **8** | 8 | <sub>Afghanistan</sub> |
+| 543 | [Mustafa Nabavi](https://github.com/MustafaNabavi) <sub>&#64;MustafaNabavi</sub> | **8** | 8 | <sub>Herat, Afghanistan</sub> |
+| 544 | [Sajjad Qasemi](https://github.com/SajjadQasemi) <sub>&#64;SajjadQasemi</sub> | **8** | 8 | <sub>Kabul Afghanistan</sub> |
+| 545 | [Musawer Dinzad](https://github.com/immusawer) <sub>&#64;immusawer</sub> | **8** | 7 | <sub>Afghanistan</sub> |
+| 546 | [Mohammad Ali Qurbani](https://github.com/mohamadaliqurbani) <sub>&#64;mohamadaliqurbani</sub> | **8** | 7 | <sub>Kabul Afghanistan</sub> |
+| 547 | [Musa Rasa](https://github.com/MusaRasa) <sub>&#64;MusaRasa</sub> | **8** | 7 | <sub>Afghanistan</sub> |
+| 548 | [Ali aqa Rahimi](https://github.com/A-TECH-TEAM) <sub>&#64;A-TECH-TEAM</sub> | **8** | 5 | <sub>Afghanistan</sub> |
+| 549 | [Mohammad Arif Laly](https://github.com/ArifLaly) <sub>&#64;ArifLaly</sub> | **8** | 5 | <sub>Afghanistan</sub> |
+| 550 | [Farahnaz Faryan](https://github.com/Faryan01) <sub>&#64;Faryan01</sub> | **8** | 5 | <sub>Kabul Afghanistan</sub> |
+| 551 | [Shams Sarwari](https://github.com/Shams-Sarwari) <sub>&#64;Shams-Sarwari</sub> | **8** | 5 | <sub>Kabul, Afghanistan</sub> |
+| 552 | [edrismasoomi](https://github.com/edrismasoomi) <sub>&#64;edrismasoomi</sub> | **8** | 4 | <sub>Kabul, Afghanistan</sub> |
+| 553 | [Eisa faqiri](https://github.com/eisafaqiri) <sub>&#64;eisafaqiri</sub> | **8** | 4 | <sub>Herat, Afghanistan</sub> |
+| 554 | [Mortaza Nabavi](https://github.com/MortazaNabavi) <sub>&#64;MortazaNabavi</sub> | **8** | 4 | <sub>Kabul, Afghanistan</sub> |
+| 555 | [MARSHAl RAFI](https://github.com/rafitricker) <sub>&#64;rafitricker</sub> | **8** | 4 | <sub>Herat,Afghanostan</sub> |
+| 556 | [Alimardan](https://github.com/Alimardan25) <sub>&#64;Alimardan25</sub> | **8** | 3 | <sub>Afghanistan bamyan</sub> |
+| 557 | [Morsal](https://github.com/morsalyosufi22) <sub>&#64;morsalyosufi22</sub> | **8** | 2 | <sub>Herat</sub> |
+| 558 | [Nafisa Qambari](https://github.com/nafisaqambari2-ux) <sub>&#64;nafisaqambari2-ux</sub> | **8** | 2 | <sub>Afghanistan</sub> |
+| 559 | [Abdulbasir Noorzaie](https://github.com/Noorzaie9) <sub>&#64;Noorzaie9</sub> | **8** | 2 | <sub>Afghanistan/Herat</sub> |
+| 560 | [SakinehMoradi](https://github.com/SakinehMoradi) <sub>&#64;SakinehMoradi</sub> | **8** | 2 | <sub>Herat Afghanistan</sub> |
+| 561 | [Sayed Modasir Hashimi](https://github.com/smh0x01) <sub>&#64;smh0x01</sub> | **8** | 2 | <sub>Kabul, Afghanistan</sub> |
+| 562 | [Yasin Ebrahimi](https://github.com/yasinebrahimi) <sub>&#64;yasinebrahimi</sub> | **8** | 2 | <sub>Kabul, Afghanistan</sub> |
+| 563 | [zafarshafaq](https://github.com/zafarshafaq) <sub>&#64;zafarshafaq</sub> | **8** | 2 | <sub>Afghanistan</sub> |
+| 564 | [Mo Tawab](https://github.com/Mo-TawabDev) <sub>&#64;Mo-TawabDev</sub> | **8** | 1 | <sub>Herat - AFG</sub> |
+| 565 | [Sayed Nabeel Raai](https://github.com/Nabeel-Raai) <sub>&#64;Nabeel-Raai</sub> | **8** | 1 | <sub>Afghanistan-Herat</sub> |
+| 566 | [Mahsa Omidi](https://github.com/MahsaOmidi) <sub>&#64;MahsaOmidi</sub> | **8** | 0 | <sub>Herat-Afghanistan</sub> |
+| 567 | [Said Abdullah Abid](https://github.com/SaidAbdullahAbid) <sub>&#64;SaidAbdullahAbid</sub> | **8** | 0 | <sub>Kabul, Afghanistan</sub> |
+| 568 | [Sebghat Ehsan](https://github.com/SebghatullahEhsan) <sub>&#64;SebghatullahEhsan</sub> | **8** | 0 | <sub>Kabul Afghanistan</sub> |
+| 569 | [Zevrok](https://github.com/zevrok) <sub>&#64;zevrok</sub> | **8** | 0 | <sub>Kabul, Afghanistan</sub> |
+| 570 | [Frozan Ziaee](https://github.com/Frozanziaee) <sub>&#64;Frozanziaee</sub> | **7** | 57 | <sub>Parwan Afghanistan</sub> |
+| 571 | [Shukrullah shirzad](https://github.com/Shukrullahshirzad) <sub>&#64;Shukrullahshirzad</sub> | **7** | 53 | <sub>Kabul. Afghanistan</sub> |
+| 572 | [Masuma Barati](https://github.com/MasuMa6410) <sub>&#64;MasuMa6410</sub> | **7** | 40 | <sub>Herat, Afghanistan</sub> |
+| 573 | [Muhaddesa Noori](https://github.com/Muhaddesa) <sub>&#64;Muhaddesa</sub> | **7** | 38 | <sub>Kabul, Afghanistan</sub> |
+| 574 | [Abdurrahman Noori](https://github.com/abdurrahmanoori) <sub>&#64;abdurrahmanoori</sub> | **7** | 37 | <sub>Afghanistan</sub> |
+| 575 | [Nasir Ahmad Moheb](https://github.com/nasirmoheb) <sub>&#64;nasirmoheb</sub> | **7** | 36 | <sub>Badakhshan, Afghanistan</sub> |
+| 576 | [Elyas Bromand](https://github.com/elyasbromand) <sub>&#64;elyasbromand</sub> | **7** | 35 | <sub>Kabul, Afghanistan</sub> |
+| 577 | [Masooma Mohammadi](https://github.com/MasoomaMohammadi) <sub>&#64;MasoomaMohammadi</sub> | **7** | 30 | <sub>Herat, fghanistan</sub> |
+| 578 | [Mostafa](https://github.com/mossicode) <sub>&#64;mossicode</sub> | **7** | 30 | <sub>Herat, Aghanistan</sub> |
+| 579 | [Mohammad Ashraf](https://github.com/ashrafomid) <sub>&#64;ashrafomid</sub> | **7** | 27 | <sub>Kabul - Afghanistan</sub> |
+| 580 | [Ezatullah Ghafoori](https://github.com/ezatullah-ghafoori) <sub>&#64;ezatullah-ghafoori</sub> | **7** | 26 | <sub>Herat Afghanistan</sub> |
+| 581 | [KamrAn](https://github.com/KamrAnDarmAn) <sub>&#64;KamrAnDarmAn</sub> | **7** | 25 | <sub>Afghanistan</sub> |
+| 582 | [Siawash Kasra](https://github.com/siawashkasra) <sub>&#64;siawashkasra</sub> | **7** | 25 | <sub>Afghanistan</sub> |
+| 583 | [Masoma Rezaie](https://github.com/Masoma-web) <sub>&#64;Masoma-web</sub> | **7** | 24 | <sub>Afghanistan</sub> |
+| 584 | [Baharah Rostami](https://github.com/Baharah-Rostami) <sub>&#64;Baharah-Rostami</sub> | **7** | 23 | <sub>Herat-Afghanistan</sub> |
+| 585 | [Zahra Kakkar](https://github.com/BibiZharaAbdulShukoor) <sub>&#64;BibiZharaAbdulShukoor</sub> | **7** | 23 | <sub>Kabul Afghanistan</sub> |
+| 586 | [Mansoor Anis Kochy](https://github.com/mansoorkochy) <sub>&#64;mansoorkochy</sub> | **7** | 23 | <sub>Afghanistan</sub> |
+| 587 | [Shamsullah Barak](https://github.com/shamsullah-shams) <sub>&#64;shamsullah-shams</sub> | **7** | 23 | <sub>Kandahar Afghanistan</sub> |
+| 588 | [Mustafa Arghandiwal](https://github.com/Mustafa-Arghandiwal) <sub>&#64;Mustafa-Arghandiwal</sub> | **7** | 22 | <sub>Kabul, Afghanistan</sub> |
+| 589 | [soraya](https://github.com/Soraya132) <sub>&#64;Soraya132</sub> | **7** | 21 | <sub>Afghanistan</sub> |
+| 590 | [Sirajuddin Hasand](https://github.com/SirajHasand) <sub>&#64;SirajHasand</sub> | **7** | 19 | <sub>Kabul, Afghanistan</sub> |
+| 591 | [XakiaImran Mangal](https://github.com/Zakiamangal) <sub>&#64;Zakiamangal</sub> | **7** | 17 | <sub>Pakita, Afghanistan</sub> |
+| 592 | [Dev&#95;Sayed Ashtar Reza Entezar](https://github.com/ashtarreza299-cyber) <sub>&#64;ashtarreza299-cyber</sub> | **7** | 16 | <sub>Afghanistan</sub> |
+| 593 | [Mohammad Ali Haidari](https://github.com/alihaidari079) <sub>&#64;alihaidari079</sub> | **7** | 15 | <sub>Kabul, Afghanistan</sub> |
+| 594 | [Saboor Sabzevari](https://github.com/SaboorSabzevari) <sub>&#64;SaboorSabzevari</sub> | **7** | 15 | <sub>Herat</sub> |
+| 595 | [Roohullah Ahamadzai](https://github.com/Ahmadzai533) <sub>&#64;Ahmadzai533</sub> | **7** | 14 | <sub>kabul, Afghanistan</sub> |
+| 596 | [Mohammad Zubair Ahamdi](https://github.com/zubairwardak) <sub>&#64;zubairwardak</sub> | **7** | 14 | <sub>Kabul, Afghanistan</sub> |
+| 597 | [derivallix](https://github.com/derivallix) <sub>&#64;derivallix</sub> | **7** | 13 | <sub>New Jessicamouth, Afghanistan</sub> |
+| 598 | [Faizullah Firozi](https://github.com/FaizullahFirozi) <sub>&#64;FaizullahFirozi</sub> | **7** | 12 | <sub>Afghanistan</sub> |
+| 599 | [Mohammad Ebrahimi](https://github.com/mebrahimi12) <sub>&#64;mebrahimi12</sub> | **7** | 12 | <sub>Kabul,Afghanistan</sub> |
+| 600 | [Muhammad Bilal](https://github.com/BilalZurmati) <sub>&#64;BilalZurmati</sub> | **7** | 11 | <sub>Paktia, Afghanistan</sub> |
+| 601 | [H a B i B i 🤍](https://github.com/l1nuxd) <sub>&#64;l1nuxd</sub> | **7** | 11 | <sub>Kabul, Afghanistan</sub> |
+| 602 | [Mr Af2](https://github.com/panjsher) <sub>&#64;panjsher</sub> | **7** | 11 | <sub>Afghanistan</sub> |
+| 603 | [Ahmad Erfan Yousofi](https://github.com/DeV-RAN-K020ar-an) <sub>&#64;DeV-RAN-K020ar-an</sub> | **7** | 10 | <sub>Afghanistan</sub> |
+| 604 | [Elyas Dehati](https://github.com/elyasdehati) <sub>&#64;elyasdehati</sub> | **7** | 10 | <sub>Kabul, Afghanistan</sub> |
+| 605 | [Jumah](https://github.com/jumahmohammadi) <sub>&#64;jumahmohammadi</sub> | **7** | 10 | <sub>Herat , Afghanistan</sub> |
+| 606 | [Sohail](https://github.com/sohailamini) <sub>&#64;sohailamini</sub> | **7** | 10 | <sub>Herat,afghanistan</sub> |
+| 607 | [Khalid Durrani](https://github.com/Khalid-Durrani-2024) <sub>&#64;Khalid-Durrani-2024</sub> | **7** | 9 | <sub>4th zone, Nangarhar, Afghanista…</sub> |
+| 608 | [Obaidullah Ahmadzai](https://github.com/obaidahmadzai) <sub>&#64;obaidahmadzai</sub> | **7** | 9 | <sub>Kabul, Afghanistan</sub> |
+| 609 | [Sajjad Taheri](https://github.com/sajjadtaheri071-svg) <sub>&#64;sajjadtaheri071-svg</sub> | **7** | 7 | <sub>Afghanistan</sub> |
+| 610 | [Zahra Ahmadyar](https://github.com/zahraahmadyar814-png) <sub>&#64;zahraahmadyar814-png</sub> | **7** | 7 | <sub>Kabul, Afghanistan</sub> |
+| 611 | [Abdul Hadi Afghan](https://github.com/Abdulhadiaf) <sub>&#64;Abdulhadiaf</sub> | **7** | 6 | <sub>Afghanistan</sub> |
+| 612 | [Mahdi Akbary](https://github.com/mahdi-akbary) <sub>&#64;mahdi-akbary</sub> | **7** | 6 | <sub>Kabul, Afghanistan</sub> |
+| 613 | [Salaruddin Jalal](https://github.com/salaruddin) <sub>&#64;salaruddin</sub> | **7** | 6 | <sub>Kabul, Afghanistan</sub> |
+| 614 | [Najib Hossainzadh](https://github.com/najibhossainzadh7) <sub>&#64;najibhossainzadh7</sub> | **7** | 5 | <sub>Afganistan</sub> |
+| 615 | [Rokhsar](https://github.com/Rokhsi2003) <sub>&#64;Rokhsi2003</sub> | **7** | 5 | <sub>Herat</sub> |
+| 616 | [yasar Hamidzai](https://github.com/Hamidzai456hzj) <sub>&#64;Hamidzai456hzj</sub> | **7** | 4 | <sub>Afghanistan kunduz</sub> |
+| 617 | [Ahmad Khesraw](https://github.com/ikhesraw) <sub>&#64;ikhesraw</sub> | **7** | 4 | <sub>Kabul, Afghanistan</sub> |
+| 618 | [most wanted](https://github.com/kpyacahb4uk) <sub>&#64;kpyacahb4uk</sub> | **7** | 4 | <sub>Afghanistan</sub> |
+| 619 | [Zohra](https://github.com/Zohra-Jafari) <sub>&#64;Zohra-Jafari</sub> | **7** | 3 | <sub>Herat</sub> |
+| 620 | [AhmadShahirDev](https://github.com/AhmadshahirAlizada) <sub>&#64;AhmadshahirAlizada</sub> | **7** | 2 | <sub>Kabul&#95; Afghanistan</sub> |
+| 621 | [HayatTimori](https://github.com/HayatTimori) <sub>&#64;HayatTimori</sub> | **7** | 2 | <sub>Afghanistan</sub> |
+| 622 | [Imran Osmanzai](https://github.com/imranosmanzai) <sub>&#64;imranosmanzai</sub> | **7** | 2 | <sub>Kabul, Afghanistan</sub> |
+| 623 | [Omidjan&#95;Zazai](https://github.com/Omidjanzazai) <sub>&#64;Omidjanzazai</sub> | **7** | 2 | <sub>Kabul Afghanistan</sub> |
+| 624 | [Silvia Zamani](https://github.com/SilviaZamani) <sub>&#64;SilviaZamani</sub> | **7** | 2 | <sub>Herat-Afghanistan</sub> |
+| 625 | [Stalol](https://github.com/Stalol77) <sub>&#64;Stalol77</sub> | **7** | 2 | <sub>Afghanistan, Kabul, Captured Te…</sub> |
+| 626 | [Parwiz Zebaki](https://github.com/zebaki97) <sub>&#64;zebaki97</sub> | **7** | 2 | <sub>Fizabad, Badkhshan, Afghanistan</sub> |
+| 627 | [Cyberaan](https://github.com/cyberaan) <sub>&#64;cyberaan</sub> | **7** | 1 | <sub>Kabul, Afghanistan</sub> |
+| 628 | [Naqibrahman](https://github.com/Naqibrahman) <sub>&#64;Naqibrahman</sub> | **7** | 1 | <sub>Afghanistan</sub> |
+| 629 | [Noor Jafar Mananzai](https://github.com/Noorjafar) <sub>&#64;Noorjafar</sub> | **7** | 1 | <sub>Afghanistan</sub> |
+| 630 | [Moulagul Hotak](https://github.com/Moulagul-Hotak) <sub>&#64;Moulagul-Hotak</sub> | **7** | 0 | <sub>Kabul, Afghanistan</sub> |
+| 631 | [Somayeh MD](https://github.com/SomayMD) <sub>&#64;SomayMD</sub> | **7** | 0 | <sub>Afghanistan</sub> |
+| 632 | [Karimi](https://github.com/Hurmatullah) <sub>&#64;Hurmatullah</sub> | **6** | 52 | <sub>Afghanistan</sub> |
+| 633 | [Mursal Ghori](https://github.com/MursalGhori) <sub>&#64;MursalGhori</sub> | **6** | 50 | <sub>Kabul, Afghanistan</sub> |
+| 634 | [Alireza](https://github.com/Aliareya) <sub>&#64;Aliareya</sub> | **6** | 33 | <sub>Afghanistan</sub> |
+| 635 | [Somaiya Noori](https://github.com/Somaiyanoori) <sub>&#64;Somaiyanoori</sub> | **6** | 33 | <sub>Herat</sub> |
+| 636 | [Gita Shafaq](https://github.com/Gitashafaq) <sub>&#64;Gitashafaq</sub> | **6** | 30 | <sub>Kabul Afghanistan</sub> |
+| 637 | [Shukria Sultani](https://github.com/shukria-sultani) <sub>&#64;shukria-sultani</sub> | **6** | 29 | <sub>Bamyan, Afghanistan</sub> |
+| 638 | [Mohebullah Jami](https://github.com/Mohebjami) <sub>&#64;Mohebjami</sub> | **6** | 28 | <sub>Herat , Afghanistan</sub> |
+| 639 | [Abdul Raziq Quraishi](https://github.com/raziq-quraishi) <sub>&#64;raziq-quraishi</sub> | **6** | 27 | <sub>Afghanistan</sub> |
+| 640 | [Fatana Mawlawizadeh](https://github.com/fataneh-mow) <sub>&#64;fataneh-mow</sub> | **6** | 26 | <sub>Herat, Afghanistan</sub> |
+| 641 | [Shafiullah Ramaki](https://github.com/shafiramaki) <sub>&#64;shafiramaki</sub> | **6** | 26 | <sub>kabul,afghanistan</sub> |
+| 642 | [Mehdi Ahmadi](https://github.com/mehdiahmadise) <sub>&#64;mehdiahmadise</sub> | **6** | 25 | <sub>kabul-afghanistan</sub> |
+| 643 | [Wazhma Hakimi](https://github.com/WazhmaHakimi) <sub>&#64;WazhmaHakimi</sub> | **6** | 24 | <sub>Kabul Afghanistan</sub> |
+| 644 | [Kamran Hanif](https://github.com/kamranhanif27) <sub>&#64;kamranhanif27</sub> | **6** | 21 | <sub>Herat, Afghanistan</sub> |
+| 645 | [Nazir Bahadori](https://github.com/nbahadori143) <sub>&#64;nbahadori143</sub> | **6** | 21 | <sub>Kabul, Afghanistan</sub> |
+| 646 | [Parwiz Afghan001](https://github.com/Parwizafghan) <sub>&#64;Parwizafghan</sub> | **6** | 21 | <sub>Afghanistan</sub> |
+| 647 | [Wazir Khan](https://github.com/ahmadzai) <sub>&#64;ahmadzai</sub> | **6** | 20 | <sub>Kabul, Afghanistan</sub> |
+| 648 | [wafadar](https://github.com/Bismullah) <sub>&#64;Bismullah</sub> | **6** | 20 | <sub>Afghanistan ,Kandahar</sub> |
+| 649 | [Farid Ahmad Khan](https://github.com/faridahmadkan) <sub>&#64;faridahmadkan</sub> | **6** | 20 | <sub>Kabul, Afghanistan</sub> |
+| 650 | [Ahmad Shah Habib](https://github.com/AhmadStudies) <sub>&#64;AhmadStudies</sub> | **6** | 18 | <sub>Herat Afghanistan</sub> |
+| 651 | [M.Ali Rafat](https://github.com/alirafat2024) <sub>&#64;alirafat2024</sub> | **6** | 17 | <sub>Kabul , Afghanistan</sub> |
+| 652 | [Basira Mehrzad](https://github.com/BasiraMehrzad24) <sub>&#64;BasiraMehrzad24</sub> | **6** | 17 | <sub>Afghanistan</sub> |
+| 653 | [EMn-Codes](https://github.com/Sultanzai) <sub>&#64;Sultanzai</sub> | **6** | 17 | <sub>Kabul - Afghanistan</sub> |
+| 654 | [AhmadTaji](https://github.com/AhmadTaji) <sub>&#64;AhmadTaji</sub> | **6** | 16 | <sub>Herat,Afghanistan</sub> |
+| 655 | [Moh&#95;Jaber&#95;Ziaee](https://github.com/M-Jaber-Z) <sub>&#64;M-Jaber-Z</sub> | **6** | 16 | <sub>Afghanistan, Herat</sub> |
+| 656 | [Noorulhaq Rahimi](https://github.com/noorulhaqrahimi) <sub>&#64;noorulhaqrahimi</sub> | **6** | 16 | <sub>Kabul Afghanistan</sub> |
+| 657 | [shafaqatullah zaheer](https://github.com/shafaqatullah) <sub>&#64;shafaqatullah</sub> | **6** | 16 | <sub>Kabul, Afghanistan</sub> |
+| 658 | [Sodabeh Sherzad](https://github.com/SodabehSherzad) <sub>&#64;SodabehSherzad</sub> | **6** | 16 | <sub>Herat-Afghanistan</sub> |
+| 659 | [Sadaf Popal](https://github.com/SadafPopal) <sub>&#64;SadafPopal</sub> | **6** | 15 | <sub>Herat, Afghanistan</sub> |
+| 660 | [Jamshid Khaksaar](https://github.com/jamshidkhaksaar) <sub>&#64;jamshidkhaksaar</sub> | **6** | 14 | <sub>Afghanistan</sub> |
+| 661 | [Sayed Musawer Hashimi](https://github.com/musawerhashimi) <sub>&#64;musawerhashimi</sub> | **6** | 14 | <sub>Kabul, Afghanistan</sub> |
+| 662 | [Afghan hikar](https://github.com/afghan-hickar) <sub>&#64;afghan-hickar</sub> | **6** | 12 | <sub>Afghanistan</sub> |
+| 663 | [Hasiba Ahmadi](https://github.com/hasibaahmadi) <sub>&#64;hasibaahmadi</sub> | **6** | 12 | <sub>Herat,Afg</sub> |
+| 664 | [MohammadRafi](https://github.com/RafiHasani) <sub>&#64;RafiHasani</sub> | **6** | 12 | <sub>Kabul; Afghanistan</sub> |
+| 665 | [Tariq Ahmadzai](https://github.com/TariqKingCoder) <sub>&#64;TariqKingCoder</sub> | **6** | 10 | <sub>Kabul, Afghanistan</sub> |
+| 666 | [Dawood Emran](https://github.com/dawoodemran) <sub>&#64;dawoodemran</sub> | **6** | 9 | <sub>kabul, Afghanistan</sub> |
+| 667 | [Jawed Poya](https://github.com/Jawed-Poya) <sub>&#64;Jawed-Poya</sub> | **6** | 9 | <sub>Kabul, Afghanistan</sub> |
+| 668 | [Khadija Niazi](https://github.com/khadija-dev01) <sub>&#64;khadija-dev01</sub> | **6** | 9 | <sub>Kabul Afghanistan</sub> |
+| 669 | [Amena&#95;Habibi](https://github.com/amenahabibi) <sub>&#64;amenahabibi</sub> | **6** | 8 | <sub>Kabul, Afganistan</sub> |
+| 670 | [Faridullah Jahed frotan](https://github.com/faridullahfrotan) <sub>&#64;faridullahfrotan</sub> | **6** | 8 | <sub>kabul/Afghanistan</sub> |
+| 671 | [Mohammad Jafar Saberi](https://github.com/mohammadjafarsaberi) <sub>&#64;mohammadjafarsaberi</sub> | **6** | 8 | <sub>Kabul, Afghanistan</sub> |
+| 672 | [Abbas Malikzada](https://github.com/AbbasMalikzada) <sub>&#64;AbbasMalikzada</sub> | **6** | 7 | <sub>Kabul, Afghanistan</sub> |
+| 673 | [Habib Rahmani](https://github.com/HabibRahmani) <sub>&#64;HabibRahmani</sub> | **6** | 7 | <sub>Herat , Afghanistan</sub> |
+| 674 | [Mohammad Naser Nikzad](https://github.com/naser-nikzad) <sub>&#64;naser-nikzad</sub> | **6** | 7 | <sub>Afghanistan, Herat</sub> |
+| 675 | [Noorullah Rezaie](https://github.com/Noor-Rezaie) <sub>&#64;Noor-Rezaie</sub> | **6** | 7 | <sub>Kabul, Afghanistan</sub> |
+| 676 | [Sayed Ahmad Fida](https://github.com/sayedahmadfida) <sub>&#64;sayedahmadfida</sub> | **6** | 7 | <sub>Afghanistan</sub> |
+| 677 | [Abdullah Ghulam](https://github.com/ABD-GHULAM) <sub>&#64;ABD-GHULAM</sub> | **6** | 6 | <sub>Kabul, Afghanistan</sub> |
+| 678 | [Hamida Ashna](https://github.com/hamida-ashna) <sub>&#64;hamida-ashna</sub> | **6** | 6 | <sub>Kabul, Afghanistan</sub> |
+| 679 | [ramazan&#95;ebrahimi](https://github.com/ramazanebrahimi) <sub>&#64;ramazanebrahimi</sub> | **6** | 6 | <sub>Afghanistan-kabul</sub> |
+| 680 | [Ajmal Nasiri](https://github.com/AjmalNasiri) <sub>&#64;AjmalNasiri</sub> | **6** | 5 | <sub>Kabul Afghanistan</sub> |
+| 681 | [Ali Asghar Haidari](https://github.com/aliasghar-haidari) <sub>&#64;aliasghar-haidari</sub> | **6** | 5 | <sub>Afghanistan</sub> |
+| 682 | [Sayed Farid Qattali](https://github.com/FaridQattali) <sub>&#64;FaridQattali</sub> | **6** | 5 | <sub>Herat, Afghanistan</sub> |
+| 683 | [Ghyasuddin Shahab](https://github.com/GhyasShahab) <sub>&#64;GhyasShahab</sub> | **6** | 5 | <sub>Afghanistan</sub> |
+| 684 | [Azizullah Samim](https://github.com/AzSamim) <sub>&#64;AzSamim</sub> | **6** | 4 | <sub>Kabul, Afghanistan</sub> |
+| 685 | [Ehsan Mozaffari](https://github.com/ehsan58) <sub>&#64;ehsan58</sub> | **6** | 4 | <sub>Afghanistan</sub> |
+| 686 | [Hasibullah Jami](https://github.com/Hasib-Jami) <sub>&#64;Hasib-Jami</sub> | **6** | 4 | <sub>Afghanistan &#124; Herat</sub> |
+| 687 | [Habibullah Afghan](https://github.com/Hzadran) <sub>&#64;Hzadran</sub> | **6** | 4 | <sub>Kabul, Afghanistan</sub> |
+| 688 | [Marjan SADAT](https://github.com/Marjan-SADAT) <sub>&#64;Marjan-SADAT</sub> | **6** | 4 | <sub>Kabul, Afghanistan</sub> |
+| 689 | [Zohra](https://github.com/zohraaaa) <sub>&#64;zohraaaa</sub> | **6** | 4 | <sub>Herat, Afghanistan</sub> |
+| 690 | [Milad](https://github.com/M-Ahmadi-2002) <sub>&#64;M-Ahmadi-2002</sub> | **6** | 3 | <sub>Kabul, Afghanistan</sub> |
+| 691 | [M-Faisal Hakimi](https://github.com/M-Faisal-Hakimi) <sub>&#64;M-Faisal-Hakimi</sub> | **6** | 3 | <sub>Kabul Afghanistan</sub> |
+| 692 | [Nazila Mirzaie](https://github.com/NazilaMirzaie) <sub>&#64;NazilaMirzaie</sub> | **6** | 3 | <sub>Kabul, Afghanistan</sub> |
+| 693 | [Shamsuddin Waqef](https://github.com/Waqef) <sub>&#64;Waqef</sub> | **6** | 3 | <sub>Afghanistan</sub> |
+| 694 | [Mustafa Mohammadi](https://github.com/mustafamohammadi1) <sub>&#64;mustafamohammadi1</sub> | **6** | 2 | <sub>Afghanistan</sub> |
+| 695 | [Azizullah Kazimi](https://github.com/azizullahkazimi) <sub>&#64;azizullahkazimi</sub> | **6** | 1 | <sub>Kabul Afghanistan</sub> |
+| 696 | [Habib frozesh](https://github.com/HabibFrozesh1) <sub>&#64;HabibFrozesh1</sub> | **6** | 1 | <sub>Kabul Afghanistan</sub> |
+| 697 | [Hedayat Aasy](https://github.com/HedayatAasy) <sub>&#64;HedayatAasy</sub> | **6** | 1 | <sub>Kabul, Afghanistan</sub> |
+| 698 | [MahtabNabizadah](https://github.com/MahtabNabizadah) <sub>&#64;MahtabNabizadah</sub> | **6** | 1 | <sub>Herat, Afghanistan</sub> |
+| 699 | [Mohammad Yaqoub Naikbin](https://github.com/NaikbinMohammadYaqoub) <sub>&#64;NaikbinMohammadYaqoub</sub> | **6** | 1 | <sub>Kabul, Afghanistan</sub> |
+| 700 | [Naseer Ahmad Shinwari](https://github.com/NaseerAhmadShinwari) <sub>&#64;NaseerAhmadShinwari</sub> | **6** | 1 | <sub>Kabul, Afghanistan</sub> |
+| 701 | [Pasoon Zaland](https://github.com/pasoonzaland) <sub>&#64;pasoonzaland</sub> | **6** | 1 | <sub>Nangarhar, Afghanistan</sub> |
+| 702 | [Qais Khan](https://github.com/QaisKhanFakhree) <sub>&#64;QaisKhanFakhree</sub> | **6** | 1 | <sub>Kabul, Afghanistan</sub> |
+| 703 | [Saleh Mohammad Aria](https://github.com/data30) <sub>&#64;data30</sub> | **6** | 0 | <sub>Afghanistan</sub> |
+| 704 | [Sohrab Rokhshan](https://github.com/sohrabrokhshan) <sub>&#64;sohrabrokhshan</sub> | **6** | 0 | <sub>Herat Afghanistan</sub> |
+| 705 | [Weorz](https://github.com/weorz) <sub>&#64;weorz</sub> | **6** | 0 | <sub>Afganistan</sub> |
+| 706 | [Sanaullah Shaheer](https://github.com/everythingfreee) <sub>&#64;everythingfreee</sub> | **5** | 43 | <sub>Afghanistan</sub> |
+| 707 | [khalid](https://github.com/khalid-atayee) <sub>&#64;khalid-atayee</sub> | **5** | 41 | <sub>Kabul,Afghanistan</sub> |
+| 708 | [MRX](https://github.com/MrxTeam01) <sub>&#64;MrxTeam01</sub> | **5** | 40 | <sub>Afghanistan</sub> |
+| 709 | [Abdulahmad](https://github.com/Abdulahmad-Matin) <sub>&#64;Abdulahmad-Matin</sub> | **5** | 36 | <sub>herat/afghanistan</sub> |
+| 710 | [Khalid Rahman Hanify](https://github.com/khalidrahmanhanify) <sub>&#64;khalidrahmanhanify</sub> | **5** | 36 | <sub>Afghanistan</sub> |
+| 711 | [Murtaza](https://github.com/MurtazaHoshmand) <sub>&#64;MurtazaHoshmand</sub> | **5** | 36 | <sub>Afghanistan</sub> |
+| 712 | [Samir Danial Bayat](https://github.com/SamirDanial) <sub>&#64;SamirDanial</sub> | **5** | 35 | <sub>Afghanistan</sub> |
+| 713 | [Sayed Mustafa](https://github.com/sayed-mustafa-hussaini) <sub>&#64;sayed-mustafa-hussaini</sub> | **5** | 35 | <sub>Kabul, Afghanistan</sub> |
+| 714 | [Ali Abdullah Nasiri](https://github.com/aliabdullahnasiri) <sub>&#64;aliabdullahnasiri</sub> | **5** | 34 | <sub>Kabul, Afghanistan</sub> |
+| 715 | [Noorullah Qayoumi](https://github.com/nooriallah) <sub>&#64;nooriallah</sub> | **5** | 34 | <sub>Kabul, Afghanistan</sub> |
+| 716 | [Sohrab Malikzada](https://github.com/Sohrab-Malikzada) <sub>&#64;Sohrab-Malikzada</sub> | **5** | 34 | <sub>Kabul , Afghanistan</sub> |
+| 717 | [Abdullah Hamidy](https://github.com/abdullah-hamidy) <sub>&#64;abdullah-hamidy</sub> | **5** | 33 | <sub>Kabul, Afghanistan</sub> |
+| 718 | [Muhammad Mosa Agha Jahanmal](https://github.com/MohammadMosaAghaJahanmal) <sub>&#64;MohammadMosaAghaJahanmal</sub> | **5** | 32 | <sub>Kandahar, Afghanistan</sub> |
+| 719 | [Mohammad Sharif Hussaini](https://github.com/Sharif-pilot) <sub>&#64;Sharif-pilot</sub> | **5** | 30 | <sub>Kabul,Afghanistan</sub> |
+| 720 | [Mohmmad Ozair Khurami](https://github.com/Ozair0101) <sub>&#64;Ozair0101</sub> | **5** | 26 | <sub>Kabul, Afghanistan</sub> |
+| 721 | [Ahmad Belal Mansoori](https://github.com/Belal-Ahmad-2020) <sub>&#64;Belal-Ahmad-2020</sub> | **5** | 25 | <sub>Kabul Afghanistan</sub> |
+| 722 | [Khumari Ayoub](https://github.com/marookh) <sub>&#64;marookh</sub> | **5** | 24 | <sub>Afghanistan</sub> |
+| 723 | [Abdul Rahman Sherzad](https://github.com/absherzad) <sub>&#64;absherzad</sub> | **5** | 19 | <sub>Herat, Afghanistan</sub> |
+| 724 | [Amir Shah](https://github.com/amirshah093) <sub>&#64;amirshah093</sub> | **5** | 19 | <sub>Kabul, Afghanistan</sub> |
+| 725 | [Ali Reza Habibi](https://github.com/ahabibidev) <sub>&#64;ahabibidev</sub> | **5** | 18 | <sub>Kabul, Afghanistan</sub> |
+| 726 | [&#64;SAMI](https://github.com/samiullah119) <sub>&#64;samiullah119</sub> | **5** | 18 | <sub>Afghanistan-kabul</sub> |
+| 727 | [Ali shafaie](https://github.com/Ali-shafaie) <sub>&#64;Ali-shafaie</sub> | **5** | 17 | <sub>Shari-e-naw, Kabul, Afghanistan</sub> |
+| 728 | [Fauzia](https://github.com/ffauziaa) <sub>&#64;ffauziaa</sub> | **5** | 17 | <sub>Afghanistan</sub> |
+| 729 | [Raihan O](https://github.com/RaehanO) <sub>&#64;RaehanO</sub> | **5** | 17 | <sub>Kabul, Afghanistan</sub> |
+| 730 | [Wahid Aliyar](https://github.com/Wahidaliyar) <sub>&#64;Wahidaliyar</sub> | **5** | 16 | <sub>Kabul/Afghanistan</sub> |
+| 731 | [Warhammerali](https://github.com/PurpleBracket) <sub>&#64;PurpleBracket</sub> | **5** | 15 | <sub>Afghanistan</sub> |
+| 732 | [Alina](https://github.com/Alinasarwary) <sub>&#64;Alinasarwary</sub> | **5** | 14 | <sub>Herat-Afghanistan</sub> |
+| 733 | [Esmatullah Farjad](https://github.com/Esmat-Farjad) <sub>&#64;Esmat-Farjad</sub> | **5** | 14 | <sub>Afghanistan</sub> |
+| 734 | [Sayed Ahmad Haidri](https://github.com/Sayedahmadhaidari) <sub>&#64;Sayedahmadhaidari</sub> | **5** | 14 | <sub>Afghanistan</sub> |
+| 735 | [Humaira Ahmadi](https://github.com/Humaira786-a) <sub>&#64;Humaira786-a</sub> | **5** | 13 | <sub>Kabul,Afghanistan</sub> |
+| 736 | [M.Bilal Turabi Niazai](https://github.com/bilalturabiniazi) <sub>&#64;bilalturabiniazi</sub> | **5** | 12 | <sub>kabul Afghanistan</sub> |
+| 737 | [Mahnaz Ataie](https://github.com/Mahnaz-Ataie) <sub>&#64;Mahnaz-Ataie</sub> | **5** | 12 | <sub>Herat-Afghanistan</sub> |
+| 738 | [Abdul Baes Muhammadi](https://github.com/MustafaZahaak) <sub>&#64;MustafaZahaak</sub> | **5** | 12 | <sub>Afghanistan</sub> |
+| 739 | [Rahmatullah Alizada](https://github.com/Rahmatullah2004) <sub>&#64;Rahmatullah2004</sub> | **5** | 12 | <sub>Kabul, Afghanistan</sub> |
+| 740 | [Tamana Rajabi](https://github.com/Tamana121) <sub>&#64;Tamana121</sub> | **5** | 12 | <sub>AFGHANISTAN</sub> |
+| 741 | [Amanullah Saeed](https://github.com/Aman-Saeed) <sub>&#64;Aman-Saeed</sub> | **5** | 11 | <sub>Kabul Afghanistan</sub> |
+| 742 | [Gulrahim Anzoor](https://github.com/GulrahimAnzoor) <sub>&#64;GulrahimAnzoor</sub> | **5** | 11 | <sub>Kabul , Afghanistan</sub> |
+| 743 | [Ramez A. Rayyan](https://github.com/RamezRayyan64) <sub>&#64;RamezRayyan64</sub> | **5** | 11 | <sub>Herat, Afghanistan</sub> |
+| 744 | [Saifullah Mansoori](https://github.com/SaifullahMansoori) <sub>&#64;SaifullahMansoori</sub> | **5** | 11 | <sub>Kabul Afghanistan</sub> |
+| 745 | [Zahra Ahmadi](https://github.com/zahraahmadi2025) <sub>&#64;zahraahmadi2025</sub> | **5** | 11 | <sub>Jaghori,Ghazni,Afghanistan</sub> |
+| 746 | [Abdul Basir Ebadi](https://github.com/basirebadi) <sub>&#64;basirebadi</sub> | **5** | 10 | <sub>Kabul, Afghanistan</sub> |
+| 747 | [Noor Mohammad Rahimi](https://github.com/code-lish) <sub>&#64;code-lish</sub> | **5** | 10 | <sub>Herat</sub> |
+| 748 | [Razia Sabeghi](https://github.com/rasa7585) <sub>&#64;rasa7585</sub> | **5** | 10 | <sub>Afghanistan - Herat</sub> |
+| 749 | [Ahmad Owais Raoufi](https://github.com/WaisRaoufi) <sub>&#64;WaisRaoufi</sub> | **5** | 10 | <sub>Herat</sub> |
+| 750 | [Abdulrahman raheemi](https://github.com/Abdulrahman-909) <sub>&#64;Abdulrahman-909</sub> | **5** | 9 | <sub>afghanistan</sub> |
 
 </details>
 
@@ -1406,77 +1406,77 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Marwa Malikzada](https://github.com/marwamalikzada) <sub>&#64;marwamalikzada</sub> | **5** | 9 | <sub>Afghanistan, Kabul</sub> |
-| 752 | [Shafiq](https://github.com/Shafiqfarookhi) <sub>&#64;Shafiqfarookhi</sub> | **5** | 9 | <sub>Herat , Afghanistan</sub> |
-| 753 | [Maruf Sharifi](https://github.com/thesharifi) <sub>&#64;thesharifi</sub> | **5** | 9 | <sub>Herat, Afghanistan</sub> |
-| 754 | [Azim&#95;Ebrahemi](https://github.com/azimebrahemi) <sub>&#64;azimebrahemi</sub> | **5** | 8 | <sub>Ehasan Plaza, near Hajji Yaqoub…</sub> |
-| 755 | [Besmellah Bassam](https://github.com/BesmellahBassam) <sub>&#64;BesmellahBassam</sub> | **5** | 8 | <sub>Herat, Afghanistan</sub> |
-| 756 | [Nasir Ahmad Ehsan](https://github.com/nasir-ehsan-83) <sub>&#64;nasir-ehsan-83</sub> | **5** | 8 | <sub>Herat, Afghanistan</sub> |
-| 757 | [SAMI HASSAN](https://github.com/SamimHassan) <sub>&#64;SamimHassan</sub> | **5** | 8 | <sub>Khost afghanistan</sub> |
-| 758 | [Afghan Coders](https://github.com/afghancoders) <sub>&#64;afghancoders</sub> | **5** | 7 | <sub>Afghanistan</sub> |
-| 759 | [Hamed Fazeli](https://github.com/hamedfazile21) <sub>&#64;hamedfazile21</sub> | **5** | 7 | <sub>Afghanistan</sub> |
-| 760 | [Mahnaz Zafari](https://github.com/Mahnaz-Hub) <sub>&#64;Mahnaz-Hub</sub> | **5** | 7 | <sub>Kabul, Afghanistan</sub> |
-| 761 | [Mirajuddin Haidari](https://github.com/MirajHaidari) <sub>&#64;MirajHaidari</sub> | **5** | 7 | <sub>Kabul, Afghanistan</sub> |
-| 762 | [Rashed Rahimi](https://github.com/RashedRahimi) <sub>&#64;RashedRahimi</sub> | **5** | 7 | <sub>Herat, Afghanistan</sub> |
-| 763 | [Elham Karbasi](https://github.com/Elham-karbasi) <sub>&#64;Elham-karbasi</sub> | **5** | 6 | <sub>Kandahar, Afghanistan</sub> |
-| 764 | [f](https://github.com/Stommm) <sub>&#64;Stommm</sub> | **5** | 6 | <sub>afghanistan</sub> |
-| 765 | [Samir](https://github.com/samir-ahmad1) <sub>&#64;samir-ahmad1</sub> | **5** | 5 | <sub>Kabul,Afghanistan</sub> |
-| 766 | [Shila Walizade](https://github.com/ShilaWalizade2121) <sub>&#64;ShilaWalizade2121</sub> | **5** | 5 | <sub>Herat , Afghanistan</sub> |
-| 767 | [Shoaib Naseri](https://github.com/ShoaibNaseri) <sub>&#64;ShoaibNaseri</sub> | **5** | 5 | <sub>Afghanistan</sub> |
-| 768 | [Sohail Ahmad](https://github.com/sohail861) <sub>&#64;sohail861</sub> | **5** | 5 | <sub>Kabul, Afghanistan</sub> |
-| 769 | [Mustafa Wahrez](https://github.com/wahrez) <sub>&#64;wahrez</sub> | **5** | 5 | <sub>Kabul, Afghanistan</sub> |
-| 770 | [Esmatullah](https://github.com/Esmatullah-rah) <sub>&#64;Esmatullah-rah</sub> | **5** | 4 | <sub>Herat</sub> |
-| 771 | [Halima Khalili](https://github.com/halimakhalili) <sub>&#64;halimakhalili</sub> | **5** | 4 | <sub>Kabul, Afghanistan</sub> |
-| 772 | [Paiman Mohammadi](https://github.com/paimanmohammdi2024) <sub>&#64;paimanmohammdi2024</sub> | **5** | 4 | <sub>Afghanistan</sub> |
-| 773 | [Abdullah](https://github.com/AhadiAbdullah) <sub>&#64;AhadiAbdullah</sub> | **5** | 3 | <sub>Afghanistan</sub> |
-| 774 | [mirehsanahady2017-glitch](https://github.com/mirehsanahady2017-glitch) <sub>&#64;mirehsanahady2017-glitch</sub> | **5** | 3 | <sub>Afghanistan</sub> |
-| 775 | [Mohammad Hussain Elham](https://github.com/MohammadHussainElham) <sub>&#64;MohammadHussainElham</sub> | **5** | 3 | <sub>Kabul, Afghanistan</sub> |
-| 776 | [Mohammad Samir Ashkan](https://github.com/MohammadSamirAskan) <sub>&#64;MohammadSamirAskan</sub> | **5** | 3 | <sub>Afghanistan</sub> |
-| 777 | [Samiullah Hamza](https://github.com/Sami-Hamza) <sub>&#64;Sami-Hamza</sub> | **5** | 3 | <sub>Kabul,Afghanistan</sub> |
-| 778 | [SodabaRasoly](https://github.com/sodaba) <sub>&#64;sodaba</sub> | **5** | 3 | <sub>Herat, Afghanistan</sub> |
-| 779 | [BashirAhmadZamani](https://github.com/BashirAhmadZamani) <sub>&#64;BashirAhmadZamani</sub> | **5** | 2 | <sub>A3, Kabul, Afghanistan</sub> |
-| 780 | [Kamiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii](https://github.com/bitchasskami) <sub>&#64;bitchasskami</sub> | **5** | 2 | <sub>Afghanistan</sub> |
-| 781 | [Shaheen sadatzai](https://github.com/shaheensadatzai) <sub>&#64;shaheensadatzai</sub> | **5** | 2 | <sub>Kabul Afghanistan</sub> |
-| 782 | [Sibghatullah Razeeqi](https://github.com/Sibghat-Razeeqi) <sub>&#64;Sibghat-Razeeqi</sub> | **5** | 2 | <sub>Wardak, Afghanistan</sub> |
-| 783 | [Hakim Nizami](https://github.com/hakimnizami89) <sub>&#64;hakimnizami89</sub> | **5** | 1 | <sub>Afghanistan, Kabul</sub> |
-| 784 | [Zahra Yosefi](https://github.com/u3efi) <sub>&#64;u3efi</sub> | **5** | 1 | <sub>Herat, Afghanistan</sub> |
-| 785 | [Altaf hussain](https://github.com/4lt4f-dev) <sub>&#64;4lt4f-dev</sub> | **5** | 0 | <sub>کابل افغانستان</sub> |
-| 786 | [Cuevas Rolling](https://github.com/cuevasluv) <sub>&#64;cuevasluv</sub> | **5** | 0 | <sub>Kabul Afghanistan</sub> |
-| 787 | [Mansour Sediqi](https://github.com/MansourSediqi) <sub>&#64;MansourSediqi</sub> | **5** | 0 | <sub>Herat, Afghanistan</sub> |
-| 788 | [Salimkakar](https://github.com/salim-kakar) <sub>&#64;salim-kakar</sub> | **5** | 0 | <sub>Afghanistan</sub> |
-| 789 | [ahmadullah](https://github.com/ahmadullahnikzad) <sub>&#64;ahmadullahnikzad</sub> | **4** | 101 | <sub>Afghanistan</sub> |
-| 790 | [Omid Rahimi](https://github.com/OmidRahimi12) <sub>&#64;OmidRahimi12</sub> | **4** | 54 | <sub>Herat</sub> |
-| 791 | [Khurshid Khan](https://github.com/KhurshidSunny) <sub>&#64;KhurshidSunny</sub> | **4** | 46 | <sub>Jalalabad, Nangarhar, Afghanist…</sub> |
-| 792 | [Asrar Ahmad Ehsan](https://github.com/asrarahmadehsan) <sub>&#64;asrarahmadehsan</sub> | **4** | 29 | <sub>Herat, Afghanistan</sub> |
-| 793 | [Pahlawan Rahmani](https://github.com/masonrahmani) <sub>&#64;masonrahmani</sub> | **4** | 28 | <sub>kabul , Afghanistan</sub> |
-| 794 | [Sediqa Baqeri](https://github.com/SediqaBaqeri889) <sub>&#64;SediqaBaqeri889</sub> | **4** | 28 | <sub>Afghanistan</sub> |
-| 795 | [Abbas](https://github.com/AbbasAlizada1380) <sub>&#64;AbbasAlizada1380</sub> | **4** | 27 | <sub>Kabul Afghanistan</sub> |
-| 796 | [Alisina Rezaei](https://github.com/DevAlisina) <sub>&#64;DevAlisina</sub> | **4** | 26 | <sub>Herat, Afghanistan</sub> |
-| 797 | [Hekmatullah](https://github.com/HikmatullahEhsan) <sub>&#64;HikmatullahEhsan</sub> | **4** | 26 | <sub>Kabul , Afghanistan</sub> |
-| 798 | [Amir M. Zahed](https://github.com/tetsci-2010) <sub>&#64;tetsci-2010</sub> | **4** | 25 | <sub>Afghanistan, Herat City</sub> |
-| 799 | [Mohammad Hanif Shahi](https://github.com/hanifshahy) <sub>&#64;hanifshahy</sub> | **4** | 24 | <sub>Afghanistan, Herat, Guzara</sub> |
-| 800 | [AhmadFarzadHakimi](https://github.com/AhmadFarzad175) <sub>&#64;AhmadFarzad175</sub> | **4** | 23 | <sub>kabul, Afghanistan</sub> |
-| 801 | [Ghufran Ataie](https://github.com/ghufranataie) <sub>&#64;ghufranataie</sub> | **4** | 23 | <sub>Mazar-e Sharif, Balkh, Afghanis…</sub> |
-| 802 | [Ataullah Arabzai](https://github.com/ataullaharabzai) <sub>&#64;ataullaharabzai</sub> | **4** | 21 | <sub>Jalalabad Afghanistan</sub> |
-| 803 | [Abdul Ghafor Sabury](https://github.com/gsabury) <sub>&#64;gsabury</sub> | **4** | 20 | <sub>Herat, Afghanistan</sub> |
-| 804 | [Mohammad Aziz Nabizada](https://github.com/aziznabizada) <sub>&#64;aziznabizada</sub> | **4** | 19 | <sub>Kabul Afghanistan</sub> |
-| 805 | [Mohammad Kamal](https://github.com/MKamal369) <sub>&#64;MKamal369</sub> | **4** | 19 | <sub>Kabul, Afghanistan</sub> |
-| 806 | [Sarwar](https://github.com/sarwaraminy) <sub>&#64;sarwaraminy</sub> | **4** | 19 | <sub>Kabul, Afghanistan</sub> |
-| 807 | [Sayed Naeem Hashemi](https://github.com/afgcoding) <sub>&#64;afgcoding</sub> | **4** | 18 | <sub>Afghanistan</sub> |
-| 808 | [Mohammad Hasib Habibzadeh](https://github.com/hasibHabibzadah) <sub>&#64;hasibHabibzadah</sub> | **4** | 18 | <sub>Afghanistan, Herat</sub> |
-| 809 | [Hosna Aazim](https://github.com/HosnaAazim) <sub>&#64;HosnaAazim</sub> | **4** | 18 | <sub>Herat, Afghanistan</sub> |
-| 810 | [SCA3FACE](https://github.com/noaimahmad) <sub>&#64;noaimahmad</sub> | **4** | 18 | <sub>Afghanistan</sub> |
-| 811 | [Ahmad Zubair Amini](https://github.com/zubairamini) <sub>&#64;zubairamini</sub> | **4** | 18 | <sub>Kabul, Afghanistan</sub> |
-| 812 | [mahdi safari](https://github.com/mahdi2013safari) <sub>&#64;mahdi2013safari</sub> | **4** | 17 | <sub>Afghanistan Kabul</sub> |
-| 813 | [Merwais Jalili](https://github.com/Mr-J31) <sub>&#64;Mr-J31</sub> | **4** | 17 | <sub>Herat Afghanistan</sub> |
-| 814 | [Shahid Jan Amin](https://github.com/ShahidJanAmin) <sub>&#64;ShahidJanAmin</sub> | **4** | 17 | <sub>Afghanistan</sub> |
-| 815 | [pro tips](https://github.com/protipscs) <sub>&#64;protipscs</sub> | **4** | 16 | <sub>Afghanistan</sub> |
-| 816 | [Saif Ur Rahman Quraishi](https://github.com/quraishi12) <sub>&#64;quraishi12</sub> | **4** | 16 | <sub>Kabul Afghanistan</sub> |
-| 817 | [Rohullah Noori](https://github.com/Rohullah-Noori) <sub>&#64;Rohullah-Noori</sub> | **4** | 16 | <sub>Herat-Afghanistan</sub> |
-| 818 | [Mohammad Zarif Hossain Yar](https://github.com/Zarif2024) <sub>&#64;Zarif2024</sub> | **4** | 16 | <sub>Afghanistan</sub> |
-| 819 | [HamiD Hosini](https://github.com/HamiDHosini) <sub>&#64;HamiDHosini</sub> | **4** | 15 | <sub>Afghanistan-Herat</sub> |
-| 820 | [Aqida](https://github.com/AqidaHaidari) <sub>&#64;AqidaHaidari</sub> | **4** | 14 | <sub>Heart,Afghanistan</sub> |
-| 821 | [Ali Reza Daneshyar](https://github.com/ali10460) <sub>&#64;ali10460</sub> | **4** | 13 | <sub>📍 Kabul - Afghanistan</sub> |
+| 751 | [Kasib Zinar](https://github.com/Kasibzinar) <sub>&#64;Kasibzinar</sub> | **5** | 9 | <sub>Khost Afghanistan</sub> |
+| 752 | [Marwa Malikzada](https://github.com/marwamalikzada) <sub>&#64;marwamalikzada</sub> | **5** | 9 | <sub>Afghanistan, Kabul</sub> |
+| 753 | [Shafiq](https://github.com/Shafiqfarookhi) <sub>&#64;Shafiqfarookhi</sub> | **5** | 9 | <sub>Herat , Afghanistan</sub> |
+| 754 | [Maruf Sharifi](https://github.com/thesharifi) <sub>&#64;thesharifi</sub> | **5** | 9 | <sub>Herat, Afghanistan</sub> |
+| 755 | [Azim&#95;Ebrahemi](https://github.com/azimebrahemi) <sub>&#64;azimebrahemi</sub> | **5** | 8 | <sub>Ehasan Plaza, near Hajji Yaqoub…</sub> |
+| 756 | [Besmellah Bassam](https://github.com/BesmellahBassam) <sub>&#64;BesmellahBassam</sub> | **5** | 8 | <sub>Herat, Afghanistan</sub> |
+| 757 | [Nasir Ahmad Ehsan](https://github.com/nasir-ehsan-83) <sub>&#64;nasir-ehsan-83</sub> | **5** | 8 | <sub>Herat, Afghanistan</sub> |
+| 758 | [SAMI HASSAN](https://github.com/SamimHassan) <sub>&#64;SamimHassan</sub> | **5** | 8 | <sub>Khost afghanistan</sub> |
+| 759 | [Afghan Coders](https://github.com/afghancoders) <sub>&#64;afghancoders</sub> | **5** | 7 | <sub>Afghanistan</sub> |
+| 760 | [Hamed Fazeli](https://github.com/hamedfazile21) <sub>&#64;hamedfazile21</sub> | **5** | 7 | <sub>Afghanistan</sub> |
+| 761 | [Mahnaz Zafari](https://github.com/Mahnaz-Hub) <sub>&#64;Mahnaz-Hub</sub> | **5** | 7 | <sub>Kabul, Afghanistan</sub> |
+| 762 | [Mirajuddin Haidari](https://github.com/MirajHaidari) <sub>&#64;MirajHaidari</sub> | **5** | 7 | <sub>Kabul, Afghanistan</sub> |
+| 763 | [Rashed Rahimi](https://github.com/RashedRahimi) <sub>&#64;RashedRahimi</sub> | **5** | 7 | <sub>Herat, Afghanistan</sub> |
+| 764 | [Elham Karbasi](https://github.com/Elham-karbasi) <sub>&#64;Elham-karbasi</sub> | **5** | 6 | <sub>Kandahar, Afghanistan</sub> |
+| 765 | [f](https://github.com/Stommm) <sub>&#64;Stommm</sub> | **5** | 6 | <sub>afghanistan</sub> |
+| 766 | [Samir](https://github.com/samir-ahmad1) <sub>&#64;samir-ahmad1</sub> | **5** | 5 | <sub>Kabul,Afghanistan</sub> |
+| 767 | [Shila Walizade](https://github.com/ShilaWalizade2121) <sub>&#64;ShilaWalizade2121</sub> | **5** | 5 | <sub>Herat , Afghanistan</sub> |
+| 768 | [Shoaib Naseri](https://github.com/ShoaibNaseri) <sub>&#64;ShoaibNaseri</sub> | **5** | 5 | <sub>Afghanistan</sub> |
+| 769 | [Sohail Ahmad](https://github.com/sohail861) <sub>&#64;sohail861</sub> | **5** | 5 | <sub>Kabul, Afghanistan</sub> |
+| 770 | [Mustafa Wahrez](https://github.com/wahrez) <sub>&#64;wahrez</sub> | **5** | 5 | <sub>Kabul, Afghanistan</sub> |
+| 771 | [Esmatullah](https://github.com/Esmatullah-rah) <sub>&#64;Esmatullah-rah</sub> | **5** | 4 | <sub>Herat</sub> |
+| 772 | [Halima Khalili](https://github.com/halimakhalili) <sub>&#64;halimakhalili</sub> | **5** | 4 | <sub>Kabul, Afghanistan</sub> |
+| 773 | [Paiman Mohammadi](https://github.com/paimanmohammdi2024) <sub>&#64;paimanmohammdi2024</sub> | **5** | 4 | <sub>Afghanistan</sub> |
+| 774 | [Abdullah](https://github.com/AhadiAbdullah) <sub>&#64;AhadiAbdullah</sub> | **5** | 3 | <sub>Afghanistan</sub> |
+| 775 | [mirehsanahady2017-glitch](https://github.com/mirehsanahady2017-glitch) <sub>&#64;mirehsanahady2017-glitch</sub> | **5** | 3 | <sub>Afghanistan</sub> |
+| 776 | [Mohammad Hussain Elham](https://github.com/MohammadHussainElham) <sub>&#64;MohammadHussainElham</sub> | **5** | 3 | <sub>Kabul, Afghanistan</sub> |
+| 777 | [Mohammad Samir Ashkan](https://github.com/MohammadSamirAskan) <sub>&#64;MohammadSamirAskan</sub> | **5** | 3 | <sub>Afghanistan</sub> |
+| 778 | [Samiullah Hamza](https://github.com/Sami-Hamza) <sub>&#64;Sami-Hamza</sub> | **5** | 3 | <sub>Kabul,Afghanistan</sub> |
+| 779 | [SodabaRasoly](https://github.com/sodaba) <sub>&#64;sodaba</sub> | **5** | 3 | <sub>Herat, Afghanistan</sub> |
+| 780 | [BashirAhmadZamani](https://github.com/BashirAhmadZamani) <sub>&#64;BashirAhmadZamani</sub> | **5** | 2 | <sub>A3, Kabul, Afghanistan</sub> |
+| 781 | [Kamiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii](https://github.com/bitchasskami) <sub>&#64;bitchasskami</sub> | **5** | 2 | <sub>Afghanistan</sub> |
+| 782 | [Shaheen sadatzai](https://github.com/shaheensadatzai) <sub>&#64;shaheensadatzai</sub> | **5** | 2 | <sub>Kabul Afghanistan</sub> |
+| 783 | [Sibghatullah Razeeqi](https://github.com/Sibghat-Razeeqi) <sub>&#64;Sibghat-Razeeqi</sub> | **5** | 2 | <sub>Wardak, Afghanistan</sub> |
+| 784 | [Hakim Nizami](https://github.com/hakimnizami89) <sub>&#64;hakimnizami89</sub> | **5** | 1 | <sub>Afghanistan, Kabul</sub> |
+| 785 | [Zahra Yosefi](https://github.com/u3efi) <sub>&#64;u3efi</sub> | **5** | 1 | <sub>Herat, Afghanistan</sub> |
+| 786 | [Altaf hussain](https://github.com/4lt4f-dev) <sub>&#64;4lt4f-dev</sub> | **5** | 0 | <sub>کابل افغانستان</sub> |
+| 787 | [Cuevas Rolling](https://github.com/cuevasluv) <sub>&#64;cuevasluv</sub> | **5** | 0 | <sub>Kabul Afghanistan</sub> |
+| 788 | [Mansour Sediqi](https://github.com/MansourSediqi) <sub>&#64;MansourSediqi</sub> | **5** | 0 | <sub>Herat, Afghanistan</sub> |
+| 789 | [Salimkakar](https://github.com/salim-kakar) <sub>&#64;salim-kakar</sub> | **5** | 0 | <sub>Afghanistan</sub> |
+| 790 | [ahmadullah](https://github.com/ahmadullahnikzad) <sub>&#64;ahmadullahnikzad</sub> | **4** | 101 | <sub>Afghanistan</sub> |
+| 791 | [Omid Rahimi](https://github.com/OmidRahimi12) <sub>&#64;OmidRahimi12</sub> | **4** | 54 | <sub>Herat</sub> |
+| 792 | [Khurshid Khan](https://github.com/KhurshidSunny) <sub>&#64;KhurshidSunny</sub> | **4** | 46 | <sub>Jalalabad, Nangarhar, Afghanist…</sub> |
+| 793 | [Asrar Ahmad Ehsan](https://github.com/asrarahmadehsan) <sub>&#64;asrarahmadehsan</sub> | **4** | 29 | <sub>Herat, Afghanistan</sub> |
+| 794 | [Pahlawan Rahmani](https://github.com/masonrahmani) <sub>&#64;masonrahmani</sub> | **4** | 28 | <sub>kabul , Afghanistan</sub> |
+| 795 | [Sediqa Baqeri](https://github.com/SediqaBaqeri889) <sub>&#64;SediqaBaqeri889</sub> | **4** | 28 | <sub>Afghanistan</sub> |
+| 796 | [Abbas](https://github.com/AbbasAlizada1380) <sub>&#64;AbbasAlizada1380</sub> | **4** | 27 | <sub>Kabul Afghanistan</sub> |
+| 797 | [Alisina Rezaei](https://github.com/DevAlisina) <sub>&#64;DevAlisina</sub> | **4** | 26 | <sub>Herat, Afghanistan</sub> |
+| 798 | [Hekmatullah](https://github.com/HikmatullahEhsan) <sub>&#64;HikmatullahEhsan</sub> | **4** | 26 | <sub>Kabul , Afghanistan</sub> |
+| 799 | [Amir M. Zahed](https://github.com/tetsci-2010) <sub>&#64;tetsci-2010</sub> | **4** | 25 | <sub>Afghanistan, Herat City</sub> |
+| 800 | [Mohammad Hanif Shahi](https://github.com/hanifshahy) <sub>&#64;hanifshahy</sub> | **4** | 24 | <sub>Afghanistan, Herat, Guzara</sub> |
+| 801 | [AhmadFarzadHakimi](https://github.com/AhmadFarzad175) <sub>&#64;AhmadFarzad175</sub> | **4** | 23 | <sub>kabul, Afghanistan</sub> |
+| 802 | [Ghufran Ataie](https://github.com/ghufranataie) <sub>&#64;ghufranataie</sub> | **4** | 23 | <sub>Mazar-e Sharif, Balkh, Afghanis…</sub> |
+| 803 | [Ataullah Arabzai](https://github.com/ataullaharabzai) <sub>&#64;ataullaharabzai</sub> | **4** | 21 | <sub>Jalalabad Afghanistan</sub> |
+| 804 | [Abdul Ghafor Sabury](https://github.com/gsabury) <sub>&#64;gsabury</sub> | **4** | 20 | <sub>Herat, Afghanistan</sub> |
+| 805 | [Mohammad Aziz Nabizada](https://github.com/aziznabizada) <sub>&#64;aziznabizada</sub> | **4** | 19 | <sub>Kabul Afghanistan</sub> |
+| 806 | [Mohammad Kamal](https://github.com/MKamal369) <sub>&#64;MKamal369</sub> | **4** | 19 | <sub>Kabul, Afghanistan</sub> |
+| 807 | [Sarwar](https://github.com/sarwaraminy) <sub>&#64;sarwaraminy</sub> | **4** | 19 | <sub>Kabul, Afghanistan</sub> |
+| 808 | [Sayed Naeem Hashemi](https://github.com/afgcoding) <sub>&#64;afgcoding</sub> | **4** | 18 | <sub>Afghanistan</sub> |
+| 809 | [Mohammad Hasib Habibzadeh](https://github.com/hasibHabibzadah) <sub>&#64;hasibHabibzadah</sub> | **4** | 18 | <sub>Afghanistan, Herat</sub> |
+| 810 | [Hosna Aazim](https://github.com/HosnaAazim) <sub>&#64;HosnaAazim</sub> | **4** | 18 | <sub>Herat, Afghanistan</sub> |
+| 811 | [SCA3FACE](https://github.com/noaimahmad) <sub>&#64;noaimahmad</sub> | **4** | 18 | <sub>Afghanistan</sub> |
+| 812 | [Ahmad Zubair Amini](https://github.com/zubairamini) <sub>&#64;zubairamini</sub> | **4** | 18 | <sub>Kabul, Afghanistan</sub> |
+| 813 | [mahdi safari](https://github.com/mahdi2013safari) <sub>&#64;mahdi2013safari</sub> | **4** | 17 | <sub>Afghanistan Kabul</sub> |
+| 814 | [Merwais Jalili](https://github.com/Mr-J31) <sub>&#64;Mr-J31</sub> | **4** | 17 | <sub>Herat Afghanistan</sub> |
+| 815 | [Shahid Jan Amin](https://github.com/ShahidJanAmin) <sub>&#64;ShahidJanAmin</sub> | **4** | 17 | <sub>Afghanistan</sub> |
+| 816 | [pro tips](https://github.com/protipscs) <sub>&#64;protipscs</sub> | **4** | 16 | <sub>Afghanistan</sub> |
+| 817 | [Saif Ur Rahman Quraishi](https://github.com/quraishi12) <sub>&#64;quraishi12</sub> | **4** | 16 | <sub>Kabul Afghanistan</sub> |
+| 818 | [Rohullah Noori](https://github.com/Rohullah-Noori) <sub>&#64;Rohullah-Noori</sub> | **4** | 16 | <sub>Herat-Afghanistan</sub> |
+| 819 | [Mohammad Zarif Hossain Yar](https://github.com/Zarif2024) <sub>&#64;Zarif2024</sub> | **4** | 16 | <sub>Afghanistan</sub> |
+| 820 | [HamiD Hosini](https://github.com/HamiDHosini) <sub>&#64;HamiDHosini</sub> | **4** | 15 | <sub>Afghanistan-Herat</sub> |
+| 821 | [Aqida](https://github.com/AqidaHaidari) <sub>&#64;AqidaHaidari</sub> | **4** | 14 | <sub>Heart,Afghanistan</sub> |
 | 822 | [Abdul Bashir Rezaie](https://github.com/BashirRezaiee) <sub>&#64;BashirRezaiee</sub> | **4** | 13 | <sub>Afghanistan</sub> |
 | 823 | [Masouda shams](https://github.com/masoudashams) <sub>&#64;masoudashams</sub> | **4** | 13 | <sub>kabul,Afghanistan</sub> |
 | 824 | [Nesarahmad Morady](https://github.com/nasarahmadmorady2000) <sub>&#64;nasarahmadmorady2000</sub> | **4** | 13 | <sub>Afghanistan, Herat provence</sub> |
@@ -1672,7 +1672,7 @@
 | Herat Afghanistan | 22 | ▋ | #39 <a href="https://github.com/Eehrari">&#64;Eehrari</a> |
 | Herat-Afghanistan | 17 | ▌ | #56 <a href="https://github.com/adela-ahmadi">&#64;adela-ahmadi</a> |
 | Kandahar | 10 | ▎ | #288 <a href="https://github.com/AbRahmanMamnoon">&#64;AbRahmanMamnoon</a> |
-| Kabul - Afghanistan | 8 | ▎ | #244 <a href="https://github.com/bizhan01">&#64;bizhan01</a> |
+| Kabul - Afghanistan | 9 | ▎ | #244 <a href="https://github.com/bizhan01">&#64;bizhan01</a> |
 | Kabul-Afghanistan | 7 | ▎ | #5 <a href="https://github.com/SanaTameem">&#64;SanaTameem</a> |
 | Ghazni Afghanistan | 6 | ▏ | #87 <a href="https://github.com/Komail-Ahmadi25">&#64;Komail-Ahmadi25</a> |
 | Ghazni | 6 | ▏ | #137 <a href="https://github.com/nazisharifi2025">&#64;nazisharifi2025</a> |
@@ -1680,7 +1680,7 @@
 | Khost | 5 | ▏ | #33 <a href="https://github.com/Hussain-hamim">&#64;Hussain-hamim</a> |
 | Kandahar Afghanistan | 5 | ▏ | #442 <a href="https://github.com/fazalullahibrahimi">&#64;fazalullahibrahimi</a> |
 | Nangarhar | 4 | ▏ | #147 <a href="https://github.com/walid-mashal">&#64;walid-mashal</a> |
-| Afganistan | 4 | ▏ | #613 <a href="https://github.com/najibhossainzadh7">&#64;najibhossainzadh7</a> |
+| Afganistan | 4 | ▏ | #614 <a href="https://github.com/najibhossainzadh7">&#64;najibhossainzadh7</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

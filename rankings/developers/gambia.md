@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>442</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>442</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GM.json">JSON</a>
 
 </div>
 
@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/stepskeita"><img src="https://avatars.githubusercontent.com/u/71987741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepskeita"><b>STEPS KEITA</b></a><br><sub>&#64;stepskeita</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">51</td>
-<td><sub>The Gambia, GMB.</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/laminbarrow"><img src="https://avatars.githubusercontent.com/u/199055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laminbarrow"><b>Lamin Barrow</b></a><br><sub>&#64;laminbarrow</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">49</td>
 <td><sub>Bakoteh, Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/stepskeita"><img src="https://avatars.githubusercontent.com/u/71987741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepskeita"><b>STEPS KEITA</b></a><br><sub>&#64;stepskeita</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">51</td>
+<td><sub>The Gambia, GMB.</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><a href="https://github.com/ndimzKM"><img src="https://avatars.githubusercontent.com/u/36171086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndimzKM"><b>Alieu Ndimbalane</b></a><br><sub>&#64;ndimzKM</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/mahad8v"><img src="https://avatars.githubusercontent.com/u/59770815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahad8v"><b>Muhammed Bojang</b></a><br><sub>&#64;mahad8v</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><sub>Bijilo, The Gambia</sub></td>
 </tr>
 <tr>
@@ -812,7 +812,7 @@
 | 178 | [Lamin Manneh](https://github.com/lamin-manneh) <sub>&#64;lamin-manneh</sub> | **1** | 0 | <sub>Gambia</sub> |
 | 179 | [Alieu Gaye](https://github.com/saidina89) <sub>&#64;saidina89</sub> | **1** | 0 | <sub>Kairaba Avenue Banjul, The Gamb…</sub> |
 | 180 | [Amadou Sowe](https://github.com/sowepulloh) <sub>&#64;sowepulloh</sub> | **1** | 0 | <sub>The Gambia</sub> |
-| 181 | [Ansu Singhateh](https://github.com/silkysingz94-oss) <sub>&#64;silkysingz94-oss</sub> | **0** | 132 | <sub>The Gambia</sub> |
+| 181 | [Ansu Singhateh](https://github.com/silkysingz94-oss) <sub>&#64;silkysingz94-oss</sub> | **0** | 133 | <sub>The Gambia</sub> |
 | 182 | [Emmanuel N. gbetu](https://github.com/codenyakeh) <sub>&#64;codenyakeh</sub> | **0** | 45 | <sub>Gambia</sub> |
 | 183 | [Abdoulie Jallow](https://github.com/marijawo) <sub>&#64;marijawo</sub> | **0** | 25 | <sub>Gambia</sub> |
 | 184 | [Yusupha Darboe](https://github.com/yusuf22-u) <sub>&#64;yusuf22-u</sub> | **0** | 22 | <sub>The Gambia</sub> |
@@ -1118,7 +1118,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 442 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 94 of 108 in round 1.
+- **Location discovery:** term 97 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

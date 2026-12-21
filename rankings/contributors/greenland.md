@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
 
 </div>
 
@@ -153,10 +153,10 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/PennyHow"><img src="https://avatars.githubusercontent.com/u/28731816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PennyHow"><b>Penny How</b></a><br><sub>&#64;PennyHow · 56 followers</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">58</td>
-<td align="right">13</td>
-<td align="right">8</td>
+<td align="right"><b>81</b></td>
+<td align="right">60</td>
+<td align="right">11</td>
+<td align="right">7</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -508,8 +508,8 @@
 | 4 | [SimonLM](https://github.com/masalaempire) <sub>&#64;masalaempire</sub> | **28** | #5 |
 | 5 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **25** | #8 |
 | 6 | [Brede Jørgensen](https://github.com/MiniScoob) <sub>&#64;MiniScoob</sub> | **17** | #22 |
-| 7 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **13** | #15 |
-| 8 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **11** | #7 |
+| 7 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **11** | #7 |
+| 8 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **11** | #15 |
 | 9 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **9** | #9 |
 | 10 | [Mango-pomelo-sago](https://github.com/Mango-pomelo-sago) <sub>&#64;Mango-pomelo-sago</sub> | **9** | #13 |
 
@@ -521,7 +521,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **60** | #1 |
-| 🥈 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **8** | #15 |
+| 🥈 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **7** | #15 |
 | 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **2** | #6 |
 | 4 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **1** | #8 |
 

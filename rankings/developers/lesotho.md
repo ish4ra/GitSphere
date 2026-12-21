@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>567</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>567</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LS.json">JSON</a>
 
 </div>
 
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/PhiLouGii"><img src="https://avatars.githubusercontent.com/u/125802100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhiLouGii"><b>Philippa Louise Giibwa</b></a><br><sub>&#64;PhiLouGii</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>

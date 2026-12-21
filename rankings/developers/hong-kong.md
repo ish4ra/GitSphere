@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 645</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 651</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/byoungd"><img src="https://avatars.githubusercontent.com/u/16145783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byoungd"><b>韩先凯 法海不懂AI</b></a><br><sub>&#64;byoungd</sub></td>
-<td align="right"><b>3,169</b></td>
+<td align="right"><b>3,170</b></td>
 <td align="right">17</td>
 <td><sub>香港</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/SummerSec"><img src="https://avatars.githubusercontent.com/u/47944478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SummerSec"><b>SummerSec</b></a><br><sub>&#64;SummerSec</sub></td>
-<td align="right"><b>1,777</b></td>
+<td align="right"><b>1,776</b></td>
 <td align="right">156</td>
 <td><sub>HongKong</sub></td>
 </tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/lixin4ever"><img src="https://avatars.githubusercontent.com/u/18526640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lixin4ever"><b>LI XIN</b></a><br><sub>&#64;lixin4ever</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>467</b></td>
 <td align="right">36</td>
 <td><sub>Shatin, N.T., HKSAR</sub></td>
 </tr>
@@ -903,9 +903,9 @@
 | 261 | [PikachuEXE](https://github.com/PikachuEXE) <sub>&#64;PikachuEXE</sub> | **155** | 222 | <sub>Hong Kong</sub> |
 | 262 | [neozeed](https://github.com/neozeed) <sub>&#64;neozeed</sub> | **155** | 161 | <sub>Hong Kong</sub> |
 | 263 | [KYLiN](https://github.com/KeithLin724) <sub>&#64;KeithLin724</sub> | **155** | 31 | <sub>Hong Kong</sub> |
-| 264 | [Delon Yau](https://github.com/tikyau) <sub>&#64;tikyau</sub> | **154** | 535 | <sub>Hong Kong</sub> |
-| 265 | [Deeka Wong](https://github.com/huangdijia) <sub>&#64;huangdijia</sub> | **154** | 109 | <sub>HongKong</sub> |
-| 266 | [Dick Tang](https://github.com/dictcp) <sub>&#64;dictcp</sub> | **154** | 91 | <sub>Hong Kong</sub> |
+| 264 | [Deeka Wong](https://github.com/huangdijia) <sub>&#64;huangdijia</sub> | **154** | 109 | <sub>HongKong</sub> |
+| 265 | [Dick Tang](https://github.com/dictcp) <sub>&#64;dictcp</sub> | **154** | 91 | <sub>Hong Kong</sub> |
+| 266 | [Delon Yau](https://github.com/tikyau) <sub>&#64;tikyau</sub> | **153** | 535 | <sub>Hong Kong</sub> |
 | 267 | [barnie曹斌](https://github.com/Bin-Cao) <sub>&#64;Bin-Cao</sub> | **153** | 37 | <sub>Hong Kong</sub> |
 | 268 | [Lingpeng Kong](https://github.com/ikekonglp) <sub>&#64;ikekonglp</sub> | **153** | 27 | <sub>Shenzhen / Hong Kong</sub> |
 | 269 | [Sam Wu](https://github.com/kcwu229) <sub>&#64;kcwu229</sub> | **152** | 49 | <sub>Hong Kong</sub> |
@@ -1177,10 +1177,10 @@
 | 527 | [Giovanni Lion](https://github.com/venetanji) <sub>&#64;venetanji</sub> | **86** | 111 | <sub>Hong Kong</sub> |
 | 528 | [chakming](https://github.com/chakming) <sub>&#64;chakming</sub> | **86** | 62 | <sub>Hong Kong</sub> |
 | 529 | [Dolores](https://github.com/Dolores2333) <sub>&#64;Dolores2333</sub> | **86** | 25 | <sub>Hong Kong</sub> |
-| 530 | [Che ZHAO](https://github.com/simoncos) <sub>&#64;simoncos</sub> | **86** | 24 | <sub>Hong Kong</sub> |
-| 531 | [Michael Chan](https://github.com/waifung0207) <sub>&#64;waifung0207</sub> | **86** | 13 | <sub>Hong Kong</sub> |
-| 532 | [Patrick Kan](https://github.com/patrickkfkan) <sub>&#64;patrickkfkan</sub> | **85** | 62 | <sub>Hong Kong</sub> |
-| 533 | [Leon](https://github.com/leonli) <sub>&#64;leonli</sub> | **85** | 56 | <sub>Hong Kong SAR</sub> |
+| 530 | [Michael Chan](https://github.com/waifung0207) <sub>&#64;waifung0207</sub> | **86** | 13 | <sub>Hong Kong</sub> |
+| 531 | [Patrick Kan](https://github.com/patrickkfkan) <sub>&#64;patrickkfkan</sub> | **85** | 62 | <sub>Hong Kong</sub> |
+| 532 | [Leon](https://github.com/leonli) <sub>&#64;leonli</sub> | **85** | 56 | <sub>Hong Kong SAR</sub> |
+| 533 | [Che ZHAO](https://github.com/simoncos) <sub>&#64;simoncos</sub> | **85** | 24 | <sub>Hong Kong</sub> |
 | 534 | [Jiaxin Guo](https://github.com/wrld) <sub>&#64;wrld</sub> | **85** | 24 | <sub>Hong Kong</sub> |
 | 535 | [ckt1031](https://github.com/ckt1031) <sub>&#64;ckt1031</sub> | **85** | 14 | <sub>Hong Kong</sub> |
 | 536 | [Tony C. W. MOK](https://github.com/cwmok) <sub>&#64;cwmok</sub> | **85** | 6 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,235 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,255 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

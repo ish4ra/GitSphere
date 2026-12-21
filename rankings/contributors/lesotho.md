@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>230</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;9.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>230</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;9.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LS.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/PhiLouGii"><img src="https://avatars.githubusercontent.com/u/125802100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhiLouGii"><b>Philippa Louise Giibwa</b></a><br><sub>&#64;PhiLouGii · 10 followers</sub></td>
-<td align="right"><b>437</b></td>
-<td align="right">435</td>
+<td align="right"><b>472</b></td>
+<td align="right">469</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -171,9 +171,9 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/kgatman"><img src="https://avatars.githubusercontent.com/u/2890883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kgatman"><b>kgatman</b></a><br><sub>&#64;kgatman · 8 followers</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">140</td>
-<td align="right">21</td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">7</td>
 </tr>
@@ -188,19 +188,19 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/hitman1c"><img src="https://avatars.githubusercontent.com/u/184753529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hitman1c"><b>SechabaLaptopTracker</b></a><br><sub>&#64;hitman1c · 72 followers</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">120</td>
-<td align="right">11</td>
+<td><a href="https://github.com/lmphatsi"><img src="https://avatars.githubusercontent.com/u/20060823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmphatsi"><b>Lebajoa Mphatsi</b></a><br><sub>&#64;lmphatsi · 11 followers</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">89</td>
+<td align="right">62</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/lmphatsi"><img src="https://avatars.githubusercontent.com/u/20060823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmphatsi"><b>Lebajoa Mphatsi</b></a><br><sub>&#64;lmphatsi · 11 followers</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">83</td>
-<td align="right">61</td>
+<td><a href="https://github.com/hitman1c"><img src="https://avatars.githubusercontent.com/u/184753529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hitman1c"><b>SechabaLaptopTracker</b></a><br><sub>&#64;hitman1c · 72 followers</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">120</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1074,10 +1074,10 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Lebajoa Mphatsi](https://github.com/lmphatsi) <sub>&#64;lmphatsi</sub> | **61** | #20 |
-| 🥈 | [kgatman](https://github.com/kgatman) <sub>&#64;kgatman</sub> | **21** | #17 |
+| 🥇 | [Lebajoa Mphatsi](https://github.com/lmphatsi) <sub>&#64;lmphatsi</sub> | **62** | #19 |
+| 🥈 | [kgatman](https://github.com/kgatman) <sub>&#64;kgatman</sub> | **24** | #17 |
 | 🥉 | [Leeto Motloheloa](https://github.com/LeetoMotloheloaJoseph40) <sub>&#64;LeetoMotloheloaJoseph40</sub> | **20** | #18 |
-| 4 | [SechabaLaptopTracker](https://github.com/hitman1c) <sub>&#64;hitman1c</sub> | **11** | #19 |
+| 4 | [SechabaLaptopTracker](https://github.com/hitman1c) <sub>&#64;hitman1c</sub> | **11** | #20 |
 | 5 | [Thabo ليكوبي](https://github.com/ThaboBot) <sub>&#64;ThaboBot</sub> | **11** | #40 |
 | 6 | [Thapelo Sekhonyana](https://github.com/AguelDawma) <sub>&#64;AguelDawma</sub> | **10** | #29 |
 | 7 | [Simon Thoabala](https://github.com/SimonThoabaladev) <sub>&#64;SimonThoabaladev</sub> | **10** | #64 |

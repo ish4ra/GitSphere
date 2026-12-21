@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
 
 </div>
 
@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Chelsea486MHz"><img src="https://avatars.githubusercontent.com/u/12125422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chelsea486MHz"><b>Chelsea Murgia</b></a><br><sub>&#64;Chelsea486MHz · 74 followers</sub></td>
-<td align="right"><b>1,163</b></td>
-<td align="right">599</td>
-<td align="right">564</td>
+<td align="right"><b>1,443</b></td>
+<td align="right">739</td>
+<td align="right">704</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -565,8 +565,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **634** | #1 |
-| 🥈 | [Chelsea Murgia](https://github.com/Chelsea486MHz) <sub>&#64;Chelsea486MHz</sub> | **564** | #3 |
+| 🥇 | [Chelsea Murgia](https://github.com/Chelsea486MHz) <sub>&#64;Chelsea486MHz</sub> | **704** | #3 |
+| 🥈 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **634** | #1 |
 | 🥉 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **223** | #4 |
 | 4 | [jburckel](https://github.com/jburckel) <sub>&#64;jburckel</sub> | **212** | #5 |
 | 5 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **143** | #12 |

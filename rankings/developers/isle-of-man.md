@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>365</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>365</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IM.json">JSON</a>
 
 </div>
 
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/samuelnub"><img src="https://avatars.githubusercontent.com/u/12869739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelnub"><b>Sam Yap</b></a><br><sub>&#64;samuelnub</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><sub>Douglas, Isle of Man</sub></td>
 </tr>
 <tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/PerpetualBeta"><img src="https://avatars.githubusercontent.com/u/532210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerpetualBeta"><b>Jonathan M. Hollin</b></a><br><sub>&#64;PerpetualBeta</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">48</td>
+<td align="right">52</td>
 <td><sub>Douglas, Isle of Man</sub></td>
 </tr>
 <tr>

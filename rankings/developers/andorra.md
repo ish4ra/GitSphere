@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>498</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>498</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AD.json">JSON</a>
 
 </div>
 
@@ -759,7 +759,7 @@
 | 125 | [Alexandre Quintana](https://github.com/kuentin22) <sub>&#64;kuentin22</sub> | **4** | 4 | <sub>Andorra</sub> |
 | 126 | [Kemo](https://github.com/squirrells) <sub>&#64;squirrells</sub> | **4** | 1 | <sub>Andorre</sub> |
 | 127 | [Elies R](https://github.com/Rokem89) <sub>&#64;Rokem89</sub> | **4** | 0 | <sub>Andorra</sub> |
-| 128 | [Peter Nicolai Alexis Kyaw](https://github.com/al-the-bear) <sub>&#64;al-the-bear</sub> | **3** | 87 | <sub>Escaldes-Engordany</sub> |
+| 128 | [Peter Nicolai Alexis Kyaw](https://github.com/al-the-bear) <sub>&#64;al-the-bear</sub> | **3** | 90 | <sub>Escaldes-Engordany</sub> |
 | 129 | [Guillaume](https://github.com/GuillaumeDgr) <sub>&#64;GuillaumeDgr</sub> | **3** | 30 | <sub>Andorra</sub> |
 | 130 | [Denis](https://github.com/kolyden) <sub>&#64;kolyden</sub> | **3** | 16 | <sub>Andorra</sub> |
 | 131 | [Franco Lobos](https://github.com/Franco-Lobos) <sub>&#64;Franco-Lobos</sub> | **3** | 13 | <sub>Andorra</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GU.json">JSON</a>
 
 </div>
 
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/jlongus"><img src="https://avatars.githubusercontent.com/u/183804594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlongus"><b>josiah</b></a><br><sub>&#64;jlongus · 1 followers</sub></td>
+<td><a href="https://github.com/jlongus"><img src="https://avatars.githubusercontent.com/u/183804594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlongus"><b>josiah</b></a><br><sub>&#64;jlongus · 0 followers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">50</td>
 <td align="right">1</td>

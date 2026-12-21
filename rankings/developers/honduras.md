@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 510</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1153,10 +1153,10 @@
 | 503 | [Cesar Claros](https://github.com/Clarozzz) <sub>&#64;Clarozzz</sub> | **5** | 16 | <sub>Honduras</sub> |
 | 504 | [David Porcel](https://github.com/d-porcel) <sub>&#64;d-porcel</sub> | **5** | 16 | <sub>Tegucigalpa, Honduras</sub> |
 | 505 | [Ariel Palma](https://github.com/EliteArmy) <sub>&#64;EliteArmy</sub> | **5** | 16 | <sub>Honduras</sub> |
-| 506 | [José Di Gregorio](https://github.com/JDiGregorio) <sub>&#64;JDiGregorio</sub> | **5** | 15 | <sub>La Ceiba, Honduras</sub> |
-| 507 | [Sarah Handal](https://github.com/Seri-han) <sub>&#64;Seri-han</sub> | **5** | 15 | <sub>Honduras</sub> |
-| 508 | [Kristopher López](https://github.com/Equinox984) <sub>&#64;Equinox984</sub> | **5** | 14 | <sub>Honduras</sub> |
-| 509 | [Josue Daniel Euceda](https://github.com/eucedajosue) <sub>&#64;eucedajosue</sub> | **5** | 14 | <sub>Honduras</sub> |
+| 506 | [Sarah Handal](https://github.com/Seri-han) <sub>&#64;Seri-han</sub> | **5** | 15 | <sub>Honduras</sub> |
+| 507 | [Kristopher López](https://github.com/Equinox984) <sub>&#64;Equinox984</sub> | **5** | 14 | <sub>Honduras</sub> |
+| 508 | [Josue Daniel Euceda](https://github.com/eucedajosue) <sub>&#64;eucedajosue</sub> | **5** | 14 | <sub>Honduras</sub> |
+| 509 | [José Di Gregorio](https://github.com/JDiGregorio) <sub>&#64;JDiGregorio</sub> | **5** | 14 | <sub>La Ceiba, Honduras</sub> |
 | 510 | [lionkanzen](https://github.com/lionkanzen) <sub>&#64;lionkanzen</sub> | **5** | 13 | <sub>Honduras</sub> |
 | 511 | [Tulio Tercero AKA NerdyPunkDev](https://github.com/nerdypunk) <sub>&#64;nerdypunk</sub> | **5** | 13 | <sub>Tegucigalpa, Honduras</sub> |
 | 512 | [Oscar Mejia](https://github.com/StrScr) <sub>&#64;StrScr</sub> | **5** | 13 | <sub>Honduras</sub> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,760 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 28 of 111 in round 1.
+- Organizations are excluded. 1,761 attributed developers are tracked; the cutoff is 1 followers.
+- **Location discovery:** term 31 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

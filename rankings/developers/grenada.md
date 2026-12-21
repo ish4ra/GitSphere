@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 375</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1163,8 +1163,8 @@
 | 513 | [Roberto Chacon](https://github.com/rchacon21) <sub>&#64;rchacon21</sub> | **5** | 1 | <sub>Granada</sub> |
 | 514 | [Pablo Cirre](https://github.com/PabloCirre) <sub>&#64;PabloCirre</sub> | **4** | 119 | <sub>Granada</sub> |
 | 515 | [Juan Satorres Sánchez](https://github.com/JSSatorres) <sub>&#64;JSSatorres</sub> | **4** | 85 | <sub>Granada</sub> |
-| 516 | [Oketo Peters](https://github.com/kranks40) <sub>&#64;kranks40</sub> | **4** | 39 | <sub>Grenada</sub> |
-| 517 | [Charlie DeRiggs](https://github.com/ckpd) <sub>&#64;ckpd</sub> | **4** | 33 | <sub>Grenada</sub> |
+| 516 | [Charlie DeRiggs](https://github.com/ckpd) <sub>&#64;ckpd</sub> | **4** | 33 | <sub>Grenada</sub> |
+| 517 | [Oketo Peters](https://github.com/kranks40) <sub>&#64;kranks40</sub> | **4** | 32 | <sub>Grenada</sub> |
 | 518 | [Rafael Lachica Garrido](https://github.com/rafaellg8) <sub>&#64;rafaellg8</sub> | **4** | 32 | <sub>Granada</sub> |
 | 519 | [Alejandro](https://github.com/alebupal) <sub>&#64;alebupal</sub> | **4** | 30 | <sub>Granada</sub> |
 | 520 | [Armando Garrido Rodriguez](https://github.com/armandogarrido7) <sub>&#64;armandogarrido7</sub> | **4** | 28 | <sub>Granada</sub> |

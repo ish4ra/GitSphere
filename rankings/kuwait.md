@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 423</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/moalhaddar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moalhaddar/docx-to-pdf"><b>moalhaddar/docx-to-pdf</b></a><br><sub>A LibreOffice server wrapper that is exposed over HTTP to allow easy conversions from supported documents to PDF.</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">33</td>
 <td>Rust</td>
 </tr>
@@ -752,7 +752,7 @@
 | CSS | 1 | ▎ | 175 | #27 <a href="https://github.com/smokeme/airstrike">smokeme/airstrike</a> |
 | Ruby | 1 | ▎ | 169 | #29 <a href="https://github.com/Dreamersoul/administrate-field-active_storage">Dreamersoul/administrate-field-active&#95;s…</a> |
 | VBScript | 1 | ▎ | 118 | #36 <a href="https://github.com/NYAN-x-CAT/Bypass-Windows-Defender-VBS">NYAN-x-CAT/Bypass-Windows-Defender-VBS</a> |
-| Rust | 1 | ▎ | 83 | #47 <a href="https://github.com/moalhaddar/docx-to-pdf">moalhaddar/docx-to-pdf</a> |
+| Rust | 1 | ▎ | 82 | #47 <a href="https://github.com/moalhaddar/docx-to-pdf">moalhaddar/docx-to-pdf</a> |
 | PowerShell | 1 | ▎ | 64 | #55 <a href="https://github.com/NYAN-x-CAT/MalwareShell">NYAN-x-CAT/MalwareShell</a> |
 | Dart | 1 | ▎ | 61 | #56 <a href="https://github.com/vaygeth89/reactive_flutter_todo_database_app">vaygeth89/reactive&#95;flutter&#95;todo&#95;databas…</a> |
 | Nix | 1 | ▎ | 47 | #64 <a href="https://github.com/halfwhey/nix-apple-container">halfwhey/nix-apple-container</a> |

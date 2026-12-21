@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 493</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 495</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/RoaaK95"><img src="https://avatars.githubusercontent.com/u/101067760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoaaK95"><b>Roaa Khaldoon</b></a><br><sub>&#64;RoaaK95</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">34</td>
+<td><sub>Baghdad, Iraq</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/broosk1993"><img src="https://avatars.githubusercontent.com/u/5348148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/broosk1993"><b>Brusk Awat</b></a><br><sub>&#64;broosk1993</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">31</td>
 <td><sub>Sulaymaniyah, Iraq</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/RoaaK95"><img src="https://avatars.githubusercontent.com/u/101067760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoaaK95"><b>Roaa Khaldoon</b></a><br><sub>&#64;RoaaK95</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">34</td>
-<td><sub>Baghdad, Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -1669,7 +1669,7 @@
 | Erbil | 110 | ████████ | #19 <a href="https://github.com/ShahramShakiba">&#64;ShahramShakiba</a> |
 | Baghdad | 91 | ██████▋ | #1 <a href="https://github.com/Aziz-AXG">&#64;Aziz-AXG</a> |
 | Iraq - Baghdad | 18 | █▎ | #30 <a href="https://github.com/Asiasama710">&#64;Asiasama710</a> |
-| Sulaymaniyah | 14 | █ | #31 <a href="https://github.com/broosk1993">&#64;broosk1993</a> |
+| Sulaymaniyah | 14 | █ | #32 <a href="https://github.com/broosk1993">&#64;broosk1993</a> |
 | Iraq-Baghdad | 13 | █ | #2 <a href="https://github.com/sajjad-salam">&#64;sajjad-salam</a> |
 | Mosul | 9 | ▋ | #42 <a href="https://github.com/devfalah">&#64;devfalah</a> |
 | As Sulaymaniyah | 7 | ▌ | #10 <a href="https://github.com/PawanOsman">&#64;PawanOsman</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,948 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,981 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 0 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -159,7 +159,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 40 | 🇰🇵 [North Korea](./north-korea.md) | 🟡 100 | 11k | <sub>EwingYangs/awesome-open-gpt · ★ 6.1k</sub> |
 | 41 | 🇶🇦 [Qatar](./qatar.md) | 🟡 100 | 10k | <sub>Offensive-Panda/ShadowDumper · ★ 595</sub> |
 | 42 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 100 | 9.9k | <sub>tortuvshin/open-apps · ★ 4.5k</sub> |
-| 43 | 🇰🇬 [Kyrgyzstan](./kyrgyzstan.md) | 🟡 100 | 9.2k | <sub>eszdman/PhotonCamera · ★ 1.2k</sub> |
+| 43 | 🇰🇬 [Kyrgyzstan](./kyrgyzstan.md) | 🟡 100 | 9.3k | <sub>eszdman/PhotonCamera · ★ 1.2k</sub> |
 | 44 | 🇵🇸 [Palestine](./palestine.md) | 🟡 100 | 6.9k | <sub>skmail/responsive-viewer · ★ 847</sub> |
 | 45 | 🇾🇪 [Yemen](./yemen.md) | 🟡 100 | 5.3k | <sub>AhmedSaadi0/NibrasShell · ★ 789</sub> |
 | 46 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 100 | 4.3k | <sub>vbauerster/mpb · ★ 2.5k</sub> |
@@ -340,7 +340,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇦🇶 [Antarctica](./antarctica.md) | 🟢 100 | 93k | <sub>MarlinFirmware/Marlin · ★ 18k</sub> |
 | 2 | 🇬🇸 [South Georgia &amp; South Sandwich Islands](./south-georgia-south-sandwich-islands.md) | 🟢 97 | 1.1k | <sub>Autossh/autossh · ★ 634</sub> |
-| 3 | 🇭🇲 [Heard &amp; McDonald Islands](./heard-mcdonald-islands.md) | 🟢 88 | 293 | <sub>WildChickenUniversity/WildChickenUn… · ★ 127</sub> |
+| 3 | 🇭🇲 [Heard &amp; McDonald Islands](./heard-mcdonald-islands.md) | 🟢 88 | 294 | <sub>WildChickenUniversity/WildChickenUn… · ★ 127</sub> |
 | 4 | 🇧🇻 [Bouvet Island](./bouvet-island.md) | 🟢 73 | 159 | <sub>KirarinSnow/Google-Code-Jam · ★ 82</sub> |
 | 5 | 🇹🇫 [French Southern Territories](./french-southern-territories.md) | 🟢 48 | 75 | <sub>seeschloss/jus · ★ 17</sub> |
 

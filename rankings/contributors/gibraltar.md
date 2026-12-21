@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
 
 </div>
 
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/llmora"><img src="https://avatars.githubusercontent.com/u/5354429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llmora"><b>Lluis Mora</b></a><br><sub>&#64;llmora · 4 followers</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">108</td>
+<td align="right"><b>131</b></td>
+<td align="right">112</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -197,21 +197,21 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/nats12"><img src="https://avatars.githubusercontent.com/u/15801768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nats12"><b>Natalie Mclaren</b></a><br><sub>&#64;nats12 · 17 followers</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">22</td>
-<td align="right">6</td>
-<td align="right">21</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/datsimon-design"><img src="https://avatars.githubusercontent.com/u/233260272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datsimon-design"><b>Simon Gendrisch</b></a><br><sub>&#64;datsimon-design · 1 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">48</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/nats12"><img src="https://avatars.githubusercontent.com/u/15801768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nats12"><b>Natalie Mclaren</b></a><br><sub>&#64;nats12 · 17 followers</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">21</td>
+<td align="right">5</td>
+<td align="right">21</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -386,15 +386,6 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/complex857"><img src="https://avatars.githubusercontent.com/u/131617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/complex857"><b>complex857</b></a><br><sub>&#64;complex857 · 10 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">3</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/Ahidlop"><img src="https://avatars.githubusercontent.com/u/145803894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahidlop"><b>Ahidlop</b></a><br><sub>&#64;Ahidlop · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -403,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/seo-saas-b2b"><img src="https://avatars.githubusercontent.com/u/258333426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seo-saas-b2b"><b>SEO SaaS B2B</b></a><br><sub>&#64;seo-saas-b2b · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -412,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/VladimirHumeniuk"><img src="https://avatars.githubusercontent.com/u/20288162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladimirHumeniuk"><b>vhmnk</b></a><br><sub>&#64;VladimirHumeniuk · 27 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -421,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/NDC95"><img src="https://avatars.githubusercontent.com/u/52917875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NDC95"><b>Nicolas Bueno</b></a><br><sub>&#64;NDC95 · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -430,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/fernandoqueiroz"><img src="https://avatars.githubusercontent.com/u/13771800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fernandoqueiroz"><b>Fernando Queiroz Fonseca</b></a><br><sub>&#64;fernandoqueiroz · 3 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
@@ -439,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/sean-alchemy"><img src="https://avatars.githubusercontent.com/u/279986164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sean-alchemy"><b>Sean Worth</b></a><br><sub>&#64;sean-alchemy · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
@@ -448,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/yousrakoubida2026-dotcom"><img src="https://avatars.githubusercontent.com/u/308905339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousrakoubida2026-dotcom"><b>yousra</b></a><br><sub>&#64;yousrakoubida2026-dotcom · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
@@ -457,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/sTevoFort"><img src="https://avatars.githubusercontent.com/u/73440050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sTevoFort"><b>Stephen Fortunato</b></a><br><sub>&#64;sTevoFort · 9 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
@@ -466,11 +457,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Kellesha"><img src="https://avatars.githubusercontent.com/u/112396055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kellesha"><b>Kellesha</b></a><br><sub>&#64;Kellesha · 1 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/complex857"><img src="https://avatars.githubusercontent.com/u/131617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/complex857"><b>complex857</b></a><br><sub>&#64;complex857 · 10 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -764,7 +764,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **27** | #3 |
-| 🥈 | [Natalie Mclaren](https://github.com/nats12) <sub>&#64;nats12</sub> | **21** | #20 |
+| 🥈 | [Natalie Mclaren](https://github.com/nats12) <sub>&#64;nats12</sub> | **21** | #21 |
 | 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **7** | #1 |
 | 4 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **2** | #8 |
 | 5 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **1** | #2 |

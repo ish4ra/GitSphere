@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 437</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/PlayGreg6Web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlayGreg6Web/playGreg6web"><b>PlayGreg6Web/playGreg6web</b></a></td>
+<td align="right"><b>138</b></td>
+<td align="right">28</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/state-machines.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/state-machines/state-machines-rs"><b>state-machines/state-machines-rs</b></a><br><sub>Compile-time state machine DSL for Rust, inspired by the Ruby state&#95;machines gem.</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">3</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/PlayGreg6Web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlayGreg6Web/playGreg6web"><b>PlayGreg6Web/playGreg6web</b></a></td>
-<td align="right"><b>137</b></td>
-<td align="right">27</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">81</td>

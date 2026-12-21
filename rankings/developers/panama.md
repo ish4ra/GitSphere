@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PA.json">JSON</a>
 
 </div>
 
@@ -799,49 +799,49 @@
 | 165 | [Gustavo Bohorquez](https://github.com/gabodo) <sub>&#64;gabodo</sub> | **11** | 8 | <sub>Panama</sub> |
 | 166 | [Victor Flores](https://github.com/victorcode1) <sub>&#64;victorcode1</sub> | **11** | 8 | <sub>Panama</sub> |
 | 167 | [Jose Bordelon](https://github.com/jbordelon) <sub>&#64;jbordelon</sub> | **11** | 7 | <sub>Panama</sub> |
-| 168 | [José Luis González Montenegro](https://github.com/swlarot) <sub>&#64;swlarot</sub> | **11** | 7 | <sub>Panama</sub> |
-| 169 | [Helene C. Muller-Landau](https://github.com/hmullerlandau) <sub>&#64;hmullerlandau</sub> | **11** | 3 | <sub>Gamboa, Panama</sub> |
-| 170 | [Miguel Escobar](https://github.com/ptyx507x) <sub>&#64;ptyx507x</sub> | **11** | 3 | <sub>Panama</sub> |
-| 171 | [Mauricio Galvez](https://github.com/mau27galvez) <sub>&#64;mau27galvez</sub> | **10** | 48 | <sub>Panama, Panama City</sub> |
-| 172 | [Frederick Roberts](https://github.com/dashboardtech) <sub>&#64;dashboardtech</sub> | **10** | 40 | <sub>Panama</sub> |
-| 173 | [Aimar Bustamante](https://github.com/AimarBustamante) <sub>&#64;AimarBustamante</sub> | **10** | 33 | <sub>Panama</sub> |
-| 174 | [Martin Gomez](https://github.com/martingom4) <sub>&#64;martingom4</sub> | **10** | 32 | <sub>Panama</sub> |
-| 175 | [Daniel Antonio Díaz Quiroz](https://github.com/dani16antonio) <sub>&#64;dani16antonio</sub> | **10** | 28 | <sub>Panama</sub> |
-| 176 | [Antony García](https://github.com/AntonyGarcia) <sub>&#64;AntonyGarcia</sub> | **10** | 20 | <sub>Panama</sub> |
-| 177 | [Ramy Deeb](https://github.com/rdeeb) <sub>&#64;rdeeb</sub> | **10** | 16 | <sub>Panama</sub> |
-| 178 | [Chuck Griess](https://github.com/ChuckGriess) <sub>&#64;ChuckGriess</sub> | **10** | 15 | <sub>Panama</sub> |
-| 179 | [Jaime B.](https://github.com/jaosber) <sub>&#64;jaosber</sub> | **10** | 12 | <sub>Panama City, PA</sub> |
-| 180 | [shercodes](https://github.com/sh3rqxs) <sub>&#64;sh3rqxs</sub> | **10** | 11 | <sub>panama</sub> |
-| 181 | [jesus moreno](https://github.com/jezmn) <sub>&#64;jezmn</sub> | **10** | 9 | <sub>Panama</sub> |
+| 168 | [Helene C. Muller-Landau](https://github.com/hmullerlandau) <sub>&#64;hmullerlandau</sub> | **11** | 3 | <sub>Gamboa, Panama</sub> |
+| 169 | [Miguel Escobar](https://github.com/ptyx507x) <sub>&#64;ptyx507x</sub> | **11** | 3 | <sub>Panama</sub> |
+| 170 | [Mauricio Galvez](https://github.com/mau27galvez) <sub>&#64;mau27galvez</sub> | **10** | 48 | <sub>Panama, Panama City</sub> |
+| 171 | [Frederick Roberts](https://github.com/dashboardtech) <sub>&#64;dashboardtech</sub> | **10** | 40 | <sub>Panama</sub> |
+| 172 | [Aimar Bustamante](https://github.com/AimarBustamante) <sub>&#64;AimarBustamante</sub> | **10** | 33 | <sub>Panama</sub> |
+| 173 | [Martin Gomez](https://github.com/martingom4) <sub>&#64;martingom4</sub> | **10** | 32 | <sub>Panama</sub> |
+| 174 | [Daniel Antonio Díaz Quiroz](https://github.com/dani16antonio) <sub>&#64;dani16antonio</sub> | **10** | 28 | <sub>Panama</sub> |
+| 175 | [Antony García](https://github.com/AntonyGarcia) <sub>&#64;AntonyGarcia</sub> | **10** | 20 | <sub>Panama</sub> |
+| 176 | [Ramy Deeb](https://github.com/rdeeb) <sub>&#64;rdeeb</sub> | **10** | 16 | <sub>Panama</sub> |
+| 177 | [Chuck Griess](https://github.com/ChuckGriess) <sub>&#64;ChuckGriess</sub> | **10** | 15 | <sub>Panama</sub> |
+| 178 | [Jaime B.](https://github.com/jaosber) <sub>&#64;jaosber</sub> | **10** | 12 | <sub>Panama City, PA</sub> |
+| 179 | [shercodes](https://github.com/sh3rqxs) <sub>&#64;sh3rqxs</sub> | **10** | 11 | <sub>panama</sub> |
+| 180 | [jesus moreno](https://github.com/jezmn) <sub>&#64;jezmn</sub> | **10** | 9 | <sub>Panama</sub> |
+| 181 | [Julian Santana](https://github.com/jkamiphi) <sub>&#64;jkamiphi</sub> | **10** | 9 | <sub>Panama</sub> |
 | 182 | [Martin Castellon](https://github.com/MartinCastellon) <sub>&#64;MartinCastellon</sub> | **10** | 9 | <sub>Panama</sub> |
 | 183 | [Hermann Rosch](https://github.com/heroesch62) <sub>&#64;heroesch62</sub> | **10** | 8 | <sub>Panama</sub> |
-| 184 | [Julian Santana](https://github.com/jkamiphi) <sub>&#64;jkamiphi</sub> | **10** | 8 | <sub>Panama</sub> |
-| 185 | [Víctor Alvis Perez Mata](https://github.com/rxppxc) <sub>&#64;rxppxc</sub> | **10** | 8 | <sub>Panama</sub> |
+| 184 | [Víctor Alvis Perez Mata](https://github.com/rxppxc) <sub>&#64;rxppxc</sub> | **10** | 8 | <sub>Panama</sub> |
+| 185 | [José Luis González Montenegro](https://github.com/swlarot) <sub>&#64;swlarot</sub> | **10** | 7 | <sub>Panama</sub> |
 | 186 | [Julio Avila Escobar](https://github.com/julioaescobar) <sub>&#64;julioaescobar</sub> | **10** | 6 | <sub>Panama, La Chorrera</sub> |
 | 187 | [José Navarro](https://github.com/Gr3yCoffee) <sub>&#64;Gr3yCoffee</sub> | **10** | 2 | <sub>Panama</sub> |
 | 188 | [Camilo Arango](https://github.com/CamiloArango) <sub>&#64;CamiloArango</sub> | **10** | 0 | <sub>Panama City, Panamá</sub> |
-| 189 | [Karolayn Morales](https://github.com/karolaynmc) <sub>&#64;karolaynmc</sub> | **10** | 0 | <sub>Panama</sub> |
-| 190 | [jesus berrio](https://github.com/bueno12223) <sub>&#64;bueno12223</sub> | **9** | 50 | <sub>panama</sub> |
-| 191 | [joelkrriyo25](https://github.com/joelkrriyo25) <sub>&#64;joelkrriyo25</sub> | **9** | 41 | <sub>Panama, City of Panama</sub> |
-| 192 | [Anthony Salvattore Cardoze A.](https://github.com/507cardoze) <sub>&#64;507cardoze</sub> | **9** | 37 | <sub>Panama</sub> |
-| 193 | [Claudio de los Reyes](https://github.com/Claurt07) <sub>&#64;Claurt07</sub> | **9** | 26 | <sub>Panama City, Panama</sub> |
-| 194 | [Daniel Delgado](https://github.com/warmth) <sub>&#64;warmth</sub> | **9** | 21 | <sub>Panama City, Panama</sub> |
-| 195 | [lucas kardonski](https://github.com/lucaskardo) <sub>&#64;lucaskardo</sub> | **9** | 17 | <sub>Panama</sub> |
-| 196 | [Miguel Ángel Campos](https://github.com/miguel3010) <sub>&#64;miguel3010</sub> | **9** | 17 | <sub>Panama</sub> |
-| 197 | [Jorge L Garcia](https://github.com/jgarciach) <sub>&#64;jgarciach</sub> | **9** | 16 | <sub>Panama City, Panama</sub> |
-| 198 | [Juan Cachafeiro](https://github.com/JuanCCS) <sub>&#64;JuanCCS</sub> | **9** | 16 | <sub>Panama, Panama</sub> |
-| 199 | [Eduardo](https://github.com/eito2307) <sub>&#64;eito2307</sub> | **9** | 15 | <sub>Panama</sub> |
-| 200 | [gilbertojesus20](https://github.com/gilbertojesus20) <sub>&#64;gilbertojesus20</sub> | **9** | 15 | <sub>Panama</sub> |
-| 201 | [Sascha Ram](https://github.com/Sascha-Tech) <sub>&#64;Sascha-Tech</sub> | **9** | 15 | <sub>Panama</sub> |
-| 202 | [Jhean Ceballos](https://github.com/shogoki-vnz) <sub>&#64;shogoki-vnz</sub> | **9** | 14 | <sub>Panama</sub> |
-| 203 | [Yohan Gaitan](https://github.com/yohangaitan) <sub>&#64;yohangaitan</sub> | **9** | 11 | <sub>Panama</sub> |
-| 204 | [Benjamín Gil](https://github.com/Benji0104) <sub>&#64;Benji0104</sub> | **9** | 8 | <sub>La Chorrera, Panama</sub> |
-| 205 | [Alexander Herrera](https://github.com/Alex101499) <sub>&#64;Alex101499</sub> | **9** | 7 | <sub>Panama City. Panama</sub> |
-| 206 | [patriciavong](https://github.com/patriciavong) <sub>&#64;patriciavong</sub> | **9** | 6 | <sub>Panama</sub> |
-| 207 | [Catherine Small](https://github.com/CatherineSData) <sub>&#64;CatherineSData</sub> | **9** | 4 | <sub>Panama</sub> |
-| 208 | [Alfredo Antonio Lobo](https://github.com/alfredolobooficial) <sub>&#64;alfredolobooficial</sub> | **9** | 3 | <sub>La Chorrera, Panama Oeste, Pana…</sub> |
-| 209 | [Leonardo Moreno Jr.](https://github.com/lmorenojr) <sub>&#64;lmorenojr</sub> | **9** | 3 | <sub>Panama City, Panama</sub> |
-| 210 | [CallMeBill](https://github.com/CMBill) <sub>&#64;CMBill</sub> | **9** | 0 | <sub>Eclips Towers, Vinewood, Los Sa…</sub> |
+| 189 | [jesus berrio](https://github.com/bueno12223) <sub>&#64;bueno12223</sub> | **9** | 50 | <sub>panama</sub> |
+| 190 | [joelkrriyo25](https://github.com/joelkrriyo25) <sub>&#64;joelkrriyo25</sub> | **9** | 41 | <sub>Panama, City of Panama</sub> |
+| 191 | [Anthony Salvattore Cardoze A.](https://github.com/507cardoze) <sub>&#64;507cardoze</sub> | **9** | 37 | <sub>Panama</sub> |
+| 192 | [Claudio de los Reyes](https://github.com/Claurt07) <sub>&#64;Claurt07</sub> | **9** | 26 | <sub>Panama City, Panama</sub> |
+| 193 | [Daniel Delgado](https://github.com/warmth) <sub>&#64;warmth</sub> | **9** | 21 | <sub>Panama City, Panama</sub> |
+| 194 | [lucas kardonski](https://github.com/lucaskardo) <sub>&#64;lucaskardo</sub> | **9** | 17 | <sub>Panama</sub> |
+| 195 | [Miguel Ángel Campos](https://github.com/miguel3010) <sub>&#64;miguel3010</sub> | **9** | 17 | <sub>Panama</sub> |
+| 196 | [Jorge L Garcia](https://github.com/jgarciach) <sub>&#64;jgarciach</sub> | **9** | 16 | <sub>Panama City, Panama</sub> |
+| 197 | [Juan Cachafeiro](https://github.com/JuanCCS) <sub>&#64;JuanCCS</sub> | **9** | 16 | <sub>Panama, Panama</sub> |
+| 198 | [Eduardo](https://github.com/eito2307) <sub>&#64;eito2307</sub> | **9** | 15 | <sub>Panama</sub> |
+| 199 | [gilbertojesus20](https://github.com/gilbertojesus20) <sub>&#64;gilbertojesus20</sub> | **9** | 15 | <sub>Panama</sub> |
+| 200 | [Sascha Ram](https://github.com/Sascha-Tech) <sub>&#64;Sascha-Tech</sub> | **9** | 15 | <sub>Panama</sub> |
+| 201 | [Jhean Ceballos](https://github.com/shogoki-vnz) <sub>&#64;shogoki-vnz</sub> | **9** | 14 | <sub>Panama</sub> |
+| 202 | [Yohan Gaitan](https://github.com/yohangaitan) <sub>&#64;yohangaitan</sub> | **9** | 11 | <sub>Panama</sub> |
+| 203 | [Benjamín Gil](https://github.com/Benji0104) <sub>&#64;Benji0104</sub> | **9** | 8 | <sub>La Chorrera, Panama</sub> |
+| 204 | [Alexander Herrera](https://github.com/Alex101499) <sub>&#64;Alex101499</sub> | **9** | 7 | <sub>Panama City. Panama</sub> |
+| 205 | [patriciavong](https://github.com/patriciavong) <sub>&#64;patriciavong</sub> | **9** | 6 | <sub>Panama</sub> |
+| 206 | [Catherine Small](https://github.com/CatherineSData) <sub>&#64;CatherineSData</sub> | **9** | 4 | <sub>Panama</sub> |
+| 207 | [Alfredo Antonio Lobo](https://github.com/alfredolobooficial) <sub>&#64;alfredolobooficial</sub> | **9** | 3 | <sub>La Chorrera, Panama Oeste, Pana…</sub> |
+| 208 | [Leonardo Moreno Jr.](https://github.com/lmorenojr) <sub>&#64;lmorenojr</sub> | **9** | 3 | <sub>Panama City, Panama</sub> |
+| 209 | [CallMeBill](https://github.com/CMBill) <sub>&#64;CMBill</sub> | **9** | 0 | <sub>Eclips Towers, Vinewood, Los Sa…</sub> |
+| 210 | [Karolayn Morales](https://github.com/karolaynmc) <sub>&#64;karolaynmc</sub> | **9** | 0 | <sub>Panama</sub> |
 | 211 | [Samuel Villamonte](https://github.com/Samureus) <sub>&#64;Samureus</sub> | **9** | 0 | <sub>Panama</sub> |
 | 212 | [Eugenio Cordoba](https://github.com/ecordoba24) <sub>&#64;ecordoba24</sub> | **8** | 81 | <sub>Panama</sub> |
 | 213 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **8** | 66 | <sub>Panama</sub> |
@@ -865,8 +865,8 @@
 | 231 | [Jose Quesada](https://github.com/jquesada92) <sub>&#64;jquesada92</sub> | **8** | 11 | <sub>Panama</sub> |
 | 232 | [Johnny Navarro](https://github.com/JohnnyJamesNavarro) <sub>&#64;JohnnyJamesNavarro</sub> | **8** | 10 | <sub>Panama</sub> |
 | 233 | [Diego Rodriguez](https://github.com/LeXeL) <sub>&#64;LeXeL</sub> | **8** | 9 | <sub>Panama</sub> |
-| 234 | [Gabriel Camargo](https://github.com/GabrielFrontDev) <sub>&#64;GabrielFrontDev</sub> | **8** | 7 | <sub>Panama</sub> |
-| 235 | [Hector Guerrero](https://github.com/hguerrero-dev) <sub>&#64;hguerrero-dev</sub> | **8** | 7 | <sub>Panama</sub> |
+| 234 | [Hector Guerrero](https://github.com/hguerrero-dev) <sub>&#64;hguerrero-dev</sub> | **8** | 8 | <sub>Panama</sub> |
+| 235 | [Gabriel Camargo](https://github.com/GabrielFrontDev) <sub>&#64;GabrielFrontDev</sub> | **8** | 7 | <sub>Panama</sub> |
 | 236 | [Miguel Arrocha](https://github.com/MiguelMathCode) <sub>&#64;MiguelMathCode</sub> | **8** | 6 | <sub>Panama</sub> |
 | 237 | [Rodney](https://github.com/SirRodney) <sub>&#64;SirRodney</sub> | **8** | 3 | <sub>Panama</sub> |
 | 238 | [Jamkeatesis Sarmiento](https://github.com/JamSwiftDev) <sub>&#64;JamSwiftDev</sub> | **8** | 1 | <sub>Panama/Panama</sub> |
@@ -942,11 +942,11 @@
 | 300 | [Juan B Gonzalez M](https://github.com/JuanBGonzalez) <sub>&#64;JuanBGonzalez</sub> | **6** | 10 | <sub>Panama</sub> |
 | 301 | [Nikolai Guerra](https://github.com/NikolaiGuerra25) <sub>&#64;NikolaiGuerra25</sub> | **6** | 10 | <sub>Panama</sub> |
 | 302 | [Ariel Arjona](https://github.com/arjona) <sub>&#64;arjona</sub> | **6** | 7 | <sub>Panama</sub> |
-| 303 | [Javier Arrue](https://github.com/javierarrue) <sub>&#64;javierarrue</sub> | **6** | 7 | <sub>Panama</sub> |
-| 304 | [Manuel Lozada](https://github.com/manuelozada11) <sub>&#64;manuelozada11</sub> | **6** | 7 | <sub>Panama</sub> |
-| 305 | [Francisco Javier](https://github.com/mochi182) <sub>&#64;mochi182</sub> | **6** | 7 | <sub>Panama city, Panama</sub> |
-| 306 | [vsanchez](https://github.com/vsanchez) <sub>&#64;vsanchez</sub> | **6** | 7 | <sub>Panama</sub> |
-| 307 | [Adrian Diaz](https://github.com/drchichodiaz) <sub>&#64;drchichodiaz</sub> | **6** | 6 | <sub>Panama</sub> |
+| 303 | [Adrian Diaz](https://github.com/drchichodiaz) <sub>&#64;drchichodiaz</sub> | **6** | 7 | <sub>Panama</sub> |
+| 304 | [Javier Arrue](https://github.com/javierarrue) <sub>&#64;javierarrue</sub> | **6** | 7 | <sub>Panama</sub> |
+| 305 | [Manuel Lozada](https://github.com/manuelozada11) <sub>&#64;manuelozada11</sub> | **6** | 7 | <sub>Panama</sub> |
+| 306 | [Francisco Javier](https://github.com/mochi182) <sub>&#64;mochi182</sub> | **6** | 7 | <sub>Panama city, Panama</sub> |
+| 307 | [vsanchez](https://github.com/vsanchez) <sub>&#64;vsanchez</sub> | **6** | 7 | <sub>Panama</sub> |
 | 308 | [Angel Cruz](https://github.com/angelabelcruz01) <sub>&#64;angelabelcruz01</sub> | **6** | 5 | <sub>Panama</sub> |
 | 309 | [Pedro Pascual](https://github.com/pp14z) <sub>&#64;pp14z</sub> | **6** | 5 | <sub>Panama City, Panama</sub> |
 | 310 | [Julieta](https://github.com/juliben) <sub>&#64;juliben</sub> | **6** | 4 | <sub>Panama</sub> |
@@ -955,49 +955,49 @@
 | 313 | [Roberto Samudio](https://github.com/Mooday) <sub>&#64;Mooday</sub> | **6** | 3 | <sub>Panama</sub> |
 | 314 | [Antonio Alvarado](https://github.com/antonixp21) <sub>&#64;antonixp21</sub> | **6** | 2 | <sub>Panama</sub> |
 | 315 | [Blanca Morillo](https://github.com/BlancaMorillo) <sub>&#64;BlancaMorillo</sub> | **6** | 2 | <sub>Panama</sub> |
-| 316 | [Guayacan Coding](https://github.com/f9coding) <sub>&#64;f9coding</sub> | **6** | 1 | <sub>Panama</sub> |
-| 317 | [Jorge Centeno](https://github.com/jacenteno) <sub>&#64;jacenteno</sub> | **5** | 84 | <sub>PANAMA</sub> |
-| 318 | [Adriana F](https://github.com/adrifok) <sub>&#64;adrifok</sub> | **5** | 55 | <sub>Panama</sub> |
-| 319 | [billmcglynn](https://github.com/billmcglynnokon) <sub>&#64;billmcglynnokon</sub> | **5** | 55 | <sub>Panama</sub> |
-| 320 | [Irving Bennett](https://github.com/irvingbennett) <sub>&#64;irvingbennett</sub> | **5** | 49 | <sub>Panama</sub> |
-| 321 | [Luis Solano](https://github.com/gliberte) <sub>&#64;gliberte</sub> | **5** | 47 | <sub>Panama</sub> |
-| 322 | [Jose Arpaia Q](https://github.com/josearpaiaq) <sub>&#64;josearpaiaq</sub> | **5** | 42 | <sub>Panama</sub> |
-| 323 | [Bolivar Delgado](https://github.com/bol507) <sub>&#64;bol507</sub> | **5** | 36 | <sub>Panama</sub> |
-| 324 | [Lucas Boniche](https://github.com/ConnorDarghaoui) <sub>&#64;ConnorDarghaoui</sub> | **5** | 30 | <sub>Panama</sub> |
-| 325 | [Leonardo Luxburg](https://github.com/leoluxburg) <sub>&#64;leoluxburg</sub> | **5** | 30 | <sub>Panama</sub> |
-| 326 | [Gorka Llona](https://github.com/gllona) <sub>&#64;gllona</sub> | **5** | 28 | <sub>Panama</sub> |
-| 327 | [Ricardo Cuan](https://github.com/RicardoCuan) <sub>&#64;RicardoCuan</sub> | **5** | 27 | <sub>Panama</sub> |
-| 328 | [David Fozo](https://github.com/fozodavid) <sub>&#64;fozodavid</sub> | **5** | 21 | <sub>Panama City, Panama</sub> |
-| 329 | [Carlos Quintero](https://github.com/carl03q) <sub>&#64;carl03q</sub> | **5** | 20 | <sub>PANAMA</sub> |
-| 330 | [Erick Hou](https://github.com/Perfekz) <sub>&#64;Perfekz</sub> | **5** | 20 | <sub>Panama</sub> |
-| 331 | [Sebastian Jordan](https://github.com/SebastianJordan) <sub>&#64;SebastianJordan</sub> | **5** | 19 | <sub>Panama</sub> |
-| 332 | [Boris González](https://github.com/BorisBagz) <sub>&#64;BorisBagz</sub> | **5** | 18 | <sub>Panama</sub> |
-| 333 | [Javier Sanchez Galan](https://github.com/jsgalan) <sub>&#64;jsgalan</sub> | **5** | 18 | <sub>Panama, Panama</sub> |
-| 334 | [Jaime Ariel Acosta](https://github.com/jariel17) <sub>&#64;jariel17</sub> | **5** | 17 | <sub>Panama</sub> |
-| 335 | [Rick Zamora](https://github.com/rick2631) <sub>&#64;rick2631</sub> | **5** | 17 | <sub>Panama</sub> |
-| 336 | [Julio Liu](https://github.com/Kenkiun) <sub>&#64;Kenkiun</sub> | **5** | 16 | <sub>Panama</sub> |
-| 337 | [Carlos Garcia](https://github.com/avocarlos) <sub>&#64;avocarlos</sub> | **5** | 15 | <sub>Panama</sub> |
-| 338 | [Ecofintech](https://github.com/ecofintech) <sub>&#64;ecofintech</sub> | **5** | 15 | <sub>Panama</sub> |
-| 339 | [Jose Saldaña](https://github.com/josesaldana) <sub>&#64;josesaldana</sub> | **5** | 15 | <sub>Panama, Panama</sub> |
-| 340 | [Cristhian Arroyo](https://github.com/carroyo5) <sub>&#64;carroyo5</sub> | **5** | 14 | <sub>Panama, Panama</sub> |
-| 341 | [Jaimelías](https://github.com/jaimelias) <sub>&#64;jaimelias</sub> | **5** | 14 | <sub>Panama City, Panama</sub> |
-| 342 | [Yunier Yau](https://github.com/Yyauw) <sub>&#64;Yyauw</sub> | **5** | 14 | <sub>Panama</sub> |
-| 343 | [Eynar Morales](https://github.com/Eynarr) <sub>&#64;Eynarr</sub> | **5** | 13 | <sub>Panama City, Panama</sub> |
-| 344 | [Richard Gonzalez](https://github.com/Mofe-Saurio) <sub>&#64;Mofe-Saurio</sub> | **5** | 9 | <sub>Panama, Panama</sub> |
-| 345 | [r4m-juan](https://github.com/r4m-juan) <sub>&#64;r4m-juan</sub> | **5** | 9 | <sub>Panama</sub> |
-| 346 | [Randolph Rogers](https://github.com/SwattyX) <sub>&#64;SwattyX</sub> | **5** | 9 | <sub>Panama, Panama</sub> |
-| 347 | [Genkgz](https://github.com/genkgz570) <sub>&#64;genkgz570</sub> | **5** | 8 | <sub>Panama</sub> |
-| 348 | [Luz Stephanie Fung Arenas](https://github.com/luce45) <sub>&#64;luce45</sub> | **5** | 8 | <sub>Panama</sub> |
-| 349 | [Joshua Gomez P.](https://github.com/vizctas) <sub>&#64;vizctas</sub> | **5** | 8 | <sub>Panama</sub> |
-| 350 | [Pammsitoh](https://github.com/pammsitoh) <sub>&#64;pammsitoh</sub> | **5** | 7 | <sub>Panama</sub> |
-| 351 | [PlaceToRent](https://github.com/placetorent) <sub>&#64;placetorent</sub> | **5** | 7 | <sub>Panama City, Panama</sub> |
-| 352 | [Arturo Ortueta](https://github.com/DevArturoOrtueta) <sub>&#64;DevArturoOrtueta</sub> | **5** | 6 | <sub>Panama</sub> |
-| 353 | [Emily Keyes](https://github.com/bestsampleforms) <sub>&#64;bestsampleforms</sub> | **5** | 5 | <sub>PANAMA</sub> |
-| 354 | [Nestor Picado](https://github.com/npicado) <sub>&#64;npicado</sub> | **5** | 5 | <sub>Panama</sub> |
-| 355 | [Aldo Cano](https://github.com/aldocano29) <sub>&#64;aldocano29</sub> | **5** | 4 | <sub>Panama</sub> |
-| 356 | [JuanPabloGaviria](https://github.com/JuanPabloGaviria) <sub>&#64;JuanPabloGaviria</sub> | **5** | 4 | <sub>Panama</sub> |
-| 357 | [Josue Olivero](https://github.com/JosueOlivero) <sub>&#64;JosueOlivero</sub> | **5** | 3 | <sub>Panama</sub> |
-| 358 | [Joel Guerrero](https://github.com/jguerrero101314) <sub>&#64;jguerrero101314</sub> | **5** | 2 | <sub>Panamà, La Chorrera Altos de Sa…</sub> |
+| 316 | [Jorge Centeno](https://github.com/jacenteno) <sub>&#64;jacenteno</sub> | **5** | 84 | <sub>PANAMA</sub> |
+| 317 | [Adriana F](https://github.com/adrifok) <sub>&#64;adrifok</sub> | **5** | 55 | <sub>Panama</sub> |
+| 318 | [billmcglynn](https://github.com/billmcglynnokon) <sub>&#64;billmcglynnokon</sub> | **5** | 55 | <sub>Panama</sub> |
+| 319 | [Irving Bennett](https://github.com/irvingbennett) <sub>&#64;irvingbennett</sub> | **5** | 49 | <sub>Panama</sub> |
+| 320 | [Luis Solano](https://github.com/gliberte) <sub>&#64;gliberte</sub> | **5** | 47 | <sub>Panama</sub> |
+| 321 | [Jose Arpaia Q](https://github.com/josearpaiaq) <sub>&#64;josearpaiaq</sub> | **5** | 42 | <sub>Panama</sub> |
+| 322 | [Bolivar Delgado](https://github.com/bol507) <sub>&#64;bol507</sub> | **5** | 36 | <sub>Panama</sub> |
+| 323 | [Lucas Boniche](https://github.com/ConnorDarghaoui) <sub>&#64;ConnorDarghaoui</sub> | **5** | 30 | <sub>Panama</sub> |
+| 324 | [Leonardo Luxburg](https://github.com/leoluxburg) <sub>&#64;leoluxburg</sub> | **5** | 30 | <sub>Panama</sub> |
+| 325 | [Gorka Llona](https://github.com/gllona) <sub>&#64;gllona</sub> | **5** | 28 | <sub>Panama</sub> |
+| 326 | [Ricardo Cuan](https://github.com/RicardoCuan) <sub>&#64;RicardoCuan</sub> | **5** | 27 | <sub>Panama</sub> |
+| 327 | [David Fozo](https://github.com/fozodavid) <sub>&#64;fozodavid</sub> | **5** | 21 | <sub>Panama City, Panama</sub> |
+| 328 | [Carlos Quintero](https://github.com/carl03q) <sub>&#64;carl03q</sub> | **5** | 20 | <sub>PANAMA</sub> |
+| 329 | [Erick Hou](https://github.com/Perfekz) <sub>&#64;Perfekz</sub> | **5** | 20 | <sub>Panama</sub> |
+| 330 | [Sebastian Jordan](https://github.com/SebastianJordan) <sub>&#64;SebastianJordan</sub> | **5** | 19 | <sub>Panama</sub> |
+| 331 | [Boris González](https://github.com/BorisBagz) <sub>&#64;BorisBagz</sub> | **5** | 18 | <sub>Panama</sub> |
+| 332 | [Javier Sanchez Galan](https://github.com/jsgalan) <sub>&#64;jsgalan</sub> | **5** | 18 | <sub>Panama, Panama</sub> |
+| 333 | [Jaime Ariel Acosta](https://github.com/jariel17) <sub>&#64;jariel17</sub> | **5** | 17 | <sub>Panama</sub> |
+| 334 | [Rick Zamora](https://github.com/rick2631) <sub>&#64;rick2631</sub> | **5** | 17 | <sub>Panama</sub> |
+| 335 | [Julio Liu](https://github.com/Kenkiun) <sub>&#64;Kenkiun</sub> | **5** | 16 | <sub>Panama</sub> |
+| 336 | [Carlos Garcia](https://github.com/avocarlos) <sub>&#64;avocarlos</sub> | **5** | 15 | <sub>Panama</sub> |
+| 337 | [Ecofintech](https://github.com/ecofintech) <sub>&#64;ecofintech</sub> | **5** | 15 | <sub>Panama</sub> |
+| 338 | [Jose Saldaña](https://github.com/josesaldana) <sub>&#64;josesaldana</sub> | **5** | 15 | <sub>Panama, Panama</sub> |
+| 339 | [Cristhian Arroyo](https://github.com/carroyo5) <sub>&#64;carroyo5</sub> | **5** | 14 | <sub>Panama, Panama</sub> |
+| 340 | [Jaimelías](https://github.com/jaimelias) <sub>&#64;jaimelias</sub> | **5** | 14 | <sub>Panama City, Panama</sub> |
+| 341 | [Yunier Yau](https://github.com/Yyauw) <sub>&#64;Yyauw</sub> | **5** | 14 | <sub>Panama</sub> |
+| 342 | [Eynar Morales](https://github.com/Eynarr) <sub>&#64;Eynarr</sub> | **5** | 13 | <sub>Panama City, Panama</sub> |
+| 343 | [Richard Gonzalez](https://github.com/Mofe-Saurio) <sub>&#64;Mofe-Saurio</sub> | **5** | 9 | <sub>Panama, Panama</sub> |
+| 344 | [r4m-juan](https://github.com/r4m-juan) <sub>&#64;r4m-juan</sub> | **5** | 9 | <sub>Panama</sub> |
+| 345 | [Randolph Rogers](https://github.com/SwattyX) <sub>&#64;SwattyX</sub> | **5** | 9 | <sub>Panama, Panama</sub> |
+| 346 | [Genkgz](https://github.com/genkgz570) <sub>&#64;genkgz570</sub> | **5** | 8 | <sub>Panama</sub> |
+| 347 | [Luz Stephanie Fung Arenas](https://github.com/luce45) <sub>&#64;luce45</sub> | **5** | 8 | <sub>Panama</sub> |
+| 348 | [Joshua Gomez P.](https://github.com/vizctas) <sub>&#64;vizctas</sub> | **5** | 8 | <sub>Panama</sub> |
+| 349 | [Pammsitoh](https://github.com/pammsitoh) <sub>&#64;pammsitoh</sub> | **5** | 7 | <sub>Panama</sub> |
+| 350 | [PlaceToRent](https://github.com/placetorent) <sub>&#64;placetorent</sub> | **5** | 7 | <sub>Panama City, Panama</sub> |
+| 351 | [Arturo Ortueta](https://github.com/DevArturoOrtueta) <sub>&#64;DevArturoOrtueta</sub> | **5** | 6 | <sub>Panama</sub> |
+| 352 | [Emily Keyes](https://github.com/bestsampleforms) <sub>&#64;bestsampleforms</sub> | **5** | 5 | <sub>PANAMA</sub> |
+| 353 | [Nestor Picado](https://github.com/npicado) <sub>&#64;npicado</sub> | **5** | 5 | <sub>Panama</sub> |
+| 354 | [Aldo Cano](https://github.com/aldocano29) <sub>&#64;aldocano29</sub> | **5** | 4 | <sub>Panama</sub> |
+| 355 | [JuanPabloGaviria](https://github.com/JuanPabloGaviria) <sub>&#64;JuanPabloGaviria</sub> | **5** | 4 | <sub>Panama</sub> |
+| 356 | [Josue Olivero](https://github.com/JosueOlivero) <sub>&#64;JosueOlivero</sub> | **5** | 3 | <sub>Panama</sub> |
+| 357 | [Joel Guerrero](https://github.com/jguerrero101314) <sub>&#64;jguerrero101314</sub> | **5** | 2 | <sub>Panamà, La Chorrera Altos de Sa…</sub> |
+| 358 | [Guayacan Coding](https://github.com/f9coding) <sub>&#64;f9coding</sub> | **5** | 1 | <sub>Panama</sub> |
 | 359 | [Juan Kong](https://github.com/juanxkong) <sub>&#64;juanxkong</sub> | **5** | 1 | <sub>Panama City, Panama</sub> |
 | 360 | [Alexandros Philopoulos](https://github.com/aphilop) <sub>&#64;aphilop</sub> | **5** | 0 | <sub>Panama</sub> |
 | 361 | [Lead Software Developer](https://github.com/SoftwareDevManagerAMPM) <sub>&#64;SoftwareDevManagerAMPM</sub> | **5** | 0 | <sub>Panama</sub> |

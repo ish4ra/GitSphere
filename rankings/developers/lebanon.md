@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 509</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -751,7 +751,7 @@
 | 117 | [Khaled Faour](https://github.com/khaled-faour) <sub>&#64;khaled-faour</sub> | **29** | 22 | <sub>Saida, Lebanon</sub> |
 | 118 | [Ali Msayleb](https://github.com/AliMsayleb) <sub>&#64;AliMsayleb</sub> | **29** | 19 | <sub>Beirut Lebanon</sub> |
 | 119 | [Ali EL Mawla](https://github.com/alimawla961) <sub>&#64;alimawla961</sub> | **29** | 11 | <sub>lebanon, beirut</sub> |
-| 120 | [Omar TOP](https://github.com/OmarBalita) <sub>&#64;OmarBalita</sub> | **29** | 0 | <sub>لبنان</sub> |
+| 120 | [Omar TOP](https://github.com/OmarBalita) <sub>&#64;OmarBalita</sub> | **29** | 6 | <sub>لبنان</sub> |
 | 121 | [Mohamad Damaj](https://github.com/Damaj301damaj-lol) <sub>&#64;Damaj301damaj-lol</sub> | **28** | 28 | <sub>Lebanon</sub> |
 | 122 | [Abdelrahman Tlayjeh](https://github.com/Abdelrahman-tlayjeh) <sub>&#64;Abdelrahman-tlayjeh</sub> | **28** | 12 | <sub>Lebanon</sub> |
 | 123 | [Jud Maysan Khouri](https://github.com/jud-maysan-khouri) <sub>&#64;jud-maysan-khouri</sub> | **28** | 0 | <sub>Lebanon, Beirut</sub> |
@@ -1689,7 +1689,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,004 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 6 of 61 in round 1.
+- **Location discovery:** term 9 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

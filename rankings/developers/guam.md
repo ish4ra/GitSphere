@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>183</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;536 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>183</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;535 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GU.json">JSON</a>
 
 </div>
 
@@ -234,184 +234,184 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/jlongus"><img src="https://avatars.githubusercontent.com/u/183804594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlongus"><b>josiah</b></a><br><sub>&#64;jlongus</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">15</td>
-<td><sub>Guam</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/Ray2407"><img src="https://avatars.githubusercontent.com/u/176625588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ray2407"><b>Clifford Ray Hackett</b></a><br><sub>&#64;Ray2407</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>guam</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/alliahdavid"><img src="https://avatars.githubusercontent.com/u/233296123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alliahdavid"><b>Alliah Czarielle</b></a><br><sub>&#64;alliahdavid</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/jes00001"><img src="https://avatars.githubusercontent.com/u/55214312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jes00001"><b>Jim Smith</b></a><br><sub>&#64;jes00001</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/wiglz4"><img src="https://avatars.githubusercontent.com/u/7189885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiglz4"><b>John Wiglesworth</b></a><br><sub>&#64;wiglz4</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Tamuning, GU</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/rangellu"><img src="https://avatars.githubusercontent.com/u/257935271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rangellu"><b>Rangel Eauri Lu</b></a><br><sub>&#64;rangellu</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Dededo, Guam</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/AnT1nG1982"><img src="https://avatars.githubusercontent.com/u/132237748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnT1nG1982"><b>Rey Ban</b></a><br><sub>&#64;AnT1nG1982</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Guam, United, States</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/changhochoe"><img src="https://avatars.githubusercontent.com/u/180016043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/changhochoe"><b>최창호</b></a><br><sub>&#64;changhochoe</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Dededo, Guam</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/chowdzzzz"><img src="https://avatars.githubusercontent.com/u/23129872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chowdzzzz"><b>Anthony Balmaceda</b></a><br><sub>&#64;chowdzzzz</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Oddbrother"><img src="https://avatars.githubusercontent.com/u/4009572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oddbrother"><b>Oddbrother</b></a><br><sub>&#64;Oddbrother</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/romelanthonysb"><img src="https://avatars.githubusercontent.com/u/15036229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romelanthonysb"><b>romelanthonysb</b></a><br><sub>&#64;romelanthonysb</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/tashxlyn"><img src="https://avatars.githubusercontent.com/u/167308753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tashxlyn"><b>Natasha Glaude</b></a><br><sub>&#64;tashxlyn</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Ritan671"><img src="https://avatars.githubusercontent.com/u/183661482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ritan671"><b>Ritan M Borja</b></a><br><sub>&#64;Ritan671</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/cast671"><img src="https://avatars.githubusercontent.com/u/167273334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cast671"><b>Cast671</b></a><br><sub>&#64;cast671</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Edelinacastro"><img src="https://avatars.githubusercontent.com/u/127016715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edelinacastro"><b>EDELINA MARIE CASTRO</b></a><br><sub>&#64;Edelinacastro</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Dededo</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/jimbowatusi"><img src="https://avatars.githubusercontent.com/u/4571418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimbowatusi"><b>Jim</b></a><br><sub>&#64;jimbowatusi</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/KAQT"><img src="https://avatars.githubusercontent.com/u/97126176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KAQT"><b>Kevin Terlaje</b></a><br><sub>&#64;KAQT</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/killergoblin"><img src="https://avatars.githubusercontent.com/u/154277481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/killergoblin"><b>killergoblin</b></a><br><sub>&#64;killergoblin</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/scentino"><img src="https://avatars.githubusercontent.com/u/20200005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scentino"><b>Steven Centino</b></a><br><sub>&#64;scentino</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/alexandermkerr"><img src="https://avatars.githubusercontent.com/u/78853457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandermkerr"><b>alexandermkerr</b></a><br><sub>&#64;alexandermkerr</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>University of Guam</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/erikadoup"><img src="https://avatars.githubusercontent.com/u/150537482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erikadoup"><b>E</b></a><br><sub>&#64;erikadoup</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/geoinfosys"><img src="https://avatars.githubusercontent.com/u/51919496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geoinfosys"><b>Yuming Wen</b></a><br><sub>&#64;geoinfosys</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Mangilao, GU 96923</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/IanSimoriah"><img src="https://avatars.githubusercontent.com/u/20981214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IanSimoriah"><b>Ian</b></a><br><sub>&#64;IanSimoriah</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/VentureGuam"><img src="https://avatars.githubusercontent.com/u/22814661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VentureGuam"><b>Andrea Naomi</b></a><br><sub>&#64;VentureGuam</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/LloydBurris985"><img src="https://avatars.githubusercontent.com/u/222756941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LloydBurris985"><b>Lloyd Burris</b></a><br><sub>&#64;LloydBurris985</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/mfmitchell24"><img src="https://avatars.githubusercontent.com/u/200572949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfmitchell24"><b>Mfalmog</b></a><br><sub>&#64;mfmitchell24</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
+<td><sub>Guam</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/jlongus"><img src="https://avatars.githubusercontent.com/u/183804594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlongus"><b>josiah</b></a><br><sub>&#64;jlongus</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">15</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
@@ -826,7 +826,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Tamuning | 11 | ████████ | #12 <a href="https://github.com/cthulhu-uu">&#64;cthulhu-uu</a> |
-| Dededo | 6 | ████▍ | #36 <a href="https://github.com/rangellu">&#64;rangellu</a> |
+| Dededo | 6 | ████▍ | #35 <a href="https://github.com/rangellu">&#64;rangellu</a> |
 | Mangilao | 4 | ██▉ | #13 <a href="https://github.com/GregoryRHart">&#64;GregoryRHart</a> |
 | Guam (GU) | 4 | ██▉ | #60 <a href="https://github.com/audradarty">&#64;audradarty</a> |
 | Yigo | 3 | ██▏ | #93 <a href="https://github.com/Ghostride-cpu">&#64;Ghostride-cpu</a> |

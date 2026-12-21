@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 629</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 637</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/Njong392"><img src="https://avatars.githubusercontent.com/u/81039882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Njong392"><b>Njong Emy</b></a><br><sub>&#64;Njong392</sub></td>
 <td align="right"><b>151</b></td>
-<td align="right">107</td>
+<td align="right">104</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
@@ -241,31 +241,31 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/Gilt457"><img src="https://avatars.githubusercontent.com/u/140069948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gilt457"><b>Borel Lepatio</b></a><br><sub>&#64;Gilt457</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">39</td>
+<td><sub>Baffoussam West Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/konraddissake1808"><img src="https://avatars.githubusercontent.com/u/87385034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konraddissake1808"><b>Konrad Dissake</b></a><br><sub>&#64;konraddissake1808</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">28</td>
 <td><sub>Douala, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/micheal-ndoh"><img src="https://avatars.githubusercontent.com/u/180943047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micheal-ndoh"><b>Micheal Ndoh</b></a><br><sub>&#64;micheal-ndoh</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">80</td>
 <td><sub>Bangante, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/mystroken"><img src="https://avatars.githubusercontent.com/u/9021722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mystroken"><b>Mystro Ken</b></a><br><sub>&#64;mystroken</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">60</td>
 <td><sub>Yaounde, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/Gilt457"><img src="https://avatars.githubusercontent.com/u/140069948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gilt457"><b>Borel Lepatio</b></a><br><sub>&#64;Gilt457</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">39</td>
-<td><sub>Baffoussam West Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1654,8 +1654,8 @@
 | 996 | [Ngwang shalom](https://github.com/Ngwangshalom) <sub>&#64;Ngwangshalom</sub> | **3** | 34 | <sub>Cameroon</sub> |
 | 997 | [Data Decipher](https://github.com/Tar1000) <sub>&#64;Tar1000</sub> | **3** | 34 | <sub>Douala Cameroon</sub> |
 | 998 | [Yengong Milton Royeh](https://github.com/Milton-Leroy) <sub>&#64;Milton-Leroy</sub> | **3** | 33 | <sub>Bambili, Cameroon</sub> |
-| 999 | [Ronsard Carnegie](https://github.com/Carnegie2610) <sub>&#64;Carnegie2610</sub> | **3** | 32 | <sub>Cameroon Douala</sub> |
-| 1000 | [Ngong Tiomo Franck Roosevelt](https://github.com/Roo3000) <sub>&#64;Roo3000</sub> | **3** | 32 | <sub>Douala, Cameroon</sub> |
+| 999 | [Ngong Tiomo Franck Roosevelt](https://github.com/Roo3000) <sub>&#64;Roo3000</sub> | **3** | 32 | <sub>Douala, Cameroon</sub> |
+| 1000 | [Shalom](https://github.com/Shalom2935) <sub>&#64;Shalom2935</sub> | **3** | 32 | <sub>Cameroon</sub> |
 
 </details>
 

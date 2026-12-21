@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/caritechsolutions"><img src="https://avatars.githubusercontent.com/u/20524583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caritechsolutions"><b>caritechsolutions</b></a><br><sub>&#64;caritechsolutions · 3 followers</sub></td>
-<td align="right"><b>349</b></td>
-<td align="right">248</td>
-<td align="right">90</td>
+<td align="right"><b>333</b></td>
+<td align="right">234</td>
+<td align="right">88</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/d-alleyne"><img src="https://avatars.githubusercontent.com/u/31164683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d-alleyne"><b>Damien Alleyne</b></a><br><sub>&#64;d-alleyne · 4 followers</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">167</td>
+<td align="right"><b>186</b></td>
+<td align="right">174</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/JaradInniss"><img src="https://avatars.githubusercontent.com/u/147532034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaradInniss"><b>Jarad Inniss</b></a><br><sub>&#64;JaradInniss · 0 followers</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">121</td>
+<td align="right">23</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/dario-j-c"><img src="https://avatars.githubusercontent.com/u/70281924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dario-j-c"><b>Dario J C</b></a><br><sub>&#64;dario-j-c · 7 followers</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">115</td>
 <td align="right">21</td>
 <td align="right">1</td>
 <td align="right">20</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/JaradInniss"><img src="https://avatars.githubusercontent.com/u/147532034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaradInniss"><b>Jarad Inniss</b></a><br><sub>&#64;JaradInniss · 0 followers</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">116</td>
-<td align="right">22</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -497,7 +497,7 @@
 <td><a href="https://github.com/ronaldwalcott"><img src="https://avatars.githubusercontent.com/u/34167625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronaldwalcott"><b>Ronald Walcott</b></a><br><sub>&#64;ronaldwalcott · 4 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">22</td>
-<td align="right">2</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -983,7 +983,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Stan Jardani](https://github.com/stojan211287) <sub>&#64;stojan211287</sub> | **419** | #1 |
-| 🥈 | [caritechsolutions](https://github.com/caritechsolutions) <sub>&#64;caritechsolutions</sub> | **90** | #6 |
+| 🥈 | [caritechsolutions](https://github.com/caritechsolutions) <sub>&#64;caritechsolutions</sub> | **88** | #6 |
 | 🥉 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **70** | #3 |
 | 4 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **59** | #10 |
 | 5 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **41** | #8 |
@@ -1006,7 +1006,7 @@
 | 4 | [Luke](https://github.com/intricate) <sub>&#64;intricate</sub> | **4** | #33 |
 | 5 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **3** | #7 |
 | 6 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **1** | #11 |
-| 7 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **1** | #14 |
+| 7 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **1** | #15 |
 | 8 | [Shamar Kellman](https://github.com/ShamarKellman) <sub>&#64;ShamarKellman</sub> | **1** | #20 |
 | 9 | [Adde Defreitas](https://github.com/adefreitas246) <sub>&#64;adefreitas246</sub> | **1** | #37 |
 | 10 | [Paul Miu](https://github.com/paulmiu) <sub>&#64;paulmiu</sub> | **1** | #40 |
@@ -1021,7 +1021,7 @@
 | 🥇 | [Ian Hambleton](https://github.com/ianhambleton) <sub>&#64;ianhambleton</sub> | **183** | #2 |
 | 🥈 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **38** | #10 |
 | 🥉 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **35** | #7 |
-| 4 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **20** | #14 |
+| 4 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **20** | #15 |
 | 5 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **16** | #11 |
 | 6 | [Matt Hamilton](https://github.com/hammertoe) <sub>&#64;hammertoe</sub> | **15** | #5 |
 | 7 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **15** | #8 |

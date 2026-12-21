@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>308</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>308</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KY.json">JSON</a>
 
 </div>
 
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/lhermoso"><img src="https://avatars.githubusercontent.com/u/99146184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lhermoso"><b>Leo Hermoso</b></a><br><sub>&#64;lhermoso</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/pankajjagtapp"><img src="https://avatars.githubusercontent.com/u/89507661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pankajjagtapp"><b>Pankaj Jagtap</b></a><br><sub>&#64;pankajjagtapp</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">32</td>
-<td><sub>Cayman Islands</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/tamebadger"><img src="https://avatars.githubusercontent.com/u/3920785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamebadger"><b>Rupert Klopper</b></a><br><sub>&#64;tamebadger</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">22</td>
 <td><sub>Grand Cayman, Cayman Islands</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/pankajjagtapp"><img src="https://avatars.githubusercontent.com/u/89507661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pankajjagtapp"><b>Pankaj Jagtap</b></a><br><sub>&#64;pankajjagtapp</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">32</td>
+<td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -958,7 +958,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Grand Cayman | 28 | ████████ | #18 <a href="https://github.com/tamebadger">&#64;tamebadger</a> |
+| Grand Cayman | 28 | ████████ | #17 <a href="https://github.com/tamebadger">&#64;tamebadger</a> |
 | George Town | 13 | ███▊ | #3 <a href="https://github.com/DelaneyM">&#64;DelaneyM</a> |
 | 开曼群岛 | 4 | █▏ | #21 <a href="https://github.com/zhuangjinxin">&#64;zhuangjinxin</a> |
 | The Cayman Islands | 3 | ▉ | #39 <a href="https://github.com/kiorq">&#64;kiorq</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>222</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>222</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;104k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/al-the-bear"><img src="https://avatars.githubusercontent.com/u/14160320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al-the-bear"><b>Peter Nicolai Alexis Kyaw</b></a><br><sub>&#64;al-the-bear · 3 followers</sub></td>
-<td align="right"><b>15,880</b></td>
-<td align="right">15,817</td>
+<td align="right"><b>17,613</b></td>
+<td align="right">17,547</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">5</td>
@@ -90,10 +90,10 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Danziger"><img src="https://avatars.githubusercontent.com/u/6564894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danziger"><b>Dani Gámez Franco</b></a><br><sub>&#64;Danziger · 137 followers</sub></td>
-<td align="right"><b>950</b></td>
-<td align="right">331</td>
-<td align="right">211</td>
-<td align="right">367</td>
+<td align="right"><b>996</b></td>
+<td align="right">348</td>
+<td align="right">221</td>
+<td align="right">386</td>
 <td align="right">40</td>
 </tr>
 <tr>
@@ -441,10 +441,10 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/sgirones"><img src="https://avatars.githubusercontent.com/u/597063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgirones"><b>Salvador Gironès Gil</b></a><br><sub>&#64;sgirones · 48 followers</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">31</td>
-<td align="right">41</td>
-<td align="right">28</td>
+<td align="right"><b>101</b></td>
+<td align="right">32</td>
+<td align="right">43</td>
+<td align="right">24</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -1071,7 +1071,7 @@
 | 🥉 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **457** | #4 |
 | 4 | [Albert Castellana](https://github.com/acastellana) <sub>&#64;acastellana</sub> | **440** | #6 |
 | 5 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **276** | #5 |
-| 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **211** | #8 |
+| 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **221** | #8 |
 | 7 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **199** | #10 |
 | 8 | [Elies R](https://github.com/Rokem89) <sub>&#64;Rokem89</sub> | **183** | #24 |
 | 9 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **181** | #12 |
@@ -1084,14 +1084,14 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **367** | #8 |
+| 🥇 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **386** | #8 |
 | 🥈 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **308** | #12 |
 | 🥉 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **190** | #3 |
 | 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **118** | #22 |
 | 5 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #38 |
 | 6 | [Mykola Marzhan](https://github.com/delgod) <sub>&#64;delgod</sub> | **32** | #48 |
 | 7 | [George Agapov](https://github.com/georgeee) <sub>&#64;georgeee</sub> | **29** | #29 |
-| 8 | [Salvador Gironès Gil](https://github.com/sgirones) <sub>&#64;sgirones</sub> | **28** | #47 |
+| 8 | [Salvador Gironès Gil](https://github.com/sgirones) <sub>&#64;sgirones</sub> | **24** | #47 |
 | 9 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **23** | #27 |
 | 10 | [Jorge Arco](https://github.com/jorge07) <sub>&#64;jorge07</sub> | **18** | #40 |
 

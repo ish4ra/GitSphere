@@ -5,7 +5,7 @@
 "country": {"code":"IQ","name":"Iraq","slug":"iraq"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":1948,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":149,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":1981,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":149,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjc0OTgwMjEy","login":"Aziz-AXG","name":"Aziz falah","url":"https://github.com/Aziz-AXG","avatarUrl":"https://avatars.githubusercontent.com/u/74980212?s=80&v=4","followers":3590,"publicRepos":23,"location":"Baghdad, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":2,"id":"U_kgDOBp1f3w","login":"sajjad-salam","name":"sajjad_salam","url":"https://github.com/sajjad-salam","avatarUrl":"https://avatars.githubusercontent.com/u/110976991?s=80&v=4","followers":2984,"publicRepos":76,"location":"iraq-baghdad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
@@ -37,9 +37,9 @@
   {"rank":28,"id":"MDQ6VXNlcjc0NTY3Mjcz","login":"kurdi-dev","name":"Walid R. Rashed","url":"https://github.com/kurdi-dev","avatarUrl":"https://avatars.githubusercontent.com/u/74567273?s=80&v=4","followers":159,"publicRepos":37,"location":"As Sulaymaniyah, Kurdistan Region, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":29,"id":"U_kgDOD8hIbA","login":"JADE3E","name":"*:･ﾟ✧*:･ﾟ JADE! *:･ﾟ✧*:･ﾟ","url":"https://github.com/JADE3E","avatarUrl":"https://avatars.githubusercontent.com/u/264783980?s=80&v=4","followers":158,"publicRepos":3,"location":"Can be found close by spawn, JJK, Gachikuta, KNY, The transformers area, Or anywhere my 2 best friends are!","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-20"},
   {"rank":30,"id":"U_kgDOBlEEzg","login":"Asiasama710","name":"Asia sama","url":"https://github.com/Asiasama710","avatarUrl":"https://avatars.githubusercontent.com/u/105972942?s=80&v=4","followers":153,"publicRepos":32,"location":"Iraq - Baghdad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
-  {"rank":31,"id":"MDQ6VXNlcjUzNDgxNDg=","login":"broosk1993","name":"Brusk Awat","url":"https://github.com/broosk1993","avatarUrl":"https://avatars.githubusercontent.com/u/5348148?s=80&v=4","followers":148,"publicRepos":31,"location":"Sulaymaniyah, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
-  {"rank":32,"id":"U_kgDOBgYr8A","login":"RoaaK95","name":"Roaa Khaldoon","url":"https://github.com/RoaaK95","avatarUrl":"https://avatars.githubusercontent.com/u/101067760?s=80&v=4","followers":147,"publicRepos":34,"location":"Baghdad, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
-  {"rank":33,"id":"MDQ6VXNlcjYxMzkyNDg0","login":"MrSarkaw","name":"sarkaw salar","url":"https://github.com/MrSarkaw","avatarUrl":"https://avatars.githubusercontent.com/u/61392484?s=80&v=4","followers":145,"publicRepos":24,"location":"sulaymaniyah","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-19"},
+  {"rank":31,"id":"U_kgDOBgYr8A","login":"RoaaK95","name":"Roaa Khaldoon","url":"https://github.com/RoaaK95","avatarUrl":"https://avatars.githubusercontent.com/u/101067760?s=80&v=4","followers":152,"publicRepos":34,"location":"Baghdad, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
+  {"rank":32,"id":"MDQ6VXNlcjUzNDgxNDg=","login":"broosk1993","name":"Brusk Awat","url":"https://github.com/broosk1993","avatarUrl":"https://avatars.githubusercontent.com/u/5348148?s=80&v=4","followers":148,"publicRepos":31,"location":"Sulaymaniyah, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
+  {"rank":33,"id":"MDQ6VXNlcjYxMzkyNDg0","login":"MrSarkaw","name":"sarkaw salar","url":"https://github.com/MrSarkaw","avatarUrl":"https://avatars.githubusercontent.com/u/61392484?s=80&v=4","followers":145,"publicRepos":24,"location":"sulaymaniyah","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-20"},
   {"rank":34,"id":"MDQ6VXNlcjU3NzI1NjUx","login":"Ledear-Hacker","name":null,"url":"https://github.com/Ledear-Hacker","avatarUrl":"https://avatars.githubusercontent.com/u/57725651?s=80&v=4","followers":145,"publicRepos":17,"location":"Iraq","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":35,"id":"MDQ6VXNlcjU4NTQ4MzAx","login":"imjmakki","name":"Mohamd J Alanbaki","url":"https://github.com/imjmakki","avatarUrl":"https://avatars.githubusercontent.com/u/58548301?s=80&v=4","followers":133,"publicRepos":117,"location":"Baghdad, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":36,"id":"MDQ6VXNlcjg2ODAwOA==","login":"laith43d","name":"Layth Zahid","url":"https://github.com/laith43d","avatarUrl":"https://avatars.githubusercontent.com/u/868008?s=80&v=4","followers":129,"publicRepos":57,"location":"Baghdad","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-19"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjM2ODI0Nzc0","login":"sajadfd","name":"sajjad","url":"https://github.com/sajadfd","avatarUrl":"https://avatars.githubusercontent.com/u/36824774?s=80&v=4","followers":5,"publicRepos":20,"location":"Iraq","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"U_kgDOBrmS-Q","login":"sh1dman","name":"Shadman Hamid Sidiq","url":"https://github.com/sh1dman","avatarUrl":"https://avatars.githubusercontent.com/u/112825081?s=80&v=4","followers":5,"publicRepos":20,"location":"Iraq-Kurdistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "b3c5e9acd4782868",
-"updatedAt": "2026-12-20T21:24:31.689Z",
+"contentHash": "f9a463165ef8d987",
+"updatedAt": "2026-12-21T00:11:45.231Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-20T21:24:31.689Z"
+"generatedAt": "2026-12-21T00:11:45.231Z"
 }

@@ -1092,8 +1092,8 @@
 | 450 | [BizEra](https://github.com/bstBizEra) <sub>&#64;bstBizEra</sub> | **0** | 19 | <sub>Laos</sub> |
 | 451 | [tay](https://github.com/chansouk999) <sub>&#64;chansouk999</sub> | **0** | 18 | <sub>laos</sub> |
 | 452 | [Take khounphxay](https://github.com/Thexkpx) <sub>&#64;Thexkpx</sub> | **0** | 14 | <sub>Vientiane Laos</sub> |
-| 453 | [optimized-msi](https://github.com/optimized-msi) <sub>&#64;optimized-msi</sub> | **0** | 13 | <sub>laos</sub> |
-| 454 | [Chanhnh](https://github.com/Chanhnh) <sub>&#64;Chanhnh</sub> | **0** | 12 | <sub>Tô Grandma, East Laos</sub> |
+| 453 | [Chanhnh](https://github.com/Chanhnh) <sub>&#64;Chanhnh</sub> | **0** | 13 | <sub>Tô Grandma, East Laos</sub> |
+| 454 | [optimized-msi](https://github.com/optimized-msi) <sub>&#64;optimized-msi</sub> | **0** | 13 | <sub>laos</sub> |
 | 455 | [Dueo](https://github.com/Taithong) <sub>&#64;Taithong</sub> | **0** | 12 | <sub>Vientiane, Laos</sub> |
 | 456 | [Alexandre Gilardeau](https://github.com/algilthegreat) <sub>&#64;algilthegreat</sub> | **0** | 11 | <sub>Luang Prabang</sub> |
 | 457 | [labakkeo](https://github.com/larbakkeo) <sub>&#64;larbakkeo</sub> | **0** | 11 | <sub>laos</sub> |
@@ -1375,7 +1375,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 696 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 89 of 112 in round 1.
+- **Location discovery:** term 92 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

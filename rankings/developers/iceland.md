@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/Mr-Bossman"><img src="https://avatars.githubusercontent.com/u/53130380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-Bossman"><b>Jesse Taube</b></a><br><sub>&#64;Mr-Bossman</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">119</td>
 <td><sub>null island</sub></td>
 </tr>
@@ -1041,21 +1041,21 @@
 | 399 | [☆ Omen / Pony Name ﹒](https://github.com/TheHeartAcousticCCCC) <sub>&#64;TheHeartAcousticCCCC</sub> | **22** | 0 | <sub>📍 . # RBLX Area/s , OSC Area ,…</sub> |
 | 400 | [soida](https://github.com/soidaken) <sub>&#64;soidaken</sub> | **21** | 98 | <sub>Nemo Island</sub> |
 | 401 | [Baldur Helgason](https://github.com/baldurh) <sub>&#64;baldurh</sub> | **21** | 47 | <sub>Reykjavík, Iceland</sub> |
-| 402 | [Federico Dal Pio Luogo](https://github.com/dalps) <sub>&#64;dalps</sub> | **21** | 47 | <sub>Snaktooth Island</sub> |
-| 403 | [Nauzet Hernández](https://github.com/nauzethc) <sub>&#64;nauzethc</sub> | **21** | 43 | <sub>Canary Island</sub> |
-| 404 | [Gissur](https://github.com/gzur) <sub>&#64;gzur</sub> | **21** | 39 | <sub>Reykjavík, Iceland</sub> |
-| 405 | [Yossi Rozantsev](https://github.com/Apakottur) <sub>&#64;Apakottur</sub> | **21** | 30 | <sub>Reykjavík, Iceland</sub> |
-| 406 | [Bjarki Gudlaugsson](https://github.com/codehugger) <sub>&#64;codehugger</sub> | **21** | 26 | <sub>Iceland</sub> |
-| 407 | [Hrafn Eiríksson](https://github.com/krummi) <sub>&#64;krummi</sub> | **21** | 15 | <sub>Reykjavik, Iceland</sub> |
-| 408 | [Daniel Sig](https://github.com/danielsig) <sub>&#64;danielsig</sub> | **21** | 9 | <sub>Iceland</sub> |
-| 409 | [The better Chamrouern](https://github.com/MatthiasGSM) <sub>&#64;MatthiasGSM</sub> | **21** | 7 | <sub>LAPD ISLAND</sub> |
-| 410 | [Tom Winder](https://github.com/TomWinder) <sub>&#64;TomWinder</sub> | **21** | 5 | <sub>Reykjavík, Iceland</sub> |
-| 411 | [Bæring Gunnar Steinþórsson](https://github.com/baering) <sub>&#64;baering</sub> | **21** | 4 | <sub>Iceland</sub> |
-| 412 | [grzehus](https://github.com/TVSWEBB) <sub>&#64;TVSWEBB</sub> | **21** | 3 | <sub>somewhere near spawn or island</sub> |
-| 413 | [Joey Sneddon](https://github.com/offensivelyaverage) <sub>&#64;offensivelyaverage</sub> | **21** | 1 | <sub>Yoshi&#39;s Island</sub> |
-| 414 | [rei](https://github.com/reimizi) <sub>&#64;reimizi</sub> | **21** | 0 | <sub>usually at: mafia ,, hangout ,,…</sub> |
-| 415 | [Muhammad Abass Mudasir](https://github.com/Moh-dakai) <sub>&#64;Moh-dakai</sub> | **20** | 72 | <sub>Paradise Island</sub> |
-| 416 | [bomb-on](https://github.com/bomb-on) <sub>&#64;bomb-on</sub> | **20** | 56 | <sub>Reykjavík, Iceland</sub> |
+| 402 | [Nauzet Hernández](https://github.com/nauzethc) <sub>&#64;nauzethc</sub> | **21** | 43 | <sub>Canary Island</sub> |
+| 403 | [Gissur](https://github.com/gzur) <sub>&#64;gzur</sub> | **21** | 39 | <sub>Reykjavík, Iceland</sub> |
+| 404 | [Yossi Rozantsev](https://github.com/Apakottur) <sub>&#64;Apakottur</sub> | **21** | 30 | <sub>Reykjavík, Iceland</sub> |
+| 405 | [Bjarki Gudlaugsson](https://github.com/codehugger) <sub>&#64;codehugger</sub> | **21** | 26 | <sub>Iceland</sub> |
+| 406 | [Hrafn Eiríksson](https://github.com/krummi) <sub>&#64;krummi</sub> | **21** | 15 | <sub>Reykjavik, Iceland</sub> |
+| 407 | [Daniel Sig](https://github.com/danielsig) <sub>&#64;danielsig</sub> | **21** | 9 | <sub>Iceland</sub> |
+| 408 | [The better Chamrouern](https://github.com/MatthiasGSM) <sub>&#64;MatthiasGSM</sub> | **21** | 7 | <sub>LAPD ISLAND</sub> |
+| 409 | [Tom Winder](https://github.com/TomWinder) <sub>&#64;TomWinder</sub> | **21** | 5 | <sub>Reykjavík, Iceland</sub> |
+| 410 | [Bæring Gunnar Steinþórsson](https://github.com/baering) <sub>&#64;baering</sub> | **21** | 4 | <sub>Iceland</sub> |
+| 411 | [grzehus](https://github.com/TVSWEBB) <sub>&#64;TVSWEBB</sub> | **21** | 3 | <sub>somewhere near spawn or island</sub> |
+| 412 | [Joey Sneddon](https://github.com/offensivelyaverage) <sub>&#64;offensivelyaverage</sub> | **21** | 1 | <sub>Yoshi&#39;s Island</sub> |
+| 413 | [rei](https://github.com/reimizi) <sub>&#64;reimizi</sub> | **21** | 0 | <sub>usually at: mafia ,, hangout ,,…</sub> |
+| 414 | [Muhammad Abass Mudasir](https://github.com/Moh-dakai) <sub>&#64;Moh-dakai</sub> | **20** | 72 | <sub>Paradise Island</sub> |
+| 415 | [bomb-on](https://github.com/bomb-on) <sub>&#64;bomb-on</sub> | **20** | 56 | <sub>Reykjavík, Iceland</sub> |
+| 416 | [Federico Dal Pio Luogo](https://github.com/dalps) <sub>&#64;dalps</sub> | **20** | 47 | <sub>Snaktooth Island</sub> |
 | 417 | [emilydaemon](https://github.com/emilydaemon) <sub>&#64;emilydaemon</sub> | **20** | 46 | <sub>North Sentinel Island</sub> |
 | 418 | [Benjamín Reynir Jóhannsson](https://github.com/Reynirjr) <sub>&#64;Reynirjr</sub> | **20** | 32 | <sub>Iceland</sub> |
 | 419 | [Eirikur S. Hrafnsson](https://github.com/sputnick) <sub>&#64;sputnick</sub> | **20** | 19 | <sub>Iceland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,818 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 1,873 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 2 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

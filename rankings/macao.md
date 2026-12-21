@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 486</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -353,38 +353,38 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/HeCC928.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeCC928/shanghai-news-insight"><b>HeCC928/shanghai-news-insight</b></a><br><sub>Interactive Shanghai A-share research terminal with DeepSeek agents, evidence-linked news analysis, and a reproducible…</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><img src="https://github.com/ken0225.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications"><b>ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications</b></a><br><sub>Simulation code for “A Framework of Robust Transmission Design for IRS-Aided MISO Communications With Imperfect Cascade…</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">28</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/awesome-homography-estimation-and-image-alignment"><b>DoongLi/awesome-homography-estimation-and-image-alignment</b></a><br><sub>This repo contains a curative list of homography estimation, image alignment and related application.</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/ERNIEBotHelper"><b>1595901624/ERNIEBotHelper</b></a><br><sub>文心一言助手（油猴脚本）</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><img src="https://github.com/chenjy16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chenjy16/go-grpc-kit"><b>chenjy16/go-grpc-kit</b></a><br><sub>A gRPC framework for Go that provides out-of-the-box gRPC service development experience.</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">9</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/HeCC928.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeCC928/shanghai-news-insight"><b>HeCC928/shanghai-news-insight</b></a><br><sub>Interactive Shanghai A-share research terminal with DeepSeek agents, evidence-linked news analysis, and a reproducible…</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">0</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -743,8 +743,8 @@
 | C# | 3 | █ | 163 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | Rust | 2 | ▋ | 861 | #6 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
 | TeX | 1 | ▍ | 175 | #22 <a href="https://github.com/dainachiba/RiichiBooks">dainachiba/RiichiBooks</a> |
-| MATLAB | 1 | ▍ | 83 | #49 <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications">ken0225/Framework-of-Robust-Transmissio…</a> |
-| Go | 1 | ▍ | 79 | #52 <a href="https://github.com/chenjy16/go-grpc-kit">chenjy16/go-grpc-kit</a> |
+| MATLAB | 1 | ▍ | 83 | #48 <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications">ken0225/Framework-of-Robust-Transmissio…</a> |
+| Go | 1 | ▍ | 79 | #51 <a href="https://github.com/chenjy16/go-grpc-kit">chenjy16/go-grpc-kit</a> |
 | Java | 1 | ▍ | 75 | #54 <a href="https://github.com/chenjy16/gts">chenjy16/gts</a> |
 | Kotlin | 1 | ▍ | 71 | #56 <a href="https://github.com/chunyangnet/ComicPlus_Pure">chunyangnet/ComicPlus&#95;Pure</a> |
 | R | 1 | ▍ | 63 | #64 <a href="https://github.com/GangLiLab/genekitr">GangLiLab/genekitr</a> |

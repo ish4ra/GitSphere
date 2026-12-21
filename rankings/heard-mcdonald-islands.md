@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;293 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;294 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HM.json">JSON</a>
 
 </div>
 
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/4wi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4wi/php_server_mapper"><b>4wi/php&#95;server&#95;mapper</b></a><br><sub>Win32 PE (dll, sys, exe) remote manual mapper written on PHP with injector-client written on C++20</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">12</td>
+<td align="right"><b>82</b></td>
+<td align="right">13</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -652,7 +652,7 @@
 | Python | 14 | ████▋ | 4 | #6 <a href="https://github.com/ilikeshiny/CHATAFT">ilikeshiny/CHATAFT</a> |
 | TypeScript | 8 | ██▋ | 129 | #1 <a href="https://github.com/WildChickenUniversity/WildChickenUniversity">WildChickenUniversity/WildChickenUniver…</a> |
 | JavaScript | 8 | ██▋ | 1 | #15 <a href="https://github.com/WildChickenUniversity/WildChickenAssets">WildChickenUniversity/WildChickenAssets</a> |
-| C++ | 7 | ██▍ | 146 | #2 <a href="https://github.com/4wi/php_server_mapper">4wi/php&#95;server&#95;mapper</a> |
+| C++ | 7 | ██▍ | 147 | #2 <a href="https://github.com/4wi/php_server_mapper">4wi/php&#95;server&#95;mapper</a> |
 | HTML | 7 | ██▍ | 0 | #17 <a href="https://github.com/MM-Industries/MedMera.se">MM-Industries/MedMera.se</a> |
 | Java | 6 | ██ | 2 | #8 <a href="https://github.com/B9JagoNgadpro/PencarianFiltrasi">B9JagoNgadpro/PencarianFiltrasi</a> |
 | C | 3 | █ | 8 | #4 <a href="https://github.com/SuperDubious-SmallLabs/GridLauncher">SuperDubious-SmallLabs/GridLauncher</a> |

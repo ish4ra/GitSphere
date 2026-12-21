@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 392</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 394</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,24 +535,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/baselhusam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baselhusam/daily-hub"><b>baselhusam/daily-hub</b></a><br><sub>A personal command center for projects, tasks, and daily habits. Self-hosted, single-user, Next.js + SQLite.</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">3</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/mamod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamod/ayaSlider"><b>mamod/ayaSlider</b></a><br><sub>flexible slider jQuery plugin</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/AliOsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliOsm/phlex-icons"><b>AliOsm/phlex-icons</b></a><br><sub>General icons extension for Phlex. Includes more than 🎨 19,250 icons.</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">8</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/baselhusam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baselhusam/daily-hub"><b>baselhusam/daily-hub</b></a><br><sub>A personal command center for projects, tasks, and daily habits. Self-hosted, single-user, Next.js + SQLite.</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">3</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">77</td>

@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/openrasta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openrasta/openrasta-core"><b>openrasta/openrasta-core</b></a><br><sub>OpenRasta core libraries</sub></td>
 <td align="right"><b>84</b></td>
-<td align="right">67</td>
+<td align="right">66</td>
 <td>C#</td>
 </tr>
 <tr>
