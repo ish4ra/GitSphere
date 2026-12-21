@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 800</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/folke"><img src="https://avatars.githubusercontent.com/u/292349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/folke"><b>Folke Lemaitre</b></a><br><sub>&#64;folke</sub></td>
-<td align="right"><b>10,673</b></td>
+<td align="right"><b>10,674</b></td>
 <td align="right">134</td>
 <td><sub>Ghent, Belgium</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/JanDeDobbeleer"><img src="https://avatars.githubusercontent.com/u/2492783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JanDeDobbeleer"><b>Jan De Dobbeleer</b></a><br><sub>&#64;JanDeDobbeleer</sub></td>
-<td align="right"><b>4,100</b></td>
+<td align="right"><b>4,099</b></td>
 <td align="right">119</td>
 <td><sub>Diest, Belgium</sub></td>
 </tr>
@@ -823,7 +823,7 @@
 | 189 | [Jelle Vermandere](https://github.com/Jellevermandere) <sub>&#64;Jellevermandere</sub> | **212** | 26 | <sub>Belgium</sub> |
 | 190 | [Antoine Soetewey](https://github.com/AntoineSoetewey) <sub>&#64;AntoineSoetewey</sub> | **211** | 41 | <sub>Belgium</sub> |
 | 191 | [Wouter Verweirder](https://github.com/wouterverweirder) <sub>&#64;wouterverweirder</sub> | **210** | 62 | <sub>Kortrijk, Belgium</sub> |
-| 192 | [Brecht Van Lommel](https://github.com/brechtvl) <sub>&#64;brechtvl</sub> | **210** | 11 | <sub>Belgium</sub> |
+| 192 | [Brecht Van Lommel](https://github.com/brechtvl) <sub>&#64;brechtvl</sub> | **209** | 11 | <sub>Belgium</sub> |
 | 193 | [Quentin Hocdé](https://github.com/quentinhocde) <sub>&#64;quentinhocde</sub> | **209** | 5 | <sub>Brussels</sub> |
 | 194 | [Alexis Paques](https://github.com/AlexisTM) <sub>&#64;AlexisTM</sub> | **207** | 146 | <sub>Brussels, Belgium</sub> |
 | 195 | [markakash](https://github.com/markakash) <sub>&#64;markakash</sub> | **207** | 98 | <sub>Belgium</sub> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 817</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;168k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;169k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BD.json">JSON</a>
 
 </div>
 
@@ -25,63 +25,63 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/zphisher"><b>htr-tech/zphisher</b></a><br><sub>An automated phishing tool with 30+ templates. This Tool is made for educational purpose only ! Author will not be resp…</sub></td>
-<td align="right"><b>17,562</b></td>
-<td align="right">6,506</td>
+<td align="right"><b>17,592</b></td>
+<td align="right">6,514</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/codewithsadee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codewithsadee/vcard-personal-portfolio"><b>codewithsadee/vcard-personal-portfolio</b></a><br><sub>vCard is a fully responsive personal portfolio website, responsive for all devices.</sub></td>
-<td align="right"><b>8,194</b></td>
-<td align="right">4,506</td>
+<td align="right"><b>8,196</b></td>
+<td align="right">4,509</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/KnockOutEZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KnockOutEZ/wigolo"><b>KnockOutEZ/wigolo</b></a><br><sub>The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $…</sub></td>
-<td align="right"><b>5,718</b></td>
-<td align="right">493</td>
+<td align="right"><b>5,732</b></td>
+<td align="right">496</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/KernelSU-Next.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KernelSU-Next/KernelSU-Next"><b>KernelSU-Next/KernelSU-Next</b></a><br><sub>An advanced Kernel based root solution for Android</sub></td>
-<td align="right"><b>5,252</b></td>
-<td align="right">1,377</td>
+<td align="right"><b>5,298</b></td>
+<td align="right">1,387</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/me-shaon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-shaon/GLWTPL"><b>me-shaon/GLWTPL</b></a><br><sub>&quot;Good Luck With That&quot; Public License</sub></td>
 <td align="right"><b>5,069</b></td>
-<td align="right">169</td>
+<td align="right">170</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/13ft"><b>wasi-master/13ft</b></a><br><sub>My own custom 12ft.io replacement</sub></td>
-<td align="right"><b>4,793</b></td>
+<td align="right"><b>4,797</b></td>
 <td align="right">263</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/sudiptacmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudiptacmd/homedroid"><b>sudiptacmd/homedroid</b></a><br><sub>Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent…</sub></td>
-<td align="right"><b>4,061</b></td>
-<td align="right">371</td>
+<td align="right"><b>4,430</b></td>
+<td align="right">421</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/arikchakma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikchakma/maily.to"><b>arikchakma/maily.to</b></a><br><sub>Craft beautiful emails effortlessly with Maily, the powerful email editor that ensures impeccable communication across…</sub></td>
-<td align="right"><b>4,046</b></td>
-<td align="right">250</td>
+<td align="right"><b>4,049</b></td>
+<td align="right">248</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/nexphisher"><b>htr-tech/nexphisher</b></a> <sub>archived</sub><br><sub>Advanced Phishing tool</sub></td>
-<td align="right"><b>4,033</b></td>
+<td align="right"><b>4,039</b></td>
 <td align="right">673</td>
 <td>Shell</td>
 </tr>
@@ -744,7 +744,7 @@
 | Go | 3 | █▎ | 4.6k | #19 <a href="https://github.com/thedevsaddam/gojsonq">thedevsaddam/gojsonq</a> |
 | Blade | 3 | █▎ | 4.3k | #18 <a href="https://github.com/Hasnayeen/invobook">Hasnayeen/invobook</a> |
 | Dart | 3 | █▎ | 3.5k | #22 <a href="https://github.com/ZhFahim/anchor">ZhFahim/anchor</a> |
-| C | 2 | ▊ | 7.5k | #4 <a href="https://github.com/KernelSU-Next/KernelSU-Next">KernelSU-Next/KernelSU-Next</a> |
+| C | 2 | ▊ | 7.6k | #4 <a href="https://github.com/KernelSU-Next/KernelSU-Next">KernelSU-Next/KernelSU-Next</a> |
 | Lua | 2 | ▊ | 3.2k | #20 <a href="https://github.com/MunifTanjim/nui.nvim">MunifTanjim/nui.nvim</a> |
 | Jupyter Notebook | 1 | ▍ | 3.2k | #11 <a href="https://github.com/darkprinx/break-the-ice-with-python">darkprinx/break-the-ice-with-python</a> |
 | Java | 1 | ▍ | 1.7k | #26 <a href="https://github.com/Agontuk/react-native-geolocation-service">Agontuk/react-native-geolocation-service</a> |

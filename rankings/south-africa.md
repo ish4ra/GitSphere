@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 638</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 647</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/cobusgreyling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cobusgreyling/loop-engineering"><b>cobusgreyling/loop-engineering</b></a><br><sub>Practical patterns, starters &amp; CLI tools for loop engineering with AI coding agents. Design systems that prompt and orc…</sub></td>
-<td align="right"><b>11,937</b></td>
+<td align="right"><b>11,953</b></td>
 <td align="right">1,594</td>
 <td>TypeScript</td>
 </tr>
@@ -39,29 +39,29 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Paolujichang"><b>limbopro/Paolujichang</b></a><br><sub>科学上网🕸️之跑路机场名单收集（2020-2026），欢迎投稿。💡🤔🙋遇到问题&#91;72小时内&#93;建议先查看机场公告，尝试联系机场客服或提交工单排查；客观描述(遇到的问题)，保持友善，冷静，理智；✅⚠️🔔购买任何机场，(强烈)建议月付…</sub></td>
-<td align="right"><b>8,429</b></td>
-<td align="right">115</td>
+<td align="right"><b>8,477</b></td>
+<td align="right">118</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/Notepad3"><b>rizonesoft/Notepad3</b></a><br><sub>Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code…</sub></td>
-<td align="right"><b>6,847</b></td>
+<td align="right"><b>6,855</b></td>
 <td align="right">426</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mitchellkrogza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker"><b>mitchellkrogza/nginx-ultimate-bad-bot-blocker</b></a><br><sub>Nginx Block Bad Bots, Spam Referrer Blocker, Vulnerability Scanners, User-Agents, Malware, Adware, Ransomware, Maliciou…</sub></td>
-<td align="right"><b>4,888</b></td>
-<td align="right">531</td>
+<td align="right"><b>4,891</b></td>
+<td align="right">530</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/flutter-tutorials"><b>FilledStacks/flutter-tutorials</b></a><br><sub>The repo contains the source code for all the tutorials on the FilledStacks Youtube channel.</sub></td>
 <td align="right"><b>4,763</b></td>
-<td align="right">1,683</td>
+<td align="right">1,682</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Profiles4limbo"><b>limbopro/Profiles4limbo</b></a><br><sub>毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，Clash订阅转换。</sub></td>
-<td align="right"><b>3,589</b></td>
-<td align="right">243</td>
+<td align="right"><b>3,592</b></td>
+<td align="right">242</td>
 <td>JavaScript</td>
 </tr>
 <tr>

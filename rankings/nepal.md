@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 700</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 707</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,14 +26,14 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/lohanidamodar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lohanidamodar/flutter_ui_challenges"><b>lohanidamodar/flutter&#95;ui&#95;challenges</b></a> <sub>archived</sub><br><sub>Updated for Flutter 3.x &#42;&#42; 100+ Professional UI implementations with Code in Flutter. Available in Android, iOS, Linux…</sub></td>
 <td align="right"><b>4,738</b></td>
-<td align="right">1,377</td>
+<td align="right">1,376</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/waydroid_script"><b>casualsnek/waydroid&#95;script</b></a><br><sub>Python Script to add OpenGapps, Magisk, libhoudini translation library and libndk translation library to waydroid !</sub></td>
-<td align="right"><b>3,948</b></td>
-<td align="right">291</td>
+<td align="right"><b>3,953</b></td>
+<td align="right">292</td>
 <td>Python</td>
 </tr>
 <tr>

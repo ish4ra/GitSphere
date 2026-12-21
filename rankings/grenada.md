@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/rubenlagus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubenlagus/TelegramBots"><b>rubenlagus/TelegramBots</b></a><br><sub>Java library to create bots using Telegram Bots API</sub></td>
-<td align="right"><b>5,577</b></td>
-<td align="right">1,371</td>
+<td align="right"><b>5,578</b></td>
+<td align="right">1,368</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/bukosabino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bukosabino/ta"><b>bukosabino/ta</b></a><br><sub>Technical Analysis Library using Pandas and Numpy</sub></td>
-<td align="right"><b>5,286</b></td>
+<td align="right"><b>5,287</b></td>
 <td align="right">1,165</td>
 <td>Jupyter Notebook</td>
 </tr>

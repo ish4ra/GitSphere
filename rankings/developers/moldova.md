@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 562</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 569</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -745,15 +745,15 @@
 | 111 | [Peter Radilov](https://github.com/Nemo-Illusionist) <sub>&#64;Nemo-Illusionist</sub> | **25** | 35 | <sub>Moldova</sub> |
 | 112 | [Gabi](https://github.com/whos-gabi) <sub>&#64;whos-gabi</sub> | **25** | 34 | <sub>Balti, Moldova</sub> |
 | 113 | [Stratulat Alexandru](https://github.com/sandulat) <sub>&#64;sandulat</sub> | **25** | 17 | <sub>Moldova, Republic Of</sub> |
-| 114 | [Artur Spatari](https://github.com/aspatari) <sub>&#64;aspatari</sub> | **25** | 16 | <sub>Republic of Moldova</sub> |
-| 115 | [Calin](https://github.com/cdiacon) <sub>&#64;cdiacon</sub> | **25** | 16 | <sub>Moldova</sub> |
-| 116 | [Vladislav Siumbeli](https://github.com/WhoSV) <sub>&#64;WhoSV</sub> | **25** | 1 | <sub>Chisinau, Moldova</sub> |
-| 117 | [BlackBaroness](https://github.com/BlackBaroness) <sub>&#64;BlackBaroness</sub> | **24** | 61 | <sub>Moldova</sub> |
-| 118 | [Ilya Ghirici](https://github.com/Ilya-Gh) <sub>&#64;Ilya-Gh</sub> | **24** | 19 | <sub>Moldova</sub> |
-| 119 | [Igor Clemencov](https://github.com/clemencov) <sub>&#64;clemencov</sub> | **24** | 17 | <sub>Moldova, Chisinau</sub> |
-| 120 | [ivanm696](https://github.com/ivanm696) <sub>&#64;ivanm696</sub> | **23** | 157 | <sub>Moldova</sub> |
-| 121 | [Constantin Lungu](https://github.com/nemesis) <sub>&#64;nemesis</sub> | **23** | 51 | <sub>Moldova, Republic Of</sub> |
-| 122 | [Maxim Bîrcu](https://github.com/maximbircu) <sub>&#64;maximbircu</sub> | **23** | 32 | <sub>Moldova, Chisinau</sub> |
+| 114 | [Calin](https://github.com/cdiacon) <sub>&#64;cdiacon</sub> | **25** | 16 | <sub>Moldova</sub> |
+| 115 | [Vladislav Siumbeli](https://github.com/WhoSV) <sub>&#64;WhoSV</sub> | **25** | 1 | <sub>Chisinau, Moldova</sub> |
+| 116 | [BlackBaroness](https://github.com/BlackBaroness) <sub>&#64;BlackBaroness</sub> | **24** | 61 | <sub>Moldova</sub> |
+| 117 | [Ilya Ghirici](https://github.com/Ilya-Gh) <sub>&#64;Ilya-Gh</sub> | **24** | 19 | <sub>Moldova</sub> |
+| 118 | [Igor Clemencov](https://github.com/clemencov) <sub>&#64;clemencov</sub> | **24** | 17 | <sub>Moldova, Chisinau</sub> |
+| 119 | [ivanm696](https://github.com/ivanm696) <sub>&#64;ivanm696</sub> | **23** | 157 | <sub>Moldova</sub> |
+| 120 | [Constantin Lungu](https://github.com/nemesis) <sub>&#64;nemesis</sub> | **23** | 51 | <sub>Moldova, Republic Of</sub> |
+| 121 | [Maxim Bîrcu](https://github.com/maximbircu) <sub>&#64;maximbircu</sub> | **23** | 32 | <sub>Moldova, Chisinau</sub> |
+| 122 | [Artur Spatari](https://github.com/aspatari) <sub>&#64;aspatari</sub> | **23** | 16 | <sub>Republic of Moldova</sub> |
 | 123 | [Galina](https://github.com/galinapush) <sub>&#64;galinapush</sub> | **23** | 1 | <sub>Moldova</sub> |
 | 124 | [Badarau Petru](https://github.com/smart--petea) <sub>&#64;smart--petea</sub> | **22** | 137 | <sub>Republic of Moldova, Balti</sub> |
 | 125 | [Alex Metreniuc](https://github.com/metreniuk) <sub>&#64;metreniuk</sub> | **22** | 66 | <sub>Republic of Moldova</sub> |
@@ -1689,8 +1689,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,886 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 19 of 126 in round 2.
+- Organizations are excluded. 1,898 attributed developers are tracked; the cutoff is 3 followers.
+- **Location discovery:** term 22 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

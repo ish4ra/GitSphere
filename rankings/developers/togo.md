@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 603</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mayonorris"><img src="https://avatars.githubusercontent.com/u/78285134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayonorris"><b>Mayo Takémsi Norris KADANGA</b></a><br><sub>&#64;mayonorris</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">37</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
@@ -1068,9 +1068,9 @@
 | 426 | [Jérémie Ekoué](https://github.com/jeremi-24) <sub>&#64;jeremi-24</sub> | **3** | 7 | <sub>Lome , TOGO</sub> |
 | 427 | [Joyce-coder-lumia](https://github.com/Joyce-coder-lumia) <sub>&#64;Joyce-coder-lumia</sub> | **3** | 7 | <sub>Togo</sub> |
 | 428 | [Dorcas Ayena](https://github.com/Tabitha296) <sub>&#64;Tabitha296</sub> | **3** | 7 | <sub>lomé, Togo</sub> |
-| 429 | [Majed Saliou AZAR](https://github.com/MidlightDDK) <sub>&#64;MidlightDDK</sub> | **3** | 6 | <sub>Lomé, Togo</sub> |
-| 430 | [AuxBasilias](https://github.com/AuxBasilias) <sub>&#64;AuxBasilias</sub> | **3** | 5 | <sub>Lomé Togo</sub> |
-| 431 | [elom aglan](https://github.com/elomAglan) <sub>&#64;elomAglan</sub> | **3** | 5 | <sub>Togo</sub> |
+| 429 | [elom aglan](https://github.com/elomAglan) <sub>&#64;elomAglan</sub> | **3** | 6 | <sub>Togo</sub> |
+| 430 | [Majed Saliou AZAR](https://github.com/MidlightDDK) <sub>&#64;MidlightDDK</sub> | **3** | 6 | <sub>Lomé, Togo</sub> |
+| 431 | [AuxBasilias](https://github.com/AuxBasilias) <sub>&#64;AuxBasilias</sub> | **3** | 5 | <sub>Lomé Togo</sub> |
 | 432 | [OURO-TOU Ousmane](https://github.com/otous) <sub>&#64;otous</sub> | **3** | 5 | <sub>Kara</sub> |
 | 433 | [phosphataz](https://github.com/phosphataz) <sub>&#64;phosphataz</sub> | **3** | 5 | <sub>Togo</sub> |
 | 434 | [Basile BAGOUDOU](https://github.com/basilebagoudou) <sub>&#64;basilebagoudou</sub> | **3** | 4 | <sub>lomé-Togo</sub> |

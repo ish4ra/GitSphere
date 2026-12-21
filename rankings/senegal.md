@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 615</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 622</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/iib0011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iib0011/omni-tools"><b>iib0011/omni-tools</b></a><br><sub>Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utili…</sub></td>
-<td align="right"><b>10,944</b></td>
-<td align="right">803</td>
+<td align="right"><b>10,974</b></td>
+<td align="right">808</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/daoodaba975.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daoodaba975/exlogrn"><b>daoodaba975/exlogrn</b></a><br><sub>A starter app template for React Native &amp; Expo, featuring a ready-to-use auth screens.</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">24</td>
+<td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>

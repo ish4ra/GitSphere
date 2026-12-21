@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 629</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 636</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/Crisrod0912"><img src="https://avatars.githubusercontent.com/u/255913826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crisrod0912"><b>Cristopher Rodríguez</b></a><br><sub>&#64;Crisrod0912</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">22</td>
+<td><sub>Alajuela, Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/brolag"><img src="https://avatars.githubusercontent.com/u/1393385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brolag"><b>Alfredo Bonilla</b></a><br><sub>&#64;brolag</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">144</td>
 <td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/Crisrod0912"><img src="https://avatars.githubusercontent.com/u/255913826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crisrod0912"><b>Cristopher Rodríguez</b></a><br><sub>&#64;Crisrod0912</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">22</td>
-<td><sub>Alajuela, Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -1670,7 +1670,7 @@
 | San Jose | 64 | ██████ | #12 <a href="https://github.com/dryajov">&#64;dryajov</a> |
 | Heredia | 27 | ██▌ | #37 <a href="https://github.com/xe-nvdk">&#64;xe-nvdk</a> |
 | Cartago | 26 | ██▌ | #41 <a href="https://github.com/salazarsebas">&#64;salazarsebas</a> |
-| Alajuela | 14 | █▍ | #14 <a href="https://github.com/Crisrod0912">&#64;Crisrod0912</a> |
+| Alajuela | 14 | █▍ | #13 <a href="https://github.com/Crisrod0912">&#64;Crisrod0912</a> |
 | San Carlos | 11 | █ | #110 <a href="https://github.com/nahum0804">&#64;nahum0804</a> |
 | Mallorca | 7 | ▋ | #23 <a href="https://github.com/afgsanchez">&#64;afgsanchez</a> |
 | Andromeda | 3 | ▎ | #28 <a href="https://github.com/Arikatsu">&#64;Arikatsu</a> |

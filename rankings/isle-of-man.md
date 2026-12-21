@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/braydie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/braydie/HowToBeAProgrammer"><b>braydie/HowToBeAProgrammer</b></a><br><sub>A guide on how to be a Programmer - originally published by Robert L Read</sub></td>
-<td align="right"><b>16,332</b></td>
+<td align="right"><b>16,333</b></td>
 <td align="right">1,348</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/jackmoore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackmoore/autosize"><b>jackmoore/autosize</b></a> <sub>archived</sub><br><sub>Autosize is a small, stand-alone script to automatically adjust textarea height to fit text.</sub></td>
-<td align="right"><b>5,076</b></td>
+<td align="right"><b>5,075</b></td>
 <td align="right">689</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/jackmoore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackmoore/colorbox"><b>jackmoore/colorbox</b></a> <sub>archived</sub><br><sub>A light-weight, customizable lightbox plugin for jQuery</sub></td>
-<td align="right"><b>4,714</b></td>
-<td align="right">1,105</td>
+<td align="right"><b>4,713</b></td>
+<td align="right">1,104</td>
 <td>JavaScript</td>
 </tr>
 <tr>

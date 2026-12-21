@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/phumoonlight"><img src="https://avatars.githubusercontent.com/u/40911687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phumoonlight"><b>phumoonlight</b></a><br><sub>&#64;phumoonlight</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">13</td>
+<td><sub>Chiang Mai, Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/waf"><img src="https://avatars.githubusercontent.com/u/97195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waf"><b>Will Fuqua</b></a><br><sub>&#64;waf</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">115</td>
 <td><sub>Bangkok, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/phumoonlight"><img src="https://avatars.githubusercontent.com/u/40911687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phumoonlight"><b>phumoonlight</b></a><br><sub>&#64;phumoonlight</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">13</td>
-<td><sub>Chiang Mai, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -735,12 +735,12 @@
 | 101 | [Danny Bentley](https://github.com/dannysbentley) <sub>&#64;dannysbentley</sub> | **219** | 36 | <sub>Bangkok Thailand</sub> |
 | 102 | [Amornchai Kanokpullwad](https://github.com/zoonooz) <sub>&#64;zoonooz</sub> | **217** | 36 | <sub>Thailand</sub> |
 | 103 | [Prab](https://github.com/NotPrab) <sub>&#64;NotPrab</sub> | **217** | 7 | <sub>Thailand</sub> |
-| 104 | [Kevin Batdorf](https://github.com/KevinBatdorf) <sub>&#64;KevinBatdorf</sub> | **214** | 113 | <sub>Chiang Mai, Thailand</sub> |
-| 105 | [Taweechai Yuenyang](https://github.com/abe27) <sub>&#64;abe27</sub> | **212** | 76 | <sub>Plaeng Yao,Chachoengsao,Thailand</sub> |
-| 106 | [Twin Panitsombat](https://github.com/ruufimon) <sub>&#64;ruufimon</sub> | **211** | 126 | <sub>Bangkok</sub> |
-| 107 | [roylee0704](https://github.com/roylee0704) <sub>&#64;roylee0704</sub> | **210** | 199 | <sub>Bangkok, Thailand</sub> |
-| 108 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **208** | 153 | <sub>Thailand Bangkok</sub> |
-| 109 | [DKKs-](https://github.com/mjkodkks) <sub>&#64;mjkodkks</sub> | **208** | 97 | <sub>Thailand, Kalasin</sub> |
+| 104 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **214** | 161 | <sub>Thailand Bangkok</sub> |
+| 105 | [Kevin Batdorf](https://github.com/KevinBatdorf) <sub>&#64;KevinBatdorf</sub> | **214** | 113 | <sub>Chiang Mai, Thailand</sub> |
+| 106 | [DKKs-](https://github.com/mjkodkks) <sub>&#64;mjkodkks</sub> | **214** | 97 | <sub>Thailand, Kalasin</sub> |
+| 107 | [Twin Panitsombat](https://github.com/ruufimon) <sub>&#64;ruufimon</sub> | **211** | 126 | <sub>Bangkok</sub> |
+| 108 | [Taweechai Yuenyang](https://github.com/abe27) <sub>&#64;abe27</sub> | **211** | 76 | <sub>Plaeng Yao,Chachoengsao,Thailand</sub> |
+| 109 | [roylee0704](https://github.com/roylee0704) <sub>&#64;roylee0704</sub> | **210** | 199 | <sub>Bangkok, Thailand</sub> |
 | 110 | [Myat Min Soe](https://github.com/dev-myatminsoe) <sub>&#64;dev-myatminsoe</sub> | **208** | 7 | <sub>Bangkok, Thailand</sub> |
 | 111 | [Palm](https://github.com/PalmDevs) <sub>&#64;PalmDevs</sub> | **206** | 23 | <sub>Thailand</sub> |
 | 112 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **203** | 4,885 | <sub>Bangkok, Thailand.</sub> |

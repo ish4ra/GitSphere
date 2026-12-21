@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 585</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,59 +332,59 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/Distin7V"><img src="https://avatars.githubusercontent.com/u/2348888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Distin7V"><b>Mahmood Al-Bunni</b></a><br><sub>&#64;Distin7V</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">2</td>
-<td><sub>Bahrain</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/jyaserysf"><img src="https://avatars.githubusercontent.com/u/87940187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jyaserysf"><b>Jood AlYusuf</b></a><br><sub>&#64;jyaserysf</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/Hamad3bdulla"><img src="https://avatars.githubusercontent.com/u/5271380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamad3bdulla"><b>Hamad Abdulah</b></a><br><sub>&#64;Hamad3bdulla</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">117</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/moebqr"><img src="https://avatars.githubusercontent.com/u/71250489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moebqr"><b>Mohamed Alderazi</b></a><br><sub>&#64;moebqr</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">25</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/khalilcodes"><img src="https://avatars.githubusercontent.com/u/42637597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalilcodes"><b>Khalil Ali</b></a><br><sub>&#64;khalilcodes</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">21</td>
 <td><sub>Bahrain &#124; Dubai</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/waelisa"><img src="https://avatars.githubusercontent.com/u/24850589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waelisa"><b>Wael Isa</b></a><br><sub>&#64;waelisa</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">21</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/rizwanellahi"><img src="https://avatars.githubusercontent.com/u/12427458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizwanellahi"><b>Rizwan Ellahi</b></a><br><sub>&#64;rizwanellahi</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/ov-tron"><img src="https://avatars.githubusercontent.com/u/48655846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ov-tron"><b>ov - Tron</b></a><br><sub>&#64;ov-tron</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td><sub>Amwaj, Bahrain</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/Distin7V"><img src="https://avatars.githubusercontent.com/u/2348888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Distin7V"><b>Mahmood Al-Bunni</b></a><br><sub>&#64;Distin7V</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">2</td>
+<td><sub>Bahrain</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>

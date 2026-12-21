@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 618</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 627</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/evoiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evoiz/Agentic-Design-Patterns"><b>evoiz/Agentic-Design-Patterns</b></a></td>
-<td align="right"><b>4,266</b></td>
-<td align="right">657</td>
+<td align="right"><b>4,269</b></td>
+<td align="right">655</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

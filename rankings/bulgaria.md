@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 735</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 741</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/bobeff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobeff/open-source-games"><b>bobeff/open-source-games</b></a><br><sub>A list of open source games.</sub></td>
-<td align="right"><b>19,127</b></td>
-<td align="right">1,930</td>
+<td align="right"><b>19,153</b></td>
+<td align="right">1,939</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -39,28 +39,28 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/react-in-patterns"><b>krasimir/react-in-patterns</b></a><br><sub>A free book that talks about design patterns/techniques used while developing with React.</sub></td>
-<td align="right"><b>13,570</b></td>
+<td align="right"><b>13,573</b></td>
 <td align="right">975</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/kbd-audio"><b>ggerganov/kbd-audio</b></a><br><sub>🎤⌨️ Acoustic keyboard eavesdropping</sub></td>
-<td align="right"><b>9,083</b></td>
-<td align="right">606</td>
+<td align="right"><b>9,089</b></td>
+<td align="right">608</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/ggwave"><b>ggerganov/ggwave</b></a><br><sub>Tiny data-over-sound library</sub></td>
-<td align="right"><b>7,986</b></td>
+<td align="right"><b>7,989</b></td>
 <td align="right">491</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/spantaleev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spantaleev/matrix-docker-ansible-deploy"><b>spantaleev/matrix-docker-ansible-deploy</b></a><br><sub>🐳 Matrix (An open network for secure, decentralized communication) server setup using Ansible and Docker</sub></td>
-<td align="right"><b>6,542</b></td>
+<td align="right"><b>6,540</b></td>
 <td align="right">1,170</td>
 <td>Jinja</td>
 </tr>
@@ -68,21 +68,21 @@
 <td align="right">7</td>
 <td><img src="https://github.com/petyosi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petyosi/react-virtuoso"><b>petyosi/react-virtuoso</b></a><br><sub>The most powerful virtual list component for React</sub></td>
 <td align="right"><b>6,492</b></td>
-<td align="right">382</td>
+<td align="right">380</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/introduction-to-bash-scripting"><b>bobbyiliev/introduction-to-bash-scripting</b></a><br><sub>Free Introduction to Bash Scripting eBook</sub></td>
-<td align="right"><b>6,415</b></td>
+<td align="right"><b>6,414</b></td>
 <td align="right">676</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/HackSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackSoftware/Django-Styleguide"><b>HackSoftware/Django-Styleguide</b></a><br><sub>Django styleguide used in HackSoft projects</sub></td>
-<td align="right"><b>6,324</b></td>
-<td align="right">616</td>
+<td align="right"><b>6,323</b></td>
+<td align="right">615</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/dbrizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbrizov/NaughtyAttributes"><b>dbrizov/NaughtyAttributes</b></a><br><sub>Attribute Extensions for Unity</sub></td>
 <td align="right"><b>5,232</b></td>
-<td align="right">503</td>
+<td align="right">502</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/radzenhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radzenhq/radzen-blazor"><b>radzenhq/radzen-blazor</b></a><br><sub>Radzen Blazor is the most sophisticated free UI component library for Blazor: 160+ native components including DataGrid…</sub></td>
 <td align="right"><b>4,400</b></td>
-<td align="right">968</td>
+<td align="right">971</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/shanalikhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanalikhan/code-settings-sync"><b>shanalikhan/code-settings-sync</b></a><br><sub>🌴💪 Synchronize your Visual Studio Code Settings Across Multiple Machines using GitHub GIST 💪🌴</sub></td>
-<td align="right"><b>4,094</b></td>
+<td align="right"><b>4,093</b></td>
 <td align="right">434</td>
 <td>TypeScript</td>
 </tr>
@@ -144,22 +144,22 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/sebaxakerhtc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebaxakerhtc/rdpwrap.ini"><b>sebaxakerhtc/rdpwrap.ini</b></a><br><sub>RDPWrap.ini for RDP Wrapper Library by Stas&#39;M</sub></td>
-<td align="right"><b>4,022</b></td>
-<td align="right">879</td>
+<td align="right"><b>4,030</b></td>
+<td align="right">880</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/nakov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nakov/Practical-Cryptography-for-Developers-Book"><b>nakov/Practical-Cryptography-for-Developers-Book</b></a><br><sub>Practical Cryptography for Developers: Hashes, MAC, Key Derivation, DHKE, Symmetric and Asymmetric Ciphers, Public Key…</sub></td>
-<td align="right"><b>3,865</b></td>
+<td align="right"><b>3,866</b></td>
 <td align="right">474</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/imtui"><b>ggerganov/imtui</b></a><br><sub>ImTui: Immediate Mode Text-based User Interface C++ Library</sub></td>
-<td align="right"><b>3,640</b></td>
-<td align="right">155</td>
+<td align="right"><b>3,641</b></td>
+<td align="right">156</td>
 <td>C++</td>
 </tr>
 <tr>

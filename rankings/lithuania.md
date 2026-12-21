@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 577</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 585</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/vuestic-admin"><b>epicmaxco/vuestic-admin</b></a><br><sub>Vuestic Admin is an open-source, ready-to-use admin template suite designed for rapid development, easy maintenance, an…</sub></td>
-<td align="right"><b>10,954</b></td>
-<td align="right">1,776</td>
+<td align="right"><b>10,955</b></td>
+<td align="right">1,775</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/ArnasDon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArnasDon/wacrm"><b>ArnasDon/wacrm</b></a><br><sub>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations.…</sub></td>
-<td align="right"><b>4,982</b></td>
-<td align="right">8,103</td>
+<td align="right"><b>5,087</b></td>
+<td align="right">8,184</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -54,14 +54,14 @@
 <td align="right">5</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/vuestic-ui"><b>epicmaxco/vuestic-ui</b></a><br><sub>Vuestic UI is an open-source Vue 3 component library designed for rapid development, easy maintenance, and high accessi…</sub></td>
 <td align="right"><b>3,748</b></td>
-<td align="right">351</td>
+<td align="right">352</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/viliusle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viliusle/miniPaint"><b>viliusle/miniPaint</b></a><br><sub>online image editor</sub></td>
-<td align="right"><b>3,527</b></td>
-<td align="right">821</td>
+<td><img src="https://github.com/viliusle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viliusle/miniPaint"><b>viliusle/miniPaint</b></a><br><sub>miniPaint - Free Online Photo &amp; Image Editor with Layers, PSD, AI</sub></td>
+<td align="right"><b>3,528</b></td>
+<td align="right">824</td>
 <td>JavaScript</td>
 </tr>
 <tr>

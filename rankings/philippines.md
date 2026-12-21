@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 713</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/audreyfeldroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreyfeldroy/favicon-cheat-sheet"><b>audreyfeldroy/favicon-cheat-sheet</b></a><br><sub>Obsessive cheat sheet to favicon sizes/types.</sub></td>
-<td align="right"><b>9,906</b></td>
+<td align="right"><b>9,908</b></td>
 <td align="right">395</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/pageman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pageman/sutskever-30-implementations"><b>pageman/sutskever-30-implementations</b></a><br><sub>Sutskever 30 implementations inspired by https://papercode.vercel.app/ &#124; For Agents, use https://github.com/pageman/Sut…</sub></td>
-<td align="right"><b>5,278</b></td>
-<td align="right">676</td>
+<td align="right"><b>5,282</b></td>
+<td align="right">675</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -46,29 +46,29 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/audreyfeldroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreyfeldroy/cookiecutter-pypackage"><b>audreyfeldroy/cookiecutter-pypackage</b></a><br><sub>Cookiecutter template for a Python package.</sub></td>
-<td align="right"><b>4,605</b></td>
-<td align="right">1,781</td>
+<td align="right"><b>4,604</b></td>
+<td align="right">1,780</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ivanceras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanceras/svgbob"><b>ivanceras/svgbob</b></a><br><sub>Convert your ascii diagram scribbles into happy little SVG</sub></td>
 <td align="right"><b>4,238</b></td>
-<td align="right">130</td>
+<td align="right">131</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/JefMari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JefMari/awesome-wysiwyg-editors"><b>JefMari/awesome-wysiwyg-editors</b></a><br><sub>A curated list of awesome WYSIWYG Editors.</sub></td>
-<td align="right"><b>4,009</b></td>
-<td align="right">267</td>
+<td align="right"><b>4,010</b></td>
+<td align="right">268</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/SeaDve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaDve/Kooha"><b>SeaDve/Kooha</b></a><br><sub>Elegantly record your screen</sub></td>
-<td align="right"><b>3,583</b></td>
-<td align="right">108</td>
+<td align="right"><b>3,588</b></td>
+<td align="right">109</td>
 <td>Rust</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 701</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,28 +25,28 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/complete-javascript-course"><b>jonasschmedtmann/complete-javascript-course</b></a><br><sub>Starter files, final projects, and FAQ for my Complete JavaScript course</sub></td>
-<td align="right"><b>17,289</b></td>
-<td align="right">17,376</td>
+<td align="right"><b>17,292</b></td>
+<td align="right">17,370</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/filp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filp/whoops"><b>filp/whoops</b></a><br><sub>PHP errors for cool kids</sub></td>
-<td align="right"><b>13,224</b></td>
+<td align="right"><b>13,222</b></td>
 <td align="right">602</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/english-words"><b>dwyl/english-words</b></a><br><sub>:memo: A text file containing 479k English words for all your dictionary/word-based projects e.g: auto-completion / aut…</sub></td>
-<td align="right"><b>12,367</b></td>
-<td align="right">2,008</td>
+<td align="right"><b>12,370</b></td>
+<td align="right">2,007</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/mxssl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxssl/sre-interview-prep-guide"><b>mxssl/sre-interview-prep-guide</b></a><br><sub>Site Reliability Engineer Interview Preparation Guide</sub></td>
-<td align="right"><b>9,296</b></td>
+<td align="right"><b>9,300</b></td>
 <td align="right">2,349</td>
 <td>—</td>
 </tr>
@@ -67,50 +67,50 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/3d-force-graph"><b>vasturiano/3d-force-graph</b></a><br><sub>3D force-directed graph component using ThreeJS/WebGL</sub></td>
-<td align="right"><b>6,667</b></td>
-<td align="right">1,044</td>
+<td align="right"><b>6,677</b></td>
+<td align="right">1,045</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/filhodanuvem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filhodanuvem/gitql"><b>filhodanuvem/gitql</b></a><br><sub>💊 A git query language</sub></td>
-<td align="right"><b>6,281</b></td>
+<td align="right"><b>6,282</b></td>
 <td align="right">159</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/nunomaduro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunomaduro/phpinsights"><b>nunomaduro/phpinsights</b></a><br><sub>🔰 Instant PHP quality checks from your console</sub></td>
-<td align="right"><b>5,651</b></td>
+<td align="right"><b>5,652</b></td>
 <td align="right">298</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/pedrommcarrasco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedrommcarrasco/Brooklyn"><b>pedrommcarrasco/Brooklyn</b></a><br><sub>🍎 Screensaver inspired by Apple&#39;s Event on October 30, 2018</sub></td>
-<td align="right"><b>5,614</b></td>
+<td align="right"><b>5,616</b></td>
 <td align="right">278</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/dpgaspar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dpgaspar/Flask-AppBuilder"><b>dpgaspar/Flask-AppBuilder</b></a><br><sub>Simple and rapid application development framework, built on top of Flask. includes detailed security, auto CRUD genera…</sub></td>
-<td align="right"><b>4,961</b></td>
-<td align="right">1,442</td>
+<td align="right"><b>4,963</b></td>
+<td align="right">1,441</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/apocas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apocas/dockerode"><b>apocas/dockerode</b></a><br><sub>Docker + Node = Dockerode (Node.js module for Docker&#39;s Remote API)</sub></td>
-<td align="right"><b>4,951</b></td>
-<td align="right">489</td>
+<td align="right"><b>4,953</b></td>
+<td align="right">487</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/rawfilejson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rawfilejson/awesome-osint-arsenal"><b>rawfilejson/awesome-osint-arsenal</b></a><br><sub>OSINT &amp; recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics &amp; more.</sub></td>
-<td align="right"><b>4,754</b></td>
-<td align="right">768</td>
+<td align="right"><b>4,793</b></td>
+<td align="right">782</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -124,14 +124,14 @@
 <td align="right">15</td>
 <td><img src="https://github.com/nunomaduro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunomaduro/collision"><b>nunomaduro/collision</b></a><br><sub>💥 Collision is a beautiful error reporting tool for command-line applications</sub></td>
 <td align="right"><b>4,660</b></td>
-<td align="right">191</td>
+<td align="right">190</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/ultimate-react-course"><b>jonasschmedtmann/ultimate-react-course</b></a><br><sub>Starter files, final projects, and FAQ for my Ultimate React course</sub></td>
 <td align="right"><b>4,537</b></td>
-<td align="right">2,860</td>
+<td align="right">2,861</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/m1guelpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1guelpf/chatgpt-telegram"><b>m1guelpf/chatgpt-telegram</b></a><br><sub>Run your own GPTChat Telegram bot, with a single command!</sub></td>
 <td align="right"><b>3,870</b></td>
-<td align="right">532</td>
+<td align="right">531</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -172,15 +172,15 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/maciejhirsz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maciejhirsz/logos"><b>maciejhirsz/logos</b></a><br><sub>Create ridiculously fast Lexers</sub></td>
-<td align="right"><b>3,609</b></td>
-<td align="right">168</td>
+<td align="right"><b>3,611</b></td>
+<td align="right">169</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/complete-node-bootcamp"><b>jonasschmedtmann/complete-node-bootcamp</b></a><br><sub>Starter files, final projects and FAQ for my Complete Node.js Bootcamp</sub></td>
 <td align="right"><b>3,579</b></td>
-<td align="right">3,854</td>
+<td align="right">3,856</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | Swift | 3 | █▏ | 9.5k | #10 <a href="https://github.com/pedrommcarrasco/Brooklyn">pedrommcarrasco/Brooklyn</a> |
 | Java | 3 | █▏ | 6.6k | #24 <a href="https://github.com/andremion/Music-Player">andremion/Music-Player</a> |
 | C# | 3 | █▏ | 4.9k | #74 <a href="https://github.com/sn4k3/UVtools">sn4k3/UVtools</a> |
-| Shell | 2 | ▊ | 6.7k | #13 <a href="https://github.com/rawfilejson/awesome-osint-arsenal">rawfilejson/awesome-osint-arsenal</a> |
+| Shell | 2 | ▊ | 6.8k | #13 <a href="https://github.com/rawfilejson/awesome-osint-arsenal">rawfilejson/awesome-osint-arsenal</a> |
 | Kotlin | 2 | ▊ | 5.2k | #26 <a href="https://github.com/raamcosta/compose-destinations">raamcosta/compose-destinations</a> |
 | Rust | 2 | ▊ | 5.2k | #22 <a href="https://github.com/maciejhirsz/logos">maciejhirsz/logos</a> |
 | C | 2 | ▊ | 4.6k | #38 <a href="https://github.com/gdbinit/MachOView">gdbinit/MachOView</a> |

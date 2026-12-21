@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 746</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 755</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,43 +25,43 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/colima"><b>abiosoft/colima</b></a><br><sub>Container runtimes on macOS (and Linux) with minimal setup</sub></td>
-<td align="right"><b>32,098</b></td>
-<td align="right">662</td>
+<td align="right"><b>32,125</b></td>
+<td align="right">667</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/kiri"><b>libracoder/kiri</b></a><br><sub>Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers</sub></td>
-<td align="right"><b>18,373</b></td>
-<td align="right">918</td>
+<td align="right"><b>18,632</b></td>
+<td align="right">929</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/tennc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tennc/webshell"><b>tennc/webshell</b></a><br><sub>This is a webshell open source project</sub></td>
-<td align="right"><b>10,815</b></td>
-<td align="right">5,528</td>
+<td align="right"><b>10,818</b></td>
+<td align="right">5,527</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/appcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appcypher/awesome-mcp-servers"><b>appcypher/awesome-mcp-servers</b></a> <sub>archived</sub><br><sub>Awesome MCP Servers - A curated list of Model Context Protocol servers</sub></td>
-<td align="right"><b>5,862</b></td>
-<td align="right">3,373</td>
+<td align="right"><b>5,863</b></td>
+<td align="right">3,449</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/cgzirim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cgzirim/seek-tune"><b>cgzirim/seek-tune</b></a><br><sub>An implementation of Shazam&#39;s song recognition algorithm.</sub></td>
-<td align="right"><b>5,603</b></td>
+<td align="right"><b>5,604</b></td>
 <td align="right">606</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/appcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appcypher/awesome-wasm-langs"><b>appcypher/awesome-wasm-langs</b></a><br><sub>😎 A curated list of languages that compile directly to or have their VMs in WebAssembly</sub></td>
-<td align="right"><b>4,453</b></td>
-<td align="right">221</td>
+<td align="right"><b>4,454</b></td>
+<td align="right">220</td>
 <td>—</td>
 </tr>
 <tr>
@@ -738,7 +738,7 @@
 | PHP | 10 | ████▊ | 15k | #3 <a href="https://github.com/tennc/webshell">tennc/webshell</a> |
 | Python | 9 | ████▎ | 4.6k | #19 <a href="https://github.com/FeezyHendrix/Insta-mass-account-creator">FeezyHendrix/Insta-mass-account-creator</a> |
 | Go | 8 | ███▊ | 44k | #1 <a href="https://github.com/abiosoft/colima">abiosoft/colima</a> |
-| Rust | 7 | ███▎ | 21k | #2 <a href="https://github.com/libracoder/kiri">libracoder/kiri</a> |
+| Rust | 7 | ███▎ | 22k | #2 <a href="https://github.com/libracoder/kiri">libracoder/kiri</a> |
 | HTML | 7 | ███▎ | 7.0k | #8 <a href="https://github.com/calistus-igwilo/nitda-blockchain-scholarship">calistus-igwilo/nitda-blockchain-schola…</a> |
 | C# | 5 | ██▍ | 1.9k | #25 <a href="https://github.com/IzyPro/WatchDog">IzyPro/WatchDog</a> |
 | Shell | 3 | █▍ | 1.4k | #26 <a href="https://github.com/abiosoft/caddy-docker">abiosoft/caddy-docker</a> |

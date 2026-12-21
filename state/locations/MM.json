@@ -6,9 +6,9 @@
 "terms": {"count":161,"fingerprint":"161:151a06d9"},
 "termIndex": 20,
 "specIndex": 0,
-"active": {"term":"Mandalay","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T17:35:08.930Z","stats":{"pages":2}},
+"active": {"term":"Mandalay","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T17:35:08.930Z","stats":{"pages":8}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":222,"pages":191,"accounts":6475},
+"stats": {"requests":228,"pages":197,"accounts":6775},
 "updatedAt": "2026-12-21T17:35:08.930Z"
 }

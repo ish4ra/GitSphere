@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 595</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -374,24 +374,24 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/amriddin26"><img src="https://avatars.githubusercontent.com/u/136697714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amriddin26"><b>Amriddin Jo&#39;rayev</b></a><br><sub>&#64;amriddin26</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">29</td>
+<td><sub>O&#39;zbekiston</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/oldiberezkoo"><img src="https://avatars.githubusercontent.com/u/178552474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oldiberezkoo"><b>Danil T.</b></a><br><sub>&#64;oldiberezkoo</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">9</td>
 <td><sub>Tashkent</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/aslbekDev07"><img src="https://avatars.githubusercontent.com/u/163289772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aslbekDev07"><b>Asilbek Suvonov</b></a><br><sub>&#64;aslbekDev07</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">1</td>
 <td><sub>Karshi, Tashkent, Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/amriddin26"><img src="https://avatars.githubusercontent.com/u/136697714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amriddin26"><b>Amriddin Jo&#39;rayev</b></a><br><sub>&#64;amriddin26</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">29</td>
-<td><sub>O&#39;zbekiston</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -1671,7 +1671,7 @@
 | Fergana | 16 | ▍ | #85 <a href="https://github.com/mirjr">&#64;mirjr</a> |
 | Tashkent Uzbekistan | 13 | ▍ | #211 <a href="https://github.com/xam1dullo">&#64;xam1dullo</a> |
 | Samarkand | 8 | ▎ | #10 <a href="https://github.com/KhasanMeliev">&#64;KhasanMeliev</a> |
-| Karshi | 6 | ▏ | #52 <a href="https://github.com/aslbekDev07">&#64;aslbekDev07</a> |
+| Karshi | 6 | ▏ | #53 <a href="https://github.com/aslbekDev07">&#64;aslbekDev07</a> |
 | Bukhara | 6 | ▏ | #72 <a href="https://github.com/azykdeveloper">&#64;azykdeveloper</a> |
 | Andijan | 6 | ▏ | #83 <a href="https://github.com/Rashidov21">&#64;Rashidov21</a> |
 | Navoi | 5 | ▏ | #23 <a href="https://github.com/shahnozahaydarova">&#64;shahnozahaydarova</a> |

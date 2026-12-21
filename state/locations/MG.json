@@ -6,9 +6,9 @@
 "terms": {"count":174,"fingerprint":"174:f8851c46"},
 "termIndex": 16,
 "specIndex": 0,
-"active": {"term":"Antananarivo","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-19T00:09:42.485Z","stats":{"splits":26,"leaves":25,"pages":34}},
+"active": {"term":"Antananarivo","kind":"users","queue":[{"metric":[0,1],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-19T00:09:42.485Z","stats":{"splits":26,"leaves":26,"pages":40}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":222,"pages":166,"accounts":4542},
+"stats": {"requests":228,"pages":172,"accounts":4828},
 "updatedAt": "2026-12-18T22:00:54.978Z"
 }

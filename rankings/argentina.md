@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 804</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,28 +25,28 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/aseprite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aseprite/aseprite"><b>aseprite/aseprite</b></a><br><sub>Animated sprite editor &amp; pixel art tool (Windows, macOS, Linux)</sub></td>
-<td align="right"><b>41,662</b></td>
-<td align="right">9,759</td>
+<td align="right"><b>41,718</b></td>
+<td align="right">9,777</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/dragula"><b>bevacqua/dragula</b></a><br><sub>:ok&#95;hand: Drag and drop so simple it hurts</sub></td>
-<td align="right"><b>22,101</b></td>
+<td align="right"><b>22,099</b></td>
 <td align="right">1,905</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/maurosoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maurosoria/dirsearch"><b>maurosoria/dirsearch</b></a><br><sub>Web path scanner</sub></td>
-<td align="right"><b>15,185</b></td>
-<td align="right">2,466</td>
+<td align="right"><b>15,194</b></td>
+<td align="right">2,469</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/guarinogabriel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guarinogabriel/Mac-CLI"><b>guarinogabriel/Mac-CLI</b></a><br><sub> macOS command line tool for developers – The ultimate tool to manage your Mac. It provides a huge set of command line…</sub></td>
-<td align="right"><b>9,137</b></td>
+<td align="right"><b>9,139</b></td>
 <td align="right">327</td>
 <td>Shell</td>
 </tr>
@@ -61,13 +61,13 @@
 <td align="right">6</td>
 <td><img src="https://github.com/anaibol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anaibol/awesome-serverless"><b>anaibol/awesome-serverless</b></a><br><sub>:cloud: A curated list of awesome services, solutions and resources for serverless / nobackend applications.</sub></td>
 <td align="right"><b>7,585</b></td>
-<td align="right">759</td>
+<td align="right">757</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/software-papers"><b>facundoolano/software-papers</b></a><br><sub>📚 A curated list of papers for Software Engineers</sub></td>
-<td align="right"><b>6,642</b></td>
+<td align="right"><b>6,643</b></td>
 <td align="right">341</td>
 <td>Python</td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/devlooped.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlooped/moq"><b>devlooped/moq</b></a><br><sub>The most popular and friendly mocking framework for .NET</sub></td>
 <td align="right"><b>6,407</b></td>
-<td align="right">828</td>
+<td align="right">827</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -88,36 +88,36 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/gerardog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardog/gsudo"><b>gerardog/gsudo</b></a><br><sub>Sudo for Windows</sub></td>
-<td align="right"><b>6,095</b></td>
+<td align="right"><b>6,096</b></td>
 <td align="right">165</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/sammwyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sammwyy/MikuMikuBeam"><b>sammwyy/MikuMikuBeam</b></a><br><sub>An open-source network stresser tool but it&#39;s Hatsune Miku</sub></td>
-<td align="right"><b>5,886</b></td>
+<td align="right"><b>5,889</b></td>
 <td align="right">532</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/andmarti1424.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andmarti1424/sc-im"><b>andmarti1424/sc-im</b></a><br><sub>sc-im - Spreadsheet Calculator Improvised -- An ncurses spreadsheet program for terminal</sub></td>
-<td align="right"><b>5,732</b></td>
-<td align="right">237</td>
+<td align="right"><b>5,735</b></td>
+<td align="right">236</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/benjamine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benjamine/jsondiffpatch"><b>benjamine/jsondiffpatch</b></a><br><sub>Diff &amp; patch JavaScript objects</sub></td>
-<td align="right"><b>5,355</b></td>
+<td align="right"><b>5,354</b></td>
 <td align="right">502</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/andresriancho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresriancho/w3af"><b>andresriancho/w3af</b></a><br><sub>w3af: web application attack and audit framework, the open source web vulnerability scanner.</sub></td>
-<td align="right"><b>4,913</b></td>
-<td align="right">1,241</td>
+<td align="right"><b>4,914</b></td>
+<td align="right">1,239</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -735,12 +735,12 @@
 | JavaScript | 25 | ████████ | 62k | #2 <a href="https://github.com/bevacqua/dragula">bevacqua/dragula</a> |
 | Python | 20 | ██████▍ | 48k | #3 <a href="https://github.com/maurosoria/dirsearch">maurosoria/dirsearch</a> |
 | No language detected | 7 | ██▎ | 22k | #6 <a href="https://github.com/anaibol/awesome-serverless">anaibol/awesome-serverless</a> |
-| Go | 5 | █▋ | 11k | #11 <a href="https://github.com/sammwyy/MikuMikuBeam">sammwyy/MikuMikuBeam</a> |
+| Go | 5 | █▋ | 12k | #11 <a href="https://github.com/sammwyy/MikuMikuBeam">sammwyy/MikuMikuBeam</a> |
 | TypeScript | 5 | █▋ | 10k | #13 <a href="https://github.com/benjamine/jsondiffpatch">benjamine/jsondiffpatch</a> |
 | Rust | 5 | █▋ | 6.1k | #27 <a href="https://github.com/seppo0010/rsedis">seppo0010/rsedis</a> |
 | C++ | 3 | █ | 43k | #1 <a href="https://github.com/aseprite/aseprite">aseprite/aseprite</a> |
 | C# | 3 | █ | 14k | #8 <a href="https://github.com/devlooped/moq">devlooped/moq</a> |
-| C | 3 | █ | 7.7k | #12 <a href="https://github.com/andmarti1424/sc-im">andmarti1424/sc-im</a> |
+| C | 3 | █ | 7.8k | #12 <a href="https://github.com/andmarti1424/sc-im">andmarti1424/sc-im</a> |
 | HTML | 3 | █ | 3.7k | #31 <a href="https://github.com/linuxmobile/hyprland-dots">linuxmobile/hyprland-dots</a> |
 | Java | 3 | █ | 3.3k | #36 <a href="https://github.com/jknack/handlebars.java">jknack/handlebars.java</a> |
 | Ruby | 2 | ▋ | 7.7k | #9 <a href="https://github.com/norman/friendly_id">norman/friendly&#95;id</a> |

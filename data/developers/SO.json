@@ -18,8 +18,8 @@
   {"rank":9,"id":"MDQ6VXNlcjUwNTgwNzY=","login":"halac","name":"Abdirisak Mohamed","url":"https://github.com/halac","avatarUrl":"https://avatars.githubusercontent.com/u/5058076?s=80&v=4","followers":252,"publicRepos":18,"location":"Hargeisa, Somaliland","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":10,"id":"MDQ6VXNlcjQyMTE5NDYx","login":"munniomer","name":"Munira Omar","url":"https://github.com/munniomer","avatarUrl":"https://avatars.githubusercontent.com/u/42119461?s=80&v=4","followers":241,"publicRepos":310,"location":"Mogadishu, Somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":11,"id":"U_kgDOC1jEfQ","login":"enghassan8","name":"Eng Hassan Abdi Yusuf","url":"https://github.com/enghassan8","avatarUrl":"https://avatars.githubusercontent.com/u/190366845?s=80&v=4","followers":233,"publicRepos":54,"location":"mogadisho","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
-  {"rank":12,"id":"U_kgDOC1xhaQ","login":"sadaqhassan","name":"Sadak Hassan Ahmed","url":"https://github.com/sadaqhassan","avatarUrl":"https://avatars.githubusercontent.com/u/190603625?s=80&v=4","followers":225,"publicRepos":49,"location":"mogadishu-somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
-  {"rank":13,"id":"MDQ6VXNlcjQ0ODYxNTgz","login":"ShurieJr","name":"Mohamed Abdullahi Mohamud","url":"https://github.com/ShurieJr","avatarUrl":"https://avatars.githubusercontent.com/u/44861583?s=80&v=4","followers":209,"publicRepos":112,"location":"Somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":12,"id":"U_kgDOC1xhaQ","login":"sadaqhassan","name":"Sadak Hassan Ahmed","url":"https://github.com/sadaqhassan","avatarUrl":"https://avatars.githubusercontent.com/u/190603625?s=80&v=4","followers":224,"publicRepos":49,"location":"mogadishu-somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
+  {"rank":13,"id":"MDQ6VXNlcjQ0ODYxNTgz","login":"ShurieJr","name":"Mohamed Abdullahi Mohamud","url":"https://github.com/ShurieJr","avatarUrl":"https://avatars.githubusercontent.com/u/44861583?s=80&v=4","followers":209,"publicRepos":112,"location":"Somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":14,"id":"U_kgDOB40m0A","login":"miirshe","name":"Abdikafi Isse Isak","url":"https://github.com/miirshe","avatarUrl":"https://avatars.githubusercontent.com/u/126691024?s=80&v=4","followers":199,"publicRepos":191,"location":"Somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":15,"id":"U_kgDOCBLJkA","login":"ugaazka","name":"UgaaskaInTech","url":"https://github.com/ugaazka","avatarUrl":"https://avatars.githubusercontent.com/u/135448976?s=80&v=4","followers":173,"publicRepos":13,"location":"Somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":16,"id":"MDQ6VXNlcjU5NTM1NTky","login":"baabale","name":"Abdirahman Baabale","url":"https://github.com/baabale","avatarUrl":"https://avatars.githubusercontent.com/u/59535592?s=80&v=4","followers":166,"publicRepos":70,"location":"Mogadishu, Somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjY3ODIzMTA0","login":"Khaled-Salad","name":null,"url":"https://github.com/Khaled-Salad","avatarUrl":"https://avatars.githubusercontent.com/u/67823104?s=80&v=4","followers":1,"publicRepos":1,"location":"Mogadishu,Somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjM2MjA0MjY4","login":"kunciilsalaad","name":"kunciil salaad","url":"https://github.com/kunciilsalaad","avatarUrl":"https://avatars.githubusercontent.com/u/36204268?s=80&v=4","followers":1,"publicRepos":1,"location":"somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "9ae818bcdac35d49",
-"updatedAt": "2026-12-21T19:55:22.652Z",
+"contentHash": "b1a95ecee32db525",
+"updatedAt": "2026-12-21T23:15:17.449Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T19:55:22.652Z"
+"generatedAt": "2026-12-21T23:15:17.449Z"
 }

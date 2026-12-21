@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 603</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 610</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,52 +402,52 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/elounimedamine"><img src="https://avatars.githubusercontent.com/u/74010738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elounimedamine"><b>&#95;Aouni Med Amine</b></a><br><sub>&#64;elounimedamine</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">149</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/Yassine-Jedidi"><img src="https://avatars.githubusercontent.com/u/135643814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yassine-Jedidi"><b>Yassine Jedidi</b></a><br><sub>&#64;Yassine-Jedidi</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">37</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/badi3a"><img src="https://avatars.githubusercontent.com/u/12083408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badi3a"><b>Badia Bouhdid</b></a><br><sub>&#64;badi3a</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">108</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><a href="https://github.com/elounimedamine"><img src="https://avatars.githubusercontent.com/u/74010738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elounimedamine"><b>&#95;Aouni Med Amine</b></a><br><sub>&#64;elounimedamine</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">149</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/Yassine-Jedidi"><img src="https://avatars.githubusercontent.com/u/135643814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yassine-Jedidi"><b>Yassine Jedidi</b></a><br><sub>&#64;Yassine-Jedidi</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">37</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
 <td align="right">58</td>
+<td><a href="https://github.com/guerbejhamdi"><img src="https://avatars.githubusercontent.com/u/60189133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guerbejhamdi"><b>Hamdi Guerbej</b></a><br><sub>&#64;guerbejhamdi</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">26</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/nadhemBelHadj"><img src="https://avatars.githubusercontent.com/u/39857478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadhemBelHadj"><b>Nadhem Bel Hadj</b></a><br><sub>&#64;nadhemBelHadj</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">108</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/yessine-agrebi"><img src="https://avatars.githubusercontent.com/u/59874615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yessine-agrebi"><b>Yessine Agrebi</b></a><br><sub>&#64;yessine-agrebi</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">71</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/ChaoukiBayoudhi"><img src="https://avatars.githubusercontent.com/u/41877049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChaoukiBayoudhi"><b>Chaouki Bayoudhi</b></a><br><sub>&#64;ChaoukiBayoudhi</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">277</td>
 <td><sub>Tunisia - Tunis</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/guerbejhamdi"><img src="https://avatars.githubusercontent.com/u/60189133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guerbejhamdi"><b>Hamdi Guerbej</b></a><br><sub>&#64;guerbejhamdi</sub></td>
-<td align="right"><b>211</b></td>
-<td align="right">26</td>
-<td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

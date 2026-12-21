@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 652</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 660</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,64 +25,64 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/haad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haad/proxychains"><b>haad/proxychains</b></a><br><sub>proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or a…</sub></td>
-<td align="right"><b>8,013</b></td>
+<td align="right"><b>8,017</b></td>
 <td align="right">680</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ondrajz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondrajz/go-callvis"><b>ondrajz/go-callvis</b></a><br><sub>Visualize call graph of a Go program using Graphviz</sub></td>
-<td align="right"><b>6,527</b></td>
-<td align="right">430</td>
+<td align="right"><b>6,524</b></td>
+<td align="right">431</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/itsgoingd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsgoingd/clockwork"><b>itsgoingd/clockwork</b></a><br><sub>Clockwork - php dev tools in your browser - server-side component</sub></td>
-<td align="right"><b>5,940</b></td>
+<td align="right"><b>5,938</b></td>
 <td align="right">330</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/JakubVojvoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JakubVojvoda/design-patterns-cpp"><b>JakubVojvoda/design-patterns-cpp</b></a><br><sub>C++ Design Patterns</sub></td>
-<td align="right"><b>4,560</b></td>
+<td align="right"><b>4,561</b></td>
 <td align="right">964</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/framework"><b>totaljs/framework</b></a><br><sub>Node.js framework</sub></td>
-<td align="right"><b>4,350</b></td>
+<td align="right"><b>4,348</b></td>
 <td align="right">437</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Gallery"><b>SimpleMobileTools/Simple-Gallery</b></a><br><sub>A premium app for managing and editing your photos, videos, GIFs without ads</sub></td>
-<td align="right"><b>4,046</b></td>
-<td align="right">811</td>
+<td align="right"><b>4,047</b></td>
+<td align="right">810</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nem0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nem0/LumixEngine"><b>nem0/LumixEngine</b></a><br><sub>3D C++ Game Engine - yet another open source game engine</sub></td>
-<td align="right"><b>3,933</b></td>
-<td align="right">447</td>
+<td align="right"><b>3,934</b></td>
+<td align="right">449</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Calendar"><b>SimpleMobileTools/Simple-Calendar</b></a><br><sub>A simple calendar with events, tasks, customizable colors, widgets and no ads.</sub></td>
 <td align="right"><b>3,646</b></td>
-<td align="right">1,160</td>
+<td align="right">1,159</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/tomasklaen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasklaen/uosc"><b>tomasklaen/uosc</b></a><br><sub>Feature-rich minimalist proximity-based UI for MPV player.</sub></td>
-<td align="right"><b>3,580</b></td>
-<td align="right">121</td>
+<td align="right"><b>3,587</b></td>
+<td align="right">120</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -740,7 +740,7 @@
 | No language detected | 8 | ██▊ | 8.5k | #13 <a href="https://github.com/michalmalik/linux-re-101">michalmalik/linux-re-101</a> |
 | TypeScript | 5 | █▊ | 6.3k | #10 <a href="https://github.com/dorny/paths-filter">dorny/paths-filter</a> |
 | C# | 4 | █▍ | 1.8k | #50 <a href="https://github.com/jlucansky/Quartzmin">jlucansky/Quartzmin</a> |
-| Go | 3 | █ | 7.6k | #2 <a href="https://github.com/ondrajz/go-callvis">ondrajz/go-callvis</a> |
+| Go | 3 | █ | 7.5k | #2 <a href="https://github.com/ondrajz/go-callvis">ondrajz/go-callvis</a> |
 | PHP | 3 | █ | 6.9k | #3 <a href="https://github.com/itsgoingd/clockwork">itsgoingd/clockwork</a> |
 | Java | 3 | █ | 2.4k | #21 <a href="https://github.com/mauron85/react-native-background-geolocation">mauron85/react-native-background-geoloc…</a> |
 | HTML | 3 | █ | 1.7k | #45 <a href="https://github.com/ckissi/kinetics">ckissi/kinetics</a> |

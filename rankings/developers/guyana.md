@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/nortsplant"><img src="https://avatars.githubusercontent.com/u/215615293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nortsplant"><b>﹒florescental</b></a><br><sub>&#64;nortsplant</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">1</td>
 <td><sub>ㅤfound at docks (mainly w/ friends) usually in…</sub></td>
 </tr>
@@ -192,24 +192,24 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/vrudikov"><img src="https://avatars.githubusercontent.com/u/493714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vrudikov"><b>Valentin</b></a><br><sub>&#64;vrudikov</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">314</td>
-<td><sub>Wastelands</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/Alien-nick"><img src="https://avatars.githubusercontent.com/u/8863382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alien-nick"><b>Nicholas Seetaram</b></a><br><sub>&#64;Alien-nick</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">23</td>
 <td><sub>South America, Guyana, Georgetown</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/LUCKYS1NGHH"><img src="https://avatars.githubusercontent.com/u/186281809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LUCKYS1NGHH"><b>LUCKY</b></a><br><sub>&#64;LUCKYS1NGHH</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">20</td>
 <td><sub>kiTTY</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/vrudikov"><img src="https://avatars.githubusercontent.com/u/493714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vrudikov"><b>Valentin</b></a><br><sub>&#64;vrudikov</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">314</td>
+<td><sub>Wastelands</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 724</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 732</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/skuza-oss"><img src="https://avatars.githubusercontent.com/u/343916803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skuza-oss"><b>SKUZA</b></a><br><sub>&#64;skuza-oss</sub></td>
-<td align="right"><b>1,068</b></td>
+<td align="right"><b>1,105</b></td>
 <td align="right">5</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -444,45 +444,45 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/Imed-Ha"><img src="https://avatars.githubusercontent.com/u/98586725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Imed-Ha"><b>Imed-Eddine Haouli</b></a><br><sub>&#64;Imed-Ha</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">20</td>
+<td><sub>Annaba</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/Aissaoui-Ahmed"><img src="https://avatars.githubusercontent.com/u/20658625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aissaoui-Ahmed"><b>Aissaoui Ahmed</b></a><br><sub>&#64;Aissaoui-Ahmed</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">41</td>
 <td><sub>Djelfa - Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/joe16000"><img src="https://avatars.githubusercontent.com/u/236710444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joe16000"><b>Ibrahim B.</b></a><br><sub>&#64;joe16000</sub></td>
-<td align="right"><b>218</b></td>
+<td align="right"><b>217</b></td>
 <td align="right">67</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/bing0o"><img src="https://avatars.githubusercontent.com/u/25457545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bing0o"><b>med pro</b></a><br><sub>&#64;bing0o</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">20</td>
 <td><sub>algeria</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><a href="https://github.com/Imed-Ha"><img src="https://avatars.githubusercontent.com/u/98586725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Imed-Ha"><b>Imed-Eddine Haouli</b></a><br><sub>&#64;Imed-Ha</sub></td>
-<td align="right"><b>217</b></td>
+<td align="right">65</td>
+<td><a href="https://github.com/RahilGhanem"><img src="https://avatars.githubusercontent.com/u/146113919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahilGhanem"><b>Ghanem Rahil</b></a><br><sub>&#64;RahilGhanem</sub></td>
+<td align="right"><b>216</b></td>
 <td align="right">20</td>
-<td><sub>Annaba</sub></td>
+<td><sub>Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/kossa"><img src="https://avatars.githubusercontent.com/u/1175584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kossa"><b>Kouceyla</b></a><br><sub>&#64;kossa</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">34</td>
 <td><sub>Algiers, Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/RahilGhanem"><img src="https://avatars.githubusercontent.com/u/146113919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahilGhanem"><b>Ghanem Rahil</b></a><br><sub>&#64;RahilGhanem</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">19</td>
-<td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/usekaneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usekaneo/kaneo"><b>usekaneo/kaneo</b></a><br><sub>⚡ Project management that doesn&#39;t become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use…</sub></td>
-<td align="right"><b>10,104</b></td>
-<td align="right">1,046</td>
+<td align="right"><b>10,137</b></td>
+<td align="right">1,051</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | JavaScript | 14 | ████████ | 1.8k | #9 <a href="https://github.com/doxout/recluster">doxout/recluster</a> |
 | Java | 13 | ███████▍ | 2.7k | #6 <a href="https://github.com/sAleksovski/react-native-android-widget">sAleksovski/react-native-android-widget</a> |
 | Python | 12 | ██████▉ | 4.6k | #2 <a href="https://github.com/MTrajK/coding-problems">MTrajK/coding-problems</a> |
-| TypeScript | 11 | ██████▎ | 12k | #1 <a href="https://github.com/usekaneo/kaneo">usekaneo/kaneo</a> |
+| TypeScript | 11 | ██████▎ | 13k | #1 <a href="https://github.com/usekaneo/kaneo">usekaneo/kaneo</a> |
 | C++ | 8 | ████▋ | 512 | #24 <a href="https://github.com/bor0/evm-esp32">bor0/evm-esp32</a> |
 | Swift | 6 | ███▍ | 1.3k | #5 <a href="https://github.com/sasojadrovski/SJFluidSegmentedControl">sasojadrovski/SJFluidSegmentedControl</a> |
 | PHP | 5 | ██▉ | 482 | #22 <a href="https://github.com/gdarko/laravel-vue-starter">gdarko/laravel-vue-starter</a> |
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
 - 71 multi-repository owners are queued for expansion.
-- **Location discovery:** term 39 of 142 in round 1.
+- **Location discovery:** term 41 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

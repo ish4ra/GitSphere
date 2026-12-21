@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,36 +25,36 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/elysiajs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elysiajs/elysia"><b>elysiajs/elysia</b></a><br><sub>Ergonomic Framework for Humans</sub></td>
-<td align="right"><b>19,504</b></td>
+<td align="right"><b>19,507</b></td>
 <td align="right">639</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/shadcn-admin"><b>satnaing/shadcn-admin</b></a><br><sub>Admin Dashboard UI built with Shadcn and Vite.</sub></td>
-<td align="right"><b>17,378</b></td>
-<td align="right">2,593</td>
+<td align="right"><b>17,418</b></td>
+<td align="right">2,592</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/StockSharp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StockSharp/StockSharp"><b>StockSharp/StockSharp</b></a><br><sub>Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, cryp…</sub></td>
-<td align="right"><b>11,274</b></td>
-<td align="right">2,343</td>
+<td align="right"><b>11,292</b></td>
+<td align="right">2,344</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/danyuchn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danyuchn/asd-ste100-skill"><b>danyuchn/asd-ste100-skill</b></a><br><sub>ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing E…</sub></td>
-<td align="right"><b>7,563</b></td>
-<td align="right">438</td>
+<td align="right"><b>7,611</b></td>
+<td align="right">439</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules"><b>Aethersailor/Custom&#95;OpenClash&#95;Rules</b></a><br><sub>Configuration resources for OpenClash on OpenWrt, including subscription conversion templates, YAML files, routing rule…</sub></td>
-<td align="right"><b>6,941</b></td>
-<td align="right">1,433</td>
+<td align="right"><b>6,947</b></td>
+<td align="right">1,435</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -68,13 +68,13 @@
 <td align="right">7</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/astro-paper"><b>satnaing/astro-paper</b></a><br><sub>A minimal, accessible and SEO-friendly Astro blog theme.</sub></td>
 <td align="right"><b>5,257</b></td>
-<td align="right">1,150</td>
+<td align="right">1,151</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/claraverse-space.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/claraverse-space/ClaraVerse"><b>claraverse-space/ClaraVerse</b></a><br><sub>Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm,…</sub></td>
-<td align="right"><b>3,904</b></td>
+<td align="right"><b>3,907</b></td>
 <td align="right">438</td>
 <td>TypeScript</td>
 </tr>

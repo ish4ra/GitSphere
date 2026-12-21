@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;110k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;111k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MY.json">JSON</a>
 
 </div>
 
@@ -25,35 +25,35 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/LunaTV"><b>MoonTechLab/LunaTV</b></a><br><sub>本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源</sub></td>
-<td align="right"><b>11,123</b></td>
-<td align="right">9,343</td>
+<td align="right"><b>11,137</b></td>
+<td align="right">9,340</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/huseinzol05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huseinzol05/Stock-Prediction-Models"><b>huseinzol05/Stock-Prediction-Models</b></a> <sub>archived</sub><br><sub>Gathers machine learning and deep learning models for Stock forecasting including trading bots and simulations</sub></td>
 <td align="right"><b>9,532</b></td>
-<td align="right">3,044</td>
+<td align="right">3,042</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/awarexone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awarexone/Agentic-Bug-Hunter"><b>awarexone/Agentic-Bug-Hunter</b></a><br><sub>AI-powered bug bounty hunting toolkit that works with or without subscription.</sub></td>
-<td align="right"><b>6,342</b></td>
-<td align="right">1,154</td>
+<td align="right"><b>6,376</b></td>
+<td align="right">1,155</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/keenthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keenthemes/reui"><b>keenthemes/reui</b></a><br><sub>Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns!</sub></td>
-<td align="right"><b>4,628</b></td>
-<td align="right">193</td>
+<td align="right"><b>4,687</b></td>
+<td align="right">197</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/subbarayudu-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subbarayudu-j/TheAlgorithms-Python"><b>subbarayudu-j/TheAlgorithms-Python</b></a><br><sub>TheAlgorithms/Python</sub></td>
-<td align="right"><b>3,632</b></td>
+<td align="right"><b>3,633</b></td>
 <td align="right">653</td>
 <td>Python</td>
 </tr>

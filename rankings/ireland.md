@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 716</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 725</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;521k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;522k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IE.json">JSON</a>
 
 </div>
 
@@ -25,147 +25,147 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/MunGell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MunGell/awesome-for-beginners"><b>MunGell/awesome-for-beginners</b></a><br><sub>A list of awesome beginners-friendly projects.</sub></td>
-<td align="right"><b>92,611</b></td>
-<td align="right">8,109</td>
+<td align="right"><b>92,701</b></td>
+<td align="right">8,113</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/tashfeenahmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tashfeenahmed/freellmapi"><b>tashfeenahmed/freellmapi</b></a><br><sub>10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any…</sub></td>
-<td align="right"><b>66,821</b></td>
-<td align="right">10,118</td>
+<td align="right"><b>67,868</b></td>
+<td align="right">10,329</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/rufus"><b>pbatard/rufus</b></a><br><sub>The Reliable USB Formatting Utility</sub></td>
-<td align="right"><b>38,734</b></td>
-<td align="right">3,233</td>
+<td align="right"><b>38,778</b></td>
+<td align="right">3,234</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/usablica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usablica/intro.js"><b>usablica/intro.js</b></a><br><sub>Lightweight, user-friendly onboarding tour library</sub></td>
-<td align="right"><b>23,466</b></td>
-<td align="right">2,541</td>
+<td align="right"><b>23,462</b></td>
+<td align="right">2,540</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/mongoose"><b>cesanta/mongoose</b></a><br><sub>Embedded web server, with TCP/IP network stack, MQTT and Websocket</sub></td>
-<td align="right"><b>13,188</b></td>
-<td align="right">2,958</td>
+<td align="right"><b>13,189</b></td>
+<td align="right">2,956</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ttroy50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttroy50/cmake-examples"><b>ttroy50/cmake-examples</b></a><br><sub>Useful CMake Examples</sub></td>
-<td align="right"><b>13,067</b></td>
-<td align="right">2,503</td>
+<td align="right"><b>13,066</b></td>
+<td align="right">2,501</td>
 <td>CMake</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/inversify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversify/InversifyJS"><b>inversify/InversifyJS</b></a><br><sub>Powerful and lightweight inversion of control container. Moved to https://github.com/inversify/monorepo</sub></td>
-<td align="right"><b>12,038</b></td>
+<td align="right"><b>12,035</b></td>
 <td align="right">705</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/flasky"><b>miguelgrinberg/flasky</b></a><br><sub>Companion code to my O&#39;Reilly book &quot;Flask Web Development&quot;, second edition.</sub></td>
-<td align="right"><b>8,720</b></td>
-<td align="right">4,238</td>
+<td align="right"><b>8,721</b></td>
+<td align="right">4,237</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/garmeeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garmeeh/next-seo"><b>garmeeh/next-seo</b></a><br><sub>Next SEO is a plug in that makes managing your SEO easier in Next.js projects.</sub></td>
-<td align="right"><b>8,546</b></td>
-<td align="right">468</td>
+<td align="right"><b>8,547</b></td>
+<td align="right">467</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/goenning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goenning/google-indexing-script"><b>goenning/google-indexing-script</b></a><br><sub>Script to get your site indexed on Google in less than 48 hours</sub></td>
-<td align="right"><b>7,726</b></td>
+<td align="right"><b>7,725</b></td>
 <td align="right">552</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/purcell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/purcell/emacs.d"><b>purcell/emacs.d</b></a><br><sub>An Emacs configuration bundle with batteries included</sub></td>
-<td align="right"><b>7,078</b></td>
-<td align="right">2,032</td>
+<td align="right"><b>7,079</b></td>
+<td align="right">2,030</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/techfort.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techfort/LokiJS"><b>techfort/LokiJS</b></a><br><sub>javascript embeddable / in-memory database</sub></td>
 <td align="right"><b>6,812</b></td>
-<td align="right">475</td>
+<td align="right">474</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/arp242.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arp242/goatcounter"><b>arp242/goatcounter</b></a><br><sub>Easy web analytics. No tracking of personal data.</sub></td>
-<td align="right"><b>6,266</b></td>
+<td align="right"><b>6,273</b></td>
 <td align="right">288</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/Tapadoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tapadoo/Alerter"><b>Tapadoo/Alerter</b></a><br><sub>An Android Alerting Library</sub></td>
+<td><img src="https://github.com/butlerx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/butlerx/wetty"><b>butlerx/wetty</b></a><br><sub>Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)</sub></td>
 <td align="right"><b>5,501</b></td>
-<td align="right">624</td>
-<td>Kotlin</td>
+<td align="right">773</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/Flask-SocketIO"><b>miguelgrinberg/Flask-SocketIO</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-socketio</sub></td>
 <td align="right"><b>5,499</b></td>
-<td align="right">899</td>
+<td align="right">898</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/butlerx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/butlerx/wetty"><b>butlerx/wetty</b></a><br><sub>Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)</sub></td>
+<td><img src="https://github.com/Tapadoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tapadoo/Alerter"><b>Tapadoo/Alerter</b></a><br><sub>An Android Alerting Library</sub></td>
 <td align="right"><b>5,499</b></td>
-<td align="right">773</td>
-<td>TypeScript</td>
+<td align="right">623</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ministackorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ministackorg/ministack"><b>ministackorg/ministack</b></a><br><sub>Ministack: Free, open-source local AWS emulator - 60+ services, Terraform compatible, real databases. Free forever. MIT…</sub></td>
-<td align="right"><b>5,244</b></td>
-<td align="right">573</td>
+<td align="right"><b>5,260</b></td>
+<td align="right">576</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/cpq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cpq/bare-metal-programming-guide"><b>cpq/bare-metal-programming-guide</b></a><br><sub>A bare metal programming guide (ARM microcontrollers)</sub></td>
-<td align="right"><b>5,120</b></td>
+<td align="right"><b>5,126</b></td>
 <td align="right">469</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/microblog"><b>miguelgrinberg/microblog</b></a><br><sub>The microblogging application developed in my Flask Mega-Tutorial series. This version maps to the 2024 Edition of the…</sub></td>
-<td align="right"><b>4,775</b></td>
+<td align="right"><b>4,777</b></td>
 <td align="right">1,755</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/tmoroney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tmoroney/auto-subs"><b>tmoroney/auto-subs</b></a><br><sub>On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects.</sub></td>
-<td align="right"><b>4,703</b></td>
-<td align="right">342</td>
+<td align="right"><b>4,713</b></td>
+<td align="right">345</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/witnessmenow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display"><b>witnessmenow/ESP32-Cheap-Yellow-Display</b></a><br><sub>Building a community around a cheap ESP32 Display with a touch screen</sub></td>
-<td align="right"><b>4,702</b></td>
+<td align="right"><b>4,710</b></td>
 <td align="right">490</td>
 <td>Rust</td>
 </tr>
@@ -173,13 +173,13 @@
 <td align="right">22</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/python-socketio"><b>miguelgrinberg/python-socketio</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/python-socketio</sub></td>
 <td align="right"><b>4,368</b></td>
-<td align="right">625</td>
+<td align="right">626</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/HiEventsDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HiEventsDev/Hi.Events"><b>HiEventsDev/Hi.Events</b></a><br><sub>Open-source event management and ticket selling platform — perfect for concerts, conferences, and everything in between…</sub></td>
-<td align="right"><b>4,232</b></td>
+<td align="right"><b>4,236</b></td>
 <td align="right">769</td>
 <td>PHP</td>
 </tr>
@@ -187,34 +187,34 @@
 <td align="right">24</td>
 <td><img src="https://github.com/jmcnamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmcnamara/XlsxWriter"><b>jmcnamara/XlsxWriter</b></a><br><sub>A Python module for creating Excel XLSX files.</sub></td>
 <td align="right"><b>4,004</b></td>
-<td align="right">698</td>
+<td align="right">699</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/thunderclient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thunderclient/thunder-client-support"><b>thunderclient/thunder-client-support</b></a><br><sub>Thunder Client is a lightweight Rest API Client Extension for VS Code.</sub></td>
-<td align="right"><b>3,715</b></td>
+<td align="right"><b>3,716</b></td>
 <td align="right">158</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/samdenty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samdenty/gqless"><b>samdenty/gqless</b></a><br><sub>a GraphQL client without queries</sub></td>
-<td align="right"><b>3,650</b></td>
+<td align="right"><b>3,649</b></td>
 <td align="right">52</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/rcarriga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcarriga/nvim-notify"><b>rcarriga/nvim-notify</b></a><br><sub>A fancy, configurable, notification manager for NeoVim</sub></td>
-<td align="right"><b>3,570</b></td>
+<td align="right"><b>3,572</b></td>
 <td align="right">105</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/vitaly-t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitaly-t/pg-promise"><b>vitaly-t/pg-promise</b></a><br><sub>PostgreSQL interface for Node.js</sub></td>
-<td align="right"><b>3,547</b></td>
+<td align="right"><b>3,548</b></td>
 <td align="right">220</td>
 <td>JavaScript</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 58k | #8 <a href="https://github.com/miguelgrinberg/flasky">miguelgrinberg/flasky</a> |
-| TypeScript | 13 | █████▌ | 141k | #2 <a href="https://github.com/tashfeenahmed/freellmapi">tashfeenahmed/freellmapi</a> |
+| TypeScript | 13 | █████▌ | 143k | #2 <a href="https://github.com/tashfeenahmed/freellmapi">tashfeenahmed/freellmapi</a> |
 | C | 12 | █████ | 76k | #3 <a href="https://github.com/pbatard/rufus">pbatard/rufus</a> |
 | JavaScript | 7 | ███ | 21k | #12 <a href="https://github.com/techfort/LokiJS">techfort/LokiJS</a> |
 | Go | 7 | ███ | 20k | #13 <a href="https://github.com/arp242/goatcounter">arp242/goatcounter</a> |
@@ -741,7 +741,7 @@
 | Java | 6 | ██▌ | 11k | #38 <a href="https://github.com/gcacace/android-signaturepad">gcacace/android-signaturepad</a> |
 | Swift | 4 | █▋ | 7.7k | #47 <a href="https://github.com/mattdonnelly/Swifter">mattdonnelly/Swifter</a> |
 | C++ | 3 | █▎ | 5.7k | #49 <a href="https://github.com/moneymanagerex/moneymanagerex">moneymanagerex/moneymanagerex</a> |
-| Kotlin | 2 | ▉ | 8.9k | #14 <a href="https://github.com/Tapadoo/Alerter">Tapadoo/Alerter</a> |
+| Kotlin | 2 | ▉ | 8.9k | #16 <a href="https://github.com/Tapadoo/Alerter">Tapadoo/Alerter</a> |
 | Emacs Lisp | 2 | ▉ | 8.7k | #11 <a href="https://github.com/purcell/emacs.d">purcell/emacs.d</a> |
 | Lua | 2 | ▉ | 7.0k | #27 <a href="https://github.com/rcarriga/nvim-notify">rcarriga/nvim-notify</a> |
 | Rust | 2 | ▉ | 6.4k | #21 <a href="https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display">witnessmenow/ESP32-Cheap-Yellow-Display</a> |

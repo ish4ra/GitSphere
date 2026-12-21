@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 429</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 434</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/inkyinkington"><img src="https://avatars.githubusercontent.com/u/192470903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inkyinkington"><b>Inky / character in cosplay on pt</b></a><br><sub>&#64;inkyinkington</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>217</b></td>
 <td align="right">1</td>
 <td><sub>dw / rblx area by bakery / whereva myy friens a…</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,515 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 50 of 106 in round 1.
+- **Location discovery:** term 53 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

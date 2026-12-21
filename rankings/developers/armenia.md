@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 675</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 683</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/armdev"><img src="https://avatars.githubusercontent.com/u/467183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armdev"><b>Armen</b></a><br><sub>&#64;armdev</sub></td>
 <td align="right"><b>225</b></td>
-<td align="right">423</td>
+<td align="right">425</td>
 <td><sub>Armenia, Yerevan</sub></td>
 </tr>
 <tr>
@@ -748,9 +748,9 @@
 | 114 | [Sergey Volnushkin](https://github.com/sergeywave) <sub>&#64;sergeywave</sub> | **62** | 19 | <sub>Armenia, Yerevan</sub> |
 | 115 | [Denis Savitskiy](https://github.com/sadfuzzy) <sub>&#64;sadfuzzy</sub> | **59** | 112 | <sub>Yerevan, Armenia</sub> |
 | 116 | [Mikayel Grigoryan](https://github.com/mikayelgr) <sub>&#64;mikayelgr</sub> | **59** | 28 | <sub>Yerevan, Armenia</sub> |
-| 117 | [Massoud Asadi](https://github.com/massoudasadi) <sub>&#64;massoudasadi</sub> | **59** | 7 | <sub>Yerevan, Armenia</sub> |
-| 118 | [Sergey Koshelev](https://github.com/skoshelev) <sub>&#64;skoshelev</sub> | **59** | 7 | <sub>Armenia</sub> |
-| 119 | [Narek Babajanyan](https://github.com/narekb) <sub>&#64;narekb</sub> | **58** | 9 | <sub>Yerevan, Armenia</sub> |
+| 117 | [Sergey Koshelev](https://github.com/skoshelev) <sub>&#64;skoshelev</sub> | **59** | 7 | <sub>Armenia</sub> |
+| 118 | [Narek Babajanyan](https://github.com/narekb) <sub>&#64;narekb</sub> | **58** | 9 | <sub>Yerevan, Armenia</sub> |
+| 119 | [Massoud Asadi](https://github.com/massoudasadi) <sub>&#64;massoudasadi</sub> | **58** | 7 | <sub>Yerevan, Armenia</sub> |
 | 120 | [Vahe Evoyan](https://github.com/vahe-evoyan) <sub>&#64;vahe-evoyan</sub> | **58** | 0 | <sub>Yerevan, AM</sub> |
 | 121 | [Sergei Mironov](https://github.com/sergei-mironov) <sub>&#64;sergei-mironov</sub> | **57** | 129 | <sub>Yerevan, Armenia</sub> |
 | 122 | [Mahdi Javaheri](https://github.com/javaherisaber) <sub>&#64;javaherisaber</sub> | **57** | 109 | <sub>Yerevan, Armenia</sub> |

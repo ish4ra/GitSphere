@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 719</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 728</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ln-dev7"><img src="https://avatars.githubusercontent.com/u/62269693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ln-dev7"><b>LN</b></a><br><sub>&#64;ln-dev7</sub></td>
-<td align="right"><b>1,269</b></td>
+<td align="right"><b>1,268</b></td>
 <td align="right">281</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -1091,7 +1091,7 @@
 | 449 | [Arrey Tabe](https://github.com/ArreyTabe) <sub>&#64;ArreyTabe</sub> | **14** | 40 | <sub>Cameroon</sub> |
 | 450 | [Armand Meppa](https://github.com/ArmandMeppa) <sub>&#64;ArmandMeppa</sub> | **14** | 38 | <sub>Cameroon</sub> |
 | 451 | [Desking](https://github.com/DesmondTambe) <sub>&#64;DesmondTambe</sub> | **14** | 38 | <sub>littoral-Cameroon</sub> |
-| 452 | [Harold](https://github.com/Haroldrivail) <sub>&#64;Haroldrivail</sub> | **14** | 37 | <sub>Douala, Cameroun</sub> |
+| 452 | [Harold](https://github.com/Haroldrivail) <sub>&#64;Haroldrivail</sub> | **14** | 38 | <sub>Douala, Cameroun</sub> |
 | 453 | [Fofie Fopa Elisabeth](https://github.com/FOFIE2002) <sub>&#64;FOFIE2002</sub> | **14** | 36 | <sub>Buea, Cameroon</sub> |
 | 454 | [NDE TSAPI STEVE-ROLAND](https://github.com/Ster1402) <sub>&#64;Ster1402</sub> | **14** | 33 | <sub>Douala-Cameroun</sub> |
 | 455 | [Dieudonné Yanava](https://github.com/hakunamatata40) <sub>&#64;hakunamatata40</sub> | **14** | 32 | <sub>Cameroon</sub> |

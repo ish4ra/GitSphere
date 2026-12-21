@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 667</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 676</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,277</b></td>
+<td align="right"><b>1,278</b></td>
 <td align="right">232</td>
 <td><sub>Tallinn</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/mroman42"><img src="https://avatars.githubusercontent.com/u/5337877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mroman42"><b>Mario Román</b></a><br><sub>&#64;mroman42</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>223</b></td>
 <td align="right">117</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasklemm"><b>Thomas Klemm</b></a><br><sub>&#64;thomasklemm</sub></td>
 <td align="right"><b>218</b></td>
-<td align="right">203</td>
+<td align="right">205</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -825,8 +825,8 @@
 | 191 | [Hendry Sadrak](https://github.com/hendrysadrak) <sub>&#64;hendrysadrak</sub> | **59** | 27 | <sub>Estonia, Tallinn</sub> |
 | 192 | [Tormi Tabor](https://github.com/tormi) <sub>&#64;tormi</sub> | **58** | 198 | <sub>Tallinn, Estonia</sub> |
 | 193 | [Dario Hamidi](https://github.com/dhamidi) <sub>&#64;dhamidi</sub> | **58** | 102 | <sub>Estonia</sub> |
-| 194 | [Ralf Brandenstein](https://github.com/nooitaf) <sub>&#64;nooitaf</sub> | **58** | 75 | <sub>Estonia</sub> |
-| 195 | [Mikk Margus Möll](https://github.com/monoidic) <sub>&#64;monoidic</sub> | **58** | 47 | <sub>Estonia</sub> |
+| 194 | [Mikk Margus Möll](https://github.com/monoidic) <sub>&#64;monoidic</sub> | **58** | 47 | <sub>Estonia</sub> |
+| 195 | [Ralf Brandenstein](https://github.com/nooitaf) <sub>&#64;nooitaf</sub> | **57** | 75 | <sub>Estonia</sub> |
 | 196 | [Karl Düüna](https://github.com/DeadAlready) <sub>&#64;DeadAlready</sub> | **57** | 40 | <sub>Estonia</sub> |
 | 197 | [Ilya Chichak](https://github.com/ilyachch) <sub>&#64;ilyachch</sub> | **57** | 11 | <sub>Estonia</sub> |
 | 198 | [Raul Tambre](https://github.com/tambry) <sub>&#64;tambry</sub> | **57** | 6 | <sub>Estonia</sub> |

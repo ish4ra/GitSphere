@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 581</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1255,10 +1255,10 @@
 | 605 | [Abdulbaset Mohammed Musleh](https://github.com/abdulbaset2016) <sub>&#64;abdulbaset2016</sub> | **5** | 14 | <sub>Yemen</sub> |
 | 606 | [Abdulaleem Al-patool](https://github.com/Abdulaleem-Al-patool) <sub>&#64;Abdulaleem-Al-patool</sub> | **5** | 13 | <sub>Yemen-Ibb</sub> |
 | 607 | [AimanAlshujaa](https://github.com/AimanAlshujaa) <sub>&#64;AimanAlshujaa</sub> | **5** | 13 | <sub>Yemen</sub> |
-| 608 | [Eyad Aboras](https://github.com/Eyad-Aboras) <sub>&#64;Eyad-Aboras</sub> | **5** | 13 | <sub>Yemen</sub> |
-| 609 | [Hesham Abbod](https://github.com/HeshamAbood) <sub>&#64;HeshamAbood</sub> | **5** | 13 | <sub>Yemen</sub> |
-| 610 | [محمد علي نعمان](https://github.com/Mohammedali2002) <sub>&#64;Mohammedali2002</sub> | **5** | 13 | <sub>Yemen</sub> |
-| 611 | [Ammar Al-Okad](https://github.com/AmmarAlOkad) <sub>&#64;AmmarAlOkad</sub> | **5** | 12 | <sub>Yemen, Sana&#39;a</sub> |
+| 608 | [Ammar Al-Okad](https://github.com/AmmarAlOkad) <sub>&#64;AmmarAlOkad</sub> | **5** | 13 | <sub>Yemen, Sana&#39;a</sub> |
+| 609 | [Eyad Aboras](https://github.com/Eyad-Aboras) <sub>&#64;Eyad-Aboras</sub> | **5** | 13 | <sub>Yemen</sub> |
+| 610 | [Hesham Abbod](https://github.com/HeshamAbood) <sub>&#64;HeshamAbood</sub> | **5** | 13 | <sub>Yemen</sub> |
+| 611 | [محمد علي نعمان](https://github.com/Mohammedali2002) <sub>&#64;Mohammedali2002</sub> | **5** | 13 | <sub>Yemen</sub> |
 | 612 | [Ayman Al-Baidhi](https://github.com/ayman-albaidahi) <sub>&#64;ayman-albaidahi</sub> | **5** | 12 | <sub>YEMEN - IBB</sub> |
 | 613 | [Hesham Al-Ammar](https://github.com/heshamalammar) <sub>&#64;heshamalammar</sub> | **5** | 12 | <sub>Yemen</sub> |
 | 614 | [Eng. Mulatef Aldahia](https://github.com/Mulatef-Aldahia) <sub>&#64;Mulatef-Aldahia</sub> | **5** | 12 | <sub>Yemen , Ibb</sub> |

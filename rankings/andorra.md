@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/orbital"><b>AlexAltea/orbital</b></a><br><sub>Experimental PlayStation 4 emulator</sub></td>
-<td align="right"><b>3,644</b></td>
+<td align="right"><b>3,642</b></td>
 <td align="right">273</td>
 <td>C</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 509</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -993,7 +993,7 @@
 | 351 | [Sunat Saidov](https://github.com/SunatSS) <sub>&#64;SunatSS</sub> | **6** | 7 | <sub>Tajikistan, Dushanbe</sub> |
 | 352 | [Asliddin](https://github.com/amuzafarov) <sub>&#64;amuzafarov</sub> | **6** | 5 | <sub>Dushanbe</sub> |
 | 353 | [Ikbol](https://github.com/IkbolNazarov) <sub>&#64;IkbolNazarov</sub> | **6** | 5 | <sub>Tajikistan, Dushanbe</sub> |
-| 354 | [Akmal Mirzokhanov](https://github.com/Akmal-5) <sub>&#64;Akmal-5</sub> | **6** | 3 | <sub>Khujand , Tajikistan</sub> |
+| 354 | [Akmal Mirzokhanov](https://github.com/Akmal-5) <sub>&#64;Akmal-5</sub> | **6** | 4 | <sub>Khujand , Tajikistan</sub> |
 | 355 | [Davlat Sultonov](https://github.com/davlatsultonov) <sub>&#64;davlatsultonov</sub> | **6** | 3 | <sub>Tajikistan</sub> |
 | 356 | [Manishvar Jalilov](https://github.com/JM-2007-07) <sub>&#64;JM-2007-07</sub> | **6** | 3 | <sub>Dushanbe, Tajikistan</sub> |
 | 357 | [Husein](https://github.com/HuseinAbdullozoda) <sub>&#64;HuseinAbdullozoda</sub> | **6** | 1 | <sub>Dushanbe, Tajikistan</sub> |

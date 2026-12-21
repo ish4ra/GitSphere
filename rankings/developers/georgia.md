@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 547</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 556</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;50k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;50k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GE.json">JSON</a>
 
 </div>
 
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/marishka1997"><img src="https://avatars.githubusercontent.com/u/86516649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marishka1997"><b>Mariam Gasparyan</b></a><br><sub>&#64;marishka1997</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>230</b></td>
 <td align="right">64</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -749,10 +749,10 @@
 | 115 | [Nikoloz Chitashvili](https://github.com/NikolozCh) <sub>&#64;NikolozCh</sub> | **73** | 37 | <sub>Tbilisi, Georgia</sub> |
 | 116 | [Guseyn Ismayylov](https://github.com/Guseyn) <sub>&#64;Guseyn</sub> | **72** | 193 | <sub>Tbilisi, Georgia</sub> |
 | 117 | [Giga](https://github.com/Gkhundadze) <sub>&#64;Gkhundadze</sub> | **72** | 154 | <sub>Georgia, Tbilisi</sub> |
-| 118 | [Demur Nodia](https://github.com/demonno) <sub>&#64;demonno</sub> | **72** | 42 | <sub>Tbilisi, Georgia</sub> |
-| 119 | [Aleksey Cheusov](https://github.com/cheusov) <sub>&#64;cheusov</sub> | **72** | 38 | <sub>Kutaisi</sub> |
-| 120 | [PowMowWow](https://github.com/sepivip) <sub>&#64;sepivip</sub> | **71** | 59 | <sub>Tbilisi</sub> |
-| 121 | [0xMushow](https://github.com/0xMushow) <sub>&#64;0xMushow</sub> | **71** | 57 | <sub>Tbilisi, Georgia</sub> |
+| 118 | [Aleksey Cheusov](https://github.com/cheusov) <sub>&#64;cheusov</sub> | **72** | 38 | <sub>Kutaisi</sub> |
+| 119 | [PowMowWow](https://github.com/sepivip) <sub>&#64;sepivip</sub> | **71** | 59 | <sub>Tbilisi</sub> |
+| 120 | [0xMushow](https://github.com/0xMushow) <sub>&#64;0xMushow</sub> | **71** | 57 | <sub>Tbilisi, Georgia</sub> |
+| 121 | [Demur Nodia](https://github.com/demonno) <sub>&#64;demonno</sub> | **71** | 42 | <sub>Tbilisi, Georgia</sub> |
 | 122 | [AleXoundOS](https://github.com/AleXoundOS) <sub>&#64;AleXoundOS</sub> | **70** | 81 | <sub>Tbilisi, Georgia</sub> |
 | 123 | [Artur Zakharyan](https://github.com/ArtZ23) <sub>&#64;ArtZ23</sub> | **70** | 8 | <sub>TBILISI</sub> |
 | 124 | [tornikeo](https://github.com/tornikeo) <sub>&#64;tornikeo</sub> | **68** | 241 | <sub>Georgia, Tbilisi</sub> |

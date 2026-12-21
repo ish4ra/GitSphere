@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 687</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 695</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,73 +248,73 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/evansachie"><img src="https://avatars.githubusercontent.com/u/102630199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evansachie"><b>Evans Acheampong</b></a><br><sub>&#64;evansachie</sub></td>
+<td align="right"><b>229</b></td>
+<td align="right">78</td>
+<td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/LighteningCode"><img src="https://avatars.githubusercontent.com/u/30559298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LighteningCode"><b>Elvis Agbesi</b></a><br><sub>&#64;LighteningCode</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">42</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/abena07"><img src="https://avatars.githubusercontent.com/u/62352130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abena07"><b>Phillipa Bennett-Eghan</b></a><br><sub>&#64;abena07</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">35</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
-<td><a href="https://github.com/evansachie"><img src="https://avatars.githubusercontent.com/u/102630199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evansachie"><b>Evans Acheampong</b></a><br><sub>&#64;evansachie</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">78</td>
-<td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
 <td align="right">36</td>
 <td><a href="https://github.com/Bendomey"><img src="https://avatars.githubusercontent.com/u/41929243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bendomey"><b>Ben Domey</b></a><br><sub>&#64;Bendomey</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>218</b></td>
 <td align="right">87</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/mk-milly02"><img src="https://avatars.githubusercontent.com/u/93048580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mk-milly02"><b>Jonas Ababio</b></a><br><sub>&#64;mk-milly02</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">50</td>
+<td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/Programming-Sai"><img src="https://avatars.githubusercontent.com/u/151084650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Programming-Sai"><b>Programming-Sai</b></a><br><sub>&#64;Programming-Sai</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">73</td>
+<td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/micanduamon"><img src="https://avatars.githubusercontent.com/u/134288963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micanduamon"><b>Code Catalyst</b></a><br><sub>&#64;micanduamon</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">8</td>
 <td><sub>Sekondi-Takoradi</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><a href="https://github.com/emonney"><img src="https://avatars.githubusercontent.com/u/12655596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emonney"><b>Ebenezer Monney</b></a><br><sub>&#64;emonney</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">18</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><a href="https://github.com/CarDapps"><img src="https://avatars.githubusercontent.com/u/36409790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarDapps"><b>CarDapps</b></a><br><sub>&#64;CarDapps</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">3</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">42</td>
 <td><a href="https://github.com/kevin2-cyber"><img src="https://avatars.githubusercontent.com/u/73193206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevin2-cyber"><b>Kelvin Eduful</b></a><br><sub>&#64;kevin2-cyber</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">79</td>
 <td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/Programming-Sai"><img src="https://avatars.githubusercontent.com/u/151084650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Programming-Sai"><b>Programming-Sai</b></a><br><sub>&#64;Programming-Sai</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">73</td>
-<td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/mk-milly02"><img src="https://avatars.githubusercontent.com/u/93048580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mk-milly02"><b>Jonas Ababio</b></a><br><sub>&#64;mk-milly02</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">50</td>
-<td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -937,11 +937,11 @@
 | 295 | [Paul Mensah](https://github.com/paul-mensah) <sub>&#64;paul-mensah</sub> | **61** | 8 | <sub>Ghana</sub> |
 | 296 | [Adzam Komla](https://github.com/adzamkomladev) <sub>&#64;adzamkomladev</sub> | **60** | 100 | <sub>Ghana</sub> |
 | 297 | [Obed Bamfo](https://github.com/obed300) <sub>&#64;obed300</sub> | **60** | 67 | <sub>Ghana, Greater Accra</sub> |
-| 298 | [David Lartey](https://github.com/dbilovd) <sub>&#64;dbilovd</sub> | **60** | 63 | <sub>Accra, Ghana</sub> |
-| 299 | [Francis Gyimah](https://github.com/fgyimah) <sub>&#64;fgyimah</sub> | **60** | 45 | <sub>Kumasi-Ghana</sub> |
-| 300 | [Dennis Bart-Plange](https://github.com/Bart-Plange) <sub>&#64;Bart-Plange</sub> | **60** | 24 | <sub>Ghana</sub> |
-| 301 | [David Adlai Nettey](https://github.com/Adlai-1) <sub>&#64;Adlai-1</sub> | **60** | 19 | <sub>Accra, Ghana</sub> |
-| 302 | [Zenas Kwaku Awuku](https://github.com/owuraku-zenas) <sub>&#64;owuraku-zenas</sub> | **59** | 74 | <sub>Accra, Ghana</sub> |
+| 298 | [Francis Gyimah](https://github.com/fgyimah) <sub>&#64;fgyimah</sub> | **60** | 45 | <sub>Kumasi-Ghana</sub> |
+| 299 | [Dennis Bart-Plange](https://github.com/Bart-Plange) <sub>&#64;Bart-Plange</sub> | **60** | 24 | <sub>Ghana</sub> |
+| 300 | [David Adlai Nettey](https://github.com/Adlai-1) <sub>&#64;Adlai-1</sub> | **60** | 19 | <sub>Accra, Ghana</sub> |
+| 301 | [Zenas Kwaku Awuku](https://github.com/owuraku-zenas) <sub>&#64;owuraku-zenas</sub> | **59** | 74 | <sub>Accra, Ghana</sub> |
+| 302 | [David Lartey](https://github.com/dbilovd) <sub>&#64;dbilovd</sub> | **59** | 63 | <sub>Accra, Ghana</sub> |
 | 303 | [Samora Dake](https://github.com/samora) <sub>&#64;samora</sub> | **59** | 32 | <sub>Accra, Ghana</sub> |
 | 304 | [Derrick Ababio Anim](https://github.com/DerrickAbabioAnim) <sub>&#64;DerrickAbabioAnim</sub> | **59** | 14 | <sub>Accra, Ghana</sub> |
 | 305 | [GEORGE ANKU-MENSAH](https://github.com/georgeankumensah) <sub>&#64;georgeankumensah</sub> | **58** | 94 | <sub>Cape Coast,Ghana</sub> |

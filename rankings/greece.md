@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 720</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 729</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,43 +25,43 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-code"><b>Chalarangelo/30-seconds-of-code</b></a><br><sub>Coding articles to level up your development skills</sub></td>
-<td align="right"><b>129,780</b></td>
-<td align="right">12,498</td>
+<td align="right"><b>129,793</b></td>
+<td align="right">12,499</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/kataras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kataras/iris"><b>kataras/iris</b></a><br><sub>The fastest HTTP/2 Go Web Framework. New, modern and easy to learn. Fast development with Code you control. Unbeatable…</sub></td>
-<td align="right"><b>25,547</b></td>
-<td align="right">2,424</td>
+<td align="right"><b>25,543</b></td>
+<td align="right">2,423</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-css"><b>Chalarangelo/30-seconds-of-css</b></a> <sub>archived</sub><br><sub>Short CSS code snippets for all your development needs</sub></td>
-<td align="right"><b>15,956</b></td>
+<td align="right"><b>15,957</b></td>
 <td align="right">985</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/terminals-are-sexy"><b>k4m4/terminals-are-sexy</b></a><br><sub>💥 A curated list of Terminal frameworks, plugins &amp; resources for CLI lovers.</sub></td>
-<td align="right"><b>13,168</b></td>
-<td align="right">665</td>
+<td align="right"><b>13,172</b></td>
+<td align="right">663</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/lipis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lipis/flag-icons"><b>lipis/flag-icons</b></a><br><sub>:flags: A curated collection of all country flags in SVG — plus the CSS for easier integration</sub></td>
-<td align="right"><b>12,602</b></td>
-<td align="right">1,946</td>
+<td align="right"><b>12,611</b></td>
+<td align="right">1,947</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-interviews"><b>Chalarangelo/30-seconds-of-interviews</b></a> <sub>archived</sub><br><sub>A curated collection of common interview questions to help you prepare for your next interview.</sub></td>
-<td align="right"><b>12,118</b></td>
-<td align="right">965</td>
+<td align="right"><b>12,119</b></td>
+<td align="right">966</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Orama-Interactive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orama-Interactive/Pixelorama"><b>Orama-Interactive/Pixelorama</b></a><br><sub>Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to…</sub></td>
-<td align="right"><b>11,473</b></td>
-<td align="right">641</td>
+<td align="right"><b>11,514</b></td>
+<td align="right">648</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -88,35 +88,35 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/tinyauthapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinyauthapp/tinyauth"><b>tinyauthapp/tinyauth</b></a><br><sub>The tiniest OpenID Certified™ authorization and authentication server you have ever seen.</sub></td>
-<td align="right"><b>8,617</b></td>
-<td align="right">307</td>
+<td align="right"><b>8,627</b></td>
+<td align="right">310</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/dspinellis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dspinellis/unix-history-repo"><b>dspinellis/unix-history-repo</b></a><br><sub>Continuous Unix commit history from 1970 until today</sub></td>
-<td align="right"><b>7,334</b></td>
-<td align="right">507</td>
+<td align="right"><b>7,333</b></td>
+<td align="right">506</td>
 <td>Assembly</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/S1ckB0y1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet"><b>S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet</b></a><br><sub>A cheat sheet that contains common enumeration and attack methods for Windows Active Directory.</sub></td>
-<td align="right"><b>6,832</b></td>
+<td align="right"><b>6,835</b></td>
 <td align="right">1,332</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/tyiannak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyiannak/pyAudioAnalysis"><b>tyiannak/pyAudioAnalysis</b></a><br><sub>Python Audio Analysis Library: Feature Extraction, Classification, Segmentation and Applications</sub></td>
-<td align="right"><b>6,274</b></td>
+<td align="right"><b>6,275</b></td>
 <td align="right">1,206</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/JuliaPluto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuliaPluto/Pluto.jl"><b>JuliaPluto/Pluto.jl</b></a><br><sub>🎈 Simple reactive notebooks for Julia</sub></td>
-<td align="right"><b>5,421</b></td>
+<td align="right"><b>5,423</b></td>
 <td align="right">354</td>
 <td>JavaScript</td>
 </tr>
@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/sgoudelis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgoudelis/ground-station"><b>sgoudelis/ground-station</b></a><br><sub>Browser-based ground station suite for celestial body, mission and satellite tracking, SDR reception, hardware control,…</sub></td>
-<td align="right"><b>4,928</b></td>
-<td align="right">857</td>
+<td align="right"><b>4,933</b></td>
+<td align="right">858</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/skorokithakis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skorokithakis/catt"><b>skorokithakis/catt</b></a><br><sub>Cast All The Things allows you to send videos from many, many online sources to your Chromecast.</sub></td>
-<td align="right"><b>3,736</b></td>
+<td align="right"><b>3,735</b></td>
 <td align="right">176</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/chrisvel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisvel/tududi"><b>chrisvel/tududi</b></a><br><sub>A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or h…</sub></td>
-<td align="right"><b>3,618</b></td>
+<td align="right"><b>3,619</b></td>
 <td align="right">324</td>
 <td>JavaScript</td>
 </tr>
@@ -747,7 +747,7 @@
 | Ruby | 2 | ▉ | 3.6k | #40 <a href="https://github.com/charkost/prosopite">charkost/prosopite</a> |
 | PHP | 2 | ▉ | 3.5k | #32 <a href="https://github.com/Chalarangelo/30-seconds-of-php">Chalarangelo/30-seconds-of-php</a> |
 | Emacs Lisp | 2 | ▉ | 2.8k | #41 <a href="https://github.com/daviwil/emacs-from-scratch">daviwil/emacs-from-scratch</a> |
-| GDScript | 1 | ▌ | 11k | #8 <a href="https://github.com/Orama-Interactive/Pixelorama">Orama-Interactive/Pixelorama</a> |
+| GDScript | 1 | ▌ | 12k | #8 <a href="https://github.com/Orama-Interactive/Pixelorama">Orama-Interactive/Pixelorama</a> |
 | Assembly | 1 | ▌ | 7.3k | #11 <a href="https://github.com/dspinellis/unix-history-repo">dspinellis/unix-history-repo</a> |
 | Swift | 1 | ▌ | 3.8k | #19 <a href="https://github.com/kasketis/netfox">kasketis/netfox</a> |
 | MDX | 1 | ▌ | 2.8k | #27 <a href="https://github.com/vorillaz/devicons">vorillaz/devicons</a> |

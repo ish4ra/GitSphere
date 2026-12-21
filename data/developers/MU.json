@@ -5,7 +5,7 @@
 "country": {"code":"MU","name":"Mauritius","slug":"mauritius"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1345,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":63,"terms":94,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1346,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":66,"terms":94,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjIyNjMwNjg0","login":"Abdur-rahmaanJ","name":"Abdur-Rahmaan Janhangeer","url":"https://github.com/Abdur-rahmaanJ","avatarUrl":"https://avatars.githubusercontent.com/u/22630684?s=80&v=4","followers":730,"publicRepos":455,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDQ6VXNlcjY0NjA1Mzk=","login":"marclamberti","name":"Marc Lamberti","url":"https://github.com/marclamberti","avatarUrl":"https://avatars.githubusercontent.com/u/6460539?s=80&v=4","followers":630,"publicRepos":49,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -26,7 +26,7 @@
   {"rank":17,"id":"MDQ6VXNlcjEzMjIwODc3","login":"rahul-thakoor","name":"Rahul Thakoor","url":"https://github.com/rahul-thakoor","avatarUrl":"https://avatars.githubusercontent.com/u/13220877?s=80&v=4","followers":85,"publicRepos":80,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":18,"id":"MDQ6VXNlcjMxOTkwMjc=","login":"puchka","name":"A. Marius Rabenarivo","url":"https://github.com/puchka","avatarUrl":"https://avatars.githubusercontent.com/u/3199027?s=80&v=4","followers":80,"publicRepos":138,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":19,"id":"MDQ6VXNlcjI2MjA3MzM4","login":"EdgarEldy","name":"EDGAR MUHAMYANGABO","url":"https://github.com/EdgarEldy","avatarUrl":"https://avatars.githubusercontent.com/u/26207338?s=80&v=4","followers":80,"publicRepos":87,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":20,"id":"MDQ6VXNlcjIwMDEwNjc2","login":"arwinneil","name":"Arwin Neil Baichoo","url":"https://github.com/arwinneil","avatarUrl":"https://avatars.githubusercontent.com/u/20010676?s=80&v=4","followers":75,"publicRepos":66,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":20,"id":"MDQ6VXNlcjIwMDEwNjc2","login":"arwinneil","name":"Arwin Neil Baichoo","url":"https://github.com/arwinneil","avatarUrl":"https://avatars.githubusercontent.com/u/20010676?s=80&v=4","followers":75,"publicRepos":66,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":21,"id":"MDQ6VXNlcjIzMjM0ODgz","login":"MaskyS","name":"Kifah M","url":"https://github.com/MaskyS","avatarUrl":"https://avatars.githubusercontent.com/u/23234883?s=80&v=4","followers":73,"publicRepos":100,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":22,"id":"MDQ6VXNlcjQzNTI4NzE=","login":"cbillowes","name":"Clarice Bouwer","url":"https://github.com/cbillowes","avatarUrl":"https://avatars.githubusercontent.com/u/4352871?s=80&v=4","followers":65,"publicRepos":43,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":23,"id":"MDQ6VXNlcjc5Njc4MTU=","login":"umarmw","name":"Umar Waliyullah","url":"https://github.com/umarmw","avatarUrl":"https://avatars.githubusercontent.com/u/7967815?s=80&v=4","followers":64,"publicRepos":114,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQyNDYwMzQw","login":"wasiim4","name":"Wasiim Gukhool","url":"https://github.com/wasiim4","avatarUrl":"https://avatars.githubusercontent.com/u/42460340?s=80&v=4","followers":0,"publicRepos":5,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOBc8wtw","login":"Adrien-7","name":"Adrien Alassoo","url":"https://github.com/Adrien-7","avatarUrl":"https://avatars.githubusercontent.com/u/97464503?s=80&v=4","followers":0,"publicRepos":4,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "fa3613e1981f115e",
-"updatedAt": "2026-12-21T19:55:22.652Z",
+"contentHash": "91868cde7dfd8593",
+"updatedAt": "2026-12-21T23:15:17.449Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T19:55:22.652Z"
+"generatedAt": "2026-12-21T23:15:17.449Z"
 }

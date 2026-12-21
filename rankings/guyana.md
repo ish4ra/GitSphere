@@ -52,17 +52,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/vrudikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vrudikov/typescript-rest-boilerplate"><b>vrudikov/typescript-rest-boilerplate</b></a><br><sub>Boilerplate project for awesome typescript-rest(https://github.com/thiagobustamante/typescript-rest) library</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">46</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><img src="https://github.com/WebPlatformForEmbedded.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WebPlatformForEmbedded/meta-wpe"><b>WebPlatformForEmbedded/meta-wpe</b></a><br><sub>Yocto/OE - Web Platform for Embedded (WPE)</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">74</td>
 <td>BitBake</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/vrudikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vrudikov/typescript-rest-boilerplate"><b>vrudikov/typescript-rest-boilerplate</b></a><br><sub>Boilerplate project for awesome typescript-rest(https://github.com/thiagobustamante/typescript-rest) library</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">46</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -736,7 +736,7 @@
 | JavaScript | 13 | ██████▌ | 40 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
 | Python | 11 | █████▌ | 38 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
 | Java | 10 | █████ | 235 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
-| TypeScript | 8 | ████ | 350 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
+| TypeScript | 8 | ████ | 349 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
 | PHP | 5 | ██▌ | 41 | #11 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
 | HTML | 5 | ██▌ | 12 | #30 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
 | Dart | 4 | ██ | 12 | #38 <a href="https://github.com/racMart00/patch_d2lod_1-14d">racMart00/patch&#95;d2lod&#95;1-14d</a> |
@@ -748,7 +748,7 @@
 | Shell | 2 | █ | 65 | #9 <a href="https://github.com/LUCKYS1NGHH/dotfiles">LUCKYS1NGHH/dotfiles</a> |
 | C# | 2 | █ | 4 | #54 <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.NtfyNotifier">aG00Dtime/Jellyfin.Plugin.NtfyNotifier</a> |
 | Liquid | 1 | ▌ | 149 | #4 <a href="https://github.com/panoply/syncify">panoply/syncify</a> |
-| BitBake | 1 | ▌ | 85 | #6 <a href="https://github.com/WebPlatformForEmbedded/meta-wpe">WebPlatformForEmbedded/meta-wpe</a> |
+| BitBake | 1 | ▌ | 85 | #5 <a href="https://github.com/WebPlatformForEmbedded/meta-wpe">WebPlatformForEmbedded/meta-wpe</a> |
 | Objective-C | 1 | ▌ | 48 | #10 <a href="https://github.com/rob-miller/rTracker">rob-miller/rTracker</a> |
 | Logtalk | 1 | ▌ | 12 | #14 <a href="https://github.com/sandogeorge/webtalk">sandogeorge/webtalk</a> |
 | Swift | 1 | ▌ | 10 | #17 <a href="https://github.com/rob-miller/rTracker-swift">rob-miller/rTracker-swift</a> |

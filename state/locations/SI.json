@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:10:27.375Z",
 "terms": {"count":220,"fingerprint":"220:7c3454d"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Slovenia","kind":"organizations","queue":[{"metric":[0,5],"created":null,"cursor":"Y3Vyc29yOjkwMA==","page":19,"retrieved":900,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T19:49:25.981Z","stats":{"splits":24,"leaves":24,"pages":43}},
+"termIndex": 3,
+"specIndex": 0,
+"active": {"term":"Slovenija","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T22:57:17.757Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":221,"pages":168,"accounts":6166},
-"updatedAt": "2026-12-18T19:49:25.981Z"
+"stats": {"requests":227,"pages":174,"accounts":6260},
+"updatedAt": "2026-12-21T22:57:17.757Z"
 }

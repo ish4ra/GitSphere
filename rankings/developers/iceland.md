@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 594</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 602</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj</sub></td>
-<td align="right"><b>2,478</b></td>
+<td align="right"><b>2,480</b></td>
 <td align="right">8</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Mitxsukii"><img src="https://avatars.githubusercontent.com/u/238949708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mitxsukii"><b>𐐪⠀Eve⠀ɞ</b></a><br><sub>&#64;Mitxsukii</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">1</td>
-<td><sub>★ ⏖ mostly in the library or outside it, someti…</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/iloveyuri73"><img src="https://avatars.githubusercontent.com/u/139816524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iloveyuri73"><b>yuri lover</b></a><br><sub>&#64;iloveyuri73</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">1</td>
 <td><sub>Angel island</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/Mitxsukii"><img src="https://avatars.githubusercontent.com/u/238949708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mitxsukii"><b>𐐪⠀Eve⠀ɞ</b></a><br><sub>&#64;Mitxsukii</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">1</td>
+<td><sub>★ ⏖ mostly in the library or outside it, someti…</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/dahIia"><img src="https://avatars.githubusercontent.com/u/161749359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dahIia"><b>◠ ✩ 𝔇AHLIA 🦇 ﹒</b></a><br><sub>&#64;dahIia</sub></td>
-<td align="right"><b>217</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">1</td>
 <td><sub>+ ㅤ ㅤAlways at hyv area or on island !</sub></td>
 </tr>

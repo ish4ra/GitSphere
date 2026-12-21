@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 643</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 653</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;214k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;215k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
 
 </div>
 
@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Niko1221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Niko1221/Strata"><b>Niko1221/Strata</b></a><br><sub>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports a…</sub></td>
-<td align="right"><b>65,888</b></td>
-<td align="right">7,321</td>
+<td align="right"><b>67,360</b></td>
+<td align="right">7,534</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/gto76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gto76/python-cheatsheet"><b>gto76/python-cheatsheet</b></a><br><sub>Comprehensive Python Cheatsheet</sub></td>
-<td align="right"><b>39,118</b></td>
-<td align="right">6,687</td>
+<td align="right"><b>39,127</b></td>
+<td align="right">6,690</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -47,34 +47,34 @@
 <td align="right">4</td>
 <td><img src="https://github.com/aksonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aksonov/react-native-router-flux"><b>aksonov/react-native-router-flux</b></a><br><sub>The first declarative React Native router</sub></td>
 <td align="right"><b>8,903</b></td>
-<td align="right">2,055</td>
+<td align="right">2,054</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/buresdv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buresdv/Cork"><b>buresdv/Cork</b></a><br><sub>Fast GUI for Homebrew written in SwiftUI. Since 2022, NO AI</sub></td>
-<td align="right"><b>4,740</b></td>
+<td align="right"><b>4,743</b></td>
 <td align="right">283</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AndrewStetsenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewStetsenko/tech-jobs-with-relocation"><b>AndrewStetsenko/tech-jobs-with-relocation</b></a><br><sub>All-in-one guide to getting a tech job abroad 🌎</sub></td>
-<td align="right"><b>4,621</b></td>
-<td align="right">479</td>
+<td align="right"><b>4,622</b></td>
+<td align="right">478</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/tomaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomaz/appledoc"><b>tomaz/appledoc</b></a><br><sub>Objective-c code Apple style documentation set generator.</sub></td>
-<td align="right"><b>4,177</b></td>
+<td align="right"><b>4,178</b></td>
 <td align="right">643</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/graphql-shield"><b>maticzav/graphql-shield</b></a><br><sub>🛡 A GraphQL tool to ease the creation of permission layer.</sub></td>
-<td align="right"><b>3,570</b></td>
+<td align="right"><b>3,571</b></td>
 <td align="right">188</td>
 <td>TypeScript</td>
 </tr>
@@ -738,7 +738,7 @@
 | TypeScript | 6 | ██▎ | 9.1k | #8 <a href="https://github.com/maticzav/graphql-shield">maticzav/graphql-shield</a> |
 | Go | 6 | ██▎ | 2.2k | #36 <a href="https://github.com/refaktor/rye">refaktor/rye</a> |
 | Objective-C | 5 | █▉ | 7.2k | #7 <a href="https://github.com/tomaz/appledoc">tomaz/appledoc</a> |
-| C++ | 4 | █▌ | 67k | #1 <a href="https://github.com/Niko1221/Strata">Niko1221/Strata</a> |
+| C++ | 4 | █▌ | 69k | #1 <a href="https://github.com/Niko1221/Strata">Niko1221/Strata</a> |
 | No language detected | 4 | █▌ | 5.6k | #6 <a href="https://github.com/AndrewStetsenko/tech-jobs-with-relocation">AndrewStetsenko/tech-jobs-with-relocati…</a> |
 | C# | 4 | █▌ | 2.4k | #24 <a href="https://github.com/rdvojmoc/DinkToPdf">rdvojmoc/DinkToPdf</a> |
 | Shell | 4 | █▌ | 2.2k | #30 <a href="https://github.com/bokysan/docker-postfix">bokysan/docker-postfix</a> |
@@ -765,8 +765,8 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 232 stars; 150 attributed candidates are tracked.
-- 86 multi-repository owners are queued for expansion.
-- **Location discovery:** term 0 of 220 in round 1.
+- 84 multi-repository owners are queued for expansion.
+- **Location discovery:** term 3 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

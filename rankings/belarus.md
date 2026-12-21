@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 539</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/boykopovar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boykopovar/AnyPS5"><b>boykopovar/AnyPS5</b></a><br><sub>Tool for automatic PS5 executables porting to Linux and Windows</sub></td>
-<td align="right"><b>63,969</b></td>
-<td align="right">6,217</td>
+<td align="right"><b>63,988</b></td>
+<td align="right">6,212</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/asaskevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asaskevich/govalidator"><b>asaskevich/govalidator</b></a><br><sub>&#91;Go&#93; Package of validators and sanitizers for strings, numerics, slices and structs</sub></td>
-<td align="right"><b>6,195</b></td>
-<td align="right">576</td>
+<td align="right"><b>6,192</b></td>
+<td align="right">575</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dillidon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dillidon/alerts-and-pickers"><b>dillidon/alerts-and-pickers</b></a><br><sub>Advanced usage of UIAlertController and pickers based on it: Telegram, Contacts, Location, PhotoLibrary, Country, Phone…</sub></td>
-<td align="right"><b>5,755</b></td>
+<td align="right"><b>5,756</b></td>
 <td align="right">696</td>
 <td>Swift</td>
 </tr>
