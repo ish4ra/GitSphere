@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 575</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 584</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,8 +249,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/doofzoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doofzoff/SIMURG"><b>doofzoff/SIMURG</b></a><br><sub>Zero-leak online detection of LLM decoding corruption and Free Web Search for your AI agents! Catch repetition loops, l…</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">15</td>
+<td align="right"><b>114</b></td>
+<td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>

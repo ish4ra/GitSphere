@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 519</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -241,16 +241,16 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/rithinskaria"><img src="https://avatars.githubusercontent.com/u/38252976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rithinskaria"><b>Rithin Skaria</b></a><br><sub>&#64;rithinskaria</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">10</td>
+<td><a href="https://github.com/abdulwaarith0"><img src="https://avatars.githubusercontent.com/u/90446405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulwaarith0"><b>Abdulwaarith</b></a><br><sub>&#64;abdulwaarith0</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">45</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/abdulwaarith0"><img src="https://avatars.githubusercontent.com/u/90446405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulwaarith0"><b>Abdulwaarith</b></a><br><sub>&#64;abdulwaarith0</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">46</td>
+<td><a href="https://github.com/rithinskaria"><img src="https://avatars.githubusercontent.com/u/38252976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rithinskaria"><b>Rithin Skaria</b></a><br><sub>&#64;rithinskaria</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">10</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,574 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 37 of 43 in round 1.
+- **Location discovery:** term 40 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

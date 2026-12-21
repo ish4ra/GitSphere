@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/WhoIsFishie"><img src="https://avatars.githubusercontent.com/u/83373559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WhoIsFishie"><b>fISHIE</b></a><br><sub>&#64;WhoIsFishie · 26 followers</sub></td>
+<td><a href="https://github.com/WhoIsFishie"><img src="https://avatars.githubusercontent.com/u/83373559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WhoIsFishie"><b>fISHIE</b></a><br><sub>&#64;WhoIsFishie · 27 followers</sub></td>
 <td align="right"><b>266</b></td>
 <td align="right">220</td>
 <td align="right">5</td>
@@ -1257,7 +1257,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 739 of 888 discovered developers (149 awaiting measurement).
+- **Measured:** 749 of 888 discovered developers (139 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

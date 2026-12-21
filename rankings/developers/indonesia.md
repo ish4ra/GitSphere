@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../indonesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 685</sub></a> |
+| <a href="../indonesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -898,7 +898,7 @@
 | 256 | [Fikri Maulana](https://github.com/fikrimln16) <sub>&#64;fikrimln16</sub> | **305** | 49 | <sub>Bandung</sub> |
 | 257 | [Lorensius W. L. T](https://github.com/lorensiuswlt) <sub>&#64;lorensiuswlt</sub> | **305** | 19 | <sub>Bandung</sub> |
 | 258 | [M Reza Dwi Prasetiawan](https://github.com/Mrezadwiprasetiawan) <sub>&#64;Mrezadwiprasetiawan</sub> | **303** | 21 | <sub>Indonesia</sub> |
-| 259 | [Muhammad Yusril Rapsanjani](https://github.com/yusriltakeuchi) <sub>&#64;yusriltakeuchi</sub> | **302** | 156 | <sub>Indonesia</sub> |
+| 259 | [Muhammad Yusril Rapsanjani](https://github.com/yusriltakeuchi) <sub>&#64;yusriltakeuchi</sub> | **301** | 156 | <sub>Indonesia</sub> |
 | 260 | [Cahya DSN](https://github.com/cahyadsn) <sub>&#64;cahyadsn</sub> | **301** | 59 | <sub>Jakarta, Indonesia</sub> |
 | 261 | [Sri Lutfiya Dwiyeni](https://github.com/rilufiyy) <sub>&#64;rilufiyy</sub> | **301** | 39 | <sub>Bandung, Indonesia</sub> |
 | 262 | [Furqanil Taqwa](https://github.com/Linaqruf) <sub>&#64;Linaqruf</sub> | **301** | 12 | <sub>Padang, Indonesia</sub> |

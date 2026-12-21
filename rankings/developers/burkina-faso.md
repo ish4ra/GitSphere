@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 524</sub></a> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 529</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -997,7 +997,7 @@
 | 355 | [Xin Dong](https://github.com/XindongG) <sub>&#64;XindongG</sub> | **2** | 0 | <sub>72368 ,Schowalter Loaf ,New Pre…</sub> |
 | 356 | [Yaya TRAORE](https://github.com/yayatra) <sub>&#64;yayatra</sub> | **2** | 0 | <sub>Ouagadougou</sub> |
 | 357 | [Assime KERE](https://github.com/Assime23) <sub>&#64;Assime23</sub> | **1** | 45 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 358 | [Otniel TAMINI](https://github.com/otniel-tamini) <sub>&#64;otniel-tamini</sub> | **1** | 44 | <sub>Burkina FASO</sub> |
+| 358 | [Otniel TAMINI](https://github.com/otniel-tamini) <sub>&#64;otniel-tamini</sub> | **1** | 45 | <sub>Burkina FASO</sub> |
 | 359 | [Abdel Kader Razack KONE](https://github.com/Kadsuke) <sub>&#64;Kadsuke</sub> | **1** | 36 | <sub>Ouagadougou</sub> |
 | 360 | [OUEDRAOGO Abdoul Nassirou Freddy](https://github.com/OUEDRAOGOFred) <sub>&#64;OUEDRAOGOFred</sub> | **1** | 34 | <sub>Burkina Faso</sub> |
 | 361 | [Lino99](https://github.com/Alino999) <sub>&#64;Alino999</sub> | **1** | 29 | <sub>Burkina Faso Ouagadougou rue 30…</sub> |

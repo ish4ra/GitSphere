@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 646</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 656</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/vasturiano"><img src="https://avatars.githubusercontent.com/u/6784226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasturiano"><b>Vasco Asturiano</b></a><br><sub>&#64;vasturiano</sub></td>
-<td align="right"><b>2,341</b></td>
+<td align="right"><b>2,342</b></td>
 <td align="right">99</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/WendellAdriel"><img src="https://avatars.githubusercontent.com/u/11641518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WendellAdriel"><b>Wendell Adriel</b></a><br><sub>&#64;WendellAdriel</sub></td>
-<td align="right"><b>794</b></td>
+<td align="right"><b>795</b></td>
 <td align="right">173</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -1091,15 +1091,15 @@
 | 449 | [Victor Hugo Miranda Pinto](https://github.com/victorhmp) <sub>&#64;victorhmp</sub> | **110** | 58 | <sub>Lisboa, Portugal</sub> |
 | 450 | [Miguel Mano](https://github.com/aquelemiguel) <sub>&#64;aquelemiguel</sub> | **110** | 53 | <sub>Porto, Portugal</sub> |
 | 451 | [Eduardo Jorge](https://github.com/herulume) <sub>&#64;herulume</sub> | **110** | 31 | <sub>Portugal</sub> |
-| 452 | [Gabriel Guerreiro](https://github.com/guerreiro) <sub>&#64;guerreiro</sub> | **110** | 15 | <sub>Aveiro, Portugal</sub> |
+| 452 | [Richard](https://github.com/vanderoost) <sub>&#64;vanderoost</sub> | **110** | 23 | <sub>Portugal</sub> |
 | 453 | [Xavier Francisco](https://github.com/Qu4tro) <sub>&#64;Qu4tro</sub> | **109** | 114 | <sub>Terceira, Portugal</sub> |
 | 454 | [Guilherme Almeida](https://github.com/gwealm) <sub>&#64;gwealm</sub> | **109** | 46 | <sub>Porto, Portugal</sub> |
 | 455 | [João Brázio](https://github.com/jbrazio) <sub>&#64;jbrazio</sub> | **109** | 32 | <sub>Portugal</sub> |
 | 456 | [Joel Bastos](https://github.com/kintoandar) <sub>&#64;kintoandar</sub> | **109** | 30 | <sub>Porto, Portugal</sub> |
 | 457 | [Amanda Oliveira](https://github.com/kmandzzz) <sub>&#64;kmandzzz</sub> | **109** | 28 | <sub>Portugal</sub> |
 | 458 | [David Dacruz](https://github.com/david-dacruz) <sub>&#64;david-dacruz</sub> | **109** | 17 | <sub>Portugal</sub> |
-| 459 | [Miguel Fonseca](https://github.com/mcsf) <sub>&#64;mcsf</sub> | **108** | 50 | <sub>Lisboa, Portugal</sub> |
-| 460 | [Richard](https://github.com/vanderoost) <sub>&#64;vanderoost</sub> | **108** | 23 | <sub>Portugal</sub> |
+| 459 | [Gabriel Guerreiro](https://github.com/guerreiro) <sub>&#64;guerreiro</sub> | **109** | 15 | <sub>Aveiro, Portugal</sub> |
+| 460 | [Miguel Fonseca](https://github.com/mcsf) <sub>&#64;mcsf</sub> | **108** | 50 | <sub>Lisboa, Portugal</sub> |
 | 461 | [Felipe Daragon](https://github.com/felipedaragon) <sub>&#64;felipedaragon</sub> | **108** | 22 | <sub>Portugal</sub> |
 | 462 | [Andreia Ribeiro](https://github.com/aribeiro-cris) <sub>&#64;aribeiro-cris</sub> | **108** | 17 | <sub>Braga, Portugal</sub> |
 | 463 | [Rogério Moreira](https://github.com/rgllm) <sub>&#64;rgllm</sub> | **108** | 17 | <sub>Braga, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,238 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,263 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

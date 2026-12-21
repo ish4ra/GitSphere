@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 493</sub></a> |
+| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 495</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -108,16 +108,16 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/laochonlam"><img src="https://avatars.githubusercontent.com/u/14297310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laochonlam"><b>Chon Lam Lao</b></a><br><sub>&#64;laochonlam</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">75</td>
+<td><a href="https://github.com/mengguyi"><img src="https://avatars.githubusercontent.com/u/73788063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mengguyi"><b>孟古一</b></a><br><sub>&#64;mengguyi</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">34</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/mengguyi"><img src="https://avatars.githubusercontent.com/u/73788063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mengguyi"><b>孟古一</b></a><br><sub>&#64;mengguyi</sub></td>
+<td><a href="https://github.com/laochonlam"><img src="https://avatars.githubusercontent.com/u/14297310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laochonlam"><b>Chon Lam Lao</b></a><br><sub>&#64;laochonlam</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">34</td>
+<td align="right">75</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 571</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 576</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Makihataima-Ken"><img src="https://avatars.githubusercontent.com/u/153117787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makihataima-Ken"><b>Ahmad Soud</b></a><br><sub>&#64;Makihataima-Ken</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">39</td>
 <td><sub>Damascus</sub></td>
 </tr>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><a href="https://github.com/moh-bash"><img src="https://avatars.githubusercontent.com/u/218136962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moh-bash"><b>Mohamad Bashir</b></a><br><sub>&#64;moh-bash</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">40</td>
+<td align="right">42</td>
 <td><sub>Damascus , Syria</sub></td>
 </tr>
 <tr>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/ashraftryfie"><img src="https://avatars.githubusercontent.com/u/108266434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashraftryfie"><b>Ashraf Tryfie</b></a><br><sub>&#64;ashraftryfie</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">41</td>
+<td><sub>Damascus, Syria</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/HazemMeqdad"><img src="https://avatars.githubusercontent.com/u/66125469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HazemMeqdad"><b>HazemMeqdad</b></a><br><sub>&#64;HazemMeqdad</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">66</td>
 <td><sub>Syria</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/ashraftryfie"><img src="https://avatars.githubusercontent.com/u/108266434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashraftryfie"><b>Ashraf Tryfie</b></a><br><sub>&#64;ashraftryfie</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">41</td>
-<td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amurru"><b>Ammar Zerouk</b></a><br><sub>&#64;amurru</sub></td>
 <td align="right"><b>52</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>

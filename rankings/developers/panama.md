@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 486</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1082,7 +1082,7 @@
 | 440 | [Jose Luis Muñoz](https://github.com/ioseluiz) <sub>&#64;ioseluiz</sub> | **3** | 123 | <sub>Panama</sub> |
 | 441 | [Pablo Gonzalez Robles](https://github.com/pangoro24) <sub>&#64;pangoro24</sub> | **3** | 110 | <sub>Panama</sub> |
 | 442 | [Noel Moreno Lemus](https://github.com/nmlemus) <sub>&#64;nmlemus</sub> | **3** | 63 | <sub>Panama</sub> |
-| 443 | [Gabriel Martínez](https://github.com/Gab1nh0) <sub>&#64;Gab1nh0</sub> | **3** | 59 | <sub>Panama</sub> |
+| 443 | [Gabriel Martínez](https://github.com/Gab1nh0) <sub>&#64;Gab1nh0</sub> | **3** | 61 | <sub>Panama</sub> |
 | 444 | [Rafael Caballero](https://github.com/Ginazai) <sub>&#64;Ginazai</sub> | **3** | 47 | <sub>Panama city, Panama</sub> |
 | 445 | [Enier Arauz](https://github.com/ligmaster3) <sub>&#64;ligmaster3</sub> | **3** | 42 | <sub>Panama</sub> |
 | 446 | [Jose Amaya](https://github.com/licenciadoamaya) <sub>&#64;licenciadoamaya</sub> | **3** | 37 | <sub>Panama</sub> |
@@ -1683,7 +1683,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,518 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 38 of 81 in round 1.
+- **Location discovery:** term 41 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 547</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 555</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/eirikurn"><img src="https://avatars.githubusercontent.com/u/115094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eirikurn"><b>Eiríkur Heiðar Nilsson</b></a><br><sub>&#64;eirikurn</sub></td>
-<td align="right"><b>99</b></td>
+<td align="right"><b>98</b></td>
 <td align="right">75</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
@@ -741,8 +741,8 @@
 | 107 | [Emanuel Borsboom](https://github.com/borsboom) <sub>&#64;borsboom</sub> | **91** | 70 | <sub>SḴŦAḴ, unceded territory of the…</sub> |
 | 108 | [limbanjang](https://github.com/farm32df1) <sub>&#64;farm32df1</sub> | **90** | 12 | <sub>hippie&#39;s island</sub> |
 | 109 | [shiey](https://github.com/sh13y) <sub>&#64;sh13y</sub> | **89** | 157 | <sub>On the byte-sized island</sub> |
-| 110 | [NetOnJM](https://github.com/netonjm) <sub>&#64;netonjm</sub> | **88** | 137 | <sub>Monkey Island</sub> |
-| 111 | [Stefán Jökull Sigurðarson](https://github.com/stebet) <sub>&#64;stebet</sub> | **88** | 75 | <sub>Iceland</sub> |
+| 110 | [Stefán Jökull Sigurðarson](https://github.com/stebet) <sub>&#64;stebet</sub> | **89** | 76 | <sub>Iceland</sub> |
+| 111 | [NetOnJM](https://github.com/netonjm) <sub>&#64;netonjm</sub> | **88** | 137 | <sub>Monkey Island</sub> |
 | 112 | [Donna](https://github.com/naglalakk) <sub>&#64;naglalakk</sub> | **88** | 44 | <sub>Iceland</sub> |
 | 113 | [Nukeeater6968](https://github.com/Nukeeater6968) <sub>&#64;Nukeeater6968</sub> | **88** | 2 | <sub>Most mainly, 1st and 2nd forsak…</sub> |
 | 114 | [໒ : SAM / SCOUT](https://github.com/c00lkiddr) <sub>&#64;c00lkiddr</sub> | **87** | 1 | <sub>︔・ ︵ roblox / forsaken / old p!…</sub> |
@@ -783,11 +783,11 @@
 | 149 | [Tryggvi Björgvinsson](https://github.com/trickvi) <sub>&#64;trickvi</sub> | **69** | 58 | <sub>Iceland</sub> |
 | 150 | [✚ ᛪ༙ KICHI ࿐ྂ。 ๋](https://github.com/KOKICHI0UMA) <sub>&#64;KOKICHI0UMA</sub> | **69** | 1 | <sub>Mainly DR area or island</sub> |
 | 151 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **68** | 177 | <sub>Reykjavík Iceland</sub> |
-| 152 | [Fannar Snær Harðarson](https://github.com/fannarsh) <sub>&#64;fannarsh</sub> | **68** | 40 | <sub>Reykjavík, Iceland</sub> |
-| 153 | [Jón Steinn Elíasson](https://github.com/JonSteinn) <sub>&#64;JonSteinn</sub> | **68** | 19 | <sub>Iceland</sub> |
-| 154 | [★ yue](https://github.com/bIoodheart) <sub>&#64;bIoodheart</sub> | **68** | 0 | <sub>════════════════════ mostly at…</sub> |
-| 155 | [⋆⑅˚₊ TeaHue ! ⚡︎](https://github.com/Teatimehue) <sub>&#64;Teatimehue</sub> | **68** | 0 | <sub>⚝ . - mostly at mcyt area / isl…</sub> |
-| 156 | [Benedikt D Valdez](https://github.com/benediktvaldez) <sub>&#64;benediktvaldez</sub> | **67** | 69 | <sub>Iceland</sub> |
+| 152 | [Benedikt D Valdez](https://github.com/benediktvaldez) <sub>&#64;benediktvaldez</sub> | **68** | 69 | <sub>Iceland</sub> |
+| 153 | [Fannar Snær Harðarson](https://github.com/fannarsh) <sub>&#64;fannarsh</sub> | **68** | 40 | <sub>Reykjavík, Iceland</sub> |
+| 154 | [Jón Steinn Elíasson](https://github.com/JonSteinn) <sub>&#64;JonSteinn</sub> | **68** | 19 | <sub>Iceland</sub> |
+| 155 | [★ yue](https://github.com/bIoodheart) <sub>&#64;bIoodheart</sub> | **68** | 0 | <sub>════════════════════ mostly at…</sub> |
+| 156 | [⋆⑅˚₊ TeaHue ! ⚡︎](https://github.com/Teatimehue) <sub>&#64;Teatimehue</sub> | **68** | 0 | <sub>⚝ . - mostly at mcyt area / isl…</sub> |
 | 157 | [dofllamingo](https://github.com/dofllamingo) <sub>&#64;dofllamingo</sub> | **67** | 0 | <sub>baron omatsuri and the secret i…</sub> |
 | 158 | [;ʟᴇɴɴᴏx](https://github.com/ox-wav) <sub>&#64;ox-wav</sub> | **67** | 0 | <sub>both safe servs. island, docks,…</sub> |
 | 159 | [James Sigurdarson](https://github.com/jamiees2) <sub>&#64;jamiees2</sub> | **66** | 121 | <sub>Reykjavík, Iceland</sub> |

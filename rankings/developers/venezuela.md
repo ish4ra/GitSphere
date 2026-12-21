@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 540</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 550</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/eriker75"><img src="https://avatars.githubusercontent.com/u/67813946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eriker75"><b>Eribert Marquez</b></a><br><sub>&#64;eriker75</sub></td>
 <td align="right"><b>108</b></td>
-<td align="right">237</td>
+<td align="right">239</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>
 <tr>
@@ -827,13 +827,13 @@
 | 193 | [Jhon](https://github.com/ESTRIN217) <sub>&#64;ESTRIN217</sub> | **40** | 7 | <sub>Venezuela</sub> |
 | 194 | [Ehiber Graterol](https://github.com/ehiber) <sub>&#64;ehiber</sub> | **39** | 113 | <sub>Venezuela</sub> |
 | 195 | [Jose Andres](https://github.com/andresjosehr) <sub>&#64;andresjosehr</sub> | **39** | 87 | <sub>Maturin - Venezuela</sub> |
-| 196 | [Alejandro Lopez](https://github.com/alejandro0619) <sub>&#64;alejandro0619</sub> | **39** | 46 | <sub>Maracaibo, Venezuela</sub> |
-| 197 | [Diango Gavidia](https://github.com/diangogav) <sub>&#64;diangogav</sub> | **39** | 44 | <sub>Caracas-Venezuela</sub> |
-| 198 | [Jonathan Araul](https://github.com/jonathanaraul) <sub>&#64;jonathanaraul</sub> | **39** | 31 | <sub>Venezuela</sub> |
-| 199 | [Rubén](https://github.com/quiKieSamus) <sub>&#64;quiKieSamus</sub> | **39** | 20 | <sub>Maracaibo, Venezuela</sub> |
-| 200 | [Luis André Mendoza Colmenares](https://github.com/AnDev2804) <sub>&#64;AnDev2804</sub> | **39** | 4 | <sub>Venezuela, Miranda, San Antonio…</sub> |
-| 201 | [Julio Gonzalez](https://github.com/GokoshiJr) <sub>&#64;GokoshiJr</sub> | **38** | 55 | <sub>Venezuela</sub> |
-| 202 | [Leandro Araque](https://github.com/leanaraque) <sub>&#64;leanaraque</sub> | **38** | 48 | <sub>Building insight with ♥ From Ve…</sub> |
+| 196 | [Diango Gavidia](https://github.com/diangogav) <sub>&#64;diangogav</sub> | **39** | 44 | <sub>Caracas-Venezuela</sub> |
+| 197 | [Jonathan Araul](https://github.com/jonathanaraul) <sub>&#64;jonathanaraul</sub> | **39** | 31 | <sub>Venezuela</sub> |
+| 198 | [Rubén](https://github.com/quiKieSamus) <sub>&#64;quiKieSamus</sub> | **39** | 20 | <sub>Maracaibo, Venezuela</sub> |
+| 199 | [Luis André Mendoza Colmenares](https://github.com/AnDev2804) <sub>&#64;AnDev2804</sub> | **39** | 4 | <sub>Venezuela, Miranda, San Antonio…</sub> |
+| 200 | [Julio Gonzalez](https://github.com/GokoshiJr) <sub>&#64;GokoshiJr</sub> | **38** | 55 | <sub>Venezuela</sub> |
+| 201 | [Leandro Araque](https://github.com/leanaraque) <sub>&#64;leanaraque</sub> | **38** | 48 | <sub>Building insight with ♥ From Ve…</sub> |
+| 202 | [Alejandro Lopez](https://github.com/alejandro0619) <sub>&#64;alejandro0619</sub> | **38** | 46 | <sub>Maracaibo, Venezuela</sub> |
 | 203 | [William Páez](https://github.com/willez88) <sub>&#64;willez88</sub> | **38** | 27 | <sub>Mérida, Venezuela</sub> |
 | 204 | [Manuel Guillermo Gil Bermudez](https://github.com/manuelguillegil) <sub>&#64;manuelguillegil</sub> | **38** | 26 | <sub>Caracas. Venezuela</sub> |
 | 205 | [Jesús Alfredo Reyes Vargas](https://github.com/jesusareyesv) <sub>&#64;jesusareyesv</sub> | **38** | 25 | <sub>San Cristóbal, Venezuela</sub> |

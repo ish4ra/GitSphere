@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 602</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 610</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/danishyarkhwork"><img src="https://avatars.githubusercontent.com/u/131935615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danishyarkhwork"><b>Khalid Danishyar</b></a><br><sub>&#64;danishyarkhwork</sub></td>
-<td align="right"><b>92</b></td>
+<td align="right"><b>93</b></td>
 <td align="right">34</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/pamzak"><img src="https://avatars.githubusercontent.com/u/145165779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pamzak"><b>Ahmad Pamir</b></a><br><sub>&#64;pamzak</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">27</td>
-<td><sub>Kabul, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/Satayesh-Esmaily"><img src="https://avatars.githubusercontent.com/u/206318544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Satayesh-Esmaily"><b>Satayesh Esmaily</b></a><br><sub>&#64;Satayesh-Esmaily</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">69</td>
 <td><sub>Herat,Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/pamzak"><img src="https://avatars.githubusercontent.com/u/145165779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pamzak"><b>Ahmad Pamir</b></a><br><sub>&#64;pamzak</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">27</td>
+<td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>

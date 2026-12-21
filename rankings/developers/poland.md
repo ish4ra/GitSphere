@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../poland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 674</sub></a> |
+| <a href="../poland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 684</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/mmstick"><img src="https://avatars.githubusercontent.com/u/4143535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmstick"><b>Michael Murphy</b></a><br><sub>&#64;mmstick</sub></td>
-<td align="right"><b>848</b></td>
+<td align="right"><b>849</b></td>
 <td align="right">109</td>
 <td><sub>Wroclaw, Poland</sub></td>
 </tr>
@@ -1478,16 +1478,16 @@
 | 820 | [Bartłomiej Klocek](https://github.com/barthap) <sub>&#64;barthap</sub> | **110** | 52 | <sub>Kraków, Poland</sub> |
 | 821 | [Michał Skowronek](https://github.com/coderitual) <sub>&#64;coderitual</sub> | **110** | 24 | <sub>Poland</sub> |
 | 822 | [vivirinter](https://github.com/Vivirinter) <sub>&#64;Vivirinter</sub> | **110** | 18 | <sub>Kraków, Poland</sub> |
-| 823 | [Janek Nowak](https://github.com/lschmidtvtn) <sub>&#64;lschmidtvtn</sub> | **110** | 15 | <sub>Warsaw, Poland</sub> |
-| 824 | [Gabriela Ochoa Dąderska](https://github.com/GabrielaOchoaDaderska) <sub>&#64;GabrielaOchoaDaderska</sub> | **110** | 10 | <sub>Poland</sub> |
-| 825 | [⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹](https://github.com/scxver) <sub>&#64;scxver</sub> | **110** | 1 | <sub>polska góra</sub> |
-| 826 | [Konstantin Kl.](https://github.com/KonstantinKlepikov) <sub>&#64;KonstantinKlepikov</sub> | **109** | 807 | <sub>Poland</sub> |
-| 827 | [Krzysztof Szumny](https://github.com/noisy) <sub>&#64;noisy</sub> | **109** | 156 | <sub>Wrocław/Oława</sub> |
-| 828 | [Michał J. Gajda](https://github.com/mgajda) <sub>&#64;mgajda</sub> | **109** | 145 | <sub>Warsaw</sub> |
-| 829 | [Paweł Kaczor](https://github.com/pawelkaczor) <sub>&#64;pawelkaczor</sub> | **109** | 124 | <sub>Poland</sub> |
-| 830 | [Bartek Igielski](https://github.com/Igloczek) <sub>&#64;Igloczek</sub> | **109** | 106 | <sub>Bielsko-Biała, Poland</sub> |
-| 831 | [Jakub Czekański](https://github.com/JaCzekanski) <sub>&#64;JaCzekanski</sub> | **109** | 51 | <sub>Poland</sub> |
-| 832 | [OlgaChernytska](https://github.com/OlgaChernytska) <sub>&#64;OlgaChernytska</sub> | **109** | 19 | <sub>Poland</sub> |
+| 823 | [Gabriela Ochoa Dąderska](https://github.com/GabrielaOchoaDaderska) <sub>&#64;GabrielaOchoaDaderska</sub> | **110** | 10 | <sub>Poland</sub> |
+| 824 | [⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹](https://github.com/scxver) <sub>&#64;scxver</sub> | **110** | 1 | <sub>polska góra</sub> |
+| 825 | [Konstantin Kl.](https://github.com/KonstantinKlepikov) <sub>&#64;KonstantinKlepikov</sub> | **109** | 807 | <sub>Poland</sub> |
+| 826 | [Krzysztof Szumny](https://github.com/noisy) <sub>&#64;noisy</sub> | **109** | 156 | <sub>Wrocław/Oława</sub> |
+| 827 | [Michał J. Gajda](https://github.com/mgajda) <sub>&#64;mgajda</sub> | **109** | 145 | <sub>Warsaw</sub> |
+| 828 | [Paweł Kaczor](https://github.com/pawelkaczor) <sub>&#64;pawelkaczor</sub> | **109** | 124 | <sub>Poland</sub> |
+| 829 | [Bartek Igielski](https://github.com/Igloczek) <sub>&#64;Igloczek</sub> | **109** | 106 | <sub>Bielsko-Biała, Poland</sub> |
+| 830 | [Jakub Czekański](https://github.com/JaCzekanski) <sub>&#64;JaCzekanski</sub> | **109** | 51 | <sub>Poland</sub> |
+| 831 | [OlgaChernytska](https://github.com/OlgaChernytska) <sub>&#64;OlgaChernytska</sub> | **109** | 19 | <sub>Poland</sub> |
+| 832 | [Janek Nowak](https://github.com/lschmidtvtn) <sub>&#64;lschmidtvtn</sub> | **109** | 15 | <sub>Warsaw, Poland</sub> |
 | 833 | [Radek Piekarz](https://github.com/radzio) <sub>&#64;radzio</sub> | **108** | 114 | <sub>Cracow</sub> |
 | 834 | [Adam Siekierski](https://github.com/AdamSiekierski) <sub>&#64;AdamSiekierski</sub> | **108** | 80 | <sub>Polska, Poznań</sub> |
 | 835 | [Aliaksandr Brui](https://github.com/JavaSaBr) <sub>&#64;JavaSaBr</sub> | **108** | 51 | <sub>Krakow, Poland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,319 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,342 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

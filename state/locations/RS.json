@@ -6,9 +6,9 @@
 "terms": {"count":148,"fingerprint":"148:31f6f0b7"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Serbia","kind":"users","queue":[{"metric":[2,2],"created":["2017-05-06T01:37:30Z","2026-12-10T03:14:59Z"],"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0},{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-05-06T01:37:29Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:14:59.069Z","stats":{"splits":30,"leaves":28,"pages":138}},
+"active": {"term":"Serbia","kind":"users","queue":[{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-05-06T01:37:29Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:14:59.069Z","stats":{"splits":30,"leaves":29,"pages":144}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":168,"pages":138,"accounts":5843},
+"stats": {"requests":174,"pages":144,"accounts":6100},
 "updatedAt": "2026-12-10T03:14:59.069Z"
 }

@@ -5,7 +5,7 @@
 "country": {"code":"RW","name":"Rwanda","slug":"rwanda"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":36,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOTnF3FQ","name":"quickinbox","nameWithOwner":"DivinPrince/quickinbox","url":"https://github.com/DivinPrince/quickinbox","description":"Quickinbox — self-hosted web mail client on Cloudflare Workers.","stars":445,"forks":77,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-07-29T11:36:14Z","pushedAt":"2026-12-09T20:17:07Z","archived":false,"owner":{"login":"DivinPrince","name":"Divin Prince","type":"User","url":"https://github.com/DivinPrince","location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"R_kgDOWVC7lQ","name":"red-giant-keying-suite","nameWithOwner":"East-app-light/red-giant-keying-suite","url":"https://github.com/East-app-light/red-giant-keying-suite","description":"Red Giant Keying Suite; chroma key and matte extraction plugin set for Windows desktop; keying, spill suppression, edge refinement and masked cleanup tools.","stars":358,"forks":0,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-12-15T23:04:08Z","pushedAt":"2026-12-17T16:45:03Z","archived":false,"owner":{"login":"East-app-light","name":null,"type":"User","url":"https://github.com/East-app-light","location":"Kigali","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-19"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOR-nPkw","name":"syn","nameWithOwner":"Gold-art-ai/syn","url":"https://github.com/Gold-art-ai/syn","description":null,"stars":19,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2026-04-10T01:33:03Z","pushedAt":"2026-04-24T10:10:15Z","archived":false,"owner":{"login":"Gold-art-ai","name":"Gold Ishara","type":"User","url":"https://github.com/Gold-art-ai","location":"Rwamagana, Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOP0cnaA","name":"Spring-Boot-Backend-Application","nameWithOwner":"I-Josh-pro-grammin/Spring-Boot-Backend-Application","url":"https://github.com/I-Josh-pro-grammin/Spring-Boot-Backend-Application","description":"An e-commerce application with backend built with java","stars":19,"forks":0,"primaryLanguage":"Java","license":null,"createdAt":"2025-09-22T07:11:32Z","pushedAt":"2026-12-06T20:18:34Z","archived":false,"owner":{"login":"I-Josh-pro-grammin","name":"Joshua Izere","type":"User","url":"https://github.com/I-Josh-pro-grammin","location":"Rwanda - Nyabihu","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "cf8a49b81f58aaa4",
-"updatedAt": "2026-12-21T06:12:46.511Z",
+"contentHash": "4fd8680b27dac5d0",
+"updatedAt": "2026-12-21T08:18:39.712Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-21T06:12:46.511Z"
+"generatedAt": "2026-12-21T08:18:39.712Z"
 }

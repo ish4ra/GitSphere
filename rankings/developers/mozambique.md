@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 519</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Antonio-Sitoe"><img src="https://avatars.githubusercontent.com/u/72309855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Sitoe"><b>Antonio Sitoe</b></a><br><sub>&#64;Antonio-Sitoe</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">75</td>
-<td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/osvaldoM"><img src="https://avatars.githubusercontent.com/u/11247633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osvaldoM"><b>Osvaldo Maria</b></a><br><sub>&#64;osvaldoM</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">37</td>
 <td><sub>maputo</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/Antonio-Sitoe"><img src="https://avatars.githubusercontent.com/u/72309855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Sitoe"><b>Antonio Sitoe</b></a><br><sub>&#64;Antonio-Sitoe</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">75</td>
+<td><sub>Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -1251,8 +1251,8 @@
 | 601 | [Gerson Mucavele](https://github.com/gersonMucavele) <sub>&#64;gersonMucavele</sub> | **5** | 0 | <sub>Maputo,Mozambique</sub> |
 | 602 | [Gorka Solana Arteche](https://github.com/gorsol) <sub>&#64;gorsol</sub> | **4** | 98 | <sub>Maxixe, Mozambique</sub> |
 | 603 | [Ivan Ngundela](https://github.com/ingundela) <sub>&#64;ingundela</sub> | **4** | 88 | <sub>Mozambique</sub> |
-| 604 | [David Sanculane](https://github.com/DavidSanculane-dev) <sub>&#64;DavidSanculane-dev</sub> | **4** | 85 | <sub>Tete, Mozambique</sub> |
-| 605 | [Jose Orlando Chilengue](https://github.com/Chilengue) <sub>&#64;Chilengue</sub> | **4** | 83 | <sub>Mozambique</sub> |
+| 604 | [Jose Orlando Chilengue](https://github.com/Chilengue) <sub>&#64;Chilengue</sub> | **4** | 86 | <sub>Mozambique</sub> |
+| 605 | [David Sanculane](https://github.com/DavidSanculane-dev) <sub>&#64;DavidSanculane-dev</sub> | **4** | 85 | <sub>Tete, Mozambique</sub> |
 | 606 | [Afonso Domingos (Vibe)](https://github.com/afonsoDomingos) <sub>&#64;afonsoDomingos</sub> | **4** | 73 | <sub>Mozambique-Maputo</sub> |
 | 607 | [Eliobros Tech](https://github.com/Eliobros) <sub>&#64;Eliobros</sub> | **4** | 71 | <sub>maputo</sub> |
 | 608 | [Fernando dos Santos Muethea](https://github.com/theablade) <sub>&#64;theablade</sub> | **4** | 65 | <sub>Quelimane, Zambezia, Mozambique</sub> |

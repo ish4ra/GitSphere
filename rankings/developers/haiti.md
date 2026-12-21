@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 780</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
+| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 780</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 323</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/jkenley"><img src="https://avatars.githubusercontent.com/u/8725648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkenley"><b>Kenley Jean</b></a><br><sub>&#64;jkenley</sub></td>
-<td align="right"><b>86</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">53</td>
 <td><sub>Haiti</sub></td>
 </tr>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/leregi"><img src="https://avatars.githubusercontent.com/u/27534303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leregi"><b>Victor reginald</b></a><br><sub>&#64;leregi</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><sub>Port-au-Prince, Haiti</sub></td>
 </tr>
 <tr>

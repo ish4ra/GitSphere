@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 552</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 559</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -944,8 +944,8 @@
 | 302 | [Zuhair Hammadi](https://github.com/Zuhair-Hammadi) <sub>&#64;Zuhair-Hammadi</sub> | **4** | 0 | <sub>Manama-Kingdom of Bahrain</sub> |
 | 303 | [Bader Abdulrahim](https://github.com/bader1919) <sub>&#64;bader1919</sub> | **3** | 89 | <sub>Bahrain</sub> |
 | 304 | [Muhammad Sohail Nazar](https://github.com/MuhammadSohailNazar) <sub>&#64;MuhammadSohailNazar</sub> | **3** | 71 | <sub>Seef, Bahrain</sub> |
-| 305 | [ali hadi](https://github.com/alihadi202) <sub>&#64;alihadi202</sub> | **3** | 59 | <sub>Bahrain</sub> |
-| 306 | [SalehAbdulla](https://github.com/SalehAbdulla) <sub>&#64;SalehAbdulla</sub> | **3** | 59 | <sub>BAHRAIN</sub> |
+| 305 | [SalehAbdulla](https://github.com/SalehAbdulla) <sub>&#64;SalehAbdulla</sub> | **3** | 60 | <sub>BAHRAIN</sub> |
+| 306 | [ali hadi](https://github.com/alihadi202) <sub>&#64;alihadi202</sub> | **3** | 59 | <sub>Bahrain</sub> |
 | 307 | [Abdullah Mohammed Salman](https://github.com/wacns) <sub>&#64;wacns</sub> | **3** | 59 | <sub>Bahrain</sub> |
 | 308 | [Kamal Khalaf](https://github.com/KamalKhalaf) <sub>&#64;KamalKhalaf</sub> | **3** | 47 | <sub>Bahrain</sub> |
 | 309 | [Fadhel Alsaegh](https://github.com/fadelyking) <sub>&#64;fadelyking</sub> | **3** | 45 | <sub>Bahrain</sub> |

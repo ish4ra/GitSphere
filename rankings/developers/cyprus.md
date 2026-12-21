@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 625</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 629</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/AnukarOP"><img src="https://avatars.githubusercontent.com/u/124155412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnukarOP"><b>Anukar</b></a><br><sub>&#64;AnukarOP</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>217</b></td>
 <td align="right">26</td>
 <td><sub>Terra</sub></td>
 </tr>
@@ -1539,20 +1539,20 @@
 | 881 | [Victor Fomenko](https://github.com/victorfomenko) <sub>&#64;victorfomenko</sub> | **9** | 22 | <sub>Limassol, Cyprus</sub> |
 | 882 | [Federico Blancato](https://github.com/ksnll) <sub>&#64;ksnll</sub> | **9** | 21 | <sub>Paphos, Cyprus</sub> |
 | 883 | [Marina](https://github.com/Imagery-na) <sub>&#64;Imagery-na</sub> | **9** | 20 | <sub>Cyprus</sub> |
-| 884 | [Vladislav Teterin](https://github.com/lookforward-github) <sub>&#64;lookforward-github</sub> | **9** | 19 | <sub>Cyprus, Paphos</sub> |
-| 885 | [Paul Karpukhin](https://github.com/Raiden18) <sub>&#64;Raiden18</sub> | **9** | 19 | <sub>Limassol, Cyprus</sub> |
-| 886 | [Aleksandr Kiriushin](https://github.com/akiriushin) <sub>&#64;akiriushin</sub> | **9** | 18 | <sub>Limassol, Cyprus</sub> |
-| 887 | [Evgeny](https://github.com/Jackagency) <sub>&#64;Jackagency</sub> | **9** | 18 | <sub>Cyprus, Limassol</sub> |
-| 888 | [kolobok kelbek](https://github.com/kolobok-kelbek) <sub>&#64;kolobok-kelbek</sub> | **9** | 18 | <sub>Cyprus, Limassol</sub> |
-| 889 | [Maksim](https://github.com/MaksimLihoi) <sub>&#64;MaksimLihoi</sub> | **9** | 16 | <sub>Cyprus</sub> |
-| 890 | [Roman](https://github.com/romanen003) <sub>&#64;romanen003</sub> | **9** | 16 | <sub>Limassol, Cyprus</sub> |
-| 891 | [Dmitrii Volkov](https://github.com/Volkov-da) <sub>&#64;Volkov-da</sub> | **9** | 16 | <sub>Cyprus</sub> |
-| 892 | [Ioannis Demetriou](https://github.com/i-demetriou) <sub>&#64;i-demetriou</sub> | **9** | 15 | <sub>Cyprus</sub> |
-| 893 | [Danijel Ilisin](https://github.com/dabooze) <sub>&#64;dabooze</sub> | **9** | 14 | <sub>Paphos, Cyprus</sub> |
-| 894 | [Dhia Eddine Nini](https://github.com/ninidhiaeddine) <sub>&#64;ninidhiaeddine</sub> | **9** | 14 | <sub>Nicosia, Cyprus</sub> |
-| 895 | [Andrey Vorobev](https://github.com/vorobey) <sub>&#64;vorobey</sub> | **9** | 13 | <sub>Pafos, Cyprus</sub> |
-| 896 | [Tor Kazaryan](https://github.com/Brisstor) <sub>&#64;Brisstor</sub> | **9** | 12 | <sub>Cyprus</sub> |
-| 897 | [Dmitriy](https://github.com/bullwinkle) <sub>&#64;bullwinkle</sub> | **9** | 12 | <sub>Nicosia, Cyprus</sub> |
+| 884 | [Aleksey](https://github.com/ayu-f) <sub>&#64;ayu-f</sub> | **9** | 19 | <sub>Cyprus</sub> |
+| 885 | [Vladislav Teterin](https://github.com/lookforward-github) <sub>&#64;lookforward-github</sub> | **9** | 19 | <sub>Cyprus, Paphos</sub> |
+| 886 | [Paul Karpukhin](https://github.com/Raiden18) <sub>&#64;Raiden18</sub> | **9** | 19 | <sub>Limassol, Cyprus</sub> |
+| 887 | [Aleksandr Kiriushin](https://github.com/akiriushin) <sub>&#64;akiriushin</sub> | **9** | 18 | <sub>Limassol, Cyprus</sub> |
+| 888 | [Evgeny](https://github.com/Jackagency) <sub>&#64;Jackagency</sub> | **9** | 18 | <sub>Cyprus, Limassol</sub> |
+| 889 | [kolobok kelbek](https://github.com/kolobok-kelbek) <sub>&#64;kolobok-kelbek</sub> | **9** | 18 | <sub>Cyprus, Limassol</sub> |
+| 890 | [Dmitrii Volkov](https://github.com/Volkov-da) <sub>&#64;Volkov-da</sub> | **9** | 17 | <sub>Cyprus</sub> |
+| 891 | [Ioannis Demetriou](https://github.com/i-demetriou) <sub>&#64;i-demetriou</sub> | **9** | 16 | <sub>Cyprus</sub> |
+| 892 | [Maksim](https://github.com/MaksimLihoi) <sub>&#64;MaksimLihoi</sub> | **9** | 16 | <sub>Cyprus</sub> |
+| 893 | [Roman](https://github.com/romanen003) <sub>&#64;romanen003</sub> | **9** | 16 | <sub>Limassol, Cyprus</sub> |
+| 894 | [Danijel Ilisin](https://github.com/dabooze) <sub>&#64;dabooze</sub> | **9** | 14 | <sub>Paphos, Cyprus</sub> |
+| 895 | [Dhia Eddine Nini](https://github.com/ninidhiaeddine) <sub>&#64;ninidhiaeddine</sub> | **9** | 14 | <sub>Nicosia, Cyprus</sub> |
+| 896 | [Andrey Vorobev](https://github.com/vorobey) <sub>&#64;vorobey</sub> | **9** | 13 | <sub>Pafos, Cyprus</sub> |
+| 897 | [Tor Kazaryan](https://github.com/Brisstor) <sub>&#64;Brisstor</sub> | **9** | 12 | <sub>Cyprus</sub> |
 | 898 | [Zakhar Morozov](https://github.com/fortael) <sub>&#64;fortael</sub> | **9** | 12 | <sub>Cyprus, Limassol</sub> |
 | 899 | [Eugene Ivchenko](https://github.com/sa-exe) <sub>&#64;sa-exe</sub> | **9** | 12 | <sub>Cyprus</sub> |
 | 900 | [Ulaş](https://github.com/ulaskilivan) <sub>&#64;ulaskilivan</sub> | **9** | 12 | <sub>Cyprus</sub> |
@@ -1561,11 +1561,11 @@
 | 903 | [Mark Virchenko](https://github.com/markvrc) <sub>&#64;markvrc</sub> | **9** | 11 | <sub>Cyprus</sub> |
 | 904 | [Alex Chernov](https://github.com/Alex-Chernv) <sub>&#64;Alex-Chernv</sub> | **9** | 10 | <sub>Cyprus, Limassol</sub> |
 | 905 | [Fedor Iskandarov](https://github.com/feisk) <sub>&#64;feisk</sub> | **9** | 10 | <sub>Limassol, Cyprus</sub> |
-| 906 | [arekosandoru](https://github.com/Arekosandoru) <sub>&#64;Arekosandoru</sub> | **9** | 9 | <sub>Cyprus</sub> |
-| 907 | [sash](https://github.com/neoformalex) <sub>&#64;neoformalex</sub> | **9** | 9 | <sub>Cyprus</sub> |
-| 908 | [Konstantinos Papageorgiou](https://github.com/papageorgiouk) <sub>&#64;papageorgiouk</sub> | **9** | 9 | <sub>Cyprus</sub> |
-| 909 | [Savvas](https://github.com/savvaskoualis) <sub>&#64;savvaskoualis</sub> | **9** | 9 | <sub>Cyprus</sub> |
-| 910 | [Wadim Egorov](https://github.com/wdmegrv) <sub>&#64;wdmegrv</sub> | **9** | 9 | <sub>Cyprus</sub> |
+| 906 | [sash](https://github.com/neoformalex) <sub>&#64;neoformalex</sub> | **9** | 9 | <sub>Cyprus</sub> |
+| 907 | [Konstantinos Papageorgiou](https://github.com/papageorgiouk) <sub>&#64;papageorgiouk</sub> | **9** | 9 | <sub>Cyprus</sub> |
+| 908 | [Savvas](https://github.com/savvaskoualis) <sub>&#64;savvaskoualis</sub> | **9** | 9 | <sub>Cyprus</sub> |
+| 909 | [Wadim Egorov](https://github.com/wdmegrv) <sub>&#64;wdmegrv</sub> | **9** | 9 | <sub>Cyprus</sub> |
+| 910 | [arekosandoru](https://github.com/Arekosandoru) <sub>&#64;Arekosandoru</sub> | **9** | 8 | <sub>Cyprus</sub> |
 | 911 | [Arshia Rahmani](https://github.com/RshiaRahmani) <sub>&#64;RshiaRahmani</sub> | **9** | 8 | <sub>Cyprus</sub> |
 | 912 | [Thibaud](https://github.com/thibdrv) <sub>&#64;thibdrv</sub> | **9** | 8 | <sub>Cyprus</sub> |
 | 913 | [Nour](https://github.com/sanava-ai) <sub>&#64;sanava-ai</sub> | **9** | 7 | <sub>Polis, Cyprus</sub> |
@@ -1576,86 +1576,86 @@
 | 918 | [SOTIRIS CHATZIKYRIAKOU](https://github.com/IamInloveWitheCode) <sub>&#64;IamInloveWitheCode</sub> | **9** | 5 | <sub>Cyprus</sub> |
 | 919 | [Adem](https://github.com/ademsencer) <sub>&#64;ademsencer</sub> | **9** | 4 | <sub>Nicosia, Northern Cyprus</sub> |
 | 920 | [Mike Klyuev](https://github.com/oldtuna) <sub>&#64;oldtuna</sub> | **9** | 4 | <sub>Cyprus</sub> |
-| 921 | [Stavroulla Koumou](https://github.com/skoumo01) <sub>&#64;skoumo01</sub> | **9** | 3 | <sub>Cyprus</sub> |
+| 921 | [Stavroulla Koumou](https://github.com/skoumo01) <sub>&#64;skoumo01</sub> | **9** | 4 | <sub>Cyprus</sub> |
 | 922 | [Alex Yapryntsev](https://github.com/yapryntsev) <sub>&#64;yapryntsev</sub> | **9** | 3 | <sub>Limassol, Cyprus</sub> |
 | 923 | [Nikita Lesnichenko](https://github.com/Ibraitas) <sub>&#64;Ibraitas</sub> | **9** | 2 | <sub>Cyprus, Limassol</sub> |
-| 924 | [KikiTheMonk](https://github.com/KikiTheMonk) <sub>&#64;KikiTheMonk</sub> | **9** | 2 | <sub>Cyprus</sub> |
-| 925 | [Dmitrii](https://github.com/dmitrii92) <sub>&#64;dmitrii92</sub> | **9** | 1 | <sub>Limassol, Cyprus</sub> |
-| 926 | [s.molev](https://github.com/molevs) <sub>&#64;molevs</sub> | **9** | 0 | <sub>cyprus</sub> |
-| 927 | [Anatoly Lapshin](https://github.com/opentitan) <sub>&#64;opentitan</sub> | **9** | 0 | <sub>Cyprus</sub> |
-| 928 | [Shahzaib](https://github.com/sshahzaiib) <sub>&#64;sshahzaiib</sub> | **9** | 0 | <sub>Limassol, CY</sub> |
-| 929 | [Rustu YUCEL](https://github.com/RYucel) <sub>&#64;RYucel</sub> | **8** | 110 | <sub>Cyprus</sub> |
-| 930 | [vijaya kumar](https://github.com/nsvijay04b1) <sub>&#64;nsvijay04b1</sub> | **8** | 87 | <sub>limassol , Cyprus</sub> |
-| 931 | [Ivan](https://github.com/IMKolganov) <sub>&#64;IMKolganov</sub> | **8** | 74 | <sub>Cyprus</sub> |
-| 932 | [Ilia Gradina](https://github.com/ilgrad) <sub>&#64;ilgrad</sub> | **8** | 63 | <sub>Paphos, Cyprus</sub> |
-| 933 | [Baboucarr Sallah](https://github.com/SallahTech) <sub>&#64;SallahTech</sub> | **8** | 53 | <sub>Cyprus</sub> |
-| 934 | [Rustam Samandarzoda](https://github.com/rustamssr) <sub>&#64;rustamssr</sub> | **8** | 50 | <sub>Cyprus, Nicosia</sub> |
-| 935 | [Dela Martin](https://github.com/Martdel7ux) <sub>&#64;Martdel7ux</sub> | **8** | 49 | <sub>Nicosia-Cyprus</sub> |
-| 936 | [Ayomide Akinola](https://github.com/Doctordrayfocus) <sub>&#64;Doctordrayfocus</sub> | **8** | 48 | <sub>Cyprus</sub> |
-| 937 | [Roman Lyubimov](https://github.com/FriOne) <sub>&#64;FriOne</sub> | **8** | 47 | <sub>Cyprus, Limassol</sub> |
-| 938 | [Matteo B](https://github.com/matteo107) <sub>&#64;matteo107</sub> | **8** | 44 | <sub>Cyprus</sub> |
-| 939 | [Oleg Panfyorov](https://github.com/OlegPanfyorov) <sub>&#64;OlegPanfyorov</sub> | **8** | 42 | <sub>Cyprus, Limassol</sub> |
-| 940 | [Vladislav Meshkorudnyi](https://github.com/vladmesh) <sub>&#64;vladmesh</sub> | **8** | 40 | <sub>Limassol, Cyprus</sub> |
-| 941 | [Mikhail Andreev](https://github.com/tundraray) <sub>&#64;tundraray</sub> | **8** | 39 | <sub>Cyprus</sub> |
-| 942 | [Serkviseal](https://github.com/serkviseal) <sub>&#64;serkviseal</sub> | **8** | 38 | <sub>Nicosia, Cyprus</sub> |
-| 943 | [Dalamar](https://github.com/Dalamar) <sub>&#64;Dalamar</sub> | **8** | 36 | <sub>Limassol, Cyprus</sub> |
-| 944 | [Vil Surkin](https://github.com/vills) <sub>&#64;vills</sub> | **8** | 36 | <sub>Limassol, Cyprus</sub> |
-| 945 | [Alexander](https://github.com/DecoyRS) <sub>&#64;DecoyRS</sub> | **8** | 33 | <sub>Cyprus, Limassol</sub> |
-| 946 | [Arda Bozan](https://github.com/ArdaBozan) <sub>&#64;ArdaBozan</sub> | **8** | 31 | <sub>Cyprus</sub> |
-| 947 | [Maksim Orekhov](https://github.com/MaksimOrekhov) <sub>&#64;MaksimOrekhov</sub> | **8** | 28 | <sub>Larnaca, Cyprus</sub> |
-| 948 | [Alena Borisova](https://github.com/Angloya) <sub>&#64;Angloya</sub> | **8** | 26 | <sub>Cyprus</sub> |
-| 949 | [Amir Saifutdinov](https://github.com/whydidoo) <sub>&#64;whydidoo</sub> | **8** | 25 | <sub>Limassol, Cyprus</sub> |
-| 950 | [Iaroslav Volkov](https://github.com/minivolk) <sub>&#64;minivolk</sub> | **8** | 24 | <sub>Cyprus, Limassol</sub> |
-| 951 | [CyanStarlight](https://github.com/CyanStarlight) <sub>&#64;CyanStarlight</sub> | **8** | 23 | <sub>Nicosia, Cyprus</sub> |
-| 952 | [Ivan Gorbunov](https://github.com/meff34) <sub>&#64;meff34</sub> | **8** | 22 | <sub>Limassol, Cyprus</sub> |
-| 953 | [Maksim Makarov](https://github.com/mmakarov) <sub>&#64;mmakarov</sub> | **8** | 22 | <sub>Cyprus</sub> |
-| 954 | [Александр Романов](https://github.com/nitrochange) <sub>&#64;nitrochange</sub> | **8** | 22 | <sub>Cyprus</sub> |
-| 955 | [Andrey Feoktistov](https://github.com/andrey-feoktistov) <sub>&#64;andrey-feoktistov</sub> | **8** | 20 | <sub>Cyprus</sub> |
-| 956 | [Yusuf Eren Çakır](https://github.com/ysferencakir) <sub>&#64;ysferencakir</sub> | **8** | 20 | <sub>Cyprus</sub> |
-| 957 | [Aleksey](https://github.com/ayu-f) <sub>&#64;ayu-f</sub> | **8** | 19 | <sub>Cyprus</sub> |
-| 958 | [Daniil Azarnov](https://github.com/azarnovdaniil) <sub>&#64;azarnovdaniil</sub> | **8** | 19 | <sub>Cyprus, Limassol</sub> |
-| 959 | [serebryakov7](https://github.com/serebryakov7) <sub>&#64;serebryakov7</sub> | **8** | 19 | <sub>Cyprus</sub> |
-| 960 | [Sergey Martyanov](https://github.com/bakl) <sub>&#64;bakl</sub> | **8** | 18 | <sub>Limassol, Cyprus</sub> |
-| 961 | [Ivan (John) Kosiakov](https://github.com/RAYNingTime) <sub>&#64;RAYNingTime</sub> | **8** | 18 | <sub>Cyprus</sub> |
-| 962 | [İzzet Can Öztozlu](https://github.com/Contraill) <sub>&#64;Contraill</sub> | **8** | 17 | <sub>Cyprus</sub> |
-| 963 | [Sergey Putko](https://github.com/psvmcc) <sub>&#64;psvmcc</sub> | **8** | 17 | <sub>Limassol, Cyprus</sub> |
-| 964 | [Marios Dikaiakos](https://github.com/dikaiakos) <sub>&#64;dikaiakos</sub> | **8** | 16 | <sub>Cyprus</sub> |
-| 965 | [EVGENY MARTYNOV](https://github.com/progmev) <sub>&#64;progmev</sub> | **8** | 16 | <sub>Cyprus</sub> |
-| 966 | [Artyom Lonsky](https://github.com/4emodan) <sub>&#64;4emodan</sub> | **8** | 15 | <sub>Cyprus</sub> |
-| 967 | [Nikita Kamanin](https://github.com/DahakaLab) <sub>&#64;DahakaLab</sub> | **8** | 15 | <sub>Cyprus</sub> |
-| 968 | [Salih Topel Kaymakamoğlu](https://github.com/Salihkaymakamoglu) <sub>&#64;Salihkaymakamoglu</sub> | **8** | 15 | <sub>Cyprus</sub> |
-| 969 | [Andreas](https://github.com/andreasc1) <sub>&#64;andreasc1</sub> | **8** | 14 | <sub>Cyprus</sub> |
-| 970 | [Serhii Kravchenko](https://github.com/awrshift) <sub>&#64;awrshift</sub> | **8** | 14 | <sub>Cyprus</sub> |
+| 924 | [Dmitrii](https://github.com/dmitrii92) <sub>&#64;dmitrii92</sub> | **9** | 1 | <sub>Limassol, Cyprus</sub> |
+| 925 | [Anatoly Lapshin](https://github.com/opentitan) <sub>&#64;opentitan</sub> | **9** | 0 | <sub>Cyprus</sub> |
+| 926 | [Shahzaib](https://github.com/sshahzaiib) <sub>&#64;sshahzaiib</sub> | **9** | 0 | <sub>Limassol, CY</sub> |
+| 927 | [Rustu YUCEL](https://github.com/RYucel) <sub>&#64;RYucel</sub> | **8** | 110 | <sub>Cyprus</sub> |
+| 928 | [vijaya kumar](https://github.com/nsvijay04b1) <sub>&#64;nsvijay04b1</sub> | **8** | 87 | <sub>limassol , Cyprus</sub> |
+| 929 | [Ivan](https://github.com/IMKolganov) <sub>&#64;IMKolganov</sub> | **8** | 74 | <sub>Cyprus</sub> |
+| 930 | [Ilia Gradina](https://github.com/ilgrad) <sub>&#64;ilgrad</sub> | **8** | 63 | <sub>Paphos, Cyprus</sub> |
+| 931 | [Baboucarr Sallah](https://github.com/SallahTech) <sub>&#64;SallahTech</sub> | **8** | 53 | <sub>Cyprus</sub> |
+| 932 | [Rustam Samandarzoda](https://github.com/rustamssr) <sub>&#64;rustamssr</sub> | **8** | 50 | <sub>Cyprus, Nicosia</sub> |
+| 933 | [Dela Martin](https://github.com/Martdel7ux) <sub>&#64;Martdel7ux</sub> | **8** | 49 | <sub>Nicosia-Cyprus</sub> |
+| 934 | [Ayomide Akinola](https://github.com/Doctordrayfocus) <sub>&#64;Doctordrayfocus</sub> | **8** | 48 | <sub>Cyprus</sub> |
+| 935 | [Roman Lyubimov](https://github.com/FriOne) <sub>&#64;FriOne</sub> | **8** | 47 | <sub>Cyprus, Limassol</sub> |
+| 936 | [Matteo B](https://github.com/matteo107) <sub>&#64;matteo107</sub> | **8** | 44 | <sub>Cyprus</sub> |
+| 937 | [Oleg Panfyorov](https://github.com/OlegPanfyorov) <sub>&#64;OlegPanfyorov</sub> | **8** | 42 | <sub>Cyprus, Limassol</sub> |
+| 938 | [Vladislav Meshkorudnyi](https://github.com/vladmesh) <sub>&#64;vladmesh</sub> | **8** | 40 | <sub>Limassol, Cyprus</sub> |
+| 939 | [Mikhail Andreev](https://github.com/tundraray) <sub>&#64;tundraray</sub> | **8** | 39 | <sub>Cyprus</sub> |
+| 940 | [Serkviseal](https://github.com/serkviseal) <sub>&#64;serkviseal</sub> | **8** | 38 | <sub>Nicosia, Cyprus</sub> |
+| 941 | [Dalamar](https://github.com/Dalamar) <sub>&#64;Dalamar</sub> | **8** | 36 | <sub>Limassol, Cyprus</sub> |
+| 942 | [Vil Surkin](https://github.com/vills) <sub>&#64;vills</sub> | **8** | 36 | <sub>Limassol, Cyprus</sub> |
+| 943 | [Alexander](https://github.com/DecoyRS) <sub>&#64;DecoyRS</sub> | **8** | 33 | <sub>Cyprus, Limassol</sub> |
+| 944 | [Arda Bozan](https://github.com/ArdaBozan) <sub>&#64;ArdaBozan</sub> | **8** | 31 | <sub>Cyprus</sub> |
+| 945 | [Maksim Orekhov](https://github.com/MaksimOrekhov) <sub>&#64;MaksimOrekhov</sub> | **8** | 28 | <sub>Larnaca, Cyprus</sub> |
+| 946 | [Alena Borisova](https://github.com/Angloya) <sub>&#64;Angloya</sub> | **8** | 26 | <sub>Cyprus</sub> |
+| 947 | [Amir Saifutdinov](https://github.com/whydidoo) <sub>&#64;whydidoo</sub> | **8** | 25 | <sub>Limassol, Cyprus</sub> |
+| 948 | [CyanStarlight](https://github.com/CyanStarlight) <sub>&#64;CyanStarlight</sub> | **8** | 24 | <sub>Nicosia, Cyprus</sub> |
+| 949 | [Iaroslav Volkov](https://github.com/minivolk) <sub>&#64;minivolk</sub> | **8** | 24 | <sub>Cyprus, Limassol</sub> |
+| 950 | [Ivan Gorbunov](https://github.com/meff34) <sub>&#64;meff34</sub> | **8** | 22 | <sub>Limassol, Cyprus</sub> |
+| 951 | [Maksim Makarov](https://github.com/mmakarov) <sub>&#64;mmakarov</sub> | **8** | 22 | <sub>Cyprus</sub> |
+| 952 | [Александр Романов](https://github.com/nitrochange) <sub>&#64;nitrochange</sub> | **8** | 22 | <sub>Cyprus</sub> |
+| 953 | [Andrey Feoktistov](https://github.com/andrey-feoktistov) <sub>&#64;andrey-feoktistov</sub> | **8** | 20 | <sub>Cyprus</sub> |
+| 954 | [PavlosDem](https://github.com/PavlosDem99) <sub>&#64;PavlosDem99</sub> | **8** | 20 | <sub>Cyprus</sub> |
+| 955 | [Yusuf Eren Çakır](https://github.com/ysferencakir) <sub>&#64;ysferencakir</sub> | **8** | 20 | <sub>Cyprus</sub> |
+| 956 | [Daniil Azarnov](https://github.com/azarnovdaniil) <sub>&#64;azarnovdaniil</sub> | **8** | 19 | <sub>Cyprus, Limassol</sub> |
+| 957 | [serebryakov7](https://github.com/serebryakov7) <sub>&#64;serebryakov7</sub> | **8** | 19 | <sub>Cyprus</sub> |
+| 958 | [Sergey Martyanov](https://github.com/bakl) <sub>&#64;bakl</sub> | **8** | 18 | <sub>Limassol, Cyprus</sub> |
+| 959 | [Ivan (John) Kosiakov](https://github.com/RAYNingTime) <sub>&#64;RAYNingTime</sub> | **8** | 18 | <sub>Cyprus</sub> |
+| 960 | [İzzet Can Öztozlu](https://github.com/Contraill) <sub>&#64;Contraill</sub> | **8** | 17 | <sub>Cyprus</sub> |
+| 961 | [Sergey Putko](https://github.com/psvmcc) <sub>&#64;psvmcc</sub> | **8** | 17 | <sub>Limassol, Cyprus</sub> |
+| 962 | [Alexander](https://github.com/7architect) <sub>&#64;7architect</sub> | **8** | 16 | <sub>Cyprus</sub> |
+| 963 | [Marios Dikaiakos](https://github.com/dikaiakos) <sub>&#64;dikaiakos</sub> | **8** | 16 | <sub>Cyprus</sub> |
+| 964 | [EVGENY MARTYNOV](https://github.com/progmev) <sub>&#64;progmev</sub> | **8** | 16 | <sub>Cyprus</sub> |
+| 965 | [Nikita Kamanin](https://github.com/DahakaLab) <sub>&#64;DahakaLab</sub> | **8** | 15 | <sub>Cyprus</sub> |
+| 966 | [Salih Topel Kaymakamoğlu](https://github.com/Salihkaymakamoglu) <sub>&#64;Salihkaymakamoglu</sub> | **8** | 15 | <sub>Cyprus</sub> |
+| 967 | [Artyom Lonsky](https://github.com/4emodan) <sub>&#64;4emodan</sub> | **8** | 14 | <sub>Cyprus</sub> |
+| 968 | [Andreas](https://github.com/andreasc1) <sub>&#64;andreasc1</sub> | **8** | 14 | <sub>Cyprus</sub> |
+| 969 | [Serhii Kravchenko](https://github.com/awrshift) <sub>&#64;awrshift</sub> | **8** | 14 | <sub>Cyprus</sub> |
+| 970 | [Dmitriy](https://github.com/bullwinkle) <sub>&#64;bullwinkle</sub> | **8** | 14 | <sub>Nicosia, Cyprus</sub> |
 | 971 | [Konstantinos Larkou](https://github.com/Larkoss) <sub>&#64;Larkoss</sub> | **8** | 14 | <sub>Cyprus</sub> |
-| 972 | [Alexander](https://github.com/7architect) <sub>&#64;7architect</sub> | **8** | 13 | <sub>Cyprus</sub> |
+| 972 | [Nicholas Messaritis](https://github.com/nikmes) <sub>&#64;nikmes</sub> | **8** | 14 | <sub>Cyprus, Nicosia</sub> |
 | 973 | [Irmak Tevfik](https://github.com/irmaktevfik) <sub>&#64;irmaktevfik</sub> | **8** | 13 | <sub>Cyprus</sub> |
 | 974 | [Engin](https://github.com/EnginKayhan) <sub>&#64;EnginKayhan</sub> | **8** | 12 | <sub>Cyprus</sub> |
-| 975 | [Dude](https://github.com/finnan444) <sub>&#64;finnan444</sub> | **8** | 12 | <sub>Limassol, Cyprus</sub> |
-| 976 | [ASIM GUNDUZ](https://github.com/licentia88) <sub>&#64;licentia88</sub> | **8** | 12 | <sub>Nicosia, Cyprus</sub> |
-| 977 | [Nader Safari](https://github.com/Nader1995) <sub>&#64;Nader1995</sub> | **8** | 12 | <sub>Beautiful Island of Cyprus</sub> |
-| 978 | [Nicholas Messaritis](https://github.com/nikmes) <sub>&#64;nikmes</sub> | **8** | 12 | <sub>Cyprus, Nicosia</sub> |
-| 979 | [Dmitry](https://github.com/Skwardlow) <sub>&#64;Skwardlow</sub> | **8** | 12 | <sub>Cyprus</sub> |
-| 980 | [Andreas Panteli](https://github.com/apanteli) <sub>&#64;apanteli</sub> | **8** | 11 | <sub>Cyprus</sub> |
-| 981 | [Emre Özgen](https://github.com/emre79mcyp) <sub>&#64;emre79mcyp</sub> | **8** | 11 | <sub>Cyprus</sub> |
-| 982 | [Şenol Korkmaz](https://github.com/sxnxl) <sub>&#64;sxnxl</sub> | **8** | 11 | <sub>Nicosia, Cyprus</sub> |
-| 983 | [Michalis Efstratiadis](https://github.com/formax68) <sub>&#64;formax68</sub> | **8** | 10 | <sub>Cyprus</sub> |
-| 984 | [Felix Ignatev](https://github.com/misterxan) <sub>&#64;misterxan</sub> | **8** | 10 | <sub>Cyprus</sub> |
-| 985 | [Charalambos Tsioutis](https://github.com/TsioutisCh) <sub>&#64;TsioutisCh</sub> | **8** | 10 | <sub>Nicosia, Cyprus</sub> |
-| 986 | [Vladimir Porokhov](https://github.com/bbelky) <sub>&#64;bbelky</sub> | **8** | 9 | <sub>Cyprus</sub> |
-| 987 | [Alexandros Georgiou](https://github.com/alexcodes16) <sub>&#64;alexcodes16</sub> | **8** | 8 | <sub>Cyprus</sub> |
-| 988 | [jannec22](https://github.com/jannec22) <sub>&#64;jannec22</sub> | **8** | 8 | <sub>Larnaca, Cyprus</sub> |
-| 989 | [Antreas Leonidou](https://github.com/ALeonidou2005) <sub>&#64;ALeonidou2005</sub> | **8** | 7 | <sub>Cyprus</sub> |
-| 990 | [Alexey Filin](https://github.com/alexfi1in) <sub>&#64;alexfi1in</sub> | **8** | 7 | <sub>Cyprus</sub> |
-| 991 | [binaryzebra](https://github.com/binaryzebra) <sub>&#64;binaryzebra</sub> | **8** | 7 | <sub>Cyprus</sub> |
-| 992 | [Marios Vasiliou](https://github.com/mariosvasiliou) <sub>&#64;mariosvasiliou</sub> | **8** | 7 | <sub>Cyprus</sub> |
-| 993 | [Mehmet Çakırkaya](https://github.com/MehmetCakirkaya) <sub>&#64;MehmetCakirkaya</sub> | **8** | 7 | <sub>Cyprus</sub> |
-| 994 | [Emre Buğra Nüzket](https://github.com/NOL1Z4R) <sub>&#64;NOL1Z4R</sub> | **8** | 7 | <sub>Kyrenia / Cyprus</sub> |
-| 995 | [Arseniy Troshin](https://github.com/arsenikt) <sub>&#64;arsenikt</sub> | **8** | 6 | <sub>Cyprus, Limassol</sub> |
-| 996 | [Mikhail Natarov](https://github.com/miknatr) <sub>&#64;miknatr</sub> | **8** | 6 | <sub>Cyprus</sub> |
-| 997 | [Panayiotis Melios](https://github.com/PanayiotisCS) <sub>&#64;PanayiotisCS</sub> | **8** | 6 | <sub>Nicosia,Cyprus</sub> |
-| 998 | [Semyon Chetvertnyh](https://github.com/semyonchetvertnyh) <sub>&#64;semyonchetvertnyh</sub> | **8** | 6 | <sub>Limassol, Cyprus</sub> |
-| 999 | [Thomas Byrnes](https://github.com/ThomasMarketImpact) <sub>&#64;ThomasMarketImpact</sub> | **8** | 6 | <sub>Cyprus</sub> |
-| 1000 | [Charalampos Hadjiantoniou](https://github.com/Vromeza) <sub>&#64;Vromeza</sub> | **8** | 6 | <sub>Cyprus</sub> |
+| 975 | [ASIM GUNDUZ](https://github.com/licentia88) <sub>&#64;licentia88</sub> | **8** | 12 | <sub>Nicosia, Cyprus</sub> |
+| 976 | [Nader Safari](https://github.com/Nader1995) <sub>&#64;Nader1995</sub> | **8** | 12 | <sub>Beautiful Island of Cyprus</sub> |
+| 977 | [Dmitry](https://github.com/Skwardlow) <sub>&#64;Skwardlow</sub> | **8** | 12 | <sub>Cyprus</sub> |
+| 978 | [Andreas Panteli](https://github.com/apanteli) <sub>&#64;apanteli</sub> | **8** | 11 | <sub>Cyprus</sub> |
+| 979 | [Emre Özgen](https://github.com/emre79mcyp) <sub>&#64;emre79mcyp</sub> | **8** | 11 | <sub>Cyprus</sub> |
+| 980 | [Şenol Korkmaz](https://github.com/sxnxl) <sub>&#64;sxnxl</sub> | **8** | 11 | <sub>Nicosia, Cyprus</sub> |
+| 981 | [Michalis Efstratiadis](https://github.com/formax68) <sub>&#64;formax68</sub> | **8** | 10 | <sub>Cyprus</sub> |
+| 982 | [Felix Ignatev](https://github.com/misterxan) <sub>&#64;misterxan</sub> | **8** | 10 | <sub>Cyprus</sub> |
+| 983 | [Charalambos Tsioutis](https://github.com/TsioutisCh) <sub>&#64;TsioutisCh</sub> | **8** | 10 | <sub>Nicosia, Cyprus</sub> |
+| 984 | [Vladimir Porokhov](https://github.com/bbelky) <sub>&#64;bbelky</sub> | **8** | 9 | <sub>Cyprus</sub> |
+| 985 | [Alexandros Georgiou](https://github.com/alexcodes16) <sub>&#64;alexcodes16</sub> | **8** | 8 | <sub>Cyprus</sub> |
+| 986 | [jannec22](https://github.com/jannec22) <sub>&#64;jannec22</sub> | **8** | 8 | <sub>Larnaca, Cyprus</sub> |
+| 987 | [Antreas Leonidou](https://github.com/ALeonidou2005) <sub>&#64;ALeonidou2005</sub> | **8** | 7 | <sub>Cyprus</sub> |
+| 988 | [Alexey Filin](https://github.com/alexfi1in) <sub>&#64;alexfi1in</sub> | **8** | 7 | <sub>Cyprus</sub> |
+| 989 | [binaryzebra](https://github.com/binaryzebra) <sub>&#64;binaryzebra</sub> | **8** | 7 | <sub>Cyprus</sub> |
+| 990 | [Marios Vasiliou](https://github.com/mariosvasiliou) <sub>&#64;mariosvasiliou</sub> | **8** | 7 | <sub>Cyprus</sub> |
+| 991 | [Mehmet Çakırkaya](https://github.com/MehmetCakirkaya) <sub>&#64;MehmetCakirkaya</sub> | **8** | 7 | <sub>Cyprus</sub> |
+| 992 | [Emre Buğra Nüzket](https://github.com/NOL1Z4R) <sub>&#64;NOL1Z4R</sub> | **8** | 7 | <sub>Kyrenia / Cyprus</sub> |
+| 993 | [Semyon Chetvertnyh](https://github.com/semyonchetvertnyh) <sub>&#64;semyonchetvertnyh</sub> | **8** | 7 | <sub>Limassol, Cyprus</sub> |
+| 994 | [Arseniy Troshin](https://github.com/arsenikt) <sub>&#64;arsenikt</sub> | **8** | 6 | <sub>Cyprus, Limassol</sub> |
+| 995 | [Mikhail Natarov](https://github.com/miknatr) <sub>&#64;miknatr</sub> | **8** | 6 | <sub>Cyprus</sub> |
+| 996 | [Panayiotis Melios](https://github.com/PanayiotisCS) <sub>&#64;PanayiotisCS</sub> | **8** | 6 | <sub>Nicosia,Cyprus</sub> |
+| 997 | [Thomas Byrnes](https://github.com/ThomasMarketImpact) <sub>&#64;ThomasMarketImpact</sub> | **8** | 6 | <sub>Cyprus</sub> |
+| 998 | [Charalampos Hadjiantoniou](https://github.com/Vromeza) <sub>&#64;Vromeza</sub> | **8** | 6 | <sub>Cyprus</sub> |
+| 999 | [xatzistnr](https://github.com/xatzistnr) <sub>&#64;xatzistnr</sub> | **8** | 6 | <sub>Cyprus</sub> |
+| 1000 | [Maxim Pecherin](https://github.com/lordoys) <sub>&#64;lordoys</sub> | **8** | 5 | <sub>Cyprus, Limassol</sub> |
 
 </details>
 
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Limassol | 184 | ████████ | #7 <a href="https://github.com/zakirullin">&#64;zakirullin</a> |
+| Limassol | 183 | ████████ | #7 <a href="https://github.com/zakirullin">&#64;zakirullin</a> |
 | Nicosia | 88 | ███▉ | #10 <a href="https://github.com/KaterinaPetrova">&#64;KaterinaPetrova</a> |
 | Paphos | 44 | █▉ | #16 <a href="https://github.com/fedosejev">&#64;fedosejev</a> |
 | Larnaca | 18 | ▊ | #8 <a href="https://github.com/bravit">&#64;bravit</a> |

@@ -37,7 +37,7 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 | 10 | 🇫🇷 <a href="./france.md">France</a> | **337k** | █▍ | <sub>&#64;elder-plinius · 26k</sub> |
 | 11 | 🇹🇷 <a href="./turkiye.md">Türkiye</a> | **277k** | █▏ | <sub>&#64;metatimeofficial · 18k</sub> |
 | 12 | 🇦🇺 <a href="./australia.md">Australia</a> | **255k** | █▏ | <sub>&#64;nicknochnack · 13k</sub> |
-| 13 | 🇪🇸 <a href="./spain.md">Spain</a> | **241k** | █ | <sub>&#64;mouredev · 38k</sub> |
+| 13 | 🇪🇸 <a href="./spain.md">Spain</a> | **232k** | █ | <sub>&#64;mouredev · 38k</sub> |
 | 14 | 🇳🇱 <a href="./netherlands.md">Netherlands</a> | **216k** | ▉ | <sub>&#64;lucasmontano · 9.7k</sub> |
 | 15 | 🇨🇭 <a href="./switzerland.md">Switzerland</a> | **216k** | ▉ | <sub>&#64;IDouble · 64k</sub> |
 
@@ -68,7 +68,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 15 | 🇲🇬 [Madagascar](./madagascar.md) | 🟡 1,000 | 13k | <sub>&#64;Kenainy-aizen · 1.2k</sub> |
 | 16 | 🇦🇴 [Angola](./angola.md) | 🟡 1,000 | 12k | <sub>&#64;ismaely · 1.1k</sub> |
 | 17 | 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟡 1,000 | 10k | <sub>&#64;sehmaluva · 1.3k</sub> |
-| 18 | 🇸🇴 [Somalia](./somalia.md) | 🟡 1,000 | 9.9k | <sub>&#64;CanoGel · 781</sub> |
+| 18 | 🇸🇴 [Somalia](./somalia.md) | 🟡 1,000 | 10.0k | <sub>&#64;CanoGel · 781</sub> |
 | 19 | 🇸🇳 [Senegal](./senegal.md) | 🟡 1,000 | 9.7k | <sub>&#64;ManuSquall · 528</sub> |
 | 20 | 🇧🇯 [Benin](./benin.md) | 🟡 1,000 | 9.7k | <sub>&#64;JideGuru · 2.2k</sub> |
 | 21 | 🇿🇲 [Zambia](./zambia.md) | 🟡 1,000 | 8.7k | <sub>&#64;malgamves · 437</sub> |
@@ -158,7 +158,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 39 | 🇴🇲 [Oman](./oman.md) | 🟡 1,000 | 8.9k | <sub>&#64;Aslemammad · 894</sub> |
 | 40 | 🇸🇾 [Syria](./syria.md) | 🟡 1,000 | 8.5k | <sub>&#64;meory101 · 728</sub> |
 | 41 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 1,000 | 7.4k | <sub>&#64;tortuvshin · 1.7k</sub> |
-| 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 5.2k | <sub>&#64;ken0225 · 428</sub> |
+| 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 5.3k | <sub>&#64;ken0225 · 428</sub> |
 | 43 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 793 | 4.6k | <sub>&#64;Kemalstudio · 248</sub> |
 | 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 1,000 | 4.5k | <sub>&#64;abdullokhonz · 435</sub> |
 | 45 | 🇧🇭 [Bahrain](./bahrain.md) | 🟢 1,000 | 3.8k | <sub>&#64;walidshaari · 720</sub> |
@@ -178,7 +178,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 1 | 🇬🇧 [United Kingdom](./united-kingdom.md) | 🟢 1,000 | 672k | <sub>&#64;mattpocock · 61k</sub> |
 | 2 | 🇩🇪 [Germany](./germany.md) | 🟢 1,000 | 435k | <sub>&#64;schacon · 14k</sub> |
 | 3 | 🇫🇷 [France](./france.md) | 🟢 1,000 | 337k | <sub>&#64;elder-plinius · 26k</sub> |
-| 4 | 🇪🇸 [Spain](./spain.md) | 🟢 1,000 | 241k | <sub>&#64;mouredev · 38k</sub> |
+| 4 | 🇪🇸 [Spain](./spain.md) | 🟢 1,000 | 232k | <sub>&#64;mouredev · 38k</sub> |
 | 5 | 🇳🇱 [Netherlands](./netherlands.md) | 🟢 1,000 | 216k | <sub>&#64;lucasmontano · 9.7k</sub> |
 | 6 | 🇨🇭 [Switzerland](./switzerland.md) | 🟡 1,000 | 216k | <sub>&#64;IDouble · 64k</sub> |
 | 7 | 🇮🇹 [Italy](./italy.md) | 🟡 1,000 | 198k | <sub>&#64;antirez · 33k</sub> |

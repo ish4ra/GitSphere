@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 793</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 793</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 397</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -813,7 +813,7 @@
 | 179 | [ChinGiz](https://github.com/CodeAssasinKing) <sub>&#64;CodeAssasinKing</sub> | **8** | 7 | <sub>Turkmenistan</sub> |
 | 180 | [Gurbangeldi](https://github.com/GurbanMC) <sub>&#64;GurbanMC</sub> | **8** | 3 | <sub>Turkemenistan/Ashgabat</sub> |
 | 181 | [Myrat](https://github.com/myrat1334) <sub>&#64;myrat1334</sub> | **8** | 3 | <sub>Turkmenistan</sub> |
-| 182 | [Mekan Baýlyýew](https://github.com/mekanio20) <sub>&#64;mekanio20</sub> | **7** | 37 | <sub>Turkmenistan</sub> |
+| 182 | [Mekan Baýlyýew](https://github.com/mekanio20) <sub>&#64;mekanio20</sub> | **7** | 36 | <sub>Turkmenistan</sub> |
 | 183 | [Yusup](https://github.com/yusup-rd) <sub>&#64;yusup-rd</sub> | **7** | 31 | <sub>Ashgabat, Turkmenistan</sub> |
 | 184 | [Mekan Agamyradov](https://github.com/Mekan-developer) <sub>&#64;Mekan-developer</sub> | **7** | 27 | <sub>Turkmenistan, Ashgabat</sub> |
 | 185 | [Merdan Kuliyev](https://github.com/KuliyevMerdan) <sub>&#64;KuliyevMerdan</sub> | **7** | 25 | <sub>Ashgabat, Turkmenistan</sub> |
@@ -1482,7 +1482,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 793 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 70 of 132 in round 2.
+- **Location discovery:** term 73 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

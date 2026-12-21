@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 624</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 634</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,23 +248,23 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/HairanRins"><img src="https://avatars.githubusercontent.com/u/159486391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HairanRins"><b>H. Rino</b></a><br><sub>&#64;HairanRins</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">66</td>
+<td><sub>Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/Nick-Kevin"><img src="https://avatars.githubusercontent.com/u/105573289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-Kevin"><b>Nick Kevin RAZAFINIRINA</b></a><br><sub>&#64;Nick-Kevin</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">39</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Raherinotoavina"><img src="https://avatars.githubusercontent.com/u/114745728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raherinotoavina"><b>RAHERINOTOAVINA Safidy Mariel</b></a><br><sub>&#64;Raherinotoavina</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">24</td>
-<td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/HairanRins"><img src="https://avatars.githubusercontent.com/u/159486391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HairanRins"><b>H. Rino</b></a><br><sub>&#64;HairanRins</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">65</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
@@ -444,31 +444,31 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/alain-nambi"><img src="https://avatars.githubusercontent.com/u/82823217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alain-nambi"><b>Alain Nambi</b></a><br><sub>&#64;alain-nambi</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">55</td>
-<td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/krishna2206"><img src="https://avatars.githubusercontent.com/u/86867653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krishna2206"><b>ANHY Krishna Narayana Fitiavana</b></a><br><sub>&#64;krishna2206</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">112</td>
 <td><sub>Fianarantsoa, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Tiavina22"><img src="https://avatars.githubusercontent.com/u/80424305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tiavina22"><b>Tiavina Ramilison</b></a><br><sub>&#64;Tiavina22</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">45</td>
 <td><sub>Antananarivo</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Nandrianina8888"><img src="https://avatars.githubusercontent.com/u/71405050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nandrianina8888"><b>Nandrianina Margaux</b></a><br><sub>&#64;Nandrianina8888</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">4</td>
 <td><sub>Antananarivo</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/alain-nambi"><img src="https://avatars.githubusercontent.com/u/82823217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alain-nambi"><b>Alain Nambi</b></a><br><sub>&#64;alain-nambi</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">55</td>
+<td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Antananarivo | 269 | ████████ | #2 <a href="https://github.com/Angellatoky">&#64;Angellatoky</a> |
 | Antananarivo Madagascar | 44 | █▎ | #3 <a href="https://github.com/DavFilsDev">&#64;DavFilsDev</a> |
-| Fianarantsoa | 29 | ▉ | #62 <a href="https://github.com/krishna2206">&#64;krishna2206</a> |
+| Fianarantsoa | 29 | ▉ | #61 <a href="https://github.com/krishna2206">&#64;krishna2206</a> |
 | Antananarivo - Madagascar | 22 | ▋ | #12 <a href="https://github.com/NajoroRabiaza">&#64;NajoroRabiaza</a> |
 | Toamasina | 15 | ▌ | #16 <a href="https://github.com/gaetan1903">&#64;gaetan1903</a> |
 | Fianarantsoa Madagascar | 10 | ▎ | #52 <a href="https://github.com/alijuvance">&#64;alijuvance</a> |

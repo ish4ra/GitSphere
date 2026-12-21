@@ -6,9 +6,9 @@
 "terms": {"count":118,"fingerprint":"118:20a0d4d2"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Peru","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-02T18:57:45Z","2025-09-12T22:01:52Z"],"cursor":"Y3Vyc29yOjgwMA==","page":17,"retrieved":800,"attempts":0},{"metric":[0,0],"created":["2022-02-09T12:49:30Z","2024-07-02T18:57:44Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T00:33:00Z","2022-02-09T12:49:29Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:59Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:59.493Z","stats":{"splits":35,"leaves":32,"pages":169}},
+"active": {"term":"Peru","kind":"users","queue":[{"metric":[0,0],"created":["2023-04-22T15:53:38Z","2024-07-02T18:57:44Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,0],"created":["2022-02-09T12:49:30Z","2023-04-22T15:53:37Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T00:33:00Z","2022-02-09T12:49:29Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:59Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:59.493Z","stats":{"splits":36,"leaves":33,"pages":174}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":204,"pages":169,"accounts":7153},
+"stats": {"requests":210,"pages":174,"accounts":7366},
 "updatedAt": "2026-11-24T01:05:59.493Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 569</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 578</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,52 +430,52 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/stephanekonan"><img src="https://avatars.githubusercontent.com/u/87937961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephanekonan"><b>Stéphane Konan</b></a><br><sub>&#64;stephanekonan</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">26</td>
+<td><sub>Abidjan, Ivory Cost</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/theboss001"><img src="https://avatars.githubusercontent.com/u/34394020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theboss001"><b>Landry Kolaï</b></a><br><sub>&#64;theboss001</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">8</td>
 <td><sub>Abidjan</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/sidevesh"><img src="https://avatars.githubusercontent.com/u/17254413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidevesh"><b>Swapnil Devesh</b></a><br><sub>&#64;sidevesh</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Zeo</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/ske-ci"><img src="https://avatars.githubusercontent.com/u/62618356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ske-ci"><b>SIGUI Kessé Emmanuel</b></a><br><sub>&#64;ske-ci</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">129</td>
 <td><sub>Abidjan, Ivory Coast</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/amarabamba"><img src="https://avatars.githubusercontent.com/u/54863836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amarabamba"><b>Amara Bamba</b></a><br><sub>&#64;amarabamba</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">27</td>
 <td><sub>Abidjan</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/DriSidibe"><img src="https://avatars.githubusercontent.com/u/105156435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DriSidibe"><b>Drissa Sidibe</b></a><br><sub>&#64;DriSidibe</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">56</td>
 <td><sub>Abidjan/Cote d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/ferdikam"><img src="https://avatars.githubusercontent.com/u/297563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferdikam"><b>Ferdinand AMOI</b></a><br><sub>&#64;ferdikam</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">41</td>
 <td><sub>Côte d&#39;Ivoire - Abidjan</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/stephanekonan"><img src="https://avatars.githubusercontent.com/u/87937961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephanekonan"><b>Stéphane Konan</b></a><br><sub>&#64;stephanekonan</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">26</td>
-<td><sub>Abidjan, Ivory Cost</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -1672,7 +1672,7 @@
 | Abidjan Cote d&#39;ivoire | 10 | ▏ | #108 <a href="https://github.com/raucheacho">&#64;raucheacho</a> |
 | Yamoussoukro | 7 | ▏ | #173 <a href="https://github.com/iDevo-ll">&#64;iDevo-ll</a> |
 | Cote d&#39;ivoire | 6 | ▏ | #223 <a href="https://github.com/seven-v73">&#64;seven-v73</a> |
-| Côte d&#39;Ivoire - Abidjan | 5 | ▏ | #64 <a href="https://github.com/ferdikam">&#64;ferdikam</a> |
+| Côte d&#39;Ivoire - Abidjan | 5 | ▏ | #65 <a href="https://github.com/ferdikam">&#64;ferdikam</a> |
 | Abidjan - Cote d&#39;Ivoire | 4 | ▏ | #47 <a href="https://github.com/ysrael-aime-ndri">&#64;ysrael-aime-ndri</a> |
 | Abidjan (Côte d&#39;Ivoire) | 3 | ▏ | #78 <a href="https://github.com/mxdjo">&#64;mxdjo</a> |
 | Abidjan (Ivory Coast) | 3 | ▏ | #228 <a href="https://github.com/felver-dev">&#64;felver-dev</a> |

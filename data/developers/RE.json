@@ -18,7 +18,7 @@
   {"rank":9,"id":"MDQ6VXNlcjE0ODAwMzU=","login":"edouard-claude","name":"Edouard CLAUDE","url":"https://github.com/edouard-claude","avatarUrl":"https://avatars.githubusercontent.com/u/1480035?s=80&v=4","followers":39,"publicRepos":74,"location":"La Réunion","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":10,"id":"MDQ6VXNlcjE4MDc1NTQ1","login":"SimplonReunion","name":"Simplon Réunion","url":"https://github.com/SimplonReunion","avatarUrl":"https://avatars.githubusercontent.com/u/18075545?s=80&v=4","followers":37,"publicRepos":32,"location":"La Réunion","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":11,"id":"U_kgDOBZCfWQ","login":"theo-futol","name":"Théo Futol","url":"https://github.com/theo-futol","avatarUrl":"https://avatars.githubusercontent.com/u/93364057?s=80&v=4","followers":34,"publicRepos":40,"location":"Saint-Denis, Réunion","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
-  {"rank":12,"id":"MDQ6VXNlcjYxNzAwMzIw","login":"Stirito","name":"Benoit Ferrere","url":"https://github.com/Stirito","avatarUrl":"https://avatars.githubusercontent.com/u/61700320?s=80&v=4","followers":32,"publicRepos":18,"location":"La Réunion","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":12,"id":"MDQ6VXNlcjYxNzAwMzIw","login":"Stirito","name":"Benoit Ferrere","url":"https://github.com/Stirito","avatarUrl":"https://avatars.githubusercontent.com/u/61700320?s=80&v=4","followers":32,"publicRepos":18,"location":"La Réunion","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":13,"id":"MDQ6VXNlcjE1MTE5","login":"Billybob","name":"Mickael","url":"https://github.com/Billybob","avatarUrl":"https://avatars.githubusercontent.com/u/15119?s=80&v=4","followers":30,"publicRepos":39,"location":"Ile de la Réunion","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":14,"id":"U_kgDOBeExHw","login":"nvagno","name":"VAGNO","url":"https://github.com/nvagno","avatarUrl":"https://avatars.githubusercontent.com/u/98644255?s=80&v=4","followers":27,"publicRepos":7,"location":"La Réunion","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":15,"id":"MDQ6VXNlcjEwMTY1ODAw","login":"bilbaoba","name":"Mathieu Delsaut","url":"https://github.com/bilbaoba","avatarUrl":"https://avatars.githubusercontent.com/u/10165800?s=80&v=4","followers":25,"publicRepos":10,"location":"Saint Denis, La Réunion","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -446,8 +446,8 @@
   {"rank":437,"id":"MDQ6VXNlcjgwNDQxNzc3","login":"zepingue","name":"Patrice L","url":"https://github.com/zepingue","avatarUrl":"https://avatars.githubusercontent.com/u/80441777?s=80&v=4","followers":0,"publicRepos":0,"location":"Réunion","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":438,"id":"U_kgDOEFIyng","login":"zhobbitone-hue","name":"TheYab974","url":"https://github.com/zhobbitone-hue","avatarUrl":"https://avatars.githubusercontent.com/u/273822366?s=80&v=4","followers":0,"publicRepos":0,"location":"Réunion","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "edcd1c3d5f21cf09",
-"updatedAt": "2026-12-21T07:38:06.331Z",
+"contentHash": "856e5e1c4af78c96",
+"updatedAt": "2026-12-21T08:18:39.712Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-21T07:38:06.331Z"
+"generatedAt": "2026-12-21T08:18:39.712Z"
 }

@@ -829,7 +829,7 @@
 | 195 | [Sujan Mongar](https://github.com/sujan-selise) <sub>&#64;sujan-selise</sub> | **2** | 0 | <sub>Thimphu</sub> |
 | 196 | [Tashi Dorji](https://github.com/ruBhutan) <sub>&#64;ruBhutan</sub> | **1** | 101 | <sub>Bhutan</sub> |
 | 197 | [Dependra Basnet](https://github.com/dependrabas) <sub>&#64;dependrabas</sub> | **1** | 63 | <sub>Thimphu</sub> |
-| 198 | [Ngawang](https://github.com/ntdorji) <sub>&#64;ntdorji</sub> | **1** | 41 | <sub>Thimphu, Bhutan</sub> |
+| 198 | [Ngawang](https://github.com/ntdorji) <sub>&#64;ntdorji</sub> | **1** | 42 | <sub>Thimphu, Bhutan</sub> |
 | 199 | [Jigme Tharchen](https://github.com/Jigme96-BHU) <sub>&#64;Jigme96-BHU</sub> | **1** | 38 | <sub>Thimphu</sub> |
 | 200 | [Pramod Tamang](https://github.com/pramodtng) <sub>&#64;pramodtng</sub> | **1** | 36 | <sub>Thimphu, Bhutan</sub> |
 | 201 | [JigmeZ](https://github.com/JigmeZ) <sub>&#64;JigmeZ</sub> | **1** | 35 | <sub>Thimphu, Bhutan</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 610</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 619</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/vivgui"><img src="https://avatars.githubusercontent.com/u/7389358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vivgui"><b>Vivian Guillen</b></a><br><sub>&#64;vivgui</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">57</td>
-<td><sub>Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/chrisvasqm"><img src="https://avatars.githubusercontent.com/u/8799179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisvasqm"><b>Christian Vasquez</b></a><br><sub>&#64;chrisvasqm</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">43</td>
 <td><sub>Santo Domingo, Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/vivgui"><img src="https://avatars.githubusercontent.com/u/7389358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vivgui"><b>Vivian Guillen</b></a><br><sub>&#64;vivgui</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">57</td>
+<td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1355,49 +1355,49 @@
 | 705 | [Edward Ceballos Camacho](https://github.com/edward-ceballos) <sub>&#64;edward-ceballos</sub> | **10** | 15 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 706 | [Solenny Peralta López](https://github.com/psolenny) <sub>&#64;psolenny</sub> | **10** | 15 | <sub>Dominican Republic</sub> |
 | 707 | [Juan Sanchez](https://github.com/dexter0323) <sub>&#64;dexter0323</sub> | **10** | 12 | <sub>Dominican Republic</sub> |
-| 708 | [Cleyrol Santana Cristopher](https://github.com/cleyrolsc) <sub>&#64;cleyrolsc</sub> | **10** | 11 | <sub>Dominican Republic</sub> |
-| 709 | [Jefri Martínez](https://github.com/jefrijmartinez) <sub>&#64;jefrijmartinez</sub> | **10** | 11 | <sub>Dominican Republic</sub> |
-| 710 | [Call me Arabe](https://github.com/Arabecoder) <sub>&#64;Arabecoder</sub> | **10** | 9 | <sub>Dominican Republic</sub> |
-| 711 | [Jamyr Carrasco F.](https://github.com/jamyrcarrasco) <sub>&#64;jamyrcarrasco</sub> | **10** | 9 | <sub>Dominican Republic</sub> |
-| 712 | [Jislein](https://github.com/jislein) <sub>&#64;jislein</sub> | **10** | 9 | <sub>Dominican Republic</sub> |
-| 713 | [Emil Barranco](https://github.com/simelbarranco) <sub>&#64;simelbarranco</sub> | **10** | 9 | <sub>Dominican Republic</sub> |
-| 714 | [Yorestarling](https://github.com/Yorestarling) <sub>&#64;Yorestarling</sub> | **10** | 9 | <sub>Dominican Republic</sub> |
-| 715 | [Ronald Santana](https://github.com/Iceheop) <sub>&#64;Iceheop</sub> | **10** | 8 | <sub>Dominican Republic</sub> |
-| 716 | [Jean Ventura](https://github.com/jeancventura) <sub>&#64;jeancventura</sub> | **10** | 8 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 717 | [Jose Bencosme](https://github.com/jlbenc) <sub>&#64;jlbenc</sub> | **10** | 8 | <sub>Dominican Republic</sub> |
-| 718 | [Pedro Luis Vega](https://github.com/pedrovegaonline) <sub>&#64;pedrovegaonline</sub> | **10** | 7 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 719 | [Reynold Morel](https://github.com/reynoldmorel) <sub>&#64;reynoldmorel</sub> | **10** | 7 | <sub>Dominican Republic</sub> |
-| 720 | [Delvi Marte](https://github.com/dmarte) <sub>&#64;dmarte</sub> | **10** | 6 | <sub>Dominican Republic</sub> |
-| 721 | [Glenn Andrés Pérez Rosario](https://github.com/glennperez) <sub>&#64;glennperez</sub> | **10** | 6 | <sub>Dominican Republic</sub> |
-| 722 | [Felix Felipe](https://github.com/Lyscri) <sub>&#64;Lyscri</sub> | **10** | 6 | <sub>Dominican Republic</sub> |
-| 723 | [Ricardo Restituyo](https://github.com/warchiefx) <sub>&#64;warchiefx</sub> | **10** | 6 | <sub>Dominican Republic</sub> |
-| 724 | [Pablo Liz](https://github.com/lithiumlab) <sub>&#64;lithiumlab</sub> | **10** | 4 | <sub>Dominican Republic</sub> |
-| 725 | [Tiff Jam](https://github.com/TiffJam) <sub>&#64;TiffJam</sub> | **10** | 4 | <sub>Dominican Republic</sub> |
-| 726 | [Enmanuel Decamps](https://github.com/decamps-enmanuel) <sub>&#64;decamps-enmanuel</sub> | **10** | 3 | <sub>Dominican Republic</sub> |
-| 727 | [Jacob Cuevas](https://github.com/jacox02) <sub>&#64;jacox02</sub> | **10** | 3 | <sub>Dominican Republic</sub> |
-| 728 | [Crhistopher Suriel](https://github.com/csuriel) <sub>&#64;csuriel</sub> | **10** | 2 | <sub>Dominican Republic</sub> |
-| 729 | [Melany O. Eusebio](https://github.com/xmelan) <sub>&#64;xmelan</sub> | **10** | 2 | <sub>Dominican Republic</sub> |
-| 730 | [José Manuel Cornelio](https://github.com/CornelioDev) <sub>&#64;CornelioDev</sub> | **10** | 1 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 731 | [edwindeleon](https://github.com/edwindeleon) <sub>&#64;edwindeleon</sub> | **9** | 134 | <sub>Dominican Republic</sub> |
-| 732 | [Jorge Tejeda Bello](https://github.com/jorgetejeda) <sub>&#64;jorgetejeda</sub> | **9** | 68 | <sub>Dominican Republic</sub> |
-| 733 | [Edwin Muñoz](https://github.com/Omeqagear) <sub>&#64;Omeqagear</sub> | **9** | 68 | <sub>Santo Domingo , Dominican Repub…</sub> |
-| 734 | [Víctor Tejada](https://github.com/MisteryPoints) <sub>&#64;MisteryPoints</sub> | **9** | 64 | <sub>Santo Domingo Dominican Republic</sub> |
-| 735 | [Carlos Garcia](https://github.com/carlosgm128) <sub>&#64;carlosgm128</sub> | **9** | 63 | <sub>Dominican Republic</sub> |
-| 736 | [Raycris](https://github.com/raycris) <sub>&#64;raycris</sub> | **9** | 57 | <sub>Dominican Republic</sub> |
-| 737 | [Luis Angel Garcia Louis](https://github.com/LuDevvv) <sub>&#64;LuDevvv</sub> | **9** | 48 | <sub>Dominican Republic</sub> |
-| 738 | [Jorge Luis](https://github.com/Jolitechrdcoder) <sub>&#64;Jolitechrdcoder</sub> | **9** | 46 | <sub>Dominican Republic</sub> |
-| 739 | [Joel Liranzo](https://github.com/joeliranzo) <sub>&#64;joeliranzo</sub> | **9** | 45 | <sub>Dominican Republic</sub> |
-| 740 | [Eriber Tejeda](https://github.com/eriber01) <sub>&#64;eriber01</sub> | **9** | 43 | <sub>Dominican Republic</sub> |
-| 741 | [Joe Suárez](https://github.com/iAmJoeDeveloper) <sub>&#64;iAmJoeDeveloper</sub> | **9** | 37 | <sub>Santo Doming, Dominican Republi…</sub> |
-| 742 | [David Medina Mena](https://github.com/imdavmena) <sub>&#64;imdavmena</sub> | **9** | 36 | <sub>Dominican Republic</sub> |
-| 743 | [Micol Peralta](https://github.com/MicolPA) <sub>&#64;MicolPA</sub> | **9** | 36 | <sub>Dominican Republic</sub> |
-| 744 | [Yunior Miguel](https://github.com/yuniorlaureano) <sub>&#64;yuniorlaureano</sub> | **9** | 36 | <sub>Dominican Republic</sub> |
-| 745 | [Said De Oleo](https://github.com/saidabel26) <sub>&#64;saidabel26</sub> | **9** | 35 | <sub>Dominican Republic, Santo Domin…</sub> |
-| 746 | [Samuel P. Moronta](https://github.com/Samuel-P-Moronta) <sub>&#64;Samuel-P-Moronta</sub> | **9** | 34 | <sub>Dominican Republic</sub> |
-| 747 | [Miguel Angel Guante Suero](https://github.com/AngelGuante) <sub>&#64;AngelGuante</sub> | **9** | 31 | <sub>Dominican Republic</sub> |
-| 748 | [Raidy Brito](https://github.com/Brito13) <sub>&#64;Brito13</sub> | **9** | 31 | <sub>Dominican Republic</sub> |
-| 749 | [Mariely Roa](https://github.com/MarielyRoa) <sub>&#64;MarielyRoa</sub> | **9** | 31 | <sub>Dominican Republic</sub> |
-| 750 | [Jesimiel Marte](https://github.com/JMarte03) <sub>&#64;JMarte03</sub> | **9** | 29 | <sub>SD, Dominican Republic 🇩🇴</sub> |
+| 708 | [Idain](https://github.com/Idain) <sub>&#64;Idain</sub> | **10** | 12 | <sub>Dominican Republic</sub> |
+| 709 | [Cleyrol Santana Cristopher](https://github.com/cleyrolsc) <sub>&#64;cleyrolsc</sub> | **10** | 11 | <sub>Dominican Republic</sub> |
+| 710 | [Jefri Martínez](https://github.com/jefrijmartinez) <sub>&#64;jefrijmartinez</sub> | **10** | 11 | <sub>Dominican Republic</sub> |
+| 711 | [Call me Arabe](https://github.com/Arabecoder) <sub>&#64;Arabecoder</sub> | **10** | 9 | <sub>Dominican Republic</sub> |
+| 712 | [Jamyr Carrasco F.](https://github.com/jamyrcarrasco) <sub>&#64;jamyrcarrasco</sub> | **10** | 9 | <sub>Dominican Republic</sub> |
+| 713 | [Jislein](https://github.com/jislein) <sub>&#64;jislein</sub> | **10** | 9 | <sub>Dominican Republic</sub> |
+| 714 | [Emil Barranco](https://github.com/simelbarranco) <sub>&#64;simelbarranco</sub> | **10** | 9 | <sub>Dominican Republic</sub> |
+| 715 | [Yorestarling](https://github.com/Yorestarling) <sub>&#64;Yorestarling</sub> | **10** | 9 | <sub>Dominican Republic</sub> |
+| 716 | [Ronald Santana](https://github.com/Iceheop) <sub>&#64;Iceheop</sub> | **10** | 8 | <sub>Dominican Republic</sub> |
+| 717 | [Jean Ventura](https://github.com/jeancventura) <sub>&#64;jeancventura</sub> | **10** | 8 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 718 | [Jose Bencosme](https://github.com/jlbenc) <sub>&#64;jlbenc</sub> | **10** | 8 | <sub>Dominican Republic</sub> |
+| 719 | [Pedro Luis Vega](https://github.com/pedrovegaonline) <sub>&#64;pedrovegaonline</sub> | **10** | 7 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 720 | [Reynold Morel](https://github.com/reynoldmorel) <sub>&#64;reynoldmorel</sub> | **10** | 7 | <sub>Dominican Republic</sub> |
+| 721 | [Delvi Marte](https://github.com/dmarte) <sub>&#64;dmarte</sub> | **10** | 6 | <sub>Dominican Republic</sub> |
+| 722 | [Glenn Andrés Pérez Rosario](https://github.com/glennperez) <sub>&#64;glennperez</sub> | **10** | 6 | <sub>Dominican Republic</sub> |
+| 723 | [Felix Felipe](https://github.com/Lyscri) <sub>&#64;Lyscri</sub> | **10** | 6 | <sub>Dominican Republic</sub> |
+| 724 | [Ricardo Restituyo](https://github.com/warchiefx) <sub>&#64;warchiefx</sub> | **10** | 6 | <sub>Dominican Republic</sub> |
+| 725 | [Pablo Liz](https://github.com/lithiumlab) <sub>&#64;lithiumlab</sub> | **10** | 4 | <sub>Dominican Republic</sub> |
+| 726 | [Tiff Jam](https://github.com/TiffJam) <sub>&#64;TiffJam</sub> | **10** | 4 | <sub>Dominican Republic</sub> |
+| 727 | [Enmanuel Decamps](https://github.com/decamps-enmanuel) <sub>&#64;decamps-enmanuel</sub> | **10** | 3 | <sub>Dominican Republic</sub> |
+| 728 | [Jacob Cuevas](https://github.com/jacox02) <sub>&#64;jacox02</sub> | **10** | 3 | <sub>Dominican Republic</sub> |
+| 729 | [Crhistopher Suriel](https://github.com/csuriel) <sub>&#64;csuriel</sub> | **10** | 2 | <sub>Dominican Republic</sub> |
+| 730 | [Melany O. Eusebio](https://github.com/xmelan) <sub>&#64;xmelan</sub> | **10** | 2 | <sub>Dominican Republic</sub> |
+| 731 | [José Manuel Cornelio](https://github.com/CornelioDev) <sub>&#64;CornelioDev</sub> | **10** | 1 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 732 | [edwindeleon](https://github.com/edwindeleon) <sub>&#64;edwindeleon</sub> | **9** | 134 | <sub>Dominican Republic</sub> |
+| 733 | [Jorge Tejeda Bello](https://github.com/jorgetejeda) <sub>&#64;jorgetejeda</sub> | **9** | 68 | <sub>Dominican Republic</sub> |
+| 734 | [Edwin Muñoz](https://github.com/Omeqagear) <sub>&#64;Omeqagear</sub> | **9** | 68 | <sub>Santo Domingo , Dominican Repub…</sub> |
+| 735 | [Víctor Tejada](https://github.com/MisteryPoints) <sub>&#64;MisteryPoints</sub> | **9** | 64 | <sub>Santo Domingo Dominican Republic</sub> |
+| 736 | [Carlos Garcia](https://github.com/carlosgm128) <sub>&#64;carlosgm128</sub> | **9** | 63 | <sub>Dominican Republic</sub> |
+| 737 | [Raycris](https://github.com/raycris) <sub>&#64;raycris</sub> | **9** | 57 | <sub>Dominican Republic</sub> |
+| 738 | [Luis Angel Garcia Louis](https://github.com/LuDevvv) <sub>&#64;LuDevvv</sub> | **9** | 48 | <sub>Dominican Republic</sub> |
+| 739 | [Jorge Luis](https://github.com/Jolitechrdcoder) <sub>&#64;Jolitechrdcoder</sub> | **9** | 46 | <sub>Dominican Republic</sub> |
+| 740 | [Joel Liranzo](https://github.com/joeliranzo) <sub>&#64;joeliranzo</sub> | **9** | 45 | <sub>Dominican Republic</sub> |
+| 741 | [Eriber Tejeda](https://github.com/eriber01) <sub>&#64;eriber01</sub> | **9** | 43 | <sub>Dominican Republic</sub> |
+| 742 | [Joe Suárez](https://github.com/iAmJoeDeveloper) <sub>&#64;iAmJoeDeveloper</sub> | **9** | 37 | <sub>Santo Doming, Dominican Republi…</sub> |
+| 743 | [David Medina Mena](https://github.com/imdavmena) <sub>&#64;imdavmena</sub> | **9** | 36 | <sub>Dominican Republic</sub> |
+| 744 | [Micol Peralta](https://github.com/MicolPA) <sub>&#64;MicolPA</sub> | **9** | 36 | <sub>Dominican Republic</sub> |
+| 745 | [Yunior Miguel](https://github.com/yuniorlaureano) <sub>&#64;yuniorlaureano</sub> | **9** | 36 | <sub>Dominican Republic</sub> |
+| 746 | [Said De Oleo](https://github.com/saidabel26) <sub>&#64;saidabel26</sub> | **9** | 35 | <sub>Dominican Republic, Santo Domin…</sub> |
+| 747 | [Samuel P. Moronta](https://github.com/Samuel-P-Moronta) <sub>&#64;Samuel-P-Moronta</sub> | **9** | 34 | <sub>Dominican Republic</sub> |
+| 748 | [Miguel Angel Guante Suero](https://github.com/AngelGuante) <sub>&#64;AngelGuante</sub> | **9** | 31 | <sub>Dominican Republic</sub> |
+| 749 | [Raidy Brito](https://github.com/Brito13) <sub>&#64;Brito13</sub> | **9** | 31 | <sub>Dominican Republic</sub> |
+| 750 | [Mariely Roa](https://github.com/MarielyRoa) <sub>&#64;MarielyRoa</sub> | **9** | 31 | <sub>Dominican Republic</sub> |
 
 </details>
 
@@ -1406,129 +1406,129 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Armando Diaz Silverio](https://github.com/godrulla) <sub>&#64;godrulla</sub> | **9** | 28 | <sub>Punta Cana, Dominican Republic</sub> |
-| 752 | [Juliano Henriquez](https://github.com/juhenriquez) <sub>&#64;juhenriquez</sub> | **9** | 28 | <sub>Dominican Republic</sub> |
-| 753 | [Rafael Saldaña Richardson](https://github.com/rsaldanar) <sub>&#64;rsaldanar</sub> | **9** | 27 | <sub>Dominican Republic</sub> |
-| 754 | [Alice Perez](https://github.com/aliceperez) <sub>&#64;aliceperez</sub> | **9** | 26 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 755 | [Jean Cornelio](https://github.com/JeanCornelio) <sub>&#64;JeanCornelio</sub> | **9** | 26 | <sub>Dominican Republic</sub> |
-| 756 | [Ronalfy Jiménez Concepción](https://github.com/Ronal9y) <sub>&#64;Ronal9y</sub> | **9** | 25 | <sub>Dominican republic</sub> |
-| 757 | [chancleta](https://github.com/chancleta) <sub>&#64;chancleta</sub> | **9** | 23 | <sub>Dominican Republic</sub> |
-| 758 | [juanpy0223](https://github.com/juanpy0223) <sub>&#64;juanpy0223</sub> | **9** | 21 | <sub>Dominican Republic</sub> |
-| 759 | [Luis Manuel Mansilla](https://github.com/luismanuelmansilla) <sub>&#64;luismanuelmansilla</sub> | **9** | 21 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 760 | [Andres Mauricio Heredia](https://github.com/turekon) <sub>&#64;turekon</sub> | **9** | 21 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 761 | [Gabriel Marte](https://github.com/gabrielmarte-dev) <sub>&#64;gabrielmarte-dev</sub> | **9** | 19 | <sub>Dominican Republic</sub> |
-| 762 | [Temístocles Roa](https://github.com/troabrea) <sub>&#64;troabrea</sub> | **9** | 19 | <sub>Dominican Republic</sub> |
-| 763 | [Joel Alcántara Burgos](https://github.com/Yondaimejab) <sub>&#64;Yondaimejab</sub> | **9** | 17 | <sub>Dominican Republic, santo domin…</sub> |
-| 764 | [Luisana Martinez Torres](https://github.com/LuisanaMTDev) <sub>&#64;LuisanaMTDev</sub> | **9** | 16 | <sub>Dominican Republic</sub> |
-| 765 | [Jean Bernard](https://github.com/jeanbernard) <sub>&#64;jeanbernard</sub> | **9** | 15 | <sub>Dominican Republic</sub> |
-| 766 | [Elvis G. Batista](https://github.com/Kakuhiry) <sub>&#64;Kakuhiry</sub> | **9** | 15 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 767 | [Rafael Tobías](https://github.com/TobiasRafael) <sub>&#64;TobiasRafael</sub> | **9** | 14 | <sub>Dominican Republic</sub> |
-| 768 | [Fernando Gruning](https://github.com/fernandogruning) <sub>&#64;fernandogruning</sub> | **9** | 13 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 769 | [Jomer Sanchez](https://github.com/jomerdevs) <sub>&#64;jomerdevs</sub> | **9** | 13 | <sub>Dominican Republic</sub> |
-| 770 | [Randi Ortiz](https://github.com/randi2993) <sub>&#64;randi2993</sub> | **9** | 13 | <sub>Dominican Republic</sub> |
-| 771 | [Juan Osiris Pimentel](https://github.com/jopimentel) <sub>&#64;jopimentel</sub> | **9** | 12 | <sub>Dominican Republic</sub> |
+| 751 | [Jesimiel Marte](https://github.com/JMarte03) <sub>&#64;JMarte03</sub> | **9** | 29 | <sub>SD, Dominican Republic 🇩🇴</sub> |
+| 752 | [Armando Diaz Silverio](https://github.com/godrulla) <sub>&#64;godrulla</sub> | **9** | 28 | <sub>Punta Cana, Dominican Republic</sub> |
+| 753 | [Juliano Henriquez](https://github.com/juhenriquez) <sub>&#64;juhenriquez</sub> | **9** | 28 | <sub>Dominican Republic</sub> |
+| 754 | [Rafael Saldaña Richardson](https://github.com/rsaldanar) <sub>&#64;rsaldanar</sub> | **9** | 27 | <sub>Dominican Republic</sub> |
+| 755 | [Alice Perez](https://github.com/aliceperez) <sub>&#64;aliceperez</sub> | **9** | 26 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 756 | [Jean Cornelio](https://github.com/JeanCornelio) <sub>&#64;JeanCornelio</sub> | **9** | 26 | <sub>Dominican Republic</sub> |
+| 757 | [Ronalfy Jiménez Concepción](https://github.com/Ronal9y) <sub>&#64;Ronal9y</sub> | **9** | 25 | <sub>Dominican republic</sub> |
+| 758 | [chancleta](https://github.com/chancleta) <sub>&#64;chancleta</sub> | **9** | 23 | <sub>Dominican Republic</sub> |
+| 759 | [juanpy0223](https://github.com/juanpy0223) <sub>&#64;juanpy0223</sub> | **9** | 21 | <sub>Dominican Republic</sub> |
+| 760 | [Luis Manuel Mansilla](https://github.com/luismanuelmansilla) <sub>&#64;luismanuelmansilla</sub> | **9** | 21 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 761 | [Andres Mauricio Heredia](https://github.com/turekon) <sub>&#64;turekon</sub> | **9** | 21 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 762 | [Gabriel Marte](https://github.com/gabrielmarte-dev) <sub>&#64;gabrielmarte-dev</sub> | **9** | 19 | <sub>Dominican Republic</sub> |
+| 763 | [Temístocles Roa](https://github.com/troabrea) <sub>&#64;troabrea</sub> | **9** | 19 | <sub>Dominican Republic</sub> |
+| 764 | [Joel Alcántara Burgos](https://github.com/Yondaimejab) <sub>&#64;Yondaimejab</sub> | **9** | 17 | <sub>Dominican Republic, santo domin…</sub> |
+| 765 | [Luisana Martinez Torres](https://github.com/LuisanaMTDev) <sub>&#64;LuisanaMTDev</sub> | **9** | 16 | <sub>Dominican Republic</sub> |
+| 766 | [Jean Bernard](https://github.com/jeanbernard) <sub>&#64;jeanbernard</sub> | **9** | 15 | <sub>Dominican Republic</sub> |
+| 767 | [Elvis G. Batista](https://github.com/Kakuhiry) <sub>&#64;Kakuhiry</sub> | **9** | 15 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 768 | [Rafael Tobías](https://github.com/TobiasRafael) <sub>&#64;TobiasRafael</sub> | **9** | 14 | <sub>Dominican Republic</sub> |
+| 769 | [Fernando Gruning](https://github.com/fernandogruning) <sub>&#64;fernandogruning</sub> | **9** | 13 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 770 | [Jomer Sanchez](https://github.com/jomerdevs) <sub>&#64;jomerdevs</sub> | **9** | 13 | <sub>Dominican Republic</sub> |
+| 771 | [Randi Ortiz](https://github.com/randi2993) <sub>&#64;randi2993</sub> | **9** | 13 | <sub>Dominican Republic</sub> |
 | 772 | [Carlos D. Hernandez C.](https://github.com/Code-Hdez) <sub>&#64;Code-Hdez</sub> | **9** | 11 | <sub>Dominican Republic</sub> |
-| 773 | [Idain](https://github.com/Idain) <sub>&#64;Idain</sub> | **9** | 11 | <sub>Dominican Republic</sub> |
-| 774 | [André Pichardo](https://github.com/andrepichardo) <sub>&#64;andrepichardo</sub> | **9** | 10 | <sub>Dominican Republic</sub> |
-| 775 | [Bernie Nicasio](https://github.com/b-nicasio) <sub>&#64;b-nicasio</sub> | **9** | 10 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 773 | [André Pichardo](https://github.com/andrepichardo) <sub>&#64;andrepichardo</sub> | **9** | 10 | <sub>Dominican Republic</sub> |
+| 774 | [Bernie Nicasio](https://github.com/b-nicasio) <sub>&#64;b-nicasio</sub> | **9** | 10 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 775 | [Miguel Jiménez](https://github.com/Miguel319) <sub>&#64;Miguel319</sub> | **9** | 10 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 776 | [Michael Pimentel](https://github.com/HeymichaelRD) <sub>&#64;HeymichaelRD</sub> | **9** | 9 | <sub>Dominican Republic</sub> |
-| 777 | [Misael Moneró](https://github.com/MorenajeRD) <sub>&#64;MorenajeRD</sub> | **9** | 7 | <sub>Dominican Republic</sub> |
-| 778 | [Jaziel Guerrero](https://github.com/JazielGuerrero) <sub>&#64;JazielGuerrero</sub> | **9** | 6 | <sub>Dominican Republic</sub> |
-| 779 | [Angel Blanco](https://github.com/NovaMage) <sub>&#64;NovaMage</sub> | **9** | 6 | <sub>Santiago, Dominican Republic</sub> |
-| 780 | [Algenis](https://github.com/evolquez) <sub>&#64;evolquez</sub> | **9** | 5 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 781 | [Wilson A. Hamilton D.](https://github.com/wilsonhamiltond) <sub>&#64;wilsonhamiltond</sub> | **9** | 5 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 782 | [angel-alrh](https://github.com/angel-alrh) <sub>&#64;angel-alrh</sub> | **9** | 4 | <sub>Dominican Republic, Santo Domin…</sub> |
-| 783 | [Argenis José Gonzalez García](https://github.com/Argenis809) <sub>&#64;Argenis809</sub> | **9** | 4 | <sub>Dominican Republic</sub> |
-| 784 | [John Michael Torres](https://github.com/JohnT2303) <sub>&#64;JohnT2303</sub> | **9** | 4 | <sub>Dominican Republic</sub> |
-| 785 | [Junior Hernandez](https://github.com/junihh) <sub>&#64;junihh</sub> | **9** | 4 | <sub>Dominican Republic</sub> |
-| 786 | [J. C. Lerebours A.](https://github.com/lereboursx) <sub>&#64;lereboursx</sub> | **9** | 3 | <sub>Dominican Republic</sub> |
-| 787 | [Ramon Adonis Sanchez Mendez](https://github.com/r-a-sanchez) <sub>&#64;r-a-sanchez</sub> | **9** | 3 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 788 | [LeonAI&#95;DO](https://github.com/Leonai-do) <sub>&#64;Leonai-do</sub> | **9** | 2 | <sub>Sosúa, Dominican Republic</sub> |
-| 789 | [Brayler Sánchez Peguero](https://github.com/BraylerSanchez) <sub>&#64;BraylerSanchez</sub> | **9** | 1 | <sub>Dominican Republic</sub> |
-| 790 | [Josué Custodio](https://github.com/JosueCustodio) <sub>&#64;JosueCustodio</sub> | **9** | 1 | <sub>Dominican Republic</sub> |
-| 791 | [🦈! Liam ꉂ(˵˃ ᗜ ˂˵) &#124; MewShark](https://github.com/MewShark) <sub>&#64;MewShark</sub> | **9** | 0 | <sub>Dominican Republic</sub> |
-| 792 | [Nomar Gómez Cabreja](https://github.com/NomarGomez) <sub>&#64;NomarGomez</sub> | **9** | 0 | <sub>Dominican Republic</sub> |
-| 793 | [Ronny Zapata](https://github.com/ronnysuero) <sub>&#64;ronnysuero</sub> | **8** | 134 | <sub>Dominican Republic</sub> |
-| 794 | [lhumeau](https://github.com/lhumeau) <sub>&#64;lhumeau</sub> | **8** | 118 | <sub>Dominican Republic</sub> |
-| 795 | [Vidal De Los Santos](https://github.com/VidalLeonardoDeLosSantosRincon) <sub>&#64;VidalLeonardoDeLosSantosRincon</sub> | **8** | 78 | <sub>Dominican Republic</sub> |
-| 796 | [Bruno Beltre](https://github.com/BrunoBeltreGuzman) <sub>&#64;BrunoBeltreGuzman</sub> | **8** | 75 | <sub>Dominican Republic</sub> |
-| 797 | [Abrahan Silverio](https://github.com/slipnox) <sub>&#64;slipnox</sub> | **8** | 70 | <sub>Dominican Republic</sub> |
-| 798 | [Oseas Arnaud Sanchez](https://github.com/OArnaudSanchez) <sub>&#64;OArnaudSanchez</sub> | **8** | 68 | <sub>Dominican Republic</sub> |
-| 799 | [Teudy J. Encarnacion](https://github.com/ImCodeMaker) <sub>&#64;ImCodeMaker</sub> | **8** | 63 | <sub>Dominican Republic</sub> |
-| 800 | [Carlos Diaz](https://github.com/CarlosDiaz12) <sub>&#64;CarlosDiaz12</sub> | **8** | 62 | <sub>Dominican Republic</sub> |
-| 801 | [Edwin Alexander Espinal Taveras](https://github.com/EdwinEspi18) <sub>&#64;EdwinEspi18</sub> | **8** | 61 | <sub>Dominican Republic</sub> |
-| 802 | [Jesus Casado](https://github.com/Casadjes) <sub>&#64;Casadjes</sub> | **8** | 56 | <sub>Dominican Republic</sub> |
-| 803 | [Maycol Perez](https://github.com/LNagad) <sub>&#64;LNagad</sub> | **8** | 55 | <sub>Dominican Republic</sub> |
-| 804 | [Lewis Silfredo Matos](https://github.com/lewissmatos) <sub>&#64;lewissmatos</sub> | **8** | 53 | <sub>Dominican Republic</sub> |
-| 805 | [Dylan&#95;ZM](https://github.com/DylanZM) <sub>&#64;DylanZM</sub> | **8** | 52 | <sub>Dominican Republic</sub> |
-| 806 | [Smerlyn Javier Eusebio Bonifacio](https://github.com/Smerlyn-Javier) <sub>&#64;Smerlyn-Javier</sub> | **8** | 52 | <sub>Dominican Republic</sub> |
-| 807 | [Francis Valoy](https://github.com/fvaloyd) <sub>&#64;fvaloyd</sub> | **8** | 46 | <sub>Dominican Republic</sub> |
-| 808 | [José Chávez](https://github.com/joseMChavez) <sub>&#64;joseMChavez</sub> | **8** | 45 | <sub>Dominican Republic</sub> |
-| 809 | [Steven Báez](https://github.com/StevenBaezFernandez) <sub>&#64;StevenBaezFernandez</sub> | **8** | 45 | <sub>Dominican Republic, Santo Domin…</sub> |
-| 810 | [Sthefany Angeles](https://github.com/AngRodSt) <sub>&#64;AngRodSt</sub> | **8** | 43 | <sub>Dominican Republic</sub> |
-| 811 | [Emilio Rosa](https://github.com/emiliorosat) <sub>&#64;emiliorosat</sub> | **8** | 42 | <sub>Dominican Republic</sub> |
-| 812 | [piercethevie](https://github.com/cb161769) <sub>&#64;cb161769</sub> | **8** | 41 | <sub>Dominican Republic</sub> |
-| 813 | [DarkRoku12](https://github.com/DarkRoku12) <sub>&#64;DarkRoku12</sub> | **8** | 41 | <sub>Dominican Republic</sub> |
-| 814 | [Kevin Féliz](https://github.com/DevKevs) <sub>&#64;DevKevs</sub> | **8** | 40 | <sub>Dominican Republic</sub> |
-| 815 | [Jeremy Polanco Lara](https://github.com/Jeremy-Polanco) <sub>&#64;Jeremy-Polanco</sub> | **8** | 38 | <sub>Dominican Republic</sub> |
-| 816 | [Edwin de Jesús Espinal Muñoz](https://github.com/Edwinesp19) <sub>&#64;Edwinesp19</sub> | **8** | 34 | <sub>Dominican Republic</sub> |
-| 817 | [Michel Casilla](https://github.com/michelcasilla) <sub>&#64;michelcasilla</sub> | **8** | 34 | <sub>Dominican Republic</sub> |
-| 818 | [Cesar Cedano Velez](https://github.com/cesarcedanov) <sub>&#64;cesarcedanov</sub> | **8** | 33 | <sub>Dominican Republic</sub> |
-| 819 | [Jean Carlos Ruiz](https://github.com/jeancarlosruiz) <sub>&#64;jeancarlosruiz</sub> | **8** | 32 | <sub>Dominican Republic</sub> |
-| 820 | [VictorG](https://github.com/YTvictorworld) <sub>&#64;YTvictorworld</sub> | **8** | 30 | <sub>Dominican Republic</sub> |
-| 821 | [Yeferson Rubio](https://github.com/YefersonR) <sub>&#64;YefersonR</sub> | **8** | 29 | <sub>Dominican Republic</sub> |
-| 822 | [Ivan Vison](https://github.com/ivanvison) <sub>&#64;ivanvison</sub> | **8** | 28 | <sub>Dominican Republic</sub> |
-| 823 | [Danluis](https://github.com/Danluis) <sub>&#64;Danluis</sub> | **8** | 27 | <sub>Dominican Republic</sub> |
-| 824 | [Jesse R. Jose](https://github.com/Jerajo) <sub>&#64;Jerajo</sub> | **8** | 27 | <sub>Dominican Republic</sub> |
-| 825 | [Jorge Gabriel Cabrera](https://github.com/llilli123) <sub>&#64;llilli123</sub> | **8** | 27 | <sub>Punta Cana, Dominican Republic</sub> |
-| 826 | [Joel Alberto B.V.](https://github.com/JoelAlBenitez) <sub>&#64;JoelAlBenitez</sub> | **8** | 26 | <sub>Dominican Republic</sub> |
-| 827 | [Jorge Ortega](https://github.com/jorgeortegap) <sub>&#64;jorgeortegap</sub> | **8** | 26 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 828 | [Javier Aquino](https://github.com/Jvasquez13) <sub>&#64;Jvasquez13</sub> | **8** | 26 | <sub>Dominican Republic</sub> |
-| 829 | [Miguel Araujo](https://github.com/Maikuh) <sub>&#64;Maikuh</sub> | **8** | 26 | <sub>Dominican Republic</sub> |
-| 830 | [Pedro De la Cruz M.](https://github.com/Pedroadlcruz) <sub>&#64;Pedroadlcruz</sub> | **8** | 25 | <sub>Dominican Republic</sub> |
-| 831 | [Cervantes Hernandez](https://github.com/cervantesh) <sub>&#64;cervantesh</sub> | **8** | 24 | <sub>Dominican Republic</sub> |
-| 832 | [Edgar Núñez](https://github.com/EJNunez1311) <sub>&#64;EJNunez1311</sub> | **8** | 24 | <sub>Dominican Republic</sub> |
-| 833 | [Julio Cesar Hernández](https://github.com/Julio-Cesar-H-T) <sub>&#64;Julio-Cesar-H-T</sub> | **8** | 24 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 834 | [Rafael Gómez](https://github.com/MastersCon) <sub>&#64;MastersCon</sub> | **8** | 24 | <sub>Dominican Republic</sub> |
-| 835 | [Alexandro mendez](https://github.com/Alexandro521) <sub>&#64;Alexandro521</sub> | **8** | 23 | <sub>Dominican Republic</sub> |
-| 836 | [Dostin santana](https://github.com/Dostindev8) <sub>&#64;Dostindev8</sub> | **8** | 23 | <sub>Dominican Republic, santo domin…</sub> |
-| 837 | [Francisco Medina](https://github.com/fjmedina21) <sub>&#64;fjmedina21</sub> | **8** | 23 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 838 | [Juan M. González R.](https://github.com/JMGonzalezR) <sub>&#64;JMGonzalezR</sub> | **8** | 23 | <sub>Dominican Republic</sub> |
-| 839 | [Marco De la cruz](https://github.com/marco-production) <sub>&#64;marco-production</sub> | **8** | 23 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 840 | [Felipe Mateo](https://github.com/fmateo05) <sub>&#64;fmateo05</sub> | **8** | 22 | <sub>Dominican Republic</sub> |
-| 841 | [Ariel Ortega](https://github.com/Ariiel08) <sub>&#64;Ariiel08</sub> | **8** | 20 | <sub>Dominican Republic</sub> |
-| 842 | [Sergio Guzmán](https://github.com/DevSergioGC) <sub>&#64;DevSergioGC</sub> | **8** | 20 | <sub>Dominican Republic</sub> |
-| 843 | [Raquel Lopez](https://github.com/raqlo) <sub>&#64;raqlo</sub> | **8** | 20 | <sub>Dominican Republic</sub> |
-| 844 | [Gian Carlos Liriano](https://github.com/giancarlos29) <sub>&#64;giancarlos29</sub> | **8** | 19 | <sub>Dominican Republic, Santo Domin…</sub> |
-| 845 | [Ivan Ubiñas](https://github.com/ivanubi) <sub>&#64;ivanubi</sub> | **8** | 19 | <sub>Santiago, Dominican Republic</sub> |
-| 846 | [Fausto Jesús De La Cruz Caminero](https://github.com/Yohanselfausto) <sub>&#64;Yohanselfausto</sub> | **8** | 19 | <sub>Dominican Republic</sub> |
-| 847 | [Angel Severino](https://github.com/aperez011) <sub>&#64;aperez011</sub> | **8** | 18 | <sub>Dominican Republic</sub> |
-| 848 | [Jean Carlos](https://github.com/jeancs21) <sub>&#64;jeancs21</sub> | **8** | 18 | <sub>Dominican Republic</sub> |
-| 849 | [Jhordany Polanco](https://github.com/JhordP) <sub>&#64;JhordP</sub> | **8** | 18 | <sub>Dominican Republic</sub> |
-| 850 | [Ariel Guzmán](https://github.com/arielgpe) <sub>&#64;arielgpe</sub> | **8** | 17 | <sub>Dominican Republic</sub> |
-| 851 | [Alexander Castillo](https://github.com/alexsancast) <sub>&#64;alexsancast</sub> | **8** | 16 | <sub>Dominican Republic</sub> |
-| 852 | [Bryan Beltrán](https://github.com/brybeltran) <sub>&#64;brybeltran</sub> | **8** | 16 | <sub>Dominican Republic</sub> |
-| 853 | [Erick Sosa](https://github.com/ericksosan) <sub>&#64;ericksosan</sub> | **8** | 16 | <sub>Dominican Republic</sub> |
-| 854 | [Moonzxxi](https://github.com/Moonzxxi) <sub>&#64;Moonzxxi</sub> | **8** | 14 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 855 | [Joas Yaminaki Díaz](https://github.com/TheYaminak) <sub>&#64;TheYaminak</sub> | **8** | 14 | <sub>Dominican Republic</sub> |
-| 856 | [Adalberto Banks Mendoza](https://github.com/AdalBMdev) <sub>&#64;AdalBMdev</sub> | **8** | 12 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 857 | [Brian Amparo](https://github.com/BrianRLD) <sub>&#64;BrianRLD</sub> | **8** | 12 | <sub>Dominican Republic</sub> |
+| 777 | [Juan Osiris Pimentel](https://github.com/jopimentel) <sub>&#64;jopimentel</sub> | **9** | 7 | <sub>Dominican Republic</sub> |
+| 778 | [Misael Moneró](https://github.com/MorenajeRD) <sub>&#64;MorenajeRD</sub> | **9** | 7 | <sub>Dominican Republic</sub> |
+| 779 | [Jaziel Guerrero](https://github.com/JazielGuerrero) <sub>&#64;JazielGuerrero</sub> | **9** | 6 | <sub>Dominican Republic</sub> |
+| 780 | [Angel Blanco](https://github.com/NovaMage) <sub>&#64;NovaMage</sub> | **9** | 6 | <sub>Santiago, Dominican Republic</sub> |
+| 781 | [Algenis](https://github.com/evolquez) <sub>&#64;evolquez</sub> | **9** | 5 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 782 | [Wilson A. Hamilton D.](https://github.com/wilsonhamiltond) <sub>&#64;wilsonhamiltond</sub> | **9** | 5 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 783 | [angel-alrh](https://github.com/angel-alrh) <sub>&#64;angel-alrh</sub> | **9** | 4 | <sub>Dominican Republic, Santo Domin…</sub> |
+| 784 | [Argenis José Gonzalez García](https://github.com/Argenis809) <sub>&#64;Argenis809</sub> | **9** | 4 | <sub>Dominican Republic</sub> |
+| 785 | [John Michael Torres](https://github.com/JohnT2303) <sub>&#64;JohnT2303</sub> | **9** | 4 | <sub>Dominican Republic</sub> |
+| 786 | [Junior Hernandez](https://github.com/junihh) <sub>&#64;junihh</sub> | **9** | 4 | <sub>Dominican Republic</sub> |
+| 787 | [J. C. Lerebours A.](https://github.com/lereboursx) <sub>&#64;lereboursx</sub> | **9** | 3 | <sub>Dominican Republic</sub> |
+| 788 | [Ramon Adonis Sanchez Mendez](https://github.com/r-a-sanchez) <sub>&#64;r-a-sanchez</sub> | **9** | 3 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 789 | [LeonAI&#95;DO](https://github.com/Leonai-do) <sub>&#64;Leonai-do</sub> | **9** | 2 | <sub>Sosúa, Dominican Republic</sub> |
+| 790 | [Brayler Sánchez Peguero](https://github.com/BraylerSanchez) <sub>&#64;BraylerSanchez</sub> | **9** | 1 | <sub>Dominican Republic</sub> |
+| 791 | [Josué Custodio](https://github.com/JosueCustodio) <sub>&#64;JosueCustodio</sub> | **9** | 1 | <sub>Dominican Republic</sub> |
+| 792 | [🦈! Liam ꉂ(˵˃ ᗜ ˂˵) &#124; MewShark](https://github.com/MewShark) <sub>&#64;MewShark</sub> | **9** | 0 | <sub>Dominican Republic</sub> |
+| 793 | [Nomar Gómez Cabreja](https://github.com/NomarGomez) <sub>&#64;NomarGomez</sub> | **9** | 0 | <sub>Dominican Republic</sub> |
+| 794 | [Ronny Zapata](https://github.com/ronnysuero) <sub>&#64;ronnysuero</sub> | **8** | 134 | <sub>Dominican Republic</sub> |
+| 795 | [lhumeau](https://github.com/lhumeau) <sub>&#64;lhumeau</sub> | **8** | 118 | <sub>Dominican Republic</sub> |
+| 796 | [Vidal De Los Santos](https://github.com/VidalLeonardoDeLosSantosRincon) <sub>&#64;VidalLeonardoDeLosSantosRincon</sub> | **8** | 78 | <sub>Dominican Republic</sub> |
+| 797 | [Bruno Beltre](https://github.com/BrunoBeltreGuzman) <sub>&#64;BrunoBeltreGuzman</sub> | **8** | 75 | <sub>Dominican Republic</sub> |
+| 798 | [Abrahan Silverio](https://github.com/slipnox) <sub>&#64;slipnox</sub> | **8** | 70 | <sub>Dominican Republic</sub> |
+| 799 | [Oseas Arnaud Sanchez](https://github.com/OArnaudSanchez) <sub>&#64;OArnaudSanchez</sub> | **8** | 68 | <sub>Dominican Republic</sub> |
+| 800 | [Teudy J. Encarnacion](https://github.com/ImCodeMaker) <sub>&#64;ImCodeMaker</sub> | **8** | 63 | <sub>Dominican Republic</sub> |
+| 801 | [Carlos Diaz](https://github.com/CarlosDiaz12) <sub>&#64;CarlosDiaz12</sub> | **8** | 62 | <sub>Dominican Republic</sub> |
+| 802 | [Edwin Alexander Espinal Taveras](https://github.com/EdwinEspi18) <sub>&#64;EdwinEspi18</sub> | **8** | 61 | <sub>Dominican Republic</sub> |
+| 803 | [Jesus Casado](https://github.com/Casadjes) <sub>&#64;Casadjes</sub> | **8** | 56 | <sub>Dominican Republic</sub> |
+| 804 | [Maycol Perez](https://github.com/LNagad) <sub>&#64;LNagad</sub> | **8** | 55 | <sub>Dominican Republic</sub> |
+| 805 | [Lewis Silfredo Matos](https://github.com/lewissmatos) <sub>&#64;lewissmatos</sub> | **8** | 53 | <sub>Dominican Republic</sub> |
+| 806 | [Dylan&#95;ZM](https://github.com/DylanZM) <sub>&#64;DylanZM</sub> | **8** | 52 | <sub>Dominican Republic</sub> |
+| 807 | [Smerlyn Javier Eusebio Bonifacio](https://github.com/Smerlyn-Javier) <sub>&#64;Smerlyn-Javier</sub> | **8** | 52 | <sub>Dominican Republic</sub> |
+| 808 | [Francis Valoy](https://github.com/fvaloyd) <sub>&#64;fvaloyd</sub> | **8** | 46 | <sub>Dominican Republic</sub> |
+| 809 | [José Chávez](https://github.com/joseMChavez) <sub>&#64;joseMChavez</sub> | **8** | 45 | <sub>Dominican Republic</sub> |
+| 810 | [Steven Báez](https://github.com/StevenBaezFernandez) <sub>&#64;StevenBaezFernandez</sub> | **8** | 45 | <sub>Dominican Republic, Santo Domin…</sub> |
+| 811 | [Sthefany Angeles](https://github.com/AngRodSt) <sub>&#64;AngRodSt</sub> | **8** | 43 | <sub>Dominican Republic</sub> |
+| 812 | [Emilio Rosa](https://github.com/emiliorosat) <sub>&#64;emiliorosat</sub> | **8** | 42 | <sub>Dominican Republic</sub> |
+| 813 | [piercethevie](https://github.com/cb161769) <sub>&#64;cb161769</sub> | **8** | 41 | <sub>Dominican Republic</sub> |
+| 814 | [DarkRoku12](https://github.com/DarkRoku12) <sub>&#64;DarkRoku12</sub> | **8** | 41 | <sub>Dominican Republic</sub> |
+| 815 | [Kevin Féliz](https://github.com/DevKevs) <sub>&#64;DevKevs</sub> | **8** | 40 | <sub>Dominican Republic</sub> |
+| 816 | [Jeremy Polanco Lara](https://github.com/Jeremy-Polanco) <sub>&#64;Jeremy-Polanco</sub> | **8** | 38 | <sub>Dominican Republic</sub> |
+| 817 | [Edwin de Jesús Espinal Muñoz](https://github.com/Edwinesp19) <sub>&#64;Edwinesp19</sub> | **8** | 34 | <sub>Dominican Republic</sub> |
+| 818 | [Michel Casilla](https://github.com/michelcasilla) <sub>&#64;michelcasilla</sub> | **8** | 34 | <sub>Dominican Republic</sub> |
+| 819 | [Cesar Cedano Velez](https://github.com/cesarcedanov) <sub>&#64;cesarcedanov</sub> | **8** | 33 | <sub>Dominican Republic</sub> |
+| 820 | [Jean Carlos Ruiz](https://github.com/jeancarlosruiz) <sub>&#64;jeancarlosruiz</sub> | **8** | 32 | <sub>Dominican Republic</sub> |
+| 821 | [VictorG](https://github.com/YTvictorworld) <sub>&#64;YTvictorworld</sub> | **8** | 30 | <sub>Dominican Republic</sub> |
+| 822 | [Yeferson Rubio](https://github.com/YefersonR) <sub>&#64;YefersonR</sub> | **8** | 29 | <sub>Dominican Republic</sub> |
+| 823 | [Ivan Vison](https://github.com/ivanvison) <sub>&#64;ivanvison</sub> | **8** | 28 | <sub>Dominican Republic</sub> |
+| 824 | [Danluis](https://github.com/Danluis) <sub>&#64;Danluis</sub> | **8** | 27 | <sub>Dominican Republic</sub> |
+| 825 | [Jesse R. Jose](https://github.com/Jerajo) <sub>&#64;Jerajo</sub> | **8** | 27 | <sub>Dominican Republic</sub> |
+| 826 | [Jorge Gabriel Cabrera](https://github.com/llilli123) <sub>&#64;llilli123</sub> | **8** | 27 | <sub>Punta Cana, Dominican Republic</sub> |
+| 827 | [Miguel Araujo](https://github.com/Maikuh) <sub>&#64;Maikuh</sub> | **8** | 27 | <sub>Dominican Republic</sub> |
+| 828 | [Cervantes Hernandez](https://github.com/cervantesh) <sub>&#64;cervantesh</sub> | **8** | 26 | <sub>Dominican Republic</sub> |
+| 829 | [Joel Alberto B.V.](https://github.com/JoelAlBenitez) <sub>&#64;JoelAlBenitez</sub> | **8** | 26 | <sub>Dominican Republic</sub> |
+| 830 | [Jorge Ortega](https://github.com/jorgeortegap) <sub>&#64;jorgeortegap</sub> | **8** | 26 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 831 | [Javier Aquino](https://github.com/Jvasquez13) <sub>&#64;Jvasquez13</sub> | **8** | 26 | <sub>Dominican Republic</sub> |
+| 832 | [Pedro De la Cruz M.](https://github.com/Pedroadlcruz) <sub>&#64;Pedroadlcruz</sub> | **8** | 25 | <sub>Dominican Republic</sub> |
+| 833 | [Dostin santana](https://github.com/Dostindev8) <sub>&#64;Dostindev8</sub> | **8** | 24 | <sub>Dominican Republic, santo domin…</sub> |
+| 834 | [Edgar Núñez](https://github.com/EJNunez1311) <sub>&#64;EJNunez1311</sub> | **8** | 24 | <sub>Dominican Republic</sub> |
+| 835 | [Julio Cesar Hernández](https://github.com/Julio-Cesar-H-T) <sub>&#64;Julio-Cesar-H-T</sub> | **8** | 24 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 836 | [Rafael Gómez](https://github.com/MastersCon) <sub>&#64;MastersCon</sub> | **8** | 24 | <sub>Dominican Republic</sub> |
+| 837 | [Alexandro mendez](https://github.com/Alexandro521) <sub>&#64;Alexandro521</sub> | **8** | 23 | <sub>Dominican Republic</sub> |
+| 838 | [Francisco Medina](https://github.com/fjmedina21) <sub>&#64;fjmedina21</sub> | **8** | 23 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 839 | [Juan M. González R.](https://github.com/JMGonzalezR) <sub>&#64;JMGonzalezR</sub> | **8** | 23 | <sub>Dominican Republic</sub> |
+| 840 | [Marco De la cruz](https://github.com/marco-production) <sub>&#64;marco-production</sub> | **8** | 23 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 841 | [Felipe Mateo](https://github.com/fmateo05) <sub>&#64;fmateo05</sub> | **8** | 22 | <sub>Dominican Republic</sub> |
+| 842 | [Ariel Ortega](https://github.com/Ariiel08) <sub>&#64;Ariiel08</sub> | **8** | 20 | <sub>Dominican Republic</sub> |
+| 843 | [Sergio Guzmán](https://github.com/DevSergioGC) <sub>&#64;DevSergioGC</sub> | **8** | 20 | <sub>Dominican Republic</sub> |
+| 844 | [Raquel Lopez](https://github.com/raqlo) <sub>&#64;raqlo</sub> | **8** | 20 | <sub>Dominican Republic</sub> |
+| 845 | [Gian Carlos Liriano](https://github.com/giancarlos29) <sub>&#64;giancarlos29</sub> | **8** | 19 | <sub>Dominican Republic, Santo Domin…</sub> |
+| 846 | [Ivan Ubiñas](https://github.com/ivanubi) <sub>&#64;ivanubi</sub> | **8** | 19 | <sub>Santiago, Dominican Republic</sub> |
+| 847 | [Fausto Jesús De La Cruz Caminero](https://github.com/Yohanselfausto) <sub>&#64;Yohanselfausto</sub> | **8** | 19 | <sub>Dominican Republic</sub> |
+| 848 | [Angel Severino](https://github.com/aperez011) <sub>&#64;aperez011</sub> | **8** | 18 | <sub>Dominican Republic</sub> |
+| 849 | [Jean Carlos](https://github.com/jeancs21) <sub>&#64;jeancs21</sub> | **8** | 18 | <sub>Dominican Republic</sub> |
+| 850 | [Jhordany Polanco](https://github.com/JhordP) <sub>&#64;JhordP</sub> | **8** | 18 | <sub>Dominican Republic</sub> |
+| 851 | [Ariel Guzmán](https://github.com/arielgpe) <sub>&#64;arielgpe</sub> | **8** | 17 | <sub>Dominican Republic</sub> |
+| 852 | [Alexander Castillo](https://github.com/alexsancast) <sub>&#64;alexsancast</sub> | **8** | 16 | <sub>Dominican Republic</sub> |
+| 853 | [Bryan Beltrán](https://github.com/brybeltran) <sub>&#64;brybeltran</sub> | **8** | 16 | <sub>Dominican Republic</sub> |
+| 854 | [Erick Sosa](https://github.com/ericksosan) <sub>&#64;ericksosan</sub> | **8** | 16 | <sub>Dominican Republic</sub> |
+| 855 | [Moonzxxi](https://github.com/Moonzxxi) <sub>&#64;Moonzxxi</sub> | **8** | 14 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 856 | [Joas Yaminaki Díaz](https://github.com/TheYaminak) <sub>&#64;TheYaminak</sub> | **8** | 14 | <sub>Dominican Republic</sub> |
+| 857 | [Adalberto Banks Mendoza](https://github.com/AdalBMdev) <sub>&#64;AdalBMdev</sub> | **8** | 12 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 858 | [Wilson Castillo](https://github.com/wcastillo01) <sub>&#64;wcastillo01</sub> | **8** | 12 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 859 | [Luis Alberto](https://github.com/albert509) <sub>&#64;albert509</sub> | **8** | 10 | <sub>Dominican Republic</sub> |
-| 860 | [Kevin Mendez](https://github.com/CallMeBull3t) <sub>&#64;CallMeBull3t</sub> | **8** | 10 | <sub>Dominican Republic</sub> |
-| 861 | [Emmanuel Espinal](https://github.com/m4nespin) <sub>&#64;m4nespin</sub> | **8** | 10 | <sub>Dominican Republic</sub> |
-| 862 | [Miguel Jiménez](https://github.com/Miguel319) <sub>&#64;Miguel319</sub> | **8** | 10 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 863 | [Christian Abreu](https://github.com/Christian64) <sub>&#64;Christian64</sub> | **8** | 9 | <sub>Dominican Republic</sub> |
-| 864 | [Gamal Jastram](https://github.com/GamalFJ) <sub>&#64;GamalFJ</sub> | **8** | 9 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 865 | [Maria Mera](https://github.com/mariamera) <sub>&#64;mariamera</sub> | **8** | 9 | <sub>Santiago. Dominican Republic</sub> |
-| 866 | [Alvaro J. Minyety](https://github.com/minyettyvz) <sub>&#64;minyettyvz</sub> | **8** | 9 | <sub>Dominican Republic</sub> |
-| 867 | [Yoensi Arias](https://github.com/YoensiAr) <sub>&#64;YoensiAr</sub> | **8** | 8 | <sub>Dominican Republic</sub> |
+| 859 | [Emmanuel Espinal](https://github.com/m4nespin) <sub>&#64;m4nespin</sub> | **8** | 11 | <sub>Dominican Republic</sub> |
+| 860 | [Luis Alberto](https://github.com/albert509) <sub>&#64;albert509</sub> | **8** | 10 | <sub>Dominican Republic</sub> |
+| 861 | [Kevin Mendez](https://github.com/CallMeBull3t) <sub>&#64;CallMeBull3t</sub> | **8** | 10 | <sub>Dominican Republic</sub> |
+| 862 | [Christian Abreu](https://github.com/Christian64) <sub>&#64;Christian64</sub> | **8** | 9 | <sub>Dominican Republic</sub> |
+| 863 | [Gamal Jastram](https://github.com/GamalFJ) <sub>&#64;GamalFJ</sub> | **8** | 9 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 864 | [Maria Mera](https://github.com/mariamera) <sub>&#64;mariamera</sub> | **8** | 9 | <sub>Santiago. Dominican Republic</sub> |
+| 865 | [Alvaro J. Minyety](https://github.com/minyettyvz) <sub>&#64;minyettyvz</sub> | **8** | 9 | <sub>Dominican Republic</sub> |
+| 866 | [Yoensi Arias](https://github.com/YoensiAr) <sub>&#64;YoensiAr</sub> | **8** | 8 | <sub>Dominican Republic</sub> |
+| 867 | [J. Alexandra Cruz](https://github.com/AlexandraCruz) <sub>&#64;AlexandraCruz</sub> | **8** | 7 | <sub>Dominican Republic</sub> |
 | 868 | [Darlin Arias](https://github.com/drlncode) <sub>&#64;drlncode</sub> | **8** | 7 | <sub>Dominican Republic</sub> |
 | 869 | [Ender Araujo-Gutiérrez](https://github.com/EnderAraujo) <sub>&#64;EnderAraujo</sub> | **8** | 7 | <sub>Dominican Republic</sub> |
 | 870 | [Felipe Fermin](https://github.com/felipefermin) <sub>&#64;felipefermin</sub> | **8** | 7 | <sub>Dominican Republic</sub> |
 | 871 | [Jose Joaquin Frometa](https://github.com/jfrometa) <sub>&#64;jfrometa</sub> | **8** | 7 | <sub>Dominican Republic</sub> |
 | 872 | [Eric Soto](https://github.com/ericsotoexe) <sub>&#64;ericsotoexe</sub> | **8** | 6 | <sub>Dominican Republic</sub> |
-| 873 | [MasterGL](https://github.com/mastergl01) <sub>&#64;mastergl01</sub> | **8** | 6 | <sub>Dominican Republic</sub> |
+| 873 | [Leandro Gómez](https://github.com/mastergl01) <sub>&#64;mastergl01</sub> | **8** | 6 | <sub>Dominican Republic</sub> |
 | 874 | [Paul Paniagua](https://github.com/pauljosepq) <sub>&#64;pauljosepq</sub> | **8** | 6 | <sub>Dominican Republic</sub> |
 | 875 | [Santa Corneille](https://github.com/santa82) <sub>&#64;santa82</sub> | **8** | 6 | <sub>Dominican Republic</sub> |
 | 876 | [Alejandro Castillo](https://github.com/alejandroCarive) <sub>&#64;alejandroCarive</sub> | **8** | 5 | <sub>Dominican Republic</sub> |
@@ -1540,28 +1540,28 @@
 | 882 | [Ariel Gomez](https://github.com/ArielGomeX) <sub>&#64;ArielGomeX</sub> | **8** | 2 | <sub>Dominican Republic</sub> |
 | 883 | [Dariel Robles](https://github.com/DarielNr) <sub>&#64;DarielNr</sub> | **8** | 2 | <sub>Dominican Republic, Santo Domin…</sub> |
 | 884 | [CibaoDev](https://github.com/cibaodev) <sub>&#64;cibaodev</sub> | **8** | 1 | <sub>Dominican Republic</sub> |
-| 885 | [Jean Abreu](https://github.com/jeanabreu) <sub>&#64;jeanabreu</sub> | **7** | 110 | <sub>Dominican Republic</sub> |
-| 886 | [José Saúl Burgos](https://github.com/Osmait) <sub>&#64;Osmait</sub> | **7** | 110 | <sub>Santiago, Dominican Republic</sub> |
-| 887 | [Jorge Augusto Rodriguez Encarnacion](https://github.com/jsalio) <sub>&#64;jsalio</sub> | **7** | 104 | <sub>Dominican Republic</sub> |
-| 888 | [Sorraimi Rivas](https://github.com/SorraimiRivas) <sub>&#64;SorraimiRivas</sub> | **7** | 88 | <sub>Dominican Republic</sub> |
-| 889 | [Frádely Diloné](https://github.com/fradelycodes) <sub>&#64;fradelycodes</sub> | **7** | 76 | <sub>Dominican Republic</sub> |
-| 890 | [Luis Tejada](https://github.com/luistejadaa) <sub>&#64;luistejadaa</sub> | **7** | 67 | <sub>Dominican Republic</sub> |
-| 891 | [Edser Solís](https://github.com/edser-pcg) <sub>&#64;edser-pcg</sub> | **7** | 54 | <sub>Dominican Republic</sub> |
-| 892 | [Michael David Robles Fermin](https://github.com/iClexi) <sub>&#64;iClexi</sub> | **7** | 47 | <sub>Dominican Republic</sub> |
-| 893 | [Jayslen](https://github.com/Jayslen) <sub>&#64;Jayslen</sub> | **7** | 47 | <sub>Dominican Republic</sub> |
-| 894 | [Ivan Verges](https://github.com/ivan-verges) <sub>&#64;ivan-verges</sub> | **7** | 43 | <sub>Dominican Republic</sub> |
-| 895 | [Frangel Hernandez](https://github.com/frangelh) <sub>&#64;frangelh</sub> | **7** | 42 | <sub>Santiago, Dominican Republic</sub> |
-| 896 | [Cesar Ogando](https://github.com/enmanuel0112) <sub>&#64;enmanuel0112</sub> | **7** | 39 | <sub>Dominican Republic</sub> |
-| 897 | [Jhomiguel Florian](https://github.com/Jhomiguel) <sub>&#64;Jhomiguel</sub> | **7** | 39 | <sub>Dominican Republic</sub> |
-| 898 | [Fernando Cornielle](https://github.com/FCornielle) <sub>&#64;FCornielle</sub> | **7** | 36 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 899 | [Elía Toribio Guillén](https://github.com/EliaTG) <sub>&#64;EliaTG</sub> | **7** | 33 | <sub>Dominican Republic, Santo Domin…</sub> |
-| 900 | [Odil Martinez](https://github.com/OdilDev10) <sub>&#64;OdilDev10</sub> | **7** | 33 | <sub>Dominican Republic</sub> |
-| 901 | [Nicole Marie](https://github.com/NMarieXPA) <sub>&#64;NMarieXPA</sub> | **7** | 31 | <sub>Dominican Republic</sub> |
-| 902 | [Felix Natanael Abad](https://github.com/Nethanzel) <sub>&#64;Nethanzel</sub> | **7** | 29 | <sub>Dominican Republic</sub> |
-| 903 | [Bryan](https://github.com/bryancodesjs) <sub>&#64;bryancodesjs</sub> | **7** | 27 | <sub>Dominican Republic</sub> |
-| 904 | [Daviel Antonio Jiménez Comas](https://github.com/davieljimenez) <sub>&#64;davieljimenez</sub> | **7** | 27 | <sub>Dominican Republic</sub> |
-| 905 | [Eduardo De La Cruz](https://github.com/eduardolluis) <sub>&#64;eduardolluis</sub> | **7** | 26 | <sub>Dominican Republic</sub> |
-| 906 | [axel](https://github.com/axeljm0) <sub>&#64;axeljm0</sub> | **7** | 25 | <sub>San Cristobal, Dominican Republ…</sub> |
+| 885 | [Eddy](https://github.com/eddy1609) <sub>&#64;eddy1609</sub> | **8** | 1 | <sub>Dominican Republic</sub> |
+| 886 | [Jean Abreu](https://github.com/jeanabreu) <sub>&#64;jeanabreu</sub> | **7** | 110 | <sub>Dominican Republic</sub> |
+| 887 | [José Saúl Burgos](https://github.com/Osmait) <sub>&#64;Osmait</sub> | **7** | 110 | <sub>Santiago, Dominican Republic</sub> |
+| 888 | [Jorge Augusto Rodriguez Encarnacion](https://github.com/jsalio) <sub>&#64;jsalio</sub> | **7** | 104 | <sub>Dominican Republic</sub> |
+| 889 | [Sorraimi Rivas](https://github.com/SorraimiRivas) <sub>&#64;SorraimiRivas</sub> | **7** | 88 | <sub>Dominican Republic</sub> |
+| 890 | [Frádely Diloné](https://github.com/fradelycodes) <sub>&#64;fradelycodes</sub> | **7** | 76 | <sub>Dominican Republic</sub> |
+| 891 | [Luis Tejada](https://github.com/luistejadaa) <sub>&#64;luistejadaa</sub> | **7** | 67 | <sub>Dominican Republic</sub> |
+| 892 | [Edser Solís](https://github.com/edser-pcg) <sub>&#64;edser-pcg</sub> | **7** | 54 | <sub>Dominican Republic</sub> |
+| 893 | [Michael David Robles Fermin](https://github.com/iClexi) <sub>&#64;iClexi</sub> | **7** | 47 | <sub>Dominican Republic</sub> |
+| 894 | [Jayslen](https://github.com/Jayslen) <sub>&#64;Jayslen</sub> | **7** | 47 | <sub>Dominican Republic</sub> |
+| 895 | [Ivan Verges](https://github.com/ivan-verges) <sub>&#64;ivan-verges</sub> | **7** | 43 | <sub>Dominican Republic</sub> |
+| 896 | [Frangel Hernandez](https://github.com/frangelh) <sub>&#64;frangelh</sub> | **7** | 42 | <sub>Santiago, Dominican Republic</sub> |
+| 897 | [Cesar Ogando](https://github.com/enmanuel0112) <sub>&#64;enmanuel0112</sub> | **7** | 39 | <sub>Dominican Republic</sub> |
+| 898 | [Jhomiguel Florian](https://github.com/Jhomiguel) <sub>&#64;Jhomiguel</sub> | **7** | 39 | <sub>Dominican Republic</sub> |
+| 899 | [Fernando Cornielle](https://github.com/FCornielle) <sub>&#64;FCornielle</sub> | **7** | 36 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 900 | [Elía Toribio Guillén](https://github.com/EliaTG) <sub>&#64;EliaTG</sub> | **7** | 33 | <sub>Dominican Republic, Santo Domin…</sub> |
+| 901 | [Odil Martinez](https://github.com/OdilDev10) <sub>&#64;OdilDev10</sub> | **7** | 33 | <sub>Dominican Republic</sub> |
+| 902 | [Nicole Marie](https://github.com/NMarieXPA) <sub>&#64;NMarieXPA</sub> | **7** | 31 | <sub>Dominican Republic</sub> |
+| 903 | [Felix Natanael Abad](https://github.com/Nethanzel) <sub>&#64;Nethanzel</sub> | **7** | 29 | <sub>Dominican Republic</sub> |
+| 904 | [Bryan](https://github.com/bryancodesjs) <sub>&#64;bryancodesjs</sub> | **7** | 27 | <sub>Dominican Republic</sub> |
+| 905 | [Daviel Antonio Jiménez Comas](https://github.com/davieljimenez) <sub>&#64;davieljimenez</sub> | **7** | 27 | <sub>Dominican Republic</sub> |
+| 906 | [Eduardo De La Cruz](https://github.com/eduardolluis) <sub>&#64;eduardolluis</sub> | **7** | 26 | <sub>Dominican Republic</sub> |
 | 907 | [luisferllub230](https://github.com/luisferllub230) <sub>&#64;luisferllub230</sub> | **7** | 25 | <sub>dominican republic</sub> |
 | 908 | [LuiTzY](https://github.com/LuiTzY) <sub>&#64;LuiTzY</sub> | **7** | 25 | <sub>Dominican Republic</sub> |
 | 909 | [Victor Sanchez](https://github.com/TDWTheMaster) <sub>&#64;TDWTheMaster</sub> | **7** | 25 | <sub>RD, Dominican Republic</sub> |
@@ -1584,78 +1584,78 @@
 | 926 | [Raylin](https://github.com/raylinanthony) <sub>&#64;raylinanthony</sub> | **7** | 19 | <sub>Dominican Republic</sub> |
 | 927 | [Eudys Medina](https://github.com/edward2mv) <sub>&#64;edward2mv</sub> | **7** | 18 | <sub>Dominican Republic</sub> |
 | 928 | [Elisardo Felix](https://github.com/elisardofelix) <sub>&#64;elisardofelix</sub> | **7** | 18 | <sub>Dominican Republic</sub> |
-| 929 | [David De La Hoz](https://github.com/daviddelahoz) <sub>&#64;daviddelahoz</sub> | **7** | 16 | <sub>Dominican Republic</sub> |
-| 930 | [Milton Ginebra](https://github.com/miltonjginebra) <sub>&#64;miltonjginebra</sub> | **7** | 16 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 929 | [Milton Ginebra](https://github.com/miltonjginebra) <sub>&#64;miltonjginebra</sub> | **7** | 17 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 930 | [David De La Hoz](https://github.com/daviddelahoz) <sub>&#64;daviddelahoz</sub> | **7** | 16 | <sub>Dominican Republic</sub> |
 | 931 | [Raul Caminero](https://github.com/raulcaminero) <sub>&#64;raulcaminero</sub> | **7** | 16 | <sub>Dominican Republic</sub> |
-| 932 | [Ruben Alexander](https://github.com/myticalruben) <sub>&#64;myticalruben</sub> | **7** | 15 | <sub>Dominican Republic</sub> |
-| 933 | [Yeison Lapaix Angomas](https://github.com/yeisonpx) <sub>&#64;yeisonpx</sub> | **7** | 15 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 934 | [Jonathan Montero](https://github.com/itskenshin) <sub>&#64;itskenshin</sub> | **7** | 14 | <sub>Dominican Republic</sub> |
-| 935 | [Noel Paredes](https://github.com/noelparedes) <sub>&#64;noelparedes</sub> | **7** | 14 | <sub>Dominican Republic</sub> |
-| 936 | [ing. Genesis G. Rosario](https://github.com/ingGGRM) <sub>&#64;ingGGRM</sub> | **7** | 13 | <sub>Dominican Republic</sub> |
+| 932 | [Yeison Lapaix Angomas](https://github.com/yeisonpx) <sub>&#64;yeisonpx</sub> | **7** | 15 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 933 | [Jonathan Montero](https://github.com/itskenshin) <sub>&#64;itskenshin</sub> | **7** | 14 | <sub>Dominican Republic</sub> |
+| 934 | [Noel Paredes](https://github.com/noelparedes) <sub>&#64;noelparedes</sub> | **7** | 14 | <sub>Dominican Republic</sub> |
+| 935 | [ing. Genesis G. Rosario](https://github.com/ingGGRM) <sub>&#64;ingGGRM</sub> | **7** | 13 | <sub>Dominican Republic</sub> |
+| 936 | [Brian Amparo](https://github.com/BrianRLD) <sub>&#64;BrianRLD</sub> | **7** | 12 | <sub>Dominican Republic</sub> |
 | 937 | [Carlos Eleazar Cedano Almanzar](https://github.com/Eleazar-Cedano) <sub>&#64;Eleazar-Cedano</sub> | **7** | 12 | <sub>Dominican Republic</sub> |
 | 938 | [Jose Armando Mendez Espinal](https://github.com/jamendez216) <sub>&#64;jamendez216</sub> | **7** | 12 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 939 | [Raul Rodriguez Guardo](https://github.com/rrguardo) <sub>&#64;rrguardo</sub> | **7** | 12 | <sub>Dominican Republic</sub> |
 | 940 | [Yordan](https://github.com/ymigval) <sub>&#64;ymigval</sub> | **7** | 12 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 941 | [LonyStewart142](https://github.com/LonyStewart142) <sub>&#64;LonyStewart142</sub> | **7** | 11 | <sub>Dominican Republic</sub> |
-| 942 | [Robinson Ureña Rodríguez](https://github.com/robinsonur) <sub>&#64;robinsonur</sub> | **7** | 11 | <sub>Dominican Republic</sub> |
-| 943 | [Michael Alvarez](https://github.com/codingnetworksb) <sub>&#64;codingnetworksb</sub> | **7** | 10 | <sub>Santiago, Dominican Republic</sub> |
-| 944 | [Flicker Studio](https://github.com/flickerapps) <sub>&#64;flickerapps</sub> | **7** | 10 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 945 | [Randy Andujar](https://github.com/randujar11) <sub>&#64;randujar11</sub> | **7** | 10 | <sub>Dominican Republic</sub> |
+| 942 | [Michael Alvarez](https://github.com/codingnetworksb) <sub>&#64;codingnetworksb</sub> | **7** | 10 | <sub>Santiago, Dominican Republic</sub> |
+| 943 | [Flicker Studio](https://github.com/flickerapps) <sub>&#64;flickerapps</sub> | **7** | 10 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 944 | [Randy Andujar](https://github.com/randujar11) <sub>&#64;randujar11</sub> | **7** | 10 | <sub>Dominican Republic</sub> |
+| 945 | [Robinson Ureña Rodríguez](https://github.com/robinsonur) <sub>&#64;robinsonur</sub> | **7** | 10 | <sub>Dominican Republic</sub> |
 | 946 | [Ramón Alvarez](https://github.com/ramoneas) <sub>&#64;ramoneas</sub> | **7** | 9 | <sub>Dominican Republic</sub> |
 | 947 | [Yuliana Zorrilla](https://github.com/Yuls0799) <sub>&#64;Yuls0799</sub> | **7** | 9 | <sub>Dominican Republic</sub> |
 | 948 | [Alexis Ubri](https://github.com/alexup19) <sub>&#64;alexup19</sub> | **7** | 8 | <sub>Dominican Republic</sub> |
 | 949 | [Anyelo](https://github.com/anyeloamt-zz) <sub>&#64;anyeloamt-zz</sub> | **7** | 8 | <sub>Dominican Republic</sub> |
 | 950 | [Cristian Castro Astacio](https://github.com/cristian-ast) <sub>&#64;cristian-ast</sub> | **7** | 8 | <sub>Dominican Republic</sub> |
 | 951 | [Harom Ramos](https://github.com/haromr) <sub>&#64;haromr</sub> | **7** | 8 | <sub>Dominican Republic</sub> |
-| 952 | [J. Alexandra Cruz](https://github.com/AlexandraCruz) <sub>&#64;AlexandraCruz</sub> | **7** | 7 | <sub>Dominican Republic</sub> |
-| 953 | [Michael Vallejo](https://github.com/M-Vallejo) <sub>&#64;M-Vallejo</sub> | **7** | 7 | <sub>Dominican Republic</sub> |
-| 954 | [Ariel Morel](https://github.com/arielmorel) <sub>&#64;arielmorel</sub> | **7** | 6 | <sub>Dominican Republic</sub> |
-| 955 | [Gil Alexandel](https://github.com/gilalexandel) <sub>&#64;gilalexandel</sub> | **7** | 6 | <sub>Dominican Republic</sub> |
-| 956 | [Fernando Gutierrez](https://github.com/gutierrez23) <sub>&#64;gutierrez23</sub> | **7** | 6 | <sub>Dominican Republic</sub> |
-| 957 | [Kedin Cuevas](https://github.com/kecs15) <sub>&#64;kecs15</sub> | **7** | 6 | <sub>Dominican Republic</sub> |
-| 958 | [Arfenis](https://github.com/arfenis) <sub>&#64;arfenis</sub> | **7** | 5 | <sub>Dominican Republic</sub> |
-| 959 | [Micholar Dev. ☕](https://github.com/Michael4You) <sub>&#64;Michael4You</sub> | **7** | 5 | <sub>Dominican Republic</sub> |
-| 960 | [Christianvilla26](https://github.com/Christianvilla26) <sub>&#64;Christianvilla26</sub> | **7** | 4 | <sub>Dominican Republic</sub> |
-| 961 | [Bryan Bocio](https://github.com/bryanbocio) <sub>&#64;bryanbocio</sub> | **7** | 3 | <sub>Dominican Republic</sub> |
-| 962 | [Daulyn Rosado](https://github.com/daulynrosado) <sub>&#64;daulynrosado</sub> | **7** | 3 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 963 | [Bryan Bautista](https://github.com/bryanbc1994) <sub>&#64;bryanbc1994</sub> | **7** | 2 | <sub>Dominican Republic</sub> |
-| 964 | [Edgar Alvarez Checo](https://github.com/edgar-alvarez-checo) <sub>&#64;edgar-alvarez-checo</sub> | **7** | 2 | <sub>Santiago, Dominican Republic</sub> |
-| 965 | [Ericsson Reyes](https://github.com/EricssonR) <sub>&#64;EricssonR</sub> | **7** | 2 | <sub>Dominican Republic</sub> |
-| 966 | [ETHPlus](https://github.com/ETHPlus) <sub>&#64;ETHPlus</sub> | **7** | 2 | <sub>Dominican Republic</sub> |
-| 967 | [Irvin Martínez](https://github.com/irvin-martinez) <sub>&#64;irvin-martinez</sub> | **7** | 2 | <sub>Dominican Republic, Santo Domin…</sub> |
-| 968 | [Juan Caraballo](https://github.com/jcaraballo17) <sub>&#64;jcaraballo17</sub> | **7** | 2 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 969 | [Starling](https://github.com/slorard) <sub>&#64;slorard</sub> | **7** | 2 | <sub>Dominican Republic</sub> |
-| 970 | [Eddy](https://github.com/eddy1609) <sub>&#64;eddy1609</sub> | **7** | 1 | <sub>Dominican Republic</sub> |
-| 971 | [Crowel](https://github.com/iCrowel) <sub>&#64;iCrowel</sub> | **7** | 1 | <sub>Dominican Republic</sub> |
-| 972 | [Randy López Báez](https://github.com/randylopez1) <sub>&#64;randylopez1</sub> | **7** | 1 | <sub>Dominican Republic</sub> |
-| 973 | [Jose Arturo Garcia](https://github.com/joseagrc) <sub>&#64;joseagrc</sub> | **6** | 103 | <sub>Dominican Republic, Santo Domin…</sub> |
-| 974 | [Fernando Espinosa](https://github.com/fespinosa-dev) <sub>&#64;fespinosa-dev</sub> | **6** | 68 | <sub>Dominican Republic</sub> |
-| 975 | [Junior Mena](https://github.com/juniormena) <sub>&#64;juniormena</sub> | **6** | 67 | <sub>Dominican Republic</sub> |
-| 976 | [Eliaquín Encarnación](https://github.com/eliaquin) <sub>&#64;eliaquin</sub> | **6** | 66 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 977 | [Argenis Jose Gonzalez](https://github.com/ArgenisGonzalez) <sub>&#64;ArgenisGonzalez</sub> | **6** | 64 | <sub>Dominican Republic</sub> |
-| 978 | [David Mateo](https://github.com/david-mateogit) <sub>&#64;david-mateogit</sub> | **6** | 64 | <sub>Dominican Republic</sub> |
-| 979 | [Sacha Lujan](https://github.com/TauPhi33) <sub>&#64;TauPhi33</sub> | **6** | 58 | <sub>Dominican Republic ;D</sub> |
-| 980 | [Alxander Polanco](https://github.com/AlexanderPM11) <sub>&#64;AlexanderPM11</sub> | **6** | 54 | <sub>Dominican Republic</sub> |
-| 981 | [Joel Germán](https://github.com/joel-pcg) <sub>&#64;joel-pcg</sub> | **6** | 47 | <sub>Dominican Republic</sub> |
-| 982 | [Jose Martinez](https://github.com/ElJosecito) <sub>&#64;ElJosecito</sub> | **6** | 45 | <sub>Dominican Republic</sub> |
-| 983 | [Ismael Vasquez](https://github.com/leamsixthacoder) <sub>&#64;leamsixthacoder</sub> | **6** | 44 | <sub>Dominican Republic</sub> |
-| 984 | [Natanael Ureña Fernandez](https://github.com/NatanaelUF17) <sub>&#64;NatanaelUF17</sub> | **6** | 43 | <sub>San Francisco de Macoris, Domin…</sub> |
-| 985 | [Emilio Escaño](https://github.com/eescano-dev) <sub>&#64;eescano-dev</sub> | **6** | 42 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 986 | [Fernando R. Figuereo Roa](https://github.com/fernando-pcg) <sub>&#64;fernando-pcg</sub> | **6** | 42 | <sub>Dominican Republic</sub> |
-| 987 | [Hernan Demorizi Ureña](https://github.com/hernanreiq) <sub>&#64;hernanreiq</sub> | **6** | 42 | <sub>Dominican Republic</sub> |
-| 988 | [CRISTIAN](https://github.com/p0lquer) <sub>&#64;p0lquer</sub> | **6** | 42 | <sub>Dominican Republic</sub> |
-| 989 | [Wander Jerez Roque](https://github.com/WanderJ08) <sub>&#64;WanderJ08</sub> | **6** | 41 | <sub>Dominican Republic</sub> |
-| 990 | [Gregory Sánchez](https://github.com/nathuralloper) <sub>&#64;nathuralloper</sub> | **6** | 40 | <sub>Dominican Republic</sub> |
-| 991 | [Abraham Rosa Vargas](https://github.com/rmaharba) <sub>&#64;rmaharba</sub> | **6** | 40 | <sub>Santo Domingo East, Dominican R…</sub> |
-| 992 | [Mikael Burgos](https://github.com/mikaelburgos97) <sub>&#64;mikaelburgos97</sub> | **6** | 39 | <sub>Dominican Republic</sub> |
-| 993 | [Renso Miguel Soriano Nuñez](https://github.com/MiguelitoSN25) <sub>&#64;MiguelitoSN25</sub> | **6** | 38 | <sub>Dominican Republic</sub> |
-| 994 | [Randy Stiven Valentin](https://github.com/zenozaga) <sub>&#64;zenozaga</sub> | **6** | 37 | <sub>Dominican Republic</sub> |
-| 995 | [Luis Cuevas](https://github.com/NevercomeX) <sub>&#64;NevercomeX</sub> | **6** | 34 | <sub>Dominican Republic</sub> |
-| 996 | [Rut Santos](https://github.com/RutsSantos) <sub>&#64;RutsSantos</sub> | **6** | 31 | <sub>Santiago, Dominican Republic</sub> |
-| 997 | [Darlin Familia](https://github.com/Dfamilia) <sub>&#64;Dfamilia</sub> | **6** | 30 | <sub>Dominican Republic</sub> |
-| 998 | [Edwin Balbuena](https://github.com/xPshycho) <sub>&#64;xPshycho</sub> | **6** | 30 | <sub>Dominican Republic</sub> |
-| 999 | [Luis Ignacio Mateo](https://github.com/LuisIgnacio98) <sub>&#64;LuisIgnacio98</sub> | **6** | 29 | <sub>Dominican Republic</sub> |
-| 1000 | [Leandro Toledano](https://github.com/Leand3k) <sub>&#64;Leand3k</sub> | **6** | 28 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 952 | [Michael Vallejo](https://github.com/M-Vallejo) <sub>&#64;M-Vallejo</sub> | **7** | 7 | <sub>Dominican Republic</sub> |
+| 953 | [Ariel Morel](https://github.com/arielmorel) <sub>&#64;arielmorel</sub> | **7** | 6 | <sub>Dominican Republic</sub> |
+| 954 | [Gil Alexandel](https://github.com/gilalexandel) <sub>&#64;gilalexandel</sub> | **7** | 6 | <sub>Dominican Republic</sub> |
+| 955 | [Fernando Gutierrez](https://github.com/gutierrez23) <sub>&#64;gutierrez23</sub> | **7** | 6 | <sub>Dominican Republic</sub> |
+| 956 | [Kedin Cuevas](https://github.com/kecs15) <sub>&#64;kecs15</sub> | **7** | 6 | <sub>Dominican Republic</sub> |
+| 957 | [Arfenis](https://github.com/arfenis) <sub>&#64;arfenis</sub> | **7** | 5 | <sub>Dominican Republic</sub> |
+| 958 | [Micholar Dev. ☕](https://github.com/Michael4You) <sub>&#64;Michael4You</sub> | **7** | 5 | <sub>Dominican Republic</sub> |
+| 959 | [Christianvilla26](https://github.com/Christianvilla26) <sub>&#64;Christianvilla26</sub> | **7** | 4 | <sub>Dominican Republic</sub> |
+| 960 | [Bryan Bocio](https://github.com/bryanbocio) <sub>&#64;bryanbocio</sub> | **7** | 3 | <sub>Dominican Republic</sub> |
+| 961 | [Daulyn Rosado](https://github.com/daulynrosado) <sub>&#64;daulynrosado</sub> | **7** | 3 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 962 | [Bryan Bautista](https://github.com/bryanbc1994) <sub>&#64;bryanbc1994</sub> | **7** | 2 | <sub>Dominican Republic</sub> |
+| 963 | [Edgar Alvarez Checo](https://github.com/edgar-alvarez-checo) <sub>&#64;edgar-alvarez-checo</sub> | **7** | 2 | <sub>Santiago, Dominican Republic</sub> |
+| 964 | [Ericsson Reyes](https://github.com/EricssonR) <sub>&#64;EricssonR</sub> | **7** | 2 | <sub>Dominican Republic</sub> |
+| 965 | [ETHPlus](https://github.com/ETHPlus) <sub>&#64;ETHPlus</sub> | **7** | 2 | <sub>Dominican Republic</sub> |
+| 966 | [Irvin Martínez](https://github.com/irvin-martinez) <sub>&#64;irvin-martinez</sub> | **7** | 2 | <sub>Dominican Republic, Santo Domin…</sub> |
+| 967 | [Juan Caraballo](https://github.com/jcaraballo17) <sub>&#64;jcaraballo17</sub> | **7** | 2 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 968 | [Starling](https://github.com/slorard) <sub>&#64;slorard</sub> | **7** | 2 | <sub>Dominican Republic</sub> |
+| 969 | [Crowel](https://github.com/iCrowel) <sub>&#64;iCrowel</sub> | **7** | 1 | <sub>Dominican Republic</sub> |
+| 970 | [Randy López Báez](https://github.com/randylopez1) <sub>&#64;randylopez1</sub> | **7** | 1 | <sub>Dominican Republic</sub> |
+| 971 | [Jose Arturo Garcia](https://github.com/joseagrc) <sub>&#64;joseagrc</sub> | **6** | 103 | <sub>Dominican Republic, Santo Domin…</sub> |
+| 972 | [Fernando Espinosa](https://github.com/fespinosa-dev) <sub>&#64;fespinosa-dev</sub> | **6** | 68 | <sub>Dominican Republic</sub> |
+| 973 | [Junior Mena](https://github.com/juniormena) <sub>&#64;juniormena</sub> | **6** | 67 | <sub>Dominican Republic</sub> |
+| 974 | [Eliaquín Encarnación](https://github.com/eliaquin) <sub>&#64;eliaquin</sub> | **6** | 66 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 975 | [Argenis Jose Gonzalez](https://github.com/ArgenisGonzalez) <sub>&#64;ArgenisGonzalez</sub> | **6** | 64 | <sub>Dominican Republic</sub> |
+| 976 | [David Mateo](https://github.com/david-mateogit) <sub>&#64;david-mateogit</sub> | **6** | 64 | <sub>Dominican Republic</sub> |
+| 977 | [Sacha Lujan](https://github.com/TauPhi33) <sub>&#64;TauPhi33</sub> | **6** | 58 | <sub>Dominican Republic ;D</sub> |
+| 978 | [Alxander Polanco](https://github.com/AlexanderPM11) <sub>&#64;AlexanderPM11</sub> | **6** | 54 | <sub>Dominican Republic</sub> |
+| 979 | [Joel Germán](https://github.com/joel-pcg) <sub>&#64;joel-pcg</sub> | **6** | 47 | <sub>Dominican Republic</sub> |
+| 980 | [Jose Martinez](https://github.com/ElJosecito) <sub>&#64;ElJosecito</sub> | **6** | 45 | <sub>Dominican Republic</sub> |
+| 981 | [Ismael Vasquez](https://github.com/leamsixthacoder) <sub>&#64;leamsixthacoder</sub> | **6** | 44 | <sub>Dominican Republic</sub> |
+| 982 | [Natanael Ureña Fernandez](https://github.com/NatanaelUF17) <sub>&#64;NatanaelUF17</sub> | **6** | 43 | <sub>San Francisco de Macoris, Domin…</sub> |
+| 983 | [Emilio Escaño](https://github.com/eescano-dev) <sub>&#64;eescano-dev</sub> | **6** | 42 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 984 | [Fernando R. Figuereo Roa](https://github.com/fernando-pcg) <sub>&#64;fernando-pcg</sub> | **6** | 42 | <sub>Dominican Republic</sub> |
+| 985 | [Hernan Demorizi Ureña](https://github.com/hernanreiq) <sub>&#64;hernanreiq</sub> | **6** | 42 | <sub>Dominican Republic</sub> |
+| 986 | [CRISTIAN](https://github.com/p0lquer) <sub>&#64;p0lquer</sub> | **6** | 42 | <sub>Dominican Republic</sub> |
+| 987 | [Wander Jerez Roque](https://github.com/WanderJ08) <sub>&#64;WanderJ08</sub> | **6** | 41 | <sub>Dominican Republic</sub> |
+| 988 | [Gregory Sánchez](https://github.com/nathuralloper) <sub>&#64;nathuralloper</sub> | **6** | 40 | <sub>Dominican Republic</sub> |
+| 989 | [Abraham Rosa Vargas](https://github.com/rmaharba) <sub>&#64;rmaharba</sub> | **6** | 40 | <sub>Santo Domingo East, Dominican R…</sub> |
+| 990 | [Mikael Burgos](https://github.com/mikaelburgos97) <sub>&#64;mikaelburgos97</sub> | **6** | 39 | <sub>Dominican Republic</sub> |
+| 991 | [Renso Miguel Soriano Nuñez](https://github.com/MiguelitoSN25) <sub>&#64;MiguelitoSN25</sub> | **6** | 38 | <sub>Dominican Republic</sub> |
+| 992 | [Randy Stiven Valentin](https://github.com/zenozaga) <sub>&#64;zenozaga</sub> | **6** | 37 | <sub>Dominican Republic</sub> |
+| 993 | [Luis Cuevas](https://github.com/NevercomeX) <sub>&#64;NevercomeX</sub> | **6** | 34 | <sub>Dominican Republic</sub> |
+| 994 | [Rut Santos](https://github.com/RutsSantos) <sub>&#64;RutsSantos</sub> | **6** | 31 | <sub>Santiago, Dominican Republic</sub> |
+| 995 | [Darlin Familia](https://github.com/Dfamilia) <sub>&#64;Dfamilia</sub> | **6** | 30 | <sub>Dominican Republic</sub> |
+| 996 | [Edwin Balbuena](https://github.com/xPshycho) <sub>&#64;xPshycho</sub> | **6** | 30 | <sub>Dominican Republic</sub> |
+| 997 | [Luis Ignacio Mateo](https://github.com/LuisIgnacio98) <sub>&#64;LuisIgnacio98</sub> | **6** | 29 | <sub>Dominican Republic</sub> |
+| 998 | [Leandro Toledano](https://github.com/Leand3k) <sub>&#64;Leand3k</sub> | **6** | 28 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 999 | [Ymanol Martinez Castillo](https://github.com/YmanolCastillo) <sub>&#64;YmanolCastillo</sub> | **6** | 27 | <sub>Dominican Republic</sub> |
+| 1000 | [Edison Sanchez](https://github.com/Edisonsan) <sub>&#64;Edisonsan</sub> | **6** | 26 | <sub>Dominican Republic</sub> |
 
 </details>
 

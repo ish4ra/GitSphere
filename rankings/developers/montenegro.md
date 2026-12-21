@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 459</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -598,66 +598,66 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/Flagro"><img src="https://avatars.githubusercontent.com/u/47938145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Flagro"><b>Anton Potapov</b></a><br><sub>&#64;Flagro</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">54</td>
-<td><sub>Podgorica, Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/azlotnikov"><img src="https://avatars.githubusercontent.com/u/1560126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azlotnikov"><b>Anton Zlotnikov</b></a><br><sub>&#64;azlotnikov</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">37</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/mskoko"><img src="https://avatars.githubusercontent.com/u/52577153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mskoko"><b>Muhamed Skoko</b></a><br><sub>&#64;mskoko</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">35</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/KonstZiv"><img src="https://avatars.githubusercontent.com/u/69216921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KonstZiv"><b>Константин Зивенко</b></a><br><sub>&#64;KonstZiv</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">17</td>
 <td><sub>Montenegro, Herzeg-Novi</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/milukove"><img src="https://avatars.githubusercontent.com/u/7967006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milukove"><b>Egor Miliukov</b></a><br><sub>&#64;milukove</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">15</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/0x3W"><img src="https://avatars.githubusercontent.com/u/1923228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x3W"><b>W</b></a><br><sub>&#64;0x3W</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">14</td>
 <td><sub>Budva</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/sstevan"><img src="https://avatars.githubusercontent.com/u/7474340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sstevan"><b>Stevan Šandi</b></a><br><sub>&#64;sstevan</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">8</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/D4rk4"><img src="https://avatars.githubusercontent.com/u/1151390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D4rk4"><b>Dmitry Galenko</b></a><br><sub>&#64;D4rk4</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">109</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/olegstepura"><img src="https://avatars.githubusercontent.com/u/534510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olegstepura"><b>Oleg Stepura</b></a><br><sub>&#64;olegstepura</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">80</td>
 <td><sub>Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/Flagro"><img src="https://avatars.githubusercontent.com/u/47938145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Flagro"><b>Anton Potapov</b></a><br><sub>&#64;Flagro</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">54</td>
+<td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>

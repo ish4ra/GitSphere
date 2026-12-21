@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/Liturgical-Calendar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI"><b>Liturgical-Calendar/LiturgicalCalendarAPI</b></a><br><sub>A PHP script / API endpoint that will generate the Roman Catholic liturgical calendar for any given year, calculating t…</sub></td>
 <td align="right"><b>117</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td>PHP</td>
 </tr>
 <tr>

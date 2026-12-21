@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 369</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -860,7 +860,7 @@
 | 226 | [Oxadel](https://github.com/Oxadel) <sub>&#64;Oxadel</sub> | **2** | 0 | <sub>mali</sub> |
 | 227 | [Tera](https://github.com/TeraTropUwU) <sub>&#64;TeraTropUwU</sub> | **2** | 0 | <sub>Bamako</sub> |
 | 228 | [Yalcouyé Mamoutou](https://github.com/yalcouyemamoutou-hub) <sub>&#64;yalcouyemamoutou-hub</sub> | **2** | 0 | <sub>ACI 2000, MALI</sub> |
-| 229 | [Zan](https://github.com/ZanCoulibaly) <sub>&#64;ZanCoulibaly</sub> | **1** | 49 | <sub>Bamako-Mali</sub> |
+| 229 | [Zan](https://github.com/ZanCoulibaly) <sub>&#64;ZanCoulibaly</sub> | **1** | 50 | <sub>Bamako-Mali</sub> |
 | 230 | [Sekou SIDIBE](https://github.com/SuperSheykh) <sub>&#64;SuperSheykh</sub> | **1** | 42 | <sub>Mali</sub> |
 | 231 | [Ibrahima](https://github.com/oneibrah) <sub>&#64;oneibrah</sub> | **1** | 30 | <sub>Mali/Bamako</sub> |
 | 232 | [Mamadou A Maiga](https://github.com/M2AML) <sub>&#64;M2AML</sub> | **1** | 27 | <sub>Mali, Bamako</sub> |

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:09:47.231Z",
 "terms": {"count":124,"fingerprint":"124:2341c09e"},
-"termIndex": 8,
-"specIndex": 0,
-"active": {"term":"Dakar","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-09T18:39:35Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T13:19:11.045Z","stats":{"splits":29,"leaves":29,"pages":73}},
+"termIndex": 9,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":204,"pages":149,"accounts":4391},
-"updatedAt": "2026-12-17T08:12:02.262Z"
+"stats": {"requests":210,"pages":155,"accounts":4614},
+"updatedAt": "2026-12-21T07:57:22.707Z"
 }

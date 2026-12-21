@@ -6,9 +6,9 @@
 "terms": {"count":141,"fingerprint":"141:c635ec38"},
 "termIndex": 20,
 "specIndex": 0,
-"active": {"term":"Nablus","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T00:31:05.224Z","stats":{"pages":1}},
+"active": {"term":"Nablus","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T00:31:05.224Z","stats":{"pages":7}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":204,"pages":174,"accounts":5651},
+"stats": {"requests":210,"pages":180,"accounts":5951},
 "updatedAt": "2026-12-21T00:31:05.224Z"
 }

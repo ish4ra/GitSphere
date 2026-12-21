@@ -6,9 +6,9 @@
 "terms": {"count":69,"fingerprint":"69:ba016c6e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Nepal","kind":"users","queue":[{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:06.549Z","stats":{"splits":33,"leaves":32,"pages":171}},
+"active": {"term":"Nepal","kind":"users","queue":[{"metric":[3,3],"created":["2017-04-28T00:32:34Z","2026-11-24T01:05:06Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[3,3],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:33Z"],"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:06.549Z","stats":{"splits":34,"leaves":32,"pages":176}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":204,"pages":171,"accounts":7381},
+"stats": {"requests":210,"pages":176,"accounts":7631},
 "updatedAt": "2026-11-24T01:05:06.549Z"
 }
