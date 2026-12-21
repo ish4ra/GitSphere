@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 583</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 592</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/AmmarCodes"><img src="https://avatars.githubusercontent.com/u/351256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmmarCodes"><b>Ammar Alakkad</b></a><br><sub>&#64;AmmarCodes</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">101</td>
-<td><sub>Damascus, Syria</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/muhammedelsami"><img src="https://avatars.githubusercontent.com/u/69201829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammedelsami"><b>Muhammed Elşami</b></a><br><sub>&#64;muhammedelsami</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">35</td>
 <td><sub>Sivas, Syria</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/AmmarCodes"><img src="https://avatars.githubusercontent.com/u/351256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmmarCodes"><b>Ammar Alakkad</b></a><br><sub>&#64;AmmarCodes</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">101</td>
+<td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

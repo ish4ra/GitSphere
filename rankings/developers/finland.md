@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 737</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/anisul-Islam"><img src="https://avatars.githubusercontent.com/u/28184926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anisul-Islam"><b>Anisul Islam</b></a><br><sub>&#64;anisul-Islam</sub></td>
-<td align="right"><b>6,790</b></td>
+<td align="right"><b>6,789</b></td>
 <td align="right">168</td>
 <td><sub>Tampere, Finland</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/iluwatar"><img src="https://avatars.githubusercontent.com/u/582346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iluwatar"><b>Ilkka Seppälä</b></a><br><sub>&#64;iluwatar</sub></td>
-<td align="right"><b>4,701</b></td>
+<td align="right"><b>4,704</b></td>
 <td align="right">11</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mluukkai"><img src="https://avatars.githubusercontent.com/u/523235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mluukkai"><b>Matti Luukkainen</b></a><br><sub>&#64;mluukkai</sub></td>
-<td align="right"><b>3,040</b></td>
+<td align="right"><b>3,042</b></td>
 <td align="right">234</td>
 <td><sub>Helsinki</sub></td>
 </tr>
@@ -1030,7 +1030,7 @@
 | 388 | [Tero Lindeman](https://github.com/kometbomb) <sub>&#64;kometbomb</sub> | **102** | 15 | <sub>Finland</sub> |
 | 389 | [Artturin](https://github.com/Artturin) <sub>&#64;Artturin</sub> | **101** | 118 | <sub>Finland</sub> |
 | 390 | [Mythic](https://github.com/MythicManiac) <sub>&#64;MythicManiac</sub> | **101** | 64 | <sub>Finland</sub> |
-| 391 | [Denzil Ferreira](https://github.com/denzilferreira) <sub>&#64;denzilferreira</sub> | **101** | 57 | <sub>Oulu, Finland</sub> |
+| 391 | [Denzil Ferreira](https://github.com/denzilferreira) <sub>&#64;denzilferreira</sub> | **101** | 59 | <sub>Oulu, Finland</sub> |
 | 392 | [Jarno Elovirta](https://github.com/jelovirt) <sub>&#64;jelovirt</sub> | **101** | 36 | <sub>Helsinki, Finland</sub> |
 | 393 | [Nestori Syynimaa](https://github.com/NestoriSyynimaa) <sub>&#64;NestoriSyynimaa</sub> | **101** | 3 | <sub>Tampere, Finland</sub> |
 | 394 | [Sang Dang](https://github.com/sangdth) <sub>&#64;sangdth</sub> | **100** | 150 | <sub>Vantaa, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,240 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,261 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

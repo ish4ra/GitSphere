@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 630</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 638</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -796,12 +796,12 @@
 | 162 | [Edmilson Andrade](https://github.com/EdAndrade) <sub>&#64;EdAndrade</sub> | **35** | 45 | <sub>Angola/Luanda</sub> |
 | 163 | [Cláudio Victor](https://github.com/claudiovictors) <sub>&#64;claudiovictors</sub> | **35** | 30 | <sub>Angola</sub> |
 | 164 | [João Eduardo Panzo](https://github.com/eduardojpanzo) <sub>&#64;eduardojpanzo</sub> | **35** | 28 | <sub>Angola, Luanda</sub> |
-| 165 | [Domingos Canhanga](https://github.com/dcanhanga) <sub>&#64;dcanhanga</sub> | **35** | 17 | <sub>Angola</sub> |
-| 166 | [Giovanna Pinto](https://github.com/giomustcode) <sub>&#64;giomustcode</sub> | **35** | 16 | <sub>Angola</sub> |
-| 167 | [Adalberto Camosso](https://github.com/AdobeCss) <sub>&#64;AdobeCss</sub> | **35** | 14 | <sub>Angola</sub> |
-| 168 | [Arseniy Chekanov](https://github.com/SenchoPens) <sub>&#64;SenchoPens</sub> | **35** | 0 | <sub>Macondo</sub> |
-| 169 | [Francisco Fetapi](https://github.com/Francisco-Fetapi) <sub>&#64;Francisco-Fetapi</sub> | **34** | 62 | <sub>Lobito, Benguela, Angola</sub> |
-| 170 | [Jessé Inglês](https://github.com/JesseIngles) <sub>&#64;JesseIngles</sub> | **34** | 25 | <sub>Angola</sub> |
+| 165 | [Giovanna Pinto](https://github.com/giomustcode) <sub>&#64;giomustcode</sub> | **35** | 16 | <sub>Angola</sub> |
+| 166 | [Adalberto Camosso](https://github.com/AdobeCss) <sub>&#64;AdobeCss</sub> | **35** | 14 | <sub>Angola</sub> |
+| 167 | [Arseniy Chekanov](https://github.com/SenchoPens) <sub>&#64;SenchoPens</sub> | **35** | 0 | <sub>Macondo</sub> |
+| 168 | [Francisco Fetapi](https://github.com/Francisco-Fetapi) <sub>&#64;Francisco-Fetapi</sub> | **34** | 62 | <sub>Lobito, Benguela, Angola</sub> |
+| 169 | [Jessé Inglês](https://github.com/JesseIngles) <sub>&#64;JesseIngles</sub> | **34** | 25 | <sub>Angola</sub> |
+| 170 | [Domingos Canhanga](https://github.com/dcanhanga) <sub>&#64;dcanhanga</sub> | **34** | 17 | <sub>Angola</sub> |
 | 171 | [Anderson Mário Neto](https://github.com/andersonmarioneto) <sub>&#64;andersonmarioneto</sub> | **34** | 15 | <sub>Talatona, Luanda - Angola</sub> |
 | 172 | [Fabrício Gonga](https://github.com/fgonga) <sub>&#64;fgonga</sub> | **34** | 11 | <sub>Angola</sub> |
 | 173 | [António Sebastião Pedro](https://github.com/AntonioSebastiaoPedro) <sub>&#64;AntonioSebastiaoPedro</sub> | **33** | 55 | <sub>Morro Bento, Luanda, Angola</sub> |

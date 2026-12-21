@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 754</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 764</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/folke"><img src="https://avatars.githubusercontent.com/u/292349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/folke"><b>Folke Lemaitre</b></a><br><sub>&#64;folke</sub></td>
-<td align="right"><b>10,669</b></td>
+<td align="right"><b>10,673</b></td>
 <td align="right">134</td>
 <td><sub>Ghent, Belgium</sub></td>
 </tr>
@@ -39,21 +39,21 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/driesvints"><img src="https://avatars.githubusercontent.com/u/594614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/driesvints"><b>Dries Vints</b></a><br><sub>&#64;driesvints</sub></td>
-<td align="right"><b>5,495</b></td>
+<td align="right"><b>5,497</b></td>
 <td align="right">10</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/freekmurze"><img src="https://avatars.githubusercontent.com/u/483853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freekmurze"><b>Freek Van der Herten</b></a><br><sub>&#64;freekmurze</sub></td>
-<td align="right"><b>5,289</b></td>
+<td align="right"><b>5,292</b></td>
 <td align="right">169</td>
 <td><sub>Antwerp, Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/NielsRogge"><img src="https://avatars.githubusercontent.com/u/48327001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NielsRogge"><b>NielsRogge</b></a><br><sub>&#64;NielsRogge</sub></td>
-<td align="right"><b>4,788</b></td>
+<td align="right"><b>4,789</b></td>
 <td align="right">284</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/snicoll"><img src="https://avatars.githubusercontent.com/u/490484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snicoll"><b>Stéphane Nicoll</b></a><br><sub>&#64;snicoll</sub></td>
-<td align="right"><b>2,545</b></td>
+<td align="right"><b>2,546</b></td>
 <td align="right">218</td>
 <td><sub>Liège, Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/RobinMalfait"><img src="https://avatars.githubusercontent.com/u/1834413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobinMalfait"><b>Robin Malfait</b></a><br><sub>&#64;RobinMalfait</sub></td>
-<td align="right"><b>2,213</b></td>
+<td align="right"><b>2,214</b></td>
 <td align="right">69</td>
 <td><sub>Ghent, Belgium</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/CorentinJ"><img src="https://avatars.githubusercontent.com/u/12038136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CorentinJ"><b>Corentin Jemine</b></a><br><sub>&#64;CorentinJ</sub></td>
-<td align="right"><b>1,964</b></td>
+<td align="right"><b>1,965</b></td>
 <td align="right">6</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/arthurvr"><img src="https://avatars.githubusercontent.com/u/6025224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurvr"><b>Arthur Verschaeve</b></a><br><sub>&#64;arthurvr</sub></td>
-<td align="right"><b>1,744</b></td>
+<td align="right"><b>1,746</b></td>
 <td align="right">179</td>
 <td><sub>Belgium</sub></td>
 </tr>

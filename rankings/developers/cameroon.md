@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 676</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 685</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/simo97"><img src="https://avatars.githubusercontent.com/u/14660547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simo97"><b>adonis simo</b></a><br><sub>&#64;simo97</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">143</td>
-<td><sub>Douala, Cameroun</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/Marcraphael12"><img src="https://avatars.githubusercontent.com/u/68046127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcraphael12"><b>Marc Raphael</b></a><br><sub>&#64;Marcraphael12</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">58</td>
 <td><sub>Yaounde, Center, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/simo97"><img src="https://avatars.githubusercontent.com/u/14660547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simo97"><b>adonis simo</b></a><br><sub>&#64;simo97</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">143</td>
+<td><sub>Douala, Cameroun</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

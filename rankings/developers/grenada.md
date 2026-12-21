@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1132,9 +1132,9 @@
 | 490 | [David Ruiz Vallejo](https://github.com/DavidRVi) <sub>&#64;DavidRVi</sub> | **5** | 10 | <sub>Granada</sub> |
 | 491 | [Martina Kienberger](https://github.com/martinakienberger) <sub>&#64;martinakienberger</sub> | **5** | 10 | <sub>Granada</sub> |
 | 492 | [Juan Antonio Rodríguez](https://github.com/Horus106) <sub>&#64;Horus106</sub> | **5** | 9 | <sub>Granada</sub> |
-| 493 | [José Alberto Padrón-Navarta](https://github.com/bertopadron) <sub>&#64;bertopadron</sub> | **5** | 8 | <sub>Granada</sub> |
-| 494 | [David](https://github.com/DeividVM) <sub>&#64;DeividVM</sub> | **5** | 8 | <sub>Granada</sub> |
-| 495 | [Nacho Palomares](https://github.com/nachopalomares) <sub>&#64;nachopalomares</sub> | **5** | 8 | <sub>Granada</sub> |
+| 493 | [Nacho Palomares](https://github.com/nachopalomares) <sub>&#64;nachopalomares</sub> | **5** | 9 | <sub>Granada</sub> |
+| 494 | [José Alberto Padrón-Navarta](https://github.com/bertopadron) <sub>&#64;bertopadron</sub> | **5** | 8 | <sub>Granada</sub> |
+| 495 | [David](https://github.com/DeividVM) <sub>&#64;DeividVM</sub> | **5** | 8 | <sub>Granada</sub> |
 | 496 | [Paula Cumbreras](https://github.com/PaulaCT) <sub>&#64;PaulaCT</sub> | **5** | 8 | <sub>Granada</sub> |
 | 497 | [Aida Martín](https://github.com/Shapphiraa) <sub>&#64;Shapphiraa</sub> | **5** | 8 | <sub>Granada</sub> |
 | 498 | [Alejandro Aguilera López :)](https://github.com/alexbaaaa) <sub>&#64;alexbaaaa</sub> | **5** | 7 | <sub>Granada</sub> |

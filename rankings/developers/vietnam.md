@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 609</sub></a> |
+| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 617</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/trinhminhtriet"><img src="https://avatars.githubusercontent.com/u/1650997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trinhminhtriet"><b>Triet Trinh</b></a><br><sub>&#64;trinhminhtriet</sub></td>
-<td align="right"><b>7,476</b></td>
+<td align="right"><b>7,483</b></td>
 <td align="right">97</td>
 <td><sub>Vietnam</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/tulna07"><img src="https://avatars.githubusercontent.com/u/72339711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tulna07"><b>Tu Le</b></a><br><sub>&#64;tulna07</sub></td>
-<td align="right"><b>4,515</b></td>
+<td align="right"><b>4,517</b></td>
 <td align="right">39</td>
 <td><sub>Ho Chi Minh City, Vietnam</sub></td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/anonystick"><img src="https://avatars.githubusercontent.com/u/48472372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonystick"><b>AnonyStick</b></a><br><sub>&#64;anonystick</sub></td>
 <td align="right"><b>2,159</b></td>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><sub>Viet Nam</sub></td>
 </tr>
 <tr>
@@ -88,21 +88,21 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/eddydn"><img src="https://avatars.githubusercontent.com/u/11604424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddydn"><b>EDMTDev</b></a><br><sub>&#64;eddydn</sub></td>
-<td align="right"><b>2,004</b></td>
+<td align="right"><b>2,003</b></td>
 <td align="right">127</td>
 <td><sub>Da Nang,VN</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/maxrave-dev"><img src="https://avatars.githubusercontent.com/u/113747128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxrave-dev"><b>Nguyễn Đức Tuấn Minh</b></a><br><sub>&#64;maxrave-dev</sub></td>
-<td align="right"><b>1,770</b></td>
+<td align="right"><b>1,776</b></td>
 <td align="right">49</td>
 <td><sub>Vietnam</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/trietptm"><img src="https://avatars.githubusercontent.com/u/526959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trietptm"><b>Minh-Triet Pham Tran</b></a><br><sub>&#64;trietptm</sub></td>
-<td align="right"><b>1,676</b></td>
+<td align="right"><b>1,677</b></td>
 <td align="right">231</td>
 <td><sub>Vietnam</sub></td>
 </tr>
@@ -563,17 +563,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoangsvit"><b>David Nguyen</b></a><br><sub>&#64;hoangsvit</sub></td>
+<td align="right"><b>425</b></td>
+<td align="right">203</td>
+<td><sub>Ho Chi Minh, Vietnam</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/hongquan"><img src="https://avatars.githubusercontent.com/u/314607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hongquan"><b>Nguyễn Hồng Quân</b></a><br><sub>&#64;hongquan</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">197</td>
 <td><sub>Bảo Lộc</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoangsvit"><b>David Nguyen</b></a><br><sub>&#64;hoangsvit</sub></td>
-<td align="right"><b>418</b></td>
-<td align="right">203</td>
-<td><sub>Ho Chi Minh, Vietnam</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>

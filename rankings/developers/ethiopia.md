@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 686</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Ambesawi"><img src="https://avatars.githubusercontent.com/u/117799650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ambesawi"><b>Aman Brhane</b></a><br><sub>&#64;Ambesawi</sub></td>
-<td align="right"><b>3,608</b></td>
+<td align="right"><b>3,609</b></td>
 <td align="right">62</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yonana-sahile"><img src="https://avatars.githubusercontent.com/u/196822720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yonana-sahile"><b>Yonas Sahile Weldetsadik</b></a><br><sub>&#64;yonana-sahile</sub></td>
-<td align="right"><b>3,461</b></td>
+<td align="right"><b>3,467</b></td>
 <td align="right">15</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Ruth12mak"><img src="https://avatars.githubusercontent.com/u/120684326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ruth12mak"><b>Ruth Simon</b></a><br><sub>&#64;Ruth12mak</sub></td>
-<td align="right"><b>2,225</b></td>
+<td align="right"><b>2,229</b></td>
 <td align="right">14</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/game-ale"><img src="https://avatars.githubusercontent.com/u/186712687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/game-ale"><b>Gemechu Alemu Bedasa</b></a><br><sub>&#64;game-ale</sub></td>
-<td align="right"><b>1,640</b></td>
+<td align="right"><b>1,641</b></td>
 <td align="right">54</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
@@ -764,9 +764,9 @@
 | 130 | [Aklilu Tamirat](https://github.com/ake144) <sub>&#64;ake144</sub> | **103** | 96 | <sub>Ethiopia</sub> |
 | 131 | [sintayew gashaw](https://github.com/Sintayew4) <sub>&#64;Sintayew4</sub> | **103** | 40 | <sub>ethiopia</sub> |
 | 132 | [dagne aydenfu](https://github.com/DagneMan123) <sub>&#64;DagneMan123</sub> | **102** | 27 | <sub>Ethiopia</sub> |
-| 133 | [Fantahun Fekadu](https://github.com/FANIMAN) <sub>&#64;FANIMAN</sub> | **101** | 64 | <sub>Addis Ababa, Ethiopia</sub> |
-| 134 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
-| 135 | [Robel Biruk](https://github.com/Robibiruk) <sub>&#64;Robibiruk</sub> | **99** | 34 | <sub>Addis Ababa, Ethiopia</sub> |
+| 133 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
+| 134 | [Fantahun Fekadu](https://github.com/FANIMAN) <sub>&#64;FANIMAN</sub> | **100** | 64 | <sub>Addis Ababa, Ethiopia</sub> |
+| 135 | [Robel Biruk](https://github.com/Robibiruk) <sub>&#64;Robibiruk</sub> | **100** | 34 | <sub>Addis Ababa, Ethiopia</sub> |
 | 136 | [nahom weldemedhin](https://github.com/nahomWM) <sub>&#64;nahomWM</sub> | **99** | 19 | <sub>Ethiopia</sub> |
 | 137 | [Umar Ahmad](https://github.com/babasaraki) <sub>&#64;babasaraki</sub> | **97** | 415 | <sub>Ethiopia</sub> |
 | 138 | [Endekalu Zemenu](https://github.com/kalu-c) <sub>&#64;kalu-c</sub> | **97** | 99 | <sub>Ethiopia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,082 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,084 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

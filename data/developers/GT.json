@@ -5,7 +5,7 @@
 "country": {"code":"GT","name":"Guatemala","slug":"guatemala"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2066,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2089,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":115,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM5ODE2OQ==","login":"ykro","name":"Adrián Catalán","url":"https://github.com/ykro","avatarUrl":"https://avatars.githubusercontent.com/u/398169?s=80&v=4","followers":438,"publicRepos":198,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":2,"id":"MDQ6VXNlcjcwOTIzMjEz","login":"jorge-luis-perez-canto","name":"Jorge Luis Pérez Canto","url":"https://github.com/jorge-luis-perez-canto","avatarUrl":"https://avatars.githubusercontent.com/u/70923213?s=80&v=4","followers":332,"publicRepos":120,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjI2MzExMjAx","login":"edhgt","name":"Danilo Hernandez","url":"https://github.com/edhgt","avatarUrl":"https://avatars.githubusercontent.com/u/26311201?s=80&v=4","followers":6,"publicRepos":35,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjQyMjUyNjI3","login":"JorgeFi18","name":"Jorge Figueroa (Guate)","url":"https://github.com/JorgeFi18","avatarUrl":"https://avatars.githubusercontent.com/u/42252627?s=80&v=4","followers":6,"publicRepos":35,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "6a68d0914119aeef",
-"updatedAt": "2026-12-21T09:00:04.530Z",
+"contentHash": "c0b3fe7d90ed6ec6",
+"updatedAt": "2026-12-21T09:40:53.980Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-21T09:00:04.530Z"
+"generatedAt": "2026-12-21T09:40:53.980Z"
 }

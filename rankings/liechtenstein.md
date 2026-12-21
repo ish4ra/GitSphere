@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/IDNI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDNI/tau-lang"><b>IDNI/tau-lang</b></a></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">20</td>
 <td>C++</td>
 </tr>
@@ -739,7 +739,7 @@
 | Vue | 7 | ██▌ | 159 | #29 <a href="https://github.com/aeternity/aepp-base">aeternity/aepp-base</a> |
 | TypeScript | 5 | █▉ | 520 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
 | Shell | 5 | █▉ | 369 | #6 <a href="https://github.com/TOLDOTECHNIK/buildroot-webkit">TOLDOTECHNIK/buildroot-webkit</a> |
-| C++ | 5 | █▉ | 271 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
+| C++ | 5 | █▉ | 272 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
 | No language detected | 4 | █▌ | 122 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |
 | Swift | 3 | █▏ | 566 | #3 <a href="https://github.com/ParetoSecurity/pareto-mac">ParetoSecurity/pareto-mac</a> |
 | Elixir | 3 | █▏ | 260 | #9 <a href="https://github.com/aeternity/elixir-node">aeternity/elixir-node</a> |

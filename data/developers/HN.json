@@ -5,7 +5,7 @@
 "country": {"code":"HN","name":"Honduras","slug":"honduras"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1762,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":34,"terms":111,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1762,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":37,"terms":111,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ3MDQyMzI0","login":"Siumauricio","name":"Mauricio Siu","url":"https://github.com/Siumauricio","avatarUrl":"https://avatars.githubusercontent.com/u/47042324?s=80&v=4","followers":630,"publicRepos":94,"location":"Honduras, San Pedro Sula","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":2,"id":"MDQ6VXNlcjM4NjA1NzM=","login":"dansiegel","name":"Dan Siegel","url":"https://github.com/dansiegel","avatarUrl":"https://avatars.githubusercontent.com/u/3860573?s=80&v=4","followers":514,"publicRepos":110,"location":"Roatan, Honduras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
@@ -152,7 +152,7 @@
   {"rank":143,"id":"MDQ6VXNlcjQ5NDQ3MTcw","login":"Termtime","name":"Mario Mejia","url":"https://github.com/Termtime","avatarUrl":"https://avatars.githubusercontent.com/u/49447170?s=80&v=4","followers":14,"publicRepos":17,"location":"San Pedro Sula, Cortés, Honduras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":144,"id":"U_kgDOBmdoEg","login":"SortOmega","name":"Carlos Sorto","url":"https://github.com/SortOmega","avatarUrl":"https://avatars.githubusercontent.com/u/107440146?s=80&v=4","followers":14,"publicRepos":16,"location":"Santa Bárbara, Honduras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":145,"id":"MDQ6VXNlcjY4NDc4ODY1","login":"its-anaehm","name":"Ana Evelin Hernández Martínez","url":"https://github.com/its-anaehm","avatarUrl":"https://avatars.githubusercontent.com/u/68478865?s=80&v=4","followers":14,"publicRepos":14,"location":"Tegucigalpa - Honduras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
-  {"rank":146,"id":"MDQ6VXNlcjYwNjY4NzUy","login":"itsdddaniel","name":"Daniel Arteaga","url":"https://github.com/itsdddaniel","avatarUrl":"https://avatars.githubusercontent.com/u/60668752?s=80&v=4","followers":14,"publicRepos":13,"location":"Tegucigalpa, Honduras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
+  {"rank":146,"id":"MDQ6VXNlcjYwNjY4NzUy","login":"itsdddaniel","name":"Daniel Arteaga","url":"https://github.com/itsdddaniel","avatarUrl":"https://avatars.githubusercontent.com/u/60668752?s=80&v=4","followers":14,"publicRepos":13,"location":"Tegucigalpa, Honduras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":147,"id":"U_kgDODNuKMw","login":"jorgefranciscopaz","name":"Jorge Francisco Paz","url":"https://github.com/jorgefranciscopaz","avatarUrl":"https://avatars.githubusercontent.com/u/215714355?s=80&v=4","followers":14,"publicRepos":10,"location":"San Pedro Sula","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":148,"id":"MDQ6VXNlcjMwNTYyNzAz","login":"hernanhrm","name":"Hernan Reyes","url":"https://github.com/hernanhrm","avatarUrl":"https://avatars.githubusercontent.com/u/30562703?s=80&v=4","followers":14,"publicRepos":7,"location":"Honduras","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":149,"id":"MDQ6VXNlcjExMDc1OTg5","login":"roberto-627","name":"Roberto Melara","url":"https://github.com/roberto-627","avatarUrl":"https://avatars.githubusercontent.com/u/11075989?s=80&v=4","followers":14,"publicRepos":4,"location":"San Pedro Sula, Honduras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjI0MzUyNzQz","login":"Jeraldheo","name":null,"url":"https://github.com/Jeraldheo","avatarUrl":"https://avatars.githubusercontent.com/u/24352743?s=80&v=4","followers":1,"publicRepos":24,"location":"San Pedro Sula, Honduras.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":1000,"id":"U_kgDOCGd3jQ","login":"Jos467","name":"Jose Rubio","url":"https://github.com/Jos467","avatarUrl":"https://avatars.githubusercontent.com/u/140998541?s=80&v=4","followers":1,"publicRepos":24,"location":"Santa Rosa de Copan, Copan, Honduras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "57aaa249497254fb",
-"updatedAt": "2026-12-21T09:00:04.530Z",
+"contentHash": "f5fdc59c434356cf",
+"updatedAt": "2026-12-21T09:40:53.980Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-21T09:00:04.530Z"
+"generatedAt": "2026-12-21T09:40:53.980Z"
 }

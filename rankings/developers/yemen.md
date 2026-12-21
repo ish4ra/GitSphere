@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 547</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 554</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1620,12 +1620,12 @@
 | 962 | [dayaalamri](https://github.com/dayaalamri) <sub>&#64;dayaalamri</sub> | **2** | 15 | <sub>HPM4+V43 مزهر، اليَمَن</sub> |
 | 963 | [Fatima Al-Maqtari](https://github.com/almaqtarif) <sub>&#64;almaqtarif</sub> | **2** | 14 | <sub>Sana&#39;a , Yemen</sub> |
 | 964 | [Mohammed Alhobishy](https://github.com/BART877) <sub>&#64;BART877</sub> | **2** | 14 | <sub>Yemen</sub> |
-| 965 | [Khalidalhaker](https://github.com/khalid-Hake) <sub>&#64;khalid-Hake</sub> | **2** | 14 | <sub>اليمن</sub> |
-| 966 | [0xZeref](https://github.com/naoafb) <sub>&#64;naoafb</sub> | **2** | 14 | <sub>Yemen</sub> |
-| 967 | [Eng. Omar Abdulaziz AL-Btra&#39;a](https://github.com/omar11batra) <sub>&#64;omar11batra</sub> | **2** | 14 | <sub>Yemen - Sana&#39;a</sub> |
-| 968 | [مخزن النوباني للتجارة العامة](https://github.com/00967773933721) <sub>&#64;00967773933721</sub> | **2** | 13 | <sub>اليمن</sub> |
-| 969 | [FALAH FATHEL](https://github.com/FALAHFATHEL) <sub>&#64;FALAHFATHEL</sub> | **2** | 13 | <sub>Yemen</sub> |
-| 970 | [Mohammed Maharm](https://github.com/ghost545a) <sub>&#64;ghost545a</sub> | **2** | 13 | <sub>Yemen</sub> |
+| 965 | [Mohammed Maharm](https://github.com/ghost545a) <sub>&#64;ghost545a</sub> | **2** | 14 | <sub>Yemen</sub> |
+| 966 | [Khalidalhaker](https://github.com/khalid-Hake) <sub>&#64;khalid-Hake</sub> | **2** | 14 | <sub>اليمن</sub> |
+| 967 | [0xZeref](https://github.com/naoafb) <sub>&#64;naoafb</sub> | **2** | 14 | <sub>Yemen</sub> |
+| 968 | [Eng. Omar Abdulaziz AL-Btra&#39;a](https://github.com/omar11batra) <sub>&#64;omar11batra</sub> | **2** | 14 | <sub>Yemen - Sana&#39;a</sub> |
+| 969 | [مخزن النوباني للتجارة العامة](https://github.com/00967773933721) <sub>&#64;00967773933721</sub> | **2** | 13 | <sub>اليمن</sub> |
+| 970 | [FALAH FATHEL](https://github.com/FALAHFATHEL) <sub>&#64;FALAHFATHEL</sub> | **2** | 13 | <sub>Yemen</sub> |
 | 971 | [Malik.A.Alhemiry](https://github.com/i0ot4) <sub>&#64;i0ot4</sub> | **2** | 13 | <sub>Yemen, Sana&#96;a</sub> |
 | 972 | [Ibrahim](https://github.com/ibrahim-devlab) <sub>&#64;ibrahim-devlab</sub> | **2** | 13 | <sub>Yemen</sub> |
 | 973 | [Amgad Sadiq AL&#95;daly](https://github.com/77amgaed-blip) <sub>&#64;77amgaed-blip</sub> | **2** | 12 | <sub>اليمن</sub> |

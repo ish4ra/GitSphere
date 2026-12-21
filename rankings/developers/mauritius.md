@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 448</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -955,7 +955,7 @@
 | 313 | [Sabir Buxsoo](https://github.com/sabirbuxsoo) <sub>&#64;sabirbuxsoo</sub> | **5** | 8 | <sub>Mauritius</sub> |
 | 314 | [Yousha](https://github.com/yousha9) <sub>&#64;yousha9</sub> | **5** | 7 | <sub>Mauritius</sub> |
 | 315 | [Zuhairah Basgeeth](https://github.com/zuhbas132) <sub>&#64;zuhbas132</sub> | **5** | 6 | <sub>Mauritius</sub> |
-| 316 | [Eris](https://github.com/Ami080103) <sub>&#64;Ami080103</sub> | **5** | 4 | <sub>Mauritius</sub> |
+| 316 | [Eris](https://github.com/Ami080103) <sub>&#64;Ami080103</sub> | **5** | 5 | <sub>Mauritius</sub> |
 | 317 | [Zyaad Jaunnoo](https://github.com/mjzyaad) <sub>&#64;mjzyaad</sub> | **5** | 4 | <sub>Mauritius</sub> |
 | 318 | [ygrayne](https://github.com/ygrayne) <sub>&#64;ygrayne</sub> | **5** | 4 | <sub>Mauritius</sub> |
 | 319 | [Rod](https://github.com/qRodp) <sub>&#64;qRodp</sub> | **5** | 3 | <sub>Maurice</sub> |

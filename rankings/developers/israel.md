@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 680</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 688</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/elie222"><img src="https://avatars.githubusercontent.com/u/3090527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elie222"><b>Elie Steinbock</b></a><br><sub>&#64;elie222</sub></td>
-<td align="right"><b>3,186</b></td>
+<td align="right"><b>3,199</b></td>
 <td align="right">166</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
@@ -910,12 +910,12 @@
 | 268 | [David Gang](https://github.com/david-gang) <sub>&#64;david-gang</sub> | **102** | 49 | <sub>Jerusalem, Israel</sub> |
 | 269 | [Moshe Atlow](https://github.com/MoLow) <sub>&#64;MoLow</sub> | **101** | 70 | <sub>Israel</sub> |
 | 270 | [Boaz Benmoshe](https://github.com/benmoshe) <sub>&#64;benmoshe</sub> | **101** | 17 | <sub>Israel</sub> |
-| 271 | [Avi](https://github.com/avi12) <sub>&#64;avi12</sub> | **100** | 64 | <sub>Israel</sub> |
-| 272 | [Guy Levy](https://github.com/guyltech) <sub>&#64;guyltech</sub> | **100** | 4 | <sub>Tel Aviv</sub> |
-| 273 | [Yonatan Goldschmidt](https://github.com/Jongy) <sub>&#64;Jongy</sub> | **99** | 73 | <sub>Tel Aviv, Israel</sub> |
-| 274 | [Yosi Taguri](https://github.com/yosit) <sub>&#64;yosit</sub> | **99** | 64 | <sub>Israel</sub> |
-| 275 | [Yair Halberstadt](https://github.com/YairHalberstadt) <sub>&#64;YairHalberstadt</sub> | **99** | 52 | <sub>Israel</sub> |
-| 276 | [Elad Shaham](https://github.com/eshaham) <sub>&#64;eshaham</sub> | **99** | 18 | <sub>Israel</sub> |
+| 271 | [Avi](https://github.com/avi12) <sub>&#64;avi12</sub> | **100** | 66 | <sub>Israel</sub> |
+| 272 | [Elad Shaham](https://github.com/eshaham) <sub>&#64;eshaham</sub> | **100** | 18 | <sub>Israel</sub> |
+| 273 | [Guy Levy](https://github.com/guyltech) <sub>&#64;guyltech</sub> | **100** | 4 | <sub>Tel Aviv</sub> |
+| 274 | [Yonatan Goldschmidt](https://github.com/Jongy) <sub>&#64;Jongy</sub> | **99** | 73 | <sub>Tel Aviv, Israel</sub> |
+| 275 | [Yosi Taguri](https://github.com/yosit) <sub>&#64;yosit</sub> | **99** | 64 | <sub>Israel</sub> |
+| 276 | [Yair Halberstadt](https://github.com/YairHalberstadt) <sub>&#64;YairHalberstadt</sub> | **99** | 52 | <sub>Israel</sub> |
 | 277 | [Yam Mesicka](https://github.com/yammesicka) <sub>&#64;yammesicka</sub> | **97** | 33 | <sub>Tel Aviv, Israel</sub> |
 | 278 | [Afik Deri](https://github.com/AfikDeri) <sub>&#64;AfikDeri</sub> | **97** | 14 | <sub>Tel Aviv, Israel</sub> |
 | 279 | [Meir Gabay](https://github.com/unfor19) <sub>&#64;unfor19</sub> | **96** | 105 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,219 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,237 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

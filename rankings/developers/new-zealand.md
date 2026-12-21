@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 668</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 676</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ageron"><img src="https://avatars.githubusercontent.com/u/76661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ageron"><b>Aurélien Geron</b></a><br><sub>&#64;ageron</sub></td>
-<td align="right"><b>18,094</b></td>
+<td align="right"><b>18,096</b></td>
 <td align="right">111</td>
 <td><sub>Auckland</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/RichardLitt"><img src="https://avatars.githubusercontent.com/u/910753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichardLitt"><b>Richard Littauer</b></a><br><sub>&#64;RichardLitt</sub></td>
-<td align="right"><b>3,549</b></td>
+<td align="right"><b>3,550</b></td>
 <td align="right">817</td>
 <td><sub>Pōneke Wellington, Aotearoa New Zealand</sub></td>
 </tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/yangzhongke"><img src="https://avatars.githubusercontent.com/u/13821363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yangzhongke"><b>杨中科</b></a><br><sub>&#64;yangzhongke</sub></td>
 <td align="right"><b>1,658</b></td>
-<td align="right">35</td>
+<td align="right">37</td>
 <td><sub>Wellington, New Zealand</sub></td>
 </tr>
 <tr>
@@ -834,7 +834,7 @@
 | 200 | [Robert Coleman](https://github.com/rjocoleman) <sub>&#64;rjocoleman</sub> | **150** | 304 | <sub>Christchurch, New Zealand</sub> |
 | 201 | [Thorsten Bux](https://github.com/ThorstenBux) <sub>&#64;ThorstenBux</sub> | **150** | 108 | <sub>Christchurch, New Zealand</sub> |
 | 202 | [C. K. Young](https://github.com/cky) <sub>&#64;cky</sub> | **150** | 23 | <sub>Auckland</sub> |
-| 203 | [Cadence Ember](https://github.com/cloudrac3r) <sub>&#64;cloudrac3r</sub> | **148** | 116 | <sub>New Zealand</sub> |
+| 203 | [Cadence Ember](https://github.com/cloudrac3r) <sub>&#64;cloudrac3r</sub> | **149** | 116 | <sub>New Zealand</sub> |
 | 204 | [Sean Song](https://github.com/seanjsong) <sub>&#64;seanjsong</sub> | **148** | 30 | <sub>Christchurch, New Zealand</sub> |
 | 205 | [Olesia](https://github.com/olesiaMartushkanova) <sub>&#64;olesiaMartushkanova</sub> | **147** | 15 | <sub>Auckland, NZ</sub> |
 | 206 | [George Pollard](https://github.com/Porges) <sub>&#64;Porges</sub> | **146** | 153 | <sub>Auckland, Aotearoa &#91;New Zealand&#93;</sub> |

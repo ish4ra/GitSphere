@@ -5,7 +5,7 @@
 "country": {"code":"GN","name":"Guinea","slug":"guinea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":531,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":70,"terms":76,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":531,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":73,"terms":76,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBpn7Gw","login":"SouleymaneSy7","name":"Souleymane Sy","url":"https://github.com/SouleymaneSy7","avatarUrl":"https://avatars.githubusercontent.com/u/110754587?s=80&v=4","followers":465,"publicRepos":91,"location":"Guinée, Conakry","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":2,"id":"U_kgDOD2dA1g","login":"Berrystatic","name":"𝑧𝑦𝑛 🍓. ❛","url":"https://github.com/Berrystatic","avatarUrl":"https://avatars.githubusercontent.com/u/258425046?s=80&v=4","followers":210,"publicRepos":1,"location":"At spawn or with my friends/bf (灬^__^灬)","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-20"},
@@ -539,8 +539,8 @@
   {"rank":530,"id":"U_kgDODzzJaw","login":"yaocom235","name":"Yao Fofana","url":"https://github.com/yaocom235","avatarUrl":"https://avatars.githubusercontent.com/u/255641963?s=80&v=4","followers":0,"publicRepos":0,"location":"conakry","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":531,"id":"U_kgDODxVTfA","login":"yuhtechmultiservices-rgb","name":"YUHTECH-MULTISERVICES","url":"https://github.com/yuhtechmultiservices-rgb","avatarUrl":"https://avatars.githubusercontent.com/u/253055868?s=80&v=4","followers":0,"publicRepos":0,"location":"MALABO EQUATORIAL GUINEA","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "774610b9d867b705",
-"updatedAt": "2026-12-21T07:38:06.331Z",
+"contentHash": "e0399402c5486721",
+"updatedAt": "2026-12-21T09:40:53.980Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-21T07:38:06.331Z"
+"generatedAt": "2026-12-21T09:40:53.980Z"
 }

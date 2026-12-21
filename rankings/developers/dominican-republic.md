@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 626</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 632</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -739,10 +739,10 @@
 | 105 | [W. García](https://github.com/ws-garcia) <sub>&#64;ws-garcia</sub> | **48** | 84 | <sub>Olegario Fernández #45, Los Coc…</sub> |
 | 106 | [Jose Espinal](https://github.com/josespinal) <sub>&#64;josespinal</sub> | **48** | 31 | <sub>Dominican Republic</sub> |
 | 107 | [Samil Vargas](https://github.com/xsami) <sub>&#64;xsami</sub> | **48** | 31 | <sub>Dominican Republic</sub> |
-| 108 | [Wilmer De La Cruz](https://github.com/wilmerdlc) <sub>&#64;wilmerdlc</sub> | **48** | 26 | <sub>Barahona, Dominican Republic</sub> |
-| 109 | [Rafael Suazo](https://github.com/RZzero) <sub>&#64;RZzero</sub> | **48** | 12 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 110 | [Emmanuel Ramírez Fricá](https://github.com/emmanuelrf) <sub>&#64;emmanuelrf</sub> | **48** | 2 | <sub>Puerto Plata, Dominican Republic</sub> |
-| 111 | [Brayan Munoz V.](https://github.com/BrayanMnz) <sub>&#64;BrayanMnz</sub> | **47** | 28 | <sub>Santiago, Dominican Republic</sub> |
+| 108 | [Rafael Suazo](https://github.com/RZzero) <sub>&#64;RZzero</sub> | **48** | 12 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 109 | [Emmanuel Ramírez Fricá](https://github.com/emmanuelrf) <sub>&#64;emmanuelrf</sub> | **48** | 2 | <sub>Puerto Plata, Dominican Republic</sub> |
+| 110 | [Brayan Munoz V.](https://github.com/BrayanMnz) <sub>&#64;BrayanMnz</sub> | **47** | 28 | <sub>Santiago, Dominican Republic</sub> |
+| 111 | [Wilmer De La Cruz](https://github.com/wilmerdlc) <sub>&#64;wilmerdlc</sub> | **47** | 26 | <sub>Barahona, Dominican Republic</sub> |
 | 112 | [Denys Almaral](https://github.com/piXelicidio) <sub>&#64;piXelicidio</sub> | **47** | 11 | <sub>Dominican Republic</sub> |
 | 113 | [Denis Lafontant](https://github.com/icebox827) <sub>&#64;icebox827</sub> | **46** | 119 | <sub>Santiago de los Caballeros, Dom…</sub> |
 | 114 | [Leonel A. Santiago Báez](https://github.com/LeonelSantiago) <sub>&#64;LeonelSantiago</sub> | **46** | 17 | <sub>Dominican Republic</sub> |
@@ -794,11 +794,11 @@
 | 160 | [Jorge Massih](https://github.com/plusiv) <sub>&#64;plusiv</sub> | **34** | 47 | <sub>Dominican Republic</sub> |
 | 161 | [Marino Gomez](https://github.com/DarthMarino) <sub>&#64;DarthMarino</sub> | **34** | 38 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 162 | [Luis A.Tavarez 🇩🇴](https://github.com/uppy19d0) <sub>&#64;uppy19d0</sub> | **34** | 31 | <sub>Dominican Republic🇩🇴</sub> |
-| 163 | [Dariel Cruz Hernandez](https://github.com/DCruz22) <sub>&#64;DCruz22</sub> | **34** | 26 | <sub>Dominican Republic</sub> |
-| 164 | [Ing. Francis Castillo](https://github.com/ingfranciscastillo) <sub>&#64;ingfranciscastillo</sub> | **34** | 24 | <sub>Dominican Republic</sub> |
-| 165 | [Javier Acevedo](https://github.com/javieracevedo) <sub>&#64;javieracevedo</sub> | **34** | 18 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 166 | [Yesniel](https://github.com/YesnielX) <sub>&#64;YesnielX</sub> | **33** | 64 | <sub>Dominican Republic</sub> |
-| 167 | [Nathaniel Calderon](https://github.com/ncalderon) <sub>&#64;ncalderon</sub> | **33** | 50 | <sub>Dominican Republic</sub> |
+| 163 | [Ing. Francis Castillo](https://github.com/ingfranciscastillo) <sub>&#64;ingfranciscastillo</sub> | **34** | 24 | <sub>Dominican Republic</sub> |
+| 164 | [Javier Acevedo](https://github.com/javieracevedo) <sub>&#64;javieracevedo</sub> | **34** | 18 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 165 | [Yesniel](https://github.com/YesnielX) <sub>&#64;YesnielX</sub> | **33** | 64 | <sub>Dominican Republic</sub> |
+| 166 | [Nathaniel Calderon](https://github.com/ncalderon) <sub>&#64;ncalderon</sub> | **33** | 50 | <sub>Dominican Republic</sub> |
+| 167 | [Dariel Cruz Hernandez](https://github.com/DCruz22) <sub>&#64;DCruz22</sub> | **33** | 26 | <sub>Dominican Republic</sub> |
 | 168 | [Jeremy Muñoz Torres](https://github.com/JeremyTechDev) <sub>&#64;JeremyTechDev</sub> | **33** | 22 | <sub>Dominican Republic</sub> |
 | 169 | [David Lafontant](https://github.com/david-lafontant) <sub>&#64;david-lafontant</sub> | **32** | 139 | <sub>Santiago De Los Caballeros, Dom…</sub> |
 | 170 | [Gregory Cabral De Los Santos](https://github.com/Gr3gorywolf) <sub>&#64;Gr3gorywolf</sub> | **32** | 63 | <sub>Dominican Republic</sub> |
@@ -1672,7 +1672,7 @@
 | República Dominicana | 6 | ▍ | #2 <a href="https://github.com/gavilanch">&#64;gavilanch</a> |
 | La Vega | 6 | ▍ | #273 <a href="https://github.com/mjimenez07">&#64;mjimenez07</a> |
 | Dominican Republic 🇩🇴 | 3 | ▏ | #82 <a href="https://github.com/Seventty">&#64;Seventty</a> |
-| Puerto Plata | 3 | ▏ | #110 <a href="https://github.com/emmanuelrf">&#64;emmanuelrf</a> |
+| Puerto Plata | 3 | ▏ | #109 <a href="https://github.com/emmanuelrf">&#64;emmanuelrf</a> |
 | San Francisco de Macoris | 3 | ▏ | #245 <a href="https://github.com/rafieltq">&#64;rafieltq</a> |
 | Santo Domingo Este | 3 | ▏ | #523 <a href="https://github.com/luisjjavier">&#64;luisjjavier</a> |
 
@@ -1686,7 +1686,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,781 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 0 of 134 in round 1.
+- **Location discovery:** term 2 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

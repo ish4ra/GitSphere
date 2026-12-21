@@ -5,7 +5,7 @@
 "country": {"code":"BF","name":"Burkina Faso","slug":"burkina-faso"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":1056,"measuredAccounts":826,"measurementBacklog":230,"window":{"from":"2025-12-17T20:00:00Z","to":"2026-12-17T20:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":94,"terms":115,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":1056,"measuredAccounts":836,"measurementBacklog":220,"window":{"from":"2025-12-17T20:00:00Z","to":"2026-12-17T20:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":94,"terms":115,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDODV3UVw","login":"ouali-nat","name":"Kevin OUALI","url":"https://github.com/ouali-nat","avatarUrl":"https://avatars.githubusercontent.com/u/224253015?s=80&v=4","followers":0,"publicRepos":16,"location":"Ouagadougou","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17","contributions":{"public":4084,"commits":3820,"pullRequests":251,"reviews":0,"issues":0,"repositories":13,"windowFrom":"2025-12-17T20:00:00Z","windowTo":"2026-12-17T20:00:00Z","measuredOn":"2026-12-17"}},
   {"rank":2,"id":"MDQ6VXNlcjc4NTM4ODQx","login":"spwoodcock","name":"Sam","url":"https://github.com/spwoodcock","avatarUrl":"https://avatars.githubusercontent.com/u/78538841?s=80&v=4","followers":69,"publicRepos":54,"location":"Ouagadougou, Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20","contributions":{"public":3963,"commits":3265,"pullRequests":191,"reviews":171,"issues":292,"repositories":21,"windowFrom":"2025-12-13T23:00:00Z","windowTo":"2026-12-13T23:00:00Z","measuredOn":"2026-12-13"}},
@@ -540,8 +540,8 @@
   {"rank":531,"id":"U_kgDOC5gBEw","login":"simonboro-svs","name":"BORO SIMON","url":"https://github.com/simonboro-svs","avatarUrl":"https://avatars.githubusercontent.com/u/194511123?s=80&v=4","followers":0,"publicRepos":2,"location":"Ouagadougou","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-19","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-19T08:00:00Z","windowTo":"2026-12-19T08:00:00Z","measuredOn":"2026-12-19"}},
   {"rank":532,"id":"U_kgDOCz1bdQ","login":"thebid-sarl","name":"THeBID","url":"https://github.com/thebid-sarl","avatarUrl":"https://avatars.githubusercontent.com/u/188570485?s=80&v=4","followers":0,"publicRepos":5,"location":"Ouagadougou BF","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-18T03:00:00Z","windowTo":"2026-12-18T03:00:00Z","measuredOn":"2026-12-18"}}
 ],
-"contentHash": "f85b44a1fe28d913",
-"updatedAt": "2026-12-21T09:00:04.530Z",
+"contentHash": "eb8ed8b762cc23d4",
+"updatedAt": "2026-12-21T09:40:53.980Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-21T09:00:04.530Z"
+"generatedAt": "2026-12-21T09:40:53.980Z"
 }

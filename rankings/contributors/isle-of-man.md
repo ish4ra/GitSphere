@@ -539,7 +539,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/blo0dypeaches"><img src="https://avatars.githubusercontent.com/u/142340977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blo0dypeaches"><b>QUINCY / QUINN / OLLY</b></a><br><sub>&#64;blo0dypeaches · 99 followers</sub></td>
+<td><a href="https://github.com/blo0dypeaches"><img src="https://avatars.githubusercontent.com/u/142340977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blo0dypeaches"><b>QUINCY / QUINN / OLLY</b></a><br><sub>&#64;blo0dypeaches · 100 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">24</td>
 <td align="right">0</td>

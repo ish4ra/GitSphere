@@ -5,7 +5,7 @@
 "country": {"code":"KP","name":"North Korea","slug":"north-korea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":86,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":97,"terms":130,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":86,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":100,"terms":130,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOJSHucg","name":"awesome-open-gpt","nameWithOwner":"EwingYangs/awesome-open-gpt","url":"https://github.com/EwingYangs/awesome-open-gpt","description":"Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥","stars":6077,"forks":542,"primaryLanguage":"Python","license":null,"createdAt":"2023-04-03T13:05:07Z","pushedAt":"2025-05-16T10:55:24Z","archived":false,"owner":{"login":"EwingYangs","name":"Ewing","type":"User","url":"https://github.com/EwingYangs","location":"Guang Dong","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOMq2RnQ","name":"go-emby2openlist","nameWithOwner":"AmbitiousJun/go-emby2openlist","url":"https://github.com/AmbitiousJun/go-emby2openlist","description":"Go 语言编写的 Emby + OpenList (Alist) 网盘直链反向代理服务，深度适配阿里云盘转码播放，支持 OpenList 本地目录树生成，配置简单，DockerCompose 一键部署","stars":669,"forks":72,"primaryLanguage":"Go","license":{"spdxId":"GPL-3.0"},"createdAt":"2024-08-31T08:15:43Z","pushedAt":"2026-09-29T12:30:49Z","archived":false,"owner":{"login":"AmbitiousJun","name":"小陈","type":"User","url":"https://github.com/AmbitiousJun","location":"Guang Dong","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJNSdaQ","name":"task-management","nameWithOwner":"advanced-rising/task-management","url":"https://github.com/advanced-rising/task-management","description":null,"stars":2,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-03-23T11:27:43Z","pushedAt":"2023-03-27T14:32:54Z","archived":false,"owner":{"login":"advanced-rising","name":"risingcore","type":"User","url":"https://github.com/advanced-rising","location":"Democratic People's Republic of Korea","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDONFmc-Q","name":"Idle-Bliss","nameWithOwner":"aMiscreant/Idle-Bliss","url":"https://github.com/aMiscreant/Idle-Bliss","description":"GameMaker 2 Project / Idle Bliss RPG","stars":2,"forks":0,"primaryLanguage":"Game Maker Language","license":null,"createdAt":"2024-10-25T05:42:16Z","pushedAt":"2024-11-11T05:13:00Z","archived":false,"owner":{"login":"aMiscreant","name":"Miscreant","type":"User","url":"https://github.com/aMiscreant","location":"North Korea","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "518f4d71573b1bbf",
-"updatedAt": "2026-12-21T07:38:06.331Z",
+"contentHash": "246e85743dc1bff8",
+"updatedAt": "2026-12-21T09:40:53.980Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-21T07:38:06.331Z"
+"generatedAt": "2026-12-21T09:40:53.980Z"
 }

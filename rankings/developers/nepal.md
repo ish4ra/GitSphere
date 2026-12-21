@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 663</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 671</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/OracleBrain"><img src="https://avatars.githubusercontent.com/u/121432807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OracleBrain"><b>Aashis Jha</b></a><br><sub>&#64;OracleBrain</sub></td>
-<td align="right"><b>15,950</b></td>
+<td align="right"><b>15,958</b></td>
 <td align="right">51</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/PremChapagain"><img src="https://avatars.githubusercontent.com/u/47587012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PremChapagain"><b>Prem Chapagain</b></a><br><sub>&#64;PremChapagain</sub></td>
-<td align="right"><b>13,956</b></td>
+<td align="right"><b>13,955</b></td>
 <td align="right">2</td>
 <td><sub>kathmandu</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jrohitofficial"><img src="https://avatars.githubusercontent.com/u/84499372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrohitofficial"><b>Rohit Jha</b></a><br><sub>&#64;jrohitofficial</sub></td>
-<td align="right"><b>12,387</b></td>
+<td align="right"><b>12,386</b></td>
 <td align="right">134</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/infopradip"><img src="https://avatars.githubusercontent.com/u/59313918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infopradip"><b>Pradip</b></a><br><sub>&#64;infopradip</sub></td>
-<td align="right"><b>2,038</b></td>
+<td align="right"><b>2,039</b></td>
 <td align="right">39</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/devsargam"><img src="https://avatars.githubusercontent.com/u/76874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devsargam"><b>Sargam</b></a><br><sub>&#64;devsargam</sub></td>
-<td align="right"><b>2,019</b></td>
+<td align="right"><b>2,017</b></td>
 <td align="right">140</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -818,7 +818,7 @@
 | 184 | [Laratips](https://github.com/Laratipsofficial) <sub>&#64;Laratipsofficial</sub> | **103** | 16 | <sub>Nepal</sub> |
 | 185 | [Bishwa Jung Shah](https://github.com/beesou777) <sub>&#64;beesou777</sub> | **102** | 77 | <sub>Nepal</sub> |
 | 186 | [Anita Sharma](https://github.com/anaida07) <sub>&#64;anaida07</sub> | **102** | 27 | <sub>Kathmandu, Nepal</sub> |
-| 187 | [Manoj Gautam](https://github.com/nix1947) <sub>&#64;nix1947</sub> | **101** | 198 | <sub>Kathmandu</sub> |
+| 187 | [Manoj Gautam](https://github.com/nix1947) <sub>&#64;nix1947</sub> | **101** | 199 | <sub>Kathmandu</sub> |
 | 188 | [Budh Ram Gurung (BRG)](https://github.com/brgnepal) <sub>&#64;brgnepal</sub> | **101** | 64 | <sub>Gorkha, Nepal</sub> |
 | 189 | [Mohit Saud](https://github.com/manutdmohit) <sub>&#64;manutdmohit</sub> | **100** | 136 | <sub>Nepal</sub> |
 | 190 | [Basab Jha](https://github.com/comethrusws) <sub>&#64;comethrusws</sub> | **100** | 92 | <sub>Bhaktapur, Nepal</sub> |

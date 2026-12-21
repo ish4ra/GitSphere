@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 572</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/GrayMamoru"><img src="https://avatars.githubusercontent.com/u/161590789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GrayMamoru"><b>GrayMamoru</b></a><br><sub>&#64;GrayMamoru</sub></td>
-<td align="right"><b>5,188</b></td>
+<td align="right"><b>5,190</b></td>
 <td align="right">5</td>
 <td><sub>Riga</sub></td>
 </tr>
@@ -675,24 +675,24 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Artazor"><img src="https://avatars.githubusercontent.com/u/185374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artazor"><b>Anatoly Ressin</b></a><br><sub>&#64;Artazor</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">23</td>
-<td><sub>Riga, Latvia</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/AleksandrZelukin"><img src="https://avatars.githubusercontent.com/u/92846541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleksandrZelukin"><b>Aleksandr Zelukin</b></a><br><sub>&#64;AleksandrZelukin</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">65</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/buzdin"><img src="https://avatars.githubusercontent.com/u/299834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buzdin"><b>Dmitry Buzdin</b></a><br><sub>&#64;buzdin</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">25</td>
 <td><sub>Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/Artazor"><img src="https://avatars.githubusercontent.com/u/185374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artazor"><b>Anatoly Ressin</b></a><br><sub>&#64;Artazor</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">23</td>
+<td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>

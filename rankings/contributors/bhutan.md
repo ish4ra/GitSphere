@@ -991,16 +991,16 @@
 | 155 | [Arpana&#95;P](https://github.com/arpanapradhan62-design) <sub>&#64;arpanapradhan62-design</sub> | **12** | 8 | 0 | 0 | 0 |
 | 156 | [Gautam Sunuwar](https://github.com/sunofwar2323) <sub>&#64;sunofwar2323</sub> | **12** | 4 | 0 | 0 | 0 |
 | 157 | [Sangay Thinley](https://github.com/WhoisSangay) <sub>&#64;WhoisSangay</sub> | **11** | 7 | 0 | 0 | 0 |
-| 158 | [ugyen choden](https://github.com/ugyenchoden) <sub>&#64;ugyenchoden</sub> | **11** | 6 | 0 | 0 | 0 |
-| 159 | [Anushia Subba](https://github.com/anushia56) <sub>&#64;anushia56</sub> | **10** | 8 | 0 | 0 | 0 |
-| 160 | [Ugyen Thinley Dorjee](https://github.com/UT01000100) <sub>&#64;UT01000100</sub> | **10** | 7 | 1 | 0 | 0 |
-| 161 | [Sangay-Tenzin](https://github.com/sangayt411-netizen) <sub>&#64;sangayt411-netizen</sub> | **10** | 7 | 0 | 0 | 0 |
-| 162 | [Gaysar Namgay Doya](https://github.com/gaysarnam) <sub>&#64;gaysarnam</sub> | **10** | 5 | 0 | 0 | 0 |
-| 163 | [Kencho Wangdi](https://github.com/Aekaay123) <sub>&#64;Aekaay123</sub> | **9** | 7 | 0 | 0 | 0 |
-| 164 | [Bidash Gurung](https://github.com/bidash-gurung) <sub>&#64;bidash-gurung</sub> | **9** | 7 | 0 | 0 | 0 |
-| 165 | [Tshering Tobgay](https://github.com/ttobgay1976) <sub>&#64;ttobgay1976</sub> | **9** | 7 | 0 | 0 | 0 |
-| 166 | [dreambhutan](https://github.com/dreambhutan) <sub>&#64;dreambhutan</sub> | **9** | 6 | 0 | 0 | 0 |
-| 167 | [Eshan Basnet](https://github.com/EshanB101) <sub>&#64;EshanB101</sub> | **9** | 5 | 1 | 3 | 0 |
+| 158 | [Anushia Subba](https://github.com/anushia56) <sub>&#64;anushia56</sub> | **10** | 8 | 0 | 0 | 0 |
+| 159 | [Ugyen Thinley Dorjee](https://github.com/UT01000100) <sub>&#64;UT01000100</sub> | **10** | 7 | 1 | 0 | 0 |
+| 160 | [Sangay-Tenzin](https://github.com/sangayt411-netizen) <sub>&#64;sangayt411-netizen</sub> | **10** | 7 | 0 | 0 | 0 |
+| 161 | [Gaysar Namgay Doya](https://github.com/gaysarnam) <sub>&#64;gaysarnam</sub> | **10** | 5 | 0 | 0 | 0 |
+| 162 | [Kencho Wangdi](https://github.com/Aekaay123) <sub>&#64;Aekaay123</sub> | **9** | 7 | 0 | 0 | 0 |
+| 163 | [Bidash Gurung](https://github.com/bidash-gurung) <sub>&#64;bidash-gurung</sub> | **9** | 7 | 0 | 0 | 0 |
+| 164 | [Tshering Tobgay](https://github.com/ttobgay1976) <sub>&#64;ttobgay1976</sub> | **9** | 7 | 0 | 0 | 0 |
+| 165 | [dreambhutan](https://github.com/dreambhutan) <sub>&#64;dreambhutan</sub> | **9** | 6 | 0 | 0 | 0 |
+| 166 | [Eshan Basnet](https://github.com/EshanB101) <sub>&#64;EshanB101</sub> | **9** | 5 | 1 | 3 | 0 |
+| 167 | [ugyen choden](https://github.com/ugyenchoden) <sub>&#64;ugyenchoden</sub> | **9** | 5 | 0 | 0 | 0 |
 | 168 | [Tshering Wangmo](https://github.com/Tshering-create) <sub>&#64;Tshering-create</sub> | **9** | 5 | 0 | 0 | 0 |
 | 169 | [ice](https://github.com/KarmaTensel) <sub>&#64;KarmaTensel</sub> | **9** | 4 | 4 | 0 | 0 |
 | 170 | [Divyash Chhetri](https://github.com/divyashC) <sub>&#64;divyashC</sub> | **8** | 8 | 0 | 0 | 0 |
@@ -1199,7 +1199,7 @@
 | 7 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **4** | #39 |
 | 8 | [Joi Ito](https://github.com/Joi) <sub>&#64;Joi</sub> | **3** | #3 |
 | 9 | [Asish Khandal](https://github.com/Asish-khandal) <sub>&#64;Asish-khandal</sub> | **3** | #151 |
-| 10 | [Eshan Basnet](https://github.com/EshanB101) <sub>&#64;EshanB101</sub> | **3** | #167 |
+| 10 | [Eshan Basnet](https://github.com/EshanB101) <sub>&#64;EshanB101</sub> | **3** | #166 |
 
 </details>
 

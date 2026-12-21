@@ -5,7 +5,7 @@
 "country": {"code":"LB","name":"Lebanon","slug":"lebanon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":37,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":61,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":37,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":61,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGJv-1g","name":"mirror-leech-telegram-bot","nameWithOwner":"anasty17/mirror-leech-telegram-bot","url":"https://github.com/anasty17/mirror-leech-telegram-bot","description":"Official Repository: Telegram bot which can download direct links, torrents, nzb, google drive, telegram document, any file/folder from rclone supported clouds…","stars":4392,"forks":5135,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2021-10-02T18:12:12Z","pushedAt":"2026-12-06T19:10:32Z","archived":false,"owner":{"login":"anasty17","name":"Anas Tayyar","type":"User","url":"https://github.com/anasty17","location":"Saida, Lebanon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk5MzMyNDE0MQ==","name":"Watusi-for-WhatsApp","nameWithOwner":"FouadRaheb/Watusi-for-WhatsApp","url":"https://github.com/FouadRaheb/Watusi-for-WhatsApp","description":"Your all-in-one tweak for WhatsApp Messenger!","stars":2045,"forks":187,"primaryLanguage":null,"license":null,"createdAt":"2017-06-04T15:51:03Z","pushedAt":"2026-12-16T09:49:36Z","archived":false,"owner":{"login":"FouadRaheb","name":"Fouad Raheb","type":"User","url":"https://github.com/FouadRaheb","location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOQ2FdiA","name":"tideorm","nameWithOwner":"mohamadzoh/tideorm","url":"https://github.com/mohamadzoh/tideorm","description":"Async ActiveRecord ORM for Rust: your structs are the models, relations are fields, and typed queries catch mistakes at compile time. PostgreSQL, MySQL, MariaD…","stars":38,"forks":2,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-01-08T14:28:50Z","pushedAt":"2026-11-27T17:06:18Z","archived":false,"owner":{"login":"mohamadzoh","name":"Mohamad Al Zohbie","type":"User","url":"https://github.com/mohamadzoh","location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyMDA1MzU4MTU=","name":"Sequences-Time-Series-Prediction-in-Tensorflow","nameWithOwner":"MoRebaie/Sequences-Time-Series-Prediction-in-Tensorflow","url":"https://github.com/MoRebaie/Sequences-Time-Series-Prediction-in-Tensorflow","description":"This Repo includes my work in the Sequences and Time Series course of the Tensorflow in Practice Specialization by deeplearning.ai at Coursera","stars":37,"forks":28,"primaryLanguage":"Jupyter Notebook","license":null,"createdAt":"2019-08-04T19:58:09Z","pushedAt":"2020-03-04T08:41:57Z","archived":false,"owner":{"login":"MoRebaie","name":"Mo Rebaie","type":"User","url":"https://github.com/MoRebaie","location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "6e1212018b20817d",
-"updatedAt": "2026-12-21T07:38:06.331Z",
+"contentHash": "e2fc0ac233a83ff5",
+"updatedAt": "2026-12-21T09:40:53.980Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-21T07:38:06.331Z"
+"generatedAt": "2026-12-21T09:40:53.980Z"
 }

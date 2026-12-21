@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 753</sub> | <a href="../contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
+| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 753</sub> | <a href="../contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟢 314</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -66,24 +66,24 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n30dyn4m1c"><b>Neo Malesa</b></a><br><sub>&#64;n30dyn4m1c</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">52</td>
+<td><sub>Port Moresby, Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/JHEK675"><img src="https://avatars.githubusercontent.com/u/230714184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JHEK675"><b>Hosea Wartabar Kolis</b></a><br><sub>&#64;JHEK675</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">3</td>
 <td><sub>Lae, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/benjamin-towal"><img src="https://avatars.githubusercontent.com/u/153961785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benjamin-towal"><b>Benjamin Towal</b></a><br><sub>&#64;benjamin-towal</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td><sub>Morobe, Province</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n30dyn4m1c"><b>Neo Malesa</b></a><br><sub>&#64;n30dyn4m1c</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">52</td>
-<td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1420,7 +1420,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Port Moresby | 248 | ████████ | #2 <a href="https://github.com/BruinGrowly">&#64;BruinGrowly</a> |
-| Lae | 42 | █▍ | #7 <a href="https://github.com/JHEK675">&#64;JHEK675</a> |
+| Lae | 42 | █▍ | #8 <a href="https://github.com/JHEK675">&#64;JHEK675</a> |
 | Ialibu | 12 | ▍ | #38 <a href="https://github.com/shombiku3738">&#64;shombiku3738</a> |
 | Madang | 8 | ▎ | #5 <a href="https://github.com/chrisaugu">&#64;chrisaugu</a> |
 | Goroka | 7 | ▎ | #133 <a href="https://github.com/shkomogi">&#64;shkomogi</a> |

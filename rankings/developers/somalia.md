@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 513</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 516</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -749,10 +749,10 @@
 | 115 | [Sadia Mohamoud](https://github.com/sadimoa) <sub>&#64;sadimoa</sub> | **23** | 39 | <sub>Somalia</sub> |
 | 116 | [Abdulkadir Shariif](https://github.com/caaaqil) <sub>&#64;caaaqil</sub> | **23** | 26 | <sub>Mogadishu</sub> |
 | 117 | [kaltun athem](https://github.com/kaltouncadey) <sub>&#64;kaltouncadey</sub> | **23** | 25 | <sub>somalia</sub> |
-| 118 | [Feysal Abdi Ahmed](https://github.com/feysalabdi) <sub>&#64;feysalabdi</sub> | **23** | 7 | <sub>Somali</sub> |
-| 119 | [Eng&#95;Suleyman1](https://github.com/EngSuleyman1) <sub>&#64;EngSuleyman1</sub> | **23** | 2 | <sub>Somalia</sub> |
-| 120 | [Abdiwali](https://github.com/AbdiwaliMohamed) <sub>&#64;AbdiwaliMohamed</sub> | **22** | 32 | <sub>Mogadishu</sub> |
-| 121 | [Hodan Ibrahim](https://github.com/Hodan-dev) <sub>&#64;Hodan-dev</sub> | **22** | 30 | <sub>Somalia,Mogadishu</sub> |
+| 118 | [Eng&#95;Suleyman1](https://github.com/EngSuleyman1) <sub>&#64;EngSuleyman1</sub> | **23** | 2 | <sub>Somalia</sub> |
+| 119 | [Abdiwali](https://github.com/AbdiwaliMohamed) <sub>&#64;AbdiwaliMohamed</sub> | **22** | 32 | <sub>Mogadishu</sub> |
+| 120 | [Hodan Ibrahim](https://github.com/Hodan-dev) <sub>&#64;Hodan-dev</sub> | **22** | 30 | <sub>Somalia,Mogadishu</sub> |
+| 121 | [Feysal Abdi Ahmed](https://github.com/feysalabdi) <sub>&#64;feysalabdi</sub> | **22** | 7 | <sub>Somali</sub> |
 | 122 | [Shaksi](https://github.com/shaksi) <sub>&#64;shaksi</sub> | **21** | 59 | <sub>Mogadishu</sub> |
 | 123 | [Rowda Abdulkani](https://github.com/ROWDA73) <sub>&#64;ROWDA73</sub> | **21** | 17 | <sub>Mogdisho ,Somali</sub> |
 | 124 | [Abdikafar Abdirahman](https://github.com/abdikafar) <sub>&#64;abdikafar</sub> | **21** | 5 | <sub>Somalia</sub> |
