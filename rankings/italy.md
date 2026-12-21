@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/italy.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/italy.md">🔥<br><sub>Contributors</sub><br><sub>🟡 768</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/italy.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/italy.md">🔥<br><sub>Contributors</sub><br><sub>🟡 777</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;935k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;935k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IT.json">JSON</a>
 
 </div>
 
@@ -655,21 +655,21 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/LorenzCK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LorenzCK/OnTopReplica"><b>LorenzCK/OnTopReplica</b></a><br><sub>A real-time always-on-top “replica” of a window of your choice (on Windows).</sub></td>
-<td align="right"><b>3,426</b></td>
+<td align="right"><b>3,428</b></td>
 <td align="right">369</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/malcommac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malcommac/SwiftLocation"><b>malcommac/SwiftLocation</b></a><br><sub>⚓️ Async/Await CLLocationManager Wrapper for Apple Platforms</sub></td>
-<td align="right"><b>3,417</b></td>
-<td align="right">433</td>
+<td align="right"><b>3,416</b></td>
+<td align="right">432</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/shmykelsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shmykelsa/AAAD"><b>shmykelsa/AAAD</b></a><br><sub>The original application for downloading and installing apps made specifically for Android Auto outside of Google Play…</sub></td>
-<td align="right"><b>3,384</b></td>
+<td align="right"><b>3,396</b></td>
 <td align="right">372</td>
 <td>Java</td>
 </tr>
@@ -677,49 +677,49 @@
 <td align="right">94</td>
 <td><img src="https://github.com/pNre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pNre/ExSwift"><b>pNre/ExSwift</b></a> <sub>archived</sub><br><sub>A set of Swift extensions for standard types and classes.</sub></td>
 <td align="right"><b>3,336</b></td>
-<td align="right">304</td>
+<td align="right">303</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/andreamazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreamazz/AMPopTip"><b>andreamazz/AMPopTip</b></a><br><sub>An animated popover that pops out a given frame, great for subtle UI tips and onboarding.</sub></td>
-<td align="right"><b>3,323</b></td>
+<td align="right"><b>3,322</b></td>
 <td align="right">446</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/andreamazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreamazz/BubbleTransition"><b>andreamazz/BubbleTransition</b></a><br><sub>A custom modal transition that presents and dismiss a controller with an expanding bubble effect.</sub></td>
-<td align="right"><b>3,290</b></td>
-<td align="right">245</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><img src="https://github.com/GuidoBartoli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuidoBartoli/sherloq"><b>GuidoBartoli/sherloq</b></a><br><sub>An open-source digital image forensic toolset</sub></td>
-<td align="right"><b>3,288</b></td>
+<td align="right"><b>3,290</b></td>
 <td align="right">320</td>
 <td>Perl</td>
 </tr>
 <tr>
+<td align="right">97</td>
+<td><img src="https://github.com/andreamazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreamazz/BubbleTransition"><b>andreamazz/BubbleTransition</b></a><br><sub>A custom modal transition that presents and dismiss a controller with an expanding bubble effect.</sub></td>
+<td align="right"><b>3,289</b></td>
+<td align="right">245</td>
+<td>Swift</td>
+</tr>
+<tr>
 <td align="right">98</td>
+<td><img src="https://github.com/pglombardo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pglombardo/PasswordPusher"><b>pglombardo/PasswordPusher</b></a><br><sub>🔐 Securely share sensitive information with automatic expiration &amp; deletion after a set number of views or duration. T…</sub></td>
+<td align="right"><b>3,283</b></td>
+<td align="right">486</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/enzomanuelmangano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzomanuelmangano/demos"><b>enzomanuelmangano/demos</b></a><br><sub>100+ animations running on the GPU, built with Exact, Rust and WebGPU</sub></td>
-<td align="right"><b>3,279</b></td>
+<td align="right"><b>3,281</b></td>
 <td align="right">300</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/pglombardo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pglombardo/PasswordPusher"><b>pglombardo/PasswordPusher</b></a><br><sub>🔐 Securely share sensitive information with automatic expiration &amp; deletion after a set number of views or duration. T…</sub></td>
-<td align="right"><b>3,278</b></td>
-<td align="right">485</td>
-<td>Ruby</td>
-</tr>
-<tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Djdefrag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Djdefrag/QualityScaler"><b>Djdefrag/QualityScaler</b></a><br><sub>QualityScaler - image/video AI upscaler app</sub></td>
-<td align="right"><b>3,270</b></td>
-<td align="right">265</td>
+<td align="right"><b>3,271</b></td>
+<td align="right">264</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -758,7 +758,7 @@
 | CSS | 1 | ▌ | 3.7k | #86 <a href="https://github.com/FrancescoXX/free-Web3-resources">FrancescoXX/free-Web3-resources</a> |
 | Vue | 1 | ▌ | 3.6k | #88 <a href="https://github.com/mauricius/vue-draggable-resizable">mauricius/vue-draggable-resizable</a> |
 | CoffeeScript | 1 | ▌ | 3.5k | #90 <a href="https://github.com/jnordberg/wintersmith">jnordberg/wintersmith</a> |
-| Perl | 1 | ▌ | 3.3k | #97 <a href="https://github.com/GuidoBartoli/sherloq">GuidoBartoli/sherloq</a> |
+| Perl | 1 | ▌ | 3.3k | #96 <a href="https://github.com/GuidoBartoli/sherloq">GuidoBartoli/sherloq</a> |
 
 </details>
 
@@ -767,7 +767,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,270 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,271 stars; 150 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

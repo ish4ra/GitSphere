@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 766</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 772</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -110,34 +110,34 @@
 <td align="right">13</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/bevfusion"><b>mit-han-lab/bevfusion</b></a> <sub>archived</sub><br><sub>&#91;ICRA&#39;23&#93; BEVFusion: Multi-Task Multi-Sensor Fusion with Unified Bird&#39;s-Eye View Representation</sub></td>
 <td align="right"><b>3,234</b></td>
-<td align="right">625</td>
+<td align="right">626</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/w4po.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w4po/ExplorerTabUtility"><b>w4po/ExplorerTabUtility</b></a><br><sub>🚀 Supercharge Windows 11&#39;s File Explorer: Auto-convert windows to tabs, duplicate tabs, reopen closed ones, and more!</sub></td>
-<td align="right"><b>3,089</b></td>
+<td align="right"><b>3,093</b></td>
 <td align="right">115</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/delegate-skills"><b>amElnagdy/delegate-skills</b></a><br><sub>Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.</sub></td>
-<td align="right"><b>2,887</b></td>
-<td align="right">238</td>
+<td align="right"><b>2,918</b></td>
+<td align="right">240</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/chemprop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chemprop/chemprop"><b>chemprop/chemprop</b></a><br><sub>Message Passing Neural Networks for Molecule Property Prediction</sub></td>
-<td align="right"><b>2,551</b></td>
+<td align="right"><b>2,554</b></td>
 <td align="right">769</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/moazbuilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moazbuilds/CodeMachine-CLI"><b>moazbuilds/CodeMachine-CLI</b></a><br><sub>CodeMachine is an open-source tool that orchestrates AI coding agents into repeatable, long-running workflows. ⚡️</sub></td>
-<td align="right"><b>2,521</b></td>
+<td align="right"><b>2,519</b></td>
 <td align="right">230</td>
 <td>TypeScript</td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/abanoub-asaad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abanoub-asaad/Java-Backend"><b>abanoub-asaad/Java-Backend</b></a><br><sub>These are resources, roadmaps, links to learn Java Backend :)</sub></td>
-<td align="right"><b>2,235</b></td>
+<td align="right"><b>2,238</b></td>
 <td align="right">320</td>
 <td>—</td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Cr3dOv3r"><b>D4Vinci/Cr3dOv3r</b></a><br><sub>Know the dangers of credential reuse attacks.</sub></td>
-<td align="right"><b>2,175</b></td>
+<td align="right"><b>2,173</b></td>
 <td align="right">410</td>
 <td>Python</td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/once-for-all"><b>mit-han-lab/once-for-all</b></a><br><sub>&#91;ICLR 2020&#93; Once for All: Train One Network and Specialize it for Efficient Deployment</sub></td>
-<td align="right"><b>1,953</b></td>
+<td align="right"><b>1,954</b></td>
 <td align="right">344</td>
 <td>Python</td>
 </tr>
@@ -201,20 +201,20 @@
 <td align="right">26</td>
 <td><img src="https://github.com/ahegazy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahegazy0/linux-basics-for-hackers-notes"><b>ahegazy0/linux-basics-for-hackers-notes</b></a><br><sub>A structured course built from personal study notes of the book Linux Basics for Hackers by OccupyTheWeb.</sub></td>
 <td align="right"><b>1,950</b></td>
-<td align="right">165</td>
+<td align="right">164</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Abdelrhman-AK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdelrhman-AK/WinPaletter"><b>Abdelrhman-AK/WinPaletter</b></a><br><sub>Advanced Windows Appearance Editor</sub></td>
-<td align="right"><b>1,934</b></td>
+<td align="right"><b>1,935</b></td>
 <td align="right">71</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/One-Lin3r"><b>D4Vinci/One-Lin3r</b></a><br><sub>Gives you one-liners that aids in penetration testing operations, privilege escalation and more</sub></td>
-<td align="right"><b>1,800</b></td>
+<td align="right"><b>1,799</b></td>
 <td align="right">300</td>
 <td>Python</td>
 </tr>
@@ -242,8 +242,8 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/torchquantum"><b>mit-han-lab/torchquantum</b></a><br><sub>A PyTorch-based framework for Quantum Classical Simulation, Quantum Machine Learning, Quantum Neural Networks, Paramete…</sub></td>
-<td align="right"><b>1,689</b></td>
-<td align="right">265</td>
+<td align="right"><b>1,690</b></td>
+<td align="right">266</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Dr0p1t-Framework"><b>D4Vinci/Dr0p1t-Framework</b></a> <sub>archived</sub><br><sub>A framework that create an advanced stealthy dropper that bypass most AVs and have a lot of tricks</sub></td>
-<td align="right"><b>1,480</b></td>
+<td align="right"><b>1,479</b></td>
 <td align="right">383</td>
 <td>Python</td>
 </tr>
@@ -269,22 +269,22 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/pear"><b>mit-han-lab/pear</b></a><br><sub>Training Reasoning Models in Simulation to Natively Use Real Robots</sub></td>
+<td align="right"><b>1,461</b></td>
+<td align="right">87</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/proxylessnas"><b>mit-han-lab/proxylessnas</b></a><br><sub>&#91;ICLR 2019&#93; ProxylessNAS: Direct Neural Architecture Search on Target Task and Hardware</sub></td>
 <td align="right"><b>1,450</b></td>
 <td align="right">280</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/pear"><b>mit-han-lab/pear</b></a><br><sub>Training Reasoning Models in Simulation to Natively Use Real Robots</sub></td>
-<td align="right"><b>1,431</b></td>
-<td align="right">84</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">38</td>
 <td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/guard-skills"><b>amElnagdy/guard-skills</b></a><br><sub>Guard skills for coding agents, quality gates that catch AI-generated failure modes in code, tests, and docs</sub></td>
-<td align="right"><b>1,346</b></td>
+<td align="right"><b>1,348</b></td>
 <td align="right">143</td>
 <td>—</td>
 </tr>
@@ -298,14 +298,14 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/moazbuilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moazbuilds/claudeclaw"><b>moazbuilds/claudeclaw</b></a><br><sub>A lightweight, open-source OpenClaw version built into your Claude Code.</sub></td>
-<td align="right"><b>1,335</b></td>
+<td align="right"><b>1,336</b></td>
 <td align="right">241</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/data-efficient-gans"><b>mit-han-lab/data-efficient-gans</b></a><br><sub>&#91;NeurIPS 2020&#93; Differentiable Augmentation for Data-Efficient GAN Training</sub></td>
-<td align="right"><b>1,310</b></td>
+<td align="right"><b>1,311</b></td>
 <td align="right">173</td>
 <td>Python</td>
 </tr>
@@ -319,14 +319,14 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/otaha178.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/otaha178/Emotion-recognition"><b>otaha178/Emotion-recognition</b></a><br><sub>Real time emotion recognition</sub></td>
-<td align="right"><b>1,239</b></td>
+<td align="right"><b>1,240</b></td>
 <td align="right">368</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/emadshanab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emadshanab/Nuclei-Templates-Collection"><b>emadshanab/Nuclei-Templates-Collection</b></a><br><sub>Nuclei Templates Collection</sub></td>
-<td align="right"><b>1,226</b></td>
+<td align="right"><b>1,225</b></td>
 <td align="right">298</td>
 <td>Python</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 37 | ████████ | 181k | #1 <a href="https://github.com/D4Vinci/Scrapling">D4Vinci/Scrapling</a> |
+| Python | 37 | ████████ | 182k | #1 <a href="https://github.com/D4Vinci/Scrapling">D4Vinci/Scrapling</a> |
 | No language detected | 10 | ██▏ | 15k | #8 <a href="https://github.com/Moataz-Elmesmary/Data-Science-Roadmap">Moataz-Elmesmary/Data-Science-Roadmap</a> |
 | JavaScript | 8 | █▊ | 11k | #9 <a href="https://github.com/TarekRaafat/autoComplete.js">TarekRaafat/autoComplete.js</a> |
 | TypeScript | 8 | █▊ | 9.1k | #17 <a href="https://github.com/moazbuilds/CodeMachine-CLI">moazbuilds/CodeMachine-CLI</a> |

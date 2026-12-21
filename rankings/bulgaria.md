@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 741</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 747</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/microweber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/microweber/microweber"><b>microweber/microweber</b></a><br><sub>Drag and Drop Website Builder and CMS with E-commerce</sub></td>
-<td align="right"><b>3,448</b></td>
-<td align="right">933</td>
+<td align="right"><b>3,449</b></td>
+<td align="right">931</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -179,28 +179,28 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Ivy-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivy-Apps/ivy-wallet"><b>Ivy-Apps/ivy-wallet</b></a> <sub>archived</sub><br><sub>Ivy Wallet is an open-source money manager app for Android, no longer maintained. You can fork the code or download the…</sub></td>
-<td align="right"><b>3,185</b></td>
-<td align="right">1,056</td>
+<td align="right"><b>3,187</b></td>
+<td align="right">1,058</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/presmihaylov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/presmihaylov/booknotes"><b>presmihaylov/booknotes</b></a><br><sub>A collection of my book notes on various subjects, mainly computer science</sub></td>
-<td align="right"><b>3,107</b></td>
-<td align="right">818</td>
+<td align="right"><b>3,108</b></td>
+<td align="right">817</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/tonytomov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonytomov/jqGrid"><b>tonytomov/jqGrid</b></a><br><sub>jQuery grid plugin</sub></td>
 <td align="right"><b>2,832</b></td>
-<td align="right">1,177</td>
+<td align="right">1,176</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/navigo"><b>krasimir/navigo</b></a><br><sub>A simple vanilla JavaScript router.</sub></td>
-<td align="right"><b>2,828</b></td>
+<td align="right"><b>2,829</b></td>
 <td align="right">239</td>
 <td>TypeScript</td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/Getting-Things-Done-with-Pytorch"><b>curiousily/Getting-Things-Done-with-Pytorch</b></a><br><sub>Jupyter Notebook tutorials on solving real-world problems with Machine Learning &amp; Deep Learning using PyTorch. Topics:…</sub></td>
-<td align="right"><b>2,516</b></td>
+<td align="right"><b>2,517</b></td>
 <td align="right">638</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -229,49 +229,49 @@
 <td align="right">30</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/wave-share"><b>ggerganov/wave-share</b></a><br><sub>Serverless, peer-to-peer, local file sharing through sound</sub></td>
 <td align="right"><b>2,315</b></td>
-<td align="right">147</td>
+<td align="right">148</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/robbdimitrov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robbdimitrov/RDVTabBarController"><b>robbdimitrov/RDVTabBarController</b></a><br><sub>Deeply customizable, drop-in replacement for UITabBarController, engineered to deliver bespoke navigation in iOS apps.</sub></td>
 <td align="right"><b>2,289</b></td>
-<td align="right">485</td>
+<td align="right">484</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/radi-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radi-cho/awesome-gpt4"><b>radi-cho/awesome-gpt4</b></a><br><sub>A curated list of prompts, tools, and resources regarding the GPT-4 language model.</sub></td>
-<td align="right"><b>2,233</b></td>
+<td align="right"><b>2,232</b></td>
 <td align="right">137</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Tavris1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tavris1/ComfyUI-Easy-Install"><b>Tavris1/ComfyUI-Easy-Install</b></a><br><sub>One-click Portable ComfyUI with EZi Desktop - install, manage and customize ComfyUI in one place. 🔹 Nvidia GPU support…</sub></td>
-<td align="right"><b>2,186</b></td>
+<td align="right"><b>2,199</b></td>
 <td align="right">193</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/dev-labs-bg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dev-labs-bg/transitioner"><b>dev-labs-bg/transitioner</b></a><br><sub>A library for dynamic view-to-view transitions</sub></td>
-<td align="right"><b>2,041</b></td>
+<td align="right"><b>2,040</b></td>
 <td align="right">141</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/yyyar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yyyar/gobetween"><b>yyyar/gobetween</b></a><br><sub>:cloud: Modern &amp; minimalistic load balancer for the Сloud era</sub></td>
-<td align="right"><b>1,989</b></td>
+<td align="right"><b>1,990</b></td>
 <td align="right">226</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/gsamokovarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamokovarov/jump"><b>gsamokovarov/jump</b></a><br><sub>Jump helps you navigate faster by learning your habits. ✌️</sub></td>
-<td align="right"><b>1,958</b></td>
-<td align="right">67</td>
+<td align="right"><b>1,955</b></td>
+<td align="right">66</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -284,22 +284,22 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/selfrefactor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selfrefactor/rambda"><b>selfrefactor/rambda</b></a><br><sub>Typescript focused FP library similar to Remeda and Ramda</sub></td>
-<td align="right"><b>1,759</b></td>
+<td align="right"><b>1,760</b></td>
 <td align="right">88</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/ivaylokenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivaylokenov/MyTested.AspNetCore.Mvc"><b>ivaylokenov/MyTested.AspNetCore.Mvc</b></a><br><sub>Fluent testing library for ASP.NET Core MVC.</sub></td>
-<td align="right"><b>1,707</b></td>
-<td align="right">174</td>
+<td align="right"><b>1,706</b></td>
+<td align="right">173</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/asteasolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asteasolutions/zod-to-openapi"><b>asteasolutions/zod-to-openapi</b></a><br><sub>A library that generates OpenAPI (Swagger) docs from Zod schemas</sub></td>
 <td align="right"><b>1,638</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/htmlburger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htmlburger/carbon-fields"><b>htmlburger/carbon-fields</b></a><br><sub>WordPress Custom Fields Library ✨</sub></td>
-<td align="right"><b>1,541</b></td>
+<td align="right"><b>1,542</b></td>
 <td align="right">259</td>
 <td>PHP</td>
 </tr>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/OLIMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OLIMEX/OLINUXINO"><b>OLIMEX/OLINUXINO</b></a><br><sub>OLINUXINO is Open Source / Open Hardware, low cost from EUR 24 Linux Industrial grade Single Board Computer capable to…</sub></td>
 <td align="right"><b>1,510</b></td>
-<td align="right">767</td>
+<td align="right">766</td>
 <td>C</td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/mariostoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariostoev/finviz"><b>mariostoev/finviz</b></a><br><sub>Unofficial API for finviz.com</sub></td>
-<td align="right"><b>1,378</b></td>
+<td align="right"><b>1,379</b></td>
 <td align="right">300</td>
 <td>Python</td>
 </tr>
@@ -369,27 +369,27 @@
 <td align="right">50</td>
 <td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/webpack-library-starter"><b>krasimir/webpack-library-starter</b></a><br><sub>Webpack based boilerplate for producing libraries (Input: ES6, Output: universal library)</sub></td>
 <td align="right"><b>1,344</b></td>
-<td align="right">281</td>
+<td align="right">279</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/RumenDamyanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RumenDamyanov/php-sitemap"><b>RumenDamyanov/php-sitemap</b></a><br><sub>Framework-agnostic PHP package for generating sitemaps in XML, TXT, HTML, and Google News formats.</sub></td>
-<td align="right"><b>1,341</b></td>
-<td align="right">273</td>
+<td align="right"><b>1,340</b></td>
+<td align="right">274</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/kiwitcms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiwitcms/kiwitcms"><b>kiwitcms/kiwitcms</b></a><br><sub>open source test management system with over 2 million downloads!</sub></td>
-<td align="right"><b>1,316</b></td>
-<td align="right">382</td>
+<td align="right"><b>1,317</b></td>
+<td align="right">381</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/metacraft-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metacraft-labs/codetracer"><b>metacraft-labs/codetracer</b></a><br><sub>CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.</sub></td>
-<td align="right"><b>1,313</b></td>
+<td align="right"><b>1,314</b></td>
 <td align="right">28</td>
 <td>Nim</td>
 </tr>
@@ -418,22 +418,22 @@
 <td align="right">57</td>
 <td><img src="https://github.com/NepipenkoIgor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NepipenkoIgor/ngx-mask"><b>NepipenkoIgor/ngx-mask</b></a><br><sub>Angular Plugin to make masks on form fields and html elements.</sub></td>
 <td align="right"><b>1,243</b></td>
-<td align="right">306</td>
+<td align="right">305</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/101-linux-commands"><b>bobbyiliev/101-linux-commands</b></a><br><sub>101 Linux commands Open-source eBook and CLI tool</sub></td>
+<td align="right"><b>1,235</b></td>
+<td align="right">155</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/ivan-vasilev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivan-vasilev/neuralnetworks"><b>ivan-vasilev/neuralnetworks</b></a><br><sub>java deep learning algorithms and deep neural networks with gpu acceleration</sub></td>
 <td align="right"><b>1,234</b></td>
 <td align="right">343</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/101-linux-commands"><b>bobbyiliev/101-linux-commands</b></a><br><sub>101 Linux commands Open-source eBook and CLI tool</sub></td>
-<td align="right"><b>1,228</b></td>
-<td align="right">154</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">60</td>

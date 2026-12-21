@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 666</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 673</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/json-schema-faker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/json-schema-faker/json-schema-faker"><b>json-schema-faker/json-schema-faker</b></a><br><sub>JSON-Schema + fake data generators</sub></td>
-<td align="right"><b>3,450</b></td>
-<td align="right">340</td>
+<td align="right"><b>3,451</b></td>
+<td align="right">341</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Nordic"><b>EliverLara/Nordic</b></a><br><sub>:snowflake: Dark Gtk3.20+ theme created using the awesome Nord color pallete.</sub></td>
-<td align="right"><b>2,752</b></td>
+<td align="right"><b>2,753</b></td>
 <td align="right">133</td>
 <td>CSS</td>
 </tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/thepirat000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thepirat000/Audit.NET"><b>thepirat000/Audit.NET</b></a><br><sub>An extensible framework to audit executing operations in .NET</sub></td>
 <td align="right"><b>2,665</b></td>
-<td align="right">330</td>
+<td align="right">327</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -110,14 +110,14 @@
 <td align="right">13</td>
 <td><img src="https://github.com/AdrMXR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrMXR/KitHack"><b>AdrMXR/KitHack</b></a><br><sub>Hacking tools pack &amp; backdoors generator.</sub></td>
 <td align="right"><b>2,119</b></td>
-<td align="right">265</td>
+<td align="right">266</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Sweet"><b>EliverLara/Sweet</b></a><br><sub>A beautiful theme with neon vibes for GNOME</sub></td>
 <td align="right"><b>1,721</b></td>
-<td align="right">104</td>
+<td align="right">103</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -137,36 +137,36 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Nitrux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nitrux/maui-shell"><b>Nitrux/maui-shell</b></a><br><sub>Maui Shell is a convergent shell for desktops, tablets, and phones.</sub></td>
-<td align="right"><b>1,535</b></td>
+<td align="right"><b>1,536</b></td>
 <td align="right">52</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/vanrez-nez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanrez-nez/awesome-glsl"><b>vanrez-nez/awesome-glsl</b></a><br><sub>:sparkler: Compilation of the best resources to learn programming OpenGL Shaders</sub></td>
-<td align="right"><b>1,383</b></td>
-<td align="right">94</td>
+<td align="right"><b>1,384</b></td>
+<td align="right">96</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/candy-icons"><b>EliverLara/candy-icons</b></a><br><sub>:lollipop: Sweet gradient icons</sub></td>
-<td align="right"><b>1,345</b></td>
-<td align="right">148</td>
-<td>—</td>
+<td><img src="https://github.com/a-real-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-real-ai/pywinassistant"><b>a-real-ai/pywinassistant</b></a><br><sub>The first open-source Artificial Narrow Intelligence generalist agentic framework Computer-Using-Agent that fully opera…</sub></td>
+<td align="right"><b>1,346</b></td>
+<td align="right">190</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/a-real-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-real-ai/pywinassistant"><b>a-real-ai/pywinassistant</b></a><br><sub>The first open-source Artificial Narrow Intelligence generalist agentic framework Computer-Using-Agent that fully opera…</sub></td>
-<td align="right"><b>1,344</b></td>
-<td align="right">190</td>
-<td>Python</td>
+<td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/candy-icons"><b>EliverLara/candy-icons</b></a><br><sub>:lollipop: Sweet gradient icons</sub></td>
+<td align="right"><b>1,346</b></td>
+<td align="right">148</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-panel-colorizer"><b>luisbocanegra/plasma-panel-colorizer</b></a><br><sub>Latte-Dock and WM status bar customization for the KDE Plasma panels</sub></td>
 <td align="right"><b>1,316</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td>QML</td>
 </tr>
 <tr>

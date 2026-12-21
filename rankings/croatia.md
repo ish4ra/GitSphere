@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 663</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 669</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Tinche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tinche/aiofiles"><b>Tinche/aiofiles</b></a><br><sub>File support for asyncio</sub></td>
-<td align="right"><b>3,272</b></td>
-<td align="right">191</td>
+<td align="right"><b>3,273</b></td>
+<td align="right">192</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_syncfusion_dashboard"><b>adrianhajdin/project&#95;syncfusion&#95;dashboard</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a an a…</sub></td>
-<td align="right"><b>3,119</b></td>
+<td align="right"><b>3,118</b></td>
 <td align="right">1,057</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_next_14_ai_prompt_sharing"><b>adrianhajdin/project&#95;next&#95;14&#95;ai&#95;prompt&#95;sharing</b></a><br><sub>Next.js recently became the official React framework as outlined in React docs. In this course, you&#39;ll learn the most i…</sub></td>
-<td align="right"><b>2,953</b></td>
+<td align="right"><b>2,952</b></td>
 <td align="right">432</td>
 <td>JavaScript</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/ipsum"><b>stamparm/ipsum</b></a><br><sub>Daily feed of bad IPs (with blacklist hit scores)</sub></td>
-<td align="right"><b>2,455</b></td>
+<td align="right"><b>2,460</b></td>
 <td align="right">182</td>
 <td>—</td>
 </tr>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/aora"><b>adrianhajdin/aora</b></a><br><sub>Build your first mobile application</sub></td>
 <td align="right"><b>2,362</b></td>
-<td align="right">437</td>
+<td align="right">436</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/uber"><b>adrianhajdin/uber</b></a><br><sub>Build a full-stack Uber Clone Application with Expo’s latest features and lightning-fast edge-ready Postgres database i…</sub></td>
-<td align="right"><b>2,218</b></td>
+<td align="right"><b>2,216</b></td>
 <td align="right">763</td>
 <td>TypeScript</td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_professional_portfolio"><b>adrianhajdin/project&#95;professional&#95;portfolio</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a real…</sub></td>
-<td align="right"><b>2,085</b></td>
+<td align="right"><b>2,084</b></td>
 <td align="right">495</td>
 <td>JavaScript</td>
 </tr>
@@ -215,34 +215,34 @@
 <td align="right">28</td>
 <td><img src="https://github.com/eez-open.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eez-open/studio"><b>eez-open/studio</b></a><br><sub>Cross-platform low-code GUI and automation</sub></td>
 <td align="right"><b>1,915</b></td>
-<td align="right">273</td>
+<td align="right">274</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/brainwave"><b>adrianhajdin/brainwave</b></a><br><sub>Learn to create modern websites with sleek parallax effects and bento box layouts. This course covers everything from s…</sub></td>
-<td align="right"><b>1,888</b></td>
+<td align="right"><b>1,887</b></td>
 <td align="right">557</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_e_commerce"><b>adrianhajdin/project&#95;e&#95;commerce</b></a><br><sub>This is a code repository for the corresponding video tutorial. In this video, we&#39;re going to build a fully functional…</sub></td>
-<td align="right"><b>1,882</b></td>
+<td align="right"><b>1,881</b></td>
 <td align="right">489</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_next13_car_showcase"><b>adrianhajdin/project&#95;next13&#95;car&#95;showcase</b></a><br><sub>Build and Deploy a Modern Next.js 13 Application &#124; React, Next JS 13, TypeScript, Tailwind CSS</sub></td>
-<td align="right"><b>1,874</b></td>
+<td align="right"><b>1,875</b></td>
 <td align="right">384</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/react-movies"><b>adrianhajdin/react-movies</b></a><br><sub>Dive straight into React—from basic JSX to advanced hooks—and build a real, modern app in this hands-on crash course!</sub></td>
-<td align="right"><b>1,846</b></td>
+<td align="right"><b>1,847</b></td>
 <td align="right">177</td>
 <td>JavaScript</td>
 </tr>
@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/aerkalov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aerkalov/ebooklib"><b>aerkalov/ebooklib</b></a><br><sub>A versatile Python library for EPUB2/EPUB3 manipulation and processing.</sub></td>
 <td align="right"><b>1,828</b></td>
-<td align="right">279</td>
+<td align="right">282</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -270,28 +270,28 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/iphone"><b>adrianhajdin/iphone</b></a><br><sub>Recreate the Apple iPhone 15 Pro website, combining GSAP animations and Three.js 3D effects. From custom animations to…</sub></td>
-<td align="right"><b>1,672</b></td>
-<td align="right">314</td>
+<td align="right"><b>1,673</b></td>
+<td align="right">315</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/PentestPad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PentestPad/subzy"><b>PentestPad/subzy</b></a><br><sub>Subdomain takeover vulnerability checker</sub></td>
-<td align="right"><b>1,627</b></td>
+<td align="right"><b>1,628</b></td>
 <td align="right">204</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/threads"><b>adrianhajdin/threads</b></a><br><sub>Develop Threads, Next.js 13 app that skyrocketed to 100 million sign-ups in less than 5 days, and dethroned giants like…</sub></td>
-<td align="right"><b>1,598</b></td>
+<td align="right"><b>1,597</b></td>
 <td align="right">288</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/hudikhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hudikhq/hoodik"><b>hudikhq/hoodik</b></a><br><sub>Self hosted, easy to install end to end encrypted storage drive</sub></td>
-<td align="right"><b>1,584</b></td>
+<td align="right"><b>1,586</b></td>
 <td align="right">75</td>
 <td>Rust</td>
 </tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_react_native_jobs"><b>adrianhajdin/project&#95;react&#95;native&#95;jobs</b></a></td>
 <td align="right"><b>1,559</b></td>
-<td align="right">365</td>
+<td align="right">364</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -327,34 +327,34 @@
 <td align="right">44</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/nike_landing_page"><b>adrianhajdin/nike&#95;landing&#95;page</b></a><br><sub>Dive into the world of Tailwind CSS, build a Nike website, and join top-tier organizations like OpenAI, Shopify, and NA…</sub></td>
 <td align="right"><b>1,487</b></td>
-<td align="right">391</td>
+<td align="right">390</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_youtube_clone"><b>adrianhajdin/project&#95;youtube&#95;clone</b></a><br><sub>Build and Deploy a Modern YouTube Clone Application in React JS with Material UI 5</sub></td>
 <td align="right"><b>1,466</b></td>
-<td align="right">1,664</td>
+<td align="right">1,666</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_corona_tracker"><b>adrianhajdin/project&#95;corona&#95;tracker</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial, we are going to build and deploy a cor…</sub></td>
-<td align="right"><b>1,464</b></td>
-<td align="right">513</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_modern_ui_ux_restaurant"><b>adrianhajdin/project&#95;modern&#95;ui&#95;ux&#95;restaurant</b></a><br><sub>This is a code repository for the corresponding video tutorial. In this video, we&#39;re going to build a Modern UI/UX Rest…</sub></td>
 <td align="right"><b>1,464</b></td>
 <td align="right">364</td>
 <td>JavaScript</td>
 </tr>
 <tr>
+<td align="right">47</td>
+<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_corona_tracker"><b>adrianhajdin/project&#95;corona&#95;tracker</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial, we are going to build and deploy a cor…</sub></td>
+<td align="right"><b>1,463</b></td>
+<td align="right">513</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">48</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_graphql_blog"><b>adrianhajdin/project&#95;graphql&#95;blog</b></a><br><sub>With featured and recent posts, categories. full markdown articles, author information, comments, and much more, this f…</sub></td>
-<td align="right"><b>1,463</b></td>
+<td align="right"><b>1,462</b></td>
 <td align="right">343</td>
 <td>JavaScript</td>
 </tr>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_openai_codex"><b>adrianhajdin/project&#95;openai&#95;codex</b></a><br><sub>Build and Deploy Your Own ChatGPT AI Application That Will Help You Code</sub></td>
 <td align="right"><b>1,416</b></td>
-<td align="right">718</td>
+<td align="right">719</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -397,14 +397,14 @@
 <td align="right">54</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/ai_saas_app"><b>adrianhajdin/ai&#95;saas&#95;app</b></a><br><sub>Build a REAL Software-as-a-Service app with AI features and payments &amp; credits system that you might even turn into a s…</sub></td>
 <td align="right"><b>1,369</b></td>
-<td align="right">422</td>
+<td align="right">421</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/3D_portfolio"><b>adrianhajdin/3D&#95;portfolio</b></a><br><sub>Let&#39;s build a cool 3D website together! You&#39;ll learn how to make a portfolio with fun interactive parts, like a floatin…</sub></td>
-<td align="right"><b>1,362</b></td>
-<td align="right">314</td>
+<td align="right"><b>1,363</b></td>
+<td align="right">313</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_cryptoverse"><b>adrianhajdin/project&#95;cryptoverse</b></a><br><sub>Cryptocurrency App powered by RapidAPI</sub></td>
 <td align="right"><b>1,359</b></td>
-<td align="right">415</td>
+<td align="right">414</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -431,29 +431,29 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ihabunek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ihabunek/toot"><b>ihabunek/toot</b></a><br><sub>toot - Mastodon CLI &amp; TUI</sub></td>
-<td align="right"><b>1,332</b></td>
+<td align="right"><b>1,333</b></td>
 <td align="right">126</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/projects_realestate"><b>adrianhajdin/projects&#95;realestate</b></a><br><sub>Build and Deploy a Real Estate React &amp; Next.js Application</sub></td>
-<td align="right"><b>1,326</b></td>
+<td align="right"><b>1,327</b></td>
 <td align="right">476</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/jurkovic-nikola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jurkovic-nikola/OpenLinkHub"><b>jurkovic-nikola/OpenLinkHub</b></a><br><sub>Open source interface for iCUE LINK Hub and other Corsair AIOs, Hubs for Linux. Manage RGB lighting, fan speeds, system…</sub></td>
-<td align="right"><b>1,299</b></td>
-<td align="right">142</td>
+<td align="right"><b>1,303</b></td>
+<td align="right">147</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/figma_clone"><b>adrianhajdin/figma&#95;clone</b></a><br><sub>Figma Clone using Next.js, Fabric.js and Liveblocks in TypeScript</sub></td>
 <td align="right"><b>1,267</b></td>
-<td align="right">331</td>
+<td align="right">330</td>
 <td>TypeScript</td>
 </tr>
 <tr>

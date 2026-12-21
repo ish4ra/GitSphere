@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 653</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 662</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/filips123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filips123/PWAsForFirefox"><b>filips123/PWAsForFirefox</b></a><br><sub>A tool to install, manage and use Progressive Web Apps (PWAs) in Mozilla Firefox</sub></td>
-<td align="right"><b>3,178</b></td>
+<td align="right"><b>3,179</b></td>
 <td align="right">79</td>
 <td>JavaScript</td>
 </tr>
@@ -102,21 +102,21 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/CANopenNode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CANopenNode/CANopenNode"><b>CANopenNode/CANopenNode</b></a><br><sub>CANopen protocol stack</sub></td>
-<td align="right"><b>2,074</b></td>
-<td align="right">830</td>
+<td align="right"><b>2,077</b></td>
+<td align="right">831</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/decaporg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decaporg/gatsby-starter-decap-cms"><b>decaporg/gatsby-starter-decap-cms</b></a><br><sub>Example Gatsby + Decap CMS project</sub></td>
-<td align="right"><b>2,038</b></td>
+<td align="right"><b>2,036</b></td>
 <td align="right">934</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/luksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luksa/kubernetes-in-action"><b>luksa/kubernetes-in-action</b></a><br><sub>Code from the Kubernetes in Action book</sub></td>
-<td align="right"><b>1,983</b></td>
+<td align="right"><b>1,984</b></td>
 <td align="right">1,480</td>
 <td>JavaScript</td>
 </tr>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/ambrop72.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ambrop72/badvpn"><b>ambrop72/badvpn</b></a> <sub>archived</sub><br><sub>NCD scripting language, tun2socks proxifier, P2P VPN</sub></td>
 <td align="right"><b>1,924</b></td>
-<td align="right">651</td>
+<td align="right">652</td>
 <td>C</td>
 </tr>
 <tr>
@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/pavlin-policar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pavlin-policar/openTSNE"><b>pavlin-policar/openTSNE</b></a><br><sub>Extensible, parallel implementations of t-SNE</sub></td>
-<td align="right"><b>1,627</b></td>
-<td align="right">186</td>
+<td align="right"><b>1,626</b></td>
+<td align="right">185</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/dz0ny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dz0ny/leapcast"><b>dz0ny/leapcast</b></a> <sub>archived</sub><br><sub>ChromeCast emulation app for any device</sub></td>
-<td align="right"><b>1,399</b></td>
+<td align="right"><b>1,398</b></td>
 <td align="right">166</td>
 <td>Python</td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/emma-cli"><b>maticzav/emma-cli</b></a><br><sub>📦 Terminal assistant to find and install node packages.</sub></td>
-<td align="right"><b>1,245</b></td>
+<td align="right"><b>1,246</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>

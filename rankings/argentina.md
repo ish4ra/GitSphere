@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 818</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -138,14 +138,14 @@
 <td align="right">17</td>
 <td><img src="https://github.com/pazguille.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pazguille/offline-first"><b>pazguille/offline-first</b></a><br><sub>:electric&#95;plug: Everything you need to know to create offline-first web apps.</sub></td>
 <td align="right"><b>3,334</b></td>
-<td align="right">197</td>
+<td align="right">198</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/google-play-scraper"><b>facundoolano/google-play-scraper</b></a><br><sub>Node.js scraper to get data from Google Play</sub></td>
-<td align="right"><b>3,021</b></td>
-<td align="right">727</td>
+<td align="right"><b>3,022</b></td>
+<td align="right">728</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -165,14 +165,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/fuzzysearch"><b>bevacqua/fuzzysearch</b></a><br><sub>:crystal&#95;ball: Tiny and blazing-fast fuzzy search in JavaScript</sub></td>
-<td align="right"><b>2,735</b></td>
+<td align="right"><b>2,734</b></td>
 <td align="right">86</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/gmoral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmoral/Books"><b>gmoral/Books</b></a></td>
-<td align="right"><b>2,261</b></td>
+<td align="right"><b>2,262</b></td>
 <td align="right">633</td>
 <td>—</td>
 </tr>
@@ -193,28 +193,28 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/snowarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snowarch/iNiR"><b>snowarch/iNiR</b></a><br><sub>// A Shell // now with less bloat and more stuff!</sub></td>
-<td align="right"><b>2,071</b></td>
-<td align="right">127</td>
+<td align="right"><b>2,082</b></td>
+<td align="right">129</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ambxst"><b>Axenide/Ambxst</b></a><br><sub>An Axtremely customizable shell.</sub></td>
-<td align="right"><b>1,932</b></td>
-<td align="right">133</td>
+<td align="right"><b>1,927</b></td>
+<td align="right">134</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/seppo0010.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seppo0010/rsedis"><b>seppo0010/rsedis</b></a><br><sub>Redis re-implemented in Rust.</sub></td>
-<td align="right"><b>1,806</b></td>
+<td align="right"><b>1,807</b></td>
 <td align="right">116</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/cosme12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cosme12/SimpleCoin"><b>cosme12/SimpleCoin</b></a><br><sub>Just a really simple, insecure and incomplete implementation of a blockchain for a cryptocurrency made in Python as edu…</sub></td>
-<td align="right"><b>1,778</b></td>
+<td align="right"><b>1,777</b></td>
 <td align="right">387</td>
 <td>Python</td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/SpartanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpartanJ/ecode"><b>SpartanJ/ecode</b></a><br><sub>Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance.</sub></td>
-<td align="right"><b>1,719</b></td>
+<td align="right"><b>1,720</b></td>
 <td align="right">34</td>
 <td>Lua</td>
 </tr>
@@ -249,8 +249,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/fbht"><b>chinoogawa/fbht</b></a><br><sub>Facebook Hacking Tool</sub></td>
-<td align="right"><b>1,645</b></td>
-<td align="right">496</td>
+<td align="right"><b>1,646</b></td>
+<td align="right">497</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -270,14 +270,14 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/jknack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jknack/handlebars.java"><b>jknack/handlebars.java</b></a><br><sub>Handlebars templates for the JVM</sub></td>
-<td align="right"><b>1,565</b></td>
-<td align="right">403</td>
+<td align="right"><b>1,564</b></td>
+<td align="right">406</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ax-Shell"><b>Axenide/Ax-Shell</b></a> <sub>archived</sub><br><sub>A hackable shell for Hyprland, powered by Fabric.</sub></td>
-<td align="right"><b>1,558</b></td>
+<td align="right"><b>1,557</b></td>
 <td align="right">126</td>
 <td>Python</td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/app-store-scraper"><b>facundoolano/app-store-scraper</b></a><br><sub>scrape data from the itunes app store</sub></td>
-<td align="right"><b>1,454</b></td>
+<td align="right"><b>1,459</b></td>
 <td align="right">303</td>
 <td>JavaScript</td>
 </tr>
@@ -305,21 +305,21 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/epidemian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epidemian/snake"><b>epidemian/snake</b></a><br><sub>A silly snake game on the browser URL</sub></td>
-<td align="right"><b>1,400</b></td>
+<td align="right"><b>1,402</b></td>
 <td align="right">110</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/marcosnils.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosnils/bin"><b>marcosnils/bin</b></a><br><sub>Effortless binary manager</sub></td>
-<td align="right"><b>1,339</b></td>
-<td align="right">79</td>
+<td align="right"><b>1,340</b></td>
+<td align="right">80</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/CharlesWiltgen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CharlesWiltgen/Axiom"><b>CharlesWiltgen/Axiom</b></a><br><sub>Battle-tested Claude Code skills for modern xOS (iOS, iPadOS, watchOS, tvOS) development</sub></td>
-<td align="right"><b>1,284</b></td>
+<td align="right"><b>1,289</b></td>
 <td align="right">89</td>
 <td>TypeScript</td>
 </tr>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/valpackett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valpackett/awesome-gtk"><b>valpackett/awesome-gtk</b></a><br><sub>List of awesome GTK (3/4) applications</sub></td>
 <td align="right"><b>1,282</b></td>
-<td align="right">72</td>
+<td align="right">74</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -347,21 +347,21 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/andresriancho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresriancho/enumerate-iam"><b>andresriancho/enumerate-iam</b></a><br><sub>Enumerate the permissions associated with AWS credential set</sub></td>
-<td align="right"><b>1,266</b></td>
+<td align="right"><b>1,267</b></td>
 <td align="right">197</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/codedgar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedgar/Puppertino"><b>codedgar/Puppertino</b></a><br><sub>A CSS framework based on Human Guidelines from apple</sub></td>
-<td align="right"><b>1,226</b></td>
+<td align="right"><b>1,225</b></td>
 <td align="right">48</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/koalazak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koalazak/dorita980"><b>koalazak/dorita980</b></a><br><sub>Unofficial iRobot Roomba and Braava (i7/i7+, 980, 960, 900, e5, 690, 675, m6, etc) node.js library (SDK) to control you…</sub></td>
-<td align="right"><b>1,218</b></td>
+<td align="right"><b>1,219</b></td>
 <td align="right">180</td>
 <td>JavaScript</td>
 </tr>

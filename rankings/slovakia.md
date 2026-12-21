@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 660</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 668</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/paths-filter"><b>dorny/paths-filter</b></a><br><sub>Conditionally run actions based on files modified by PR, feature branch or pushed commits</sub></td>
-<td align="right"><b>3,423</b></td>
-<td align="right">395</td>
+<td align="right"><b>3,426</b></td>
+<td align="right">394</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -103,13 +103,13 @@
 <td align="right">12</td>
 <td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/HomeAssistant-Tapo-Control"><b>JurajNyiri/HomeAssistant-Tapo-Control</b></a><br><sub>Control for Tapo cameras as a Home Assistant component</sub></td>
 <td align="right"><b>2,103</b></td>
-<td align="right">179</td>
+<td align="right">181</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/michalmalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michalmalik/linux-re-101"><b>michalmalik/linux-re-101</b></a><br><sub>A collection of resources for linux reverse engineering</sub></td>
-<td align="right"><b>2,086</b></td>
+<td align="right"><b>2,087</b></td>
 <td align="right">366</td>
 <td>—</td>
 </tr>
@@ -123,28 +123,28 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/Learn-by-projects"><b>ckissi/Learn-by-projects</b></a><br><sub>Programming tutorials for C, C#, Python, Javascript, Typescript, React, Go, HTML/CSS, Java. PHP and more</sub></td>
-<td align="right"><b>1,670</b></td>
+<td align="right"><b>1,669</b></td>
 <td align="right">193</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/adrianmihalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver"><b>adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver</b></a><br><sub>CH340G CH34G CH34X Mac OS X driver</sub></td>
-<td align="right"><b>1,644</b></td>
-<td align="right">225</td>
+<td align="right"><b>1,643</b></td>
+<td align="right">224</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-File-Manager"><b>SimpleMobileTools/Simple-File-Manager</b></a><br><sub>Easy app for managing your files without ads, respecting your privacy &amp; security</sub></td>
 <td align="right"><b>1,584</b></td>
-<td align="right">389</td>
+<td align="right">387</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/acoustid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acoustid/chromaprint"><b>acoustid/chromaprint</b></a><br><sub>C library for generating audio fingerprints used by AcoustID</sub></td>
-<td align="right"><b>1,457</b></td>
+<td align="right"><b>1,460</b></td>
 <td align="right">180</td>
 <td>C++</td>
 </tr>
@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Music-Player"><b>SimpleMobileTools/Simple-Music-Player</b></a><br><sub>A clean music player with a customizable widget, stylish interface and no ads.</sub></td>
 <td align="right"><b>1,412</b></td>
-<td align="right">425</td>
+<td align="right">424</td>
 <td>Kotlin</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 637</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 644</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -803,11 +803,11 @@
 | 169 | [Abraham Zamudio Chauca](https://github.com/robintux) <sub>&#64;robintux</sub> | **84** | 449 | <sub>Lima - Peru</sub> |
 | 170 | [John Caballero Terrazos](https://github.com/john-caballero) <sub>&#64;john-caballero</sub> | **82** | 15 | <sub>Peru</sub> |
 | 171 | [Nelson Andrea](https://github.com/SanAndr3) <sub>&#64;SanAndr3</sub> | **82** | 6 | <sub>Peru</sub> |
-| 172 | [Leví Arista](https://github.com/leviarista) <sub>&#64;leviarista</sub> | **82** | 0 | <sub>Perú</sub> |
-| 173 | [Romell D.Z. 福笛](https://github.com/romellfudi) <sub>&#64;romellfudi</sub> | **82** | 0 | <sub>Lima, Perú</sub> |
-| 174 | [Xenda](https://github.com/xenda) <sub>&#64;xenda</sub> | **81** | 122 | <sub>Lima, Peru</sub> |
-| 175 | [Sʜᴇʏʟᴀ Pᴏᴢᴏ](https://github.com/sheylaPozo) <sub>&#64;sheylaPozo</sub> | **81** | 90 | <sub>Tacna, Peru</sub> |
-| 176 | [Roger Natividad](https://github.com/RogerNatividad) <sub>&#64;RogerNatividad</sub> | **81** | 56 | <sub>Lima, Peru</sub> |
+| 172 | [Romell D.Z. 福笛](https://github.com/romellfudi) <sub>&#64;romellfudi</sub> | **82** | 0 | <sub>Lima, Perú</sub> |
+| 173 | [Xenda](https://github.com/xenda) <sub>&#64;xenda</sub> | **81** | 122 | <sub>Lima, Peru</sub> |
+| 174 | [Sʜᴇʏʟᴀ Pᴏᴢᴏ](https://github.com/sheylaPozo) <sub>&#64;sheylaPozo</sub> | **81** | 90 | <sub>Tacna, Peru</sub> |
+| 175 | [Roger Natividad](https://github.com/RogerNatividad) <sub>&#64;RogerNatividad</sub> | **81** | 56 | <sub>Lima, Peru</sub> |
+| 176 | [Leví Arista](https://github.com/leviarista) <sub>&#64;leviarista</sub> | **81** | 0 | <sub>Perú</sub> |
 | 177 | [Juni0rH](https://github.com/Juni0r007) <sub>&#64;Juni0r007</sub> | **80** | 0 | <sub>Perú</sub> |
 | 178 | [Luis Eduardo](https://github.com/lperezp) <sub>&#64;lperezp</sub> | **80** | 0 | <sub>Perú</sub> |
 | 179 | [Pedro Carrillo](https://github.com/PedroCarrillo) <sub>&#64;PedroCarrillo</sub> | **79** | 0 | <sub>Lima, Perú</sub> |
@@ -1676,7 +1676,7 @@
 | Trujillo | 9 | ▎ | #44 <a href="https://github.com/Lamk-S">&#64;Lamk-S</a> |
 | Arequipa - Peru | 6 | ▏ | #235 <a href="https://github.com/DanielEdu">&#64;DanielEdu</a> |
 | Ica | 5 | ▏ | #137 <a href="https://github.com/cerberodev">&#64;cerberodev</a> |
-| Tacna | 5 | ▏ | #175 <a href="https://github.com/sheylaPozo">&#64;sheylaPozo</a> |
+| Tacna | 5 | ▏ | #174 <a href="https://github.com/sheylaPozo">&#64;sheylaPozo</a> |
 | Chiclayo | 4 | ▏ | #18 <a href="https://github.com/UskoKruM">&#64;UskoKruM</a> |
 | Cusco - Peru | 4 | ▏ | #168 <a href="https://github.com/Jose-pe">&#64;Jose-pe</a> |
 | Cusco | 3 | ▏ | #30 <a href="https://github.com/alainm23">&#64;alainm23</a> |

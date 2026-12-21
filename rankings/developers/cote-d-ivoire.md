@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 625</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 633</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -59,17 +59,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/AngeTia"><img src="https://avatars.githubusercontent.com/u/35264040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngeTia"><b>M. Gompou Tia Ange</b></a><br><sub>&#64;AngeTia</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">130</td>
+<td><sub>Ivory Coast, Abidjan</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papac"><b>Franck DAKIA</b></a><br><sub>&#64;papac</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">103</td>
 <td><sub>Abidjan, CI</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/AngeTia"><img src="https://avatars.githubusercontent.com/u/35264040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngeTia"><b>M. Gompou Tia Ange</b></a><br><sub>&#64;AngeTia</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">130</td>
-<td><sub>Ivory Coast, Abidjan</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/flavien-hugs"><img src="https://avatars.githubusercontent.com/u/38668816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flavien-hugs"><b>Flavien HUGS</b></a><br><sub>&#64;flavien-hugs</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">132</td>
 <td><sub>Abidjan - Côte d&#39;Ivoire</sub></td>
 </tr>
@@ -818,7 +818,7 @@
 | 184 | [Isaac Emmanuel YAO](https://github.com/IS2aC) <sub>&#64;IS2aC</sub> | **12** | 28 | <sub>Abidjan, Cote d&#39;Ivoire</sub> |
 | 185 | [Toukea Jephte](https://github.com/toukea) <sub>&#64;toukea</sub> | **12** | 28 | <sub>Côte d&#39;ivoire</sub> |
 | 186 | [Konan Pierre Japhet](https://github.com/unamiatoii) <sub>&#64;unamiatoii</sub> | **12** | 27 | <sub>Abidjan, Plateau rue du commerce</sub> |
-| 187 | [Faxel](https://github.com/Faxelh) <sub>&#64;Faxelh</sub> | **12** | 19 | <sub>Abidjan</sub> |
+| 187 | [Faxel](https://github.com/Faxelh) <sub>&#64;Faxelh</sub> | **12** | 20 | <sub>Abidjan</sub> |
 | 188 | [Christian Kouamé](https://github.com/haired) <sub>&#64;haired</sub> | **12** | 6 | <sub>Abidjan, Cote d&#39;Ivoire</sub> |
 | 189 | [Amosdjone](https://github.com/H-tack) <sub>&#64;H-tack</sub> | **12** | 5 | <sub>Côte D&#39;ivoire , Yamoussoukro</sub> |
 | 190 | [Soreljahboy](https://github.com/Soreljahboy) <sub>&#64;Soreljahboy</sub> | **12** | 1 | <sub>Ivory Coast</sub> |

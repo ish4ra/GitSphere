@@ -966,16 +966,16 @@
 | 130 | [DIRUWO OROGE](https://github.com/ggi20244966-web) <sub>&#64;ggi20244966-web</sub> | **12** | 2 | 0 | 0 | 0 |
 | 131 | [Kyle turnquist](https://github.com/TheQuist1994) <sub>&#64;TheQuist1994</sub> | **12** | 0 | 0 | 6 | 0 |
 | 132 | [Kaiva Kweb](https://github.com/jackzii0224) <sub>&#64;jackzii0224</sub> | **11** | 10 | 0 | 0 | 0 |
-| 133 | [John Kol](https://github.com/jkol16497-rgb) <sub>&#64;jkol16497-rgb</sub> | **11** | 9 | 0 | 0 | 0 |
-| 134 | [Darren Michael KIla](https://github.com/darrenpp) <sub>&#64;darrenpp</sub> | **11** | 7 | 0 | 0 | 0 |
-| 135 | [Judith Numanggi Jackson](https://github.com/judahjaykui-maker) <sub>&#64;judahjaykui-maker</sub> | **11** | 7 | 0 | 0 | 0 |
-| 136 | [DrKaru-research projects](https://github.com/arvkar700-jpg) <sub>&#64;arvkar700-jpg</sub> | **11** | 5 | 3 | 0 | 0 |
-| 137 | [Albert Andrew](https://github.com/albertandrewson954-cmyk) <sub>&#64;albertandrewson954-cmyk</sub> | **10** | 8 | 0 | 0 | 0 |
-| 138 | [Kimberly Geita](https://github.com/kimgeita) <sub>&#64;kimgeita</sub> | **10** | 8 | 0 | 0 | 0 |
-| 139 | [Gregory Mundrau](https://github.com/Greggy06) <sub>&#64;Greggy06</sub> | **10** | 7 | 0 | 0 | 0 |
-| 140 | [Backey](https://github.com/aiposnem400-Candycruz) <sub>&#64;aiposnem400-Candycruz</sub> | **10** | 5 | 1 | 0 | 0 |
-| 141 | [Kelly Taipu](https://github.com/ktaipu) <sub>&#64;ktaipu</sub> | **9** | 8 | 0 | 0 | 0 |
-| 142 | [Jonathan Patel](https://github.com/cybertais) <sub>&#64;cybertais</sub> | **9** | 7 | 0 | 0 | 0 |
+| 133 | [Jonathan Patel](https://github.com/cybertais) <sub>&#64;cybertais</sub> | **11** | 9 | 0 | 0 | 0 |
+| 134 | [John Kol](https://github.com/jkol16497-rgb) <sub>&#64;jkol16497-rgb</sub> | **11** | 9 | 0 | 0 | 0 |
+| 135 | [Darren Michael KIla](https://github.com/darrenpp) <sub>&#64;darrenpp</sub> | **11** | 7 | 0 | 0 | 0 |
+| 136 | [Judith Numanggi Jackson](https://github.com/judahjaykui-maker) <sub>&#64;judahjaykui-maker</sub> | **11** | 7 | 0 | 0 | 0 |
+| 137 | [DrKaru-research projects](https://github.com/arvkar700-jpg) <sub>&#64;arvkar700-jpg</sub> | **11** | 5 | 3 | 0 | 0 |
+| 138 | [Albert Andrew](https://github.com/albertandrewson954-cmyk) <sub>&#64;albertandrewson954-cmyk</sub> | **10** | 8 | 0 | 0 | 0 |
+| 139 | [Kimberly Geita](https://github.com/kimgeita) <sub>&#64;kimgeita</sub> | **10** | 8 | 0 | 0 | 0 |
+| 140 | [Gregory Mundrau](https://github.com/Greggy06) <sub>&#64;Greggy06</sub> | **10** | 7 | 0 | 0 | 0 |
+| 141 | [Backey](https://github.com/aiposnem400-Candycruz) <sub>&#64;aiposnem400-Candycruz</sub> | **10** | 5 | 1 | 0 | 0 |
+| 142 | [Kelly Taipu](https://github.com/ktaipu) <sub>&#64;ktaipu</sub> | **9** | 8 | 0 | 0 | 0 |
 | 143 | [Omega Mosompanu](https://github.com/Mosompanu) <sub>&#64;Mosompanu</sub> | **9** | 7 | 0 | 0 | 0 |
 | 144 | [Ezrah Hudson Kasai](https://github.com/kasaiezrah-pixel) <sub>&#64;kasaiezrah-pixel</sub> | **9** | 6 | 0 | 0 | 0 |
 | 145 | [Mlaklak Charles](https://github.com/amlaklak) <sub>&#64;amlaklak</sub> | **9** | 6 | 0 | 0 | 0 |

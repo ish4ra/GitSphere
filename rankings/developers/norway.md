@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 741</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 747</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/vadymmarkov"><img src="https://avatars.githubusercontent.com/u/10529867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vadymmarkov"><b>Vadym Markov</b></a><br><sub>&#64;vadymmarkov</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">45</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -839,8 +839,8 @@
 | 205 | [Simen Svale](https://github.com/simen) <sub>&#64;simen</sub> | **197** | 63 | <sub>Oslo, Norway</sub> |
 | 206 | [E. F. Haghish](https://github.com/haghish) <sub>&#64;haghish</sub> | **194** | 71 | <sub>Bergen, Norway</sub> |
 | 207 | [Markus Buchholz](https://github.com/markusbuchholz) <sub>&#64;markusbuchholz</sub> | **191** | 689 | <sub>Oslo, Norway</sub> |
-| 208 | [Andrea Arcuri](https://github.com/arcuri82) <sub>&#64;arcuri82</sub> | **190** | 10 | <sub>Oslo, Norway</sub> |
-| 209 | [Adrian Lesniak](https://github.com/adi1985a) <sub>&#64;adi1985a</sub> | **189** | 89 | <sub>Tønsberg</sub> |
+| 208 | [Adrian Lesniak](https://github.com/adi1985a) <sub>&#64;adi1985a</sub> | **190** | 89 | <sub>Tønsberg</sub> |
+| 209 | [Andrea Arcuri](https://github.com/arcuri82) <sub>&#64;arcuri82</sub> | **190** | 10 | <sub>Oslo, Norway</sub> |
 | 210 | [Tim Kurvers](https://github.com/timkurvers) <sub>&#64;timkurvers</sub> | **188** | 38 | <sub>Oslo, Norway</sub> |
 | 211 | [Daniel Eckermann](https://github.com/ecrmnn) <sub>&#64;ecrmnn</sub> | **187** | 82 | <sub>Norway</sub> |
 | 212 | [Håkon Hukkelås](https://github.com/hukkelas) <sub>&#64;hukkelas</sub> | **187** | 65 | <sub>Trondheim, Norway</sub> |

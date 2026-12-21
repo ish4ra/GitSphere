@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 826</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -285,41 +285,41 @@
 <td align="right">38</td>
 <td><img src="https://github.com/ondras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondras/my-mind"><b>ondras/my-mind</b></a><br><sub>Online Mindmapping Software</sub></td>
 <td align="right"><b>3,374</b></td>
-<td align="right">651</td>
+<td align="right">650</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/avast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avast/android-butterknife-zelezny"><b>avast/android-butterknife-zelezny</b></a> <sub>archived</sub><br><sub>Android Studio plug-in for generating ButterKnife injections from selected layout XML.</sub></td>
-<td align="right"><b>3,345</b></td>
+<td align="right"><b>3,343</b></td>
 <td align="right">403</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/pasky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pasky/chrome-cdp-skill"><b>pasky/chrome-cdp-skill</b></a><br><sub>Give your AI agent access to your live Chrome session — works out of the box, connects to tabs you already have open</sub></td>
-<td align="right"><b>3,289</b></td>
-<td align="right">205</td>
+<td align="right"><b>3,288</b></td>
+<td align="right">204</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/adelsz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adelsz/pgtyped"><b>adelsz/pgtyped</b></a><br><sub>pgTyped - Typesafe SQL in TypeScript</sub></td>
 <td align="right"><b>3,284</b></td>
-<td align="right">122</td>
+<td align="right">124</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/yoopta-editor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yoopta-editor/Yoopta-Editor"><b>yoopta-editor/Yoopta-Editor</b></a><br><sub>Build Notion-like, Craft-like, Coda-like, Medium-like editors with Yoopta</sub></td>
-<td align="right"><b>3,095</b></td>
+<td align="right"><b>3,096</b></td>
 <td align="right">223</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Kobzol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kobzol/hardware-effects"><b>Kobzol/hardware-effects</b></a><br><sub>Demonstration of various hardware effects.</sub></td>
-<td align="right"><b>3,022</b></td>
+<td align="right"><b>3,023</b></td>
 <td align="right">166</td>
 <td>C++</td>
 </tr>
@@ -327,14 +327,14 @@
 <td align="right">44</td>
 <td><img src="https://github.com/KeenSoftwareHouse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KeenSoftwareHouse/SpaceEngineers"><b>KeenSoftwareHouse/SpaceEngineers</b></a> <sub>archived</sub></td>
 <td align="right"><b>2,974</b></td>
-<td align="right">884</td>
+<td align="right">883</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/avast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avast/retry-go"><b>avast/retry-go</b></a><br><sub>Simple golang library for retry mechanism</sub></td>
 <td align="right"><b>2,967</b></td>
-<td align="right">190</td>
+<td align="right">189</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -347,35 +347,35 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/martinrotter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinrotter/rssguard"><b>martinrotter/rssguard</b></a><br><sub>Feed reader (podcast player, basic XMPP client and also Gemini protocol client) which supports RSS/ATOM/JSON and many w…</sub></td>
-<td align="right"><b>2,876</b></td>
-<td align="right">174</td>
+<td align="right"><b>2,881</b></td>
+<td align="right">173</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/moneytoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneytoo/Player"><b>moneytoo/Player</b></a><br><sub>▶ Simple and lightweight, yet polished and powerful Android video player based on ExoPlayer</sub></td>
-<td align="right"><b>2,854</b></td>
-<td align="right">325</td>
+<td align="right"><b>2,861</b></td>
+<td align="right">327</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/okbob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okbob/pspg"><b>okbob/pspg</b></a><br><sub>Unix pager (with very rich functionality) designed for work with tables. Designed for PostgreSQL, but MySQL is supporte…</sub></td>
-<td align="right"><b>2,746</b></td>
+<td align="right"><b>2,747</b></td>
 <td align="right">93</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/ondras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondras/rot.js"><b>ondras/rot.js</b></a><br><sub>ROguelike Toolkit in JavaScript. Cool dungeon-related stuff, interactive manual, documentation, tests!</sub></td>
-<td align="right"><b>2,741</b></td>
+<td align="right"><b>2,742</b></td>
 <td align="right">269</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/dvorka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvorka/mindforger"><b>dvorka/mindforger</b></a><br><sub>Thinking notebook and Markdown editor.</sub></td>
-<td align="right"><b>2,736</b></td>
+<td align="right"><b>2,737</b></td>
 <td align="right">172</td>
 <td>C++</td>
 </tr>
@@ -390,22 +390,22 @@
 <td align="right">53</td>
 <td><img src="https://github.com/josefadamcik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josefadamcik/SofleKeyboard"><b>josefadamcik/SofleKeyboard</b></a><br><sub>A split keyboard based on Lily58, Crkbd and Helix keyboards</sub></td>
 <td align="right"><b>2,583</b></td>
-<td align="right">350</td>
+<td align="right">351</td>
 <td>G-code</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/openid-client"><b>panva/openid-client</b></a><br><sub>OAuth 2 / OpenID Connect Client API for JavaScript Runtimes</sub></td>
-<td align="right"><b>2,459</b></td>
-<td align="right">408</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/ViceVerse-cz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViceVerse-cz/Serein"><b>ViceVerse-cz/Serein</b></a><br><sub>Tiny, Performant &amp; 100% Native client for Discord made in Rust</sub></td>
+<td align="right"><b>2,476</b></td>
+<td align="right">285</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/ViceVerse-cz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViceVerse-cz/Serein"><b>ViceVerse-cz/Serein</b></a><br><sub>Tiny, Performant &amp; 100% Native client for Discord made in Rust</sub></td>
-<td align="right"><b>2,438</b></td>
-<td align="right">281</td>
-<td>Rust</td>
+<td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/openid-client"><b>panva/openid-client</b></a><br><sub>OAuth 2 / OpenID Connect Client API for JavaScript Runtimes</sub></td>
+<td align="right"><b>2,460</b></td>
+<td align="right">408</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/lapism.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lapism/search"><b>lapism/search</b></a> <sub>archived</sub><br><sub>Material You Search component for Android, SearchView</sub></td>
-<td align="right"><b>2,212</b></td>
+<td align="right"><b>2,211</b></td>
 <td align="right">370</td>
 <td>Kotlin</td>
 </tr>
@@ -459,14 +459,14 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/prusa3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prusa3d/Prusa-Firmware"><b>prusa3d/Prusa-Firmware</b></a><br><sub>Firmware for Original Prusa i3 3D printer by PrusaResearch</sub></td>
-<td align="right"><b>2,123</b></td>
-<td align="right">1,093</td>
+<td align="right"><b>2,124</b></td>
+<td align="right">1,094</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/avast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avast/android-styled-dialogs"><b>avast/android-styled-dialogs</b></a><br><sub>Backport of Material dialogs with easy-to-use API based on DialogFragment</sub></td>
-<td align="right"><b>2,123</b></td>
+<td align="right"><b>2,122</b></td>
 <td align="right">439</td>
 <td>Java</td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/yaqwsx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaqwsx/KiKit"><b>yaqwsx/KiKit</b></a><br><sub>Automation tools for KiCAD</sub></td>
-<td align="right"><b>2,090</b></td>
+<td align="right"><b>2,093</b></td>
 <td align="right">266</td>
 <td>Python</td>
 </tr>
@@ -509,22 +509,22 @@
 <td align="right">70</td>
 <td><img src="https://github.com/MichaelGrafnetter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MichaelGrafnetter/DSInternals"><b>MichaelGrafnetter/DSInternals</b></a><br><sub>Directory Services Internals (DSInternals) PowerShell Module and Framework</sub></td>
 <td align="right"><b>1,993</b></td>
-<td align="right">278</td>
+<td align="right">276</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/Chleba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chleba/netscanner"><b>Chleba/netscanner</b></a><br><sub>Terminal Network scanner &amp; diagnostic tool with modern TUI</sub></td>
-<td align="right"><b>1,921</b></td>
-<td align="right">64</td>
-<td>Rust</td>
+<td><img src="https://github.com/sakalond.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sakalond/StableGen"><b>sakalond/StableGen</b></a><br><sub>Transform your 3D texturing workflow with the power of generative AI, directly within Blender!</sub></td>
+<td align="right"><b>1,929</b></td>
+<td align="right">193</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/sakalond.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sakalond/StableGen"><b>sakalond/StableGen</b></a><br><sub>Transform your 3D texturing workflow with the power of generative AI, directly within Blender!</sub></td>
-<td align="right"><b>1,916</b></td>
-<td align="right">194</td>
-<td>Python</td>
+<td><img src="https://github.com/Chleba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chleba/netscanner"><b>Chleba/netscanner</b></a><br><sub>Terminal Network scanner &amp; diagnostic tool with modern TUI</sub></td>
+<td align="right"><b>1,922</b></td>
+<td align="right">64</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/trezor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trezor/trezor-firmware"><b>trezor/trezor-firmware</b></a><br><sub>:lock: Trezor Firmware Monorepo</sub></td>
-<td align="right"><b>1,893</b></td>
+<td align="right"><b>1,895</b></td>
 <td align="right">846</td>
 <td>C</td>
 </tr>
@@ -564,35 +564,35 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/swift502.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swift502/Sketchbook"><b>swift502/Sketchbook</b></a> <sub>archived</sub><br><sub>3D playground built on three.js and cannon.js.</sub></td>
-<td align="right"><b>1,758</b></td>
-<td align="right">525</td>
+<td align="right"><b>1,759</b></td>
+<td align="right">527</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/urbandroid-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbandroid-team/dont-kill-my-app"><b>urbandroid-team/dont-kill-my-app</b></a><br><sub>Android vendors, don&#39;t kill my app!</sub></td>
-<td align="right"><b>1,751</b></td>
-<td align="right">13,205</td>
+<td align="right"><b>1,755</b></td>
+<td align="right">13,292</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/dqbd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dqbd/tiktokenizer"><b>dqbd/tiktokenizer</b></a><br><sub>Online playground for OpenAPI tokenizers</sub></td>
+<td align="right"><b>1,744</b></td>
+<td align="right">189</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/Brightify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brightify/Cuckoo"><b>Brightify/Cuckoo</b></a><br><sub>Boilerplate-free mocking framework for Swift!</sub></td>
 <td align="right"><b>1,743</b></td>
 <td align="right">202</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">81</td>
-<td><img src="https://github.com/dqbd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dqbd/tiktokenizer"><b>dqbd/tiktokenizer</b></a><br><sub>Online playground for OpenAPI tokenizers</sub></td>
-<td align="right"><b>1,743</b></td>
-<td align="right">188</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">82</td>
 <td><img src="https://github.com/prusa3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prusa3d/Original-Prusa-i3"><b>prusa3d/Original-Prusa-i3</b></a><br><sub>Original Prusa i3 MK2 3D printer printed parts</sub></td>
-<td align="right"><b>1,731</b></td>
+<td align="right"><b>1,733</b></td>
 <td align="right">838</td>
 <td>OpenSCAD</td>
 </tr>
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/satoshilabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satoshilabs/slips"><b>satoshilabs/slips</b></a><br><sub>SatoshiLabs Improvement Proposals</sub></td>
 <td align="right"><b>1,699</b></td>
-<td align="right">1,946</td>
+<td align="right">1,949</td>
 <td>Markdown</td>
 </tr>
 <tr>
@@ -613,8 +613,8 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/prusa3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prusa3d/Prusa-Firmware-Buddy"><b>prusa3d/Prusa-Firmware-Buddy</b></a><br><sub>Firmware for the Original Prusa MINI, Original Prusa MK4, Original Prusa XL and Prusa CORE One 3D printers by Prusa Res…</sub></td>
-<td align="right"><b>1,656</b></td>
-<td align="right">430</td>
+<td align="right"><b>1,658</b></td>
+<td align="right">436</td>
 <td>C</td>
 </tr>
 <tr>
@@ -648,14 +648,14 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/agent0ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agent0ai/dox"><b>agent0ai/dox</b></a><br><sub>Self-documenting AGENTS.md</sub></td>
-<td align="right"><b>1,562</b></td>
-<td align="right">206</td>
+<td align="right"><b>1,560</b></td>
+<td align="right">207</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/inmite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inmite/android-selector-chapek"><b>inmite/android-selector-chapek</b></a><br><sub>Android Studio plugin which automatically generates drawable selectors from appropriately named resources.</sub></td>
-<td align="right"><b>1,551</b></td>
+<td align="right"><b>1,549</b></td>
 <td align="right">194</td>
 <td>Java</td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/mity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mity/md4c"><b>mity/md4c</b></a><br><sub>Fast, compact, dependency-free Markdown parser for C.</sub></td>
-<td align="right"><b>1,534</b></td>
+<td align="right"><b>1,537</b></td>
 <td align="right">236</td>
 <td>C</td>
 </tr>
@@ -677,20 +677,20 @@
 <td align="right">94</td>
 <td><img src="https://github.com/coofcookie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coofcookie/Windows11Upgrade"><b>coofcookie/Windows11Upgrade</b></a><br><sub>Windows 11 Upgrade tool that bypasses Microsoft´s requirements</sub></td>
 <td align="right"><b>1,534</b></td>
-<td align="right">129</td>
+<td align="right">130</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/vavkamil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vavkamil/awesome-vulnerable-apps"><b>vavkamil/awesome-vulnerable-apps</b></a><br><sub>Awesome Vulnerable Applications</sub></td>
-<td align="right"><b>1,526</b></td>
+<td align="right"><b>1,527</b></td>
 <td align="right">237</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/salsita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salsita/node-pg-migrate"><b>salsita/node-pg-migrate</b></a><br><sub>Node.js database migration management for PostgreSQL</sub></td>
-<td align="right"><b>1,499</b></td>
+<td align="right"><b>1,500</b></td>
 <td align="right">209</td>
 <td>TypeScript</td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/slevomat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevomat/coding-standard"><b>slevomat/coding-standard</b></a><br><sub>Slevomat Coding Standard for PHP&#95;CodeSniffer provides many useful sniffs</sub></td>
-<td align="right"><b>1,480</b></td>
+<td align="right"><b>1,481</b></td>
 <td align="right">202</td>
 <td>PHP</td>
 </tr>
@@ -743,7 +743,7 @@
 | C | 5 | ███▏ | 12k | #27 <a href="https://github.com/dvorka/hstr">dvorka/hstr</a> |
 | Rust | 3 | █▉ | 14k | #7 <a href="https://github.com/jpochyla/psst">jpochyla/psst</a> |
 | Go | 2 | █▎ | 9.3k | #16 <a href="https://github.com/dundee/gdu">dundee/gdu</a> |
-| Swift | 2 | █▎ | 3.2k | #80 <a href="https://github.com/Brightify/Cuckoo">Brightify/Cuckoo</a> |
+| Swift | 2 | █▎ | 3.2k | #81 <a href="https://github.com/Brightify/Cuckoo">Brightify/Cuckoo</a> |
 | Jupyter Notebook | 1 | ▋ | 7.5k | #12 <a href="https://github.com/coells/100days">coells/100days</a> |
 | Objective-C | 1 | ▋ | 5.5k | #21 <a href="https://github.com/fikovnik/ShiftIt">fikovnik/ShiftIt</a> |
 | PowerShell | 1 | ▋ | 4.6k | #26 <a href="https://github.com/Disassembler0/Win10-Initial-Setup-Script">Disassembler0/Win10-Initial-Setup-Script</a> |

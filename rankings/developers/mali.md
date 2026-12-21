@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ibrahimkelly"><img src="https://avatars.githubusercontent.com/u/94073143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimkelly"><b>I-K(&#42;&#42;&#42;)Y</b></a><br><sub>&#64;ibrahimkelly</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">110</td>
 <td><sub>Mali</sub></td>
 </tr>
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/IvinoDev"><img src="https://avatars.githubusercontent.com/u/56479227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IvinoDev"><b>Mariam Kayantao</b></a><br><sub>&#64;IvinoDev</sub></td>
 <td align="right"><b>65</b></td>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><sub>Mali, Bamako</sub></td>
 </tr>
 <tr>

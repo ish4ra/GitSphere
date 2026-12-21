@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 683</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 688</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/modularcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modularcode/modular-admin-html"><b>modularcode/modular-admin-html</b></a><br><sub>ModularAdmin - Free Dashboard Theme Built On Bootstrap 4 &#124; HTML Version</sub></td>
-<td align="right"><b>2,966</b></td>
+<td align="right"><b>2,967</b></td>
 <td align="right">792</td>
 <td>HTML</td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/NarHakobyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarHakobyan/awesome-nest-boilerplate"><b>NarHakobyan/awesome-nest-boilerplate</b></a><br><sub>Awesome NestJS Boilerplate 😍, Typescript 💪, Postgres 🎉, TypeORM 🥳</sub></td>
 <td align="right"><b>2,823</b></td>
-<td align="right">526</td>
+<td align="right">520</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/vtereshkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vtereshkov/umka-lang"><b>vtereshkov/umka-lang</b></a><br><sub>Umka: a statically typed embeddable scripting language</sub></td>
-<td align="right"><b>2,155</b></td>
+<td align="right"><b>2,154</b></td>
 <td align="right">84</td>
 <td>C</td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/armcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/armcha/Space-Navigation-View"><b>armcha/Space-Navigation-View</b></a><br><sub>Space Navigation is a library allowing easily integrate fully customizable Google Spaces like navigation to your app.</sub></td>
-<td align="right"><b>1,972</b></td>
+<td align="right"><b>1,971</b></td>
 <td align="right">380</td>
 <td>Java</td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/ghost"><b>ai-forever/ghost</b></a><br><sub>A new one shot face swap approach for image and video domains</sub></td>
-<td align="right"><b>1,607</b></td>
+<td align="right"><b>1,608</b></td>
 <td align="right">308</td>
 <td>Python</td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/m0n0x41d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m0n0x41d/haft"><b>m0n0x41d/haft</b></a><br><sub>Engineering decisions engine that know when they&#39;re stale. Frame, compare, decide — with evidence decay and parity enfo…</sub></td>
-<td align="right"><b>1,407</b></td>
+<td align="right"><b>1,409</b></td>
 <td align="right">104</td>
 <td>Go</td>
 </tr>
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 235 stars; 150 attributed candidates are tracked.
 - 93 multi-repository owners are queued for expansion.
-- **Location discovery:** term 8 of 135 in round 1.
+- **Location discovery:** term 11 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

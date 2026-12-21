@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 713</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,21 +74,21 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mikeric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikeric/rivets"><b>mikeric/rivets</b></a><br><sub>A lightweight data binding library.</sub></td>
-<td align="right"><b>3,221</b></td>
+<td align="right"><b>3,220</b></td>
 <td align="right">299</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/junedomingo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junedomingo/react-native-rename"><b>junedomingo/react-native-rename</b></a><br><sub>Rename react-native app with just one command</sub></td>
-<td align="right"><b>2,773</b></td>
-<td align="right">267</td>
+<td align="right"><b>2,772</b></td>
+<td align="right">265</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/eromatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eromatiya/the-glorious-dotfiles"><b>eromatiya/the-glorious-dotfiles</b></a><br><sub>A glorified personal dot files</sub></td>
-<td align="right"><b>2,696</b></td>
+<td align="right"><b>2,697</b></td>
 <td align="right">144</td>
 <td>Lua</td>
 </tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/tyron12233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyron12233/CodeAssist"><b>tyron12233/CodeAssist</b></a><br><sub>An IDE for building Android applicatons on Android.</sub></td>
-<td align="right"><b>2,339</b></td>
-<td align="right">464</td>
+<td align="right"><b>2,358</b></td>
+<td align="right">469</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/benborla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benborla/mcp-server-mysql"><b>benborla/mcp-server-mysql</b></a><br><sub>A Model Context Protocol server that provides read-only access to MySQL databases. This server enables LLMs to inspect…</sub></td>
-<td align="right"><b>2,246</b></td>
+<td align="right"><b>2,249</b></td>
 <td align="right">274</td>
 <td>JavaScript</td>
 </tr>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/lodev09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lodev09/react-native-true-sheet"><b>lodev09/react-native-true-sheet</b></a><br><sub>The true native bottom sheet experience 💩</sub></td>
 <td align="right"><b>2,125</b></td>
-<td align="right">144</td>
+<td align="right">147</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/AeolusUX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AeolusUX/ArkOS-R3XS"><b>AeolusUX/ArkOS-R3XS</b></a> <sub>archived</sub><br><sub>Community Maintained Image of ArkOS for the RetroBox Console / Game Station / Game Consoie R35S / R36S / PowKiddy RGB20S</sub></td>
-<td align="right"><b>1,603</b></td>
+<td align="right"><b>1,604</b></td>
 <td align="right">86</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/bryllim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryllim/workout-guide"><b>bryllim/workout-guide</b></a><br><sub>302 open exercise illustrations and a framework-neutral npm package by Bryl Lim</sub></td>
-<td align="right"><b>1,460</b></td>
+<td align="right"><b>1,467</b></td>
 <td align="right">205</td>
 <td>Astro</td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/darryldecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darryldecode/laravelshoppingcart"><b>darryldecode/laravelshoppingcart</b></a><br><sub>Shopping Cart Implementation for Laravel Framework</sub></td>
-<td align="right"><b>1,399</b></td>
+<td align="right"><b>1,400</b></td>
 <td align="right">492</td>
 <td>PHP</td>
 </tr>
@@ -166,13 +166,13 @@
 <td align="right">21</td>
 <td><img src="https://github.com/nextacular.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextacular/nextacular"><b>nextacular/nextacular</b></a><br><sub>An open-source starter kit that will help you build full-stack multi-tenant SaaS platforms efficiently and help you foc…</sub></td>
 <td align="right"><b>1,399</b></td>
-<td align="right">245</td>
+<td align="right">243</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/jgudo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgudo/ecommerce-react"><b>jgudo/ecommerce-react</b></a><br><sub>eCommerce web application using React, Redux, Redux-Saga, Firebase and SASS.</sub></td>
-<td align="right"><b>1,344</b></td>
+<td align="right"><b>1,345</b></td>
 <td align="right">711</td>
 <td>JavaScript</td>
 </tr>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/SeaDve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaDve/Mousai"><b>SeaDve/Mousai</b></a><br><sub>Identify songs in seconds</sub></td>
 <td align="right"><b>1,225</b></td>
-<td align="right">58</td>
+<td align="right">57</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | Java | 2 | ▉ | 1.6k | #29 <a href="https://github.com/adonespitogo/AdoBot">adonespitogo/AdoBot</a> |
 | Go | 2 | ▉ | 1.2k | #39 <a href="https://github.com/angelofallars/htmx-go">angelofallars/htmx-go</a> |
 | Ruby | 2 | ▉ | 1.1k | #62 <a href="https://github.com/kbparagua/paloma">kbparagua/paloma</a> |
-| Kotlin | 1 | ▌ | 2.3k | #12 <a href="https://github.com/tyron12233/CodeAssist">tyron12233/CodeAssist</a> |
+| Kotlin | 1 | ▌ | 2.4k | #12 <a href="https://github.com/tyron12233/CodeAssist">tyron12233/CodeAssist</a> |
 | Astro | 1 | ▌ | 1.5k | #18 <a href="https://github.com/bryllim/workout-guide">bryllim/workout-guide</a> |
 | Vue | 1 | ▌ | 1.1k | #30 <a href="https://github.com/markterence/discord-quest-completer">markterence/discord-quest-completer</a> |
 | Shell | 1 | ▌ | 934 | #31 <a href="https://github.com/janleigh/dotfiles">janleigh/dotfiles</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 662</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 671</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -40,21 +40,21 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX"><b>Dark-Xploit/CypherX</b></a><br><sub>𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔.</sub></td>
 <td align="right"><b>2,979</b></td>
-<td align="right">7,840</td>
+<td align="right">7,839</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/st3v3nmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition"><b>st3v3nmw/obsidian-spaced-repetition</b></a><br><sub>Fight the forgetting curve by reviewing flashcards &amp; entire notes on Obsidian</sub></td>
-<td align="right"><b>2,642</b></td>
-<td align="right">336</td>
+<td align="right"><b>2,643</b></td>
+<td align="right">338</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/larymak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/larymak/Python-project-Scripts"><b>larymak/Python-project-Scripts</b></a><br><sub>This repositories contains a list of python scripts projects from beginner level advancing slowly. More code snippets t…</sub></td>
-<td align="right"><b>2,552</b></td>
-<td align="right">1,157</td>
+<td align="right"><b>2,554</b></td>
+<td align="right">1,158</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ranjian0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranjian0/building_tools"><b>ranjian0/building&#95;tools</b></a><br><sub>Building generation addon for blender</sub></td>
-<td align="right"><b>1,560</b></td>
-<td align="right">156</td>
+<td align="right"><b>1,564</b></td>
+<td align="right">158</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 591</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 595</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/SideBarEnhancements"><b>titoBouzout/SideBarEnhancements</b></a><br><sub>Side Bar Tools and Enhancements for Sublime Text. Files and folders.</sub></td>
-<td align="right"><b>2,228</b></td>
+<td align="right"><b>2,227</b></td>
 <td align="right">378</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/itaybre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itaybre/CameraController"><b>itaybre/CameraController</b></a><br><sub>📷 Control USB Cameras from an app</sub></td>
-<td align="right"><b>1,776</b></td>
+<td align="right"><b>1,777</b></td>
 <td align="right">106</td>
 <td>Swift</td>
 </tr>
@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/Dictionaries"><b>titoBouzout/Dictionaries</b></a><br><sub>Hunspell UTF8 dictionaries. These work with Sublime Text. &#91;Spell check&#93;</sub></td>
-<td align="right"><b>1,598</b></td>
-<td align="right">674</td>
+<td align="right"><b>1,599</b></td>
+<td align="right">673</td>
 <td>Python</td>
 </tr>
 <tr>

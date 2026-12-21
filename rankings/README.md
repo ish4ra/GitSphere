@@ -67,7 +67,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 14 | 🇺🇬 [Uganda](./uganda.md) | 🟡 100 | 12k | <sub>has2k1/plotnine · ★ 4.8k</sub> |
 | 15 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟡 100 | 11k | <sub>samccone/bundle-buddy · ★ 2.9k</sub> |
 | 16 | 🇲🇺 [Mauritius](./mauritius.md) | 🟡 100 | 10k | <sub>rahul-thakoor/balena-rpiplay · ★ 1.4k</sub> |
-| 17 | 🇦🇴 [Angola](./angola.md) | 🟡 100 | 8.6k | <sub>kurogai/100-redteam-projects · ★ 3.0k</sub> |
+| 17 | 🇦🇴 [Angola](./angola.md) | 🟡 100 | 8.6k | <sub>kurogai/100-redteam-projects · ★ 2.9k</sub> |
 | 18 | 🇲🇬 [Madagascar](./madagascar.md) | 🟡 100 | 8.6k | <sub>RivoLink/leaf · ★ 2.6k</sub> |
 | 19 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 100 | 8.4k | <sub>blockcypher/explorer · ★ 1.2k</sub> |
 | 20 | 🇿🇲 [Zambia](./zambia.md) | 🟡 100 | 7.7k | <sub>malgamves/CommunityWriterPrograms · ★ 4.2k</sub> |
@@ -128,7 +128,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 9 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 100 | 703k | <sub>f/prompts.chat · ★ 180k</sub> |
 | 10 | 🇻🇳 [Vietnam](./vietnam.md) | 🟢 100 | 497k | <sub>nextlevelbuilder/ui-ux-pro-max-skill · ★ 166k</sub> |
 | 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟢 100 | 393k | <sub>shanraisshan/claude-code-best-pract… · ★ 75k</sub> |
-| 12 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 100 | 287k | <sub>HunxByts/GhostTrack · ★ 21k</sub> |
+| 12 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 100 | 286k | <sub>HunxByts/GhostTrack · ★ 21k</sub> |
 | 13 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟢 100 | 262k | <sub>vxcontrol/pentagi · ★ 37k</sub> |
 | 14 | 🇹🇭 [Thailand](./thailand.md) | 🟢 100 | 199k | <sub>elysiajs/elysia · ★ 20k</sub> |
 | 15 | 🇨🇾 [Cyprus](./cyprus.md) | 🟢 100 | 197k | <sub>AdguardTeam/AdGuardHome · ★ 39k</sub> |
@@ -185,9 +185,9 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 8 | 🇮🇹 [Italy](./italy.md) | 🟢 100 | 935k | <sub>FiloSottile/mkcert · ★ 60k</sub> |
 | 9 | 🇨🇭 [Switzerland](./switzerland.md) | 🟢 100 | 837k | <sub>docling-project/docling · ★ 72k</sub> |
 | 10 | 🇫🇮 [Finland](./finland.md) | 🟢 100 | 691k | <sub>iluwatar/java-design-patterns · ★ 95k</sub> |
-| 11 | 🇦🇹 [Austria](./austria.md) | 🟢 100 | 685k | <sub>earendil-works/pi · ★ 128k</sub> |
+| 11 | 🇦🇹 [Austria](./austria.md) | 🟢 100 | 686k | <sub>earendil-works/pi · ★ 128k</sub> |
 | 12 | 🇳🇴 [Norway](./norway.md) | 🟢 100 | 607k | <sub>sherlock-project/sherlock · ★ 124k</sub> |
-| 13 | 🇺🇦 [Ukraine](./ukraine.md) | 🟢 100 | 600k | <sub>serhii-londar/open-source-mac-os-ap… · ★ 52k</sub> |
+| 13 | 🇺🇦 [Ukraine](./ukraine.md) | 🟢 100 | 601k | <sub>serhii-londar/open-source-mac-os-ap… · ★ 52k</sub> |
 | 14 | 🇮🇪 [Ireland](./ireland.md) | 🟢 100 | 522k | <sub>MunGell/awesome-for-beginners · ★ 93k</sub> |
 | 15 | 🇧🇪 [Belgium](./belgium.md) | 🟢 100 | 508k | <sub>CorentinJ/Real-Time-Voice-Cloning · ★ 60k</sub> |
 | 16 | 🇷🇴 [Romania](./romania.md) | 🟢 100 | 480k | <sub>florinpop17/app-ideas · ★ 99k</sub> |
@@ -195,7 +195,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 18 | 🇨🇿 [Czechia](./czechia.md) | 🟢 100 | 394k | <sub>agent0ai/agent-zero · ★ 20k</sub> |
 | 19 | 🇩🇰 [Denmark](./denmark.md) | 🟢 100 | 390k | <sub>Unity-Technologies/ml-agents · ★ 20k</sub> |
 | 20 | 🇷🇺 [Russia](./russia.md) | 🟢 100 | 390k | <sub>ValdikSS/GoodbyeDPI · ★ 29k</sub> |
-| 21 | 🇵🇹 [Portugal](./portugal.md) | 🟢 100 | 310k | <sub>jonasschmedtmann/complete-javascrip… · ★ 17k</sub> |
+| 21 | 🇵🇹 [Portugal](./portugal.md) | 🟢 100 | 311k | <sub>jonasschmedtmann/complete-javascrip… · ★ 17k</sub> |
 | 22 | 🇧🇬 [Bulgaria](./bulgaria.md) | 🟢 100 | 251k | <sub>bobeff/open-source-games · ★ 19k</sub> |
 | 23 | 🇪🇪 [Estonia](./estonia.md) | 🟢 100 | 227k | <sub>AvaloniaUI/Avalonia · ★ 32k</sub> |
 | 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 215k | <sub>Niko1221/Strata · ★ 67k</sub> |

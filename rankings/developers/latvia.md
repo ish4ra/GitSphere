@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 616</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 621</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/mbrock"><img src="https://avatars.githubusercontent.com/u/8154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbrock"><b>Mikael Brockman</b></a><br><sub>&#64;mbrock</sub></td>
 <td align="right"><b>203</b></td>
-<td align="right">185</td>
+<td align="right">186</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/seishun"><img src="https://avatars.githubusercontent.com/u/988441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seishun"><b>Nikolai Vavilov</b></a><br><sub>&#64;seishun</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">38</td>
 <td><sub>Riga</sub></td>
 </tr>
@@ -805,24 +805,24 @@
 | 171 | [GeoFro](https://github.com/GeoFro) <sub>&#64;GeoFro</sub> | **32** | 24 | <sub>Latvia</sub> |
 | 172 | [Jāzeps Baško](https://github.com/jbasko) <sub>&#64;jbasko</sub> | **32** | 21 | <sub>Latvia</sub> |
 | 173 | [Vladya](https://github.com/NyashniyVladya) <sub>&#64;NyashniyVladya</sub> | **32** | 21 | <sub>Latvia</sub> |
-| 174 | [Krists Ozols](https://github.com/krists) <sub>&#64;krists</sub> | **32** | 18 | <sub>Latvia</sub> |
-| 175 | [Scandiweb.com](https://github.com/scandiwebcom) <sub>&#64;scandiwebcom</sub> | **32** | 16 | <sub>Riga, Latvia</sub> |
-| 176 | [Leonids Maslovs](https://github.com/leonardinius) <sub>&#64;leonardinius</sub> | **31** | 84 | <sub>Riga, Latvia</sub> |
-| 177 | [Kristian](https://github.com/Quintui) <sub>&#64;Quintui</sub> | **31** | 76 | <sub>Latvia, Jurmala</sub> |
-| 178 | [Gusts Kaksis](https://github.com/gusc) <sub>&#64;gusc</sub> | **31** | 32 | <sub>Riga, Latvia</sub> |
-| 179 | [Rolands Usāns](https://github.com/rolandsusans) <sub>&#64;rolandsusans</sub> | **31** | 32 | <sub>Latvia, Riga</sub> |
-| 180 | [Oleg Korsak](https://github.com/kamikaze) <sub>&#64;kamikaze</sub> | **31** | 31 | <sub>Riga, Latvia</sub> |
-| 181 | [Yuri Sementsov](https://github.com/semencov) <sub>&#64;semencov</sub> | **31** | 20 | <sub>Riga, Latvia</sub> |
-| 182 | [Mikhail Naletov](https://github.com/okgolove) <sub>&#64;okgolove</sub> | **31** | 15 | <sub>Riga, Latvia</sub> |
-| 183 | [Vadim](https://github.com/hinqiwame) <sub>&#64;hinqiwame</sub> | **31** | 8 | <sub>Riga, Latvia</sub> |
-| 184 | [Dāvis Zālītis](https://github.com/k0d3r1s) <sub>&#64;k0d3r1s</sub> | **31** | 7 | <sub>Rīga, Latvia</sub> |
-| 185 | [Arnis Lapsa](https://github.com/ArnisL) <sub>&#64;ArnisL</sub> | **31** | 4 | <sub>Latvia</sub> |
-| 186 | [Edgar Simson](https://github.com/edzis) <sub>&#64;edzis</sub> | **31** | 3 | <sub>Riga, Latvia</sub> |
-| 187 | [Nikita Nikitins (NN Y2K0)](https://github.com/Sinet2000) <sub>&#64;Sinet2000</sub> | **30** | 158 | <sub>Riga, Latvia</sub> |
-| 188 | [Pavel](https://github.com/pavelthq) <sub>&#64;pavelthq</sub> | **30** | 62 | <sub>Latvia - Riga</sub> |
-| 189 | [Ingmars Melkis](https://github.com/zingmars) <sub>&#64;zingmars</sub> | **30** | 40 | <sub>Riga, Latvia</sub> |
-| 190 | [Krisjanis Lejejs](https://github.com/klejejs) <sub>&#64;klejejs</sub> | **30** | 27 | <sub>Riga, Latvia</sub> |
-| 191 | [Karlis Upitis](https://github.com/karlisup) <sub>&#64;karlisup</sub> | **30** | 25 | <sub>Latvia</sub> |
+| 174 | [Scandiweb.com](https://github.com/scandiwebcom) <sub>&#64;scandiwebcom</sub> | **32** | 16 | <sub>Riga, Latvia</sub> |
+| 175 | [Leonids Maslovs](https://github.com/leonardinius) <sub>&#64;leonardinius</sub> | **31** | 84 | <sub>Riga, Latvia</sub> |
+| 176 | [Kristian](https://github.com/Quintui) <sub>&#64;Quintui</sub> | **31** | 76 | <sub>Latvia, Jurmala</sub> |
+| 177 | [Gusts Kaksis](https://github.com/gusc) <sub>&#64;gusc</sub> | **31** | 32 | <sub>Riga, Latvia</sub> |
+| 178 | [Rolands Usāns](https://github.com/rolandsusans) <sub>&#64;rolandsusans</sub> | **31** | 32 | <sub>Latvia, Riga</sub> |
+| 179 | [Oleg Korsak](https://github.com/kamikaze) <sub>&#64;kamikaze</sub> | **31** | 31 | <sub>Riga, Latvia</sub> |
+| 180 | [Krists Ozols](https://github.com/krists) <sub>&#64;krists</sub> | **31** | 18 | <sub>Latvia</sub> |
+| 181 | [Mikhail Naletov](https://github.com/okgolove) <sub>&#64;okgolove</sub> | **31** | 15 | <sub>Riga, Latvia</sub> |
+| 182 | [Vadim](https://github.com/hinqiwame) <sub>&#64;hinqiwame</sub> | **31** | 8 | <sub>Riga, Latvia</sub> |
+| 183 | [Dāvis Zālītis](https://github.com/k0d3r1s) <sub>&#64;k0d3r1s</sub> | **31** | 7 | <sub>Rīga, Latvia</sub> |
+| 184 | [Arnis Lapsa](https://github.com/ArnisL) <sub>&#64;ArnisL</sub> | **31** | 4 | <sub>Latvia</sub> |
+| 185 | [Edgar Simson](https://github.com/edzis) <sub>&#64;edzis</sub> | **31** | 3 | <sub>Riga, Latvia</sub> |
+| 186 | [Nikita Nikitins (NN Y2K0)](https://github.com/Sinet2000) <sub>&#64;Sinet2000</sub> | **30** | 158 | <sub>Riga, Latvia</sub> |
+| 187 | [Pavel](https://github.com/pavelthq) <sub>&#64;pavelthq</sub> | **30** | 62 | <sub>Latvia - Riga</sub> |
+| 188 | [Ingmars Melkis](https://github.com/zingmars) <sub>&#64;zingmars</sub> | **30** | 40 | <sub>Riga, Latvia</sub> |
+| 189 | [Krisjanis Lejejs](https://github.com/klejejs) <sub>&#64;klejejs</sub> | **30** | 27 | <sub>Riga, Latvia</sub> |
+| 190 | [Karlis Upitis](https://github.com/karlisup) <sub>&#64;karlisup</sub> | **30** | 25 | <sub>Latvia</sub> |
+| 191 | [Yuri Sementsov](https://github.com/semencov) <sub>&#64;semencov</sub> | **30** | 20 | <sub>Riga, Latvia</sub> |
 | 192 | [Madars](https://github.com/Mad182) <sub>&#64;Mad182</sub> | **30** | 7 | <sub>Latvia</sub> |
 | 193 | [Dev From Latvia](https://github.com/DevFromLatvia) <sub>&#64;DevFromLatvia</sub> | **30** | 1 | <sub>Latvia</sub> |
 | 194 | [Aleksandr Zamiatin](https://github.com/cawa87) <sub>&#64;cawa87</sub> | **30** | 0 | <sub>Riga</sub> |

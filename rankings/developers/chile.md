@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 733</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/Marcelo-Crisostomo"><img src="https://avatars.githubusercontent.com/u/60080929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcelo-Crisostomo"><b>Marcelo Crisóstomo</b></a><br><sub>&#64;Marcelo-Crisostomo</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">164</td>
-<td><sub>Llanquihue, Chile.</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/ppizarror"><img src="https://avatars.githubusercontent.com/u/12925256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ppizarror"><b>Pablo Pizarro R.</b></a><br><sub>&#64;ppizarror</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">72</td>
 <td><sub>Santiago, Chile</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/Marcelo-Crisostomo"><img src="https://avatars.githubusercontent.com/u/60080929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcelo-Crisostomo"><b>Marcelo Crisóstomo</b></a><br><sub>&#64;Marcelo-Crisostomo</sub></td>
+<td align="right"><b>202</b></td>
+<td align="right">164</td>
+<td><sub>Llanquihue, Chile.</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -486,37 +486,37 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/bidah"><img src="https://avatars.githubusercontent.com/u/1574028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bidah"><b>Rodrigo Figueroa</b></a><br><sub>&#64;bidah</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">390</td>
-<td><sub>Maitencillo, Valparaiso, Chile.</sub></td>
+<td><a href="https://github.com/DerSarco"><img src="https://avatars.githubusercontent.com/u/64336008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DerSarco"><b>Carlos Muñoz</b></a><br><sub>&#64;DerSarco</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">61</td>
+<td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/bidah"><img src="https://avatars.githubusercontent.com/u/1574028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bidah"><b>Rodrigo Figueroa</b></a><br><sub>&#64;bidah</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">391</td>
+<td><sub>Maitencillo, Valparaiso, Chile.</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/galenzo17"><img src="https://avatars.githubusercontent.com/u/9113159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galenzo17"><b>Agustin Bereciartua Castillo</b></a><br><sub>&#64;galenzo17</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">101</td>
+<td><sub>Chile</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/aamatte"><img src="https://avatars.githubusercontent.com/u/7615277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aamatte"><b>Andrés Matte</b></a><br><sub>&#64;aamatte</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">12</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><a href="https://github.com/galenzo17"><img src="https://avatars.githubusercontent.com/u/9113159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galenzo17"><b>Agustin Bereciartua Castillo</b></a><br><sub>&#64;galenzo17</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">101</td>
-<td><sub>Chile</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/vinavfx"><img src="https://avatars.githubusercontent.com/u/40272695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinavfx"><b>Francisco Contreras</b></a><br><sub>&#64;vinavfx</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">15</td>
-<td><sub>Chile</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/DerSarco"><img src="https://avatars.githubusercontent.com/u/64336008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DerSarco"><b>Carlos Muñoz</b></a><br><sub>&#64;DerSarco</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">61</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
@@ -528,31 +528,31 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/Moriort"><img src="https://avatars.githubusercontent.com/u/23667884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moriort"><b>Moriort</b></a><br><sub>&#64;Moriort</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">16</td>
+<td><sub>Antofagasta</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/darkxex"><img src="https://avatars.githubusercontent.com/u/17991404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkxex"><b>AngelXex</b></a><br><sub>&#64;darkxex</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">160</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/juribeparada"><img src="https://avatars.githubusercontent.com/u/12644455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juribeparada"><b>Andy CA6JAU</b></a><br><sub>&#64;juribeparada</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">38</td>
 <td><sub>Valdivia, Chile</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/matiasfha"><img src="https://avatars.githubusercontent.com/u/282006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiasfha"><b>Matías Hernández Arellano</b></a><br><sub>&#64;matiasfha</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">144</td>
 <td><sub>Talca, Chile</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/Moriort"><img src="https://avatars.githubusercontent.com/u/23667884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moriort"><b>Moriort</b></a><br><sub>&#64;Moriort</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">16</td>
-<td><sub>Antofagasta</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -1677,7 +1677,7 @@
 | Santiago - Chile | 9 | ▎ | #30 <a href="https://github.com/domingomery">&#64;domingomery</a> |
 | Valparaíso | 7 | ▏ | #20 <a href="https://github.com/rivaquiroga">&#64;rivaquiroga</a> |
 | Antofagasta | 6 | ▏ | #12 <a href="https://github.com/MARSFOREVER472">&#64;MARSFOREVER472</a> |
-| Talca | 5 | ▏ | #75 <a href="https://github.com/matiasfha">&#64;matiasfha</a> |
+| Talca | 5 | ▏ | #76 <a href="https://github.com/matiasfha">&#64;matiasfha</a> |
 | La Serena | 5 | ▏ | #346 <a href="https://github.com/sebastian-aranda">&#64;sebastian-aranda</a> |
 | Valparaiso | 4 | ▏ | #43 <a href="https://github.com/figonzal1">&#64;figonzal1</a> |
 | Punta Arenas | 4 | ▏ | #126 <a href="https://github.com/derek-corcoran-barrios">&#64;derek-corcoran-barrios</a> |

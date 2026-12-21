@@ -15,8 +15,8 @@
   {"rank":6,"id":"U_kgDOCzWOiQ","login":"Hadi-Badran","name":"Hadi Badran","url":"https://github.com/Hadi-Badran","avatarUrl":"https://avatars.githubusercontent.com/u/188059273?s=80&v=4","followers":271,"publicRepos":11,"location":"Palestine-Tulkarm","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":7,"id":"U_kgDOBiiNlA","login":"MariamHasanat","name":"Mariam Hasanat","url":"https://github.com/MariamHasanat","avatarUrl":"https://avatars.githubusercontent.com/u/103320980?s=80&v=4","followers":231,"publicRepos":43,"location":"Dura, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":8,"id":"MDQ6VXNlcjc2NTg3ODM=","login":"hayasam","name":"Haya Samaana","url":"https://github.com/hayasam","avatarUrl":"https://avatars.githubusercontent.com/u/7658783?s=80&v=4","followers":224,"publicRepos":378,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":9,"id":"U_kgDOCsZu1Q","login":"ibrahim-sisar","name":"ibrahim abu al roos","url":"https://github.com/ibrahim-sisar","avatarUrl":"https://avatars.githubusercontent.com/u/180776661?s=80&v=4","followers":206,"publicRepos":25,"location":"Gaza,Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
-  {"rank":10,"id":"U_kgDOB5IggA","login":"SarahAbuirmeileh","name":"Sarah Abu Irmeileh","url":"https://github.com/SarahAbuirmeileh","avatarUrl":"https://avatars.githubusercontent.com/u/127017088?s=80&v=4","followers":202,"publicRepos":29,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":9,"id":"U_kgDOCsZu1Q","login":"ibrahim-sisar","name":"ibrahim abu al roos","url":"https://github.com/ibrahim-sisar","avatarUrl":"https://avatars.githubusercontent.com/u/180776661?s=80&v=4","followers":206,"publicRepos":25,"location":"Gaza,Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
+  {"rank":10,"id":"U_kgDOB5IggA","login":"SarahAbuirmeileh","name":"Sarah Abu Irmeileh","url":"https://github.com/SarahAbuirmeileh","avatarUrl":"https://avatars.githubusercontent.com/u/127017088?s=80&v=4","followers":202,"publicRepos":29,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":11,"id":"MDQ6VXNlcjU2NzczNjAy","login":"mays-najjar","name":"MaysNajjar","url":"https://github.com/mays-najjar","avatarUrl":"https://avatars.githubusercontent.com/u/56773602?s=80&v=4","followers":184,"publicRepos":34,"location":"Qalqilya","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":12,"id":"MDQ6VXNlcjI0NDM2Njc0","login":"mohammed-naji","name":"Mohammed Naji","url":"https://github.com/mohammed-naji","avatarUrl":"https://avatars.githubusercontent.com/u/24436674?s=80&v=4","followers":180,"publicRepos":99,"location":"Palestine / Gaza","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":13,"id":"U_kgDOCXFYMg","login":"hetslop","name":"bob","url":"https://github.com/hetslop","avatarUrl":"https://avatars.githubusercontent.com/u/158423090?s=80&v=4","followers":175,"publicRepos":5,"location":"https://arab.org/click-to-help/palestine/","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBcfcQw","login":"ahmadjamal-1997","name":"Ahmad Jamal","url":"https://github.com/ahmadjamal-1997","avatarUrl":"https://avatars.githubusercontent.com/u/96984131?s=80&v=4","followers":8,"publicRepos":6,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOCKZgIg","login":"Ibrahim-Asad","name":null,"url":"https://github.com/Ibrahim-Asad","avatarUrl":"https://avatars.githubusercontent.com/u/145121314?s=80&v=4","followers":8,"publicRepos":6,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "2e8e977b9cf6c4ad",
-"updatedAt": "2026-12-21T23:15:17.449Z",
+"contentHash": "11d231425bc5acdb",
+"updatedAt": "2026-12-21T23:56:58.898Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T23:15:17.449Z"
+"generatedAt": "2026-12-21T23:56:58.898Z"
 }

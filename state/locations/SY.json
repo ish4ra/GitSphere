@@ -6,9 +6,9 @@
 "terms": {"count":136,"fingerprint":"136:cca53f1b"},
 "termIndex": 18,
 "specIndex": 0,
-"active": {"term":"Damascus","kind":"users","queue":[{"metric":[0,381],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-20T11:07:16.653Z","stats":{"splits":18,"leaves":18,"pages":18}},
+"active": {"term":"Damascus","kind":"users","queue":[{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-20T11:07:16.653Z","stats":{"splits":21,"leaves":21,"pages":21}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":222,"pages":173,"accounts":4911},
+"stats": {"requests":228,"pages":176,"accounts":4931},
 "updatedAt": "2026-12-20T05:52:06.302Z"
 }

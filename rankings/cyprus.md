@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 677</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 683</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/dnsproxy"><b>AdguardTeam/dnsproxy</b></a><br><sub>Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support</sub></td>
-<td align="right"><b>3,439</b></td>
+<td align="right"><b>3,446</b></td>
 <td align="right">352</td>
 <td>Go</td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForAndroid"><b>AdguardTeam/AdguardForAndroid</b></a><br><sub>Open bug tracker for Android version of AdGuard.</sub></td>
-<td align="right"><b>1,994</b></td>
+<td align="right"><b>1,995</b></td>
 <td align="right">123</td>
 <td>—</td>
 </tr>
@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForiOS"><b>AdguardTeam/AdguardForiOS</b></a><br><sub>The most advanced ad blocker for iOS</sub></td>
-<td align="right"><b>1,738</b></td>
-<td align="right">253</td>
+<td align="right"><b>1,737</b></td>
+<td align="right">252</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardSDNSFilter"><b>AdguardTeam/AdGuardSDNSFilter</b></a><br><sub>AdGuard DNS filter</sub></td>
-<td align="right"><b>1,470</b></td>
+<td align="right"><b>1,473</b></td>
 <td align="right">209</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardExtra"><b>AdguardTeam/AdGuardExtra</b></a><br><sub>AdGuard Extra is designed to solve complicated cases when regular ad blocking rules aren&#39;t enough.</sub></td>
-<td align="right"><b>1,431</b></td>
+<td align="right"><b>1,436</b></td>
 <td align="right">35</td>
 <td>—</td>
 </tr>

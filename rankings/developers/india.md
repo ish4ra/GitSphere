@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 699</sub></a> |
+| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 698</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Mohd Aasim Ansari](https://github.com/aasimansari1) <sub>&#64;aasimansari1</sub> | **2,143** | 55 | <sub>India</sub> |
-| 102 | [ＭＵＨＩＬＡＮ](https://github.com/codewithMUHILAN) <sub>&#64;codewithMUHILAN</sub> | **2,143** | 11 | <sub>chennai, india</sub> |
+| 101 | [ＭＵＨＩＬＡＮ](https://github.com/codewithMUHILAN) <sub>&#64;codewithMUHILAN</sub> | **2,143** | 11 | <sub>chennai, india</sub> |
+| 102 | [Mohd Aasim Ansari](https://github.com/aasimansari1) <sub>&#64;aasimansari1</sub> | **2,142** | 55 | <sub>India</sub> |
 | 103 | [Ayush Singh](https://github.com/ayush714) <sub>&#64;ayush714</sub> | **2,139** | 46 | <sub>Bihar , patna</sub> |
 | 104 | [Shekhar Gulati](https://github.com/shekhargulati) <sub>&#64;shekhargulati</sub> | **2,136** | 265 | <sub>India</sub> |
 | 105 | [DevOpsCube](https://github.com/techiescamp) <sub>&#64;techiescamp</sub> | **2,131** | 98 | <sub>Bangalore</sub> |
@@ -1037,9 +1037,9 @@
 | 395 | [arpy8](https://github.com/arpy8) <sub>&#64;arpy8</sub> | **825** | 141 | <sub>Bangalore, Karnataka</sub> |
 | 396 | [Subin Siby](https://github.com/subins2000) <sub>&#64;subins2000</sub> | **823** | 156 | <sub>Remote from Thrissur, Kerala, I…</sub> |
 | 397 | [Teja Swaroop](https://github.com/teja156) <sub>&#64;teja156</sub> | **822** | 71 | <sub>India</sub> |
-| 398 | [Priyasha Yadav](https://github.com/Priyasha-Yadav) <sub>&#64;Priyasha-Yadav</sub> | **818** | 72 | <sub>Gujarat, India</sub> |
-| 399 | [Jason J Pulikkottil](https://github.com/jasonjpulikkottil) <sub>&#64;jasonjpulikkottil</sub> | **818** | 35 | <sub>India</sub> |
-| 400 | [Alagappan SP](https://github.com/alagappan567) <sub>&#64;alagappan567</sub> | **817** | 33 | <sub>Bengaluru</sub> |
+| 398 | [Alagappan SP](https://github.com/alagappan567) <sub>&#64;alagappan567</sub> | **821** | 33 | <sub>Bengaluru</sub> |
+| 399 | [Priyasha Yadav](https://github.com/Priyasha-Yadav) <sub>&#64;Priyasha-Yadav</sub> | **818** | 72 | <sub>Gujarat, India</sub> |
+| 400 | [Jason J Pulikkottil](https://github.com/jasonjpulikkottil) <sub>&#64;jasonjpulikkottil</sub> | **818** | 35 | <sub>India</sub> |
 | 401 | [Vaishnavu C V](https://github.com/vaishnavucv) <sub>&#64;vaishnavucv</sub> | **816** | 65 | <sub>India</sub> |
 | 402 | [karthikeyan.V](https://github.com/karthi-the-hacker) <sub>&#64;karthi-the-hacker</sub> | **815** | 44 | <sub>india</sub> |
 | 403 | [Nilarjun Das](https://github.com/Xtremilicious) <sub>&#64;Xtremilicious</sub> | **815** | 42 | <sub>India</sub> |
@@ -1672,7 +1672,7 @@
 | Mumbai | 47 | ███▎ | #13 <a href="https://github.com/abressiddique">&#64;abressiddique</a> |
 | Delhi | 31 | ██▏ | #18 <a href="https://github.com/rahuloraj">&#64;rahuloraj</a> |
 | Pune | 29 | ██ | #12 <a href="https://github.com/LondheShubham153">&#64;LondheShubham153</a> |
-| Chennai | 27 | █▉ | #102 <a href="https://github.com/codewithMUHILAN">&#64;codewithMUHILAN</a> |
+| Chennai | 27 | █▉ | #101 <a href="https://github.com/codewithMUHILAN">&#64;codewithMUHILAN</a> |
 | Kolkata | 26 | █▉ | #85 <a href="https://github.com/itzpradip">&#64;itzpradip</a> |
 | Hyderabad | 20 | █▍ | #3 <a href="https://github.com/iam-veeramalla">&#64;iam-veeramalla</a> |
 | Kerala | 16 | █▏ | #40 <a href="https://github.com/liyasthomas">&#64;liyasthomas</a> |

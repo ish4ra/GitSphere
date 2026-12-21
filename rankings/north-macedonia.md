@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 539</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/MTrajK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MTrajK/coding-problems"><b>MTrajK/coding-problems</b></a><br><sub>Solutions for various coding/algorithmic problems and many useful resources for learning algorithms and data structures</sub></td>
-<td align="right"><b>3,401</b></td>
-<td align="right">629</td>
+<td align="right"><b>3,400</b></td>
+<td align="right">628</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/eritislami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eritislami/evobot"><b>eritislami/evobot</b></a><br><sub>🤖 EvoBot is a Discord Music Bot built with TypeScript + Discord.js, includes Docker builds &amp; localization in 20+ langu…</sub></td>
-<td align="right"><b>1,858</b></td>
+<td align="right"><b>1,859</b></td>
 <td align="right">1,946</td>
 <td>TypeScript</td>
 </tr>

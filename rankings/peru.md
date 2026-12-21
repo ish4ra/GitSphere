@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 637</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 644</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Ender3V2S1"><b>mriscoc/Ender3V2S1</b></a><br><sub>This is optimized firmware for Ender3 V2/S1 3D printers.</sub></td>
-<td align="right"><b>3,210</b></td>
+<td align="right"><b>3,211</b></td>
 <td align="right">446</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openvid"><b>CristianOlivera1/openvid</b></a><br><sub>Create professional demos and 3D mockups in seconds, directly in your browser</sub></td>
-<td align="right"><b>3,092</b></td>
+<td align="right"><b>3,095</b></td>
 <td align="right">433</td>
 <td>TypeScript</td>
 </tr>
@@ -74,49 +74,49 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-utils"><b>sergiodxa/remix-utils</b></a><br><sub>A set of utility functions and types to use with Remix.run</sub></td>
-<td align="right"><b>2,360</b></td>
+<td align="right"><b>2,361</b></td>
 <td align="right">144</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/blanket"><b>rafaelmardojai/blanket</b></a><br><sub>Listen to different sounds</sub></td>
-<td align="right"><b>2,268</b></td>
+<td align="right"><b>2,270</b></td>
 <td align="right">138</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/SearchPhone"><b>HackUnderway/SearchPhone</b></a><br><sub>Phone number OSINT toolkit with multi-API search (Google, GitHub, Numverify, Reddit, DuckDuckGo), Hudson Rock infosteal…</sub></td>
-<td align="right"><b>2,231</b></td>
-<td align="right">298</td>
+<td align="right"><b>2,232</b></td>
+<td align="right">300</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-auth"><b>sergiodxa/remix-auth</b></a><br><sub>Simple Authentication for Remix</sub></td>
-<td align="right"><b>2,199</b></td>
-<td align="right">109</td>
+<td align="right"><b>2,200</b></td>
+<td align="right">108</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/joelibaceta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelibaceta/video-to-ascii"><b>joelibaceta/video-to-ascii</b></a><br><sub>It is a simple python package to play videos in the terminal using characters as pixels</sub></td>
-<td align="right"><b>1,876</b></td>
+<td align="right"><b>1,878</b></td>
 <td align="right">152</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/devaige.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaige/DatePicker"><b>devaige/DatePicker</b></a><br><sub>Useful and powerful date picker for android</sub></td>
-<td align="right"><b>1,848</b></td>
+<td align="right"><b>1,847</b></td>
 <td align="right">413</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/leviarista.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leviarista/github-profile-header-generator"><b>leviarista/github-profile-header-generator</b></a><br><sub>A header image generator for your Github profile Readme</sub></td>
-<td align="right"><b>1,381</b></td>
+<td align="right"><b>1,382</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
 </tr>

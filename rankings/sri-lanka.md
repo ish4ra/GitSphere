@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 706</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 712</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,21 +67,21 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Worklenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Worklenz/worklenz"><b>Worklenz/worklenz</b></a><br><sub>All in one project management tool for efficient teams</sub></td>
-<td align="right"><b>3,331</b></td>
+<td align="right"><b>3,333</b></td>
 <td align="right">407</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/CutWire-Studios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CutWire-Studios/Drift"><b>CutWire-Studios/Drift</b></a><br><sub>Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.</sub></td>
-<td align="right"><b>2,639</b></td>
-<td align="right">238</td>
+<td align="right"><b>2,655</b></td>
+<td align="right">239</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/xCuri0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xCuri0/ReBarUEFI"><b>xCuri0/ReBarUEFI</b></a><br><sub>Resizable BAR for (almost) any UEFI system</sub></td>
-<td align="right"><b>2,625</b></td>
+<td align="right"><b>2,630</b></td>
 <td align="right">131</td>
 <td>C</td>
 </tr>
@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/mmz-001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmz-001/knowledge_gpt"><b>mmz-001/knowledge&#95;gpt</b></a> <sub>archived</sub><br><sub>Accurate answers and instant citations for your documents.</sub></td>
 <td align="right"><b>1,625</b></td>
-<td align="right">771</td>
+<td align="right">770</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Sandakan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sandakan/Nora"><b>Sandakan/Nora</b></a><br><sub>An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar.</sub></td>
-<td align="right"><b>1,270</b></td>
-<td align="right">65</td>
+<td align="right"><b>1,269</b></td>
+<td align="right">66</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | Lua | 2 | ▋ | 770 | #47 <a href="https://github.com/s1n7ax/nvim-window-picker">s1n7ax/nvim-window-picker</a> |
 | HTML | 2 | ▋ | 570 | #69 <a href="https://github.com/team-watchdog/colombo-skylines">team-watchdog/colombo-skylines</a> |
 | Jupyter Notebook | 2 | ▋ | 551 | #78 <a href="https://github.com/menukaonline/Mega-to-Google-Drive">menukaonline/Mega-to-Google-Drive</a> |
-| C++ | 1 | ▎ | 2.6k | #8 <a href="https://github.com/CutWire-Studios/Drift">CutWire-Studios/Drift</a> |
+| C++ | 1 | ▎ | 2.7k | #8 <a href="https://github.com/CutWire-Studios/Drift">CutWire-Studios/Drift</a> |
 | Rust | 1 | ▎ | 995 | #16 <a href="https://github.com/mhdzumair/MediaFusion">mhdzumair/MediaFusion</a> |
 | Objective-C++ | 1 | ▎ | 978 | #17 <a href="https://github.com/thusvill/LiveWallpaperMacOS">thusvill/LiveWallpaperMacOS</a> |
 | Verilog | 1 | ▎ | 378 | #61 <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions">viduraakalanka/HDL-Bits-Solutions</a> |

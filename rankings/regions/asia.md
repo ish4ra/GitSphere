@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <b>🌏 Asia</b> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./asia.md#-top-repositories-in-asia">⭐<br><sub>Repositories</sub><br><sub>5,100 ranked · 51 countries</sub></a> | <a href="./asia.md#-top-developers-in-asia">👥<br><sub>Developers</sub><br><sub>48,300 ranked · 51 countries</sub></a> | <a href="./asia.md#-top-contributors-in-asia">🔥<br><sub>Contributors</sub><br><sub>29,986 ranked · 51 countries</sub></a> |
+| <a href="./asia.md#-top-repositories-in-asia">⭐<br><sub>Repositories</sub><br><sub>5,100 ranked · 51 countries</sub></a> | <a href="./asia.md#-top-developers-in-asia">👥<br><sub>Developers</sub><br><sub>48,300 ranked · 51 countries</sub></a> | <a href="./asia.md#-top-contributors-in-asia">🔥<br><sub>Contributors</sub><br><sub>30,258 ranked · 51 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -73,26 +73,26 @@ Every country of Asia side by side. Select a count to open that ranking; the dot
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
 | 🇨🇳 <a href="../china.md">China</a> | 🟢 <a href="../china.md">100</a> | 5.4M | 🟢 <a href="../developers/china.md">1,000</a> | 🟡 <a href="../contributors/china.md">667</a> |
-| 🇭🇰 <a href="../hong-kong.md">Hong Kong</a> | 🟢 <a href="../hong-kong.md">100</a> | 1.3M | 🟡 <a href="../developers/hong-kong.md">1,000</a> | 🟡 <a href="../contributors/hong-kong.md">739</a> |
-| 🇯🇵 <a href="../japan.md">Japan</a> | 🟢 <a href="../japan.md">100</a> | 1.2M | 🟢 <a href="../developers/japan.md">1,000</a> | 🟡 <a href="../contributors/japan.md">792</a> |
-| 🇰🇷 <a href="../south-korea.md">South Korea</a> | 🟢 <a href="../south-korea.md">100</a> | 976k | 🟢 <a href="../developers/south-korea.md">1,000</a> | 🟡 <a href="../contributors/south-korea.md">725</a> |
-| 🇹🇼 <a href="../taiwan.md">Taiwan</a> | 🟢 <a href="../taiwan.md">100</a> | 887k | 🟡 <a href="../developers/taiwan.md">1,000</a> | 🟡 <a href="../contributors/taiwan.md">709</a> |
-| 🇲🇴 <a href="../macao.md">Macao</a> | 🟡 <a href="../macao.md">100</a> | 25k | 🟢 <a href="../developers/macao.md">1,000</a> | 🟡 <a href="../contributors/macao.md">516</a> |
+| 🇭🇰 <a href="../hong-kong.md">Hong Kong</a> | 🟢 <a href="../hong-kong.md">100</a> | 1.3M | 🟡 <a href="../developers/hong-kong.md">1,000</a> | 🟡 <a href="../contributors/hong-kong.md">747</a> |
+| 🇯🇵 <a href="../japan.md">Japan</a> | 🟢 <a href="../japan.md">100</a> | 1.2M | 🟢 <a href="../developers/japan.md">1,000</a> | 🟡 <a href="../contributors/japan.md">801</a> |
+| 🇰🇷 <a href="../south-korea.md">South Korea</a> | 🟢 <a href="../south-korea.md">100</a> | 976k | 🟢 <a href="../developers/south-korea.md">1,000</a> | 🟡 <a href="../contributors/south-korea.md">734</a> |
+| 🇹🇼 <a href="../taiwan.md">Taiwan</a> | 🟢 <a href="../taiwan.md">100</a> | 887k | 🟡 <a href="../developers/taiwan.md">1,000</a> | 🟡 <a href="../contributors/taiwan.md">714</a> |
+| 🇲🇴 <a href="../macao.md">Macao</a> | 🟡 <a href="../macao.md">100</a> | 25k | 🟢 <a href="../developers/macao.md">1,000</a> | 🟡 <a href="../contributors/macao.md">520</a> |
 | 🇰🇵 <a href="../north-korea.md">North Korea</a> | 🟡 <a href="../north-korea.md">100</a> | 11k | 🟡 <a href="../developers/north-korea.md">565</a> | 🟡 <a href="../contributors/north-korea.md">205</a> |
-| 🇲🇳 <a href="../mongolia.md">Mongolia</a> | 🟡 <a href="../mongolia.md">100</a> | 9.9k | 🟡 <a href="../developers/mongolia.md">1,000</a> | 🟡 <a href="../contributors/mongolia.md">506</a> |
+| 🇲🇳 <a href="../mongolia.md">Mongolia</a> | 🟡 <a href="../mongolia.md">100</a> | 9.9k | 🟡 <a href="../developers/mongolia.md">1,000</a> | 🟡 <a href="../contributors/mongolia.md">509</a> |
 
 ### South-eastern Asia
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇸🇬 <a href="../singapore.md">Singapore</a> | 🟢 <a href="../singapore.md">100</a> | 1.9M | 🟡 <a href="../developers/singapore.md">1,000</a> | 🟡 <a href="../contributors/singapore.md">721</a> |
-| 🇻🇳 <a href="../vietnam.md">Vietnam</a> | 🟢 <a href="../vietnam.md">100</a> | 497k | 🟡 <a href="../developers/vietnam.md">1,000</a> | 🟡 <a href="../contributors/vietnam.md">655</a> |
-| 🇮🇩 <a href="../indonesia.md">Indonesia</a> | 🟢 <a href="../indonesia.md">100</a> | 287k | 🟢 <a href="../developers/indonesia.md">1,000</a> | 🟡 <a href="../contributors/indonesia.md">758</a> |
-| 🇹🇭 <a href="../thailand.md">Thailand</a> | 🟢 <a href="../thailand.md">100</a> | 199k | 🟡 <a href="../developers/thailand.md">1,000</a> | 🟡 <a href="../contributors/thailand.md">704</a> |
-| 🇵🇭 <a href="../philippines.md">Philippines</a> | 🟢 <a href="../philippines.md">100</a> | 117k | 🟡 <a href="../developers/philippines.md">1,000</a> | 🟡 <a href="../contributors/philippines.md">713</a> |
-| 🇲🇾 <a href="../malaysia.md">Malaysia</a> | 🟢 <a href="../malaysia.md">100</a> | 111k | 🟡 <a href="../developers/malaysia.md">1,000</a> | 🟡 <a href="../contributors/malaysia.md">703</a> |
-| 🇰🇭 <a href="../cambodia.md">Cambodia</a> | 🟡 <a href="../cambodia.md">100</a> | 13k | 🟡 <a href="../developers/cambodia.md">1,000</a> | 🟡 <a href="../contributors/cambodia.md">706</a> |
-| 🇲🇲 <a href="../myanmar-burma.md">Myanmar (Burma)</a> | 🟡 <a href="../myanmar-burma.md">100</a> | 12k | 🟡 <a href="../developers/myanmar-burma.md">1,000</a> | 🟡 <a href="../contributors/myanmar-burma.md">579</a> |
+| 🇸🇬 <a href="../singapore.md">Singapore</a> | 🟢 <a href="../singapore.md">100</a> | 1.9M | 🟡 <a href="../developers/singapore.md">1,000</a> | 🟡 <a href="../contributors/singapore.md">730</a> |
+| 🇻🇳 <a href="../vietnam.md">Vietnam</a> | 🟢 <a href="../vietnam.md">100</a> | 497k | 🟡 <a href="../developers/vietnam.md">1,000</a> | 🟡 <a href="../contributors/vietnam.md">662</a> |
+| 🇮🇩 <a href="../indonesia.md">Indonesia</a> | 🟢 <a href="../indonesia.md">100</a> | 286k | 🟢 <a href="../developers/indonesia.md">1,000</a> | 🟡 <a href="../contributors/indonesia.md">766</a> |
+| 🇹🇭 <a href="../thailand.md">Thailand</a> | 🟢 <a href="../thailand.md">100</a> | 199k | 🟡 <a href="../developers/thailand.md">1,000</a> | 🟡 <a href="../contributors/thailand.md">712</a> |
+| 🇵🇭 <a href="../philippines.md">Philippines</a> | 🟢 <a href="../philippines.md">100</a> | 117k | 🟡 <a href="../developers/philippines.md">1,000</a> | 🟡 <a href="../contributors/philippines.md">721</a> |
+| 🇲🇾 <a href="../malaysia.md">Malaysia</a> | 🟢 <a href="../malaysia.md">100</a> | 111k | 🟡 <a href="../developers/malaysia.md">1,000</a> | 🟡 <a href="../contributors/malaysia.md">710</a> |
+| 🇰🇭 <a href="../cambodia.md">Cambodia</a> | 🟡 <a href="../cambodia.md">100</a> | 13k | 🟡 <a href="../developers/cambodia.md">1,000</a> | 🟡 <a href="../contributors/cambodia.md">713</a> |
+| 🇲🇲 <a href="../myanmar-burma.md">Myanmar (Burma)</a> | 🟡 <a href="../myanmar-burma.md">100</a> | 12k | 🟡 <a href="../developers/myanmar-burma.md">1,000</a> | 🟡 <a href="../contributors/myanmar-burma.md">585</a> |
 | 🇱🇦 <a href="../laos.md">Laos</a> | 🟡 <a href="../laos.md">100</a> | 1.9k | 🟡 <a href="../developers/laos.md">695</a> | 🟡 <a href="../contributors/laos.md">283</a> |
 | 🇧🇳 <a href="../brunei.md">Brunei</a> | 🟡 <a href="../brunei.md">100</a> | 892 | 🟢 <a href="../developers/brunei.md">350</a> | 🟢 <a href="../contributors/brunei.md">107</a> |
 | 🇹🇱 <a href="../timor-leste.md">Timor-Leste</a> | 🟡 <a href="../timor-leste.md">100</a> | 493 | 🟢 <a href="../developers/timor-leste.md">219</a> | 🟢 <a href="../contributors/timor-leste.md">78</a> |
@@ -101,48 +101,48 @@ Every country of Asia side by side. Select a count to open that ranking; the dot
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇮🇳 <a href="../india.md">India</a> | 🟢 <a href="../india.md">100</a> | 2.3M | 🟢 <a href="../developers/india.md">1,000</a> | 🟡 <a href="../contributors/india.md">699</a> |
-| 🇵🇰 <a href="../pakistan.md">Pakistan</a> | 🟢 <a href="../pakistan.md">100</a> | 393k | 🟡 <a href="../developers/pakistan.md">1,000</a> | 🟡 <a href="../contributors/pakistan.md">711</a> |
-| 🇧🇩 <a href="../bangladesh.md">Bangladesh</a> | 🟢 <a href="../bangladesh.md">100</a> | 169k | 🟡 <a href="../developers/bangladesh.md">1,000</a> | 🟡 <a href="../contributors/bangladesh.md">827</a> |
-| 🇮🇷 <a href="../iran.md">Iran</a> | 🟢 <a href="../iran.md">100</a> | 123k | 🟢 <a href="../developers/iran.md">1,000</a> | 🟡 <a href="../contributors/iran.md">724</a> |
-| 🇱🇰 <a href="../sri-lanka.md">Sri Lanka</a> | 🟢 <a href="../sri-lanka.md">100</a> | 89k | 🟡 <a href="../developers/sri-lanka.md">1,000</a> | 🟡 <a href="../contributors/sri-lanka.md">706</a> |
-| 🇳🇵 <a href="../nepal.md">Nepal</a> | 🟢 <a href="../nepal.md">100</a> | 59k | 🟡 <a href="../developers/nepal.md">1,000</a> | 🟡 <a href="../contributors/nepal.md">707</a> |
+| 🇮🇳 <a href="../india.md">India</a> | 🟢 <a href="../india.md">100</a> | 2.3M | 🟢 <a href="../developers/india.md">1,000</a> | 🟡 <a href="../contributors/india.md">698</a> |
+| 🇵🇰 <a href="../pakistan.md">Pakistan</a> | 🟢 <a href="../pakistan.md">100</a> | 393k | 🟡 <a href="../developers/pakistan.md">1,000</a> | 🟡 <a href="../contributors/pakistan.md">719</a> |
+| 🇧🇩 <a href="../bangladesh.md">Bangladesh</a> | 🟢 <a href="../bangladesh.md">100</a> | 169k | 🟡 <a href="../developers/bangladesh.md">1,000</a> | 🟡 <a href="../contributors/bangladesh.md">835</a> |
+| 🇮🇷 <a href="../iran.md">Iran</a> | 🟢 <a href="../iran.md">100</a> | 123k | 🟢 <a href="../developers/iran.md">1,000</a> | 🟡 <a href="../contributors/iran.md">732</a> |
+| 🇱🇰 <a href="../sri-lanka.md">Sri Lanka</a> | 🟢 <a href="../sri-lanka.md">100</a> | 89k | 🟡 <a href="../developers/sri-lanka.md">1,000</a> | 🟡 <a href="../contributors/sri-lanka.md">712</a> |
+| 🇳🇵 <a href="../nepal.md">Nepal</a> | 🟢 <a href="../nepal.md">100</a> | 59k | 🟡 <a href="../developers/nepal.md">1,000</a> | 🟡 <a href="../contributors/nepal.md">714</a> |
 | 🇲🇻 <a href="../maldives.md">Maldives</a> | 🟡 <a href="../maldives.md">100</a> | 18k | 🟢 <a href="../developers/maldives.md">888</a> | 🟡 <a href="../contributors/maldives.md">361</a> |
-| 🇦🇫 <a href="../afghanistan.md">Afghanistan</a> | 🟡 <a href="../afghanistan.md">100</a> | 15k | 🟡 <a href="../developers/afghanistan.md">1,000</a> | 🟡 <a href="../contributors/afghanistan.md">659</a> |
-| 🇧🇹 <a href="../bhutan.md">Bhutan</a> | 🟡 <a href="../bhutan.md">100</a> | 660 | 🟢 <a href="../developers/bhutan.md">790</a> | 🟢 <a href="../contributors/bhutan.md">320</a> |
+| 🇦🇫 <a href="../afghanistan.md">Afghanistan</a> | 🟡 <a href="../afghanistan.md">100</a> | 15k | 🟡 <a href="../developers/afghanistan.md">1,000</a> | 🟡 <a href="../contributors/afghanistan.md">663</a> |
+| 🇧🇹 <a href="../bhutan.md">Bhutan</a> | 🟡 <a href="../bhutan.md">100</a> | 660 | 🟢 <a href="../developers/bhutan.md">790</a> | 🟢 <a href="../contributors/bhutan.md">321</a> |
 
 ### Central Asia
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇰🇿 <a href="../kazakhstan.md">Kazakhstan</a> | 🟢 <a href="../kazakhstan.md">100</a> | 125k | 🟡 <a href="../developers/kazakhstan.md">1,000</a> | 🟡 <a href="../contributors/kazakhstan.md">639</a> |
-| 🇺🇿 <a href="../uzbekistan.md">Uzbekistan</a> | 🟢 <a href="../uzbekistan.md">100</a> | 34k | 🟡 <a href="../developers/uzbekistan.md">1,000</a> | 🟡 <a href="../contributors/uzbekistan.md">595</a> |
-| 🇹🇲 <a href="../turkmenistan.md">Turkmenistan</a> | 🟡 <a href="../turkmenistan.md">100</a> | 12k | 🟡 <a href="../developers/turkmenistan.md">793</a> | 🟡 <a href="../contributors/turkmenistan.md">412</a> |
-| 🇰🇬 <a href="../kyrgyzstan.md">Kyrgyzstan</a> | 🟡 <a href="../kyrgyzstan.md">100</a> | 9.4k | 🟡 <a href="../developers/kyrgyzstan.md">1,000</a> | 🟡 <a href="../contributors/kyrgyzstan.md">497</a> |
-| 🇹🇯 <a href="../tajikistan.md">Tajikistan</a> | 🟡 <a href="../tajikistan.md">100</a> | 1.6k | 🟡 <a href="../developers/tajikistan.md">1,000</a> | 🟡 <a href="../contributors/tajikistan.md">509</a> |
+| 🇰🇿 <a href="../kazakhstan.md">Kazakhstan</a> | 🟢 <a href="../kazakhstan.md">100</a> | 125k | 🟡 <a href="../developers/kazakhstan.md">1,000</a> | 🟡 <a href="../contributors/kazakhstan.md">647</a> |
+| 🇺🇿 <a href="../uzbekistan.md">Uzbekistan</a> | 🟢 <a href="../uzbekistan.md">100</a> | 34k | 🟡 <a href="../developers/uzbekistan.md">1,000</a> | 🟡 <a href="../contributors/uzbekistan.md">599</a> |
+| 🇹🇲 <a href="../turkmenistan.md">Turkmenistan</a> | 🟡 <a href="../turkmenistan.md">100</a> | 12k | 🟡 <a href="../developers/turkmenistan.md">793</a> | 🟡 <a href="../contributors/turkmenistan.md">415</a> |
+| 🇰🇬 <a href="../kyrgyzstan.md">Kyrgyzstan</a> | 🟡 <a href="../kyrgyzstan.md">100</a> | 9.4k | 🟡 <a href="../developers/kyrgyzstan.md">1,000</a> | 🟡 <a href="../contributors/kyrgyzstan.md">501</a> |
+| 🇹🇯 <a href="../tajikistan.md">Tajikistan</a> | 🟡 <a href="../tajikistan.md">100</a> | 1.6k | 🟡 <a href="../developers/tajikistan.md">1,000</a> | 🟡 <a href="../contributors/tajikistan.md">515</a> |
 
 ### Western Asia
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇮🇱 <a href="../israel.md">Israel</a> | 🟢 <a href="../israel.md">100</a> | 823k | 🟡 <a href="../developers/israel.md">1,000</a> | 🟡 <a href="../contributors/israel.md">733</a> |
-| 🇹🇷 <a href="../turkiye.md">Türkiye</a> | 🟢 <a href="../turkiye.md">100</a> | 703k | 🟢 <a href="../developers/turkiye.md">1,000</a> | 🟡 <a href="../contributors/turkiye.md">645</a> |
-| 🇦🇪 <a href="../united-arab-emirates.md">United Arab Emirates</a> | 🟢 <a href="../united-arab-emirates.md">100</a> | 262k | 🟡 <a href="../developers/united-arab-emirates.md">1,000</a> | 🟡 <a href="../contributors/united-arab-emirates.md">652</a> |
-| 🇨🇾 <a href="../cyprus.md">Cyprus</a> | 🟢 <a href="../cyprus.md">100</a> | 197k | 🟡 <a href="../developers/cyprus.md">1,000</a> | 🟡 <a href="../contributors/cyprus.md">677</a> |
-| 🇦🇲 <a href="../armenia.md">Armenia</a> | 🟢 <a href="../armenia.md">100</a> | 93k | 🟡 <a href="../developers/armenia.md">1,000</a> | 🟡 <a href="../contributors/armenia.md">683</a> |
-| 🇬🇪 <a href="../georgia.md">Georgia</a> | 🟢 <a href="../georgia.md">100</a> | 76k | 🟡 <a href="../developers/georgia.md">1,000</a> | 🟡 <a href="../contributors/georgia.md">556</a> |
-| 🇸🇦 <a href="../saudi-arabia.md">Saudi Arabia</a> | 🟢 <a href="../saudi-arabia.md">100</a> | 44k | 🟡 <a href="../developers/saudi-arabia.md">1,000</a> | 🟡 <a href="../contributors/saudi-arabia.md">606</a> |
-| 🇴🇲 <a href="../oman.md">Oman</a> | 🟡 <a href="../oman.md">100</a> | 27k | 🟡 <a href="../developers/oman.md">1,000</a> | 🟡 <a href="../contributors/oman.md">572</a> |
-| 🇰🇼 <a href="../kuwait.md">Kuwait</a> | 🟡 <a href="../kuwait.md">100</a> | 27k | 🟢 <a href="../developers/kuwait.md">1,000</a> | 🟡 <a href="../contributors/kuwait.md">467</a> |
-| 🇮🇶 <a href="../iraq.md">Iraq</a> | 🟡 <a href="../iraq.md">100</a> | 27k | 🟡 <a href="../developers/iraq.md">1,000</a> | 🟡 <a href="../contributors/iraq.md">570</a> |
-| 🇦🇿 <a href="../azerbaijan.md">Azerbaijan</a> | 🟡 <a href="../azerbaijan.md">100</a> | 22k | 🟡 <a href="../developers/azerbaijan.md">1,000</a> | 🟡 <a href="../contributors/azerbaijan.md">630</a> |
-| 🇯🇴 <a href="../jordan.md">Jordan</a> | 🟢 <a href="../jordan.md">100</a> | 20k | 🟡 <a href="../developers/jordan.md">1,000</a> | 🟡 <a href="../contributors/jordan.md">453</a> |
-| 🇱🇧 <a href="../lebanon.md">Lebanon</a> | 🟡 <a href="../lebanon.md">100</a> | 19k | 🟡 <a href="../developers/lebanon.md">1,000</a> | 🟡 <a href="../contributors/lebanon.md">579</a> |
-| 🇧🇭 <a href="../bahrain.md">Bahrain</a> | 🟡 <a href="../bahrain.md">100</a> | 13k | 🟢 <a href="../developers/bahrain.md">1,000</a> | 🟡 <a href="../contributors/bahrain.md">588</a> |
-| 🇸🇾 <a href="../syria.md">Syria</a> | 🟡 <a href="../syria.md">100</a> | 11k | 🟡 <a href="../developers/syria.md">1,000</a> | 🟡 <a href="../contributors/syria.md">627</a> |
-| 🇶🇦 <a href="../qatar.md">Qatar</a> | 🟡 <a href="../qatar.md">100</a> | 10k | 🟢 <a href="../developers/qatar.md">1,000</a> | 🟡 <a href="../contributors/qatar.md">556</a> |
-| 🇵🇸 <a href="../palestine.md">Palestine</a> | 🟡 <a href="../palestine.md">100</a> | 6.9k | 🟡 <a href="../developers/palestine.md">1,000</a> | 🟡 <a href="../contributors/palestine.md">572</a> |
-| 🇾🇪 <a href="../yemen.md">Yemen</a> | 🟡 <a href="../yemen.md">100</a> | 5.3k | 🟡 <a href="../developers/yemen.md">1,000</a> | 🟡 <a href="../contributors/yemen.md">588</a> |
+| 🇮🇱 <a href="../israel.md">Israel</a> | 🟢 <a href="../israel.md">100</a> | 823k | 🟡 <a href="../developers/israel.md">1,000</a> | 🟡 <a href="../contributors/israel.md">740</a> |
+| 🇹🇷 <a href="../turkiye.md">Türkiye</a> | 🟢 <a href="../turkiye.md">100</a> | 703k | 🟢 <a href="../developers/turkiye.md">1,000</a> | 🟡 <a href="../contributors/turkiye.md">652</a> |
+| 🇦🇪 <a href="../united-arab-emirates.md">United Arab Emirates</a> | 🟢 <a href="../united-arab-emirates.md">100</a> | 262k | 🟡 <a href="../developers/united-arab-emirates.md">1,000</a> | 🟡 <a href="../contributors/united-arab-emirates.md">658</a> |
+| 🇨🇾 <a href="../cyprus.md">Cyprus</a> | 🟢 <a href="../cyprus.md">100</a> | 197k | 🟡 <a href="../developers/cyprus.md">1,000</a> | 🟡 <a href="../contributors/cyprus.md">683</a> |
+| 🇦🇲 <a href="../armenia.md">Armenia</a> | 🟢 <a href="../armenia.md">100</a> | 93k | 🟡 <a href="../developers/armenia.md">1,000</a> | 🟡 <a href="../contributors/armenia.md">688</a> |
+| 🇬🇪 <a href="../georgia.md">Georgia</a> | 🟢 <a href="../georgia.md">100</a> | 76k | 🟡 <a href="../developers/georgia.md">1,000</a> | 🟡 <a href="../contributors/georgia.md">563</a> |
+| 🇸🇦 <a href="../saudi-arabia.md">Saudi Arabia</a> | 🟢 <a href="../saudi-arabia.md">100</a> | 44k | 🟡 <a href="../developers/saudi-arabia.md">1,000</a> | 🟡 <a href="../contributors/saudi-arabia.md">614</a> |
+| 🇴🇲 <a href="../oman.md">Oman</a> | 🟡 <a href="../oman.md">100</a> | 27k | 🟡 <a href="../developers/oman.md">1,000</a> | 🟡 <a href="../contributors/oman.md">578</a> |
+| 🇰🇼 <a href="../kuwait.md">Kuwait</a> | 🟡 <a href="../kuwait.md">100</a> | 27k | 🟢 <a href="../developers/kuwait.md">1,000</a> | 🟡 <a href="../contributors/kuwait.md">472</a> |
+| 🇮🇶 <a href="../iraq.md">Iraq</a> | 🟡 <a href="../iraq.md">100</a> | 27k | 🟡 <a href="../developers/iraq.md">1,000</a> | 🟡 <a href="../contributors/iraq.md">577</a> |
+| 🇦🇿 <a href="../azerbaijan.md">Azerbaijan</a> | 🟡 <a href="../azerbaijan.md">100</a> | 22k | 🟡 <a href="../developers/azerbaijan.md">1,000</a> | 🟡 <a href="../contributors/azerbaijan.md">636</a> |
+| 🇯🇴 <a href="../jordan.md">Jordan</a> | 🟢 <a href="../jordan.md">100</a> | 20k | 🟡 <a href="../developers/jordan.md">1,000</a> | 🟡 <a href="../contributors/jordan.md">458</a> |
+| 🇱🇧 <a href="../lebanon.md">Lebanon</a> | 🟡 <a href="../lebanon.md">100</a> | 19k | 🟡 <a href="../developers/lebanon.md">1,000</a> | 🟡 <a href="../contributors/lebanon.md">585</a> |
+| 🇧🇭 <a href="../bahrain.md">Bahrain</a> | 🟡 <a href="../bahrain.md">100</a> | 13k | 🟢 <a href="../developers/bahrain.md">1,000</a> | 🟡 <a href="../contributors/bahrain.md">591</a> |
+| 🇸🇾 <a href="../syria.md">Syria</a> | 🟡 <a href="../syria.md">100</a> | 11k | 🟡 <a href="../developers/syria.md">1,000</a> | 🟡 <a href="../contributors/syria.md">634</a> |
+| 🇶🇦 <a href="../qatar.md">Qatar</a> | 🟡 <a href="../qatar.md">100</a> | 10k | 🟢 <a href="../developers/qatar.md">1,000</a> | 🟡 <a href="../contributors/qatar.md">561</a> |
+| 🇵🇸 <a href="../palestine.md">Palestine</a> | 🟡 <a href="../palestine.md">100</a> | 6.9k | 🟡 <a href="../developers/palestine.md">1,000</a> | 🟡 <a href="../contributors/palestine.md">579</a> |
+| 🇾🇪 <a href="../yemen.md">Yemen</a> | 🟡 <a href="../yemen.md">100</a> | 5.3k | 🟡 <a href="../developers/yemen.md">1,000</a> | 🟡 <a href="../contributors/yemen.md">593</a> |
 
 
 ---

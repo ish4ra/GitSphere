@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/pluk-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pluk-inc/markdown-preview"><b>pluk-inc/markdown-preview</b></a><br><sub>A simple Markdown viewer for reading .md files</sub></td>
-<td align="right"><b>3,140</b></td>
+<td align="right"><b>3,166</b></td>
 <td align="right">157</td>
 <td>Odin</td>
 </tr>
@@ -73,43 +73,43 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/fathulfahmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fathulfahmy/aio-usb-drive"><b>fathulfahmy/aio-usb-drive</b></a><br><sub>Curated collection of useful to have programs on a multiboot USB drive</sub></td>
-<td align="right"><b>2,816</b></td>
+<td><img src="https://github.com/fathulfahmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fathulfahmy/aio-usb-drive"><b>fathulfahmy/aio-usb-drive</b></a><br><sub>Curated collection of diagnostic, rescue, and installer tools for building an all-in-one multiboot USB drive.</sub></td>
+<td align="right"><b>2,818</b></td>
 <td align="right">172</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene"><b>MoonTechLab/Selene</b></a><br><sub>一个以 MoonTV v100 版本 / Helios 为后端的客户端，支持 iOS、Android、MacOS 和 Windows，并针对各端体验优化</sub></td>
-<td align="right"><b>2,687</b></td>
-<td align="right">429</td>
+<td align="right"><b>2,685</b></td>
+<td align="right">428</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/AnLinux-App"><b>EXALAB/AnLinux-App</b></a><br><sub>AnLinux allow you to run Linux on Android without root access.</sub></td>
 <td align="right"><b>2,383</b></td>
-<td align="right">354</td>
+<td align="right">355</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/testbench"><b>orchestral/testbench</b></a><br><sub>Laravel Testing Helper for Packages Development</sub></td>
-<td align="right"><b>2,241</b></td>
+<td align="right"><b>2,242</b></td>
 <td align="right">140</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/slapperwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slapperwan/gh4a"><b>slapperwan/gh4a</b></a><br><sub>Github client for Android</sub></td>
-<td align="right"><b>2,017</b></td>
+<td align="right"><b>2,018</b></td>
 <td align="right">252</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/shadany7824.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadany7824/playgta5"><b>shadany7824/playgta5</b></a><br><sub>A source code for playgta5.com.</sub></td>
-<td align="right"><b>1,858</b></td>
+<td align="right"><b>1,860</b></td>
 <td align="right">866</td>
 <td>JavaScript</td>
 </tr>
@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/salimi-my.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salimi-my/shadcn-ui-sidebar"><b>salimi-my/shadcn-ui-sidebar</b></a><br><sub>A stunning, functional and responsive retractable sidebar for Next.js built on top of shadcn/ui.</sub></td>
-<td align="right"><b>1,797</b></td>
-<td align="right">209</td>
+<td align="right"><b>1,795</b></td>
+<td align="right">208</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/Anlinux-Resources"><b>EXALAB/Anlinux-Resources</b></a><br><sub>Scripts, Rootfs and other content for AnLinux</sub></td>
-<td align="right"><b>1,220</b></td>
-<td align="right">790</td>
+<td align="right"><b>1,221</b></td>
+<td align="right">791</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -754,7 +754,7 @@
 | Rust | 2 | █▋ | 947 | #49 <a href="https://github.com/Amjad50/plastic">Amjad50/plastic</a> |
 | C | 2 | █▋ | 836 | #53 <a href="https://github.com/kaiserfarrell/malware">kaiserfarrell/malware</a> |
 | Lua | 2 | █▋ | 714 | #70 <a href="https://github.com/Blacksuan19/init.nvim">Blacksuan19/init.nvim</a> |
-| Odin | 1 | ▊ | 3.1k | #6 <a href="https://github.com/pluk-inc/markdown-preview">pluk-inc/markdown-preview</a> |
+| Odin | 1 | ▊ | 3.2k | #6 <a href="https://github.com/pluk-inc/markdown-preview">pluk-inc/markdown-preview</a> |
 | Go | 1 | ▊ | 874 | #30 <a href="https://github.com/kha7iq/pingme">kha7iq/pingme</a> |
 | SCSS | 1 | ▊ | 527 | #56 <a href="https://github.com/heiswayi/the-plain">heiswayi/the-plain</a> |
 

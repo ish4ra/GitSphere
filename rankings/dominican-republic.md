@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 670</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 677</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/KevRojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevRojo/Dulus"><b>KevRojo/Dulus</b></a><br><sub>Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Rou…</sub></td>
-<td align="right"><b>2,384</b></td>
+<td align="right"><b>2,386</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/adonismendozaperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adonismendozaperez/33-js-conceptos"><b>adonismendozaperez/33-js-conceptos</b></a><br><sub>📜 33 Conceptos que todo desarrollador de JavaScript debería saber.</sub></td>
-<td align="right"><b>1,449</b></td>
-<td align="right">347</td>
+<td align="right"><b>1,448</b></td>
+<td align="right">346</td>
 <td>JavaScript</td>
 </tr>
 <tr>

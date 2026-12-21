@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 676</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 684</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Voog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voog/wysihtml"><b>Voog/wysihtml</b></a><br><sub>Open source rich text editor for the modern web</sub></td>
-<td align="right"><b>3,341</b></td>
+<td align="right"><b>3,342</b></td>
 <td align="right">328</td>
 <td>JavaScript</td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/erengy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erengy/taiga"><b>erengy/taiga</b></a><br><sub>A lightweight anime tracker for Windows</sub></td>
-<td align="right"><b>2,352</b></td>
+<td align="right"><b>2,351</b></td>
 <td align="right">268</td>
 <td>C++</td>
 </tr>
@@ -138,14 +138,14 @@
 <td align="right">17</td>
 <td><img src="https://github.com/Wirasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wirasm/prp"><b>Wirasm/prp</b></a><br><sub>Prompts, workflows and more for agentic engineering</sub></td>
 <td align="right"><b>2,279</b></td>
-<td align="right">594</td>
+<td align="right">595</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/emailengine"><b>postalsys/emailengine</b></a><br><sub>Headless email client</sub></td>
-<td align="right"><b>2,259</b></td>
-<td align="right">228</td>
+<td align="right"><b>2,260</b></td>
+<td align="right">229</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/LumePart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumePart/Explo"><b>LumePart/Explo</b></a><br><sub>Spotify&#39;s &quot;Discover Weekly&quot; for self-hosted music systems</sub></td>
-<td align="right"><b>2,134</b></td>
+<td align="right"><b>2,135</b></td>
 <td align="right">62</td>
 <td>Go</td>
 </tr>
@@ -179,15 +179,15 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/bxcodec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bxcodec/faker"><b>bxcodec/faker</b></a> <sub>archived</sub><br><sub>Go (Golang) Fake Data Generator for Struct. &#91;Notes&#93;This repository is archived, moved to the new repository https://git…</sub></td>
-<td align="right"><b>2,074</b></td>
+<td align="right"><b>2,072</b></td>
 <td align="right">144</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/carlrobertoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlrobertoh/ProxyAI"><b>carlrobertoh/ProxyAI</b></a><br><sub>The leading open-source AI copilot for JetBrains. Connect to any model in any environment, and customize your coding ex…</sub></td>
-<td align="right"><b>1,942</b></td>
-<td align="right">406</td>
+<td align="right"><b>1,940</b></td>
+<td align="right">405</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/mailparser"><b>nodemailer/mailparser</b></a><br><sub>Decode mime formatted e-mails</sub></td>
-<td align="right"><b>1,676</b></td>
+<td align="right"><b>1,677</b></td>
 <td align="right">289</td>
 <td>TypeScript</td>
 </tr>
@@ -221,15 +221,15 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/tomialagbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomialagbe/flutter_ui_challenges"><b>tomialagbe/flutter&#95;ui&#95;challenges</b></a><br><sub>Flutter UI Challenges</sub></td>
-<td align="right"><b>1,512</b></td>
-<td align="right">280</td>
+<td align="right"><b>1,513</b></td>
+<td align="right">279</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/harrisiirak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harrisiirak/cron-parser"><b>harrisiirak/cron-parser</b></a><br><sub>Typescript library for parsing crontab instructions</sub></td>
 <td align="right"><b>1,500</b></td>
-<td align="right">197</td>
+<td align="right">195</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -249,8 +249,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/fastcrw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fastcrw/crw"><b>fastcrw/crw</b></a><br><sub>Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler &amp; search API with MCP server for AI agents…</sub></td>
-<td align="right"><b>1,398</b></td>
-<td align="right">115</td>
+<td align="right"><b>1,408</b></td>
+<td align="right">114</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/zeroturnaround.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeroturnaround/zt-zip"><b>zeroturnaround/zt-zip</b></a><br><sub>ZeroTurnaround ZIP Library</sub></td>
-<td align="right"><b>1,383</b></td>
+<td align="right"><b>1,384</b></td>
 <td align="right">253</td>
 <td>Java</td>
 </tr>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/surveyjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/surveyjs/survey-creator"><b>surveyjs/survey-creator</b></a><br><sub>Embeddable JSON form builder for React, Angular, Vue, and plain JavaScript. Drag-and-drop UI, your backend.</sub></td>
-<td align="right"><b>1,286</b></td>
-<td align="right">463</td>
+<td align="right"><b>1,288</b></td>
+<td align="right">462</td>
 <td>TypeScript</td>
 </tr>
 <tr>

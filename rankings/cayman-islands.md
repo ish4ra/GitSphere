@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/web"><b>gitcoinco/web</b></a><br><sub>Grow Open Source</sub></td>
-<td align="right"><b>1,822</b></td>
+<td align="right"><b>1,823</b></td>
 <td align="right">771</td>
 <td>JavaScript</td>
 </tr>

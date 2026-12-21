@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 641</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 648</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterEbookApp"><b>JideGuru/FlutterEbookApp</b></a><br><sub>A simple Flutter app to Read and Download eBooks.</sub></td>
 <td align="right"><b>3,333</b></td>
-<td align="right">915</td>
+<td align="right">914</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterFoodybite"><b>JideGuru/FlutterFoodybite</b></a><br><sub>Flutter representation of a Restaurant app UI.</sub></td>
-<td align="right"><b>1,714</b></td>
+<td align="right"><b>1,713</b></td>
 <td align="right">475</td>
 <td>Dart</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/drf-simple-apikey"><b>koladev32/drf-simple-apikey</b></a><br><sub>🔐 A simple package for API Key authentication in Django Rest with rotation integrated.</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>59</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Dart | 29 | ████████ | 11k | #1 <a href="https://github.com/JideGuru/FlutterEbookApp">JideGuru/FlutterEbookApp</a> |
 | TypeScript | 18 | █████ | 1.8k | #5 <a href="https://github.com/onesine/react-tailwindcss-datepicker">onesine/react-tailwindcss-datepicker</a> |
-| Python | 10 | ██▊ | 355 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
+| Python | 10 | ██▊ | 356 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
 | JavaScript | 8 | ██▎ | 388 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
 | Java | 4 | █▏ | 235 | #18 <a href="https://github.com/JideGuru/epub_viewer">JideGuru/epub&#95;viewer</a> |
 | PHP | 4 | █▏ | 159 | #25 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
-- **Location discovery:** term 30 of 86 in round 1.
+- **Location discovery:** term 33 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

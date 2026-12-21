@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 602</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 607</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/AlphaGPT"><b>imbue-bit/AlphaGPT</b></a><br><sub>基于深度强化学习的开源自动因子工厂。</sub></td>
-<td align="right"><b>3,327</b></td>
-<td align="right">3,225</td>
+<td align="right"><b>3,348</b></td>
+<td align="right">3,251</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -81,28 +81,28 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/jeremybarbet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeremybarbet/react-native-modalize"><b>jeremybarbet/react-native-modalize</b></a><br><sub>A highly customizable modal/bottom sheet that loves scrolling content.</sub></td>
-<td align="right"><b>2,871</b></td>
+<td align="right"><b>2,869</b></td>
 <td align="right">293</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/technomancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technomancy/emacs-starter-kit"><b>technomancy/emacs-starter-kit</b></a> <sub>archived</sub><br><sub>&#91;ARCHIVED&#93; this is ancient history</sub></td>
-<td align="right"><b>2,841</b></td>
+<td align="right"><b>2,840</b></td>
 <td align="right">860</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/HermannBjorgvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HermannBjorgvin/Clawdmeter"><b>HermannBjorgvin/Clawdmeter</b></a><br><sub>ESP32 display that shows you your Claude Code usage</sub></td>
-<td align="right"><b>2,434</b></td>
-<td align="right">438</td>
+<td align="right"><b>2,437</b></td>
+<td align="right">435</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/einaregilsson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/einaregilsson/Redirector"><b>einaregilsson/Redirector</b></a><br><sub>Browser extension (Firefox, Chrome, Opera, Edge) to redirect urls based on regex patterns, like a client side mod&#95;rewri…</sub></td>
-<td align="right"><b>2,117</b></td>
+<td align="right"><b>2,118</b></td>
 <td align="right">200</td>
 <td>JavaScript</td>
 </tr>
@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/gunnartorfis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gunnartorfis/sonner-native-toasts"><b>gunnartorfis/sonner-native-toasts</b></a><br><sub>An opinionated toast component for React Native. A port of &#64;emilkowalski&#39;s sonner.</sub></td>
-<td align="right"><b>1,370</b></td>
-<td align="right">67</td>
+<td align="right"><b>1,371</b></td>
+<td align="right">66</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Nolovenodie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nolovenodie/emby-crx"><b>Nolovenodie/emby-crx</b></a><br><sub>Emby 增强/美化 插件 (适用于 Chrome 内核浏览器 / EmbyServer)</sub></td>
-<td align="right"><b>1,252</b></td>
+<td align="right"><b>1,253</b></td>
 <td align="right">110</td>
 <td>JavaScript</td>
 </tr>

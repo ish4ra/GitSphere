@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/MateriiApps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MateriiApps/OpenCord"><b>MateriiApps/OpenCord</b></a> <sub>archived</sub><br><sub>An open-source Material You implementation of the Discord Android app</sub></td>
-<td align="right"><b>1,299</b></td>
-<td align="right">104</td>
+<td align="right"><b>1,298</b></td>
+<td align="right">103</td>
 <td>Kotlin</td>
 </tr>
 <tr>

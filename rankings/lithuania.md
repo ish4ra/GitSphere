@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 585</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 593</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,21 +81,21 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/supercorp-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/supercorp-ai/supergateway"><b>supercorp-ai/supergateway</b></a><br><sub>MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE or WebSockets, and use remote MCP server…</sub></td>
-<td align="right"><b>3,075</b></td>
-<td align="right">282</td>
+<td align="right"><b>3,085</b></td>
+<td align="right">284</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/DarkaOnLine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarkaOnLine/L5-Swagger"><b>DarkaOnLine/L5-Swagger</b></a><br><sub>OpenApi or Swagger integration to Laravel</sub></td>
 <td align="right"><b>2,934</b></td>
-<td align="right">409</td>
+<td align="right">410</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/LiveHelperChat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LiveHelperChat/livehelperchat"><b>LiveHelperChat/livehelperchat</b></a><br><sub>Live Helper Chat - live support for your website. Featuring web and mobile apps, Voice &amp; Video &amp; ScreenShare. Supports…</sub></td>
-<td align="right"><b>2,262</b></td>
+<td align="right"><b>2,261</b></td>
 <td align="right">745</td>
 <td>PHP</td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/mkobuolys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkobuolys/flutter-design-patterns"><b>mkobuolys/flutter-design-patterns</b></a><br><sub>Flutter Design Patterns application</sub></td>
-<td align="right"><b>1,841</b></td>
+<td align="right"><b>1,842</b></td>
 <td align="right">368</td>
 <td>Dart</td>
 </tr>
@@ -124,28 +124,28 @@
 <td align="right">15</td>
 <td><img src="https://github.com/justinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justinas/nosurf"><b>justinas/nosurf</b></a><br><sub>CSRF protection middleware for Go.</sub></td>
 <td align="right"><b>1,756</b></td>
-<td align="right">135</td>
+<td align="right">133</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/piratuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piratuks/invoice-builder"><b>piratuks/invoice-builder</b></a><br><sub>Open-source, offline-first invoicing and quoting for freelancers and small businesses. Create, customize, and export PD…</sub></td>
-<td align="right"><b>1,748</b></td>
+<td align="right"><b>1,753</b></td>
 <td align="right">274</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rkkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rkkr/simple-keyboard"><b>rkkr/simple-keyboard</b></a></td>
-<td align="right"><b>1,637</b></td>
+<td align="right"><b>1,638</b></td>
 <td align="right">378</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Almantask.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Almantask/CSharp-From-Zero-To-Hero"><b>Almantask/CSharp-From-Zero-To-Hero</b></a><br><sub>C# boot camp</sub></td>
-<td align="right"><b>1,571</b></td>
-<td align="right">558</td>
+<td align="right"><b>1,572</b></td>
+<td align="right">557</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Decodo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Decodo/Decodo"><b>Decodo/Decodo</b></a><br><sub>HTTP(S)/SOCKS5 rotating residential proxies - code examples &amp; general information.</sub></td>
-<td align="right"><b>1,278</b></td>
+<td align="right"><b>1,280</b></td>
 <td align="right">60</td>
 <td>Java</td>
 </tr>

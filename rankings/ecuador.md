@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 680</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite"><b>jxlarrea/kiosk-satellite</b></a><br><sub>Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the gro…</sub></td>
-<td align="right"><b>3,461</b></td>
-<td align="right">114</td>
+<td align="right"><b>3,518</b></td>
+<td align="right">115</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Carlos487.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Carlos487/awesome-wpf"><b>Carlos487/awesome-wpf</b></a><br><sub>A collection of awesome WPF resources, libraries and UI controls.</sub></td>
-<td align="right"><b>2,177</b></td>
+<td align="right"><b>2,175</b></td>
 <td align="right">209</td>
 <td>C#</td>
 </tr>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/gruvbox-wallpapers"><b>AngelJumbo/gruvbox-wallpapers</b></a><br><sub>Gruvbox theme Wallpapers</sub></td>
-<td align="right"><b>1,313</b></td>
+<td align="right"><b>1,316</b></td>
 <td align="right">132</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/vargasjona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vargasjona/fastapi-alembic-sqlmodel-async"><b>vargasjona/fastapi-alembic-sqlmodel-async</b></a><br><sub>This is a project template which uses FastAPI, Pydantic 2.0, Alembic and async SQLModel as ORM. It shows a complete asy…</sub></td>
-<td align="right"><b>1,268</b></td>
+<td align="right"><b>1,267</b></td>
 <td align="right">168</td>
 <td>Python</td>
 </tr>
@@ -740,7 +740,7 @@
 | TypeScript | 8 | ████▉ | 1.2k | #37 <a href="https://github.com/pedropalau/react-bnb-gallery">pedropalau/react-bnb-gallery</a> |
 | No language detected | 7 | ████▎ | 1.1k | #30 <a href="https://github.com/shoniisrael/Platzi-Tests">shoniisrael/Platzi-Tests</a> |
 | C | 6 | ███▊ | 1.5k | #14 <a href="https://github.com/AngelJumbo/lavat">AngelJumbo/lavat</a> |
-| Dart | 4 | ██▌ | 3.8k | #2 <a href="https://github.com/jxlarrea/kiosk-satellite">jxlarrea/kiosk-satellite</a> |
+| Dart | 4 | ██▌ | 3.9k | #2 <a href="https://github.com/jxlarrea/kiosk-satellite">jxlarrea/kiosk-satellite</a> |
 | Java | 4 | ██▌ | 781 | #28 <a href="https://github.com/darwin-morocho/OneCalendarView">darwin-morocho/OneCalendarView</a> |
 | Go | 3 | █▉ | 730 | #25 <a href="https://github.com/dmgk/faker">dmgk/faker</a> |
 | C# | 2 | █▎ | 2.3k | #3 <a href="https://github.com/Carlos487/awesome-wpf">Carlos487/awesome-wpf</a> |

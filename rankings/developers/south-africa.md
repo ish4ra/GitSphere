@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 647</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 655</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/stevedonovan"><img src="https://avatars.githubusercontent.com/u/218893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevedonovan"><b>Steve J Donovan</b></a><br><sub>&#64;stevedonovan</sub></td>
-<td align="right"><b>456</b></td>
+<td align="right"><b>457</b></td>
 <td align="right">74</td>
 <td><sub>Johannesburg, South Africa</sub></td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/khanyicode"><img src="https://avatars.githubusercontent.com/u/141396685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khanyicode"><b>khanyisile</b></a><br><sub>&#64;khanyicode</sub></td>
-<td align="right"><b>199</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">22</td>
 <td><sub>south africa</sub></td>
 </tr>
@@ -668,58 +668,58 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/mathew-jones-za"><img src="https://avatars.githubusercontent.com/u/92756446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathew-jones-za"><b>Mathew Jones</b></a><br><sub>&#64;mathew-jones-za</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">6</td>
+<td><sub>South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/antoinevg"><img src="https://avatars.githubusercontent.com/u/44808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoinevg"><b>antoinevg</b></a><br><sub>&#64;antoinevg</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">75</td>
 <td><sub>Robertson, South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/InitRoot"><img src="https://avatars.githubusercontent.com/u/954507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InitRoot"><b>InitRoot</b></a><br><sub>&#64;InitRoot</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">51</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Darrenvandervelde"><img src="https://avatars.githubusercontent.com/u/241697224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darrenvandervelde"><b>Darren van der Velde</b></a><br><sub>&#64;Darrenvandervelde</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">48</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/iiwiiInsider"><img src="https://avatars.githubusercontent.com/u/163913868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiwiiInsider"><b>Kyle Darrell Blackburn</b></a><br><sub>&#64;iiwiiInsider</sub></td>
-<td align="right"><b>191</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">25</td>
 <td><sub>Cape Town</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/akserg"><img src="https://avatars.githubusercontent.com/u/1400409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akserg"><b>akserg</b></a><br><sub>&#64;akserg</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">69</td>
 <td><sub>Cape Town, South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/micah5"><img src="https://avatars.githubusercontent.com/u/40206415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micah5"><b>micah5</b></a><br><sub>&#64;micah5</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">66</td>
 <td><sub>cape town</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/dlodeprojuicer"><img src="https://avatars.githubusercontent.com/u/2291356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dlodeprojuicer"><b>Simo Mafuxwana</b></a><br><sub>&#64;dlodeprojuicer</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">36</td>
-<td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/mathew-jones-za"><img src="https://avatars.githubusercontent.com/u/92756446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathew-jones-za"><b>Mathew Jones</b></a><br><sub>&#64;mathew-jones-za</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">6</td>
 <td><sub>South Africa</sub></td>
 </tr>
 </tbody>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,331 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,346 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

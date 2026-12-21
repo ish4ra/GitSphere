@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 729</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 737</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,21 +102,21 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/drawille"><b>asciimoo/drawille</b></a><br><sub>Pixel graphics in terminal with unicode braille characters</sub></td>
-<td align="right"><b>3,258</b></td>
+<td align="right"><b>3,261</b></td>
 <td align="right">135</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/ags"><b>Aylur/ags</b></a><br><sub>Scaffolding CLI for Astal+Gnim</sub></td>
-<td align="right"><b>3,123</b></td>
+<td align="right"><b>3,125</b></td>
 <td align="right">148</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/dotfiles"><b>Aylur/dotfiles</b></a><br><sub>My personal config files</sub></td>
-<td align="right"><b>3,105</b></td>
+<td align="right"><b>3,103</b></td>
 <td align="right">136</td>
 <td>Lua</td>
 </tr>
@@ -130,21 +130,21 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/icebob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icebob/vue-express-mongo-boilerplate"><b>icebob/vue-express-mongo-boilerplate</b></a> <sub>archived</sub><br><sub>:star: MEVN Full stack JS web app boilerplate with NodeJS, Express, Mongo and VueJS</sub></td>
-<td align="right"><b>2,818</b></td>
+<td align="right"><b>2,817</b></td>
 <td align="right">715</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rdbende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdbende/Sun-Valley-ttk-theme"><b>rdbende/Sun-Valley-ttk-theme</b></a><br><sub>A gorgeous theme for Tkinter/ttk, based on the Sun Valley visual style ✨</sub></td>
-<td align="right"><b>2,581</b></td>
+<td align="right"><b>2,580</b></td>
 <td align="right">128</td>
 <td>Tcl</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/team-supercharge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/team-supercharge/ShimmerLayout"><b>team-supercharge/ShimmerLayout</b></a><br><sub>DEPRECATED - Memory efficient shimmering effect for Android applications by Supercharge.</sub></td>
-<td align="right"><b>2,501</b></td>
+<td align="right"><b>2,500</b></td>
 <td align="right">277</td>
 <td>Java</td>
 </tr>
@@ -165,15 +165,15 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/vizzuhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vizzuhq/vizzu-lib"><b>vizzuhq/vizzu-lib</b></a><br><sub>Library for animated data visualizations and data stories.</sub></td>
-<td align="right"><b>2,055</b></td>
+<td align="right"><b>2,057</b></td>
 <td align="right">88</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mmatyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmatyas/pegasus-frontend"><b>mmatyas/pegasus-frontend</b></a><br><sub>A cross platform, customizable graphical frontend for launching emulators and managing your game collection.</sub></td>
-<td align="right"><b>1,956</b></td>
-<td align="right">183</td>
+<td align="right"><b>1,957</b></td>
+<td align="right">184</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/akosbalasko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akosbalasko/yarle"><b>akosbalasko/yarle</b></a><br><sub>Yarle - The ultimate converter of Evernote notes to Markdown</sub></td>
 <td align="right"><b>1,816</b></td>
-<td align="right">112</td>
+<td align="right">111</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/Hiflylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiflylabs/awesome-dbt"><b>Hiflylabs/awesome-dbt</b></a><br><sub>A curated list of awesome dbt resources</sub></td>
 <td align="right"><b>1,762</b></td>
-<td align="right">206</td>
+<td align="right">211</td>
 <td>—</td>
 </tr>
 <tr>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/open-dronelog"><b>arpanghosh8453/open-dronelog</b></a><br><sub>Drone Log analyzer: A high-performance universal dashboard application for organizing and analyzing DJI/Litchi flight l…</sub></td>
 <td align="right"><b>1,627</b></td>
-<td align="right">233</td>
+<td align="right">229</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Gargaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gargaj/Bonzomatic"><b>Gargaj/Bonzomatic</b></a><br><sub>Live shader coding tool and Shader Showdown workhorse</sub></td>
-<td align="right"><b>1,514</b></td>
+<td align="right"><b>1,515</b></td>
 <td align="right">122</td>
 <td>C++</td>
 </tr>
@@ -270,14 +270,14 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/szenergy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szenergy/awesome-lidar"><b>szenergy/awesome-lidar</b></a><br><sub>😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud…</sub></td>
-<td align="right"><b>1,391</b></td>
-<td align="right">147</td>
+<td align="right"><b>1,393</b></td>
+<td align="right">151</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/Zhuinden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zhuinden/simple-stack"><b>Zhuinden/simple-stack</b></a><br><sub>&#91;ACTIVE&#93; Simple Stack, a backstack library / navigation framework for simpler navigation and state management (for frag…</sub></td>
-<td align="right"><b>1,374</b></td>
+<td align="right"><b>1,373</b></td>
 <td align="right">76</td>
 <td>Java</td>
 </tr>
@@ -285,14 +285,14 @@
 <td align="right">38</td>
 <td><img src="https://github.com/csutorasa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/csutorasa/XOutput"><b>csutorasa/XOutput</b></a> <sub>archived</sub><br><sub>DirectInput to XInput wrapper</sub></td>
 <td align="right"><b>1,348</b></td>
-<td align="right">122</td>
+<td align="right">125</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/NagyD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NagyD/SDLPoP"><b>NagyD/SDLPoP</b></a><br><sub>An open-source port of Prince of Persia, based on the disassembly of the DOS version.</sub></td>
-<td align="right"><b>1,334</b></td>
-<td align="right">184</td>
+<td align="right"><b>1,336</b></td>
+<td align="right">185</td>
 <td>C</td>
 </tr>
 <tr>

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:49:31.249Z",
 "terms": {"count":185,"fingerprint":"185:1a1188e8"},
-"termIndex": 7,
+"termIndex": 9,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Azərbaycan","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T23:36:23.895Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":228,"pages":197,"accounts":8085},
-"updatedAt": "2026-12-21T18:52:06.983Z"
+"stats": {"requests":234,"pages":203,"accounts":8188},
+"updatedAt": "2026-12-21T23:36:23.895Z"
 }

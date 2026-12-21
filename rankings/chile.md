@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 733</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/agucova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agucova/awesome-esp"><b>agucova/awesome-esp</b></a><br><sub>📶 A curated list of awesome ESP8266/32 projects and code</sub></td>
-<td align="right"><b>2,868</b></td>
+<td align="right"><b>2,877</b></td>
 <td align="right">200</td>
 <td>—</td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ignaciocastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciocastro/a-dove-is-dumb"><b>ignaciocastro/a-dove-is-dumb</b></a><br><sub>Easily block Adobe telemetry checking domains. Continuously Updated. Useful for HostsMan / SwitchHosts / Pi-hole users ✨</sub></td>
-<td align="right"><b>1,951</b></td>
+<td align="right"><b>1,955</b></td>
 <td align="right">76</td>
 <td>—</td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/tomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomas/needle"><b>tomas/needle</b></a><br><sub>Nimble, streamable HTTP client for Node.js. With proxy, iconv, cookie, deflate &amp; multipart support.</sub></td>
-<td align="right"><b>1,633</b></td>
+<td align="right"><b>1,634</b></td>
 <td align="right">242</td>
 <td>JavaScript</td>
 </tr>
@@ -81,22 +81,22 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Mjrovai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mjrovai/OpenCV-Face-Recognition"><b>Mjrovai/OpenCV-Face-Recognition</b></a><br><sub>Real-time face recognition project with OpenCV and Python</sub></td>
-<td align="right"><b>1,352</b></td>
+<td align="right"><b>1,351</b></td>
 <td align="right">1,009</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/alexeyw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyw/lot-map"><b>alexeyw/lot-map</b></a><br><sub>Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks,…</sub></td>
-<td align="right"><b>1,304</b></td>
+<td align="right"><b>1,312</b></td>
 <td align="right">141</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/TriForceX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TriForceX/MiyooCFW"><b>TriForceX/MiyooCFW</b></a><br><sub>Custom firmware source code and resources for BittBoy, PocketGo, PowKiddy V90-Q90-Q20 and third party handheld consoles</sub></td>
-<td align="right"><b>1,232</b></td>
-<td align="right">119</td>
+<td align="right"><b>1,233</b></td>
+<td align="right">120</td>
 <td>—</td>
 </tr>
 <tr>

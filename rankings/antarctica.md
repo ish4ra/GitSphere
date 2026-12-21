@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 466</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a><br><sub>One Hub All LLMs For You &#124; 为个人打造的 LLM API 聚合网关</sub></td>
-<td align="right"><b>2,767</b></td>
-<td align="right">456</td>
+<td align="right"><b>2,769</b></td>
+<td align="right">457</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Configurations"><b>MarlinFirmware/Configurations</b></a><br><sub>Configurations for Marlin Firmware</sub></td>
-<td align="right"><b>2,295</b></td>
+<td align="right"><b>2,296</b></td>
 <td align="right">3,433</td>
 <td>C</td>
 </tr>
@@ -95,15 +95,15 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Amog-OS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amog-OS/AmogOS"><b>Amog-OS/AmogOS</b></a><br><sub>ඞ Among-us themed OS.</sub></td>
-<td align="right"><b>1,828</b></td>
+<td align="right"><b>1,830</b></td>
 <td align="right">78</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/llm-wiki"><b>nvk/llm-wiki</b></a><br><sub>LLM-compiled knowledge bases for any AI agent. Parallel multi-agent research, thesis-driven investigation, source inges…</sub></td>
-<td align="right"><b>1,622</b></td>
-<td align="right">150</td>
+<td align="right"><b>1,630</b></td>
+<td align="right">152</td>
 <td>Python</td>
 </tr>
 <tr>

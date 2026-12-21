@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 539</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 546</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,22 +53,22 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/BEPb"><b>BEPb/BEPb</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>3,261</b></td>
-<td align="right">926</td>
+<td align="right"><b>3,262</b></td>
+<td align="right">925</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/zhiburt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiburt/tabled"><b>zhiburt/tabled</b></a><br><sub>An easy to use library for pretty print tables of Rust structs and enums.</sub></td>
 <td align="right"><b>2,374</b></td>
-<td align="right">113</td>
+<td align="right">115</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/source-engine"><b>nillerusr/source-engine</b></a><br><sub>Modified source engine (2017) developed by valve and leaked in 2020. Not for commercial purporses</sub></td>
-<td align="right"><b>2,359</b></td>
-<td align="right">466</td>
+<td align="right"><b>2,363</b></td>
+<td align="right">469</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/barbushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbushin/php-imap"><b>barbushin/php-imap</b></a><br><sub>Manage mailboxes, filter/get/delete emails in PHP (supports IMAP/POP3/NNTP)</sub></td>
-<td align="right"><b>1,694</b></td>
+<td align="right"><b>1,695</b></td>
 <td align="right">451</td>
 <td>PHP</td>
 </tr>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/Stiffstream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stiffstream/restinio"><b>Stiffstream/restinio</b></a><br><sub>Cross-platform, efficient, customizable, and robust asynchronous HTTP(S)/WebSocket server C++ library with the right ba…</sub></td>
 <td align="right"><b>1,320</b></td>
-<td align="right">118</td>
+<td align="right">119</td>
 <td>C++</td>
 </tr>
 <tr>

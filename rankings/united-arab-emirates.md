@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 652</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 658</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/wa0x6e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wa0x6e/cal-heatmap"><b>wa0x6e/cal-heatmap</b></a><br><sub>Cal-Heatmap is a javascript charting library to create a time-series calendar heatmap</sub></td>
-<td align="right"><b>3,127</b></td>
+<td align="right"><b>3,129</b></td>
 <td align="right">303</td>
 <td>TypeScript</td>
 </tr>
@@ -165,14 +165,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/morethanwords.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morethanwords/tweb"><b>morethanwords/tweb</b></a><br><sub>Telegram Web K, GPL v3</sub></td>
-<td align="right"><b>2,763</b></td>
-<td align="right">1,073</td>
+<td align="right"><b>2,766</b></td>
+<td align="right">1,075</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/arasatasaygin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arasatasaygin/openlogos"><b>arasatasaygin/openlogos</b></a><br><sub>Free logos for open source projects</sub></td>
-<td align="right"><b>2,590</b></td>
+<td align="right"><b>2,589</b></td>
 <td align="right">64</td>
 <td>—</td>
 </tr>
@@ -186,14 +186,14 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Dive-into-Claude-Code"><b>VILA-Lab/Dive-into-Claude-Code</b></a><br><sub>A Systematic Analysis and Discussion of Claude Code for Designing Today&#39;s and Future AI Agent Systems</sub></td>
-<td align="right"><b>2,291</b></td>
+<td align="right"><b>2,296</b></td>
 <td align="right">343</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/fityanos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fityanos/awesome-quality-assurance-roadmap"><b>fityanos/awesome-quality-assurance-roadmap</b></a><br><sub>:books: The starting point of your career as a Software Quality Assurance Engineer &#124; Quality Automation Engineer :books:</sub></td>
-<td align="right"><b>2,220</b></td>
+<td align="right"><b>2,219</b></td>
 <td align="right">363</td>
 <td>—</td>
 </tr>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Native Ghostty.</sub></td>
-<td align="right"><b>1,897</b></td>
-<td align="right">158</td>
+<td align="right"><b>1,912</b></td>
+<td align="right">160</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -242,15 +242,15 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/miromannino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miromannino/Justified-Gallery"><b>miromannino/Justified-Gallery</b></a><br><sub>Javascript library to help creating high quality justified galleries of images. Used by thousands of websites as well a…</sub></td>
-<td align="right"><b>1,747</b></td>
+<td align="right"><b>1,748</b></td>
 <td align="right">288</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/rinvex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinvex/countries"><b>rinvex/countries</b></a><br><sub>Rinvex Country is a simple and lightweight package for retrieving country details with flexibility. A whole bunch of da…</sub></td>
-<td align="right"><b>1,740</b></td>
-<td align="right">211</td>
+<td align="right"><b>1,739</b></td>
+<td align="right">210</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/codeaprendiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeaprendiz/learn-devops"><b>codeaprendiz/learn-devops</b></a><br><sub>I am using this repository to document my devops journey. I follow the process of learning everything by tasks. Every t…</sub></td>
 <td align="right"><b>1,597</b></td>
-<td align="right">256</td>
+<td align="right">257</td>
 <td>HCL</td>
 </tr>
 <tr>
@@ -284,30 +284,30 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/reiniscimurs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reiniscimurs/DRL-robot-navigation"><b>reiniscimurs/DRL-robot-navigation</b></a><br><sub>Deep Reinforcement Learning for mobile robot navigation in ROS Gazebo simulator. Using Twin Delayed Deep Deterministic…</sub></td>
-<td align="right"><b>1,383</b></td>
+<td align="right"><b>1,384</b></td>
 <td align="right">195</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/FarazzShaikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FarazzShaikh/THREE-CustomShaderMaterial"><b>FarazzShaikh/THREE-CustomShaderMaterial</b></a><br><sub>🧩 Extend Three.js standard materials with your own shaders!</sub></td>
-<td align="right"><b>1,379</b></td>
+<td align="right"><b>1,381</b></td>
 <td align="right">80</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/MakeMoneyWithAI"><b>garylab/MakeMoneyWithAI</b></a><br><sub>A list of open-source AI projects you can use to generate income easily.</sub></td>
+<td align="right"><b>1,359</b></td>
+<td align="right">195</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/anastr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anastr/SpeedView"><b>anastr/SpeedView</b></a><br><sub>Dynamic Speedometer and Gauge for Android. amazing, powerful, and multi shape :zap:</sub></td>
 <td align="right"><b>1,351</b></td>
 <td align="right">333</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/MakeMoneyWithAI"><b>garylab/MakeMoneyWithAI</b></a><br><sub>A list of open-source AI projects you can use to generate income easily.</sub></td>
-<td align="right"><b>1,336</b></td>
-<td align="right">189</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -318,37 +318,37 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/hugeicons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugeicons/hugeicons"><b>hugeicons/hugeicons</b></a><br><sub>Beautiful, consistent, pixel-perfect icons for every framework. 66,000+ icons (6,000+ free) for React, Vue, Svelte, Ang…</sub></td>
+<td align="right"><b>1,254</b></td>
+<td align="right">52</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/kumailht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumailht/responsive-elements"><b>kumailht/responsive-elements</b></a><br><sub>Responsive elements makes it possible for any element to adapt and respond to the area they occupy. It&#39;s a tiny javascr…</sub></td>
 <td align="right"><b>1,253</b></td>
 <td align="right">100</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Awesome-DLMs"><b>VILA-Lab/Awesome-DLMs</b></a><br><sub>The official GitHub repo for the survey paper &quot;A Survey on Diffusion Language Models&quot;.</sub></td>
 <td align="right"><b>1,252</b></td>
 <td align="right">67</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
-<td><img src="https://github.com/hugeicons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugeicons/hugeicons"><b>hugeicons/hugeicons</b></a><br><sub>Beautiful, consistent, pixel-perfect icons for every framework. 66,000+ icons (6,000+ free) for React, Vue, Svelte, Ang…</sub></td>
-<td align="right"><b>1,251</b></td>
-<td align="right">52</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Massad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Massad/gin-boilerplate"><b>Massad/gin-boilerplate</b></a><br><sub>The fastest way to deploy a RESTful API with Gin Framework — PostgreSQL, JWT auth, Redis, PDF generation, and Swagger d…</sub></td>
-<td align="right"><b>1,218</b></td>
+<td align="right"><b>1,217</b></td>
 <td align="right">224</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/zuhairhalawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuhairhalawa/AdvisoryGuard"><b>zuhairhalawa/AdvisoryGuard</b></a><br><sub>Catch accidental data loss and risky metadata changes in security advisories before publication.</sub></td>
-<td align="right"><b>1,218</b></td>
-<td align="right">224</td>
+<td align="right"><b>1,214</b></td>
+<td align="right">226</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 21 | ████████ | 42k | #3 <a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a> |
-| No language detected | 12 | ████▋ | 24k | #9 <a href="https://github.com/ombharatiya/FAANG-Coding-Interview-Questions">ombharatiya/FAANG-Coding-Interview-Ques…</a> |
+| No language detected | 12 | ████▋ | 25k | #9 <a href="https://github.com/ombharatiya/FAANG-Coding-Interview-Questions">ombharatiya/FAANG-Coding-Interview-Ques…</a> |
 | JavaScript | 11 | ████▎ | 28k | #4 <a href="https://github.com/arasatasaygin/is.js">arasatasaygin/is.js</a> |
 | PHP | 10 | ███▊ | 13k | #23 <a href="https://github.com/saleem-hadad/larecipe">saleem-hadad/larecipe</a> |
 | Go | 8 | ███ | 56k | #1 <a href="https://github.com/vxcontrol/pentagi">vxcontrol/pentagi</a> |
@@ -749,8 +749,8 @@
 | CSS | 1 | ▍ | 1.8k | #30 <a href="https://github.com/kumailht/flakes">kumailht/flakes</a> |
 | Lua | 1 | ▍ | 1.7k | #34 <a href="https://github.com/onsails/lspkind.nvim">onsails/lspkind.nvim</a> |
 | HCL | 1 | ▍ | 1.6k | #36 <a href="https://github.com/codeaprendiz/learn-devops">codeaprendiz/learn-devops</a> |
-| Kotlin | 1 | ▍ | 1.4k | #40 <a href="https://github.com/anastr/SpeedView">anastr/SpeedView</a> |
-| Dart | 1 | ▍ | 1.3k | #45 <a href="https://github.com/hugeicons/hugeicons">hugeicons/hugeicons</a> |
+| Kotlin | 1 | ▍ | 1.4k | #41 <a href="https://github.com/anastr/SpeedView">anastr/SpeedView</a> |
+| Dart | 1 | ▍ | 1.3k | #43 <a href="https://github.com/hugeicons/hugeicons">hugeicons/hugeicons</a> |
 | Haskell | 1 | ▍ | 1.1k | #52 <a href="https://github.com/graninas/software-design-in-haskell">graninas/software-design-in-haskell</a> |
 | HTML | 1 | ▍ | 1.0k | #58 <a href="https://github.com/techwithtim/Flask-Web-App-Tutorial">techwithtim/Flask-Web-App-Tutorial</a> |
 | Jupyter Notebook | 1 | ▍ | 989 | #59 <a href="https://github.com/ematvey/tensorflow-seq2seq-tutorials">ematvey/tensorflow-seq2seq-tutorials</a> |

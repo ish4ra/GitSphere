@@ -73,7 +73,7 @@
   {"rank":64,"id":"MDQ6VXNlcjIxMTQxMQ==","login":"gre","name":"@greweb","url":"https://github.com/gre","avatarUrl":"https://avatars.githubusercontent.com/u/211411?s=80&v=4","followers":1958,"publicRepos":235,"location":"Paris, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":65,"id":"MDQ6VXNlcjU0MzI3NQ==","login":"rom1v","name":"Romain Vimont","url":"https://github.com/rom1v","avatarUrl":"https://avatars.githubusercontent.com/u/543275?s=80&v=4","followers":1927,"publicRepos":83,"location":"Paris, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":66,"id":"MDQ6VXNlcjMwNzU1Nzc4","login":"LysandreJik","name":"Lysandre Debut","url":"https://github.com/LysandreJik","avatarUrl":"https://avatars.githubusercontent.com/u/30755778?s=80&v=4","followers":1881,"publicRepos":46,"location":"Paris","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-21"},
-  {"rank":67,"id":"MDQ6VXNlcjYzNDQ3OA==","login":"beaufortfrancois","name":"François Beaufort","url":"https://github.com/beaufortfrancois","avatarUrl":"https://avatars.githubusercontent.com/u/634478?s=80&v=4","followers":1835,"publicRepos":260,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
+  {"rank":67,"id":"MDQ6VXNlcjYzNDQ3OA==","login":"beaufortfrancois","name":"François Beaufort","url":"https://github.com/beaufortfrancois","avatarUrl":"https://avatars.githubusercontent.com/u/634478?s=80&v=4","followers":1836,"publicRepos":260,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":68,"id":"MDQ6VXNlcjIxNzYyOA==","login":"willdurand","name":"William Durand","url":"https://github.com/willdurand","avatarUrl":"https://avatars.githubusercontent.com/u/217628?s=80&v=4","followers":1830,"publicRepos":94,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":69,"id":"MDQ6VXNlcjM4ODM3NQ==","login":"FaridSafi","name":"Farid Safi","url":"https://github.com/FaridSafi","avatarUrl":"https://avatars.githubusercontent.com/u/388375?s=80&v=4","followers":1821,"publicRepos":70,"location":"Paris, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":70,"id":"U_kgDOCPLiRg","login":"AlexNesvit","name":"Alex NESVIT","url":"https://github.com/AlexNesvit","avatarUrl":"https://avatars.githubusercontent.com/u/150135366?s=80&v=4","followers":1819,"publicRepos":53,"location":"La Ciotat, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjk5MzU5MjU=","login":"tdimnet","name":"Thomas Dimnet","url":"https://github.com/tdimnet","avatarUrl":"https://avatars.githubusercontent.com/u/9935925?s=80&v=4","followers":219,"publicRepos":133,"location":"Paris, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjU1OTkxNzk0","login":"graphieros","name":"Alec Lloyd Probert","url":"https://github.com/graphieros","avatarUrl":"https://avatars.githubusercontent.com/u/55991794?s=80&v=4","followers":219,"publicRepos":57,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "de07cd3d54c15927",
-"updatedAt": "2026-12-21T23:15:17.449Z",
+"contentHash": "bb059d434e630c59",
+"updatedAt": "2026-12-21T23:56:58.898Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-21T23:15:17.449Z"
+"generatedAt": "2026-12-21T23:56:58.898Z"
 }

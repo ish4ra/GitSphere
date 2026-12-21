@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 616</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 621</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/arthepsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthepsy/ssh-audit"><b>arthepsy/ssh-audit</b></a><br><sub>SSH server auditing (banner, key exchange, encryption, mac, compression, compatibility, security, etc)</sub></td>
-<td align="right"><b>2,989</b></td>
+<td align="right"><b>2,988</b></td>
 <td align="right">260</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/Bootstrap-Admin-Template"><b>puikinsh/Bootstrap-Admin-Template</b></a><br><sub>Metis - Free Bootstrap 5 Admin Dashboard Template</sub></td>
-<td align="right"><b>2,860</b></td>
+<td align="right"><b>2,861</b></td>
 <td align="right">1,314</td>
 <td>HTML</td>
 </tr>
@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/YahnisElsts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahnisElsts/plugin-update-checker"><b>YahnisElsts/plugin-update-checker</b></a><br><sub>A custom update checker for WordPress plugins. Useful if you don&#39;t want to host your project in the official WP reposit…</sub></td>
-<td align="right"><b>2,589</b></td>
-<td align="right">435</td>
-<td>PHP</td>
+<td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/Docker-DocumentServer"><b>ONLYOFFICE/Docker-DocumentServer</b></a><br><sub>ONLYOFFICE Document Server is an online office suite comprising viewers and editors for texts, spreadsheets and present…</sub></td>
+<td align="right"><b>2,597</b></td>
+<td align="right">717</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/Docker-DocumentServer"><b>ONLYOFFICE/Docker-DocumentServer</b></a><br><sub>ONLYOFFICE Document Server is an online office suite comprising viewers and editors for texts, spreadsheets and present…</sub></td>
-<td align="right"><b>2,587</b></td>
-<td align="right">717</td>
-<td>Shell</td>
+<td><img src="https://github.com/YahnisElsts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahnisElsts/plugin-update-checker"><b>YahnisElsts/plugin-update-checker</b></a><br><sub>A custom update checker for WordPress plugins. Useful if you don&#39;t want to host your project in the official WP reposit…</sub></td>
+<td align="right"><b>2,590</b></td>
+<td align="right">436</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/martinsbalodis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinsbalodis/web-scraper-chrome-extension"><b>martinsbalodis/web-scraper-chrome-extension</b></a><br><sub>Web data extraction tool implemented as chrome extension</sub></td>
 <td align="right"><b>1,362</b></td>
-<td align="right">435</td>
+<td align="right">434</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -159,13 +159,13 @@
 <td align="right">20</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/email-templates"><b>ColorlibHQ/email-templates</b></a><br><sub>Free HTML email templates for Mailchimp and other emails services</sub></td>
 <td align="right"><b>1,251</b></td>
-<td align="right">2,675</td>
+<td align="right">2,673</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/PKRoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PKRoma/ProcessHacker"><b>PKRoma/ProcessHacker</b></a><br><sub>A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware—mirror…</sub></td>
-<td align="right"><b>1,222</b></td>
+<td align="right"><b>1,221</b></td>
 <td align="right">201</td>
 <td>C</td>
 </tr>
@@ -737,7 +737,7 @@
 | Python | 9 | ████▊ | 27k | #4 <a href="https://github.com/healthchecks/healthchecks">healthchecks/healthchecks</a> |
 | No language detected | 9 | ████▊ | 9.3k | #7 <a href="https://github.com/ONLYOFFICE/DesktopEditors">ONLYOFFICE/DesktopEditors</a> |
 | Shell | 8 | ████▎ | 13k | #6 <a href="https://github.com/ONLYOFFICE/DocumentServer">ONLYOFFICE/DocumentServer</a> |
-| PHP | 7 | ███▊ | 6.0k | #14 <a href="https://github.com/YahnisElsts/plugin-update-checker">YahnisElsts/plugin-update-checker</a> |
+| PHP | 7 | ███▊ | 6.0k | #15 <a href="https://github.com/YahnisElsts/plugin-update-checker">YahnisElsts/plugin-update-checker</a> |
 | C++ | 6 | ███▎ | 3.5k | #27 <a href="https://github.com/elnormous/ouzel">elnormous/ouzel</a> |
 | Swift | 5 | ██▋ | 4.7k | #9 <a href="https://github.com/ChiliLabs/CHIPageControl">ChiliLabs/CHIPageControl</a> |
 | Go | 5 | ██▋ | 2.9k | #19 <a href="https://github.com/joomcode/errorx">joomcode/errorx</a> |

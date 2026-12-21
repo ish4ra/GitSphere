@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 681</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/wassim249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template"><b>wassim249/fastapi-langgraph-agent-production-ready-template</b></a><br><sub>A production-ready FastAPI template for building AI agent applications with LangGraph integration. This template provid…</sub></td>
-<td align="right"><b>2,779</b></td>
-<td align="right">656</td>
+<td align="right"><b>2,780</b></td>
+<td align="right">655</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -61,13 +61,13 @@
 <td align="right">6</td>
 <td><img src="https://github.com/melbahja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melbahja/goph"><b>melbahja/goph</b></a><br><sub>🤘 The native golang ssh client to execute your commands over ssh connection. 🚀🚀</sub></td>
 <td align="right"><b>2,041</b></td>
-<td align="right">141</td>
+<td align="right">140</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/android-about-page"><b>medyo/android-about-page</b></a><br><sub>Create an awesome About Page for your Android App in 2 minutes</sub></td>
-<td align="right"><b>2,024</b></td>
+<td align="right"><b>2,023</b></td>
 <td align="right">280</td>
 <td>Java</td>
 </tr>
@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/Fancybuttons"><b>medyo/Fancybuttons</b></a><br><sub>Icons, Borders, Radius ... for Android buttons</sub></td>
-<td align="right"><b>1,748</b></td>
+<td align="right"><b>1,747</b></td>
 <td align="right">385</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/chaqchase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chaqchase/lla"><b>chaqchase/lla</b></a><br><sub>blazing fast &#96;ls&#96; replacement with superpowers</sub></td>
-<td align="right"><b>1,239</b></td>
+<td align="right"><b>1,240</b></td>
 <td align="right">25</td>
 <td>Rust</td>
 </tr>

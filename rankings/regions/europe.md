@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <b>🌍 Europe</b> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./europe.md#-top-repositories-in-europe">⭐<br><sub>Repositories</sub><br><sub>5,200 ranked · 52 countries</sub></a> | <a href="./europe.md#-top-developers-in-europe">👥<br><sub>Developers</sub><br><sub>42,936 ranked · 52 countries</sub></a> | <a href="./europe.md#-top-contributors-in-europe">🔥<br><sub>Contributors</sub><br><sub>28,501 ranked · 52 countries</sub></a> |
+| <a href="./europe.md#-top-repositories-in-europe">⭐<br><sub>Repositories</sub><br><sub>5,200 ranked · 52 countries</sub></a> | <a href="./europe.md#-top-developers-in-europe">👥<br><sub>Developers</sub><br><sub>42,936 ranked · 52 countries</sub></a> | <a href="./europe.md#-top-contributors-in-europe">🔥<br><sub>Contributors</sub><br><sub>28,772 ranked · 52 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -45,9 +45,9 @@
 | 5 | <img src="https://avatars.githubusercontent.com/u/17043402?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mouredev"><b>Brais Moure</b></a> <sub>&#64;mouredev</sub> | <b>38,338</b> | 🇪🇸 <a href="../developers/spain.md">Spain</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/24898559?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a> <sub>&#64;adrianhajdin</sub> | <b>37,586</b> | 🇭🇷 <a href="../developers/croatia.md">Croatia</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/65632?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/antirez"><b>Salvatore Sanfilippo</b></a> <sub>&#64;antirez</sub> | <b>33,084</b> | 🇮🇹 <a href="../developers/italy.md">Italy</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/9838872?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/iamshaunjp"><b>Shaun</b></a> <sub>&#64;iamshaunjp</sub> | <b>32,602</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/9838872?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/iamshaunjp"><b>Shaun</b></a> <sub>&#64;iamshaunjp</sub> | <b>32,601</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/18718850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann"><b>Jonas Schmedtmann</b></a> <sub>&#64;jonasschmedtmann</sub> | <b>29,126</b> | 🇵🇹 <a href="../developers/portugal.md">Portugal</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/57312267?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a> <sub>&#64;BEPb</sub> | <b>28,945</b> | 🇧🇾 <a href="../developers/belarus.md">Belarus</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/57312267?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a> <sub>&#64;BEPb</sub> | <b>28,944</b> | 🇧🇾 <a href="../developers/belarus.md">Belarus</a> |
 
 ### 🔥 Top contributors in Europe
 
@@ -58,11 +58,11 @@
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/44281?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/pirapira"><b>Yoichi Hirai</b></a> <sub>&#64;pirapira</sub> | <b>87,797</b> | 🇵🇹 <a href="../contributors/portugal.md">Portugal</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/6759885?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hyperpolymath"><b>Jonathan D.A. Jewell</b></a> <sub>&#64;hyperpolymath</sub> | <b>79,797</b> | 🇬🇧 <a href="../contributors/united-kingdom.md">United Kingdom</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/4336207?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/HaoZeke"><b>Rohit Goswami</b></a> <sub>&#64;HaoZeke</sub> | <b>72,950</b> | 🇮🇸 <a href="../contributors/iceland.md">Iceland</a> |
-| 6 | <img src="https://avatars.githubusercontent.com/u/1206564?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yeager"><b>Daniel Nylander</b></a> <sub>&#64;yeager</sub> | <b>64,464</b> | 🇸🇪 <a href="../contributors/sweden.md">Sweden</a> |
-| 7 | <img src="https://avatars.githubusercontent.com/u/34985212?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yunwei37"><b>云微</b></a> <sub>&#64;yunwei37</sub> | <b>62,877</b> | 🇬🇧 <a href="../contributors/united-kingdom.md">United Kingdom</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/20164590?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a> <sub>&#64;ericrisco</sub> | <b>59,747</b> | 🇦🇩 <a href="../contributors/andorra.md">Andorra</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/9483603?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/martinmodrak"><b>Martin Modrák</b></a> <sub>&#64;martinmodrak</sub> | <b>51,987</b> | 🇨🇿 <a href="../contributors/czechia.md">Czechia</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/408479?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a> <sub>&#64;ersinkoc</sub> | <b>51,453</b> | 🇪🇪 <a href="../contributors/estonia.md">Estonia</a> |
+| 6 | <img src="https://avatars.githubusercontent.com/u/18581488?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/alexey-milovidov"><b>Alexey Milovidov</b></a> <sub>&#64;alexey-milovidov</sub> | <b>65,073</b> | 🇳🇱 <a href="../contributors/netherlands.md">Netherlands</a> |
+| 7 | <img src="https://avatars.githubusercontent.com/u/1206564?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yeager"><b>Daniel Nylander</b></a> <sub>&#64;yeager</sub> | <b>64,464</b> | 🇸🇪 <a href="../contributors/sweden.md">Sweden</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/34985212?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yunwei37"><b>云微</b></a> <sub>&#64;yunwei37</sub> | <b>62,877</b> | 🇬🇧 <a href="../contributors/united-kingdom.md">United Kingdom</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/20164590?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a> <sub>&#64;ericrisco</sub> | <b>59,747</b> | 🇦🇩 <a href="../contributors/andorra.md">Andorra</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/9483603?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/martinmodrak"><b>Martin Modrák</b></a> <sub>&#64;martinmodrak</sub> | <b>51,987</b> | 🇨🇿 <a href="../contributors/czechia.md">Czechia</a> |
 
 ## 📋 Compare countries
 
@@ -72,16 +72,16 @@ Every country of Europe side by side. Select a count to open that ranking; the d
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇬🇧 <a href="../united-kingdom.md">United Kingdom</a> | 🟢 <a href="../united-kingdom.md">100</a> | 3.2M | 🟢 <a href="../developers/united-kingdom.md">1,000</a> | 🟡 <a href="../contributors/united-kingdom.md">723</a> |
-| 🇸🇪 <a href="../sweden.md">Sweden</a> | 🟢 <a href="../sweden.md">100</a> | 1.1M | 🟡 <a href="../developers/sweden.md">1,000</a> | 🟡 <a href="../contributors/sweden.md">731</a> |
-| 🇫🇮 <a href="../finland.md">Finland</a> | 🟢 <a href="../finland.md">100</a> | 691k | 🟡 <a href="../developers/finland.md">1,000</a> | 🟡 <a href="../contributors/finland.md">773</a> |
-| 🇳🇴 <a href="../norway.md">Norway</a> | 🟢 <a href="../norway.md">100</a> | 607k | 🟡 <a href="../developers/norway.md">1,000</a> | 🟡 <a href="../contributors/norway.md">741</a> |
-| 🇮🇪 <a href="../ireland.md">Ireland</a> | 🟢 <a href="../ireland.md">100</a> | 522k | 🟡 <a href="../developers/ireland.md">1,000</a> | 🟡 <a href="../contributors/ireland.md">725</a> |
-| 🇩🇰 <a href="../denmark.md">Denmark</a> | 🟢 <a href="../denmark.md">100</a> | 390k | 🟡 <a href="../developers/denmark.md">1,000</a> | 🟡 <a href="../contributors/denmark.md">796</a> |
-| 🇪🇪 <a href="../estonia.md">Estonia</a> | 🟢 <a href="../estonia.md">100</a> | 227k | 🟡 <a href="../developers/estonia.md">1,000</a> | 🟡 <a href="../contributors/estonia.md">676</a> |
-| 🇱🇻 <a href="../latvia.md">Latvia</a> | 🟢 <a href="../latvia.md">100</a> | 185k | 🟡 <a href="../developers/latvia.md">1,000</a> | 🟡 <a href="../contributors/latvia.md">616</a> |
-| 🇮🇸 <a href="../iceland.md">Iceland</a> | 🟢 <a href="../iceland.md">100</a> | 161k | 🟡 <a href="../developers/iceland.md">1,000</a> | 🟡 <a href="../contributors/iceland.md">602</a> |
-| 🇱🇹 <a href="../lithuania.md">Lithuania</a> | 🟢 <a href="../lithuania.md">100</a> | 107k | 🟡 <a href="../developers/lithuania.md">1,000</a> | 🟡 <a href="../contributors/lithuania.md">585</a> |
+| 🇬🇧 <a href="../united-kingdom.md">United Kingdom</a> | 🟢 <a href="../united-kingdom.md">100</a> | 3.2M | 🟢 <a href="../developers/united-kingdom.md">1,000</a> | 🟡 <a href="../contributors/united-kingdom.md">731</a> |
+| 🇸🇪 <a href="../sweden.md">Sweden</a> | 🟢 <a href="../sweden.md">100</a> | 1.1M | 🟡 <a href="../developers/sweden.md">1,000</a> | 🟡 <a href="../contributors/sweden.md">739</a> |
+| 🇫🇮 <a href="../finland.md">Finland</a> | 🟢 <a href="../finland.md">100</a> | 691k | 🟡 <a href="../developers/finland.md">1,000</a> | 🟡 <a href="../contributors/finland.md">782</a> |
+| 🇳🇴 <a href="../norway.md">Norway</a> | 🟢 <a href="../norway.md">100</a> | 607k | 🟡 <a href="../developers/norway.md">1,000</a> | 🟡 <a href="../contributors/norway.md">747</a> |
+| 🇮🇪 <a href="../ireland.md">Ireland</a> | 🟢 <a href="../ireland.md">100</a> | 522k | 🟡 <a href="../developers/ireland.md">1,000</a> | 🟡 <a href="../contributors/ireland.md">734</a> |
+| 🇩🇰 <a href="../denmark.md">Denmark</a> | 🟢 <a href="../denmark.md">100</a> | 390k | 🟡 <a href="../developers/denmark.md">1,000</a> | 🟡 <a href="../contributors/denmark.md">803</a> |
+| 🇪🇪 <a href="../estonia.md">Estonia</a> | 🟢 <a href="../estonia.md">100</a> | 227k | 🟡 <a href="../developers/estonia.md">1,000</a> | 🟡 <a href="../contributors/estonia.md">684</a> |
+| 🇱🇻 <a href="../latvia.md">Latvia</a> | 🟢 <a href="../latvia.md">100</a> | 185k | 🟡 <a href="../developers/latvia.md">1,000</a> | 🟡 <a href="../contributors/latvia.md">621</a> |
+| 🇮🇸 <a href="../iceland.md">Iceland</a> | 🟢 <a href="../iceland.md">100</a> | 161k | 🟡 <a href="../developers/iceland.md">1,000</a> | 🟡 <a href="../contributors/iceland.md">607</a> |
+| 🇱🇹 <a href="../lithuania.md">Lithuania</a> | 🟢 <a href="../lithuania.md">100</a> | 107k | 🟡 <a href="../developers/lithuania.md">1,000</a> | 🟡 <a href="../contributors/lithuania.md">593</a> |
 | 🇮🇲 <a href="../isle-of-man.md">Isle of Man</a> | 🟡 <a href="../isle-of-man.md">100</a> | 30k | 🟢 <a href="../developers/isle-of-man.md">365</a> | 🟢 <a href="../contributors/isle-of-man.md">142</a> |
 | 🇯🇪 <a href="../jersey.md">Jersey</a> | 🟡 <a href="../jersey.md">100</a> | 6.5k | 🟡 <a href="../developers/jersey.md">419</a> | 🟡 <a href="../contributors/jersey.md">191</a> |
 | 🇬🇬 <a href="../guernsey.md">Guernsey</a> | 🟡 <a href="../guernsey.md">100</a> | 3.2k | 🟢 <a href="../developers/guernsey.md">149</a> | 🟢 <a href="../contributors/guernsey.md">49</a> |
@@ -93,13 +93,13 @@ Every country of Europe side by side. Select a count to open that ranking; the d
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇩🇪 <a href="../germany.md">Germany</a> | 🟢 <a href="../germany.md">100</a> | 2.9M | 🟢 <a href="../developers/germany.md">1,000</a> | 🟡 <a href="../contributors/germany.md">820</a> |
-| 🇫🇷 <a href="../france.md">France</a> | 🟢 <a href="../france.md">100</a> | 2.0M | 🟢 <a href="../developers/france.md">1,000</a> | 🟡 <a href="../contributors/france.md">813</a> |
-| 🇳🇱 <a href="../netherlands.md">Netherlands</a> | 🟢 <a href="../netherlands.md">100</a> | 1.5M | 🟢 <a href="../developers/netherlands.md">1,000</a> | 🟡 <a href="../contributors/netherlands.md">768</a> |
-| 🇨🇭 <a href="../switzerland.md">Switzerland</a> | 🟢 <a href="../switzerland.md">100</a> | 837k | 🟡 <a href="../developers/switzerland.md">1,000</a> | 🟡 <a href="../contributors/switzerland.md">742</a> |
-| 🇦🇹 <a href="../austria.md">Austria</a> | 🟢 <a href="../austria.md">100</a> | 685k | 🟡 <a href="../developers/austria.md">1,000</a> | 🟡 <a href="../contributors/austria.md">849</a> |
-| 🇧🇪 <a href="../belgium.md">Belgium</a> | 🟢 <a href="../belgium.md">100</a> | 508k | 🟡 <a href="../developers/belgium.md">1,000</a> | 🟡 <a href="../contributors/belgium.md">808</a> |
-| 🇱🇺 <a href="../luxembourg.md">Luxembourg</a> | 🟢 <a href="../luxembourg.md">100</a> | 105k | 🟡 <a href="../developers/luxembourg.md">1,000</a> | 🟡 <a href="../contributors/luxembourg.md">617</a> |
+| 🇩🇪 <a href="../germany.md">Germany</a> | 🟢 <a href="../germany.md">100</a> | 2.9M | 🟢 <a href="../developers/germany.md">1,000</a> | 🟡 <a href="../contributors/germany.md">826</a> |
+| 🇫🇷 <a href="../france.md">France</a> | 🟢 <a href="../france.md">100</a> | 2.0M | 🟢 <a href="../developers/france.md">1,000</a> | 🟡 <a href="../contributors/france.md">822</a> |
+| 🇳🇱 <a href="../netherlands.md">Netherlands</a> | 🟢 <a href="../netherlands.md">100</a> | 1.5M | 🟢 <a href="../developers/netherlands.md">1,000</a> | 🟡 <a href="../contributors/netherlands.md">776</a> |
+| 🇨🇭 <a href="../switzerland.md">Switzerland</a> | 🟢 <a href="../switzerland.md">100</a> | 837k | 🟡 <a href="../developers/switzerland.md">1,000</a> | 🟡 <a href="../contributors/switzerland.md">750</a> |
+| 🇦🇹 <a href="../austria.md">Austria</a> | 🟢 <a href="../austria.md">100</a> | 686k | 🟡 <a href="../developers/austria.md">1,000</a> | 🟡 <a href="../contributors/austria.md">858</a> |
+| 🇧🇪 <a href="../belgium.md">Belgium</a> | 🟢 <a href="../belgium.md">100</a> | 508k | 🟡 <a href="../developers/belgium.md">1,000</a> | 🟡 <a href="../contributors/belgium.md">816</a> |
+| 🇱🇺 <a href="../luxembourg.md">Luxembourg</a> | 🟢 <a href="../luxembourg.md">100</a> | 105k | 🟡 <a href="../developers/luxembourg.md">1,000</a> | 🟡 <a href="../contributors/luxembourg.md">622</a> |
 | 🇱🇮 <a href="../liechtenstein.md">Liechtenstein</a> | 🟡 <a href="../liechtenstein.md">100</a> | 8.0k | 🟢 <a href="../developers/liechtenstein.md">288</a> | 🟢 <a href="../contributors/liechtenstein.md">104</a> |
 | 🇲🇨 <a href="../monaco.md">Monaco</a> | 🟡 <a href="../monaco.md">100</a> | 2.4k | 🟢 <a href="../developers/monaco.md">383</a> | 🟢 <a href="../contributors/monaco.md">145</a> |
 
@@ -107,21 +107,21 @@ Every country of Europe side by side. Select a count to open that ranking; the d
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇪🇸 <a href="../spain.md">Spain</a> | 🟢 <a href="../spain.md">100</a> | 1.2M | 🟢 <a href="../developers/spain.md">1,000</a> | 🟡 <a href="../contributors/spain.md">726</a> |
-| 🇮🇹 <a href="../italy.md">Italy</a> | 🟢 <a href="../italy.md">100</a> | 935k | 🟡 <a href="../developers/italy.md">1,000</a> | 🟡 <a href="../contributors/italy.md">768</a> |
-| 🇬🇷 <a href="../greece.md">Greece</a> | 🟢 <a href="../greece.md">100</a> | 413k | 🟡 <a href="../developers/greece.md">1,000</a> | 🟡 <a href="../contributors/greece.md">729</a> |
-| 🇵🇹 <a href="../portugal.md">Portugal</a> | 🟢 <a href="../portugal.md">100</a> | 310k | 🟡 <a href="../developers/portugal.md">1,000</a> | 🟡 <a href="../contributors/portugal.md">710</a> |
-| 🇸🇮 <a href="../slovenia.md">Slovenia</a> | 🟢 <a href="../slovenia.md">100</a> | 215k | 🟡 <a href="../developers/slovenia.md">1,000</a> | 🟡 <a href="../contributors/slovenia.md">653</a> |
-| 🇭🇷 <a href="../croatia.md">Croatia</a> | 🟢 <a href="../croatia.md">100</a> | 191k | 🟡 <a href="../developers/croatia.md">1,000</a> | 🟡 <a href="../contributors/croatia.md">663</a> |
-| 🇲🇹 <a href="../malta.md">Malta</a> | 🟢 <a href="../malta.md">100</a> | 170k | 🟡 <a href="../developers/malta.md">1,000</a> | 🟡 <a href="../contributors/malta.md">520</a> |
-| 🇷🇸 <a href="../serbia.md">Serbia</a> | 🟢 <a href="../serbia.md">100</a> | 166k | 🟡 <a href="../developers/serbia.md">1,000</a> | 🟡 <a href="../contributors/serbia.md">664</a> |
-| 🇧🇦 <a href="../bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> | 🟢 <a href="../bosnia-herzegovina.md">100</a> | 60k | 🟡 <a href="../developers/bosnia-herzegovina.md">1,000</a> | 🟡 <a href="../contributors/bosnia-herzegovina.md">540</a> |
-| 🇦🇱 <a href="../albania.md">Albania</a> | 🟡 <a href="../albania.md">100</a> | 32k | 🟡 <a href="../developers/albania.md">1,000</a> | 🟡 <a href="../contributors/albania.md">588</a> |
-| 🇲🇪 <a href="../montenegro.md">Montenegro</a> | 🟡 <a href="../montenegro.md">100</a> | 29k | 🟢 <a href="../developers/montenegro.md">1,000</a> | 🟡 <a href="../contributors/montenegro.md">494</a> |
-| 🇲🇰 <a href="../north-macedonia.md">North Macedonia</a> | 🟡 <a href="../north-macedonia.md">100</a> | 28k | 🟡 <a href="../developers/north-macedonia.md">1,000</a> | 🟡 <a href="../contributors/north-macedonia.md">534</a> |
+| 🇪🇸 <a href="../spain.md">Spain</a> | 🟢 <a href="../spain.md">100</a> | 1.2M | 🟢 <a href="../developers/spain.md">1,000</a> | 🟡 <a href="../contributors/spain.md">735</a> |
+| 🇮🇹 <a href="../italy.md">Italy</a> | 🟢 <a href="../italy.md">100</a> | 935k | 🟡 <a href="../developers/italy.md">1,000</a> | 🟡 <a href="../contributors/italy.md">777</a> |
+| 🇬🇷 <a href="../greece.md">Greece</a> | 🟢 <a href="../greece.md">100</a> | 413k | 🟡 <a href="../developers/greece.md">1,000</a> | 🟡 <a href="../contributors/greece.md">735</a> |
+| 🇵🇹 <a href="../portugal.md">Portugal</a> | 🟢 <a href="../portugal.md">100</a> | 311k | 🟡 <a href="../developers/portugal.md">1,000</a> | 🟡 <a href="../contributors/portugal.md">719</a> |
+| 🇸🇮 <a href="../slovenia.md">Slovenia</a> | 🟢 <a href="../slovenia.md">100</a> | 215k | 🟡 <a href="../developers/slovenia.md">1,000</a> | 🟡 <a href="../contributors/slovenia.md">662</a> |
+| 🇭🇷 <a href="../croatia.md">Croatia</a> | 🟢 <a href="../croatia.md">100</a> | 191k | 🟡 <a href="../developers/croatia.md">1,000</a> | 🟡 <a href="../contributors/croatia.md">669</a> |
+| 🇲🇹 <a href="../malta.md">Malta</a> | 🟢 <a href="../malta.md">100</a> | 170k | 🟡 <a href="../developers/malta.md">1,000</a> | 🟡 <a href="../contributors/malta.md">521</a> |
+| 🇷🇸 <a href="../serbia.md">Serbia</a> | 🟢 <a href="../serbia.md">100</a> | 166k | 🟡 <a href="../developers/serbia.md">1,000</a> | 🟡 <a href="../contributors/serbia.md">672</a> |
+| 🇧🇦 <a href="../bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> | 🟢 <a href="../bosnia-herzegovina.md">100</a> | 60k | 🟡 <a href="../developers/bosnia-herzegovina.md">1,000</a> | 🟡 <a href="../contributors/bosnia-herzegovina.md">542</a> |
+| 🇦🇱 <a href="../albania.md">Albania</a> | 🟡 <a href="../albania.md">100</a> | 32k | 🟡 <a href="../developers/albania.md">1,000</a> | 🟡 <a href="../contributors/albania.md">594</a> |
+| 🇲🇪 <a href="../montenegro.md">Montenegro</a> | 🟡 <a href="../montenegro.md">100</a> | 29k | 🟢 <a href="../developers/montenegro.md">1,000</a> | 🟡 <a href="../contributors/montenegro.md">496</a> |
+| 🇲🇰 <a href="../north-macedonia.md">North Macedonia</a> | 🟡 <a href="../north-macedonia.md">100</a> | 28k | 🟡 <a href="../developers/north-macedonia.md">1,000</a> | 🟡 <a href="../contributors/north-macedonia.md">539</a> |
 | 🇦🇩 <a href="../andorra.md">Andorra</a> | 🟡 <a href="../andorra.md">100</a> | 20k | 🟢 <a href="../developers/andorra.md">498</a> | 🟢 <a href="../contributors/andorra.md">221</a> |
 | 🇬🇮 <a href="../gibraltar.md">Gibraltar</a> | 🟡 <a href="../gibraltar.md">100</a> | 11k | 🟢 <a href="../developers/gibraltar.md">272</a> | 🟢 <a href="../contributors/gibraltar.md">79</a> |
-| 🇽🇰 <a href="../kosovo.md">Kosovo</a> | 🟡 <a href="../kosovo.md">100</a> | 7.4k | 🟢 <a href="../developers/kosovo.md">1,000</a> | 🟡 <a href="../contributors/kosovo.md">518</a> |
+| 🇽🇰 <a href="../kosovo.md">Kosovo</a> | 🟡 <a href="../kosovo.md">100</a> | 7.4k | 🟢 <a href="../developers/kosovo.md">1,000</a> | 🟡 <a href="../contributors/kosovo.md">522</a> |
 | 🇸🇲 <a href="../san-marino.md">San Marino</a> | 🟡 <a href="../san-marino.md">100</a> | 1.0k | 🟢 <a href="../developers/san-marino.md">129</a> | 🟢 <a href="../contributors/san-marino.md">58</a> |
 | 🇻🇦 <a href="../vatican-city.md">Vatican City</a> | 🟢 <a href="../vatican-city.md">100</a> | 441 | 🟢 <a href="../developers/vatican-city.md">100</a> | 🟢 <a href="../contributors/vatican-city.md">42</a> |
 
@@ -129,16 +129,16 @@ Every country of Europe side by side. Select a count to open that ranking; the d
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇵🇱 <a href="../poland.md">Poland</a> | 🟢 <a href="../poland.md">100</a> | 1.1M | 🟡 <a href="../developers/poland.md">1,000</a> | 🟡 <a href="../contributors/poland.md">742</a> |
-| 🇺🇦 <a href="../ukraine.md">Ukraine</a> | 🟢 <a href="../ukraine.md">100</a> | 600k | 🟡 <a href="../developers/ukraine.md">1,000</a> | 🟡 <a href="../contributors/ukraine.md">643</a> |
-| 🇷🇴 <a href="../romania.md">Romania</a> | 🟢 <a href="../romania.md">100</a> | 480k | 🟡 <a href="../developers/romania.md">1,000</a> | 🟡 <a href="../contributors/romania.md">696</a> |
-| 🇨🇿 <a href="../czechia.md">Czechia</a> | 🟢 <a href="../czechia.md">100</a> | 394k | 🟡 <a href="../developers/czechia.md">1,000</a> | 🟡 <a href="../contributors/czechia.md">826</a> |
-| 🇷🇺 <a href="../russia.md">Russia</a> | 🟢 <a href="../russia.md">100</a> | 390k | 🟡 <a href="../developers/russia.md">1,000</a> | 🟡 <a href="../contributors/russia.md">674</a> |
-| 🇧🇬 <a href="../bulgaria.md">Bulgaria</a> | 🟢 <a href="../bulgaria.md">100</a> | 251k | 🟡 <a href="../developers/bulgaria.md">1,000</a> | 🟡 <a href="../contributors/bulgaria.md">741</a> |
-| 🇭🇺 <a href="../hungary.md">Hungary</a> | 🟢 <a href="../hungary.md">100</a> | 184k | 🟡 <a href="../developers/hungary.md">1,000</a> | 🟡 <a href="../contributors/hungary.md">729</a> |
-| 🇧🇾 <a href="../belarus.md">Belarus</a> | 🟢 <a href="../belarus.md">100</a> | 135k | 🟡 <a href="../developers/belarus.md">1,000</a> | 🟡 <a href="../contributors/belarus.md">539</a> |
-| 🇸🇰 <a href="../slovakia.md">Slovakia</a> | 🟢 <a href="../slovakia.md">100</a> | 114k | 🟡 <a href="../developers/slovakia.md">1,000</a> | 🟡 <a href="../contributors/slovakia.md">660</a> |
-| 🇲🇩 <a href="../moldova.md">Moldova</a> | 🟢 <a href="../moldova.md">100</a> | 40k | 🟡 <a href="../developers/moldova.md">1,000</a> | 🟡 <a href="../contributors/moldova.md">569</a> |
+| 🇵🇱 <a href="../poland.md">Poland</a> | 🟢 <a href="../poland.md">100</a> | 1.1M | 🟡 <a href="../developers/poland.md">1,000</a> | 🟡 <a href="../contributors/poland.md">751</a> |
+| 🇺🇦 <a href="../ukraine.md">Ukraine</a> | 🟢 <a href="../ukraine.md">100</a> | 601k | 🟡 <a href="../developers/ukraine.md">1,000</a> | 🟡 <a href="../contributors/ukraine.md">648</a> |
+| 🇷🇴 <a href="../romania.md">Romania</a> | 🟢 <a href="../romania.md">100</a> | 480k | 🟡 <a href="../developers/romania.md">1,000</a> | 🟡 <a href="../contributors/romania.md">704</a> |
+| 🇨🇿 <a href="../czechia.md">Czechia</a> | 🟢 <a href="../czechia.md">100</a> | 394k | 🟡 <a href="../developers/czechia.md">1,000</a> | 🟡 <a href="../contributors/czechia.md">834</a> |
+| 🇷🇺 <a href="../russia.md">Russia</a> | 🟢 <a href="../russia.md">100</a> | 390k | 🟡 <a href="../developers/russia.md">1,000</a> | 🟡 <a href="../contributors/russia.md">681</a> |
+| 🇧🇬 <a href="../bulgaria.md">Bulgaria</a> | 🟢 <a href="../bulgaria.md">100</a> | 251k | 🟡 <a href="../developers/bulgaria.md">1,000</a> | 🟡 <a href="../contributors/bulgaria.md">747</a> |
+| 🇭🇺 <a href="../hungary.md">Hungary</a> | 🟢 <a href="../hungary.md">100</a> | 184k | 🟡 <a href="../developers/hungary.md">1,000</a> | 🟡 <a href="../contributors/hungary.md">737</a> |
+| 🇧🇾 <a href="../belarus.md">Belarus</a> | 🟢 <a href="../belarus.md">100</a> | 135k | 🟡 <a href="../developers/belarus.md">1,000</a> | 🟡 <a href="../contributors/belarus.md">546</a> |
+| 🇸🇰 <a href="../slovakia.md">Slovakia</a> | 🟢 <a href="../slovakia.md">100</a> | 114k | 🟡 <a href="../developers/slovakia.md">1,000</a> | 🟡 <a href="../contributors/slovakia.md">668</a> |
+| 🇲🇩 <a href="../moldova.md">Moldova</a> | 🟢 <a href="../moldova.md">100</a> | 40k | 🟡 <a href="../developers/moldova.md">1,000</a> | 🟡 <a href="../contributors/moldova.md">572</a> |
 
 
 ---

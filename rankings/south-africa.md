@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 647</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 655</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,15 +81,15 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/NetherSX2-patch"><b>Trixarian/NetherSX2-patch</b></a><br><sub>Continuation of NetherSX2 based on AetherSX2 4248</sub></td>
-<td align="right"><b>2,875</b></td>
-<td align="right">109</td>
+<td align="right"><b>2,884</b></td>
+<td align="right">110</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/sannies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannies/mp4parser"><b>sannies/mp4parser</b></a><br><sub>A Java API to read, write and create MP4 files</sub></td>
-<td align="right"><b>2,793</b></td>
-<td align="right">569</td>
+<td align="right"><b>2,792</b></td>
+<td align="right">568</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/TCNOco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TCNOco/TcNo-Acc-Switcher"><b>TCNOco/TcNo-Acc-Switcher</b></a><br><sub>A Super-fast account switcher for Steam, Battle.net, Epic Games, Origin, Riot, Ubisoft and many others!</sub></td>
-<td align="right"><b>2,425</b></td>
+<td align="right"><b>2,427</b></td>
 <td align="right">169</td>
 <td>Go</td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/rossmacarthur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rossmacarthur/sheldon"><b>rossmacarthur/sheldon</b></a><br><sub>:bowtie: Fast, configurable, shell plugin manager</sub></td>
-<td align="right"><b>1,621</b></td>
+<td align="right"><b>1,623</b></td>
 <td align="right">25</td>
 <td>Rust</td>
 </tr>
@@ -145,14 +145,14 @@
 <td align="right">18</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/snoop"><b>alexmojaki/snoop</b></a><br><sub>A powerful set of Python debugging tools, based on PySnooper</sub></td>
 <td align="right"><b>1,463</b></td>
-<td align="right">43</td>
+<td align="right">42</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/NetherSX2-classic"><b>Trixarian/NetherSX2-classic</b></a><br><sub>Continuation of NetherSX2 based on AetherSX2 3668</sub></td>
-<td align="right"><b>1,271</b></td>
-<td align="right">43</td>
+<td align="right"><b>1,273</b></td>
+<td align="right">44</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -740,7 +740,7 @@
 | Dart | 5 | █▊ | 7.2k | #6 <a href="https://github.com/FilledStacks/flutter-tutorials">FilledStacks/flutter-tutorials</a> |
 | Java | 5 | █▊ | 5.1k | #10 <a href="https://github.com/sannies/mp4parser">sannies/mp4parser</a> |
 | Shell | 4 | █▍ | 8.7k | #5 <a href="https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker">mitchellkrogza/nginx-ultimate-bad-bot-b…</a> |
-| HTML | 3 | █ | 4.6k | #9 <a href="https://github.com/Trixarian/NetherSX2-patch">Trixarian/NetherSX2-patch</a> |
+| HTML | 3 | █ | 4.7k | #9 <a href="https://github.com/Trixarian/NetherSX2-patch">Trixarian/NetherSX2-patch</a> |
 | Go | 3 | █ | 4.1k | #12 <a href="https://github.com/TCNOco/TcNo-Acc-Switcher">TCNOco/TcNo-Acc-Switcher</a> |
 | PHP | 3 | █ | 1.5k | #50 <a href="https://github.com/darrenjacoby/intervention">darrenjacoby/intervention</a> |
 | C# | 3 | █ | 1.4k | #52 <a href="https://github.com/FortuneN/FineCodeCoverage">FortuneN/FineCodeCoverage</a> |

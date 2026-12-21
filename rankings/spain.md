@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/spain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 726</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/spain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 735</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.2M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ES.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.2M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ES.json">JSON</a>
 
 </div>
 
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/krakjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krakjoe/pthreads"><b>krakjoe/pthreads</b></a> <sub>archived</sub><br><sub>Threading for PHP - Share Nothing, Do Everything :)</sub></td>
-<td align="right"><b>3,440</b></td>
+<td align="right"><b>3,439</b></td>
 <td align="right">492</td>
 <td>C</td>
 </tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/pwntester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwntester/octo.nvim"><b>pwntester/octo.nvim</b></a><br><sub>Edit and review GitHub issues and pull requests from the comfort of your favorite editor</sub></td>
-<td align="right"><b>3,427</b></td>
+<td align="right"><b>3,428</b></td>
 <td align="right">253</td>
 <td>Lua</td>
 </tr>
@@ -683,30 +683,30 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/guillermolg00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guillermolg00/morphicons"><b>guillermolg00/morphicons</b></a><br><sub>Any icon morphs into any other — universal morphing for stroke-based icons with spring physics. Zero dependencies, ~7 K…</sub></td>
-<td align="right"><b>3,318</b></td>
-<td align="right">106</td>
+<td align="right"><b>3,327</b></td>
+<td align="right">107</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/six2dez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/six2dez/OneListForAll"><b>six2dez/OneListForAll</b></a><br><sub>Rockyou for web fuzzing</sub></td>
-<td align="right"><b>3,313</b></td>
+<td align="right"><b>3,315</b></td>
 <td align="right">543</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/TheCruZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheCruZ/kdmapper"><b>TheCruZ/kdmapper</b></a><br><sub>KDMapper is a simple tool that exploits iqvw64e.sys Intel driver to manually map non-signed drivers in memory</sub></td>
+<td align="right"><b>3,284</b></td>
+<td align="right">697</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/moncho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moncho/dry"><b>moncho/dry</b></a><br><sub>dry - A Docker manager for the terminal &#64;</sub></td>
 <td align="right"><b>3,283</b></td>
 <td align="right">103</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/TheCruZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheCruZ/kdmapper"><b>TheCruZ/kdmapper</b></a><br><sub>KDMapper is a simple tool that exploits iqvw64e.sys Intel driver to manually map non-signed drivers in memory</sub></td>
-<td align="right"><b>3,281</b></td>
-<td align="right">696</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -718,8 +718,8 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/pedroCabrera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedroCabrera/PyFlow"><b>pedroCabrera/PyFlow</b></a><br><sub>Visual scripting framework for python</sub></td>
-<td align="right"><b>3,200</b></td>
-<td align="right">387</td>
+<td align="right"><b>3,201</b></td>
+<td align="right">386</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,200 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,201 stars; 150 attributed candidates are tracked.
 - 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

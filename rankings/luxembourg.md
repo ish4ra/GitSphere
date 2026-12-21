@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 617</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 622</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,15 +67,15 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/ddns-updater"><b>qdm12/ddns-updater</b></a><br><sub>Container to update DNS records periodically with WebUI for many DNS providers</sub></td>
-<td align="right"><b>3,314</b></td>
-<td align="right">292</td>
+<td align="right"><b>3,322</b></td>
+<td align="right">291</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/keepassium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keepassium/KeePassium"><b>keepassium/KeePassium</b></a><br><sub>KeePass-compatible password manager for iOS and macOS</sub></td>
-<td align="right"><b>1,788</b></td>
-<td align="right">156</td>
+<td align="right"><b>1,793</b></td>
+<td align="right">154</td>
 <td>Swift</td>
 </tr>
 <tr>

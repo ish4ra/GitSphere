@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 729</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 735</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/trickster0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trickster0/OffensiveRust"><b>trickster0/OffensiveRust</b></a><br><sub>Rust Weaponization for Red Team Engagements.</sub></td>
-<td align="right"><b>3,042</b></td>
-<td align="right">339</td>
+<td align="right"><b>3,044</b></td>
+<td align="right">338</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -186,35 +186,35 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/smartHomeHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smartHomeHub/SmartIR"><b>smartHomeHub/SmartIR</b></a><br><sub>Home Assistant integration to manage climate systems, TVs, fans and lights using IR/RF controllers. Compatible with Bro…</sub></td>
-<td align="right"><b>2,888</b></td>
-<td align="right">1,260</td>
+<td align="right"><b>2,889</b></td>
+<td align="right">1,258</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/lipis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lipis/bootstrap-social"><b>lipis/bootstrap-social</b></a><br><sub>:couple: Social Sign-In Buttons for Bootstrap</sub></td>
-<td align="right"><b>2,881</b></td>
+<td align="right"><b>2,882</b></td>
 <td align="right">781</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Cranot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cranot/claude-code-guide"><b>Cranot/claude-code-guide</b></a><br><sub>The Complete Claude Code CLI Guide - Live &amp; Auto-Updated Every 2 Days</sub></td>
-<td align="right"><b>2,866</b></td>
+<td align="right"><b>2,865</b></td>
 <td align="right">311</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/vorillaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vorillaz/devicons"><b>vorillaz/devicons</b></a><br><sub>devicons - Crisp and clear logos &amp; icons for developers.</sub></td>
-<td align="right"><b>2,808</b></td>
-<td align="right">210</td>
+<td align="right"><b>2,809</b></td>
+<td align="right">209</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/kickthemout"><b>k4m4/kickthemout</b></a><br><sub>💤 Kick devices off your network by performing an ARP Spoof attack.</sub></td>
-<td align="right"><b>2,693</b></td>
+<td align="right"><b>2,694</b></td>
 <td align="right">441</td>
 <td>Python</td>
 </tr>
@@ -249,42 +249,42 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/ggozad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggozad/oterm"><b>ggozad/oterm</b></a><br><sub>the terminal client for LLMs</sub></td>
-<td align="right"><b>2,451</b></td>
+<td align="right"><b>2,453</b></td>
 <td align="right">142</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Achno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Achno/gowall"><b>Achno/gowall</b></a><br><sub>A tool to convert a Wallpaper&#39;s color scheme / palette, OCR with VLM&#39;s Traditional &amp; Hybrid, Image Compression ,color p…</sub></td>
-<td align="right"><b>2,331</b></td>
+<td align="right"><b>2,347</b></td>
 <td align="right">39</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AAndyProgram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AAndyProgram/SCrawler"><b>AAndyProgram/SCrawler</b></a><br><sub>🏳️🌈 Media downloader from any sites, including Twitter, Reddit, Instagram, BlueSky, TikTok, Threads, Facebook, OnlyFa…</sub></td>
-<td align="right"><b>2,291</b></td>
+<td align="right"><b>2,292</b></td>
 <td align="right">157</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/jiawanlong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiawanlong/Cesium-Examples"><b>jiawanlong/Cesium-Examples</b></a><br><sub>CesiumJS2026年最新Examples，200多个原生示例：自定义纹理、地形开挖、可视域分析、洪水淹没、缓冲分析、日照分析、方量分析、通透分析、剖面、单体化、视频融合、视频投射、雨雪雾、天空盒、场景出图、体积云、闪电、视锥体、雷达…</sub></td>
-<td align="right"><b>2,246</b></td>
+<td align="right"><b>2,249</b></td>
 <td align="right">498</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/brightio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brightio/penelope"><b>brightio/penelope</b></a><br><sub>Penelope Shell Handler</sub></td>
-<td align="right"><b>2,243</b></td>
-<td align="right">250</td>
+<td align="right"><b>2,247</b></td>
+<td align="right">252</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/skorokithakis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skorokithakis/shortuuid"><b>skorokithakis/shortuuid</b></a><br><sub>A generator library for concise, unambiguous and URL-safe UUIDs.</sub></td>
-<td align="right"><b>2,198</b></td>
+<td align="right"><b>2,199</b></td>
 <td align="right">125</td>
 <td>Python</td>
 </tr>
@@ -298,21 +298,21 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/charkost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charkost/prosopite"><b>charkost/prosopite</b></a><br><sub>Rails N+1 queries auto-detection with zero false positives / false negatives</sub></td>
-<td align="right"><b>1,931</b></td>
-<td align="right">64</td>
+<td align="right"><b>1,930</b></td>
+<td align="right">65</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/daviwil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daviwil/emacs-from-scratch"><b>daviwil/emacs-from-scratch</b></a><br><sub>An example of a fully custom Emacs configuration developed live on YouTube!</sub></td>
-<td align="right"><b>1,919</b></td>
+<td align="right"><b>1,920</b></td>
 <td align="right">307</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/PS5SX2"><b>Swordpdf/PS5SX2</b></a><br><sub>A port of PCSX2 for PS5</sub></td>
-<td align="right"><b>1,746</b></td>
+<td align="right"><b>1,751</b></td>
 <td align="right">157</td>
 <td>C++</td>
 </tr>
@@ -326,8 +326,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/gasmask"><b>twelvesec/gasmask</b></a><br><sub>Information gathering tool - OSINT</sub></td>
-<td align="right"><b>1,537</b></td>
-<td align="right">178</td>
+<td align="right"><b>1,539</b></td>
+<td align="right">179</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -340,21 +340,21 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/bitloops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda"><b>bitloops/ddd-hexagonal-cqrs-es-eda</b></a><br><sub>Complete working example of using Domain Driven Design (DDD), Hexagonal Architecture, CQRS, Event Sourcing (ES), Event…</sub></td>
-<td align="right"><b>1,455</b></td>
+<td align="right"><b>1,454</b></td>
 <td align="right">126</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/wheremyfoodat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wheremyfoodat/Panda3DS"><b>wheremyfoodat/Panda3DS</b></a><br><sub>HLE 3DS emulator</sub></td>
-<td align="right"><b>1,422</b></td>
+<td align="right"><b>1,423</b></td>
 <td align="right">95</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/dspinellis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dspinellis/latex-advice"><b>dspinellis/latex-advice</b></a><br><sub>Advice for writing LaTeX documents</sub></td>
-<td align="right"><b>1,289</b></td>
+<td align="right"><b>1,290</b></td>
 <td align="right">132</td>
 <td>TeX</td>
 </tr>
@@ -743,7 +743,7 @@
 | CSS | 3 | █▍ | 20k | #3 <a href="https://github.com/Chalarangelo/30-seconds-of-css">Chalarangelo/30-seconds-of-css</a> |
 | HTML | 3 | █▍ | 16k | #5 <a href="https://github.com/lipis/flag-icons">lipis/flag-icons</a> |
 | Java | 3 | █▍ | 4.3k | #29 <a href="https://github.com/chrisk44/Hijacker">chrisk44/Hijacker</a> |
-| Rust | 2 | ▉ | 5.5k | #22 <a href="https://github.com/trickster0/OffensiveRust">trickster0/OffensiveRust</a> |
+| Rust | 2 | ▉ | 5.6k | #22 <a href="https://github.com/trickster0/OffensiveRust">trickster0/OffensiveRust</a> |
 | Ruby | 2 | ▉ | 3.6k | #40 <a href="https://github.com/charkost/prosopite">charkost/prosopite</a> |
 | PHP | 2 | ▉ | 3.5k | #32 <a href="https://github.com/Chalarangelo/30-seconds-of-php">Chalarangelo/30-seconds-of-php</a> |
 | Emacs Lisp | 2 | ▉ | 2.8k | #41 <a href="https://github.com/daviwil/emacs-from-scratch">daviwil/emacs-from-scratch</a> |

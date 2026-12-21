@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-korea.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 725</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-korea.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;976k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;976k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KR.json">JSON</a>
 
 </div>
 
@@ -606,22 +606,22 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/leehosung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leehosung/awesome-devteam"><b>leehosung/awesome-devteam</b></a><br><sub>좋은 개발팀을 만드는데 도움이 되는 자료</sub></td>
-<td align="right"><b>3,393</b></td>
+<td align="right"><b>3,392</b></td>
 <td align="right">291</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/kordoc"><b>chrisryugj/kordoc</b></a><br><sub>📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CL…</sub></td>
-<td align="right"><b>3,357</b></td>
-<td align="right">587</td>
+<td align="right"><b>3,369</b></td>
+<td align="right">591</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/devxoul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devxoul/URLNavigator"><b>devxoul/URLNavigator</b></a><br><sub>⛵️ Elegant URL Routing for Swift</sub></td>
 <td align="right"><b>3,338</b></td>
-<td align="right">298</td>
+<td align="right">297</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/deep-diver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deep-diver/LLM-As-Chatbot"><b>deep-diver/LLM-As-Chatbot</b></a><br><sub>LLM as a Chatbot Service</sub></td>
-<td align="right"><b>3,311</b></td>
+<td align="right"><b>3,310</b></td>
 <td align="right">373</td>
 <td>Python</td>
 </tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/milooy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milooy/remote-or-flexible-work-company-in-korea"><b>milooy/remote-or-flexible-work-company-in-korea</b></a><br><sub>한국에서 원격근무 혹은 자율출퇴근이 되는 회사 리스트를 아카이브합니다</sub></td>
 <td align="right"><b>3,280</b></td>
-<td align="right">297</td>
+<td align="right">296</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -655,29 +655,29 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/minar09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minar09/awesome-virtual-try-on"><b>minar09/awesome-virtual-try-on</b></a><br><sub>A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on.</sub></td>
-<td align="right"><b>3,238</b></td>
-<td align="right">386</td>
+<td align="right"><b>3,239</b></td>
+<td align="right">388</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/hyochan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyochan/react-native-iap"><b>hyochan/react-native-iap</b></a> <sub>archived</sub><br><sub>Moved to the OpenIAP monorepo: github.com/hyodotdev/openiap (libraries/react-native-iap). In App Purchase module for Re…</sub></td>
-<td align="right"><b>3,217</b></td>
+<td align="right"><b>3,216</b></td>
 <td align="right">681</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/mast3r"><b>naver/mast3r</b></a><br><sub>Grounding Image Matching in 3D with MASt3R</sub></td>
-<td align="right"><b>3,203</b></td>
+<td align="right"><b>3,204</b></td>
 <td align="right">294</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/gajae-code"><b>Yeachan-Heo/gajae-code</b></a><br><sub>Gajae Code MVP</sub></td>
-<td align="right"><b>3,187</b></td>
-<td align="right">464</td>
+<td align="right"><b>3,194</b></td>
+<td align="right">467</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -690,8 +690,8 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/kyujin-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyujin-cho/pixel-volte-patch"><b>kyujin-cho/pixel-volte-patch</b></a><br><sub>Pixel IMS: Rootless replacement for Tensor Pixel VoLTE patch</sub></td>
-<td align="right"><b>3,172</b></td>
-<td align="right">235</td>
+<td align="right"><b>3,177</b></td>
+<td align="right">238</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -711,8 +711,8 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/dahlia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dahlia/awesome-sqlalchemy"><b>dahlia/awesome-sqlalchemy</b></a><br><sub>A curated list of awesome tools for SQLAlchemy</sub></td>
-<td align="right"><b>3,073</b></td>
-<td align="right">172</td>
+<td align="right"><b>3,074</b></td>
+<td align="right">170</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"CA","name":"Canada","slug":"canada"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":8220,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":111,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":102,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":8220,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":111,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":102,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOR1kXog","name":"claw-code","nameWithOwner":"ultraworkers/claw-code","url":"https://github.com/ultraworkers/claw-code","description":"An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.","stars":194203,"forks":106530,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-03-31T08:58:08Z","pushedAt":"2026-12-21T23:04:37Z","archived":false,"owner":{"login":"ultraworkers","name":"Ultraworkers - ULW","type":"Organization","url":"https://github.com/ultraworkers","location":"Canada","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDcxMTE0MjE=","name":"Front-End-Checklist","nameWithOwner":"thedaviddias/Front-End-Checklist","url":"https://github.com/thedaviddias/Front-End-Checklist","description":"🗂 The essential checklist for modern web development, for humans and AI agents","stars":75064,"forks":6775,"primaryLanguage":"MDX","license":{"spdxId":"MIT"},"createdAt":"2017-10-16T10:12:36Z","pushedAt":"2026-12-06T02:09:53Z","archived":false,"owner":{"login":"thedaviddias","name":"David Dias","type":"User","url":"https://github.com/thedaviddias","location":"Toronto, Canada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk5NTk5NTQwMw==","name":"umap","nameWithOwner":"lmcinnes/umap","url":"https://github.com/lmcinnes/umap","description":"Uniform Manifold Approximation and Projection","stars":8356,"forks":914,"primaryLanguage":"Python","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2017-07-02T01:11:17Z","pushedAt":"2026-12-19T01:07:43Z","archived":false,"owner":{"login":"lmcinnes","name":"Leland McInnes","type":"User","url":"https://github.com/lmcinnes","location":"Ottawa, Ontario, Canada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMTM5MTIzNjA=","name":"microbundle","nameWithOwner":"developit/microbundle","url":"https://github.com/developit/microbundle","description":"📦 Zero-configuration bundler for tiny modules.","stars":8220,"forks":361,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2017-12-11T21:51:02Z","pushedAt":"2026-02-01T19:24:38Z","archived":false,"owner":{"login":"developit","name":"Jason Miller","type":"User","url":"https://github.com/developit","location":"Hamilton, Ontario, Canada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "7e97cdd21b2aaff9",
-"updatedAt": "2026-12-21T23:15:17.449Z",
+"contentHash": "5e8ba971c67948ee",
+"updatedAt": "2026-12-21T23:56:58.898Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-21T23:15:17.449Z"
+"generatedAt": "2026-12-21T23:56:58.898Z"
 }
