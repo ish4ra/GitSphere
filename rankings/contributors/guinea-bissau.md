@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GW.json">JSON</a>
 
 </div>
 
@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/abduramanedjalo06"><img src="https://avatars.githubusercontent.com/u/313614596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abduramanedjalo06"><b>Abduramane Djaló</b></a><br><sub>&#64;abduramanedjalo06 · 0 followers</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">52</td>
+<td align="right"><b>56</b></td>
+<td align="right">54</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

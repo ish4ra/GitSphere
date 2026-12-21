@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">73</td>
+<td align="right">83</td>
 <td><sub>Vatican</sub></td>
 </tr>
 <tr>

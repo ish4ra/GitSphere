@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
 
 </div>
 
@@ -143,6 +143,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/rascoop"><img src="https://avatars.githubusercontent.com/u/276458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rascoop"><b>Richard Scoop</b></a><br><sub>&#64;rascoop · 33 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/mvdgun"><img src="https://avatars.githubusercontent.com/u/51729581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvdgun"><b>Mauro van der Gun</b></a><br><sub>&#64;mvdgun · 3 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">12</td>
@@ -151,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/bnza-io"><img src="https://avatars.githubusercontent.com/u/266444083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bnza-io"><b>BNZA Ecosystem</b></a><br><sub>&#64;bnza-io · 0 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">15</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Cyrusbrands"><img src="https://avatars.githubusercontent.com/u/128732391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cyrusbrands"><b>Suryc</b></a><br><sub>&#64;Cyrusbrands · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">15</td>
@@ -169,7 +178,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/05v"><img src="https://avatars.githubusercontent.com/u/64431087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/05v"><b>Vlad Verheij</b></a><br><sub>&#64;05v · 3 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
@@ -178,19 +187,10 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Whale-io"><img src="https://avatars.githubusercontent.com/u/273111313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Whale-io"><b>Whale.io</b></a><br><sub>&#64;Whale-io · 34 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/rascoop"><img src="https://avatars.githubusercontent.com/u/276458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rascoop"><b>Richard Scoop</b></a><br><sub>&#64;rascoop · 33 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -379,7 +379,7 @@
 | 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **628** | #1 |
 | 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **136** | #2 |
 | 🥉 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **88** | #3 |
-| 4 | [Mauro van der Gun](https://github.com/mvdgun) <sub>&#64;mvdgun</sub> | **7** | #14 |
+| 4 | [Mauro van der Gun](https://github.com/mvdgun) <sub>&#64;mvdgun</sub> | **7** | #15 |
 | 5 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **6** | #6 |
 | 6 | [Anibal Ojeda](https://github.com/anibalojeda) <sub>&#64;anibalojeda</sub> | **6** | #8 |
 | 7 | [Richard Scoop](https://github.com/rscoopcur) <sub>&#64;rscoopcur</sub> | **4** | #13 |
@@ -413,7 +413,7 @@
 | 5 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **2** | #6 |
 | 6 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **1** | #3 |
 | 7 | [marc hoffman](https://github.com/dwarfland) <sub>&#64;dwarfland</sub> | **1** | #4 |
-| 8 | [Vlad Verheij](https://github.com/05v) <sub>&#64;05v</sub> | **1** | #17 |
+| 8 | [Vlad Verheij](https://github.com/05v) <sub>&#64;05v</sub> | **1** | #18 |
 | 9 | [Joscelin Trouwborst](https://github.com/JoscTr) <sub>&#64;JoscTr</sub> | **1** | #33 |
 
 </details>

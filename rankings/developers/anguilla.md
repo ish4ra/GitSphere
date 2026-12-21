@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>25</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>25</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AI.json">JSON</a>
 
 </div>
 
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/Ideora2026"><img src="https://avatars.githubusercontent.com/u/21557155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ideora2026"><b>Ideora</b></a><br><sub>&#64;Ideora2026</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">197</td>
+<td align="right">198</td>
 <td><sub>Anguilla</sub></td>
 </tr>
 <tr>

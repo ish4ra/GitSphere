@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 538</sub> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 540</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>538</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;60k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>540</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;60k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BF.json">JSON</a>
 
 </div>
 
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/bencohero"><img src="https://avatars.githubusercontent.com/u/70469429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bencohero"><b>bencohero</b></a><br><sub>&#64;bencohero · 1 followers</sub></td>
+<td><a href="https://github.com/bencohero"><img src="https://avatars.githubusercontent.com/u/70469429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bencohero"><b>bencohero</b></a><br><sub>&#64;bencohero · 0 followers</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">98</td>
 <td align="right">4</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–538
+### Ranks 101–540
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–538</b></summary>
+<summary><b>Ranks 501–540</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1380,14 +1380,16 @@
 | 528 | [gtlCode.](https://github.com/gtlCode) <sub>&#64;gtlCode</sub> | **1** | 0 | 0 | 0 | 0 |
 | 529 | [Konfe josué](https://github.com/konfepauline-boop) <sub>&#64;konfepauline-boop</sub> | **1** | 0 | 0 | 0 | 1 |
 | 530 | [lanayatech](https://github.com/lanayatech) <sub>&#64;lanayatech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 531 | [sidoine-dev](https://github.com/Ulqui-dev) <sub>&#64;Ulqui-dev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 532 | [Youn100fo](https://github.com/YounGH2019) <sub>&#64;YounGH2019</sub> | **1** | 0 | 0 | 0 | 0 |
-| 533 | [Ali SANA](https://github.com/alisanaa) <sub>&#64;alisanaa</sub> | **1** | 0 | 0 | 0 | 0 |
-| 534 | [Leo](https://github.com/Leonard0AKOBA) <sub>&#64;Leonard0AKOBA</sub> | **1** | 0 | 0 | 0 | 0 |
-| 535 | [Masotouo](https://github.com/Masotouo) <sub>&#64;Masotouo</sub> | **1** | 0 | 0 | 0 | 0 |
-| 536 | [Ousséni OUEDRAOGO](https://github.com/moeilab) <sub>&#64;moeilab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 537 | [BORO SIMON](https://github.com/simonboro-svs) <sub>&#64;simonboro-svs</sub> | **1** | 0 | 0 | 0 | 0 |
-| 538 | [THeBID](https://github.com/thebid-sarl) <sub>&#64;thebid-sarl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 531 | [Safia](https://github.com/safiatououedraogo809-boop) <sub>&#64;safiatououedraogo809-boop</sub> | **1** | 0 | 0 | 0 | 0 |
+| 532 | [SK Multi-Service](https://github.com/SKmulti-service) <sub>&#64;SKmulti-service</sub> | **1** | 0 | 0 | 0 | 0 |
+| 533 | [sidoine-dev](https://github.com/Ulqui-dev) <sub>&#64;Ulqui-dev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 534 | [Youn100fo](https://github.com/YounGH2019) <sub>&#64;YounGH2019</sub> | **1** | 0 | 0 | 0 | 0 |
+| 535 | [Ali SANA](https://github.com/alisanaa) <sub>&#64;alisanaa</sub> | **1** | 0 | 0 | 0 | 0 |
+| 536 | [Leo](https://github.com/Leonard0AKOBA) <sub>&#64;Leonard0AKOBA</sub> | **1** | 0 | 0 | 0 | 0 |
+| 537 | [Masotouo](https://github.com/Masotouo) <sub>&#64;Masotouo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 538 | [Ousséni OUEDRAOGO](https://github.com/moeilab) <sub>&#64;moeilab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 539 | [BORO SIMON](https://github.com/simonboro-svs) <sub>&#64;simonboro-svs</sub> | **1** | 0 | 0 | 0 | 0 |
+| 540 | [THeBID](https://github.com/thebid-sarl) <sub>&#64;thebid-sarl</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1451,10 +1453,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 859 of 1,056 discovered developers (197 awaiting measurement).
+- **Measured:** 867 of 1,056 discovered developers (189 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 97 of 115 in round 1.
+- **Location discovery:** term 100 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

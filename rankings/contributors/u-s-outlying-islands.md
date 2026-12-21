@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;215 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;216 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UM.json">JSON</a>
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/OgJAkFy8"><img src="https://avatars.githubusercontent.com/u/7261888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OgJAkFy8"><b>Erik JA</b></a><br><sub>&#64;OgJAkFy8 · 4 followers</sub></td>
-<td align="right"><b>13</b></td>
+<td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td align="right">4</td>
 <td align="right">0</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 744</sub></a> |
+| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 751</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/soxoj"><img src="https://avatars.githubusercontent.com/u/31013580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soxoj"><b>Soxoj</b></a><br><sub>&#64;soxoj</sub></td>
-<td align="right"><b>2,455</b></td>
+<td align="right"><b>2,454</b></td>
 <td align="right">116</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/jadjoubran"><img src="https://avatars.githubusercontent.com/u/2265232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jadjoubran"><b>Jad Joubran</b></a><br><sub>&#64;jadjoubran</sub></td>
-<td align="right"><b>1,955</b></td>
+<td align="right"><b>1,954</b></td>
 <td align="right">168</td>
 <td><sub>Amsterdam, the Netherlands</sub></td>
 </tr>
@@ -1042,25 +1042,25 @@
 | 400 | [Rob Gloudemans](https://github.com/Crinsane) <sub>&#64;Crinsane</sub> | **301** | 40 | <sub>The Netherlands</sub> |
 | 401 | [Christoph Pfrommer](https://github.com/Pfrommer1982) <sub>&#64;Pfrommer1982</sub> | **301** | 19 | <sub>The Netherlands</sub> |
 | 402 | [Paulo Pires](https://github.com/paulohp) <sub>&#64;paulohp</sub> | **300** | 177 | <sub>Den Haag, NL</sub> |
-| 403 | [Dmitry Orlov](https://github.com/mosquito) <sub>&#64;mosquito</sub> | **299** | 227 | <sub>Netherlands</sub> |
-| 404 | [Anton Sizikov](https://github.com/asizikov) <sub>&#64;asizikov</sub> | **299** | 78 | <sub>The Netherlands, Amsterdam</sub> |
-| 405 | [Julian Emir B.](https://github.com/emirhanai) <sub>&#64;emirhanai</sub> | **299** | 54 | <sub>Rotterdam, Netherlands</sub> |
-| 406 | [Marcos Barbero](https://github.com/marcosbarbero) <sub>&#64;marcosbarbero</sub> | **298** | 139 | <sub>The Netherlands</sub> |
-| 407 | [Eduard van Valkenburg](https://github.com/eavanvalkenburg) <sub>&#64;eavanvalkenburg</sub> | **298** | 96 | <sub>Netherlands</sub> |
-| 408 | [Panagiotis Ganelis](https://github.com/PanGan21) <sub>&#64;PanGan21</sub> | **296** | 124 | <sub>Amsterdam, The Netherlands</sub> |
+| 403 | [Eduard van Valkenburg](https://github.com/eavanvalkenburg) <sub>&#64;eavanvalkenburg</sub> | **300** | 96 | <sub>Netherlands</sub> |
+| 404 | [Dmitry Orlov](https://github.com/mosquito) <sub>&#64;mosquito</sub> | **299** | 227 | <sub>Netherlands</sub> |
+| 405 | [Anton Sizikov](https://github.com/asizikov) <sub>&#64;asizikov</sub> | **299** | 78 | <sub>The Netherlands, Amsterdam</sub> |
+| 406 | [Julian Emir B.](https://github.com/emirhanai) <sub>&#64;emirhanai</sub> | **299** | 54 | <sub>Rotterdam, Netherlands</sub> |
+| 407 | [Marcos Barbero](https://github.com/marcosbarbero) <sub>&#64;marcosbarbero</sub> | **298** | 139 | <sub>The Netherlands</sub> |
+| 408 | [Panagiotis Ganelis](https://github.com/PanGan21) <sub>&#64;PanGan21</sub> | **297** | 124 | <sub>Amsterdam, The Netherlands</sub> |
 | 409 | [Remco Verhoef](https://github.com/nl5887) <sub>&#64;nl5887</sub> | **296** | 66 | <sub>Netherlands</sub> |
 | 410 | [Georgios Gousios](https://github.com/gousiosg) <sub>&#64;gousiosg</sub> | **295** | 36 | <sub>Delft, The Netherlands</sub> |
 | 411 | [Gabriel Weymouth](https://github.com/weymouth) <sub>&#64;weymouth</sub> | **295** | 29 | <sub>Delft, NL</sub> |
 | 412 | [Felienne Hermans](https://github.com/Felienne) <sub>&#64;Felienne</sub> | **293** | 39 | <sub>Netherlands</sub> |
-| 413 | [Leon van den Beukel](https://github.com/leonvandenbeukel) <sub>&#64;leonvandenbeukel</sub> | **293** | 32 | <sub>Netherlands</sub> |
-| 414 | [Evandro Leopoldino Gonçalves](https://github.com/EvandroLG) <sub>&#64;EvandroLG</sub> | **292** | 181 | <sub>Amsterdam, Netherlands</sub> |
-| 415 | [Guido Zuidhof](https://github.com/gzuidhof) <sub>&#64;gzuidhof</sub> | **292** | 129 | <sub>The Netherlands</sub> |
-| 416 | [Martijn Walraven](https://github.com/martijnwalraven) <sub>&#64;martijnwalraven</sub> | **292** | 38 | <sub>Amsterdam, The Netherlands</sub> |
+| 413 | [Martijn Walraven](https://github.com/martijnwalraven) <sub>&#64;martijnwalraven</sub> | **293** | 38 | <sub>Amsterdam, The Netherlands</sub> |
+| 414 | [Leon van den Beukel](https://github.com/leonvandenbeukel) <sub>&#64;leonvandenbeukel</sub> | **293** | 32 | <sub>Netherlands</sub> |
+| 415 | [Evandro Leopoldino Gonçalves](https://github.com/EvandroLG) <sub>&#64;EvandroLG</sub> | **292** | 181 | <sub>Amsterdam, Netherlands</sub> |
+| 416 | [Guido Zuidhof](https://github.com/gzuidhof) <sub>&#64;gzuidhof</sub> | **292** | 129 | <sub>The Netherlands</sub> |
 | 417 | [Artem Tyurin](https://github.com/agentcooper) <sub>&#64;agentcooper</sub> | **291** | 93 | <sub>Amsterdam, Netherlands</sub> |
 | 418 | [Raphael Poss](https://github.com/knz) <sub>&#64;knz</sub> | **291** | 82 | <sub>The Netherlands</sub> |
 | 419 | [Bernd Schorgers](https://github.com/bjw-s) <sub>&#64;bjw-s</sub> | **291** | 27 | <sub>Netherlands</sub> |
-| 420 | [Sasha Romijn](https://github.com/mxsasha) <sub>&#64;mxsasha</sub> | **290** | 24 | <sub>The Netherlands</sub> |
-| 421 | [Tim te Beek](https://github.com/timtebeek) <sub>&#64;timtebeek</sub> | **289** | 149 | <sub>Netherlands</sub> |
+| 420 | [Sasha Romijn](https://github.com/mxsasha) <sub>&#64;mxsasha</sub> | **291** | 24 | <sub>The Netherlands</sub> |
+| 421 | [Tim te Beek](https://github.com/timtebeek) <sub>&#64;timtebeek</sub> | **290** | 149 | <sub>Netherlands</sub> |
 | 422 | [Sendil Kumar N](https://github.com/sendilkumarn) <sub>&#64;sendilkumarn</sub> | **288** | 139 | <sub>Netherlands</sub> |
 | 423 | [Hung Q. Le](https://github.com/hql287) <sub>&#64;hql287</sub> | **288** | 32 | <sub>Amsterdam, The Netherlands</sub> |
 | 424 | [Jonathan de Bruin](https://github.com/J535D165) <sub>&#64;J535D165</sub> | **288** | 24 | <sub>Netherlands</sub> |
@@ -1075,19 +1075,19 @@
 | 433 | [Alexander Kuznetsov](https://github.com/alexkuz) <sub>&#64;alexkuz</sub> | **284** | 155 | <sub>Netherlands</sub> |
 | 434 | [Maarten Zuidhoorn](https://github.com/Mrtenz) <sub>&#64;Mrtenz</sub> | **284** | 69 | <sub>The Netherlands</sub> |
 | 435 | [Roelof Pieters](https://github.com/graphific) <sub>&#64;graphific</sub> | **284** | 50 | <sub>Amsterdam, Netherlands</sub> |
-| 436 | [Yas Moradi](https://github.com/yasmoradi) <sub>&#64;yasmoradi</sub> | **284** | 41 | <sub>Netherlands</sub> |
+| 436 | [Yas Moradi](https://github.com/yasmoradi) <sub>&#64;yasmoradi</sub> | **284** | 42 | <sub>Netherlands</sub> |
 | 437 | [Hans de Goede](https://github.com/jwrdegoede) <sub>&#64;jwrdegoede</sub> | **283** | 79 | <sub>Delft, The Netherlands</sub> |
-| 438 | [Smart Home Junkie](https://github.com/smarthomejunkie) <sub>&#64;smarthomejunkie</sub> | **282** | 18 | <sub>The Netherlands</sub> |
-| 439 | [cyberjunky](https://github.com/cyberjunky) <sub>&#64;cyberjunky</sub> | **281** | 305 | <sub>The Netherlands</sub> |
+| 438 | [Smart Home Junkie](https://github.com/smarthomejunkie) <sub>&#64;smarthomejunkie</sub> | **282** | 19 | <sub>The Netherlands</sub> |
+| 439 | [cyberjunky](https://github.com/cyberjunky) <sub>&#64;cyberjunky</sub> | **281** | 307 | <sub>The Netherlands</sub> |
 | 440 | [Wim Selles](https://github.com/wswebcreation) <sub>&#64;wswebcreation</sub> | **280** | 75 | <sub>The Netherlands</sub> |
 | 441 | [Ozan Ilhan](https://github.com/softwaretestingmasterclass) <sub>&#64;softwaretestingmasterclass</sub> | **280** | 10 | <sub>Netherlands</sub> |
 | 442 | [Sacha Arbonel](https://github.com/sachaarbonel) <sub>&#64;sachaarbonel</sub> | **279** | 138 | <sub>Amsterdam, Netherlands</sub> |
 | 443 | [Kwaw](https://github.com/gwuah) <sub>&#64;gwuah</sub> | **279** | 128 | <sub>Rotterdam, Netherlands</sub> |
-| 444 | [Gergely](https://github.com/Szaki) <sub>&#64;Szaki</sub> | **277** | 0 | <sub>The Netherlands</sub> |
-| 445 | [Henk Boelman](https://github.com/hnky) <sub>&#64;hnky</sub> | **276** | 124 | <sub>Netherlands</sub> |
-| 446 | [Tom Lous](https://github.com/TomLous) <sub>&#64;TomLous</sub> | **276** | 94 | <sub>Berkel en Rodenrijs, The Nether…</sub> |
-| 447 | [Serge Smertin](https://github.com/nfx) <sub>&#64;nfx</sub> | **276** | 32 | <sub>Amsterdam, Netherlands</sub> |
-| 448 | [Clifton Cunningham](https://github.com/cliftonc) <sub>&#64;cliftonc</sub> | **275** | 124 | <sub>Den Haag, Netherlands</sub> |
+| 444 | [Serge Smertin](https://github.com/nfx) <sub>&#64;nfx</sub> | **277** | 32 | <sub>Amsterdam, Netherlands</sub> |
+| 445 | [Gergely](https://github.com/Szaki) <sub>&#64;Szaki</sub> | **277** | 0 | <sub>The Netherlands</sub> |
+| 446 | [Clifton Cunningham](https://github.com/cliftonc) <sub>&#64;cliftonc</sub> | **276** | 124 | <sub>Den Haag, Netherlands</sub> |
+| 447 | [Henk Boelman](https://github.com/hnky) <sub>&#64;hnky</sub> | **276** | 124 | <sub>Netherlands</sub> |
+| 448 | [Tom Lous](https://github.com/TomLous) <sub>&#64;TomLous</sub> | **276** | 94 | <sub>Berkel en Rodenrijs, The Nether…</sub> |
 | 449 | [Edwin Biemond](https://github.com/biemond) <sub>&#64;biemond</sub> | **275** | 105 | <sub>Netherlands</sub> |
 | 450 | [Igor Zinken](https://github.com/igorski) <sub>&#64;igorski</sub> | **275** | 40 | <sub>Amsterdam, the Netherlands</sub> |
 | 451 | [Michael Currin](https://github.com/MichaelCurrin) <sub>&#64;MichaelCurrin</sub> | **274** | 321 | <sub>The Netherlands</sub> |
@@ -1095,16 +1095,16 @@
 | 453 | [Mark van der Loo](https://github.com/markvanderloo) <sub>&#64;markvanderloo</sub> | **274** | 56 | <sub>Netherlands</sub> |
 | 454 | [Luigui Delyer](https://github.com/luiguild) <sub>&#64;luiguild</sub> | **274** | 43 | <sub>Amsterdam, NL</sub> |
 | 455 | [Patrick Brouwer](https://github.com/inlet) <sub>&#64;inlet</sub> | **274** | 18 | <sub>Netherlands</sub> |
-| 456 | [Fabio Manganiello](https://github.com/blacklight) <sub>&#64;blacklight</sub> | **273** | 145 | <sub>Amsterdam, Netherlands</sub> |
-| 457 | [Leo Kettmeir](https://github.com/crowlKats) <sub>&#64;crowlKats</sub> | **273** | 79 | <sub>Netherlands</sub> |
+| 456 | [Leo Kettmeir](https://github.com/crowlKats) <sub>&#64;crowlKats</sub> | **273** | 79 | <sub>Netherlands</sub> |
+| 457 | [Fabio Manganiello](https://github.com/blacklight) <sub>&#64;blacklight</sub> | **272** | 145 | <sub>Amsterdam, Netherlands</sub> |
 | 458 | [Rick Clephas](https://github.com/rickclephas) <sub>&#64;rickclephas</sub> | **272** | 26 | <sub>The Netherlands</sub> |
 | 459 | [Holger Caesar](https://github.com/nightrome) <sub>&#64;nightrome</sub> | **272** | 11 | <sub>Delft</sub> |
 | 460 | [Luca Weiss](https://github.com/z3ntu) <sub>&#64;z3ntu</sub> | **271** | 220 | <sub>Amsterdam, Netherlands</sub> |
 | 461 | [Alexey Pertsev](https://github.com/pertsev) <sub>&#64;pertsev</sub> | **271** | 7 | <sub>Netherlands</sub> |
 | 462 | [Halil Kaya](https://github.com/halilkaya) <sub>&#64;halilkaya</sub> | **270** | 78 | <sub>Netherlands</sub> |
-| 463 | [Matthijs Kooijman](https://github.com/matthijskooijman) <sub>&#64;matthijskooijman</sub> | **269** | 219 | <sub>Amersfoort, the Netherlands</sub> |
-| 464 | [Eric D. Schabell](https://github.com/eschabell) <sub>&#64;eschabell</sub> | **269** | 82 | <sub>Netherlands</sub> |
-| 465 | [Manon](https://github.com/ManonLef) <sub>&#64;ManonLef</sub> | **269** | 55 | <sub>The Netherlands</sub> |
+| 463 | [Manon](https://github.com/ManonLef) <sub>&#64;ManonLef</sub> | **270** | 55 | <sub>The Netherlands</sub> |
+| 464 | [Matthijs Kooijman](https://github.com/matthijskooijman) <sub>&#64;matthijskooijman</sub> | **269** | 219 | <sub>Amersfoort, the Netherlands</sub> |
+| 465 | [Eric D. Schabell](https://github.com/eschabell) <sub>&#64;eschabell</sub> | **269** | 82 | <sub>Netherlands</sub> |
 | 466 | [Frank Schröder](https://github.com/magiconair) <sub>&#64;magiconair</sub> | **268** | 17 | <sub>Nijmegen, NL</sub> |
 | 467 | [Geert-Johan Riemer](https://github.com/GeertJohan) <sub>&#64;GeertJohan</sub> | **267** | 195 | <sub>Alkmaar, The Netherlands</sub> |
 | 468 | [Jeffrey van Rossum](https://github.com/jeffreyvr) <sub>&#64;jeffreyvr</sub> | **267** | 112 | <sub>🇳🇱 NLD</sub> |
@@ -1114,14 +1114,14 @@
 | 472 | [Patrick Brouwers](https://github.com/patrickbrouwers) <sub>&#64;patrickbrouwers</sub> | **267** | 38 | <sub>Maastricht</sub> |
 | 473 | [Joshua Thijssen](https://github.com/jaytaph) <sub>&#64;jaytaph</sub> | **266** | 228 | <sub>Netherlands</sub> |
 | 474 | [Maarten van Gompel](https://github.com/proycon) <sub>&#64;proycon</sub> | **266** | 210 | <sub>Eindhoven, the Netherlands</sub> |
-| 475 | [Ronaldo Lima](https://github.com/ronal2do) <sub>&#64;ronal2do</sub> | **265** | 422 | <sub>Amsterdam &#124; Netherlands</sub> |
-| 476 | [Ankur Ankan](https://github.com/ankurankan) <sub>&#64;ankurankan</sub> | **265** | 67 | <sub>Netherlands</sub> |
+| 475 | [Ankur Ankan](https://github.com/ankurankan) <sub>&#64;ankurankan</sub> | **266** | 67 | <sub>Netherlands</sub> |
+| 476 | [Ronaldo Lima](https://github.com/ronal2do) <sub>&#64;ronal2do</sub> | **265** | 422 | <sub>Amsterdam &#124; Netherlands</sub> |
 | 477 | [Erik Baauw](https://github.com/ebaauw) <sub>&#64;ebaauw</sub> | **265** | 33 | <sub>Amsterdam, The Netherlands</sub> |
 | 478 | [Joost Lekkerkerker](https://github.com/joostlek) <sub>&#64;joostlek</sub> | **264** | 253 | <sub>Utrecht, The Netherlands</sub> |
-| 479 | [Martijn Tennekes](https://github.com/mtennekes) <sub>&#64;mtennekes</sub> | **264** | 40 | <sub>Netherlands</sub> |
-| 480 | [Edson Aguiar](https://github.com/AboutEdsonAguiar) <sub>&#64;AboutEdsonAguiar</sub> | **264** | 1 | <sub>Netherlands</sub> |
-| 481 | [Thijs Schreijer](https://github.com/Tieske) <sub>&#64;Tieske</sub> | **263** | 160 | <sub>Netherlands</sub> |
-| 482 | [Babak Farrokhi](https://github.com/farrokhi) <sub>&#64;farrokhi</sub> | **263** | 75 | <sub>The Netherlands</sub> |
+| 479 | [Babak Farrokhi](https://github.com/farrokhi) <sub>&#64;farrokhi</sub> | **264** | 75 | <sub>The Netherlands</sub> |
+| 480 | [Martijn Tennekes](https://github.com/mtennekes) <sub>&#64;mtennekes</sub> | **264** | 40 | <sub>Netherlands</sub> |
+| 481 | [Edson Aguiar](https://github.com/AboutEdsonAguiar) <sub>&#64;AboutEdsonAguiar</sub> | **264** | 1 | <sub>Netherlands</sub> |
+| 482 | [Thijs Schreijer](https://github.com/Tieske) <sub>&#64;Tieske</sub> | **263** | 160 | <sub>Netherlands</sub> |
 | 483 | [yousif](https://github.com/haram) <sub>&#64;haram</sub> | **263** | 5 | <sub>The Netherlands</sub> |
 | 484 | [Ilija Eftimov](https://github.com/fteem) <sub>&#64;fteem</sub> | **262** | 97 | <sub>Amsterdam, The Netherlands</sub> |
 | 485 | [Dima Belyaev](https://github.com/blvdmitry) <sub>&#64;blvdmitry</sub> | **262** | 20 | <sub>Amsterdam, Netherlands</sub> |
@@ -1589,16 +1589,16 @@
 | 931 | [Igor Lukanin](https://github.com/igorlukanin) <sub>&#64;igorlukanin</sub> | **149** | 70 | <sub>Netherlands</sub> |
 | 932 | [Anuradha Kumari](https://github.com/anuk79) <sub>&#64;anuk79</sub> | **149** | 47 | <sub>Netherlands</sub> |
 | 933 | [Tolga](https://github.com/CyberTKR) <sub>&#64;CyberTKR</sub> | **149** | 33 | <sub>Netherlands</sub> |
-| 934 | [Denilson Sá Maia](https://github.com/denilsonsa) <sub>&#64;denilsonsa</sub> | **148** | 174 | <sub>Netherlands</sub> |
-| 935 | [Marco Franssen](https://github.com/marcofranssen) <sub>&#64;marcofranssen</sub> | **148** | 139 | <sub>Bunde, Netherlands</sub> |
-| 936 | [Hamed Momeni](https://github.com/2hamed) <sub>&#64;2hamed</sub> | **148** | 92 | <sub>Rotterdam, The Netherlands</sub> |
-| 937 | [Bas Milius](https://github.com/basmilius) <sub>&#64;basmilius</sub> | **148** | 51 | <sub>Groenlo, Netherlands</sub> |
-| 938 | [Milad Dehghan](https://github.com/miladd3) <sub>&#64;miladd3</sub> | **148** | 42 | <sub>Utrecht, The Netherlands</sub> |
-| 939 | [Maarten Fonville](https://github.com/mfonville) <sub>&#64;mfonville</sub> | **148** | 32 | <sub>The Netherlands</sub> |
-| 940 | [Hichem](https://github.com/clicktodev) <sub>&#64;clicktodev</sub> | **148** | 30 | <sub>Netherlands</sub> |
-| 941 | [Pratik Phadte](https://github.com/pratikPhadte) <sub>&#64;pratikPhadte</sub> | **148** | 26 | <sub>Eindhoven</sub> |
-| 942 | [Petr van Blokland](https://github.com/petrvanblokland) <sub>&#64;petrvanblokland</sub> | **148** | 24 | <sub>Delft, The Netherlands</sub> |
-| 943 | [Chris Emmery](https://github.com/cmry) <sub>&#64;cmry</sub> | **148** | 19 | <sub>The Netherlands</sub> |
+| 934 | [Marco Franssen](https://github.com/marcofranssen) <sub>&#64;marcofranssen</sub> | **148** | 139 | <sub>Bunde, Netherlands</sub> |
+| 935 | [Hamed Momeni](https://github.com/2hamed) <sub>&#64;2hamed</sub> | **148** | 92 | <sub>Rotterdam, The Netherlands</sub> |
+| 936 | [Bas Milius](https://github.com/basmilius) <sub>&#64;basmilius</sub> | **148** | 51 | <sub>Groenlo, Netherlands</sub> |
+| 937 | [Milad Dehghan](https://github.com/miladd3) <sub>&#64;miladd3</sub> | **148** | 42 | <sub>Utrecht, The Netherlands</sub> |
+| 938 | [Maarten Fonville](https://github.com/mfonville) <sub>&#64;mfonville</sub> | **148** | 32 | <sub>The Netherlands</sub> |
+| 939 | [Hichem](https://github.com/clicktodev) <sub>&#64;clicktodev</sub> | **148** | 30 | <sub>Netherlands</sub> |
+| 940 | [Pratik Phadte](https://github.com/pratikPhadte) <sub>&#64;pratikPhadte</sub> | **148** | 26 | <sub>Eindhoven</sub> |
+| 941 | [Petr van Blokland](https://github.com/petrvanblokland) <sub>&#64;petrvanblokland</sub> | **148** | 24 | <sub>Delft, The Netherlands</sub> |
+| 942 | [Chris Emmery](https://github.com/cmry) <sub>&#64;cmry</sub> | **148** | 19 | <sub>The Netherlands</sub> |
+| 943 | [Denilson Sá Maia](https://github.com/denilsonsa) <sub>&#64;denilsonsa</sub> | **147** | 174 | <sub>Netherlands</sub> |
 | 944 | [Doris](https://github.com/DorisFriesen) <sub>&#64;DorisFriesen</sub> | **147** | 124 | <sub>Netherlands Haarlem</sub> |
 | 945 | [Kiss](https://github.com/filipekiss) <sub>&#64;filipekiss</sub> | **147** | 79 | <sub>Amsterdam, NL</sub> |
 | 946 | [Stefanos Lignos](https://github.com/stefanoslig) <sub>&#64;stefanoslig</sub> | **147** | 59 | <sub>Leiden (Netherlands)</sub> |

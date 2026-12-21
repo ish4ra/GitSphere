@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/List-of-modern-Quick-Look-extensions"><b>Oil3/List-of-modern-Quick-Look-extensions</b></a><br><sub>List of modern .appex-based Quick Look Previewer extensions compatible with macOS 15 Sequoia and beyond. No deprecated…</sub></td>
-<td align="right"><b>88</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 21 | ████████ | 1.1k | #6 <a href="https://github.com/ahmedrangel/instagram-media-scraper">ahmedrangel/instagram-media-scraper</a> |
 | TypeScript | 14 | █████▍ | 7.4k | #1 <a href="https://github.com/vAPI-Network/vapi-network">vAPI-Network/vapi-network</a> |
-| No language detected | 9 | ███▍ | 702 | #3 <a href="https://github.com/migueesc123/PowerBIRESTAPI">migueesc123/PowerBIRESTAPI</a> |
+| No language detected | 9 | ███▍ | 703 | #3 <a href="https://github.com/migueesc123/PowerBIRESTAPI">migueesc123/PowerBIRESTAPI</a> |
 | C++ | 8 | ███ | 250 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
 | Java | 8 | ███ | 217 | #28 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
 | PHP | 7 | ██▋ | 602 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |

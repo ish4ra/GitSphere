@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 656</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 659</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/JosephASG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JosephASG/codrops-cinematic-scroll-animations"><b>JosephASG/codrops-cinematic-scroll-animations</b></a><br><sub>Cinematic 3D Scroll Experiences with GSAP</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">33</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/josevladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josevladimir/bible-json"><b>josevladimir/bible-json</b></a><br><sub>Biblia Reina Valera 1960, organizada cada capítulo en un archivo de JavaScript que exporta por defecto un arreglo de ar…</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">38</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/JosephASG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JosephASG/codrops-cinematic-scroll-animations"><b>JosephASG/codrops-cinematic-scroll-animations</b></a><br><sub>Cinematic 3D Scroll Experiences with GSAP</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">33</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>

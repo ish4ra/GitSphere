@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>778</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>778</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ML.json">JSON</a>
 
 </div>
 
@@ -874,8 +874,8 @@
 | 240 | [Mr Robot](https://github.com/camara-eng) <sub>&#64;camara-eng</sub> | **1** | 14 | <sub>MALI</sub> |
 | 241 | [Logic-pro](https://github.com/Logic-pro263) <sub>&#64;Logic-pro263</sub> | **1** | 13 | <sub>Bamako</sub> |
 | 242 | [Abdourhamane](https://github.com/sawane8) <sub>&#64;sawane8</sub> | **1** | 13 | <sub>Bamako</sub> |
-| 243 | [Bakary Camara](https://github.com/Aboubacar-tech) <sub>&#64;Aboubacar-tech</sub> | **1** | 12 | <sub>Bamako, Mali</sub> |
-| 244 | [tijjanismk](https://github.com/tijjanismk) <sub>&#64;tijjanismk</sub> | **1** | 12 | <sub>Mali</sub> |
+| 243 | [tijjanismk](https://github.com/tijjanismk) <sub>&#64;tijjanismk</sub> | **1** | 13 | <sub>Mali</sub> |
+| 244 | [Bakary Camara](https://github.com/Aboubacar-tech) <sub>&#64;Aboubacar-tech</sub> | **1** | 12 | <sub>Bamako, Mali</sub> |
 | 245 | [Abdoulstarter](https://github.com/abdoulstarter) <sub>&#64;abdoulstarter</sub> | **1** | 11 | <sub>Bamako</sub> |
 | 246 | [CAMARA I T](https://github.com/ITC14) <sub>&#64;ITC14</sub> | **1** | 11 | <sub>Bamako</sub> |
 | 247 | [A.A.Lansar](https://github.com/AlphaLansar) <sub>&#64;AlphaLansar</sub> | **1** | 10 | <sub>Bamako / Mali</sub> |

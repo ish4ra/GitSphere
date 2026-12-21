@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 618</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 623</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Sh3lldon"><img src="https://avatars.githubusercontent.com/u/78950174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sh3lldon"><b>Sh3lldon</b></a><br><sub>&#64;Sh3lldon</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>282</b></td>
 <td align="right">10</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/bobur554396"><img src="https://avatars.githubusercontent.com/u/8087549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobur554396"><b>Bobur</b></a><br><sub>&#64;bobur554396</sub></td>
-<td align="right"><b>263</b></td>
-<td align="right">74</td>
-<td><sub>Kazakhstan, Almaty</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/kmmbvnr"><img src="https://avatars.githubusercontent.com/u/282529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmmbvnr"><b>Mikhail Podgurskiy</b></a><br><sub>&#64;kmmbvnr</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">75</td>
 <td><sub>Qazaqstan, Astana</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/bobur554396"><img src="https://avatars.githubusercontent.com/u/8087549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobur554396"><b>Bobur</b></a><br><sub>&#64;bobur554396</sub></td>
+<td align="right"><b>262</b></td>
+<td align="right">74</td>
+<td><sub>Kazakhstan, Almaty</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>

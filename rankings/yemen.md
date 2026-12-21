@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/yemen.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 569</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/yemen.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 574</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/omaralalwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omaralalwi/laravel-py"><b>omaralalwi/laravel-py</b></a><br><sub>interact with python in Laravel applications .</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">6</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/mbahomaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbahomaid/freecodecamp-labs"><b>mbahomaid/freecodecamp-labs</b></a><br><sub>Solutions for freeCodeCamp’s Certified Full Stack Developer Curriculum labs.</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">5</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/omaralalwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omaralalwi/laravel-py"><b>omaralalwi/laravel-py</b></a><br><sub>interact with python in Laravel applications .</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">6</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -738,7 +738,7 @@
 | No language detected | 7 | ██▎ | 329 | #7 <a href="https://github.com/O2sa/CCNA-Labs">O2sa/CCNA-Labs</a> |
 | C# | 6 | █▉ | 273 | #6 <a href="https://github.com/hishamco/My.Extensions.Localization.Json">hishamco/My.Extensions.Localization.Json</a> |
 | Dart | 6 | █▉ | 231 | #18 <a href="https://github.com/PSHTeam/masterkey_core">PSHTeam/masterkey&#95;core</a> |
-| HTML | 5 | █▋ | 161 | #21 <a href="https://github.com/mbahomaid/freecodecamp-labs">mbahomaid/freecodecamp-labs</a> |
+| HTML | 5 | █▋ | 161 | #22 <a href="https://github.com/mbahomaid/freecodecamp-labs">mbahomaid/freecodecamp-labs</a> |
 | TypeScript | 5 | █▋ | 151 | #34 <a href="https://github.com/HamzaAmir97/saas_ai_website_builder">HamzaAmir97/saas&#95;ai&#95;website&#95;builder</a> |
 | Kotlin | 2 | ▋ | 187 | #8 <a href="https://github.com/arduia/ProExpense">arduia/ProExpense</a> |
 | Blade | 2 | ▋ | 89 | #23 <a href="https://github.com/YemenOpenSource/blade-realtime-input">YemenOpenSource/blade-realtime-input</a> |
@@ -762,7 +762,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 33 of 131 in round 1.
+- **Location discovery:** term 36 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

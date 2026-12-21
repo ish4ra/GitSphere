@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-kitts-nevis.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/st-kitts-nevis.md">👥<br><sub>Developers</sub><br><sub>🟢 61</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 22</sub> |
+| <a href="../st-kitts-nevis.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/st-kitts-nevis.md">👥<br><sub>Developers</sub><br><sub>🟢 60</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 21</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>22</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KN.json">JSON</a>
 
 </div>
 
@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/UnArbosFour"><img src="https://avatars.githubusercontent.com/u/299171207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UnArbosFour"><b>UnArbosFour</b></a><br><sub>&#64;UnArbosFour · 0 followers</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">246</td>
-<td align="right">88</td>
+<td align="right"><b>366</b></td>
+<td align="right">253</td>
+<td align="right">90</td>
 <td align="right">21</td>
 <td align="right">0</td>
 </tr>
@@ -161,15 +161,6 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/LMIW-LLC"><img src="https://avatars.githubusercontent.com/u/104010328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LMIW-LLC"><b>LMIW LLC</b></a><br><sub>&#64;LMIW-LLC · 0 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/lgayc"><img src="https://avatars.githubusercontent.com/u/15094938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lgayc"><b>Luis Gay Caraballo</b></a><br><sub>&#64;lgayc · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -178,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/VeniGroup"><img src="https://avatars.githubusercontent.com/u/97454478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VeniGroup"><b>VeniGroup Holdings</b></a><br><sub>&#64;VeniGroup · 6 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -187,7 +178,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/tbxcorp"><img src="https://avatars.githubusercontent.com/u/273403764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbxcorp"><b>TBX&#95;admin</b></a><br><sub>&#64;tbxcorp · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -196,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/aba443"><img src="https://avatars.githubusercontent.com/u/105154355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aba443"><b>aba443</b></a><br><sub>&#64;aba443 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -205,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/goronmikejones"><img src="https://avatars.githubusercontent.com/u/367099117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goronmikejones"><b>Goron MikeJones</b></a><br><sub>&#64;goronmikejones · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -214,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/michaelcantrell23"><img src="https://avatars.githubusercontent.com/u/336490107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelcantrell23"><b>michaelcantrell23</b></a><br><sub>&#64;michaelcantrell23 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -232,13 +223,13 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [UnArbosFour](https://github.com/UnArbosFour) <sub>&#64;UnArbosFour</sub> | **88** | #2 |
+| 🥇 | [UnArbosFour](https://github.com/UnArbosFour) <sub>&#64;UnArbosFour</sub> | **90** | #2 |
 | 🥈 | [VALYGO](https://github.com/VYO-Labs) <sub>&#64;VYO-Labs</sub> | **10** | #10 |
 | 🥉 | [Vik Sharma](https://github.com/CakeWallet) <sub>&#64;CakeWallet</sub> | **5** | #11 |
 | 4 | [BankCoin Admin](https://github.com/bankcoincapital) <sub>&#64;bankcoincapital</sub> | **4** | #9 |
 | 5 | [Gabriella LaPlace](https://github.com/GabriellaLaPlace) <sub>&#64;GabriellaLaPlace</sub> | **3** | #12 |
 | 6 | [Hsieh Chin Fan](https://github.com/typebrook) <sub>&#64;typebrook</sub> | **1** | #6 |
-| 7 | [VeniGroup Holdings](https://github.com/VeniGroup) <sub>&#64;VeniGroup</sub> | **1** | #18 |
+| 7 | [VeniGroup Holdings](https://github.com/VeniGroup) <sub>&#64;VeniGroup</sub> | **1** | #17 |
 
 </details>
 
@@ -269,7 +260,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 61 of 61 discovered developers (0 awaiting measurement).
+- **Measured:** 60 of 60 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

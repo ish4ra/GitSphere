@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 523</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
 
 </div>
 
@@ -954,7 +954,7 @@
 | 312 | [f0Re3t](https://github.com/f0Re3t) <sub>&#64;f0Re3t</sub> | **21** | 6 | <sub>Belarus</sub> |
 | 313 | [Vlad Palamarchuk](https://github.com/seneaLL) <sub>&#64;seneaLL</sub> | **21** | 3 | <sub>Belarus, Minsk</sub> |
 | 314 | [Sergey Bolshakov](https://github.com/sivqnov) <sub>&#64;sivqnov</sub> | **21** | 3 | <sub>Vitebsk, Belarus</sub> |
-| 315 | [Valerij Ivashchenko](https://github.com/likemusic) <sub>&#64;likemusic</sub> | **20** | 121 | <sub>Belarus</sub> |
+| 315 | [Valerij Ivashchenko](https://github.com/likemusic) <sub>&#64;likemusic</sub> | **20** | 123 | <sub>Belarus</sub> |
 | 316 | [Evgeny Lantsev](https://github.com/jejikeh) <sub>&#64;jejikeh</sub> | **20** | 88 | <sub>Belarus</sub> |
 | 317 | [Siarhei Melnik](https://github.com/SiarheiMelnik) <sub>&#64;SiarheiMelnik</sub> | **20** | 78 | <sub>Minsk, Belarus</sub> |
 | 318 | [Arthur Antonevich](https://github.com/Sar777) <sub>&#64;Sar777</sub> | **20** | 67 | <sub>Minsk, Republic of Belarus</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,410 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,415 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

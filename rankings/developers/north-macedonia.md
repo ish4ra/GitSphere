@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 521</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MK.json">JSON</a>
 
 </div>
 
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/BojanaVasilevska"><img src="https://avatars.githubusercontent.com/u/38317008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BojanaVasilevska"><b>Bojana</b></a><br><sub>&#64;BojanaVasilevska</sub></td>
-<td align="right"><b>292</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">29</td>
 <td><sub>Macedonia</sub></td>
 </tr>
@@ -437,45 +437,45 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/IvanJasenov"><img src="https://avatars.githubusercontent.com/u/7082127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IvanJasenov"><b>IvanJasenov</b></a><br><sub>&#64;IvanJasenov</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">108</td>
-<td><sub>Skopje, Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/Vortex"><img src="https://avatars.githubusercontent.com/u/5388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vortex"><b>Peco Danajlovski</b></a><br><sub>&#64;Vortex</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">43</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/AndrejAngelovski"><img src="https://avatars.githubusercontent.com/u/37050374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrejAngelovski"><b>Andrej.Angelovski</b></a><br><sub>&#64;AndrejAngelovski</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">18</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/DraganJonceski"><img src="https://avatars.githubusercontent.com/u/48452560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DraganJonceski"><b>Dragan Joncheski</b></a><br><sub>&#64;DraganJonceski</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">17</td>
 <td><sub>Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Berat02xz"><img src="https://avatars.githubusercontent.com/u/56788474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Berat02xz"><b>Berat</b></a><br><sub>&#64;Berat02xz</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">14</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/fikisipi"><img src="https://avatars.githubusercontent.com/u/8115972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fikisipi"><b>Filip Dimitrovski</b></a><br><sub>&#64;fikisipi</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">0</td>
 <td><sub>Skopje</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/IvanJasenov"><img src="https://avatars.githubusercontent.com/u/7082127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IvanJasenov"><b>IvanJasenov</b></a><br><sub>&#64;IvanJasenov</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">108</td>
+<td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

@@ -440,19 +440,19 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/lordgabriel98"><img src="https://avatars.githubusercontent.com/u/62271314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordgabriel98"><b>Gabriel Baje</b></a><br><sub>&#64;lordgabriel98 · 8 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">68</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/eugene-pande"><img src="https://avatars.githubusercontent.com/u/217696629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eugene-pande"><b>Eugene Pande</b></a><br><sub>&#64;eugene-pande · 2 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">50</td>
 <td align="right">16</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/lordgabriel98"><img src="https://avatars.githubusercontent.com/u/62271314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordgabriel98"><b>Gabriel Baje</b></a><br><sub>&#64;lordgabriel98 · 8 followers</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">63</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -512,19 +512,19 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/mjohnnah-2024"><img src="https://avatars.githubusercontent.com/u/184570630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjohnnah-2024"><b>Mark Johnnah</b></a><br><sub>&#64;mjohnnah-2024 · 1 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">33</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Alisha-O"><img src="https://avatars.githubusercontent.com/u/145633531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alisha-O"><b>Alisha Ofae</b></a><br><sub>&#64;Alisha-O · 0 followers</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">28</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Alisha-O"><img src="https://avatars.githubusercontent.com/u/145633531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alisha-O"><b>Alisha Ofae</b></a><br><sub>&#64;Alisha-O · 0 followers</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">28</td>
-<td align="right">8</td>
+<td><a href="https://github.com/mjohnnah-2024"><img src="https://avatars.githubusercontent.com/u/184570630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjohnnah-2024"><b>Mark Johnnah</b></a><br><sub>&#64;mjohnnah-2024 · 1 followers</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">33</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1174,7 +1174,7 @@
 | 6 | [John J. Moyor](https://github.com/JMoyorDev) <sub>&#64;JMoyorDev</sub> | **27** | #46 |
 | 7 | [stk-tech](https://github.com/ml-stk) <sub>&#64;ml-stk</sub> | **19** | #9 |
 | 8 | [UPNG Science Research &amp; Innovation Soci…](https://github.com/upngsris) <sub>&#64;upngsris</sub> | **18** | #99 |
-| 9 | [Eugene Pande](https://github.com/eugene-pande) <sub>&#64;eugene-pande</sub> | **16** | #48 |
+| 9 | [Eugene Pande](https://github.com/eugene-pande) <sub>&#64;eugene-pande</sub> | **16** | #47 |
 | 10 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **14** | #19 |
 
 </details>

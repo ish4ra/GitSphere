@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>183</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>183</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JE.json">JSON</a>
 
 </div>
 
@@ -98,10 +98,10 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/CJ-Jackson"><img src="https://avatars.githubusercontent.com/u/638378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJ-Jackson"><b>Christopher John Jackson</b></a><br><sub>&#64;CJ-Jackson · 61 followers</sub></td>
-<td align="right"><b>560</b></td>
-<td align="right">335</td>
-<td align="right">213</td>
+<td><a href="https://github.com/CJ-Jackson"><img src="https://avatars.githubusercontent.com/u/638378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJ-Jackson"><b>Christopher John Jackson</b></a><br><sub>&#64;CJ-Jackson · 65 followers</sub></td>
+<td align="right"><b>575</b></td>
+<td align="right">343</td>
+<td align="right">220</td>
 <td align="right">0</td>
 <td align="right">5</td>
 </tr>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/jde"><img src="https://avatars.githubusercontent.com/u/259957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jde"><b>David Erwin</b></a><br><sub>&#64;jde · 28 followers</sub></td>
+<td><a href="https://github.com/jde"><img src="https://avatars.githubusercontent.com/u/259957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jde"><b>David Erwin</b></a><br><sub>&#64;jde · 27 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">86</td>
 <td align="right">0</td>
@@ -1031,7 +1031,7 @@
 | 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **787** | #2 |
 | 🥉 | [AI Evolution Polska](https://github.com/aievolutionpl) <sub>&#64;aievolutionpl</sub> | **397** | #3 |
 | 4 | [Alan Johnson](https://github.com/acjay) <sub>&#64;acjay</sub> | **229** | #10 |
-| 5 | [Christopher John Jackson](https://github.com/CJ-Jackson) <sub>&#64;CJ-Jackson</sub> | **213** | #9 |
+| 5 | [Christopher John Jackson](https://github.com/CJ-Jackson) <sub>&#64;CJ-Jackson</sub> | **220** | #9 |
 | 6 | [Nathaniel Hey](https://github.com/gnathoi) <sub>&#64;gnathoi</sub> | **93** | #20 |
 | 7 | [Michael Haddon](https://github.com/mhaddon) <sub>&#64;mhaddon</sub> | **85** | #15 |
 | 8 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **79** | #8 |

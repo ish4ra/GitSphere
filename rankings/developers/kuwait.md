@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 457</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KW.json">JSON</a>
 
 </div>
 
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Mubder"><img src="https://avatars.githubusercontent.com/u/46130504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubder"><b>Mubder Alfaris</b></a><br><sub>&#64;Mubder</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -763,7 +763,7 @@
 | 129 | [Anton Betten](https://github.com/abetten) <sub>&#64;abetten</sub> | **12** | 5 | <sub>Kuwait</sub> |
 | 130 | [Cyb3rNeT](https://github.com/lsdeep) <sub>&#64;lsdeep</sub> | **12** | 5 | <sub>KuwaiT</sub> |
 | 131 | [Beshara Group](https://github.com/BesharaGroup) <sub>&#64;BesharaGroup</sub> | **12** | 0 | <sub>Kuwait</sub> |
-| 132 | [mohsin iqbal](https://github.com/mohsiniqbalcui) <sub>&#64;mohsiniqbalcui</sub> | **11** | 126 | <sub>Kuwait</sub> |
+| 132 | [mohsin iqbal](https://github.com/mohsiniqbalcui) <sub>&#64;mohsiniqbalcui</sub> | **11** | 127 | <sub>Kuwait</sub> |
 | 133 | [Sherien](https://github.com/sheerien) <sub>&#64;sheerien</sub> | **11** | 96 | <sub>kuwait</sub> |
 | 134 | [Nelson D&#39;Souza](https://github.com/nelsondsouza) <sub>&#64;nelsondsouza</sub> | **11** | 55 | <sub>Kuwait</sub> |
 | 135 | [Mohamed Reda](https://github.com/mr-socialmedia) <sub>&#64;mr-socialmedia</sub> | **11** | 49 | <sub>Kuwait</sub> |

@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/elfhotel24"><img src="https://avatars.githubusercontent.com/u/169963031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elfhotel24"><b>Leonardo Alexander</b></a><br><sub>&#64;elfhotel24</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">29</td>
+<td><sub>Republica Dominica</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/Clatasha"><img src="https://avatars.githubusercontent.com/u/155993234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clatasha"><b>Clatasha</b></a><br><sub>&#64;Clatasha</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">21</td>
 <td><sub>Portsmouth,Dominica</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/elfhotel24"><img src="https://avatars.githubusercontent.com/u/169963031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elfhotel24"><b>Leonardo Alexander</b></a><br><sub>&#64;elfhotel24</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">18</td>
-<td><sub>Republica Dominica</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

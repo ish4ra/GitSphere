@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 510</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 512</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MT.json">JSON</a>
 
 </div>
 
@@ -757,17 +757,17 @@
 | 123 | [orpheusohms](https://github.com/opheus2) <sub>&#64;opheus2</sub> | **25** | 26 | <sub>Zebbug, Malta</sub> |
 | 124 | [Clayton Lautier](https://github.com/claylaut) <sub>&#64;claylaut</sub> | **25** | 19 | <sub>Malta</sub> |
 | 125 | [Digitelektro](https://github.com/Digitelektro) <sub>&#64;Digitelektro</sub> | **25** | 16 | <sub>Malta</sub> |
-| 126 | [Sil van Diepen](https://github.com/silvandiepen) <sub>&#64;silvandiepen</sub> | **24** | 316 | <sub>Malta</sub> |
+| 126 | [Sil van Diepen](https://github.com/silvandiepen) <sub>&#64;silvandiepen</sub> | **24** | 317 | <sub>Malta</sub> |
 | 127 | [Alexandr Kozhevnikov](https://github.com/onmotion) <sub>&#64;onmotion</sub> | **24** | 71 | <sub>Malta</sub> |
 | 128 | [Carmel Gafa](https://github.com/carmelgafa) <sub>&#64;carmelgafa</sub> | **24** | 36 | <sub>Malta</sub> |
 | 129 | [Marcio Matos](https://github.com/mvitor) <sub>&#64;mvitor</sub> | **24** | 35 | <sub>Malta</sub> |
 | 130 | [Luyane Luiz](https://github.com/luyaneluiz) <sub>&#64;luyaneluiz</sub> | **24** | 29 | <sub>Malta</sub> |
 | 131 | [Jake Sant](https://github.com/jakesant) <sub>&#64;jakesant</sub> | **24** | 22 | <sub>Malta</sub> |
-| 132 | [Marco Lenzo](https://github.com/marcolenzo) <sub>&#64;marcolenzo</sub> | **23** | 32 | <sub>Malta</sub> |
-| 133 | [Angus Girvan](https://github.com/angusgee) <sub>&#64;angusgee</sub> | **23** | 14 | <sub>Malta</sub> |
-| 134 | [Brendo França](https://github.com/brendofranca) <sub>&#64;brendofranca</sub> | **23** | 4 | <sub>Malta</sub> |
-| 135 | [Christian Attard](https://github.com/Introwerks) <sub>&#64;Introwerks</sub> | **23** | 4 | <sub>Malta</sub> |
-| 136 | [Imoh Etuk](https://github.com/imohweb) <sub>&#64;imohweb</sub> | **22** | 233 | <sub>Marsa, Malta</sub> |
+| 132 | [Imoh Etuk](https://github.com/imohweb) <sub>&#64;imohweb</sub> | **23** | 233 | <sub>Marsa, Malta</sub> |
+| 133 | [Marco Lenzo](https://github.com/marcolenzo) <sub>&#64;marcolenzo</sub> | **23** | 32 | <sub>Malta</sub> |
+| 134 | [Angus Girvan](https://github.com/angusgee) <sub>&#64;angusgee</sub> | **23** | 14 | <sub>Malta</sub> |
+| 135 | [Brendo França](https://github.com/brendofranca) <sub>&#64;brendofranca</sub> | **23** | 4 | <sub>Malta</sub> |
+| 136 | [Christian Attard](https://github.com/Introwerks) <sub>&#64;Introwerks</sub> | **23** | 4 | <sub>Malta</sub> |
 | 137 | [Taurai. M](https://github.com/rusiqe) <sub>&#64;rusiqe</sub> | **22** | 136 | <sub>Malta</sub> |
 | 138 | [Peter Mottram](https://github.com/SysPete) <sub>&#64;SysPete</sub> | **22** | 119 | <sub>Malta</sub> |
 | 139 | [Ender Loc Phan](https://github.com/enderphan94) <sub>&#64;enderphan94</sub> | **22** | 115 | <sub>Malta</sub> |

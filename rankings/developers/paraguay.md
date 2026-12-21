@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 593</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 596</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
 
 </div>
 
@@ -964,18 +964,18 @@
 | 322 | [Lucas Mathias Villalba Diaz](https://github.com/pyMbarete) <sub>&#64;pyMbarete</sub> | **20** | 3 | <sub>Paraguay, Central, San Lorenzo.</sub> |
 | 323 | [Cynthia Funes](https://github.com/cynthiafunes) <sub>&#64;cynthiafunes</sub> | **20** | 0 | <sub>Paraguay</sub> |
 | 324 | [Martin Zarza](https://github.com/martinzarza) <sub>&#64;martinzarza</sub> | **20** | 0 | <sub>Asunción, Paraguay</sub> |
-| 325 | [Marcelo Silvero](https://github.com/chelosilvero78) <sub>&#64;chelosilvero78</sub> | **19** | 202 | <sub>Asunción-Paraguay</sub> |
-| 326 | [Daniel Glinka](https://github.com/0xd61) <sub>&#64;0xd61</sub> | **19** | 69 | <sub>Paraguay</sub> |
-| 327 | [Tonny Castillo](https://github.com/TonyCastillo) <sub>&#64;TonyCastillo</sub> | **19** | 46 | <sub>Paraguay</sub> |
-| 328 | [Rodrigo Valdez](https://github.com/yank07) <sub>&#64;yank07</sub> | **19** | 34 | <sub>Asuncion - Paraguay</sub> |
-| 329 | [Daniel Brizuela](https://github.com/danibri23) <sub>&#64;danibri23</sub> | **19** | 33 | <sub>Paraguay</sub> |
-| 330 | [Heidi](https://github.com/heidihoge) <sub>&#64;heidihoge</sub> | **19** | 32 | <sub>Asunción, Paraguay</sub> |
-| 331 | [Oscar](https://github.com/OdaFra) <sub>&#64;OdaFra</sub> | **19** | 22 | <sub>Luque , Central - Paraguay</sub> |
-| 332 | [Mario Scappini Udagawa](https://github.com/MarioScappini) <sub>&#64;MarioScappini</sub> | **19** | 17 | <sub>Asunción, Paraguay</sub> |
-| 333 | [Nelson](https://github.com/nelruk) <sub>&#64;nelruk</sub> | **19** | 14 | <sub>Paraguay</sub> |
-| 334 | [Matias Antonio Sosa Ramos](https://github.com/fxsosa) <sub>&#64;fxsosa</sub> | **19** | 13 | <sub>Paraguay</sub> |
-| 335 | [Ariel Estigarribia](https://github.com/arielestigarribia) <sub>&#64;arielestigarribia</sub> | **19** | 12 | <sub>Paraguay</sub> |
-| 336 | [José María](https://github.com/mbarakaja) <sub>&#64;mbarakaja</sub> | **19** | 8 | <sub>Paraguay</sub> |
+| 325 | [Daniel Glinka](https://github.com/0xd61) <sub>&#64;0xd61</sub> | **19** | 69 | <sub>Paraguay</sub> |
+| 326 | [Tonny Castillo](https://github.com/TonyCastillo) <sub>&#64;TonyCastillo</sub> | **19** | 46 | <sub>Paraguay</sub> |
+| 327 | [Rodrigo Valdez](https://github.com/yank07) <sub>&#64;yank07</sub> | **19** | 34 | <sub>Asuncion - Paraguay</sub> |
+| 328 | [Daniel Brizuela](https://github.com/danibri23) <sub>&#64;danibri23</sub> | **19** | 33 | <sub>Paraguay</sub> |
+| 329 | [Heidi](https://github.com/heidihoge) <sub>&#64;heidihoge</sub> | **19** | 32 | <sub>Asunción, Paraguay</sub> |
+| 330 | [Oscar](https://github.com/OdaFra) <sub>&#64;OdaFra</sub> | **19** | 22 | <sub>Luque , Central - Paraguay</sub> |
+| 331 | [Mario Scappini Udagawa](https://github.com/MarioScappini) <sub>&#64;MarioScappini</sub> | **19** | 17 | <sub>Asunción, Paraguay</sub> |
+| 332 | [Nelson](https://github.com/nelruk) <sub>&#64;nelruk</sub> | **19** | 14 | <sub>Paraguay</sub> |
+| 333 | [Matias Antonio Sosa Ramos](https://github.com/fxsosa) <sub>&#64;fxsosa</sub> | **19** | 13 | <sub>Paraguay</sub> |
+| 334 | [Ariel Estigarribia](https://github.com/arielestigarribia) <sub>&#64;arielestigarribia</sub> | **19** | 12 | <sub>Paraguay</sub> |
+| 335 | [José María](https://github.com/mbarakaja) <sub>&#64;mbarakaja</sub> | **19** | 8 | <sub>Paraguay</sub> |
+| 336 | [Marcelo Silvero](https://github.com/chelosilvero78) <sub>&#64;chelosilvero78</sub> | **18** | 202 | <sub>Asunción-Paraguay</sub> |
 | 337 | [vianconi](https://github.com/vianconi) <sub>&#64;vianconi</sub> | **18** | 121 | <sub>Paraguay</sub> |
 | 338 | [Dario Ramirez](https://github.com/ramirezdario) <sub>&#64;ramirezdario</sub> | **18** | 101 | <sub>Paraguay</sub> |
 | 339 | [Martin Serratti](https://github.com/msvzero) <sub>&#64;msvzero</sub> | **18** | 88 | <sub>Paraguay</sub> |
@@ -1063,7 +1063,7 @@
 | 421 | [Fernando Fleitas](https://github.com/ferfleitas) <sub>&#64;ferfleitas</sub> | **15** | 10 | <sub>Paraguay</sub> |
 | 422 | [Rodolfo Rojas Giménez](https://github.com/rodolrojas) <sub>&#64;rodolrojas</sub> | **15** | 10 | <sub>Asunción, Paraguay</sub> |
 | 423 | [Gabriel Peralta](https://github.com/kunumigab) <sub>&#64;kunumigab</sub> | **15** | 4 | <sub>Paraguay</sub> |
-| 424 | [fernicar](https://github.com/fernicar) <sub>&#64;fernicar</sub> | **14** | 229 | <sub>Paraguay</sub> |
+| 424 | [fernicar](https://github.com/fernicar) <sub>&#64;fernicar</sub> | **14** | 232 | <sub>Paraguay</sub> |
 | 425 | [Meliton Levy](https://github.com/LevyDeSales) <sub>&#64;LevyDeSales</sub> | **14** | 87 | <sub>Asunción, Paraguay</sub> |
 | 426 | [Enrique Chenu](https://github.com/enchenu) <sub>&#64;enchenu</sub> | **14** | 52 | <sub>Ciudad del Este - Paraguay</sub> |
 | 427 | [Irvin Cardozo](https://github.com/irvinmarceloc) <sub>&#64;irvinmarceloc</sub> | **14** | 52 | <sub>Paraguay</sub> |

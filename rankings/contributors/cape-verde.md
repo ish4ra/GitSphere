@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>214</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>214</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
 
 </div>
 
@@ -940,8 +940,8 @@
 | 104 | [Carlos Fortes](https://github.com/cdfortes) <sub>&#64;cdfortes</sub> | **18** | 14 | 0 | 0 | 0 |
 | 105 | [Garrett Plasky](https://github.com/gplasky) <sub>&#64;gplasky</sub> | **18** | 0 | 11 | 0 | 4 |
 | 106 | [Tina Chi](https://github.com/tinabyte) <sub>&#64;tinabyte</sub> | **17** | 15 | 2 | 0 | 0 |
-| 107 | [Elves Garcia (14)](https://github.com/Elves14) <sub>&#64;Elves14</sub> | **16** | 13 | 2 | 0 | 0 |
-| 108 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **16** | 9 | 1 | 4 | 0 |
+| 107 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **17** | 9 | 1 | 4 | 0 |
+| 108 | [Elves Garcia (14)](https://github.com/Elves14) <sub>&#64;Elves14</sub> | **16** | 13 | 2 | 0 | 0 |
 | 109 | [Juary Lima](https://github.com/Juary22) <sub>&#64;Juary22</sub> | **16** | 8 | 6 | 1 | 0 |
 | 110 | [Helton Ribeiro](https://github.com/Heltonrib) <sub>&#64;Heltonrib</sub> | **15** | 12 | 0 | 0 | 0 |
 | 111 | [Danildo Silva](https://github.com/Homexoe) <sub>&#64;Homexoe</sub> | **15** | 4 | 0 | 0 | 0 |
@@ -1083,7 +1083,7 @@
 | 5 | [Cliff Crosland](https://github.com/cliffcrosland) <sub>&#64;cliffcrosland</sub> | **8** | #30 |
 | 6 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **6** | #2 |
 | 7 | [Liedson Delgado](https://github.com/LiedsonDelgado) <sub>&#64;LiedsonDelgado</sub> | **4** | #41 |
-| 8 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **4** | #108 |
+| 8 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **4** | #107 |
 | 9 | [Kevin Granger](https://github.com/Shipow) <sub>&#64;Shipow</sub> | **3** | #99 |
 | 10 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **2** | #6 |
 
@@ -1114,7 +1114,7 @@
 - **Measured:** 444 of 444 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 105 of 120 in round 1.
+- **Location discovery:** term 108 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

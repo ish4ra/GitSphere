@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>526</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>526</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NE.json">JSON</a>
 
 </div>
 
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/lepronet85"><img src="https://avatars.githubusercontent.com/u/85879837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lepronet85"><b>Soumanou Salifou Abdoul azize</b></a><br><sub>&#64;lepronet85</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><sub>Niamey</sub></td>
 </tr>
 <tr>

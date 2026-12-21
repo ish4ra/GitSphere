@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 793</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 407</sub> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 793</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 408</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>407</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;45k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>408</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;45k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
 
 </div>
 
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/eliotlastdance00-art"><img src="https://avatars.githubusercontent.com/u/281608528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliotlastdance00-art"><b>Osman</b></a><br><sub>&#64;eliotlastdance00-art · 1 followers</sub></td>
+<td><a href="https://github.com/eliotlastdance00-art"><img src="https://avatars.githubusercontent.com/u/281608528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliotlastdance00-art"><b>Osman MÄMEDOW</b></a><br><sub>&#64;eliotlastdance00-art · 1 followers</sub></td>
 <td align="right"><b>687</b></td>
 <td align="right">426</td>
 <td align="right">105</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–407
+### Ranks 101–408
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–407</b></summary>
+<summary><b>Ranks 251–408</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1248,7 +1248,8 @@
 | 404 | [Developer](https://github.com/hangeldiyewbabageldi7-svg) <sub>&#64;hangeldiyewbabageldi7-svg</sub> | **1** | 0 | 0 | 0 | 0 |
 | 405 | [Rowsen Jumadurdyyew](https://github.com/jumadurdyyewrowsen518-cmyk) <sub>&#64;jumadurdyyewrowsen518-cmyk</sub> | **1** | 0 | 0 | 0 | 0 |
 | 406 | [klarrys](https://github.com/klarrys) <sub>&#64;klarrys</sub> | **1** | 0 | 0 | 0 | 0 |
-| 407 | [My Life](https://github.com/umyt-rovshenov) <sub>&#64;umyt-rovshenov</sub> | **1** | 0 | 0 | 0 | 0 |
+| 407 | [Maksat](https://github.com/MaksatG) <sub>&#64;MaksatG</sub> | **1** | 0 | 0 | 0 | 0 |
+| 408 | [My Life](https://github.com/umyt-rovshenov) <sub>&#64;umyt-rovshenov</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1261,7 +1262,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,459** | #2 |
 | 🥈 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **374** | #4 |
-| 🥉 | [Osman](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **105** | #9 |
+| 🥉 | [Osman MÄMEDOW](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **105** | #9 |
 | 4 | [Unite Venture](https://github.com/selbibegiyeva1) <sub>&#64;selbibegiyeva1</sub> | **92** | #11 |
 | 5 | [Mekan Baymyradov](https://github.com/mekanbaymyradov) <sub>&#64;mekanbaymyradov</sub> | **84** | #13 |
 | 6 | [Yuri (W1ns)](https://github.com/yuri-w1ns) <sub>&#64;yuri-w1ns</sub> | **81** | #14 |
@@ -1298,7 +1299,7 @@
 | 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,018** | #2 |
 | 🥈 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **227** | #4 |
 | 🥉 | [Vepa Sabyrow](https://github.com/wepashka) <sub>&#64;wepashka</sub> | **173** | #33 |
-| 4 | [Osman](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **141** | #9 |
+| 4 | [Osman MÄMEDOW](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **141** | #9 |
 | 5 | [Aky](https://github.com/Akmyrat03) <sub>&#64;Akmyrat03</sub> | **102** | #49 |
 | 6 | [Ilgeldi](https://github.com/Atash03) <sub>&#64;Atash03</sub> | **50** | #58 |
 | 7 | [Abdulla Amangeldiyev](https://github.com/Softdeveloper03) <sub>&#64;Softdeveloper03</sub> | **47** | #101 |
@@ -1312,7 +1313,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 745 of 793 discovered developers (48 awaiting measurement).
+- **Measured:** 752 of 793 discovered developers (41 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 79 of 132 in round 2.

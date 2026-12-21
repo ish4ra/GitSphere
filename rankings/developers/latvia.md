@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 596</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 602</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
 
 </div>
 
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/kasparsd"><img src="https://avatars.githubusercontent.com/u/169055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasparsd"><b>Kaspars Dambis</b></a><br><sub>&#64;kasparsd</sub></td>
 <td align="right"><b>300</b></td>
-<td align="right">169</td>
+<td align="right">170</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
@@ -845,8 +845,8 @@
 | 211 | [Arturs Mekss](https://github.com/AMekss) <sub>&#64;AMekss</sub> | **28** | 27 | <sub>Latvia</sub> |
 | 212 | [Liva Zvirgzdina](https://github.com/ausmoons) <sub>&#64;ausmoons</sub> | **28** | 24 | <sub>Latvia</sub> |
 | 213 | [Ņikita Černovs](https://github.com/nikitachernov) <sub>&#64;nikitachernov</sub> | **28** | 24 | <sub>Riga, Latvia</sub> |
-| 214 | [Muhammed Raihan P A](https://github.com/pu-raihan) <sub>&#64;pu-raihan</sub> | **28** | 23 | <sub>Riga, Latvia</sub> |
-| 215 | [Edgars Eglītis](https://github.com/eglitise) <sub>&#64;eglitise</sub> | **28** | 22 | <sub>Riga, Latvia</sub> |
+| 214 | [Edgars Eglītis](https://github.com/eglitise) <sub>&#64;eglitise</sub> | **28** | 23 | <sub>Riga, Latvia</sub> |
+| 215 | [Muhammed Raihan P A](https://github.com/pu-raihan) <sub>&#64;pu-raihan</sub> | **28** | 23 | <sub>Riga, Latvia</sub> |
 | 216 | [Aigars Dzerviniks](https://github.com/aigarsdz) <sub>&#64;aigarsdz</sub> | **28** | 11 | <sub>Latvia</sub> |
 | 217 | [Vladimir Levijev](https://github.com/dimir) <sub>&#64;dimir</sub> | **28** | 9 | <sub>Latvia</sub> |
 | 218 | [Oleg Gabrusenok](https://github.com/trioletas) <sub>&#64;trioletas</sub> | **28** | 5 | <sub>Riga, Latvia</sub> |
@@ -1293,7 +1293,7 @@
 | 643 | [Iv Po](https://github.com/ashceo) <sub>&#64;ashceo</sub> | **10** | 0 | <sub>Latvia</sub> |
 | 644 | [Sergejs Kropinovs](https://github.com/doublegrey) <sub>&#64;doublegrey</sub> | **10** | 0 | <sub>Riga, Latvia</sub> |
 | 645 | [Māris Ābols](https://github.com/marisabols) <sub>&#64;marisabols</sub> | **10** | 0 | <sub>Riga, Latvia</sub> |
-| 646 | [Alexey Sumarok](https://github.com/asumaroks) <sub>&#64;asumaroks</sub> | **9** | 261 | <sub>Latvia</sub> |
+| 646 | [Alexey Sumarok](https://github.com/asumaroks) <sub>&#64;asumaroks</sub> | **9** | 262 | <sub>Latvia</sub> |
 | 647 | [Stanislav Vodolagin](https://github.com/ximtech) <sub>&#64;ximtech</sub> | **9** | 62 | <sub>Latvia, Riga</sub> |
 | 648 | [Maris](https://github.com/marispro) <sub>&#64;marispro</sub> | **9** | 58 | <sub>Latvia</sub> |
 | 649 | [Deniss Ostrovsky](https://github.com/alfUMi) <sub>&#64;alfUMi</sub> | **9** | 55 | <sub>Latvia, Daugavpils</sub> |

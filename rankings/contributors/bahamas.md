@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
 
 </div>
 
@@ -332,18 +332,18 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/FLIPPING-PROFITS"><img src="https://avatars.githubusercontent.com/u/211458520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FLIPPING-PROFITS"><b>FLIPPING PROFITS</b></a><br><sub>&#64;FLIPPING-PROFITS · 5 followers</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">35</td>
+<td><a href="https://github.com/tdro"><img src="https://avatars.githubusercontent.com/u/5060300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tdro"><b>tdro</b></a><br><sub>&#64;tdro · 15 followers</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/tdro"><img src="https://avatars.githubusercontent.com/u/5060300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tdro"><b>tdro</b></a><br><sub>&#64;tdro · 15 followers</sub></td>
+<td><a href="https://github.com/FLIPPING-PROFITS"><img src="https://avatars.githubusercontent.com/u/211458520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FLIPPING-PROFITS"><b>FLIPPING PROFITS</b></a><br><sub>&#64;FLIPPING-PROFITS · 5 followers</sub></td>
 <td align="right"><b>29</b></td>
-<td align="right">29</td>
+<td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

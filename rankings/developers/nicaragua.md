@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 570</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 575</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NI.json">JSON</a>
 
 </div>
 
@@ -758,7 +758,7 @@
 | 124 | [Luis](https://github.com/LuiisDev21) <sub>&#64;LuiisDev21</sub> | **21** | 20 | <sub>Managua, Nicaragua</sub> |
 | 125 | [Monchito](https://github.com/monchitonet) <sub>&#64;monchitonet</sub> | **21** | 7 | <sub>Managua, Nicaragua</sub> |
 | 126 | [William Moreno](https://github.com/williamjmorenor) <sub>&#64;williamjmorenor</sub> | **21** | 4 | <sub>Managua Nicaragua</sub> |
-| 127 | [Cesar Abel](https://github.com/xangcastle) <sub>&#64;xangcastle</sub> | **20** | 178 | <sub>Nicaragua</sub> |
+| 127 | [Cesar Abel](https://github.com/xangcastle) <sub>&#64;xangcastle</sub> | **20** | 180 | <sub>Nicaragua</sub> |
 | 128 | [Denis West](https://github.com/DenisRitchie) <sub>&#64;DenisRitchie</sub> | **20** | 114 | <sub>Nicaragua</sub> |
 | 129 | [Ari Castillo](https://github.com/Void-CA) <sub>&#64;Void-CA</sub> | **20** | 66 | <sub>Nicaragua</sub> |
 | 130 | [Alex Ruiz](https://github.com/Ralexs0096) <sub>&#64;Ralexs0096</sub> | **20** | 59 | <sub>Nicaragua</sub> |

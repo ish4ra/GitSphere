@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 793</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 793</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 408</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>793</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>793</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TM.json">JSON</a>
 
 </div>
 
@@ -1012,7 +1012,7 @@
 | 370 | [Krugleshock](https://github.com/RizaMamedow) <sub>&#64;RizaMamedow</sub> | **2** | 20 | <sub>Ashgabat</sub> |
 | 371 | [Toyly](https://github.com/toylyarapovich) <sub>&#64;toylyarapovich</sub> | **2** | 20 | <sub>Turkmenistan</sub> |
 | 372 | [Atajan Mammedow](https://github.com/AtajanMB) <sub>&#64;AtajanMB</sub> | **2** | 16 | <sub>Ashgabat/Turkmenistan</sub> |
-| 373 | [Alparslan Myradow](https://github.com/pp2561291-oss) <sub>&#64;pp2561291-oss</sub> | **2** | 15 | <sub>Turkmenistan</sub> |
+| 373 | [Alparslan Myradow](https://github.com/pp2561291-oss) <sub>&#64;pp2561291-oss</sub> | **2** | 16 | <sub>Turkmenistan</sub> |
 | 374 | [Turkmen](https://github.com/Arduinonk) <sub>&#64;Arduinonk</sub> | **2** | 13 | <sub>Turkmenistan</sub> |
 | 375 | [Ahmed](https://github.com/ahdcoder) <sub>&#64;ahdcoder</sub> | **2** | 12 | <sub>Turkmenistan</sub> |
 | 376 | [NaZyM](https://github.com/d0kt3r4) <sub>&#64;d0kt3r4</sub> | **2** | 12 | <sub>Turkmenistan</sub> |
@@ -1093,9 +1093,9 @@
 | 451 | [hushnud](https://github.com/toby-28) <sub>&#64;toby-28</sub> | **1** | 18 | <sub>Dashaguz, Turkmenistan</sub> |
 | 452 | [Diyar Seisov](https://github.com/casusD) <sub>&#64;casusD</sub> | **1** | 16 | <sub>Turkmenistan</sub> |
 | 453 | [Şemşat Aynazarowa](https://github.com/Shemshat8085) <sub>&#64;Shemshat8085</sub> | **1** | 16 | <sub>Turkmenıstan, Ashgabat</sub> |
-| 454 | [Alex Carter](https://github.com/alex-carter-mobdev) <sub>&#64;alex-carter-mobdev</sub> | **1** | 14 | <sub>Ashgabat/Turkmenistan</sub> |
-| 455 | [Yhlasbek Yusupow](https://github.com/Yhlasbek02) <sub>&#64;Yhlasbek02</sub> | **1** | 14 | <sub>Ashgabat, Turkmenistan</sub> |
-| 456 | [Osman](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **1** | 13 | <sub>Turkmenistan</sub> |
+| 454 | [Osman MÄMEDOW](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **1** | 15 | <sub>Turkmenistan</sub> |
+| 455 | [Alex Carter](https://github.com/alex-carter-mobdev) <sub>&#64;alex-carter-mobdev</sub> | **1** | 14 | <sub>Ashgabat/Turkmenistan</sub> |
+| 456 | [Yhlasbek Yusupow](https://github.com/Yhlasbek02) <sub>&#64;Yhlasbek02</sub> | **1** | 14 | <sub>Ashgabat, Turkmenistan</sub> |
 | 457 | [adidarich](https://github.com/adidarich) <sub>&#64;adidarich</sub> | **1** | 12 | <sub>Ashgabat, Turkmenistan</sub> |
 | 458 | [Dowran Rowshenow](https://github.com/DowranRowshenow) <sub>&#64;DowranRowshenow</sub> | **1** | 12 | <sub>Turkmenistan</sub> |
 | 459 | [Dovlet Komekov](https://github.com/dowletos) <sub>&#64;dowletos</sub> | **1** | 11 | <sub>Turkmenistan</sub> |

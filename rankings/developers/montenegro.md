@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ME.json">JSON</a>
 
 </div>
 
@@ -1119,8 +1119,8 @@
 | 477 | [Ilya Kuchin](https://github.com/ilyakuchin) <sub>&#64;ilyakuchin</sub> | **3** | 0 | <sub>Montenegro</sub> |
 | 478 | [Roman Vladimirov](https://github.com/nohill) <sub>&#64;nohill</sub> | **3** | 0 | <sub>Montenegro</sub> |
 | 479 | [Vitalii Shusherin](https://github.com/PrideSP) <sub>&#64;PrideSP</sub> | **3** | 0 | <sub>Podgorica, Montenegro</sub> |
-| 480 | [Seid](https://github.com/Sjehd) <sub>&#64;Sjehd</sub> | **2** | 66 | <sub>Montenegro</sub> |
-| 481 | [Roman Bondachuk](https://github.com/Romkalis) <sub>&#64;Romkalis</sub> | **2** | 64 | <sub>Montenegro</sub> |
+| 480 | [Roman Bondachuk](https://github.com/Romkalis) <sub>&#64;Romkalis</sub> | **2** | 66 | <sub>Montenegro</sub> |
+| 481 | [Seid](https://github.com/Sjehd) <sub>&#64;Sjehd</sub> | **2** | 66 | <sub>Montenegro</sub> |
 | 482 | [Artem Cheremnov](https://github.com/fysh) <sub>&#64;fysh</sub> | **2** | 62 | <sub>Herceg Novi, Montenegro</sub> |
 | 483 | [Leonid Melkozerov](https://github.com/danmerus) <sub>&#64;danmerus</sub> | **2** | 56 | <sub>Budva, Montenegro</sub> |
 | 484 | [Andjelko Fustic](https://github.com/Andjelko28) <sub>&#64;Andjelko28</sub> | **2** | 51 | <sub>Podgorica, Montenegro</sub> |

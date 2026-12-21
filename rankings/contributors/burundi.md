@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>330</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>330</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BI.json">JSON</a>
 
 </div>
 
@@ -314,6 +314,15 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/alidi-hassani"><img src="https://avatars.githubusercontent.com/u/189802937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alidi-hassani"><b>Alidi Hassani</b></a><br><sub>&#64;alidi-hassani · 20 followers</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">114</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/Leseul0-1"><img src="https://avatars.githubusercontent.com/u/209015416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leseul0-1"><b>Bonheur Chris S. ISHIMWE</b></a><br><sub>&#64;Leseul0-1 · 7 followers</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">88</td>
@@ -322,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/olivierAsyst"><img src="https://avatars.githubusercontent.com/u/173351907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olivierAsyst"><b>Olivier Rukabo</b></a><br><sub>&#64;olivierAsyst · 0 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">99</td>
@@ -331,22 +340,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/MrDeveloperXP"><img src="https://avatars.githubusercontent.com/u/262765078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrDeveloperXP"><b>MrXP</b></a><br><sub>&#64;MrDeveloperXP · 5 followers</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">57</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/alidi-hassani"><img src="https://avatars.githubusercontent.com/u/189802937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alidi-hassani"><b>Alidi Hassani</b></a><br><sub>&#64;alidi-hassani · 20 followers</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">106</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1191,7 +1191,7 @@
 | 7 | [Jubu Niyoko Dev](https://github.com/JubuNiyokoDev) <sub>&#64;JubuNiyokoDev</sub> | **23** | #12 |
 | 8 | [IdrissM](https://github.com/IdrissMulenga) <sub>&#64;IdrissMulenga</sub> | **19** | #26 |
 | 9 | [Vital Zagabe Neophite](https://github.com/Ir-vital) <sub>&#64;Ir-vital</sub> | **12** | #118 |
-| 10 | [Bonheur Chris S. ISHIMWE](https://github.com/Leseul0-1) <sub>&#64;Leseul0-1</sub> | **8** | #33 |
+| 10 | [Bonheur Chris S. ISHIMWE](https://github.com/Leseul0-1) <sub>&#64;Leseul0-1</sub> | **8** | #34 |
 
 </details>
 

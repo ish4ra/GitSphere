@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 434</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 437</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JM.json">JSON</a>
 
 </div>
 
@@ -813,7 +813,7 @@
 | 179 | [Chips Lab at NCU](https://github.com/chips-lab) <sub>&#64;chips-lab</sub> | **10** | 5 | <sub>Jamaica</sub> |
 | 180 | [Geminixx](https://github.com/Geminixx) <sub>&#64;Geminixx</sub> | **10** | 0 | <sub>Jamaica</sub> |
 | 181 | [Sammarieo Brown](https://github.com/SammarieoBrown) <sub>&#64;SammarieoBrown</sub> | **9** | 143 | <sub>Kingston, Jamaica</sub> |
-| 182 | [Matthew Williams](https://github.com/upsidedly) <sub>&#64;upsidedly</sub> | **9** | 139 | <sub>Jamaica</sub> |
+| 182 | [Matthew Williams](https://github.com/upsidedly) <sub>&#64;upsidedly</sub> | **9** | 140 | <sub>Jamaica</sub> |
 | 183 | [Jason Williams](https://github.com/Rift3000) <sub>&#64;Rift3000</sub> | **9** | 71 | <sub>Jamaica</sub> |
 | 184 | [Adrian Thompson](https://github.com/emperorjm) <sub>&#64;emperorjm</sub> | **9** | 64 | <sub>Jamaica</sub> |
 | 185 | [Shemar Jones](https://github.com/S-TJones) <sub>&#64;S-TJones</sub> | **9** | 50 | <sub>Jamaica</sub> |

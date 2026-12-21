@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 685</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 692</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;130k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;130k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TH.json">JSON</a>
 
 </div>
 
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/lukechilds"><img src="https://avatars.githubusercontent.com/u/2123375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukechilds"><b>Luke Childs</b></a><br><sub>&#64;lukechilds</sub></td>
-<td align="right"><b>1,823</b></td>
+<td align="right"><b>1,824</b></td>
 <td align="right">226</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -570,31 +570,31 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/annibuliful"><img src="https://avatars.githubusercontent.com/u/5283709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annibuliful"><b>jarupong pajakgo</b></a><br><sub>&#64;annibuliful</sub></td>
+<td align="right"><b>267</b></td>
+<td align="right">238</td>
+<td><sub>Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/jittat"><img src="https://avatars.githubusercontent.com/u/57401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jittat"><b>Jittat Fakcharoenphol</b></a><br><sub>&#64;jittat</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">85</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Nacnano"><img src="https://avatars.githubusercontent.com/u/59221274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nacnano"><b>Chotpisit Adunsehawat</b></a><br><sub>&#64;Nacnano</sub></td>
-<td align="right"><b>263</b></td>
+<td align="right"><b>264</b></td>
 <td align="right">75</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/zacksiri"><img src="https://avatars.githubusercontent.com/u/134488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zacksiri"><b>Zack Siri</b></a><br><sub>&#64;zacksiri</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">53</td>
 <td><sub>Bangkok, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/annibuliful"><img src="https://avatars.githubusercontent.com/u/5283709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annibuliful"><b>jarupong pajakgo</b></a><br><sub>&#64;annibuliful</sub></td>
-<td align="right"><b>261</b></td>
-<td align="right">238</td>
-<td><sub>Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/waf"><img src="https://avatars.githubusercontent.com/u/97195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waf"><b>Will Fuqua</b></a><br><sub>&#64;waf</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">115</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -1029,12 +1029,12 @@
 | 387 | [TridentTD](https://github.com/TridentTD) <sub>&#64;TridentTD</sub> | **81** | 66 | <sub>Thailand</sub> |
 | 388 | [Alex Prokhorov](https://github.com/megahertz) <sub>&#64;megahertz</sub> | **81** | 53 | <sub>Thailand</sub> |
 | 389 | [Maxim Syabro](https://github.com/syabro) <sub>&#64;syabro</sub> | **81** | 34 | <sub>Bangkok, Thailand</sub> |
-| 390 | [Yo](https://github.com/yuttasakcom) <sub>&#64;yuttasakcom</sub> | **80** | 1,316 | <sub>Bangkok, Thailand</sub> |
-| 391 | [NB](https://github.com/imkk000) <sub>&#64;imkk000</sub> | **80** | 315 | <sub>Thailand</sub> |
-| 392 | [Voratham.Siri](https://github.com/voratham) <sub>&#64;voratham</sub> | **80** | 276 | <sub>Thailand, Bangkok</sub> |
-| 393 | [Kirill Korolyov](https://github.com/Dremora) <sub>&#64;Dremora</sub> | **80** | 129 | <sub>Bangkok, Thailand</sub> |
-| 394 | [Suthep Sangvirotjanaphat](https://github.com/surrealist) <sub>&#64;surrealist</sub> | **80** | 124 | <sub>Bangkok Thailand</sub> |
-| 395 | [Kenjiro Sarjonator](https://github.com/kenjiroe) <sub>&#64;kenjiroe</sub> | **80** | 58 | <sub>Thailand</sub> |
+| 390 | [NB](https://github.com/imkk000) <sub>&#64;imkk000</sub> | **80** | 315 | <sub>Thailand</sub> |
+| 391 | [Voratham.Siri](https://github.com/voratham) <sub>&#64;voratham</sub> | **80** | 276 | <sub>Thailand, Bangkok</sub> |
+| 392 | [Kirill Korolyov](https://github.com/Dremora) <sub>&#64;Dremora</sub> | **80** | 129 | <sub>Bangkok, Thailand</sub> |
+| 393 | [Suthep Sangvirotjanaphat](https://github.com/surrealist) <sub>&#64;surrealist</sub> | **80** | 124 | <sub>Bangkok Thailand</sub> |
+| 394 | [Kenjiro Sarjonator](https://github.com/kenjiroe) <sub>&#64;kenjiroe</sub> | **80** | 58 | <sub>Thailand</sub> |
+| 395 | [Yo](https://github.com/yuttasakcom) <sub>&#64;yuttasakcom</sub> | **79** | 1,316 | <sub>Bangkok, Thailand</sub> |
 | 396 | [Dmitrii Derepko](https://github.com/xepozz) <sub>&#64;xepozz</sub> | **79** | 248 | <sub>Thailand, Phuket</sub> |
 | 397 | [Kitti U. &#64; Ecosoft](https://github.com/kittiu) <sub>&#64;kittiu</sub> | **79** | 132 | <sub>Bangkok, Thailand</sub> |
 | 398 | [Kaung Myat Kyaw (Barry)](https://github.com/Rhaegar121) <sub>&#64;Rhaegar121</sub> | **79** | 58 | <sub>Bangkok, Thailand</sub> |
@@ -1082,14 +1082,14 @@
 | 440 | [Mike Korneev](https://github.com/korneevm) <sub>&#64;korneevm</sub> | **72** | 20 | <sub>Thailand</sub> |
 | 441 | [Eugene Karambirov](https://github.com/karambirov) <sub>&#64;karambirov</sub> | **72** | 3 | <sub>Bangkok, Thailand</sub> |
 | 442 | [Freeze Francis](https://github.com/Freeze777) <sub>&#64;Freeze777</sub> | **72** | 0 | <sub>Bangkok</sub> |
-| 443 | [Nonpavit Detbun](https://github.com/NLGRF) <sub>&#64;NLGRF</sub> | **71** | 820 | <sub>Thailand</sub> |
-| 444 | [tavon seesenpila](https://github.com/thekaroe-thailand) <sub>&#64;thekaroe-thailand</sub> | **71** | 93 | <sub>Thailand</sub> |
-| 445 | [ballweera](https://github.com/ballweera) <sub>&#64;ballweera</sub> | **71** | 92 | <sub>Thailand</sub> |
-| 446 | [Phureewat A](https://github.com/phureewat29) <sub>&#64;phureewat29</sub> | **71** | 61 | <sub>Bangkok, Thailand</sub> |
-| 447 | [Mr.T5ive](https://github.com/T5ive) <sub>&#64;T5ive</sub> | **71** | 44 | <sub>Thailand</sub> |
-| 448 | [Andrea Rocca](https://github.com/itsameandrea) <sub>&#64;itsameandrea</sub> | **71** | 21 | <sub>Bangkok</sub> |
-| 449 | [Tanakorn Chotayakrit](https://github.com/DearTanakorn) <sub>&#64;DearTanakorn</sub> | **71** | 1 | <sub>Bangkok, Thailand</sub> |
-| 450 | [Thet Paing Hein](https://github.com/akarit-hein) <sub>&#64;akarit-hein</sub> | **71** | 0 | <sub>Bangkok, Thailand</sub> |
+| 443 | [tavon seesenpila](https://github.com/thekaroe-thailand) <sub>&#64;thekaroe-thailand</sub> | **71** | 93 | <sub>Thailand</sub> |
+| 444 | [ballweera](https://github.com/ballweera) <sub>&#64;ballweera</sub> | **71** | 92 | <sub>Thailand</sub> |
+| 445 | [Phureewat A](https://github.com/phureewat29) <sub>&#64;phureewat29</sub> | **71** | 61 | <sub>Bangkok, Thailand</sub> |
+| 446 | [Mr.T5ive](https://github.com/T5ive) <sub>&#64;T5ive</sub> | **71** | 44 | <sub>Thailand</sub> |
+| 447 | [Andrea Rocca](https://github.com/itsameandrea) <sub>&#64;itsameandrea</sub> | **71** | 21 | <sub>Bangkok</sub> |
+| 448 | [Tanakorn Chotayakrit](https://github.com/DearTanakorn) <sub>&#64;DearTanakorn</sub> | **71** | 1 | <sub>Bangkok, Thailand</sub> |
+| 449 | [Thet Paing Hein](https://github.com/akarit-hein) <sub>&#64;akarit-hein</sub> | **71** | 0 | <sub>Bangkok, Thailand</sub> |
+| 450 | [Nonpavit Detbun](https://github.com/NLGRF) <sub>&#64;NLGRF</sub> | **70** | 820 | <sub>Thailand</sub> |
 | 451 | [Porawit Poboonma](https://github.com/ball6847) <sub>&#64;ball6847</sub> | **70** | 267 | <sub>Bangkok, Thailand</sub> |
 | 452 | [Kunat Pipatanakul](https://github.com/kunato) <sub>&#64;kunato</sub> | **70** | 199 | <sub>Bangkok, Thailand</sub> |
 | 453 | [Athiwat](https://github.com/athivvat) <sub>&#64;athivvat</sub> | **70** | 165 | <sub>Bangkok, Thailand</sub> |
@@ -1344,20 +1344,20 @@
 | 694 | [Wasuwat Limsuparhat](https://github.com/phetw) <sub>&#64;phetw</sub> | **49** | 153 | <sub>Bangkok, Thailand</sub> |
 | 695 | [Sagore Sarker](https://github.com/sagoresarker) <sub>&#64;sagoresarker</sub> | **49** | 147 | <sub>Bangkok, Bangkok City, Thailand</sub> |
 | 696 | [Juti Noppornpitak](https://github.com/shiroyuki) <sub>&#64;shiroyuki</sub> | **49** | 100 | <sub>Thailand</sub> |
-| 697 | [Watthanasak Jeamwatthanachai](https://github.com/atlonxp) <sub>&#64;atlonxp</sub> | **49** | 68 | <sub>Bangkok, Thailand</sub> |
-| 698 | [Bhargav Mogra](https://github.com/bhargavms) <sub>&#64;bhargavms</sub> | **49** | 46 | <sub>Bangkok</sub> |
-| 699 | [Isara Naranirattisai](https://github.com/mr54ndm4n) <sub>&#64;mr54ndm4n</sub> | **49** | 45 | <sub>Bangkok, Thailand</sub> |
-| 700 | [nutorbit](https://github.com/nutorbit) <sub>&#64;nutorbit</sub> | **49** | 42 | <sub>Thailand</sub> |
-| 701 | [Nantaphop](https://github.com/nantaphop) <sub>&#64;nantaphop</sub> | **49** | 37 | <sub>Bangkok, Thailand</sub> |
-| 702 | [HeyAlex](https://github.com/HeyAlex) <sub>&#64;HeyAlex</sub> | **49** | 32 | <sub>Bangkok</sub> |
-| 703 | [Tanakrit Saisillapee](https://github.com/zixsma) <sub>&#64;zixsma</sub> | **49** | 27 | <sub>Thailand</sub> |
-| 704 | [Theeradon Sakpetch](https://github.com/ChampInMyThought) <sub>&#64;ChampInMyThought</sub> | **49** | 20 | <sub>Bangkok, Thailand</sub> |
-| 705 | [Artyom Mihailovich](https://github.com/artyommihailovich) <sub>&#64;artyommihailovich</sub> | **49** | 15 | <sub>Bangkok, Thailand</sub> |
-| 706 | [Nattapong Pullkhow](https://github.com/xenlism) <sub>&#64;xenlism</sub> | **49** | 13 | <sub>Krabi - Phang Nga,Thailand</sub> |
-| 707 | [Chayapol Promsavana (Mikedev115)](https://github.com/Mikedev115) <sub>&#64;Mikedev115</sub> | **49** | 0 | <sub>Thailand</sub> |
-| 708 | [&#39;ELL](https://github.com/ellipszist) <sub>&#64;ellipszist</sub> | **48** | 202 | <sub>Thailand, Bangkok</sub> |
-| 709 | [wuttinanhi](https://github.com/wuttinanhi) <sub>&#64;wuttinanhi</sub> | **48** | 96 | <sub>Thailand</sub> |
-| 710 | [Attajak Janrak](https://github.com/attajak) <sub>&#64;attajak</sub> | **48** | 81 | <sub>Trang, Thailand</sub> |
+| 697 | [Attajak Janrak](https://github.com/attajak) <sub>&#64;attajak</sub> | **49** | 81 | <sub>Trang, Thailand</sub> |
+| 698 | [Watthanasak Jeamwatthanachai](https://github.com/atlonxp) <sub>&#64;atlonxp</sub> | **49** | 68 | <sub>Bangkok, Thailand</sub> |
+| 699 | [Bhargav Mogra](https://github.com/bhargavms) <sub>&#64;bhargavms</sub> | **49** | 46 | <sub>Bangkok</sub> |
+| 700 | [Isara Naranirattisai](https://github.com/mr54ndm4n) <sub>&#64;mr54ndm4n</sub> | **49** | 45 | <sub>Bangkok, Thailand</sub> |
+| 701 | [nutorbit](https://github.com/nutorbit) <sub>&#64;nutorbit</sub> | **49** | 42 | <sub>Thailand</sub> |
+| 702 | [Nantaphop](https://github.com/nantaphop) <sub>&#64;nantaphop</sub> | **49** | 37 | <sub>Bangkok, Thailand</sub> |
+| 703 | [HeyAlex](https://github.com/HeyAlex) <sub>&#64;HeyAlex</sub> | **49** | 32 | <sub>Bangkok</sub> |
+| 704 | [Tanakrit Saisillapee](https://github.com/zixsma) <sub>&#64;zixsma</sub> | **49** | 27 | <sub>Thailand</sub> |
+| 705 | [Theeradon Sakpetch](https://github.com/ChampInMyThought) <sub>&#64;ChampInMyThought</sub> | **49** | 20 | <sub>Bangkok, Thailand</sub> |
+| 706 | [Artyom Mihailovich](https://github.com/artyommihailovich) <sub>&#64;artyommihailovich</sub> | **49** | 15 | <sub>Bangkok, Thailand</sub> |
+| 707 | [Nattapong Pullkhow](https://github.com/xenlism) <sub>&#64;xenlism</sub> | **49** | 13 | <sub>Krabi - Phang Nga,Thailand</sub> |
+| 708 | [Chayapol Promsavana (Mikedev115)](https://github.com/Mikedev115) <sub>&#64;Mikedev115</sub> | **49** | 0 | <sub>Thailand</sub> |
+| 709 | [&#39;ELL](https://github.com/ellipszist) <sub>&#64;ellipszist</sub> | **48** | 202 | <sub>Thailand, Bangkok</sub> |
+| 710 | [wuttinanhi](https://github.com/wuttinanhi) <sub>&#64;wuttinanhi</sub> | **48** | 96 | <sub>Thailand</sub> |
 | 711 | [Manop Kongoon](https://github.com/kongoon) <sub>&#64;kongoon</sub> | **48** | 77 | <sub>Thailand</sub> |
 | 712 | [Redsamuri](https://github.com/Redsamuri) <sub>&#64;Redsamuri</sub> | **48** | 66 | <sub>Thailand</sub> |
 | 713 | [Mameaw](https://github.com/mameaw14) <sub>&#64;mameaw14</sub> | **48** | 62 | <sub>Bangkok, Thailand</sub> |
@@ -1580,7 +1580,7 @@
 | 922 | [Ratchanon Wattanataweekul](https://github.com/yooooyyooooy) <sub>&#64;yooooyyooooy</sub> | **38** | 7 | <sub>Bangkok, Thailand</sub> |
 | 923 | [GajuuzZ](https://github.com/GajuuzZ) <sub>&#64;GajuuzZ</sub> | **38** | 6 | <sub>Bangkok, Thailand</sub> |
 | 924 | [Thientan Soparat](https://github.com/plugin87) <sub>&#64;plugin87</sub> | **38** | 0 | <sub>Prawet, Bangkok</sub> |
-| 925 | [Anusorn Chaikaew](https://github.com/anusornc) <sub>&#64;anusornc</sub> | **37** | 1,079 | <sub>Chiangrai,Thailand</sub> |
+| 925 | [Anusorn Chaikaew](https://github.com/anusornc) <sub>&#64;anusornc</sub> | **37** | 1,081 | <sub>Chiangrai,Thailand</sub> |
 | 926 | [Ｎａｎｔｉｐａｔ](https://github.com/NantipatSoftEn) <sub>&#64;NantipatSoftEn</sub> | **37** | 166 | <sub>Thailand</sub> |
 | 927 | [Surapong Kanoktipsatharporn](https://github.com/gnoparus) <sub>&#64;gnoparus</sub> | **37** | 156 | <sub>Bangkok, Thailand</sub> |
 | 928 | [Komsan Kamsamur](https://github.com/maprangzth) <sub>&#64;maprangzth</sub> | **37** | 107 | <sub>Thailand</sub> |

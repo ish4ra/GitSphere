@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 575</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BH.json">JSON</a>
 
 </div>
 
@@ -1026,7 +1026,7 @@
 | 384 | [Mohsen Qamber](https://github.com/mohsenqamber) <sub>&#64;mohsenqamber</sub> | **3** | 0 | <sub>Bahrain</sub> |
 | 385 | [Mustafa Sarhan](https://github.com/MustafaSarhan) <sub>&#64;MustafaSarhan</sub> | **3** | 0 | <sub>Bahrain</sub> |
 | 386 | [Naeem Noor](https://github.com/naeempt) <sub>&#64;naeempt</sub> | **3** | 0 | <sub>Bahrain</sub> |
-| 387 | [Babar Bashir](https://github.com/babarbashir) <sub>&#64;babarbashir</sub> | **2** | 79 | <sub>Bahrain</sub> |
+| 387 | [Babar Bashir](https://github.com/babarbashir) <sub>&#64;babarbashir</sub> | **2** | 80 | <sub>Bahrain</sub> |
 | 388 | [enc](https://github.com/mingpen) <sub>&#64;mingpen</sub> | **2** | 65 | <sub>Bahrain</sub> |
 | 389 | [Maryam Al-Qassab](https://github.com/Mrymhussain) <sub>&#64;Mrymhussain</sub> | **2** | 60 | <sub>Bahrain</sub> |
 | 390 | [Ali Alsaffar](https://github.com/alialsaffarcodexals) <sub>&#64;alialsaffarcodexals</sub> | **2** | 48 | <sub>Bahrain</sub> |

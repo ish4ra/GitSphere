@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>8</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;100 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>8</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;100 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IO.json">JSON</a>
 
 </div>
 
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/txdywy"><img src="https://avatars.githubusercontent.com/u/913931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/txdywy"><b>Ron Fitchburg</b></a><br><sub>&#64;txdywy</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">452</td>
+<td align="right">455</td>
 <td><sub>British Indian Ocean Territory</sub></td>
 </tr>
 <tr>

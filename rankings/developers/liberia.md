@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>894</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>894</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LR.json">JSON</a>
 
 </div>
 
@@ -199,23 +199,23 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/galakpaigates"><img src="https://avatars.githubusercontent.com/u/118209119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galakpaigates"><b>Jee-do Gbozee Arkoi</b></a><br><sub>&#64;galakpaigates</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">28</td>
-<td><sub>Monrovia, Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/cruso003"><img src="https://avatars.githubusercontent.com/u/79543996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cruso003"><b>Geitodyu Henrique Crusoe</b></a><br><sub>&#64;cruso003</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">79</td>
 <td><sub>Paynesville, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Lamber22"><img src="https://avatars.githubusercontent.com/u/117817222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamber22"><b>Lamber Joe Kpukuyou</b></a><br><sub>&#64;Lamber22</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">30</td>
+<td><sub>Monrovia, Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/galakpaigates"><img src="https://avatars.githubusercontent.com/u/118209119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galakpaigates"><b>Jee-do Gbozee Arkoi</b></a><br><sub>&#64;galakpaigates</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">28</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>

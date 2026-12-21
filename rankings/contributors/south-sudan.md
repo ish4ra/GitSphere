@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>175</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>175</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
 
 </div>
 
@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/cholditkur-creator"><img src="https://avatars.githubusercontent.com/u/335791703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cholditkur-creator"><b>Chol Magook Kur</b></a><br><sub>&#64;cholditkur-creator · 0 followers</sub></td>
+<td><a href="https://github.com/cholditkur-creator"><img src="https://avatars.githubusercontent.com/u/335791703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cholditkur-creator"><b>Chol Magook Kur</b></a><br><sub>&#64;cholditkur-creator · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
 <td align="right">0</td>

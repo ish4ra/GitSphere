@@ -6,9 +6,9 @@
 "terms": {"count":170,"fingerprint":"170:4621dd9a"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Vietnam","kind":"users","queue":[{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-28T10:42:22Z"],"cursor":null,"page":1},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:24:45.038Z","stats":{"splits":34,"leaves":32,"pages":180}},
+"active": {"term":"Vietnam","kind":"users","queue":[{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-28T10:42:22Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:24:45.038Z","stats":{"splits":34,"leaves":32,"pages":186}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":214,"pages":180,"accounts":7825},
+"stats": {"requests":220,"pages":186,"accounts":8125},
 "updatedAt": "2026-11-24T21:24:45.038Z"
 }

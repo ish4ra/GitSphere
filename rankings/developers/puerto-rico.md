@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 446</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 452</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PR.json">JSON</a>
 
 </div>
 
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/perazaharmonics"><img src="https://avatars.githubusercontent.com/u/141517235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/perazaharmonics"><b>J. Enrique Peraza, MEngEE</b></a><br><sub>&#64;perazaharmonics</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">8</td>
+<td><sub>Hatillo, Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/aryxns"><img src="https://avatars.githubusercontent.com/u/52833999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aryxns"><b>Aryan Sharma</b></a><br><sub>&#64;aryxns</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">108</td>
 <td><sub>puerto rico</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/perazaharmonics"><img src="https://avatars.githubusercontent.com/u/141517235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/perazaharmonics"><b>J. Enrique Peraza, MEngEE</b></a><br><sub>&#64;perazaharmonics</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">8</td>
-<td><sub>Hatillo, Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/cassking"><img src="https://avatars.githubusercontent.com/u/4238185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cassking"><b>cassi king</b></a><br><sub>&#64;cassking</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">151</td>
-<td><sub>San Juan, Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/developer787"><img src="https://avatars.githubusercontent.com/u/12204923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer787"><b>Alfredo Colon</b></a><br><sub>&#64;developer787</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">79</td>
 <td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/cassking"><img src="https://avatars.githubusercontent.com/u/4238185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cassking"><b>cassi king</b></a><br><sub>&#64;cassking</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">151</td>
+<td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>

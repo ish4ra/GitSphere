@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 656</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 660</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EE.json">JSON</a>
 
 </div>
 
@@ -835,9 +835,9 @@
 | 201 | [Johannes Kadak](https://github.com/boxmein) <sub>&#64;boxmein</sub> | **56** | 84 | <sub>Estonia</sub> |
 | 202 | [Janne Hietamäki](https://github.com/jannehietamaki) <sub>&#64;jannehietamaki</sub> | **56** | 60 | <sub>Tallinn, Estonia</sub> |
 | 203 | [Lars Eckart](https://github.com/LarsEckart) <sub>&#64;LarsEckart</sub> | **55** | 254 | <sub>Tartu, Estonia</sub> |
-| 204 | [Ahmed Aboumalwa](https://github.com/ahmedengu) <sub>&#64;ahmedengu</sub> | **55** | 99 | <sub>Tallinn, Estonia</sub> |
-| 205 | [Vladimir Sobolev](https://github.com/350d) <sub>&#64;350d</sub> | **55** | 61 | <sub>Tallinn</sub> |
-| 206 | [Indrek Juhkam](https://github.com/indrekj) <sub>&#64;indrekj</sub> | **55** | 13 | <sub>Estonia</sub> |
+| 204 | [Vladimir Sobolev](https://github.com/350d) <sub>&#64;350d</sub> | **55** | 61 | <sub>Tallinn</sub> |
+| 205 | [Indrek Juhkam](https://github.com/indrekj) <sub>&#64;indrekj</sub> | **55** | 13 | <sub>Estonia</sub> |
+| 206 | [Ahmed Aboumalwa](https://github.com/ahmedengu) <sub>&#64;ahmedengu</sub> | **54** | 99 | <sub>Tallinn, Estonia</sub> |
 | 207 | [Martin Valba](https://github.com/Martinvlba) <sub>&#64;Martinvlba</sub> | **54** | 72 | <sub>Parnu, Estonia</sub> |
 | 208 | [Andrea Laretto](https://github.com/iwilare) <sub>&#64;iwilare</sub> | **54** | 37 | <sub>Tallinn, Estonia</sub> |
 | 209 | [Jürgen Viljaste](https://github.com/viljaste) <sub>&#64;viljaste</sub> | **54** | 31 | <sub>Tallinn, Estonia</sub> |
@@ -1002,19 +1002,19 @@
 | 360 | [Abdurrahman Işık](https://github.com/abdurrahman) <sub>&#64;abdurrahman</sub> | **35** | 20 | <sub>Tallinn, Estonia</sub> |
 | 361 | [Manuel Hohmann](https://github.com/xenos1984) <sub>&#64;xenos1984</sub> | **35** | 18 | <sub>Tartu, Estonia</sub> |
 | 362 | [Shegby, Inc.](https://github.com/shegby) <sub>&#64;shegby</sub> | **35** | 2 | <sub>Tallinn, Estonia</sub> |
-| 363 | [Kourosh Tafreshi](https://github.com/ktaf) <sub>&#64;ktaf</sub> | **34** | 203 | <sub>Tallinn, Estonia</sub> |
-| 364 | [Toomas Vahter](https://github.com/laevandus) <sub>&#64;laevandus</sub> | **34** | 102 | <sub>Estonia</sub> |
-| 365 | [Eduardo Vital Alencar Cunha](https://github.com/vital-edu) <sub>&#64;vital-edu</sub> | **34** | 87 | <sub>Tallinn, Estonia</sub> |
-| 366 | [Nikolas Laus](https://github.com/blinchk) <sub>&#64;blinchk</sub> | **34** | 85 | <sub>Tallinn, Estonia</sub> |
-| 367 | [Alexey Mikhaylov](https://github.com/take-five) <sub>&#64;take-five</sub> | **34** | 60 | <sub>Tartu, Estonia</sub> |
-| 368 | [Pedro Henrique](https://github.com/ibotirama) <sub>&#64;ibotirama</sub> | **34** | 44 | <sub>Tallinn, Estonia</sub> |
-| 369 | [Kaur Palang](https://github.com/kpalang) <sub>&#64;kpalang</sub> | **34** | 42 | <sub>Estonia</sub> |
-| 370 | [Marko Tomik](https://github.com/mvrque) <sub>&#64;mvrque</sub> | **34** | 22 | <sub>Estonia, Tallinn</sub> |
-| 371 | [Ragnar Laud](https://github.com/xprnio) <sub>&#64;xprnio</sub> | **34** | 22 | <sub>Estonia</sub> |
-| 372 | [Veli Veromann](https://github.com/velijv) <sub>&#64;velijv</sub> | **34** | 21 | <sub>Estonia</sub> |
-| 373 | [Bioinfo, IMCB, UT](https://github.com/bioinfo-ut) <sub>&#64;bioinfo-ut</sub> | **34** | 16 | <sub>Tartu, ESTONIA</sub> |
-| 374 | [Niamh](https://github.com/niamh-d) <sub>&#64;niamh-d</sub> | **34** | 12 | <sub>Estonia</sub> |
-| 375 | [Allan Paiste](https://github.com/allanpaiste) <sub>&#64;allanpaiste</sub> | **34** | 1 | <sub>Tallinn, Estonia</sub> |
+| 363 | [Toomas Vahter](https://github.com/laevandus) <sub>&#64;laevandus</sub> | **34** | 102 | <sub>Estonia</sub> |
+| 364 | [Eduardo Vital Alencar Cunha](https://github.com/vital-edu) <sub>&#64;vital-edu</sub> | **34** | 87 | <sub>Tallinn, Estonia</sub> |
+| 365 | [Nikolas Laus](https://github.com/blinchk) <sub>&#64;blinchk</sub> | **34** | 85 | <sub>Tallinn, Estonia</sub> |
+| 366 | [Alexey Mikhaylov](https://github.com/take-five) <sub>&#64;take-five</sub> | **34** | 60 | <sub>Tartu, Estonia</sub> |
+| 367 | [Pedro Henrique](https://github.com/ibotirama) <sub>&#64;ibotirama</sub> | **34** | 44 | <sub>Tallinn, Estonia</sub> |
+| 368 | [Kaur Palang](https://github.com/kpalang) <sub>&#64;kpalang</sub> | **34** | 42 | <sub>Estonia</sub> |
+| 369 | [Marko Tomik](https://github.com/mvrque) <sub>&#64;mvrque</sub> | **34** | 22 | <sub>Estonia, Tallinn</sub> |
+| 370 | [Ragnar Laud](https://github.com/xprnio) <sub>&#64;xprnio</sub> | **34** | 22 | <sub>Estonia</sub> |
+| 371 | [Veli Veromann](https://github.com/velijv) <sub>&#64;velijv</sub> | **34** | 21 | <sub>Estonia</sub> |
+| 372 | [Bioinfo, IMCB, UT](https://github.com/bioinfo-ut) <sub>&#64;bioinfo-ut</sub> | **34** | 16 | <sub>Tartu, ESTONIA</sub> |
+| 373 | [Niamh](https://github.com/niamh-d) <sub>&#64;niamh-d</sub> | **34** | 12 | <sub>Estonia</sub> |
+| 374 | [Allan Paiste](https://github.com/allanpaiste) <sub>&#64;allanpaiste</sub> | **34** | 1 | <sub>Tallinn, Estonia</sub> |
+| 375 | [Kourosh Tafreshi](https://github.com/ktaf) <sub>&#64;ktaf</sub> | **33** | 204 | <sub>Tallinn, Estonia</sub> |
 | 376 | [Aliaksei Kislou](https://github.com/evenfrost) <sub>&#64;evenfrost</sub> | **33** | 85 | <sub>Tallinn, Estonia</sub> |
 | 377 | [Andrii Tiertyshnyi](https://github.com/Faradey27) <sub>&#64;Faradey27</sub> | **33** | 61 | <sub>Tallinn, Estonia</sub> |
 | 378 | [Batuhan Özkoç](https://github.com/Batur123) <sub>&#64;Batur123</sub> | **33** | 40 | <sub>Põhja-Tallinn, Estonia</sub> |
@@ -1077,51 +1077,51 @@
 | 435 | [Büşra Tunçdan](https://github.com/tuncdan) <sub>&#64;tuncdan</sub> | **28** | 6 | <sub>Tallinn, Estonia</sub> |
 | 436 | [Murat](https://github.com/muratyigen) <sub>&#64;muratyigen</sub> | **28** | 3 | <sub>Estonia</sub> |
 | 437 | [Swain](https://github.com/iamswain25) <sub>&#64;iamswain25</sub> | **28** | 0 | <sub>tallinn</sub> |
-| 438 | [Mikhail S.](https://github.com/MikSDigital) <sub>&#64;MikSDigital</sub> | **27** | 323 | <sub>Tallinn, Estonia</sub> |
-| 439 | [Tonis](https://github.com/tonis2) <sub>&#64;tonis2</sub> | **27** | 83 | <sub>Estonia</sub> |
-| 440 | [Fikri Sundayana](https://github.com/harkce) <sub>&#64;harkce</sub> | **27** | 75 | <sub>Estonia</sub> |
-| 441 | [Gustavo Magnago](https://github.com/gusmagnago) <sub>&#64;gusmagnago</sub> | **27** | 61 | <sub>Tallinn, Harjumaa, Estonia</sub> |
-| 442 | [Jevgeni Kiski](https://github.com/yozik04) <sub>&#64;yozik04</sub> | **27** | 61 | <sub>Tallinn, Estonia</sub> |
-| 443 | [Olena Stoliarova](https://github.com/olena-stoliarova) <sub>&#64;olena-stoliarova</sub> | **27** | 59 | <sub>Tallinn, Estonia</sub> |
-| 444 | [Adebola Gbiri](https://github.com/De-Bola) <sub>&#64;De-Bola</sub> | **27** | 49 | <sub>Tallinn, Estonia.</sub> |
-| 445 | [Simon Idoko](https://github.com/cisimon7) <sub>&#64;cisimon7</sub> | **27** | 47 | <sub>Tartu, Estonia</sub> |
-| 446 | [Roland Tepp](https://github.com/luolong) <sub>&#64;luolong</sub> | **27** | 46 | <sub>Tallinn, Estonia</sub> |
-| 447 | [Daniel Shotonwa](https://github.com/Danielshow) <sub>&#64;Danielshow</sub> | **27** | 45 | <sub>Tallinn, Estonia</sub> |
-| 448 | [Denis Tuzhik](https://github.com/dentuzhik) <sub>&#64;dentuzhik</sub> | **27** | 33 | <sub>Tallinn, Estonia</sub> |
-| 449 | [Oisin Coveney](https://github.com/oisincoveney) <sub>&#64;oisincoveney</sub> | **27** | 31 | <sub>Tallinn, Estonia</sub> |
-| 450 | [Andres Kasekamp](https://github.com/AndresKasekamp) <sub>&#64;AndresKasekamp</sub> | **27** | 25 | <sub>Tartu, Estonia</sub> |
-| 451 | [Lauri Välja](https://github.com/OFFLlNE) <sub>&#64;OFFLlNE</sub> | **27** | 21 | <sub>Estonia</sub> |
-| 452 | [Aleksei Ustinov](https://github.com/akshlu) <sub>&#64;akshlu</sub> | **27** | 20 | <sub>Tallinn, Estonia</sub> |
-| 453 | [Kevin Akkermann](https://github.com/Kev4kk) <sub>&#64;Kev4kk</sub> | **27** | 12 | <sub>Tartu, Estonia</sub> |
-| 454 | [Aleksei Tepljakov](https://github.com/extall) <sub>&#64;extall</sub> | **27** | 11 | <sub>Tallinn, Estonia</sub> |
-| 455 | [Zi9](https://github.com/Zi9) <sub>&#64;Zi9</sub> | **27** | 10 | <sub>Estonia</sub> |
-| 456 | [Ksenia Niglas](https://github.com/ksenianiglas) <sub>&#64;ksenianiglas</sub> | **27** | 8 | <sub>Tallinn, Estonia</sub> |
-| 457 | [Ander Punnar](https://github.com/4nd3r) <sub>&#64;4nd3r</sub> | **27** | 2 | <sub>Tartu, Estonia</sub> |
-| 458 | [code.market](https://github.com/code-market-software) <sub>&#64;code-market-software</sub> | **27** | 1 | <sub>Estonia, Tallinn</sub> |
-| 459 | [Luigi De Matteis](https://github.com/luigidematteis) <sub>&#64;luigidematteis</sub> | **26** | 330 | <sub>Estonia</sub> |
-| 460 | [Sten Feldman](https://github.com/exsilium) <sub>&#64;exsilium</sub> | **26** | 73 | <sub>Estonia</sub> |
-| 461 | [Karel](https://github.com/karelnagel) <sub>&#64;karelnagel</sub> | **26** | 67 | <sub>Estonia</sub> |
-| 462 | [G](https://github.com/genert) <sub>&#64;genert</sub> | **26** | 59 | <sub>Estonia</sub> |
-| 463 | [Erki Esken](https://github.com/erkiesken) <sub>&#64;erkiesken</sub> | **26** | 43 | <sub>Tallinn, Estonia</sub> |
-| 464 | [Brandon Autrey](https://github.com/bautrey37) <sub>&#64;bautrey37</sub> | **26** | 41 | <sub>Estonia</sub> |
-| 465 | [Evert Prants](https://github.com/LunaSquee) <sub>&#64;LunaSquee</sub> | **26** | 41 | <sub>Estonia</sub> |
-| 466 | [Leivo Sepp](https://github.com/LeivoSepp) <sub>&#64;LeivoSepp</sub> | **26** | 28 | <sub>Estonia</sub> |
-| 467 | [Andrew Galavan](https://github.com/Navalag) <sub>&#64;Navalag</sub> | **26** | 28 | <sub>Tallin, Estonia</sub> |
-| 468 | [Xavier Lyu](https://github.com/xavierlyu) <sub>&#64;xavierlyu</sub> | **26** | 24 | <sub>Estonia</sub> |
-| 469 | [Voltages](https://github.com/v4ltages) <sub>&#64;v4ltages</sub> | **26** | 23 | <sub>Estonia</sub> |
-| 470 | [magna413](https://github.com/magna413) <sub>&#64;magna413</sub> | **26** | 22 | <sub>Estonia</sub> |
-| 471 | [Erkki Lindpere](https://github.com/Villane) <sub>&#64;Villane</sub> | **26** | 18 | <sub>Estonia</sub> |
-| 472 | [Gandab Hasanova](https://github.com/Gandabh) <sub>&#64;Gandabh</sub> | **26** | 13 | <sub>Estonia</sub> |
-| 473 | [Janar Jürisson](https://github.com/janar) <sub>&#64;janar</sub> | **26** | 11 | <sub>Estonia</sub> |
-| 474 | [Siim Meerits](https://github.com/sh0) <sub>&#64;sh0</sub> | **26** | 9 | <sub>Estonia</sub> |
-| 475 | [Vjatseslav Gedrovits](https://github.com/Gedrovits) <sub>&#64;Gedrovits</sub> | **26** | 7 | <sub>Tallinn, Estonia</sub> |
-| 476 | [Stanislav Bondarenko](https://github.com/BondarenkoStas) <sub>&#64;BondarenkoStas</sub> | **26** | 6 | <sub>Tallinn, Estonia</sub> |
-| 477 | [Daniil Matkov](https://github.com/matkovd) <sub>&#64;matkovd</sub> | **26** | 6 | <sub>Tallinn, Estonia</sub> |
-| 478 | [Sergei Grinev](https://github.com/sgrinev) <sub>&#64;sgrinev</sub> | **26** | 6 | <sub>Tallinn, Estonia</sub> |
-| 479 | [Byte Exchange Global](https://github.com/bytexcglobal) <sub>&#64;bytexcglobal</sub> | **26** | 5 | <sub>Estonia/ Talinn</sub> |
-| 480 | [Alan Ibrus](https://github.com/alanibrus) <sub>&#64;alanibrus</sub> | **26** | 3 | <sub>Viljandi, Estonia</sub> |
-| 481 | [Helen](https://github.com/hnagel413) <sub>&#64;hnagel413</sub> | **26** | 2 | <sub>Estonia</sub> |
-| 482 | [Franklin Ezeji](https://github.com/Ezeji) <sub>&#64;Ezeji</sub> | **25** | 335 | <sub>Tallinn, Estonia</sub> |
+| 438 | [Tonis](https://github.com/tonis2) <sub>&#64;tonis2</sub> | **27** | 83 | <sub>Estonia</sub> |
+| 439 | [Fikri Sundayana](https://github.com/harkce) <sub>&#64;harkce</sub> | **27** | 75 | <sub>Estonia</sub> |
+| 440 | [Gustavo Magnago](https://github.com/gusmagnago) <sub>&#64;gusmagnago</sub> | **27** | 61 | <sub>Tallinn, Harjumaa, Estonia</sub> |
+| 441 | [Jevgeni Kiski](https://github.com/yozik04) <sub>&#64;yozik04</sub> | **27** | 61 | <sub>Tallinn, Estonia</sub> |
+| 442 | [Olena Stoliarova](https://github.com/olena-stoliarova) <sub>&#64;olena-stoliarova</sub> | **27** | 59 | <sub>Tallinn, Estonia</sub> |
+| 443 | [Adebola Gbiri](https://github.com/De-Bola) <sub>&#64;De-Bola</sub> | **27** | 49 | <sub>Tallinn, Estonia.</sub> |
+| 444 | [Simon Idoko](https://github.com/cisimon7) <sub>&#64;cisimon7</sub> | **27** | 47 | <sub>Tartu, Estonia</sub> |
+| 445 | [Roland Tepp](https://github.com/luolong) <sub>&#64;luolong</sub> | **27** | 46 | <sub>Tallinn, Estonia</sub> |
+| 446 | [Daniel Shotonwa](https://github.com/Danielshow) <sub>&#64;Danielshow</sub> | **27** | 45 | <sub>Tallinn, Estonia</sub> |
+| 447 | [Denis Tuzhik](https://github.com/dentuzhik) <sub>&#64;dentuzhik</sub> | **27** | 33 | <sub>Tallinn, Estonia</sub> |
+| 448 | [Oisin Coveney](https://github.com/oisincoveney) <sub>&#64;oisincoveney</sub> | **27** | 31 | <sub>Tallinn, Estonia</sub> |
+| 449 | [Andres Kasekamp](https://github.com/AndresKasekamp) <sub>&#64;AndresKasekamp</sub> | **27** | 25 | <sub>Tartu, Estonia</sub> |
+| 450 | [Lauri Välja](https://github.com/OFFLlNE) <sub>&#64;OFFLlNE</sub> | **27** | 21 | <sub>Estonia</sub> |
+| 451 | [Aleksei Ustinov](https://github.com/akshlu) <sub>&#64;akshlu</sub> | **27** | 20 | <sub>Tallinn, Estonia</sub> |
+| 452 | [Kevin Akkermann](https://github.com/Kev4kk) <sub>&#64;Kev4kk</sub> | **27** | 12 | <sub>Tartu, Estonia</sub> |
+| 453 | [Aleksei Tepljakov](https://github.com/extall) <sub>&#64;extall</sub> | **27** | 11 | <sub>Tallinn, Estonia</sub> |
+| 454 | [Zi9](https://github.com/Zi9) <sub>&#64;Zi9</sub> | **27** | 10 | <sub>Estonia</sub> |
+| 455 | [Ksenia Niglas](https://github.com/ksenianiglas) <sub>&#64;ksenianiglas</sub> | **27** | 8 | <sub>Tallinn, Estonia</sub> |
+| 456 | [Ander Punnar](https://github.com/4nd3r) <sub>&#64;4nd3r</sub> | **27** | 2 | <sub>Tartu, Estonia</sub> |
+| 457 | [code.market](https://github.com/code-market-software) <sub>&#64;code-market-software</sub> | **27** | 1 | <sub>Estonia, Tallinn</sub> |
+| 458 | [Mikhail S.](https://github.com/MikSDigital) <sub>&#64;MikSDigital</sub> | **26** | 323 | <sub>Tallinn, Estonia</sub> |
+| 459 | [Sten Feldman](https://github.com/exsilium) <sub>&#64;exsilium</sub> | **26** | 73 | <sub>Estonia</sub> |
+| 460 | [Karel](https://github.com/karelnagel) <sub>&#64;karelnagel</sub> | **26** | 67 | <sub>Estonia</sub> |
+| 461 | [G](https://github.com/genert) <sub>&#64;genert</sub> | **26** | 59 | <sub>Estonia</sub> |
+| 462 | [Erki Esken](https://github.com/erkiesken) <sub>&#64;erkiesken</sub> | **26** | 43 | <sub>Tallinn, Estonia</sub> |
+| 463 | [Brandon Autrey](https://github.com/bautrey37) <sub>&#64;bautrey37</sub> | **26** | 41 | <sub>Estonia</sub> |
+| 464 | [Evert Prants](https://github.com/LunaSquee) <sub>&#64;LunaSquee</sub> | **26** | 41 | <sub>Estonia</sub> |
+| 465 | [Leivo Sepp](https://github.com/LeivoSepp) <sub>&#64;LeivoSepp</sub> | **26** | 28 | <sub>Estonia</sub> |
+| 466 | [Andrew Galavan](https://github.com/Navalag) <sub>&#64;Navalag</sub> | **26** | 28 | <sub>Tallin, Estonia</sub> |
+| 467 | [Xavier Lyu](https://github.com/xavierlyu) <sub>&#64;xavierlyu</sub> | **26** | 24 | <sub>Estonia</sub> |
+| 468 | [Voltages](https://github.com/v4ltages) <sub>&#64;v4ltages</sub> | **26** | 23 | <sub>Estonia</sub> |
+| 469 | [magna413](https://github.com/magna413) <sub>&#64;magna413</sub> | **26** | 22 | <sub>Estonia</sub> |
+| 470 | [Erkki Lindpere](https://github.com/Villane) <sub>&#64;Villane</sub> | **26** | 18 | <sub>Estonia</sub> |
+| 471 | [Gandab Hasanova](https://github.com/Gandabh) <sub>&#64;Gandabh</sub> | **26** | 13 | <sub>Estonia</sub> |
+| 472 | [Janar Jürisson](https://github.com/janar) <sub>&#64;janar</sub> | **26** | 11 | <sub>Estonia</sub> |
+| 473 | [Siim Meerits](https://github.com/sh0) <sub>&#64;sh0</sub> | **26** | 9 | <sub>Estonia</sub> |
+| 474 | [Vjatseslav Gedrovits](https://github.com/Gedrovits) <sub>&#64;Gedrovits</sub> | **26** | 7 | <sub>Tallinn, Estonia</sub> |
+| 475 | [Stanislav Bondarenko](https://github.com/BondarenkoStas) <sub>&#64;BondarenkoStas</sub> | **26** | 6 | <sub>Tallinn, Estonia</sub> |
+| 476 | [Daniil Matkov](https://github.com/matkovd) <sub>&#64;matkovd</sub> | **26** | 6 | <sub>Tallinn, Estonia</sub> |
+| 477 | [Sergei Grinev](https://github.com/sgrinev) <sub>&#64;sgrinev</sub> | **26** | 6 | <sub>Tallinn, Estonia</sub> |
+| 478 | [Byte Exchange Global](https://github.com/bytexcglobal) <sub>&#64;bytexcglobal</sub> | **26** | 5 | <sub>Estonia/ Talinn</sub> |
+| 479 | [Alan Ibrus](https://github.com/alanibrus) <sub>&#64;alanibrus</sub> | **26** | 3 | <sub>Viljandi, Estonia</sub> |
+| 480 | [Helen](https://github.com/hnagel413) <sub>&#64;hnagel413</sub> | **26** | 2 | <sub>Estonia</sub> |
+| 481 | [Franklin Ezeji](https://github.com/Ezeji) <sub>&#64;Ezeji</sub> | **25** | 335 | <sub>Tallinn, Estonia</sub> |
+| 482 | [Luigi De Matteis](https://github.com/luigidematteis) <sub>&#64;luigidematteis</sub> | **25** | 331 | <sub>Estonia</sub> |
 | 483 | [freQniK](https://github.com/freQniK) <sub>&#64;freQniK</sub> | **25** | 79 | <sub>Tallinn, Estonia</sub> |
 | 484 | [Wael Ramadan](https://github.com/WMRamadan) <sub>&#64;WMRamadan</sub> | **25** | 48 | <sub>Tallinn, Estonia</sub> |
 | 485 | [Jorma](https://github.com/RedFox20) <sub>&#64;RedFox20</sub> | **25** | 45 | <sub>Tartu, Estonia</sub> |

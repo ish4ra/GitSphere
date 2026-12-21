@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 583</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 589</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jh3y"><img src="https://avatars.githubusercontent.com/u/842246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jh3y"><b>Jhey Tompkins</b></a><br><sub>&#64;jh3y</sub></td>
-<td align="right"><b>3,464</b></td>
+<td align="right"><b>3,465</b></td>
 <td align="right">145</td>
 <td><sub>Null Island</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Citrusjime"><img src="https://avatars.githubusercontent.com/u/273702874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Citrusjime"><b>Med &#124; Haji</b></a><br><sub>&#64;Citrusjime</sub></td>
-<td align="right"><b>301</b></td>
+<td align="right"><b>300</b></td>
 <td align="right">1</td>
 <td><sub>Mainly Danganronpa Area &amp; Party Island</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/HaoZeke"><img src="https://avatars.githubusercontent.com/u/4336207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaoZeke"><b>Rohit Goswami</b></a><br><sub>&#64;HaoZeke</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>293</b></td>
 <td align="right">477</td>
 <td><sub>University of Iceland</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/swlkr"><img src="https://avatars.githubusercontent.com/u/159336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swlkr"><b>swlkr</b></a><br><sub>&#64;swlkr</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>268</b></td>
 <td align="right">131</td>
 <td><sub>null island</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/ravensev"><img src="https://avatars.githubusercontent.com/u/271373026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravensev"><b>♡﹑＋﹐ravensev ﹑🍨</b></a><br><sub>&#64;ravensev</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>266</b></td>
 <td align="right">2</td>
 <td><sub>always in safe serv #1, normally at island, for…</sub></td>
 </tr>
@@ -928,7 +928,7 @@
 | 286 | [B](https://github.com/b13302) <sub>&#64;b13302</sub> | **33** | 13 | <sub>Null Island</sub> |
 | 287 | [Nishitha Jayawardana](https://github.com/Nishitha-Jay) <sub>&#64;Nishitha-Jay</sub> | **33** | 9 | <sub>Lost island</sub> |
 | 288 | [mason](https://github.com/stitchesinstalled) <sub>&#64;stitchesinstalled</sub> | **33** | 2 | <sub>docks, party island</sub> |
-| 289 | [vvzvlad](https://github.com/vvzvlad) <sub>&#64;vvzvlad</sub> | **32** | 133 | <sub>Iceland</sub> |
+| 289 | [vvzvlad](https://github.com/vvzvlad) <sub>&#64;vvzvlad</sub> | **32** | 134 | <sub>Iceland</sub> |
 | 290 | [Magnús Smári Smárason](https://github.com/Magnussmari) <sub>&#64;Magnussmari</sub> | **32** | 79 | <sub>Akureyri, Iceland</sub> |
 | 291 | [Egill Anton Hlöðversson](https://github.com/egillanton) <sub>&#64;egillanton</sub> | **32** | 51 | <sub>Reykjavik, Iceland</sub> |
 | 292 | [Steven Foncken](https://github.com/stevenfoncken) <sub>&#64;stevenfoncken</sub> | **32** | 4 | <sub>Cookie-Banner Island</sub> |
@@ -956,7 +956,7 @@
 | 314 | [Magnús Daníel](https://github.com/Mdan12) <sub>&#64;Mdan12</sub> | **29** | 13 | <sub>Iceland</sub> |
 | 315 | [Haruu .](https://github.com/GUMMYWORMZZ) <sub>&#64;GUMMYWORMZZ</sub> | **29** | 0 | <sub>~,•im always friendly, so dont…</sub> |
 | 316 | [termblur](https://github.com/termblur) <sub>&#64;termblur</sub> | **29** | 0 | <sub>Dynamic Island</sub> |
-| 317 | [Einar Hjorleifsson](https://github.com/einarhjorleifsson) <sub>&#64;einarhjorleifsson</sub> | **28** | 121 | <sub>Reykjavik, Iceland</sub> |
+| 317 | [Einar Hjorleifsson](https://github.com/einarhjorleifsson) <sub>&#64;einarhjorleifsson</sub> | **28** | 123 | <sub>Reykjavik, Iceland</sub> |
 | 318 | [Siegelcpp](https://github.com/Siegelcpp) <sub>&#64;Siegelcpp</sub> | **28** | 50 | <sub>Iceland Isafjordur</sub> |
 | 319 | [Stefán Freyr Stefánsson](https://github.com/StFS) <sub>&#64;StFS</sub> | **28** | 35 | <sub>Iceland</sub> |
 | 320 | [Gunni](https://github.com/Gunni) <sub>&#64;Gunni</sub> | **28** | 25 | <sub>Reykjavik, Iceland</sub> |

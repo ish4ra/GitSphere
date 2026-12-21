@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TO.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gigadigito"><img src="https://avatars.githubusercontent.com/u/3842084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gigadigito"><b>Gigadigito</b></a><br><sub>&#64;gigadigito · 1 followers</sub></td>
-<td align="right"><b>1,013</b></td>
-<td align="right">1,009</td>
+<td align="right"><b>1,015</b></td>
+<td align="right">1,011</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/heberholanda"><img src="https://avatars.githubusercontent.com/u/715547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heberholanda"><b>Heber Holanda</b></a><br><sub>&#64;heberholanda · 20 followers</sub></td>
-<td align="right"><b>321</b></td>
+<td align="right"><b>322</b></td>
 <td align="right">297</td>
 <td align="right">8</td>
 <td align="right">2</td>
-<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Cartus"><img src="https://avatars.githubusercontent.com/u/8509368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cartus"><b>Zhijiang</b></a><br><sub>&#64;Cartus · 131 followers</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">120</td>
+<td align="right"><b>146</b></td>
+<td align="right">146</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -403,7 +403,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [JP](https://github.com/joaquimaugusto2008) <sub>&#64;joaquimaugusto2008</sub> | **122** | #3 |
 | 🥈 | [James](https://github.com/james151br) <sub>&#64;james151br</sub> | **3** | #20 |
-| 🥉 | [Heber Holanda](https://github.com/heberholanda) <sub>&#64;heberholanda</sub> | **1** | #2 |
+| 🥉 | [Heber Holanda](https://github.com/heberholanda) <sub>&#64;heberholanda</sub> | **2** | #2 |
 | 4 | [hermesacjunior](https://github.com/hermesacjunior) <sub>&#64;hermesacjunior</sub> | **1** | #8 |
 | 5 | [Zayron](https://github.com/zayronnn) <sub>&#64;zayronnn</sub> | **1** | #16 |
 | 6 | [CRYST4L](https://github.com/ccrryysstt44ll) <sub>&#64;ccrryysstt44ll</sub> | **1** | #18 |

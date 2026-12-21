@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 617</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 624</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/samsonyamontchensolegit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samsonyamontchensolegit/TikZ-and-Data-visualization-into-LaTeX"><b>samsonyamontchensolegit/TikZ-and-Data-visualization-into-LaTeX</b></a><br><sub>TikZ and Data visualization into LaTeX (Mathematics)</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">1</td>
+<td>TeX</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/yamdev07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yamdev07/yamdev07"><b>yamdev07/yamdev07</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part1"><b>GeneralTradingSarl/mql5&#95;indicators&#95;mt5&#95;part1</b></a><br><sub>Part 1/4 of an 845+ open-source MQL5 indicator collection for MetaTrader 5: technical analysis tools for forex trading.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>MQL5</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/yamdev07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yamdev07/CuniApp"><b>yamdev07/CuniApp</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/simple-drawing-app-collab"><b>JideGuru/simple-drawing-app-collab</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/NemesisX1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NemesisX1/NemesisX1"><b>NemesisX1/NemesisX1</b></a><br><sub>Me in a nutshell</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">8</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by Dart (29 repositories)</summary>
+<summary><b>22 languages</b> — led by Dart (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -742,8 +742,8 @@
 | Vue | 3 | ▉ | 140 | #24 <a href="https://github.com/lbgm/vue-pro-calendar">lbgm/vue-pro-calendar</a> |
 | MQL5 | 3 | ▉ | 75 | #51 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
 | Kotlin | 3 | ▉ | 64 | #64 <a href="https://github.com/fabricethilaw/sonarnet">fabricethilaw/sonarnet</a> |
-| No language detected | 3 | ▉ | 55 | #62 <a href="https://github.com/olivsinz/made-in-benin">olivsinz/made-in-benin</a> |
 | Go | 2 | ▌ | 69 | #39 <a href="https://github.com/Transfa/sendhooks-engine">Transfa/sendhooks-engine</a> |
+| No language detected | 2 | ▌ | 41 | #62 <a href="https://github.com/olivsinz/made-in-benin">olivsinz/made-in-benin</a> |
 | Blade | 2 | ▌ | 33 | #84 <a href="https://github.com/yamdev07/Customer_Mg">yamdev07/Customer&#95;Mg</a> |
 | QML | 1 | ▎ | 412 | #8 <a href="https://github.com/brexis/qml-bootstrap">brexis/qml-bootstrap</a> |
 | Svelte | 1 | ▎ | 75 | #28 <a href="https://github.com/nazifbara/repos-timeline">nazifbara/repos-timeline</a> |
@@ -753,6 +753,7 @@
 | Astro | 1 | ▎ | 17 | #88 <a href="https://github.com/marqetintl/django-astro-jsx-demo">marqetintl/django-astro-jsx-demo</a> |
 | Shell | 1 | ▎ | 17 | #90 <a href="https://github.com/DazBot13-boopt/king-of-the-hill">DazBot13-boopt/king-of-the-hill</a> |
 | C++ | 1 | ▎ | 16 | #93 <a href="https://github.com/tawaliou/TinyDatabase_Arduino">tawaliou/TinyDatabase&#95;Arduino</a> |
+| TeX | 1 | ▎ | 16 | #96 <a href="https://github.com/samsonyamontchensolegit/TikZ-and-Data-visualization-into-LaTeX">samsonyamontchensolegit/TikZ-and-Data-v…</a> |
 
 </details>
 
@@ -761,9 +762,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 14 stars; 150 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
-- **Location discovery:** term 27 of 86 in round 1.
+- **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
+- 100 multi-repository owners are queued for expansion.
+- **Location discovery:** term 30 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

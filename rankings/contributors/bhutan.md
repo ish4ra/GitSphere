@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>320</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>320</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
 
 </div>
 
@@ -296,18 +296,18 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Tshewang2022"><img src="https://avatars.githubusercontent.com/u/118587238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tshewang2022"><b>Tshewang Gyaltshen</b></a><br><sub>&#64;Tshewang2022 · 3 followers</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">105</td>
+<td><a href="https://github.com/Jigme96-BHU"><img src="https://avatars.githubusercontent.com/u/75531956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jigme96-BHU"><b>Jigme Tharchen</b></a><br><sub>&#64;Jigme96-BHU · 1 followers</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">104</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Jigme96-BHU"><img src="https://avatars.githubusercontent.com/u/75531956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jigme96-BHU"><b>Jigme Tharchen</b></a><br><sub>&#64;Jigme96-BHU · 1 followers</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">103</td>
+<td><a href="https://github.com/Tshewang2022"><img src="https://avatars.githubusercontent.com/u/118587238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tshewang2022"><b>Tshewang Gyaltshen</b></a><br><sub>&#64;Tshewang2022 · 3 followers</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">105</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -942,15 +942,15 @@
 | 106 | [Devi Charan Guragai](https://github.com/tejrishikri23-prog) <sub>&#64;tejrishikri23-prog</sub> | **24** | 23 | 0 | 0 | 0 |
 | 107 | [Sangay Yonten](https://github.com/sangay-yonten) <sub>&#64;sangay-yonten</sub> | **24** | 19 | 4 | 0 | 0 |
 | 108 | [bugslayer](https://github.com/bugslayer-bit) <sub>&#64;bugslayer-bit</sub> | **24** | 18 | 2 | 0 | 0 |
-| 109 | [Nanda Kumar Gurung](https://github.com/Nanda-maker) <sub>&#64;Nanda-maker</sub> | **23** | 20 | 0 | 0 | 0 |
-| 110 | [Yeshi Chophel](https://github.com/chophel-806) <sub>&#64;chophel-806</sub> | **23** | 19 | 0 | 0 | 0 |
-| 111 | [Ngawang Chojey Rai](https://github.com/ngawangrai) <sub>&#64;ngawangrai</sub> | **22** | 21 | 0 | 0 | 0 |
-| 112 | [Ugyen Tech](https://github.com/ugyentech) <sub>&#64;ugyentech</sub> | **22** | 19 | 0 | 0 | 0 |
-| 113 | [Arun Sanyasi](https://github.com/Druk-Logix) <sub>&#64;Druk-Logix</sub> | **22** | 17 | 0 | 0 | 0 |
-| 114 | [Sangay Dorji](https://github.com/sangay33) <sub>&#64;sangay33</sub> | **22** | 16 | 0 | 0 | 2 |
-| 115 | [Pramod Tamang](https://github.com/pramodtng) <sub>&#64;pramodtng</sub> | **21** | 18 | 0 | 0 | 0 |
-| 116 | [Tshering Norphel](https://github.com/N0rphel) <sub>&#64;N0rphel</sub> | **20** | 15 | 1 | 0 | 0 |
-| 117 | [Sangay Wangchen](https://github.com/sangay84-leof) <sub>&#64;sangay84-leof</sub> | **20** | 14 | 0 | 0 | 0 |
+| 109 | [Yeshi Chophel](https://github.com/chophel-806) <sub>&#64;chophel-806</sub> | **23** | 19 | 0 | 0 | 0 |
+| 110 | [Ngawang Chojey Rai](https://github.com/ngawangrai) <sub>&#64;ngawangrai</sub> | **22** | 21 | 0 | 0 | 0 |
+| 111 | [Ugyen Tech](https://github.com/ugyentech) <sub>&#64;ugyentech</sub> | **22** | 19 | 0 | 0 | 0 |
+| 112 | [Arun Sanyasi](https://github.com/Druk-Logix) <sub>&#64;Druk-Logix</sub> | **22** | 17 | 0 | 0 | 0 |
+| 113 | [Sangay Dorji](https://github.com/sangay33) <sub>&#64;sangay33</sub> | **22** | 16 | 0 | 0 | 2 |
+| 114 | [Pramod Tamang](https://github.com/pramodtng) <sub>&#64;pramodtng</sub> | **21** | 18 | 0 | 0 | 0 |
+| 115 | [Tshering Norphel](https://github.com/N0rphel) <sub>&#64;N0rphel</sub> | **20** | 15 | 1 | 0 | 0 |
+| 116 | [Sangay Wangchen](https://github.com/sangay84-leof) <sub>&#64;sangay84-leof</sub> | **20** | 14 | 0 | 0 | 0 |
+| 117 | [Nanda Kumar Gurung](https://github.com/Nanda-maker) <sub>&#64;Nanda-maker</sub> | **19** | 18 | 0 | 0 | 0 |
 | 118 | [Tenzin Jigme](https://github.com/tenzinjigme576) <sub>&#64;tenzinjigme576</sub> | **19** | 13 | 0 | 0 | 0 |
 | 119 | [Nidup Dorji](https://github.com/Nidup21) <sub>&#64;Nidup21</sub> | **19** | 6 | 0 | 0 | 0 |
 | 120 | [Tshering Nidup](https://github.com/nidupt8050-source) <sub>&#64;nidupt8050-source</sub> | **19** | 3 | 1 | 0 | 3 |

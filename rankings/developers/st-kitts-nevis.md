@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-kitts-nevis.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 61</sub> | <a href="../contributors/st-kitts-nevis.md">🔥<br><sub>Contributors</sub><br><sub>🟢 22</sub></a> |
+| <a href="../st-kitts-nevis.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 60</sub> | <a href="../contributors/st-kitts-nevis.md">🔥<br><sub>Contributors</sub><br><sub>🟢 21</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;294 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>60</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;294 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KN.json">JSON</a>
 
 </div>
 
@@ -374,76 +374,69 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/LMIW-LLC"><img src="https://avatars.githubusercontent.com/u/104010328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LMIW-LLC"><b>LMIW LLC</b></a><br><sub>&#64;LMIW-LLC</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Nevis</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/quotexvc"><img src="https://avatars.githubusercontent.com/u/234529111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quotexvc"><b>Quotex vc</b></a><br><sub>&#64;quotexvc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>ON SPOT LLC GROUP. Address: Main Street, P.O. B…</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Sofrinix"><img src="https://avatars.githubusercontent.com/u/140226255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sofrinix"><b>Sofrinix</b></a><br><sub>&#64;Sofrinix</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Basseterre, Saint Kitts &amp; Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/TechwithD"><img src="https://avatars.githubusercontent.com/u/233140882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TechwithD"><b>Danika</b></a><br><sub>&#64;TechwithD</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Saint Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/UnArbosFour"><img src="https://avatars.githubusercontent.com/u/299171207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UnArbosFour"><b>UnArbosFour</b></a><br><sub>&#64;UnArbosFour</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/vpn-testing"><img src="https://avatars.githubusercontent.com/u/47379085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vpn-testing"><b>VPN Testing</b></a><br><sub>&#64;vpn-testing</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>St Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/aroy6471"><img src="https://avatars.githubusercontent.com/u/219120295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aroy6471"><b>Alfred Roy</b></a><br><sub>&#64;aroy6471</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>St. Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/goronmikejones"><img src="https://avatars.githubusercontent.com/u/367099117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goronmikejones"><b>Goron MikeJones</b></a><br><sub>&#64;goronmikejones</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Basseterre</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/ineacho"><img src="https://avatars.githubusercontent.com/u/7709762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ineacho"><b>Ineacho</b></a><br><sub>&#64;ineacho</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>St. Kitts &amp; Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/michaelcantrell23"><img src="https://avatars.githubusercontent.com/u/336490107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelcantrell23"><b>michaelcantrell23</b></a><br><sub>&#64;michaelcantrell23</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Windsor University School of Medicine - St. Kit…</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/neil-prog"><img src="https://avatars.githubusercontent.com/u/76566938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neil-prog"><b>Dr Ricardo Neil</b></a><br><sub>&#64;neil-prog</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -460,7 +453,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Saint Kitts and Nevis | 12 | ████████ | #9 <a href="https://github.com/Volene">&#64;Volene</a> |
-| Nevis | 8 | █████▍ | #6 <a href="https://github.com/apheliontoken">&#64;apheliontoken</a> |
+| Nevis | 7 | ████▋ | #6 <a href="https://github.com/apheliontoken">&#64;apheliontoken</a> |
 | Basseterre | 7 | ████▋ | #8 <a href="https://github.com/kielrajames">&#64;kielrajames</a> |
 | St. Kitts &amp; Nevis (KN) | 6 | ████ | #24 <a href="https://github.com/boesequeenie">&#64;boesequeenie</a> |
 | St Kitts and Nevis | 5 | ███▍ | #1 <a href="https://github.com/Allisterh">&#64;Allisterh</a> |
@@ -477,7 +470,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 61 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 60 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>753</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>753</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PG.json">JSON</a>
 
 </div>
 
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/nxnmsl0"><img src="https://avatars.githubusercontent.com/u/96113473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nxnmsl0"><b>Nixon Misiel Agregum</b></a><br><sub>&#64;nxnmsl0</sub></td>
-<td align="right"><b>21</b></td>
+<td align="right"><b>19</b></td>
 <td align="right">54</td>
 <td><sub>PORT MORESBY</sub></td>
 </tr>
@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><a href="https://github.com/TrevorGankarch"><img src="https://avatars.githubusercontent.com/u/65071457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TrevorGankarch"><b>Trevor Gankarch</b></a><br><sub>&#64;TrevorGankarch</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><sub>Port Moresby</sub></td>
 </tr>
 <tr>
@@ -762,7 +762,7 @@
 | 128 | [Bill White](https://github.com/BabyCoder24) <sub>&#64;BabyCoder24</sub> | **2** | 0 | <sub>Port Moresby</sub> |
 | 129 | [COcoCOco-sluz](https://github.com/COcoCOco-sluz) <sub>&#64;COcoCOco-sluz</sub> | **2** | 0 | <sub>Papua New Guinea</sub> |
 | 130 | [Elijah Kawas](https://github.com/Elijah-PNG) <sub>&#64;Elijah-PNG</sub> | **2** | 0 | <sub>Papua New Guinea</sub> |
-| 131 | [Mark Johnnah](https://github.com/mjohnnah-2024) <sub>&#64;mjohnnah-2024</sub> | **1** | 82 | <sub>Port Moresby</sub> |
+| 131 | [Mark Johnnah](https://github.com/mjohnnah-2024) <sub>&#64;mjohnnah-2024</sub> | **1** | 79 | <sub>Port Moresby</sub> |
 | 132 | [Jamill Naipao](https://github.com/Thafundraiser007) <sub>&#64;Thafundraiser007</sub> | **1** | 49 | <sub>Papua New Guinea, NCD, Port Mor…</sub> |
 | 133 | [Shirley Komogi](https://github.com/shkomogi) <sub>&#64;shkomogi</sub> | **1** | 45 | <sub>Goroka, Eastern Highlands Provi…</sub> |
 | 134 | [Mark Johnnah](https://github.com/mjohnnah) <sub>&#64;mjohnnah</sub> | **1** | 41 | <sub>Port Moresby, PNG</sub> |

@@ -7,9 +7,9 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":25,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":22,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjgzNzQzNDc1","login":"KleinKodes","name":"Klein","url":"https://github.com/KleinKodes","avatarUrl":"https://avatars.githubusercontent.com/u/83743475?s=80&v=4","followers":11,"publicRepos":11,"location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
-  {"rank":2,"id":"MDQ6VXNlcjE3MDgwNTk2","login":"charliefourindia","name":"William Knowles","url":"https://github.com/charliefourindia","avatarUrl":"https://avatars.githubusercontent.com/u/17080596?s=80&v=4","followers":8,"publicRepos":52,"location":"The Valley, Anguilla","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
-  {"rank":3,"id":"MDQ6VXNlcjIxNTU3MTU1","login":"Ideora2026","name":"Ideora","url":"https://github.com/Ideora2026","avatarUrl":"https://avatars.githubusercontent.com/u/21557155?s=80&v=4","followers":6,"publicRepos":197,"location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":1,"id":"MDQ6VXNlcjgzNzQzNDc1","login":"KleinKodes","name":"Klein","url":"https://github.com/KleinKodes","avatarUrl":"https://avatars.githubusercontent.com/u/83743475?s=80&v=4","followers":11,"publicRepos":11,"location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
+  {"rank":2,"id":"MDQ6VXNlcjE3MDgwNTk2","login":"charliefourindia","name":"William Knowles","url":"https://github.com/charliefourindia","avatarUrl":"https://avatars.githubusercontent.com/u/17080596?s=80&v=4","followers":8,"publicRepos":52,"location":"The Valley, Anguilla","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
+  {"rank":3,"id":"MDQ6VXNlcjIxNTU3MTU1","login":"Ideora2026","name":"Ideora","url":"https://github.com/Ideora2026","avatarUrl":"https://avatars.githubusercontent.com/u/21557155?s=80&v=4","followers":6,"publicRepos":198,"location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":4,"id":"MDQ6VXNlcjM3NTEyNjA2","login":"vincecate","name":"Vincent Cate","url":"https://github.com/vincecate","avatarUrl":"https://avatars.githubusercontent.com/u/37512606?s=80&v=4","followers":4,"publicRepos":2,"location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":5,"id":"U_kgDOBYVhTg","login":"thumbride","name":"THE THUMB RIDE","url":"https://github.com/thumbride","avatarUrl":"https://avatars.githubusercontent.com/u/92627278?s=80&v=4","followers":2,"publicRepos":3,"location":"Anguila","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":6,"id":"MDQ6VXNlcjgyOTc5Mjk0","login":"warte-kurz","name":"Warte Kurz","url":"https://github.com/warte-kurz","avatarUrl":"https://avatars.githubusercontent.com/u/82979294?s=80&v=4","followers":1,"publicRepos":1,"location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -33,8 +33,8 @@
   {"rank":24,"id":"U_kgDOCw5HRQ","login":"Sniper5oh","name":"Sniper","url":"https://github.com/Sniper5oh","avatarUrl":"https://avatars.githubusercontent.com/u/185485125?s=80&v=4","followers":0,"publicRepos":0,"location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":25,"id":"U_kgDODuB3xA","login":"vidamarkets","name":"Vida Markets","url":"https://github.com/vidamarkets","avatarUrl":"https://avatars.githubusercontent.com/u/249591748?s=80&v=4","followers":0,"publicRepos":0,"location":"No. 9 Cassius Webster Building, Grace Complex, PO Box 1330 The Valley, AI-2640, Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"}
 ],
-"contentHash": "2d376417677b05b9",
-"updatedAt": "2026-12-21T15:47:16.222Z",
-"verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-21T15:47:16.222Z"
+"contentHash": "7d5949c360e48b86",
+"updatedAt": "2026-12-21T19:14:19.113Z",
+"verifiedOn": "2026-12-17",
+"generatedAt": "2026-12-21T19:14:19.113Z"
 }

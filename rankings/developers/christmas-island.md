@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;259 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;258 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CX.json">JSON</a>
 
 </div>
 
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Johnlyq"><img src="https://avatars.githubusercontent.com/u/33657623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johnlyq"><b>QQ强</b></a><br><sub>&#64;Johnlyq</sub></td>
-<td align="right"><b>12</b></td>
+<td align="right"><b>11</b></td>
 <td align="right">146</td>
 <td><sub>圣诞岛</sub></td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/xcycx"><img src="https://avatars.githubusercontent.com/u/332356225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcycx"><b>xCy</b></a><br><sub>&#64;xcycx</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td><sub>Triadic Cres, Christmas Island</sub></td>
 </tr>
 <tr>

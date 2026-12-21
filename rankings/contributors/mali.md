@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/tijjanismk"><img src="https://avatars.githubusercontent.com/u/297739744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tijjanismk"><b>tijjanismk</b></a><br><sub>&#64;tijjanismk · 1 followers</sub></td>
-<td align="right"><b>937</b></td>
-<td align="right">839</td>
-<td align="right">66</td>
+<td align="right"><b>951</b></td>
+<td align="right">851</td>
+<td align="right">67</td>
 <td align="right">0</td>
 <td align="right">19</td>
 </tr>
@@ -225,8 +225,8 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/SekouSallah"><img src="https://avatars.githubusercontent.com/u/125995875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SekouSallah"><b>Sékou Sow</b></a><br><sub>&#64;SekouSallah · 7 followers</sub></td>
-<td align="right"><b>214</b></td>
-<td align="right">156</td>
+<td align="right"><b>211</b></td>
+<td align="right">153</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -260,15 +260,6 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/mandjou-dama"><img src="https://avatars.githubusercontent.com/u/79732869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandjou-dama"><b>Mandjou Dama</b></a><br><sub>&#64;mandjou-dama · 9 followers</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">181</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/crabmites-dev"><img src="https://avatars.githubusercontent.com/u/199932664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crabmites-dev"><b>Crabmites</b></a><br><sub>&#64;crabmites-dev · 0 followers</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">173</td>
@@ -277,7 +268,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/SaoraTech"><img src="https://avatars.githubusercontent.com/u/312508310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaoraTech"><b>Fousseyni DIALLO</b></a><br><sub>&#64;SaoraTech · 0 followers</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">170</td>
@@ -286,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Abdoul03"><img src="https://avatars.githubusercontent.com/u/101934271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoul03"><b>Abdoul Ibrahima Samaké</b></a><br><sub>&#64;Abdoul03 · 44 followers</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">164</td>
@@ -295,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/diakitemoussa-dot"><img src="https://avatars.githubusercontent.com/u/292450414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diakitemoussa-dot"><b>Moussa Diakité</b></a><br><sub>&#64;diakitemoussa-dot · 0 followers</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">139</td>
@@ -304,11 +295,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Ibraci"><img src="https://avatars.githubusercontent.com/u/24506500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ibraci"><b>Ibrahim CISSE</b></a><br><sub>&#64;Ibraci · 10 followers</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">170</td>
 <td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/mandjou-dama"><img src="https://avatars.githubusercontent.com/u/79732869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandjou-dama"><b>Mandjou Dama</b></a><br><sub>&#64;mandjou-dama · 9 followers</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">164</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1233,7 +1233,7 @@
 | 🥉 | [Asuno](https://github.com/Asunoke) <sub>&#64;Asunoke</sub> | **87** | #6 |
 | 4 | [Boureima MAIGA](https://github.com/Babasky) <sub>&#64;Babasky</sub> | **72** | #20 |
 | 5 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **69** | #4 |
-| 6 | [tijjanismk](https://github.com/tijjanismk) <sub>&#64;tijjanismk</sub> | **66** | #7 |
+| 6 | [tijjanismk](https://github.com/tijjanismk) <sub>&#64;tijjanismk</sub> | **67** | #7 |
 | 7 | [Yattus](https://github.com/Yatt-us) <sub>&#64;Yatt-us</sub> | **57** | #41 |
 | 8 | [Souleymane Guindo](https://github.com/GUIND0) <sub>&#64;GUIND0</sub> | **56** | #24 |
 | 9 | [Leader Maiga](https://github.com/maigasoumaguel1-tech) <sub>&#64;maigasoumaguel1-tech</sub> | **44** | #21 |

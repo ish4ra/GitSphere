@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 555</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 561</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,402 +325,402 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/englishextra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/englishextra/iframe-lightbox"><b>englishextra/iframe-lightbox</b></a><br><sub>Responsive no-jQuery pure JS/CSS Lightbox for iframes, no dependencies, customizable aspect ratio, 5kb unminified sourc…</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">4</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/AyuGram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyuGram/Languages"><b>AyuGram/Languages</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/crewai_chat_ui"><b>zinyando/crewai&#95;chat&#95;ui</b></a><br><sub>A package that allows users to chat with their crews in a UI</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Cod3Uchiha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cod3Uchiha/Manjiro-Sano-md"><b>Cod3Uchiha/Manjiro-Sano-md</b></a><br><sub>Whatsapp bot created by Takudzwa Mlambo,famously known as Cod3Uchiha, The bot is based on Manjiro-Sano AKA Mikey From t…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">38</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/kudapara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kudapara/assignme"><b>kudapara/assignme</b></a><br><sub>Are you also tired of missing assignment deadlines, assignme could be the tool for you</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/iamngoni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamngoni/gitwhisper"><b>iamngoni/gitwhisper</b></a><br><sub>AI-powered Git commit message generator that whispers the perfect commit message for your changes</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/sehmaluva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sehmaluva/student-fest"><b>sehmaluva/student-fest</b></a><br><sub>Beginner-friendly introduction to coding and open source experience with coding challenges &amp; real world projects</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/michaeldera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaeldera/edliz"><b>michaeldera/edliz</b></a><br><sub>This 7th essential medicines list and standard treatment guidelines for the most common health conditions in Zimbabwe h…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/kinetiframe"><b>DonnC/kinetiframe</b></a><br><sub>Free, open-source 2D animation studio for Android: frame-by-frame drawing, rigged actors, recorded performances and cam…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">11</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-rte-extensions"><b>Ju99ernaut/grapesjs-rte-extensions</b></a><br><sub>Extends the grapesjs built-in rich text editor</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/ivanov660.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanov660/SimpleDataManager"><b>ivanov660/SimpleDataManager</b></a><br><sub>Простой менеджер данных</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/raczw"><b>tonderaikawere/raczw</b></a><br><sub>Redemption Apostolic Church (RAC) Website is a modern church website built with Next.js App Router, React, TailwindCSS,…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/nketabaptistchurch"><b>tonderaikawere/nketabaptistchurch</b></a><br><sub>Nketa 8 Baptist Church Community Hub is a modern, responsive church website for Nketa 8 Baptist Church that is located…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/whitelionslegacies"><b>tonderaikawere/whitelionslegacies</b></a><br><sub>React website for White Lions Legacies: car listings, blog, cart &amp; checkout.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-script-editor"><b>Ju99ernaut/grapesjs-script-editor</b></a><br><sub>Edit or attach script to selected component</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/phoscoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phoscoder/wa-cloud-api"><b>phoscoder/wa-cloud-api</b></a><br><sub>Is an unofficial Javascript wrapper for the Whatsapp Cloud API</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/kudzaiprichard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kudzaiprichard/passport-verification-api"><b>kudzaiprichard/passport-verification-api</b></a><br><sub>Passport document verifications using machine learning python sklearn</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/sidecup-family-golf"><b>tonderaikawere/sidecup-family-golf</b></a><br><sub>A responsive frontend mockup inspired by the visual style and layout of the Sidcup Family Golf website, rebuilt as a mo…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/akstar"><b>tonderaikawere/akstar</b></a><br><sub>Premium AK STAR restaurant landing page built with Next.js + Tailwind, statically exported and served by a lightweight…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/aplusdrivingschoolzw"><b>tonderaikawere/aplusdrivingschoolzw</b></a></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/aplusdrivingtests"><b>tonderaikawere/aplusdrivingtests</b></a></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/eatwell"><b>tonderaikawere/eatwell</b></a><br><sub>EatWell - A modern, responsive restaurant website built with Next.js and Tailwind CSS. Features an interactive gallery,…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/jumpstart"><b>tonderaikawere/jumpstart</b></a><br><sub>Jump Start is a mental health movement empowering communities through workshops, resources, and support.</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/serch"><b>tonderaikawere/serch</b></a><br><sub>Serch is a role-based SEO training and digital marketing platform.</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/shaldeen-portfolio"><b>tonderaikawere/shaldeen-portfolio</b></a><br><sub>The official personal portfolio of Shaldeen Dube Kawere, Co-Founder &amp; CEO of Kawerify Tech. Built with React 19, TypeSc…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/micpana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micpana/AI-Powered-Skin-Facial-Condition-Diagnosis-Mobile-Application"><b>micpana/AI-Powered-Skin-Facial-Condition-Diagnosis-Mobile-Application</b></a><br><sub>Cross-platform mobile app that detects facial skin type and conditions using AI. Recommends skincare products based on…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
+<td><img src="https://github.com/englishextra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/englishextra/typeboost.css"><b>englishextra/typeboost.css</b></a><br><sub>Typeboost.css is a set of CSS rules to ensure readable, scalable and responsive typography. REMs are used for font size…</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">3</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/zim-nike"><b>tonderaikawere/zim-nike</b></a><br><sub>A modern, fully functional e-commerce website inspired by Nike&#39;s design language. Built with React, TypeScript, and Tai…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/favourpreschool"><b>tonderaikawere/favourpreschool</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/fresh-nest-pos"><b>tonderaikawere/fresh-nest-pos</b></a><br><sub>A modern, high-performance Point of Sale (POS) and Inventory Management System designed specifically for real-world ret…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/tonde-portfolio"><b>tonderaikawere/tonde-portfolio</b></a><br><sub>A personal portfolio showcasing some of my projects, skills, and achievements in software development, design, and tech…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
+<td><img src="https://github.com/englishextra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/englishextra/16pixels"><b>englishextra/16pixels</b></a><br><sub>16pixels.css is a set of CSS rules to ensure consistent 16 pixels based typography. Pixels are used for font sizes and…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">4</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/Bells-bubbles"><b>tonderaikawere/Bells-bubbles</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/bright-masaire"><b>tonderaikawere/bright-masaire</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/byo-chat-dev"><b>tonderaikawere/byo-chat-dev</b></a><br><sub>Byo Chat Dev (BCD) is a modern ChatGPT-style desktop AI chatbot for software developers, built in Python + PyQt6, with…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/chicken-inn-byo"><b>tonderaikawere/chicken-inn-byo</b></a><br><sub>This is a learning project created by Tonde to demonstrate modern web development skills. It&#39;s a complete redesign of t…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/dumisa-mthombeni"><b>tonderaikawere/dumisa-mthombeni</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/flo.order"><b>tonderaikawere/flo.order</b></a><br><sub>A professional website for downloading the Flo-Orders mobile application for Android and iOS devices. Built with React,…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/floenergyzw"><b>tonderaikawere/floenergyzw</b></a><br><sub>FLO Energy Zimbabwe is a modern, responsive fuels-and-energy website built for showcasing the company’s services, locat…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/fresh-nest"><b>tonderaikawere/fresh-nest</b></a><br><sub>Fresh Nest &#124; A premium, full-stack organic food marketplace built with Flask. Features 100+ items, dynamic Light/Dark/S…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/mweya"><b>tonderaikawere/mweya</b></a><br><sub>Mweya Green Energy website built with React + TypeScript + Vite, brand-consistent pages, project portfolio, and a dashb…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/my-treasure-hunt"><b>tonderaikawere/my-treasure-hunt</b></a><br><sub>A photorealistic top-down exploration game featuring procedural city generation, dynamic thief AI, and progressive leve…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/nature-zim"><b>tonderaikawere/nature-zim</b></a><br><sub>A comprehensive Flask web application showcasing Zimbabwe&#39;s incredible natural heritage through interactive learning ex…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/python-learning"><b>tonderaikawere/python-learning</b></a><br><sub>This is a modern Python-only desktop learning app built with tkinter/ttk. It includes structured tutorials (core + stdl…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/siyabonga-sibanda"><b>tonderaikawere/siyabonga-sibanda</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/tonde-calculator"><b>tonderaikawere/tonde-calculator</b></a><br><sub>This project is a responsive scientific calculator built with Python + Flask (no Streamlit). It runs as a small web app…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/zara-byo"><b>tonderaikawere/zara-byo</b></a><br><sub>A modern, sustainability-focused website showcasing ZARA&#39;s environmental and social commitments through their Trust Cen…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/digreatbrian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digreatbrian/buildozer-action"><b>digreatbrian/buildozer-action</b></a><br><sub>Action to build Kivy App to APK</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">28</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/awesome-crewai"><b>zinyando/awesome-crewai</b></a><br><sub>A list of CrewAI resources</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/paynow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paynow/Paynow-Java-SDK"><b>paynow/Paynow-Java-SDK</b></a><br><sub>Java SDK for Zimbabwe&#39;s leading payments gateway, Paynow</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">18</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Ngonie-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ngonie-x/todo-application-kivymd"><b>Ngonie-x/todo-application-kivymd</b></a><br><sub>A simple todo application made using kivymd</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/wallet-app-redesign"><b>DonnC/wallet-app-redesign</b></a><br><sub>bank wallet app redesign in flutter dart</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">11</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/PhilemonChiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilemonChiro/obsidian-notekeeper"><b>PhilemonChiro/obsidian-notekeeper</b></a><br><sub>A Google Keep-style masonry card view for your Obsidian vault.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
+<td><img src="https://github.com/englishextra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/englishextra/englishextra.github.io"><b>englishextra/englishextra.github.io</b></a><br><sub>English Grammar for Russian-Speakers, a PWA website + SPA</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">11</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/iconic05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconic05/Space-XMD"><b>iconic05/Space-XMD</b></a><br><sub>Free Whatsapp mult device coded by iconic tech enjoy</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">35</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/jaggerjack61.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaggerjack61/OpenCodeMobile"><b>jaggerjack61/OpenCodeMobile</b></a><br><sub>Native Android client for OpenCode Go. Chat with GLM, Kimi, DeepSeek, Qwen and more, with streaming Markdown, web searc…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/terencetachiona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terencetachiona/Machine-Learning-Python-Cookbook"><b>terencetachiona/Machine-Learning-Python-Cookbook</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">14</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/alecmus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alecmus/pc_info"><b>alecmus/pc&#95;info</b></a><br><sub>View essential pc specs in a snap</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">5</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/kudzaiprichard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kudzaiprichard/spring-realestate-api"><b>kudzaiprichard/spring-realestate-api</b></a><br><sub>Real-estate restful API with java spring boot and MySQL</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">5</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/AyuGram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyuGram/.github"><b>AyuGram/.github</b></a><br><sub>👻</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">4</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/iamngoni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamngoni/gridops"><b>iamngoni/gridops</b></a><br><sub>Self-hosted control plane for provisioning, autoscaling, and observing GitHub Actions runners.</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">1</td>
-<td>Rust</td>
 </tr>
 </tbody>
 </table>
@@ -728,26 +728,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>16 languages</b> — led by JavaScript (28 repositories)</summary>
+<summary><b>14 languages</b> — led by JavaScript (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 28 | ████████ | 3.3k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
-| TypeScript | 28 | ████████ | 1.1k | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
-| Python | 12 | ███▍ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
-| No language detected | 10 | ██▉ | 939 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
+| JavaScript | 29 | ████████ | 3.4k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
+| TypeScript | 28 | ███████▊ | 1.1k | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
+| Python | 12 | ███▎ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
+| No language detected | 9 | ██▌ | 919 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
+| HTML | 7 | █▉ | 270 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
 | Dart | 5 | █▍ | 193 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
-| HTML | 4 | █▏ | 197 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
-| Kotlin | 2 | ▋ | 49 | #51 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
-| Jupyter Notebook | 2 | ▋ | 47 | #59 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
-| Java | 2 | ▋ | 43 | #90 <a href="https://github.com/paynow/Paynow-Java-SDK">paynow/Paynow-Java-SDK</a> |
+| Kotlin | 2 | ▌ | 49 | #52 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
+| Jupyter Notebook | 2 | ▌ | 47 | #60 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
 | PHP | 1 | ▎ | 210 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |
 | 1C Enterprise | 1 | ▎ | 116 | #14 <a href="https://github.com/ivanov660/TestingTool-3">ivanov660/TestingTool-3</a> |
 | Shell | 1 | ▎ | 60 | #25 <a href="https://github.com/phoscoder/uncle-spufus">phoscoder/uncle-spufus</a> |
 | C# | 1 | ▎ | 48 | #31 <a href="https://github.com/dubezOniner/Deep-QLearning-Demo-csharp">dubezOniner/Deep-QLearning-Demo-csharp</a> |
-| CSS | 1 | ▎ | 27 | #67 <a href="https://github.com/tonderaikawere/shaldeen-portfolio">tonderaikawere/shaldeen-portfolio</a> |
-| C++ | 1 | ▎ | 20 | #97 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |
-| Rust | 1 | ▎ | 20 | #100 <a href="https://github.com/iamngoni/gridops">iamngoni/gridops</a> |
+| CSS | 1 | ▎ | 27 | #68 <a href="https://github.com/tonderaikawere/shaldeen-portfolio">tonderaikawere/shaldeen-portfolio</a> |
+| Java | 1 | ▎ | 23 | #93 <a href="https://github.com/paynow/Paynow-Java-SDK">paynow/Paynow-Java-SDK</a> |
 
 </details>
 
@@ -757,7 +755,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 20 stars; 150 attributed candidates are tracked.
-- 113 multi-repository owners are queued for expansion.
+- 112 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

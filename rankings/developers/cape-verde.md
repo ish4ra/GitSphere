@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>444</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>444</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CV.json">JSON</a>
 
 </div>
 
@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/Yannick-Martins"><img src="https://avatars.githubusercontent.com/u/106596993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yannick-Martins"><b>Yannick Martins</b></a><br><sub>&#64;Yannick-Martins</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">4</td>
-<td><sub>Cape Verde</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/varellacellso"><img src="https://avatars.githubusercontent.com/u/83243277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/varellacellso"><b>Celso Varela</b></a><br><sub>&#64;varellacellso</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/Yannick-Martins"><img src="https://avatars.githubusercontent.com/u/106596993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yannick-Martins"><b>Yannick Martins</b></a><br><sub>&#64;Yannick-Martins</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">4</td>
+<td><sub>Cape Verde</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -740,7 +740,7 @@
 | 106 | [Eril TS Carvalho](https://github.com/erilshackle) <sub>&#64;erilshackle</sub> | **6** | 34 | <sub>Cape Verde</sub> |
 | 107 | [Rogerio Silva](https://github.com/rogys88) <sub>&#64;rogys88</sub> | **6** | 19 | <sub>Praia, Cape Verde</sub> |
 | 108 | [Danildo Silva](https://github.com/DanildoSilva) <sub>&#64;DanildoSilva</sub> | **6** | 12 | <sub>Cape Verde</sub> |
-| 109 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **6** | 4 | <sub>Mindelo, São Vicente, Cabo Verde</sub> |
+| 109 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **6** | 5 | <sub>Mindelo, São Vicente, Cabo Verde</sub> |
 | 110 | [Marcel Yekini](https://github.com/IMarcelF) <sub>&#64;IMarcelF</sub> | **6** | 2 | <sub>Praia, Cape Verde</sub> |
 | 111 | [Angelo Semedo](https://github.com/asemedo9715654) <sub>&#64;asemedo9715654</sub> | **5** | 34 | <sub>Praia - Cabo Verde</sub> |
 | 112 | [Elias](https://github.com/EliasTuga98) <sub>&#64;EliasTuga98</sub> | **5** | 18 | <sub>Cape Verde</sub> |
@@ -1117,7 +1117,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 444 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 105 of 120 in round 1.
+- **Location discovery:** term 108 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

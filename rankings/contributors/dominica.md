@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DM.json">JSON</a>
 
 </div>
 
@@ -80,6 +80,15 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/elfhotel24"><img src="https://avatars.githubusercontent.com/u/169963031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elfhotel24"><b>Leonardo Alexander</b></a><br><sub>&#64;elfhotel24 · 0 followers</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">46</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/ntoussaintdev"><img src="https://avatars.githubusercontent.com/u/49279507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntoussaintdev"><b>ntoussaintdev</b></a><br><sub>&#64;ntoussaintdev · 0 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">45</td>
@@ -88,22 +97,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/Jumbie-Coder"><img src="https://avatars.githubusercontent.com/u/49954339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jumbie-Coder"><b>Courtney Warrington</b></a><br><sub>&#64;Jumbie-Coder · 0 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">13</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">11</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/elfhotel24"><img src="https://avatars.githubusercontent.com/u/169963031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elfhotel24"><b>Leonardo Alexander</b></a><br><sub>&#64;elfhotel24 · 0 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -363,7 +363,7 @@
 | 🥉 | [DerejSoft](https://github.com/DerejSoftt) <sub>&#64;DerejSoftt</sub> | **28** | #5 |
 | 4 | [Aylon Johnson](https://github.com/xeno3dev) <sub>&#64;xeno3dev</sub> | **17** | #4 |
 | 5 | [Clatasha](https://github.com/Clatasha) <sub>&#64;Clatasha</sub> | **11** | #2 |
-| 6 | [Courtney Warrington](https://github.com/Jumbie-Coder) <sub>&#64;Jumbie-Coder</sub> | **11** | #8 |
+| 6 | [Courtney Warrington](https://github.com/Jumbie-Coder) <sub>&#64;Jumbie-Coder</sub> | **11** | #9 |
 | 7 | [Debo](https://github.com/kingDebo) <sub>&#64;kingDebo</sub> | **4** | #13 |
 | 8 | [Edmund Robinson](https://github.com/robinsonassc) <sub>&#64;robinsonassc</sub> | **1** | #17 |
 | 9 | [Elias Zabala](https://github.com/EZabala1664) <sub>&#64;EZabala1664</sub> | **1** | #20 |
@@ -387,7 +387,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Jeriel Francis](https://github.com/Seityl) <sub>&#64;Seityl</sub> | **72** | #3 |
-| 🥈 | [Courtney Warrington](https://github.com/Jumbie-Coder) <sub>&#64;Jumbie-Coder</sub> | **11** | #8 |
+| 🥈 | [Courtney Warrington](https://github.com/Jumbie-Coder) <sub>&#64;Jumbie-Coder</sub> | **11** | #9 |
 | 🥉 | [Edmund Robinson](https://github.com/robinsonassc) <sub>&#64;robinsonassc</sub> | **2** | #17 |
 | 4 | [Claire-Ann Telemaque](https://github.com/Claire-AnnT) <sub>&#64;Claire-AnnT</sub> | **2** | #18 |
 | 5 | [Kenan Lokey](https://github.com/kenan-lokey) <sub>&#64;kenan-lokey</sub> | **1** | #12 |

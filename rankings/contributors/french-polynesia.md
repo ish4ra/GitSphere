@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
 
 </div>
 
@@ -126,10 +126,10 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/cvinh"><img src="https://avatars.githubusercontent.com/u/7600872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cvinh"><b>Cyril VINH-TUNG</b></a><br><sub>&#64;cvinh · 11 followers</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">55</td>
-<td align="right">143</td>
-<td align="right">21</td>
+<td align="right"><b>260</b></td>
+<td align="right">65</td>
+<td align="right">149</td>
+<td align="right">20</td>
 <td align="right">26</td>
 </tr>
 <tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/codeamat"><img src="https://avatars.githubusercontent.com/u/72579783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeamat"><b>CodeAmaT</b></a><br><sub>&#64;codeamat · 0 followers</sub></td>
-<td align="right"><b>19</b></td>
+<td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -569,7 +569,7 @@
 | 🥈 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **634** | #1 |
 | 🥉 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **223** | #4 |
 | 4 | [jburckel](https://github.com/jburckel) <sub>&#64;jburckel</sub> | **212** | #5 |
-| 5 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **143** | #12 |
+| 5 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **149** | #12 |
 | 6 | [Léonard TAVAE](https://github.com/sitle) <sub>&#64;sitle</sub> | **86** | #15 |
 | 7 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **71** | #11 |
 | 8 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **31** | #7 |
@@ -585,7 +585,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **149** | #4 |
 | 🥈 | [Jeremie](https://github.com/jpcweb) <sub>&#64;jpcweb</sub> | **22** | #25 |
-| 🥉 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **21** | #12 |
+| 🥉 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **20** | #12 |
 | 4 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **15** | #11 |
 | 5 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **2** | #7 |
 | 6 | [Jeremy Waters](https://github.com/jaffadog) <sub>&#64;jaffadog</sub> | **1** | #10 |

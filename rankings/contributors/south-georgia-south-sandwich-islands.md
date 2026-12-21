@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;673 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;659 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GS.json">JSON</a>
 
 </div>
 
@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jms200"><img src="https://avatars.githubusercontent.com/u/15162227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jms200"><b>Jonathan Stanley</b></a><br><sub>&#64;jms200 · 0 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">50</td>
-<td align="right">18</td>
+<td align="right"><b>57</b></td>
+<td align="right">40</td>
+<td align="right">14</td>
 <td align="right">3</td>
 <td align="right">0</td>
 </tr>
@@ -61,7 +61,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Jonathan Stanley](https://github.com/jms200) <sub>&#64;jms200</sub> | **18** | #2 |
+| 🥇 | [Jonathan Stanley](https://github.com/jms200) <sub>&#64;jms200</sub> | **14** | #2 |
 | 🥈 | [yuptune](https://github.com/yuptune) <sub>&#64;yuptune</sub> | **3** | #3 |
 | 🥉 | [Voblit](https://github.com/Voblit) <sub>&#64;Voblit</sub> | **2** | #1 |
 

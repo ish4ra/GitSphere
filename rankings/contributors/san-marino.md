@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
 
 </div>
 
@@ -404,15 +404,6 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/maxmonterumisi"><img src="https://avatars.githubusercontent.com/u/19281332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxmonterumisi"><b>Max Monterumisi</b></a><br><sub>&#64;maxmonterumisi · 1 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/nicorsm"><img src="https://avatars.githubusercontent.com/u/2906234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicorsm"><b>Nicola Giancecchi</b></a><br><sub>&#64;nicorsm · 35 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -421,8 +412,17 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/N1K0232"><img src="https://avatars.githubusercontent.com/u/60029977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1K0232"><b>Nico</b></a><br><sub>&#64;N1K0232 · 12 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/maxmonterumisi"><img src="https://avatars.githubusercontent.com/u/19281332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxmonterumisi"><b>Max Monterumisi</b></a><br><sub>&#64;maxmonterumisi · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -592,10 +592,10 @@
 | 4 | [Rebo](https://github.com/alessandrorebosio) <sub>&#64;alessandrorebosio</sub> | **4** | #3 |
 | 5 | [Simone Gennari](https://github.com/gennaris) <sub>&#64;gennaris</sub> | **3** | #30 |
 | 6 | [Simone](https://github.com/simonefalcini) <sub>&#64;simonefalcini</sub> | **2** | #41 |
-| 7 | [Max Monterumisi](https://github.com/maxmonterumisi) <sub>&#64;maxmonterumisi</sub> | **2** | #43 |
-| 8 | [Andrea Fabbri](https://github.com/andreafabbri97) <sub>&#64;andreafabbri97</sub> | **1** | #2 |
-| 9 | [Giuliano Cardinali](https://github.com/gcardi) <sub>&#64;gcardi</sub> | **1** | #5 |
-| 10 | [dodo](https://github.com/damiandominella) <sub>&#64;damiandominella</sub> | **1** | #14 |
+| 7 | [Andrea Fabbri](https://github.com/andreafabbri97) <sub>&#64;andreafabbri97</sub> | **1** | #2 |
+| 8 | [Giuliano Cardinali](https://github.com/gcardi) <sub>&#64;gcardi</sub> | **1** | #5 |
+| 9 | [dodo](https://github.com/damiandominella) <sub>&#64;damiandominella</sub> | **1** | #14 |
+| 10 | [Lorenzo Macchiavelli](https://github.com/lmacchiavelli) <sub>&#64;lmacchiavelli</sub> | **1** | #15 |
 
 </details>
 

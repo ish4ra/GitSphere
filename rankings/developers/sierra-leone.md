@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
+| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 394</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>824</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>824</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SL.json">JSON</a>
 
 </div>
 
@@ -1043,15 +1043,15 @@
 | 401 | [Maellet Bundu](https://github.com/bmaellet) <sub>&#64;bmaellet</sub> | **0** | 19 | <sub>Sierra Leone</sub> |
 | 402 | [Mohamed Kargbo](https://github.com/kargbodmohamed23-netizen) <sub>&#64;kargbodmohamed23-netizen</sub> | **0** | 19 | <sub>Freetown, Sierra Leone</sub> |
 | 403 | [Sylvanus Fannah](https://github.com/MajorSyl) <sub>&#64;MajorSyl</sub> | **0** | 19 | <sub>Freetown, Sierra Leone</sub> |
-| 404 | [Adams Momoh](https://github.com/Adamssmomoh) <sub>&#64;Adamssmomoh</sub> | **0** | 17 | <sub>sierra leone</sub> |
-| 405 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **0** | 17 | <sub>Sierra Leone</sub> |
-| 406 | [Abdul Aziz Abdulai](https://github.com/kingabdulai001) <sub>&#64;kingabdulai001</sub> | **0** | 16 | <sub>Freetown Sierra Leone</sub> |
-| 407 | [NULLIE JAMES](https://github.com/nulliejames) <sub>&#64;nulliejames</sub> | **0** | 16 | <sub>Freetown, Sierra Leone</sub> |
-| 408 | [Osman Abass Kamara](https://github.com/Osmanabasskay) <sub>&#64;Osmanabasskay</sub> | **0** | 16 | <sub>Freetown, Sierra Leone</sub> |
-| 409 | [Alpheous Conteh](https://github.com/Alpheous10) <sub>&#64;Alpheous10</sub> | **0** | 15 | <sub>Sierra Leone, Freetown</sub> |
-| 410 | [OsmanKawusuMomoh](https://github.com/momohosmankawusu-cmyk) <sub>&#64;momohosmankawusu-cmyk</sub> | **0** | 15 | <sub>Freetown, Sierra Leone</sub> |
-| 411 | [Peter Saffa](https://github.com/Saffa00) <sub>&#64;Saffa00</sub> | **0** | 15 | <sub>Freetown sierra Leone</sub> |
-| 412 | [Salieu Babah](https://github.com/SalieuBabah14-ux) <sub>&#64;SalieuBabah14-ux</sub> | **0** | 15 | <sub>Imatt Hill Station Freetown Sie…</sub> |
+| 404 | [Salieu Babah](https://github.com/SalieuBabah14-ux) <sub>&#64;SalieuBabah14-ux</sub> | **0** | 18 | <sub>Imatt Hill Station Freetown Sie…</sub> |
+| 405 | [Adams Momoh](https://github.com/Adamssmomoh) <sub>&#64;Adamssmomoh</sub> | **0** | 17 | <sub>sierra leone</sub> |
+| 406 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **0** | 17 | <sub>Sierra Leone</sub> |
+| 407 | [Abdul Aziz Abdulai](https://github.com/kingabdulai001) <sub>&#64;kingabdulai001</sub> | **0** | 16 | <sub>Freetown Sierra Leone</sub> |
+| 408 | [NULLIE JAMES](https://github.com/nulliejames) <sub>&#64;nulliejames</sub> | **0** | 16 | <sub>Freetown, Sierra Leone</sub> |
+| 409 | [Osman Abass Kamara](https://github.com/Osmanabasskay) <sub>&#64;Osmanabasskay</sub> | **0** | 16 | <sub>Freetown, Sierra Leone</sub> |
+| 410 | [Alpheous Conteh](https://github.com/Alpheous10) <sub>&#64;Alpheous10</sub> | **0** | 15 | <sub>Sierra Leone, Freetown</sub> |
+| 411 | [OsmanKawusuMomoh](https://github.com/momohosmankawusu-cmyk) <sub>&#64;momohosmankawusu-cmyk</sub> | **0** | 15 | <sub>Freetown, Sierra Leone</sub> |
+| 412 | [Peter Saffa](https://github.com/Saffa00) <sub>&#64;Saffa00</sub> | **0** | 15 | <sub>Freetown sierra Leone</sub> |
 | 413 | [Peter Benson Kargbo](https://github.com/Benson10-git) <sub>&#64;Benson10-git</sub> | **0** | 13 | <sub>Freetown, Sierra Leone</sub> |
 | 414 | [Hassan Kamara](https://github.com/HassanProject) <sub>&#64;HassanProject</sub> | **0** | 13 | <sub>Freetown, Sierra Leone</sub> |
 | 415 | [Lamin Kamara](https://github.com/laminkamara) <sub>&#64;laminkamara</sub> | **0** | 13 | <sub>22 Paloko Road, Waterloo, Sierr…</sub> |

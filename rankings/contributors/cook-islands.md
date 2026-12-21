@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>11</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;115 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>11</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;126 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CK.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/cacamelio"><img src="https://avatars.githubusercontent.com/u/175979272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cacamelio"><b>cacamelio</b></a><br><sub>&#64;cacamelio · 17 followers</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">60</td>
+<td align="right"><b>102</b></td>
+<td align="right">68</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -36,7 +36,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/niejiangnangithub"><img src="https://avatars.githubusercontent.com/u/26460902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niejiangnangithub"><b>JIANGNAN NIE</b></a><br><sub>&#64;niejiangnangithub · 0 followers</sub></td>
-<td align="right"><b>5</b></td>
+<td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

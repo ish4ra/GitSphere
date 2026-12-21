@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 559</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 565</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MM.json">JSON</a>
 
 </div>
 
@@ -144,14 +144,14 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/arkarmin-gg"><img src="https://avatars.githubusercontent.com/u/134714087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arkarmin-gg"><b>Arkar Min</b></a><br><sub>&#64;arkarmin-gg</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">261</td>
 <td><sub>Yangon</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Hsuzarnimaung"><img src="https://avatars.githubusercontent.com/u/34119132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hsuzarnimaung"><b>Hsu Zarni Maung</b></a><br><sub>&#64;Hsuzarnimaung</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">24</td>
 <td><sub>Tamu, Myanmar</sub></td>
 </tr>
@@ -756,13 +756,13 @@
 | 122 | [Asap Money](https://github.com/WinPhay) <sub>&#64;WinPhay</sub> | **44** | 20 | <sub>Yangon, Myanmar</sub> |
 | 123 | [May Zwei](https://github.com/githubzwei) <sub>&#64;githubzwei</sub> | **44** | 13 | <sub>Yangon, Myanmar</sub> |
 | 124 | [tuntun](https://github.com/rgn5075169rgn46526384174608) <sub>&#64;rgn5075169rgn46526384174608</sub> | **44** | 6 | <sub>myanmar</sub> |
-| 125 | [konyan](https://github.com/konyan) <sub>&#64;konyan</sub> | **43** | 462 | <sub>Myanmar,Yangon</sub> |
-| 126 | [Aung Myat Thu](https://github.com/zenzue) <sub>&#64;zenzue</sub> | **43** | 354 | <sub>Myanmar</sub> |
-| 127 | [Phone Khaing Hein](https://github.com/Phone-Khaing-Hein) <sub>&#64;Phone-Khaing-Hein</sub> | **43** | 70 | <sub>Yangon, Myanmar</sub> |
-| 128 | [Thet Hmuu](https://github.com/thethmuu) <sub>&#64;thethmuu</sub> | **43** | 54 | <sub>Myanmar</sub> |
-| 129 | [Aung Min Ko](https://github.com/AungMinKo-tech) <sub>&#64;AungMinKo-tech</sub> | **43** | 23 | <sub>Yangon,Myanmar</sub> |
-| 130 | [htetwaiyan](https://github.com/htetwaiyan) <sub>&#64;htetwaiyan</sub> | **43** | 21 | <sub>Yangon,Myanmar</sub> |
-| 131 | [Ravi Chhabra](https://github.com/ravichhabra) <sub>&#64;ravichhabra</sub> | **43** | 7 | <sub>Yangon, Myanmar</sub> |
+| 125 | [Aung Myat Thu](https://github.com/zenzue) <sub>&#64;zenzue</sub> | **43** | 354 | <sub>Myanmar</sub> |
+| 126 | [Phone Khaing Hein](https://github.com/Phone-Khaing-Hein) <sub>&#64;Phone-Khaing-Hein</sub> | **43** | 70 | <sub>Yangon, Myanmar</sub> |
+| 127 | [Thet Hmuu](https://github.com/thethmuu) <sub>&#64;thethmuu</sub> | **43** | 54 | <sub>Myanmar</sub> |
+| 128 | [Aung Min Ko](https://github.com/AungMinKo-tech) <sub>&#64;AungMinKo-tech</sub> | **43** | 23 | <sub>Yangon,Myanmar</sub> |
+| 129 | [htetwaiyan](https://github.com/htetwaiyan) <sub>&#64;htetwaiyan</sub> | **43** | 21 | <sub>Yangon,Myanmar</sub> |
+| 130 | [Ravi Chhabra](https://github.com/ravichhabra) <sub>&#64;ravichhabra</sub> | **43** | 7 | <sub>Yangon, Myanmar</sub> |
+| 131 | [konyan](https://github.com/konyan) <sub>&#64;konyan</sub> | **42** | 462 | <sub>Myanmar,Yangon</sub> |
 | 132 | [AXOM959](https://github.com/AXOM959) <sub>&#64;AXOM959</sub> | **42** | 63 | <sub>Myanmar</sub> |
 | 133 | [Kaung San Kyaw](https://github.com/kskthedeveloper) <sub>&#64;kskthedeveloper</sub> | **42** | 48 | <sub>Myanmar</sub> |
 | 134 | [Khant Min Thu](https://github.com/khant-min) <sub>&#64;khant-min</sub> | **42** | 43 | <sub>Mandalay</sub> |

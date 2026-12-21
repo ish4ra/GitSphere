@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 692</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 697</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;137k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;137k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PH.json">JSON</a>
 
 </div>
 
@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/princedev-toptal"><img src="https://avatars.githubusercontent.com/u/179485206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/princedev-toptal"><b>PrinceDev</b></a><br><sub>&#64;princedev-toptal</sub></td>
+<td align="right"><b>299</b></td>
+<td align="right">17</td>
+<td><sub>Angeles, Central Luzon, Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/itzzmerov"><img src="https://avatars.githubusercontent.com/u/110557624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itzzmerov"><b>John Rovie Balingbing</b></a><br><sub>&#64;itzzmerov</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">41</td>
 <td><sub>Lucena City, Quezon Province, Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/princedev-toptal"><img src="https://avatars.githubusercontent.com/u/179485206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/princedev-toptal"><b>PrinceDev</b></a><br><sub>&#64;princedev-toptal</sub></td>
-<td align="right"><b>298</b></td>
-<td align="right">17</td>
-<td><sub>Angeles, Central Luzon, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -633,36 +633,36 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/angelofallars"><img src="https://avatars.githubusercontent.com/u/39676098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelofallars"><b>angelo</b></a><br><sub>&#64;angelofallars</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">153</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/eromatiya"><img src="https://avatars.githubusercontent.com/u/40349590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eromatiya"><b>eromatiya</b></a><br><sub>&#64;eromatiya</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">24</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
+<td align="right">89</td>
+<td><a href="https://github.com/angelofallars"><img src="https://avatars.githubusercontent.com/u/39676098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelofallars"><b>angelo</b></a><br><sub>&#64;angelofallars</sub></td>
+<td align="right"><b>286</b></td>
+<td align="right">153</td>
+<td><sub>Philippines</sub></td>
+</tr>
+<tr>
 <td align="right">90</td>
+<td><a href="https://github.com/markneilcordero"><img src="https://avatars.githubusercontent.com/u/61368246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markneilcordero"><b>Mark Neil</b></a><br><sub>&#64;markneilcordero</sub></td>
+<td align="right"><b>283</b></td>
+<td align="right">40</td>
+<td><sub>Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/RemLampa"><img src="https://avatars.githubusercontent.com/u/5052530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RemLampa"><b>Rem &quot;Kuya Dev&quot; Lampa</b></a><br><sub>&#64;RemLampa</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">84</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><a href="https://github.com/markneilcordero"><img src="https://avatars.githubusercontent.com/u/61368246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markneilcordero"><b>Mark Neil</b></a><br><sub>&#64;markneilcordero</sub></td>
-<td align="right"><b>277</b></td>
-<td align="right">40</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
 <td align="right">92</td>
 <td><a href="https://github.com/AnimMouse"><img src="https://avatars.githubusercontent.com/u/40349541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnimMouse"><b>Anim Mouse</b></a><br><sub>&#64;AnimMouse</sub></td>
-<td align="right"><b>274</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">103</td>
 <td><sub>Caloocan, Philippines</sub></td>
 </tr>
@@ -676,23 +676,23 @@
 <tr>
 <td align="right">94</td>
 <td><a href="https://github.com/junedomingo"><img src="https://avatars.githubusercontent.com/u/5106887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/junedomingo"><b>June Domingo</b></a><br><sub>&#64;junedomingo</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>269</b></td>
 <td align="right">71</td>
 <td><sub>Ilagan City, Isabela, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/PinoyFreeCoder"><img src="https://avatars.githubusercontent.com/u/56300842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PinoyFreeCoder"><b>PinoyFreeCoder</b></a><br><sub>&#64;PinoyFreeCoder</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">58</td>
-<td><sub>Philippines</sub></td>
+<td><a href="https://github.com/johnasblasco"><img src="https://avatars.githubusercontent.com/u/147505768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnasblasco"><b>Johnas Blasco</b></a><br><sub>&#64;johnasblasco</sub></td>
+<td align="right"><b>269</b></td>
+<td align="right">67</td>
+<td><sub>Bulacan, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/johnasblasco"><img src="https://avatars.githubusercontent.com/u/147505768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnasblasco"><b>Johnas Blasco</b></a><br><sub>&#64;johnasblasco</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">67</td>
-<td><sub>Bulacan, Philippines</sub></td>
+<td><a href="https://github.com/PinoyFreeCoder"><img src="https://avatars.githubusercontent.com/u/56300842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PinoyFreeCoder"><b>PinoyFreeCoder</b></a><br><sub>&#64;PinoyFreeCoder</sub></td>
+<td align="right"><b>269</b></td>
+<td align="right">58</td>
+<td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -1081,15 +1081,15 @@
 | 439 | [Fabian Railey Victuelles](https://github.com/Pilner) <sub>&#64;Pilner</sub> | **78** | 14 | <sub>Manila, Philippines</sub> |
 | 440 | [ハザマ＝ホノカ](https://github.com/Hazama25) <sub>&#64;Hazama25</sub> | **78** | 11 | <sub>Philippines</sub> |
 | 441 | [Rui Jin](https://github.com/devstar9981) <sub>&#64;devstar9981</sub> | **78** | 10 | <sub>Surigao Del Norte, Philippines</sub> |
-| 442 | [Richeve Bebedor](https://github.com/volkovasystems) <sub>&#64;volkovasystems</sub> | **77** | 649 | <sub>Philippines</sub> |
-| 443 | [Slava Knyazev](https://github.com/vezaynk) <sub>&#64;vezaynk</sub> | **77** | 112 | <sub>National Capital Region</sub> |
-| 444 | [GOLDCODERS CORP](https://github.com/goldcoders) <sub>&#64;goldcoders</sub> | **77** | 74 | <sub>Philippines</sub> |
-| 445 | [Ronel Florida](https://github.com/devronel) <sub>&#64;devronel</sub> | **77** | 53 | <sub>Rizal Occidental Mindoro, Phili…</sub> |
-| 446 | [egg](https://github.com/ejsinfuego) <sub>&#64;ejsinfuego</sub> | **77** | 34 | <sub>Philippines</sub> |
-| 447 | [James Andrei Revilla](https://github.com/Tsukimitisu) <sub>&#64;Tsukimitisu</sub> | **77** | 22 | <sub>Metro Manila Philippines</sub> |
-| 448 | [Blance](https://github.com/blancessanchez) <sub>&#64;blancessanchez</sub> | **77** | 16 | <sub>Philippines</sub> |
-| 449 | [Graeme Xyber Pastoril](https://github.com/xybr-dev) <sub>&#64;xybr-dev</sub> | **77** | 12 | <sub>Philippines</sub> |
-| 450 | [V4LK / S0L4CE](https://github.com/THE-HEARTBREAKING) <sub>&#64;THE-HEARTBREAKING</sub> | **77** | 0 | <sub>- probably at pt , Roblox, spec…</sub> |
+| 442 | [Slava Knyazev](https://github.com/vezaynk) <sub>&#64;vezaynk</sub> | **77** | 112 | <sub>National Capital Region</sub> |
+| 443 | [GOLDCODERS CORP](https://github.com/goldcoders) <sub>&#64;goldcoders</sub> | **77** | 74 | <sub>Philippines</sub> |
+| 444 | [Ronel Florida](https://github.com/devronel) <sub>&#64;devronel</sub> | **77** | 53 | <sub>Rizal Occidental Mindoro, Phili…</sub> |
+| 445 | [egg](https://github.com/ejsinfuego) <sub>&#64;ejsinfuego</sub> | **77** | 34 | <sub>Philippines</sub> |
+| 446 | [James Andrei Revilla](https://github.com/Tsukimitisu) <sub>&#64;Tsukimitisu</sub> | **77** | 22 | <sub>Metro Manila Philippines</sub> |
+| 447 | [Blance](https://github.com/blancessanchez) <sub>&#64;blancessanchez</sub> | **77** | 16 | <sub>Philippines</sub> |
+| 448 | [Graeme Xyber Pastoril](https://github.com/xybr-dev) <sub>&#64;xybr-dev</sub> | **77** | 12 | <sub>Philippines</sub> |
+| 449 | [V4LK / S0L4CE](https://github.com/THE-HEARTBREAKING) <sub>&#64;THE-HEARTBREAKING</sub> | **77** | 0 | <sub>- probably at pt , Roblox, spec…</sub> |
+| 450 | [Richeve Bebedor](https://github.com/volkovasystems) <sub>&#64;volkovasystems</sub> | **76** | 649 | <sub>Philippines</sub> |
 | 451 | [Dorell James](https://github.com/dorelljames) <sub>&#64;dorelljames</sub> | **76** | 180 | <sub>Cebu, Philippines</sub> |
 | 452 | [Rohi](https://github.com/noelrohi) <sub>&#64;noelrohi</sub> | **76** | 102 | <sub>Philippines</sub> |
 | 453 | [Gabriel Arazas](https://github.com/foo-dogsquared) <sub>&#64;foo-dogsquared</sub> | **76** | 79 | <sub>Philippines</sub> |
@@ -1677,7 +1677,7 @@
 | Makati | 6 | ▌ | #81 <a href="https://github.com/zakame">&#64;zakame</a> |
 | Baguio City | 6 | ▌ | #103 <a href="https://github.com/TonYacapin">&#64;TonYacapin</a> |
 | Laguna | 6 | ▌ | #392 <a href="https://github.com/Erol">&#64;Erol</a> |
-| Bulacan | 5 | ▍ | #96 <a href="https://github.com/johnasblasco">&#64;johnasblasco</a> |
+| Bulacan | 5 | ▍ | #95 <a href="https://github.com/johnasblasco">&#64;johnasblasco</a> |
 | Lucena City | 4 | ▎ | #29 <a href="https://github.com/JohnAxel04">&#64;JohnAxel04</a> |
 | Bohol | 3 | ▎ | #51 <a href="https://github.com/maxangelo987">&#64;maxangelo987</a> |
 | Cagayan de Oro City | 3 | ▎ | #120 <a href="https://github.com/GinoongFlores">&#64;GinoongFlores</a> |

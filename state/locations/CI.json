@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:00:16.413Z",
 "terms": {"count":151,"fingerprint":"151:6c72033d"},
-"termIndex": 18,
-"specIndex": 0,
-"active": {"term":"Abidjan","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-09T22:22:45Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T20:45:30.582Z","stats":{"splits":29,"leaves":29,"pages":68}},
+"termIndex": 19,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":216,"pages":163,"accounts":4113},
-"updatedAt": "2026-12-17T20:45:30.582Z"
+"stats": {"requests":222,"pages":169,"accounts":4295},
+"updatedAt": "2026-12-21T18:55:05.497Z"
 }

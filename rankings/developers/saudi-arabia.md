@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 586</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 593</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;67k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;67k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SA.json">JSON</a>
 
 </div>
 
@@ -806,10 +806,10 @@
 | 172 | [Rana Alharbi](https://github.com/JustRana) <sub>&#64;JustRana</sub> | **83** | 5 | <sub>Saudi Arabia</sub> |
 | 173 | [Nmsh](https://github.com/nm1-Dev) <sub>&#64;nm1-Dev</sub> | **81** | 32 | <sub>Saudi Arabia</sub> |
 | 174 | [Mohannad Najjar](https://github.com/MohannadNaj) <sub>&#64;MohannadNaj</sub> | **81** | 1 | <sub>Saudi Arabia</sub> |
-| 175 | [Mustafa](https://github.com/mustafaskyer) <sub>&#64;mustafaskyer</sub> | **80** | 353 | <sub>Riyadh, Saudi Arabia</sub> |
-| 176 | [Abdullah Alansari](https://github.com/ahimta) <sub>&#64;ahimta</sub> | **80** | 48 | <sub>Riyadh, Saudi Arabia</sub> |
-| 177 | [WindVChen](https://github.com/WindVChen) <sub>&#64;WindVChen</sub> | **80** | 15 | <sub>Saudi Arabia</sub> |
-| 178 | [Diefunction](https://github.com/Diefunction) <sub>&#64;Diefunction</sub> | **80** | 12 | <sub>Saudi Arabia</sub> |
+| 175 | [Abdullah Alansari](https://github.com/ahimta) <sub>&#64;ahimta</sub> | **80** | 48 | <sub>Riyadh, Saudi Arabia</sub> |
+| 176 | [WindVChen](https://github.com/WindVChen) <sub>&#64;WindVChen</sub> | **80** | 15 | <sub>Saudi Arabia</sub> |
+| 177 | [Diefunction](https://github.com/Diefunction) <sub>&#64;Diefunction</sub> | **80** | 12 | <sub>Saudi Arabia</sub> |
+| 178 | [Mustafa](https://github.com/mustafaskyer) <sub>&#64;mustafaskyer</sub> | **79** | 353 | <sub>Riyadh, Saudi Arabia</sub> |
 | 179 | [Nouf Alharthi](https://github.com/1n0ne) <sub>&#64;1n0ne</sub> | **79** | 21 | <sub>Saudi Arabia</sub> |
 | 180 | [Sheng Wang](https://github.com/realbigws) <sub>&#64;realbigws</sub> | **79** | 21 | <sub>Thuwal, 23955, Saudi Arabia</sub> |
 | 181 | [Daif Alazmi](https://github.com/daif) <sub>&#64;daif</sub> | **79** | 20 | <sub>Saudi Arabia</sub> |
@@ -985,7 +985,7 @@
 | 343 | [Sultan](https://github.com/CalledSTRIKER) <sub>&#64;CalledSTRIKER</sub> | **42** | 12 | <sub>Saudi Arabia</sub> |
 | 344 | [Amal](https://github.com/anamallay) <sub>&#64;anamallay</sub> | **42** | 3 | <sub>Saudi Arabia</sub> |
 | 345 | [Ahmed Bani](https://github.com/tazjel) <sub>&#64;tazjel</sub> | **42** | 1 | <sub>Saudi Arabia</sub> |
-| 346 | [Hamza Zahidul Islam](https://github.com/hamzazahidulislam) <sub>&#64;hamzazahidulislam</sub> | **41** | 323 | <sub>Saudi Arabia</sub> |
+| 346 | [Hamza Zahidul Islam](https://github.com/hamzazahidulislam) <sub>&#64;hamzazahidulislam</sub> | **41** | 324 | <sub>Saudi Arabia</sub> |
 | 347 | [Ahmed AbdElhak](https://github.com/Ahabdelhak) <sub>&#64;Ahabdelhak</sub> | **41** | 123 | <sub>Riyadh, Saudi Arabia</sub> |
 | 348 | [Hassan](https://github.com/HasanBGit) <sub>&#64;HasanBGit</sub> | **41** | 31 | <sub>UQU, Saudi Arabia</sub> |
 | 349 | [ِAiman Salamahِ](https://github.com/AimanSalamah) <sub>&#64;AimanSalamah</sub> | **41** | 20 | <sub>Saudi Arabia</sub> |

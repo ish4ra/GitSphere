@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
 
 </div>
 
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/tom333"><img src="https://avatars.githubusercontent.com/u/132428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tom333"><b>tom333</b></a><br><sub>&#64;tom333 · 8 followers</sub></td>
-<td align="right"><b>1,560</b></td>
-<td align="right">1,502</td>
+<td align="right"><b>1,573</b></td>
+<td align="right">1,515</td>
 <td align="right">49</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -81,11 +81,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/jchable"><img src="https://avatars.githubusercontent.com/u/10860719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jchable"><b>Julien CHABLE</b></a><br><sub>&#64;jchable · 11 followers</sub></td>
-<td align="right"><b>771</b></td>
-<td align="right">270</td>
-<td align="right">230</td>
+<td align="right"><b>779</b></td>
+<td align="right">273</td>
+<td align="right">234</td>
 <td align="right">12</td>
-<td align="right">246</td>
+<td align="right">247</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/aNaoy"><img src="https://avatars.githubusercontent.com/u/1230596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aNaoy"><b>Yoan Agostini</b></a><br><sub>&#64;aNaoy · 7 followers</sub></td>
-<td align="right"><b>365</b></td>
-<td align="right">365</td>
+<td align="right"><b>364</b></td>
+<td align="right">364</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -162,11 +162,11 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/thhomas"><img src="https://avatars.githubusercontent.com/u/5190928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thhomas"><b>Thomas Tilak</b></a><br><sub>&#64;thhomas · 3 followers</sub></td>
-<td align="right"><b>358</b></td>
-<td align="right">293</td>
-<td align="right">40</td>
-<td align="right">19</td>
-<td align="right">5</td>
+<td align="right"><b>359</b></td>
+<td align="right">292</td>
+<td align="right">41</td>
+<td align="right">20</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -984,12 +984,12 @@
 | 🥈 | [Clément Filisetti](https://github.com/NAVIGUIDE-for-Berry-Mappemonde) <sub>&#64;NAVIGUIDE-for-Berry-Mappemonde</sub> | **634** | #2 |
 | 🥉 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **359** | #6 |
 | 4 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **302** | #3 |
-| 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **230** | #7 |
+| 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **234** | #7 |
 | 6 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **136** | #12 |
 | 7 | [Guillaume COURTOT](https://github.com/Nem0oo) <sub>&#64;Nem0oo</sub> | **106** | #11 |
 | 8 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **52** | #9 |
 | 9 | [tom333](https://github.com/tom333) <sub>&#64;tom333</sub> | **49** | #5 |
-| 10 | [Thomas Tilak](https://github.com/thhomas) <sub>&#64;thhomas</sub> | **40** | #16 |
+| 10 | [Thomas Tilak](https://github.com/thhomas) <sub>&#64;thhomas</sub> | **41** | #16 |
 
 </details>
 
@@ -1000,7 +1000,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Clément Filisetti](https://github.com/NAVIGUIDE-for-Berry-Mappemonde) <sub>&#64;NAVIGUIDE-for-Berry-Mappemonde</sub> | **160** | #2 |
 | 🥈 | [Nevi](https://github.com/nevizsh) <sub>&#64;nevizsh</sub> | **50** | #17 |
-| 🥉 | [Thomas Tilak](https://github.com/thhomas) <sub>&#64;thhomas</sub> | **19** | #16 |
+| 🥉 | [Thomas Tilak](https://github.com/thhomas) <sub>&#64;thhomas</sub> | **20** | #16 |
 | 4 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **15** | #3 |
 | 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **12** | #7 |
 | 6 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **11** | #12 |
@@ -1018,7 +1018,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **418** | #1 |
 | 🥈 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **293** | #3 |
-| 🥉 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **246** | #7 |
+| 🥉 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **247** | #7 |
 | 4 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **58** | #6 |
 | 5 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **40** | #10 |
 | 6 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #19 |
