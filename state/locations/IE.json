@@ -6,9 +6,9 @@
 "terms": {"count":135,"fingerprint":"135:29f08bf7"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Ireland","kind":"users","queue":[{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-27T13:30:34Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:01:08.619Z","stats":{"splits":34,"leaves":32,"pages":188}},
+"active": {"term":"Ireland","kind":"users","queue":[{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:01:08.619Z","stats":{"splits":34,"leaves":33,"pages":194}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":222,"pages":188,"accounts":8159},
+"stats": {"requests":228,"pages":194,"accounts":8434},
 "updatedAt": "2026-11-23T03:01:08.619Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 711</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 719</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,28 +137,28 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Level237"><img src="https://avatars.githubusercontent.com/u/84333489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Level237"><b>Balep Martin</b></a><br><sub>&#64;Level237</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>252</b></td>
 <td align="right">123</td>
 <td><sub>Douala-Cameroun</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/tegha-romeo"><img src="https://avatars.githubusercontent.com/u/180978410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tegha-romeo"><b>tegha-romeo</b></a><br><sub>&#64;tegha-romeo</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">37</td>
 <td><sub>Bangante, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/patrick-thadeus01"><img src="https://avatars.githubusercontent.com/u/140690836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patrick-thadeus01"><b>Ichu Thadeus N.</b></a><br><sub>&#64;patrick-thadeus01</sub></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">38</td>
 <td><sub>Douala Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/Kanjo-Elkamira-Ndi"><img src="https://avatars.githubusercontent.com/u/97769140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kanjo-Elkamira-Ndi"><b>Alchemy Codes</b></a><br><sub>&#64;Kanjo-Elkamira-Ndi</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">60</td>
 <td><sub>Yaoundé Cameroon</sub></td>
 </tr>

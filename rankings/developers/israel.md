@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 715</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 724</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/igalklebanov"><img src="https://avatars.githubusercontent.com/u/14938291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igalklebanov"><b>Igal Klebanov</b></a><br><sub>&#64;igalklebanov</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">54</td>
+<td><sub>Tel Aviv, Israel</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/hassonor"><img src="https://avatars.githubusercontent.com/u/70104184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassonor"><b>Or Hasson</b></a><br><sub>&#64;hassonor</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">56</td>
 <td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/igalklebanov"><img src="https://avatars.githubusercontent.com/u/14938291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igalklebanov"><b>Igal Klebanov</b></a><br><sub>&#64;igalklebanov</sub></td>
-<td align="right"><b>243</b></td>
-<td align="right">54</td>
-<td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -655,8 +655,8 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/assafdori"><img src="https://avatars.githubusercontent.com/u/83507910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assafdori"><b>Assaf Dori</b></a><br><sub>&#64;assafdori</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">53</td>
+<td align="right"><b>241</b></td>
+<td align="right">54</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,254 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,276 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

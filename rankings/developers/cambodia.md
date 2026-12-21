@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 693</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 698</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KH.json">JSON</a>
 
 </div>
 
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/PisethMao"><img src="https://avatars.githubusercontent.com/u/126128991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PisethMao"><b>PisethMao</b></a><br><sub>&#64;PisethMao</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">99</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/nouenthary"><img src="https://avatars.githubusercontent.com/u/54056498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nouenthary"><b>Nouen Thary</b></a><br><sub>&#64;nouenthary</sub></td>
-<td align="right"><b>239</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">34</td>
 <td><sub>phnom penh</sub></td>
 </tr>
@@ -1683,7 +1683,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,942 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 5 of 174 in round 2.
+- **Location discovery:** term 8 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

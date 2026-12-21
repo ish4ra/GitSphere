@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 637</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 643</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/jkuri"><img src="https://avatars.githubusercontent.com/u/1796022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkuri"><b>Jan Kuri</b></a><br><sub>&#64;jkuri</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">124</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -734,9 +734,9 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Iztok Fister Jr.](https://github.com/firefly-cpp) <sub>&#64;firefly-cpp</sub> | **65** | 84 | <sub>Slovenia</sub> |
 | 102 | [Uroš Trstenjak](https://github.com/trco) <sub>&#64;trco</sub> | **65** | 36 | <sub>Kidričevo, Slovenia</sub> |
-| 103 | [Denis Arh](https://github.com/darh) <sub>&#64;darh</sub> | **65** | 23 | <sub>Slovenia</sub> |
-| 104 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **64** | 122 | <sub>SubWork, Bled, Slovenia</sub> |
-| 105 | [Sebastjan Trepca](https://github.com/trepca) <sub>&#64;trepca</sub> | **64** | 31 | <sub>Slovenia</sub> |
+| 103 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **64** | 122 | <sub>SubWork, Bled, Slovenia</sub> |
+| 104 | [Sebastjan Trepca](https://github.com/trepca) <sub>&#64;trepca</sub> | **64** | 31 | <sub>Slovenia</sub> |
+| 105 | [Denis Arh](https://github.com/darh) <sub>&#64;darh</sub> | **64** | 23 | <sub>Slovenia</sub> |
 | 106 | [Ajasja Ljubetič](https://github.com/ajasja) <sub>&#64;ajasja</sub> | **64** | 0 | <sub>Ljubljana</sub> |
 | 107 | [Blaž Dular](https://github.com/xBlaz3kx) <sub>&#64;xBlaz3kx</sub> | **63** | 59 | <sub>Ljubljana, Slovenia</sub> |
 | 108 | [Anže Jenšterle](https://github.com/craftbyte) <sub>&#64;craftbyte</sub> | **63** | 58 | <sub>Novo mesto, Slovenia</sub> |

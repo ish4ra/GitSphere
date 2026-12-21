@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 809</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 817</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -755,12 +755,12 @@
 | 121 | [Hynek Petrak](https://github.com/HynekPetrak) <sub>&#64;HynekPetrak</sub> | **250** | 41 | <sub>Czech Republic</sub> |
 | 122 | [Jirka Pinkas](https://github.com/jirkapinkas) <sub>&#64;jirkapinkas</sub> | **249** | 98 | <sub>Czech Republic</sub> |
 | 123 | [Bandwidth](https://github.com/CloudMracek) <sub>&#64;CloudMracek</sub> | **246** | 20 | <sub>Czech Republic</sub> |
-| 124 | [Vadim Rutkovsky](https://github.com/vrutkovs) <sub>&#64;vrutkovs</sub> | **243** | 557 | <sub>Brno, CZ</sub> |
+| 124 | [Vadim Rutkovsky](https://github.com/vrutkovs) <sub>&#64;vrutkovs</sub> | **244** | 557 | <sub>Brno, CZ</sub> |
 | 125 | [Miha Zupan](https://github.com/MihaZupan) <sub>&#64;MihaZupan</sub> | **241** | 84 | <sub>Prague, Czech Republic</sub> |
 | 126 | [jakubtomsu](https://github.com/jakubtomsu) <sub>&#64;jakubtomsu</sub> | **241** | 58 | <sub>Prague</sub> |
-| 127 | [Jiri Spac](https://github.com/capaj) <sub>&#64;capaj</sub> | **238** | 538 | <sub>Brno, Czech republic</sub> |
-| 128 | [Josef Pihrt](https://github.com/josefpihrt) <sub>&#64;josefpihrt</sub> | **234** | 17 | <sub>Prague, Czech Republic</sub> |
-| 129 | [Denys](https://github.com/LysenkoDenys) <sub>&#64;LysenkoDenys</sub> | **233** | 92 | <sub>Czech Republic</sub> |
+| 127 | [Denys](https://github.com/LysenkoDenys) <sub>&#64;LysenkoDenys</sub> | **239** | 92 | <sub>Czech Republic</sub> |
+| 128 | [Jiri Spac](https://github.com/capaj) <sub>&#64;capaj</sub> | **238** | 538 | <sub>Brno, Czech republic</sub> |
+| 129 | [Josef Pihrt](https://github.com/josefpihrt) <sub>&#64;josefpihrt</sub> | **234** | 17 | <sub>Prague, Czech Republic</sub> |
 | 130 | [Vojtech Vitek (golang.cz)](https://github.com/VojtechVitek) <sub>&#64;VojtechVitek</sub> | **233** | 83 | <sub>Prague</sub> |
 | 131 | [Vaclav](https://github.com/bruxy70) <sub>&#64;bruxy70</sub> | **230** | 22 | <sub>Czech Republic</sub> |
 | 132 | [Marian Kuziv](https://github.com/jmarkuz) <sub>&#64;jmarkuz</sub> | **228** | 24 | <sub>Prague, Czech Republic</sub> |

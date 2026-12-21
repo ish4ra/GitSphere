@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 729</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -781,12 +781,12 @@
 | 147 | [Fangneng Zhan](https://github.com/fnzhan) <sub>&#64;fnzhan</sub> | **251** | 10 | <sub>Hong Kong</sub> |
 | 148 | [Quinton Miller](https://github.com/HertzDevil) <sub>&#64;HertzDevil</sub> | **250** | 64 | <sub>Hong Kong SAR</sub> |
 | 149 | [Joseph Wang](https://github.com/joequant) <sub>&#64;joequant</sub> | **246** | 250 | <sub>Hong Kong</sub> |
-| 150 | [Peize-Liu](https://github.com/Peize-Liu) <sub>&#64;Peize-Liu</sub> | **244** | 62 | <sub>HongKong SAR</sub> |
+| 150 | [Peize-Liu](https://github.com/Peize-Liu) <sub>&#64;Peize-Liu</sub> | **244** | 63 | <sub>HongKong SAR</sub> |
 | 151 | [Adrian C. Shum](https://github.com/cshum) <sub>&#64;cshum</sub> | **244** | 37 | <sub>Hong Kong</sub> |
 | 152 | [Zili Meng](https://github.com/mengzili) <sub>&#64;mengzili</sub> | **242** | 29 | <sub>Hong Kong</sub> |
 | 153 | [YE Zhen](https://github.com/zhenye234) <sub>&#64;zhenye234</sub> | **242** | 9 | <sub>Hong Kong</sub> |
-| 154 | [Yajin (Andy) Zhou](https://github.com/yajin) <sub>&#64;yajin</sub> | **240** | 8 | <sub>Hong Kong</sub> |
-| 155 | [SouthWolf](https://github.com/southwolf) <sub>&#64;southwolf</sub> | **239** | 469 | <sub>Hong Kong</sub> |
+| 154 | [SouthWolf](https://github.com/southwolf) <sub>&#64;southwolf</sub> | **240** | 469 | <sub>Hong Kong</sub> |
+| 155 | [Yajin (Andy) Zhou](https://github.com/yajin) <sub>&#64;yajin</sub> | **240** | 8 | <sub>Hong Kong</sub> |
 | 156 | [Connie Leung](https://github.com/railsstudent) <sub>&#64;railsstudent</sub> | **238** | 392 | <sub>Hong Kong</sub> |
 | 157 | [Joseph Cheng](https://github.com/indiejoseph) <sub>&#64;indiejoseph</sub> | **238** | 143 | <sub>Hong Kong</sub> |
 | 158 | [Harry Ng](https://github.com/harryworld) <sub>&#64;harryworld</sub> | **236** | 196 | <sub>Hong Kong</sub> |
@@ -1108,10 +1108,10 @@
 | 466 | [David Jiang](https://github.com/David200308) <sub>&#64;David200308</sub> | **98** | 19 | <sub>Hong Kong SAR China</sub> |
 | 467 | [Jerry Lum](https://github.com/Jerrylum) <sub>&#64;Jerrylum</sub> | **97** | 111 | <sub>Hong Kong</sub> |
 | 468 | [Sunny Ng](https://github.com/ngsanluk) <sub>&#64;ngsanluk</sub> | **97** | 70 | <sub>Hong Kong</sub> |
-| 469 | [telegram群组-TG群组-纸飞机群组-电报群组-排行榜](https://github.com/tmeseoi) <sub>&#64;tmeseoi</sub> | **97** | 1 | <sub>香港</sub> |
-| 470 | [Kyle Chen](https://github.com/kylechenoO) <sub>&#64;kylechenoO</sub> | **96** | 55 | <sub>Hong Kong</sub> |
-| 471 | [Kianoush Arshi](https://github.com/noushkia) <sub>&#64;noushkia</sub> | **96** | 49 | <sub>Hong Kong</sub> |
-| 472 | [Knugi](https://github.com/KnugiHK) <sub>&#64;KnugiHK</sub> | **96** | 29 | <sub>Hong Kong</sub> |
+| 469 | [Knugi](https://github.com/KnugiHK) <sub>&#64;KnugiHK</sub> | **97** | 29 | <sub>Hong Kong</sub> |
+| 470 | [telegram群组-TG群组-纸飞机群组-电报群组-排行榜](https://github.com/tmeseoi) <sub>&#64;tmeseoi</sub> | **97** | 1 | <sub>香港</sub> |
+| 471 | [Kyle Chen](https://github.com/kylechenoO) <sub>&#64;kylechenoO</sub> | **96** | 55 | <sub>Hong Kong</sub> |
+| 472 | [Kianoush Arshi](https://github.com/noushkia) <sub>&#64;noushkia</sub> | **96** | 49 | <sub>Hong Kong</sub> |
 | 473 | [Xinzhi Zhang](https://github.com/xzzhang2) <sub>&#64;xzzhang2</sub> | **96** | 10 | <sub>Hong Kong SAR</sub> |
 | 474 | [Zhuoyuan Li](https://github.com/TennousuAthena) <sub>&#64;TennousuAthena</sub> | **95** | 133 | <sub>Hong Kong</sub> |
 | 475 | [GAO WEI](https://github.com/gaow0007) <sub>&#64;gaow0007</sub> | **95** | 43 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,302 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,317 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

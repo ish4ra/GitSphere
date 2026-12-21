@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 586</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 589</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/KMKCODER"><img src="https://avatars.githubusercontent.com/u/66021442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KMKCODER"><b>Kapembwa Kangali</b></a><br><sub>&#64;KMKCODER</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">36</td>
 <td><sub>Ndola, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Joshk21758"><img src="https://avatars.githubusercontent.com/u/147214909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joshk21758"><b>Mwansa kunda</b></a><br><sub>&#64;Joshk21758</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">11</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>

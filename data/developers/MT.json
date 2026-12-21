@@ -18,7 +18,7 @@
   {"rank":9,"id":"U_kgDOBm-1aA","login":"mandyfarrugia","name":"Mandy Farrugia","url":"https://github.com/mandyfarrugia","avatarUrl":"https://avatars.githubusercontent.com/u/107984232?s=80&v=4","followers":386,"publicRepos":57,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":10,"id":"MDQ6VXNlcjExNzk2Ng==","login":"mbj","name":"Markus Schirp","url":"https://github.com/mbj","avatarUrl":"https://avatars.githubusercontent.com/u/117966?s=80&v=4","followers":295,"publicRepos":168,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":11,"id":"MDQ6VXNlcjIxMDk1MTQ=","login":"zeelog","name":null,"url":"https://github.com/zeelog","avatarUrl":"https://avatars.githubusercontent.com/u/2109514?s=80&v=4","followers":258,"publicRepos":12,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":12,"id":"MDQ6VXNlcjUyNjMzNTU=","login":"jirevwe","name":"Raymond Tukpe","url":"https://github.com/jirevwe","avatarUrl":"https://avatars.githubusercontent.com/u/5263355?s=80&v=4","followers":243,"publicRepos":93,"location":"Luqa, Malta","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
+  {"rank":12,"id":"MDQ6VXNlcjUyNjMzNTU=","login":"jirevwe","name":"Raymond Tukpe","url":"https://github.com/jirevwe","avatarUrl":"https://avatars.githubusercontent.com/u/5263355?s=80&v=4","followers":242,"publicRepos":93,"location":"Luqa, Malta","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":13,"id":"MDQ6VXNlcjY5MTMyMg==","login":"TimidRobot","name":"Timid Robot Zehta","url":"https://github.com/TimidRobot","avatarUrl":"https://avatars.githubusercontent.com/u/691322?s=80&v=4","followers":235,"publicRepos":31,"location":"San Ġwann, Malta 🇲🇹","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":14,"id":"MDQ6VXNlcjI0ODI2Mjk5","login":"waynebonc","name":"Wayne Bonnici","url":"https://github.com/waynebonc","avatarUrl":"https://avatars.githubusercontent.com/u/24826299?s=80&v=4","followers":174,"publicRepos":8,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":15,"id":"MDQ6VXNlcjM3MjE3MzQ=","login":"melihberberolu","name":"Melih","url":"https://github.com/melihberberolu","avatarUrl":"https://avatars.githubusercontent.com/u/3721734?s=80&v=4","followers":152,"publicRepos":58,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjYxMjg4MTA=","login":"Bobbie7281","name":"Robert Ellul","url":"https://github.com/Bobbie7281","avatarUrl":"https://avatars.githubusercontent.com/u/6128810?s=80&v=4","followers":1,"publicRepos":6,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":1000,"id":"MDQ6VXNlcjczMDk2NDEy","login":"cashaneil","name":null,"url":"https://github.com/cashaneil","avatarUrl":"https://avatars.githubusercontent.com/u/73096412?s=80&v=4","followers":1,"publicRepos":6,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "7ace0f72cea37b50",
-"updatedAt": "2026-12-21T19:14:19.113Z",
+"contentHash": "cb48b3f1b8e1e943",
+"updatedAt": "2026-12-21T19:55:22.652Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T19:14:19.113Z"
+"generatedAt": "2026-12-21T19:55:22.652Z"
 }

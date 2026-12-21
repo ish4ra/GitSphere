@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 697</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/iceyio"><img src="https://avatars.githubusercontent.com/u/136171343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iceyio"><b>Icey</b></a><br><sub>&#64;iceyio</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">42</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><a href="https://github.com/edrfjk"><img src="https://avatars.githubusercontent.com/u/186201632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edrfjk"><b>Eidref Jake</b></a><br><sub>&#64;edrfjk</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">23</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -735,17 +735,17 @@
 | 101 | [kleo](https://github.com/kleo) <sub>&#64;kleo</sub> | **253** | 72 | <sub>Philippines</sub> |
 | 102 | [armlynobinguar](https://github.com/armlynobinguar) <sub>&#64;armlynobinguar</sub> | **253** | 65 | <sub>Manila, Philippines</sub> |
 | 103 | [Abakus](https://github.com/TonYacapin) <sub>&#64;TonYacapin</sub> | **253** | 58 | <sub>Baguio City</sub> |
-| 104 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **243** | 185 | <sub>Philippines</sub> |
-| 105 | [Bradley J Potts](https://github.com/bradpotts) <sub>&#64;bradpotts</sub> | **242** | 7 | <sub>Lapu-Lapu, Central Visayas, Phi…</sub> |
-| 106 | [Reymar Mirante](https://github.com/transcenddev) <sub>&#64;transcenddev</sub> | **239** | 71 | <sub>Philippines</sub> |
+| 104 | [Bradley J Potts](https://github.com/bradpotts) <sub>&#64;bradpotts</sub> | **246** | 7 | <sub>Lapu-Lapu, Central Visayas, Phi…</sub> |
+| 105 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **244** | 185 | <sub>Philippines</sub> |
+| 106 | [Reymar Mirante](https://github.com/transcenddev) <sub>&#64;transcenddev</sub> | **240** | 71 | <sub>Philippines</sub> |
 | 107 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **235** | 106 | <sub>Manila, Philippines</sub> |
 | 108 | [Jonel Teano](https://github.com/NelTeano) <sub>&#64;NelTeano</sub> | **235** | 52 | <sub>Philippines, Cavite</sub> |
-| 109 | [Arvic S. Babol](https://github.com/kulotsystems) <sub>&#64;kulotsystems</sub> | **231** | 116 | <sub>Philippines &#124; Nabua, Cam. Sur (…</sub> |
-| 110 | [Melvin Jones Repol](https://github.com/mrepol742) <sub>&#64;mrepol742</sub> | **230** | 174 | <sub>Taytay, Philippines</sub> |
-| 111 | [Jessan P.](https://github.com/San103) <sub>&#64;San103</sub> | **230** | 15 | <sub>Philippines</sub> |
-| 112 | [Neon-099](https://github.com/Neon-099) <sub>&#64;Neon-099</sub> | **229** | 25 | <sub>Pangasinan, Philippines</sub> |
-| 113 | [Soc Virnyl S. Estela](https://github.com/uncomfyhalomacro) <sub>&#64;uncomfyhalomacro</sub> | **228** | 260 | <sub>Philippines</sub> |
-| 114 | [BRYL J OR HUNG](https://github.com/Krm-Revolution) <sub>&#64;Krm-Revolution</sub> | **228** | 8 | <sub>negros occidental</sub> |
+| 109 | [Neon-099](https://github.com/Neon-099) <sub>&#64;Neon-099</sub> | **235** | 25 | <sub>Pangasinan, Philippines</sub> |
+| 110 | [BRYL J OR HUNG](https://github.com/Krm-Revolution) <sub>&#64;Krm-Revolution</sub> | **232** | 8 | <sub>negros occidental</sub> |
+| 111 | [Melvin Jones Repol](https://github.com/mrepol742) <sub>&#64;mrepol742</sub> | **231** | 174 | <sub>Taytay, Philippines</sub> |
+| 112 | [Arvic S. Babol](https://github.com/kulotsystems) <sub>&#64;kulotsystems</sub> | **231** | 116 | <sub>Philippines &#124; Nabua, Cam. Sur (…</sub> |
+| 113 | [Jessan P.](https://github.com/San103) <sub>&#64;San103</sub> | **230** | 15 | <sub>Philippines</sub> |
+| 114 | [Soc Virnyl S. Estela](https://github.com/uncomfyhalomacro) <sub>&#64;uncomfyhalomacro</sub> | **228** | 260 | <sub>Philippines</sub> |
 | 115 | [Glendon Philipp Baculio](https://github.com/gpbaculio) <sub>&#64;gpbaculio</sub> | **222** | 147 | <sub>Zone 3, Poblacion El Salvador C…</sub> |
 | 116 | [Dezza Anne Peregrina](https://github.com/DezzaAnnePeregrina) <sub>&#64;DezzaAnnePeregrina</sub> | **221** | 69 | <sub>Cavite, Philppines</sub> |
 | 117 | [Jeferson Mari](https://github.com/JefMari) <sub>&#64;JefMari</sub> | **221** | 36 | <sub>Manila</sub> |

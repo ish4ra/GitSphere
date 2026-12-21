@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 457</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 462</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mohamadsleiman963-maker"><img src="https://avatars.githubusercontent.com/u/307889473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamadsleiman963-maker"><b>Med963</b></a><br><sub>&#64;mohamadsleiman963-maker</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>239</b></td>
 <td align="right">0</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -965,10 +965,10 @@
 | 323 | [mohammed saeed](https://github.com/m199671ms) <sub>&#64;m199671ms</sub> | **4** | 7 | <sub>Kuwait</sub> |
 | 324 | [S0s0 s333ty](https://github.com/Sw333theart) <sub>&#64;Sw333theart</sub> | **4** | 7 | <sub>Kuwait</sub> |
 | 325 | [Ayman Kandil](https://github.com/AymanKandil) <sub>&#64;AymanKandil</sub> | **4** | 6 | <sub>Kuwait</sub> |
-| 326 | [Ibrahim Alkhulaifi](https://github.com/blueyo) <sub>&#64;blueyo</sub> | **4** | 5 | <sub>Kuwait</sub> |
-| 327 | [Ijaz Ahmad Ijaz](https://github.com/ijazahmadijaz) <sub>&#64;ijazahmadijaz</sub> | **4** | 5 | <sub>Kuwait</sub> |
-| 328 | [Abdelrahman B.](https://github.com/AbdelrahmanBerchan) <sub>&#64;AbdelrahmanBerchan</sub> | **4** | 4 | <sub>Kuwait</sub> |
-| 329 | [AlwaleedAlyan](https://github.com/AlwaleedAlyan) <sub>&#64;AlwaleedAlyan</sub> | **4** | 4 | <sub>Kuwait</sub> |
+| 326 | [AlwaleedAlyan](https://github.com/AlwaleedAlyan) <sub>&#64;AlwaleedAlyan</sub> | **4** | 5 | <sub>Kuwait</sub> |
+| 327 | [Ibrahim Alkhulaifi](https://github.com/blueyo) <sub>&#64;blueyo</sub> | **4** | 5 | <sub>Kuwait</sub> |
+| 328 | [Ijaz Ahmad Ijaz](https://github.com/ijazahmadijaz) <sub>&#64;ijazahmadijaz</sub> | **4** | 5 | <sub>Kuwait</sub> |
+| 329 | [Abdelrahman B.](https://github.com/AbdelrahmanBerchan) <sub>&#64;AbdelrahmanBerchan</sub> | **4** | 4 | <sub>Kuwait</sub> |
 | 330 | [Anwar Alshammari](https://github.com/anwarsh2018) <sub>&#64;anwarsh2018</sub> | **4** | 4 | <sub>Kuwait</sub> |
 | 331 | [Rode Kubaizi](https://github.com/kubaizi) <sub>&#64;kubaizi</sub> | **4** | 4 | <sub>kuwait</sub> |
 | 332 | [Eng Husam Nader](https://github.com/Eng-Husam-Nader) <sub>&#64;Eng-Husam-Nader</sub> | **4** | 3 | <sub>Kuwait</sub> |

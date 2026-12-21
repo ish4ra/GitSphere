@@ -5,7 +5,7 @@
 "country": {"code":"JM","name":"Jamaica","slug":"jamaica"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1330,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":63,"terms":70,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1330,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":66,"terms":70,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ3NjIyODM=","login":"trevoirwilliams","name":"Trevoir Williams","url":"https://github.com/trevoirwilliams","avatarUrl":"https://avatars.githubusercontent.com/u/4762283?s=80&v=4","followers":1480,"publicRepos":98,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"U_kgDOBxT5-w","login":"HotCakeX","name":"Violet Hansen","url":"https://github.com/HotCakeX","avatarUrl":"https://avatars.githubusercontent.com/u/118815227?s=80&v=4","followers":1314,"publicRepos":8,"location":"Silent Hill","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
@@ -16,7 +16,7 @@
   {"rank":7,"id":"MDQ6VXNlcjQ3MTA3","login":"stefanocudini","name":"Stefano Cudini","url":"https://github.com/stefanocudini","avatarUrl":"https://avatars.githubusercontent.com/u/47107?s=80&v=4","followers":334,"publicRepos":168,"location":"Alps","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":8,"id":"U_kgDOBjcAzQ","login":"tiannaparris","name":"Tianna Parris","url":"https://github.com/tiannaparris","avatarUrl":"https://avatars.githubusercontent.com/u/104267981?s=80&v=4","followers":304,"publicRepos":4,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":9,"id":"MDQ6VXNlcjIwMjg4MA==","login":"erskingardner","name":"JeffG","url":"https://github.com/erskingardner","avatarUrl":"https://avatars.githubusercontent.com/u/202880?s=80&v=4","followers":289,"publicRepos":62,"location":"The alps","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
-  {"rank":10,"id":"MDQ6VXNlcjU1NjkyMjI3","login":"m-oniqu3","name":"monique","url":"https://github.com/m-oniqu3","avatarUrl":"https://avatars.githubusercontent.com/u/55692227?s=80&v=4","followers":224,"publicRepos":116,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":10,"id":"MDQ6VXNlcjU1NjkyMjI3","login":"m-oniqu3","name":"monique","url":"https://github.com/m-oniqu3","avatarUrl":"https://avatars.githubusercontent.com/u/55692227?s=80&v=4","followers":231,"publicRepos":116,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":11,"id":"MDQ6VXNlcjE2MzMwMDI=","login":"fuzzysteve","name":"Steve Anderson / Steve Ronuken","url":"https://github.com/fuzzysteve","avatarUrl":"https://avatars.githubusercontent.com/u/1633002?s=80&v=4","followers":216,"publicRepos":81,"location":"Glasgow / New Eden","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-21"},
   {"rank":12,"id":"MDQ6VXNlcjM0NzM0MTIy","login":"SIsilicon","name":"Roujel Williams","url":"https://github.com/SIsilicon","avatarUrl":"https://avatars.githubusercontent.com/u/34734122?s=80&v=4","followers":212,"publicRepos":51,"location":"St. Ann, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":13,"id":"MDQ6VXNlcjgyNTAx","login":"michaelmior","name":"Michael Mior","url":"https://github.com/michaelmior","avatarUrl":"https://avatars.githubusercontent.com/u/82501?s=80&v=4","followers":194,"publicRepos":256,"location":"Penfield, New York","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOEUw-WA","login":"WinterFresh02","name":"𝕯𝖗. 𝕬𝖓𝖌𝖊𝖑","url":"https://github.com/WinterFresh02","avatarUrl":"https://avatars.githubusercontent.com/u/290209368?s=80&v=4","followers":0,"publicRepos":5,"location":"Spanish Town, St. catherine, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOBe0iJA","login":"ab-nhtech","name":"AB Munir","url":"https://github.com/ab-nhtech","avatarUrl":"https://avatars.githubusercontent.com/u/99426852?s=80&v=4","followers":0,"publicRepos":4,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "a906d5d25dea0456",
-"updatedAt": "2026-12-21T19:14:19.113Z",
+"contentHash": "adb3a7835e254b8a",
+"updatedAt": "2026-12-21T19:55:22.652Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T19:14:19.113Z"
+"generatedAt": "2026-12-21T19:55:22.652Z"
 }

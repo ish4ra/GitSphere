@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 666</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 673</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/GamerHack"><img src="https://avatars.githubusercontent.com/u/76641485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GamerHack"><b>GamerHack</b></a><br><sub>&#64;GamerHack</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">1</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SolAriass"><img src="https://avatars.githubusercontent.com/u/152441341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SolAriass"><b>Sol Macarena Arias</b></a><br><sub>&#64;SolAriass</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">6</td>
 <td><sub>Ramos Mejía, Buenos Aires</sub></td>
 </tr>

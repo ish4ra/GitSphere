@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 671</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 679</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Timtech4u"><img src="https://avatars.githubusercontent.com/u/11256481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timtech4u"><b>Timothy Olaleke</b></a><br><sub>&#64;Timtech4u</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">165</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/IMENAKING"><img src="https://avatars.githubusercontent.com/u/197406005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IMENAKING"><b>IMENA KING</b></a><br><sub>&#64;IMENAKING</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">3</td>
 <td><sub>rwanda</sub></td>
 </tr>

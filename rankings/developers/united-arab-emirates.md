@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 635</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 643</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -745,8 +745,8 @@
 | 111 | [Elie Kilama](https://github.com/kilamaelie) <sub>&#64;kilamaelie</sub> | **263** | 13 | <sub>Dubai, United Arab Emirates</sub> |
 | 112 | [Naji El Kotob](https://github.com/NajiElKotob) <sub>&#64;NajiElKotob</sub> | **261** | 139 | <sub>United Arab Emirates</sub> |
 | 113 | [Yankee](https://github.com/yankeexe) <sub>&#64;yankeexe</sub> | **259** | 114 | <sub>Abu Dhabi</sub> |
-| 114 | [Tanujit Chakraborty](https://github.com/ctanujit) <sub>&#64;ctanujit</sub> | **259** | 33 | <sub>Abu Dhabi</sub> |
-| 115 | [Arsenii Kulikov](https://github.com/klkvr) <sub>&#64;klkvr</sub> | **258** | 45 | <sub>Dubai, United Arab Emirates</sub> |
+| 114 | [Arsenii Kulikov](https://github.com/klkvr) <sub>&#64;klkvr</sub> | **259** | 45 | <sub>Dubai, United Arab Emirates</sub> |
+| 115 | [Tanujit Chakraborty](https://github.com/ctanujit) <sub>&#64;ctanujit</sub> | **259** | 33 | <sub>Abu Dhabi</sub> |
 | 116 | [Tingting Liao](https://github.com/TingtingLiao) <sub>&#64;TingtingLiao</sub> | **257** | 30 | <sub>Abu Dhabi</sub> |
 | 117 | [Robin Ebers](https://github.com/robinebers) <sub>&#64;robinebers</sub> | **257** | 27 | <sub>Dubai</sub> |
 | 118 | [Ahmed Shawky](https://github.com/lnxg33k) <sub>&#64;lnxg33k</sub> | **252** | 31 | <sub>Dubai, UAE</sub> |
@@ -1132,13 +1132,13 @@
 | 490 | [Omar Elgendy](https://github.com/omaratef3221) <sub>&#64;omaratef3221</sub> | **64** | 30 | <sub>Dubai, United Arab Emirates</sub> |
 | 491 | [Sergey Petrov](https://github.com/Pr0Ger) <sub>&#64;Pr0Ger</sub> | **63** | 20 | <sub>Dubai</sub> |
 | 492 | [Ahmed Riyad](https://github.com/AhmedRiyad) <sub>&#64;AhmedRiyad</sub> | **63** | 12 | <sub>United Arab Emirates</sub> |
-| 493 | [Alexander Zuev](https://github.com/alexander-zuev) <sub>&#64;alexander-zuev</sub> | **63** | 0 | <sub>Dubai, UAE</sub> |
-| 494 | [Eltegani Mohamed](https://github.com/ELTEGANI) <sub>&#64;ELTEGANI</sub> | **62** | 492 | <sub>Abu Dhabi United Arab Emirates</sub> |
-| 495 | [Cyyber Ttechno](https://github.com/cyyber) <sub>&#64;cyyber</sub> | **62** | 93 | <sub>United Arab Emirates</sub> |
-| 496 | [Anas Muhammed](https://github.com/anasanzari) <sub>&#64;anasanzari</sub> | **62** | 47 | <sub>Dubai, United Arab Emirates</sub> |
-| 497 | [Sejan Miah](https://github.com/sejanmiah) <sub>&#64;sejanmiah</sub> | **62** | 46 | <sub>United Arab Emirates, Dubai.</sub> |
-| 498 | [William de Vazelhes](https://github.com/wdevazelhes) <sub>&#64;wdevazelhes</sub> | **62** | 27 | <sub>United Arab Emirates</sub> |
-| 499 | [Obada Alhalabi](https://github.com/Obada2020) <sub>&#64;Obada2020</sub> | **62** | 25 | <sub>Dubai - United Arab Emirates</sub> |
+| 493 | [Eltegani Mohamed](https://github.com/ELTEGANI) <sub>&#64;ELTEGANI</sub> | **62** | 492 | <sub>Abu Dhabi United Arab Emirates</sub> |
+| 494 | [Cyyber Ttechno](https://github.com/cyyber) <sub>&#64;cyyber</sub> | **62** | 93 | <sub>United Arab Emirates</sub> |
+| 495 | [Anas Muhammed](https://github.com/anasanzari) <sub>&#64;anasanzari</sub> | **62** | 47 | <sub>Dubai, United Arab Emirates</sub> |
+| 496 | [Sejan Miah](https://github.com/sejanmiah) <sub>&#64;sejanmiah</sub> | **62** | 46 | <sub>United Arab Emirates, Dubai.</sub> |
+| 497 | [William de Vazelhes](https://github.com/wdevazelhes) <sub>&#64;wdevazelhes</sub> | **62** | 27 | <sub>United Arab Emirates</sub> |
+| 498 | [Obada Alhalabi](https://github.com/Obada2020) <sub>&#64;Obada2020</sub> | **62** | 25 | <sub>Dubai - United Arab Emirates</sub> |
+| 499 | [Alexander Zuev](https://github.com/alexander-zuev) <sub>&#64;alexander-zuev</sub> | **62** | 0 | <sub>Dubai, UAE</sub> |
 | 500 | [Jasim Muhammed](https://github.com/jasimmk) <sub>&#64;jasimmk</sub> | **62** | 0 | <sub>Dubai</sub> |
 
 </details>

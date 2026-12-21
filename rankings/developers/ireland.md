@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 716</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -754,8 +754,8 @@
 | 120 | [Yuefeng Zhu](https://github.com/import-yuefeng) <sub>&#64;import-yuefeng</sub> | **259** | 55 | <sub>Ireland</sub> |
 | 121 | [Michele Cattafesta](https://github.com/mesta1) <sub>&#64;mesta1</sub> | **257** | 48 | <sub>Dublin (Ireland)</sub> |
 | 122 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **251** | 118 | <sub>Limerick, Ireland</sub> |
-| 123 | [Stíofán ♔ Ó Conchubhair](https://github.com/theWhiteFox) <sub>&#64;theWhiteFox</sub> | **249** | 96 | <sub>Dublin</sub> |
-| 124 | [Greg Chapple](https://github.com/gchp) <sub>&#64;gchp</sub> | **249** | 55 | <sub>Dublin, Ireland</sub> |
+| 123 | [Greg Chapple](https://github.com/gchp) <sub>&#64;gchp</sub> | **249** | 55 | <sub>Dublin, Ireland</sub> |
+| 124 | [Stíofán ♔ Ó Conchubhair](https://github.com/theWhiteFox) <sub>&#64;theWhiteFox</sub> | **248** | 96 | <sub>Dublin</sub> |
 | 125 | [Kevin Mattheus Moerman](https://github.com/Kevin-Mattheus-Moerman) <sub>&#64;Kevin-Mattheus-Moerman</sub> | **246** | 99 | <sub>Galway, Ireland</sub> |
 | 126 | [Sameer Rahmani](https://github.com/lxsameer) <sub>&#64;lxsameer</sub> | **245** | 69 | <sub>Dublin, Ireland</sub> |
 | 127 | [Damien Farrell](https://github.com/dmnfarrell) <sub>&#64;dmnfarrell</sub> | **245** | 25 | <sub>Dublin, Ireland</sub> |
@@ -763,7 +763,7 @@
 | 129 | [Rishabh Malhotra](https://github.com/Rishabh-malhotraa) <sub>&#64;Rishabh-malhotraa</sub> | **243** | 36 | <sub>Ireland</sub> |
 | 130 | [Ben Foxall](https://github.com/benfoxall) <sub>&#64;benfoxall</sub> | **242** | 299 | <sub>Dublin</sub> |
 | 131 | [Hossein Abbasi](https://github.com/Drjacky) <sub>&#64;Drjacky</sub> | **242** | 77 | <sub>Ireland</sub> |
-| 132 | [Mehmet Kose](https://github.com/mehmetkose) <sub>&#64;mehmetkose</sub> | **237** | 169 | <sub>Dublin, Ireland</sub> |
+| 132 | [Mehmet Kose](https://github.com/mehmetkose) <sub>&#64;mehmetkose</sub> | **238** | 169 | <sub>Dublin, Ireland</sub> |
 | 133 | [Mike Brady](https://github.com/mikebrady) <sub>&#64;mikebrady</sub> | **237** | 16 | <sub>Dublin, Ireland</sub> |
 | 134 | [Paul Campbell](https://github.com/paulca) <sub>&#64;paulca</sub> | **236** | 109 | <sub>Dublin, Ireland</sub> |
 | 135 | [Tom Moroney](https://github.com/tmoroney) <sub>&#64;tmoroney</sub> | **236** | 25 | <sub>Dublin</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,290 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,315 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

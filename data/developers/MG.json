@@ -155,7 +155,7 @@
   {"rank":146,"id":"MDQ6VXNlcjY5NjE2MDgz","login":"tglRazaf","name":"stephano","url":"https://github.com/tglRazaf","avatarUrl":"https://avatars.githubusercontent.com/u/69616083?s=80&v=4","followers":31,"publicRepos":25,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":147,"id":"U_kgDOB_CQ3g","login":"santatri","name":"SANTATRINIAINA Feno Nasandratra","url":"https://github.com/santatri","avatarUrl":"https://avatars.githubusercontent.com/u/133206238?s=80&v=4","followers":31,"publicRepos":16,"location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":148,"id":"MDQ6VXNlcjIyOTIwNzUy","login":"dimbi23","name":"Dimbinirina Tefiniaina","url":"https://github.com/dimbi23","avatarUrl":"https://avatars.githubusercontent.com/u/22920752?s=80&v=4","followers":31,"publicRepos":11,"location":"Antananarivo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
-  {"rank":149,"id":"MDQ6VXNlcjc4NDgxMTU3","login":"Abdoul-sudo","name":"Abdoul Wahhaab ISMAEL","url":"https://github.com/Abdoul-sudo","avatarUrl":"https://avatars.githubusercontent.com/u/78481157?s=80&v=4","followers":31,"publicRepos":6,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":149,"id":"MDQ6VXNlcjc4NDgxMTU3","login":"Abdoul-sudo","name":"Abdoul Wahhaab ISMAEL","url":"https://github.com/Abdoul-sudo","avatarUrl":"https://avatars.githubusercontent.com/u/78481157?s=80&v=4","followers":31,"publicRepos":6,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":150,"id":"MDQ6VXNlcjUwNjIzOTMy","login":"ToNyRANDRIAMANANTSOA","name":"ToNy RANDRIAMANANTSOA","url":"https://github.com/ToNyRANDRIAMANANTSOA","avatarUrl":"https://avatars.githubusercontent.com/u/50623932?s=80&v=4","followers":30,"publicRepos":117,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":151,"id":"U_kgDOBbUiJQ","login":"AmourRamanantsiresy","name":"RAMANANTSIRESY Amour Bien Aimé","url":"https://github.com/AmourRamanantsiresy","avatarUrl":"https://avatars.githubusercontent.com/u/95756837?s=80&v=4","followers":30,"publicRepos":80,"location":"Antananarivo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":152,"id":"MDQ6VXNlcjQ0MjAzMA==","login":"barijaona","name":"Barijaona Ramaholimihaso","url":"https://github.com/barijaona","avatarUrl":"https://avatars.githubusercontent.com/u/442030?s=80&v=4","followers":30,"publicRepos":37,"location":"Antananarivo - Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjczNTc0MTEy","login":"hrStephane","name":"Stéphane","url":"https://github.com/hrStephane","avatarUrl":"https://avatars.githubusercontent.com/u/73574112?s=80&v=4","followers":4,"publicRepos":9,"location":"Madagascar/Antananarivo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOCBkKtw","login":"kantorandri","name":"Kanto Randrianarisona","url":"https://github.com/kantorandri","avatarUrl":"https://avatars.githubusercontent.com/u/135858871?s=80&v=4","followers":4,"publicRepos":9,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "7fd562d35a2d47a9",
-"updatedAt": "2026-12-21T19:14:19.113Z",
+"contentHash": "05707e37a06c6f64",
+"updatedAt": "2026-12-21T19:55:22.652Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T19:14:19.113Z"
+"generatedAt": "2026-12-21T19:55:22.652Z"
 }

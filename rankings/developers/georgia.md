@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 541</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 547</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalongman"><b>Avtandil Kikabidze</b></a><br><sub>&#64;akalongman</sub></td>
 <td align="right"><b>261</b></td>
-<td align="right">140</td>
+<td align="right">139</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
 <tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Jortsoft"><img src="https://avatars.githubusercontent.com/u/48485731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jortsoft"><b>Jortsoft</b></a><br><sub>&#64;Jortsoft</sub></td>
+<td><a href="https://github.com/bestK1ngArthur"><img src="https://avatars.githubusercontent.com/u/9194359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestK1ngArthur"><b>Artem Belkov</b></a><br><sub>&#64;bestK1ngArthur</sub></td>
 <td align="right"><b>79</b></td>
-<td align="right">15</td>
-<td><sub>Georgia/Tbilisi</sub></td>
+<td align="right">48</td>
+<td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [David Babunashvili](https://github.com/Babunashvili) <sub>&#64;Babunashvili</sub> | **79** | 10 | <sub>Georgia,Tbilisi</sub> |
-| 102 | [Keti Elizbarashvili](https://github.com/KetiElizbarashvili) <sub>&#64;KetiElizbarashvili</sub> | **78** | 341 | <sub>Tbilisi, Georgia</sub> |
-| 103 | [bonlime](https://github.com/bonlime) <sub>&#64;bonlime</sub> | **78** | 49 | <sub>Tbilisi</sub> |
-| 104 | [Artem Belkov](https://github.com/bestK1ngArthur) <sub>&#64;bestK1ngArthur</sub> | **78** | 48 | <sub>Tbilisi, Georgia</sub> |
+| 101 | [Jortsoft](https://github.com/Jortsoft) <sub>&#64;Jortsoft</sub> | **79** | 15 | <sub>Georgia/Tbilisi</sub> |
+| 102 | [David Babunashvili](https://github.com/Babunashvili) <sub>&#64;Babunashvili</sub> | **79** | 10 | <sub>Georgia,Tbilisi</sub> |
+| 103 | [Keti Elizbarashvili](https://github.com/KetiElizbarashvili) <sub>&#64;KetiElizbarashvili</sub> | **78** | 341 | <sub>Tbilisi, Georgia</sub> |
+| 104 | [bonlime](https://github.com/bonlime) <sub>&#64;bonlime</sub> | **78** | 49 | <sub>Tbilisi</sub> |
 | 105 | [Oleg Balunenko](https://github.com/obalunenko) <sub>&#64;obalunenko</sub> | **78** | 43 | <sub>Tbilisi, Georgia</sub> |
 | 106 | [Jano Bokuchava](https://github.com/JBoku8) <sub>&#64;JBoku8</sub> | **77** | 58 | <sub>Tbilisi</sub> |
 | 107 | [Giorgi Lekveishvili](https://github.com/giolekva) <sub>&#64;giolekva</sub> | **77** | 23 | <sub>Tbilisi, Georgia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,188 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,194 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 25 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

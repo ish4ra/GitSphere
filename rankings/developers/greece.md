@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 713</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 720</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -584,22 +584,22 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/admariner"><img src="https://avatars.githubusercontent.com/u/8210250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admariner"><b>Periklis Papanikolaou</b></a><br><sub>&#64;admariner</sub></td>
-<td align="right"><b>258</b></td>
-<td align="right">2,680</td>
-<td><sub>Thessaloniki</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/Noudi03"><img src="https://avatars.githubusercontent.com/u/70983729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noudi03"><b>Eleni Katsimicha</b></a><br><sub>&#64;Noudi03</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>260</b></td>
 <td align="right">8</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
+<td align="right">82</td>
+<td><a href="https://github.com/admariner"><img src="https://avatars.githubusercontent.com/u/8210250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admariner"><b>Periklis Papanikolaou</b></a><br><sub>&#64;admariner</sub></td>
+<td align="right"><b>259</b></td>
+<td align="right">2,680</td>
+<td><sub>Thessaloniki</sub></td>
+</tr>
+<tr>
 <td align="right">83</td>
 <td><a href="https://github.com/skmp"><img src="https://avatars.githubusercontent.com/u/393266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skmp"><b>Stefanos Kornilios Mitsis Poiitidis</b></a><br><sub>&#64;skmp</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">85</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -640,24 +640,24 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/artemisln"><img src="https://avatars.githubusercontent.com/u/78040142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemisln"><b>Artemis Leonardou</b></a><br><sub>&#64;artemisln</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">11</td>
+<td><sub>Athens, Greece</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/iocanel"><img src="https://avatars.githubusercontent.com/u/402008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iocanel"><b>Ioannis Canellos</b></a><br><sub>&#64;iocanel</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">159</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/orfeasel"><img src="https://avatars.githubusercontent.com/u/9625066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orfeasel"><b>Orfeas Eleftheriou</b></a><br><sub>&#64;orfeasel</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">16</td>
 <td><sub>Lesvos, Greece</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/artemisln"><img src="https://avatars.githubusercontent.com/u/78040142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemisln"><b>Artemis Leonardou</b></a><br><sub>&#64;artemisln</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">11</td>
-<td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,285 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,312 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

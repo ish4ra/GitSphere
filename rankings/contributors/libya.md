@@ -1046,7 +1046,7 @@
 | 210 | [Albaghdadi Aboubakr](https://github.com/alb-noah) <sub>&#64;alb-noah</sub> | **33** | 22 | 0 | 0 | 0 |
 | 211 | [Ayman Alrifai](https://github.com/Ayman97) <sub>&#64;Ayman97</sub> | **32** | 29 | 1 | 0 | 0 |
 | 212 | [Hesham Arebi](https://github.com/HESHAMAREBI) <sub>&#64;HESHAMAREBI</sub> | **32** | 29 | 0 | 0 | 0 |
-| 213 | [Taha Elfitouri](https://github.com/tahaelfitouri) <sub>&#64;tahaelfitouri</sub> | **32** | 24 | 5 | 0 | 2 |
+| 213 | [Taha Mohamed Shawkat Elfitouri](https://github.com/tahaelfitouri) <sub>&#64;tahaelfitouri</sub> | **32** | 24 | 5 | 0 | 2 |
 | 214 | [Abdullah Nori Shlgoom](https://github.com/Abdullah-Shalgam) <sub>&#64;Abdullah-Shalgam</sub> | **32** | 21 | 0 | 0 | 0 |
 | 215 | [Miftah Najeeb](https://github.com/MiftahNajeeb) <sub>&#64;MiftahNajeeb</sub> | **31** | 29 | 0 | 0 | 0 |
 | 216 | [Tasneem](https://github.com/tmsdmd) <sub>&#64;tmsdmd</sub> | **31** | 27 | 0 | 0 | 1 |
@@ -1426,7 +1426,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 804 of 1,351 discovered developers (547 awaiting measurement).
+- **Measured:** 812 of 1,351 discovered developers (539 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 63 of 108 in round 1.

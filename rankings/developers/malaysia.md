@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 686</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/AnuarRazii"><img src="https://avatars.githubusercontent.com/u/182597573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnuarRazii"><b>AnuarRazii</b></a><br><sub>&#64;AnuarRazii</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">200</td>
+<td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/yennhi95zz"><img src="https://avatars.githubusercontent.com/u/88694623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yennhi95zz"><b>Nhi Yen</b></a><br><sub>&#64;yennhi95zz</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">25</td>
 <td><sub>KL, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/AnuarRazii"><img src="https://avatars.githubusercontent.com/u/182597573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnuarRazii"><b>AnuarRazii</b></a><br><sub>&#64;AnuarRazii</sub></td>
-<td align="right"><b>235</b></td>
-<td align="right">200</td>
-<td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -1678,7 +1678,7 @@
 | Putrajaya | 6 | ▏ | #14 <a href="https://github.com/MoH-Malaysia">&#64;MoH-Malaysia</a> |
 | Kuching | 4 | ▏ | #5 <a href="https://github.com/bluwy">&#64;bluwy</a> |
 | Kedah | 3 | ▏ | #2 <a href="https://github.com/huseinzol05">&#64;huseinzol05</a> |
-| KL | 3 | ▏ | #38 <a href="https://github.com/yennhi95zz">&#64;yennhi95zz</a> |
+| KL | 3 | ▏ | #39 <a href="https://github.com/yennhi95zz">&#64;yennhi95zz</a> |
 | Kuala Lumpur Malaysia | 3 | ▏ | #56 <a href="https://github.com/dennismagno">&#64;dennismagno</a> |
 | Melaka | 3 | ▏ | #213 <a href="https://github.com/OysterD3">&#64;OysterD3</a> |
 

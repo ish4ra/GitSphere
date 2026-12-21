@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 615</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 623</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,28 +165,28 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/ramintaghizada"><img src="https://avatars.githubusercontent.com/u/231239809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramintaghizada"><b>Ramin Taghizada</b></a><br><sub>&#64;ramintaghizada</sub></td>
-<td align="right"><b>252</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">14</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/Jeyhun1227"><img src="https://avatars.githubusercontent.com/u/141687490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeyhun1227"><b>Jeyhun Malikli</b></a><br><sub>&#64;Jeyhun1227</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">16</td>
-<td><sub>Baku</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/husniababaeva"><img src="https://avatars.githubusercontent.com/u/71593117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/husniababaeva"><b>Husniyya Babayeva</b></a><br><sub>&#64;husniababaeva</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">12</td>
 <td><sub>Azerbaijan,Baku</sub></td>
 </tr>
 <tr>
+<td align="right">23</td>
+<td><a href="https://github.com/Jeyhun1227"><img src="https://avatars.githubusercontent.com/u/141687490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeyhun1227"><b>Jeyhun Malikli</b></a><br><sub>&#64;Jeyhun1227</sub></td>
+<td align="right"><b>250</b></td>
+<td align="right">16</td>
+<td><sub>Baku</sub></td>
+</tr>
+<tr>
 <td align="right">24</td>
 <td><a href="https://github.com/GulsenZalova"><img src="https://avatars.githubusercontent.com/u/95272056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GulsenZalova"><b>Gülşən Zalova</b></a><br><sub>&#64;GulsenZalova</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">71</td>
 <td><sub>Baku,Azerbaijan</sub></td>
 </tr>

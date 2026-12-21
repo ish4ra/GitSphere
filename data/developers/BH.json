@@ -30,7 +30,7 @@
   {"rank":21,"id":"MDQ6VXNlcjk2MDM5","login":"masterde","name":"Baker","url":"https://github.com/masterde","avatarUrl":"https://avatars.githubusercontent.com/u/96039?s=80&v=4","followers":37,"publicRepos":21,"location":"Bahrain, Muharraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":22,"id":"MDQ6VXNlcjI2ODQxNTQ=","login":"iamohd-zz","name":"Mohammed Isa","url":"https://github.com/iamohd-zz","avatarUrl":"https://avatars.githubusercontent.com/u/2684154?s=80&v=4","followers":37,"publicRepos":4,"location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":23,"id":"MDQ6VXNlcjY0ODExNDY3","login":"a7md","name":"{ahmed}","url":"https://github.com/a7md","avatarUrl":"https://avatars.githubusercontent.com/u/64811467?s=80&v=4","followers":35,"publicRepos":3,"location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":24,"id":"MDQ6VXNlcjIwMTIxNDUx","login":"haqbany","name":"Rashid Al Haqbany","url":"https://github.com/haqbany","avatarUrl":"https://avatars.githubusercontent.com/u/20121451?s=80&v=4","followers":34,"publicRepos":41,"location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
+  {"rank":24,"id":"MDQ6VXNlcjIwMTIxNDUx","login":"haqbany","name":"Rashid Al Haqbany","url":"https://github.com/haqbany","avatarUrl":"https://avatars.githubusercontent.com/u/20121451?s=80&v=4","followers":34,"publicRepos":41,"location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":25,"id":"U_kgDOBgdr6w","login":"tasnim0tantawi","name":"Tasnim Tantawi","url":"https://github.com/tasnim0tantawi","avatarUrl":"https://avatars.githubusercontent.com/u/101149675?s=80&v=4","followers":33,"publicRepos":33,"location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":26,"id":"U_kgDOB4X4jg","login":"AbRahman-ra","name":"Abdurrahman Tantawi","url":"https://github.com/AbRahman-ra","avatarUrl":"https://avatars.githubusercontent.com/u/126220430?s=80&v=4","followers":33,"publicRepos":30,"location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":27,"id":"MDQ6VXNlcjY2NDc3MTc3","login":"imcr1","name":"Hasan Al-Naham","url":"https://github.com/imcr1","avatarUrl":"https://avatars.githubusercontent.com/u/66477177?s=80&v=4","followers":33,"publicRepos":15,"location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOD34Mwg","login":"eltonlobo2-hub","name":"Eltonlobo","url":"https://github.com/eltonlobo2-hub","avatarUrl":"https://avatars.githubusercontent.com/u/259919042?s=80&v=4","followers":0,"publicRepos":4,"location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":1000,"id":"U_kgDOFI7ncw","login":"FatimaAlsubait","name":"Fatima Alsubait","url":"https://github.com/FatimaAlsubait","avatarUrl":"https://avatars.githubusercontent.com/u/344909683?s=80&v=4","followers":0,"publicRepos":4,"location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "9ac041347514c060",
-"updatedAt": "2026-12-21T19:14:19.113Z",
+"contentHash": "3a9f1ac456e21ca2",
+"updatedAt": "2026-12-21T19:55:22.652Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T19:14:19.113Z"
+"generatedAt": "2026-12-21T19:55:22.652Z"
 }

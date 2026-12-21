@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 807</sub></a> |
+| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 814</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/ines"><img src="https://avatars.githubusercontent.com/u/13643239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ines"><b>Ines Montani</b></a><br><sub>&#64;ines</sub></td>
-<td align="right"><b>4,082</b></td>
+<td align="right"><b>4,083</b></td>
 <td align="right">19</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/ali-bouali"><img src="https://avatars.githubusercontent.com/u/16446014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali-bouali"><b>BOUALI Ali</b></a><br><sub>&#64;ali-bouali</sub></td>
-<td align="right"><b>3,547</b></td>
+<td align="right"><b>3,546</b></td>
 <td align="right">64</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -985,7 +985,7 @@
 | 343 | [Sebastian Macke](https://github.com/s-macke) <sub>&#64;s-macke</sub> | **810** | 43 | <sub>Munich</sub> |
 | 344 | [James Bee](https://github.com/jamesbii) <sub>&#64;jamesbii</sub> | **807** | 28 | <sub>Seligenstadt</sub> |
 | 345 | [XAMPPRocky](https://github.com/XAMPPRocky) <sub>&#64;XAMPPRocky</sub> | **805** | 143 | <sub>Berlin</sub> |
-| 346 | [Billie Thompson](https://github.com/PurpleBooth) <sub>&#64;PurpleBooth</sub> | **803** | 197 | <sub>Berlin</sub> |
+| 346 | [Billie Thompson](https://github.com/PurpleBooth) <sub>&#64;PurpleBooth</sub> | **804** | 197 | <sub>Berlin</sub> |
 | 347 | [Norbert Kozsir](https://github.com/Norbert515) <sub>&#64;Norbert515</sub> | **802** | 69 | <sub>Karlsruhe, Germany</sub> |
 | 348 | [Hani Shaif](https://github.com/Hani-Shaif) <sub>&#64;Hani-Shaif</sub> | **801** | 20 | <sub>Germany</sub> |
 | 349 | [Victor Ramos Mello](https://github.com/m0nad) <sub>&#64;m0nad</sub> | **800** | 26 | <sub>Berlin</sub> |
@@ -1012,8 +1012,8 @@
 | 370 | [Burak Can](https://github.com/burakcan) <sub>&#64;burakcan</sub> | **768** | 77 | <sub>Berlin</sub> |
 | 371 | [CNCKitchen](https://github.com/CNCKitchen) <sub>&#64;CNCKitchen</sub> | **768** | 30 | <sub>Germany</sub> |
 | 372 | [­Jason Prime](https://github.com/Brainhub24) <sub>&#64;Brainhub24</sub> | **766** | 1,393 | <sub>HAMBURG</sub> |
-| 373 | [Lili Cosic](https://github.com/lilic) <sub>&#64;lilic</sub> | **766** | 93 | <sub>Berlin, Germany</sub> |
-| 374 | [Maksudur Rahman Maateen](https://github.com/maateen) <sub>&#64;maateen</sub> | **766** | 24 | <sub>Berlin, Germany</sub> |
+| 373 | [Maksudur Rahman Maateen](https://github.com/maateen) <sub>&#64;maateen</sub> | **766** | 24 | <sub>Berlin, Germany</sub> |
+| 374 | [Lili Cosic](https://github.com/lilic) <sub>&#64;lilic</sub> | **765** | 93 | <sub>Berlin, Germany</sub> |
 | 375 | [Mish Ushakov](https://github.com/mishushakov) <sub>&#64;mishushakov</sub> | **764** | 50 | <sub>Berlin, Germany</sub> |
 | 376 | [Danielle](https://github.com/endocrimes) <sub>&#64;endocrimes</sub> | **763** | 299 | <sub>Berlin, Germany</sub> |
 | 377 | [MarieUS5ft](https://github.com/MarieUS5FT) <sub>&#64;MarieUS5FT</sub> | **763** | 10 | <sub>Germany</sub> |

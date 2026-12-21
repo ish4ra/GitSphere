@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 589</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 594</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -741,9 +741,9 @@
 | 107 | [limbanjang](https://github.com/farm32df1) <sub>&#64;farm32df1</sub> | **90** | 12 | <sub>hippie&#39;s island</sub> |
 | 108 | [shiey](https://github.com/sh13y) <sub>&#64;sh13y</sub> | **89** | 157 | <sub>On the byte-sized island</sub> |
 | 109 | [Stefán Jökull Sigurðarson](https://github.com/stebet) <sub>&#64;stebet</sub> | **89** | 76 | <sub>Iceland</sub> |
-| 110 | [NetOnJM](https://github.com/netonjm) <sub>&#64;netonjm</sub> | **88** | 137 | <sub>Monkey Island</sub> |
-| 111 | [Donna](https://github.com/naglalakk) <sub>&#64;naglalakk</sub> | **88** | 44 | <sub>Iceland</sub> |
-| 112 | [Nukeeater6968](https://github.com/Nukeeater6968) <sub>&#64;Nukeeater6968</sub> | **88** | 2 | <sub>Most mainly, 1st and 2nd forsak…</sub> |
+| 110 | [Donna](https://github.com/naglalakk) <sub>&#64;naglalakk</sub> | **88** | 44 | <sub>Iceland</sub> |
+| 111 | [Nukeeater6968](https://github.com/Nukeeater6968) <sub>&#64;Nukeeater6968</sub> | **88** | 2 | <sub>Most mainly, 1st and 2nd forsak…</sub> |
+| 112 | [NetOnJM](https://github.com/netonjm) <sub>&#64;netonjm</sub> | **87** | 137 | <sub>Monkey Island</sub> |
 | 113 | [໒ : SAM / SCOUT](https://github.com/c00lkiddr) <sub>&#64;c00lkiddr</sub> | **87** | 1 | <sub>︔・ ︵ roblox / forsaken / old p!…</sub> |
 | 114 | [songbird . dizzy](https://github.com/rottingfox) <sub>&#64;rottingfox</sub> | **87** | 0 | <sub>Hermit hill . Tree . Island</sub> |
 | 115 | [FollowMeYouDo](https://github.com/followfemale) <sub>&#64;followfemale</sub> | **85** | 0 | <sub>The Territory of Christmas Isla…</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,974 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,005 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 2 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/valentinaivanova1910"><img src="https://avatars.githubusercontent.com/u/125904818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valentinaivanova1910"><b>ValentinaIvanova</b></a><br><sub>&#64;valentinaivanova1910</sub></td>
-<td align="right"><b>233</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">5</td>
 <td><sub>Беларусь</sub></td>
 </tr>
@@ -787,9 +787,9 @@
 | 153 | [Sasha Kid](https://github.com/sashakid) <sub>&#64;sashakid</sub> | **38** | 0 | <sub>Minsk, BY</sub> |
 | 154 | [Alexander Ruliov](https://github.com/Rulexec) <sub>&#64;Rulexec</sub> | **37** | 86 | <sub>Minsk, Belarus</sub> |
 | 155 | [NeikoSV](https://github.com/sneiko) <sub>&#64;sneiko</sub> | **37** | 52 | <sub>Belarus, Minsk</sub> |
-| 156 | [Eduard Panasiuk](https://github.com/somedev) <sub>&#64;somedev</sub> | **37** | 32 | <sub>Minsk, Belarus</sub> |
-| 157 | [Vladislav Polyakov](https://github.com/polRk) <sub>&#64;polRk</sub> | **36** | 145 | <sub>Minsk, Belarus</sub> |
-| 158 | [Elvin Mammadov](https://github.com/Elvin1492) <sub>&#64;Elvin1492</sub> | **36** | 38 | <sub>Minsk, Belarus</sub> |
+| 156 | [Vladislav Polyakov](https://github.com/polRk) <sub>&#64;polRk</sub> | **36** | 145 | <sub>Minsk, Belarus</sub> |
+| 157 | [Elvin Mammadov](https://github.com/Elvin1492) <sub>&#64;Elvin1492</sub> | **36** | 38 | <sub>Minsk, Belarus</sub> |
+| 158 | [Eduard Panasiuk](https://github.com/somedev) <sub>&#64;somedev</sub> | **36** | 32 | <sub>Minsk, Belarus</sub> |
 | 159 | [Ivan Stasialovich](https://github.com/stasvan) <sub>&#64;stasvan</sub> | **36** | 8 | <sub>Belarus, Minsk</sub> |
 | 160 | [Alex Krol](https://github.com/Krol-X) <sub>&#64;Krol-X</sub> | **35** | 59 | <sub>Belarus</sub> |
 | 161 | [SergeyKovalchuk](https://github.com/SergeyKovalchuk) <sub>&#64;SergeyKovalchuk</sub> | **35** | 55 | <sub>Minsk, Belarus</sub> |

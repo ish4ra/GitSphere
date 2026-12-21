@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:03:17.167Z",
 "terms": {"count":134,"fingerprint":"134:6273efa1"},
-"termIndex": 5,
-"specIndex": 1,
-"active": null,
+"termIndex": 6,
+"specIndex": 0,
+"active": {"term":"República Dominicana","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T19:28:48.308Z","stats":{"pages":5}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":222,"pages":172,"accounts":5856},
-"updatedAt": "2026-12-21T16:49:04.664Z"
+"stats": {"requests":228,"pages":178,"accounts":6106},
+"updatedAt": "2026-12-21T19:28:48.308Z"
 }

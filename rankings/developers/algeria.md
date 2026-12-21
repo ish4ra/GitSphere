@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 717</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 724</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/elhadjx"><img src="https://avatars.githubusercontent.com/u/36198012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhadjx"><b>Hadj H.</b></a><br><sub>&#64;elhadjx</sub></td>
-<td align="right"><b>1,230</b></td>
+<td align="right"><b>1,231</b></td>
 <td align="right">39</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -396,23 +396,23 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/Bensmail-anis"><img src="https://avatars.githubusercontent.com/u/113096088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bensmail-anis"><b>Bensmail Anis</b></a><br><sub>&#64;Bensmail-anis</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">11</td>
 <td><sub>Algiers , Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/Riadh-Bouarroudj"><img src="https://avatars.githubusercontent.com/u/170479714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Riadh-Bouarroudj"><b>Riadh Bouarroudj</b></a><br><sub>&#64;Riadh-Bouarroudj</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">6</td>
+<td><sub>Algiers, Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/tixxdz"><img src="https://avatars.githubusercontent.com/u/1549291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tixxdz"><b>Djalal Harouni</b></a><br><sub>&#64;tixxdz</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">31</td>
 <td><sub>Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/Riadh-Bouarroudj"><img src="https://avatars.githubusercontent.com/u/170479714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Riadh-Bouarroudj"><b>Riadh Bouarroudj</b></a><br><sub>&#64;Riadh-Bouarroudj</sub></td>
-<td align="right"><b>230</b></td>
-<td align="right">6</td>
-<td><sub>Algiers, Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,089 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,098 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
