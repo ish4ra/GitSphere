@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
+| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jadijadi"><img src="https://avatars.githubusercontent.com/u/1290639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jadijadi"><b>Jadi</b></a><br><sub>&#64;jadijadi</sub></td>
-<td align="right"><b>25,549</b></td>
+<td align="right"><b>25,551</b></td>
 <td align="right">123</td>
 <td><sub>Canada</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/CamDavidsonPilon"><img src="https://avatars.githubusercontent.com/u/884032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CamDavidsonPilon"><b>Cameron Davidson-Pilon</b></a><br><sub>&#64;CamDavidsonPilon</sub></td>
-<td align="right"><b>4,838</b></td>
+<td align="right"><b>4,839</b></td>
 <td align="right">92</td>
 <td><sub>Waterloo, Canada</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/rich-iannone"><img src="https://avatars.githubusercontent.com/u/5612024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rich-iannone"><b>Richard Iannone</b></a><br><sub>&#64;rich-iannone</sub></td>
-<td align="right"><b>3,075</b></td>
+<td align="right"><b>3,079</b></td>
 <td align="right">85</td>
 <td><sub>Toronto, Canada</sub></td>
 </tr>
@@ -989,7 +989,7 @@
 | 347 | [Jian Tang](https://github.com/tangjianpku) <sub>&#64;tangjianpku</sub> | **628** | 16 | <sub>Montreal</sub> |
 | 348 | [Mohamed Shahat](https://github.com/abatchy17) <sub>&#64;abatchy17</sub> | **628** | 12 | <sub>Vancouver, BC</sub> |
 | 349 | [Honoré Hounwanou](https://github.com/mercuryseries) <sub>&#64;mercuryseries</sub> | **626** | 133 | <sub>Québec, Canada</sub> |
-| 350 | [Vipul Asri](https://github.com/vipulasri) <sub>&#64;vipulasri</sub> | **626** | 43 | <sub>Toronto, Canada</sub> |
+| 350 | [Vipul Asri](https://github.com/vipulasri) <sub>&#64;vipulasri</sub> | **625** | 43 | <sub>Toronto, Canada</sub> |
 | 351 | [Eyal Toledano](https://github.com/eyaltoledano) <sub>&#64;eyaltoledano</sub> | **623** | 475 | <sub>Montreal, Canada</sub> |
 | 352 | [Martin Angers](https://github.com/mna) <sub>&#64;mna</sub> | **623** | 188 | <sub>Québec</sub> |
 | 353 | [Ryan Fitzgerald](https://github.com/RyanFitzgerald) <sub>&#64;RyanFitzgerald</sub> | **623** | 33 | <sub>Canada</sub> |
@@ -999,8 +999,8 @@
 | 357 | [James Agnew](https://github.com/jamesagnew) <sub>&#64;jamesagnew</sub> | **611** | 31 | <sub>Toronto, Canada</sub> |
 | 358 | [Burke Libbey](https://github.com/burke) <sub>&#64;burke</sub> | **610** | 289 | <sub>Westport, Ontario, Canada</sub> |
 | 359 | [Darrel](https://github.com/darrelmiller) <sub>&#64;darrelmiller</sub> | **610** | 179 | <sub>Montreal, Canada</sub> |
-| 360 | [Maddy Thorson](https://github.com/MaddyThorson) <sub>&#64;MaddyThorson</sub> | **610** | 3 | <sub>Vancouver, BC, Canada</sub> |
-| 361 | [Gianni Chiappetta](https://github.com/gf3) <sub>&#64;gf3</sub> | **609** | 131 | <sub>Toronto, Canada</sub> |
+| 360 | [Gianni Chiappetta](https://github.com/gf3) <sub>&#64;gf3</sub> | **609** | 131 | <sub>Toronto, Canada</sub> |
+| 361 | [Maddy Thorson](https://github.com/MaddyThorson) <sub>&#64;MaddyThorson</sub> | **609** | 3 | <sub>Vancouver, BC, Canada</sub> |
 | 362 | [Dale Seo](https://github.com/DaleSeo) <sub>&#64;DaleSeo</sub> | **608** | 105 | <sub>Toronto, ON, Canada</sub> |
 | 363 | [Krishna Murthy](https://github.com/krrish94) <sub>&#64;krrish94</sub> | **607** | 61 | <sub>Montreal, Canada</sub> |
 | 364 | [Peter van Hardenberg](https://github.com/pvh) <sub>&#64;pvh</sub> | **604** | 141 | <sub>Victoria, BC, Canada</sub> |
@@ -1013,9 +1013,9 @@
 | 371 | [Cenk Altı](https://github.com/cenkalti) <sub>&#64;cenkalti</sub> | **594** | 162 | <sub>Toronto</sub> |
 | 372 | [Christina Truong](https://github.com/christinatruong) <sub>&#64;christinatruong</sub> | **592** | 23 | <sub>Canada</sub> |
 | 373 | [Shane Fournier](https://github.com/win32ss) <sub>&#64;win32ss</sub> | **591** | 28 | <sub>Montreal (Longueuil), QC, Canada</sub> |
-| 374 | [Portfolio Courses](https://github.com/portfoliocourses) <sub>&#64;portfoliocourses</sub> | **590** | 4 | <sub>Canada</sub> |
-| 375 | [Adam Quinn Snow](https://github.com/nhooyr) <sub>&#64;nhooyr</sub> | **589** | 59 | <sub>Vancouver, British Columbia</sub> |
-| 376 | [Dan Kubb](https://github.com/dkubb) <sub>&#64;dkubb</sub> | **589** | 57 | <sub>Agassiz, BC, Canada</sub> |
+| 374 | [Dan Kubb](https://github.com/dkubb) <sub>&#64;dkubb</sub> | **590** | 57 | <sub>Agassiz, BC, Canada</sub> |
+| 375 | [Portfolio Courses](https://github.com/portfoliocourses) <sub>&#64;portfoliocourses</sub> | **590** | 4 | <sub>Canada</sub> |
+| 376 | [Adam Quinn Snow](https://github.com/nhooyr) <sub>&#64;nhooyr</sub> | **589** | 59 | <sub>Vancouver, British Columbia</sub> |
 | 377 | [AMAGI / Jun Yuri](https://github.com/fand) <sub>&#64;fand</sub> | **588** | 299 | <sub>Vancouver, Canada</sub> |
 | 378 | [David V. Lu!!](https://github.com/DLu) <sub>&#64;DLu</sub> | **586** | 187 | <sub>London, Ontario</sub> |
 | 379 | [Gh0u1L5](https://github.com/Gh0u1L5) <sub>&#64;Gh0u1L5</sub> | **582** | 13 | <sub>University of Waterloo, Canada</sub> |
@@ -1154,9 +1154,9 @@
 | 504 | [Hadi Moshayedi](https://github.com/pykello) <sub>&#64;pykello</sub> | **439** | 78 | <sub>Vancouver, BC</sub> |
 | 505 | [Justin Armstrong](https://github.com/justinmeister) <sub>&#64;justinmeister</sub> | **439** | 34 | <sub>Victoria, BC, Canada</sub> |
 | 506 | [Xing Han Lu](https://github.com/xhluca) <sub>&#64;xhluca</sub> | **438** | 169 | <sub>Canada</sub> |
-| 507 | [jakplugg](https://github.com/jakplugg) <sub>&#64;jakplugg</sub> | **437** | 32 | <sub>Canada</sub> |
-| 508 | [Toby Dylan Hocking](https://github.com/tdhock) <sub>&#64;tdhock</sub> | **436** | 471 | <sub>Sherbrooke, Québec, Canada</sub> |
-| 509 | [RetroNick&#39;s Youtube Channel](https://github.com/RetroNick2020) <sub>&#64;RetroNick2020</sub> | **436** | 201 | <sub>Toronto</sub> |
+| 507 | [RetroNick&#39;s Youtube Channel](https://github.com/RetroNick2020) <sub>&#64;RetroNick2020</sub> | **437** | 201 | <sub>Toronto</sub> |
+| 508 | [jakplugg](https://github.com/jakplugg) <sub>&#64;jakplugg</sub> | **437** | 32 | <sub>Canada</sub> |
+| 509 | [Toby Dylan Hocking](https://github.com/tdhock) <sub>&#64;tdhock</sub> | **436** | 471 | <sub>Sherbrooke, Québec, Canada</sub> |
 | 510 | [Yogesh Patel](https://github.com/YogeshPateliOS) <sub>&#64;YogeshPateliOS</sub> | **436** | 101 | <sub>Ontario, Canada</sub> |
 | 511 | [Hugh Willson](https://github.com/hwillson) <sub>&#64;hwillson</sub> | **435** | 167 | <sub>Ottawa, Ontario, Canada</sub> |
 | 512 | [Bin Wang](https://github.com/wb14123) <sub>&#64;wb14123</sub> | **435** | 114 | <sub>Canada</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 257 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 257 followers.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

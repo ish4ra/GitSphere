@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/maldives.md">👥<br><sub>Developers</sub><br><sub>🟢 888</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 352</sub> |
+| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/maldives.md">👥<br><sub>Developers</sub><br><sub>🟢 888</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 354</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>352</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>354</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MV.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–352
+### Ranks 101–354
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–352</b></summary>
+<summary><b>Ranks 251–354</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1187,13 +1187,15 @@
 | 343 | [Dnk](https://github.com/dhonkys-crypto) <sub>&#64;dhonkys-crypto</sub> | **1** | 0 | 0 | 0 | 0 |
 | 344 | [DMSpy](https://github.com/DMS-1960) <sub>&#64;DMS-1960</sub> | **1** | 0 | 0 | 0 | 0 |
 | 345 | [Eisblume Admin](https://github.com/eisblume-admin) <sub>&#64;eisblume-admin</sub> | **1** | 0 | 0 | 0 | 0 |
-| 346 | [Leggit](https://github.com/leggit-mv) <sub>&#64;leggit-mv</sub> | **1** | 0 | 0 | 0 | 0 |
-| 347 | [Light](https://github.com/LightRaysQ) <sub>&#64;LightRaysQ</sub> | **1** | 0 | 0 | 0 | 0 |
-| 348 | [Looth Mohamed](https://github.com/lmbmabdullah) <sub>&#64;lmbmabdullah</sub> | **1** | 0 | 0 | 0 | 0 |
-| 349 | [nishamnisham](https://github.com/nishamnisham) <sub>&#64;nishamnisham</sub> | **1** | 0 | 0 | 0 | 0 |
-| 350 | [Aly Shiphaw](https://github.com/sifaroth) <sub>&#64;sifaroth</sub> | **1** | 0 | 0 | 0 | 0 |
-| 351 | [wsfcp](https://github.com/wsfcp) <sub>&#64;wsfcp</sub> | **1** | 0 | 0 | 0 | 0 |
-| 352 | [Hassan Zihan](https://github.com/xi-khan) <sub>&#64;xi-khan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 346 | [Hussain Shammaz](https://github.com/hucein-shammaz) <sub>&#64;hucein-shammaz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 347 | [Im&#39;aan](https://github.com/Imaan231) <sub>&#64;Imaan231</sub> | **1** | 0 | 0 | 0 | 0 |
+| 348 | [Leggit](https://github.com/leggit-mv) <sub>&#64;leggit-mv</sub> | **1** | 0 | 0 | 0 | 0 |
+| 349 | [Light](https://github.com/LightRaysQ) <sub>&#64;LightRaysQ</sub> | **1** | 0 | 0 | 0 | 0 |
+| 350 | [Looth Mohamed](https://github.com/lmbmabdullah) <sub>&#64;lmbmabdullah</sub> | **1** | 0 | 0 | 0 | 0 |
+| 351 | [nishamnisham](https://github.com/nishamnisham) <sub>&#64;nishamnisham</sub> | **1** | 0 | 0 | 0 | 0 |
+| 352 | [Aly Shiphaw](https://github.com/sifaroth) <sub>&#64;sifaroth</sub> | **1** | 0 | 0 | 0 | 0 |
+| 353 | [wsfcp](https://github.com/wsfcp) <sub>&#64;wsfcp</sub> | **1** | 0 | 0 | 0 | 0 |
+| 354 | [Hassan Zihan](https://github.com/xi-khan) <sub>&#64;xi-khan</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1257,7 +1259,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 749 of 888 discovered developers (139 awaiting measurement).
+- **Measured:** 758 of 888 discovered developers (130 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../indonesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
+| <a href="../indonesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -807,8 +807,8 @@
 | 173 | [Teguh Aprianto](https://github.com/secgron) <sub>&#64;secgron</sub> | **404** | 1 | <sub>Jakarta</sub> |
 | 174 | [atjeprahmat](https://github.com/atjeprahmat) <sub>&#64;atjeprahmat</sub> | **403** | 162 | <sub>Bogor</sub> |
 | 175 | [Dani Mahardhika](https://github.com/danimahardhika) <sub>&#64;danimahardhika</sub> | **403** | 11 | <sub>Depok, Indonesia</sub> |
-| 176 | [Satya Wikananda](https://github.com/satyawikananda) <sub>&#64;satyawikananda</sub> | **402** | 79 | <sub>Bali, Indonesia</sub> |
-| 177 | [Yohan Totting](https://github.com/tyohan) <sub>&#64;tyohan</sub> | **402** | 36 | <sub>Jakarta, Indonesia</sub> |
+| 176 | [Yohan Totting](https://github.com/tyohan) <sub>&#64;tyohan</sub> | **402** | 36 | <sub>Jakarta, Indonesia</sub> |
+| 177 | [Satya Wikananda](https://github.com/satyawikananda) <sub>&#64;satyawikananda</sub> | **401** | 79 | <sub>Bali, Indonesia</sub> |
 | 178 | [Dimas Miftahul Huda](https://github.com/dimasmiftah) <sub>&#64;dimasmiftah</sub> | **395** | 76 | <sub>Jakarta</sub> |
 | 179 | [Gilang Ramadhan](https://github.com/gilangadhan) <sub>&#64;gilangadhan</sub> | **393** | 84 | <sub>Bandung</sub> |
 | 180 | [Haerul Muttaqin](https://github.com/haerulmuttaqin) <sub>&#64;haerulmuttaqin</sub> | **391** | 63 | <sub>Jakarta, Indonesia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,417 attributed developers are tracked; the cutoff is 120 followers.
+- Organizations are excluded. 2,418 attributed developers are tracked; the cutoff is 120 followers.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

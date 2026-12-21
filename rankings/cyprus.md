@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 629</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 636</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,15 +46,15 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifugo"><b>centrifugal/centrifugo</b></a><br><sub>Scalable real-time messaging server in a language-agnostic way. Self-hosted alternative to Pubnub, Pusher, Ably, socket…</sub></td>
-<td align="right"><b>11,115</b></td>
-<td align="right">773</td>
+<td align="right"><b>11,127</b></td>
+<td align="right">775</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/pikvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pikvm/pikvm"><b>pikvm/pikvm</b></a><br><sub>Open and inexpensive DIY IP-KVM based on Raspberry Pi</sub></td>
-<td align="right"><b>10,645</b></td>
-<td align="right">588</td>
+<td align="right"><b>10,656</b></td>
+<td align="right">591</td>
 <td>—</td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/goaop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goaop/framework"><b>goaop/framework</b></a><br><sub>:gem: Go! AOP PHP - modern declarative behaviour framework for the new level of software development</sub></td>
-<td align="right"><b>1,677</b></td>
+<td align="right"><b>1,678</b></td>
 <td align="right">165</td>
 <td>PHP</td>
 </tr>
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 331 stars; 150 attributed candidates are tracked.
-- 108 multi-repository owners are queued for expansion.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

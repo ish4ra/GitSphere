@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:47:54.011Z",
 "terms": {"count":135,"fingerprint":"135:912fe589"},
-"termIndex": 0,
+"termIndex": 2,
 "specIndex": 1,
-"active": {"term":"Armenia","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-20T11:45:51.518Z","stats":{"pages":15}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":210,"pages":178,"accounts":7622},
-"updatedAt": "2026-12-20T11:45:51.518Z"
+"stats": {"requests":216,"pages":184,"accounts":7765},
+"updatedAt": "2026-12-21T08:35:06.588Z"
 }

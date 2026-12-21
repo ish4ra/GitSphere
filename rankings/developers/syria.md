@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 576</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 583</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/khaled-hoshan"><img src="https://avatars.githubusercontent.com/u/111223587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaled-hoshan"><b>khaled hoshan</b></a><br><sub>&#64;khaled-hoshan</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">15</td>
-<td><sub>Damascus, Syria</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/leventozdemir"><img src="https://avatars.githubusercontent.com/u/51120437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leventozdemir"><b>Levent Özdemir</b></a><br><sub>&#64;leventozdemir</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">16</td>
 <td><sub>Syria</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/khaled-hoshan"><img src="https://avatars.githubusercontent.com/u/111223587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaled-hoshan"><b>khaled hoshan</b></a><br><sub>&#64;khaled-hoshan</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">15</td>
+<td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>

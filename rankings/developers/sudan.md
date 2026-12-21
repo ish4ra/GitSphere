@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 410</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Muawia24"><img src="https://avatars.githubusercontent.com/u/121751565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muawia24"><b>Ahmed Muawia</b></a><br><sub>&#64;Muawia24</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">40</td>
 <td><sub>Sudan</sub></td>
 </tr>
@@ -766,15 +766,15 @@
 | 132 | [Hamid Abdalrahman](https://github.com/true-hamid) <sub>&#64;true-hamid</sub> | **13** | 22 | <sub>Khartoum, Sudan</sub> |
 | 133 | [Abdalla Ayman](https://github.com/abdalla-ayman) <sub>&#64;abdalla-ayman</sub> | **13** | 19 | <sub>Sudan/Khartoum</sub> |
 | 134 | [Romeo Ronald Lomora](https://github.com/romeoplat) <sub>&#64;romeoplat</sub> | **13** | 9 | <sub>Juba South Sudan</sub> |
-| 135 | [Mohanad Najeeb](https://github.com/mohanad-najeeb) <sub>&#64;mohanad-najeeb</sub> | **13** | 4 | <sub>Khartoum, Sudan</sub> |
-| 136 | [Amin Elhag](https://github.com/AminElhag) <sub>&#64;AminElhag</sub> | **12** | 77 | <sub>Khartoum,Sudan</sub> |
-| 137 | [Mohammed Abdelraheim Alemam (Mopilani)](https://github.com/Mopilani) <sub>&#64;Mopilani</sub> | **12** | 56 | <sub>Sudan</sub> |
-| 138 | [Yousif Mobark](https://github.com/Yousif-Mobark) <sub>&#64;Yousif-Mobark</sub> | **12** | 38 | <sub>sudan</sub> |
-| 139 | [Musab Mohammed](https://github.com/m-HARD) <sub>&#64;m-HARD</sub> | **12** | 27 | <sub>khartoum , sudan</sub> |
-| 140 | [Awab M.Najim](https://github.com/Najim-SD) <sub>&#64;Najim-SD</sub> | **12** | 18 | <sub>Khartoum, Sudan</sub> |
-| 141 | [Osman Ali](https://github.com/CS-Osman) <sub>&#64;CS-Osman</sub> | **12** | 16 | <sub>sudan</sub> |
-| 142 | [Mohamed Mahdi](https://github.com/mohamedmahde) <sub>&#64;mohamedmahde</sub> | **12** | 8 | <sub>sudan</sub> |
-| 143 | [hotaz](https://github.com/hotaz) <sub>&#64;hotaz</sub> | **12** | 4 | <sub>khartoum</sub> |
+| 135 | [hotaz](https://github.com/hotaz) <sub>&#64;hotaz</sub> | **13** | 4 | <sub>khartoum</sub> |
+| 136 | [Mohanad Najeeb](https://github.com/mohanad-najeeb) <sub>&#64;mohanad-najeeb</sub> | **13** | 4 | <sub>Khartoum, Sudan</sub> |
+| 137 | [Amin Elhag](https://github.com/AminElhag) <sub>&#64;AminElhag</sub> | **12** | 77 | <sub>Khartoum,Sudan</sub> |
+| 138 | [Mohammed Abdelraheim Alemam (Mopilani)](https://github.com/Mopilani) <sub>&#64;Mopilani</sub> | **12** | 56 | <sub>Sudan</sub> |
+| 139 | [Yousif Mobark](https://github.com/Yousif-Mobark) <sub>&#64;Yousif-Mobark</sub> | **12** | 38 | <sub>sudan</sub> |
+| 140 | [Musab Mohammed](https://github.com/m-HARD) <sub>&#64;m-HARD</sub> | **12** | 27 | <sub>khartoum , sudan</sub> |
+| 141 | [Awab M.Najim](https://github.com/Najim-SD) <sub>&#64;Najim-SD</sub> | **12** | 18 | <sub>Khartoum, Sudan</sub> |
+| 142 | [Osman Ali](https://github.com/CS-Osman) <sub>&#64;CS-Osman</sub> | **12** | 16 | <sub>sudan</sub> |
+| 143 | [Mohamed Mahdi](https://github.com/mohamedmahde) <sub>&#64;mohamedmahde</sub> | **12** | 8 | <sub>sudan</sub> |
 | 144 | [Omer Ahmed](https://github.com/omer-alfiel) <sub>&#64;omer-alfiel</sub> | **12** | 4 | <sub>Sudan</sub> |
 | 145 | [Mohamed](https://github.com/mohamedmelsayed) <sub>&#64;mohamedmelsayed</sub> | **11** | 50 | <sub>Sudan,Khartoum</sub> |
 | 146 | [Moohy&#95;Omda](https://github.com/Omda090) <sub>&#64;Omda090</sub> | **11** | 38 | <sub>Sudan - khartoum</sub> |
@@ -1003,7 +1003,7 @@
 | 361 | [Harith Siddiq](https://github.com/harithsiddiq) <sub>&#64;harithsiddiq</sub> | **3** | 81 | <sub>sudan</sub> |
 | 362 | [Mohammed Salih](https://github.com/Mohammedsalih1) <sub>&#64;Mohammedsalih1</sub> | **3** | 74 | <sub>Khartoum</sub> |
 | 363 | [Buidlender](https://github.com/Buidlender) <sub>&#64;Buidlender</sub> | **3** | 62 | <sub>SUDAN, ALGADAREF</sub> |
-| 364 | [Ammar](https://github.com/Amm-ar) <sub>&#64;Amm-ar</sub> | **3** | 56 | <sub>Sudan</sub> |
+| 364 | [Ammar](https://github.com/Amm-ar) <sub>&#64;Amm-ar</sub> | **3** | 57 | <sub>Sudan</sub> |
 | 365 | [Mohamed Bakri](https://github.com/Mohamed-Bakri) <sub>&#64;Mohamed-Bakri</sub> | **3** | 41 | <sub>Khartoum, Sudan</sub> |
 | 366 | [Shahd Abass](https://github.com/ShahdAbass) <sub>&#64;ShahdAbass</sub> | **3** | 40 | <sub>Sudan</sub> |
 | 367 | [Junior Full Stack Web Developer :](https://github.com/waleed-nemer) <sub>&#64;waleed-nemer</sub> | **3** | 36 | <sub>Sudan</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 525</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sehmaluva"><b>Malvin T. Machingura</b></a><br><sub>&#64;sehmaluva</sub></td>
-<td align="right"><b>1,299</b></td>
+<td align="right"><b>1,306</b></td>
 <td align="right">39</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/KudakwasheM"><img src="https://avatars.githubusercontent.com/u/36713559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KudakwasheM"><b>Kudakwashe Masaya</b></a><br><sub>&#64;KudakwasheM</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">20</td>
 <td><sub>Harare</sub></td>
 </tr>

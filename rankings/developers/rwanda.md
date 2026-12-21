@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 631</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 639</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -528,52 +528,52 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/sangwa-marius"><img src="https://avatars.githubusercontent.com/u/228671810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangwa-marius"><b>Marius</b></a><br><sub>&#64;sangwa-marius</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">16</td>
+<td><sub>Gatsibo-Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/elpacificmb"><img src="https://avatars.githubusercontent.com/u/62771569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpacificmb"><b>El Pacific Binagha</b></a><br><sub>&#64;elpacificmb</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">100</td>
 <td><sub>Kigali</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Remy1010"><img src="https://avatars.githubusercontent.com/u/276074275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Remy1010"><b>CYUSA REMY ISHIMWE</b></a><br><sub>&#64;Remy1010</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">5</td>
 <td><sub>Rwanda - Kigali</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/brunoblaise"><img src="https://avatars.githubusercontent.com/u/25270994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunoblaise"><b>Mudacumura Brunoblaise</b></a><br><sub>&#64;brunoblaise</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">214</td>
 <td><sub>kigali</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/claranceliberi"><img src="https://avatars.githubusercontent.com/u/60586899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claranceliberi"><b>Clarance Liberiste Ntwari</b></a><br><sub>&#64;claranceliberi</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">163</td>
 <td><sub>Kigali,Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/Emmanuel-Melon"><img src="https://avatars.githubusercontent.com/u/21015204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuel-Melon"><b>Emmanuel Gatwech</b></a><br><sub>&#64;Emmanuel-Melon</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">116</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/mucyomiller"><img src="https://avatars.githubusercontent.com/u/11447549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mucyomiller"><b>Mucyo Fred</b></a><br><sub>&#64;mucyomiller</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">100</td>
 <td><sub>Kigali,Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/sangwa-marius"><img src="https://avatars.githubusercontent.com/u/228671810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangwa-marius"><b>Marius</b></a><br><sub>&#64;sangwa-marius</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">16</td>
-<td><sub>Gatsibo-Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1671,7 +1671,7 @@
 | Kigali-Rwanda | 64 | █▏ | #15 <a href="https://github.com/Mucyo-chris">&#64;Mucyo-chris</a> |
 | Kigali - Rwanda | 32 | ▌ | #139 <a href="https://github.com/u-leslie">&#64;u-leslie</a> |
 | Musanze | 7 | ▏ | #55 <a href="https://github.com/josue12554">&#64;josue12554</a> |
-| Rwanda - Kigali | 7 | ▏ | #74 <a href="https://github.com/Remy1010">&#64;Remy1010</a> |
+| Rwanda - Kigali | 7 | ▏ | #75 <a href="https://github.com/Remy1010">&#64;Remy1010</a> |
 | Kigali- Rwanda | 7 | ▏ | #189 <a href="https://github.com/Best-Verie">&#64;Best-Verie</a> |
 | Rwanda-Kigali | 6 | ▏ | #16 <a href="https://github.com/Goal651">&#64;Goal651</a> |
 | Nyabihu | 6 | ▏ | #68 <a href="https://github.com/irisakellia">&#64;irisakellia</a> |

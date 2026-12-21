@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 447</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 449</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/walterwhite-69"><img src="https://avatars.githubusercontent.com/u/118616388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walterwhite-69"><b>Walter</b></a><br><sub>&#64;walterwhite-69</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">39</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/NeoDoggy"><img src="https://avatars.githubusercontent.com/u/60221051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeoDoggy"><b>NeoDoggy</b></a><br><sub>&#64;NeoDoggy</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">15</td>
+<td><sub>南極</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/BoBeR182"><img src="https://avatars.githubusercontent.com/u/525433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoBeR182"><b>BoBeR182</b></a><br><sub>&#64;BoBeR182</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/NeoDoggy"><img src="https://avatars.githubusercontent.com/u/60221051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeoDoggy"><b>NeoDoggy</b></a><br><sub>&#64;NeoDoggy</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">0</td>
-<td><sub>南極</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>

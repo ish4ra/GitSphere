@@ -25,8 +25,8 @@
   {"rank":16,"id":"U_kgDOCDL7Cw","login":"rafeasaayfan","name":"Rafeh Saayfan","url":"https://github.com/rafeasaayfan","avatarUrl":"https://avatars.githubusercontent.com/u/137558795?s=80&v=4","followers":139,"publicRepos":9,"location":"lebanon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":17,"id":"MDQ6VXNlcjYwMDMzOTU5","login":"Mahmoud7Osman","name":"Mahmoud Osman","url":"https://github.com/Mahmoud7Osman","avatarUrl":"https://avatars.githubusercontent.com/u/60033959?s=80&v=4","followers":129,"publicRepos":35,"location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":18,"id":"MDQ6VXNlcjEyMDU3NTMy","login":"mohamedsoufan","name":"Mohamed Soufan","url":"https://github.com/mohamedsoufan","avatarUrl":"https://avatars.githubusercontent.com/u/12057532?s=80&v=4","followers":112,"publicRepos":8,"location":"Beirut","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-21"},
-  {"rank":19,"id":"U_kgDOBkETxQ","login":"saeedhalabi","name":"Saeed Halabi","url":"https://github.com/saeedhalabi","avatarUrl":"https://avatars.githubusercontent.com/u/104928197?s=80&v=4","followers":105,"publicRepos":7,"location":"Lebanon 🇱🇧","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
-  {"rank":20,"id":"MDQ6VXNlcjUzNjE0Nw==","login":"rhamzeh","name":"Raghd Hamzeh","url":"https://github.com/rhamzeh","avatarUrl":"https://avatars.githubusercontent.com/u/536147?s=80&v=4","followers":102,"publicRepos":46,"location":"Beirut, Lebanon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
+  {"rank":19,"id":"U_kgDOBkETxQ","login":"saeedhalabi","name":"Saeed Halabi","url":"https://github.com/saeedhalabi","avatarUrl":"https://avatars.githubusercontent.com/u/104928197?s=80&v=4","followers":105,"publicRepos":7,"location":"Lebanon 🇱🇧","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
+  {"rank":20,"id":"MDQ6VXNlcjUzNjE0Nw==","login":"rhamzeh","name":"Raghd Hamzeh","url":"https://github.com/rhamzeh","avatarUrl":"https://avatars.githubusercontent.com/u/536147?s=80&v=4","followers":102,"publicRepos":46,"location":"Beirut, Lebanon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":21,"id":"MDQ6VXNlcjE5MzE0OTU2","login":"hadiidbouk","name":"Hadi Dbouk","url":"https://github.com/hadiidbouk","avatarUrl":"https://avatars.githubusercontent.com/u/19314956?s=80&v=4","followers":100,"publicRepos":74,"location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":22,"id":"MDQ6VXNlcjgxMTAxNDM5","login":"DarkXero-dev","name":"DarkXero","url":"https://github.com/DarkXero-dev","avatarUrl":"https://avatars.githubusercontent.com/u/81101439?s=80&v=4","followers":87,"publicRepos":16,"location":"Beit Mery Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":23,"id":"MDQ6VXNlcjYxMzMxMDU0","login":"ibrahim739","name":"Ibrahim AL Salloum","url":"https://github.com/ibrahim739","avatarUrl":"https://avatars.githubusercontent.com/u/61331054?s=80&v=4","followers":85,"publicRepos":27,"location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBcq29g","login":"yasserbraidy","name":"Yasser Al Braidy","url":"https://github.com/yasserbraidy","avatarUrl":"https://avatars.githubusercontent.com/u/97171190?s=80&v=4","followers":4,"publicRepos":9,"location":"Lebanon - Beirut","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjE2NTE0MQ==","login":"abdallahchamas","name":"Abdallah Chamas","url":"https://github.com/abdallahchamas","avatarUrl":"https://avatars.githubusercontent.com/u/165141?s=80&v=4","followers":4,"publicRepos":8,"location":"Beirut, Lebanon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "df8ec5abe0ed15f9",
-"updatedAt": "2026-12-21T08:18:39.712Z",
+"contentHash": "3e7829059bf44b29",
+"updatedAt": "2026-12-21T09:00:04.530Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-21T08:18:39.712Z"
+"generatedAt": "2026-12-21T09:00:04.530Z"
 }

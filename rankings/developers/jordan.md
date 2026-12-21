@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 414</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -304,59 +304,59 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/se-abdallah"><img src="https://avatars.githubusercontent.com/u/115467806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/se-abdallah"><b>Abdallah Al Magableh</b></a><br><sub>&#64;se-abdallah</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">5</td>
+<td><sub>Amman Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/eqbal"><img src="https://avatars.githubusercontent.com/u/81959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eqbal"><b>Eqbal Eki</b></a><br><sub>&#64;eqbal</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">48</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/MohammadJouza"><img src="https://avatars.githubusercontent.com/u/36266902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammadJouza"><b>Mohammad Jouza</b></a><br><sub>&#64;MohammadJouza</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">2</td>
 <td><sub>Jordan-Amman</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Ramzi-Alqrainy"><img src="https://avatars.githubusercontent.com/u/4533327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ramzi-Alqrainy"><b>Ramzi Alqrainy</b></a><br><sub>&#64;Ramzi-Alqrainy</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">61</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/ameer2468"><img src="https://avatars.githubusercontent.com/u/33054370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameer2468"><b>Ameer Al Ashhab</b></a><br><sub>&#64;ameer2468</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">12</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/fiercew1ngs"><img src="https://avatars.githubusercontent.com/u/214259460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fiercew1ngs"><b>♯┆𝐊𝐞𝐢𝐠𝐨 ⸝⸝ 𝑳𝒖 ♡</b></a><br><sub>&#64;fiercew1ngs</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">0</td>
 <td><sub>𐔌՞ ܸ.ˬ.ܸ՞𐦯 ; For Her ( Reprise ) - Jeremy Jor…</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/apollolabsdev"><img src="https://avatars.githubusercontent.com/u/104051566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apollolabsdev"><b>apollolabsdev</b></a><br><sub>&#64;apollolabsdev</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">8</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/aburakab"><img src="https://avatars.githubusercontent.com/u/30401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aburakab"><b>Mohammad Aljaber</b></a><br><sub>&#64;aburakab</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">19</td>
 <td><sub>Amman, Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/se-abdallah"><img src="https://avatars.githubusercontent.com/u/115467806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/se-abdallah"><b>Abdallah Al Magableh</b></a><br><sub>&#64;se-abdallah</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">5</td>
-<td><sub>Amman Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -1670,7 +1670,7 @@
 | Amman-Jordan | 54 | █▎ | #14 <a href="https://github.com/afaneh92">&#64;afaneh92</a> |
 | Amman - Jordan | 47 | █▏ | #3 <a href="https://github.com/Adel-Nasim">&#64;Adel-Nasim</a> |
 | Jordan-Amman | 16 | ▍ | #4 <a href="https://github.com/tjoudeh">&#64;tjoudeh</a> |
-| Amman Jordan | 16 | ▍ | #48 <a href="https://github.com/se-abdallah">&#64;se-abdallah</a> |
+| Amman Jordan | 16 | ▍ | #41 <a href="https://github.com/se-abdallah">&#64;se-abdallah</a> |
 | Jordan - Amman | 16 | ▍ | #141 <a href="https://github.com/AhmedSakkijha">&#64;AhmedSakkijha</a> |
 | Irbid | 8 | ▎ | #21 <a href="https://github.com/adwoakwabrown">&#64;adwoakwabrown</a> |
 | Zarqa | 6 | ▏ | #520 <a href="https://github.com/Viltho">&#64;Viltho</a> |

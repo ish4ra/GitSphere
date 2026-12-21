@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 438</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 444</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -283,30 +283,30 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/zahedshareef"><img src="https://avatars.githubusercontent.com/u/1624394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zahedshareef"><b>ザヘド</b></a><br><sub>&#64;zahedshareef</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">40</td>
-<td><sub>Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/aalhendi"><img src="https://avatars.githubusercontent.com/u/20049338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aalhendi"><b>Abdulrazzaq Alhendi</b></a><br><sub>&#64;aalhendi</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">30</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/DarthHamza"><img src="https://avatars.githubusercontent.com/u/20815490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarthHamza"><b>AlHamzah Makkiyah</b></a><br><sub>&#64;DarthHamza</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">29</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/careless10"><img src="https://avatars.githubusercontent.com/u/3756021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/careless10"><b>Menawer</b></a><br><sub>&#64;careless10</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">25</td>
+<td><sub>Kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/zahedshareef"><img src="https://avatars.githubusercontent.com/u/1624394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zahedshareef"><b>ザヘド</b></a><br><sub>&#64;zahedshareef</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">41</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>

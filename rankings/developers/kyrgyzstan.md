@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 452</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/5ekastanx"><img src="https://avatars.githubusercontent.com/u/177409030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5ekastanx"><b>bekastan</b></a><br><sub>&#64;5ekastanx</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">60</td>
-<td><sub>Osh &#124; Kyrgyzstan</sub></td>
+<td><a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashu"><b>Basil Sh.</b></a><br><sub>&#64;bashu</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">79</td>
+<td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashu"><b>Basil Sh.</b></a><br><sub>&#64;bashu</sub></td>
+<td><a href="https://github.com/5ekastanx"><img src="https://avatars.githubusercontent.com/u/177409030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5ekastanx"><b>bekastan</b></a><br><sub>&#64;5ekastanx</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">78</td>
-<td><sub>Bishkek, Kyrgyzstan</sub></td>
+<td align="right">60</td>
+<td><sub>Osh &#124; Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>

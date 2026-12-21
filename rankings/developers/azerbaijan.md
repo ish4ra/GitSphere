@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 584</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 589</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -549,38 +549,38 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/serkanalgur"><img src="https://avatars.githubusercontent.com/u/353690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serkanalgur"><b>Serkan Algur</b></a><br><sub>&#64;serkanalgur</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">57</td>
-<td><sub>Baku</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/Zamanof"><img src="https://avatars.githubusercontent.com/u/123265575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zamanof"><b>Nadir Zamanov</b></a><br><sub>&#64;Zamanof</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">104</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
 <tr>
+<td align="right">77</td>
+<td><a href="https://github.com/serkanalgur"><img src="https://avatars.githubusercontent.com/u/353690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serkanalgur"><b>Serkan Algur</b></a><br><sub>&#64;serkanalgur</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">57</td>
+<td><sub>Baku</sub></td>
+</tr>
+<tr>
 <td align="right">78</td>
+<td><a href="https://github.com/elmual"><img src="https://avatars.githubusercontent.com/u/60645247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmual"><b>Elmaddin Ahmadzada</b></a><br><sub>&#64;elmual</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">88</td>
+<td><sub>Baku, Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/mahmudfrzl"><img src="https://avatars.githubusercontent.com/u/76992093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahmudfrzl"><b>Mahmud Fərzəli</b></a><br><sub>&#64;mahmudfrzl</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">68</td>
 <td><sub>Baku/Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/nihat417"><img src="https://avatars.githubusercontent.com/u/106085616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihat417"><b>Nihat Akremi</b></a><br><sub>&#64;nihat417</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">106</td>
 <td><sub>Azerbaijan, Baku</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/elmual"><img src="https://avatars.githubusercontent.com/u/60645247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmual"><b>Elmaddin Ahmadzada</b></a><br><sub>&#64;elmual</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">86</td>
-<td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -1682,7 +1682,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,047 attributed developers are tracked; the cutoff is 13 followers.
-- **Location discovery:** term 0 of 185 in round 1.
+- **Location discovery:** term 2 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

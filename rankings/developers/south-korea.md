@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 664</sub></a> |
+| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 670</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1040,10 +1040,10 @@
 | 398 | [한나김](https://github.com/hanakim3945) <sub>&#64;hanakim3945</sub> | **258** | 14 | <sub>Seoul</sub> |
 | 399 | [akillness38](https://github.com/akillness) <sub>&#64;akillness</sub> | **257** | 196 | <sub>Hwasung / South Korea</sub> |
 | 400 | [Edward Kim](https://github.com/bepyan) <sub>&#64;bepyan</sub> | **257** | 63 | <sub>Seoul</sub> |
-| 401 | [Choi Gunho](https://github.com/GunhoChoi) <sub>&#64;GunhoChoi</sub> | **257** | 36 | <sub>Seoul, Republic of Korea</sub> |
-| 402 | [roach](https://github.com/tmdgusya) <sub>&#64;tmdgusya</sub> | **256** | 566 | <sub>Seoul</sub> |
-| 403 | [Wonjae (Dan) Kim · 김원재](https://github.com/dandelin) <sub>&#64;dandelin</sub> | **256** | 64 | <sub>South Korea</sub> |
-| 404 | [Joon](https://github.com/ukairia777) <sub>&#64;ukairia777</sub> | **256** | 53 | <sub>Seoul</sub> |
+| 401 | [Joon](https://github.com/ukairia777) <sub>&#64;ukairia777</sub> | **257** | 53 | <sub>Seoul</sub> |
+| 402 | [Choi Gunho](https://github.com/GunhoChoi) <sub>&#64;GunhoChoi</sub> | **257** | 36 | <sub>Seoul, Republic of Korea</sub> |
+| 403 | [roach](https://github.com/tmdgusya) <sub>&#64;tmdgusya</sub> | **256** | 566 | <sub>Seoul</sub> |
+| 404 | [Wonjae (Dan) Kim · 김원재](https://github.com/dandelin) <sub>&#64;dandelin</sub> | **256** | 64 | <sub>South Korea</sub> |
 | 405 | [Lactea-J](https://github.com/Lactea-J) <sub>&#64;Lactea-J</sub> | **256** | 15 | <sub>Seoul Korea</sub> |
 | 406 | [Kim, Hyoun Woo](https://github.com/kimsama) <sub>&#64;kimsama</sub> | **254** | 313 | <sub>Seoul, Korea</sub> |
 | 407 | [SeungMo Kim](https://github.com/endmoseung) <sub>&#64;endmoseung</sub> | **254** | 86 | <sub>Seoul</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,259 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 2,264 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

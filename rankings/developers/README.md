@@ -148,7 +148,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 29 | 🇦🇿 [Azerbaijan](./azerbaijan.md) | 🟡 1,000 | 23k | <sub>&#64;martian56 · 2.1k</sub> |
 | 30 | 🇾🇪 [Yemen](./yemen.md) | 🟡 1,000 | 20k | <sub>&#64;mbahomaid · 7.5k</sub> |
 | 31 | 🇱🇧 [Lebanon](./lebanon.md) | 🟡 1,000 | 18k | <sub>&#64;SaraSoueidan · 4.4k</sub> |
-| 32 | 🇯🇴 [Jordan](./jordan.md) | 🟡 1,000 | 15k | <sub>&#64;waelodeh98 · 1.1k</sub> |
+| 32 | 🇯🇴 [Jordan](./jordan.md) | 🟡 1,000 | 16k | <sub>&#64;waelodeh98 · 1.1k</sub> |
 | 33 | 🇦🇫 [Afghanistan](./afghanistan.md) | 🟡 1,000 | 14k | <sub>&#64;afgprogrammer · 3.5k</sub> |
 | 34 | 🇵🇸 [Palestine](./palestine.md) | 🟡 1,000 | 13k | <sub>&#64;shadeed · 1.9k</sub> |
 | 35 | 🇶🇦 [Qatar](./qatar.md) | 🟡 1,000 | 13k | <sub>&#64;mrpaziresh · 3.1k</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 767</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 776</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -998,7 +998,7 @@
 | 356 | [Martin Sikora](https://github.com/martinsik) <sub>&#64;martinsik</sub> | **106** | 25 | <sub>Czech Republic</sub> |
 | 357 | [Tomáš Mach](https://github.com/tomasmach) <sub>&#64;tomasmach</sub> | **106** | 10 | <sub>Czech Republic</sub> |
 | 358 | [Petr Sedlacek](https://github.com/piit79) <sub>&#64;piit79</sub> | **105** | 119 | <sub>Prague, Czech Republic</sub> |
-| 359 | [Nick Jennings](https://github.com/silverbucket) <sub>&#64;silverbucket</sub> | **105** | 91 | <sub>Prague, Czech Republic</sub> |
+| 359 | [Nick Jennings](https://github.com/silverbucket) <sub>&#64;silverbucket</sub> | **105** | 92 | <sub>Prague, Czech Republic</sub> |
 | 360 | [Otavio Rodolfo Piske](https://github.com/orpiske) <sub>&#64;orpiske</sub> | **104** | 116 | <sub>Brno, Czech Republic</sub> |
 | 361 | [Jaroslav Tulach](https://github.com/jtulach) <sub>&#64;jtulach</sub> | **104** | 58 | <sub>Praha</sub> |
 | 362 | [Dan Zeman](https://github.com/dan-zeman) <sub>&#64;dan-zeman</sub> | **104** | 35 | <sub>Praha, Czechia</sub> |
@@ -1196,12 +1196,12 @@
 | 546 | [Daniel Bulant](https://github.com/danbulant) <sub>&#64;danbulant</sub> | **69** | 72 | <sub>Czech Republic</sub> |
 | 547 | [Henrich Lauko](https://github.com/xlauko) <sub>&#64;xlauko</sub> | **69** | 51 | <sub>Brno, Czech Republic</sub> |
 | 548 | [Vojtěch Jungmann](https://github.com/EETagent) <sub>&#64;EETagent</sub> | **69** | 36 | <sub>Czech Republic</sub> |
-| 549 | [Tomáš Křehlík](https://github.com/tomaskrehlik) <sub>&#64;tomaskrehlik</sub> | **69** | 33 | <sub>Czech Republic</sub> |
-| 550 | [Matěj Týč](https://github.com/matejak) <sub>&#64;matejak</sub> | **69** | 0 | <sub>Brno</sub> |
-| 551 | [Miroslav Suchý](https://github.com/xsuchy) <sub>&#64;xsuchy</sub> | **68** | 180 | <sub>Brno</sub> |
-| 552 | [Pavel Zbytovský](https://github.com/zbycz) <sub>&#64;zbycz</sub> | **68** | 127 | <sub>Prague, CZ</sub> |
-| 553 | [Rudolf Cicko](https://github.com/Cicko) <sub>&#64;Cicko</sub> | **68** | 92 | <sub>Prague, Czech Republic</sub> |
-| 554 | [Lacina.Dev](https://github.com/lacina-dev) <sub>&#64;lacina-dev</sub> | **68** | 40 | <sub>Prague, Czech republic</sub> |
+| 549 | [Matěj Týč](https://github.com/matejak) <sub>&#64;matejak</sub> | **69** | 0 | <sub>Brno</sub> |
+| 550 | [Miroslav Suchý](https://github.com/xsuchy) <sub>&#64;xsuchy</sub> | **68** | 180 | <sub>Brno</sub> |
+| 551 | [Pavel Zbytovský](https://github.com/zbycz) <sub>&#64;zbycz</sub> | **68** | 127 | <sub>Prague, CZ</sub> |
+| 552 | [Rudolf Cicko](https://github.com/Cicko) <sub>&#64;Cicko</sub> | **68** | 92 | <sub>Prague, Czech Republic</sub> |
+| 553 | [Lacina.Dev](https://github.com/lacina-dev) <sub>&#64;lacina-dev</sub> | **68** | 40 | <sub>Prague, Czech republic</sub> |
+| 554 | [Tomáš Křehlík](https://github.com/tomaskrehlik) <sub>&#64;tomaskrehlik</sub> | **68** | 33 | <sub>Czech Republic</sub> |
 | 555 | [Martin Allien](https://github.com/AllienWorks) <sub>&#64;AllienWorks</sub> | **68** | 25 | <sub>Prague, Czech Republic</sub> |
 | 556 | [Martyx00](https://github.com/Martyx00) <sub>&#64;Martyx00</sub> | **68** | 19 | <sub>Prague</sub> |
 | 557 | [Theodora Aidoo](https://github.com/theodoraaidoo) <sub>&#64;theodoraaidoo</sub> | **68** | 6 | <sub>Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,108 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,156 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

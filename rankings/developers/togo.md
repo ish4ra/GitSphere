@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 562</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 567</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -999,12 +999,12 @@
 | 357 | [Hermann KASS](https://github.com/hermann106) <sub>&#64;hermann106</sub> | **4** | 12 | <sub>Lomé au Togo</sub> |
 | 358 | [Async&#95;frifri](https://github.com/Fried-06) <sub>&#64;Fried-06</sub> | **4** | 11 | <sub>Togo</sub> |
 | 359 | [Vianel TIAGUE NTIECHE](https://github.com/NtiecheVianel) <sub>&#64;NtiecheVianel</sub> | **4** | 11 | <sub>Lomé, Togo</sub> |
-| 360 | [Emmanuel Houndjinou](https://github.com/HKEmmanuel) <sub>&#64;HKEmmanuel</sub> | **4** | 10 | <sub>Lomé(TOGO)</sub> |
-| 361 | [MOUN-RE MAXIME](https://github.com/Maxmoun) <sub>&#64;Maxmoun</sub> | **4** | 10 | <sub>LOME - TOGO</sub> |
-| 362 | [Godson KALIPE](https://github.com/godsonk) <sub>&#64;godsonk</sub> | **4** | 9 | <sub>Lome, Togo</sub> |
-| 363 | [Axia](https://github.com/Warrenayiss) <sub>&#64;Warrenayiss</sub> | **4** | 9 | <sub>Lomé, Togo</sub> |
-| 364 | [socrate16](https://github.com/socrate16) <sub>&#64;socrate16</sub> | **4** | 7 | <sub>sokode,TOGO</sub> |
-| 365 | [Bénit EDOUH-SEWA](https://github.com/benit-authentic) <sub>&#64;benit-authentic</sub> | **4** | 6 | <sub>Lomé, Togo</sub> |
+| 360 | [Bénit EDOUH-SEWA](https://github.com/benit-authentic) <sub>&#64;benit-authentic</sub> | **4** | 10 | <sub>Lomé, Togo</sub> |
+| 361 | [Emmanuel Houndjinou](https://github.com/HKEmmanuel) <sub>&#64;HKEmmanuel</sub> | **4** | 10 | <sub>Lomé(TOGO)</sub> |
+| 362 | [MOUN-RE MAXIME](https://github.com/Maxmoun) <sub>&#64;Maxmoun</sub> | **4** | 10 | <sub>LOME - TOGO</sub> |
+| 363 | [Godson KALIPE](https://github.com/godsonk) <sub>&#64;godsonk</sub> | **4** | 9 | <sub>Lome, Togo</sub> |
+| 364 | [Axia](https://github.com/Warrenayiss) <sub>&#64;Warrenayiss</sub> | **4** | 9 | <sub>Lomé, Togo</sub> |
+| 365 | [socrate16](https://github.com/socrate16) <sub>&#64;socrate16</sub> | **4** | 7 | <sub>sokode,TOGO</sub> |
 | 366 | [Gerbo](https://github.com/Gerbo645) <sub>&#64;Gerbo645</sub> | **4** | 6 | <sub>Lomé-togo</sub> |
 | 367 | [SOUFIANE Ousseini](https://github.com/soufianeOusseini) <sub>&#64;soufianeOusseini</sub> | **4** | 6 | <sub>Lomé-TOGO</sub> |
 | 368 | [devizee](https://github.com/DevIzee) <sub>&#64;DevIzee</sub> | **4** | 5 | <sub>Lomé, Togo</sub> |
@@ -1680,7 +1680,7 @@
 | Togo-lome | 4 | ▏ | #717 <a href="https://github.com/Abjr001">&#64;Abjr001</a> |
 | Sokodé-TOGO | 3 | ▏ | #158 <a href="https://github.com/ASSIKPAIzandine-dev">&#64;ASSIKPAIzandine-dev</a> |
 | Lomé(Togo) | 3 | ▏ | #254 <a href="https://github.com/Elom2501">&#64;Elom2501</a> |
-| Sokode | 3 | ▏ | #364 <a href="https://github.com/socrate16">&#64;socrate16</a> |
+| Sokode | 3 | ▏ | #365 <a href="https://github.com/socrate16">&#64;socrate16</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:48:04.589Z",
 "terms": {"count":134,"fingerprint":"134:8ed7d82e"},
-"termIndex": 17,
+"termIndex": 19,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Luanda","kind":"users","queue":[{"metric":[50000001,100000000],"created":null,"cursor":null,"page":1},{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T08:35:12.309Z","stats":{"splits":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":210,"pages":179,"accounts":6186},
-"updatedAt": "2026-12-21T05:49:19.652Z"
+"stats": {"requests":216,"pages":184,"accounts":6286},
+"updatedAt": "2026-12-21T08:35:12.309Z"
 }

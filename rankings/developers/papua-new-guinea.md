@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 753</sub> | <a href="../contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
+| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 753</sub> | <a href="../contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -774,9 +774,9 @@
 | 140 | [Mr Wisk&#39;ers](https://github.com/17175BonzBee) <sub>&#64;17175BonzBee</sub> | **1** | 20 | <sub>Papua New Guinea</sub> |
 | 141 | [gebok](https://github.com/gebok) <sub>&#64;gebok</sub> | **1** | 20 | <sub>Lae, Morobe</sub> |
 | 142 | [Daniel Tau](https://github.com/danieltau2020) <sub>&#64;danieltau2020</sub> | **1** | 16 | <sub>Port Moresby, Papua New Guinea</sub> |
-| 143 | [Pala Egora](https://github.com/PalaPascoh) <sub>&#64;PalaPascoh</sub> | **1** | 15 | <sub>Papua New Guinea</sub> |
-| 144 | [Alexey Ivanov](https://github.com/alexey-ivanov-official) <sub>&#64;alexey-ivanov-official</sub> | **1** | 14 | <sub>Papua New Guinea</sub> |
-| 145 | [Nathaniel Yamis](https://github.com/nathanpyamis) <sub>&#64;nathanpyamis</sub> | **1** | 14 | <sub>Lae, Papua New Guinea</sub> |
+| 143 | [Nathaniel Yamis](https://github.com/nathanpyamis) <sub>&#64;nathanpyamis</sub> | **1** | 16 | <sub>Lae, Papua New Guinea</sub> |
+| 144 | [Pala Egora](https://github.com/PalaPascoh) <sub>&#64;PalaPascoh</sub> | **1** | 15 | <sub>Papua New Guinea</sub> |
+| 145 | [Alexey Ivanov](https://github.com/alexey-ivanov-official) <sub>&#64;alexey-ivanov-official</sub> | **1** | 14 | <sub>Papua New Guinea</sub> |
 | 146 | [Lester Martin](https://github.com/lesmart13) <sub>&#64;lesmart13</sub> | **1** | 12 | <sub>Papua New Guinea</sub> |
 | 147 | [&#64;snakecharmer](https://github.com/urukabrian) <sub>&#64;urukabrian</sub> | **1** | 12 | <sub>Port Moresby - Papua New Guinea</sub> |
 | 148 | [Darren Michael KIla](https://github.com/darrenpp) <sub>&#64;darrenpp</sub> | **1** | 10 | <sub>Port Moresby</sub> |

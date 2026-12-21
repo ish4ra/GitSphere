@@ -5,7 +5,7 @@
 "country": {"code":"CW","name":"Curaçao","slug":"curacao"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":85,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":11,"terms":16,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":85,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":14,"terms":16,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE3MzM3Mg==","login":"BalusC","name":"Bauke Scholtz","url":"https://github.com/BalusC","avatarUrl":"https://avatars.githubusercontent.com/u/173372?s=80&v=4","followers":447,"publicRepos":17,"location":"Willemstad, Curaçao","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":2,"id":"MDQ6VXNlcjY5MjMwMDg=","login":"schroef","name":null,"url":"https://github.com/schroef","avatarUrl":"https://avatars.githubusercontent.com/u/6923008?s=80&v=4","followers":67,"publicRepos":43,"location":"Curaçao, Dutch Caribbean","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -93,8 +93,8 @@
   {"rank":84,"id":"U_kgDOD1kDZw","login":"wsueducw","name":"Western State University (WSU)","url":"https://github.com/wsueducw","avatarUrl":"https://avatars.githubusercontent.com/u/257491815?s=80&v=4","followers":0,"publicRepos":0,"location":"Western State University Cas Coraweg 105 Curaçao, Kingdom of the Netherlands Postal Code: CW0001","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":85,"id":"U_kgDODH_8jA","login":"Zenzi-Zunder","name":"Zenzi Zunder","url":"https://github.com/Zenzi-Zunder","avatarUrl":"https://avatars.githubusercontent.com/u/209714316?s=80&v=4","followers":0,"publicRepos":0,"location":"Willemstad, Curaçao","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "a3cd9329c0526f3d",
-"updatedAt": "2026-12-21T06:55:51.373Z",
+"contentHash": "90828cfe6abdea60",
+"updatedAt": "2026-12-21T09:00:04.530Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-21T06:55:51.373Z"
+"generatedAt": "2026-12-21T09:00:04.530Z"
 }

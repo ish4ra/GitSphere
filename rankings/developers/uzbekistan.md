@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 554</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -759,8 +759,8 @@
 | 125 | [Sherzod Axadov](https://github.com/SherzodAxadov2) <sub>&#64;SherzodAxadov2</sub> | **106** | 47 | <sub>Tashkent, Uzbekistan</sub> |
 | 126 | [Akbarjon](https://github.com/akbarjondev) <sub>&#64;akbarjondev</sub> | **104** | 180 | <sub>Tashkent, Uzbekistan</sub> |
 | 127 | [Rustam Tolipov](https://github.com/rustam-tolipov) <sub>&#64;rustam-tolipov</sub> | **104** | 22 | <sub>Tashkent, Tashkent, Uzbekistan</sub> |
-| 128 | [Ibrohim](https://github.com/aibrohim) <sub>&#64;aibrohim</sub> | **103** | 69 | <sub>Tashkent, Uzbekistan</sub> |
-| 129 | [Asadbek](https://github.com/Asadbek682) <sub>&#64;Asadbek682</sub> | **103** | 16 | <sub>Uzbekistan</sub> |
+| 128 | [Asadbek](https://github.com/Asadbek682) <sub>&#64;Asadbek682</sub> | **104** | 16 | <sub>Uzbekistan</sub> |
+| 129 | [Ibrohim](https://github.com/aibrohim) <sub>&#64;aibrohim</sub> | **103** | 69 | <sub>Tashkent, Uzbekistan</sub> |
 | 130 | [Izzat Khudoyberganov](https://github.com/izzat-khudoyberganov) <sub>&#64;izzat-khudoyberganov</sub> | **101** | 78 | <sub>Uzbekistan</sub> |
 | 131 | [𓊈 𝗞𝗮𝗺𝗼𝗹𝗯𝗲𝗸 𓊉](https://github.com/orgkamolbek) <sub>&#64;orgkamolbek</sub> | **101** | 20 | <sub>Uzbekistan, Xorazm, Xonqa📍</sub> |
 | 132 | [Sukhrob Khakimov](https://github.com/sukhrobkhakimov) <sub>&#64;sukhrobkhakimov</sub> | **101** | 10 | <sub>Tashkent, Uzbekistan</sub> |

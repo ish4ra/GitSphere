@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 736</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 745</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1034,10 +1034,10 @@
 | 392 | [Michael Krabbe Borregaard](https://github.com/mkborregaard) <sub>&#64;mkborregaard</sub> | **104** | 79 | <sub>Copenhagen, Denmark</sub> |
 | 393 | [Mah-d](https://github.com/mahdi-malv) <sub>&#64;mahdi-malv</sub> | **104** | 34 | <sub>Copenhagen, Denmark</sub> |
 | 394 | [Mathias Wulff](https://github.com/mathiasrw) <sub>&#64;mathiasrw</sub> | **103** | 188 | <sub>Copenhagen</sub> |
-| 395 | [Simon Ask Ulsnes](https://github.com/simonask) <sub>&#64;simonask</sub> | **103** | 63 | <sub>Copenhagen, Denmark</sub> |
-| 396 | [Simon Fredsted](https://github.com/fredsted) <sub>&#64;fredsted</sub> | **103** | 36 | <sub>Odense, Denmark</sub> |
-| 397 | [Ashley White](https://github.com/ashleydw) <sub>&#64;ashleydw</sub> | **103** | 9 | <sub>Copenhagen</sub> |
-| 398 | [Erik Krogh Kristensen](https://github.com/erik-krogh) <sub>&#64;erik-krogh</sub> | **102** | 184 | <sub>Denmark</sub> |
+| 395 | [Erik Krogh Kristensen](https://github.com/erik-krogh) <sub>&#64;erik-krogh</sub> | **103** | 184 | <sub>Denmark</sub> |
+| 396 | [Simon Ask Ulsnes](https://github.com/simonask) <sub>&#64;simonask</sub> | **103** | 63 | <sub>Copenhagen, Denmark</sub> |
+| 397 | [Simon Fredsted](https://github.com/fredsted) <sub>&#64;fredsted</sub> | **103** | 36 | <sub>Odense, Denmark</sub> |
+| 398 | [Ashley White](https://github.com/ashleydw) <sub>&#64;ashleydw</sub> | **103** | 9 | <sub>Copenhagen</sub> |
 | 399 | [Viktor Strate Kløvedal](https://github.com/viktorstrate) <sub>&#64;viktorstrate</sub> | **102** | 71 | <sub>Odense, Denmark</sub> |
 | 400 | [Derguene](https://github.com/DerXter) <sub>&#64;DerXter</sub> | **102** | 41 | <sub>Copenhagen, Denmark</sub> |
 | 401 | [Niels Liisberg](https://github.com/NielsLiisberg) <sub>&#64;NielsLiisberg</sub> | **102** | 25 | <sub>Copenhagen</sub> |
@@ -1478,7 +1478,7 @@
 | 820 | [Morten Enemark Lund](https://github.com/melund) <sub>&#64;melund</sub> | **52** | 159 | <sub>Denmark</sub> |
 | 821 | [Lars Christensen](https://github.com/larsch) <sub>&#64;larsch</sub> | **52** | 120 | <sub>Aalborg, Denmark</sub> |
 | 822 | [Anders Hansen](https://github.com/xiplias) <sub>&#64;xiplias</sub> | **52** | 103 | <sub>Copenhagen, Denmark</sub> |
-| 823 | [Kim de Vos](https://github.com/kimdv) <sub>&#64;kimdv</sub> | **52** | 62 | <sub>Aarhus, Denmark</sub> |
+| 823 | [Kim de Vos](https://github.com/kimdv) <sub>&#64;kimdv</sub> | **52** | 63 | <sub>Aarhus, Denmark</sub> |
 | 824 | [Peter Krull](https://github.com/peterkrull) <sub>&#64;peterkrull</sub> | **52** | 56 | <sub>Denmark</sub> |
 | 825 | [Mardin](https://github.com/Thecoder0012) <sub>&#64;Thecoder0012</sub> | **52** | 54 | <sub>Denmark</sub> |
 | 826 | [Ioannis Siglidis](https://github.com/ysig) <sub>&#64;ysig</sub> | **52** | 42 | <sub>Copenhagen</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,271 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,285 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

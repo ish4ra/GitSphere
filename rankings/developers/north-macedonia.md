@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 492</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 497</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1031,8 +1031,8 @@
 | 389 | [Dimitar Karadjovski](https://github.com/diischm) <sub>&#64;diischm</sub> | **8** | 13 | <sub>Skopje, North Macedonia</sub> |
 | 390 | [Vchkov Konstantin](https://github.com/KonstantinVchkov) <sub>&#64;KonstantinVchkov</sub> | **8** | 13 | <sub>Skopje, Macedonia</sub> |
 | 391 | [Nikola Sarafimov](https://github.com/nikolasarafimov) <sub>&#64;nikolasarafimov</sub> | **8** | 13 | <sub>Skopje, Macedonia</sub> |
-| 392 | [Antonio Nikoloski](https://github.com/AntonioNDev) <sub>&#64;AntonioNDev</sub> | **8** | 12 | <sub>Republic of Macedonia</sub> |
-| 393 | [Tome](https://github.com/nkvtd) <sub>&#64;nkvtd</sub> | **8** | 12 | <sub>Macedonia</sub> |
+| 392 | [Tome](https://github.com/nkvtd) <sub>&#64;nkvtd</sub> | **8** | 13 | <sub>Macedonia</sub> |
+| 393 | [Antonio Nikoloski](https://github.com/AntonioNDev) <sub>&#64;AntonioNDev</sub> | **8** | 12 | <sub>Republic of Macedonia</sub> |
 | 394 | [Stefan Todorovski](https://github.com/WoodyMKD) <sub>&#64;WoodyMKD</sub> | **8** | 12 | <sub>Skopje, Republic of Macedonia</sub> |
 | 395 | [Egzon Iseini](https://github.com/EgzonIseini) <sub>&#64;EgzonIseini</sub> | **8** | 11 | <sub>Macedonia</sub> |
 | 396 | [Nikola Janev](https://github.com/Nidzo123) <sub>&#64;Nidzo123</sub> | **8** | 11 | <sub>Macedonia</sub> |

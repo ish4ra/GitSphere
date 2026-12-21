@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 554</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -388,108 +388,108 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/Shija-cmd"><img src="https://avatars.githubusercontent.com/u/82152746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shija-cmd"><b>Shija</b></a><br><sub>&#64;Shija-cmd</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">35</td>
+<td><sub>TANZANIA</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/MrishoLukamba"><img src="https://avatars.githubusercontent.com/u/69342343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrishoLukamba"><b>Mrisho Lukamba</b></a><br><sub>&#64;MrishoLukamba</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">27</td>
 <td><sub>Dar es salaam</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/tumainimosha"><img src="https://avatars.githubusercontent.com/u/7481490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tumainimosha"><b>Tumaini Mosha</b></a><br><sub>&#64;tumainimosha</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">25</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/mrblack360"><img src="https://avatars.githubusercontent.com/u/49749184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrblack360"><b>Maswi Mussa R</b></a><br><sub>&#64;mrblack360</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">24</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/tacheraSasi"><img src="https://avatars.githubusercontent.com/u/141908385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tacheraSasi"><b>Tach</b></a><br><sub>&#64;tacheraSasi</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">292</td>
 <td><sub>Dar es salaam</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/bmbxmd-tech"><img src="https://avatars.githubusercontent.com/u/211218954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmbxmd-tech"><b>bmb tech</b></a><br><sub>&#64;bmbxmd-tech</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">17</td>
 <td><sub>Arusha Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/kadefue"><img src="https://avatars.githubusercontent.com/u/2801614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kadefue"><b>kadeghe G Fue</b></a><br><sub>&#64;kadefue</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">109</td>
 <td><sub>Morogoro, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/mrshanas"><img src="https://avatars.githubusercontent.com/u/87828025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrshanas"><b>Shanas</b></a><br><sub>&#64;mrshanas</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">58</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/yesayasoftware"><img src="https://avatars.githubusercontent.com/u/18540067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesayasoftware"><b>Yesaya Software</b></a><br><sub>&#64;yesayasoftware</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">48</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Mdsoln"><img src="https://avatars.githubusercontent.com/u/129853045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mdsoln"><b>Muddy Fakih</b></a><br><sub>&#64;Mdsoln</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">26</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/devmpemba"><img src="https://avatars.githubusercontent.com/u/105650566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devmpemba"><b>Salym Mbisse</b></a><br><sub>&#64;devmpemba</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">40</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/genie360s"><img src="https://avatars.githubusercontent.com/u/84270692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/genie360s"><b>Alex Mkwizu</b></a><br><sub>&#64;genie360s</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">53</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/chaliiwaui"><img src="https://avatars.githubusercontent.com/u/22730819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chaliiwaui"><b>Chalii wa UI</b></a><br><sub>&#64;chaliiwaui</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">46</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Juma-creator"><img src="https://avatars.githubusercontent.com/u/85199024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juma-creator"><b>Ariel369369</b></a><br><sub>&#64;Juma-creator</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">19</td>
 <td><sub>Tanzania, Tanga, Lushoto.</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/AmaniShayo"><img src="https://avatars.githubusercontent.com/u/90093833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmaniShayo"><b>Shedrack Shayo</b></a><br><sub>&#64;AmaniShayo</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">16</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/Shija-cmd"><img src="https://avatars.githubusercontent.com/u/82152746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shija-cmd"><b>Shija</b></a><br><sub>&#64;Shija-cmd</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">35</td>
-<td><sub>TANZANIA</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -776,9 +776,9 @@
 | 142 | [Joseph Makwaya](https://github.com/astrojose) <sub>&#64;astrojose</sub> | **50** | 78 | <sub>Tanzania</sub> |
 | 143 | [Abubakary Kowero](https://github.com/abuyako) <sub>&#64;abuyako</sub> | **50** | 63 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 144 | [Benedict Steven](https://github.com/bmsteven) <sub>&#64;bmsteven</sub> | **50** | 50 | <sub>Tanzania</sub> |
-| 145 | [Oscar Olotu](https://github.com/Olaw2jr) <sub>&#64;Olaw2jr</sub> | **49** | 202 | <sub>Tanzania</sub> |
-| 146 | [Novath Thomas](https://github.com/pro-cms) <sub>&#64;pro-cms</sub> | **49** | 171 | <sub>TANZANIA</sub> |
-| 147 | [Gloria Robinson](https://github.com/Gloria-Robinson) <sub>&#64;Gloria-Robinson</sub> | **49** | 27 | <sub>Tanzania</sub> |
+| 145 | [Gloria Robinson](https://github.com/Gloria-Robinson) <sub>&#64;Gloria-Robinson</sub> | **50** | 27 | <sub>Tanzania</sub> |
+| 146 | [Oscar Olotu](https://github.com/Olaw2jr) <sub>&#64;Olaw2jr</sub> | **49** | 202 | <sub>Tanzania</sub> |
+| 147 | [Novath Thomas](https://github.com/pro-cms) <sub>&#64;pro-cms</sub> | **49** | 171 | <sub>TANZANIA</sub> |
 | 148 | [Geofrey Kivaru](https://github.com/gxvr) <sub>&#64;gxvr</sub> | **48** | 56 | <sub>Dar es salaam, Tanzania</sub> |
 | 149 | [George Raphael](https://github.com/george-raphael) <sub>&#64;george-raphael</sub> | **48** | 43 | <sub>Mbeya, Tanzania</sub> |
 | 150 | [Emmanuel E. Tweve](https://github.com/tweve09) <sub>&#64;tweve09</sub> | **48** | 21 | <sub>Tanzania</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/nodech"><img src="https://avatars.githubusercontent.com/u/1651122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nodech"><b>Nodar Chkuaselidze</b></a><br><sub>&#64;nodech</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">187</td>
+<td align="right">188</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
@@ -812,7 +812,7 @@
 | 178 | [Oleg Veschin](https://github.com/veschin) <sub>&#64;veschin</sub> | **50** | 33 | <sub>Georgia, Tbilisi</sub> |
 | 179 | [Konstantine Datunishvili](https://github.com/KostaD02) <sub>&#64;KostaD02</sub> | **50** | 27 | <sub>Georgia, Tbilisi</sub> |
 | 180 | [Iuri Jikidze](https://github.com/ijiki16) <sub>&#64;ijiki16</sub> | **49** | 46 | <sub>Georgia, Tbilisi</sub> |
-| 181 | [Giorgi TGIO Tabatadze](https://github.com/TGIO) <sub>&#64;TGIO</sub> | **49** | 8 | <sub>Tbilisi, Georgia</sub> |
+| 181 | [Giorgi TGIO Tabatadze](https://github.com/TGIO) <sub>&#64;TGIO</sub> | **48** | 8 | <sub>Tbilisi, Georgia</sub> |
 | 182 | [David Shergilashvili](https://github.com/DShergilashvili) <sub>&#64;DShergilashvili</sub> | **48** | 6 | <sub>TBILISI,GEORGIA</sub> |
 | 183 | [Georgy](https://github.com/thecmdguy) <sub>&#64;thecmdguy</sub> | **48** | 5 | <sub>Tbilisi, Georgia</sub> |
 | 184 | [haxscramper](https://github.com/haxscramper) <sub>&#64;haxscramper</sub> | **47** | 54 | <sub>Tbilisi, Georgia</sub> |

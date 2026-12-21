@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
+| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 381</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/rolandeke"><img src="https://avatars.githubusercontent.com/u/47756447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rolandeke"><b>Chinedum Roland Eke</b></a><br><sub>&#64;rolandeke</sub></td>
 <td align="right"><b>38</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
@@ -917,8 +917,8 @@
 | 275 | [senjoemunu](https://github.com/SENJOEMUNU) <sub>&#64;SENJOEMUNU</sub> | **2** | 0 | <sub>sierra leone</sub> |
 | 276 | [Mohamed Yankson Sankoh](https://github.com/syankson) <sub>&#64;syankson</sub> | **2** | 0 | <sub>Sierra Leone</sub> |
 | 277 | [Fatimah](https://github.com/Timah1999) <sub>&#64;Timah1999</sub> | **2** | 0 | <sub>Sierra leone, freetown</sub> |
-| 278 | [Ayorinde John](https://github.com/giantfoe) <sub>&#64;giantfoe</sub> | **1** | 49 | <sub>Freetown Sierra Leone</sub> |
-| 279 | [Mohamed Kortu Konneh](https://github.com/konneh-hub) <sub>&#64;konneh-hub</sub> | **1** | 49 | <sub>Sierra Leone</sub> |
+| 278 | [Mohamed Kortu Konneh](https://github.com/konneh-hub) <sub>&#64;konneh-hub</sub> | **1** | 50 | <sub>Sierra Leone</sub> |
+| 279 | [Ayorinde John](https://github.com/giantfoe) <sub>&#64;giantfoe</sub> | **1** | 49 | <sub>Freetown Sierra Leone</sub> |
 | 280 | [pessima&#95;au](https://github.com/pessima-au) <sub>&#64;pessima-au</sub> | **1** | 37 | <sub>Freetown, Sierra Leone</sub> |
 | 281 | [Peter Daniel Chadda Turay](https://github.com/Don-Chadda) <sub>&#64;Don-Chadda</sub> | **1** | 33 | <sub>Freetown, Sierra Leone</sub> |
 | 282 | [Michael L. Bangura](https://github.com/micdev123) <sub>&#64;micdev123</sub> | **1** | 31 | <sub>Freetown, Sierra Leone</sub> |

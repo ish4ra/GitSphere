@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:51:30.735Z",
 "terms": {"count":86,"fingerprint":"86:2f9cacc1"},
-"termIndex": 22,
+"termIndex": 24,
 "specIndex": 0,
-"active": {"term":"Abomey","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T05:51:33.652Z","stats":{"pages":2}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":210,"pages":159,"accounts":3686},
-"updatedAt": "2026-12-21T05:51:33.652Z"
+"stats": {"requests":216,"pages":165,"accounts":3826},
+"updatedAt": "2026-12-21T08:37:36.892Z"
 }

@@ -6,9 +6,9 @@
 "terms": {"count":115,"fingerprint":"115:624078a2"},
 "termIndex": 2,
 "specIndex": 0,
-"active": {"term":"Cameroun","kind":"users","queue":[{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T20:35:51.680Z","stats":{"splits":24,"leaves":24,"pages":25}},
+"active": {"term":"Cameroun","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T20:35:51.680Z","stats":{"splits":26,"leaves":25,"pages":29}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":207,"pages":153,"accounts":5235},
+"stats": {"requests":213,"pages":157,"accounts":5419},
 "updatedAt": "2026-12-18T20:35:51.680Z"
 }

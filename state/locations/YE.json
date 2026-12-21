@@ -6,9 +6,9 @@
 "terms": {"count":131,"fingerprint":"131:b1d33c80"},
 "termIndex": 31,
 "specIndex": 0,
-"active": {"term":"Sana'a","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-20T20:21:23.675Z","stats":{"pages":8}},
+"active": {"term":"Sana'a","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-20T20:21:23.675Z","stats":{"pages":14}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":204,"pages":174,"accounts":4702},
+"stats": {"requests":210,"pages":180,"accounts":5002},
 "updatedAt": "2026-12-20T20:21:23.675Z"
 }
