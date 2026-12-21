@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 793</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 400</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 793</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 401</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kemalstudio"><b>Kemal Atayev</b></a><br><sub>&#64;Kemalstudio</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">27</td>
 <td><sub>Turkmenistan / Ashgabat</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/evgeniy-dammer"><img src="https://avatars.githubusercontent.com/u/57175456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evgeniy-dammer"><b>Evgeniy Dammer</b></a><br><sub>&#64;evgeniy-dammer</sub></td>
-<td align="right"><b>162</b></td>
+<td align="right"><b>161</b></td>
 <td align="right">46</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazchollaev"><b>Oraznyýaz Çollaýew</b></a><br><sub>&#64;orazchollaev</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">18</td>
 <td><sub>Turkmenistan, Ashgabat</sub></td>
 </tr>
@@ -94,17 +94,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/Atamyrat2005"><img src="https://avatars.githubusercontent.com/u/111558815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atamyrat2005"><b>ᴀᴛᴀᴍʏʀᴀᴛ</b></a><br><sub>&#64;Atamyrat2005</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">16</td>
+<td><sub>Ashgabat/Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/hypergadam"><img src="https://avatars.githubusercontent.com/u/165657997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hypergadam"><b>Gadam Jumayev</b></a><br><sub>&#64;hypergadam</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">83</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/Atamyrat2005"><img src="https://avatars.githubusercontent.com/u/111558815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atamyrat2005"><b>ᴀᴛᴀᴍʏʀᴀᴛ</b></a><br><sub>&#64;Atamyrat2005</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">16</td>
-<td><sub>Ashgabat/Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/MerlinEmris"><img src="https://avatars.githubusercontent.com/u/24506754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerlinEmris"><b>Merdan Chariyarov</b></a><br><sub>&#64;MerlinEmris</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">26</td>
-<td><sub>Ashgabat</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/ezzhood"><img src="https://avatars.githubusercontent.com/u/82883090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezzhood"><b>Eziz</b></a><br><sub>&#64;ezzhood</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">23</td>
 <td><sub>Ashgabat,Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/MerlinEmris"><img src="https://avatars.githubusercontent.com/u/24506754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerlinEmris"><b>Merdan Chariyarov</b></a><br><sub>&#64;MerlinEmris</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">26</td>
+<td><sub>Ashgabat</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -325,24 +325,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/sgandymov"><img src="https://avatars.githubusercontent.com/u/76649675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgandymov"><b>Selim Gandymov</b></a><br><sub>&#64;sgandymov</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">3</td>
-<td><sub>Turkmenistan, Ashgabat</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/Vatiba"><img src="https://avatars.githubusercontent.com/u/69196519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vatiba"><b>Bezirgen</b></a><br><sub>&#64;Vatiba</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">53</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/nyansterowo"><img src="https://avatars.githubusercontent.com/u/49908303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyansterowo"><b>Данил Бездушный</b></a><br><sub>&#64;nyansterowo</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">3</td>
 <td><sub>Turkmenistan, Ashabat</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/sgandymov"><img src="https://avatars.githubusercontent.com/u/76649675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgandymov"><b>Selim Gandymov</b></a><br><sub>&#64;sgandymov</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">3</td>
+<td><sub>Turkmenistan, Ashgabat</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>

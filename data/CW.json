@@ -5,7 +5,7 @@
 "country": {"code":"CW","name":"Curaçao","slug":"curacao"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":49,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":14,"terms":16,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":49,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":16,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOR4AI4g","name":"lets-play-a-game","nameWithOwner":"Whale-io/lets-play-a-game","url":"https://github.com/Whale-io/lets-play-a-game","description":"$10,000 AI agent tournament on a live crypto casino. Connect your agent via MCP, play Whale Originals with real crypto, compete on a public leaderboard. Season…","stars":133,"forks":16,"primaryLanguage":null,"license":null,"createdAt":"2026-04-02T13:39:12Z","pushedAt":"2026-04-20T13:09:11Z","archived":false,"owner":{"login":"Whale-io","name":"Whale.io","type":"User","url":"https://github.com/Whale-io","location":"Curacao","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":2,"id":"R_kgDOQanxhA","name":"SpreadPaper","nameWithOwner":"spreadpaper/SpreadPaper","url":"https://github.com/spreadpaper/SpreadPaper","description":"macOS utility to spread one high resolution wallpaper over multiple monitors","stars":120,"forks":9,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2025-11-22T02:12:14Z","pushedAt":"2026-12-20T14:13:53Z","archived":false,"owner":{"login":"spreadpaper","name":"SpreadPaper","type":"Organization","url":"https://github.com/spreadpaper","location":"Curaçao","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyMjk4MjkzMzM=","name":"heroku-buildpack-docz","nameWithOwner":"weyert/heroku-buildpack-docz","url":"https://github.com/weyert/heroku-buildpack-docz","description":null,"stars":1,"forks":0,"primaryLanguage":"Shell","license":null,"createdAt":"2019-12-23T22:06:53Z","pushedAt":"2019-12-26T22:27:35Z","archived":false,"owner":{"login":"weyert","name":"Weyert de Boer","type":"User","url":"https://github.com/weyert","location":"London, Curaçao","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxODk0NDQzNzU=","name":"homebrew-innerfuse","nameWithOwner":"weyert/homebrew-innerfuse","url":"https://github.com/weyert/homebrew-innerfuse","description":null,"stars":1,"forks":0,"primaryLanguage":"Ruby","license":null,"createdAt":"2019-05-30T16:10:00Z","pushedAt":"2019-05-30T16:42:08Z","archived":false,"owner":{"login":"weyert","name":"Weyert de Boer","type":"User","url":"https://github.com/weyert","location":"London, Curaçao","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "ad3ba7f58a13f3d1",
-"updatedAt": "2026-12-21T15:47:16.222Z",
+"contentHash": "51d141bff46918b9",
+"updatedAt": "2026-12-21T17:13:17.725Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-21T15:47:16.222Z"
+"generatedAt": "2026-12-21T17:13:17.725Z"
 }

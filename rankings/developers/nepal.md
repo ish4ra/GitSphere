@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 674</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/prabinpanta0"><img src="https://avatars.githubusercontent.com/u/87630026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prabinpanta0"><b>Prabin Panta</b></a><br><sub>&#64;prabinpanta0</sub></td>
-<td align="right"><b>558</b></td>
+<td align="right"><b>563</b></td>
 <td align="right">60</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/prabhashj07"><img src="https://avatars.githubusercontent.com/u/76786287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prabhashj07"><b>Prabhash Kumar Jha</b></a><br><sub>&#64;prabhashj07</sub></td>
-<td align="right"><b>548</b></td>
+<td align="right"><b>547</b></td>
 <td align="right">51</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>

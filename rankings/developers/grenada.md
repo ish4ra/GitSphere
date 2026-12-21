@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 410</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 412</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1067,10 +1067,10 @@
 | 425 | [Juan Manuel Lopez Castro](https://github.com/juanmaLC) <sub>&#64;juanmaLC</sub> | **6** | 8 | <sub>Granada</sub> |
 | 426 | [JuanMa](https://github.com/WanManolo) <sub>&#64;WanManolo</sub> | **6** | 8 | <sub>Granada</sub> |
 | 427 | [David Jesús Pérez Rubiales](https://github.com/Davidj231996) <sub>&#64;Davidj231996</sub> | **6** | 7 | <sub>Granada</sub> |
-| 428 | [Jorge Doña](https://github.com/Jorge-Dona) <sub>&#64;Jorge-Dona</sub> | **6** | 7 | <sub>Granada</sub> |
-| 429 | [Pablo Blanco López](https://github.com/BlancoPablo010) <sub>&#64;BlancoPablo010</sub> | **6** | 6 | <sub>Granada</sub> |
-| 430 | [Antonio Sánchez Alcaraz](https://github.com/ChinChainis) <sub>&#64;ChinChainis</sub> | **6** | 6 | <sub>Granada</sub> |
-| 431 | [Jose Cruz](https://github.com/jcruzlp) <sub>&#64;jcruzlp</sub> | **6** | 6 | <sub>Granada</sub> |
+| 428 | [Jose Cruz](https://github.com/jcruzlp) <sub>&#64;jcruzlp</sub> | **6** | 7 | <sub>Granada</sub> |
+| 429 | [Jorge Doña](https://github.com/Jorge-Dona) <sub>&#64;Jorge-Dona</sub> | **6** | 7 | <sub>Granada</sub> |
+| 430 | [Pablo Blanco López](https://github.com/BlancoPablo010) <sub>&#64;BlancoPablo010</sub> | **6** | 6 | <sub>Granada</sub> |
+| 431 | [Antonio Sánchez Alcaraz](https://github.com/ChinChainis) <sub>&#64;ChinChainis</sub> | **6** | 6 | <sub>Granada</sub> |
 | 432 | [Miguel Ibáñez](https://github.com/miguelibagar) <sub>&#64;miguelibagar</sub> | **6** | 6 | <sub>Granada</sub> |
 | 433 | [Victor Padi](https://github.com/vpadi) <sub>&#64;vpadi</sub> | **6** | 5 | <sub>Granada</sub> |
 | 434 | [MARIA](https://github.com/MariaOcete) <sub>&#64;MariaOcete</sub> | **6** | 4 | <sub>GRANADA</sub> |

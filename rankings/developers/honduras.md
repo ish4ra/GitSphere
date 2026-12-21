@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 545</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/ab22"><img src="https://avatars.githubusercontent.com/u/1020597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ab22"><b>Abelardo Mendoza</b></a><br><sub>&#64;ab22</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">37</td>
 <td><sub>Puerto Cortés, Honduras</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,762 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 37 of 111 in round 1.
+- **Location discovery:** term 40 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

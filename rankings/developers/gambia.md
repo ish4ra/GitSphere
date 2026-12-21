@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><a href="https://github.com/fattyomar240"><img src="https://avatars.githubusercontent.com/u/277460808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fattyomar240"><b>Omar Fatty</b></a><br><sub>&#64;fattyomar240</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><sub>The Gambia 🇬🇲</sub></td>
 </tr>
 <tr>
@@ -1118,7 +1118,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 442 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 103 of 108 in round 1.
+- **Location discovery:** term 106 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

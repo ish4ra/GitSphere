@@ -215,6 +215,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/Coinetic-AI-Security"><img src="https://avatars.githubusercontent.com/u/353310906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coinetic-AI-Security"><b>Coinetic AI Security - Windows Firewall Manager</b></a><br><sub>&#64;Coinetic-AI-Security · 0 followers</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">84</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/ukhan717"><img src="https://avatars.githubusercontent.com/u/16636313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ukhan717"><b>u.khan</b></a><br><sub>&#64;ukhan717 · 2 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">93</td>
@@ -223,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/xenok69"><img src="https://avatars.githubusercontent.com/u/97119602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xenok69"><b>xenok1</b></a><br><sub>&#64;xenok69 · 4 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">89</td>
@@ -232,31 +241,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
-<td><a href="https://github.com/Coinetic-AI-Security"><img src="https://avatars.githubusercontent.com/u/353310906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coinetic-AI-Security"><b>Coinetic AI Security - Windows Firewall Manager</b></a><br><sub>&#64;Coinetic-AI-Security · 0 followers</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">77</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">25</td>
-<td><a href="https://github.com/danheron"><img src="https://avatars.githubusercontent.com/u/51314385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danheron"><b>Dan Heron</b></a><br><sub>&#64;danheron · 30 followers</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">63</td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">8</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/shakespear95"><img src="https://avatars.githubusercontent.com/u/59427923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakespear95"><b>Shakespear Samu</b></a><br><sub>&#64;shakespear95 · 31 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">69</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/danheron"><img src="https://avatars.githubusercontent.com/u/51314385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danheron"><b>Dan Heron</b></a><br><sub>&#64;danheron · 30 followers</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">53</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -991,7 +991,7 @@
 | 5 | [Philipp H. Gerber](https://github.com/PhilippHGerber) <sub>&#64;PhilippHGerber</sub> | **13** | #7 |
 | 6 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **9** | #2 |
 | 7 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **9** | #9 |
-| 8 | [Dan Heron](https://github.com/danheron) <sub>&#64;danheron</sub> | **8** | #25 |
+| 8 | [Dan Heron](https://github.com/danheron) <sub>&#64;danheron</sub> | **8** | #26 |
 | 9 | [gufertum](https://github.com/gufertum) <sub>&#64;gufertum</sub> | **8** | #46 |
 | 10 | [Meret](https://github.com/meretracz) <sub>&#64;meretracz</sub> | **8** | #52 |
 

@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/YaogoGerard"><img src="https://avatars.githubusercontent.com/u/128920696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaogoGerard"><b>Gérard Windpagnangdé YAOGO</b></a><br><sub>&#64;YaogoGerard · 15 followers</sub></td>
+<td><a href="https://github.com/YaogoGerard"><img src="https://avatars.githubusercontent.com/u/128920696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaogoGerard"><b>Gérard Windpagnangdé YAOGO</b></a><br><sub>&#64;YaogoGerard · 16 followers</sub></td>
 <td align="right"><b>841</b></td>
 <td align="right">785</td>
 <td align="right">37</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/mareaugustin"><img src="https://avatars.githubusercontent.com/u/148946708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareaugustin"><b>Augustin Maré MILLOGO</b></a><br><sub>&#64;mareaugustin · 8 followers</sub></td>
+<td><a href="https://github.com/mareaugustin"><img src="https://avatars.githubusercontent.com/u/148946708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareaugustin"><b>Augustin Maré MILLOGO</b></a><br><sub>&#64;mareaugustin · 9 followers</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">110</td>
 <td align="right">5</td>
@@ -1446,7 +1446,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 839 of 1,056 discovered developers (217 awaiting measurement).
+- **Measured:** 842 of 1,056 discovered developers (214 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 97 of 115 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 440</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,16 +339,16 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Xavier308"><img src="https://avatars.githubusercontent.com/u/43318400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xavier308"><b>Xavier J. Cruz</b></a><br><sub>&#64;Xavier308</sub></td>
+<td><a href="https://github.com/elving"><img src="https://avatars.githubusercontent.com/u/476733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elving"><b>Elving Rodríguez</b></a><br><sub>&#64;elving</sub></td>
 <td align="right"><b>55</b></td>
-<td align="right">37</td>
+<td align="right">28</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/elving"><img src="https://avatars.githubusercontent.com/u/476733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elving"><b>Elving Rodríguez</b></a><br><sub>&#64;elving</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">28</td>
+<td><a href="https://github.com/Xavier308"><img src="https://avatars.githubusercontent.com/u/43318400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xavier308"><b>Xavier J. Cruz</b></a><br><sub>&#64;Xavier308</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">37</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>

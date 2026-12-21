@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>142</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>142</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
 
 </div>
 
@@ -117,27 +117,27 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/coylemichael"><img src="https://avatars.githubusercontent.com/u/10013544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coylemichael"><b>Michael Coyle</b></a><br><sub>&#64;coylemichael · 3 followers</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">336</td>
-<td align="right">32</td>
+<td align="right"><b>471</b></td>
+<td align="right">426</td>
+<td align="right">38</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/jamesharrison2005"><img src="https://avatars.githubusercontent.com/u/170635632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesharrison2005"><b>James Harrison</b></a><br><sub>&#64;jamesharrison2005 · 2 followers</sub></td>
-<td align="right"><b>344</b></td>
-<td align="right">299</td>
-<td align="right">31</td>
+<td><a href="https://github.com/tjagithub"><img src="https://avatars.githubusercontent.com/u/11947730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tjagithub"><b>TJ. Appleby</b></a><br><sub>&#64;tjagithub · 2 followers</sub></td>
+<td align="right"><b>349</b></td>
+<td align="right">328</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/tjagithub"><img src="https://avatars.githubusercontent.com/u/11947730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tjagithub"><b>TJ. Appleby</b></a><br><sub>&#64;tjagithub · 2 followers</sub></td>
-<td align="right"><b>343</b></td>
-<td align="right">323</td>
-<td align="right">4</td>
+<td><a href="https://github.com/jamesharrison2005"><img src="https://avatars.githubusercontent.com/u/170635632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesharrison2005"><b>James Harrison</b></a><br><sub>&#64;jamesharrison2005 · 2 followers</sub></td>
+<td align="right"><b>344</b></td>
+<td align="right">299</td>
+<td align="right">31</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -994,8 +994,8 @@
 | 6 | [MDysangco](https://github.com/MDysangco) <sub>&#64;MDysangco</sub> | **54** | #23 |
 | 7 | [Matt Wilson](https://github.com/mattwilson02) <sub>&#64;mattwilson02</sub> | **48** | #17 |
 | 8 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **43** | #5 |
-| 9 | [Dan Stacey](https://github.com/stacedan) <sub>&#64;stacedan</sub> | **36** | #24 |
-| 10 | [Eamon McKiernan](https://github.com/EamonMcKiernan05) <sub>&#64;EamonMcKiernan05</sub> | **33** | #14 |
+| 9 | [Michael Coyle](https://github.com/coylemichael) <sub>&#64;coylemichael</sub> | **38** | #11 |
+| 10 | [Dan Stacey](https://github.com/stacedan) <sub>&#64;stacedan</sub> | **36** | #24 |
 
 </details>
 

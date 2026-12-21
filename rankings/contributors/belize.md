@@ -242,18 +242,18 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/richyburgos"><img src="https://avatars.githubusercontent.com/u/30419194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richyburgos"><b>Richard A. Burgos</b></a><br><sub>&#64;richyburgos · 0 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">64</td>
+<td><a href="https://github.com/daphnestewart"><img src="https://avatars.githubusercontent.com/u/95184352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daphnestewart"><b>Daphne Stewart</b></a><br><sub>&#64;daphnestewart · 2 followers</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">67</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/daphnestewart"><img src="https://avatars.githubusercontent.com/u/95184352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daphnestewart"><b>Daphne Stewart</b></a><br><sub>&#64;daphnestewart · 2 followers</sub></td>
+<td><a href="https://github.com/richyburgos"><img src="https://avatars.githubusercontent.com/u/30419194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richyburgos"><b>Richard A. Burgos</b></a><br><sub>&#64;richyburgos · 0 followers</sub></td>
 <td align="right"><b>65</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

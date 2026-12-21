@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 601</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,21 +32,21 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rakviyem"><img src="https://avatars.githubusercontent.com/u/205751150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakviyem"><b>probably a starscream fan</b></a><br><sub>&#64;rakviyem</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>488</b></td>
 <td align="right">1</td>
 <td><sub>always (semi) near the bakery or the transforme…</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/AvineDev"><img src="https://avatars.githubusercontent.com/u/133253126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AvineDev"><b>Avine Dev</b></a><br><sub>&#64;AvineDev</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>462</b></td>
 <td align="right">8</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Houessou1"><img src="https://avatars.githubusercontent.com/u/111100989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Houessou1"><b>François-Xavier ALLA HOUESSOU</b></a><br><sub>&#64;Houessou1</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>453</b></td>
 <td align="right">11</td>
 <td><sub>Benin 🇧🇯</sub></td>
 </tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,617 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 24 of 86 in round 1.
+- **Location discovery:** term 27 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

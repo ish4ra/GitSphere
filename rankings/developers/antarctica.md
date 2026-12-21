@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/crse"><img src="https://avatars.githubusercontent.com/u/8639337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crse"><b>crse</b></a><br><sub>&#64;crse</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">44</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/r4sas"><img src="https://avatars.githubusercontent.com/u/7023612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r4sas"><b>R4SAS</b></a><br><sub>&#64;r4sas</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">54</td>
 <td><sub>Vostok Station, Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/crse"><img src="https://avatars.githubusercontent.com/u/8639337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crse"><b>crse</b></a><br><sub>&#64;crse</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">44</td>
+<td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><a href="https://github.com/shreeshiv"><img src="https://avatars.githubusercontent.com/u/22559884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shreeshiv"><b>Shreeshiv Patel</b></a><br><sub>&#64;shreeshiv</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

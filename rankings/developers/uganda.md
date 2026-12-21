@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 562</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 565</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ConradPB"><img src="https://avatars.githubusercontent.com/u/6654866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ConradPB"><b>Conrad P.B</b></a><br><sub>&#64;ConradPB</sub></td>
-<td align="right"><b>546</b></td>
+<td align="right"><b>551</b></td>
 <td align="right">56</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/ABAASA-BYOONA"><img src="https://avatars.githubusercontent.com/u/205238180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABAASA-BYOONA"><b>ABAASA</b></a><br><sub>&#64;ABAASA-BYOONA</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>527</b></td>
 <td align="right">17</td>
 <td><sub>kampala</sub></td>
 </tr>

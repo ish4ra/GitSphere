@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 740</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 743</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -438,8 +438,8 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/mmalmi"><img src="https://avatars.githubusercontent.com/u/2116445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmalmi"><b>Martti Malmi</b></a><br><sub>&#64;mmalmi</sub></td>
-<td align="right"><b>510</b></td>
-<td align="right">144</td>
+<td align="right"><b>511</b></td>
+<td align="right">146</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/Gekkio"><img src="https://avatars.githubusercontent.com/u/94033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gekkio"><b>Joonas Javanainen</b></a><br><sub>&#64;Gekkio</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">73</td>
 <td><sub>Espoo, Finland</sub></td>
 </tr>
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,261 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,272 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

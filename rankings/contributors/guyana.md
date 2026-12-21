@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/leandrejack-afk"><img src="https://avatars.githubusercontent.com/u/252331794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandrejack-afk"><b>Leandre Jack</b></a><br><sub>&#64;leandrejack-afk · 0 followers</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">59</td>
+<td align="right"><b>84</b></td>
+<td align="right">60</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/xylentxp"><img src="https://avatars.githubusercontent.com/u/252292235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xylentxp"><b>Prince</b></a><br><sub>&#64;xylentxp · 0 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">61</td>
+<td align="right"><b>74</b></td>
+<td align="right">63</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC · 531 followers</sub></td>
+<td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC · 533 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">58</td>
 <td align="right">0</td>

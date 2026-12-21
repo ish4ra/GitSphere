@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 449</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 450</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1078,8 +1078,8 @@
 | 436 | [Mohammad Alrashed](https://github.com/DatariusAI) <sub>&#64;DatariusAI</sub> | **2** | 48 | <sub>Kuwait</sub> |
 | 437 | [Yusrana Yoosuff](https://github.com/yusrana-y) <sub>&#64;yusrana-y</sub> | **2** | 48 | <sub>Kuwait</sub> |
 | 438 | [Vladimir Petrov](https://github.com/WolframPRO) <sub>&#64;WolframPRO</sub> | **2** | 40 | <sub>Kuwait</sub> |
-| 439 | [Anas-Qasem](https://github.com/Anas-Qasem) <sub>&#64;Anas-Qasem</sub> | **2** | 35 | <sub>Kuwait</sub> |
-| 440 | [Abdulaziz Alsheehah](https://github.com/alsheha88) <sub>&#64;alsheha88</sub> | **2** | 34 | <sub>Kuwait</sub> |
+| 439 | [Abdulaziz Alsheehah](https://github.com/alsheha88) <sub>&#64;alsheha88</sub> | **2** | 35 | <sub>Kuwait</sub> |
+| 440 | [Anas-Qasem](https://github.com/Anas-Qasem) <sub>&#64;Anas-Qasem</sub> | **2** | 35 | <sub>Kuwait</sub> |
 | 441 | [Saleh](https://github.com/IMNOTXS) <sub>&#64;IMNOTXS</sub> | **2** | 33 | <sub>kuwait</sub> |
 | 442 | [Alamenium](https://github.com/alamenium) <sub>&#64;alamenium</sub> | **2** | 28 | <sub>Kuwait</sub> |
 | 443 | [Murtaza Haveliwala](https://github.com/murtazahaveliwala) <sub>&#64;murtazahaveliwala</sub> | **2** | 28 | <sub>Kuwait</sub> |

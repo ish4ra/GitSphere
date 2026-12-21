@@ -233,6 +233,15 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/ABAKAR5"><img src="https://avatars.githubusercontent.com/u/190851678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABAKAR5"><b>ABAKAR MAHAMAT BRAHIM</b></a><br><sub>&#64;ABAKAR5 · 7 followers</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">62</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/jethro-dev235"><img src="https://avatars.githubusercontent.com/u/283422151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jethro-dev235"><b>BAOLEDJI DINGAM JETHRO</b></a><br><sub>&#64;jethro-dev235 · 8 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">56</td>
@@ -241,18 +250,9 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
-<td><a href="https://github.com/ABAKAR5"><img src="https://avatars.githubusercontent.com/u/190851678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABAKAR5"><b>ABAKAR MAHAMAT BRAHIM</b></a><br><sub>&#64;ABAKAR5 · 7 followers</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">60</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">26</td>
 <td><a href="https://github.com/OumarChabakaOusmane"><img src="https://avatars.githubusercontent.com/u/193067076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OumarChabakaOusmane"><b>oumar chabaka ousmane</b></a><br><sub>&#64;OumarChabakaOusmane · 2 followers</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">62</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 616</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 617</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/techwithtim"><img src="https://avatars.githubusercontent.com/u/35348871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techwithtim"><b>Tim Ruscica</b></a><br><sub>&#64;techwithtim</sub></td>
-<td align="right"><b>25,334</b></td>
+<td align="right"><b>25,335</b></td>
 <td align="right">234</td>
 <td><sub>Dubai</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/Mubashir12392"><img src="https://avatars.githubusercontent.com/u/120396334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubashir12392"><b>Muhammad Mubashir</b></a><br><sub>&#64;Mubashir12392</sub></td>
-<td align="right"><b>496</b></td>
+<td align="right"><b>502</b></td>
 <td align="right">25</td>
 <td><sub>Abu Dhabi, Abu Dhabi Emirate, United Arab Emira…</sub></td>
 </tr>
@@ -327,13 +327,13 @@
 <td align="right">44</td>
 <td><a href="https://github.com/guilyx"><img src="https://avatars.githubusercontent.com/u/43545812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guilyx"><b>Erwin L.</b></a><br><sub>&#64;guilyx</sub></td>
 <td align="right"><b>479</b></td>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><sub>UAE</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/christyjacob4"><img src="https://avatars.githubusercontent.com/u/20852629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christyjacob4"><b>Christy Jacob</b></a><br><sub>&#64;christyjacob4</sub></td>
-<td align="right"><b>474</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">35</td>
 <td><sub>Abu Dhabi</sub></td>
 </tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><a href="https://github.com/poppinlp"><img src="https://avatars.githubusercontent.com/u/1970625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poppinlp"><b>PoppinL</b></a><br><sub>&#64;poppinlp</sub></td>
-<td align="right"><b>290</b></td>
+<td align="right"><b>289</b></td>
 <td align="right">80</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>

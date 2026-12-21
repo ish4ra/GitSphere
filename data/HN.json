@@ -5,7 +5,7 @@
 "country": {"code":"HN","name":"Honduras","slug":"honduras"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":77,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":37,"terms":111,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":77,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":40,"terms":111,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOIgA-pQ","name":"rippleui","nameWithOwner":"Siumauricio/rippleui","url":"https://github.com/Siumauricio/rippleui","description":"Clean, modern and beautiful Tailwind CSS components.","stars":1042,"forks":44,"primaryLanguage":"CSS","license":{"spdxId":"MIT"},"createdAt":"2022-11-25T07:44:26Z","pushedAt":"2023-07-30T22:44:49Z","archived":false,"owner":{"login":"Siumauricio","name":"Mauricio Siu","type":"User","url":"https://github.com/Siumauricio","location":"Honduras, San Pedro Sula","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOIBwLxA","name":"nextui-dashboard-template","nameWithOwner":"Siumauricio/nextui-dashboard-template","url":"https://github.com/Siumauricio/nextui-dashboard-template","description":"Dashboard starter using NextUI V2 and Nextjs.","stars":822,"forks":161,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-09-19T21:48:54Z","pushedAt":"2024-08-05T16:18:13Z","archived":false,"owner":{"login":"Siumauricio","name":"Mauricio Siu","type":"User","url":"https://github.com/Siumauricio","location":"Honduras, San Pedro Sula","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxODU2ODk1MjY=","name":"ShinyPrismApp","nameWithOwner":"dansiegel/ShinyPrismApp","url":"https://github.com/dansiegel/ShinyPrismApp","description":"The demo app created on my live stream https://twitch.tv/dansiegel","stars":7,"forks":3,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2019-05-08T22:50:04Z","pushedAt":"2019-05-08T22:50:49Z","archived":false,"owner":{"login":"dansiegel","name":"Dan Siegel","type":"User","url":"https://github.com/dansiegel","location":"Roatan, Honduras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNjEyNDEzODg=","name":"dde-appknitter","nameWithOwner":"Dziban-dev/dde-appknitter","url":"https://github.com/Dziban-dev/dde-appknitter","description":"Start a .desktop file wizard from the rick click manu. to create icon launchers for your executables (appimages, shell scripts, binaries etc) | Deepin V20 and…","stars":7,"forks":3,"primaryLanguage":"Shell","license":{"spdxId":"AGPL-3.0"},"createdAt":"2020-05-04T16:43:52Z","pushedAt":"2020-05-09T01:46:55Z","archived":false,"owner":{"login":"Dziban-dev","name":"Dziban.dev","type":"User","url":"https://github.com/Dziban-dev","location":"Honduras","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "a341d45946ba6f59",
-"updatedAt": "2026-12-21T15:47:16.222Z",
+"contentHash": "0c8a4dedb4924fb0",
+"updatedAt": "2026-12-21T17:13:17.725Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-21T15:47:16.222Z"
+"generatedAt": "2026-12-21T17:13:17.725Z"
 }

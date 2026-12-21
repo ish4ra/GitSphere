@@ -135,7 +135,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/gacphillips"><img src="https://avatars.githubusercontent.com/u/62413401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gacphillips"><b>Genevieve Phillips</b></a><br><sub>&#64;gacphillips · 1 followers</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">67</td>
 <td align="right">0</td>
 <td align="right">0</td>

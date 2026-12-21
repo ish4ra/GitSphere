@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 668</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 671</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/barzin144"><img src="https://avatars.githubusercontent.com/u/22778135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barzin144"><b>barzin144</b></a><br><sub>&#64;barzin144</sub></td>
-<td align="right"><b>570</b></td>
+<td align="right"><b>569</b></td>
 <td align="right">22</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syarief02"><b>Syarief Azman</b></a><br><sub>&#64;syarief02</sub></td>
+<td align="right"><b>493</b></td>
+<td align="right">66</td>
+<td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/ahmadhanis"><img src="https://avatars.githubusercontent.com/u/36687333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadhanis"><b>Ahmad Hanis</b></a><br><sub>&#64;ahmadhanis</sub></td>
 <td align="right"><b>487</b></td>
 <td align="right">63</td>
 <td><sub>UUM Sintok, Kedah, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syarief02"><b>Syarief Azman</b></a><br><sub>&#64;syarief02</sub></td>
-<td align="right"><b>486</b></td>
-<td align="right">66</td>
-<td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/tylim88"><img src="https://avatars.githubusercontent.com/u/5227509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tylim88"><b>Acid Coder</b></a><br><sub>&#64;tylim88</sub></td>
-<td align="right"><b>164</b></td>
+<td align="right"><b>165</b></td>
 <td align="right">87</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,192 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,193 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

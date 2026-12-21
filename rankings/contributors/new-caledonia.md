@@ -377,19 +377,19 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/thomaswithlinux"><img src="https://avatars.githubusercontent.com/u/134589323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomaswithlinux"><b>Thomas</b></a><br><sub>&#64;thomaswithlinux · 0 followers</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">30</td>
-<td align="right">8</td>
+<td><a href="https://github.com/angelkae7"><img src="https://avatars.githubusercontent.com/u/175461824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelkae7"><b>Angèle KALOI</b></a><br><sub>&#64;angelkae7 · 0 followers</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">51</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/angelkae7"><img src="https://avatars.githubusercontent.com/u/175461824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelkae7"><b>Angèle KALOI</b></a><br><sub>&#64;angelkae7 · 0 followers</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">40</td>
-<td align="right">0</td>
+<td><a href="https://github.com/thomaswithlinux"><img src="https://avatars.githubusercontent.com/u/134589323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomaswithlinux"><b>Thomas</b></a><br><sub>&#64;thomaswithlinux · 0 followers</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">30</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

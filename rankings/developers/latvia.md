@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 582</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 585</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -899,20 +899,20 @@
 | 257 | [Sergejs Bondarevs](https://github.com/sergisimi) <sub>&#64;sergisimi</sub> | **25** | 6 | <sub>Latvia</sub> |
 | 258 | [Andrey Vihrov](https://github.com/andreyv) <sub>&#64;andreyv</sub> | **25** | 4 | <sub>Latvia</sub> |
 | 259 | [Arturs Girons](https://github.com/artursgirons) <sub>&#64;artursgirons</sub> | **25** | 0 | <sub>Riga, Latvia</sub> |
-| 260 | [Nikolay Arhipov](https://github.com/nikarh) <sub>&#64;nikarh</sub> | **25** | 0 | <sub>Latvia</sub> |
-| 261 | [mohammadamer](https://github.com/mohammadamer) <sub>&#64;mohammadamer</sub> | **24** | 110 | <sub>Latvia</sub> |
-| 262 | [GreenComfyTea](https://github.com/GreenComfyTea) <sub>&#64;GreenComfyTea</sub> | **24** | 62 | <sub>Latvia, Riga</sub> |
-| 263 | [Uldis Zingis](https://github.com/uldiszz) <sub>&#64;uldiszz</sub> | **24** | 45 | <sub>Latvia</sub> |
-| 264 | [Ali Güngör](https://github.com/aligungor) <sub>&#64;aligungor</sub> | **24** | 33 | <sub>Riga, Latvia</sub> |
-| 265 | [Jurijs I](https://github.com/os11k) <sub>&#64;os11k</sub> | **24** | 33 | <sub>Latvia</sub> |
-| 266 | [Anton](https://github.com/makes3nse) <sub>&#64;makes3nse</sub> | **24** | 29 | <sub>Riga, Latvia</sub> |
-| 267 | [rvikmanis](https://github.com/rvikmanis) <sub>&#64;rvikmanis</sub> | **24** | 28 | <sub>Riga, Latvia</sub> |
-| 268 | [Ilya Sabelnikov](https://github.com/fruit) <sub>&#64;fruit</sub> | **24** | 27 | <sub>Latvia, Riga</sub> |
-| 269 | [Beck](https://github.com/Somebi) <sub>&#64;Somebi</sub> | **24** | 22 | <sub>Latvia</sub> |
-| 270 | [Valeriy Baibossynov](https://github.com/vooolll) <sub>&#64;vooolll</sub> | **24** | 11 | <sub>Riga, Latvia</sub> |
-| 271 | [Rinalds Domanovs](https://github.com/Sangsom) <sub>&#64;Sangsom</sub> | **24** | 8 | <sub>Latvia</sub> |
-| 272 | [Roland Abou Younes](https://github.com/MDGrey33) <sub>&#64;MDGrey33</sub> | **24** | 6 | <sub>Riga, Latvia</sub> |
-| 273 | [eID-LV](https://github.com/eID-LV) <sub>&#64;eID-LV</sub> | **24** | 5 | <sub>Riga, Latvia</sub> |
+| 260 | [mohammadamer](https://github.com/mohammadamer) <sub>&#64;mohammadamer</sub> | **24** | 110 | <sub>Latvia</sub> |
+| 261 | [GreenComfyTea](https://github.com/GreenComfyTea) <sub>&#64;GreenComfyTea</sub> | **24** | 62 | <sub>Latvia, Riga</sub> |
+| 262 | [Uldis Zingis](https://github.com/uldiszz) <sub>&#64;uldiszz</sub> | **24** | 45 | <sub>Latvia</sub> |
+| 263 | [Ali Güngör](https://github.com/aligungor) <sub>&#64;aligungor</sub> | **24** | 33 | <sub>Riga, Latvia</sub> |
+| 264 | [Jurijs I](https://github.com/os11k) <sub>&#64;os11k</sub> | **24** | 33 | <sub>Latvia</sub> |
+| 265 | [Anton](https://github.com/makes3nse) <sub>&#64;makes3nse</sub> | **24** | 29 | <sub>Riga, Latvia</sub> |
+| 266 | [rvikmanis](https://github.com/rvikmanis) <sub>&#64;rvikmanis</sub> | **24** | 28 | <sub>Riga, Latvia</sub> |
+| 267 | [Ilya Sabelnikov](https://github.com/fruit) <sub>&#64;fruit</sub> | **24** | 27 | <sub>Latvia, Riga</sub> |
+| 268 | [Beck](https://github.com/Somebi) <sub>&#64;Somebi</sub> | **24** | 22 | <sub>Latvia</sub> |
+| 269 | [Valeriy Baibossynov](https://github.com/vooolll) <sub>&#64;vooolll</sub> | **24** | 11 | <sub>Riga, Latvia</sub> |
+| 270 | [Rinalds Domanovs](https://github.com/Sangsom) <sub>&#64;Sangsom</sub> | **24** | 8 | <sub>Latvia</sub> |
+| 271 | [Roland Abou Younes](https://github.com/MDGrey33) <sub>&#64;MDGrey33</sub> | **24** | 6 | <sub>Riga, Latvia</sub> |
+| 272 | [eID-LV](https://github.com/eID-LV) <sub>&#64;eID-LV</sub> | **24** | 5 | <sub>Riga, Latvia</sub> |
+| 273 | [Nikolay Arhipov](https://github.com/nikarh) <sub>&#64;nikarh</sub> | **24** | 0 | <sub>Latvia</sub> |
 | 274 | [Erlens](https://github.com/ErlensGadzans) <sub>&#64;ErlensGadzans</sub> | **23** | 95 | <sub>Riga, Latvia</sub> |
 | 275 | [Aleksejs Uzans](https://github.com/Aleksejs0585) <sub>&#64;Aleksejs0585</sub> | **23** | 94 | <sub>Latvia</sub> |
 | 276 | [Husan Davronov](https://github.com/kumanboy) <sub>&#64;kumanboy</sub> | **23** | 84 | <sub>Riga, Latvia</sub> |

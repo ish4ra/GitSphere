@@ -381,35 +381,35 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/YaogoGerard"><img src="https://avatars.githubusercontent.com/u/128920696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaogoGerard"><b>Gérard Windpagnangdé YAOGO</b></a><br><sub>&#64;YaogoGerard</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">14</td>
+<td><sub>Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/ao627515"><img src="https://avatars.githubusercontent.com/u/104501708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ao627515"><b>Abdoul Aziz Ouedraogo</b></a><br><sub>&#64;ao627515</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">78</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/lingani"><img src="https://avatars.githubusercontent.com/u/5211712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lingani"><b>Malick Lingani</b></a><br><sub>&#64;lingani</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">47</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/rikudosama"><img src="https://avatars.githubusercontent.com/u/20500592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rikudosama"><b>Lengam jean bonaventure</b></a><br><sub>&#64;rikudosama</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">46</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
-<td><a href="https://github.com/ouedyan"><img src="https://avatars.githubusercontent.com/u/61683979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouedyan"><b>Yan Ouedraogo</b></a><br><sub>&#64;ouedyan</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">14</td>
-<td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
 <td align="right">56</td>
-<td><a href="https://github.com/YaogoGerard"><img src="https://avatars.githubusercontent.com/u/128920696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaogoGerard"><b>Gérard Windpagnangdé YAOGO</b></a><br><sub>&#64;YaogoGerard</sub></td>
+<td><a href="https://github.com/ouedyan"><img src="https://avatars.githubusercontent.com/u/61683979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouedyan"><b>Yan Ouedraogo</b></a><br><sub>&#64;ouedyan</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
 <td><sub>Burkina Faso</sub></td>
@@ -626,38 +626,38 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/mareaugustin"><img src="https://avatars.githubusercontent.com/u/148946708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareaugustin"><b>Augustin Maré MILLOGO</b></a><br><sub>&#64;mareaugustin</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">33</td>
+<td><sub>BURKINA FASO</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/jramde"><img src="https://avatars.githubusercontent.com/u/120802223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jramde"><b>Juldas RAMDE</b></a><br><sub>&#64;jramde</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">21</td>
 <td><sub>Burkina Faso, Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/TALLHAMADOU"><img src="https://avatars.githubusercontent.com/u/104475228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TALLHAMADOU"><b>TALL</b></a><br><sub>&#64;TALLHAMADOU</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">15</td>
 <td><sub>Burkina Faso , Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/lemiyi"><img src="https://avatars.githubusercontent.com/u/137194742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemiyi"><b>Lemiyi</b></a><br><sub>&#64;lemiyi</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">11</td>
 <td><sub>Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Eff4real"><img src="https://avatars.githubusercontent.com/u/19754488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eff4real"><b>Effren Ouedraogo</b></a><br><sub>&#64;Eff4real</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">193</td>
 <td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/mareaugustin"><img src="https://avatars.githubusercontent.com/u/148946708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareaugustin"><b>Augustin Maré MILLOGO</b></a><br><sub>&#64;mareaugustin</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">32</td>
-<td><sub>BURKINA FASO</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>

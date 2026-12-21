@@ -306,8 +306,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/LlMrc"><img src="https://avatars.githubusercontent.com/u/90993312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LlMrc"><b>Louis Marc Leonard</b></a><br><sub>&#64;LlMrc · 3 followers</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">139</td>
+<td align="right"><b>146</b></td>
+<td align="right">134</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

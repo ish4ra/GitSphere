@@ -52,17 +52,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/PaulKabyn"><img src="https://avatars.githubusercontent.com/u/239605457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulKabyn"><b>Paul Kabyn</b></a><br><sub>&#64;PaulKabyn</sub></td>
+<td align="right"><b>532</b></td>
+<td align="right">0</td>
+<td><sub>Frankfurt am Main, Malta</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/ethernity-cloud"><img src="https://avatars.githubusercontent.com/u/66076991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethernity-cloud"><b>Ethernity CLOUD</b></a><br><sub>&#64;ethernity-cloud</sub></td>
 <td align="right"><b>523</b></td>
 <td align="right">16</td>
 <td><sub>St. Julians, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/PaulKabyn"><img src="https://avatars.githubusercontent.com/u/239605457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulKabyn"><b>Paul Kabyn</b></a><br><sub>&#64;PaulKabyn</sub></td>
-<td align="right"><b>512</b></td>
-<td align="right">0</td>
-<td><sub>Frankfurt am Main, Malta</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/camilamacedo86"><img src="https://avatars.githubusercontent.com/u/7708031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/camilamacedo86"><b>Camila Macedo</b></a><br><sub>&#64;camilamacedo86</sub></td>
-<td align="right"><b>444</b></td>
+<td align="right"><b>445</b></td>
 <td align="right">61</td>
 <td><sub>Malta</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/ccpend"><img src="https://avatars.githubusercontent.com/u/7973625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccpend"><b>大师</b></a><br><sub>&#64;ccpend</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">30</td>
 <td><sub>Malta</sub></td>
 </tr>

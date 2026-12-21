@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 688</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 690</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/clementbouni-arch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clementbouni-arch/hilton-yaounde-rag-concierge"><b>clementbouni-arch/hilton-yaounde-rag-concierge</b></a><br><sub>A Retrieval-Augmented Generation assistant for hotel guest support — case study on the Hilton Yaounde, built with Huggi…</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>98</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>

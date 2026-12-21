@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 589</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -774,7 +774,7 @@
 | 140 | [Baye Cheikh Fall](https://github.com/baye94) <sub>&#64;baye94</sub> | **32** | 140 | <sub>Dakar</sub> |
 | 141 | [Elie Jean Malo](https://github.com/ElieJnr) <sub>&#64;ElieJnr</sub> | **32** | 92 | <sub>Dakar,Senegal</sub> |
 | 142 | [Matar seck](https://github.com/Matoor95) <sub>&#64;Matoor95</sub> | **32** | 86 | <sub>Senegal</sub> |
-| 143 | [THackSRT](https://github.com/THackSRT) <sub>&#64;THackSRT</sub> | **32** | 85 | <sub>Senegal</sub> |
+| 143 | [THackSRT](https://github.com/THackSRT) <sub>&#64;THackSRT</sub> | **32** | 86 | <sub>Senegal</sub> |
 | 144 | [Mouhamed El Malick Hanne](https://github.com/mouhamedhanne) <sub>&#64;mouhamedhanne</sub> | **32** | 63 | <sub>Dakar</sub> |
 | 145 | [Mouhamadou Moustapha SISSOKHO](https://github.com/sissokho) <sub>&#64;sissokho</sub> | **32** | 52 | <sub>Thies, Senegal</sub> |
 | 146 | [lU](https://github.com/lucien-loua) <sub>&#64;lucien-loua</sub> | **32** | 15 | <sub>Dakar, Senegal</sub> |

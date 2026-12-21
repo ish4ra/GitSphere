@@ -45,8 +45,8 @@
   {"rank":36,"id":"MDQ6VXNlcjIwMjk4NDA5","login":"valdsullyvan","name":"kyps","url":"https://github.com/valdsullyvan","avatarUrl":"https://avatars.githubusercontent.com/u/20298409?s=80&v=4","followers":2,"publicRepos":6,"location":"Earth, Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":37,"id":"MDQ6VXNlcjIwMjk3NzI2","login":"albertdumas","name":"AB","url":"https://github.com/albertdumas","avatarUrl":"https://avatars.githubusercontent.com/u/20297726?s=80&v=4","followers":2,"publicRepos":4,"location":"Earth, Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":38,"id":"MDQ6VXNlcjE4NzA5NjE0","login":"leeleepad","name":"leeleepad","url":"https://github.com/leeleepad","avatarUrl":"https://avatars.githubusercontent.com/u/18709614?s=80&v=4","followers":2,"publicRepos":4,"location":"Earth, Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
-  {"rank":39,"id":"MDQ6VXNlcjEwMDQwNTUz","login":"AllanFinnich","name":"Allan Finnich","url":"https://github.com/AllanFinnich","avatarUrl":"https://avatars.githubusercontent.com/u/10040553?s=80&v=4","followers":2,"publicRepos":3,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
-  {"rank":40,"id":"U_kgDOCIIewg","login":"beeduq","name":null,"url":"https://github.com/beeduq","avatarUrl":"https://avatars.githubusercontent.com/u/142745282?s=80&v=4","followers":2,"publicRepos":3,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
+  {"rank":39,"id":"MDQ6VXNlcjEwMDQwNTUz","login":"AllanFinnich","name":"Allan Finnich","url":"https://github.com/AllanFinnich","avatarUrl":"https://avatars.githubusercontent.com/u/10040553?s=80&v=4","followers":2,"publicRepos":3,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
+  {"rank":40,"id":"U_kgDOCIIewg","login":"beeduq","name":null,"url":"https://github.com/beeduq","avatarUrl":"https://avatars.githubusercontent.com/u/142745282?s=80&v=4","followers":2,"publicRepos":3,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":41,"id":"U_kgDODDKeSA","login":"Arko-93","name":"Ole Olsvig","url":"https://github.com/Arko-93","avatarUrl":"https://avatars.githubusercontent.com/u/204643912?s=80&v=4","followers":2,"publicRepos":1,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":42,"id":"U_kgDOC936YA","login":"CodingLover2000","name":null,"url":"https://github.com/CodingLover2000","avatarUrl":"https://avatars.githubusercontent.com/u/199096928?s=80&v=4","followers":2,"publicRepos":1,"location":"WX63+FW2, Piniartut Aqq, Narsaq, Greenland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":43,"id":"MDQ6VXNlcjM2NjkzMTg0","login":"Lorenzmeire","name":"Lorenz","url":"https://github.com/Lorenzmeire","avatarUrl":"https://avatars.githubusercontent.com/u/36693184?s=80&v=4","followers":2,"publicRepos":1,"location":"Nuuk, Greenland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
@@ -181,8 +181,8 @@
   {"rank":172,"id":"U_kgDODskF2Q","login":"Zasen5510","name":"Zachary Sean","url":"https://github.com/Zasen5510","avatarUrl":"https://avatars.githubusercontent.com/u/248055257?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":173,"id":"U_kgDOEbB0Fw","login":"zhangjunfei611-netizen","name":"Jonathan Zhang","url":"https://github.com/zhangjunfei611-netizen","avatarUrl":"https://avatars.githubusercontent.com/u/296776727?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "1d67114b73e2606a",
-"updatedAt": "2026-12-21T15:47:16.222Z",
+"contentHash": "766db79f8376b8b3",
+"updatedAt": "2026-12-21T17:13:17.725Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-21T15:47:16.222Z"
+"generatedAt": "2026-12-21T17:13:17.725Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 767</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 770</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><a href="https://github.com/waldo1001"><img src="https://avatars.githubusercontent.com/u/12088142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waldo1001"><b>waldo</b></a><br><sub>&#64;waldo1001</sub></td>
 <td align="right"><b>526</b></td>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>

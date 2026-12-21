@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 706</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/presmihaylov"><img src="https://avatars.githubusercontent.com/u/7642330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/presmihaylov"><b>Pres Mihaylov</b></a><br><sub>&#64;presmihaylov</sub></td>
-<td align="right"><b>479</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">64</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -213,24 +213,24 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/tsvetis"><img src="https://avatars.githubusercontent.com/u/21333675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsvetis"><b>Tsveti Stoyanov</b></a><br><sub>&#64;tsvetis</sub></td>
-<td align="right"><b>440</b></td>
-<td align="right">14</td>
-<td><sub>Sofia, Bulgaria</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/braboj"><img src="https://avatars.githubusercontent.com/u/66906831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/braboj"><b>Branimir Georgiev</b></a><br><sub>&#64;braboj</sub></td>
-<td align="right"><b>437</b></td>
+<td align="right"><b>445</b></td>
 <td align="right">11</td>
 <td><sub>Varna, Bulgaria</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/ivobul"><img src="https://avatars.githubusercontent.com/u/24499940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivobul"><b>ivobul</b></a><br><sub>&#64;ivobul</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">44</td>
 <td><sub>Bulgaria</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/tsvetis"><img src="https://avatars.githubusercontent.com/u/21333675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsvetis"><b>Tsveti Stoyanov</b></a><br><sub>&#64;tsvetis</sub></td>
+<td align="right"><b>440</b></td>
+<td align="right">14</td>
+<td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Sofia | 507 | ████████ | #1 <a href="https://github.com/ggerganov">&#64;ggerganov</a> |
-| Varna | 55 | ▉ | #29 <a href="https://github.com/braboj">&#64;braboj</a> |
+| Varna | 55 | ▉ | #28 <a href="https://github.com/braboj">&#64;braboj</a> |
 | Plovdiv | 43 | ▋ | #44 <a href="https://github.com/ivo0509">&#64;ivo0509</a> |
 | Burgas | 12 | ▎ | #224 <a href="https://github.com/petko-todorov">&#64;petko-todorov</a> |
 | Veliko Tarnovo | 6 | ▏ | #51 <a href="https://github.com/martin-g">&#64;martin-g</a> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,315 attributed developers are tracked; the cutoff is 24 followers.
+- Organizations are excluded. 2,340 attributed developers are tracked; the cutoff is 24 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 556</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 558</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1431,8 +1431,8 @@
 | 773 | [abdulqwi mohammed Hassan](https://github.com/drhassan20990) <sub>&#64;drhassan20990</sub> | **3** | 130 | <sub>Yemen</sub> |
 | 774 | [Mohammed Bagowabair](https://github.com/MohammedBagowabair) <sub>&#64;MohammedBagowabair</sub> | **3** | 113 | <sub>Yemen</sub> |
 | 775 | [Shihab AL-Mekhlafi](https://github.com/Eng-Shihab) <sub>&#64;Eng-Shihab</sub> | **3** | 108 | <sub>Sana&#39;a , Yemen .</sub> |
-| 776 | [Bashar Almuntaser](https://github.com/BXR7) <sub>&#64;BXR7</sub> | **3** | 63 | <sub>Yemen</sub> |
-| 777 | [Radwan Al-Maswari - Software Developer](https://github.com/radwanalmsora) <sub>&#64;radwanalmsora</sub> | **3** | 63 | <sub>Yemen</sub> |
+| 776 | [Radwan Al-Maswari - Software Developer](https://github.com/radwanalmsora) <sub>&#64;radwanalmsora</sub> | **3** | 74 | <sub>Yemen</sub> |
+| 777 | [Bashar Almuntaser](https://github.com/BXR7) <sub>&#64;BXR7</sub> | **3** | 63 | <sub>Yemen</sub> |
 | 778 | [Sameh Mohammed Sultan ALsalahy](https://github.com/albasha7388) <sub>&#64;albasha7388</sub> | **3** | 55 | <sub>Yemen/Taiz</sub> |
 | 779 | [Raidan Pro](https://github.com/Raidan-Ai) <sub>&#64;Raidan-Ai</sub> | **3** | 39 | <sub>Yemen</sub> |
 | 780 | [ibrahim wais](https://github.com/Ibrahim-wais-22) <sub>&#64;Ibrahim-wais-22</sub> | **3** | 37 | <sub>yemen</sub> |

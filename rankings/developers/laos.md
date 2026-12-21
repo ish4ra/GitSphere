@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><a href="https://github.com/saiyasone"><img src="https://avatars.githubusercontent.com/u/44050824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saiyasone"><b>saiyasone</b></a><br><sub>&#64;saiyasone</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>vientiane, laos</sub></td>
 </tr>
 <tr>

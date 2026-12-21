@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 537</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 540</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -479,24 +479,24 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/lameesbassam05"><img src="https://avatars.githubusercontent.com/u/228563588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lameesbassam05"><b>Lamees Bassam Saleh</b></a><br><sub>&#64;lameesbassam05</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">34</td>
-<td><sub>Salfeet, Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/alaa-alsalehi"><img src="https://avatars.githubusercontent.com/u/1716129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaa-alsalehi"><b>Alaa Alsalehi</b></a><br><sub>&#64;alaa-alsalehi</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">29</td>
 <td><sub>palestine</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/SalehJalhoom"><img src="https://avatars.githubusercontent.com/u/207504626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalehJalhoom"><b>Saleh Jalhoom</b></a><br><sub>&#64;SalehJalhoom</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">1</td>
 <td><sub>Gaza, Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/lameesbassam05"><img src="https://avatars.githubusercontent.com/u/228563588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lameesbassam05"><b>Lamees Bassam Saleh</b></a><br><sub>&#64;lameesbassam05</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">34</td>
+<td><sub>Salfeet, Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>

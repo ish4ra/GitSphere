@@ -234,8 +234,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/sio971"><img src="https://avatars.githubusercontent.com/u/11093547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sio971"><b>sio971</b></a><br><sub>&#64;sio971 · 0 followers</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">47</td>
+<td align="right"><b>54</b></td>
+<td align="right">48</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -368,15 +368,6 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/sguyader"><img src="https://avatars.githubusercontent.com/u/13856378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sguyader"><b>Sébastien Guyader</b></a><br><sub>&#64;sguyader · 2 followers</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">13</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">5</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/antonioseraphin10-star"><img src="https://avatars.githubusercontent.com/u/259178739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonioseraphin10-star"><b>Anto13.&#95;.9</b></a><br><sub>&#64;antonioseraphin10-star · 1 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">13</td>
@@ -385,13 +376,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/totopsy"><img src="https://avatars.githubusercontent.com/u/5053004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/totopsy"><b>Thomas Fontaine</b></a><br><sub>&#64;totopsy · 6 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td align="right">11</td>
 <td align="right">8</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/sguyader"><img src="https://avatars.githubusercontent.com/u/13856378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sguyader"><b>Sébastien Guyader</b></a><br><sub>&#64;sguyader · 2 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">13</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -811,7 +811,7 @@
 | 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **511** | #1 |
 | 🥈 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **28** | #7 |
 | 🥉 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **15** | #2 |
-| 4 | [Thomas Fontaine](https://github.com/totopsy) <sub>&#64;totopsy</sub> | **8** | #41 |
+| 4 | [Thomas Fontaine](https://github.com/totopsy) <sub>&#64;totopsy</sub> | **8** | #40 |
 | 5 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **1** | #8 |
 | 6 | [Naïgel](https://github.com/SuperNours7) <sub>&#64;SuperNours7</sub> | **1** | #64 |
 
@@ -826,7 +826,7 @@
 | 🥈 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **64** | #7 |
 | 🥉 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **48** | #2 |
 | 4 | [Julie Galendo](https://github.com/juliegalendo-cpu) <sub>&#64;juliegalendo-cpu</sub> | **7** | #42 |
-| 5 | [Sébastien Guyader](https://github.com/sguyader) <sub>&#64;sguyader</sub> | **5** | #39 |
+| 5 | [Sébastien Guyader](https://github.com/sguyader) <sub>&#64;sguyader</sub> | **4** | #41 |
 | 6 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **3** | #22 |
 | 7 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **2** | #8 |
 | 8 | [Romain LAURENT](https://github.com/RomainLAU) <sub>&#64;RomainLAU</sub> | **2** | #23 |

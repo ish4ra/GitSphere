@@ -125,15 +125,6 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/hoiregeno"><img src="https://avatars.githubusercontent.com/u/177592884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoiregeno"><b>Geno Hoire</b></a><br><sub>&#64;hoiregeno · 5 followers</sub></td>
-<td align="right"><b>246</b></td>
-<td align="right">236</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/digi4arch424"><img src="https://avatars.githubusercontent.com/u/159387328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digi4arch424"><b>DigiArch 424</b></a><br><sub>&#64;digi4arch424 · 3 followers</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">229</td>
@@ -142,7 +133,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Graham-Boko"><img src="https://avatars.githubusercontent.com/u/132313108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Graham-Boko"><b>Graham-Boko</b></a><br><sub>&#64;Graham-Boko · 0 followers</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">231</td>
@@ -151,13 +142,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Thafundraiser007"><img src="https://avatars.githubusercontent.com/u/164267146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thafundraiser007"><b>Jamill Naipao</b></a><br><sub>&#64;Thafundraiser007 · 1 followers</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">176</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/hoiregeno"><img src="https://avatars.githubusercontent.com/u/177592884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoiregeno"><b>Geno Hoire</b></a><br><sub>&#64;hoiregeno · 5 followers</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">218</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/norrishjayson3-arch"><img src="https://avatars.githubusercontent.com/u/256804036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/norrishjayson3-arch"><b>JAYSON NORRISH</b></a><br><sub>&#64;norrishjayson3-arch · 0 followers</sub></td>
+<td><a href="https://github.com/norrishjayson3-arch"><img src="https://avatars.githubusercontent.com/u/256804036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/norrishjayson3-arch"><b>JAYSON NORRISH</b></a><br><sub>&#64;norrishjayson3-arch · 1 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">38</td>
 <td align="right">0</td>
@@ -1206,8 +1206,8 @@
 | 5 | [Neo Malesa](https://github.com/n30dyn4m1c) <sub>&#64;n30dyn4m1c</sub> | **9** | #3 |
 | 6 | [Lock](https://github.com/NotMageLock) <sub>&#64;NotMageLock</sub> | **3** | #51 |
 | 7 | [SUIIAleoP](https://github.com/limpopo1400) <sub>&#64;limpopo1400</sub> | **3** | #224 |
-| 8 | [DigiArch 424](https://github.com/digi4arch424) <sub>&#64;digi4arch424</sub> | **2** | #13 |
-| 9 | [Jamill Naipao](https://github.com/Thafundraiser007) <sub>&#64;Thafundraiser007</sub> | **2** | #15 |
+| 8 | [DigiArch 424](https://github.com/digi4arch424) <sub>&#64;digi4arch424</sub> | **2** | #12 |
+| 9 | [Jamill Naipao](https://github.com/Thafundraiser007) <sub>&#64;Thafundraiser007</sub> | **2** | #14 |
 | 10 | [Christian Augustyn](https://github.com/chrisaugu) <sub>&#64;chrisaugu</sub> | **2** | #26 |
 
 </details>

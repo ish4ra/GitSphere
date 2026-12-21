@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>533</b></td>
 <td align="right">1</td>
 <td><sub>( ୨୧ ) southpark area or homestuck area but mos…</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Valmpyre"><img src="https://avatars.githubusercontent.com/u/105160904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valmpyre"><b>🎴 Val/ Vix</b></a><br><sub>&#64;Valmpyre</sub></td>
-<td align="right"><b>521</b></td>
+<td align="right"><b>520</b></td>
 <td align="right">0</td>
 <td><sub>Safe: Move around atm ✛ 18+: W/ friends!</sub></td>
 </tr>
@@ -747,11 +747,11 @@
 | 113 | [Noland Jervis](https://github.com/Noland-Jervis) <sub>&#64;Noland-Jervis</sub> | **0** | 9 | <sub>Guyana</sub> |
 | 114 | [Sherwin Clarke](https://github.com/shwcl) <sub>&#64;shwcl</sub> | **0** | 9 | <sub>Guyana</sub> |
 | 115 | [Sophia Sumner](https://github.com/sophiaautosystems-code) <sub>&#64;sophiaautosystems-code</sub> | **0** | 9 | <sub>Guyana</sub> |
-| 116 | [Kevon Gittens](https://github.com/kevongittens) <sub>&#64;kevongittens</sub> | **0** | 8 | <sub>Guyana</sub> |
-| 117 | [Orin Parris](https://github.com/orinparris) <sub>&#64;orinparris</sub> | **0** | 8 | <sub>Guyana</sub> |
-| 118 | [Pyle](https://github.com/SPARK-Undead) <sub>&#64;SPARK-Undead</sub> | **0** | 8 | <sub>267 Forshaw Street Queenstown,…</sub> |
-| 119 | [Suraj Jaundoo](https://github.com/surajjaundoo) <sub>&#64;surajjaundoo</sub> | **0** | 8 | <sub>Guyana</sub> |
-| 120 | [Prince](https://github.com/xylentxp) <sub>&#64;xylentxp</sub> | **0** | 8 | <sub>Guyana</sub> |
+| 116 | [Prince](https://github.com/xylentxp) <sub>&#64;xylentxp</sub> | **0** | 9 | <sub>Guyana</sub> |
+| 117 | [Kevon Gittens](https://github.com/kevongittens) <sub>&#64;kevongittens</sub> | **0** | 8 | <sub>Guyana</sub> |
+| 118 | [Orin Parris](https://github.com/orinparris) <sub>&#64;orinparris</sub> | **0** | 8 | <sub>Guyana</sub> |
+| 119 | [Pyle](https://github.com/SPARK-Undead) <sub>&#64;SPARK-Undead</sub> | **0** | 8 | <sub>267 Forshaw Street Queenstown,…</sub> |
+| 120 | [Suraj Jaundoo](https://github.com/surajjaundoo) <sub>&#64;surajjaundoo</sub> | **0** | 8 | <sub>Guyana</sub> |
 | 121 | [Brian Giles](https://github.com/bggiles) <sub>&#64;bggiles</sub> | **0** | 7 | <sub>Georgetown, Guyana</sub> |
 | 122 | [Leandre Jack](https://github.com/leandrejack-afk) <sub>&#64;leandrejack-afk</sub> | **0** | 7 | <sub>Georgetown, Guyana</sub> |
 | 123 | [Carey Bhojedat](https://github.com/CJBhojedat) <sub>&#64;CJBhojedat</sub> | **0** | 6 | <sub>Guyana</sub> |

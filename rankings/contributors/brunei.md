@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Zylioth"><img src="https://avatars.githubusercontent.com/u/180102364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zylioth"><b>Muhammad Amir Sabrin bin Mohamad Ali</b></a><br><sub>&#64;Zylioth · 7 followers</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">167</td>
+<td align="right"><b>180</b></td>
+<td align="right">170</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -296,6 +296,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/Hifdzullah"><img src="https://avatars.githubusercontent.com/u/36398754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hifdzullah"><b>Zul</b></a><br><sub>&#64;Hifdzullah · 1 followers</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">55</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/snek5"><img src="https://avatars.githubusercontent.com/u/87108466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snek5"><b>Azim Anuar</b></a><br><sub>&#64;snek5 · 13 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">42</td>
@@ -304,22 +313,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/hfzizz"><img src="https://avatars.githubusercontent.com/u/110881644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfzizz"><b>Hafiz Izzuddin</b></a><br><sub>&#64;hfzizz · 5 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">41</td>
 <td align="right">6</td>
 <td align="right">2</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/Hifdzullah"><img src="https://avatars.githubusercontent.com/u/36398754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hifdzullah"><b>Zul</b></a><br><sub>&#64;Hifdzullah · 1 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">52</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -973,7 +973,7 @@
 | 🥇 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **15** | #21 |
 | 🥈 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **4** | #6 |
 | 🥉 | [Timothy Lim](https://github.com/thewheat) <sub>&#64;thewheat</sub> | **4** | #23 |
-| 4 | [Hafiz Izzuddin](https://github.com/hfzizz) <sub>&#64;hfzizz</sub> | **2** | #32 |
+| 4 | [Hafiz Izzuddin](https://github.com/hfzizz) <sub>&#64;hfzizz</sub> | **2** | #33 |
 | 5 | [Grey Matter Coffee Werks](https://github.com/greymattercoffeewerks) <sub>&#64;greymattercoffeewerks</sub> | **1** | #3 |
 | 6 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **1** | #8 |
 

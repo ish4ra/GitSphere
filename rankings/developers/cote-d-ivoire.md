@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 591</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 593</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -45,17 +45,17 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/codecaiine"><img src="https://avatars.githubusercontent.com/u/6615394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codecaiine"><b>Yannick-Noël AKA</b></a><br><sub>&#64;codecaiine</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">118</td>
+<td><sub>Ivory Coast</sub></td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/devakone"><img src="https://avatars.githubusercontent.com/u/582061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devakone"><b>Abou Koné</b></a><br><sub>&#64;devakone</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">80</td>
 <td><sub>Abidjan, Cote d&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/codecaiine"><img src="https://avatars.githubusercontent.com/u/6615394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codecaiine"><b>Yannick-Noël AKA</b></a><br><sub>&#64;codecaiine</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">118</td>
-<td><sub>Ivory Coast</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Abidjan | 641 | ████████ | #4 <a href="https://github.com/devakone">&#64;devakone</a> |
+| Abidjan | 641 | ████████ | #5 <a href="https://github.com/devakone">&#64;devakone</a> |
 | Abidjan Côte d&#39;Ivoire | 24 | ▎ | #1 <a href="https://github.com/Langageneo">&#64;Langageneo</a> |
 | Abidjan - Côte d&#39;Ivoire | 10 | ▏ | #20 <a href="https://github.com/flavien-hugs">&#64;flavien-hugs</a> |
 | Abidjan Cote d&#39;ivoire | 10 | ▏ | #108 <a href="https://github.com/raucheacho">&#64;raucheacho</a> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,780 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,852 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 18 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

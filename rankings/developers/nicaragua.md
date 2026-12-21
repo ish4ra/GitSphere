@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 558</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 560</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1233,130 +1233,130 @@
 | 583 | [Ana Marbell](https://github.com/marbell04) <sub>&#64;marbell04</sub> | **5** | 2 | <sub>Nicaragua</sub> |
 | 584 | [Carlos Morales](https://github.com/euronymous12) <sub>&#64;euronymous12</sub> | **5** | 1 | <sub>Nicaragua</sub> |
 | 585 | [Dilan&#95;Carrión](https://github.com/Xhneider) <sub>&#64;Xhneider</sub> | **5** | 1 | <sub>Managua-Nicaragua</sub> |
-| 586 | [Ronaldo Castillo](https://github.com/ArqCastilloNic) <sub>&#64;ArqCastilloNic</sub> | **5** | 0 | <sub>Granada, Nicaragua</sub> |
-| 587 | [Elsy Alegrìa](https://github.com/Athena2708) <sub>&#64;Athena2708</sub> | **5** | 0 | <sub>Nicaragua</sub> |
-| 588 | [Engell Josue](https://github.com/EngellJosue) <sub>&#64;EngellJosue</sub> | **5** | 0 | <sub>Nicaragua</sub> |
-| 589 | [Candela A.](https://github.com/kaguya99) <sub>&#64;kaguya99</sub> | **5** | 0 | <sub>Madriz</sub> |
-| 590 | [Erick Marcia](https://github.com/erickmarcia) <sub>&#64;erickmarcia</sub> | **4** | 130 | <sub>Granada-Nicaragua</sub> |
-| 591 | [Maycoll Jaramillo](https://github.com/MaycollJaramillo01) <sub>&#64;MaycollJaramillo01</sub> | **4** | 123 | <sub>Nicaragua</sub> |
-| 592 | [Harold Espinoza](https://github.com/hespinoza01) <sub>&#64;hespinoza01</sub> | **4** | 110 | <sub>Nicaragua</sub> |
-| 593 | [Olonyl Landeros](https://github.com/olonyl) <sub>&#64;olonyl</sub> | **4** | 103 | <sub>Nicaragua</sub> |
-| 594 | [Guma Desarrollo](https://github.com/GUMADESARROLLO) <sub>&#64;GUMADESARROLLO</sub> | **4** | 96 | <sub>Nicaragua</sub> |
-| 595 | [Moisés Barillas](https://github.com/moises717) <sub>&#64;moises717</sub> | **4** | 84 | <sub>Nicaragua</sub> |
-| 596 | [Joshua Chávez Lau](https://github.com/Benchav) <sub>&#64;Benchav</sub> | **4** | 81 | <sub>Nicaragua</sub> |
-| 597 | [Fernando Aguirre](https://github.com/fernnwe) <sub>&#64;fernnwe</sub> | **4** | 64 | <sub>Managua, Nicaragua</sub> |
-| 598 | [Kevin Màrquez](https://github.com/Kmarquez17) <sub>&#64;Kmarquez17</sub> | **4** | 64 | <sub>Managua, Nicaragua</sub> |
-| 599 | [Carlos Peña](https://github.com/corochena) <sub>&#64;corochena</sub> | **4** | 59 | <sub>Nicaragua</sub> |
-| 600 | [Joshua Campos Gutiérrez](https://github.com/Joshdroid250) <sub>&#64;Joshdroid250</sub> | **4** | 50 | <sub>Nicaragua</sub> |
-| 601 | [Andrew Alizaga](https://github.com/AndrewAlizaga) <sub>&#64;AndrewAlizaga</sub> | **4** | 48 | <sub>Nicaragua</sub> |
-| 602 | [Benjamin Carías](https://github.com/devbenja) <sub>&#64;devbenja</sub> | **4** | 46 | <sub>Nicaragua</sub> |
-| 603 | [Harry Bodán](https://github.com/hbodan) <sub>&#64;hbodan</sub> | **4** | 45 | <sub>Managua, Nicaragua</sub> |
-| 604 | [Mauro Delgado](https://github.com/masodel) <sub>&#64;masodel</sub> | **4** | 45 | <sub>Nicaragua</sub> |
-| 605 | [Hadyi Dávila](https://github.com/xKendoVul) <sub>&#64;xKendoVul</sub> | **4** | 44 | <sub>Nicaragua</sub> |
-| 606 | [Matthew Reyes](https://github.com/Bymatt10) <sub>&#64;Bymatt10</sub> | **4** | 43 | <sub>Nicaragua</sub> |
-| 607 | [Albin Fernandez](https://github.com/Alvinferdeveloper) <sub>&#64;Alvinferdeveloper</sub> | **4** | 41 | <sub>Leon, Nicaragua</sub> |
-| 608 | [Maryan Espinoza](https://github.com/marangelo) <sub>&#64;marangelo</sub> | **4** | 40 | <sub>Nicaragua</sub> |
-| 609 | [Roberto Calero](https://github.com/rcalero2421) <sub>&#64;rcalero2421</sub> | **4** | 38 | <sub>Nicaragua</sub> |
-| 610 | [Carlos Hernandez](https://github.com/carlosrenatohr) <sub>&#64;carlosrenatohr</sub> | **4** | 37 | <sub>Managua, Nicaragua</sub> |
-| 611 | [elearningnica](https://github.com/elearningnica) <sub>&#64;elearningnica</sub> | **4** | 37 | <sub>Managua, Nicaragua</sub> |
-| 612 | [Miguel Angel Castillo Cornejo](https://github.com/mike2c) <sub>&#64;mike2c</sub> | **4** | 37 | <sub>Nicaragua</sub> |
-| 613 | [Carlos M](https://github.com/Cema2019) <sub>&#64;Cema2019</sub> | **4** | 36 | <sub>Nicaragua</sub> |
-| 614 | [Danellson Miranda](https://github.com/Dan240701) <sub>&#64;Dan240701</sub> | **4** | 35 | <sub>Managua, Nicaragua</sub> |
-| 615 | [Douglas Hernández](https://github.com/Douglas-i) <sub>&#64;Douglas-i</sub> | **4** | 35 | <sub>Masaya, Nicaragua</sub> |
-| 616 | [Allan R. Acuña](https://github.com/allnrvao) <sub>&#64;allnrvao</sub> | **4** | 33 | <sub>Nicaragua</sub> |
-| 617 | [Clara Velasquez](https://github.com/kuriyama167) <sub>&#64;kuriyama167</sub> | **4** | 32 | <sub>Nicaragua</sub> |
-| 618 | [Josefina Lopez](https://github.com/JosefinaLopez) <sub>&#64;JosefinaLopez</sub> | **4** | 31 | <sub>Managua, Nicaragua</sub> |
-| 619 | [Manuel Torrez](https://github.com/manueltorrez) <sub>&#64;manueltorrez</sub> | **4** | 31 | <sub>Nicaragua</sub> |
-| 620 | [Jhonatan Medina](https://github.com/CyberMedina) <sub>&#64;CyberMedina</sub> | **4** | 29 | <sub>Nicaragua</sub> |
-| 621 | [Danfer Habed](https://github.com/danfer) <sub>&#64;danfer</sub> | **4** | 29 | <sub>Managua, Nicaragua</sub> |
-| 622 | [Lenz Moraga](https://github.com/lenz-moraga) <sub>&#64;lenz-moraga</sub> | **4** | 29 | <sub>Nicaragua</sub> |
-| 623 | [Santiago Manzanares](https://github.com/SantyJR18) <sub>&#64;SantyJR18</sub> | **4** | 28 | <sub>Nicaragua</sub> |
-| 624 | [Jose Jehovani Castro Perez](https://github.com/soldi3rofwarz) <sub>&#64;soldi3rofwarz</sub> | **4** | 24 | <sub>Juigalpa-Chontales</sub> |
-| 625 | [Byron Murillo](https://github.com/vairome) <sub>&#64;vairome</sub> | **4** | 24 | <sub>Nicaragua</sub> |
-| 626 | [Alberto Chamorro](https://github.com/AlbertoChamorro) <sub>&#64;AlbertoChamorro</sub> | **4** | 23 | <sub>Managua, Nicaragua</sub> |
-| 627 | [Hendell Jonathan](https://github.com/NT5) <sub>&#64;NT5</sub> | **4** | 23 | <sub>Nicaragua</sub> |
-| 628 | [Sergio José López Salgado](https://github.com/Serlopsal) <sub>&#64;Serlopsal</sub> | **4** | 22 | <sub>Nicaragua</sub> |
-| 629 | [Pablo Hurtado](https://github.com/phurtado1112) <sub>&#64;phurtado1112</sub> | **4** | 21 | <sub>Managua, Nicaragua</sub> |
-| 630 | [Julio Herrera](https://github.com/devherrera) <sub>&#64;devherrera</sub> | **4** | 20 | <sub>Managua, Nicaragua</sub> |
-| 631 | [Jose Zapata](https://github.com/JoseZapatar) <sub>&#64;JoseZapatar</sub> | **4** | 19 | <sub>Nicaragua</sub> |
-| 632 | [Liebermen Morazán](https://github.com/Liebb) <sub>&#64;Liebb</sub> | **4** | 19 | <sub>Nicaragua</sub> |
-| 633 | [Rolando Mayorga](https://github.com/Rolando8-03) <sub>&#64;Rolando8-03</sub> | **4** | 19 | <sub>Nicaragua</sub> |
-| 634 | [David Almanza](https://github.com/davealma) <sub>&#64;davealma</sub> | **4** | 18 | <sub>Managua, Nicaragua</sub> |
-| 635 | [Delvis Ramon Cisneros Benavides](https://github.com/DelvisCisneros) <sub>&#64;DelvisCisneros</sub> | **4** | 18 | <sub>Nicaragua</sub> |
-| 636 | [Jorge Cubillo](https://github.com/JORGECUBILLO24) <sub>&#64;JORGECUBILLO24</sub> | **4** | 18 | <sub>Nicaragua</sub> |
-| 637 | [Luis Chen](https://github.com/luischen726) <sub>&#64;luischen726</sub> | **4** | 18 | <sub>Nicaragua</sub> |
-| 638 | [Juan Martinez](https://github.com/martinezjc) <sub>&#64;martinezjc</sub> | **4** | 18 | <sub>Nicaragua</sub> |
-| 639 | [Michael Jirón](https://github.com/May09jjo) <sub>&#64;May09jjo</sub> | **4** | 18 | <sub>Nicaragua</sub> |
-| 640 | [Byron C. Mejía Carrión](https://github.com/ByronCarrion) <sub>&#64;ByronCarrion</sub> | **4** | 17 | <sub>Managua, Nicaragua</sub> |
-| 641 | [Gerald Bejarano](https://github.com/geraldb1996) <sub>&#64;geraldb1996</sub> | **4** | 17 | <sub>Rivas-Nicaragua</sub> |
-| 642 | [Joaquin Mayorga](https://github.com/JEEM505-JO) <sub>&#64;JEEM505-JO</sub> | **4** | 17 | <sub>Nicaragua</sub> |
-| 643 | [Alvaro Cuadra](https://github.com/alexcuadra) <sub>&#64;alexcuadra</sub> | **4** | 16 | <sub>Nicaragua</sub> |
-| 644 | [Djacamo01](https://github.com/Djacamo01) <sub>&#64;Djacamo01</sub> | **4** | 16 | <sub>NIcaragua</sub> |
-| 645 | [Rolando José Maradiaga Zeledón](https://github.com/MaradiagaDev) <sub>&#64;MaradiagaDev</sub> | **4** | 16 | <sub>Managua(Nicaragua)</sub> |
-| 646 | [Brayan Davict Calderón Ortez](https://github.com/brayancode2004) <sub>&#64;brayancode2004</sub> | **4** | 15 | <sub>Managua, Nicaragua</sub> |
-| 647 | [Ernesto Inglés](https://github.com/ErnestoIngles) <sub>&#64;ErnestoIngles</sub> | **4** | 15 | <sub>Nicaragua</sub> |
-| 648 | [Jonathan Mejía Guadamuz](https://github.com/jonamejia) <sub>&#64;jonamejia</sub> | **4** | 15 | <sub>Managua, Nicaragua</sub> |
-| 649 | [Carlos Briceño](https://github.com/Hisoka15) <sub>&#64;Hisoka15</sub> | **4** | 14 | <sub>Chinandega,Nicaragua</sub> |
-| 650 | [JhostinCruz](https://github.com/jhostindelaT) <sub>&#64;jhostindelaT</sub> | **4** | 14 | <sub>Nicaragua</sub> |
-| 651 | [Ángel Noe García Solorzano](https://github.com/angelgarciasolorzano) <sub>&#64;angelgarciasolorzano</sub> | **4** | 13 | <sub>Nicaragua</sub> |
-| 652 | [Tony Centeno](https://github.com/fcenteno) <sub>&#64;fcenteno</sub> | **4** | 13 | <sub>Nicaragua</sub> |
-| 653 | [Marwan Samuel Flores Orozco](https://github.com/ItsSam11) <sub>&#64;ItsSam11</sub> | **4** | 13 | <sub>Nicaragua</sub> |
-| 654 | [Leoncio Pavón](https://github.com/LeoncioPavon) <sub>&#64;LeoncioPavon</sub> | **4** | 13 | <sub>Nicaragua</sub> |
-| 655 | [Mario J. Gaitan](https://github.com/maryoga) <sub>&#64;maryoga</sub> | **4** | 13 | <sub>Managua, Nicaragua</sub> |
-| 656 | [Daiv](https://github.com/Da1vReyes) <sub>&#64;Da1vReyes</sub> | **4** | 12 | <sub>Nicaragua</sub> |
-| 657 | [Ronnie Rios](https://github.com/ronnierios) <sub>&#64;ronnierios</sub> | **4** | 12 | <sub>Managua, Nicaragua</sub> |
-| 658 | [jdrr2687](https://github.com/jdrr2687) <sub>&#64;jdrr2687</sub> | **4** | 11 | <sub>Managua, Nicaragua</sub> |
-| 659 | [Axel Canales](https://github.com/aocanalesg) <sub>&#64;aocanalesg</sub> | **4** | 9 | <sub>Managua, Nicaragua</sub> |
-| 660 | [Denis González](https://github.com/degomon) <sub>&#64;degomon</sub> | **4** | 9 | <sub>Nicaragua</sub> |
-| 661 | [Iván Sánchez](https://github.com/IvanSGurdian) <sub>&#64;IvanSGurdian</sub> | **4** | 9 | <sub>Managua, Nicaragua</sub> |
-| 662 | [MintFerret](https://github.com/MintFerret) <sub>&#64;MintFerret</sub> | **4** | 9 | <sub>Managua, Nicaragua</sub> |
-| 663 | [Silvio Fariñas](https://github.com/sjfarinas) <sub>&#64;sjfarinas</sub> | **4** | 9 | <sub>Managua, Nicaragua</sub> |
-| 664 | [Aníbal Rodríguez](https://github.com/AnibalDev) <sub>&#64;AnibalDev</sub> | **4** | 8 | <sub>Matagalpa-Nicaragua</sub> |
-| 665 | [Aldo Roldán](https://github.com/aroldanr) <sub>&#64;aroldanr</sub> | **4** | 8 | <sub>Nicaragua</sub> |
-| 666 | [Steven Guerrero](https://github.com/CrisGuerreroFlores) <sub>&#64;CrisGuerreroFlores</sub> | **4** | 8 | <sub>Managua, Nicaragua</sub> |
-| 667 | [Lugo](https://github.com/Daybeling) <sub>&#64;Daybeling</sub> | **4** | 8 | <sub>Nicaragua</sub> |
-| 668 | [Emanuel Sánchez](https://github.com/EnmanuelS06) <sub>&#64;EnmanuelS06</sub> | **4** | 8 | <sub>Nicaragua</sub> |
-| 669 | [Heyling Morraz](https://github.com/HeyMorraz) <sub>&#64;HeyMorraz</sub> | **4** | 8 | <sub>Matagalpa Nicaragua</sub> |
-| 670 | [Johandry Yasmir Luna Lazo](https://github.com/MrrFahrenheit) <sub>&#64;MrrFahrenheit</sub> | **4** | 8 | <sub>Nicaragua</sub> |
-| 671 | [Yader Antonio Peralta Cantarero](https://github.com/peraltcant) <sub>&#64;peraltcant</sub> | **4** | 8 | <sub>Nicaragua</sub> |
-| 672 | [Roger Francisco](https://github.com/ShujiNxBanE) <sub>&#64;ShujiNxBanE</sub> | **4** | 8 | <sub>Chinandega, Nicaragua</sub> |
-| 673 | [Lorena Cruz](https://github.com/anerlo) <sub>&#64;anerlo</sub> | **4** | 7 | <sub>Nicaragua</sub> |
-| 674 | [Franco Ugarte](https://github.com/unifrancouni) <sub>&#64;unifrancouni</sub> | **4** | 7 | <sub>Managua, Nicaragua</sub> |
-| 675 | [Arelis González García](https://github.com/arelisgg) <sub>&#64;arelisgg</sub> | **4** | 6 | <sub>Managua,Nicaragua</sub> |
-| 676 | [Bryan Zuniga](https://github.com/bryanz33) <sub>&#64;bryanz33</sub> | **4** | 6 | <sub>Managua, Nicaragua</sub> |
-| 677 | [José Abraham Miranda Chávez](https://github.com/jabraham1707) <sub>&#64;jabraham1707</sub> | **4** | 6 | <sub>León, Nicaragua</sub> |
-| 678 | [JordyP](https://github.com/jornic) <sub>&#64;jornic</sub> | **4** | 6 | <sub>Nicaragua</sub> |
-| 679 | [Francisco Fernandez Lopez](https://github.com/pelenchim) <sub>&#64;pelenchim</sub> | **4** | 6 | <sub>Nicaragua, Carazo.</sub> |
-| 680 | [Ronald Quino](https://github.com/ronaldquinoo) <sub>&#64;ronaldquinoo</sub> | **4** | 6 | <sub>Nicaragua</sub> |
-| 681 | [Denis Torres](https://github.com/denisjtorresg) <sub>&#64;denisjtorresg</sub> | **4** | 5 | <sub>Nicaragua</sub> |
-| 682 | [Lucila Izaguirre](https://github.com/Lucila95) <sub>&#64;Lucila95</sub> | **4** | 5 | <sub>Nicaragua</sub> |
-| 683 | [Oliver Montalván](https://github.com/olivermontalvanm) <sub>&#64;olivermontalvanm</sub> | **4** | 5 | <sub>Managua, Nicaragua.</sub> |
-| 684 | [Yamil](https://github.com/yvillarreal) <sub>&#64;yvillarreal</sub> | **4** | 5 | <sub>Managua,Nicaragua</sub> |
-| 685 | [🪷𖡻𝐤͟𝐞͛𝐢𔘓ᵎ](https://github.com/keity-mo) <sub>&#64;keity-mo</sub> | **4** | 4 | <sub>Nicaragua</sub> |
-| 686 | [Jose Leonidas Carcamo](https://github.com/leonidasnic) <sub>&#64;leonidasnic</sub> | **4** | 4 | <sub>nicaragua</sub> |
-| 687 | [missael](https://github.com/missaeljjj) <sub>&#64;missaeljjj</sub> | **4** | 4 | <sub>NICARAGUA</sub> |
-| 688 | [Victor Lopez](https://github.com/victorlpz3293) <sub>&#64;victorlpz3293</sub> | **4** | 4 | <sub>Nicaragua</sub> |
-| 689 | [Ezequiel Urbina](https://github.com/EzequielUrbina) <sub>&#64;EzequielUrbina</sub> | **4** | 3 | <sub>Managua, Nicaragua</sub> |
-| 690 | [Luz Argentina Espinoza Valdez](https://github.com/luzespinoza2004) <sub>&#64;luzespinoza2004</sub> | **4** | 3 | <sub>Nicaragua</sub> |
-| 691 | [Jose Luis Campos](https://github.com/NSteinss) <sub>&#64;NSteinss</sub> | **4** | 3 | <sub>Nicaragua</sub> |
-| 692 | [Jerson Martínez](https://github.com/SideMasterGM) <sub>&#64;SideMasterGM</sub> | **4** | 3 | <sub>Managua, Nicaragua</sub> |
-| 693 | [Sir.Darvo](https://github.com/Aquaxetin3) <sub>&#64;Aquaxetin3</sub> | **4** | 2 | <sub>Nicaragua</sub> |
-| 694 | [Eddynson Vega](https://github.com/eddynsonvega) <sub>&#64;eddynsonvega</sub> | **4** | 2 | <sub>Nicaragua</sub> |
-| 695 | [Jorge Velásquez](https://github.com/georgevelazquez616) <sub>&#64;georgevelazquez616</sub> | **4** | 2 | <sub>Nicaragua</sub> |
-| 696 | [Mariana Marenco](https://github.com/sweetmar) <sub>&#64;sweetmar</sub> | **4** | 2 | <sub>Managua, Nicaragua</sub> |
-| 697 | [Meghan E, AKA Beezuz](https://github.com/Vicariously) <sub>&#64;Vicariously</sub> | **4** | 2 | <sub>Masaya, Nicaragua</sub> |
-| 698 | [Javier Alvarez](https://github.com/ahjavier) <sub>&#64;ahjavier</sub> | **4** | 1 | <sub>Nicaragua</sub> |
-| 699 | [August Lizarraga Jr.](https://github.com/Augustjr1) <sub>&#64;Augustjr1</sub> | **4** | 1 | <sub>Nicaragua</sub> |
-| 700 | [Carlos Gil](https://github.com/carlosgil) <sub>&#64;carlosgil</sub> | **4** | 1 | <sub>Managua, Nicaragua</sub> |
-| 701 | [Carlos](https://github.com/crocha) <sub>&#64;crocha</sub> | **4** | 1 | <sub>Nicaragua</sub> |
-| 702 | [Jeimi Herrera](https://github.com/eliethj) <sub>&#64;eliethj</sub> | **4** | 1 | <sub>Managua, Nicaragua</sub> |
-| 703 | [Alarick](https://github.com/ervinj1998) <sub>&#64;ervinj1998</sub> | **4** | 1 | <sub>Nicaragua, Managua</sub> |
-| 704 | [Fernando Medina](https://github.com/FerMedina18) <sub>&#64;FerMedina18</sub> | **4** | 1 | <sub>Managua, Nicaragua</sub> |
-| 705 | [jenniferavila](https://github.com/jenniferavila) <sub>&#64;jenniferavila</sub> | **4** | 1 | <sub>Nicaragua</sub> |
-| 706 | [Miguel Martinez Galan](https://github.com/mamgjigsaw) <sub>&#64;mamgjigsaw</sub> | **4** | 1 | <sub>Managua, Nicaragua</sub> |
-| 707 | [Meydell Lezama](https://github.com/Meydell) <sub>&#64;Meydell</sub> | **4** | 1 | <sub>Managua, Nicaragua</sub> |
-| 708 | [OscarRugama](https://github.com/OskrRugama) <sub>&#64;OskrRugama</sub> | **4** | 1 | <sub>Nicaragua</sub> |
-| 709 | [José Palacios](https://github.com/palaciosj) <sub>&#64;palaciosj</sub> | **4** | 1 | <sub>Managua, Nicaragua</sub> |
+| 586 | [Elsy Alegrìa](https://github.com/Athena2708) <sub>&#64;Athena2708</sub> | **5** | 0 | <sub>Nicaragua</sub> |
+| 587 | [Engell Josue](https://github.com/EngellJosue) <sub>&#64;EngellJosue</sub> | **5** | 0 | <sub>Nicaragua</sub> |
+| 588 | [Candela A.](https://github.com/kaguya99) <sub>&#64;kaguya99</sub> | **5** | 0 | <sub>Madriz</sub> |
+| 589 | [Erick Marcia](https://github.com/erickmarcia) <sub>&#64;erickmarcia</sub> | **4** | 130 | <sub>Granada-Nicaragua</sub> |
+| 590 | [Maycoll Jaramillo](https://github.com/MaycollJaramillo01) <sub>&#64;MaycollJaramillo01</sub> | **4** | 123 | <sub>Nicaragua</sub> |
+| 591 | [Harold Espinoza](https://github.com/hespinoza01) <sub>&#64;hespinoza01</sub> | **4** | 110 | <sub>Nicaragua</sub> |
+| 592 | [Olonyl Landeros](https://github.com/olonyl) <sub>&#64;olonyl</sub> | **4** | 103 | <sub>Nicaragua</sub> |
+| 593 | [Guma Desarrollo](https://github.com/GUMADESARROLLO) <sub>&#64;GUMADESARROLLO</sub> | **4** | 96 | <sub>Nicaragua</sub> |
+| 594 | [Moisés Barillas](https://github.com/moises717) <sub>&#64;moises717</sub> | **4** | 84 | <sub>Nicaragua</sub> |
+| 595 | [Joshua Chávez Lau](https://github.com/Benchav) <sub>&#64;Benchav</sub> | **4** | 81 | <sub>Nicaragua</sub> |
+| 596 | [Fernando Aguirre](https://github.com/fernnwe) <sub>&#64;fernnwe</sub> | **4** | 64 | <sub>Managua, Nicaragua</sub> |
+| 597 | [Kevin Màrquez](https://github.com/Kmarquez17) <sub>&#64;Kmarquez17</sub> | **4** | 64 | <sub>Managua, Nicaragua</sub> |
+| 598 | [Carlos Peña](https://github.com/corochena) <sub>&#64;corochena</sub> | **4** | 59 | <sub>Nicaragua</sub> |
+| 599 | [Joshua Campos Gutiérrez](https://github.com/Joshdroid250) <sub>&#64;Joshdroid250</sub> | **4** | 50 | <sub>Nicaragua</sub> |
+| 600 | [Andrew Alizaga](https://github.com/AndrewAlizaga) <sub>&#64;AndrewAlizaga</sub> | **4** | 48 | <sub>Nicaragua</sub> |
+| 601 | [Benjamin Carías](https://github.com/devbenja) <sub>&#64;devbenja</sub> | **4** | 46 | <sub>Nicaragua</sub> |
+| 602 | [Harry Bodán](https://github.com/hbodan) <sub>&#64;hbodan</sub> | **4** | 45 | <sub>Managua, Nicaragua</sub> |
+| 603 | [Mauro Delgado](https://github.com/masodel) <sub>&#64;masodel</sub> | **4** | 45 | <sub>Nicaragua</sub> |
+| 604 | [Hadyi Dávila](https://github.com/xKendoVul) <sub>&#64;xKendoVul</sub> | **4** | 44 | <sub>Nicaragua</sub> |
+| 605 | [Matthew Reyes](https://github.com/Bymatt10) <sub>&#64;Bymatt10</sub> | **4** | 43 | <sub>Nicaragua</sub> |
+| 606 | [Albin Fernandez](https://github.com/Alvinferdeveloper) <sub>&#64;Alvinferdeveloper</sub> | **4** | 41 | <sub>Leon, Nicaragua</sub> |
+| 607 | [Maryan Espinoza](https://github.com/marangelo) <sub>&#64;marangelo</sub> | **4** | 40 | <sub>Nicaragua</sub> |
+| 608 | [Roberto Calero](https://github.com/rcalero2421) <sub>&#64;rcalero2421</sub> | **4** | 38 | <sub>Nicaragua</sub> |
+| 609 | [Carlos Hernandez](https://github.com/carlosrenatohr) <sub>&#64;carlosrenatohr</sub> | **4** | 37 | <sub>Managua, Nicaragua</sub> |
+| 610 | [elearningnica](https://github.com/elearningnica) <sub>&#64;elearningnica</sub> | **4** | 37 | <sub>Managua, Nicaragua</sub> |
+| 611 | [Miguel Angel Castillo Cornejo](https://github.com/mike2c) <sub>&#64;mike2c</sub> | **4** | 37 | <sub>Nicaragua</sub> |
+| 612 | [Carlos M](https://github.com/Cema2019) <sub>&#64;Cema2019</sub> | **4** | 36 | <sub>Nicaragua</sub> |
+| 613 | [Danellson Miranda](https://github.com/Dan240701) <sub>&#64;Dan240701</sub> | **4** | 35 | <sub>Managua, Nicaragua</sub> |
+| 614 | [Douglas Hernández](https://github.com/Douglas-i) <sub>&#64;Douglas-i</sub> | **4** | 35 | <sub>Masaya, Nicaragua</sub> |
+| 615 | [Allan R. Acuña](https://github.com/allnrvao) <sub>&#64;allnrvao</sub> | **4** | 33 | <sub>Nicaragua</sub> |
+| 616 | [Clara Velasquez](https://github.com/kuriyama167) <sub>&#64;kuriyama167</sub> | **4** | 32 | <sub>Nicaragua</sub> |
+| 617 | [Josefina Lopez](https://github.com/JosefinaLopez) <sub>&#64;JosefinaLopez</sub> | **4** | 31 | <sub>Managua, Nicaragua</sub> |
+| 618 | [Manuel Torrez](https://github.com/manueltorrez) <sub>&#64;manueltorrez</sub> | **4** | 31 | <sub>Nicaragua</sub> |
+| 619 | [Jhonatan Medina](https://github.com/CyberMedina) <sub>&#64;CyberMedina</sub> | **4** | 29 | <sub>Nicaragua</sub> |
+| 620 | [Danfer Habed](https://github.com/danfer) <sub>&#64;danfer</sub> | **4** | 29 | <sub>Managua, Nicaragua</sub> |
+| 621 | [Lenz Moraga](https://github.com/lenz-moraga) <sub>&#64;lenz-moraga</sub> | **4** | 29 | <sub>Nicaragua</sub> |
+| 622 | [Santiago Manzanares](https://github.com/SantyJR18) <sub>&#64;SantyJR18</sub> | **4** | 28 | <sub>Nicaragua</sub> |
+| 623 | [Jose Jehovani Castro Perez](https://github.com/soldi3rofwarz) <sub>&#64;soldi3rofwarz</sub> | **4** | 24 | <sub>Juigalpa-Chontales</sub> |
+| 624 | [Byron Murillo](https://github.com/vairome) <sub>&#64;vairome</sub> | **4** | 24 | <sub>Nicaragua</sub> |
+| 625 | [Alberto Chamorro](https://github.com/AlbertoChamorro) <sub>&#64;AlbertoChamorro</sub> | **4** | 23 | <sub>Managua, Nicaragua</sub> |
+| 626 | [Hendell Jonathan](https://github.com/NT5) <sub>&#64;NT5</sub> | **4** | 23 | <sub>Nicaragua</sub> |
+| 627 | [Sergio José López Salgado](https://github.com/Serlopsal) <sub>&#64;Serlopsal</sub> | **4** | 22 | <sub>Nicaragua</sub> |
+| 628 | [Pablo Hurtado](https://github.com/phurtado1112) <sub>&#64;phurtado1112</sub> | **4** | 21 | <sub>Managua, Nicaragua</sub> |
+| 629 | [Julio Herrera](https://github.com/devherrera) <sub>&#64;devherrera</sub> | **4** | 20 | <sub>Managua, Nicaragua</sub> |
+| 630 | [Jose Zapata](https://github.com/JoseZapatar) <sub>&#64;JoseZapatar</sub> | **4** | 19 | <sub>Nicaragua</sub> |
+| 631 | [Liebermen Morazán](https://github.com/Liebb) <sub>&#64;Liebb</sub> | **4** | 19 | <sub>Nicaragua</sub> |
+| 632 | [Rolando Mayorga](https://github.com/Rolando8-03) <sub>&#64;Rolando8-03</sub> | **4** | 19 | <sub>Nicaragua</sub> |
+| 633 | [David Almanza](https://github.com/davealma) <sub>&#64;davealma</sub> | **4** | 18 | <sub>Managua, Nicaragua</sub> |
+| 634 | [Delvis Ramon Cisneros Benavides](https://github.com/DelvisCisneros) <sub>&#64;DelvisCisneros</sub> | **4** | 18 | <sub>Nicaragua</sub> |
+| 635 | [Jorge Cubillo](https://github.com/JORGECUBILLO24) <sub>&#64;JORGECUBILLO24</sub> | **4** | 18 | <sub>Nicaragua</sub> |
+| 636 | [Luis Chen](https://github.com/luischen726) <sub>&#64;luischen726</sub> | **4** | 18 | <sub>Nicaragua</sub> |
+| 637 | [Juan Martinez](https://github.com/martinezjc) <sub>&#64;martinezjc</sub> | **4** | 18 | <sub>Nicaragua</sub> |
+| 638 | [Michael Jirón](https://github.com/May09jjo) <sub>&#64;May09jjo</sub> | **4** | 18 | <sub>Nicaragua</sub> |
+| 639 | [Byron C. Mejía Carrión](https://github.com/ByronCarrion) <sub>&#64;ByronCarrion</sub> | **4** | 17 | <sub>Managua, Nicaragua</sub> |
+| 640 | [Gerald Bejarano](https://github.com/geraldb1996) <sub>&#64;geraldb1996</sub> | **4** | 17 | <sub>Rivas-Nicaragua</sub> |
+| 641 | [Joaquin Mayorga](https://github.com/JEEM505-JO) <sub>&#64;JEEM505-JO</sub> | **4** | 17 | <sub>Nicaragua</sub> |
+| 642 | [Alvaro Cuadra](https://github.com/alexcuadra) <sub>&#64;alexcuadra</sub> | **4** | 16 | <sub>Nicaragua</sub> |
+| 643 | [Djacamo01](https://github.com/Djacamo01) <sub>&#64;Djacamo01</sub> | **4** | 16 | <sub>NIcaragua</sub> |
+| 644 | [Rolando José Maradiaga Zeledón](https://github.com/MaradiagaDev) <sub>&#64;MaradiagaDev</sub> | **4** | 16 | <sub>Managua(Nicaragua)</sub> |
+| 645 | [Brayan Davict Calderón Ortez](https://github.com/brayancode2004) <sub>&#64;brayancode2004</sub> | **4** | 15 | <sub>Managua, Nicaragua</sub> |
+| 646 | [Ernesto Inglés](https://github.com/ErnestoIngles) <sub>&#64;ErnestoIngles</sub> | **4** | 15 | <sub>Nicaragua</sub> |
+| 647 | [Jonathan Mejía Guadamuz](https://github.com/jonamejia) <sub>&#64;jonamejia</sub> | **4** | 15 | <sub>Managua, Nicaragua</sub> |
+| 648 | [Carlos Briceño](https://github.com/Hisoka15) <sub>&#64;Hisoka15</sub> | **4** | 14 | <sub>Chinandega,Nicaragua</sub> |
+| 649 | [JhostinCruz](https://github.com/jhostindelaT) <sub>&#64;jhostindelaT</sub> | **4** | 14 | <sub>Nicaragua</sub> |
+| 650 | [Ángel Noe García Solorzano](https://github.com/angelgarciasolorzano) <sub>&#64;angelgarciasolorzano</sub> | **4** | 13 | <sub>Nicaragua</sub> |
+| 651 | [Tony Centeno](https://github.com/fcenteno) <sub>&#64;fcenteno</sub> | **4** | 13 | <sub>Nicaragua</sub> |
+| 652 | [Marwan Samuel Flores Orozco](https://github.com/ItsSam11) <sub>&#64;ItsSam11</sub> | **4** | 13 | <sub>Nicaragua</sub> |
+| 653 | [Leoncio Pavón](https://github.com/LeoncioPavon) <sub>&#64;LeoncioPavon</sub> | **4** | 13 | <sub>Nicaragua</sub> |
+| 654 | [Mario J. Gaitan](https://github.com/maryoga) <sub>&#64;maryoga</sub> | **4** | 13 | <sub>Managua, Nicaragua</sub> |
+| 655 | [Daiv](https://github.com/Da1vReyes) <sub>&#64;Da1vReyes</sub> | **4** | 12 | <sub>Nicaragua</sub> |
+| 656 | [Ronnie Rios](https://github.com/ronnierios) <sub>&#64;ronnierios</sub> | **4** | 12 | <sub>Managua, Nicaragua</sub> |
+| 657 | [jdrr2687](https://github.com/jdrr2687) <sub>&#64;jdrr2687</sub> | **4** | 11 | <sub>Managua, Nicaragua</sub> |
+| 658 | [Axel Canales](https://github.com/aocanalesg) <sub>&#64;aocanalesg</sub> | **4** | 9 | <sub>Managua, Nicaragua</sub> |
+| 659 | [Denis González](https://github.com/degomon) <sub>&#64;degomon</sub> | **4** | 9 | <sub>Nicaragua</sub> |
+| 660 | [Iván Sánchez](https://github.com/IvanSGurdian) <sub>&#64;IvanSGurdian</sub> | **4** | 9 | <sub>Managua, Nicaragua</sub> |
+| 661 | [MintFerret](https://github.com/MintFerret) <sub>&#64;MintFerret</sub> | **4** | 9 | <sub>Managua, Nicaragua</sub> |
+| 662 | [Silvio Fariñas](https://github.com/sjfarinas) <sub>&#64;sjfarinas</sub> | **4** | 9 | <sub>Managua, Nicaragua</sub> |
+| 663 | [Aníbal Rodríguez](https://github.com/AnibalDev) <sub>&#64;AnibalDev</sub> | **4** | 8 | <sub>Matagalpa-Nicaragua</sub> |
+| 664 | [Aldo Roldán](https://github.com/aroldanr) <sub>&#64;aroldanr</sub> | **4** | 8 | <sub>Nicaragua</sub> |
+| 665 | [Steven Guerrero](https://github.com/CrisGuerreroFlores) <sub>&#64;CrisGuerreroFlores</sub> | **4** | 8 | <sub>Managua, Nicaragua</sub> |
+| 666 | [Lugo](https://github.com/Daybeling) <sub>&#64;Daybeling</sub> | **4** | 8 | <sub>Nicaragua</sub> |
+| 667 | [Emanuel Sánchez](https://github.com/EnmanuelS06) <sub>&#64;EnmanuelS06</sub> | **4** | 8 | <sub>Nicaragua</sub> |
+| 668 | [Heyling Morraz](https://github.com/HeyMorraz) <sub>&#64;HeyMorraz</sub> | **4** | 8 | <sub>Matagalpa Nicaragua</sub> |
+| 669 | [Johandry Yasmir Luna Lazo](https://github.com/MrrFahrenheit) <sub>&#64;MrrFahrenheit</sub> | **4** | 8 | <sub>Nicaragua</sub> |
+| 670 | [Yader Antonio Peralta Cantarero](https://github.com/peraltcant) <sub>&#64;peraltcant</sub> | **4** | 8 | <sub>Nicaragua</sub> |
+| 671 | [Roger Francisco](https://github.com/ShujiNxBanE) <sub>&#64;ShujiNxBanE</sub> | **4** | 8 | <sub>Chinandega, Nicaragua</sub> |
+| 672 | [Lorena Cruz](https://github.com/anerlo) <sub>&#64;anerlo</sub> | **4** | 7 | <sub>Nicaragua</sub> |
+| 673 | [Franco Ugarte](https://github.com/unifrancouni) <sub>&#64;unifrancouni</sub> | **4** | 7 | <sub>Managua, Nicaragua</sub> |
+| 674 | [Arelis González García](https://github.com/arelisgg) <sub>&#64;arelisgg</sub> | **4** | 6 | <sub>Managua,Nicaragua</sub> |
+| 675 | [Bryan Zuniga](https://github.com/bryanz33) <sub>&#64;bryanz33</sub> | **4** | 6 | <sub>Managua, Nicaragua</sub> |
+| 676 | [José Abraham Miranda Chávez](https://github.com/jabraham1707) <sub>&#64;jabraham1707</sub> | **4** | 6 | <sub>León, Nicaragua</sub> |
+| 677 | [JordyP](https://github.com/jornic) <sub>&#64;jornic</sub> | **4** | 6 | <sub>Nicaragua</sub> |
+| 678 | [Francisco Fernandez Lopez](https://github.com/pelenchim) <sub>&#64;pelenchim</sub> | **4** | 6 | <sub>Nicaragua, Carazo.</sub> |
+| 679 | [Ronald Quino](https://github.com/ronaldquinoo) <sub>&#64;ronaldquinoo</sub> | **4** | 6 | <sub>Nicaragua</sub> |
+| 680 | [Denis Torres](https://github.com/denisjtorresg) <sub>&#64;denisjtorresg</sub> | **4** | 5 | <sub>Nicaragua</sub> |
+| 681 | [Lucila Izaguirre](https://github.com/Lucila95) <sub>&#64;Lucila95</sub> | **4** | 5 | <sub>Nicaragua</sub> |
+| 682 | [Oliver Montalván](https://github.com/olivermontalvanm) <sub>&#64;olivermontalvanm</sub> | **4** | 5 | <sub>Managua, Nicaragua.</sub> |
+| 683 | [Yamil](https://github.com/yvillarreal) <sub>&#64;yvillarreal</sub> | **4** | 5 | <sub>Managua,Nicaragua</sub> |
+| 684 | [🪷𖡻𝐤͟𝐞͛𝐢𔘓ᵎ](https://github.com/keity-mo) <sub>&#64;keity-mo</sub> | **4** | 4 | <sub>Nicaragua</sub> |
+| 685 | [Jose Leonidas Carcamo](https://github.com/leonidasnic) <sub>&#64;leonidasnic</sub> | **4** | 4 | <sub>nicaragua</sub> |
+| 686 | [missael](https://github.com/missaeljjj) <sub>&#64;missaeljjj</sub> | **4** | 4 | <sub>NICARAGUA</sub> |
+| 687 | [Victor Lopez](https://github.com/victorlpz3293) <sub>&#64;victorlpz3293</sub> | **4** | 4 | <sub>Nicaragua</sub> |
+| 688 | [Ezequiel Urbina](https://github.com/EzequielUrbina) <sub>&#64;EzequielUrbina</sub> | **4** | 3 | <sub>Managua, Nicaragua</sub> |
+| 689 | [Luz Argentina Espinoza Valdez](https://github.com/luzespinoza2004) <sub>&#64;luzespinoza2004</sub> | **4** | 3 | <sub>Nicaragua</sub> |
+| 690 | [Jose Luis Campos](https://github.com/NSteinss) <sub>&#64;NSteinss</sub> | **4** | 3 | <sub>Nicaragua</sub> |
+| 691 | [Jerson Martínez](https://github.com/SideMasterGM) <sub>&#64;SideMasterGM</sub> | **4** | 3 | <sub>Managua, Nicaragua</sub> |
+| 692 | [Sir.Darvo](https://github.com/Aquaxetin3) <sub>&#64;Aquaxetin3</sub> | **4** | 2 | <sub>Nicaragua</sub> |
+| 693 | [Eddynson Vega](https://github.com/eddynsonvega) <sub>&#64;eddynsonvega</sub> | **4** | 2 | <sub>Nicaragua</sub> |
+| 694 | [Jorge Velásquez](https://github.com/georgevelazquez616) <sub>&#64;georgevelazquez616</sub> | **4** | 2 | <sub>Nicaragua</sub> |
+| 695 | [Mariana Marenco](https://github.com/sweetmar) <sub>&#64;sweetmar</sub> | **4** | 2 | <sub>Managua, Nicaragua</sub> |
+| 696 | [Meghan E, AKA Beezuz](https://github.com/Vicariously) <sub>&#64;Vicariously</sub> | **4** | 2 | <sub>Masaya, Nicaragua</sub> |
+| 697 | [Javier Alvarez](https://github.com/ahjavier) <sub>&#64;ahjavier</sub> | **4** | 1 | <sub>Nicaragua</sub> |
+| 698 | [August Lizarraga Jr.](https://github.com/Augustjr1) <sub>&#64;Augustjr1</sub> | **4** | 1 | <sub>Nicaragua</sub> |
+| 699 | [Carlos Gil](https://github.com/carlosgil) <sub>&#64;carlosgil</sub> | **4** | 1 | <sub>Managua, Nicaragua</sub> |
+| 700 | [Carlos](https://github.com/crocha) <sub>&#64;crocha</sub> | **4** | 1 | <sub>Nicaragua</sub> |
+| 701 | [Jeimi Herrera](https://github.com/eliethj) <sub>&#64;eliethj</sub> | **4** | 1 | <sub>Managua, Nicaragua</sub> |
+| 702 | [Alarick](https://github.com/ervinj1998) <sub>&#64;ervinj1998</sub> | **4** | 1 | <sub>Nicaragua, Managua</sub> |
+| 703 | [Fernando Medina](https://github.com/FerMedina18) <sub>&#64;FerMedina18</sub> | **4** | 1 | <sub>Managua, Nicaragua</sub> |
+| 704 | [jenniferavila](https://github.com/jenniferavila) <sub>&#64;jenniferavila</sub> | **4** | 1 | <sub>Nicaragua</sub> |
+| 705 | [Miguel Martinez Galan](https://github.com/mamgjigsaw) <sub>&#64;mamgjigsaw</sub> | **4** | 1 | <sub>Managua, Nicaragua</sub> |
+| 706 | [Meydell Lezama](https://github.com/Meydell) <sub>&#64;Meydell</sub> | **4** | 1 | <sub>Managua, Nicaragua</sub> |
+| 707 | [OscarRugama](https://github.com/OskrRugama) <sub>&#64;OskrRugama</sub> | **4** | 1 | <sub>Nicaragua</sub> |
+| 708 | [José Palacios](https://github.com/palaciosj) <sub>&#64;palaciosj</sub> | **4** | 1 | <sub>Managua, Nicaragua</sub> |
+| 709 | [Ronaldo Castillo](https://github.com/ArqCastilloNic) <sub>&#64;ArqCastilloNic</sub> | **4** | 0 | <sub>Granada, Nicaragua</sub> |
 | 710 | [Kevin Silva](https://github.com/kevinsv3003) <sub>&#64;kevinsv3003</sub> | **4** | 0 | <sub>Managua, Nicaragua</sub> |
 | 711 | [The Code Squad](https://github.com/tcsquad) <sub>&#64;tcsquad</sub> | **4** | 0 | <sub>Rivas, Nicaragua.</sub> |
 | 712 | [Juan Gómez](https://github.com/Juxn89) <sub>&#64;Juxn89</sub> | **3** | 105 | <sub>Nicaragua</sub> |

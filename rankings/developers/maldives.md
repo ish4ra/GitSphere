@@ -297,59 +297,59 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/Anjum9694"><img src="https://avatars.githubusercontent.com/u/31078090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anjum9694"><b>Anjum9694</b></a><br><sub>&#64;Anjum9694</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">38</td>
-<td><sub>Male&#39; Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/maaldheefee"><img src="https://avatars.githubusercontent.com/u/16198035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maaldheefee"><b>Hassaan Abdul Razzaq</b></a><br><sub>&#64;maaldheefee</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">28</td>
 <td><sub>Veymandoo, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/xihuny"><img src="https://avatars.githubusercontent.com/u/16811618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xihuny"><b>Ali</b></a><br><sub>&#64;xihuny</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">22</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/roris"><img src="https://avatars.githubusercontent.com/u/3112235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roris"><b>Thoail Ahmed</b></a><br><sub>&#64;roris</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">17</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/glomyst"><img src="https://avatars.githubusercontent.com/u/5370064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glomyst"><b>Afsah Nasir</b></a><br><sub>&#64;glomyst</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">8</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/whosaynow"><img src="https://avatars.githubusercontent.com/u/1712481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whosaynow"><b>whosaynow</b></a><br><sub>&#64;whosaynow</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">6</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/n4ff4h"><img src="https://avatars.githubusercontent.com/u/52469245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n4ff4h"><b>Naffah Abdulla Rasheed</b></a><br><sub>&#64;n4ff4h</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">64</td>
 <td><sub>Malé, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/WhoIsFishie"><img src="https://avatars.githubusercontent.com/u/83373559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WhoIsFishie"><b>fISHIE</b></a><br><sub>&#64;WhoIsFishie</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">50</td>
 <td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/Anjum9694"><img src="https://avatars.githubusercontent.com/u/31078090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anjum9694"><b>Anjum9694</b></a><br><sub>&#64;Anjum9694</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">38</td>
+<td><sub>Male&#39; Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -423,37 +423,37 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/naaih"><img src="https://avatars.githubusercontent.com/u/24250947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naaih"><b>🌱</b></a><br><sub>&#64;naaih</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">37</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/ibnnajjaar"><img src="https://avatars.githubusercontent.com/u/7188633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibnnajjaar"><b>Hussain Afeef</b></a><br><sub>&#64;ibnnajjaar</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">35</td>
 <td><sub>Male&#39;, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Ghoul4500"><img src="https://avatars.githubusercontent.com/u/93819845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghoul4500"><b>Ahmed Yaseen</b></a><br><sub>&#64;Ghoul4500</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">21</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Wibblist"><img src="https://avatars.githubusercontent.com/u/61879722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wibblist"><b>Ahmed Yaniu Areef</b></a><br><sub>&#64;Wibblist</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/dhivehi"><img src="https://avatars.githubusercontent.com/u/18715293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhivehi"><b>DhivehiMv</b></a><br><sub>&#64;dhivehi</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">103</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/naaih"><img src="https://avatars.githubusercontent.com/u/24250947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naaih"><b>🌱</b></a><br><sub>&#64;naaih</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">37</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -1557,7 +1557,7 @@
 | Male&#39; | 53 | ████████ | #23 <a href="https://github.com/inash">&#64;inash</a> |
 | Male | 33 | █████ | #1 <a href="https://github.com/CustomIcon">&#64;CustomIcon</a> |
 | Malé | 19 | ██▉ | #9 <a href="https://github.com/aharen">&#64;aharen</a> |
-| Male&#39; Maldives | 8 | █▎ | #40 <a href="https://github.com/Anjum9694">&#64;Anjum9694</a> |
+| Male&#39; Maldives | 8 | █▎ | #47 <a href="https://github.com/Anjum9694">&#64;Anjum9694</a> |
 | Male Maldives | 6 | ▉ | #290 <a href="https://github.com/Riyaislam">&#64;Riyaislam</a> |
 | Maldive | 6 | ▉ | #364 <a href="https://github.com/LOCOcostica">&#64;LOCOcostica</a> |
 | Maldivas | 5 | ▊ | #131 <a href="https://github.com/lairafreiberger">&#64;lairafreiberger</a> |

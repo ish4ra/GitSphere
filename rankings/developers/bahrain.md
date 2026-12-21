@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 564</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 565</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -772,29 +772,29 @@
 | 138 | [Abdullahi Adewale Olaniyan](https://github.com/kentprince13) <sub>&#64;kentprince13</sub> | **8** | 61 | <sub>Manama Bahrain</sub> |
 | 139 | [Salman Murtaza](https://github.com/SalmanMurtazaMinhas) <sub>&#64;SalmanMurtazaMinhas</sub> | **8** | 53 | <sub>Bahrain</sub> |
 | 140 | [Zainab Mohamed](https://github.com/zeemohamed7) <sub>&#64;zeemohamed7</sub> | **8** | 47 | <sub>Bahrain</sub> |
-| 141 | [Elyas Rahimi](https://github.com/elyas-code) <sub>&#64;elyas-code</sub> | **8** | 27 | <sub>Bahrain</sub> |
-| 142 | [Fatima Alaiwi](https://github.com/Fatima-209) <sub>&#64;Fatima-209</sub> | **8** | 21 | <sub>Bahrain</sub> |
-| 143 | [Sreya Saju](https://github.com/sreyasaju) <sub>&#64;sreyasaju</sub> | **8** | 20 | <sub>Bahrain</sub> |
-| 144 | [Manaf](https://github.com/Manaf-10) <sub>&#64;Manaf-10</sub> | **8** | 18 | <sub>Bahrain</sub> |
-| 145 | [PayTabs](https://github.com/PayTabsLLC) <sub>&#64;PayTabsLLC</sub> | **8** | 14 | <sub>Bahrain</sub> |
-| 146 | [Jaffar Ashoor](https://github.com/pinjeff) <sub>&#64;pinjeff</sub> | **8** | 13 | <sub>Bahrain</sub> |
-| 147 | [Dmitry Baburkin](https://github.com/baburkin) <sub>&#64;baburkin</sub> | **8** | 10 | <sub>Bahrain</sub> |
-| 148 | [Jilu Dileep Kumar](https://github.com/jiludkumar-therealone) <sub>&#64;jiludkumar-therealone</sub> | **8** | 10 | <sub>Manama, Bahrain</sub> |
-| 149 | [flash](https://github.com/9dmx) <sub>&#64;9dmx</sub> | **8** | 8 | <sub>Bahrain</sub> |
-| 150 | [Raghad](https://github.com/RaghadAlesakfi) <sub>&#64;RaghadAlesakfi</sub> | **8** | 8 | <sub>Bahrain</sub> |
-| 151 | [iTroy](https://github.com/iTroy0) <sub>&#64;iTroy0</sub> | **8** | 6 | <sub>Bahrain</sub> |
-| 152 | [Adewuyi Olamide Adeyemi](https://github.com/olamide-yemi) <sub>&#64;olamide-yemi</sub> | **8** | 6 | <sub>bahrain</sub> |
-| 153 | [Puja Karmakar](https://github.com/PujaKarmakar0) <sub>&#64;PujaKarmakar0</sub> | **8** | 6 | <sub>Bahrain</sub> |
-| 154 | [Amina AlAamer](https://github.com/aminna9) <sub>&#64;aminna9</sub> | **8** | 3 | <sub>Bahrain</sub> |
-| 155 | [Junaid](https://github.com/junaid9pk) <sub>&#64;junaid9pk</sub> | **8** | 2 | <sub>Bahrain</sub> |
-| 156 | [Hussain](https://github.com/HussainAlMeshaima) <sub>&#64;HussainAlMeshaima</sub> | **8** | 0 | <sub>Bahrain</sub> |
-| 157 | [Sadiq Aldirazi](https://github.com/owner-zz) <sub>&#64;owner-zz</sub> | **8** | 0 | <sub>BahraiN</sub> |
-| 158 | [Sini Raj Pulari](https://github.com/Sinikishan) <sub>&#64;Sinikishan</sub> | **7** | 154 | <sub>Bahrain</sub> |
-| 159 | [rehan](https://github.com/rehans-Life) <sub>&#64;rehans-Life</sub> | **7** | 71 | <sub>Jiddali, Bahrain</sub> |
-| 160 | [Ather Akber](https://github.com/sayedather) <sub>&#64;sayedather</sub> | **7** | 60 | <sub>Bahrain</sub> |
-| 161 | [Abdulrahman Bucheeri](https://github.com/jackblue2009) <sub>&#64;jackblue2009</sub> | **7** | 56 | <sub>Kingdom of Bahrain</sub> |
-| 162 | [Zuhair Abdulla](https://github.com/zuhairamahdi) <sub>&#64;zuhairamahdi</sub> | **7** | 46 | <sub>Bahrain</sub> |
-| 163 | [Mark](https://github.com/markandeyuluenjam) <sub>&#64;markandeyuluenjam</sub> | **7** | 41 | <sub>Bahrain</sub> |
+| 141 | [Mark](https://github.com/markandeyuluenjam) <sub>&#64;markandeyuluenjam</sub> | **8** | 41 | <sub>Bahrain</sub> |
+| 142 | [Elyas Rahimi](https://github.com/elyas-code) <sub>&#64;elyas-code</sub> | **8** | 27 | <sub>Bahrain</sub> |
+| 143 | [Fatima Alaiwi](https://github.com/Fatima-209) <sub>&#64;Fatima-209</sub> | **8** | 21 | <sub>Bahrain</sub> |
+| 144 | [Sreya Saju](https://github.com/sreyasaju) <sub>&#64;sreyasaju</sub> | **8** | 20 | <sub>Bahrain</sub> |
+| 145 | [Manaf](https://github.com/Manaf-10) <sub>&#64;Manaf-10</sub> | **8** | 18 | <sub>Bahrain</sub> |
+| 146 | [PayTabs](https://github.com/PayTabsLLC) <sub>&#64;PayTabsLLC</sub> | **8** | 14 | <sub>Bahrain</sub> |
+| 147 | [Jaffar Ashoor](https://github.com/pinjeff) <sub>&#64;pinjeff</sub> | **8** | 13 | <sub>Bahrain</sub> |
+| 148 | [Dmitry Baburkin](https://github.com/baburkin) <sub>&#64;baburkin</sub> | **8** | 10 | <sub>Bahrain</sub> |
+| 149 | [Jilu Dileep Kumar](https://github.com/jiludkumar-therealone) <sub>&#64;jiludkumar-therealone</sub> | **8** | 10 | <sub>Manama, Bahrain</sub> |
+| 150 | [flash](https://github.com/9dmx) <sub>&#64;9dmx</sub> | **8** | 8 | <sub>Bahrain</sub> |
+| 151 | [Raghad](https://github.com/RaghadAlesakfi) <sub>&#64;RaghadAlesakfi</sub> | **8** | 8 | <sub>Bahrain</sub> |
+| 152 | [iTroy](https://github.com/iTroy0) <sub>&#64;iTroy0</sub> | **8** | 6 | <sub>Bahrain</sub> |
+| 153 | [Adewuyi Olamide Adeyemi](https://github.com/olamide-yemi) <sub>&#64;olamide-yemi</sub> | **8** | 6 | <sub>bahrain</sub> |
+| 154 | [Puja Karmakar](https://github.com/PujaKarmakar0) <sub>&#64;PujaKarmakar0</sub> | **8** | 6 | <sub>Bahrain</sub> |
+| 155 | [Amina AlAamer](https://github.com/aminna9) <sub>&#64;aminna9</sub> | **8** | 3 | <sub>Bahrain</sub> |
+| 156 | [Junaid](https://github.com/junaid9pk) <sub>&#64;junaid9pk</sub> | **8** | 2 | <sub>Bahrain</sub> |
+| 157 | [Hussain](https://github.com/HussainAlMeshaima) <sub>&#64;HussainAlMeshaima</sub> | **8** | 0 | <sub>Bahrain</sub> |
+| 158 | [Sadiq Aldirazi](https://github.com/owner-zz) <sub>&#64;owner-zz</sub> | **8** | 0 | <sub>BahraiN</sub> |
+| 159 | [Sini Raj Pulari](https://github.com/Sinikishan) <sub>&#64;Sinikishan</sub> | **7** | 154 | <sub>Bahrain</sub> |
+| 160 | [rehan](https://github.com/rehans-Life) <sub>&#64;rehans-Life</sub> | **7** | 71 | <sub>Jiddali, Bahrain</sub> |
+| 161 | [Ather Akber](https://github.com/sayedather) <sub>&#64;sayedather</sub> | **7** | 60 | <sub>Bahrain</sub> |
+| 162 | [Abdulrahman Bucheeri](https://github.com/jackblue2009) <sub>&#64;jackblue2009</sub> | **7** | 56 | <sub>Kingdom of Bahrain</sub> |
+| 163 | [Zuhair Abdulla](https://github.com/zuhairamahdi) <sub>&#64;zuhairamahdi</sub> | **7** | 46 | <sub>Bahrain</sub> |
 | 164 | [fahad](https://github.com/FahadIqbal1122) <sub>&#64;FahadIqbal1122</sub> | **7** | 37 | <sub>Bahrain</sub> |
 | 165 | [Fatima Fouad](https://github.com/fsky99) <sub>&#64;fsky99</sub> | **7** | 37 | <sub>Bahrain</sub> |
 | 166 | [Mohamed Osama Hasan](https://github.com/Mo2024) <sub>&#64;Mo2024</sub> | **7** | 31 | <sub>Bahrain</sub> |
