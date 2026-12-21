@@ -486,24 +486,24 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/justnardo"><img src="https://avatars.githubusercontent.com/u/32949367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justnardo"><b>Just&#95;Nardo</b></a><br><sub>&#64;justnardo</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">13</td>
+<td><sub>Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/anthonyjrg"><img src="https://avatars.githubusercontent.com/u/17634582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonyjrg"><b>Tony Gibson</b></a><br><sub>&#64;anthonyjrg</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">12</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/itzzzryze"><img src="https://avatars.githubusercontent.com/u/74117745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itzzzryze"><b>samsam</b></a><br><sub>&#64;itzzzryze</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">12</td>
 <td><sub>cat island</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/justnardo"><img src="https://avatars.githubusercontent.com/u/32949367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justnardo"><b>Just&#95;Nardo</b></a><br><sub>&#64;justnardo</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">8</td>
-<td><sub>Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

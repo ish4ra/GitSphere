@@ -946,13 +946,13 @@
 | 110 | [Moussa-Traore-Gn](https://github.com/moussa-traore-gn) <sub>&#64;moussa-traore-gn</sub> | **15** | 8 | 0 | 0 | 0 |
 | 111 | [Mohamed Joe Sidibé](https://github.com/Mohamed224-CMD) <sub>&#64;Mohamed224-CMD</sub> | **15** | 6 | 1 | 0 | 0 |
 | 112 | [Amadou Tidiane Barry](https://github.com/bartidiane) <sub>&#64;bartidiane</sub> | **14** | 11 | 0 | 0 | 0 |
-| 113 | [Amadou Tidiane Ly](https://github.com/Amadou-ly) <sub>&#64;Amadou-ly</sub> | **14** | 8 | 3 | 0 | 0 |
-| 114 | [Mohamed Diarra](https://github.com/mohdiarra) <sub>&#64;mohdiarra</sub> | **13** | 13 | 0 | 0 | 0 |
-| 115 | [BugSolver](https://github.com/mhadysydney) <sub>&#64;mhadysydney</sub> | **13** | 12 | 0 | 0 | 0 |
-| 116 | [mandecamara](https://github.com/mandecamara) <sub>&#64;mandecamara</sub> | **13** | 12 | 0 | 0 | 0 |
-| 117 | [ZANNOU Sourou V. J. Boris](https://github.com/zansboris) <sub>&#64;zansboris</sub> | **13** | 11 | 0 | 0 | 0 |
-| 118 | [Boubacar SIDIBE](https://github.com/BOUBACARSI) <sub>&#64;BOUBACARSI</sub> | **12** | 10 | 0 | 0 | 0 |
-| 119 | [Thierno Mika Diallo](https://github.com/developpeur224) <sub>&#64;developpeur224</sub> | **12** | 8 | 0 | 0 | 0 |
+| 113 | [Thierno Mika Diallo](https://github.com/developpeur224) <sub>&#64;developpeur224</sub> | **14** | 10 | 0 | 0 | 0 |
+| 114 | [Amadou Tidiane Ly](https://github.com/Amadou-ly) <sub>&#64;Amadou-ly</sub> | **14** | 8 | 3 | 0 | 0 |
+| 115 | [Mohamed Diarra](https://github.com/mohdiarra) <sub>&#64;mohdiarra</sub> | **13** | 13 | 0 | 0 | 0 |
+| 116 | [BugSolver](https://github.com/mhadysydney) <sub>&#64;mhadysydney</sub> | **13** | 12 | 0 | 0 | 0 |
+| 117 | [mandecamara](https://github.com/mandecamara) <sub>&#64;mandecamara</sub> | **13** | 12 | 0 | 0 | 0 |
+| 118 | [ZANNOU Sourou V. J. Boris](https://github.com/zansboris) <sub>&#64;zansboris</sub> | **13** | 11 | 0 | 0 | 0 |
+| 119 | [Boubacar SIDIBE](https://github.com/BOUBACARSI) <sub>&#64;BOUBACARSI</sub> | **12** | 10 | 0 | 0 | 0 |
 | 120 | [Affane99](https://github.com/Affane99) <sub>&#64;Affane99</sub> | **12** | 7 | 1 | 0 | 0 |
 | 121 | [Abdoulatif S. SOOBA](https://github.com/abdoullatif) <sub>&#64;abdoullatif</sub> | **12** | 7 | 0 | 0 | 0 |
 | 122 | [IamCaesars](https://github.com/AyAmCaesars) <sub>&#64;AyAmCaesars</sub> | **12** | 6 | 0 | 0 | 0 |

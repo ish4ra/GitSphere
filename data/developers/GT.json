@@ -8,7 +8,7 @@
 "coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2113,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":115,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM5ODE2OQ==","login":"ykro","name":"Adrián Catalán","url":"https://github.com/ykro","avatarUrl":"https://avatars.githubusercontent.com/u/398169?s=80&v=4","followers":438,"publicRepos":198,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":2,"id":"MDQ6VXNlcjcwOTIzMjEz","login":"jorge-luis-perez-canto","name":"Jorge Luis Pérez Canto","url":"https://github.com/jorge-luis-perez-canto","avatarUrl":"https://avatars.githubusercontent.com/u/70923213?s=80&v=4","followers":332,"publicRepos":120,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":2,"id":"MDQ6VXNlcjcwOTIzMjEz","login":"jorge-luis-perez-canto","name":"Jorge Luis Pérez Canto","url":"https://github.com/jorge-luis-perez-canto","avatarUrl":"https://avatars.githubusercontent.com/u/70923213?s=80&v=4","followers":332,"publicRepos":120,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":3,"id":"MDQ6VXNlcjQ4NzQxNjk5","login":"robertodevs","name":"Roberto Juarez","url":"https://github.com/robertodevs","avatarUrl":"https://avatars.githubusercontent.com/u/48741699?s=80&v=4","followers":305,"publicRepos":24,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":4,"id":"MDQ6VXNlcjEyNjU4MA==","login":"tuxtor","name":"Víctor Orozco","url":"https://github.com/tuxtor","avatarUrl":"https://avatars.githubusercontent.com/u/126580?s=80&v=4","followers":299,"publicRepos":107,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":5,"id":"MDQ6VXNlcjgxNDAwMzMy","login":"bryan967132","name":"Bryan Tejaxún","url":"https://github.com/bryan967132","avatarUrl":"https://avatars.githubusercontent.com/u/81400332?s=80&v=4","followers":269,"publicRepos":72,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjY1MDk5ODU4","login":"BrayanTM","name":"Brayan Tebelán","url":"https://github.com/BrayanTM","avatarUrl":"https://avatars.githubusercontent.com/u/65099858?s=80&v=4","followers":6,"publicRepos":36,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjI2MzExMjAx","login":"edhgt","name":"Danilo Hernandez","url":"https://github.com/edhgt","avatarUrl":"https://avatars.githubusercontent.com/u/26311201?s=80&v=4","followers":6,"publicRepos":35,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "7e0a14151b7c0b6b",
-"updatedAt": "2026-12-21T17:52:52.407Z",
+"contentHash": "a42b4e48ed31f4b6",
+"updatedAt": "2026-12-21T18:34:08.449Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-21T17:52:52.407Z"
+"generatedAt": "2026-12-21T18:34:08.449Z"
 }

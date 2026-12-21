@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 306</sub> |
+| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 307</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>306</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>307</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–306
+### Ranks 101–307
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–306</b></summary>
+<summary><b>Ranks 251–307</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1143,11 +1143,12 @@
 | 299 | [Ivor Lodge](https://github.com/IvorLodge) <sub>&#64;IvorLodge</sub> | **1** | 0 | 0 | 0 | 0 |
 | 300 | [John Boyd](https://github.com/jboyd79) <sub>&#64;jboyd79</sub> | **1** | 0 | 0 | 0 | 1 |
 | 301 | [Kerlan London](https://github.com/kerlanlondon) <sub>&#64;kerlanlondon</sub> | **1** | 0 | 0 | 0 | 0 |
-| 302 | [Kyelle-kode](https://github.com/Kyelle-kode) <sub>&#64;Kyelle-kode</sub> | **1** | 0 | 0 | 0 | 0 |
-| 303 | [Mathew LeeQuay](https://github.com/Mathew728) <sub>&#64;Mathew728</sub> | **1** | 0 | 0 | 0 | 0 |
-| 304 | [Melissa Pascal](https://github.com/MelissaPascal) <sub>&#64;MelissaPascal</sub> | **1** | 0 | 0 | 0 | 0 |
-| 305 | [Naeem Nelson](https://github.com/nbnelson0604-hash) <sub>&#64;nbnelson0604-hash</sub> | **1** | 0 | 0 | 0 | 0 |
-| 306 | [Nick Thurn](https://github.com/nicthu1) <sub>&#64;nicthu1</sub> | **1** | 0 | 0 | 0 | 1 |
+| 302 | [Kevon Garcia](https://github.com/kevongarcia-rfhl) <sub>&#64;kevongarcia-rfhl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 303 | [Kyelle-kode](https://github.com/Kyelle-kode) <sub>&#64;Kyelle-kode</sub> | **1** | 0 | 0 | 0 | 0 |
+| 304 | [Mathew LeeQuay](https://github.com/Mathew728) <sub>&#64;Mathew728</sub> | **1** | 0 | 0 | 0 | 0 |
+| 305 | [Melissa Pascal](https://github.com/MelissaPascal) <sub>&#64;MelissaPascal</sub> | **1** | 0 | 0 | 0 | 0 |
+| 306 | [Naeem Nelson](https://github.com/nbnelson0604-hash) <sub>&#64;nbnelson0604-hash</sub> | **1** | 0 | 0 | 0 | 0 |
+| 307 | [Nick Thurn](https://github.com/nicthu1) <sub>&#64;nicthu1</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1211,7 +1212,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 741 of 854 discovered developers (113 awaiting measurement).
+- **Measured:** 749 of 854 discovered developers (105 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

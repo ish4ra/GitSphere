@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/INFO-LSGE"><img src="https://avatars.githubusercontent.com/u/310596583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/INFO-LSGE"><b>Asociación LSGE — Lengua de Signos de Guinea Ecuatorial</b></a><br><sub>&#64;INFO-LSGE · 0 followers</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">51</td>
+<td align="right"><b>58</b></td>
+<td align="right">56</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 439</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 188</sub> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 439</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 187</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>188</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>187</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/MchCvs"><img src="https://avatars.githubusercontent.com/u/309159680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MchCvs"><b>Thierry CHEVASSUS — DMP Project</b></a><br><sub>&#64;MchCvs · 0 followers</sub></td>
-<td align="right"><b>656</b></td>
-<td align="right">646</td>
+<td align="right"><b>661</b></td>
+<td align="right">651</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">4</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–188
+### Ranks 101–187
 
 <details>
-<summary><b>Ranks 101–188</b></summary>
+<summary><b>Ranks 101–187</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1016,12 +1016,11 @@
 | 180 | [Run Ti Chemin](https://github.com/runtichemin) <sub>&#64;runtichemin</sub> | **1** | 0 | 0 | 0 | 0 |
 | 181 | [Said](https://github.com/saidhassani46955-bit) <sub>&#64;saidhassani46955-bit</sub> | **1** | 0 | 0 | 0 | 0 |
 | 182 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
-| 183 | [Stéphane LE BOURGEOIS](https://github.com/SLB974) <sub>&#64;SLB974</sub> | **1** | 0 | 0 | 0 | 0 |
-| 184 | [{API} Haisen PS](https://github.com/Spectral-user) <sub>&#64;Spectral-user</sub> | **1** | 0 | 0 | 0 | 0 |
-| 185 | [Stockage-Reunion](https://github.com/stockage-reunion) <sub>&#64;stockage-reunion</sub> | **1** | 0 | 0 | 0 | 0 |
-| 186 | [M. TELISMART JEROME](https://github.com/TELISMART) <sub>&#64;TELISMART</sub> | **1** | 0 | 0 | 0 | 0 |
-| 187 | [Un P’tit Tuk en Plus](https://github.com/unptittukenplus) <sub>&#64;unptittukenplus</sub> | **1** | 0 | 0 | 0 | 0 |
-| 188 | [TheYab974](https://github.com/zhobbitone-hue) <sub>&#64;zhobbitone-hue</sub> | **1** | 0 | 0 | 0 | 0 |
+| 183 | [{API} Haisen PS](https://github.com/Spectral-user) <sub>&#64;Spectral-user</sub> | **1** | 0 | 0 | 0 | 0 |
+| 184 | [Stockage-Reunion](https://github.com/stockage-reunion) <sub>&#64;stockage-reunion</sub> | **1** | 0 | 0 | 0 | 0 |
+| 185 | [M. TELISMART JEROME](https://github.com/TELISMART) <sub>&#64;TELISMART</sub> | **1** | 0 | 0 | 0 | 0 |
+| 186 | [Un P’tit Tuk en Plus](https://github.com/unptittukenplus) <sub>&#64;unptittukenplus</sub> | **1** | 0 | 0 | 0 | 0 |
+| 187 | [TheYab974](https://github.com/zhobbitone-hue) <sub>&#64;zhobbitone-hue</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

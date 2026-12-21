@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 580</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 584</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN"><b>gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN</b></a><br><sub>BASH SCRIPT FOR GENERATE ACTIVATION AND ACTIVATE NO NEED CHANGE SERIAL</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">21</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/agnilondapakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agnilondapakou/helloWorld"><b>agnilondapakou/helloWorld</b></a><br><sub>Hello world is an Open Source project for programming beginners. It consists in providing a program that returns the “H…</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">120</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN"><b>gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN</b></a><br><sub>BASH SCRIPT FOR GENERATE ACTIVATION AND ACTIVATE NO NEED CHANGE SERIAL</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">21</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Dart | 17 | ████████ | 258 | #17 <a href="https://github.com/omarfarouk228/ventilator_animation">omarfarouk228/ventilator&#95;animation</a> |
-| JavaScript | 13 | ██████▏ | 219 | #8 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
+| JavaScript | 13 | ██████▏ | 219 | #9 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
 | No language detected | 13 | ██████▏ | 177 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
 | Python | 12 | █████▋ | 294 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
 | TypeScript | 6 | ██▉ | 126 | #16 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
@@ -746,7 +746,7 @@
 | PHP | 3 | █▍ | 28 | #57 <a href="https://github.com/maxolex/Facemash">maxolex/Facemash</a> |
 | CSS | 3 | █▍ | 27 | #69 <a href="https://github.com/kosher9/portfolio">kosher9/portfolio</a> |
 | C | 2 | █ | 249 | #2 <a href="https://github.com/Is-Daouda/is-Engine">Is-Daouda/is-Engine</a> |
-| Shell | 2 | █ | 91 | #9 <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN">gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-…</a> |
+| Shell | 2 | █ | 92 | #8 <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN">gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-…</a> |
 | GDScript | 1 | ▌ | 186 | #3 <a href="https://github.com/JeanKouss/godot-third-person-camera">JeanKouss/godot-third-person-camera</a> |
 | QML | 1 | ▌ | 73 | #5 <a href="https://github.com/Einswilli/KivymdStudio">Einswilli/KivymdStudio</a> |
 | R | 1 | ▌ | 13 | #46 <a href="https://github.com/gsmadjaa05/APPLE-A12-INJECTION">gsmadjaa05/APPLE-A12-INJECTION</a> |

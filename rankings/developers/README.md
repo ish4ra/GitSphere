@@ -11,7 +11,7 @@ Discover GitHub users ranked by followers.
 
 **250** countries and territories · **168,008** developers ranked
 
-<sub>🟢 127 published · 🟡 123 provisional</sub>
+<sub>🟢 128 published · 🟡 122 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -113,7 +113,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🌏 Asia
 
-<sub>51 countries and territories · 51 with results · 🟢 14 published · 🟡 37 provisional · <a href="../regions/asia.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>51 countries and territories · 51 with results · 🟢 15 published · 🟡 36 provisional · <a href="../regions/asia.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -151,7 +151,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 32 | 🇯🇴 [Jordan](./jordan.md) | 🟡 1,000 | 16k | <sub>&#64;waelodeh98 · 1.2k</sub> |
 | 33 | 🇦🇫 [Afghanistan](./afghanistan.md) | 🟡 1,000 | 14k | <sub>&#64;afgprogrammer · 3.5k</sub> |
 | 34 | 🇵🇸 [Palestine](./palestine.md) | 🟡 1,000 | 13k | <sub>&#64;shadeed · 1.9k</sub> |
-| 35 | 🇶🇦 [Qatar](./qatar.md) | 🟡 1,000 | 13k | <sub>&#64;mrpaziresh · 3.1k</sub> |
+| 35 | 🇶🇦 [Qatar](./qatar.md) | 🟢 1,000 | 13k | <sub>&#64;mrpaziresh · 3.1k</sub> |
 | 36 | 🇰🇭 [Cambodia](./cambodia.md) | 🟡 1,000 | 12k | <sub>&#64;DJ-Raven · 1.2k</sub> |
 | 37 | 🇰🇬 [Kyrgyzstan](./kyrgyzstan.md) | 🟡 1,000 | 10k | <sub>&#64;temirovazat · 2.2k</sub> |
 | 38 | 🇰🇼 [Kuwait](./kuwait.md) | 🟢 1,000 | 9.3k | <sub>&#64;NYAN-x-CAT · 3.2k</sub> |
@@ -251,7 +251,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 15 | 🇵🇦 [Panama](./panama.md) | 🟡 1,000 | 4.4k | <sub>&#64;alebeta06 · 362</sub> |
 | 16 | 🇬🇱 [Greenland](./greenland.md) | 🟢 173 | 3.9k | <sub>&#64;aantoooon · 1.5k</sub> |
 | 17 | 🇧🇲 [Bermuda](./bermuda.md) | 🟢 275 | 3.1k | <sub>&#64;raggi · 911</sub> |
-| 18 | 🇭🇹 [Haiti](./haiti.md) | 🟢 780 | 3.1k | <sub>&#64;DEVPRIMIS · 317</sub> |
+| 18 | 🇭🇹 [Haiti](./haiti.md) | 🟢 780 | 3.1k | <sub>&#64;DEVPRIMIS · 318</sub> |
 | 19 | 🇧🇧 [Barbados](./barbados.md) | 🟢 368 | 2.8k | <sub>&#64;daley-mottley · 540</sub> |
 | 20 | 🇧🇸 [Bahamas](./bahamas.md) | 🟢 415 | 1.6k | <sub>&#64;lorant-one · 128</sub> |
 | 21 | 🇰🇾 [Cayman Islands](./cayman-islands.md) | 🟢 308 | 1.3k | <sub>&#64;nodersteam · 154</sub> |
@@ -307,14 +307,14 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 2 | 🇳🇿 [New Zealand](./new-zealand.md) | 🟡 1,000 | 96k | <sub>&#64;ageron · 18k</sub> |
 | 3 | 🇲🇭 [Marshall Islands](./marshall-islands.md) | 🟢 45 | 2.2k | <sub>&#64;Naville · 1.3k</sub> |
 | 4 | 🇫🇯 [Fiji](./fiji.md) | 🟢 1,000 | 1.9k | <sub>&#64;vikichand · 518</sub> |
-| 5 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟢 753 | 1.7k | <sub>&#64;mohsinalimat · 651</sub> |
+| 5 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟢 753 | 1.8k | <sub>&#64;mohsinalimat · 651</sub> |
 | 6 | 🇳🇨 [New Caledonia](./new-caledonia.md) | 🟢 320 | 1.3k | <sub>&#64;AkiraLaine · 263</sub> |
 | 7 | 🇵🇫 [French Polynesia](./french-polynesia.md) | 🟢 173 | 780 | <sub>&#64;smortex · 167</sub> |
 | 8 | 🇹🇰 [Tokelau](./tokelau.md) | 🟢 13 | 753 | <sub>&#64;duboviy · 750</sub> |
 | 9 | 🇬🇺 [Guam](./guam.md) | 🟢 183 | 534 | <sub>&#64;cshellz · 219</sub> |
 | 10 | 🇨🇽 [Christmas Island](./christmas-island.md) | 🟢 67 | 259 | <sub>&#64;BiteTheDDDDt · 70</sub> |
 | 11 | 🇹🇴 [Tonga](./tonga.md) | 🟢 115 | 245 | <sub>&#64;Cartus · 131</sub> |
-| 12 | 🇨🇨 [Cocos (Keeling) Islands](./cocos-keeling-islands.md) | 🟢 3 | 148 | <sub>&#64;rohwid · 148</sub> |
+| 12 | 🇨🇨 [Cocos (Keeling) Islands](./cocos-keeling-islands.md) | 🟢 3 | 147 | <sub>&#64;rohwid · 147</sub> |
 | 13 | 🇳🇺 [Niue](./niue.md) | 🟢 15 | 143 | <sub>&#64;Muchiachio · 131</sub> |
 | 14 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟢 96 | 135 | <sub>&#64;anikwai · 32</sub> |
 | 15 | 🇳🇷 [Nauru](./nauru.md) | 🟢 15 | 133 | <sub>&#64;Melonbwead · 113</sub> |

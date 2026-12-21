@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 586</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 593</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/khaledayed"><img src="https://avatars.githubusercontent.com/u/11633130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledayed"><b>KhaledDev</b></a><br><sub>&#64;khaledayed</sub></td>
-<td align="right"><b>347</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">49</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/not-lain"><img src="https://avatars.githubusercontent.com/u/70411813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/not-lain"><b>Not Lain</b></a><br><sub>&#64;not-lain</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>337</b></td>
 <td align="right">128</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -256,42 +256,42 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/Younes-ch"><img src="https://avatars.githubusercontent.com/u/56512077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Younes-ch"><b>Younes Chouikh</b></a><br><sub>&#64;Younes-ch</sub></td>
-<td align="right"><b>312</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">32</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/sadekmehri"><img src="https://avatars.githubusercontent.com/u/40317942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadekmehri"><b>Sadok Mehri</b></a><br><sub>&#64;sadekmehri</sub></td>
+<td align="right"><b>312</b></td>
+<td align="right">29</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/Ayoub0Bn"><img src="https://avatars.githubusercontent.com/u/122807620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoub0Bn"><b>Ayoub Banani</b></a><br><sub>&#64;Ayoub0Bn</sub></td>
+<td align="right"><b>311</b></td>
+<td align="right">5</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/Ghofrane7469"><img src="https://avatars.githubusercontent.com/u/174385578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghofrane7469"><b>Ghofrane Lamouchi</b></a><br><sub>&#64;Ghofrane7469</sub></td>
 <td align="right"><b>310</b></td>
 <td align="right">6</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">38</td>
 <td><a href="https://github.com/mosh-agent"><img src="https://avatars.githubusercontent.com/u/309249434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mosh-agent"><b>mosh</b></a><br><sub>&#64;mosh-agent</sub></td>
-<td align="right"><b>310</b></td>
+<td align="right"><b>309</b></td>
 <td align="right">0</td>
 <td><sub>tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><a href="https://github.com/Ayoub0Bn"><img src="https://avatars.githubusercontent.com/u/122807620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoub0Bn"><b>Ayoub Banani</b></a><br><sub>&#64;Ayoub0Bn</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">5</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/sadekmehri"><img src="https://avatars.githubusercontent.com/u/40317942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadekmehri"><b>Sadok Mehri</b></a><br><sub>&#64;sadekmehri</sub></td>
-<td align="right"><b>304</b></td>
-<td align="right">29</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
 <td align="right">39</td>
 <td><a href="https://github.com/ennnaftchi-pixel"><img src="https://avatars.githubusercontent.com/u/233833727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ennnaftchi-pixel"><b>Ennnaftchi</b></a><br><sub>&#64;ennnaftchi-pixel</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">11</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
@@ -868,12 +868,12 @@
 | 234 | [wissem chiha](https://github.com/wissem01chiha) <sub>&#64;wissem01chiha</sub> | **60** | 30 | <sub>Tunisia</sub> |
 | 235 | [Becem](https://github.com/becem-gharbi) <sub>&#64;becem-gharbi</sub> | **60** | 28 | <sub>Tunisia</sub> |
 | 236 | [Tolui](https://github.com/toluiii) <sub>&#64;toluiii</sub> | **60** | 6 | <sub>tunisia, monastir</sub> |
-| 237 | [Soussi](https://github.com/datalink747) <sub>&#64;datalink747</sub> | **59** | 794 | <sub>Sousse,Tunisie, TN</sub> |
-| 238 | [Eman Sarah Afi](https://github.com/emansarahafi) <sub>&#64;emansarahafi</sub> | **59** | 48 | <sub>Tunis, Tunisia</sub> |
-| 239 | [MajdLefi](https://github.com/MajdLefi) <sub>&#64;MajdLefi</sub> | **59** | 34 | <sub>Tunisia</sub> |
-| 240 | [Maher Amara](https://github.com/Maher-Amara) <sub>&#64;Maher-Amara</sub> | **59** | 30 | <sub>Tunisia</sub> |
-| 241 | [Louay Dardouri](https://github.com/louay-dardouri) <sub>&#64;louay-dardouri</sub> | **59** | 13 | <sub>Tunisia</sub> |
-| 242 | [Nada Jlaiel](https://github.com/NadaJlaiel) <sub>&#64;NadaJlaiel</sub> | **59** | 3 | <sub>Tunisia</sub> |
+| 237 | [Eman Sarah Afi](https://github.com/emansarahafi) <sub>&#64;emansarahafi</sub> | **59** | 48 | <sub>Tunis, Tunisia</sub> |
+| 238 | [MajdLefi](https://github.com/MajdLefi) <sub>&#64;MajdLefi</sub> | **59** | 34 | <sub>Tunisia</sub> |
+| 239 | [Maher Amara](https://github.com/Maher-Amara) <sub>&#64;Maher-Amara</sub> | **59** | 30 | <sub>Tunisia</sub> |
+| 240 | [Louay Dardouri](https://github.com/louay-dardouri) <sub>&#64;louay-dardouri</sub> | **59** | 13 | <sub>Tunisia</sub> |
+| 241 | [Nada Jlaiel](https://github.com/NadaJlaiel) <sub>&#64;NadaJlaiel</sub> | **59** | 3 | <sub>Tunisia</sub> |
+| 242 | [Soussi](https://github.com/datalink747) <sub>&#64;datalink747</sub> | **58** | 794 | <sub>Sousse,Tunisie, TN</sub> |
 | 243 | [Achraf Ben Abdallah](https://github.com/Ashref-dev) <sub>&#64;Ashref-dev</sub> | **58** | 75 | <sub>Tunisia</sub> |
 | 244 | [Hejer Laouani](https://github.com/L-Hejer) <sub>&#64;L-Hejer</sub> | **58** | 65 | <sub>Tunis, Tunisia</sub> |
 | 245 | [Saif Eddine Layouni](https://github.com/saiflayouni) <sub>&#64;saiflayouni</sub> | **58** | 43 | <sub>Tunisia</sub> |
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Tunis | 140 | ████████ | #2 <a href="https://github.com/JawherKl">&#64;JawherKl</a> |
-| Sousse | 24 | █▍ | #237 <a href="https://github.com/datalink747">&#64;datalink747</a> |
+| Sousse | 24 | █▍ | #242 <a href="https://github.com/datalink747">&#64;datalink747</a> |
 | Ariana | 20 | █▏ | #16 <a href="https://github.com/ShaheenJawadi">&#64;ShaheenJawadi</a> |
 | Sfax | 17 | █ | #81 <a href="https://github.com/ysfmrbt">&#64;ysfmrbt</a> |
 | Monastir | 14 | ▊ | #5 <a href="https://github.com/ahmnouira">&#64;ahmnouira</a> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,085 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,086 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

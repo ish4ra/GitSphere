@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><a href="https://github.com/kapsule"><img src="https://avatars.githubusercontent.com/u/3903687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kapsule"><b>Kapsule.Code</b></a><br><sub>&#64;kapsule</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><sub>Escaldes-Engordany, Andorra</sub></td>
 </tr>
 <tr>

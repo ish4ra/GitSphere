@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 708</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 716</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/mohamedabdiahmed"><img src="https://avatars.githubusercontent.com/u/102102141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedabdiahmed"><b>Mohamed Abdi Ahmed</b></a><br><sub>&#64;mohamedabdiahmed</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">92</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/biruk1122"><img src="https://avatars.githubusercontent.com/u/97092282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biruk1122"><b>Biruk Fikadu</b></a><br><sub>&#64;biruk1122</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">47</td>
 <td><sub>Addis Abeba Ethiopia</sub></td>
 </tr>

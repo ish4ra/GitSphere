@@ -260,6 +260,15 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/delightverse"><img src="https://avatars.githubusercontent.com/u/200130697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delightverse"><b>Ubah Delight Godson Okechukwu</b></a><br><sub>&#64;delightverse · 3 followers</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">88</td>
+<td align="right">41</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/ONjie"><img src="https://avatars.githubusercontent.com/u/70782172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ONjie"><b>Muhammed O Njie</b></a><br><sub>&#64;ONjie · 1 followers</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">135</td>
@@ -268,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/mediscogalax-cell"><img src="https://avatars.githubusercontent.com/u/253131812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mediscogalax-cell"><b>mohamed conteh</b></a><br><sub>&#64;mediscogalax-cell · 0 followers</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">134</td>
@@ -277,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/harunaabaldeh"><img src="https://avatars.githubusercontent.com/u/49987952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harunaabaldeh"><b>Haruna A Baldeh</b></a><br><sub>&#64;harunaabaldeh · 21 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">103</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Rohey-Jatta"><img src="https://avatars.githubusercontent.com/u/139296236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rohey-Jatta"><b>Rho</b></a><br><sub>&#64;Rohey-Jatta · 0 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">119</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/alas2026"><img src="https://avatars.githubusercontent.com/u/211020726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alas2026"><b>Alagie Bah</b></a><br><sub>&#64;alas2026 · 0 followers</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">102</td>
@@ -304,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/singhateh3"><img src="https://avatars.githubusercontent.com/u/142895807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singhateh3"><b>Ebrima Singhateh</b></a><br><sub>&#64;singhateh3 · 1 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">101</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/kebba-njie"><img src="https://avatars.githubusercontent.com/u/294834751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kebba-njie"><b>Kebba-Njie</b></a><br><sub>&#64;kebba-njie · 0 followers</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">102</td>
@@ -322,20 +331,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/thanos14million605"><img src="https://avatars.githubusercontent.com/u/217688750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thanos14million605"><b>Ebrima Gajaga</b></a><br><sub>&#64;thanos14million605 · 7 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">99</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/delightverse"><img src="https://avatars.githubusercontent.com/u/200130697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delightverse"><b>Ubah Delight Godson Okechukwu</b></a><br><sub>&#64;delightverse · 3 followers</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">62</td>
-<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1035,11 +1035,11 @@
 | 🥉 | [Yunusa Bah](https://github.com/YunusaBah) <sub>&#64;YunusaBah</sub> | **61** | #18 |
 | 4 | [Alsainey Barry](https://github.com/Juniorbarry26) <sub>&#64;Juniorbarry26</sub> | **45** | #17 |
 | 5 | [ebrima touray](https://github.com/touraye) <sub>&#64;touraye</sub> | **42** | #11 |
-| 6 | [Musa Jawo](https://github.com/Musbi8788) <sub>&#64;Musbi8788</sub> | **32** | #19 |
-| 7 | [Ubah Delight Godson Okechukwu](https://github.com/delightverse) <sub>&#64;delightverse</sub> | **29** | #35 |
+| 6 | [Ubah Delight Godson Okechukwu](https://github.com/delightverse) <sub>&#64;delightverse</sub> | **41** | #27 |
+| 7 | [Musa Jawo](https://github.com/Musbi8788) <sub>&#64;Musbi8788</sub> | **32** | #19 |
 | 8 | [Momodou khan](https://github.com/khanmomodou101) <sub>&#64;khanmomodou101</sub> | **26** | #15 |
 | 9 | [Dawda Börje Kujabi](https://github.com/Dawdaborje) <sub>&#64;Dawdaborje</sub> | **25** | #5 |
-| 10 | [Haruna A Baldeh](https://github.com/harunaabaldeh) <sub>&#64;harunaabaldeh</sub> | **25** | #29 |
+| 10 | [Haruna A Baldeh](https://github.com/harunaabaldeh) <sub>&#64;harunaabaldeh</sub> | **25** | #30 |
 
 </details>
 

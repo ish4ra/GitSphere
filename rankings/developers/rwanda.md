@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 659</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 665</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/regis-mucyo"><img src="https://avatars.githubusercontent.com/u/176018348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/regis-mucyo"><b>Regis Mucyo</b></a><br><sub>&#64;regis-mucyo</sub></td>
-<td align="right"><b>352</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">32</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/NTAGOZERAKevin"><img src="https://avatars.githubusercontent.com/u/186942371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NTAGOZERAKevin"><b>NTAGOZERA Kevin</b></a><br><sub>&#64;NTAGOZERAKevin</sub></td>
-<td align="right"><b>296</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">36</td>
 <td><sub>Kigali ,Rwanda</sub></td>
 </tr>
@@ -584,24 +584,24 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/hbapte"><img src="https://avatars.githubusercontent.com/u/103334815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hbapte"><b>ISHIMWE Jean Baptiste</b></a><br><sub>&#64;hbapte</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">55</td>
-<td><sub>Remera - Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/U-Alice"><img src="https://avatars.githubusercontent.com/u/95275938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/U-Alice"><b>Umugwaneza Alice</b></a><br><sub>&#64;U-Alice</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">38</td>
 <td><sub>Nyabihu,Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/GustaveRw"><img src="https://avatars.githubusercontent.com/u/48301305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GustaveRw"><b>Jean Marie Gustave MBONYINSHUTI</b></a><br><sub>&#64;GustaveRw</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">155</td>
 <td><sub>Kigali, Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/hbapte"><img src="https://avatars.githubusercontent.com/u/103334815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hbapte"><b>ISHIMWE Jean Baptiste</b></a><br><sub>&#64;hbapte</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">55</td>
+<td><sub>Remera - Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>

@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/CoderRoyale"><img src="https://avatars.githubusercontent.com/u/109058089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoderRoyale"><b>Bernard Chang</b></a><br><sub>&#64;CoderRoyale</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Heard Island and McDonald Islands</sub></td>
 </tr>
 <tr>

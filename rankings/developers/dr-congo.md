@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 643</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 647</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1364,7 +1364,7 @@
 | 714 | [Synibar](https://github.com/Synibar) <sub>&#64;Synibar</sub> | **2** | 0 | <sub>Goma, DRC</sub> |
 | 715 | [Thalis KAYEYE](https://github.com/thaliskaykit1983) <sub>&#64;thaliskaykit1983</sub> | **2** | 0 | <sub>Kinshasa</sub> |
 | 716 | [Joël Kakudji](https://github.com/TheYel) <sub>&#64;TheYel</sub> | **2** | 0 | <sub>Kinshasa, RDC</sub> |
-| 717 | [Muhindo Kisumba](https://github.com/MuhindoKisumba) <sub>&#64;MuhindoKisumba</sub> | **1** | 568 | <sub>Republique Democratique du Congo</sub> |
+| 717 | [Muhindo Kisumba](https://github.com/MuhindoKisumba) <sub>&#64;MuhindoKisumba</sub> | **1** | 571 | <sub>Republique Democratique du Congo</sub> |
 | 718 | [Lupete Placide](https://github.com/lupete3) <sub>&#64;lupete3</sub> | **1** | 69 | <sub>Bukavu, DRC</sub> |
 | 719 | [Gracias Kasongo](https://github.com/graciaskas) <sub>&#64;graciaskas</sub> | **1** | 54 | <sub>Goma, D.R.C</sub> |
 | 720 | [Hans Hugo Mbaya](https://github.com/H-DEV-243) <sub>&#64;H-DEV-243</sub> | **1** | 49 | <sub>Kinshasa, RDC</sub> |

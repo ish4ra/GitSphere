@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 625</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -754,7 +754,7 @@
 | 120 | [Daniel Yarmolenko](https://github.com/YarmolenkoD) <sub>&#64;YarmolenkoD</sub> | **331** | 22 | <sub>Ukraine</sub> |
 | 121 | [Dina Muravska](https://github.com/dina-muravska) <sub>&#64;dina-muravska</sub> | **327** | 49 | <sub>Ukraine, Vinnytsia</sub> |
 | 122 | [glushchenko](https://github.com/glushchenko) <sub>&#64;glushchenko</sub> | **326** | 31 | <sub>Ukraine, Kharkiv</sub> |
-| 123 | [Dmytro Karaush](https://github.com/dkaraush) <sub>&#64;dkaraush</sub> | **319** | 63 | <sub>Ukraine</sub> |
+| 123 | [Dmytro Karaush](https://github.com/dkaraush) <sub>&#64;dkaraush</sub> | **320** | 63 | <sub>Ukraine</sub> |
 | 124 | [Artem Chystiakov](https://github.com/Arvolear) <sub>&#64;Arvolear</sub> | **319** | 42 | <sub>Ukraine</sub> |
 | 125 | [Victor Bocharsky](https://github.com/bocharsky-bw) <sub>&#64;bocharsky-bw</sub> | **318** | 246 | <sub>new \DateTimeZone(&#39;Europe/Kiev&#39;…</sub> |
 | 126 | [Vladislav Antonyuk](https://github.com/VladislavAntonyuk) <sub>&#64;VladislavAntonyuk</sub> | **318** | 30 | <sub>Ukraine</sub> |
@@ -763,7 +763,7 @@
 | 129 | [Yuriy Glukhov](https://github.com/yglukhov) <sub>&#64;yglukhov</sub> | **312** | 142 | <sub>Ukraine</sub> |
 | 130 | [Vladyslav Hrytsenko](https://github.com/inlife) <sub>&#64;inlife</sub> | **311** | 48 | <sub>Kyiv, Ukraine</sub> |
 | 131 | [Oleksandr Kaleniuk](https://github.com/akalenuk) <sub>&#64;akalenuk</sub> | **309** | 60 | <sub>Ukraine</sub> |
-| 132 | [kefzce](https://github.com/kefzce) <sub>&#64;kefzce</sub> | **309** | 16 | <sub>Kyiv/Ukraine</sub> |
+| 132 | [kefzce](https://github.com/kefzce) <sub>&#64;kefzce</sub> | **308** | 16 | <sub>Kyiv/Ukraine</sub> |
 | 133 | [Yakiv Kramarenko](https://github.com/yashaka) <sub>&#64;yashaka</sub> | **303** | 61 | <sub>Ukraine</sub> |
 | 134 | [olegkatrichuk](https://github.com/olegkatrichuk) <sub>&#64;olegkatrichuk</sub> | **301** | 25 | <sub>Ukraine</sub> |
 | 135 | [Yevhenii Lukashov](https://github.com/EuJinnLucaShow) <sub>&#64;EuJinnLucaShow</sub> | **299** | 135 | <sub>Ukraine</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,368 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,391 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

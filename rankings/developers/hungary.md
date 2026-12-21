@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 706</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 711</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/Gargaj"><img src="https://avatars.githubusercontent.com/u/1702533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gargaj"><b>Gargaj</b></a><br><sub>&#64;Gargaj</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">48</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -1015,15 +1015,15 @@
 | 373 | [Adam Laki](https://github.com/adamlaki) <sub>&#64;adamlaki</sub> | **44** | 10 | <sub>Hungary</sub> |
 | 374 | [MusiThang](https://github.com/musithang) <sub>&#64;musithang</sub> | **44** | 10 | <sub>Hungary</sub> |
 | 375 | [Krisztián Gödrei](https://github.com/godrei) <sub>&#64;godrei</sub> | **43** | 177 | <sub>Budapest, Hungary</sub> |
-| 376 | [Norbert Varga](https://github.com/nonoo) <sub>&#64;nonoo</sub> | **43** | 77 | <sub>Budakeszi, Hungary</sub> |
-| 377 | [Thomas Nagy](https://github.com/bkil) <sub>&#64;bkil</sub> | **43** | 74 | <sub>Budapest, Hungary</sub> |
-| 378 | [Sátán Ádám](https://github.com/iasatan) <sub>&#64;iasatan</sub> | **43** | 55 | <sub>Miskolc, Hungary</sub> |
-| 379 | [Gabor Marton](https://github.com/martong) <sub>&#64;martong</sub> | **43** | 47 | <sub>Budapest</sub> |
-| 380 | [Máté Őry](https://github.com/orymate) <sub>&#64;orymate</sub> | **43** | 47 | <sub>Budapest, Hungary</sub> |
-| 381 | [Balázs Gerlei](https://github.com/balazsgerlei) <sub>&#64;balazsgerlei</sub> | **43** | 29 | <sub>Budapest</sub> |
-| 382 | [rnxm](https://github.com/rnxm) <sub>&#64;rnxm</sub> | **43** | 11 | <sub>Hungary, Budapest</sub> |
-| 383 | [Gabor Babicz](https://github.com/zeppelin) <sub>&#64;zeppelin</sub> | **42** | 148 | <sub>Budapest</sub> |
-| 384 | [nitedani](https://github.com/nitedani) <sub>&#64;nitedani</sub> | **42** | 102 | <sub>Hungary</sub> |
+| 376 | [nitedani](https://github.com/nitedani) <sub>&#64;nitedani</sub> | **43** | 102 | <sub>Hungary</sub> |
+| 377 | [Norbert Varga](https://github.com/nonoo) <sub>&#64;nonoo</sub> | **43** | 77 | <sub>Budakeszi, Hungary</sub> |
+| 378 | [Thomas Nagy](https://github.com/bkil) <sub>&#64;bkil</sub> | **43** | 74 | <sub>Budapest, Hungary</sub> |
+| 379 | [Sátán Ádám](https://github.com/iasatan) <sub>&#64;iasatan</sub> | **43** | 55 | <sub>Miskolc, Hungary</sub> |
+| 380 | [Gabor Marton](https://github.com/martong) <sub>&#64;martong</sub> | **43** | 47 | <sub>Budapest</sub> |
+| 381 | [Máté Őry](https://github.com/orymate) <sub>&#64;orymate</sub> | **43** | 47 | <sub>Budapest, Hungary</sub> |
+| 382 | [Balázs Gerlei](https://github.com/balazsgerlei) <sub>&#64;balazsgerlei</sub> | **43** | 29 | <sub>Budapest</sub> |
+| 383 | [rnxm](https://github.com/rnxm) <sub>&#64;rnxm</sub> | **43** | 11 | <sub>Hungary, Budapest</sub> |
+| 384 | [Gabor Babicz](https://github.com/zeppelin) <sub>&#64;zeppelin</sub> | **42** | 148 | <sub>Budapest</sub> |
 | 385 | [István Palócz](https://github.com/tanarurkerem) <sub>&#64;tanarurkerem</sub> | **42** | 93 | <sub>Hungary</sub> |
 | 386 | [Zsolt Takacs](https://github.com/oker1) <sub>&#64;oker1</sub> | **42** | 77 | <sub>Budapest, Hungary</sub> |
 | 387 | [Hajdu Csaba](https://github.com/kyberszittya) <sub>&#64;kyberszittya</sub> | **42** | 72 | <sub>Hungary</sub> |

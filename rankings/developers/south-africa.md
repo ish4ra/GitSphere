@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 616</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 624</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,30 +332,30 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/leonard1thecoder"><img src="https://avatars.githubusercontent.com/u/220202642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonard1thecoder"><b>Sizolwakhe Leonard Mthimunye</b></a><br><sub>&#64;leonard1thecoder</sub></td>
+<td align="right"><b>353</b></td>
+<td align="right">3</td>
+<td><sub>South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/geofmureithi"><img src="https://avatars.githubusercontent.com/u/95377562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geofmureithi"><b>Njuguna Mureithi</b></a><br><sub>&#64;geofmureithi</sub></td>
-<td align="right"><b>352</b></td>
+<td align="right"><b>351</b></td>
 <td align="right">127</td>
 <td><sub>Johannesburg, South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/singe"><img src="https://avatars.githubusercontent.com/u/1150684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singe"><b>Dominic White</b></a><br><sub>&#64;singe</sub></td>
 <td align="right"><b>346</b></td>
 <td align="right">93</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/K3ysTr0K3R"><img src="https://avatars.githubusercontent.com/u/70909693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K3ysTr0K3R"><b>Jared Brits</b></a><br><sub>&#64;K3ysTr0K3R</sub></td>
 <td align="right"><b>344</b></td>
-<td align="right">108</td>
-<td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/leonard1thecoder"><img src="https://avatars.githubusercontent.com/u/220202642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonard1thecoder"><b>Sizolwakhe Leonard Mthimunye</b></a><br><sub>&#64;leonard1thecoder</sub></td>
-<td align="right"><b>344</b></td>
-<td align="right">3</td>
+<td align="right">109</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
@@ -388,22 +388,22 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/abhi18av"><img src="https://avatars.githubusercontent.com/u/12799326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abhi18av"><b>Abhinav Sharma</b></a><br><sub>&#64;abhi18av</sub></td>
-<td align="right"><b>309</b></td>
-<td align="right">394</td>
-<td><sub>Cape Town, South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/Maitisa"><img src="https://avatars.githubusercontent.com/u/144735912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maitisa"><b>Thato M.</b></a><br><sub>&#64;Maitisa</sub></td>
-<td align="right"><b>306</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">1</td>
 <td><sub>Johannesburg, South Africa</sub></td>
 </tr>
 <tr>
+<td align="right">54</td>
+<td><a href="https://github.com/abhi18av"><img src="https://avatars.githubusercontent.com/u/12799326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abhi18av"><b>Abhinav Sharma</b></a><br><sub>&#64;abhi18av</sub></td>
+<td align="right"><b>310</b></td>
+<td align="right">394</td>
+<td><sub>Cape Town, South Africa</sub></td>
+</tr>
+<tr>
 <td align="right">55</td>
 <td><a href="https://github.com/ChappyInnova"><img src="https://avatars.githubusercontent.com/u/117151443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChappyInnova"><b>Chappy Strydom</b></a><br><sub>&#64;ChappyInnova</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">0</td>
 <td><sub>Port Elizabeth</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 593</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 600</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -346,114 +346,114 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/mouhamedsylla"><img src="https://avatars.githubusercontent.com/u/84444144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouhamedsylla"><b>Mouhamed Sylla</b></a><br><sub>&#64;mouhamedsylla</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">72</td>
+<td><sub>Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/khadim210"><img src="https://avatars.githubusercontent.com/u/286816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadim210"><b>MBACKE</b></a><br><sub>&#64;khadim210</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">14</td>
 <td><sub>Dakar (SN)</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/aliounekanoute"><img src="https://avatars.githubusercontent.com/u/32100236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliounekanoute"><b>Alioune Kanoute</b></a><br><sub>&#64;aliounekanoute</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">33</td>
 <td><sub>Senegal, Dakar</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/aimerou"><img src="https://avatars.githubusercontent.com/u/56626060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimerou"><b>Aïmérou Ndiaye</b></a><br><sub>&#64;aimerou</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">10</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/Kepsondiaz"><img src="https://avatars.githubusercontent.com/u/67605105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kepsondiaz"><b>Kepson Diaz</b></a><br><sub>&#64;Kepsondiaz</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">122</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/loxadim"><img src="https://avatars.githubusercontent.com/u/1301333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loxadim"><b>babacar lô</b></a><br><sub>&#64;loxadim</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">340</td>
 <td><sub>senegal</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/lakhassane"><img src="https://avatars.githubusercontent.com/u/8411231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakhassane"><b>lakhassane</b></a><br><sub>&#64;lakhassane</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">33</td>
 <td><sub>Senegal, Dakar</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/alaminediallo"><img src="https://avatars.githubusercontent.com/u/98341361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaminediallo"><b>Lamine Diallo</b></a><br><sub>&#64;alaminediallo</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">46</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/PENE18"><img src="https://avatars.githubusercontent.com/u/96478871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PENE18"><b>Mamadou PENE</b></a><br><sub>&#64;PENE18</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">37</td>
 <td><sub>Dakar</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/honorableCon"><img src="https://avatars.githubusercontent.com/u/34490054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honorableCon"><b>Honorable Con</b></a><br><sub>&#64;honorableCon</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">162</td>
 <td><sub>Dakar, SN</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/birante"><img src="https://avatars.githubusercontent.com/u/24479155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/birante"><b>Birante SY</b></a><br><sub>&#64;birante</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">45</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/bmaxtar"><img src="https://avatars.githubusercontent.com/u/57157288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmaxtar"><b>Moctar Mamadou</b></a><br><sub>&#64;bmaxtar</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">208</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/mmbaye"><img src="https://avatars.githubusercontent.com/u/10470281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmbaye"><b>Modou Mbaye</b></a><br><sub>&#64;mmbaye</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">73</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/abdouaziz"><img src="https://avatars.githubusercontent.com/u/39220574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdouaziz"><b>Abdou Aziz Diop</b></a><br><sub>&#64;abdouaziz</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">71</td>
 <td><sub>Dakar - Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/LebzoDev"><img src="https://avatars.githubusercontent.com/u/44217902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LebzoDev"><b>LebzoDev</b></a><br><sub>&#64;LebzoDev</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">70</td>
 <td><sub>Senegal, Dakar</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/sashabab"><img src="https://avatars.githubusercontent.com/u/112633554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sashabab"><b>Sasha Achille</b></a><br><sub>&#64;sashabab</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">0</td>
-<td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/mouhamedsylla"><img src="https://avatars.githubusercontent.com/u/84444144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouhamedsylla"><b>Mouhamed Sylla</b></a><br><sub>&#64;mouhamedsylla</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">72</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,789 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 12 of 124 in round 1.
+- **Location discovery:** term 15 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

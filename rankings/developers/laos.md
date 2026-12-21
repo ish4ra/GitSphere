@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/hippietrail"><img src="https://avatars.githubusercontent.com/u/533619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hippietrail"><b>Andrew Dunbar</b></a><br><sub>&#64;hippietrail</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">142</td>
+<td align="right">144</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>

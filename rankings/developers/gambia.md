@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/delightverse"><img src="https://avatars.githubusercontent.com/u/200130697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delightverse"><b>Ubah Delight Godson Okechukwu</b></a><br><sub>&#64;delightverse</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>

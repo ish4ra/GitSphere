@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 655</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 663</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/OV111"><img src="https://avatars.githubusercontent.com/u/115527223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OV111"><b>Vahe Ohanyan</b></a><br><sub>&#64;OV111</sub></td>
-<td align="right"><b>357</b></td>
+<td align="right"><b>358</b></td>
 <td align="right">49</td>
 <td><sub>Yerevan/Armenia</sub></td>
 </tr>
@@ -945,8 +945,8 @@
 | 303 | [Hayko Koryun](https://github.com/HaykoKoryun) <sub>&#64;HaykoKoryun</sub> | **25** | 35 | <sub>Yerevan, Armenia</sub> |
 | 304 | [Vahe Martirosyan](https://github.com/Svaveop) <sub>&#64;Svaveop</sub> | **25** | 28 | <sub>Yerevan, Armenia</sub> |
 | 305 | [Manya Khachatryan](https://github.com/manyakhachatryan) <sub>&#64;manyakhachatryan</sub> | **25** | 27 | <sub>Armenia</sub> |
-| 306 | [Milena](https://github.com/aghabekyanmilena) <sub>&#64;aghabekyanmilena</sub> | **25** | 25 | <sub>Yerevan, Armenia</sub> |
-| 307 | [George Kiselev](https://github.com/gooddaytoday) <sub>&#64;gooddaytoday</sub> | **25** | 25 | <sub>Armenia, Erevan</sub> |
+| 306 | [George Kiselev](https://github.com/gooddaytoday) <sub>&#64;gooddaytoday</sub> | **25** | 25 | <sub>Armenia, Erevan</sub> |
+| 307 | [Milena](https://github.com/aghabekyanmilena) <sub>&#64;aghabekyanmilena</sub> | **25** | 23 | <sub>Yerevan, Armenia</sub> |
 | 308 | [Peter Mihailov](https://github.com/petermihailov) <sub>&#64;petermihailov</sub> | **25** | 23 | <sub>Armenia, Yerevan</sub> |
 | 309 | [Yuriy Korotovskikh](https://github.com/ukorvl) <sub>&#64;ukorvl</sub> | **25** | 23 | <sub>Armenia</sub> |
 | 310 | [Matvei Kreinin](https://github.com/kreininmv) <sub>&#64;kreininmv</sub> | **25** | 22 | <sub>Armenia, Erevan</sub> |

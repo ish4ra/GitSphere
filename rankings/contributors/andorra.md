@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Estemobs"><img src="https://avatars.githubusercontent.com/u/57631804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Estemobs"><b>estemobs</b></a><br><sub>&#64;Estemobs · 4 followers</sub></td>
-<td align="right"><b>919</b></td>
-<td align="right">814</td>
+<td align="right"><b>934</b></td>
+<td align="right">828</td>
 <td align="right">72</td>
 <td align="right">0</td>
-<td align="right">25</td>
+<td align="right">26</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -126,10 +126,10 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/iuriaranda"><img src="https://avatars.githubusercontent.com/u/510809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iuriaranda"><b>iuri</b></a><br><sub>&#64;iuriaranda · 33 followers</sub></td>
-<td align="right"><b>785</b></td>
-<td align="right">289</td>
-<td align="right">181</td>
-<td align="right">308</td>
+<td align="right"><b>825</b></td>
+<td align="right">318</td>
+<td align="right">191</td>
+<td align="right">309</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -951,13 +951,13 @@
 | 115 | [Pablo N. Oshiro Mondoñedo](https://github.com/pabloosmo) <sub>&#64;pabloosmo</sub> | **9** | 8 | 0 | 0 | 0 |
 | 116 | [Enrique](https://github.com/mdbep) <sub>&#64;mdbep</sub> | **9** | 7 | 0 | 0 | 0 |
 | 117 | [Ericssarr](https://github.com/Ericssarr) <sub>&#64;Ericssarr</sub> | **9** | 5 | 0 | 0 | 0 |
-| 118 | [Kapsule.Code](https://github.com/kapsule) <sub>&#64;kapsule</sub> | **9** | 3 | 0 | 0 | 3 |
-| 119 | [Helder Manuel Torres Vieira](https://github.com/heldermanueltv) <sub>&#64;heldermanueltv</sub> | **9** | 3 | 4 | 0 | 1 |
-| 120 | [Guillem Prada Torres](https://github.com/GPradaT) <sub>&#64;GPradaT</sub> | **9** | 0 | 7 | 0 | 0 |
-| 121 | [Nazaret Basaldella](https://github.com/NachiBasaldella) <sub>&#64;NachiBasaldella</sub> | **8** | 7 | 0 | 0 | 0 |
-| 122 | [grxnd3r](https://github.com/grxnd3r) <sub>&#64;grxnd3r</sub> | **8** | 6 | 0 | 0 | 0 |
-| 123 | [Vefects](https://github.com/vefects) <sub>&#64;vefects</sub> | **8** | 6 | 0 | 0 | 0 |
-| 124 | [Lk-Zhou](https://github.com/lk-zhou) <sub>&#64;lk-zhou</sub> | **8** | 5 | 0 | 0 | 0 |
+| 118 | [Helder Manuel Torres Vieira](https://github.com/heldermanueltv) <sub>&#64;heldermanueltv</sub> | **9** | 3 | 4 | 0 | 1 |
+| 119 | [Guillem Prada Torres](https://github.com/GPradaT) <sub>&#64;GPradaT</sub> | **9** | 0 | 7 | 0 | 0 |
+| 120 | [Nazaret Basaldella](https://github.com/NachiBasaldella) <sub>&#64;NachiBasaldella</sub> | **8** | 7 | 0 | 0 | 0 |
+| 121 | [grxnd3r](https://github.com/grxnd3r) <sub>&#64;grxnd3r</sub> | **8** | 6 | 0 | 0 | 0 |
+| 122 | [Vefects](https://github.com/vefects) <sub>&#64;vefects</sub> | **8** | 6 | 0 | 0 | 0 |
+| 123 | [Lk-Zhou](https://github.com/lk-zhou) <sub>&#64;lk-zhou</sub> | **8** | 5 | 0 | 0 | 0 |
+| 124 | [Kapsule.Code](https://github.com/kapsule) <sub>&#64;kapsule</sub> | **8** | 3 | 0 | 0 | 3 |
 | 125 | [xavi](https://github.com/xavipro21) <sub>&#64;xavipro21</sub> | **8** | 2 | 0 | 0 | 0 |
 | 126 | [Jacques Temgo](https://github.com/temgo) <sub>&#64;temgo</sub> | **7** | 7 | 0 | 0 | 0 |
 | 127 | [Aplicart](https://github.com/Aplicart-ad) <sub>&#64;Aplicart-ad</sub> | **7** | 3 | 0 | 0 | 0 |
@@ -1072,8 +1072,8 @@
 | 5 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **276** | #5 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **221** | #8 |
 | 7 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **199** | #10 |
-| 8 | [Elies R](https://github.com/Rokem89) <sub>&#64;Rokem89</sub> | **183** | #24 |
-| 9 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **181** | #12 |
+| 8 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **191** | #12 |
+| 9 | [Elies R](https://github.com/Rokem89) <sub>&#64;Rokem89</sub> | **183** | #24 |
 | 10 | [Luke Prochazka](https://github.com/tap1r) <sub>&#64;tap1r</sub> | **141** | #7 |
 
 </details>
@@ -1084,7 +1084,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **386** | #8 |
-| 🥈 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **308** | #12 |
+| 🥈 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **309** | #12 |
 | 🥉 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **190** | #3 |
 | 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **118** | #22 |
 | 5 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #39 |
@@ -1107,7 +1107,7 @@
 | 4 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **139** | #10 |
 | 5 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **44** | #4 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **40** | #8 |
-| 7 | [estemobs](https://github.com/Estemobs) <sub>&#64;Estemobs</sub> | **25** | #9 |
+| 7 | [estemobs](https://github.com/Estemobs) <sub>&#64;Estemobs</sub> | **26** | #9 |
 | 8 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #14 |
 | 9 | [Josep Oriol Carné](https://github.com/joor0x) <sub>&#64;joor0x</sub> | **13** | #65 |
 | 10 | [aseques](https://github.com/aseques) <sub>&#64;aseques</sub> | **11** | #91 |

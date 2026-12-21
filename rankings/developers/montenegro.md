@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 477</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/oranmehmetsirin"><img src="https://avatars.githubusercontent.com/u/155552313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oranmehmetsirin"><b>Mehmet Şirin ORAN</b></a><br><sub>&#64;oranmehmetsirin</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>340</b></td>
 <td align="right">48</td>
 <td><sub>Montenegro</sub></td>
 </tr>
@@ -388,37 +388,37 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/batuhanyardimci"><img src="https://avatars.githubusercontent.com/u/61819067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batuhanyardimci"><b>Batuhan</b></a><br><sub>&#64;batuhanyardimci</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">40</td>
+<td><sub>Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/petarvujovic98"><img src="https://avatars.githubusercontent.com/u/36507050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petarvujovic98"><b>Petar Vujović</b></a><br><sub>&#64;petarvujovic98</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">39</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/uu"><img src="https://avatars.githubusercontent.com/u/95994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uu"><b>Michael Pirogov</b></a><br><sub>&#64;uu</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">56</td>
 <td><sub>Montenegro, Budva</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/histrio"><img src="https://avatars.githubusercontent.com/u/650369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/histrio"><b>Rinat Sabitov</b></a><br><sub>&#64;histrio</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">52</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/RobertSkalko"><img src="https://avatars.githubusercontent.com/u/12574104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobertSkalko"><b>Robert Skalko</b></a><br><sub>&#64;RobertSkalko</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">46</td>
-<td><sub>Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/batuhanyardimci"><img src="https://avatars.githubusercontent.com/u/61819067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batuhanyardimci"><b>Batuhan</b></a><br><sub>&#64;batuhanyardimci</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">40</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>

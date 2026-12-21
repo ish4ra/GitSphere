@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/JoxoAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoxoAI/joxo"><b>JoxoAI/joxo</b></a><br><sub>Your agent and your teammate&#39;s agent, on one project. Works with Claude Code, Codex, Cursor and more.</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>

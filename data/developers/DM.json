@@ -40,7 +40,7 @@
   {"rank":31,"id":"MDQ6VXNlcjE0MjY1MDg=","login":"Robojohn","name":"Elvis","url":"https://github.com/Robojohn","avatarUrl":"https://avatars.githubusercontent.com/u/1426508?s=80&v=4","followers":0,"publicRepos":9,"location":"Commonwealth of Dominica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":32,"id":"MDQ6VXNlcjg5NjY4MTA4","login":"JeremyEB","name":"Jeremy Encarnacion","url":"https://github.com/JeremyEB","avatarUrl":"https://avatars.githubusercontent.com/u/89668108?s=80&v=4","followers":0,"publicRepos":8,"location":"Santo Domingo, Republica Dominica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":33,"id":"MDQ6VXNlcjk4NjYwNjc=","login":"animakuz","name":"Marcus Baptiste","url":"https://github.com/animakuz","avatarUrl":"https://avatars.githubusercontent.com/u/9866067?s=80&v=4","followers":0,"publicRepos":7,"location":"Dominica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":34,"id":"MDQ6VXNlcjQ5OTU0MzM5","login":"Jumbie-Coder","name":"Courtney Warrington","url":"https://github.com/Jumbie-Coder","avatarUrl":"https://avatars.githubusercontent.com/u/49954339?s=80&v=4","followers":0,"publicRepos":7,"location":"Dominica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
+  {"rank":34,"id":"MDQ6VXNlcjQ5OTU0MzM5","login":"Jumbie-Coder","name":"Courtney Warrington","url":"https://github.com/Jumbie-Coder","avatarUrl":"https://avatars.githubusercontent.com/u/49954339?s=80&v=4","followers":0,"publicRepos":7,"location":"Dominica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":35,"id":"U_kgDOCu08ag","login":"ripkizarugrand","name":null,"url":"https://github.com/ripkizarugrand","avatarUrl":"https://avatars.githubusercontent.com/u/183319658?s=80&v=4","followers":0,"publicRepos":5,"location":"Dominica (DM)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":36,"id":"MDQ6VXNlcjMzOTk2ODk=","login":"sh-a-a","name":"Shaa","url":"https://github.com/sh-a-a","avatarUrl":"https://avatars.githubusercontent.com/u/3399689?s=80&v=4","followers":0,"publicRepos":5,"location":"Dominica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":37,"id":"U_kgDODF5WpA","login":"dpnmw","name":"DPN MW","url":"https://github.com/dpnmw","avatarUrl":"https://avatars.githubusercontent.com/u/207509156?s=80&v=4","followers":0,"publicRepos":4,"location":"Dominica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
@@ -98,8 +98,8 @@
   {"rank":89,"id":"U_kgDODrm6Bw","login":"x0n3y","name":"Ewing Cruz","url":"https://github.com/x0n3y","avatarUrl":"https://avatars.githubusercontent.com/u/247052807?s=80&v=4","followers":0,"publicRepos":0,"location":"Dominica Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":90,"id":"U_kgDOFPSDHg","login":"zekeriyacalisir38-code","name":"Uney Lim","url":"https://github.com/zekeriyacalisir38-code","avatarUrl":"https://avatars.githubusercontent.com/u/351568670?s=80&v=4","followers":0,"publicRepos":0,"location":"Dominica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "5ce4116a5c89a992",
-"updatedAt": "2026-12-21T15:47:16.222Z",
+"contentHash": "349bea6bf42a84e6",
+"updatedAt": "2026-12-21T18:34:08.449Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T15:47:16.222Z"
+"generatedAt": "2026-12-21T18:34:08.449Z"
 }

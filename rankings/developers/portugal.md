@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 680</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 687</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/nunomaduro"><img src="https://avatars.githubusercontent.com/u/5457236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nunomaduro"><b>nunomaduro</b></a><br><sub>&#64;nunomaduro</sub></td>
-<td align="right"><b>9,568</b></td>
+<td align="right"><b>9,569</b></td>
 <td align="right">332</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -734,11 +734,11 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Daniil Baida](https://github.com/DaniilBaida) <sub>&#64;DaniilBaida</sub> | **369** | 3 | <sub>Barreiro, Portugal</sub> |
 | 102 | [Roberto Cortez](https://github.com/radcortez) <sub>&#64;radcortez</sub> | **368** | 149 | <sub>Coimbra, Portugal</sub> |
-| 103 | [Alcides Fonseca](https://github.com/alcides) <sub>&#64;alcides</sub> | **356** | 126 | <sub>Lisboa, Portugal</sub> |
+| 103 | [Alcides Fonseca](https://github.com/alcides) <sub>&#64;alcides</sub> | **357** | 126 | <sub>Lisboa, Portugal</sub> |
 | 104 | [Pedro Dias](https://github.com/apocas) <sub>&#64;apocas</sub> | **355** | 92 | <sub>Portugal</sub> |
-| 105 | [Vitalii Rudnykh](https://github.com/a2u) <sub>&#64;a2u</sub> | **349** | 12 | <sub>Portugal</sub> |
-| 106 | [E L E A N D R O](https://github.com/e200) <sub>&#64;e200</sub> | **348** | 45 | <sub>Bragança, Portugal</sub> |
-| 107 | [Wenceslau Neto](https://github.com/wenceslau) <sub>&#64;wenceslau</sub> | **347** | 77 | <sub>Porto - Portugal</sub> |
+| 105 | [Wenceslau Neto](https://github.com/wenceslau) <sub>&#64;wenceslau</sub> | **352** | 77 | <sub>Porto - Portugal</sub> |
+| 106 | [Vitalii Rudnykh](https://github.com/a2u) <sub>&#64;a2u</sub> | **349** | 12 | <sub>Portugal</sub> |
+| 107 | [E L E A N D R O](https://github.com/e200) <sub>&#64;e200</sub> | **348** | 45 | <sub>Bragança, Portugal</sub> |
 | 108 | [Michel Pomerantzeff](https://github.com/MichelPomerantzeff) <sub>&#64;MichelPomerantzeff</sub> | **347** | 30 | <sub>Paços de Ferreira, Portugal</sub> |
 | 109 | [Matthias Kretschmann](https://github.com/kremalicious) <sub>&#64;kremalicious</sub> | **345** | 53 | <sub>Lisbon, Portugal</sub> |
 | 110 | [Maria Rey](https://github.com/malerey) <sub>&#64;malerey</sub> | **344** | 415 | <sub>Lisboa, Portugal</sub> |
@@ -751,9 +751,9 @@
 | 117 | [Louise de Sadeleer](https://github.com/louisedesadeleer) <sub>&#64;louisedesadeleer</sub> | **325** | 14 | <sub>Lisbon, Portugal</sub> |
 | 118 | [Daniel Cukier](https://github.com/danicuki) <sub>&#64;danicuki</sub> | **324** | 164 | <sub>Portugal</sub> |
 | 119 | [Francisco Madeira](https://github.com/xiCO2k) <sub>&#64;xiCO2k</sub> | **322** | 145 | <sub>Portugal</sub> |
-| 120 | [Gabriel Melo](https://github.com/melogabriel) <sub>&#64;melogabriel</sub> | **322** | 28 | <sub>Portugal</sub> |
-| 121 | [Enivaldo Queiroz](https://github.com/enivaldoqueiroz) <sub>&#64;enivaldoqueiroz</sub> | **320** | 100 | <sub>Portugal - Lisbon</sub> |
-| 122 | [André Restivo](https://github.com/arestivo) <sub>&#64;arestivo</sub> | **320** | 57 | <sub>Porto, Portugal</sub> |
+| 120 | [Gabriel Melo](https://github.com/melogabriel) <sub>&#64;melogabriel</sub> | **321** | 28 | <sub>Portugal</sub> |
+| 121 | [André Restivo](https://github.com/arestivo) <sub>&#64;arestivo</sub> | **320** | 57 | <sub>Porto, Portugal</sub> |
+| 122 | [Enivaldo Queiroz](https://github.com/enivaldoqueiroz) <sub>&#64;enivaldoqueiroz</sub> | **319** | 100 | <sub>Portugal - Lisbon</sub> |
 | 123 | [Bruno Mikoski](https://github.com/brunomikoski) <sub>&#64;brunomikoski</sub> | **317** | 36 | <sub>Lisbon - Portugal</sub> |
 | 124 | [Thibault Houdon](https://github.com/ThibH) <sub>&#64;ThibH</sub> | **313** | 28 | <sub>Portugal</sub> |
 | 125 | [Pedro Melo](https://github.com/melo) <sub>&#64;melo</sub> | **312** | 224 | <sub>Figueira da Foz, Portugal</sub> |
@@ -761,8 +761,8 @@
 | 127 | [Rui Lopes](https://github.com/rgl) <sub>&#64;rgl</sub> | **310** | 597 | <sub>Lisbon, Portugal</sub> |
 | 128 | [miguelpruivo](https://github.com/miguelpruivo) <sub>&#64;miguelpruivo</sub> | **309** | 51 | <sub>Portugal</sub> |
 | 129 | [João Nuno Carvalho](https://github.com/joaocarvalhoopen) <sub>&#64;joaocarvalhoopen</sub> | **304** | 318 | <sub>Portugal - Lisbon</sub> |
-| 130 | [Gonçalo Sá](https://github.com/GNSPS) <sub>&#64;GNSPS</sub> | **303** | 34 | <sub>Portugal</sub> |
-| 131 | [Rizo](https://github.com/rizo) <sub>&#64;rizo</sub> | **302** | 250 | <sub>Porto, Portugal</sub> |
+| 130 | [Rizo](https://github.com/rizo) <sub>&#64;rizo</sub> | **303** | 250 | <sub>Porto, Portugal</sub> |
+| 131 | [Gonçalo Sá](https://github.com/GNSPS) <sub>&#64;GNSPS</sub> | **303** | 34 | <sub>Portugal</sub> |
 | 132 | [Rogério Vicente](https://github.com/rogeriopvl) <sub>&#64;rogeriopvl</sub> | **301** | 109 | <sub>Lisbon, Portugal</sub> |
 | 133 | [Ricardo Mendes](https://github.com/locks) <sub>&#64;locks</sub> | **300** | 44 | <sub>Porto, Portugal</sub> |
 | 134 | [Jose RF Junior](https://github.com/JoseRFJuniorLLMs) <sub>&#64;JoseRFJuniorLLMs</sub> | **299** | 2,793 | <sub>Portugal</sub> |
@@ -1272,16 +1272,16 @@
 | 622 | [Andrey Ivanov](https://github.com/ivnvxd) <sub>&#64;ivnvxd</sub> | **86** | 32 | <sub>Lisbon, Portugal</sub> |
 | 623 | [Diogo Nunes](https://github.com/dialex) <sub>&#64;dialex</sub> | **86** | 29 | <sub>Portugal</sub> |
 | 624 | [David Duarte](https://github.com/magicknot) <sub>&#64;magicknot</sub> | **86** | 29 | <sub>Lisbon, Portugal</sub> |
-| 625 | [André Jesus](https://github.com/andre-j3sus) <sub>&#64;andre-j3sus</sub> | **86** | 28 | <sub>Lisbon, Portugal</sub> |
-| 626 | [Aleksey Bragin](https://github.com/bragin) <sub>&#64;bragin</sub> | **86** | 13 | <sub>Portugal</sub> |
-| 627 | [Nicolas Jardim](https://github.com/emkis) <sub>&#64;emkis</sub> | **86** | 12 | <sub>Lisbon, Portugal</sub> |
-| 628 | [Gerson Lima](https://github.com/gersonlimadev) <sub>&#64;gersonlimadev</sub> | **86** | 10 | <sub>Lisbon, Portugal</sub> |
-| 629 | [Thiago](https://github.com/ThiagoBfim) <sub>&#64;ThiagoBfim</sub> | **85** | 99 | <sub>Portugal - Lisbon</sub> |
-| 630 | [Tanjil](https://github.com/tskxz) <sub>&#64;tskxz</sub> | **85** | 83 | <sub>Portugal, Porto</sub> |
-| 631 | [Manuel Tiago Pereira](https://github.com/mtpereira) <sub>&#64;mtpereira</sub> | **85** | 62 | <sub>Lisbon, Portugal</sub> |
-| 632 | [Martin Schneppenheim](https://github.com/weeco) <sub>&#64;weeco</sub> | **85** | 52 | <sub>Portugal</sub> |
-| 633 | [Rafael Vidaurre](https://github.com/RafaelVidaurre) <sub>&#64;RafaelVidaurre</sub> | **85** | 46 | <sub>Portugal</sub> |
-| 634 | [José Roberto Araújo](https://github.com/jr-araujo) <sub>&#64;jr-araujo</sub> | **85** | 39 | <sub>Porto, Portugal</sub> |
+| 625 | [Aleksey Bragin](https://github.com/bragin) <sub>&#64;bragin</sub> | **86** | 13 | <sub>Portugal</sub> |
+| 626 | [Nicolas Jardim](https://github.com/emkis) <sub>&#64;emkis</sub> | **86** | 12 | <sub>Lisbon, Portugal</sub> |
+| 627 | [Gerson Lima](https://github.com/gersonlimadev) <sub>&#64;gersonlimadev</sub> | **86** | 10 | <sub>Lisbon, Portugal</sub> |
+| 628 | [Thiago](https://github.com/ThiagoBfim) <sub>&#64;ThiagoBfim</sub> | **85** | 99 | <sub>Portugal - Lisbon</sub> |
+| 629 | [Tanjil](https://github.com/tskxz) <sub>&#64;tskxz</sub> | **85** | 83 | <sub>Portugal, Porto</sub> |
+| 630 | [Manuel Tiago Pereira](https://github.com/mtpereira) <sub>&#64;mtpereira</sub> | **85** | 62 | <sub>Lisbon, Portugal</sub> |
+| 631 | [Martin Schneppenheim](https://github.com/weeco) <sub>&#64;weeco</sub> | **85** | 52 | <sub>Portugal</sub> |
+| 632 | [Rafael Vidaurre](https://github.com/RafaelVidaurre) <sub>&#64;RafaelVidaurre</sub> | **85** | 46 | <sub>Portugal</sub> |
+| 633 | [José Roberto Araújo](https://github.com/jr-araujo) <sub>&#64;jr-araujo</sub> | **85** | 39 | <sub>Porto, Portugal</sub> |
+| 634 | [André Jesus](https://github.com/andre-j3sus) <sub>&#64;andre-j3sus</sub> | **85** | 28 | <sub>Lisbon, Portugal</sub> |
 | 635 | [David Leal](https://github.com/david) <sub>&#64;david</sub> | **85** | 25 | <sub>Portugal</sub> |
 | 636 | [António Duarte Costa](https://github.com/adcosta) <sub>&#64;adcosta</sub> | **85** | 24 | <sub>Braga - Portugal</sub> |
 | 637 | [Paulo F. Oliveira](https://github.com/paulo-ferraz-oliveira) <sub>&#64;paulo-ferraz-oliveira</sub> | **85** | 23 | <sub>Lisbon, Portugal</sub> |
@@ -1680,7 +1680,7 @@
 | lisbon portugal | 4 | ▏ | #31 <a href="https://github.com/honeydatax">&#64;honeydatax</a> |
 | Viana do Castelo | 3 | ▏ | #6 <a href="https://github.com/rochacbruno">&#64;rochacbruno</a> |
 | Castelo Branco | 3 | ▏ | #67 <a href="https://github.com/listochkin">&#64;listochkin</a> |
-| Portugal - Lisbon | 3 | ▏ | #121 <a href="https://github.com/enivaldoqueiroz">&#64;enivaldoqueiroz</a> |
+| Portugal - Lisbon | 3 | ▏ | #122 <a href="https://github.com/enivaldoqueiroz">&#64;enivaldoqueiroz</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,284 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,306 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

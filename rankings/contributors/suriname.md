@@ -170,9 +170,9 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/ShawnMeo"><img src="https://avatars.githubusercontent.com/u/153553004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShawnMeo"><b>Shawn</b></a><br><sub>&#64;ShawnMeo · 1 followers</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">80</td>
+<td><a href="https://github.com/ShawnMeo"><img src="https://avatars.githubusercontent.com/u/153553004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShawnMeo"><b>Shawn</b></a><br><sub>&#64;ShawnMeo · 0 followers</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">79</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>

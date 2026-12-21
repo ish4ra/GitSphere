@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 677</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 685</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jysperm"><img src="https://avatars.githubusercontent.com/u/1191561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jysperm"><b>Wang Ziting</b></a><br><sub>&#64;jysperm</sub></td>
-<td align="right"><b>1,264</b></td>
+<td align="right"><b>1,265</b></td>
 <td align="right">47</td>
 <td><sub>Chiang Mai</sub></td>
 </tr>
@@ -395,31 +395,31 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/Kuuuuuuuu"><img src="https://avatars.githubusercontent.com/u/69802296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuuuuuuuu"><b>Nayuki</b></a><br><sub>&#64;Kuuuuuuuu</sub></td>
+<td align="right"><b>347</b></td>
+<td align="right">21</td>
+<td><sub>Bangkok, Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/Rayato159"><img src="https://avatars.githubusercontent.com/u/45897686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayato159"><b>Ruangyot Nanchiang</b></a><br><sub>&#64;Rayato159</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">119</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/suphon-t"><img src="https://avatars.githubusercontent.com/u/8080853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suphon-t"><b>Suphon T.</b></a><br><sub>&#64;suphon-t</sub></td>
 <td align="right"><b>344</b></td>
 <td align="right">68</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/NRTnarathip"><img src="https://avatars.githubusercontent.com/u/61742272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NRTnarathip"><b>NRTnarathip</b></a><br><sub>&#64;NRTnarathip</sub></td>
 <td align="right"><b>343</b></td>
 <td align="right">51</td>
 <td><sub>Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/Kuuuuuuuu"><img src="https://avatars.githubusercontent.com/u/69802296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuuuuuuuu"><b>Nayuki</b></a><br><sub>&#64;Kuuuuuuuu</sub></td>
-<td align="right"><b>341</b></td>
-<td align="right">21</td>
-<td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -430,22 +430,22 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/c6feeef2c20750e87212949bb8362b73"><img src="https://avatars.githubusercontent.com/u/4218349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c6feeef2c20750e87212949bb8362b73"><b>Khaled</b></a><br><sub>&#64;c6feeef2c20750e87212949bb8362b73</sub></td>
-<td align="right"><b>338</b></td>
-<td align="right">205</td>
-<td><sub>Bangkok, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/5argon"><img src="https://avatars.githubusercontent.com/u/5653276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5argon"><b>Sirawat Pitaksarit</b></a><br><sub>&#64;5argon</sub></td>
 <td align="right"><b>337</b></td>
 <td align="right">104</td>
 <td><sub>Thailand</sub></td>
 </tr>
 <tr>
+<td align="right">60</td>
+<td><a href="https://github.com/c6feeef2c20750e87212949bb8362b73"><img src="https://avatars.githubusercontent.com/u/4218349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c6feeef2c20750e87212949bb8362b73"><b>Khaled</b></a><br><sub>&#64;c6feeef2c20750e87212949bb8362b73</sub></td>
+<td align="right"><b>336</b></td>
+<td align="right">205</td>
+<td><sub>Bangkok, Thailand</sub></td>
+</tr>
+<tr>
 <td align="right">61</td>
 <td><a href="https://github.com/chunrapeepat"><img src="https://avatars.githubusercontent.com/u/8079099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chunrapeepat"><b>Chun Rapeepat</b></a><br><sub>&#64;chunrapeepat</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">150</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -1649,13 +1649,13 @@
 | 991 | [Jirayu](https://github.com/JirayuSrisawat-Github) <sub>&#64;JirayuSrisawat-Github</sub> | **35** | 45 | <sub>Thailand</sub> |
 | 992 | [Poom Wettayakorn](https://github.com/pcrete) <sub>&#64;pcrete</sub> | **35** | 39 | <sub>Bangkok, Thailand</sub> |
 | 993 | [Max Bodhisuwan](https://github.com/mpbod) <sub>&#64;mpbod</sub> | **35** | 36 | <sub>Bangkok, Thailand</sub> |
-| 994 | [Julien Vernet](https://github.com/siamkreative) <sub>&#64;siamkreative</sub> | **35** | 36 | <sub>Bangkok</sub> |
-| 995 | [Nuttapong Buttprom](https://github.com/Kokoabassplayer) <sub>&#64;Kokoabassplayer</sub> | **35** | 35 | <sub>Thailand</sub> |
-| 996 | [Soravith Puvekit](https://github.com/PinkMontyPie) <sub>&#64;PinkMontyPie</sub> | **35** | 29 | <sub>Bangkok, Thailand</sub> |
-| 997 | [Kampanat Yingseree](https://github.com/Kongfha) <sub>&#64;Kongfha</sub> | **35** | 24 | <sub>Bangkok, Thailand</sub> |
-| 998 | [Artem Timoshenko](https://github.com/tymphoto) <sub>&#64;tymphoto</sub> | **35** | 18 | <sub>Thailand</sub> |
-| 999 | [Purich Siritip](https://github.com/vikimark) <sub>&#64;vikimark</sub> | **35** | 15 | <sub>Chulalongkorn U. Bangkok, Thail…</sub> |
-| 1000 | [Azael Dev](https://github.com/Azael-Dev) <sub>&#64;Azael-Dev</sub> | **35** | 12 | <sub>Bangkok, Thailand</sub> |
+| 994 | [Nuttapong Buttprom](https://github.com/Kokoabassplayer) <sub>&#64;Kokoabassplayer</sub> | **35** | 35 | <sub>Thailand</sub> |
+| 995 | [Soravith Puvekit](https://github.com/PinkMontyPie) <sub>&#64;PinkMontyPie</sub> | **35** | 29 | <sub>Bangkok, Thailand</sub> |
+| 996 | [Kampanat Yingseree](https://github.com/Kongfha) <sub>&#64;Kongfha</sub> | **35** | 24 | <sub>Bangkok, Thailand</sub> |
+| 997 | [Artem Timoshenko](https://github.com/tymphoto) <sub>&#64;tymphoto</sub> | **35** | 18 | <sub>Thailand</sub> |
+| 998 | [Purich Siritip](https://github.com/vikimark) <sub>&#64;vikimark</sub> | **35** | 15 | <sub>Chulalongkorn U. Bangkok, Thail…</sub> |
+| 999 | [Azael Dev](https://github.com/Azael-Dev) <sub>&#64;Azael-Dev</sub> | **35** | 12 | <sub>Bangkok, Thailand</sub> |
+| 1000 | [Phatcharadol Thangplub](https://github.com/maapol) <sub>&#64;maapol</sub> | **35** | 5 | <sub>Bangkok, Thailand</sub> |
 
 </details>
 
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,228 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 2,242 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

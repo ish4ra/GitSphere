@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FM.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/MotherSphere"><img src="https://avatars.githubusercontent.com/u/235695427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MotherSphere"><b>MotherSphere</b></a><br><sub>&#64;MotherSphere · 60 followers</sub></td>
-<td align="right"><b>8,130</b></td>
-<td align="right">7,176</td>
-<td align="right">722</td>
+<td align="right"><b>8,144</b></td>
+<td align="right">7,154</td>
+<td align="right">740</td>
 <td align="right">3</td>
-<td align="right">154</td>
+<td align="right">172</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -79,7 +79,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [MotherSphere](https://github.com/MotherSphere) <sub>&#64;MotherSphere</sub> | **722** | #1 |
+| 🥇 | [MotherSphere](https://github.com/MotherSphere) <sub>&#64;MotherSphere</sub> | **740** | #1 |
 | 🥈 | [Mac](https://github.com/micronesianmacarthur) <sub>&#64;micronesianmacarthur</sub> | **1** | #2 |
 
 </details>
@@ -98,7 +98,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [MotherSphere](https://github.com/MotherSphere) <sub>&#64;MotherSphere</sub> | **154** | #1 |
+| 🥇 | [MotherSphere](https://github.com/MotherSphere) <sub>&#64;MotherSphere</sub> | **172** | #1 |
 | 🥈 | [Mac](https://github.com/micronesianmacarthur) <sub>&#64;micronesianmacarthur</sub> | **30** | #2 |
 
 </details>

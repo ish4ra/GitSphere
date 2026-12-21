@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mauritania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 473</sub> | <a href="../contributors/mauritania.md">🔥<br><sub>Contributors</sub><br><sub>🟢 261</sub></a> |
+| <a href="../mauritania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 473</sub> | <a href="../contributors/mauritania.md">🔥<br><sub>Contributors</sub><br><sub>🟢 260</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,14 +486,14 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/LhacenMed"><img src="https://avatars.githubusercontent.com/u/134001661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LhacenMed"><b>Lhacen Med</b></a><br><sub>&#64;LhacenMed</sub></td>
+<td><a href="https://github.com/Shoutshi03"><img src="https://avatars.githubusercontent.com/u/179297057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shoutshi03"><b>Elbou Sidina</b></a><br><sub>&#64;Shoutshi03</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/Shoutshi03"><img src="https://avatars.githubusercontent.com/u/179297057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shoutshi03"><b>Elbou Sidina</b></a><br><sub>&#64;Shoutshi03</sub></td>
+<td><a href="https://github.com/LhacenMed"><img src="https://avatars.githubusercontent.com/u/134001661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LhacenMed"><b>Lhacen Med</b></a><br><sub>&#64;LhacenMed</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">25</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
@@ -816,10 +816,10 @@
 | 182 | [Djilit Abdellahi](https://github.com/Djilit-Abdellahi) <sub>&#64;Djilit-Abdellahi</sub> | **2** | 9 | <sub>Mauritania</sub> |
 | 183 | [Mohamed Boullah](https://github.com/Mohamed207470) <sub>&#64;Mohamed207470</sub> | **2** | 8 | <sub>Mauritania - Nouakchott</sub> |
 | 184 | [Ahmed Habib](https://github.com/AhmeddHabib) <sub>&#64;AhmeddHabib</sub> | **2** | 7 | <sub>Mauritania, Nouakchott</sub> |
-| 185 | [Ezeddin Ahmed](https://github.com/Ezeddin34344311) <sub>&#64;Ezeddin34344311</sub> | **2** | 6 | <sub>Nouakchott</sub> |
-| 186 | [Sid&#39;ahmed Mohamedou](https://github.com/Sidos3) <sub>&#64;Sidos3</sub> | **2** | 6 | <sub>Nouakchott</sub> |
-| 187 | [Ismail DIOP](https://github.com/tafirka) <sub>&#64;tafirka</sub> | **2** | 6 | <sub>Nouakchott</sub> |
-| 188 | [Amadou Diallo](https://github.com/AmadouMamadouDiallo) <sub>&#64;AmadouMamadouDiallo</sub> | **2** | 5 | <sub>Nouakchott, Mauritanie</sub> |
+| 185 | [Amadou Diallo](https://github.com/AmadouMamadouDiallo) <sub>&#64;AmadouMamadouDiallo</sub> | **2** | 7 | <sub>Nouakchott, Mauritanie</sub> |
+| 186 | [Ezeddin Ahmed](https://github.com/Ezeddin34344311) <sub>&#64;Ezeddin34344311</sub> | **2** | 6 | <sub>Nouakchott</sub> |
+| 187 | [Sid&#39;ahmed Mohamedou](https://github.com/Sidos3) <sub>&#64;Sidos3</sub> | **2** | 6 | <sub>Nouakchott</sub> |
+| 188 | [Ismail DIOP](https://github.com/tafirka) <sub>&#64;tafirka</sub> | **2** | 6 | <sub>Nouakchott</sub> |
 | 189 | [Athie Mohamed](https://github.com/athiemohamed) <sub>&#64;athiemohamed</sub> | **2** | 5 | <sub>Nouakchott, Mauritania</sub> |
 | 190 | [lwelly Bah](https://github.com/Bahlwelly) <sub>&#64;Bahlwelly</sub> | **2** | 5 | <sub>Nouakchott, Mauritania</sub> |
 | 191 | [Djariata SOW](https://github.com/djaryatasow2) <sub>&#64;djaryatasow2</sub> | **2** | 5 | <sub>Nouakchott, Mauritania</sub> |

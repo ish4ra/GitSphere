@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../brunei.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 350</sub> | <a href="../contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟢 108</sub></a> |
+| <a href="../brunei.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 350</sub> | <a href="../contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟢 107</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/hafeezulrzq"><img src="https://avatars.githubusercontent.com/u/99826145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hafeezulrzq"><b>Hafeezul Raziq</b></a><br><sub>&#64;hafeezulrzq</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>

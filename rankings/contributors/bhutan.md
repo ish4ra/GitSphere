@@ -1049,30 +1049,30 @@
 | 213 | [Sangay Wangdi](https://github.com/swangdi25) <sub>&#64;swangdi25</sub> | **4** | 3 | 0 | 0 | 0 |
 | 214 | [Sonam Jamtsho](https://github.com/sonamjamtsho99-ux) <sub>&#64;sonamjamtsho99-ux</sub> | **4** | 2 | 0 | 0 | 0 |
 | 215 | [devilBoi](https://github.com/devilBoiii) <sub>&#64;devilBoiii</sub> | **4** | 1 | 0 | 0 | 0 |
-| 216 | [Kinley Lhendup](https://github.com/Kuenleyl) <sub>&#64;Kuenleyl</sub> | **4** | 0 | 0 | 0 | 2 |
-| 217 | [Tashi Dorji](https://github.com/ruBhutan) <sub>&#64;ruBhutan</sub> | **4** | 0 | 2 | 0 | 0 |
-| 218 | [Nima Tenzin Thinley](https://github.com/nimatenzinthinley-blip) <sub>&#64;nimatenzinthinley-blip</sub> | **4** | 0 | 1 | 0 | 0 |
-| 219 | [Ugyen Samdrup dorji](https://github.com/Ugyen-Lefty) <sub>&#64;Ugyen-Lefty</sub> | **3** | 3 | 0 | 0 | 0 |
-| 220 | [Jimpa Jamtsho](https://github.com/Jimsss55) <sub>&#64;Jimsss55</sub> | **3** | 3 | 0 | 0 | 0 |
-| 221 | [Suzal Wakhley](https://github.com/suzWaks) <sub>&#64;suzWaks</sub> | **3** | 3 | 0 | 0 | 0 |
-| 222 | [Kezang Thinley](https://github.com/Kezang6793) <sub>&#64;Kezang6793</sub> | **3** | 3 | 0 | 0 | 0 |
-| 223 | [Yeshi Dorji](https://github.com/Yeshijrod28) <sub>&#64;Yeshijrod28</sub> | **3** | 3 | 0 | 0 | 0 |
-| 224 | [Bhagawat Adhikari](https://github.com/BhagawatAdhikari) <sub>&#64;BhagawatAdhikari</sub> | **3** | 2 | 0 | 1 | 0 |
-| 225 | [Budha Kumar Rai](https://github.com/Buddhaa97) <sub>&#64;Buddhaa97</sub> | **3** | 2 | 0 | 0 | 0 |
-| 226 | [Krishna Powdyel](https://github.com/KrishnaEcentric) <sub>&#64;KrishnaEcentric</sub> | **3** | 2 | 0 | 0 | 0 |
-| 227 | [Tashi Tam$](https://github.com/tashitams) <sub>&#64;tashitams</sub> | **3** | 2 | 0 | 0 | 0 |
-| 228 | [Sanjay Chhetri](https://github.com/Chhetri-66chhetri) <sub>&#64;Chhetri-66chhetri</sub> | **3** | 2 | 0 | 0 | 0 |
-| 229 | [Khemlal](https://github.com/khem-lal) <sub>&#64;khem-lal</sub> | **3** | 2 | 0 | 0 | 0 |
-| 230 | [Kinley Phuntsho](https://github.com/KinleyPhuntsho) <sub>&#64;KinleyPhuntsho</sub> | **3** | 2 | 0 | 0 | 0 |
-| 231 | [kirtan29](https://github.com/kirtan29) <sub>&#64;kirtan29</sub> | **3** | 2 | 0 | 0 | 0 |
-| 232 | [Shacha Singye](https://github.com/singyeshacha) <sub>&#64;singyeshacha</sub> | **3** | 2 | 0 | 0 | 0 |
-| 233 | [Ugyen Wangchuk](https://github.com/Ugyen497) <sub>&#64;Ugyen497</sub> | **3** | 2 | 0 | 0 | 0 |
-| 234 | [NidupDorji](https://github.com/NidupDorji) <sub>&#64;NidupDorji</sub> | **3** | 1 | 0 | 0 | 0 |
-| 235 | [Dawa&#95;Yangzy&#95;Phurba](https://github.com/datsherps486) <sub>&#64;datsherps486</sub> | **3** | 1 | 0 | 0 | 0 |
-| 236 | [infinityinnotech](https://github.com/infinityinnovationbhutan-ui) <sub>&#64;infinityinnovationbhutan-ui</sub> | **3** | 1 | 0 | 0 | 0 |
-| 237 | [JP](https://github.com/jigmepwangdue2025-beep) <sub>&#64;jigmepwangdue2025-beep</sub> | **3** | 1 | 0 | 0 | 0 |
-| 238 | [Sonam Zangmo](https://github.com/Szluy5t) <sub>&#64;Szluy5t</sub> | **3** | 1 | 0 | 0 | 0 |
-| 239 | [Sangay Wangchuk](https://github.com/sangaywangchuk) <sub>&#64;sangaywangchuk</sub> | **3** | 0 | 1 | 0 | 0 |
+| 216 | [Sangay Wangchuk](https://github.com/sangaywangchuk) <sub>&#64;sangaywangchuk</sub> | **4** | 0 | 2 | 0 | 0 |
+| 217 | [Kinley Lhendup](https://github.com/Kuenleyl) <sub>&#64;Kuenleyl</sub> | **4** | 0 | 0 | 0 | 2 |
+| 218 | [Tashi Dorji](https://github.com/ruBhutan) <sub>&#64;ruBhutan</sub> | **4** | 0 | 2 | 0 | 0 |
+| 219 | [Nima Tenzin Thinley](https://github.com/nimatenzinthinley-blip) <sub>&#64;nimatenzinthinley-blip</sub> | **4** | 0 | 1 | 0 | 0 |
+| 220 | [Ugyen Samdrup dorji](https://github.com/Ugyen-Lefty) <sub>&#64;Ugyen-Lefty</sub> | **3** | 3 | 0 | 0 | 0 |
+| 221 | [Jimpa Jamtsho](https://github.com/Jimsss55) <sub>&#64;Jimsss55</sub> | **3** | 3 | 0 | 0 | 0 |
+| 222 | [Suzal Wakhley](https://github.com/suzWaks) <sub>&#64;suzWaks</sub> | **3** | 3 | 0 | 0 | 0 |
+| 223 | [Kezang Thinley](https://github.com/Kezang6793) <sub>&#64;Kezang6793</sub> | **3** | 3 | 0 | 0 | 0 |
+| 224 | [Yeshi Dorji](https://github.com/Yeshijrod28) <sub>&#64;Yeshijrod28</sub> | **3** | 3 | 0 | 0 | 0 |
+| 225 | [Bhagawat Adhikari](https://github.com/BhagawatAdhikari) <sub>&#64;BhagawatAdhikari</sub> | **3** | 2 | 0 | 1 | 0 |
+| 226 | [Budha Kumar Rai](https://github.com/Buddhaa97) <sub>&#64;Buddhaa97</sub> | **3** | 2 | 0 | 0 | 0 |
+| 227 | [Krishna Powdyel](https://github.com/KrishnaEcentric) <sub>&#64;KrishnaEcentric</sub> | **3** | 2 | 0 | 0 | 0 |
+| 228 | [Tashi Tam$](https://github.com/tashitams) <sub>&#64;tashitams</sub> | **3** | 2 | 0 | 0 | 0 |
+| 229 | [Sanjay Chhetri](https://github.com/Chhetri-66chhetri) <sub>&#64;Chhetri-66chhetri</sub> | **3** | 2 | 0 | 0 | 0 |
+| 230 | [Khemlal](https://github.com/khem-lal) <sub>&#64;khem-lal</sub> | **3** | 2 | 0 | 0 | 0 |
+| 231 | [Kinley Phuntsho](https://github.com/KinleyPhuntsho) <sub>&#64;KinleyPhuntsho</sub> | **3** | 2 | 0 | 0 | 0 |
+| 232 | [kirtan29](https://github.com/kirtan29) <sub>&#64;kirtan29</sub> | **3** | 2 | 0 | 0 | 0 |
+| 233 | [Shacha Singye](https://github.com/singyeshacha) <sub>&#64;singyeshacha</sub> | **3** | 2 | 0 | 0 | 0 |
+| 234 | [Ugyen Wangchuk](https://github.com/Ugyen497) <sub>&#64;Ugyen497</sub> | **3** | 2 | 0 | 0 | 0 |
+| 235 | [NidupDorji](https://github.com/NidupDorji) <sub>&#64;NidupDorji</sub> | **3** | 1 | 0 | 0 | 0 |
+| 236 | [Dawa&#95;Yangzy&#95;Phurba](https://github.com/datsherps486) <sub>&#64;datsherps486</sub> | **3** | 1 | 0 | 0 | 0 |
+| 237 | [infinityinnotech](https://github.com/infinityinnovationbhutan-ui) <sub>&#64;infinityinnovationbhutan-ui</sub> | **3** | 1 | 0 | 0 | 0 |
+| 238 | [JP](https://github.com/jigmepwangdue2025-beep) <sub>&#64;jigmepwangdue2025-beep</sub> | **3** | 1 | 0 | 0 | 0 |
+| 239 | [Sonam Zangmo](https://github.com/Szluy5t) <sub>&#64;Szluy5t</sub> | **3** | 1 | 0 | 0 | 0 |
 | 240 | [kinleyd](https://github.com/kinleyd) <sub>&#64;kinleyd</sub> | **3** | 0 | 0 | 0 | 2 |
 | 241 | [ThuktenSingye](https://github.com/ThuktenSingye) <sub>&#64;ThuktenSingye</sub> | **3** | 0 | 0 | 2 | 0 |
 | 242 | [runtimeterror](https://github.com/runtimeterror1997) <sub>&#64;runtimeterror1997</sub> | **3** | 0 | 0 | 0 | 0 |

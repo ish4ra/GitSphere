@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 796</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 804</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/karmi"><img src="https://avatars.githubusercontent.com/u/4790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karmi"><b>Karel Minarik</b></a><br><sub>&#64;karmi</sub></td>
-<td align="right"><b>720</b></td>
+<td align="right"><b>719</b></td>
 <td align="right">97</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/TomasHubelbauer"><img src="https://avatars.githubusercontent.com/u/6831144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomasHubelbauer"><b>Tomáš Hübelbauer</b></a><br><sub>&#64;TomasHubelbauer</sub></td>
+<td align="right"><b>358</b></td>
+<td align="right">501</td>
+<td><sub>Prague, Czech Republic</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/xotahal"><img src="https://avatars.githubusercontent.com/u/3531955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xotahal"><b>Jiří Otáhal</b></a><br><sub>&#64;xotahal</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">40</td>
 <td><sub>Brno, Czech Republic</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/TomasHubelbauer"><img src="https://avatars.githubusercontent.com/u/6831144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomasHubelbauer"><b>Tomáš Hübelbauer</b></a><br><sub>&#64;TomasHubelbauer</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">501</td>
-<td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/Frooxius"><img src="https://avatars.githubusercontent.com/u/8838625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frooxius"><b>Tomas Mariancik</b></a><br><sub>&#64;Frooxius</sub></td>
-<td align="right"><b>339</b></td>
+<td align="right"><b>340</b></td>
 <td align="right">18</td>
 <td><sub>Czech Republic</sub></td>
 </tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/MichaelGrafnetter"><img src="https://avatars.githubusercontent.com/u/8986376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelGrafnetter"><b>Michael Grafnetter</b></a><br><sub>&#64;MichaelGrafnetter</sub></td>
 <td align="right"><b>338</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/Stranger6667"><img src="https://avatars.githubusercontent.com/u/1236561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stranger6667"><b>Dmitry Dygalo</b></a><br><sub>&#64;Stranger6667</sub></td>
+<td align="right"><b>333</b></td>
+<td align="right">105</td>
+<td><sub>Prague, Czech Republic</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/vslavik"><img src="https://avatars.githubusercontent.com/u/145881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vslavik"><b>Václav Slavík</b></a><br><sub>&#64;vslavik</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">36</td>
 <td><sub>Prague</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/Stranger6667"><img src="https://avatars.githubusercontent.com/u/1236561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stranger6667"><b>Dmitry Dygalo</b></a><br><sub>&#64;Stranger6667</sub></td>
-<td align="right"><b>332</b></td>
-<td align="right">105</td>
-<td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/dvorka"><img src="https://avatars.githubusercontent.com/u/2090143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvorka"><b>Martin Dvorak</b></a><br><sub>&#64;dvorka</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">62</td>
-<td><sub>Prague, Czech Republic</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/minexew"><img src="https://avatars.githubusercontent.com/u/1880105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minexew"><b>Minexew</b></a><br><sub>&#64;minexew</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">64</td>
 <td><sub>Czech Republic</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/dvorka"><img src="https://avatars.githubusercontent.com/u/2090143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvorka"><b>Martin Dvorak</b></a><br><sub>&#64;dvorka</sub></td>
+<td align="right"><b>320</b></td>
+<td align="right">62</td>
+<td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><a href="https://github.com/Visgean"><img src="https://avatars.githubusercontent.com/u/193832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Visgean"><b>martin</b></a><br><sub>&#64;Visgean</sub></td>
 <td align="right"><b>314</b></td>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><sub>Prague</sub></td>
 </tr>
 <tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟢 350</sub></a> | <a href="./contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟢 108</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟢 350</sub></a> | <a href="./contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟢 107</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;891 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;892 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BN.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Zylioth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zylioth/Nuqtah-Inventory_Management_System"><b>Zylioth/Nuqtah-Inventory&#95;Management&#95;System</b></a><br><sub>A web-based IT inventory management system for ITQSHHB designed to replace manual paper records with a digital, shoppin…</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
@@ -735,7 +735,7 @@
 | Python | 19 | ████████ | 488 | #1 <a href="https://github.com/Qoyyuum/mcp-metatrader5-server">Qoyyuum/mcp-metatrader5-server</a> |
 | JavaScript | 19 | ████████ | 55 | #10 <a href="https://github.com/thewheat/intercom-postman-collection">thewheat/intercom-postman-collection</a> |
 | No language detected | 16 | ██████▊ | 31 | #32 <a href="https://github.com/mfirdaus/html5-match3">mfirdaus/html5-match3</a> |
-| PHP | 9 | ███▊ | 91 | #3 <a href="https://github.com/Zylioth/Nuqtah-Inventory_Management_System">Zylioth/Nuqtah-Inventory&#95;Management&#95;Sys…</a> |
+| PHP | 9 | ███▊ | 92 | #3 <a href="https://github.com/Zylioth/Nuqtah-Inventory_Management_System">Zylioth/Nuqtah-Inventory&#95;Management&#95;Sys…</a> |
 | TypeScript | 6 | ██▌ | 48 | #8 <a href="https://github.com/Zylioth/ScanLu">Zylioth/ScanLu</a> |
 | C# | 6 | ██▌ | 20 | #16 <a href="https://github.com/NPCMS/ElementalExplorers">NPCMS/ElementalExplorers</a> |
 | HTML | 5 | ██▏ | 15 | #21 <a href="https://github.com/thewheat/brunei_map">thewheat/brunei&#95;map</a> |

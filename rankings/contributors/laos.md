@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/hippietrail"><img src="https://avatars.githubusercontent.com/u/533619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hippietrail"><b>Andrew Dunbar</b></a><br><sub>&#64;hippietrail · 39 followers</sub></td>
-<td align="right"><b>2,496</b></td>
-<td align="right">1,046</td>
-<td align="right">716</td>
-<td align="right">163</td>
-<td align="right">526</td>
+<td align="right"><b>2,590</b></td>
+<td align="right">1,073</td>
+<td align="right">724</td>
+<td align="right">172</td>
+<td align="right">575</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -1134,7 +1134,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **716** | #2 |
+| 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **724** | #2 |
 | 🥈 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **238** | #3 |
 | 🥉 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **77** | #9 |
 | 4 | [永田彰 (Akira NAGATA)](https://github.com/hiramoto) <sub>&#64;hiramoto</sub> | **61** | #21 |
@@ -1152,7 +1152,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **163** | #2 |
+| 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **172** | #2 |
 | 🥈 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **8** | #9 |
 | 🥉 | [alex saelao](https://github.com/alexsaelao) <sub>&#64;alexsaelao</sub> | **2** | #74 |
 | 4 | [Touxy JK](https://github.com/tou8xiong) <sub>&#64;tou8xiong</sub> | **1** | #20 |
@@ -1170,7 +1170,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **526** | #2 |
+| 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **575** | #2 |
 | 🥈 | [KYE](https://github.com/SouksavathPMS) <sub>&#64;SouksavathPMS</sub> | **47** | #4 |
 | 🥉 | [Doe](https://github.com/Doe-P) <sub>&#64;Doe-P</sub> | **19** | #66 |
 | 4 | [Anousack](https://github.com/Anousack789) <sub>&#64;Anousack789</sub> | **17** | #46 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 491</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 498</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1586,41 +1586,41 @@
 | 928 | [Jamila Rahmatshoeva](https://github.com/jamil-jck) <sub>&#64;jamil-jck</sub> | **0** | 4 | <sub>Dushanbe</sub> |
 | 929 | [Anthony Nwosu](https://github.com/Kendev839) <sub>&#64;Kendev839</sub> | **0** | 4 | <sub>Dushanbe</sub> |
 | 930 | [Yuri Sharipov](https://github.com/Khat4668) <sub>&#64;Khat4668</sub> | **0** | 4 | <sub>Tajikistan, Dushanbe</sub> |
-| 931 | [Muhammad Saidov](https://github.com/maga43ui) <sub>&#64;maga43ui</sub> | **0** | 4 | <sub>Dushanbe</sub> |
-| 932 | [Makhmud Faiezov](https://github.com/Mahmud0547) <sub>&#64;Mahmud0547</sub> | **0** | 4 | <sub>Dushanbe, Tajikistan</sub> |
-| 933 | [Mancho](https://github.com/Mancho15) <sub>&#64;Mancho15</sub> | **0** | 4 | <sub>Dushanbe</sub> |
-| 934 | [Alisher Tilyavov](https://github.com/MrAl1sher) <sub>&#64;MrAl1sher</sub> | **0** | 4 | <sub>Tajikistan</sub> |
-| 935 | [Muhammad](https://github.com/muhammad9099) <sub>&#64;muhammad9099</sub> | **0** | 4 | <sub>Dushanbe</sub> |
-| 936 | [Mukhammad911](https://github.com/Mukhammad911) <sub>&#64;Mukhammad911</sub> | **0** | 4 | <sub>Dushanbe Tajikistan</sub> |
-| 937 | [Niyoza Ayni](https://github.com/niyozaayni) <sub>&#64;niyozaayni</sub> | **0** | 4 | <sub>Tajikistan</sub> |
-| 938 | [Temur Kamilov](https://github.com/oneji) <sub>&#64;oneji</sub> | **0** | 4 | <sub>Dushanbe, Tajikistan</sub> |
-| 939 | [Dmitry Pozdnyakov](https://github.com/pozdnyakov-ds) <sub>&#64;pozdnyakov-ds</sub> | **0** | 4 | <sub>Таджикистан, Нурек</sub> |
-| 940 | [Ruhullo Ruhullo](https://github.com/ruhullo94) <sub>&#64;ruhullo94</sub> | **0** | 4 | <sub>Dushanbe</sub> |
-| 941 | [Yusuf Saifutdinov](https://github.com/saifutdinov2008) <sub>&#64;saifutdinov2008</sub> | **0** | 4 | <sub>Tajikistan, Dushanbe</sub> |
-| 942 | [Shodmon Inoyatzoda](https://github.com/shodmon-inoyatzoda) <sub>&#64;shodmon-inoyatzoda</sub> | **0** | 4 | <sub>Dushanbe, Tajikistan</sub> |
-| 943 | [Timur Rakhimov](https://github.com/tiguramu) <sub>&#64;tiguramu</sub> | **0** | 4 | <sub>Dushanbe</sub> |
-| 944 | [Amin](https://github.com/Unkind86) <sub>&#64;Unkind86</sub> | **0** | 4 | <sub>Tajikistan</sub> |
-| 945 | [Nazhmudinov Qurbonali](https://github.com/white-hat99) <sub>&#64;white-hat99</sub> | **0** | 4 | <sub>Bokhtar</sub> |
-| 946 | [Алишер Шарипов](https://github.com/Alisher-Sharipov) <sub>&#64;Alisher-Sharipov</sub> | **0** | 3 | <sub>Tajikistan</sub> |
-| 947 | [Asl-0819](https://github.com/Asliddin-08) <sub>&#64;Asliddin-08</sub> | **0** | 3 | <sub>Tajikistan Dushanbe</sub> |
-| 948 | [aubjon](https://github.com/aubjon) <sub>&#64;aubjon</sub> | **0** | 3 | <sub>Tajikistan, Khujand City</sub> |
-| 949 | [Azamat Zarifi](https://github.com/AzamatZarif) <sub>&#64;AzamatZarif</sub> | **0** | 3 | <sub>Tajikistan/Dushanbe</sub> |
-| 950 | [Bahovaddin](https://github.com/bahovaddin868-sudo) <sub>&#64;bahovaddin868-sudo</sub> | **0** | 3 | <sub>Таджикистан</sub> |
-| 951 | [bahrom-yoshop](https://github.com/bahrom-yoshop) <sub>&#64;bahrom-yoshop</sub> | **0** | 3 | <sub>Таджикистан, Ёвон</sub> |
-| 952 | [Bakhtiyor](https://github.com/baxa6900) <sub>&#64;baxa6900</sub> | **0** | 3 | <sub>Tajikistan</sub> |
-| 953 | [Malika Bobokalonova](https://github.com/bobokalonovamalika17-boop) <sub>&#64;bobokalonovamalika17-boop</sub> | **0** | 3 | <sub>Dushanbe, Tajikistan</sub> |
-| 954 | [bozraj9-blip](https://github.com/bozraj9-blip) <sub>&#64;bozraj9-blip</sub> | **0** | 3 | <sub>Khatlon</sub> |
-| 955 | [diyorbek](https://github.com/diyorbekproger) <sub>&#64;diyorbekproger</sub> | **0** | 3 | <sub>Таджикистан</sub> |
-| 956 | [Ilia Z.](https://github.com/dominator666) <sub>&#64;dominator666</sub> | **0** | 3 | <sub>Dushanbe, Tajikistan</sub> |
-| 957 | [Gafurov Abdugafur](https://github.com/gafurjon) <sub>&#64;gafurjon</sub> | **0** | 3 | <sub>Tajikistan</sub> |
-| 958 | [Ibra](https://github.com/Ibra9001) <sub>&#64;Ibra9001</sub> | **0** | 3 | <sub>Dushanbe</sub> |
-| 959 | [idris&#95;sharipov](https://github.com/idrissharifzoda1) <sub>&#64;idrissharifzoda1</sub> | **0** | 3 | <sub>Dushanbe</sub> |
-| 960 | [Rustamzoda Ikrom](https://github.com/ikrom00l0) <sub>&#64;ikrom00l0</sub> | **0** | 3 | <sub>Tajikistan</sub> |
-| 961 | [Ilhom &#124; HTML Email Developer](https://github.com/ilhom-mailto) <sub>&#64;ilhom-mailto</sub> | **0** | 3 | <sub>Dushanbe, Tajikistan</sub> |
-| 962 | [I.S](https://github.com/IsmoilS) <sub>&#64;IsmoilS</sub> | **0** | 3 | <sub>Dushanbe</sub> |
-| 963 | [ITM Group](https://github.com/ITM77) <sub>&#64;ITM77</sub> | **0** | 3 | <sub>Tajikistan</sub> |
-| 964 | [Khujand](https://github.com/khujand-tj) <sub>&#64;khujand-tj</sub> | **0** | 3 | <sub>Худжанд, Таджикистан</sub> |
-| 965 | [Firdavs](https://github.com/kinglook600-byte) <sub>&#64;kinglook600-byte</sub> | **0** | 3 | <sub>Tajikistan</sub> |
+| 931 | [Makhmud Faiezov](https://github.com/Mahmud0547) <sub>&#64;Mahmud0547</sub> | **0** | 4 | <sub>Dushanbe, Tajikistan</sub> |
+| 932 | [Mancho](https://github.com/Mancho15) <sub>&#64;Mancho15</sub> | **0** | 4 | <sub>Dushanbe</sub> |
+| 933 | [Alisher Tilyavov](https://github.com/MrAl1sher) <sub>&#64;MrAl1sher</sub> | **0** | 4 | <sub>Tajikistan</sub> |
+| 934 | [Muhammad](https://github.com/muhammad9099) <sub>&#64;muhammad9099</sub> | **0** | 4 | <sub>Dushanbe</sub> |
+| 935 | [Mukhammad911](https://github.com/Mukhammad911) <sub>&#64;Mukhammad911</sub> | **0** | 4 | <sub>Dushanbe Tajikistan</sub> |
+| 936 | [Niyoza Ayni](https://github.com/niyozaayni) <sub>&#64;niyozaayni</sub> | **0** | 4 | <sub>Tajikistan</sub> |
+| 937 | [Temur Kamilov](https://github.com/oneji) <sub>&#64;oneji</sub> | **0** | 4 | <sub>Dushanbe, Tajikistan</sub> |
+| 938 | [Dmitry Pozdnyakov](https://github.com/pozdnyakov-ds) <sub>&#64;pozdnyakov-ds</sub> | **0** | 4 | <sub>Таджикистан, Нурек</sub> |
+| 939 | [Ruhullo Ruhullo](https://github.com/ruhullo94) <sub>&#64;ruhullo94</sub> | **0** | 4 | <sub>Dushanbe</sub> |
+| 940 | [Yusuf Saifutdinov](https://github.com/saifutdinov2008) <sub>&#64;saifutdinov2008</sub> | **0** | 4 | <sub>Tajikistan, Dushanbe</sub> |
+| 941 | [Shodmon Inoyatzoda](https://github.com/shodmon-inoyatzoda) <sub>&#64;shodmon-inoyatzoda</sub> | **0** | 4 | <sub>Dushanbe, Tajikistan</sub> |
+| 942 | [Timur Rakhimov](https://github.com/tiguramu) <sub>&#64;tiguramu</sub> | **0** | 4 | <sub>Dushanbe</sub> |
+| 943 | [Amin](https://github.com/Unkind86) <sub>&#64;Unkind86</sub> | **0** | 4 | <sub>Tajikistan</sub> |
+| 944 | [Nazhmudinov Qurbonali](https://github.com/white-hat99) <sub>&#64;white-hat99</sub> | **0** | 4 | <sub>Bokhtar</sub> |
+| 945 | [Алишер Шарипов](https://github.com/Alisher-Sharipov) <sub>&#64;Alisher-Sharipov</sub> | **0** | 3 | <sub>Tajikistan</sub> |
+| 946 | [Asl-0819](https://github.com/Asliddin-08) <sub>&#64;Asliddin-08</sub> | **0** | 3 | <sub>Tajikistan Dushanbe</sub> |
+| 947 | [aubjon](https://github.com/aubjon) <sub>&#64;aubjon</sub> | **0** | 3 | <sub>Tajikistan, Khujand City</sub> |
+| 948 | [Azamat Zarifi](https://github.com/AzamatZarif) <sub>&#64;AzamatZarif</sub> | **0** | 3 | <sub>Tajikistan/Dushanbe</sub> |
+| 949 | [Bahovaddin](https://github.com/bahovaddin868-sudo) <sub>&#64;bahovaddin868-sudo</sub> | **0** | 3 | <sub>Таджикистан</sub> |
+| 950 | [bahrom-yoshop](https://github.com/bahrom-yoshop) <sub>&#64;bahrom-yoshop</sub> | **0** | 3 | <sub>Таджикистан, Ёвон</sub> |
+| 951 | [Bakhtiyor](https://github.com/baxa6900) <sub>&#64;baxa6900</sub> | **0** | 3 | <sub>Tajikistan</sub> |
+| 952 | [Malika Bobokalonova](https://github.com/bobokalonovamalika17-boop) <sub>&#64;bobokalonovamalika17-boop</sub> | **0** | 3 | <sub>Dushanbe, Tajikistan</sub> |
+| 953 | [bozraj9-blip](https://github.com/bozraj9-blip) <sub>&#64;bozraj9-blip</sub> | **0** | 3 | <sub>Khatlon</sub> |
+| 954 | [diyorbek](https://github.com/diyorbekproger) <sub>&#64;diyorbekproger</sub> | **0** | 3 | <sub>Таджикистан</sub> |
+| 955 | [Ilia Z.](https://github.com/dominator666) <sub>&#64;dominator666</sub> | **0** | 3 | <sub>Dushanbe, Tajikistan</sub> |
+| 956 | [Gafurov Abdugafur](https://github.com/gafurjon) <sub>&#64;gafurjon</sub> | **0** | 3 | <sub>Tajikistan</sub> |
+| 957 | [Ibra](https://github.com/Ibra9001) <sub>&#64;Ibra9001</sub> | **0** | 3 | <sub>Dushanbe</sub> |
+| 958 | [idris&#95;sharipov](https://github.com/idrissharifzoda1) <sub>&#64;idrissharifzoda1</sub> | **0** | 3 | <sub>Dushanbe</sub> |
+| 959 | [Rustamzoda Ikrom](https://github.com/ikrom00l0) <sub>&#64;ikrom00l0</sub> | **0** | 3 | <sub>Tajikistan</sub> |
+| 960 | [Ilhom &#124; HTML Email Developer](https://github.com/ilhom-mailto) <sub>&#64;ilhom-mailto</sub> | **0** | 3 | <sub>Dushanbe, Tajikistan</sub> |
+| 961 | [I.S](https://github.com/IsmoilS) <sub>&#64;IsmoilS</sub> | **0** | 3 | <sub>Dushanbe</sub> |
+| 962 | [ITM Group](https://github.com/ITM77) <sub>&#64;ITM77</sub> | **0** | 3 | <sub>Tajikistan</sub> |
+| 963 | [Khujand](https://github.com/khujand-tj) <sub>&#64;khujand-tj</sub> | **0** | 3 | <sub>Худжанд, Таджикистан</sub> |
+| 964 | [Firdavs](https://github.com/kinglook600-byte) <sub>&#64;kinglook600-byte</sub> | **0** | 3 | <sub>Tajikistan</sub> |
+| 965 | [Muhammad Saidov](https://github.com/maga43ui) <sub>&#64;maga43ui</sub> | **0** | 3 | <sub>Dushanbe</sub> |
 | 966 | [Manuchehr Mirzonazarzoda](https://github.com/manucode256) <sub>&#64;manucode256</sub> | **0** | 3 | <sub>Tajikistan</sub> |
 | 967 | [mengxing](https://github.com/Masuer-mengxing) <sub>&#64;Masuer-mengxing</sub> | **0** | 3 | <sub>Dushanbe, Tajikistan</sub> |
 | 968 | [https://somoni-cert.github.io](https://github.com/musarasulzada-blip) <sub>&#64;musarasulzada-blip</sub> | **0** | 3 | <sub>TAJIKISTAN DUSHANBE</sub> |
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,311 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 67 of 97 in round 1.
+- **Location discovery:** term 70 of 97 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

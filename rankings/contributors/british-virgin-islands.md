@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/Oppalina"><img src="https://avatars.githubusercontent.com/u/205429945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oppalina"><b>Oppalina</b></a><br><sub>&#64;Oppalina · 0 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/maximilian32541-spec"><img src="https://avatars.githubusercontent.com/u/285923185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximilian32541-spec"><b>Murni Marcus</b></a><br><sub>&#64;maximilian32541-spec · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
@@ -115,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/bluelink-os"><img src="https://avatars.githubusercontent.com/u/345057346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bluelink-os"><b>BlueLink OS</b></a><br><sub>&#64;bluelink-os · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
@@ -124,22 +133,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Bleistein"><img src="https://avatars.githubusercontent.com/u/701474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bleistein"><b>Michael Bleistein</b></a><br><sub>&#64;Bleistein · 1 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Oppalina"><img src="https://avatars.githubusercontent.com/u/205429945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oppalina"><b>Oppalina</b></a><br><sub>&#64;Oppalina · 0 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -220,7 +220,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [AI-Isaiah](https://github.com/AI-Isaiah) <sub>&#64;AI-Isaiah</sub> | **43** | #1 |
 | 🥈 | [N&#39;Khoy K. R. Stoutt](https://github.com/khaliidrahiim) <sub>&#64;khaliidrahiim</sub> | **5** | #5 |
-| 🥉 | [Michael Bleistein](https://github.com/Bleistein) <sub>&#64;Bleistein</sub> | **4** | #12 |
+| 🥉 | [Michael Bleistein](https://github.com/Bleistein) <sub>&#64;Bleistein</sub> | **4** | #13 |
 | 4 | [Melbo](https://github.com/melbo-io) <sub>&#64;melbo-io</sub> | **1** | #6 |
 
 </details>

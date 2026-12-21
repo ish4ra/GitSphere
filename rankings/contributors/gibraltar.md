@@ -233,18 +233,18 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/Blygf"><img src="https://avatars.githubusercontent.com/u/154070269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blygf"><b>Hugo Volny</b></a><br><sub>&#64;Blygf · 0 followers</sub></td>
+<td><a href="https://github.com/bjj36"><img src="https://avatars.githubusercontent.com/u/66410155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bjj36"><b>Barnaby Jarvis</b></a><br><sub>&#64;bjj36 · 0 followers</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">34</td>
+<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/bjj36"><img src="https://avatars.githubusercontent.com/u/66410155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bjj36"><b>Barnaby Jarvis</b></a><br><sub>&#64;bjj36 · 0 followers</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">30</td>
+<td><a href="https://github.com/Blygf"><img src="https://avatars.githubusercontent.com/u/154070269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blygf"><b>Hugo Volny</b></a><br><sub>&#64;Blygf · 0 followers</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">27</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

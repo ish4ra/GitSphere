@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 701</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 707</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -437,24 +437,24 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/davidoster"><img src="https://avatars.githubusercontent.com/u/457547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidoster"><b>David Oster aka George Pasparakis</b></a><br><sub>&#64;davidoster</sub></td>
+<td><a href="https://github.com/G-MAKROGLOU"><img src="https://avatars.githubusercontent.com/u/40071184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/G-MAKROGLOU"><b>George Makroglou</b></a><br><sub>&#64;G-MAKROGLOU</sub></td>
 <td align="right"><b>336</b></td>
-<td align="right">812</td>
+<td align="right">12</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/davidoster"><img src="https://avatars.githubusercontent.com/u/457547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidoster"><b>David Oster aka George Pasparakis</b></a><br><sub>&#64;davidoster</sub></td>
+<td align="right"><b>335</b></td>
+<td align="right">812</td>
+<td><sub>Athens, Greece</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/Trinityyi"><img src="https://avatars.githubusercontent.com/u/13429517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trinityyi"><b>Isabelle Viktoria Maciohsek</b></a><br><sub>&#64;Trinityyi</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">14</td>
 <td><sub>Greece</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/G-MAKROGLOU"><img src="https://avatars.githubusercontent.com/u/40071184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/G-MAKROGLOU"><b>George Makroglou</b></a><br><sub>&#64;G-MAKROGLOU</sub></td>
-<td align="right"><b>330</b></td>
-<td align="right">12</td>
-<td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -465,10 +465,10 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
-<td align="right"><b>325</b></td>
-<td align="right">28,915</td>
-<td><sub>Greece</sub></td>
+<td><a href="https://github.com/Acherontas"><img src="https://avatars.githubusercontent.com/u/145214445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acherontas"><b>Acherontas</b></a><br><sub>&#64;Acherontas</sub></td>
+<td align="right"><b>326</b></td>
+<td align="right">78</td>
+<td><sub>Greece Ελλαδα</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -479,10 +479,10 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/Acherontas"><img src="https://avatars.githubusercontent.com/u/145214445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acherontas"><b>Acherontas</b></a><br><sub>&#64;Acherontas</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">78</td>
-<td><sub>Greece Ελλαδα</sub></td>
+<td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
+<td align="right"><b>323</b></td>
+<td align="right">28,926</td>
+<td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>

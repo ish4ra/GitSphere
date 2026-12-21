@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 576</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 582</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,17 +556,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/DiegoDev2"><img src="https://avatars.githubusercontent.com/u/144474823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiegoDev2"><b>diego</b></a><br><sub>&#64;DiegoDev2</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">44</td>
+<td><sub>FA, Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/hostelix"><img src="https://avatars.githubusercontent.com/u/7519284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hostelix"><b>Israel Lugo</b></a><br><sub>&#64;hostelix</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">64</td>
 <td><sub>Venezuela, Falcon</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/DiegoDev2"><img src="https://avatars.githubusercontent.com/u/144474823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiegoDev2"><b>diego</b></a><br><sub>&#64;DiegoDev2</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">44</td>
-<td><sub>FA, Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>

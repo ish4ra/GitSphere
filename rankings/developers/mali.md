@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/sudoping01"><img src="https://avatars.githubusercontent.com/u/84201601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudoping01"><b>sed</b></a><br><sub>&#64;sudoping01</sub></td>
 <td align="right"><b>41</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><sub>Bamako</sub></td>
 </tr>
 <tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/Abbv75"><img src="https://avatars.githubusercontent.com/u/69138625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abbv75"><b>Younouss Boré</b></a><br><sub>&#64;Abbv75</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><sub>Bamako, telecel GBS</sub></td>
 </tr>
 <tr>
