@@ -1044,12 +1044,12 @@
 | 208 | [MiroslavPetrik](https://github.com/MiroslavPetrik) <sub>&#64;MiroslavPetrik</sub> | **191** | 171 | 9 | 0 | 7 |
 | 209 | [Martin Hrabovcin](https://github.com/mhrabovcin) <sub>&#64;mhrabovcin</sub> | **191** | 74 | 43 | 72 | 0 |
 | 210 | [Jakub Jelínek](https://github.com/jakubkoje) <sub>&#64;jakubkoje</sub> | **187** | 172 | 0 | 0 | 3 |
-| 211 | [Dusan Hlavaty](https://github.com/dhlavaty) <sub>&#64;dhlavaty</sub> | **184** | 169 | 3 | 0 | 9 |
-| 212 | [Daniel Hládek](https://github.com/hladek) <sub>&#64;hladek</sub> | **183** | 166 | 0 | 2 | 1 |
-| 213 | [Jan Kotvaš](https://github.com/DrakeHermit) <sub>&#64;DrakeHermit</sub> | **182** | 167 | 12 | 0 | 0 |
-| 214 | [Rafael Korbaš](https://github.com/refi93) <sub>&#64;refi93</sub> | **181** | 119 | 32 | 26 | 2 |
-| 215 | [Daniel Demečko](https://github.com/DDeme) <sub>&#64;DDeme</sub> | **180** | 150 | 26 | 0 | 1 |
-| 216 | [Andrej Shadura](https://github.com/andrewshadura) <sub>&#64;andrewshadura</sub> | **180** | 149 | 12 | 5 | 10 |
+| 211 | [Andrej Shadura](https://github.com/andrewshadura) <sub>&#64;andrewshadura</sub> | **185** | 153 | 12 | 7 | 9 |
+| 212 | [Dusan Hlavaty](https://github.com/dhlavaty) <sub>&#64;dhlavaty</sub> | **184** | 169 | 3 | 0 | 9 |
+| 213 | [Daniel Hládek](https://github.com/hladek) <sub>&#64;hladek</sub> | **183** | 166 | 0 | 2 | 1 |
+| 214 | [Jan Kotvaš](https://github.com/DrakeHermit) <sub>&#64;DrakeHermit</sub> | **182** | 167 | 12 | 0 | 0 |
+| 215 | [Rafael Korbaš](https://github.com/refi93) <sub>&#64;refi93</sub> | **181** | 119 | 32 | 26 | 2 |
+| 216 | [Daniel Demečko](https://github.com/DDeme) <sub>&#64;DDeme</sub> | **180** | 150 | 26 | 0 | 1 |
 | 217 | [ZuraxScripts](https://github.com/zuraxscripts) <sub>&#64;zuraxscripts</sub> | **179** | 125 | 23 | 0 | 0 |
 | 218 | [Maroš Prejsa](https://github.com/rgnter) <sub>&#64;rgnter</sub> | **178** | 128 | 21 | 28 | 0 |
 | 219 | [František Kocun](https://github.com/fokot) <sub>&#64;fokot</sub> | **177** | 168 | 4 | 0 | 0 |
@@ -1058,11 +1058,11 @@
 | 222 | [Matej Kormuth](https://github.com/dobrakmato) <sub>&#64;dobrakmato</sub> | **173** | 170 | 1 | 0 | 0 |
 | 223 | [Matus Zeman](https://github.com/matuszeman) <sub>&#64;matuszeman</sub> | **172** | 118 | 52 | 0 | 0 |
 | 224 | [Stanislav](https://github.com/Stanislav453) <sub>&#64;Stanislav453</sub> | **170** | 159 | 10 | 0 | 0 |
-| 225 | [Jaroslav](https://github.com/YaroSK26) <sub>&#64;YaroSK26</sub> | **169** | 164 | 0 | 0 | 0 |
-| 226 | [Vladyslav Pilkevych](https://github.com/VladyslavPilkevych) <sub>&#64;VladyslavPilkevych</sub> | **169** | 155 | 7 | 0 | 1 |
-| 227 | [Juraj Lutter](https://github.com/jurajlutter) <sub>&#64;jurajlutter</sub> | **167** | 163 | 1 | 0 | 0 |
-| 228 | [Jakub Duras](https://github.com/durasj) <sub>&#64;durasj</sub> | **164** | 105 | 55 | 0 | 2 |
-| 229 | [Radovan Šmitala](https://github.com/radeno) <sub>&#64;radeno</sub> | **161** | 151 | 1 | 0 | 4 |
+| 225 | [Radovan Šmitala](https://github.com/radeno) <sub>&#64;radeno</sub> | **170** | 157 | 2 | 1 | 4 |
+| 226 | [Jaroslav](https://github.com/YaroSK26) <sub>&#64;YaroSK26</sub> | **169** | 164 | 0 | 0 | 0 |
+| 227 | [Vladyslav Pilkevych](https://github.com/VladyslavPilkevych) <sub>&#64;VladyslavPilkevych</sub> | **169** | 155 | 7 | 0 | 1 |
+| 228 | [Juraj Lutter](https://github.com/jurajlutter) <sub>&#64;jurajlutter</sub> | **167** | 163 | 1 | 0 | 0 |
+| 229 | [Jakub Duras](https://github.com/durasj) <sub>&#64;durasj</sub> | **164** | 105 | 55 | 0 | 2 |
 | 230 | [Lukas Petko](https://github.com/LukePetko) <sub>&#64;LukePetko</sub> | **156** | 147 | 5 | 0 | 0 |
 | 231 | [Martyn Davies](https://github.com/martyndavies) <sub>&#64;martyndavies</sub> | **155** | 94 | 53 | 5 | 0 |
 | 232 | [Vratislav Režo](https://github.com/VratislavR) <sub>&#64;VratislavR</sub> | **154** | 117 | 16 | 0 | 0 |
@@ -1503,7 +1503,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 699 of 1,979 discovered developers (1,280 awaiting measurement).
+- **Measured:** 701 of 1,995 discovered developers (1,294 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

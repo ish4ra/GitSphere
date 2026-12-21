@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/jlayne246"><img src="https://avatars.githubusercontent.com/u/159025400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlayne246"><b>Joshua Layne</b></a><br><sub>&#64;jlayne246 · 3 followers</sub></td>
-<td align="right"><b>309</b></td>
-<td align="right">245</td>
-<td align="right">23</td>
+<td align="right"><b>308</b></td>
+<td align="right">241</td>
+<td align="right">26</td>
 <td align="right">3</td>
 <td align="right">35</td>
 </tr>
@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/BlueRoyy"><img src="https://avatars.githubusercontent.com/u/14985608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlueRoyy"><b>Kenroy Ronnie Roach</b></a><br><sub>&#64;BlueRoyy · 1 followers</sub></td>
-<td align="right"><b>229</b></td>
-<td align="right">227</td>
-<td align="right">0</td>
+<td align="right"><b>233</b></td>
+<td align="right">230</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -990,8 +990,8 @@
 | 6 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **36** | #19 |
 | 7 | [NexusPlatform](https://github.com/BobbyCave246) <sub>&#64;BobbyCave246</sub> | **36** | #25 |
 | 8 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **27** | #26 |
-| 9 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **25** | #11 |
-| 10 | [Ian Hambleton](https://github.com/ianhambleton) <sub>&#64;ianhambleton</sub> | **24** | #2 |
+| 9 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **26** | #7 |
+| 10 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **25** | #11 |
 
 </details>
 

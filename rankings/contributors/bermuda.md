@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Vaibhav-S-Gowda"><img src="https://avatars.githubusercontent.com/u/162559841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vaibhav-S-Gowda"><b>Vaibhav S Gowda</b></a><br><sub>&#64;Vaibhav-S-Gowda · 15 followers</sub></td>
-<td align="right"><b>1,736</b></td>
-<td align="right">1,676</td>
+<td align="right"><b>1,790</b></td>
+<td align="right">1,730</td>
 <td align="right">39</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey · 90 followers</sub></td>
+<td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey · 99 followers</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">15</td>
 <td align="right">0</td>

@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/MrFixITslu"><img src="https://avatars.githubusercontent.com/u/64741013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrFixITslu"><b>Vision79</b></a><br><sub>&#64;MrFixITslu · 2 followers</sub></td>
-<td align="right"><b>3,121</b></td>
-<td align="right">2,519</td>
-<td align="right">537</td>
+<td align="right"><b>3,147</b></td>
+<td align="right">2,523</td>
+<td align="right">559</td>
 <td align="right">9</td>
 <td align="right">45</td>
 </tr>
@@ -754,7 +754,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **537** | #1 |
+| 🥇 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **559** | #1 |
 | 🥈 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **165** | #6 |
 | 🥉 | [fontius](https://github.com/fontius) <sub>&#64;fontius</sub> | **62** | #10 |
 | 4 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **39** | #8 |

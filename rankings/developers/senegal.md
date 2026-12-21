@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 553</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -859,10 +859,10 @@
 | 225 | [Aisha Alaagib](https://github.com/AishaAlaagib) <sub>&#64;AishaAlaagib</sub> | **21** | 29 | <sub>Mbour, Senegal</sub> |
 | 226 | [Hassim Diallo](https://github.com/hassim506) <sub>&#64;hassim506</sub> | **21** | 29 | <sub>Dakar / Sénégal</sub> |
 | 227 | [Moustapha Kachab](https://github.com/moustaphakachab) <sub>&#64;moustaphakachab</sub> | **21** | 19 | <sub>Dakar</sub> |
-| 228 | [Mouhamed Wade](https://github.com/LaudeDignus) <sub>&#64;LaudeDignus</sub> | **20** | 59 | <sub>Dakar, Senegal</sub> |
-| 229 | [ZOUBEIR IBRAHIMA](https://github.com/Zoubeir23) <sub>&#64;Zoubeir23</sub> | **20** | 52 | <sub>Sénegale, Dakar</sub> |
-| 230 | [Jonathan Musa NDAO](https://github.com/jmndao) <sub>&#64;jmndao</sub> | **20** | 43 | <sub>Senegal</sub> |
-| 231 | [jules jacques Girelle coly](https://github.com/JAC0164) <sub>&#64;JAC0164</sub> | **20** | 39 | <sub>Dakar, Senegal</sub> |
+| 228 | [ZOUBEIR IBRAHIMA](https://github.com/Zoubeir23) <sub>&#64;Zoubeir23</sub> | **20** | 52 | <sub>Sénegale, Dakar</sub> |
+| 229 | [Jonathan Musa NDAO](https://github.com/jmndao) <sub>&#64;jmndao</sub> | **20** | 43 | <sub>Senegal</sub> |
+| 230 | [jules jacques Girelle coly](https://github.com/JAC0164) <sub>&#64;JAC0164</sub> | **20** | 39 | <sub>Dakar, Senegal</sub> |
+| 231 | [Mouhamed Wade](https://github.com/LaudeDignus) <sub>&#64;LaudeDignus</sub> | **20** | 38 | <sub>Dakar, Senegal</sub> |
 | 232 | [Mouhamed DIOP](https://github.com/mhdiop) <sub>&#64;mhdiop</sub> | **20** | 16 | <sub>Dakar, Sénégal</sub> |
 | 233 | [Mara Seye](https://github.com/maraseye) <sub>&#64;maraseye</sub> | **20** | 10 | <sub>Dakar, Sénégal</sub> |
 | 234 | [Mohamed NGOM](https://github.com/Whoisozdem) <sub>&#64;Whoisozdem</sub> | **20** | 6 | <sub>Senegal / Dakar</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,737 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,765 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 8 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

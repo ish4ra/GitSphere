@@ -1017,8 +1017,8 @@
 | 181 | [Sayed Zamonuddin](https://github.com/SayedZamonuddin) <sub>&#64;SayedZamonuddin</sub> | **49** | 39 | 1 | 0 | 0 |
 | 182 | [Ulukman Amangeldiev](https://github.com/t2elzeth) <sub>&#64;t2elzeth</sub> | **49** | 34 | 14 | 0 | 0 |
 | 183 | [nurzat rustamova](https://github.com/rustamovanurzat931-tech) <sub>&#64;rustamovanurzat931-tech</sub> | **49** | 2 | 0 | 0 | 0 |
-| 184 | [Nursultan](https://github.com/jumashovnursultan) <sub>&#64;jumashovnursultan</sub> | **48** | 45 | 0 | 0 | 0 |
-| 185 | [Ivan Riazanov](https://github.com/omega1996) <sub>&#64;omega1996</sub> | **47** | 44 | 0 | 0 | 0 |
+| 184 | [Ivan Riazanov](https://github.com/omega1996) <sub>&#64;omega1996</sub> | **47** | 44 | 0 | 0 | 0 |
+| 185 | [Nursultan](https://github.com/jumashovnursultan) <sub>&#64;jumashovnursultan</sub> | **47** | 44 | 0 | 0 | 0 |
 | 186 | [Emir Sakiev](https://github.com/sakiev24) <sub>&#64;sakiev24</sub> | **46** | 35 | 4 | 0 | 0 |
 | 187 | [Eldiyar Dolbekov](https://github.com/codeinee-hash) <sub>&#64;codeinee-hash</sub> | **46** | 27 | 6 | 0 | 0 |
 | 188 | [Kubanychbek](https://github.com/ktalipov) <sub>&#64;ktalipov</sub> | **45** | 38 | 0 | 0 | 2 |
@@ -1336,7 +1336,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 732 of 1,709 discovered developers (977 awaiting measurement).
+- **Measured:** 734 of 1,709 discovered developers (975 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 19 of 89 in round 1.

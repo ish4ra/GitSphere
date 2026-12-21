@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 569</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith</sub></td>
-<td align="right"><b>15,665</b></td>
+<td align="right"><b>15,666</b></td>
 <td align="right">579</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/salazarsebas"><img src="https://avatars.githubusercontent.com/u/112297389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salazarsebas"><b>Sebastián Salazar Solano</b></a><br><sub>&#64;salazarsebas</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">149</td>
+<td><sub>Cartago, Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/vugar005"><img src="https://avatars.githubusercontent.com/u/28726265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vugar005"><b>Vugar</b></a><br><sub>&#64;vugar005</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">0</td>
 <td><sub>Andromeda</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/salazarsebas"><img src="https://avatars.githubusercontent.com/u/112297389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salazarsebas"><b>Sebastián Salazar Solano</b></a><br><sub>&#64;salazarsebas</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">149</td>
-<td><sub>Cartago, Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -1669,7 +1669,7 @@
 | San José | 85 | ████████ | #17 <a href="https://github.com/fabianabarca">&#64;fabianabarca</a> |
 | San Jose | 64 | ██████ | #12 <a href="https://github.com/dryajov">&#64;dryajov</a> |
 | Heredia | 27 | ██▌ | #37 <a href="https://github.com/xe-nvdk">&#64;xe-nvdk</a> |
-| Cartago | 26 | ██▌ | #42 <a href="https://github.com/salazarsebas">&#64;salazarsebas</a> |
+| Cartago | 26 | ██▌ | #41 <a href="https://github.com/salazarsebas">&#64;salazarsebas</a> |
 | Alajuela | 14 | █▍ | #14 <a href="https://github.com/Crisrod0912">&#64;Crisrod0912</a> |
 | San Carlos | 11 | █ | #110 <a href="https://github.com/nahum0804">&#64;nahum0804</a> |
 | Mallorca | 7 | ▋ | #23 <a href="https://github.com/afgsanchez">&#64;afgsanchez</a> |

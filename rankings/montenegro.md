@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 455</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/vladignatyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladignatyev/brain-map-skill"><b>vladignatyev/brain-map-skill</b></a><br><sub>Interactive HTML knowledge map from a folder of Markdown notes (Obsidian/gbrain) — themed force graph + growth timeline…</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/fossil-delta-js"><b>dchest/fossil-delta-js</b></a><br><sub>Fossil SCM delta compression in JavaScript</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><img src="https://github.com/vladignatyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladignatyev/brain-map-skill"><b>vladignatyev/brain-map-skill</b></a><br><sub>Interactive HTML knowledge map from a folder of Markdown notes (Obsidian/gbrain) — themed force graph + growth timeline…</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">12</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>

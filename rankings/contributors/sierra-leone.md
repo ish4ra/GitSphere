@@ -206,19 +206,19 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/joemrnice"><img src="https://avatars.githubusercontent.com/u/148826159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joemrnice"><b>Joseph Lahai Kanu</b></a><br><sub>&#64;joemrnice · 12 followers</sub></td>
-<td align="right"><b>439</b></td>
-<td align="right">341</td>
-<td align="right">20</td>
+<td><a href="https://github.com/BillohMBarry"><img src="https://avatars.githubusercontent.com/u/196953513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BillohMBarry"><b>Mohamed Billoh Barry</b></a><br><sub>&#64;BillohMBarry · 0 followers</sub></td>
+<td align="right"><b>441</b></td>
+<td align="right">434</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/BillohMBarry"><img src="https://avatars.githubusercontent.com/u/196953513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BillohMBarry"><b>Mohamed Billoh Barry</b></a><br><sub>&#64;BillohMBarry · 0 followers</sub></td>
-<td align="right"><b>434</b></td>
-<td align="right">426</td>
-<td align="right">0</td>
+<td><a href="https://github.com/joemrnice"><img src="https://avatars.githubusercontent.com/u/148826159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joemrnice"><b>Joseph Lahai Kanu</b></a><br><sub>&#64;joemrnice · 12 followers</sub></td>
+<td align="right"><b>439</b></td>
+<td align="right">341</td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -260,20 +260,20 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/joneseugene"><img src="https://avatars.githubusercontent.com/u/155765684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joneseugene"><b>Eugene Jones</b></a><br><sub>&#64;joneseugene · 1 followers</sub></td>
+<td align="right"><b>308</b></td>
+<td align="right">265</td>
+<td align="right">22</td>
+<td align="right">8</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/devlinksl"><img src="https://avatars.githubusercontent.com/u/261812297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devlinksl"><b>Dev-Link Sl</b></a><br><sub>&#64;devlinksl · 1 followers</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">267</td>
 <td align="right">5</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/joneseugene"><img src="https://avatars.githubusercontent.com/u/155765684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joneseugene"><b>Eugene Jones</b></a><br><sub>&#64;joneseugene · 1 followers</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">235</td>
-<td align="right">9</td>
-<td align="right">8</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1244,7 +1244,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Saidu](https://github.com/saidubundukamara) <sub>&#64;saidubundukamara</sub> | **18** | #3 |
 | 🥈 | [Ben](https://github.com/bnjox) <sub>&#64;bnjox</sub> | **12** | #8 |
-| 🥉 | [Eugene Jones](https://github.com/joneseugene) <sub>&#64;joneseugene</sub> | **8** | #28 |
+| 🥉 | [Eugene Jones](https://github.com/joneseugene) <sub>&#64;joneseugene</sub> | **8** | #27 |
 | 4 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **3** | #7 |
 | 5 | [Chinedum Roland Eke](https://github.com/rolandeke) <sub>&#64;rolandeke</sub> | **3** | #261 |
 | 6 | [Mohamed Lamin Walon Jalloh](https://github.com/walonCode) <sub>&#64;walonCode</sub> | **2** | #4 |
@@ -1277,7 +1277,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 697 of 824 discovered developers (127 awaiting measurement).
+- **Measured:** 699 of 824 discovered developers (125 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

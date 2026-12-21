@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 610</sub> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 612</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>610</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;175k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>612</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;175k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MG.json">JSON</a>
 
 </div>
 
@@ -477,8 +477,8 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/mandaniainarandriambinintsoa"><img src="https://avatars.githubusercontent.com/u/249709709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandaniainarandriambinintsoa"><b>mandaniainarandriambinintsoa</b></a><br><sub>&#64;mandaniainarandriambinintsoa · 3 followers</sub></td>
-<td align="right"><b>673</b></td>
-<td align="right">636</td>
+<td align="right"><b>674</b></td>
+<td align="right">638</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–610
+### Ranks 101–612
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -999,64 +999,64 @@
 | 163 | [ADH Studio](https://github.com/adh-studio) <sub>&#64;adh-studio</sub> | **214** | 181 | 0 | 0 | 0 |
 | 164 | [Angelo RABEARISON](https://github.com/rAnjeel) <sub>&#64;rAnjeel</sub> | **213** | 151 | 53 | 0 | 0 |
 | 165 | [Diary](https://github.com/Diary-Di) <sub>&#64;Diary-Di</sub> | **210** | 196 | 0 | 0 | 0 |
-| 166 | [Mirindra RANDRIAMBOLAMANJATO](https://github.com/myhrindra194) <sub>&#64;myhrindra194</sub> | **210** | 163 | 34 | 8 | 0 |
-| 167 | [TsilaAllaoui](https://github.com/TsilaAllaoui) <sub>&#64;TsilaAllaoui</sub> | **209** | 81 | 107 | 0 | 3 |
-| 168 | [aceky](https://github.com/ace34TT) <sub>&#64;ace34TT</sub> | **208** | 204 | 0 | 0 | 0 |
-| 169 | [tendryAxel](https://github.com/tendryAxel) <sub>&#64;tendryAxel</sub> | **208** | 185 | 13 | 0 | 0 |
-| 170 | [Randy-creator](https://github.com/Randy-creator) <sub>&#64;Randy-creator</sub> | **206** | 180 | 17 | 0 | 0 |
-| 171 | [Alain Nambi](https://github.com/alain-nambi) <sub>&#64;alain-nambi</sub> | **205** | 194 | 7 | 0 | 0 |
-| 172 | [Sedera10](https://github.com/Sedera10) <sub>&#64;Sedera10</sub> | **205** | 174 | 20 | 0 | 0 |
-| 173 | [RAMAROSON Josoa](https://github.com/josoa-ramaroson) <sub>&#64;josoa-ramaroson</sub> | **205** | 171 | 4 | 0 | 0 |
-| 174 | [Rafanomezantsoa fanamby](https://github.com/Panda0831) <sub>&#64;Panda0831</sub> | **203** | 173 | 1 | 0 | 0 |
-| 175 | [Tokimahery](https://github.com/tokyramarozaka) <sub>&#64;tokyramarozaka</sub> | **200** | 109 | 49 | 8 | 4 |
-| 176 | [RAMANANTSOA Rotsiniaina](https://github.com/NOOBIERAM) <sub>&#64;NOOBIERAM</sub> | **199** | 188 | 1 | 0 | 1 |
-| 177 | [Jimmy Raphaël (Iharena)](https://github.com/mgcodeur) <sub>&#64;mgcodeur</sub> | **199** | 186 | 4 | 0 | 0 |
-| 178 | [Mamitiana2006](https://github.com/nomenjanaharymamitiana) <sub>&#64;nomenjanaharymamitiana</sub> | **199** | 166 | 0 | 0 | 0 |
-| 179 | [ANDRIANAVALONA Yves Antonio Rollande](https://github.com/antonio150) <sub>&#64;antonio150</sub> | **198** | 184 | 0 | 0 | 0 |
-| 180 | [RAKOTONDRAMANANA Ny Avotiana Joanël](https://github.com/NyAvotiana23) <sub>&#64;NyAvotiana23</sub> | **198** | 171 | 3 | 0 | 3 |
-| 181 | [ANDRIAHERILANTO Antsa Fiderana](https://github.com/fiderana19) <sub>&#64;fiderana19</sub> | **196** | 179 | 0 | 0 | 0 |
-| 182 | [MAHAZOASY Heritiana Judicaël](https://github.com/mahazoasy) <sub>&#64;mahazoasy</sub> | **195** | 166 | 0 | 0 | 0 |
-| 183 | [Joséphin Sylvère](https://github.com/ANDRIANALISOA-sylvere) <sub>&#64;ANDRIANALISOA-sylvere</sub> | **191** | 179 | 1 | 0 | 0 |
-| 184 | [Relahy Ralisata](https://github.com/RalisataRelahy) <sub>&#64;RalisataRelahy</sub> | **191** | 163 | 3 | 1 | 0 |
-| 185 | [Be Anjara Houssen](https://github.com/hbeanjarah) <sub>&#64;hbeanjarah</sub> | **191** | 120 | 62 | 0 | 3 |
-| 186 | [Djasnive Rajaona](https://github.com/djascorp) <sub>&#64;djascorp</sub> | **188** | 179 | 0 | 0 | 0 |
-| 187 | [Yumii](https://github.com/YumeT023) <sub>&#64;YumeT023</sub> | **188** | 150 | 18 | 17 | 0 |
-| 188 | [Toky](https://github.com/TokyFy) <sub>&#64;TokyFy</sub> | **187** | 176 | 2 | 0 | 0 |
-| 189 | [Aina Tiavina](https://github.com/Poseidon1402) <sub>&#64;Poseidon1402</sub> | **187** | 174 | 5 | 0 | 0 |
-| 190 | [HAJANIAINA Mamitiana](https://github.com/lybunny08) <sub>&#64;lybunny08</sub> | **187** | 171 | 8 | 0 | 0 |
-| 191 | [Dany DAMA](https://github.com/damadanyna) <sub>&#64;damadanyna</sub> | **185** | 179 | 0 | 0 | 0 |
-| 192 | [David Andrianarivo](https://github.com/andrianarivo) <sub>&#64;andrianarivo</sub> | **181** | 178 | 0 | 0 | 0 |
-| 193 | [Houssen D. Aly](https://github.com/alyhoussen) <sub>&#64;alyhoussen</sub> | **181** | 178 | 0 | 0 | 0 |
-| 194 | [FALISOA Kevin](https://github.com/Kevinfal383) <sub>&#64;Kevinfal383</sub> | **181** | 177 | 0 | 0 | 0 |
-| 195 | [Fanomezana Sarobidy](https://github.com/Sarobidy-23) <sub>&#64;Sarobidy-23</sub> | **181** | 168 | 7 | 0 | 0 |
-| 196 | [RANDRIANARIMANANA Faniry](https://github.com/Faniry2) <sub>&#64;Faniry2</sub> | **179** | 129 | 37 | 0 | 0 |
-| 197 | [Lord Snow](https://github.com/AaronRmj) <sub>&#64;AaronRmj</sub> | **177** | 146 | 11 | 0 | 0 |
-| 198 | [Kryptonite](https://github.com/Lovaxcoding) <sub>&#64;Lovaxcoding</sub> | **175** | 142 | 5 | 0 | 3 |
-| 199 | [Stéphan ANDRIAMITANTSOA](https://github.com/Stephan30206) <sub>&#64;Stephan30206</sub> | **174** | 144 | 7 | 0 | 1 |
-| 200 | [Randriamialison Shine](https://github.com/Shine0111) <sub>&#64;Shine0111</sub> | **173** | 168 | 1 | 0 | 0 |
-| 201 | [Funny VAZONIAINA](https://github.com/FunnyVazoniaina) <sub>&#64;FunnyVazoniaina</sub> | **173** | 167 | 0 | 0 | 0 |
-| 202 | [Mahefa Ny Anjara](https://github.com/Mahefaa) <sub>&#64;Mahefaa</sub> | **173** | 157 | 0 | 0 | 0 |
-| 203 | [JenniferTantely](https://github.com/JenniferTantely) <sub>&#64;JenniferTantely</sub> | **173** | 137 | 30 | 0 | 0 |
-| 204 | [RAZAFINDRAVONJY Solofonirina Elysé](https://github.com/ElyseRaz) <sub>&#64;ElyseRaz</sub> | **172** | 151 | 0 | 0 | 0 |
-| 205 | [Kaznarah Andrinarivo](https://github.com/AmigosKazz) <sub>&#64;AmigosKazz</sub> | **172** | 144 | 18 | 4 | 0 |
-| 206 | [RANDRIATSEHENO Rajo Stelly](https://github.com/rajostelly) <sub>&#64;rajostelly</sub> | **168** | 163 | 0 | 0 | 0 |
-| 207 | [Liantsoa Randria](https://github.com/Liantsoarandria0803) <sub>&#64;Liantsoarandria0803</sub> | **166** | 157 | 0 | 0 | 0 |
-| 208 | [H. Rino](https://github.com/HairanRins) <sub>&#64;HairanRins</sub> | **166** | 150 | 2 | 1 | 0 |
-| 209 | [Tiavina Michael Ralainirina](https://github.com/tiavina-mika) <sub>&#64;tiavina-mika</sub> | **165** | 116 | 42 | 0 | 3 |
-| 210 | [Natanaël RALAIVOAVY](https://github.com/NathanRael) <sub>&#64;NathanRael</sub> | **163** | 155 | 0 | 0 | 1 |
-| 211 | [Doris RANJARATIANA](https://github.com/Dorisranjaratiana) <sub>&#64;Dorisranjaratiana</sub> | **163** | 141 | 2 | 0 | 0 |
-| 212 | [Sandratra](https://github.com/Lessa22) <sub>&#64;Lessa22</sub> | **163** | 136 | 1 | 0 | 0 |
-| 213 | [rakoto](https://github.com/endy-rkt) <sub>&#64;endy-rkt</sub> | **163** | 118 | 24 | 4 | 7 |
-| 214 | [Raja Rakotonirina](https://github.com/RajaRakoto) <sub>&#64;RajaRakoto</sub> | **162** | 156 | 0 | 0 | 1 |
-| 215 | [Mandrindra Espérant RANDRIAMAHASOA](https://github.com/MandrindraEsperant) <sub>&#64;MandrindraEsperant</sub> | **162** | 145 | 2 | 0 | 0 |
-| 216 | [Wharton Aldrick](https://github.com/wharton-git) <sub>&#64;wharton-git</sub> | **162** | 144 | 1 | 0 | 0 |
-| 217 | [Rihantiana Mbolatsiory](https://github.com/LegendaryGhost) <sub>&#64;LegendaryGhost</sub> | **162** | 126 | 27 | 0 | 0 |
-| 218 | [Matthieu Heritiana](https://github.com/matthieu-rmh) <sub>&#64;matthieu-rmh</sub> | **161** | 151 | 1 | 0 | 0 |
-| 219 | [Rochel SONIARIMAMY](https://github.com/soniarimamy) <sub>&#64;soniarimamy</sub> | **161** | 109 | 3 | 0 | 0 |
-| 220 | [hramaros](https://github.com/hramaros) <sub>&#64;hramaros</sub> | **160** | 144 | 13 | 0 | 0 |
-| 221 | [RAMANDIMBINIRINA Mandresy Michel](https://github.com/Muirama) <sub>&#64;Muirama</sub> | **160** | 134 | 19 | 0 | 0 |
-| 222 | [Mario Randrianomearisoa](https://github.com/MaxR522) <sub>&#64;MaxR522</sub> | **157** | 127 | 27 | 0 | 0 |
-| 223 | [Fanny Judicaël ZAFIMAROROKA](https://github.com/zfJudicael) <sub>&#64;zfJudicael</sub> | **156** | 142 | 8 | 0 | 0 |
+| 166 | [Fanny Judicaël ZAFIMAROROKA](https://github.com/zfJudicael) <sub>&#64;zfJudicael</sub> | **210** | 196 | 7 | 0 | 0 |
+| 167 | [Mirindra RANDRIAMBOLAMANJATO](https://github.com/myhrindra194) <sub>&#64;myhrindra194</sub> | **210** | 163 | 34 | 8 | 0 |
+| 168 | [TsilaAllaoui](https://github.com/TsilaAllaoui) <sub>&#64;TsilaAllaoui</sub> | **209** | 81 | 107 | 0 | 3 |
+| 169 | [aceky](https://github.com/ace34TT) <sub>&#64;ace34TT</sub> | **208** | 204 | 0 | 0 | 0 |
+| 170 | [tendryAxel](https://github.com/tendryAxel) <sub>&#64;tendryAxel</sub> | **208** | 185 | 13 | 0 | 0 |
+| 171 | [Randy-creator](https://github.com/Randy-creator) <sub>&#64;Randy-creator</sub> | **206** | 180 | 17 | 0 | 0 |
+| 172 | [Alain Nambi](https://github.com/alain-nambi) <sub>&#64;alain-nambi</sub> | **205** | 194 | 7 | 0 | 0 |
+| 173 | [Sedera10](https://github.com/Sedera10) <sub>&#64;Sedera10</sub> | **205** | 174 | 20 | 0 | 0 |
+| 174 | [RAMAROSON Josoa](https://github.com/josoa-ramaroson) <sub>&#64;josoa-ramaroson</sub> | **205** | 171 | 4 | 0 | 0 |
+| 175 | [Rafanomezantsoa fanamby](https://github.com/Panda0831) <sub>&#64;Panda0831</sub> | **203** | 173 | 1 | 0 | 0 |
+| 176 | [Tokimahery](https://github.com/tokyramarozaka) <sub>&#64;tokyramarozaka</sub> | **200** | 109 | 49 | 8 | 4 |
+| 177 | [RAMANANTSOA Rotsiniaina](https://github.com/NOOBIERAM) <sub>&#64;NOOBIERAM</sub> | **199** | 188 | 1 | 0 | 1 |
+| 178 | [Jimmy Raphaël (Iharena)](https://github.com/mgcodeur) <sub>&#64;mgcodeur</sub> | **199** | 186 | 4 | 0 | 0 |
+| 179 | [Mamitiana2006](https://github.com/nomenjanaharymamitiana) <sub>&#64;nomenjanaharymamitiana</sub> | **199** | 166 | 0 | 0 | 0 |
+| 180 | [ANDRIANAVALONA Yves Antonio Rollande](https://github.com/antonio150) <sub>&#64;antonio150</sub> | **198** | 184 | 0 | 0 | 0 |
+| 181 | [RAKOTONDRAMANANA Ny Avotiana Joanël](https://github.com/NyAvotiana23) <sub>&#64;NyAvotiana23</sub> | **198** | 171 | 3 | 0 | 3 |
+| 182 | [ANDRIAHERILANTO Antsa Fiderana](https://github.com/fiderana19) <sub>&#64;fiderana19</sub> | **196** | 179 | 0 | 0 | 0 |
+| 183 | [MAHAZOASY Heritiana Judicaël](https://github.com/mahazoasy) <sub>&#64;mahazoasy</sub> | **195** | 166 | 0 | 0 | 0 |
+| 184 | [Joséphin Sylvère](https://github.com/ANDRIANALISOA-sylvere) <sub>&#64;ANDRIANALISOA-sylvere</sub> | **191** | 179 | 1 | 0 | 0 |
+| 185 | [Relahy Ralisata](https://github.com/RalisataRelahy) <sub>&#64;RalisataRelahy</sub> | **191** | 163 | 3 | 1 | 0 |
+| 186 | [Be Anjara Houssen](https://github.com/hbeanjarah) <sub>&#64;hbeanjarah</sub> | **191** | 120 | 62 | 0 | 3 |
+| 187 | [Djasnive Rajaona](https://github.com/djascorp) <sub>&#64;djascorp</sub> | **188** | 179 | 0 | 0 | 0 |
+| 188 | [Yumii](https://github.com/YumeT023) <sub>&#64;YumeT023</sub> | **188** | 150 | 18 | 17 | 0 |
+| 189 | [Toky](https://github.com/TokyFy) <sub>&#64;TokyFy</sub> | **187** | 176 | 2 | 0 | 0 |
+| 190 | [Aina Tiavina](https://github.com/Poseidon1402) <sub>&#64;Poseidon1402</sub> | **187** | 174 | 5 | 0 | 0 |
+| 191 | [HAJANIAINA Mamitiana](https://github.com/lybunny08) <sub>&#64;lybunny08</sub> | **187** | 171 | 8 | 0 | 0 |
+| 192 | [Dany DAMA](https://github.com/damadanyna) <sub>&#64;damadanyna</sub> | **185** | 179 | 0 | 0 | 0 |
+| 193 | [David Andrianarivo](https://github.com/andrianarivo) <sub>&#64;andrianarivo</sub> | **181** | 178 | 0 | 0 | 0 |
+| 194 | [Houssen D. Aly](https://github.com/alyhoussen) <sub>&#64;alyhoussen</sub> | **181** | 178 | 0 | 0 | 0 |
+| 195 | [FALISOA Kevin](https://github.com/Kevinfal383) <sub>&#64;Kevinfal383</sub> | **181** | 177 | 0 | 0 | 0 |
+| 196 | [Fanomezana Sarobidy](https://github.com/Sarobidy-23) <sub>&#64;Sarobidy-23</sub> | **181** | 168 | 7 | 0 | 0 |
+| 197 | [RANDRIANARIMANANA Faniry](https://github.com/Faniry2) <sub>&#64;Faniry2</sub> | **179** | 129 | 37 | 0 | 0 |
+| 198 | [Lord Snow](https://github.com/AaronRmj) <sub>&#64;AaronRmj</sub> | **177** | 146 | 11 | 0 | 0 |
+| 199 | [Kryptonite](https://github.com/Lovaxcoding) <sub>&#64;Lovaxcoding</sub> | **175** | 142 | 5 | 0 | 3 |
+| 200 | [Stéphan ANDRIAMITANTSOA](https://github.com/Stephan30206) <sub>&#64;Stephan30206</sub> | **174** | 144 | 7 | 0 | 1 |
+| 201 | [Randriamialison Shine](https://github.com/Shine0111) <sub>&#64;Shine0111</sub> | **173** | 168 | 1 | 0 | 0 |
+| 202 | [Funny VAZONIAINA](https://github.com/FunnyVazoniaina) <sub>&#64;FunnyVazoniaina</sub> | **173** | 167 | 0 | 0 | 0 |
+| 203 | [Mahefa Ny Anjara](https://github.com/Mahefaa) <sub>&#64;Mahefaa</sub> | **173** | 157 | 0 | 0 | 0 |
+| 204 | [JenniferTantely](https://github.com/JenniferTantely) <sub>&#64;JenniferTantely</sub> | **173** | 137 | 30 | 0 | 0 |
+| 205 | [RAZAFINDRAVONJY Solofonirina Elysé](https://github.com/ElyseRaz) <sub>&#64;ElyseRaz</sub> | **172** | 151 | 0 | 0 | 0 |
+| 206 | [Kaznarah Andrinarivo](https://github.com/AmigosKazz) <sub>&#64;AmigosKazz</sub> | **172** | 144 | 18 | 4 | 0 |
+| 207 | [RANDRIATSEHENO Rajo Stelly](https://github.com/rajostelly) <sub>&#64;rajostelly</sub> | **168** | 163 | 0 | 0 | 0 |
+| 208 | [Liantsoa Randria](https://github.com/Liantsoarandria0803) <sub>&#64;Liantsoarandria0803</sub> | **166** | 157 | 0 | 0 | 0 |
+| 209 | [H. Rino](https://github.com/HairanRins) <sub>&#64;HairanRins</sub> | **166** | 150 | 2 | 1 | 0 |
+| 210 | [Tiavina Michael Ralainirina](https://github.com/tiavina-mika) <sub>&#64;tiavina-mika</sub> | **165** | 116 | 42 | 0 | 3 |
+| 211 | [Natanaël RALAIVOAVY](https://github.com/NathanRael) <sub>&#64;NathanRael</sub> | **163** | 155 | 0 | 0 | 1 |
+| 212 | [Doris RANJARATIANA](https://github.com/Dorisranjaratiana) <sub>&#64;Dorisranjaratiana</sub> | **163** | 141 | 2 | 0 | 0 |
+| 213 | [Sandratra](https://github.com/Lessa22) <sub>&#64;Lessa22</sub> | **163** | 136 | 1 | 0 | 0 |
+| 214 | [rakoto](https://github.com/endy-rkt) <sub>&#64;endy-rkt</sub> | **163** | 118 | 24 | 4 | 7 |
+| 215 | [Raja Rakotonirina](https://github.com/RajaRakoto) <sub>&#64;RajaRakoto</sub> | **162** | 156 | 0 | 0 | 1 |
+| 216 | [Mandrindra Espérant RANDRIAMAHASOA](https://github.com/MandrindraEsperant) <sub>&#64;MandrindraEsperant</sub> | **162** | 145 | 2 | 0 | 0 |
+| 217 | [Wharton Aldrick](https://github.com/wharton-git) <sub>&#64;wharton-git</sub> | **162** | 144 | 1 | 0 | 0 |
+| 218 | [Rihantiana Mbolatsiory](https://github.com/LegendaryGhost) <sub>&#64;LegendaryGhost</sub> | **162** | 126 | 27 | 0 | 0 |
+| 219 | [Matthieu Heritiana](https://github.com/matthieu-rmh) <sub>&#64;matthieu-rmh</sub> | **161** | 151 | 1 | 0 | 0 |
+| 220 | [Rochel SONIARIMAMY](https://github.com/soniarimamy) <sub>&#64;soniarimamy</sub> | **161** | 109 | 3 | 0 | 0 |
+| 221 | [hramaros](https://github.com/hramaros) <sub>&#64;hramaros</sub> | **160** | 144 | 13 | 0 | 0 |
+| 222 | [RAMANDIMBINIRINA Mandresy Michel](https://github.com/Muirama) <sub>&#64;Muirama</sub> | **160** | 134 | 19 | 0 | 0 |
+| 223 | [Mario Randrianomearisoa](https://github.com/MaxR522) <sub>&#64;MaxR522</sub> | **157** | 127 | 27 | 0 | 0 |
 | 224 | [Tiavina Ramilison](https://github.com/Tiavina22) <sub>&#64;Tiavina22</sub> | **155** | 145 | 1 | 0 | 0 |
 | 225 | [Ramavo Harinaivo](https://github.com/Ramavo22) <sub>&#64;Ramavo22</sub> | **153** | 110 | 32 | 0 | 0 |
 | 226 | [Kevin Hantsoa](https://github.com/NathanalexK) <sub>&#64;NathanalexK</sub> | **153** | 107 | 40 | 0 | 0 |
@@ -1241,225 +1241,227 @@
 | 397 | [HardDev](https://github.com/SylvHardDev) <sub>&#64;SylvHardDev</sub> | **35** | 30 | 0 | 0 | 0 |
 | 398 | [ANTRA TSIAFIFY Ahiniavo Zakafanjara](https://github.com/AnjaraNiavo) <sub>&#64;AnjaraNiavo</sub> | **35** | 16 | 4 | 0 | 0 |
 | 399 | [Mahasedra Ratovoherison](https://github.com/mahasedra) <sub>&#64;mahasedra</sub> | **34** | 32 | 0 | 0 | 0 |
-| 400 | [Naunau](https://github.com/Nau-stack-110) <sub>&#64;Nau-stack-110</sub> | **33** | 27 | 1 | 0 | 0 |
-| 401 | [ZELDRIS77](https://github.com/Idealy26) <sub>&#64;Idealy26</sub> | **33** | 27 | 1 | 0 | 0 |
-| 402 | [Rantoniaina](https://github.com/Rantoniaina) <sub>&#64;Rantoniaina</sub> | **33** | 20 | 5 | 0 | 0 |
-| 403 | [Achina ANDRIA](https://github.com/AnachiAndria) <sub>&#64;AnachiAndria</sub> | **32** | 29 | 1 | 0 | 0 |
-| 404 | [PyWendi](https://github.com/PyWendi) <sub>&#64;PyWendi</sub> | **32** | 28 | 2 | 0 | 0 |
-| 405 | [RANAIVOARISON MIONJA](https://github.com/Mionja) <sub>&#64;Mionja</sub> | **32** | 26 | 0 | 0 | 0 |
-| 406 | [Nao Julius](https://github.com/naojulius) <sub>&#64;naojulius</sub> | **32** | 16 | 0 | 0 | 0 |
-| 407 | [mcrai laydam](https://github.com/mcrai-dev) <sub>&#64;mcrai-dev</sub> | **31** | 23 | 0 | 0 | 0 |
-| 408 | [Tombo ANDRIAMAHATANA](https://github.com/Tomixbo) <sub>&#64;Tomixbo</sub> | **30** | 29 | 0 | 0 | 0 |
-| 409 | [Thomas Ayih-Akakpo](https://github.com/drowolath) <sub>&#64;drowolath</sub> | **30** | 26 | 0 | 0 | 0 |
-| 410 | [Christiano David](https://github.com/ChristianoDc7) <sub>&#64;ChristianoDc7</sub> | **30** | 26 | 1 | 0 | 0 |
-| 411 | [MANAMPISOA Mamitiana Landry](https://github.com/Manampisoalandry) <sub>&#64;Manampisoalandry</sub> | **30** | 26 | 0 | 0 | 0 |
-| 412 | [Junnot Daniel](https://github.com/JunnotDaniel13) <sub>&#64;JunnotDaniel13</sub> | **30** | 25 | 4 | 0 | 0 |
-| 413 | [Hery Toky Sylvio Ralisera](https://github.com/tokyralisera) <sub>&#64;tokyralisera</sub> | **30** | 24 | 1 | 0 | 0 |
-| 414 | [Finoana Soamiadana RAKOTOSON](https://github.com/Finoana2007) <sub>&#64;Finoana2007</sub> | **30** | 6 | 4 | 0 | 0 |
-| 415 | [Mickael Rasolofoniaina](https://github.com/MickaelRasolofoniaina) <sub>&#64;MickaelRasolofoniaina</sub> | **30** | 6 | 20 | 0 | 0 |
-| 416 | [Marc RAZANAJATOVO](https://github.com/MarcHerilala) <sub>&#64;MarcHerilala</sub> | **29** | 25 | 2 | 0 | 0 |
-| 417 | [Tokiniaina](https://github.com/Toukoms) <sub>&#64;Toukoms</sub> | **28** | 20 | 2 | 0 | 0 |
-| 418 | [Figuelia Ya&#39;Sin](https://github.com/Figuelia98) <sub>&#64;Figuelia98</sub> | **28** | 20 | 4 | 0 | 0 |
-| 419 | [Limbi](https://github.com/Limbi32) <sub>&#64;Limbi32</sub> | **28** | 13 | 0 | 0 | 0 |
-| 420 | [Jaona](https://github.com/Jaonaaa) <sub>&#64;Jaonaaa</sub> | **27** | 25 | 1 | 0 | 0 |
-| 421 | [Tojonirina Hasiniaina](https://github.com/has6niaina) <sub>&#64;has6niaina</sub> | **27** | 0 | 27 | 0 | 0 |
-| 422 | [Franckycodes](https://github.com/franckycodes) <sub>&#64;franckycodes</sub> | **26** | 24 | 0 | 0 | 2 |
-| 423 | [ovoc01](https://github.com/ovoc01) <sub>&#64;ovoc01</sub> | **26** | 22 | 0 | 0 | 0 |
-| 424 | [Aro Nicolas](https://github.com/AroNicolas) <sub>&#64;AroNicolas</sub> | **26** | 22 | 1 | 0 | 0 |
-| 425 | [Tsitohaina Toetra RAKOTONDRAMASY](https://github.com/tsitokely) <sub>&#64;tsitokely</sub> | **26** | 12 | 0 | 0 | 0 |
-| 426 | [Rakotoarisoa Fanomezana Princi](https://github.com/PrinciMixtiy) <sub>&#64;PrinciMixtiy</sub> | **25** | 24 | 0 | 0 | 0 |
-| 427 | [Judicael](https://github.com/JrManjato) <sub>&#64;JrManjato</sub> | **25** | 22 | 3 | 0 | 0 |
-| 428 | [ChristianNomena](https://github.com/ChristianNomena) <sub>&#64;ChristianNomena</sub> | **25** | 22 | 0 | 0 | 0 |
-| 429 | [Thierry Dev](https://github.com/thierryKeller-1) <sub>&#64;thierryKeller-1</sub> | **25** | 20 | 0 | 0 | 0 |
-| 430 | [jean-claude07](https://github.com/jean-claude07) <sub>&#64;jean-claude07</sub> | **25** | 16 | 0 | 0 | 0 |
-| 431 | [Matthew Ramefison](https://github.com/Matt74202) <sub>&#64;Matt74202</sub> | **25** | 9 | 8 | 0 | 0 |
-| 432 | [Jason Ra-Mala](https://github.com/rmalajason) <sub>&#64;rmalajason</sub> | **25** | 8 | 0 | 0 | 0 |
-| 433 | [RABE Marcellin](https://github.com/rabemarcellin) <sub>&#64;rabemarcellin</sub> | **24** | 22 | 0 | 0 | 0 |
-| 434 | [Onitsiky](https://github.com/Onitsiky) <sub>&#64;Onitsiky</sub> | **24** | 18 | 0 | 0 | 0 |
-| 435 | [Jean Lucien Randrianantenaina](https://github.com/Fahazavana) <sub>&#64;Fahazavana</sub> | **24** | 16 | 0 | 0 | 0 |
-| 436 | [Kirisaki&#95;VK](https://github.com/kirisaki-vk) <sub>&#64;kirisaki-vk</sub> | **24** | 11 | 9 | 2 | 0 |
-| 437 | [jessymihaja](https://github.com/jessymihaja) <sub>&#64;jessymihaja</sub> | **24** | 11 | 1 | 0 | 0 |
-| 438 | [Nekketsu](https://github.com/Maherilaza) <sub>&#64;Maherilaza</sub> | **24** | 6 | 9 | 0 | 0 |
-| 439 | [Nasoavina](https://github.com/nassoa) <sub>&#64;nassoa</sub> | **23** | 23 | 0 | 0 | 0 |
-| 440 | [NANDRASANTSOA Stéphan Gabriel](https://github.com/Stephan-Gabriel-SG) <sub>&#64;Stephan-Gabriel-SG</sub> | **23** | 16 | 2 | 0 | 0 |
-| 441 | [Jean Fortuno](https://github.com/Fortuno-tech) <sub>&#64;Fortuno-tech</sub> | **23** | 9 | 0 | 0 | 0 |
-| 442 | [Jonathan Rajao](https://github.com/Rjonathan03t) <sub>&#64;Rjonathan03t</sub> | **22** | 19 | 0 | 0 | 0 |
-| 443 | [Horacio Soldman](https://github.com/HoracioSoldman) <sub>&#64;HoracioSoldman</sub> | **22** | 19 | 0 | 0 | 0 |
-| 444 | [Hidekela](https://github.com/Hidekela) <sub>&#64;Hidekela</sub> | **22** | 16 | 2 | 0 | 0 |
-| 445 | [Rxon](https://github.com/init-daemon) <sub>&#64;init-daemon</sub> | **22** | 11 | 9 | 0 | 0 |
-| 446 | [Faniriantsoa RANDRIAHARIMINO](https://github.com/Faniry1015) <sub>&#64;Faniry1015</sub> | **21** | 21 | 0 | 0 | 0 |
-| 447 | [Jaurès RATSIMBAZAFIHARIVOLA](https://github.com/matrix11061991) <sub>&#64;matrix11061991</sub> | **21** | 20 | 0 | 0 | 0 |
-| 448 | [Zo Andrianambinina](https://github.com/Andrianambinina) <sub>&#64;Andrianambinina</sub> | **21** | 16 | 4 | 0 | 0 |
-| 449 | [Autrioly](https://github.com/autrioly) <sub>&#64;autrioly</sub> | **21** | 5 | 3 | 0 | 5 |
-| 450 | [Njaka RAKOTOVAO](https://github.com/nrakotovao) <sub>&#64;nrakotovao</sub> | **20** | 20 | 0 | 0 | 0 |
-| 451 | [chams edine maulice mourad](https://github.com/mourad-edine) <sub>&#64;mourad-edine</sub> | **20** | 18 | 0 | 0 | 0 |
-| 452 | [Jhonson Harilaza](https://github.com/lazarm520) <sub>&#64;lazarm520</sub> | **20** | 15 | 2 | 0 | 1 |
-| 453 | [Nix Ra](https://github.com/mattnix4) <sub>&#64;mattnix4</sub> | **20** | 14 | 0 | 0 | 0 |
-| 454 | [Noëlla MANOHISITRAKA](https://github.com/Noella-dev) <sub>&#64;Noella-dev</sub> | **20** | 14 | 0 | 0 | 0 |
-| 455 | [Jean Michel Andrianantenaina](https://github.com/andryfotsiny) <sub>&#64;andryfotsiny</sub> | **20** | 6 | 7 | 0 | 0 |
-| 456 | [tanjonaaa](https://github.com/tanjonaaa) <sub>&#64;tanjonaaa</sub> | **19** | 18 | 0 | 0 | 0 |
-| 457 | [MrUser-404](https://github.com/MrUser-404) <sub>&#64;MrUser-404</sub> | **19** | 17 | 0 | 0 | 0 |
-| 458 | [GASIMIARO Herimana Mandimby](https://github.com/gasimiaro) <sub>&#64;gasimiaro</sub> | **19** | 17 | 0 | 0 | 0 |
-| 459 | [kenny-antonio](https://github.com/kenny-antonio) <sub>&#64;kenny-antonio</sub> | **19** | 15 | 0 | 0 | 0 |
-| 460 | [RAMIHAJARIMANANA Herijaona Mampionona](https://github.com/HAJA-M) <sub>&#64;HAJA-M</sub> | **19** | 11 | 0 | 0 | 0 |
-| 461 | [Ny Aina Fitiavana FITAHIANTSOA](https://github.com/Nyainafitiavana) <sub>&#64;Nyainafitiavana</sub> | **19** | 7 | 0 | 0 | 0 |
-| 462 | [Ny Aro](https://github.com/nyaro-dev) <sub>&#64;nyaro-dev</sub> | **18** | 15 | 0 | 0 | 0 |
-| 463 | [Mahady Manana](https://github.com/mahady-manana) <sub>&#64;mahady-manana</sub> | **18** | 13 | 0 | 0 | 0 |
-| 464 | [CHAN Vonjy Tahina](https://github.com/vonjytahina) <sub>&#64;vonjytahina</sub> | **18** | 13 | 0 | 0 | 0 |
-| 465 | [y198](https://github.com/y198nt) <sub>&#64;y198nt</sub> | **18** | 9 | 6 | 0 | 0 |
-| 466 | [DjangoBona](https://github.com/Andohenri) <sub>&#64;Andohenri</sub> | **18** | 9 | 4 | 0 | 0 |
-| 467 | [NyAnja](https://github.com/nyyanja) <sub>&#64;nyyanja</sub> | **18** | 6 | 5 | 0 | 0 |
-| 468 | [RDH](https://github.com/David-RDH) <sub>&#64;David-RDH</sub> | **17** | 17 | 0 | 0 | 0 |
-| 469 | [Andrin&#39;Ny Aina RAZAFINJATO](https://github.com/AinaRazafinjato) <sub>&#64;AinaRazafinjato</sub> | **17** | 15 | 0 | 0 | 0 |
-| 470 | [Jean Narivelo](https://github.com/jnandritsilavo) <sub>&#64;jnandritsilavo</sub> | **17** | 11 | 0 | 0 | 0 |
-| 471 | [0xIsha27](https://github.com/fabienrak) <sub>&#64;fabienrak</sub> | **16** | 13 | 1 | 0 | 0 |
-| 472 | [MONJA Rabefinoana Fahasoavana](https://github.com/MONJA-Faso) <sub>&#64;MONJA-Faso</sub> | **16** | 13 | 0 | 0 | 0 |
-| 473 | [Mickaël Anderson](https://github.com/RaMiAnderson) <sub>&#64;RaMiAnderson</sub> | **16** | 12 | 0 | 0 | 0 |
-| 474 | [Santatra RAKOTOARIMANANA](https://github.com/Santatraniaina) <sub>&#64;Santatraniaina</sub> | **16** | 12 | 0 | 0 | 0 |
-| 475 | [Tokiniaina Toavina](https://github.com/ttoavina) <sub>&#64;ttoavina</sub> | **16** | 10 | 0 | 0 | 3 |
-| 476 | [Annicet](https://github.com/r-annicet) <sub>&#64;r-annicet</sub> | **16** | 10 | 0 | 0 | 0 |
-| 477 | [Elie Zedeck RANDRIAMIANDRIRAY](https://github.com/eliezedeck) <sub>&#64;eliezedeck</sub> | **15** | 14 | 0 | 0 | 1 |
-| 478 | [Rajaonarison Tsirinirina Patrick](https://github.com/Tsirinirina) <sub>&#64;Tsirinirina</sub> | **15** | 13 | 0 | 0 | 0 |
-| 479 | [GALY Jean Koletto Reichmann](https://github.com/ReichmannGaly) <sub>&#64;ReichmannGaly</sub> | **15** | 13 | 0 | 0 | 0 |
-| 480 | [Tossina Demilah](https://github.com/Tossina) <sub>&#64;Tossina</sub> | **15** | 8 | 0 | 0 | 0 |
-| 481 | [Rjvfelix](https://github.com/Rjvfelix) <sub>&#64;Rjvfelix</sub> | **15** | 7 | 0 | 0 | 0 |
-| 482 | [Mahefa Abel](https://github.com/MahefaAbel) <sub>&#64;MahefaAbel</sub> | **14** | 14 | 0 | 0 | 0 |
-| 483 | [Julien Rajerison](https://github.com/julkwel) <sub>&#64;julkwel</sub> | **14** | 12 | 0 | 0 | 0 |
-| 484 | [WhisPro](https://github.com/henimbola) <sub>&#64;henimbola</sub> | **14** | 12 | 0 | 0 | 0 |
-| 485 | [Heritiana Daniel Andriasolofo](https://github.com/aheritianad) <sub>&#64;aheritianad</sub> | **14** | 12 | 0 | 0 | 0 |
-| 486 | [Mahery](https://github.com/maheryAlucard) <sub>&#64;maheryAlucard</sub> | **14** | 12 | 0 | 0 | 0 |
-| 487 | [Danni Alphonse](https://github.com/dannidotcom) <sub>&#64;dannidotcom</sub> | **14** | 6 | 1 | 0 | 0 |
-| 488 | [Faneva Mamitiana](https://github.com/Mamitiana2004) <sub>&#64;Mamitiana2004</sub> | **13** | 12 | 1 | 0 | 0 |
-| 489 | [Radoheritiana José Alain](https://github.com/radoheritiana) <sub>&#64;radoheritiana</sub> | **13** | 11 | 2 | 0 | 0 |
-| 490 | [Ny Hasina Finaritra](https://github.com/Nyhasina23) <sub>&#64;Nyhasina23</sub> | **13** | 9 | 2 | 0 | 0 |
-| 491 | [Toky Rabehaja](https://github.com/zenko03) <sub>&#64;zenko03</sub> | **13** | 9 | 0 | 0 | 0 |
-| 492 | [Eugène RALAIVAO](https://github.com/ratife) <sub>&#64;ratife</sub> | **13** | 4 | 4 | 0 | 0 |
-| 493 | [Toky](https://github.com/tokiniaina9) <sub>&#64;tokiniaina9</sub> | **13** | 2 | 2 | 0 | 0 |
-| 494 | [Seshiria Chan](https://github.com/SeshiriaC) <sub>&#64;SeshiriaC</sub> | **12** | 11 | 0 | 0 | 0 |
-| 495 | [Iannis GUERRA](https://github.com/IannisG10) <sub>&#64;IannisG10</sub> | **12** | 10 | 0 | 0 | 0 |
-| 496 | [Andriantsitohaina Hajaina](https://github.com/MamyHajaina) <sub>&#64;MamyHajaina</sub> | **12** | 9 | 0 | 0 | 0 |
-| 497 | [Jikel](https://github.com/Jikel10) <sub>&#64;Jikel10</sub> | **12** | 9 | 0 | 0 | 0 |
-| 498 | [Juliano Josoa](https://github.com/julianojosoa13) <sub>&#64;julianojosoa13</sub> | **12** | 8 | 0 | 0 | 1 |
-| 499 | [Tojosoa](https://github.com/rabenjason) <sub>&#64;rabenjason</sub> | **12** | 8 | 0 | 0 | 0 |
-| 500 | [Andry Narson](https://github.com/rbd3) <sub>&#64;rbd3</sub> | **12** | 1 | 0 | 0 | 0 |
+| 400 | [RANOELISON Dimbisoa Patrick](https://github.com/patdimby) <sub>&#64;patdimby</sub> | **33** | 32 | 0 | 0 | 0 |
+| 401 | [Naunau](https://github.com/Nau-stack-110) <sub>&#64;Nau-stack-110</sub> | **33** | 27 | 1 | 0 | 0 |
+| 402 | [ZELDRIS77](https://github.com/Idealy26) <sub>&#64;Idealy26</sub> | **33** | 27 | 1 | 0 | 0 |
+| 403 | [Rantoniaina](https://github.com/Rantoniaina) <sub>&#64;Rantoniaina</sub> | **33** | 20 | 5 | 0 | 0 |
+| 404 | [Achina ANDRIA](https://github.com/AnachiAndria) <sub>&#64;AnachiAndria</sub> | **32** | 29 | 1 | 0 | 0 |
+| 405 | [PyWendi](https://github.com/PyWendi) <sub>&#64;PyWendi</sub> | **32** | 28 | 2 | 0 | 0 |
+| 406 | [RANAIVOARISON MIONJA](https://github.com/Mionja) <sub>&#64;Mionja</sub> | **32** | 26 | 0 | 0 | 0 |
+| 407 | [Nao Julius](https://github.com/naojulius) <sub>&#64;naojulius</sub> | **32** | 16 | 0 | 0 | 0 |
+| 408 | [mcrai laydam](https://github.com/mcrai-dev) <sub>&#64;mcrai-dev</sub> | **31** | 23 | 0 | 0 | 0 |
+| 409 | [Tombo ANDRIAMAHATANA](https://github.com/Tomixbo) <sub>&#64;Tomixbo</sub> | **30** | 29 | 0 | 0 | 0 |
+| 410 | [Thomas Ayih-Akakpo](https://github.com/drowolath) <sub>&#64;drowolath</sub> | **30** | 26 | 0 | 0 | 0 |
+| 411 | [Christiano David](https://github.com/ChristianoDc7) <sub>&#64;ChristianoDc7</sub> | **30** | 26 | 1 | 0 | 0 |
+| 412 | [MANAMPISOA Mamitiana Landry](https://github.com/Manampisoalandry) <sub>&#64;Manampisoalandry</sub> | **30** | 26 | 0 | 0 | 0 |
+| 413 | [Junnot Daniel](https://github.com/JunnotDaniel13) <sub>&#64;JunnotDaniel13</sub> | **30** | 25 | 4 | 0 | 0 |
+| 414 | [Hery Toky Sylvio Ralisera](https://github.com/tokyralisera) <sub>&#64;tokyralisera</sub> | **30** | 24 | 1 | 0 | 0 |
+| 415 | [Finoana Soamiadana RAKOTOSON](https://github.com/Finoana2007) <sub>&#64;Finoana2007</sub> | **30** | 6 | 4 | 0 | 0 |
+| 416 | [Mickael Rasolofoniaina](https://github.com/MickaelRasolofoniaina) <sub>&#64;MickaelRasolofoniaina</sub> | **30** | 6 | 20 | 0 | 0 |
+| 417 | [Marc RAZANAJATOVO](https://github.com/MarcHerilala) <sub>&#64;MarcHerilala</sub> | **29** | 25 | 2 | 0 | 0 |
+| 418 | [Tokiniaina](https://github.com/Toukoms) <sub>&#64;Toukoms</sub> | **28** | 20 | 2 | 0 | 0 |
+| 419 | [Figuelia Ya&#39;Sin](https://github.com/Figuelia98) <sub>&#64;Figuelia98</sub> | **28** | 20 | 4 | 0 | 0 |
+| 420 | [Limbi](https://github.com/Limbi32) <sub>&#64;Limbi32</sub> | **28** | 13 | 0 | 0 | 0 |
+| 421 | [Jaona](https://github.com/Jaonaaa) <sub>&#64;Jaonaaa</sub> | **27** | 25 | 1 | 0 | 0 |
+| 422 | [Tojonirina Hasiniaina](https://github.com/has6niaina) <sub>&#64;has6niaina</sub> | **27** | 0 | 27 | 0 | 0 |
+| 423 | [Franckycodes](https://github.com/franckycodes) <sub>&#64;franckycodes</sub> | **26** | 24 | 0 | 0 | 2 |
+| 424 | [ovoc01](https://github.com/ovoc01) <sub>&#64;ovoc01</sub> | **26** | 22 | 0 | 0 | 0 |
+| 425 | [Aro Nicolas](https://github.com/AroNicolas) <sub>&#64;AroNicolas</sub> | **26** | 22 | 1 | 0 | 0 |
+| 426 | [Tsitohaina Toetra RAKOTONDRAMASY](https://github.com/tsitokely) <sub>&#64;tsitokely</sub> | **26** | 12 | 0 | 0 | 0 |
+| 427 | [Rakotoarisoa Fanomezana Princi](https://github.com/PrinciMixtiy) <sub>&#64;PrinciMixtiy</sub> | **25** | 24 | 0 | 0 | 0 |
+| 428 | [Judicael](https://github.com/JrManjato) <sub>&#64;JrManjato</sub> | **25** | 22 | 3 | 0 | 0 |
+| 429 | [ChristianNomena](https://github.com/ChristianNomena) <sub>&#64;ChristianNomena</sub> | **25** | 22 | 0 | 0 | 0 |
+| 430 | [Thierry Dev](https://github.com/thierryKeller-1) <sub>&#64;thierryKeller-1</sub> | **25** | 20 | 0 | 0 | 0 |
+| 431 | [jean-claude07](https://github.com/jean-claude07) <sub>&#64;jean-claude07</sub> | **25** | 16 | 0 | 0 | 0 |
+| 432 | [Matthew Ramefison](https://github.com/Matt74202) <sub>&#64;Matt74202</sub> | **25** | 9 | 8 | 0 | 0 |
+| 433 | [Jason Ra-Mala](https://github.com/rmalajason) <sub>&#64;rmalajason</sub> | **25** | 8 | 0 | 0 | 0 |
+| 434 | [RABE Marcellin](https://github.com/rabemarcellin) <sub>&#64;rabemarcellin</sub> | **24** | 22 | 0 | 0 | 0 |
+| 435 | [Onitsiky](https://github.com/Onitsiky) <sub>&#64;Onitsiky</sub> | **24** | 18 | 0 | 0 | 0 |
+| 436 | [Jean Lucien Randrianantenaina](https://github.com/Fahazavana) <sub>&#64;Fahazavana</sub> | **24** | 16 | 0 | 0 | 0 |
+| 437 | [Kirisaki&#95;VK](https://github.com/kirisaki-vk) <sub>&#64;kirisaki-vk</sub> | **24** | 11 | 9 | 2 | 0 |
+| 438 | [jessymihaja](https://github.com/jessymihaja) <sub>&#64;jessymihaja</sub> | **24** | 11 | 1 | 0 | 0 |
+| 439 | [Nekketsu](https://github.com/Maherilaza) <sub>&#64;Maherilaza</sub> | **24** | 6 | 9 | 0 | 0 |
+| 440 | [Nasoavina](https://github.com/nassoa) <sub>&#64;nassoa</sub> | **23** | 23 | 0 | 0 | 0 |
+| 441 | [NANDRASANTSOA Stéphan Gabriel](https://github.com/Stephan-Gabriel-SG) <sub>&#64;Stephan-Gabriel-SG</sub> | **23** | 16 | 2 | 0 | 0 |
+| 442 | [Jean Fortuno](https://github.com/Fortuno-tech) <sub>&#64;Fortuno-tech</sub> | **23** | 9 | 0 | 0 | 0 |
+| 443 | [Jonathan Rajao](https://github.com/Rjonathan03t) <sub>&#64;Rjonathan03t</sub> | **22** | 19 | 0 | 0 | 0 |
+| 444 | [Horacio Soldman](https://github.com/HoracioSoldman) <sub>&#64;HoracioSoldman</sub> | **22** | 19 | 0 | 0 | 0 |
+| 445 | [Hidekela](https://github.com/Hidekela) <sub>&#64;Hidekela</sub> | **22** | 16 | 2 | 0 | 0 |
+| 446 | [Rxon](https://github.com/init-daemon) <sub>&#64;init-daemon</sub> | **22** | 11 | 9 | 0 | 0 |
+| 447 | [Faniriantsoa RANDRIAHARIMINO](https://github.com/Faniry1015) <sub>&#64;Faniry1015</sub> | **21** | 21 | 0 | 0 | 0 |
+| 448 | [Jaurès RATSIMBAZAFIHARIVOLA](https://github.com/matrix11061991) <sub>&#64;matrix11061991</sub> | **21** | 20 | 0 | 0 | 0 |
+| 449 | [RANDRIANIRINA Hasimiora Tatiana](https://github.com/mioraTatiana) <sub>&#64;mioraTatiana</sub> | **21** | 18 | 0 | 0 | 0 |
+| 450 | [Zo Andrianambinina](https://github.com/Andrianambinina) <sub>&#64;Andrianambinina</sub> | **21** | 16 | 4 | 0 | 0 |
+| 451 | [Autrioly](https://github.com/autrioly) <sub>&#64;autrioly</sub> | **21** | 5 | 3 | 0 | 5 |
+| 452 | [Njaka RAKOTOVAO](https://github.com/nrakotovao) <sub>&#64;nrakotovao</sub> | **20** | 20 | 0 | 0 | 0 |
+| 453 | [chams edine maulice mourad](https://github.com/mourad-edine) <sub>&#64;mourad-edine</sub> | **20** | 18 | 0 | 0 | 0 |
+| 454 | [Jhonson Harilaza](https://github.com/lazarm520) <sub>&#64;lazarm520</sub> | **20** | 15 | 2 | 0 | 1 |
+| 455 | [Nix Ra](https://github.com/mattnix4) <sub>&#64;mattnix4</sub> | **20** | 14 | 0 | 0 | 0 |
+| 456 | [Noëlla MANOHISITRAKA](https://github.com/Noella-dev) <sub>&#64;Noella-dev</sub> | **20** | 14 | 0 | 0 | 0 |
+| 457 | [Jean Michel Andrianantenaina](https://github.com/andryfotsiny) <sub>&#64;andryfotsiny</sub> | **20** | 6 | 7 | 0 | 0 |
+| 458 | [tanjonaaa](https://github.com/tanjonaaa) <sub>&#64;tanjonaaa</sub> | **19** | 18 | 0 | 0 | 0 |
+| 459 | [MrUser-404](https://github.com/MrUser-404) <sub>&#64;MrUser-404</sub> | **19** | 17 | 0 | 0 | 0 |
+| 460 | [GASIMIARO Herimana Mandimby](https://github.com/gasimiaro) <sub>&#64;gasimiaro</sub> | **19** | 17 | 0 | 0 | 0 |
+| 461 | [kenny-antonio](https://github.com/kenny-antonio) <sub>&#64;kenny-antonio</sub> | **19** | 15 | 0 | 0 | 0 |
+| 462 | [RAMIHAJARIMANANA Herijaona Mampionona](https://github.com/HAJA-M) <sub>&#64;HAJA-M</sub> | **19** | 11 | 0 | 0 | 0 |
+| 463 | [Ny Aina Fitiavana FITAHIANTSOA](https://github.com/Nyainafitiavana) <sub>&#64;Nyainafitiavana</sub> | **19** | 7 | 0 | 0 | 0 |
+| 464 | [Ny Aro](https://github.com/nyaro-dev) <sub>&#64;nyaro-dev</sub> | **18** | 15 | 0 | 0 | 0 |
+| 465 | [Mahady Manana](https://github.com/mahady-manana) <sub>&#64;mahady-manana</sub> | **18** | 13 | 0 | 0 | 0 |
+| 466 | [CHAN Vonjy Tahina](https://github.com/vonjytahina) <sub>&#64;vonjytahina</sub> | **18** | 13 | 0 | 0 | 0 |
+| 467 | [y198](https://github.com/y198nt) <sub>&#64;y198nt</sub> | **18** | 9 | 6 | 0 | 0 |
+| 468 | [DjangoBona](https://github.com/Andohenri) <sub>&#64;Andohenri</sub> | **18** | 9 | 4 | 0 | 0 |
+| 469 | [NyAnja](https://github.com/nyyanja) <sub>&#64;nyyanja</sub> | **18** | 6 | 5 | 0 | 0 |
+| 470 | [RDH](https://github.com/David-RDH) <sub>&#64;David-RDH</sub> | **17** | 17 | 0 | 0 | 0 |
+| 471 | [Andrin&#39;Ny Aina RAZAFINJATO](https://github.com/AinaRazafinjato) <sub>&#64;AinaRazafinjato</sub> | **17** | 15 | 0 | 0 | 0 |
+| 472 | [Jean Narivelo](https://github.com/jnandritsilavo) <sub>&#64;jnandritsilavo</sub> | **17** | 11 | 0 | 0 | 0 |
+| 473 | [0xIsha27](https://github.com/fabienrak) <sub>&#64;fabienrak</sub> | **16** | 13 | 1 | 0 | 0 |
+| 474 | [MONJA Rabefinoana Fahasoavana](https://github.com/MONJA-Faso) <sub>&#64;MONJA-Faso</sub> | **16** | 13 | 0 | 0 | 0 |
+| 475 | [Mickaël Anderson](https://github.com/RaMiAnderson) <sub>&#64;RaMiAnderson</sub> | **16** | 12 | 0 | 0 | 0 |
+| 476 | [Santatra RAKOTOARIMANANA](https://github.com/Santatraniaina) <sub>&#64;Santatraniaina</sub> | **16** | 12 | 0 | 0 | 0 |
+| 477 | [Tokiniaina Toavina](https://github.com/ttoavina) <sub>&#64;ttoavina</sub> | **16** | 10 | 0 | 0 | 3 |
+| 478 | [Annicet](https://github.com/r-annicet) <sub>&#64;r-annicet</sub> | **16** | 10 | 0 | 0 | 0 |
+| 479 | [Elie Zedeck RANDRIAMIANDRIRAY](https://github.com/eliezedeck) <sub>&#64;eliezedeck</sub> | **15** | 14 | 0 | 0 | 1 |
+| 480 | [Rajaonarison Tsirinirina Patrick](https://github.com/Tsirinirina) <sub>&#64;Tsirinirina</sub> | **15** | 13 | 0 | 0 | 0 |
+| 481 | [GALY Jean Koletto Reichmann](https://github.com/ReichmannGaly) <sub>&#64;ReichmannGaly</sub> | **15** | 13 | 0 | 0 | 0 |
+| 482 | [Tossina Demilah](https://github.com/Tossina) <sub>&#64;Tossina</sub> | **15** | 8 | 0 | 0 | 0 |
+| 483 | [Rjvfelix](https://github.com/Rjvfelix) <sub>&#64;Rjvfelix</sub> | **15** | 7 | 0 | 0 | 0 |
+| 484 | [Mahefa Abel](https://github.com/MahefaAbel) <sub>&#64;MahefaAbel</sub> | **14** | 14 | 0 | 0 | 0 |
+| 485 | [Julien Rajerison](https://github.com/julkwel) <sub>&#64;julkwel</sub> | **14** | 12 | 0 | 0 | 0 |
+| 486 | [WhisPro](https://github.com/henimbola) <sub>&#64;henimbola</sub> | **14** | 12 | 0 | 0 | 0 |
+| 487 | [Heritiana Daniel Andriasolofo](https://github.com/aheritianad) <sub>&#64;aheritianad</sub> | **14** | 12 | 0 | 0 | 0 |
+| 488 | [Mahery](https://github.com/maheryAlucard) <sub>&#64;maheryAlucard</sub> | **14** | 12 | 0 | 0 | 0 |
+| 489 | [Danni Alphonse](https://github.com/dannidotcom) <sub>&#64;dannidotcom</sub> | **14** | 6 | 1 | 0 | 0 |
+| 490 | [Faneva Mamitiana](https://github.com/Mamitiana2004) <sub>&#64;Mamitiana2004</sub> | **13** | 12 | 1 | 0 | 0 |
+| 491 | [Radoheritiana José Alain](https://github.com/radoheritiana) <sub>&#64;radoheritiana</sub> | **13** | 11 | 2 | 0 | 0 |
+| 492 | [Ny Hasina Finaritra](https://github.com/Nyhasina23) <sub>&#64;Nyhasina23</sub> | **13** | 9 | 2 | 0 | 0 |
+| 493 | [Toky Rabehaja](https://github.com/zenko03) <sub>&#64;zenko03</sub> | **13** | 9 | 0 | 0 | 0 |
+| 494 | [Tojosoa](https://github.com/rabenjason) <sub>&#64;rabenjason</sub> | **13** | 9 | 0 | 0 | 0 |
+| 495 | [Eugène RALAIVAO](https://github.com/ratife) <sub>&#64;ratife</sub> | **13** | 4 | 4 | 0 | 0 |
+| 496 | [Toky](https://github.com/tokiniaina9) <sub>&#64;tokiniaina9</sub> | **13** | 2 | 2 | 0 | 0 |
+| 497 | [Seshiria Chan](https://github.com/SeshiriaC) <sub>&#64;SeshiriaC</sub> | **12** | 11 | 0 | 0 | 0 |
+| 498 | [Iannis GUERRA](https://github.com/IannisG10) <sub>&#64;IannisG10</sub> | **12** | 10 | 0 | 0 | 0 |
+| 499 | [Andriantsitohaina Hajaina](https://github.com/MamyHajaina) <sub>&#64;MamyHajaina</sub> | **12** | 9 | 0 | 0 | 0 |
+| 500 | [Jikel](https://github.com/Jikel10) <sub>&#64;Jikel10</sub> | **12** | 9 | 0 | 0 | 0 |
 
 </details>
 
 <details>
-<summary><b>Ranks 501–610</b></summary>
+<summary><b>Ranks 501–612</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [Fano Andriamahefa](https://github.com/fanomallot) <sub>&#64;fanomallot</sub> | **11** | 10 | 0 | 0 | 0 |
-| 502 | [RAVOTINA Kenny Judickael](https://github.com/KennyJudickael) <sub>&#64;KennyJudickael</sub> | **11** | 9 | 0 | 0 | 0 |
-| 503 | [Nativel](https://github.com/nativelbk) <sub>&#64;nativelbk</sub> | **11** | 7 | 0 | 0 | 0 |
-| 504 | [Ny Riantsoa Jordan Rasoloarison](https://github.com/Jordanras96) <sub>&#64;Jordanras96</sub> | **11** | 5 | 1 | 0 | 0 |
-| 505 | [Fandresena TIALALAINA](https://github.com/Fahtialalaina) <sub>&#64;Fahtialalaina</sub> | **11** | 4 | 5 | 0 | 0 |
-| 506 | [Daniel Mikaia](https://github.com/DMikaia) <sub>&#64;DMikaia</sub> | **10** | 10 | 0 | 0 | 0 |
-| 507 | [Tolojanahary](https://github.com/AmazingTool777) <sub>&#64;AmazingTool777</sub> | **10** | 10 | 0 | 0 | 0 |
-| 508 | [NanteDevy](https://github.com/anjanante) <sub>&#64;anjanante</sub> | **10** | 9 | 0 | 0 | 0 |
-| 509 | [Carine RAMANDIMBY](https://github.com/CarineRam) <sub>&#64;CarineRam</sub> | **10** | 9 | 0 | 0 | 0 |
-| 510 | [Manda Ny Aina ANDRIANAIVO](https://github.com/MandaNyAina) <sub>&#64;MandaNyAina</sub> | **10** | 8 | 0 | 0 | 0 |
-| 511 | [roOt-andry](https://github.com/root-andry) <sub>&#64;root-andry</sub> | **10** | 8 | 0 | 0 | 0 |
-| 512 | [Tantelinirina RAVOSON](https://github.com/TANTELY00) <sub>&#64;TANTELY00</sub> | **10** | 8 | 0 | 0 | 0 |
-| 513 | [Randrianomeny Fitiavana](https://github.com/fitiavanaeni) <sub>&#64;fitiavanaeni</sub> | **10** | 7 | 0 | 0 | 0 |
-| 514 | [Paul Odon](https://github.com/PaulOdon) <sub>&#64;PaulOdon</sub> | **10** | 7 | 0 | 0 | 0 |
-| 515 | [Soary](https://github.com/SNahary) <sub>&#64;SNahary</sub> | **10** | 0 | 0 | 0 | 0 |
-| 516 | [RATSIMBAZAFY Andrinirina Mamisoa](https://github.com/MamyAndry) <sub>&#64;MamyAndry</sub> | **9** | 9 | 0 | 0 | 0 |
-| 517 | [Razafindrakoto Yannick Sedera Aina](https://github.com/sedera-tax) <sub>&#64;sedera-tax</sub> | **9** | 8 | 0 | 0 | 0 |
-| 518 | [Judicaël Rakotoarisedy](https://github.com/JudiToks) <sub>&#64;JudiToks</sub> | **9** | 6 | 0 | 0 | 0 |
-| 519 | [Olga Andriamiharisoa](https://github.com/olga-dev-mdg) <sub>&#64;olga-dev-mdg</sub> | **9** | 6 | 0 | 0 | 0 |
-| 520 | [Chrys Rakotonimanana](https://github.com/chrys-elrak) <sub>&#64;chrys-elrak</sub> | **9** | 4 | 1 | 0 | 0 |
-| 521 | [Elie-Imario](https://github.com/Elie-Imario) <sub>&#64;Elie-Imario</sub> | **9** | 4 | 5 | 0 | 0 |
-| 522 | [Natacha Maminirina](https://github.com/Nath-1204) <sub>&#64;Nath-1204</sub> | **9** | 3 | 0 | 0 | 0 |
-| 523 | [Va Tsy](https://github.com/Vatsy145) <sub>&#64;Vatsy145</sub> | **8** | 7 | 0 | 0 | 0 |
-| 524 | [stephano](https://github.com/tglRazaf) <sub>&#64;tglRazaf</sub> | **8** | 6 | 0 | 0 | 0 |
-| 525 | [RANDRIANARISOA Mahenina](https://github.com/NARIHY) <sub>&#64;NARIHY</sub> | **8** | 5 | 0 | 0 | 0 |
-| 526 | [nilaina](https://github.com/nilaina583) <sub>&#64;nilaina583</sub> | **8** | 5 | 0 | 0 | 0 |
-| 527 | [Mamitiana Ignace](https://github.com/mamitiana) <sub>&#64;mamitiana</sub> | **8** | 3 | 0 | 0 | 0 |
-| 528 | [Unviray](https://github.com/Unviray) <sub>&#64;Unviray</sub> | **7** | 6 | 0 | 0 | 0 |
-| 529 | [Eric Fahendrena](https://github.com/eric-fahendrena) <sub>&#64;eric-fahendrena</sub> | **7** | 6 | 0 | 0 | 0 |
-| 530 | [Njiva Niaina](https://github.com/njiva-niaina) <sub>&#64;njiva-niaina</sub> | **7** | 5 | 0 | 0 | 0 |
-| 531 | [Judicael](https://github.com/judicaelandria) <sub>&#64;judicaelandria</sub> | **7** | 4 | 0 | 0 | 1 |
-| 532 | [Andoniaina Nomenjanahary](https://github.com/AndoniainaNantenaina) <sub>&#64;AndoniainaNantenaina</sub> | **7** | 4 | 2 | 0 | 0 |
-| 533 | [RASOLOFOSON Fifaliana Jonathane](https://github.com/fifaliana301) <sub>&#64;fifaliana301</sub> | **7** | 0 | 0 | 0 | 0 |
-| 534 | [Safidy Herinirina Arindranto Andriantsoa](https://github.com/Arindranto) <sub>&#64;Arindranto</sub> | **6** | 5 | 0 | 0 | 0 |
-| 535 | [Ramanoarisoa Miranto Fitahina](https://github.com/MiiJack) <sub>&#64;MiiJack</sub> | **6** | 5 | 0 | 0 | 0 |
-| 536 | [Toavina Ralambosoa](https://github.com/manaka02) <sub>&#64;manaka02</sub> | **6** | 5 | 0 | 0 | 0 |
-| 537 | [Ny Nivoarijaona](https://github.com/fanasinany) <sub>&#64;fanasinany</sub> | **6** | 4 | 0 | 0 | 0 |
-| 538 | [Tomboanjara Claudio](https://github.com/Claud-mja) <sub>&#64;Claud-mja</sub> | **6** | 4 | 0 | 0 | 0 |
-| 539 | [Radonirina Maminiaina](https://github.com/radonirinamaminiaina) <sub>&#64;radonirinamaminiaina</sub> | **6** | 3 | 0 | 0 | 1 |
-| 540 | [Idealy Mamin&#39;ny Aina](https://github.com/idealy-ma) <sub>&#64;idealy-ma</sub> | **6** | 3 | 2 | 0 | 0 |
-| 541 | [Tahiana Andriambahoaka](https://github.com/TahianaAndriambahoaka) <sub>&#64;TahianaAndriambahoaka</sub> | **6** | 3 | 3 | 0 | 0 |
-| 542 | [Kevin Rambalason](https://github.com/kevin8283) <sub>&#64;kevin8283</sub> | **6** | 3 | 0 | 0 | 0 |
-| 543 | [Andrianiavo](https://github.com/razanadahy) <sub>&#64;razanadahy</sub> | **6** | 0 | 0 | 0 | 0 |
-| 544 | [Rindra Mijoro](https://github.com/rindramijoro) <sub>&#64;rindramijoro</sub> | **5** | 4 | 0 | 0 | 0 |
-| 545 | [henintsoa98](https://github.com/henintsoa98) <sub>&#64;henintsoa98</sub> | **5** | 4 | 0 | 0 | 0 |
-| 546 | [Tholde](https://github.com/Tholde) <sub>&#64;Tholde</sub> | **5** | 4 | 0 | 0 | 0 |
-| 547 | [RANARIVONY Nandrianina](https://github.com/Nandrian) <sub>&#64;Nandrian</sub> | **5** | 3 | 0 | 0 | 0 |
-| 548 | [Jonathan Razakalalaina](https://github.com/Jonathanrazakalalaina) <sub>&#64;Jonathanrazakalalaina</sub> | **5** | 2 | 1 | 0 | 0 |
-| 549 | [ANJARANOTOAVINA Harentsoa Mahery](https://github.com/HarentsoaNOTOAVINA) <sub>&#64;HarentsoaNOTOAVINA</sub> | **5** | 2 | 0 | 0 | 0 |
-| 550 | [R Paulin Franco](https://github.com/pafraha) <sub>&#64;pafraha</sub> | **5** | 2 | 0 | 0 | 0 |
-| 551 | [Andry Razafindratsimba](https://github.com/andryraz) <sub>&#64;andryraz</sub> | **5** | 1 | 0 | 0 | 0 |
-| 552 | [ToNy RANDRIAMANANTSOA](https://github.com/ToNyRANDRIAMANANTSOA) <sub>&#64;ToNyRANDRIAMANANTSOA</sub> | **5** | 0 | 1 | 0 | 2 |
-| 553 | [Alpha Abelandrianarivo](https://github.com/AndrianarivoAlpha) <sub>&#64;AndrianarivoAlpha</sub> | **5** | 0 | 0 | 0 | 3 |
-| 554 | [Janny Rakotoarimanana](https://github.com/jmRakoto) <sub>&#64;jmRakoto</sub> | **4** | 3 | 0 | 0 | 0 |
-| 555 | [Haja Rakotozafy](https://github.com/haja-rakotozafy) <sub>&#64;haja-rakotozafy</sub> | **4** | 3 | 0 | 0 | 0 |
-| 556 | [Faneva Andriamiadantsoa](https://github.com/fanevanjanahary) <sub>&#64;fanevanjanahary</sub> | **4** | 3 | 0 | 0 | 0 |
-| 557 | [Anita Rasoa](https://github.com/Betsimisaraka) <sub>&#64;Betsimisaraka</sub> | **4** | 3 | 0 | 0 | 0 |
-| 558 | [Andy A.](https://github.com/andydevlabs) <sub>&#64;andydevlabs</sub> | **4** | 3 | 0 | 0 | 0 |
-| 559 | [Soooophicc](https://github.com/SophieKodomome) <sub>&#64;SophieKodomome</sub> | **4** | 3 | 0 | 0 | 0 |
-| 560 | [Rasoamanana Diamondra](https://github.com/diamondraras) <sub>&#64;diamondraras</sub> | **4** | 2 | 0 | 0 | 0 |
-| 561 | [Jonatana RANDRIAMPARANY](https://github.com/JonatanaRandria) <sub>&#64;JonatanaRandria</sub> | **4** | 2 | 0 | 0 | 0 |
-| 562 | [Joharisoa RATSIRARSON](https://github.com/Junx2001) <sub>&#64;Junx2001</sub> | **4** | 2 | 1 | 0 | 0 |
-| 563 | [Sarah Razanatsoa](https://github.com/Tsikitsiky) <sub>&#64;Tsikitsiky</sub> | **4** | 2 | 0 | 0 | 0 |
-| 564 | [Tafita ANDONIAINA](https://github.com/Rohan29-AN) <sub>&#64;Rohan29-AN</sub> | **4** | 1 | 0 | 0 | 0 |
-| 565 | [Andriamanamihaga Zo Toavina](https://github.com/Toavina23) <sub>&#64;Toavina23</sub> | **4** | 1 | 0 | 0 | 0 |
-| 566 | [Jerome Emilien](https://github.com/Fodilahy-mena) <sub>&#64;Fodilahy-mena</sub> | **4** | 1 | 1 | 0 | 0 |
-| 567 | [RAKOTOVAO Mirindrampitia Diamondraniaina](https://github.com/MirindrampitiaRakotovao) <sub>&#64;MirindrampitiaRakotovao</sub> | **4** | 1 | 0 | 0 | 0 |
-| 568 | [Olivier](https://github.com/NambinintsoaOlivier) <sub>&#64;NambinintsoaOlivier</sub> | **4** | 0 | 0 | 0 | 0 |
-| 569 | [Andry Herizo RAJOELISON](https://github.com/finalherizo) <sub>&#64;finalherizo</sub> | **4** | 0 | 1 | 0 | 0 |
-| 570 | [Avotriniaina Fidelis](https://github.com/f0anits1o) <sub>&#64;f0anits1o</sub> | **4** | 0 | 0 | 0 | 0 |
-| 571 | [Nantenaina Ramanatombosoa](https://github.com/Tombosoa) <sub>&#64;Tombosoa</sub> | **3** | 2 | 0 | 0 | 0 |
-| 572 | [Roméo Honoré RAZAFINDRAKOTO](https://github.com/dahromy) <sub>&#64;dahromy</sub> | **3** | 2 | 0 | 0 | 1 |
-| 573 | [i-Falinirina](https://github.com/ANDRIANANTENAINA) <sub>&#64;ANDRIANANTENAINA</sub> | **3** | 2 | 0 | 0 | 0 |
-| 574 | [Ando Mickael Ramahenina](https://github.com/Ando-Mickael) <sub>&#64;Ando-Mickael</sub> | **3** | 2 | 0 | 0 | 0 |
-| 575 | [i Ilo RANDRIANATOANDRO](https://github.com/iIloRandrianatoandro) <sub>&#64;iIloRandrianatoandro</sub> | **3** | 2 | 0 | 0 | 0 |
-| 576 | [Synthia Hanitriniaina](https://github.com/bakozetra) <sub>&#64;bakozetra</sub> | **3** | 2 | 1 | 0 | 0 |
-| 577 | [s4r14k](https://github.com/s4r14k) <sub>&#64;s4r14k</sub> | **3** | 2 | 0 | 0 | 0 |
-| 578 | [RANDRIANARISON Bienvenu](https://github.com/bensonirah) <sub>&#64;bensonirah</sub> | **3** | 1 | 0 | 0 | 0 |
-| 579 | [marion](https://github.com/marion586) <sub>&#64;marion586</sub> | **3** | 1 | 0 | 0 | 0 |
-| 580 | [Alfinace Nantenaina](https://github.com/Alfinace) <sub>&#64;Alfinace</sub> | **3** | 0 | 0 | 0 | 0 |
-| 581 | [rjcreluda](https://github.com/rjcreluda) <sub>&#64;rjcreluda</sub> | **3** | 0 | 0 | 0 | 0 |
-| 582 | [KIADY LOYOLAN](https://github.com/Loyolan) <sub>&#64;Loyolan</sub> | **2** | 2 | 0 | 0 | 0 |
-| 583 | [Iorenantsoa Cédric Antsamalala](https://github.com/Iorenantsoa) <sub>&#64;Iorenantsoa</sub> | **2** | 2 | 0 | 0 | 0 |
-| 584 | [Finaritra Haritiana ANDRIANIAINA](https://github.com/FinaritrAndrianiaina) <sub>&#64;FinaritrAndrianiaina</sub> | **2** | 1 | 0 | 0 | 0 |
-| 585 | [RAVELONTSOA Jean Prudence](https://github.com/jPrudence) <sub>&#64;jPrudence</sub> | **2** | 1 | 0 | 0 | 0 |
-| 586 | [ManAssez](https://github.com/ManAssez) <sub>&#64;ManAssez</sub> | **2** | 1 | 0 | 0 | 0 |
-| 587 | [Augustin RANDRIANANTENAINA](https://github.com/a-randrianantenaina) <sub>&#64;a-randrianantenaina</sub> | **2** | 1 | 0 | 0 | 0 |
-| 588 | [rina](https://github.com/rinaharry) <sub>&#64;rinaharry</sub> | **2** | 1 | 0 | 0 | 0 |
-| 589 | [REGIS CHRISTIAN](https://github.com/christiandots) <sub>&#64;christiandots</sub> | **2** | 1 | 0 | 0 | 0 |
-| 590 | [Andrianantenaina RASOLONDRAIBE](https://github.com/blackran) <sub>&#64;blackran</sub> | **2** | 1 | 0 | 0 | 0 |
-| 591 | [Fanilo](https://github.com/lightme-fan) <sub>&#64;lightme-fan</sub> | **2** | 0 | 1 | 0 | 0 |
-| 592 | [Tafitasoa Nomena Randriamampianina](https://github.com/TafitasoaNooms27) <sub>&#64;TafitasoaNooms27</sub> | **2** | 0 | 0 | 0 | 0 |
-| 593 | [Mitantsoa Allan](https://github.com/MitsoaAllan) <sub>&#64;MitsoaAllan</sub> | **2** | 0 | 1 | 0 | 0 |
-| 594 | [Ricky](https://github.com/RickyMadava) <sub>&#64;RickyMadava</sub> | **2** | 0 | 0 | 0 | 0 |
-| 595 | [Hermann R](https://github.com/hrandriamanantena) <sub>&#64;hrandriamanantena</sub> | **2** | 0 | 0 | 0 | 0 |
-| 596 | [Ludo R](https://github.com/raluds) <sub>&#64;raluds</sub> | **2** | 0 | 1 | 0 | 0 |
-| 597 | [Aimeric](https://github.com/codeWithAimeric) <sub>&#64;codeWithAimeric</sub> | **1** | 1 | 0 | 0 | 0 |
-| 598 | [Psychose](https://github.com/Psychose11) <sub>&#64;Psychose11</sub> | **1** | 1 | 0 | 0 | 0 |
-| 599 | [Haga](https://github.com/taurusnavs) <sub>&#64;taurusnavs</sub> | **1** | 1 | 0 | 0 | 0 |
-| 600 | [ra-nick](https://github.com/NickSteven) <sub>&#64;NickSteven</sub> | **1** | 0 | 0 | 0 | 0 |
-| 601 | [Sylvain](https://github.com/TahianSylvain) <sub>&#64;TahianSylvain</sub> | **1** | 0 | 1 | 0 | 0 |
-| 602 | [Fenitriniaina](https://github.com/fandrianarisataGithub) <sub>&#64;fandrianarisataGithub</sub> | **1** | 0 | 0 | 0 | 0 |
-| 603 | [Michael Randria](https://github.com/KhaelM) <sub>&#64;KhaelM</sub> | **1** | 0 | 0 | 0 | 0 |
-| 604 | [Hary Zo](https://github.com/MrConrad12) <sub>&#64;MrConrad12</sub> | **1** | 0 | 0 | 0 | 0 |
-| 605 | [Edouardo Stevano](https://github.com/EdouardoStevano) <sub>&#64;EdouardoStevano</sub> | **1** | 0 | 0 | 0 | 0 |
-| 606 | [Andriamisaina Radimison](https://github.com/InsideBull) <sub>&#64;InsideBull</sub> | **1** | 0 | 0 | 0 | 0 |
-| 607 | [Tojoniaina](https://github.com/TOJ21) <sub>&#64;TOJ21</sub> | **1** | 0 | 0 | 0 | 0 |
-| 608 | [Miorantsoa Rakotozafy](https://github.com/MiorantsoaRak) <sub>&#64;MiorantsoaRak</sub> | **1** | 0 | 0 | 0 | 0 |
-| 609 | [Yvon Benahita](https://github.com/benawp) <sub>&#64;benawp</sub> | **1** | 0 | 0 | 0 | 0 |
-| 610 | [Jean Aimé Ravomanana](https://github.com/RavoJA) <sub>&#64;RavoJA</sub> | **1** | 0 | 0 | 0 | 0 |
+| 501 | [Juliano Josoa](https://github.com/julianojosoa13) <sub>&#64;julianojosoa13</sub> | **12** | 8 | 0 | 0 | 1 |
+| 502 | [Andry Narson](https://github.com/rbd3) <sub>&#64;rbd3</sub> | **12** | 1 | 0 | 0 | 0 |
+| 503 | [Fano Andriamahefa](https://github.com/fanomallot) <sub>&#64;fanomallot</sub> | **11** | 10 | 0 | 0 | 0 |
+| 504 | [RAVOTINA Kenny Judickael](https://github.com/KennyJudickael) <sub>&#64;KennyJudickael</sub> | **11** | 9 | 0 | 0 | 0 |
+| 505 | [Nativel](https://github.com/nativelbk) <sub>&#64;nativelbk</sub> | **11** | 7 | 0 | 0 | 0 |
+| 506 | [Ny Riantsoa Jordan Rasoloarison](https://github.com/Jordanras96) <sub>&#64;Jordanras96</sub> | **11** | 5 | 1 | 0 | 0 |
+| 507 | [Fandresena TIALALAINA](https://github.com/Fahtialalaina) <sub>&#64;Fahtialalaina</sub> | **11** | 4 | 5 | 0 | 0 |
+| 508 | [Daniel Mikaia](https://github.com/DMikaia) <sub>&#64;DMikaia</sub> | **10** | 10 | 0 | 0 | 0 |
+| 509 | [Tolojanahary](https://github.com/AmazingTool777) <sub>&#64;AmazingTool777</sub> | **10** | 10 | 0 | 0 | 0 |
+| 510 | [NanteDevy](https://github.com/anjanante) <sub>&#64;anjanante</sub> | **10** | 9 | 0 | 0 | 0 |
+| 511 | [Carine RAMANDIMBY](https://github.com/CarineRam) <sub>&#64;CarineRam</sub> | **10** | 9 | 0 | 0 | 0 |
+| 512 | [Manda Ny Aina ANDRIANAIVO](https://github.com/MandaNyAina) <sub>&#64;MandaNyAina</sub> | **10** | 8 | 0 | 0 | 0 |
+| 513 | [roOt-andry](https://github.com/root-andry) <sub>&#64;root-andry</sub> | **10** | 8 | 0 | 0 | 0 |
+| 514 | [Tantelinirina RAVOSON](https://github.com/TANTELY00) <sub>&#64;TANTELY00</sub> | **10** | 8 | 0 | 0 | 0 |
+| 515 | [Randrianomeny Fitiavana](https://github.com/fitiavanaeni) <sub>&#64;fitiavanaeni</sub> | **10** | 7 | 0 | 0 | 0 |
+| 516 | [Paul Odon](https://github.com/PaulOdon) <sub>&#64;PaulOdon</sub> | **10** | 7 | 0 | 0 | 0 |
+| 517 | [Soary](https://github.com/SNahary) <sub>&#64;SNahary</sub> | **10** | 0 | 0 | 0 | 0 |
+| 518 | [RATSIMBAZAFY Andrinirina Mamisoa](https://github.com/MamyAndry) <sub>&#64;MamyAndry</sub> | **9** | 9 | 0 | 0 | 0 |
+| 519 | [Razafindrakoto Yannick Sedera Aina](https://github.com/sedera-tax) <sub>&#64;sedera-tax</sub> | **9** | 8 | 0 | 0 | 0 |
+| 520 | [Judicaël Rakotoarisedy](https://github.com/JudiToks) <sub>&#64;JudiToks</sub> | **9** | 6 | 0 | 0 | 0 |
+| 521 | [Olga Andriamiharisoa](https://github.com/olga-dev-mdg) <sub>&#64;olga-dev-mdg</sub> | **9** | 6 | 0 | 0 | 0 |
+| 522 | [Chrys Rakotonimanana](https://github.com/chrys-elrak) <sub>&#64;chrys-elrak</sub> | **9** | 4 | 1 | 0 | 0 |
+| 523 | [Elie-Imario](https://github.com/Elie-Imario) <sub>&#64;Elie-Imario</sub> | **9** | 4 | 5 | 0 | 0 |
+| 524 | [Natacha Maminirina](https://github.com/Nath-1204) <sub>&#64;Nath-1204</sub> | **9** | 3 | 0 | 0 | 0 |
+| 525 | [Va Tsy](https://github.com/Vatsy145) <sub>&#64;Vatsy145</sub> | **8** | 7 | 0 | 0 | 0 |
+| 526 | [stephano](https://github.com/tglRazaf) <sub>&#64;tglRazaf</sub> | **8** | 6 | 0 | 0 | 0 |
+| 527 | [RANDRIANARISOA Mahenina](https://github.com/NARIHY) <sub>&#64;NARIHY</sub> | **8** | 5 | 0 | 0 | 0 |
+| 528 | [nilaina](https://github.com/nilaina583) <sub>&#64;nilaina583</sub> | **8** | 5 | 0 | 0 | 0 |
+| 529 | [Mamitiana Ignace](https://github.com/mamitiana) <sub>&#64;mamitiana</sub> | **8** | 3 | 0 | 0 | 0 |
+| 530 | [Unviray](https://github.com/Unviray) <sub>&#64;Unviray</sub> | **7** | 6 | 0 | 0 | 0 |
+| 531 | [Eric Fahendrena](https://github.com/eric-fahendrena) <sub>&#64;eric-fahendrena</sub> | **7** | 6 | 0 | 0 | 0 |
+| 532 | [Njiva Niaina](https://github.com/njiva-niaina) <sub>&#64;njiva-niaina</sub> | **7** | 5 | 0 | 0 | 0 |
+| 533 | [Judicael](https://github.com/judicaelandria) <sub>&#64;judicaelandria</sub> | **7** | 4 | 0 | 0 | 1 |
+| 534 | [Andoniaina Nomenjanahary](https://github.com/AndoniainaNantenaina) <sub>&#64;AndoniainaNantenaina</sub> | **7** | 4 | 2 | 0 | 0 |
+| 535 | [RASOLOFOSON Fifaliana Jonathane](https://github.com/fifaliana301) <sub>&#64;fifaliana301</sub> | **7** | 0 | 0 | 0 | 0 |
+| 536 | [Safidy Herinirina Arindranto Andriantsoa](https://github.com/Arindranto) <sub>&#64;Arindranto</sub> | **6** | 5 | 0 | 0 | 0 |
+| 537 | [Ramanoarisoa Miranto Fitahina](https://github.com/MiiJack) <sub>&#64;MiiJack</sub> | **6** | 5 | 0 | 0 | 0 |
+| 538 | [Toavina Ralambosoa](https://github.com/manaka02) <sub>&#64;manaka02</sub> | **6** | 5 | 0 | 0 | 0 |
+| 539 | [Ny Nivoarijaona](https://github.com/fanasinany) <sub>&#64;fanasinany</sub> | **6** | 4 | 0 | 0 | 0 |
+| 540 | [Tomboanjara Claudio](https://github.com/Claud-mja) <sub>&#64;Claud-mja</sub> | **6** | 4 | 0 | 0 | 0 |
+| 541 | [Radonirina Maminiaina](https://github.com/radonirinamaminiaina) <sub>&#64;radonirinamaminiaina</sub> | **6** | 3 | 0 | 0 | 1 |
+| 542 | [Idealy Mamin&#39;ny Aina](https://github.com/idealy-ma) <sub>&#64;idealy-ma</sub> | **6** | 3 | 2 | 0 | 0 |
+| 543 | [Tahiana Andriambahoaka](https://github.com/TahianaAndriambahoaka) <sub>&#64;TahianaAndriambahoaka</sub> | **6** | 3 | 3 | 0 | 0 |
+| 544 | [Kevin Rambalason](https://github.com/kevin8283) <sub>&#64;kevin8283</sub> | **6** | 3 | 0 | 0 | 0 |
+| 545 | [Andrianiavo](https://github.com/razanadahy) <sub>&#64;razanadahy</sub> | **6** | 0 | 0 | 0 | 0 |
+| 546 | [Rindra Mijoro](https://github.com/rindramijoro) <sub>&#64;rindramijoro</sub> | **5** | 4 | 0 | 0 | 0 |
+| 547 | [henintsoa98](https://github.com/henintsoa98) <sub>&#64;henintsoa98</sub> | **5** | 4 | 0 | 0 | 0 |
+| 548 | [Tholde](https://github.com/Tholde) <sub>&#64;Tholde</sub> | **5** | 4 | 0 | 0 | 0 |
+| 549 | [RANARIVONY Nandrianina](https://github.com/Nandrian) <sub>&#64;Nandrian</sub> | **5** | 3 | 0 | 0 | 0 |
+| 550 | [Jonathan Razakalalaina](https://github.com/Jonathanrazakalalaina) <sub>&#64;Jonathanrazakalalaina</sub> | **5** | 2 | 1 | 0 | 0 |
+| 551 | [ANJARANOTOAVINA Harentsoa Mahery](https://github.com/HarentsoaNOTOAVINA) <sub>&#64;HarentsoaNOTOAVINA</sub> | **5** | 2 | 0 | 0 | 0 |
+| 552 | [R Paulin Franco](https://github.com/pafraha) <sub>&#64;pafraha</sub> | **5** | 2 | 0 | 0 | 0 |
+| 553 | [Andry Razafindratsimba](https://github.com/andryraz) <sub>&#64;andryraz</sub> | **5** | 1 | 0 | 0 | 0 |
+| 554 | [ToNy RANDRIAMANANTSOA](https://github.com/ToNyRANDRIAMANANTSOA) <sub>&#64;ToNyRANDRIAMANANTSOA</sub> | **5** | 0 | 1 | 0 | 2 |
+| 555 | [Alpha Abelandrianarivo](https://github.com/AndrianarivoAlpha) <sub>&#64;AndrianarivoAlpha</sub> | **5** | 0 | 0 | 0 | 3 |
+| 556 | [Janny Rakotoarimanana](https://github.com/jmRakoto) <sub>&#64;jmRakoto</sub> | **4** | 3 | 0 | 0 | 0 |
+| 557 | [Haja Rakotozafy](https://github.com/haja-rakotozafy) <sub>&#64;haja-rakotozafy</sub> | **4** | 3 | 0 | 0 | 0 |
+| 558 | [Faneva Andriamiadantsoa](https://github.com/fanevanjanahary) <sub>&#64;fanevanjanahary</sub> | **4** | 3 | 0 | 0 | 0 |
+| 559 | [Anita Rasoa](https://github.com/Betsimisaraka) <sub>&#64;Betsimisaraka</sub> | **4** | 3 | 0 | 0 | 0 |
+| 560 | [Andy A.](https://github.com/andydevlabs) <sub>&#64;andydevlabs</sub> | **4** | 3 | 0 | 0 | 0 |
+| 561 | [Soooophicc](https://github.com/SophieKodomome) <sub>&#64;SophieKodomome</sub> | **4** | 3 | 0 | 0 | 0 |
+| 562 | [Rasoamanana Diamondra](https://github.com/diamondraras) <sub>&#64;diamondraras</sub> | **4** | 2 | 0 | 0 | 0 |
+| 563 | [Jonatana RANDRIAMPARANY](https://github.com/JonatanaRandria) <sub>&#64;JonatanaRandria</sub> | **4** | 2 | 0 | 0 | 0 |
+| 564 | [Joharisoa RATSIRARSON](https://github.com/Junx2001) <sub>&#64;Junx2001</sub> | **4** | 2 | 1 | 0 | 0 |
+| 565 | [Sarah Razanatsoa](https://github.com/Tsikitsiky) <sub>&#64;Tsikitsiky</sub> | **4** | 2 | 0 | 0 | 0 |
+| 566 | [Tafita ANDONIAINA](https://github.com/Rohan29-AN) <sub>&#64;Rohan29-AN</sub> | **4** | 1 | 0 | 0 | 0 |
+| 567 | [Andriamanamihaga Zo Toavina](https://github.com/Toavina23) <sub>&#64;Toavina23</sub> | **4** | 1 | 0 | 0 | 0 |
+| 568 | [Jerome Emilien](https://github.com/Fodilahy-mena) <sub>&#64;Fodilahy-mena</sub> | **4** | 1 | 1 | 0 | 0 |
+| 569 | [RAKOTOVAO Mirindrampitia Diamondraniaina](https://github.com/MirindrampitiaRakotovao) <sub>&#64;MirindrampitiaRakotovao</sub> | **4** | 1 | 0 | 0 | 0 |
+| 570 | [Olivier](https://github.com/NambinintsoaOlivier) <sub>&#64;NambinintsoaOlivier</sub> | **4** | 0 | 0 | 0 | 0 |
+| 571 | [Andry Herizo RAJOELISON](https://github.com/finalherizo) <sub>&#64;finalherizo</sub> | **4** | 0 | 1 | 0 | 0 |
+| 572 | [Avotriniaina Fidelis](https://github.com/f0anits1o) <sub>&#64;f0anits1o</sub> | **4** | 0 | 0 | 0 | 0 |
+| 573 | [Nantenaina Ramanatombosoa](https://github.com/Tombosoa) <sub>&#64;Tombosoa</sub> | **3** | 2 | 0 | 0 | 0 |
+| 574 | [Roméo Honoré RAZAFINDRAKOTO](https://github.com/dahromy) <sub>&#64;dahromy</sub> | **3** | 2 | 0 | 0 | 1 |
+| 575 | [i-Falinirina](https://github.com/ANDRIANANTENAINA) <sub>&#64;ANDRIANANTENAINA</sub> | **3** | 2 | 0 | 0 | 0 |
+| 576 | [Ando Mickael Ramahenina](https://github.com/Ando-Mickael) <sub>&#64;Ando-Mickael</sub> | **3** | 2 | 0 | 0 | 0 |
+| 577 | [i Ilo RANDRIANATOANDRO](https://github.com/iIloRandrianatoandro) <sub>&#64;iIloRandrianatoandro</sub> | **3** | 2 | 0 | 0 | 0 |
+| 578 | [Synthia Hanitriniaina](https://github.com/bakozetra) <sub>&#64;bakozetra</sub> | **3** | 2 | 1 | 0 | 0 |
+| 579 | [s4r14k](https://github.com/s4r14k) <sub>&#64;s4r14k</sub> | **3** | 2 | 0 | 0 | 0 |
+| 580 | [RANDRIANARISON Bienvenu](https://github.com/bensonirah) <sub>&#64;bensonirah</sub> | **3** | 1 | 0 | 0 | 0 |
+| 581 | [marion](https://github.com/marion586) <sub>&#64;marion586</sub> | **3** | 1 | 0 | 0 | 0 |
+| 582 | [Alfinace Nantenaina](https://github.com/Alfinace) <sub>&#64;Alfinace</sub> | **3** | 0 | 0 | 0 | 0 |
+| 583 | [rjcreluda](https://github.com/rjcreluda) <sub>&#64;rjcreluda</sub> | **3** | 0 | 0 | 0 | 0 |
+| 584 | [KIADY LOYOLAN](https://github.com/Loyolan) <sub>&#64;Loyolan</sub> | **2** | 2 | 0 | 0 | 0 |
+| 585 | [Iorenantsoa Cédric Antsamalala](https://github.com/Iorenantsoa) <sub>&#64;Iorenantsoa</sub> | **2** | 2 | 0 | 0 | 0 |
+| 586 | [Finaritra Haritiana ANDRIANIAINA](https://github.com/FinaritrAndrianiaina) <sub>&#64;FinaritrAndrianiaina</sub> | **2** | 1 | 0 | 0 | 0 |
+| 587 | [RAVELONTSOA Jean Prudence](https://github.com/jPrudence) <sub>&#64;jPrudence</sub> | **2** | 1 | 0 | 0 | 0 |
+| 588 | [ManAssez](https://github.com/ManAssez) <sub>&#64;ManAssez</sub> | **2** | 1 | 0 | 0 | 0 |
+| 589 | [Augustin RANDRIANANTENAINA](https://github.com/a-randrianantenaina) <sub>&#64;a-randrianantenaina</sub> | **2** | 1 | 0 | 0 | 0 |
+| 590 | [rina](https://github.com/rinaharry) <sub>&#64;rinaharry</sub> | **2** | 1 | 0 | 0 | 0 |
+| 591 | [REGIS CHRISTIAN](https://github.com/christiandots) <sub>&#64;christiandots</sub> | **2** | 1 | 0 | 0 | 0 |
+| 592 | [Andrianantenaina RASOLONDRAIBE](https://github.com/blackran) <sub>&#64;blackran</sub> | **2** | 1 | 0 | 0 | 0 |
+| 593 | [Fanilo](https://github.com/lightme-fan) <sub>&#64;lightme-fan</sub> | **2** | 0 | 1 | 0 | 0 |
+| 594 | [Tafitasoa Nomena Randriamampianina](https://github.com/TafitasoaNooms27) <sub>&#64;TafitasoaNooms27</sub> | **2** | 0 | 0 | 0 | 0 |
+| 595 | [Mitantsoa Allan](https://github.com/MitsoaAllan) <sub>&#64;MitsoaAllan</sub> | **2** | 0 | 1 | 0 | 0 |
+| 596 | [Ricky](https://github.com/RickyMadava) <sub>&#64;RickyMadava</sub> | **2** | 0 | 0 | 0 | 0 |
+| 597 | [Hermann R](https://github.com/hrandriamanantena) <sub>&#64;hrandriamanantena</sub> | **2** | 0 | 0 | 0 | 0 |
+| 598 | [Ludo R](https://github.com/raluds) <sub>&#64;raluds</sub> | **2** | 0 | 1 | 0 | 0 |
+| 599 | [Aimeric](https://github.com/codeWithAimeric) <sub>&#64;codeWithAimeric</sub> | **1** | 1 | 0 | 0 | 0 |
+| 600 | [Psychose](https://github.com/Psychose11) <sub>&#64;Psychose11</sub> | **1** | 1 | 0 | 0 | 0 |
+| 601 | [Haga](https://github.com/taurusnavs) <sub>&#64;taurusnavs</sub> | **1** | 1 | 0 | 0 | 0 |
+| 602 | [ra-nick](https://github.com/NickSteven) <sub>&#64;NickSteven</sub> | **1** | 0 | 0 | 0 | 0 |
+| 603 | [Sylvain](https://github.com/TahianSylvain) <sub>&#64;TahianSylvain</sub> | **1** | 0 | 1 | 0 | 0 |
+| 604 | [Fenitriniaina](https://github.com/fandrianarisataGithub) <sub>&#64;fandrianarisataGithub</sub> | **1** | 0 | 0 | 0 | 0 |
+| 605 | [Michael Randria](https://github.com/KhaelM) <sub>&#64;KhaelM</sub> | **1** | 0 | 0 | 0 | 0 |
+| 606 | [Hary Zo](https://github.com/MrConrad12) <sub>&#64;MrConrad12</sub> | **1** | 0 | 0 | 0 | 0 |
+| 607 | [Edouardo Stevano](https://github.com/EdouardoStevano) <sub>&#64;EdouardoStevano</sub> | **1** | 0 | 0 | 0 | 0 |
+| 608 | [Andriamisaina Radimison](https://github.com/InsideBull) <sub>&#64;InsideBull</sub> | **1** | 0 | 0 | 0 | 0 |
+| 609 | [Tojoniaina](https://github.com/TOJ21) <sub>&#64;TOJ21</sub> | **1** | 0 | 0 | 0 | 0 |
+| 610 | [Miorantsoa Rakotozafy](https://github.com/MiorantsoaRak) <sub>&#64;MiorantsoaRak</sub> | **1** | 0 | 0 | 0 | 0 |
+| 611 | [Yvon Benahita](https://github.com/benawp) <sub>&#64;benawp</sub> | **1** | 0 | 0 | 0 | 0 |
+| 612 | [Jean Aimé Ravomanana](https://github.com/RavoJA) <sub>&#64;RavoJA</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1523,7 +1525,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 725 of 1,703 discovered developers (978 awaiting measurement).
+- **Measured:** 727 of 1,703 discovered developers (976 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 174 in round 1.

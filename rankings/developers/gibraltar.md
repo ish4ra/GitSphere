@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><a href="https://github.com/ajedrezpremium"><img src="https://avatars.githubusercontent.com/u/233552082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajedrezpremium"><b>Ajedrez Premium</b></a><br><sub>&#64;ajedrezpremium</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>GIBRALTAR</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 547</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiasinsaurralde"><b>Matías Insaurralde</b></a><br><sub>&#64;matiasinsaurralde</sub></td>
-<td align="right"><b>2,060</b></td>
+<td align="right"><b>2,068</b></td>
 <td align="right">457</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/mrocha98"><img src="https://avatars.githubusercontent.com/u/42144731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrocha98"><b>Matheus Rocha</b></a><br><sub>&#64;mrocha98</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">132</td>
-<td><sub>Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/RicardoBeltranRamirez"><img src="https://avatars.githubusercontent.com/u/5245542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicardoBeltranRamirez"><b>Ricardo Ramírez</b></a><br><sub>&#64;RicardoBeltranRamirez</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">9</td>
 <td><sub>Asunción, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/mrocha98"><img src="https://avatars.githubusercontent.com/u/42144731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrocha98"><b>Matheus Rocha</b></a><br><sub>&#64;mrocha98</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">132</td>
+<td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>

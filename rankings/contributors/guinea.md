@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/GYOM15"><img src="https://avatars.githubusercontent.com/u/116668599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GYOM15"><b>Guy Olivier Millimouno</b></a><br><sub>&#64;GYOM15 · 8 followers</sub></td>
-<td align="right"><b>1,240</b></td>
-<td align="right">961</td>
-<td align="right">251</td>
+<td align="right"><b>1,267</b></td>
+<td align="right">982</td>
+<td align="right">257</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Alfredveve"><img src="https://avatars.githubusercontent.com/u/128948530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfredveve"><b>BEAVOGUI</b></a><br><sub>&#64;Alfredveve · 2 followers</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">277</td>
+<td align="right"><b>308</b></td>
+<td align="right">301</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1092,7 +1092,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **628** | #1 |
 | 🥈 | [Pricemou Cece Djibril](https://github.com/Cecedjibrilpricemou) <sub>&#64;Cecedjibrilpricemou</sub> | **395** | #4 |
-| 🥉 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **251** | #3 |
+| 🥉 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **257** | #3 |
 | 4 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **125** | #8 |
 | 5 | [Condé Moriba](https://github.com/moribac27-netizen) <sub>&#64;moribac27-netizen</sub> | **114** | #6 |
 | 6 | [MARX](https://github.com/Mrmara32) <sub>&#64;Mrmara32</sub> | **104** | #12 |

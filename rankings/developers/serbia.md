@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ancaferro"><img src="https://avatars.githubusercontent.com/u/287352285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ancaferro"><b>Anca Kovach</b></a><br><sub>&#64;ancaferro</sub></td>
-<td align="right"><b>3,191</b></td>
+<td align="right"><b>3,187</b></td>
 <td align="right">7</td>
 <td><sub>Beograd, Srbija</sub></td>
 </tr>
@@ -744,8 +744,8 @@
 | 110 | [Igor Dejanović](https://github.com/igordejanovic) <sub>&#64;igordejanovic</sub> | **133** | 56 | <sub>Novi Sad, Serbia</sub> |
 | 111 | [Marko Jocić](https://github.com/jocicmarko) <sub>&#64;jocicmarko</sub> | **133** | 2 | <sub>Novi Sad, Serbia</sub> |
 | 112 | [Marko Njegomir](https://github.com/njmarko) <sub>&#64;njmarko</sub> | **132** | 45 | <sub>Novi Sad, Serbia</sub> |
-| 113 | [Leodanis Pozo Ramos](https://github.com/lpozo) <sub>&#64;lpozo</sub> | **130** | 10 | <sub>Belgrade, Serbia</sub> |
-| 114 | [Aleksandar Goševski](https://github.com/aleksandargosevski) <sub>&#64;aleksandargosevski</sub> | **129** | 32 | <sub>Belgrade, Serbia</sub> |
+| 113 | [Aleksandar Goševski](https://github.com/aleksandargosevski) <sub>&#64;aleksandargosevski</sub> | **130** | 32 | <sub>Belgrade, Serbia</sub> |
+| 114 | [Leodanis Pozo Ramos](https://github.com/lpozo) <sub>&#64;lpozo</sub> | **130** | 10 | <sub>Belgrade, Serbia</sub> |
 | 115 | [KonH](https://github.com/KonH) <sub>&#64;KonH</sub> | **128** | 224 | <sub>Novi Sad, Serbia</sub> |
 | 116 | [Marko Tadic](https://github.com/tadija) <sub>&#64;tadija</sub> | **127** | 67 | <sub>Belgrade</sub> |
 | 117 | [Šeila Čalaković](https://github.com/seilacalakovic) <sub>&#64;seilacalakovic</sub> | **127** | 5 | <sub>Serbia</sub> |

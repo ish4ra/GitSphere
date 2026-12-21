@@ -290,31 +290,31 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/alselawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alselawi/apexo-flutter"><b>alselawi/apexo-flutter</b></a><br><sub>Dental clinic management software</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">29</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><img src="https://github.com/Order52.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Order52/tinykit"><b>Order52/tinykit</b></a><br><sub>Small but useful Android tweaks in one clean menu, powered by Shizuku. No root, under 400 KB, nothing in the background.</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
+<td align="right">40</td>
+<td><img src="https://github.com/alselawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alselawi/apexo-flutter"><b>alselawi/apexo-flutter</b></a><br><sub>Dental clinic management software</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">30</td>
+<td>Dart</td>
+</tr>
+<tr>
 <td align="right">41</td>
+<td><img src="https://github.com/Mhamad6000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mhamad6000/retroui-svelte"><b>Mhamad6000/retroui-svelte</b></a><br><sub>A retro-styled UI component library for Svelte applications.</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">4</td>
+<td>Svelte</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/is-L7N.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/is-L7N/SignerPy"><b>is-L7N/SignerPy</b></a><br><sub>easy library to generate x-argus x-ladon x-gorgen x-khronos and params for tiktok</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">24</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/Mhamad6000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mhamad6000/retroui-svelte"><b>Mhamad6000/retroui-svelte</b></a><br><sub>A retro-styled UI component library for Svelte applications.</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">4</td>
-<td>Svelte</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -742,10 +742,10 @@
 | No language detected | 6 | ██▎ | 560 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
 | C++ | 5 | █▉ | 444 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
 | Kotlin | 4 | █▌ | 322 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
-| Java | 4 | █▌ | 244 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
+| Java | 4 | █▌ | 249 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
 | Swift | 2 | ▊ | 262 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
-| Svelte | 2 | ▊ | 110 | #42 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
+| Svelte | 2 | ▊ | 111 | #41 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
 | Rust | 1 | ▍ | 1.2k | #6 <a href="https://github.com/Xoshbin/asyar">Xoshbin/asyar</a> |
 | Objective-C | 1 | ▍ | 710 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
 | AutoHotkey | 1 | ▍ | 72 | #44 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |

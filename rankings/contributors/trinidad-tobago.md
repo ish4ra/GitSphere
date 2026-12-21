@@ -1046,14 +1046,14 @@
 | 210 | [JCabral22](https://github.com/JCabral22) <sub>&#64;JCabral22</sub> | **6** | 4 | 1 | 0 | 0 |
 | 211 | [Emile Jobity](https://github.com/ejobity) <sub>&#64;ejobity</sub> | **6** | 4 | 0 | 0 | 0 |
 | 212 | [JOSHUA ALI BOCAS](https://github.com/joshuaalibocas-creator) <sub>&#64;joshuaalibocas-creator</sub> | **6** | 4 | 0 | 0 | 0 |
-| 213 | [Micah Bramble](https://github.com/mbtechtt) <sub>&#64;mbtechtt</sub> | **6** | 1 | 0 | 0 | 4 |
-| 214 | [Keith R.](https://github.com/keith-k2) <sub>&#64;keith-k2</sub> | **6** | 0 | 0 | 0 | 5 |
-| 215 | [Sachin Joshi](https://github.com/fromdev) <sub>&#64;fromdev</sub> | **5** | 5 | 0 | 0 | 0 |
-| 216 | [Arielle Ramgoolie](https://github.com/ArielleRamgoolie) <sub>&#64;ArielleRamgoolie</sub> | **5** | 4 | 0 | 0 | 0 |
-| 217 | [Kris-Ann Modeste](https://github.com/krisannm) <sub>&#64;krisannm</sub> | **5** | 4 | 0 | 0 | 0 |
-| 218 | [Sandhya Maharaj](https://github.com/sandhyamaharajlghc-cell) <sub>&#64;sandhyamaharajlghc-cell</sub> | **5** | 3 | 0 | 0 | 0 |
-| 219 | [Tevin Achong](https://github.com/TevinAchong) <sub>&#64;TevinAchong</sub> | **5** | 2 | 0 | 0 | 0 |
-| 220 | [Nathan Simon](https://github.com/Kohimaster) <sub>&#64;Kohimaster</sub> | **5** | 2 | 0 | 0 | 1 |
+| 213 | [Keith R.](https://github.com/keith-k2) <sub>&#64;keith-k2</sub> | **6** | 0 | 0 | 0 | 5 |
+| 214 | [Sachin Joshi](https://github.com/fromdev) <sub>&#64;fromdev</sub> | **5** | 5 | 0 | 0 | 0 |
+| 215 | [Arielle Ramgoolie](https://github.com/ArielleRamgoolie) <sub>&#64;ArielleRamgoolie</sub> | **5** | 4 | 0 | 0 | 0 |
+| 216 | [Kris-Ann Modeste](https://github.com/krisannm) <sub>&#64;krisannm</sub> | **5** | 4 | 0 | 0 | 0 |
+| 217 | [Sandhya Maharaj](https://github.com/sandhyamaharajlghc-cell) <sub>&#64;sandhyamaharajlghc-cell</sub> | **5** | 3 | 0 | 0 | 0 |
+| 218 | [Tevin Achong](https://github.com/TevinAchong) <sub>&#64;TevinAchong</sub> | **5** | 2 | 0 | 0 | 0 |
+| 219 | [Nathan Simon](https://github.com/Kohimaster) <sub>&#64;Kohimaster</sub> | **5** | 2 | 0 | 0 | 1 |
+| 220 | [Micah Bramble](https://github.com/mbtechtt) <sub>&#64;mbtechtt</sub> | **5** | 1 | 0 | 0 | 3 |
 | 221 | [Jared Heeralal](https://github.com/Jus-Jar) <sub>&#64;Jus-Jar</sub> | **5** | 1 | 0 | 0 | 0 |
 | 222 | [Jonathan Agarrat](https://github.com/jonotko) <sub>&#64;jonotko</sub> | **5** | 0 | 1 | 0 | 0 |
 | 223 | [Yaydees Carrington](https://github.com/mutexo-yehu) <sub>&#64;mutexo-yehu</sub> | **5** | 0 | 1 | 0 | 2 |
@@ -1200,7 +1200,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 684 of 854 discovered developers (170 awaiting measurement).
+- **Measured:** 685 of 854 discovered developers (169 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

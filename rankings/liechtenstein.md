@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/Hilti-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hilti-Research/hilti-slam-challenge-2023"><b>Hilti-Research/hilti-slam-challenge-2023</b></a></td>
 <td align="right"><b>79</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>

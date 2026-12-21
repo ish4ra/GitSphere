@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Cam-Wheeler"><img src="https://avatars.githubusercontent.com/u/98394754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cam-Wheeler"><b>Cam Wheeler</b></a><br><sub>&#64;Cam-Wheeler · 9 followers</sub></td>
-<td align="right"><b>943</b></td>
-<td align="right">905</td>
-<td align="right">28</td>
+<td align="right"><b>949</b></td>
+<td align="right">910</td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/bllbtnd"><img src="https://avatars.githubusercontent.com/u/61012751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bllbtnd"><b>Balla Botond</b></a><br><sub>&#64;bllbtnd · 7 followers</sub></td>
-<td align="right"><b>693</b></td>
-<td align="right">655</td>
-<td align="right">7</td>
+<td align="right"><b>699</b></td>
+<td align="right">654</td>
+<td align="right">10</td>
 <td align="right">9</td>
-<td align="right">2</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">7</td>

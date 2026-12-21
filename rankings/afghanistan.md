@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/TariqKingCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TariqKingCoder/DriveMate"><b>TariqKingCoder/DriveMate</b></a><br><sub>A Chrome extension that enables you to securely download shared videos from Google Drive by detecting and extracting th…</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-job-list-application"><b>afgprogrammer/Flutter-job-list-application</b></a><br><sub>Flutter Job List Application UI - Day 31</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">15</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/TariqKingCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TariqKingCoder/DriveMate"><b>TariqKingCoder/DriveMate</b></a><br><sub>A Chrome extension that enables you to securely download shared videos from Google Drive by detecting and extracting th…</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Dart | 32 | ████████ | 6.5k | #3 <a href="https://github.com/afgprogrammer/Flutter-Complete-e-commerce">afgprogrammer/Flutter-Complete-e-commer…</a> |
 | No language detected | 12 | ███ | 2.5k | #1 <a href="https://github.com/openlibrecommunity/olcrtc">openlibrecommunity/olcrtc</a> |
-| JavaScript | 12 | ███ | 934 | #15 <a href="https://github.com/ssahibsingh/React_E-Commerce">ssahibsingh/React&#95;E-Commerce</a> |
+| JavaScript | 12 | ███ | 936 | #15 <a href="https://github.com/ssahibsingh/React_E-Commerce">ssahibsingh/React&#95;E-Commerce</a> |
 | PHP | 10 | ██▌ | 547 | #26 <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API">afgprogrammer/PHP-MVC-REST-API</a> |
 | Python | 6 | █▌ | 368 | #28 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
 | Java | 5 | █▎ | 975 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 32 stars; 150 attributed candidates are tracked.
 - 126 multi-repository owners are queued for expansion.
-- **Location discovery:** term 23 of 171 in round 1.
+- **Location discovery:** term 25 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

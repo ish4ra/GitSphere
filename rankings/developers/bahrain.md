@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 540</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 541</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -213,23 +213,23 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/fatema-maitham"><img src="https://avatars.githubusercontent.com/u/214379854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatema-maitham"><b>Fatema Maitham</b></a><br><sub>&#64;fatema-maitham</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">128</td>
+<td><sub>Bahrain</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/Exortix"><img src="https://avatars.githubusercontent.com/u/40566204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Exortix"><b>Fares Alashkar</b></a><br><sub>&#64;Exortix</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">23</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/alithecoder01"><img src="https://avatars.githubusercontent.com/u/72815025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alithecoder01"><b>Ali Hasan</b></a><br><sub>&#64;alithecoder01</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">12</td>
-<td><sub>Bahrain</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/fatema-maitham"><img src="https://avatars.githubusercontent.com/u/214379854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatema-maitham"><b>Fatema Maitham</b></a><br><sub>&#64;fatema-maitham</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">128</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>

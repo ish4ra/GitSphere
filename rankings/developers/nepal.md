@@ -903,12 +903,12 @@
 | 261 | [Saugat Regmi](https://github.com/regmi-saugat) <sub>&#64;regmi-saugat</sub> | **80** | 36 | <sub>Kathmandu, Nepal</sub> |
 | 262 | [Subedi Bibek](https://github.com/questbibek) <sub>&#64;questbibek</sub> | **80** | 33 | <sub>Kathmandu, Nepal</sub> |
 | 263 | [Nishal Gurung](https://github.com/nishalgurung4) <sub>&#64;nishalgurung4</sub> | **80** | 23 | <sub>Pokhara, Nepal</sub> |
-| 264 | [Achyut Neupane](https://github.com/achyutkneupane) <sub>&#64;achyutkneupane</sub> | **79** | 99 | <sub>Dharan, Nepal</sub> |
-| 265 | [Dipendra KM](https://github.com/danish703) <sub>&#64;danish703</sub> | **79** | 35 | <sub>Kathmandu Nepal</sub> |
-| 266 | [Surhid Amatya](https://github.com/surhidamatya) <sub>&#64;surhidamatya</sub> | **79** | 34 | <sub>Kathmandu, Nepal</sub> |
-| 267 | [Untitled Ebraj](https://github.com/ebraj) <sub>&#64;ebraj</sub> | **79** | 32 | <sub>Pokhara, Nepal</sub> |
-| 268 | [Arun Ghimire](https://github.com/arunism) <sub>&#64;arunism</sub> | **79** | 12 | <sub>Kathmandu, Nepal</sub> |
-| 269 | [Mr. Anish Chapagain](https://github.com/anishchapagain) <sub>&#64;anishchapagain</sub> | **78** | 132 | <sub>Kathmandu,Nepal</sub> |
+| 264 | [Dipendra KM](https://github.com/danish703) <sub>&#64;danish703</sub> | **79** | 35 | <sub>Kathmandu Nepal</sub> |
+| 265 | [Surhid Amatya](https://github.com/surhidamatya) <sub>&#64;surhidamatya</sub> | **79** | 34 | <sub>Kathmandu, Nepal</sub> |
+| 266 | [Untitled Ebraj](https://github.com/ebraj) <sub>&#64;ebraj</sub> | **79** | 32 | <sub>Pokhara, Nepal</sub> |
+| 267 | [Arun Ghimire](https://github.com/arunism) <sub>&#64;arunism</sub> | **79** | 12 | <sub>Kathmandu, Nepal</sub> |
+| 268 | [Mr. Anish Chapagain](https://github.com/anishchapagain) <sub>&#64;anishchapagain</sub> | **78** | 132 | <sub>Kathmandu,Nepal</sub> |
+| 269 | [Achyut Neupane](https://github.com/achyutkneupane) <sub>&#64;achyutkneupane</sub> | **78** | 99 | <sub>Dharan, Nepal</sub> |
 | 270 | [Safar Ligal](https://github.com/tnagorra) <sub>&#64;tnagorra</sub> | **78** | 19 | <sub>Nepal</sub> |
 | 271 | [Anuj Dhungana](https://github.com/edr3x) <sub>&#64;edr3x</sub> | **77** | 118 | <sub>Kathmandu, Nepal</sub> |
 | 272 | [Aatiz Ghimiré](https://github.com/aatizghimire) <sub>&#64;aatizghimire</sub> | **77** | 115 | <sub>Nepal</sub> |
@@ -1677,7 +1677,7 @@
 | Biratnagar | 7 | ▏ | #126 <a href="https://github.com/mi5t4n">&#64;mi5t4n</a> |
 | Bharatpur | 6 | ▏ | #94 <a href="https://github.com/chdepz-dev">&#64;chdepz-dev</a> |
 | Chitwan | 5 | ▏ | #108 <a href="https://github.com/prashantsubedii">&#64;prashantsubedii</a> |
-| Dharan | 5 | ▏ | #264 <a href="https://github.com/achyutkneupane">&#64;achyutkneupane</a> |
+| Dharan | 5 | ▏ | #269 <a href="https://github.com/achyutkneupane">&#64;achyutkneupane</a> |
 | Banepa | 4 | ▏ | #362 <a href="https://github.com/divyaswormakai">&#64;divyaswormakai</a> |
 | Birgunj | 3 | ▏ | #17 <a href="https://github.com/ritesh-chauhan0x1">&#64;ritesh-chauhan0x1</a> |
 

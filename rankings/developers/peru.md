@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 560</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 561</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/mitocode21"><img src="https://avatars.githubusercontent.com/u/13408490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitocode21"><b>MitoCode</b></a><br><sub>&#64;mitocode21</sub></td>
-<td align="right"><b>1,322</b></td>
+<td align="right"><b>1,321</b></td>
 <td align="right">39</td>
 <td><sub>Perú</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/JinSSJ3"><img src="https://avatars.githubusercontent.com/u/43678736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JinSSJ3"><b>Jin Jose Manuel</b></a><br><sub>&#64;JinSSJ3</sub></td>
-<td align="right"><b>1,043</b></td>
+<td align="right"><b>1,042</b></td>
 <td align="right">24</td>
 <td><sub>Perú</sub></td>
 </tr>
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/jorgemunozl"><img src="https://avatars.githubusercontent.com/u/133463267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgemunozl"><b>jorge-munoz-lar</b></a><br><sub>&#64;jorgemunozl</sub></td>
+<td align="right"><b>667</b></td>
+<td align="right">24</td>
+<td><sub>Lima, Peru</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/OmarUTEC"><img src="https://avatars.githubusercontent.com/u/91240794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarUTEC"><b>Om&#64;r</b></a><br><sub>&#64;OmarUTEC</sub></td>
 <td align="right"><b>664</b></td>
 <td align="right">103</td>
 <td><sub>Lima, Perú</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/jorgemunozl"><img src="https://avatars.githubusercontent.com/u/133463267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgemunozl"><b>jorge-munoz-lar</b></a><br><sub>&#64;jorgemunozl</sub></td>
-<td align="right"><b>661</b></td>
-<td align="right">24</td>
-<td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -735,7 +735,7 @@
 | 101 | [Martín Josemaría](https://github.com/zodiacfireworks) <sub>&#64;zodiacfireworks</sub> | **129** | 78 | <sub>Lima - Perú</sub> |
 | 102 | [Kevin Davila Benavides](https://github.com/kevindaviladev) <sub>&#64;kevindaviladev</sub> | **129** | 69 | <sub>Perú</sub> |
 | 103 | [Janet Porras](https://github.com/ljporras) <sub>&#64;ljporras</sub> | **129** | 20 | <sub>Lima, Peru</sub> |
-| 104 | [Brayan Cruces](https://github.com/brayancruces) <sub>&#64;brayancruces</sub> | **127** | 221 | <sub>Perú</sub> |
+| 104 | [Brayan Cruces](https://github.com/brayancruces) <sub>&#64;brayancruces</sub> | **125** | 221 | <sub>Perú</sub> |
 | 105 | [Roberto Andres Condezo Monge](https://github.com/andres-condezo) <sub>&#64;andres-condezo</sub> | **125** | 119 | <sub>Perú, Huancayo</sub> |
 | 106 | [Diego Matienzo](https://github.com/diegomc365) <sub>&#64;diegomc365</sub> | **125** | 13 | <sub>Lima-Perú</sub> |
 | 107 | [Jose Mascaro](https://github.com/JoseMascaros) <sub>&#64;JoseMascaros</sub> | **124** | 10 | <sub>Lima, Peru</sub> |

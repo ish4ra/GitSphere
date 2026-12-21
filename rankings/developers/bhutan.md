@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 790</sub> | <a href="../contributors/bhutan.md">🔥<br><sub>Contributors</sub><br><sub>🟢 321</sub></a> |
+| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 790</sub> | <a href="../contributors/bhutan.md">🔥<br><sub>Contributors</sub><br><sub>🟢 320</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -736,7 +736,7 @@
 | 102 | [Chimi Tshering](https://github.com/ChimTshering) <sub>&#64;ChimTshering</sub> | **5** | 15 | <sub>Bhutan</sub> |
 | 103 | [Tsheltrim Pemo](https://github.com/TsheltrimPemo04) <sub>&#64;TsheltrimPemo04</sub> | **5** | 14 | <sub>Thimphu, Bhutan</sub> |
 | 104 | [Darshan](https://github.com/deeKodar) <sub>&#64;deeKodar</sub> | **5** | 13 | <sub>Thimphu</sub> |
-| 105 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **5** | 12 | <sub>Kingdom of Bhutan</sub> |
+| 105 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **5** | 13 | <sub>Kingdom of Bhutan</sub> |
 | 106 | [Chador Wangchuk](https://github.com/wangchuk99) <sub>&#64;wangchuk99</sub> | **5** | 5 | <sub>Thimphu, Bhutan</sub> |
 | 107 | [Choki](https://github.com/choki-dorji) <sub>&#64;choki-dorji</sub> | **4** | 115 | <sub>Thimphu Bhutan</sub> |
 | 108 | [ThuktenSingye](https://github.com/ThuktenSingye) <sub>&#64;ThuktenSingye</sub> | **4** | 39 | <sub>Bhutan</sub> |

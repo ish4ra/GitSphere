@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Msandory"><img src="https://avatars.githubusercontent.com/u/82835777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Msandory"><b>Sandile Nkambule</b></a><br><sub>&#64;Msandory · 2 followers</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">106</td>
+<td align="right"><b>119</b></td>
+<td align="right">105</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

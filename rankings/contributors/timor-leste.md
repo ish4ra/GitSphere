@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/juliaomartins"><img src="https://avatars.githubusercontent.com/u/240831788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliaomartins"><b>Julião Martins</b></a><br><sub>&#64;juliaomartins · 3 followers</sub></td>
-<td align="right"><b>2,097</b></td>
-<td align="right">2,065</td>
+<td align="right"><b>2,114</b></td>
+<td align="right">2,082</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">1</td>

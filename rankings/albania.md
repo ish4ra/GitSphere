@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 524</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 526</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,24 +276,24 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/ytdlnis-packages"><b>deniscerri/ytdlnis-packages</b></a><br><sub>Builds and publishes packages used by YTDLnis</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">8</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/itsmaclol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsmaclol/oc-efi-maker"><b>itsmaclol/oc-efi-maker</b></a></td>
 <td align="right"><b>79</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/CityZenApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CityZenApp/AndroidApp"><b>CityZenApp/AndroidApp</b></a><br><sub>CityZen Android App, OpenStreetMap base-map</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">29</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/ytdlnis-packages"><b>deniscerri/ytdlnis-packages</b></a><br><sub>Builds and publishes packages used by YTDLnis</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">8</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -313,14 +313,14 @@
 <td align="right">42</td>
 <td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/youtube-autoupload-bot"><b>redianmarku/youtube-autoupload-bot</b></a><br><sub>This is a python/selenium script that can help you to upload videos in your youtube automatically.</sub></td>
 <td align="right"><b>72</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/fadion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadion/Bouncy"><b>fadion/Bouncy</b></a><br><sub>Map Elasticsearch results to Eloquent models</sub></td>
 <td align="right"><b>71</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/CONNXTA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CONNXTA/cloudsip.app"><b>CONNXTA/cloudsip.app</b></a><br><sub>Standalone browser-based WebRTC SIP softphone with multi-line calls, transfer, recording, contacts and call logs.</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">11</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/Korabi123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Korabi123/advanced-auth-guide-2024"><b>Korabi123/advanced-auth-guide-2024</b></a><br><sub>An advanced repo dedicated for authentication built with the most modern web techonologies.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/elisvathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elisvathi/tessera"><b>elisvathi/tessera</b></a></td>
 <td align="right"><b>28</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/klendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klendi/instagram-clone"><b>klendi/instagram-clone</b></a><br><sub>A instagram clone made in react-native</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/detjonmataj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/detjonmataj/Data-Structure-and-Algorithms-Visualization-in-VR"><b>detjonmataj/Data-Structure-and-Algorithms-Visualization-in-VR</b></a><br><sub>A virtual reality project that visualizes Data Structures and Algorithms for a better understanding. This project is bu…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/fadion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadion/ValidatorAssistant"><b>fadion/ValidatorAssistant</b></a> <sub>archived</sub><br><sub>Decouple validation from Laravel controllers with validation classes</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/licavalentin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/licavalentin/reddit-video-creator"><b>licavalentin/reddit-video-creator</b></a><br><sub>✨📼Create Reddit Videos with JavaScript📼✨</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/filma24-cli"><b>deniscerri/filma24-cli</b></a> <sub>archived</sub><br><sub>Download movies and tv series from filma24 using bash</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/redispade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redispade/device_xiaomi_markw_twrp"><b>redispade/device&#95;xiaomi&#95;markw&#95;twrp</b></a> <sub>archived</sub><br><sub>Treble twrp for xiaomi redmi 4 prime (markw)</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">8</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/nertilpoci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nertilpoci/VisualStudio-Output-Filter-Extension"><b>nertilpoci/VisualStudio-Output-Filter-Extension</b></a><br><sub>Provide new output windows which can be filtered by tags so you can debug on section of code at a time</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/theringsofsaturn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theringsofsaturn/data-structures-and-algorithms"><b>theringsofsaturn/data-structures-and-algorithms</b></a><br><sub>A collection of the most significant data structures and algorithm solutions, which I studied and practiced or most oft…</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -745,7 +745,7 @@
 | C++ | 2 | █ | 709 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
 | C | 2 | █ | 594 | #10 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
 | Swift | 2 | █ | 540 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
-| Java | 2 | █ | 115 | #38 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
+| Java | 2 | █ | 115 | #39 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
 | Makefile | 2 | █ | 79 | #60 <a href="https://github.com/redispade/device_xiaomi_grus-twrp">redispade/device&#95;xiaomi&#95;grus-twrp</a> |
 | Kotlin | 1 | ▌ | 12k | #1 <a href="https://github.com/deniscerri/ytdlnis">deniscerri/ytdlnis</a> |
 | Elixir | 1 | ▌ | 424 | #13 <a href="https://github.com/Zatvobor/tirexs">Zatvobor/tirexs</a> |
@@ -762,8 +762,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 25 stars; 150 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 26 stars; 150 attributed candidates are tracked.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

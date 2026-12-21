@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 529</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -270,14 +270,14 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/T4z4r"><img src="https://avatars.githubusercontent.com/u/121530115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T4z4r"><b>Baltazar Christian</b></a><br><sub>&#64;T4z4r</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">103</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/BaharaJr"><img src="https://avatars.githubusercontent.com/u/41388684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaharaJr"><b>Bennett Benedict</b></a><br><sub>&#64;BaharaJr</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">176</td>
 <td><sub>Dar Es Salaam, Tanzania</sub></td>
 </tr>
@@ -285,28 +285,28 @@
 <td align="right">38</td>
 <td><a href="https://github.com/Edwingudfriend"><img src="https://avatars.githubusercontent.com/u/1363934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edwingudfriend"><b>&#64;EdwinPNchia</b></a><br><sub>&#64;Edwingudfriend</sub></td>
 <td align="right"><b>129</b></td>
-<td align="right">152</td>
+<td align="right">153</td>
 <td><sub>Mbeya</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/EvilmaxSec"><img src="https://avatars.githubusercontent.com/u/190258466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvilmaxSec"><b>Evil-Maximum-Security</b></a><br><sub>&#64;EvilmaxSec</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">4</td>
+<td><sub>Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/Nyandago"><img src="https://avatars.githubusercontent.com/u/28263634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nyandago"><b>Paul Nyandago</b></a><br><sub>&#64;Nyandago</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">80</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/AuxGrep"><img src="https://avatars.githubusercontent.com/u/103135612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AuxGrep"><b>AuxGrep</b></a><br><sub>&#64;AuxGrep</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">44</td>
-<td><sub>Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/EvilmaxSec"><img src="https://avatars.githubusercontent.com/u/190258466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvilmaxSec"><b>Evil-Maximum-Security</b></a><br><sub>&#64;EvilmaxSec</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">4</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,849 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 4 of 145 in round 1.
+- **Location discovery:** term 7 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

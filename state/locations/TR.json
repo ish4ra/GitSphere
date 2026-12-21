@@ -6,9 +6,9 @@
 "terms": {"count":169,"fingerprint":"169:d24ede8c"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Türkiye","kind":"users","queue":[{"metric":[4,4],"created":null,"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T18:18:04.976Z","stats":{"splits":30,"leaves":28,"pages":130}},
+"active": {"term":"Türkiye","kind":"users","queue":[{"metric":[3,3],"created":["2017-05-06T09:09:03Z","2026-12-10T18:18:04Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[3,3],"created":["2007-10-01T00:00:00Z","2017-05-06T09:09:02Z"],"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T18:18:04.976Z","stats":{"splits":31,"leaves":29,"pages":135}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":160,"pages":130,"accounts":5323},
+"stats": {"requests":166,"pages":135,"accounts":5532},
 "updatedAt": "2026-12-10T18:18:04.976Z"
 }

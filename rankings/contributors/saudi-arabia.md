@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 544</sub> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 545</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>544</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;347k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>545</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;347k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SA.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–544
+### Ranks 101–545
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–544</b></summary>
+<summary><b>Ranks 501–545</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1387,13 +1387,14 @@
 | 535 | [Lucas](https://github.com/l3op) <sub>&#64;l3op</sub> | **1** | 0 | 0 | 0 | 0 |
 | 536 | [Hatim Alqiamh](https://github.com/HatimAbdullah) <sub>&#64;HatimAbdullah</sub> | **1** | 0 | 0 | 0 | 0 |
 | 537 | [hnouh](https://github.com/hnouh) <sub>&#64;hnouh</sub> | **1** | 0 | 0 | 0 | 0 |
-| 538 | [Roman Ashehri](https://github.com/aadshalshihry) <sub>&#64;aadshalshihry</sub> | **1** | 0 | 0 | 0 | 0 |
-| 539 | [Abdulhamid Alelaiyan](https://github.com/AbdulhamidAlelaiyan) <sub>&#64;AbdulhamidAlelaiyan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 540 | [Hussian Al-Shaer](https://github.com/huss2012) <sub>&#64;huss2012</sub> | **1** | 0 | 0 | 0 | 0 |
-| 541 | [RafiqSultan](https://github.com/RafiqSultan) <sub>&#64;RafiqSultan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 542 | [Esam Mohammed Hajouk](https://github.com/arabdev) <sub>&#64;arabdev</sub> | **1** | 0 | 0 | 0 | 1 |
-| 543 | [ayob9956](https://github.com/ayob9956) <sub>&#64;ayob9956</sub> | **1** | 0 | 0 | 0 | 0 |
-| 544 | [Raje Alharthi](https://github.com/rajika111) <sub>&#64;rajika111</sub> | **1** | 0 | 0 | 0 | 0 |
+| 538 | [Mohammed Alsanad](https://github.com/mohammedsanad) <sub>&#64;mohammedsanad</sub> | **1** | 0 | 0 | 0 | 0 |
+| 539 | [Roman Ashehri](https://github.com/aadshalshihry) <sub>&#64;aadshalshihry</sub> | **1** | 0 | 0 | 0 | 0 |
+| 540 | [Abdulhamid Alelaiyan](https://github.com/AbdulhamidAlelaiyan) <sub>&#64;AbdulhamidAlelaiyan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 541 | [Hussian Al-Shaer](https://github.com/huss2012) <sub>&#64;huss2012</sub> | **1** | 0 | 0 | 0 | 0 |
+| 542 | [RafiqSultan](https://github.com/RafiqSultan) <sub>&#64;RafiqSultan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 543 | [Esam Mohammed Hajouk](https://github.com/arabdev) <sub>&#64;arabdev</sub> | **1** | 0 | 0 | 0 | 1 |
+| 544 | [ayob9956](https://github.com/ayob9956) <sub>&#64;ayob9956</sub> | **1** | 0 | 0 | 0 | 0 |
+| 545 | [Raje Alharthi](https://github.com/rajika111) <sub>&#64;rajika111</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1457,7 +1458,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 702 of 2,076 discovered developers (1,374 awaiting measurement).
+- **Measured:** 704 of 2,076 discovered developers (1,372 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 141 in round 1.

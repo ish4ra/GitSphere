@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 529</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 528</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,58 +248,58 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/fredkrudger"><img src="https://avatars.githubusercontent.com/u/15826553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredkrudger"><b>Freddie</b></a><br><sub>&#64;fredkrudger</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">21</td>
+<td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/FranyerRangel"><img src="https://avatars.githubusercontent.com/u/34946344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranyerRangel"><b>Franyer Rangel</b></a><br><sub>&#64;FranyerRangel</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">20</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
+<td><a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxsteeel"><b>Max</b></a><br><sub>&#64;maxsteeel</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">32</td>
+<td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/ch1nux"><img src="https://avatars.githubusercontent.com/u/8890124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ch1nux"><b>El Aguacate 🥑</b></a><br><sub>&#64;ch1nux</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">71</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
-<td><a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxsteeel"><b>Max</b></a><br><sub>&#64;maxsteeel</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">31</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/MoralesMortales"><img src="https://avatars.githubusercontent.com/u/136841984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoralesMortales"><b>Carlos Morales</b></a><br><sub>&#64;MoralesMortales</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">37</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/ernestomedinam"><img src="https://avatars.githubusercontent.com/u/28765343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ernestomedinam"><b>Ernesto Medina</b></a><br><sub>&#64;ernestomedinam</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">101</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/fcoagz"><img src="https://avatars.githubusercontent.com/u/103836660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcoagz"><b>Francisco Griman</b></a><br><sub>&#64;fcoagz</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">34</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/joenpaco"><img src="https://avatars.githubusercontent.com/u/14839666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joenpaco"><b>Jose Parico</b></a><br><sub>&#64;joenpaco</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">31</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/fredkrudger"><img src="https://avatars.githubusercontent.com/u/15826553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredkrudger"><b>Freddie</b></a><br><sub>&#64;fredkrudger</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">21</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,205 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,209 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

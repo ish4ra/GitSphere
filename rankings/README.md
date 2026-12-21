@@ -75,7 +75,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 22 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 100 | 7.3k | <sub>DivinPrince/quickinbox · ★ 445</sub> |
 | 23 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 100 | 5.6k | <sub>DandelionSprout/adfilt · ★ 2.3k</sub> |
 | 24 | 🇳🇦 [Namibia](./namibia.md) | 🟡 100 | 4.3k | <sub>dolotech/ebook · ★ 2.1k</sub> |
-| 25 | 🇸🇴 [Somalia](./somalia.md) | 🟡 100 | 3.6k | <sub>Cabdulahi/pish · ★ 263</sub> |
+| 25 | 🇸🇴 [Somalia](./somalia.md) | 🟡 100 | 3.7k | <sub>Cabdulahi/pish · ★ 263</sub> |
 | 26 | 🇱🇾 [Libya](./libya.md) | 🟡 100 | 3.6k | <sub>mohn93/AdvancedPageControl · ★ 667</sub> |
 | 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 100 | 3.5k | <sub>finlandhl/kali-ios · ★ 493</sub> |
 | 28 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟡 100 | 3.5k | <sub>Yonaba/Jumper · ★ 655</sub> |

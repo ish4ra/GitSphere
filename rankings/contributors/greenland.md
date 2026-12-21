@@ -125,6 +125,15 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/Mango-pomelo-sago"><img src="https://avatars.githubusercontent.com/u/231398346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mango-pomelo-sago"><b>Mango-pomelo-sago</b></a><br><sub>&#64;Mango-pomelo-sago · 1 followers</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">81</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/FandyHanz"><img src="https://avatars.githubusercontent.com/u/144306680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FandyHanz"><b>General Tenzen Yamauchi</b></a><br><sub>&#64;FandyHanz · 74 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">86</td>
@@ -133,31 +142,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Mango-pomelo-sago"><img src="https://avatars.githubusercontent.com/u/231398346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mango-pomelo-sago"><b>Mango-pomelo-sago</b></a><br><sub>&#64;Mango-pomelo-sago · 1 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">74</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">14</td>
-<td><a href="https://github.com/adarshdev2"><img src="https://avatars.githubusercontent.com/u/115486472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adarshdev2"><b>ADARSH</b></a><br><sub>&#64;adarshdev2 · 5 followers</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">81</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/PennyHow"><img src="https://avatars.githubusercontent.com/u/28731816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PennyHow"><b>Penny How</b></a><br><sub>&#64;PennyHow · 56 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">60</td>
 <td align="right">11</td>
 <td align="right">7</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/adarshdev2"><img src="https://avatars.githubusercontent.com/u/115486472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adarshdev2"><b>ADARSH</b></a><br><sub>&#64;adarshdev2 · 5 followers</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">63</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -509,9 +509,9 @@
 | 5 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **25** | #8 |
 | 6 | [Brede Jørgensen](https://github.com/MiniScoob) <sub>&#64;MiniScoob</sub> | **17** | #22 |
 | 7 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **11** | #7 |
-| 8 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **11** | #15 |
+| 8 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **11** | #14 |
 | 9 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **9** | #9 |
-| 10 | [Mango-pomelo-sago](https://github.com/Mango-pomelo-sago) <sub>&#64;Mango-pomelo-sago</sub> | **9** | #13 |
+| 10 | [Mango-pomelo-sago](https://github.com/Mango-pomelo-sago) <sub>&#64;Mango-pomelo-sago</sub> | **9** | #12 |
 
 </details>
 
@@ -521,7 +521,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **60** | #1 |
-| 🥈 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **7** | #15 |
+| 🥈 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **7** | #14 |
 | 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **2** | #6 |
 | 4 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **1** | #8 |
 
@@ -541,7 +541,7 @@
 | 7 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **2** | #7 |
 | 8 | [Filze](https://github.com/filzehoka) <sub>&#64;filzehoka</sub> | **1** | #2 |
 | 9 | [ibdj](https://github.com/ibdj) <sub>&#64;ibdj</sub> | **1** | #3 |
-| 10 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **1** | #15 |
+| 10 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **1** | #14 |
 
 </details>
 

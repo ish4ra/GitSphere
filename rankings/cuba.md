@@ -479,248 +479,248 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/acanive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acanive/TL-WN722N"><b>acanive/TL-WN722N</b></a><br><sub>TP-LINK TL-WN722N-V1 (Atheros AR9271) Kext (Driver/Controller/Kernel Extension) for macOS</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">4</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><img src="https://github.com/apiad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apiad/illiterate"><b>apiad/illiterate</b></a> <sub>archived</sub><br><sub>Unobtrusive literate programming experience for pragmatists</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">3</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/daxslab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daxslab/fotorecarga"><b>daxslab/fotorecarga</b></a><br><sub>Recargue fácilmente su saldo móvil desde cupones de ETECSA</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/yhdelgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yhdelgado/django-notifications-rest"><b>yhdelgado/django-notifications-rest</b></a><br><sub>django-notifications-rest provides rest endpoints for django-notifications-hq.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/SJopez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SJopez/Apocalypse-Event-Manager"><b>SJopez/Apocalypse-Event-Manager</b></a><br><sub>Primer Proyecto de Programación de Ciencia de la Computación</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/ObisoftDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ObisoftDev/tguploaderpro"><b>ObisoftDev/tguploaderpro</b></a><br><sub>Descargador gratis de contenido desde internet a hacia moodles , nexcloud</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/yeikel16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeikel16/ir_sensor_plugin"><b>yeikel16/ir&#95;sensor&#95;plugin</b></a><br><sub>This plugin allows Flutter applications to make use of the Infrared Sensor.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">11</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Hect0rius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hect0rius/TorrentBits"><b>Hect0rius/TorrentBits</b></a><br><sub>The Original Tracker with mysql updates and security fixes for 2019.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/apiad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apiad/animeflv-downloader"><b>apiad/animeflv-downloader</b></a> <sub>archived</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/oneohthree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oneohthree/sudo-jekyll"><b>oneohthree/sudo-jekyll</b></a><br><sub>Very minimal Jekyll theme for personal blogs</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/daxslab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daxslab/enzona-sdk-php"><b>daxslab/enzona-sdk-php</b></a><br><sub>Unofficial PHP SDK for EnZona</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/ObisoftDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ObisoftDev/pyobigram"><b>ObisoftDev/pyobigram</b></a><br><sub>Python 3 library for telegram bots</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/SJopez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SJopez/Yu-Gi-Oh-Codeforces-Stats"><b>SJopez/Yu-Gi-Oh-Codeforces-Stats</b></a><br><sub>Web application that converts your Codeforces user into a Yu-Gi-Oh! card based on your problem-solving skills</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/stdevPavelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stdevPavelmc/ft817"><b>stdevPavelmc/ft817</b></a><br><sub>Improved Arduino CAT library for the Yaesu FT817</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/blacknoize404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blacknoize404/MiniJWS"><b>blacknoize404/MiniJWS</b></a><br><sub>A lightweight modular and native Java HTTP server framework built from scratch.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/kevsantamaria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevsantamaria/mango-dotfiles"><b>kevsantamaria/mango-dotfiles</b></a><br><sub>My personal Arch-based dots for MangoWM</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/yudivian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yudivian/fuzzython"><b>yudivian/fuzzython</b></a><br><sub>Fuzzy Logic and Fuzzy Inference Python 3 Library</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/ml"><b>matcom/ml</b></a> <sub>archived</sub><br><sub>Base machine learning image and environment.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><img src="https://github.com/fluttercuba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluttercuba/apklis-payment-checker-flutter"><b>fluttercuba/apklis-payment-checker-flutter</b></a><br><sub>Plugin de Flutter para el chequeo de pagos de Apklis</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/matcom.github.io"><b>matcom/matcom.github.io</b></a><br><sub>Información general sobre la Facultad de Matemática y Computación de la Universidad de La Habana</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ricar2ce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricar2ce/yii2-material-theme"><b>ricar2ce/yii2-material-theme</b></a><br><sub>Material Theme for Yii2</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/cuba-weather.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cuba-weather/cuba-weather-python"><b>cuba-weather/cuba-weather-python</b></a><br><sub>Application programming interface of the Cuba Weather project implemented in Python</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/gia-uh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gia-uh/automl-survey"><b>gia-uh/automl-survey</b></a> <sub>archived</sub><br><sub>An (in-progress) AutoML survey focusing on practical systems.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Hect0rius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hect0rius/GFWL-Offline-Method-Install"><b>Hect0rius/GFWL-Offline-Method-Install</b></a><br><sub>Games For Windows Live Final (Original) Offline Install Method as install cannot download the files from ms as some whe…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/victorovento-zz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/victorovento-zz/gestion-aeropuertos"><b>victorovento-zz/gestion-aeropuertos</b></a><br><sub>Proyecto de Curso de Estructura de Datos, Base de Datos e Ingenieria de Software, 2do Año - 1er Semestre</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/alexfdezsauco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexfdezsauco/Nothing.Nauta"><b>alexfdezsauco/Nothing.Nauta</b></a><br><sub>The ultimate dotnet API to manage ETECSA nauta sessions</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/DarkHater01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarkHater01/slopbench"><b>DarkHater01/slopbench</b></a><br><sub>Measures how much code LLM agents waste. 5 tasks, sandboxed, weekly snapshots, contestable references.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/reiarseni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reiarseni/youtube-cookies-exporter"><b>reiarseni/youtube-cookies-exporter</b></a><br><sub>YouTube Cookies Exporter is a Chrome extension that exports cookies from youtube.com for use with external tools like y…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/daxslab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daxslab/es_wifi_etecsa"><b>daxslab/es&#95;wifi&#95;etecsa</b></a><br><sub>Aplicación para Android que advierte cuando un usuario se ha conectado a una red pública de etecsa sospechosa</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/apiad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apiad/pydock"><b>apiad/pydock</b></a> <sub>archived</sub><br><sub>A Python environment management tool based on Docker</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/rodnye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodnye/codepicker"><b>rodnye/codepicker</b></a><br><sub>👌🏻 Pick code into Markdown. Apply Markdown to code. Built for LLMs and quick backups.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/SJopez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SJopez/Chaos-Viewer"><b>SJopez/Chaos-Viewer</b></a><br><sub>Interactive fractal explorer for Android — real-time rendering, advanced coloring, and a Newton fractal calculator buil…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/artechedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artechedi/FreeRTOS-lwIP-Vivado-2016"><b>artechedi/FreeRTOS-lwIP-Vivado-2016</b></a><br><sub>FreeRTOS/lwIP (XAPP1026) for Xilinx Zynq devices using Vivado 2016.1. This port is compatible with Xilinx Vivado 2016.1…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/metaheuristics"><b>matcom/metaheuristics</b></a> <sub>archived</sub><br><sub>A crash course on metaheuristics, graduate level</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/rodnye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodnye/kodekloud.inspector"><b>rodnye/kodekloud.inspector</b></a><br><sub>Inspector for all KodeKloud courses compiled in markdown</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/melisapo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melisapo/pixel-avatar-api"><b>melisapo/pixel-avatar-api</b></a><br><sub>Generador de avatares estilo pixel-art &lt;𝟑 .ᐟ</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -734,11 +734,11 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 27 | ████████ | 1.1k | #4 <a href="https://github.com/gia-uh/autogoal">gia-uh/autogoal</a> |
 | Shell | 8 | ██▍ | 313 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
+| JavaScript | 7 | ██▏ | 196 | #28 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
 | TypeScript | 7 | ██▏ | 195 | #24 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
-| C++ | 6 | █▊ | 808 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
 | No language detected | 6 | █▊ | 428 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
-| JavaScript | 6 | █▊ | 181 | #28 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
 | Dart | 6 | █▊ | 180 | #25 <a href="https://github.com/todo-devs/todo_v1">todo-devs/todo&#95;v1</a> |
+| C++ | 5 | █▌ | 788 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
 | Rust | 5 | █▌ | 581 | #3 <a href="https://github.com/sdleffler/tarpit-rs">sdleffler/tarpit-rs</a> |
 | C# | 5 | █▌ | 183 | #11 <a href="https://github.com/matcom/programming">matcom/programming</a> |
 | Java | 5 | █▌ | 139 | #19 <a href="https://github.com/thunderbit/thunderbit">thunderbit/thunderbit</a> |
@@ -750,8 +750,8 @@
 | C | 2 | ▋ | 41 | #51 <a href="https://github.com/plinkr/Wild9Recomp">plinkr/Wild9Recomp</a> |
 | Arduino | 1 | ▎ | 34 | #39 <a href="https://github.com/pavelmc/arduino-arcs">pavelmc/arduino-arcs</a> |
 | Pascal | 1 | ▎ | 20 | #65 <a href="https://github.com/merchise/fortaleza">merchise/fortaleza</a> |
-| SCSS | 1 | ▎ | 16 | #86 <a href="https://github.com/ricar2ce/yii2-material-theme">ricar2ce/yii2-material-theme</a> |
-| Jupyter Notebook | 1 | ▎ | 15 | #99 <a href="https://github.com/matcom/metaheuristics">matcom/metaheuristics</a> |
+| SCSS | 1 | ▎ | 16 | #85 <a href="https://github.com/ricar2ce/yii2-material-theme">ricar2ce/yii2-material-theme</a> |
+| Jupyter Notebook | 1 | ▎ | 15 | #98 <a href="https://github.com/matcom/metaheuristics">matcom/metaheuristics</a> |
 
 </details>
 
@@ -760,7 +760,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 15 stars; 149 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 44 of 90 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

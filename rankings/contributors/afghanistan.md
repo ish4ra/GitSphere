@@ -1135,9 +1135,9 @@
 | 291 | [Soghra Azizi](https://github.com/soghar-azizi) <sub>&#64;soghar-azizi</sub> | **48** | 32 | 1 | 0 | 0 |
 | 292 | [Mohammad](https://github.com/MohammadAzimi-11) <sub>&#64;MohammadAzimi-11</sub> | **48** | 27 | 3 | 0 | 0 |
 | 293 | [Mastoora Turkmen](https://github.com/MastooraTurkmen) <sub>&#64;MastooraTurkmen</sub> | **46** | 44 | 0 | 0 | 0 |
-| 294 | [Mahfoza](https://github.com/mahfoza-sultani) <sub>&#64;mahfoza-sultani</sub> | **46** | 37 | 3 | 0 | 2 |
-| 295 | [Firooz Ahmad Mohammadi](https://github.com/FiroozMohammadi) <sub>&#64;FiroozMohammadi</sub> | **46** | 36 | 0 | 0 | 0 |
-| 296 | [Shabeer Ahmad Ahsas](https://github.com/ahsas257-glitc) <sub>&#64;ahsas257-glitc</sub> | **45** | 42 | 0 | 0 | 0 |
+| 294 | [Shabeer Ahmad Ahsas](https://github.com/ahsas257-glitc) <sub>&#64;ahsas257-glitc</sub> | **46** | 43 | 0 | 0 | 0 |
+| 295 | [Mahfoza](https://github.com/mahfoza-sultani) <sub>&#64;mahfoza-sultani</sub> | **46** | 37 | 3 | 0 | 2 |
+| 296 | [Firooz Ahmad Mohammadi](https://github.com/FiroozMohammadi) <sub>&#64;FiroozMohammadi</sub> | **46** | 36 | 0 | 0 | 0 |
 | 297 | [Aman Ayoub](https://github.com/AmanAyoub) <sub>&#64;AmanAyoub</sub> | **45** | 38 | 0 | 0 | 0 |
 | 298 | [Farid Ahmad Sultani](https://github.com/almas86) <sub>&#64;almas86</sub> | **45** | 0 | 0 | 0 | 0 |
 | 299 | [Hadi Ahmadi](https://github.com/TheHadiAhmadi) <sub>&#64;TheHadiAhmadi</sub> | **44** | 36 | 1 | 0 | 1 |
@@ -1506,10 +1506,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 808 of 1,878 discovered developers (1,070 awaiting measurement).
+- **Measured:** 810 of 1,893 discovered developers (1,083 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 23 of 171 in round 1.
+- **Location discovery:** term 25 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

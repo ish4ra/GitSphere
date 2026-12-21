@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 758</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/alexedwards"><img src="https://avatars.githubusercontent.com/u/228149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexedwards"><b>Alex Edwards</b></a><br><sub>&#64;alexedwards</sub></td>
-<td align="right"><b>2,021</b></td>
+<td align="right"><b>2,022</b></td>
 <td align="right">11</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/cliffordwolf"><img src="https://avatars.githubusercontent.com/u/619764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliffordwolf"><b>Claire Wolf</b></a><br><sub>&#64;cliffordwolf</sub></td>
-<td align="right"><b>1,145</b></td>
+<td align="right"><b>1,144</b></td>
 <td align="right">16</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/rooootdev"><img src="https://avatars.githubusercontent.com/u/103732419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rooootdev"><b>roooot</b></a><br><sub>&#64;rooootdev</sub></td>
-<td align="right"><b>577</b></td>
+<td align="right"><b>578</b></td>
 <td align="right">20</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -1037,22 +1037,22 @@
 | 395 | [Markus Hennerbichler](https://github.com/HennerM) <sub>&#64;HennerM</sub> | **133** | 42 | <sub>Austria</sub> |
 | 396 | [Christof Ressi](https://github.com/Spacechild1) <sub>&#64;Spacechild1</sub> | **133** | 28 | <sub>Austria</sub> |
 | 397 | [Ricki Hirner](https://github.com/rfc2822) <sub>&#64;rfc2822</sub> | **133** | 6 | <sub>Bad Vöslau / Vienna 🇦🇹 🇪🇺</sub> |
-| 398 | [Florian Bischof](https://github.com/Falke-Design) <sub>&#64;Falke-Design</sub> | **132** | 45 | <sub>Austria, Vorarlberg</sub> |
-| 399 | [Luca Forstner](https://github.com/lforst) <sub>&#64;lforst</sub> | **132** | 36 | <sub>Vienna, Austria</sub> |
-| 400 | [Moritz Lipp](https://github.com/mlq) <sub>&#64;mlq</sub> | **132** | 31 | <sub>Graz, Austria</sub> |
-| 401 | [Andreas Willich](https://github.com/SabotageAndi) <sub>&#64;SabotageAndi</sub> | **131** | 117 | <sub>Vienna, Austria</sub> |
+| 398 | [Luca Forstner](https://github.com/lforst) <sub>&#64;lforst</sub> | **132** | 36 | <sub>Vienna, Austria</sub> |
+| 399 | [Moritz Lipp](https://github.com/mlq) <sub>&#64;mlq</sub> | **132** | 31 | <sub>Graz, Austria</sub> |
+| 400 | [Andreas Willich](https://github.com/SabotageAndi) <sub>&#64;SabotageAndi</sub> | **131** | 117 | <sub>Vienna, Austria</sub> |
+| 401 | [Florian Bischof](https://github.com/Falke-Design) <sub>&#64;Falke-Design</sub> | **131** | 45 | <sub>Austria, Vorarlberg</sub> |
 | 402 | [Chuyan Zhang](https://github.com/comradez) <sub>&#64;comradez</sub> | **131** | 43 | <sub>Vienna, Austria</sub> |
 | 403 | [Thomas Pointhuber](https://github.com/pointhi) <sub>&#64;pointhi</sub> | **130** | 83 | <sub>Austria</sub> |
-| 404 | [Alexander Sandberg](https://github.com/alexandersandberg) <sub>&#64;alexandersandberg</sub> | **130** | 36 | <sub>Austria (Remote)</sub> |
-| 405 | [Daniel Kuschny](https://github.com/Danielku15) <sub>&#64;Danielku15</sub> | **129** | 93 | <sub>Austria</sub> |
-| 406 | [Luka Mirosevic](https://github.com/lmirosevic) <sub>&#64;lmirosevic</sub> | **129** | 91 | <sub>Vienna, Austria</sub> |
-| 407 | [Saba Madadi](https://github.com/sabamadadi) <sub>&#64;sabamadadi</sub> | **129** | 73 | <sub>Vienna, Austria</sub> |
-| 408 | [Christoph Fröhlich](https://github.com/christophfroehlich) <sub>&#64;christophfroehlich</sub> | **129** | 71 | <sub>Vienna</sub> |
-| 409 | [Tamás Szabó](https://github.com/szabta89) <sub>&#64;szabta89</sub> | **129** | 24 | <sub>Austria</sub> |
-| 410 | [Till Kamppeter](https://github.com/tillkamppeter) <sub>&#64;tillkamppeter</sub> | **129** | 19 | <sub>Vienna, Austria</sub> |
-| 411 | [Lisi Linhart](https://github.com/lisilinhart) <sub>&#64;lisilinhart</sub> | **129** | 11 | <sub>Salzburg</sub> |
-| 412 | [Francesco Gringl-Novy](https://github.com/mydea) <sub>&#64;mydea</sub> | **128** | 151 | <sub>Vienna, Austria</sub> |
-| 413 | [Patrick](https://github.com/guybrush) <sub>&#64;guybrush</sub> | **128** | 108 | <sub>Austria</sub> |
+| 404 | [Christoph Fröhlich](https://github.com/christophfroehlich) <sub>&#64;christophfroehlich</sub> | **130** | 71 | <sub>Vienna</sub> |
+| 405 | [Alexander Sandberg](https://github.com/alexandersandberg) <sub>&#64;alexandersandberg</sub> | **130** | 36 | <sub>Austria (Remote)</sub> |
+| 406 | [Patrick](https://github.com/guybrush) <sub>&#64;guybrush</sub> | **129** | 108 | <sub>Austria</sub> |
+| 407 | [Daniel Kuschny](https://github.com/Danielku15) <sub>&#64;Danielku15</sub> | **129** | 93 | <sub>Austria</sub> |
+| 408 | [Luka Mirosevic](https://github.com/lmirosevic) <sub>&#64;lmirosevic</sub> | **129** | 91 | <sub>Vienna, Austria</sub> |
+| 409 | [Saba Madadi](https://github.com/sabamadadi) <sub>&#64;sabamadadi</sub> | **129** | 73 | <sub>Vienna, Austria</sub> |
+| 410 | [Tamás Szabó](https://github.com/szabta89) <sub>&#64;szabta89</sub> | **129** | 24 | <sub>Austria</sub> |
+| 411 | [Till Kamppeter](https://github.com/tillkamppeter) <sub>&#64;tillkamppeter</sub> | **129** | 19 | <sub>Vienna, Austria</sub> |
+| 412 | [Lisi Linhart](https://github.com/lisilinhart) <sub>&#64;lisilinhart</sub> | **129** | 11 | <sub>Salzburg</sub> |
+| 413 | [Francesco Gringl-Novy](https://github.com/mydea) <sub>&#64;mydea</sub> | **128** | 151 | <sub>Vienna, Austria</sub> |
 | 414 | [Xaver Kapeller](https://github.com/xaverkapeller) <sub>&#64;xaverkapeller</sub> | **128** | 31 | <sub>Austria</sub> |
 | 415 | [Eric Johnson](https://github.com/ericjohnson) <sub>&#64;ericjohnson</sub> | **128** | 5 | <sub>Vienna, Austria</sub> |
 | 416 | [David Schmitt](https://github.com/DavidS) <sub>&#64;DavidS</sub> | **126** | 396 | <sub>Vienna, Austria</sub> |
@@ -1290,7 +1290,7 @@
 | 640 | [Florian Enner](https://github.com/ennerf) <sub>&#64;ennerf</sub> | **82** | 36 | <sub>Salzburg, Austria</sub> |
 | 641 | [Lorenz Nimmervoll](https://github.com/NimmLor) <sub>&#64;NimmLor</sub> | **82** | 24 | <sub>Linz, Austria</sub> |
 | 642 | [seclorum](https://github.com/seclorum) <sub>&#64;seclorum</sub> | **81** | 159 | <sub>Vienna, Austria</sub> |
-| 643 | [Mario Lang](https://github.com/mlang) <sub>&#64;mlang</sub> | **81** | 143 | <sub>Graz, Austria</sub> |
+| 643 | [Mario Lang](https://github.com/mlang) <sub>&#64;mlang</sub> | **81** | 144 | <sub>Graz, Austria</sub> |
 | 644 | [Rafael Cordones](https://github.com/rafacm) <sub>&#64;rafacm</sub> | **81** | 126 | <sub>Vienna, Austria</sub> |
 | 645 | [Roman Hutterer](https://github.com/roman204) <sub>&#64;roman204</sub> | **81** | 102 | <sub>Linz, Austria</sub> |
 | 646 | [J0J0 Todos](https://github.com/JOJ0) <sub>&#64;JOJ0</sub> | **81** | 66 | <sub>Vienna</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,182 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,214 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

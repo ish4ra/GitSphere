@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Gnzikoune"><img src="https://avatars.githubusercontent.com/u/100915453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gnzikoune"><b>Gildas Nzikouné</b></a><br><sub>&#64;Gnzikoune · 2 followers</sub></td>
-<td align="right"><b>645</b></td>
-<td align="right">487</td>
+<td align="right"><b>651</b></td>
+<td align="right">492</td>
 <td align="right">100</td>
 <td align="right">17</td>
 <td align="right">26</td>
@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/EbenEzer-MOMBO"><img src="https://avatars.githubusercontent.com/u/120035192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EbenEzer-MOMBO"><b>MOMBO Eben</b></a><br><sub>&#64;EbenEzer-MOMBO · 11 followers</sub></td>
-<td align="right"><b>606</b></td>
-<td align="right">487</td>
-<td align="right">107</td>
+<td align="right"><b>616</b></td>
+<td align="right">494</td>
+<td align="right">110</td>
 <td align="right">2</td>
 <td align="right">0</td>
 </tr>
@@ -1017,8 +1017,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mr. ROBOT](https://github.com/Ggboykxz) <sub>&#64;Ggboykxz</sub> | **1,470** | #1 |
-| 🥈 | [Sevan Kedesh IKISSA PENDY](https://github.com/Kedesh11) <sub>&#64;Kedesh11</sub> | **109** | #7 |
-| 🥉 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **107** | #5 |
+| 🥈 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **110** | #5 |
+| 🥉 | [Sevan Kedesh IKISSA PENDY](https://github.com/Kedesh11) <sub>&#64;Kedesh11</sub> | **109** | #7 |
 | 4 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **100** | #4 |
 | 5 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **69** | #19 |
 | 6 | [M.G.N CodeWave](https://github.com/mgncodewave) <sub>&#64;mgncodewave</sub> | **56** | #20 |

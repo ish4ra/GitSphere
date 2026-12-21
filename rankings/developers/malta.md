@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 477</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 478</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -815,7 +815,7 @@
 | 181 | [Daniele Gravina](https://github.com/DanieleGravina) <sub>&#64;DanieleGravina</sub> | **18** | 11 | <sub>Malta</sub> |
 | 182 | [Robert Abela](https://github.com/robert-abela) <sub>&#64;robert-abela</sub> | **18** | 10 | <sub>Malta</sub> |
 | 183 | [Luke Collins](https://github.com/drmenguin) <sub>&#64;drmenguin</sub> | **18** | 9 | <sub>Malta</sub> |
-| 184 | [Benjie Gatt](https://github.com/benjie332) <sub>&#64;benjie332</sub> | **18** | 8 | <sub>Malta</sub> |
+| 184 | [Benjie Gatt](https://github.com/benjie332) <sub>&#64;benjie332</sub> | **18** | 7 | <sub>Malta</sub> |
 | 185 | [Isaac Sixtus Chizaram](https://github.com/isaaczara) <sub>&#64;isaaczara</sub> | **18** | 7 | <sub>Malta</sub> |
 | 186 | [Suraj Auwal](https://github.com/siradji) <sub>&#64;siradji</sub> | **17** | 80 | <sub>Malta</sub> |
 | 187 | [Jacques Vella Critien](https://github.com/jacquesvcritien) <sub>&#64;jacquesvcritien</sub> | **17** | 41 | <sub>Malta</sub> |

@@ -857,7 +857,7 @@
 | 223 | [ahmed eminou](https://github.com/ouldeminou) <sub>&#64;ouldeminou</sub> | **2** | 0 | <sub>nouakchott - mauritania</sub> |
 | 224 | [عبدو ترهانين](https://github.com/Z1X1C3V3R86UTHG) <sub>&#64;Z1X1C3V3R86UTHG</sub> | **2** | 0 | <sub>موريتانيا</sub> |
 | 225 | [iam&#95;mamadou](https://github.com/justmamadou) <sub>&#64;justmamadou</sub> | **1** | 79 | <sub>Mauritania, Nouakchott</sub> |
-| 226 | [Abdallahi Nah](https://github.com/Abdallahi-Nah) <sub>&#64;Abdallahi-Nah</sub> | **1** | 43 | <sub>ZR 120, Nouakchott, Mauritanie</sub> |
+| 226 | [Abdallahi Nah](https://github.com/Abdallahi-Nah) <sub>&#64;Abdallahi-Nah</sub> | **1** | 44 | <sub>ZR 120, Nouakchott, Mauritanie</sub> |
 | 227 | [Dems](https://github.com/Edyl07) <sub>&#64;Edyl07</sub> | **1** | 34 | <sub>Av. Moktar Ould Daddah, Nouakch…</sub> |
 | 228 | [Mohamed Lehbib Youba Taleb Ethmane](https://github.com/lehbib2013) <sub>&#64;lehbib2013</sub> | **1** | 27 | <sub>Nouakchott</sub> |
 | 229 | [mariem teslem housseynou ebeid](https://github.com/23068577) <sub>&#64;23068577</sub> | **1** | 26 | <sub>mauritanie</sub> |

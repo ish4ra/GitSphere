@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,10 +27,10 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Yacine-ai-tech"><img src="https://avatars.githubusercontent.com/u/146183381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yacine-ai-tech"><b>Seybou Siddo Yacine</b></a><br><sub>&#64;Yacine-ai-tech · 5 followers</sub></td>
-<td align="right"><b>7,044</b></td>
-<td align="right">6,180</td>
+<td align="right"><b>7,051</b></td>
+<td align="right">6,188</td>
 <td align="right">498</td>
-<td align="right">42</td>
+<td align="right">41</td>
 <td align="right">288</td>
 </tr>
 <tr>
@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/debugAyo"><img src="https://avatars.githubusercontent.com/u/209979037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debugAyo"><b>Ayomide Olajide</b></a><br><sub>&#64;debugAyo · 5 followers</sub></td>
-<td align="right"><b>332</b></td>
-<td align="right">289</td>
-<td align="right">11</td>
+<td align="right"><b>339</b></td>
+<td align="right">295</td>
+<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1095,7 +1095,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **42** | #1 |
+| 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **41** | #1 |
 | 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **26** | #9 |
 | 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **3** | #2 |
 | 4 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **2** | #8 |

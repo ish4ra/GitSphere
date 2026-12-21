@@ -816,8 +816,8 @@
 | 182 | [Retselisitsoe Moabi](https://github.com/vectorate) <sub>&#64;vectorate</sub> | **1** | 0 | <sub>Lesotho</sub> |
 | 183 | [Hlomohang Sethunts&#39;a](https://github.com/Hlomohangcue) <sub>&#64;Hlomohangcue</sub> | **0** | 53 | <sub>Lesotho, Maseru</sub> |
 | 184 | [Duckey](https://github.com/Duckey2001) <sub>&#64;Duckey2001</sub> | **0** | 42 | <sub>Maseru, Lesotho</sub> |
-| 185 | [Alpho Junior](https://github.com/Raseabi) <sub>&#64;Raseabi</sub> | **0** | 37 | <sub>Lesotho</sub> |
-| 186 | [Themba Makhohlisa](https://github.com/Zwane71) <sub>&#64;Zwane71</sub> | **0** | 37 | <sub>Maseru, Lesotho</sub> |
+| 185 | [Themba Makhohlisa](https://github.com/Zwane71) <sub>&#64;Zwane71</sub> | **0** | 38 | <sub>Maseru, Lesotho</sub> |
+| 186 | [Alpho Junior](https://github.com/Raseabi) <sub>&#64;Raseabi</sub> | **0** | 37 | <sub>Lesotho</sub> |
 | 187 | [Liau Constantinus Libetoe](https://github.com/clibetoe) <sub>&#64;clibetoe</sub> | **0** | 36 | <sub>Maseru, Lesotho</sub> |
 | 188 | [Kat Kherehloa](https://github.com/goldenkat213) <sub>&#64;goldenkat213</sub> | **0** | 34 | <sub>Lesotho Maseru</sub> |
 | 189 | [Sithembiso2002](https://github.com/Sithembiso2002) <sub>&#64;Sithembiso2002</sub> | **0** | 32 | <sub>maseru</sub> |

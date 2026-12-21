@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/davelee001"><img src="https://avatars.githubusercontent.com/u/209218865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davelee001"><b>David Leek</b></a><br><sub>&#64;davelee001 · 9 followers</sub></td>
-<td align="right"><b>5,808</b></td>
-<td align="right">5,787</td>
-<td align="right">5</td>
+<td align="right"><b>5,796</b></td>
+<td align="right">5,777</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1028,7 +1028,7 @@
 | 7 | [James Wol](https://github.com/jameswol-ai) <sub>&#64;jameswol-ai</sub> | **15** | #3 |
 | 8 | [Peter Jur](https://github.com/Jur815) <sub>&#64;Jur815</sub> | **7** | #24 |
 | 9 | [XaLabs03](https://github.com/bearded7) <sub>&#64;bearded7</sub> | **6** | #27 |
-| 10 | [David Leek](https://github.com/davelee001) <sub>&#64;davelee001</sub> | **5** | #2 |
+| 10 | [David Leek](https://github.com/davelee001) <sub>&#64;davelee001</sub> | **4** | #2 |
 
 </details>
 

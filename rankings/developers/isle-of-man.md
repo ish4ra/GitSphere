@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/bllbtnd"><img src="https://avatars.githubusercontent.com/u/61012751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bllbtnd"><b>Balla Botond</b></a><br><sub>&#64;bllbtnd</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>

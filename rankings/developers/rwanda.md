@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 608</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 610</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -374,24 +374,24 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/heur402"><img src="https://avatars.githubusercontent.com/u/186592269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heur402"><b>BYIRINGIRO BONHEUR</b></a><br><sub>&#64;heur402</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">15</td>
+<td><sub>RWANDA</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/divinecharlotte"><img src="https://avatars.githubusercontent.com/u/60146030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divinecharlotte"><b>Divine Charlotte</b></a><br><sub>&#64;divinecharlotte</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">92</td>
 <td><sub>Rwanda,Kigali</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/BreyeFoka"><img src="https://avatars.githubusercontent.com/u/69438102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BreyeFoka"><b>Breye Foka Lagloire</b></a><br><sub>&#64;BreyeFoka</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">27</td>
 <td><sub>Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/heur402"><img src="https://avatars.githubusercontent.com/u/186592269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heur402"><b>BYIRINGIRO BONHEUR</b></a><br><sub>&#64;heur402</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">15</td>
-<td><sub>RWANDA</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>

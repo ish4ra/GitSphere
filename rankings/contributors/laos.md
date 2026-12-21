@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>282</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>282</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
 
 </div>
 
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SouksavathPMS"><img src="https://avatars.githubusercontent.com/u/91107096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouksavathPMS"><b>KYE</b></a><br><sub>&#64;SouksavathPMS · 4 followers</sub></td>
-<td align="right"><b>1,143</b></td>
-<td align="right">1,076</td>
+<td align="right"><b>1,305</b></td>
+<td align="right">1,238</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">47</td>
@@ -269,15 +269,6 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/med1213"><img src="https://avatars.githubusercontent.com/u/68408358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/med1213"><b>Med</b></a><br><sub>&#64;med1213 · 8 followers</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">97</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/aoypsk8"><img src="https://avatars.githubusercontent.com/u/108444410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aoypsk8"><b>AOY PHONGSAKOUN MR</b></a><br><sub>&#64;aoypsk8 · 4 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">109</td>
@@ -286,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/bytoum"><img src="https://avatars.githubusercontent.com/u/34739834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bytoum"><b>Toum Nanthavath</b></a><br><sub>&#64;bytoum · 7 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">102</td>
@@ -295,11 +286,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Tedev555"><img src="https://avatars.githubusercontent.com/u/10378565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tedev555"><b>Thanongsine Chanthakham</b></a><br><sub>&#64;Tedev555 · 22 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">93</td>
 <td align="right">23</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/med1213"><img src="https://avatars.githubusercontent.com/u/68408358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/med1213"><b>Med</b></a><br><sub>&#64;med1213 · 8 followers</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">94</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

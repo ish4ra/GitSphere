@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ajedrezpremium"><img src="https://avatars.githubusercontent.com/u/233552082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajedrezpremium"><b>Ajedrez Premium</b></a><br><sub>&#64;ajedrezpremium · 1 followers</sub></td>
-<td align="right"><b>616</b></td>
-<td align="right">600</td>
+<td align="right"><b>660</b></td>
+<td align="right">643</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 610</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 611</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -735,9 +735,9 @@
 | 101 | [Slava](https://github.com/tombouctou) <sub>&#64;tombouctou</sub> | **68** | 73 | <sub>Yerevan, Armenia</sub> |
 | 102 | [Arman Yeghiazaryan](https://github.com/otanim) <sub>&#64;otanim</sub> | **68** | 67 | <sub>Armenia, Yerevan</sub> |
 | 103 | [Sviatoslav](https://github.com/iggisv9t) <sub>&#64;iggisv9t</sub> | **68** | 25 | <sub>Yerevan, Armenia</sub> |
-| 104 | [Evgeny Kochetkov](https://github.com/evgenykochetkov) <sub>&#64;evgenykochetkov</sub> | **67** | 69 | <sub>Yerevan, Armenia</sub> |
-| 105 | [Arsen Melikyan](https://github.com/bugron) <sub>&#64;bugron</sub> | **67** | 37 | <sub>Yerevan, Armenia</sub> |
-| 106 | [Vahe](https://github.com/whoiskenshi) <sub>&#64;whoiskenshi</sub> | **67** | 1 | <sub>Yerevan, Armenia</sub> |
+| 104 | [Arsen Melikyan](https://github.com/bugron) <sub>&#64;bugron</sub> | **67** | 37 | <sub>Yerevan, Armenia</sub> |
+| 105 | [Vahe](https://github.com/whoiskenshi) <sub>&#64;whoiskenshi</sub> | **67** | 1 | <sub>Yerevan, Armenia</sub> |
+| 106 | [Evgeny Kochetkov](https://github.com/evgenykochetkov) <sub>&#64;evgenykochetkov</sub> | **66** | 69 | <sub>Yerevan, Armenia</sub> |
 | 107 | [Alik Aslanyan](https://github.com/In-line) <sub>&#64;In-line</sub> | **66** | 0 | <sub>Yerevan</sub> |
 | 108 | [Maxim Koretskiy](https://github.com/maximkoretskiy) <sub>&#64;maximkoretskiy</sub> | **65** | 60 | <sub>Armenia, Yerevan</sub> |
 | 109 | [Aleksandr Petrosyan](https://github.com/appetrosyan) <sub>&#64;appetrosyan</sub> | **65** | 47 | <sub>Armenia</sub> |

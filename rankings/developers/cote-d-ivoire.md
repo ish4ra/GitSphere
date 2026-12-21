@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 556</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 557</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -875,7 +875,7 @@
 | 241 | [Kone Ben Fousseni Christ](https://github.com/febe001) <sub>&#64;febe001</sub> | **9** | 2 | <sub>Abidjan, Côte d&#39;ivoire</sub> |
 | 242 | [Karamoko Moussa](https://github.com/MoussaKm) <sub>&#64;MoussaKm</sub> | **9** | 1 | <sub>Abidjan</sub> |
 | 243 | [ADZASU KOFFI DAVID](https://github.com/davtechci2) <sub>&#64;davtechci2</sub> | **9** | 0 | <sub>Côte d&#39;ivoire, Abidjan</sub> |
-| 244 | [Patrick N&#39;DRI](https://github.com/nionsisre) <sub>&#64;nionsisre</sub> | **8** | 302 | <sub>Côte d&#39;Ivoire</sub> |
+| 244 | [Patrick N&#39;DRI](https://github.com/nionsisre) <sub>&#64;nionsisre</sub> | **8** | 303 | <sub>Côte d&#39;Ivoire</sub> |
 | 245 | [bigdahaut](https://github.com/bigdahaut) <sub>&#64;bigdahaut</sub> | **8** | 287 | <sub>côte d&#39;ivoire</sub> |
 | 246 | [Patrick Dagouaga](https://github.com/pentest225) <sub>&#64;pentest225</sub> | **8** | 100 | <sub>Abidjan</sub> |
 | 247 | [Al Moustapha](https://github.com/AlMoustapha01) <sub>&#64;AlMoustapha01</sub> | **8** | 56 | <sub>Cocody, Abidjan, Côte d&#39;Ivoire</sub> |

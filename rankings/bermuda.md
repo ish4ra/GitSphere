@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/DukeWF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DukeWF/TJUT_CS_Helper"><b>DukeWF/TJUT&#95;CS&#95;Helper</b></a><br><sub>天津理工大学计算机专业 课程资料共享库</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">10</td>
 <td>C++</td>
 </tr>
@@ -739,7 +739,7 @@
 | Python | 7 | ████▎ | 287 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
 | Java | 6 | ███▊ | 560 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
 | Batchfile | 5 | ███▏ | 1.1k | #5 <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1">DesktopECHO/Pi-Hole-for-WSL1</a> |
-| C++ | 5 | ███▏ | 313 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
+| C++ | 5 | ███▏ | 314 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
 | R | 5 | ███▏ | 222 | #14 <a href="https://github.com/nvelden/geneviewer">nvelden/geneviewer</a> |
 | HTML | 5 | ███▏ | 82 | #34 <a href="https://github.com/OwshenNetwork/OwshenNetwork.github.io">OwshenNetwork/OwshenNetwork.github.io</a> |
 | C | 4 | ██▌ | 506 | #4 <a href="https://github.com/404name/winter">404name/winter</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 652</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 654</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/NahomAl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NahomAl/ethiobank_receipts"><b>NahomAl/ethiobank&#95;receipts</b></a><br><sub>Fast and reliable Python library to extract and verify payment receipts from major Ethiopian banks (CBE, Dashen, Awash,…</sub></td>
-<td align="right"><b>79</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">30</td>
 <td>Python</td>
 </tr>
@@ -395,31 +395,31 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/Samuel-Fikre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samuel-Fikre/birrjs"><b>Samuel-Fikre/birrjs</b></a><br><sub>Subscription billing for Ethiopian apps.</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/Ab-Abu-21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ab-Abu-21/OSSP_Project"><b>Ab-Abu-21/OSSP&#95;Project</b></a><br><sub>This repo contains Elive OS installation and system call project documentation for OSSP</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/hannycodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hannycodes/OSSP-Assignment"><b>hannycodes/OSSP-Assignment</b></a><br><sub>Xubuntu OS - Hanan Seid &#124; BDU1601698</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/Login-registration-System-PHP-and-MYSQL"><b>codingWithElias/Login-registration-System-PHP-and-MYSQL</b></a><br><sub>Login-registration-System-PHP-and-MYSQL</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">59</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/Samuel-Fikre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samuel-Fikre/birrjs"><b>Samuel-Fikre/birrjs</b></a><br><sub>Subscription billing for Ethiopian apps.</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">8</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -458,31 +458,31 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/khalidabdifetah9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khalidabdifetah9/Velmore"><b>khalidabdifetah9/Velmore</b></a></td>
+<td align="right"><b>73</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/YonasAlem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YonasAlem/whatsapp_messenger"><b>YonasAlem/whatsapp&#95;messenger</b></a></td>
 <td align="right"><b>72</b></td>
 <td align="right">21</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/php-chat-app"><b>codingWithElias/php-chat-app</b></a><br><sub>Chat Application using PHP with MySQL, jquery &amp; Bootstrap 5</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">39</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/bemnet16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bemnet16/Learning-management-system"><b>bemnet16/Learning-management-system</b></a><br><sub>learning management system web app (Next Js 13 &amp; Express Js)</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/khalidabdifetah9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khalidabdifetah9/Velmore"><b>khalidabdifetah9/Velmore</b></a></td>
-<td align="right"><b>69</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -740,7 +740,7 @@
 | Rust | 9 | ████▊ | 6.1k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | No language detected | 8 | ████▎ | 742 | #16 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | C++ | 5 | ██▋ | 314 | #76 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
-| JavaScript | 4 | ██▏ | 363 | #23 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
+| JavaScript | 4 | ██▏ | 367 | #23 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █▏ | 943 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █▏ | 192 | #36 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Nix | 1 | ▌ | 836 | #4 <a href="https://github.com/frectonz/pglite-fusion">frectonz/pglite-fusion</a> |
@@ -748,7 +748,7 @@
 | Emacs Lisp | 1 | ▌ | 156 | #26 <a href="https://github.com/yilkalargaw/org-auto-tangle">yilkalargaw/org-auto-tangle</a> |
 | Go | 1 | ▌ | 92 | #43 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
 | Elm | 1 | ▌ | 89 | #45 <a href="https://github.com/frectonz/octopod">frectonz/octopod</a> |
-| HTML | 1 | ▌ | 77 | #54 <a href="https://github.com/Ab-Abu-21/OSSP_Project">Ab-Abu-21/OSSP&#95;Project</a> |
+| HTML | 1 | ▌ | 77 | #55 <a href="https://github.com/Ab-Abu-21/OSSP_Project">Ab-Abu-21/OSSP&#95;Project</a> |
 | Shell | 1 | ▌ | 61 | #85 <a href="https://github.com/hmhard/ethiopian-books">hmhard/ethiopian-books</a> |
 | SCSS | 1 | ▌ | 58 | #96 <a href="https://github.com/Chapa-Et/ethiopianlogos">Chapa-Et/ethiopianlogos</a> |
 

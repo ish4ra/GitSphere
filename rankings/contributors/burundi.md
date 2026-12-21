@@ -80,21 +80,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/srugano"><img src="https://avatars.githubusercontent.com/u/4678996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srugano"><b>Allan Stockman RUGANO</b></a><br><sub>&#64;srugano · 87 followers</sub></td>
+<td align="right"><b>506</b></td>
+<td align="right">359</td>
+<td align="right">87</td>
+<td align="right">57</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/butofleury"><img src="https://avatars.githubusercontent.com/u/6383219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/butofleury"><b>Fleury</b></a><br><sub>&#64;butofleury · 3 followers</sub></td>
 <td align="right"><b>503</b></td>
 <td align="right">430</td>
 <td align="right">54</td>
 <td align="right">19</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/srugano"><img src="https://avatars.githubusercontent.com/u/4678996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srugano"><b>Allan Stockman RUGANO</b></a><br><sub>&#64;srugano · 87 followers</sub></td>
-<td align="right"><b>503</b></td>
-<td align="right">357</td>
-<td align="right">85</td>
-<td align="right">58</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Ndikuma"><img src="https://avatars.githubusercontent.com/u/114569011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ndikuma"><b>Idris Ndikumana</b></a><br><sub>&#64;Ndikuma · 18 followers</sub></td>
-<td align="right"><b>347</b></td>
-<td align="right">313</td>
+<td align="right"><b>337</b></td>
+<td align="right">303</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1183,8 +1183,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ally Elvis Nzeyimana](https://github.com/allyelvis) <sub>&#64;allyelvis</sub> | **427** | #6 |
-| 🥈 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **85** | #8 |
-| 🥉 | [Fleury](https://github.com/butofleury) <sub>&#64;butofleury</sub> | **54** | #7 |
+| 🥈 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **87** | #7 |
+| 🥉 | [Fleury](https://github.com/butofleury) <sub>&#64;butofleury</sub> | **54** | #8 |
 | 4 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **34** | #5 |
 | 5 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **30** | #20 |
 | 6 | [Franck Nsabimana](https://github.com/sgenlecroyant) <sub>&#64;sgenlecroyant</sub> | **29** | #57 |
@@ -1200,9 +1200,9 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **58** | #8 |
+| 🥇 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **57** | #7 |
 | 🥈 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **25** | #20 |
-| 🥉 | [Fleury](https://github.com/butofleury) <sub>&#64;butofleury</sub> | **19** | #7 |
+| 🥉 | [Fleury](https://github.com/butofleury) <sub>&#64;butofleury</sub> | **19** | #8 |
 | 4 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **7** | #5 |
 | 5 | [Dahl NDAYISENGA](https://github.com/Dahl23) <sub>&#64;Dahl23</sub> | **4** | #56 |
 | 6 | [Francis Ndayubaha](https://github.com/francisdanzo) <sub>&#64;francisdanzo</sub> | **3** | #14 |
@@ -1225,7 +1225,7 @@
 | 5 | [MrSimon](https://github.com/SI-tech-bit) <sub>&#64;SI-tech-bit</sub> | **2** | #105 |
 | 6 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **2** | #130 |
 | 7 | [ALi Golden](https://github.com/danichatup-stack) <sub>&#64;danichatup-stack</sub> | **2** | #198 |
-| 8 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **1** | #8 |
+| 8 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **1** | #7 |
 | 9 | [Janeiro Hurley](https://github.com/Janeirohurley) <sub>&#64;Janeirohurley</sub> | **1** | #9 |
 | 10 | [Ahmadfils](https://github.com/Ahmadfils) <sub>&#64;Ahmadfils</sub> | **1** | #34 |
 

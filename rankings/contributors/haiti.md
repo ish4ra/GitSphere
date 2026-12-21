@@ -378,8 +378,8 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/frantzsolaguerre17"><img src="https://avatars.githubusercontent.com/u/44315281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frantzsolaguerre17"><b>Frantzso Laguerre</b></a><br><sub>&#64;frantzsolaguerre17 · 1 followers</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">118</td>
+<td align="right"><b>129</b></td>
+<td align="right">117</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -440,15 +440,6 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Rocky1324"><img src="https://avatars.githubusercontent.com/u/160816092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rocky1324"><b>Rock Khyshnert</b></a><br><sub>&#64;Rocky1324 · 1 followers</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">99</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/platon777"><img src="https://avatars.githubusercontent.com/u/68266045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/platon777"><b>Wichley Valentin</b></a><br><sub>&#64;platon777 · 5 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">91</td>
@@ -457,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/simples22"><img src="https://avatars.githubusercontent.com/u/103482334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simples22"><b>Simples Technologies ERP and CRM E.I.</b></a><br><sub>&#64;simples22 · 0 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">99</td>
@@ -466,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/jodelin93"><img src="https://avatars.githubusercontent.com/u/37348037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jodelin93"><b>Jodelin Desrameaux</b></a><br><sub>&#64;jodelin93 · 12 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">97</td>
@@ -475,10 +466,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/libpnger"><img src="https://avatars.githubusercontent.com/u/304842477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/libpnger"><b>Beaucicot Duchelin Fresnel</b></a><br><sub>&#64;libpnger · 0 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">96</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/Rocky1324"><img src="https://avatars.githubusercontent.com/u/160816092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rocky1324"><b>Rock Khyshnert</b></a><br><sub>&#64;Rocky1324 · 1 followers</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">93</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1219,7 +1219,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 751 of 780 discovered developers (29 awaiting measurement).
+- **Measured:** 753 of 780 discovered developers (27 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

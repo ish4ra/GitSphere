@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/AymanMady"><img src="https://avatars.githubusercontent.com/u/126827455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AymanMady"><b>Bechir Mady</b></a><br><sub>&#64;AymanMady · 157 followers</sub></td>
-<td align="right"><b>466</b></td>
-<td align="right">429</td>
+<td align="right"><b>521</b></td>
+<td align="right">483</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/Abdallahi-Nah"><img src="https://avatars.githubusercontent.com/u/184514869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdallahi-Nah"><b>Abdallahi Nah</b></a><br><sub>&#64;Abdallahi-Nah · 1 followers</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">198</td>
+<td align="right"><b>235</b></td>
+<td align="right">207</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>

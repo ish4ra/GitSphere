@@ -207,8 +207,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/GustavoHRX"><img src="https://avatars.githubusercontent.com/u/126605730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GustavoHRX"><b>Gustavo Rodrigues</b></a><br><sub>&#64;GustavoHRX · 4 followers</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">53</td>
+<td align="right"><b>66</b></td>
+<td align="right">51</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>

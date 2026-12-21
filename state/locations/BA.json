@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T10:49:42.887Z",
 "terms": {"count":123,"fingerprint":"123:985f2af0"},
 "termIndex": 1,
-"specIndex": 0,
-"active": {"term":"Bosnia","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-09T16:25:48Z","2026-12-17T08:51:35Z"],"cursor":"Y3Vyc29yOjk1MA==","page":20,"retrieved":950,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-09T16:25:47Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T08:51:35.300Z","stats":{"splits":28,"leaves":27,"pages":70}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":204,"pages":148,"accounts":5016},
-"updatedAt": "2026-12-17T08:51:35.300Z"
+"stats": {"requests":210,"pages":154,"accounts":5290},
+"updatedAt": "2026-12-21T05:50:37.628Z"
 }

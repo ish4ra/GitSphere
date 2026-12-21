@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/sokoloff-rv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokoloff-rv/photopane"><b>sokoloff-rv/photopane</b></a><br><sub>Lightweight, offline image editor for Windows, macOS, and Linux — with PSD layers, live GPU adjustments, local retouchi…</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/4inodev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4inodev/Neomorphic-FrameLayout-Android"><b>4inodev/Neomorphic-FrameLayout-Android</b></a><br><sub>Neomorphic Design related Android library which is basically a custom FrameLayout</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">22</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/sokoloff-rv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokoloff-rv/photopane"><b>sokoloff-rv/photopane</b></a><br><sub>Lightweight, offline image editor for Windows, macOS, and Linux — with PSD layers, live GPU adjustments, local retouchi…</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">4</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -742,13 +742,13 @@
 | Objective-C | 3 | ▉ | 328 | #18 <a href="https://github.com/Antol/APPaginalTableView">Antol/APPaginalTableView</a> |
 | Go | 3 | ▉ | 100 | #40 <a href="https://github.com/gotidy/copy">gotidy/copy</a> |
 | Java | 2 | ▋ | 1.2k | #1 <a href="https://github.com/eszdman/PhotonCamera">eszdman/PhotonCamera</a> |
-| Kotlin | 2 | ▋ | 95 | #25 <a href="https://github.com/4inodev/Neomorphic-FrameLayout-Android">4inodev/Neomorphic-FrameLayout-Android</a> |
+| Kotlin | 2 | ▋ | 95 | #26 <a href="https://github.com/4inodev/Neomorphic-FrameLayout-Android">4inodev/Neomorphic-FrameLayout-Android</a> |
 | Swift | 2 | ▋ | 58 | #58 <a href="https://github.com/ekamalov/EKLongPress">ekamalov/EKLongPress</a> |
 | Vim Script | 1 | ▎ | 963 | #2 <a href="https://github.com/artur-shaik/vim-javacomplete2">artur-shaik/vim-javacomplete2</a> |
 | Rust | 1 | ▎ | 362 | #4 <a href="https://github.com/teimurjan/blazediff">teimurjan/blazediff</a> |
 | Pug | 1 | ▎ | 258 | #7 <a href="https://github.com/zoxon/gulp-front">zoxon/gulp-front</a> |
 | Clojure | 1 | ▎ | 117 | #20 <a href="https://github.com/spacegangster/page-renderer">spacegangster/page-renderer</a> |
-| TypeScript | 1 | ▎ | 74 | #26 <a href="https://github.com/sokoloff-rv/photopane">sokoloff-rv/photopane</a> |
+| TypeScript | 1 | ▎ | 76 | #25 <a href="https://github.com/sokoloff-rv/photopane">sokoloff-rv/photopane</a> |
 | C# | 1 | ▎ | 71 | #27 <a href="https://github.com/vagrod/zara">vagrod/zara</a> |
 | Lua | 1 | ▎ | 61 | #34 <a href="https://github.com/artur-shaik/jc.nvim">artur-shaik/jc.nvim</a> |
 | PowerShell | 1 | ▎ | 49 | #43 <a href="https://github.com/toksaitov/AndroidStudioPortable">toksaitov/AndroidStudioPortable</a> |

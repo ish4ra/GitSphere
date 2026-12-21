@@ -290,31 +290,31 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/mibienpanjoe"><img src="https://avatars.githubusercontent.com/u/221641553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mibienpanjoe"><b>PARE Mibienpan Joseph</b></a><br><sub>&#64;mibienpanjoe</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">49</td>
+<td><sub>Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/SABF226"><img src="https://avatars.githubusercontent.com/u/208259631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SABF226"><b>SANON Ben</b></a><br><sub>&#64;SABF226</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">28</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/time-bandite"><img src="https://avatars.githubusercontent.com/u/6539924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/time-bandite"><b>André Sékou ZONGO</b></a><br><sub>&#64;time-bandite</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">21</td>
 <td><sub>Avenue de la Nation, Bobo-Dioulasso, Burkina Fa…</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/somkietacode"><img src="https://avatars.githubusercontent.com/u/108131461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/somkietacode"><b>somkietacode</b></a><br><sub>&#64;somkietacode</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">50</td>
 <td><sub>Ouagadougou, BF</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/mibienpanjoe"><img src="https://avatars.githubusercontent.com/u/221641553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mibienpanjoe"><b>PARE Mibienpan Joseph</b></a><br><sub>&#64;mibienpanjoe</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">49</td>
-<td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,056 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 88 of 115 in round 1.
+- **Location discovery:** term 91 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

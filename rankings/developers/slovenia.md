@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/matjaz"><img src="https://avatars.githubusercontent.com/u/10425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matjaz"><b>Matjaž Lipuš</b></a><br><sub>&#64;matjaz</sub></td>
 <td align="right"><b>132</b></td>
-<td align="right">138</td>
+<td align="right">139</td>
 <td><sub>Slovenia, EU</sub></td>
 </tr>
 <tr>

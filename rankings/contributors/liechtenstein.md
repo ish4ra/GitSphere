@@ -63,10 +63,10 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/masteradhoc"><img src="https://avatars.githubusercontent.com/u/6242098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masteradhoc"><b>Brian</b></a><br><sub>&#64;masteradhoc · 30 followers</sub></td>
-<td align="right"><b>810</b></td>
-<td align="right">496</td>
-<td align="right">145</td>
-<td align="right">76</td>
+<td align="right"><b>824</b></td>
+<td align="right">505</td>
+<td align="right">147</td>
+<td align="right">79</td>
 <td align="right">84</td>
 </tr>
 <tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/PhilippHGerber"><img src="https://avatars.githubusercontent.com/u/6642798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhilippHGerber"><b>Philipp H. Gerber</b></a><br><sub>&#64;PhilippHGerber · 13 followers</sub></td>
-<td align="right"><b>577</b></td>
-<td align="right">557</td>
+<td align="right"><b>600</b></td>
+<td align="right">580</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">13</td>
@@ -950,7 +950,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **486** | #2 |
 | 🥈 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **173** | #3 |
-| 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **145** | #5 |
+| 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **147** | #5 |
 | 4 | [denkfabrik-li](https://github.com/denkfabrik-li) <sub>&#64;denkfabrik-li</sub> | **92** | #14 |
 | 5 | [Oscar Devos](https://github.com/oscardvs) <sub>&#64;oscardvs</sub> | **86** | #1 |
 | 6 | [anon.li](https://github.com/anondotli) <sub>&#64;anondotli</sub> | **58** | #6 |
@@ -968,7 +968,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Nicolas Eberle](https://github.com/archham) <sub>&#64;archham</sub> | **127** | #8 |
 | 🥈 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **101** | #9 |
-| 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **76** | #5 |
+| 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **79** | #5 |
 | 4 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **20** | #2 |
 | 5 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **8** | #12 |
 | 6 | [IronWallet-admin](https://github.com/ironwallet-admin) <sub>&#64;ironwallet-admin</sub> | **7** | #28 |

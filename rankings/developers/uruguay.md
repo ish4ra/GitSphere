@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 525</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 526</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -290,38 +290,38 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/MNoya"><img src="https://avatars.githubusercontent.com/u/401423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MNoya"><b>Martin Noya</b></a><br><sub>&#64;MNoya</sub></td>
+<td><a href="https://github.com/n1colasf"><img src="https://avatars.githubusercontent.com/u/82982815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1colasf"><b>Nicolas</b></a><br><sub>&#64;n1colasf</sub></td>
 <td align="right"><b>127</b></td>
-<td align="right">26</td>
-<td><sub>Montevideo, Uruguay</sub></td>
+<td align="right">33</td>
+<td><sub>Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/MNoya"><img src="https://avatars.githubusercontent.com/u/401423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MNoya"><b>Martin Noya</b></a><br><sub>&#64;MNoya</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">27</td>
+<td><sub>Montevideo, Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/fdiaz"><img src="https://avatars.githubusercontent.com/u/530662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fdiaz"><b>Francisco Diaz</b></a><br><sub>&#64;fdiaz</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">53</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcadenas"><b>Daniel Cadenas</b></a><br><sub>&#64;dcadenas</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">103</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/natydasilva"><img src="https://avatars.githubusercontent.com/u/6579054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natydasilva"><b>Natalia da Silva</b></a><br><sub>&#64;natydasilva</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">57</td>
 <td><sub>Montevideo-Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/n1colasf"><img src="https://avatars.githubusercontent.com/u/82982815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1colasf"><b>Nicolas</b></a><br><sub>&#64;n1colasf</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">33</td>
-<td><sub>Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -577,23 +577,23 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/yossdotpro"><img src="https://avatars.githubusercontent.com/u/98903135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yossdotpro"><b>Yoannis Sánchez Soto</b></a><br><sub>&#64;yossdotpro</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">37</td>
-<td><sub>Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/novadaemon"><img src="https://avatars.githubusercontent.com/u/11314101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novadaemon"><b>Jesús García</b></a><br><sub>&#64;novadaemon</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">11</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/marcosfede"><img src="https://avatars.githubusercontent.com/u/16232610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosfede"><b>Federico Marcos</b></a><br><sub>&#64;marcosfede</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">58</td>
+<td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/yossdotpro"><img src="https://avatars.githubusercontent.com/u/98903135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yossdotpro"><b>Yoannis Sánchez Soto</b></a><br><sub>&#64;yossdotpro</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">37</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
@@ -1674,7 +1674,7 @@
 | Colonia del Sacramento | 6 | ▏ | #3 <a href="https://github.com/ElMassimo">&#64;ElMassimo</a> |
 | Montevideo Uruguay | 5 | ▏ | #240 <a href="https://github.com/elpic">&#64;elpic</a> |
 | La Paloma | 3 | ▏ | #8 <a href="https://github.com/dangra">&#64;dangra</a> |
-| Montevideo-Uruguay | 3 | ▏ | #42 <a href="https://github.com/natydasilva">&#64;natydasilva</a> |
+| Montevideo-Uruguay | 3 | ▏ | #43 <a href="https://github.com/natydasilva">&#64;natydasilva</a> |
 | Paysandú | 3 | ▏ | #553 <a href="https://github.com/LucasFur7ado">&#64;LucasFur7ado</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,044 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,055 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

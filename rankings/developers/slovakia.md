@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/PetoLau"><img src="https://avatars.githubusercontent.com/u/8727028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PetoLau"><b>Peter Laurinec</b></a><br><sub>&#64;PetoLau</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">14</td>
 <td><sub>Bratislava</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelpatro"><b>Samuel</b></a><br><sub>&#64;samuelpatro</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>125</b></td>
 <td align="right">65</td>
 <td><sub>Slovakia</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,979 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,995 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KP.json">JSON</a>
 
 </div>
 
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/APT37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APT37/kumono"><b>APT37/kumono</b></a> <sub>archived</sub><br><sub>Media ripper for coomer and kemono</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
@@ -739,7 +739,7 @@
 | JavaScript | 5 | █▌ | 46 | #26 <a href="https://github.com/kimjongum/FuckMinZhengTong">kimjongum/FuckMinZhengTong</a> |
 | C | 5 | █▌ | 20 | #49 <a href="https://github.com/georgeglaskin/Better-DDos-Archive">georgeglaskin/Better-DDos-Archive</a> |
 | Kotlin | 3 | ▉ | 268 | #8 <a href="https://github.com/0x4f53/Wristkey">0x4f53/Wristkey</a> |
-| Rust | 3 | ▉ | 134 | #19 <a href="https://github.com/APT37/kumono">APT37/kumono</a> |
+| Rust | 3 | ▉ | 135 | #19 <a href="https://github.com/APT37/kumono">APT37/kumono</a> |
 | TypeScript | 3 | ▉ | 85 | #18 <a href="https://github.com/lijiaxing1997/AIPPT">lijiaxing1997/AIPPT</a> |
 | Objective-C | 2 | ▋ | 376 | #5 <a href="https://github.com/wubianxiaoxian/PureCamera-Demo">wubianxiaoxian/PureCamera-Demo</a> |
 | C++ | 2 | ▋ | 97 | #12 <a href="https://github.com/94q/valorant-internal">94q/valorant-internal</a> |

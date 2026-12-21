@@ -44,6 +44,15 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/Geekmaxxer"><img src="https://avatars.githubusercontent.com/u/83255316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geekmaxxer"><b>Pew</b></a><br><sub>&#64;Geekmaxxer · 8 followers</sub></td>
+<td align="right"><b>513</b></td>
+<td align="right">409</td>
+<td align="right">89</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/SMani0547"><img src="https://avatars.githubusercontent.com/u/166791610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SMani0547"><b>Shiva Mani Goundar</b></a><br><sub>&#64;SMani0547 · 19 followers</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">365</td>
@@ -52,7 +61,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/v-i-s-h-a-n-t"><img src="https://avatars.githubusercontent.com/u/163496021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v-i-s-h-a-n-t"><b>Vishant Kumar</b></a><br><sub>&#64;v-i-s-h-a-n-t · 10 followers</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">401</td>
@@ -61,7 +70,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/Lagilava"><img src="https://avatars.githubusercontent.com/u/182584353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lagilava"><b>Lagilava Paulo</b></a><br><sub>&#64;Lagilava · 4 followers</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">361</td>
@@ -70,7 +79,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/aryann-7"><img src="https://avatars.githubusercontent.com/u/201594176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aryann-7"><b>Aryan Singh</b></a><br><sub>&#64;aryann-7 · 70 followers</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">264</td>
@@ -79,7 +88,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/alexwoo79"><img src="https://avatars.githubusercontent.com/u/62610579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexwoo79"><b>Alex&#95;Woo</b></a><br><sub>&#64;alexwoo79 · 4 followers</sub></td>
 <td align="right"><b>306</b></td>
 <td align="right">283</td>
@@ -88,7 +97,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/Surbhit-Nand"><img src="https://avatars.githubusercontent.com/u/224055274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Surbhit-Nand"><b>Surbhit Nand</b></a><br><sub>&#64;Surbhit-Nand · 10 followers</sub></td>
 <td align="right"><b>306</b></td>
 <td align="right">278</td>
@@ -97,7 +106,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/LangfordKuo"><img src="https://avatars.githubusercontent.com/u/77762632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LangfordKuo"><b>Langford</b></a><br><sub>&#64;LangfordKuo · 4 followers</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">284</td>
@@ -106,20 +115,11 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/SRVSRR"><img src="https://avatars.githubusercontent.com/u/135499024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SRVSRR"><b>Rohan Nandan</b></a><br><sub>&#64;SRVSRR · 17 followers</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">287</td>
 <td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/Geekmaxxer"><img src="https://avatars.githubusercontent.com/u/83255316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geekmaxxer"><b>Pew</b></a><br><sub>&#64;Geekmaxxer · 8 followers</sub></td>
-<td align="right"><b>297</b></td>
-<td align="right">269</td>
-<td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1193,16 +1193,16 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Josese Sahib](https://github.com/fijianblood) <sub>&#64;fijianblood</sub> | **73** | #16 |
-| 🥈 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **52** | #28 |
-| 🥉 | [Shiva Mani Goundar](https://github.com/SMani0547) <sub>&#64;SMani0547</sub> | **46** | #3 |
-| 4 | [Kunal Singh](https://github.com/kunz398) <sub>&#64;kunz398</sub> | **40** | #19 |
-| 5 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **34** | #2 |
-| 6 | [Boxser567](https://github.com/Boxser567) <sub>&#64;Boxser567</sub> | **31** | #71 |
-| 7 | [XiangYuChen](https://github.com/chen941503216) <sub>&#64;chen941503216</sub> | **27** | #26 |
-| 8 | [Business Hub Fiji](https://github.com/business-hub-fiji) <sub>&#64;business-hub-fiji</sub> | **26** | #37 |
-| 9 | [Samuel Nayacakalou](https://github.com/apakuki) <sub>&#64;apakuki</sub> | **26** | #53 |
-| 10 | [anlostyle](https://github.com/anlostyle) <sub>&#64;anlostyle</sub> | **25** | #23 |
+| 🥇 | [Pew](https://github.com/Geekmaxxer) <sub>&#64;Geekmaxxer</sub> | **89** | #3 |
+| 🥈 | [Josese Sahib](https://github.com/fijianblood) <sub>&#64;fijianblood</sub> | **73** | #16 |
+| 🥉 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **52** | #28 |
+| 4 | [Shiva Mani Goundar](https://github.com/SMani0547) <sub>&#64;SMani0547</sub> | **46** | #4 |
+| 5 | [Kunal Singh](https://github.com/kunz398) <sub>&#64;kunz398</sub> | **40** | #19 |
+| 6 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **34** | #2 |
+| 7 | [Boxser567](https://github.com/Boxser567) <sub>&#64;Boxser567</sub> | **31** | #71 |
+| 8 | [XiangYuChen](https://github.com/chen941503216) <sub>&#64;chen941503216</sub> | **27** | #26 |
+| 9 | [Business Hub Fiji](https://github.com/business-hub-fiji) <sub>&#64;business-hub-fiji</sub> | **26** | #37 |
+| 10 | [Samuel Nayacakalou](https://github.com/apakuki) <sub>&#64;apakuki</sub> | **26** | #53 |
 
 </details>
 
@@ -1213,7 +1213,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **15** | #2 |
 | 🥈 | [vishant chand](https://github.com/vishantchand) <sub>&#64;vishantchand</sub> | **4** | #62 |
-| 🥉 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **2** | #7 |
+| 🥉 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **2** | #8 |
 | 4 | [jiangjinlei](https://github.com/jsjjl) <sub>&#64;jsjjl</sub> | **1** | #94 |
 
 </details>
@@ -1240,7 +1240,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 761 of 1,255 discovered developers (494 awaiting measurement).
+- **Measured:** 763 of 1,255 discovered developers (492 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

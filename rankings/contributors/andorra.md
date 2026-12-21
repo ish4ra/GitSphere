@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/kopenkinda"><img src="https://avatars.githubusercontent.com/u/32075406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kopenkinda"><b>Kopenkin Dmitrii</b></a><br><sub>&#64;kopenkinda · 29 followers</sub></td>
+<td align="right"><b>729</b></td>
+<td align="right">642</td>
+<td align="right">52</td>
+<td align="right">0</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/tombrewsviews"><img src="https://avatars.githubusercontent.com/u/3190986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tombrewsviews"><b>Tom Parandyk</b></a><br><sub>&#64;tombrewsviews · 18 followers</sub></td>
 <td align="right"><b>702</b></td>
 <td align="right">646</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/kopenkinda"><img src="https://avatars.githubusercontent.com/u/32075406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kopenkinda"><b>Kopenkin Dmitrii</b></a><br><sub>&#64;kopenkinda · 29 followers</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">614</td>
-<td align="right">48</td>
-<td align="right">0</td>
-<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -288,9 +288,9 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/loixlab"><img src="https://avatars.githubusercontent.com/u/2854616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loixlab"><b>Sébastien LVL</b></a><br><sub>&#64;loixlab · 42 followers</sub></td>
-<td align="right"><b>258</b></td>
-<td align="right">172</td>
-<td align="right">85</td>
+<td align="right"><b>266</b></td>
+<td align="right">177</td>
+<td align="right">88</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1109,7 +1109,7 @@
 | 5 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **44** | #4 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **40** | #8 |
 | 7 | [estemobs](https://github.com/Estemobs) <sub>&#64;Estemobs</sub> | **25** | #9 |
-| 8 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #15 |
+| 8 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #14 |
 | 9 | [Josep Oriol Carné](https://github.com/joor0x) <sub>&#64;joor0x</sub> | **13** | #62 |
 | 10 | [aseques](https://github.com/aseques) <sub>&#64;aseques</sub> | **11** | #90 |
 

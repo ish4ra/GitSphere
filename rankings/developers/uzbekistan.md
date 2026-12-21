@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/So1jon"><img src="https://avatars.githubusercontent.com/u/103170814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/So1jon"><b>Sobirjon Nusratov</b></a><br><sub>&#64;So1jon</sub></td>
+<td align="right"><b>370</b></td>
+<td align="right">20</td>
+<td><sub>Karmana Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/goldendevuz"><img src="https://avatars.githubusercontent.com/u/187618518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goldendevuz"><b>Abdulmajid Yunusov</b></a><br><sub>&#64;goldendevuz</sub></td>
 <td align="right"><b>369</b></td>
 <td align="right">17</td>
 <td><sub>Chilonzor, Tashkent, Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/So1jon"><img src="https://avatars.githubusercontent.com/u/103170814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/So1jon"><b>Sobirjon Nusratov</b></a><br><sub>&#64;So1jon</sub></td>
-<td align="right"><b>368</b></td>
-<td align="right">18</td>
-<td><sub>Karmana Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/elmurod5676"><img src="https://avatars.githubusercontent.com/u/139940319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmurod5676"><b>Elmurod</b></a><br><sub>&#64;elmurod5676</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">19</td>
-<td><sub>Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/mukhammadrizooff"><img src="https://avatars.githubusercontent.com/u/63915024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mukhammadrizooff"><b>Muhammad Rizo</b></a><br><sub>&#64;mukhammadrizooff</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">71</td>
 <td><sub>Andijon, Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/elmurod5676"><img src="https://avatars.githubusercontent.com/u/139940319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmurod5676"><b>Elmurod</b></a><br><sub>&#64;elmurod5676</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">19</td>
+<td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,178 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,208 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -44,19 +44,19 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/BernardSeychelles"><img src="https://avatars.githubusercontent.com/u/157277780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BernardSeychelles"><b>Bernard</b></a><br><sub>&#64;BernardSeychelles · 1 followers</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">357</td>
-<td align="right">0</td>
+<td><a href="https://github.com/SeychellesDev"><img src="https://avatars.githubusercontent.com/u/70610958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeychellesDev"><b>Seychelles</b></a><br><sub>&#64;SeychellesDev · 8 followers</sub></td>
+<td align="right"><b>353</b></td>
+<td align="right">349</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/SeychellesDev"><img src="https://avatars.githubusercontent.com/u/70610958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeychellesDev"><b>Seychelles</b></a><br><sub>&#64;SeychellesDev · 8 followers</sub></td>
-<td align="right"><b>353</b></td>
-<td align="right">349</td>
-<td align="right">2</td>
+<td><a href="https://github.com/BernardSeychelles"><img src="https://avatars.githubusercontent.com/u/157277780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BernardSeychelles"><b>Bernard</b></a><br><sub>&#64;BernardSeychelles · 1 followers</sub></td>
+<td align="right"><b>350</b></td>
+<td align="right">350</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/neowebsphere"><img src="https://avatars.githubusercontent.com/u/234758702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neowebsphere"><b>websphera</b></a><br><sub>&#64;neowebsphere · 1 followers</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">133</td>
+<td align="right"><b>240</b></td>
+<td align="right">129</td>
 <td align="right">82</td>
 <td align="right">0</td>
 <td align="right">25</td>
@@ -528,7 +528,7 @@
 | 6 | [Garry Mounac](https://github.com/Attica-oss) <sub>&#64;Attica-oss</sub> | **5** | #7 |
 | 7 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **3** | #20 |
 | 8 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **3** | #22 |
-| 9 | [Seychelles](https://github.com/SeychellesDev) <sub>&#64;SeychellesDev</sub> | **2** | #4 |
+| 9 | [Seychelles](https://github.com/SeychellesDev) <sub>&#64;SeychellesDev</sub> | **2** | #3 |
 | 10 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
 
 </details>

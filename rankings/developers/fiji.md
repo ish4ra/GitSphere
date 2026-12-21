@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><a href="https://github.com/Geekmaxxer"><img src="https://avatars.githubusercontent.com/u/83255316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geekmaxxer"><b>Pew</b></a><br><sub>&#64;Geekmaxxer</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">13</td>
+<td align="right">15</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>

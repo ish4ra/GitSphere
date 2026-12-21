@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 529</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -101,16 +101,16 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/dannygaray60.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannygaray60/godot-gamelevels-blueprint"><b>dannygaray60/godot-gamelevels-blueprint</b></a><br><sub>Create a blueprint in Godot Engine to organize levels/rooms of a game and their interconnections. Useful for metroidvan…</sub></td>
+<td><img src="https://github.com/dannygaray60.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannygaray60/funemustation"><b>dannygaray60/funemustation</b></a><br><sub>A simple but elegant launcher / frontend for emulators and pc games made with Godot Engine</sub></td>
 <td align="right"><b>75</b></td>
-<td align="right">4</td>
+<td align="right">11</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/dannygaray60.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannygaray60/funemustation"><b>dannygaray60/funemustation</b></a><br><sub>A simple but elegant launcher / frontend for emulators and pc games made with Godot Engine</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">11</td>
+<td><img src="https://github.com/dannygaray60.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannygaray60/godot-gamelevels-blueprint"><b>dannygaray60/godot-gamelevels-blueprint</b></a><br><sub>Create a blueprint in Godot Engine to organize levels/rooms of a game and their interconnections. Useful for metroidvan…</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">4</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | Python | 10 | █████ | 1.4k | #1 <a href="https://github.com/miaru3d/FacebookBot">miaru3d/FacebookBot</a> |
 | TypeScript | 10 | █████ | 558 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
 | No language detected | 9 | ████▌ | 166 | #19 <a href="https://github.com/Izanami1618/AdultChannels">Izanami1618/AdultChannels</a> |
-| GDScript | 7 | ███▌ | 379 | #7 <a href="https://github.com/dannygaray60/toziuha-night-oota">dannygaray60/toziuha-night-oota</a> |
+| GDScript | 7 | ███▌ | 380 | #7 <a href="https://github.com/dannygaray60/toziuha-night-oota">dannygaray60/toziuha-night-oota</a> |
 | Dart | 4 | ██ | 143 | #20 <a href="https://github.com/NoScopeDevs/flutter_jokes">NoScopeDevs/flutter&#95;jokes</a> |
 | C# | 4 | ██ | 75 | #32 <a href="https://github.com/diegoxd12wee436/FluentWinForms">diegoxd12wee436/FluentWinForms</a> |
 | Lua | 3 | █▌ | 99 | #23 <a href="https://github.com/JezerM/oil-lsp-diagnostics.nvim">JezerM/oil-lsp-diagnostics.nvim</a> |

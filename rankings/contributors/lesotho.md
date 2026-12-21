@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Zwane71"><img src="https://avatars.githubusercontent.com/u/178647738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zwane71"><b>Themba Makhohlisa</b></a><br><sub>&#64;Zwane71 · 0 followers</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">263</td>
+<td align="right"><b>274</b></td>
+<td align="right">271</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -134,15 +134,6 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/DevnProgg"><img src="https://avatars.githubusercontent.com/u/128149241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevnProgg"><b>Khalapa Lauren Qokolo</b></a><br><sub>&#64;DevnProgg · 0 followers</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">168</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/ntholi"><img src="https://avatars.githubusercontent.com/u/19797741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntholi"><b>Ntholi Nkhatho</b></a><br><sub>&#64;ntholi · 32 followers</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">191</td>
@@ -151,11 +142,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Thella-bot"><img src="https://avatars.githubusercontent.com/u/143051388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thella-bot"><b>Thabelang Leokaoke</b></a><br><sub>&#64;Thella-bot · 0 followers</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">181</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/DevnProgg"><img src="https://avatars.githubusercontent.com/u/128149241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevnProgg"><b>Khalapa Lauren Qokolo</b></a><br><sub>&#64;DevnProgg · 0 followers</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">158</td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1082,7 +1082,7 @@
 | 6 | [Thapelo Sekhonyana](https://github.com/AguelDawma) <sub>&#64;AguelDawma</sub> | **10** | #29 |
 | 7 | [Simon Thoabala](https://github.com/SimonThoabaladev) <sub>&#64;SimonThoabaladev</sub> | **10** | #64 |
 | 8 | [Thabo Lekoba](https://github.com/ThaboXiaomi) <sub>&#64;ThaboXiaomi</sub> | **10** | #108 |
-| 9 | [Khalapa Lauren Qokolo](https://github.com/DevnProgg) <sub>&#64;DevnProgg</sub> | **9** | #13 |
+| 9 | [Khalapa Lauren Qokolo](https://github.com/DevnProgg) <sub>&#64;DevnProgg</sub> | **9** | #15 |
 | 10 | [Itumeleng Mphoso](https://github.com/Itumphoso) <sub>&#64;Itumphoso</sub> | **8** | #55 |
 
 </details>

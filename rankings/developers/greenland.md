@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><a href="https://github.com/Mango-pomelo-sago"><img src="https://avatars.githubusercontent.com/u/231398346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mango-pomelo-sago"><b>Mango-pomelo-sago</b></a><br><sub>&#64;Mango-pomelo-sago</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>

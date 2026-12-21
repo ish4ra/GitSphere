@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/pyleglise"><img src="https://avatars.githubusercontent.com/u/101606260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pyleglise"><b>Pierre-Yves Léglise</b></a><br><sub>&#64;pyleglise · 2 followers</sub></td>
-<td align="right"><b>4,691</b></td>
+<td align="right"><b>4,687</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">4,689</td>
+<td align="right">4,685</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/blazux"><img src="https://avatars.githubusercontent.com/u/16634590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blazux"><b>Vincent B.</b></a><br><sub>&#64;blazux · 26 followers</sub></td>
-<td align="right"><b>542</b></td>
-<td align="right">538</td>
+<td align="right"><b>541</b></td>
+<td align="right">537</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -795,7 +795,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Pierre-Yves Léglise](https://github.com/pyleglise) <sub>&#64;pyleglise</sub> | **4,689** | #2 |
+| 🥇 | [Pierre-Yves Léglise](https://github.com/pyleglise) <sub>&#64;pyleglise</sub> | **4,685** | #2 |
 | 🥈 | [Guillem Lefait](https://github.com/glefait) <sub>&#64;glefait</sub> | **4,595** | #1 |
 | 🥉 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **160** | #3 |
 | 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **27** | #29 |

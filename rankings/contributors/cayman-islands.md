@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yannickrocks"><img src="https://avatars.githubusercontent.com/u/3679671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yannickrocks"><b>Yannick Mermet</b></a><br><sub>&#64;yannickrocks · 3 followers</sub></td>
-<td align="right"><b>1,553</b></td>
-<td align="right">1,438</td>
+<td align="right"><b>1,424</b></td>
+<td align="right">1,309</td>
 <td align="right">99</td>
 <td align="right">1</td>
 <td align="right">11</td>
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/southeelgordmxo"><img src="https://avatars.githubusercontent.com/u/23520056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/southeelgordmxo"><b>Zach Smith</b></a><br><sub>&#64;southeelgordmxo · 2 followers</sub></td>
-<td align="right"><b>535</b></td>
-<td align="right">506</td>
+<td align="right"><b>527</b></td>
+<td align="right">498</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">2</td>

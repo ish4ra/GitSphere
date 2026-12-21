@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/giannisanni"><img src="https://avatars.githubusercontent.com/u/115853836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giannisanni"><b>Gianni Sanrochman</b></a><br><sub>&#64;giannisanni</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>

@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/kyuhank"><img src="https://avatars.githubusercontent.com/u/51262923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyuhank"><b>Kyuhan Kim</b></a><br><sub>&#64;kyuhank · 3 followers</sub></td>
-<td align="right"><b>2,942</b></td>
-<td align="right">2,914</td>
+<td align="right"><b>3,023</b></td>
+<td align="right">2,995</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">1</td>

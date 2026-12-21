@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dioman-Keita"><b>Dioman Keïta</b></a><br><sub>&#64;Dioman-Keita</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><sub>Bamako/Mali</sub></td>
 </tr>
 <tr>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/kontere-tienou"><img src="https://avatars.githubusercontent.com/u/52404761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kontere-tienou"><b>Kontere TIENOU</b></a><br><sub>&#64;kontere-tienou</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>
@@ -640,17 +640,17 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/Bah-traore"><img src="https://avatars.githubusercontent.com/u/125222026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bah-traore"><b>Mr.tanjiro&#95;bah</b></a><br><sub>&#64;Bah-traore</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">17</td>
+<td><sub>Mali/Bamako</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/Amadou21"><img src="https://avatars.githubusercontent.com/u/109483145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amadou21"><b>Amadou Maiga</b></a><br><sub>&#64;Amadou21</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">16</td>
 <td><sub>Bamako, Mali</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/Bah-traore"><img src="https://avatars.githubusercontent.com/u/125222026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bah-traore"><b>Mr.tanjiro&#95;bah</b></a><br><sub>&#64;Bah-traore</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">16</td>
-<td><sub>Mali/Bamako</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
