@@ -260,19 +260,19 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/bpoujol"><img src="https://avatars.githubusercontent.com/u/52496348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpoujol"><b>Basile Poujol</b></a><br><sub>&#64;bpoujol · 1 followers</sub></td>
+<td><a href="https://github.com/YannickSF"><img src="https://avatars.githubusercontent.com/u/25055663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YannickSF"><b>Yannick S. F</b></a><br><sub>&#64;YannickSF · 8 followers</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">32</td>
-<td align="right">0</td>
+<td align="right">28</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/YannickSF"><img src="https://avatars.githubusercontent.com/u/25055663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YannickSF"><b>Yannick S. F</b></a><br><sub>&#64;YannickSF · 8 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">28</td>
-<td align="right">3</td>
+<td><a href="https://github.com/bpoujol"><img src="https://avatars.githubusercontent.com/u/52496348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpoujol"><b>Basile Poujol</b></a><br><sub>&#64;bpoujol · 1 followers</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">31</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

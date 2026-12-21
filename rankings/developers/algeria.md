@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 695</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/sabuuuu"><img src="https://avatars.githubusercontent.com/u/96147666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabuuuu"><b>Sabrina Yafa</b></a><br><sub>&#64;sabuuuu</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">55</td>
 <td><sub>Algiers, Algeria</sub></td>
 </tr>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/aimen08"><img src="https://avatars.githubusercontent.com/u/32209952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimen08"><b>Aymen Hamza</b></a><br><sub>&#64;aimen08</sub></td>
 <td align="right"><b>394</b></td>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>

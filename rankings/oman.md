@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 543</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 549</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -171,52 +171,52 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/ozyern.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozyern/exhale"><b>ozyern/exhale</b></a><br><sub>A breath of fresh air for your music. A premium, open-source Android music player featuring a fluid Liquid Glass UI.</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">5</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/adia"><b>pylover/adia</b></a><br><sub>ASCII diagram language &amp; generator for UML sequence diagram.</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/yussufzidan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yussufzidan/gsvp-dl"><b>yussufzidan/gsvp-dl</b></a><br><sub>Download Google Street View panoramas efficiently.</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/HPouyanmehr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HPouyanmehr/muxt-ts"><b>HPouyanmehr/muxt-ts</b></a><br><sub>A NextJs + MUI v5 + Typescript starter to start your project faster with no pain</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">27</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/Astroa7m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Astroa7m/Reels"><b>Astroa7m/Reels</b></a><br><sub>Streaming reel videos like Instagram with Jetpack Compose &amp; ExoPlayer in Android</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">8</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/h-sifat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-sifat/productivity-timer"><b>h-sifat/productivity-timer</b></a><br><sub>A CLI/TUI Pomodoro timer and todo (coming soon) application for keyboard addicts and terminal fans that makes you more…</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/pdftoword"><b>foxoman/pdftoword</b></a><br><sub>a pdf to word conversion GUI app based on LibreOffice command line tool</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">12</td>
 <td>QML</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><img src="https://github.com/ozyern.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozyern/exhale"><b>ozyern/exhale</b></a><br><sub>A breath of fresh air for your music. A premium, open-source Android music player featuring a fluid Liquid Glass UI.</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">6</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -750,7 +750,7 @@
 | Go | 1 | ▍ | 157 | #12 <a href="https://github.com/Zerx0r/dvenom">Zerx0r/dvenom</a> |
 | C | 1 | ▍ | 100 | #17 <a href="https://github.com/truthofmatthew/ronevis">truthofmatthew/ronevis</a> |
 | Svelte | 1 | ▍ | 76 | #21 <a href="https://github.com/HosseinShabani/svelte-checkbox">HosseinShabani/svelte-checkbox</a> |
-| QML | 1 | ▍ | 59 | #27 <a href="https://github.com/foxoman/pdftoword">foxoman/pdftoword</a> |
+| QML | 1 | ▍ | 59 | #28 <a href="https://github.com/foxoman/pdftoword">foxoman/pdftoword</a> |
 | Tree-sitter Query | 1 | ▍ | 53 | #29 <a href="https://github.com/foxoman/zed-nim">foxoman/zed-nim</a> |
 | Java | 1 | ▍ | 36 | #38 <a href="https://github.com/sweelam/api-design-and-management-talk">sweelam/api-design-and-management-talk</a> |
 | Shell | 1 | ▍ | 24 | #62 <a href="https://github.com/sanjeed5/new-mac-setup">sanjeed5/new-mac-setup</a> |

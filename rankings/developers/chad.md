@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/Makoundji"><img src="https://avatars.githubusercontent.com/u/121180126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makoundji"><b>Makoundji Francis Diakoundila</b></a><br><sub>&#64;Makoundji</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>N’DJAMENA,TCHAD</sub></td>
 </tr>
 <tr>

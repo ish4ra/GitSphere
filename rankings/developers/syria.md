@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 594</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 600</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jamilhelal37"><img src="https://avatars.githubusercontent.com/u/239214190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamilhelal37"><b>Jamil Helal</b></a><br><sub>&#64;jamilhelal37</sub></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>375</b></td>
 <td align="right">8</td>
 <td><sub>SYRIA - ALEPPO</sub></td>
 </tr>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/ahmadabdelbary2001"><img src="https://avatars.githubusercontent.com/u/140412929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadabdelbary2001"><b>Ahmad Abdelbary</b></a><br><sub>&#64;ahmadabdelbary2001</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">26</td>
-<td><sub>Damascus ,Syria</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/CosmicFusion"><img src="https://avatars.githubusercontent.com/u/83735213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CosmicFusion"><b>Ward Nakchbandi (Cosmic Fusion) (Cosmo)</b></a><br><sub>&#64;CosmicFusion</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">79</td>
 <td><sub>Syria, Damascus</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/ahmadabdelbary2001"><img src="https://avatars.githubusercontent.com/u/140412929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadabdelbary2001"><b>Ahmad Abdelbary</b></a><br><sub>&#64;ahmadabdelbary2001</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">26</td>
+<td><sub>Damascus ,Syria</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>

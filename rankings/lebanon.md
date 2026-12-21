@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 556</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -479,24 +479,24 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/joe-nassar-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joe-nassar-tech/udemy-downloader-by-joe"><b>joe-nassar-tech/udemy-downloader-by-joe</b></a><br><sub>Offline Udemy course downloader — save the videos, subtitles &amp; resources of courses you own for personal, educational u…</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">14</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><img src="https://github.com/Mahmoud7Osman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmoud7Osman/LSATools"><b>Mahmoud7Osman/LSATools</b></a><br><sub>Multiple Of Scripts Useful For System Administration In Linux Servers &amp; Distributions, Driven By a Fast Easy-to-Use Men…</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">11</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/mhasbini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhasbini/react-chrome-dino"><b>mhasbini/react-chrome-dino</b></a><br><sub>React component that exposes Google Chrome Dinosaur game</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">26</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/joe-nassar-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joe-nassar-tech/udemy-downloader-by-joe"><b>joe-nassar-tech/udemy-downloader-by-joe</b></a><br><sub>Offline Udemy course downloader — save the videos, subtitles &amp; resources of courses you own for personal, educational u…</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">14</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">69</td>

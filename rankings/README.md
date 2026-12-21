@@ -200,7 +200,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 23 | 🇪🇪 [Estonia](./estonia.md) | 🟢 100 | 226k | <sub>AvaloniaUI/Avalonia · ★ 32k</sub> |
 | 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 214k | <sub>Niko1221/Strata · ★ 66k</sub> |
 | 25 | 🇭🇷 [Croatia](./croatia.md) | 🟢 100 | 191k | <sub>stamparm/maltrail · ★ 8.7k</sub> |
-| 26 | 🇱🇻 [Latvia](./latvia.md) | 🟢 100 | 184k | <sub>ColorlibHQ/AdminLTE · ★ 46k</sub> |
+| 26 | 🇱🇻 [Latvia](./latvia.md) | 🟢 100 | 185k | <sub>ColorlibHQ/AdminLTE · ★ 46k</sub> |
 | 27 | 🇭🇺 [Hungary](./hungary.md) | 🟢 100 | 184k | <sub>HelloZeroNet/ZeroNet · ★ 19k</sub> |
 | 28 | 🇲🇹 [Malta](./malta.md) | 🟢 100 | 169k | <sub>ripienaar/free-for-dev · ★ 146k</sub> |
 | 29 | 🇷🇸 [Serbia](./serbia.md) | 🟢 100 | 166k | <sub>milanm/DevOps-Roadmap · ★ 21k</sub> |

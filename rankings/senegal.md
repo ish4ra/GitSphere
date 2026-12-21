@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 589</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 593</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -227,10 +227,10 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/99mass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/99mass/gitea-to-github"><b>99mass/gitea-to-github</b></a></td>
+<td><img src="https://github.com/mr-mib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-mib/Open-Source-Engineering-Books"><b>mr-mib/Open-Source-Engineering-Books</b></a><br><sub>Collaborative collection of PDF books on engineering, sciences, computer science, soft skills, and more. Aims for acces…</sub></td>
 <td align="right"><b>41</b></td>
-<td align="right">4</td>
-<td>JavaScript</td>
+<td align="right">12</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -241,10 +241,10 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/mr-mib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-mib/Open-Source-Engineering-Books"><b>mr-mib/Open-Source-Engineering-Books</b></a><br><sub>Collaborative collection of PDF books on engineering, sciences, computer science, soft skills, and more. Aims for acces…</sub></td>
+<td><img src="https://github.com/99mass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/99mass/gitea-to-github"><b>99mass/gitea-to-github</b></a></td>
 <td align="right"><b>40</b></td>
-<td align="right">12</td>
-<td>—</td>
+<td align="right">4</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 19 | ████████ | 12k | #1 <a href="https://github.com/iib0011/omni-tools">iib0011/omni-tools</a> |
 | No language detected | 15 | ██████▍ | 1.8k | #2 <a href="https://github.com/aimerou/awesome-ai-papers">aimerou/awesome-ai-papers</a> |
-| JavaScript | 15 | ██████▍ | 889 | #4 <a href="https://github.com/ibrahima92/pwa-with-vanilla-js">ibrahima92/pwa-with-vanilla-js</a> |
+| JavaScript | 15 | ██████▍ | 888 | #4 <a href="https://github.com/ibrahima92/pwa-with-vanilla-js">ibrahima92/pwa-with-vanilla-js</a> |
 | Python | 15 | ██████▍ | 546 | #11 <a href="https://github.com/donsolo-khalifa/FootballKeyPointsExtraction">donsolo-khalifa/FootballKeyPointsExtrac…</a> |
 | Go | 6 | ██▌ | 181 | #17 <a href="https://github.com/cheikhshift/cleo">cheikhshift/cleo</a> |
 | Jupyter Notebook | 4 | █▋ | 89 | #50 <a href="https://github.com/eliaswalyba/2021-deep-learning-gift-course">eliaswalyba/2021-deep-learning-gift-cou…</a> |

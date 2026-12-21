@@ -674,15 +674,6 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/lschaeffer313"><img src="https://avatars.githubusercontent.com/u/28922072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lschaeffer313"><b>Laurent Schaeffer</b></a><br><sub>&#64;lschaeffer313 · 8 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">3</td>
-<td align="right">3</td>
-<td align="right">2</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/sio-spc"><img src="https://avatars.githubusercontent.com/u/15083477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sio-spc"><b>Sioeli Tonga</b></a><br><sub>&#64;sio-spc · 6 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
@@ -691,7 +682,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/TiffanyVidal"><img src="https://avatars.githubusercontent.com/u/7649448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiffanyVidal"><b>TiffanyVidal</b></a><br><sub>&#64;TiffanyVidal · 6 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
@@ -700,7 +691,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/HakumenNC"><img src="https://avatars.githubusercontent.com/u/2644417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HakumenNC"><b>Ronny.S</b></a><br><sub>&#64;HakumenNC · 2 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
@@ -709,12 +700,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Tyvain"><img src="https://avatars.githubusercontent.com/u/7066226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tyvain"><b>Tyvain</b></a><br><sub>&#64;Tyvain · 2 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/lschaeffer313"><img src="https://avatars.githubusercontent.com/u/28922072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lschaeffer313"><b>Laurent Schaeffer</b></a><br><sub>&#64;lschaeffer313 · 8 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">3</td>
+<td align="right">2</td>
+<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1006,7 +1006,7 @@
 | 6 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **11** | #12 |
 | 7 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **8** | #6 |
 | 8 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **4** | #10 |
-| 9 | [Laurent Schaeffer](https://github.com/lschaeffer313) <sub>&#64;lschaeffer313</sub> | **2** | #73 |
+| 9 | [Laurent Schaeffer](https://github.com/lschaeffer313) <sub>&#64;lschaeffer313</sub> | **2** | #77 |
 | 10 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **1** | #1 |
 
 </details>

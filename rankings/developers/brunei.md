@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/notanonymouse"><img src="https://avatars.githubusercontent.com/u/258151879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/notanonymouse"><b>notanonymouse</b></a><br><sub>&#64;notanonymouse</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">8</td>
 <td><sub>Brunei</sub></td>
 </tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><a href="https://github.com/waznahHMS"><img src="https://avatars.githubusercontent.com/u/202608717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waznahHMS"><b>Key</b></a><br><sub>&#64;waznahHMS</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>

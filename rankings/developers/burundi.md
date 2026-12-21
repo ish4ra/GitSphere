@@ -786,8 +786,8 @@
 | 152 | [Edidja-Michelle](https://github.com/CodedInChrist) <sub>&#64;CodedInChrist</sub> | **5** | 6 | <sub>Bujumbura-Burundi</sub> |
 | 153 | [LUSUNZO DOD](https://github.com/dodbkt) <sub>&#64;dodbkt</sub> | **5** | 6 | <sub>BURUNDI</sub> |
 | 154 | [Mike Kwizera](https://github.com/mikekwizera) <sub>&#64;mikekwizera</sub> | **5** | 4 | <sub>Bujumbura</sub> |
-| 155 | [Alain Veron](https://github.com/ManirambonaAlainVeron) <sub>&#64;ManirambonaAlainVeron</sub> | **4** | 28 | <sub>Burundi</sub> |
-| 156 | [XP TOOLS](https://github.com/XPTOOLS) <sub>&#64;XPTOOLS</sub> | **4** | 28 | <sub>Burundi</sub> |
+| 155 | [XP TOOLS](https://github.com/XPTOOLS) <sub>&#64;XPTOOLS</sub> | **4** | 30 | <sub>Burundi</sub> |
+| 156 | [Alain Veron](https://github.com/ManirambonaAlainVeron) <sub>&#64;ManirambonaAlainVeron</sub> | **4** | 28 | <sub>Burundi</sub> |
 | 157 | [Billy juste](https://github.com/Billyjux) <sub>&#64;Billyjux</sub> | **4** | 20 | <sub>Burundi</sub> |
 | 158 | [XXIII](https://github.com/darksq13) <sub>&#64;darksq13</sub> | **4** | 16 | <sub>Burundi</sub> |
 | 159 | [Ma-San-Chan](https://github.com/MaSanChan) <sub>&#64;MaSanChan</sub> | **4** | 16 | <sub>Burundi</sub> |

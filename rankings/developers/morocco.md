@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 648</sub></a> |
+| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 654</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,23 +305,23 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/pborreli"><img src="https://avatars.githubusercontent.com/u/77759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pborreli"><b>Pascal Borreli</b></a><br><sub>&#64;pborreli</sub></td>
-<td align="right"><b>425</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">971</td>
 <td><sub>Oujda, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/aguennoune"><img src="https://avatars.githubusercontent.com/u/53190841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aguennoune"><b>Guennoune Abderrahim</b></a><br><sub>&#64;aguennoune</sub></td>
-<td align="right"><b>409</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">135</td>
 <td><sub>Casablanca, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/saadazghour"><img src="https://avatars.githubusercontent.com/u/33766249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saadazghour"><b>Saad Azghour</b></a><br><sub>&#64;saadazghour</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">229</td>
-<td><sub>Somewhere in Morocco</sub></td>
+<td><a href="https://github.com/samir-ouaammou"><img src="https://avatars.githubusercontent.com/u/182961248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samir-ouaammou"><b>Samir Ouaammou</b></a><br><sub>&#64;samir-ouaammou</sub></td>
+<td align="right"><b>411</b></td>
+<td align="right">19</td>
+<td><sub>Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -332,94 +332,94 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/INNOVASE"><img src="https://avatars.githubusercontent.com/u/76163150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/INNOVASE"><b>Abdelkabir Jabbar</b></a><br><sub>&#64;INNOVASE</sub></td>
+<td><a href="https://github.com/saadazghour"><img src="https://avatars.githubusercontent.com/u/33766249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saadazghour"><b>Saad Azghour</b></a><br><sub>&#64;saadazghour</sub></td>
 <td align="right"><b>404</b></td>
+<td align="right">229</td>
+<td><sub>Somewhere in Morocco</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/INNOVASE"><img src="https://avatars.githubusercontent.com/u/76163150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/INNOVASE"><b>Abdelkabir Jabbar</b></a><br><sub>&#64;INNOVASE</sub></td>
+<td align="right"><b>403</b></td>
 <td align="right">44</td>
 <td><sub>Rabat</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><a href="https://github.com/samir-ouaammou"><img src="https://avatars.githubusercontent.com/u/182961248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samir-ouaammou"><b>Samir Ouaammou</b></a><br><sub>&#64;samir-ouaammou</sub></td>
-<td align="right"><b>404</b></td>
-<td align="right">19</td>
+<td align="right">47</td>
+<td><a href="https://github.com/Ayoub-glitsh"><img src="https://avatars.githubusercontent.com/u/187273527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoub-glitsh"><b>Ayoub Aguezar</b></a><br><sub>&#64;Ayoub-glitsh</sub></td>
+<td align="right"><b>386</b></td>
+<td align="right">92</td>
+<td><sub>Marrakech, Morocco</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/Mousta-Med"><img src="https://avatars.githubusercontent.com/u/112891663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mousta-Med"><b>Moustarhfir</b></a><br><sub>&#64;Mousta-Med</sub></td>
+<td align="right"><b>386</b></td>
+<td align="right">40</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><a href="https://github.com/bluvario"><img src="https://avatars.githubusercontent.com/u/184462342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bluvario"><b>Fayssal</b></a><br><sub>&#64;bluvario</sub></td>
 <td align="right"><b>386</b></td>
 <td align="right">13</td>
 <td><sub>Casablanca, Morocco</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><a href="https://github.com/MaherAzzouzi"><img src="https://avatars.githubusercontent.com/u/62230190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaherAzzouzi"><b>MaherAzzouzi</b></a><br><sub>&#64;MaherAzzouzi</sub></td>
-<td align="right"><b>381</b></td>
-<td align="right">28</td>
-<td><sub>Morocco</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/Mousta-Med"><img src="https://avatars.githubusercontent.com/u/112891663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mousta-Med"><b>Moustarhfir</b></a><br><sub>&#64;Mousta-Med</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">40</td>
-<td><sub>Morocco</sub></td>
-</tr>
-<tr>
 <td align="right">50</td>
 <td><a href="https://github.com/mdbentaleb"><img src="https://avatars.githubusercontent.com/u/132714803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdbentaleb"><b>Mohamed Bentaleb</b></a><br><sub>&#64;mdbentaleb</sub></td>
-<td align="right"><b>379</b></td>
+<td align="right"><b>385</b></td>
 <td align="right">45</td>
 <td><sub>Tetouan, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/yoesefab"><img src="https://avatars.githubusercontent.com/u/82283823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yoesefab"><b>Youssef Abou Eljihad</b></a><br><sub>&#64;yoesefab</sub></td>
-<td align="right"><b>377</b></td>
-<td align="right">10</td>
-<td><sub>Morocco</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/aminelebrini"><img src="https://avatars.githubusercontent.com/u/113290995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aminelebrini"><b>AMINE LEBRINI</b></a><br><sub>&#64;aminelebrini</sub></td>
-<td align="right"><b>376</b></td>
+<td align="right"><b>382</b></td>
 <td align="right">88</td>
 <td><sub>KHOURIBGA, Morocco</sub></td>
 </tr>
 <tr>
+<td align="right">52</td>
+<td><a href="https://github.com/MaherAzzouzi"><img src="https://avatars.githubusercontent.com/u/62230190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaherAzzouzi"><b>MaherAzzouzi</b></a><br><sub>&#64;MaherAzzouzi</sub></td>
+<td align="right"><b>381</b></td>
+<td align="right">29</td>
+<td><sub>Morocco</sub></td>
+</tr>
+<tr>
 <td align="right">53</td>
-<td><a href="https://github.com/Ayoub-glitsh"><img src="https://avatars.githubusercontent.com/u/187273527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoub-glitsh"><b>Ayoub Aguezar</b></a><br><sub>&#64;Ayoub-glitsh</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">92</td>
-<td><sub>Marrakech, Morocco</sub></td>
+<td><a href="https://github.com/yoesefab"><img src="https://avatars.githubusercontent.com/u/82283823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yoesefab"><b>Youssef Abou Eljihad</b></a><br><sub>&#64;yoesefab</sub></td>
+<td align="right"><b>381</b></td>
+<td align="right">12</td>
+<td><sub>Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/Rachid-Ait-Rhoudane"><img src="https://avatars.githubusercontent.com/u/93727350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rachid-Ait-Rhoudane"><b>Rachid AIT RHOUDANE</b></a><br><sub>&#64;Rachid-Ait-Rhoudane</sub></td>
-<td align="right"><b>374</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">29</td>
 <td><sub>Tetouan, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/YassinTalssis"><img src="https://avatars.githubusercontent.com/u/47031764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YassinTalssis"><b>Yassin TALSSIS</b></a><br><sub>&#64;YassinTalssis</sub></td>
+<td align="right"><b>376</b></td>
+<td align="right">47</td>
+<td><sub>Rabat, Morocco</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/Simofatt"><img src="https://avatars.githubusercontent.com/u/100781782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simofatt"><b>Al Habib Fatehi</b></a><br><sub>&#64;Simofatt</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">26</td>
 <td><sub>Casablanca</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/ABKADRI-AMINE"><img src="https://avatars.githubusercontent.com/u/104569983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABKADRI-AMINE"><b>ABKADRI AMINE</b></a><br><sub>&#64;ABKADRI-AMINE</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">56</td>
 <td><sub>Casablanca-Morocco</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/YassinTalssis"><img src="https://avatars.githubusercontent.com/u/47031764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YassinTalssis"><b>Yassin TALSSIS</b></a><br><sub>&#64;YassinTalssis</sub></td>
-<td align="right"><b>370</b></td>
-<td align="right">47</td>
-<td><sub>Rabat, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/kahmada"><img src="https://avatars.githubusercontent.com/u/124868781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kahmada"><b>kahmada</b></a><br><sub>&#64;kahmada</sub></td>
-<td align="right"><b>352</b></td>
+<td align="right"><b>361</b></td>
 <td align="right">40</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -1669,7 +1669,7 @@
 | Casablanca | 125 | ████████ | #1 <a href="https://github.com/alaesic">&#64;alaesic</a> |
 | Rabat | 58 | ███▊ | #34 <a href="https://github.com/jamaoui">&#64;jamaoui</a> |
 | Agadir | 21 | █▍ | #101 <a href="https://github.com/Joknaa">&#64;Joknaa</a> |
-| Khouribga | 17 | █▏ | #52 <a href="https://github.com/aminelebrini">&#64;aminelebrini</a> |
+| Khouribga | 17 | █▏ | #51 <a href="https://github.com/aminelebrini">&#64;aminelebrini</a> |
 | Marrakech | 16 | █ | #20 <a href="https://github.com/benweet">&#64;benweet</a> |
 | Oujda | 11 | ▊ | #41 <a href="https://github.com/pborreli">&#64;pborreli</a> |
 | Tangier | 10 | ▋ | #7 <a href="https://github.com/ILyasZobair">&#64;ILyasZobair</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,348 attributed developers are tracked; the cutoff is 41 followers.
+- Organizations are excluded. 2,370 attributed developers are tracked; the cutoff is 41 followers.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

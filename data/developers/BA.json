@@ -848,7 +848,7 @@
   {"rank":839,"id":"U_kgDOC3WMCw","login":"msultanovic","name":null,"url":"https://github.com/msultanovic","avatarUrl":"https://avatars.githubusercontent.com/u/192252939?s=80&v=4","followers":3,"publicRepos":0,"location":"Sarajevo, Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":840,"id":"MDQ6VXNlcjQ1Mjk1MTc=","login":"paytime","name":"Faruk Mašinović","url":"https://github.com/paytime","avatarUrl":"https://avatars.githubusercontent.com/u/4529517?s=80&v=4","followers":3,"publicRepos":0,"location":"Bosnia & Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":841,"id":"MDQ6VXNlcjE5MjY1MDAz","login":"retro2115","name":"Mirza Cerim","url":"https://github.com/retro2115","avatarUrl":"https://avatars.githubusercontent.com/u/19265003?s=80&v=4","followers":3,"publicRepos":0,"location":"Zenica, Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
-  {"rank":842,"id":"U_kgDOBjb5Sw","login":"ssaaffaakk","name":"Safak Surmeli","url":"https://github.com/ssaaffaakk","avatarUrl":"https://avatars.githubusercontent.com/u/104266059?s=80&v=4","followers":3,"location":"sarajevo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-20"},
+  {"rank":842,"id":"U_kgDOBjb5Sw","login":"ssaaffaakk","name":"Safak Surmeli","url":"https://github.com/ssaaffaakk","avatarUrl":"https://avatars.githubusercontent.com/u/104266059?s=80&v=4","followers":3,"location":"sarajevo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":843,"id":"MDQ6VXNlcjc3NjI1MDkw","login":"toniilic1","name":"Toni Ilic","url":"https://github.com/toniilic1","avatarUrl":"https://avatars.githubusercontent.com/u/77625090?s=80&v=4","followers":3,"publicRepos":0,"location":"Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":844,"id":"MDQ6VXNlcjQ5MTUzOTE4","login":"vvanovac","name":"Vlado Vanovac","url":"https://github.com/vvanovac","avatarUrl":"https://avatars.githubusercontent.com/u/49153918?s=80&v=4","followers":3,"publicRepos":0,"location":"Sarajevo, Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":845,"id":"MDQ6VXNlcjU2MDE5NTk3","login":"Skomorac","name":"Admir Skomorac","url":"https://github.com/Skomorac","avatarUrl":"https://avatars.githubusercontent.com/u/56019597?s=80&v=4","followers":2,"publicRepos":69,"location":"Zenica, Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBv9h9Q","login":"nedim-basic","name":"NedimBašić","url":"https://github.com/nedim-basic","avatarUrl":"https://avatars.githubusercontent.com/u/117400053?s=80&v=4","followers":2,"publicRepos":4,"location":"Zenica, Bosnia & Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19"},
   {"rank":1000,"id":"U_kgDOB-O5Wg","login":"paradox-detth","name":".paradox-detth","url":"https://github.com/paradox-detth","avatarUrl":"https://avatars.githubusercontent.com/u/132364634?s=80&v=4","followers":2,"publicRepos":4,"location":"Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"}
 ],
-"contentHash": "862aac622dad3ae3",
-"updatedAt": "2026-12-21T16:29:29.906Z",
+"contentHash": "8001b6008e3bea0e",
+"updatedAt": "2026-12-21T17:52:52.407Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-21T16:29:29.906Z"
+"generatedAt": "2026-12-21T17:52:52.407Z"
 }

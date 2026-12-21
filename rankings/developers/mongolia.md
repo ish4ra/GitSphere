@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 491</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">40</td>
 <td><sub>Ulaanbaatar</sub></td>
 </tr>
@@ -926,7 +926,7 @@
 | 284 | [duk](https://github.com/dgduksict) <sub>&#64;dgduksict</sub> | **5** | 35 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 285 | [Enkhtuvshin](https://github.com/tuvshuu1211) <sub>&#64;tuvshuu1211</sub> | **5** | 31 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 286 | [Tergel Munkhdelger](https://github.com/mtergel) <sub>&#64;mtergel</sub> | **5** | 30 | <sub>Mongolia</sub> |
-| 287 | [Erkhes](https://github.com/Erxsss) <sub>&#64;Erxsss</sub> | **5** | 25 | <sub>Mongolia , UB</sub> |
+| 287 | [Erkhes](https://github.com/Erxsss) <sub>&#64;Erxsss</sub> | **5** | 26 | <sub>Mongolia , UB</sub> |
 | 288 | [Ulziimunkh](https://github.com/Ulziimunkh) <sub>&#64;Ulziimunkh</sub> | **5** | 24 | <sub>Mongolia</sub> |
 | 289 | [Yondonjamts Ganzorig](https://github.com/nxic) <sub>&#64;nxic</sub> | **5** | 23 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 290 | [Саруулмаа Баяржаргал](https://github.com/saruul-c) <sub>&#64;saruul-c</sub> | **5** | 22 | <sub>Монгол Улс</sub> |

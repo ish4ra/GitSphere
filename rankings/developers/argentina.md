@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 778</sub></a> |
+| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -592,14 +592,14 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/dandelg88"><img src="https://avatars.githubusercontent.com/u/19698148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dandelg88"><b>Dan Delgado</b></a><br><sub>&#64;dandelg88</sub></td>
-<td align="right"><b>421</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">32</td>
 <td><sub>Rosario, Santa Fe, Argentina.</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/polsebas"><img src="https://avatars.githubusercontent.com/u/7651123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polsebas"><b>Pol</b></a><br><sub>&#64;polsebas</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">27</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/jpromanonet"><img src="https://avatars.githubusercontent.com/u/35672464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpromanonet"><b>Juan P. Romano</b></a><br><sub>&#64;jpromanonet</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">492</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/israpps"><img src="https://avatars.githubusercontent.com/u/57065102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/israpps"><b>Matías Israelson</b></a><br><sub>&#64;israpps</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">121</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -696,28 +696,28 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/kragen"><img src="https://avatars.githubusercontent.com/u/31350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kragen"><b>Kragen Javier Sitaker</b></a><br><sub>&#64;kragen</sub></td>
-<td align="right"><b>368</b></td>
-<td align="right">77</td>
-<td><sub>Buenos Aires</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/norman"><img src="https://avatars.githubusercontent.com/u/5042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/norman"><b>Norman Clarke</b></a><br><sub>&#64;norman</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">72</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
+<td align="right">98</td>
+<td><a href="https://github.com/nicolasmgh"><img src="https://avatars.githubusercontent.com/u/125208401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicolasmgh"><b>Nicolas Godoy Hassan</b></a><br><sub>&#64;nicolasmgh</sub></td>
+<td align="right"><b>368</b></td>
+<td align="right">12</td>
+<td><sub>Argentina</sub></td>
+</tr>
+<tr>
 <td align="right">99</td>
-<td><a href="https://github.com/impronunciable"><img src="https://avatars.githubusercontent.com/u/165799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/impronunciable"><b>Dan Zajdband</b></a><br><sub>&#64;impronunciable</sub></td>
-<td align="right"><b>364</b></td>
-<td align="right">83</td>
-<td><sub>Buenos Aires, Argentina</sub></td>
+<td><a href="https://github.com/kragen"><img src="https://avatars.githubusercontent.com/u/31350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kragen"><b>Kragen Javier Sitaker</b></a><br><sub>&#64;kragen</sub></td>
+<td align="right"><b>367</b></td>
+<td align="right">77</td>
+<td><sub>Buenos Aires</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Villanuevand"><img src="https://avatars.githubusercontent.com/u/1209238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Villanuevand"><b>Andrés Villanueva</b></a><br><sub>&#64;Villanuevand</sub></td>
+<td><a href="https://github.com/impronunciable"><img src="https://avatars.githubusercontent.com/u/165799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/impronunciable"><b>Dan Zajdband</b></a><br><sub>&#64;impronunciable</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">83</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Pablo Impallari](https://github.com/impallari) <sub>&#64;impallari</sub> | **359** | 26 | <sub>Rosario, Argentina</sub> |
-| 102 | [Nicolas Godoy Hassan](https://github.com/nicolasmgh) <sub>&#64;nicolasmgh</sub> | **357** | 12 | <sub>Argentina</sub> |
+| 101 | [Andrés Villanueva](https://github.com/Villanuevand) <sub>&#64;Villanuevand</sub> | **364** | 83 | <sub>Buenos Aires, Argentina</sub> |
+| 102 | [Pablo Impallari](https://github.com/impallari) <sub>&#64;impallari</sub> | **359** | 26 | <sub>Rosario, Argentina</sub> |
 | 103 | [Yanina Bellini Saibene](https://github.com/yabellini) <sub>&#64;yabellini</sub> | **354** | 131 | <sub>Santa Rosa, La Pampa, Argentina</sub> |
 | 104 | [Gabriel Calcagni](https://github.com/solidsnk86) <sub>&#64;solidsnk86</sub> | **346** | 54 | <sub>Concarán, San luis, Argentina.</sub> |
 | 105 | [Matías Raúl Ibarra](https://github.com/MatiasRaulIbarra) <sub>&#64;MatiasRaulIbarra</sub> | **343** | 55 | <sub>Córdoba-Argentina</sub> |

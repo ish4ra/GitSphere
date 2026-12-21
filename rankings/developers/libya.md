@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -101,17 +101,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Abdullah-Arab"><img src="https://avatars.githubusercontent.com/u/60699364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdullah-Arab"><b>Abdullah Arab</b></a><br><sub>&#64;Abdullah-Arab</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">39</td>
-<td><sub>tripoli / libya</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/Monther-bug"><img src="https://avatars.githubusercontent.com/u/159758834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Monther-bug"><b>Monther</b></a><br><sub>&#64;Monther-bug</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">58</td>
 <td><sub>Libya</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/Abdullah-Arab"><img src="https://avatars.githubusercontent.com/u/60699364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdullah-Arab"><b>Abdullah Arab</b></a><br><sub>&#64;Abdullah-Arab</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">39</td>
+<td><sub>tripoli / libya</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,351 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 60 of 108 in round 1.
+- **Location discovery:** term 63 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -966,10 +966,10 @@
 | 130 | [Sechaba](https://github.com/gfdfgdfdsfd) <sub>&#64;gfdfgdfdsfd</sub> | **8** | 7 | 0 | 0 | 0 |
 | 131 | [Kori Leronti](https://github.com/KoriLeronti) <sub>&#64;KoriLeronti</sub> | **8** | 6 | 0 | 0 | 0 |
 | 132 | [Kamohelo Lebona](https://github.com/KamoheloLeb0na) <sub>&#64;KamoheloLeb0na</sub> | **8** | 5 | 0 | 0 | 0 |
-| 133 | [Tlokotsi Potloane](https://github.com/KaaraOpCode) <sub>&#64;KaaraOpCode</sub> | **8** | 4 | 0 | 0 | 0 |
-| 134 | [Mateke Mpholle](https://github.com/matekeAgnes) <sub>&#64;matekeAgnes</sub> | **8** | 2 | 0 | 0 | 0 |
-| 135 | [Mpho Qaba](https://github.com/Mpho1314) <sub>&#64;Mpho1314</sub> | **7** | 6 | 0 | 0 | 0 |
-| 136 | [bolotinpaduka](https://github.com/bolotinpaduka) <sub>&#64;bolotinpaduka</sub> | **7** | 5 | 0 | 0 | 0 |
+| 133 | [Mateke Mpholle](https://github.com/matekeAgnes) <sub>&#64;matekeAgnes</sub> | **8** | 2 | 0 | 0 | 0 |
+| 134 | [Mpho Qaba](https://github.com/Mpho1314) <sub>&#64;Mpho1314</sub> | **7** | 6 | 0 | 0 | 0 |
+| 135 | [bolotinpaduka](https://github.com/bolotinpaduka) <sub>&#64;bolotinpaduka</sub> | **7** | 5 | 0 | 0 | 0 |
+| 136 | [Tlokotsi Potloane](https://github.com/KaaraOpCode) <sub>&#64;KaaraOpCode</sub> | **7** | 4 | 0 | 0 | 0 |
 | 137 | [ForVix X10.5 PRO-ULTRA](https://github.com/Forvix-boop) <sub>&#64;Forvix-boop</sub> | **7** | 4 | 0 | 0 | 0 |
 | 138 | [Malunga Mahlo](https://github.com/malungamahlo) <sub>&#64;malungamahlo</sub> | **7** | 3 | 3 | 0 | 0 |
 | 139 | [Thabang Mou](https://github.com/mouthabang) <sub>&#64;mouthabang</sub> | **7** | 3 | 0 | 0 | 0 |

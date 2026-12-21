@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 582</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 590</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1254,8 +1254,8 @@
 | 604 | [SergioCifuentes](https://github.com/SergioCifuentes) <sub>&#64;SergioCifuentes</sub> | **10** | 45 | <sub>Guatemala</sub> |
 | 605 | [Camila](https://github.com/CamilaGO) <sub>&#64;CamilaGO</sub> | **10** | 43 | <sub>Guatemala</sub> |
 | 606 | [Cristian Hernández](https://github.com/cristiaan05) <sub>&#64;cristiaan05</sub> | **10** | 43 | <sub>Guatemala</sub> |
-| 607 | [Mauricio Flores](https://github.com/itolisto) <sub>&#64;itolisto</sub> | **10** | 41 | <sub>Guatemala</sub> |
-| 608 | [Kherin A. Calderón](https://github.com/kherincalderon) <sub>&#64;kherincalderon</sub> | **10** | 41 | <sub>Guatemala City, Guatemala</sub> |
+| 607 | [Kherin A. Calderón](https://github.com/kherincalderon) <sub>&#64;kherincalderon</sub> | **10** | 42 | <sub>Guatemala City, Guatemala</sub> |
+| 608 | [Mauricio Flores](https://github.com/itolisto) <sub>&#64;itolisto</sub> | **10** | 41 | <sub>Guatemala</sub> |
 | 609 | [Fernando Vicente](https://github.com/FJVicVel03) <sub>&#64;FJVicVel03</sub> | **10** | 37 | <sub>Guatemala</sub> |
 | 610 | [Rodrigo Reyes](https://github.com/RodrigoReyes01) <sub>&#64;RodrigoReyes01</sub> | **10** | 36 | <sub>Guatemala</sub> |
 | 611 | [Derek](https://github.com/D3r3-k) <sub>&#64;D3r3-k</sub> | **10** | 35 | <sub>Guatemala</sub> |

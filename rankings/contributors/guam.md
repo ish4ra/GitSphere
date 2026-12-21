@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GU.json">JSON</a>
 
 </div>
 
@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/StoneyTi"><img src="https://avatars.githubusercontent.com/u/233216091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StoneyTi"><b>Tim</b></a><br><sub>&#64;StoneyTi · 2 followers</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">56</td>
-<td align="right">22</td>
+<td align="right"><b>83</b></td>
+<td align="right">58</td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -359,8 +359,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **5,375** | #1 |
-| 🥈 | [Dannika](https://github.com/dannikate) <sub>&#64;dannikate</sub> | **22** | #4 |
-| 🥉 | [Tim](https://github.com/StoneyTi) <sub>&#64;StoneyTi</sub> | **22** | #6 |
+| 🥈 | [Tim](https://github.com/StoneyTi) <sub>&#64;StoneyTi</sub> | **23** | #6 |
+| 🥉 | [Dannika](https://github.com/dannikate) <sub>&#64;dannikate</sub> | **22** | #4 |
 | 4 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **21** | #2 |
 | 5 | [David Gogue](https://github.com/dagogue671) <sub>&#64;dagogue671</sub> | **4** | #8 |
 | 6 | [Renante B Baniaga](https://github.com/ReyBan82) <sub>&#64;ReyBan82</sub> | **3** | #15 |

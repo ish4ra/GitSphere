@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 453</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 455</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -796,7 +796,7 @@
 | 162 | [Carlos Verbelen](https://github.com/javiermileiToken) <sub>&#64;javiermileiToken</sub> | **7** | 2 | <sub>Antarctica</sub> |
 | 163 | [carlos verbelen](https://github.com/LeagueofLegendsToken) <sub>&#64;LeagueofLegendsToken</sub> | **7** | 2 | <sub>Antarctica</sub> |
 | 164 | [teeth guy](https://github.com/teethtastegood) <sub>&#64;teethtastegood</sub> | **7** | 1 | <sub>Antarctica</sub> |
-| 165 | [Kr1saL](https://github.com/kr1sal) <sub>&#64;kr1sal</sub> | **6** | 44 | <sub>Antarctica</sub> |
+| 165 | [Kr1saL](https://github.com/kr1sal) <sub>&#64;kr1sal</sub> | **6** | 54 | <sub>Antarctica</sub> |
 | 166 | [Mr. Tronic](https://github.com/ajTronic) <sub>&#64;ajTronic</sub> | **6** | 31 | <sub>Antarctica</sub> |
 | 167 | [Avesta Molaei](https://github.com/avmolaei) <sub>&#64;avmolaei</sub> | **6** | 26 | <sub>Antarctica</sub> |
 | 168 | [H-YWu](https://github.com/H-YWu) <sub>&#64;H-YWu</sub> | **6** | 22 | <sub>Antarctica</sub> |

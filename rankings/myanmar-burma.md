@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 547</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 553</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/channyeintun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/channyeintun/next-editor"><b>channyeintun/next-editor</b></a><br><sub>Coding tutorials you can pause, edit, and run. Record a real project as you build it; learners replay it inside a live…</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/Walker-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Walker-00/sswm"><b>Walker-00/sswm</b></a><br><sub>Minimal, flexible &amp; user-friendly X and Wayland tiling window manager with rust</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">4</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/Thant998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thant998/OnlineBookStore"><b>Thant998/OnlineBookStore</b></a><br><sub>The Online Book Shopping Store to manage, buy, add, remove and sell books. Book name and Quantity selection, auto recei…</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">91</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/burmese-text-classifier"><b>eimg/burmese-text-classifier</b></a><br><sub>A neural network based text classification system for Burmese</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/pndaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pndaza/tesseract-myanmar"><b>pndaza/tesseract-myanmar</b></a> <sub>archived</sub><br><sub>Tesseract OCR - Myanmar</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/sannlynnhtun-coding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannlynnhtun-coding/basic-course"><b>sannlynnhtun-coding/basic-course</b></a><br><sub>General Knowledge လေးတွေ စုစည်းဖို့အတွက် လုပ်ထားတဲ့ Repository ပါ</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/trhura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trhura/paytan"><b>trhura/paytan</b></a><br><sub>Collections of algorithms for Myanmar language processing</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/phyohtetarkar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phyohtetarkar/hope-elearning-web"><b>phyohtetarkar/hope-elearning-web</b></a><br><sub>E-learning frontend project using micro-frontend architecture</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/knwin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knwin/OpenTopography-DEM-Downloader-qgis-plugin"><b>knwin/OpenTopography-DEM-Downloader-qgis-plugin</b></a><br><sub>QGIS plugin to dwonload DEMs from OpenTopography.org</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/PyaeSoneAungRgn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyaeSoneAungRgn/atomic-locks-middleware"><b>PyaeSoneAungRgn/atomic-locks-middleware</b></a><br><sub>A package designed to ensure that only one request is processed at a time.</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/laranex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laranex/laravel-myanmar-payments"><b>laranex/laravel-myanmar-payments</b></a><br><sub>Laravel integration for Myanmar payment gateways: KBZ Pay, Wave Pay, Wave Pay Mini App, AYA Pay, Yoma MMQR and CyberSou…</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">10</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/bootstrap-book"><b>eimg/bootstrap-book</b></a><br><sub>Code samples for Bootstrap book written by Ei Maung</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">9</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/ybs-data-json"><b>eimg/ybs-data-json</b></a><br><sub>YBS Data - Simplify JSON</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">4</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,14 +728,14 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by No language detected (18 repositories)</summary>
+<summary><b>23 languages</b> — led by No language detected (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 18 | ████████ | 1.4k | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
 | TypeScript | 13 | █████▊ | 1.1k | #13 <a href="https://github.com/channyeintun/next-editor">channyeintun/next-editor</a> |
 | Python | 12 | █████▍ | 802 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
-| JavaScript | 10 | ████▌ | 1.5k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
+| JavaScript | 9 | ████ | 1.5k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
 | C | 7 | ███▏ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
 | PHP | 7 | ███▏ | 726 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
 | C++ | 5 | ██▎ | 712 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
@@ -754,6 +754,7 @@
 | C# | 1 | ▌ | 41 | #73 <a href="https://github.com/sannlynnhtun-coding/DotNetTrainingBatch4">sannlynnhtun-coding/DotNetTrainingBatch4</a> |
 | Batchfile | 1 | ▌ | 38 | #79 <a href="https://github.com/sailay1996/SECOMN_EoP">sailay1996/SECOMN&#95;EoP</a> |
 | Svelte | 1 | ▌ | 36 | #87 <a href="https://github.com/K4UNG/svelte-otp">K4UNG/svelte-otp</a> |
+| Rust | 1 | ▌ | 35 | #90 <a href="https://github.com/Walker-00/sswm">Walker-00/sswm</a> |
 
 </details>
 
@@ -763,8 +764,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 31 stars; 150 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
-- **Location discovery:** term 18 of 161 in round 1.
+- 104 multi-repository owners are queued for expansion.
+- **Location discovery:** term 20 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

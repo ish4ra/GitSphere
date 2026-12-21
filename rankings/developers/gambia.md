@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/DarboeDev"><img src="https://avatars.githubusercontent.com/u/125799918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarboeDev"><b>Muhammed Darboe</b></a><br><sub>&#64;DarboeDev</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">18</td>
-<td><sub>The Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/mahad8v"><img src="https://avatars.githubusercontent.com/u/59770815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahad8v"><b>Muhammed Bojang</b></a><br><sub>&#64;mahad8v</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">58</td>
 <td><sub>Bijilo, The Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/DarboeDev"><img src="https://avatars.githubusercontent.com/u/125799918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarboeDev"><b>Muhammed Darboe</b></a><br><sub>&#64;DarboeDev</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">18</td>
+<td><sub>The Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1096,7 +1096,7 @@
 | Banjul | 56 | ███▏ | #13 <a href="https://github.com/deedevs">&#64;deedevs</a> |
 | Brikama | 5 | ▎ | #14 <a href="https://github.com/kamariana">&#64;kamariana</a> |
 | Serekunda | 5 | ▎ | #19 <a href="https://github.com/babajallow91">&#64;babajallow91</a> |
-| Bijilo | 5 | ▎ | #25 <a href="https://github.com/mahad8v">&#64;mahad8v</a> |
+| Bijilo | 5 | ▎ | #24 <a href="https://github.com/mahad8v">&#64;mahad8v</a> |
 | Kololi | 5 | ▎ | #129 <a href="https://github.com/PamaSeng00">&#64;PamaSeng00</a> |
 | The Gambia 🇬🇲 | 4 | ▎ | #7 <a href="https://github.com/pabicamz">&#64;pabicamz</a> |
 | Serrekunda | 4 | ▎ | #131 <a href="https://github.com/feller23">&#64;feller23</a> |

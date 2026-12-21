@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><a href="https://github.com/i701"><img src="https://avatars.githubusercontent.com/u/72292943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i701"><b>Abdulla Aidhaan</b></a><br><sub>&#64;i701</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

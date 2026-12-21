@@ -188,21 +188,21 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/mohsinalimat"><img src="https://avatars.githubusercontent.com/u/973676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohsinalimat"><b>MohsinAli</b></a><br><sub>&#64;mohsinalimat · 651 followers</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">40</td>
+<td align="right">14</td>
+<td align="right">4</td>
+<td align="right">25</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/DEVE123-dev"><img src="https://avatars.githubusercontent.com/u/209603338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEVE123-dev"><b>Benjamin deve Bino</b></a><br><sub>&#64;DEVE123-dev · 2 followers</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">134</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/mohsinalimat"><img src="https://avatars.githubusercontent.com/u/973676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohsinalimat"><b>MohsinAli</b></a><br><sub>&#64;mohsinalimat · 651 followers</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">14</td>
-<td align="right">14</td>
-<td align="right">4</td>
-<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -251,15 +251,6 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/chrisaugu"><img src="https://avatars.githubusercontent.com/u/30349879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisaugu"><b>Christian Augustyn</b></a><br><sub>&#64;chrisaugu · 28 followers</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">117</td>
-<td align="right">11</td>
-<td align="right">1</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/aunamelo"><img src="https://avatars.githubusercontent.com/u/74315162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aunamelo"><b>Keith Banks Pala</b></a><br><sub>&#64;aunamelo · 1 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">126</td>
@@ -268,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/dalzie675"><img src="https://avatars.githubusercontent.com/u/278886321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalzie675"><b>Dulcie Sangin</b></a><br><sub>&#64;dalzie675 · 0 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">125</td>
@@ -277,13 +268,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Jerolawrence"><img src="https://avatars.githubusercontent.com/u/103824394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerolawrence"><b>Jerol Lawrence</b></a><br><sub>&#64;Jerolawrence · 0 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">121</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/chrisaugu"><img src="https://avatars.githubusercontent.com/u/30349879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisaugu"><b>Christian Augustyn</b></a><br><sub>&#64;chrisaugu · 28 followers</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">111</td>
+<td align="right">7</td>
+<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1175,7 +1175,7 @@
 | 7 | [stk-tech](https://github.com/ml-stk) <sub>&#64;ml-stk</sub> | **19** | #9 |
 | 8 | [UPNG Science Research &amp; Innovation Soci…](https://github.com/upngsris) <sub>&#64;upngsris</sub> | **18** | #99 |
 | 9 | [Eugene Pande](https://github.com/eugene-pande) <sub>&#64;eugene-pande</sub> | **16** | #48 |
-| 10 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **14** | #20 |
+| 10 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **14** | #19 |
 
 </details>
 
@@ -1187,9 +1187,9 @@
 | 🥇 | [Ezra Mulaga](https://github.com/EzraMulaga) <sub>&#64;EzraMulaga</sub> | **24** | #16 |
 | 🥈 | [Melky Warinak](https://github.com/myitsolutionspg) <sub>&#64;myitsolutionspg</sub> | **19** | #2 |
 | 🥉 | [Kyle turnquist](https://github.com/TheQuist1994) <sub>&#64;TheQuist1994</sub> | **6** | #131 |
-| 4 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **4** | #20 |
+| 4 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **4** | #19 |
 | 5 | [stk-tech](https://github.com/ml-stk) <sub>&#64;ml-stk</sub> | **1** | #9 |
-| 6 | [Christian Augustyn](https://github.com/chrisaugu) <sub>&#64;chrisaugu</sub> | **1** | #26 |
+| 6 | [Christian Augustyn](https://github.com/chrisaugu) <sub>&#64;chrisaugu</sub> | **1** | #29 |
 | 7 | [Hosea Wartabar Kolis](https://github.com/JHEK675) <sub>&#64;JHEK675</sub> | **1** | #78 |
 
 </details>
@@ -1200,7 +1200,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Victor Temokang](https://github.com/Amesi) <sub>&#64;Amesi</sub> | **51** | #31 |
-| 🥈 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **25** | #20 |
+| 🥈 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **25** | #19 |
 | 🥉 | [Jonathan Kamalan](https://github.com/mrwicktheprogrammer) <sub>&#64;mrwicktheprogrammer</sub> | **10** | #53 |
 | 4 | [Angalbeth Haea](https://github.com/angalbethhaea-pixel) <sub>&#64;angalbethhaea-pixel</sub> | **10** | #109 |
 | 5 | [Neo Malesa](https://github.com/n30dyn4m1c) <sub>&#64;n30dyn4m1c</sub> | **9** | #3 |
@@ -1208,7 +1208,7 @@
 | 7 | [SUIIAleoP](https://github.com/limpopo1400) <sub>&#64;limpopo1400</sub> | **3** | #224 |
 | 8 | [DigiArch 424](https://github.com/digi4arch424) <sub>&#64;digi4arch424</sub> | **2** | #12 |
 | 9 | [Jamill Naipao](https://github.com/Thafundraiser007) <sub>&#64;Thafundraiser007</sub> | **2** | #14 |
-| 10 | [Christian Augustyn](https://github.com/chrisaugu) <sub>&#64;chrisaugu</sub> | **2** | #26 |
+| 10 | [Christian Augustyn](https://github.com/chrisaugu) <sub>&#64;chrisaugu</sub> | **2** | #29 |
 
 </details>
 

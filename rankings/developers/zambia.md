@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 567</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 573</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -737,10 +737,10 @@
 | 103 | [Isiteketo Mutau](https://github.com/teke85) <sub>&#64;teke85</sub> | **41** | 119 | <sub>Zambia</sub> |
 | 104 | [Thulani Tembo](https://github.com/thulani196) <sub>&#64;thulani196</sub> | **41** | 49 | <sub>Lusaka, Zambia.</sub> |
 | 105 | [Kayonga Chiteta](https://github.com/Kayonga99) <sub>&#64;Kayonga99</sub> | **41** | 47 | <sub>Ndola zambia</sub> |
-| 106 | [Mark Munyaka](https://github.com/Marktawa) <sub>&#64;Marktawa</sub> | **40** | 245 | <sub>Zambia</sub> |
-| 107 | [Bwalya Nonde](https://github.com/lazyCode-404) <sub>&#64;lazyCode-404</sub> | **40** | 40 | <sub>Zambia</sub> |
-| 108 | [Desire Irankunda](https://github.com/Deewiliams) <sub>&#64;Deewiliams</sub> | **40** | 37 | <sub>Africa,Zambia</sub> |
-| 109 | [Aaron Simumba](https://github.com/asimumba) <sub>&#64;asimumba</sub> | **40** | 25 | <sub>Lusaka, Zambia</sub> |
+| 106 | [Bwalya Nonde](https://github.com/lazyCode-404) <sub>&#64;lazyCode-404</sub> | **40** | 40 | <sub>Zambia</sub> |
+| 107 | [Desire Irankunda](https://github.com/Deewiliams) <sub>&#64;Deewiliams</sub> | **40** | 37 | <sub>Africa,Zambia</sub> |
+| 108 | [Aaron Simumba](https://github.com/asimumba) <sub>&#64;asimumba</sub> | **40** | 25 | <sub>Lusaka, Zambia</sub> |
+| 109 | [Mark Munyaka](https://github.com/Marktawa) <sub>&#64;Marktawa</sub> | **39** | 245 | <sub>Zambia</sub> |
 | 110 | [Dalitso Kasonde](https://github.com/DalitsoKasonde) <sub>&#64;DalitsoKasonde</sub> | **39** | 22 | <sub>Lusaka, Zambia</sub> |
 | 111 | [Mwiinga Cheelo](https://github.com/mwiingac) <sub>&#64;mwiingac</sub> | **39** | 10 | <sub>Lusaka</sub> |
 | 112 | [Tamani Phiri](https://github.com/TamaniPhiri) <sub>&#64;TamaniPhiri</sub> | **38** | 98 | <sub>lusaka Zambia</sub> |
@@ -1674,7 +1674,7 @@
 | Ndola Zambia | 4 | ▏ | #105 <a href="https://github.com/Kayonga99">&#64;Kayonga99</a> |
 | Copperbelt | 4 | ▏ | #331 <a href="https://github.com/malama996">&#64;malama996</a> |
 | Kitwe Zambia | 4 | ▏ | #501 <a href="https://github.com/KMusonda">&#64;KMusonda</a> |
-| Africa | 3 | ▏ | #108 <a href="https://github.com/Deewiliams">&#64;Deewiliams</a> |
+| Africa | 3 | ▏ | #107 <a href="https://github.com/Deewiliams">&#64;Deewiliams</a> |
 | Lusaka - Zambia | 3 | ▏ | #133 <a href="https://github.com/Popstizzy03">&#64;Popstizzy03</a> |
 | Kabwe | 3 | ▏ | #254 <a href="https://github.com/mumbichishimba">&#64;mumbichishimba</a> |
 | Solwezi | 3 | ▏ | #494 <a href="https://github.com/DanielC34">&#64;DanielC34</a> |

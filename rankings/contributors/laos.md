@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/maxontorres"><img src="https://avatars.githubusercontent.com/u/228872386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxontorres"><b>Maxon Torres</b></a><br><sub>&#64;maxontorres · 3 followers</sub></td>
+<td align="right"><b>391</b></td>
+<td align="right">358</td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/Kanika-Lmnt"><img src="https://avatars.githubusercontent.com/u/258555509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kanika-Lmnt"><b>Kar&#39;s Tech zone</b></a><br><sub>&#64;Kanika-Lmnt · 2 followers</sub></td>
 <td align="right"><b>388</b></td>
 <td align="right">382</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/maxontorres"><img src="https://avatars.githubusercontent.com/u/228872386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxontorres"><b>Maxon Torres</b></a><br><sub>&#64;maxontorres · 3 followers</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">348</td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -458,6 +458,15 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/luoyi-321"><img src="https://avatars.githubusercontent.com/u/92990994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luoyi-321"><b>SULIXAY VILAIPHONE (罗意)</b></a><br><sub>&#64;luoyi-321 · 2 followers</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">72</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/laosbustickets"><img src="https://avatars.githubusercontent.com/u/332813932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laosbustickets"><b>SouthEastAsia Transport</b></a><br><sub>&#64;laosbustickets · 0 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">73</td>
@@ -466,22 +475,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/khatthaphone"><img src="https://avatars.githubusercontent.com/u/8247636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khatthaphone"><b>Khatthaphone Sengvilai</b></a><br><sub>&#64;khatthaphone · 25 followers</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">78</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/luoyi-321"><img src="https://avatars.githubusercontent.com/u/92990994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luoyi-321"><b>SULIXAY VILAIPHONE (罗意)</b></a><br><sub>&#64;luoyi-321 · 2 followers</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">71</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -575,15 +575,6 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/souvls"><img src="https://avatars.githubusercontent.com/u/107106046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/souvls"><b>soulixai vilasit</b></a><br><sub>&#64;souvls · 7 followers</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">60</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/Changyang1997"><img src="https://avatars.githubusercontent.com/u/62634112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Changyang1997"><b>ChangyangDSV</b></a><br><sub>&#64;Changyang1997 · 2 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">50</td>
@@ -592,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/blurhyun"><img src="https://avatars.githubusercontent.com/u/168893534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blurhyun"><b>blurhyun</b></a><br><sub>&#64;blurhyun · 3 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">47</td>
@@ -601,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/sophamixay2018-eng"><img src="https://avatars.githubusercontent.com/u/270949036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sophamixay2018-eng"><b>sophaLAO</b></a><br><sub>&#64;sophamixay2018-eng · 0 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">31</td>
@@ -610,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/50Mp"><img src="https://avatars.githubusercontent.com/u/36956612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/50Mp"><b>ເສືອນ້ອຍ</b></a><br><sub>&#64;50Mp · 1 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">53</td>
@@ -619,13 +610,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Doe-P"><img src="https://avatars.githubusercontent.com/u/86103003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doe-P"><b>Doe</b></a><br><sub>&#64;Doe-P · 8 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">16</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">19</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/souvls"><img src="https://avatars.githubusercontent.com/u/107106046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/souvls"><b>soulixai vilasit</b></a><br><sub>&#64;souvls · 7 followers</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">52</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -997,12 +997,12 @@
 | 161 | [Outhai SAIOUDOM](https://github.com/os555) <sub>&#64;os555</sub> | **8** | 2 | 2 | 0 | 0 |
 | 162 | [clover576](https://github.com/clover576) <sub>&#64;clover576</sub> | **8** | 1 | 0 | 0 | 0 |
 | 163 | [Thung Zai](https://github.com/khamm35761-dotcom) <sub>&#64;khamm35761-dotcom</sub> | **8** | 0 | 0 | 1 | 5 |
-| 164 | [Khamlar chanthavong](https://github.com/khamlar123) <sub>&#64;khamlar123</sub> | **7** | 6 | 0 | 0 | 0 |
-| 165 | [Jafongvue](https://github.com/jafongvue) <sub>&#64;jafongvue</sub> | **7** | 5 | 0 | 0 | 0 |
-| 166 | [Somph](https://github.com/SomphM) <sub>&#64;SomphM</sub> | **7** | 5 | 0 | 0 | 0 |
-| 167 | [Kongphet Soutthivongnorlath](https://github.com/Kongphet2492) <sub>&#64;Kongphet2492</sub> | **7** | 5 | 0 | 0 | 0 |
-| 168 | [KingPizzaeria](https://github.com/KingPizzaeria) <sub>&#64;KingPizzaeria</sub> | **7** | 4 | 0 | 0 | 0 |
-| 169 | [Mr Vongkeo KSV](https://github.com/vongkeo) <sub>&#64;vongkeo</sub> | **6** | 5 | 0 | 0 | 0 |
+| 164 | [Jafongvue](https://github.com/jafongvue) <sub>&#64;jafongvue</sub> | **7** | 5 | 0 | 0 | 0 |
+| 165 | [Somph](https://github.com/SomphM) <sub>&#64;SomphM</sub> | **7** | 5 | 0 | 0 | 0 |
+| 166 | [Kongphet Soutthivongnorlath](https://github.com/Kongphet2492) <sub>&#64;Kongphet2492</sub> | **7** | 5 | 0 | 0 | 0 |
+| 167 | [KingPizzaeria](https://github.com/KingPizzaeria) <sub>&#64;KingPizzaeria</sub> | **7** | 4 | 0 | 0 | 0 |
+| 168 | [Mr Vongkeo KSV](https://github.com/vongkeo) <sub>&#64;vongkeo</sub> | **6** | 5 | 0 | 0 | 0 |
+| 169 | [Khamlar chanthavong](https://github.com/khamlar123) <sub>&#64;khamlar123</sub> | **6** | 5 | 0 | 0 | 0 |
 | 170 | [anoudeth](https://github.com/anoudeth) <sub>&#64;anoudeth</sub> | **6** | 3 | 0 | 0 | 0 |
 | 171 | [Clary](https://github.com/clary369) <sub>&#64;clary369</sub> | **6** | 3 | 0 | 0 | 0 |
 | 172 | [Bee Kue](https://github.com/Beekue999) <sub>&#64;Beekue999</sub> | **6** | 2 | 0 | 0 | 0 |
@@ -1141,7 +1141,7 @@
 | 5 | [Vongsi](https://github.com/Vongsi) <sub>&#64;Vongsi</sub> | **46** | #26 |
 | 6 | [Bobby Sills](https://github.com/bobby-sills) <sub>&#64;bobby-sills</sub> | **28** | #5 |
 | 7 | [JarnNoy](https://github.com/noyphouthid) <sub>&#64;noyphouthid</sub> | **26** | #23 |
-| 8 | [sophaLAO](https://github.com/sophamixay2018-eng) <sub>&#64;sophamixay2018-eng</sub> | **25** | #65 |
+| 8 | [sophaLAO](https://github.com/sophamixay2018-eng) <sub>&#64;sophamixay2018-eng</sub> | **25** | #64 |
 | 9 | [Alex Saelao](https://github.com/iamlex01) <sub>&#64;iamlex01</sub> | **24** | #10 |
 | 10 | [Lohn Xongmixay](https://github.com/lohnxongmixay) <sub>&#64;lohnxongmixay</sub> | **24** | #47 |
 
@@ -1156,7 +1156,7 @@
 | 🥈 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **8** | #9 |
 | 🥉 | [alex saelao](https://github.com/alexsaelao) <sub>&#64;alexsaelao</sub> | **2** | #74 |
 | 4 | [Touxy JK](https://github.com/tou8xiong) <sub>&#64;tou8xiong</sub> | **1** | #20 |
-| 5 | [sophaLAO](https://github.com/sophamixay2018-eng) <sub>&#64;sophamixay2018-eng</sub> | **1** | #65 |
+| 5 | [sophaLAO](https://github.com/sophamixay2018-eng) <sub>&#64;sophamixay2018-eng</sub> | **1** | #64 |
 | 6 | [tom pmls](https://github.com/SkyWalk11) <sub>&#64;SkyWalk11</sub> | **1** | #81 |
 | 7 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **1** | #95 |
 | 8 | [Tee](https://github.com/theech) <sub>&#64;theech</sub> | **1** | #112 |
@@ -1172,7 +1172,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **526** | #2 |
 | 🥈 | [KYE](https://github.com/SouksavathPMS) <sub>&#64;SouksavathPMS</sub> | **47** | #4 |
-| 🥉 | [Doe](https://github.com/Doe-P) <sub>&#64;Doe-P</sub> | **19** | #67 |
+| 🥉 | [Doe](https://github.com/Doe-P) <sub>&#64;Doe-P</sub> | **19** | #66 |
 | 4 | [Anousack](https://github.com/Anousack789) <sub>&#64;Anousack789</sub> | **17** | #46 |
 | 5 | [Flora](https://github.com/FloraDelilah) <sub>&#64;FloraDelilah</sub> | **13** | #84 |
 | 6 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **10** | #95 |
@@ -1190,7 +1190,7 @@
 - **Measured:** 695 of 695 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 97 of 112 in round 1.
+- **Location discovery:** term 100 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

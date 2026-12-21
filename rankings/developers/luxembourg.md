@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 596</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/zit0cod3z"><img src="https://avatars.githubusercontent.com/u/169397314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zit0cod3z"><b>Kizito Daka</b></a><br><sub>&#64;zit0cod3z</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">11</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -965,181 +965,181 @@
 | 323 | [kawan16](https://github.com/kawan16) <sub>&#64;kawan16</sub> | **20** | 25 | <sub>Luxembourg</sub> |
 | 324 | [DB](https://github.com/DjihadBengati) <sub>&#64;DjihadBengati</sub> | **20** | 24 | <sub>Luxembourg</sub> |
 | 325 | [wesley deglise](https://github.com/degliwe) <sub>&#64;degliwe</sub> | **20** | 23 | <sub>luxembourg</sub> |
-| 326 | [Thomas Binsfeld (ACSONE)](https://github.com/ThomasBinsfeld) <sub>&#64;ThomasBinsfeld</sub> | **20** | 12 | <sub>Luxembourg</sub> |
-| 327 | [bouil](https://github.com/bouil) <sub>&#64;bouil</sub> | **20** | 6 | <sub>Luxembourg</sub> |
-| 328 | [Cédric Pigeon (Kolmio)](https://github.com/Cedric-Pigeon) <sub>&#64;Cedric-Pigeon</sub> | **20** | 5 | <sub>Oberpallen(Luxembourg)</sub> |
-| 329 | [Anita Lucchesi](https://github.com/lucchesia) <sub>&#64;lucchesia</sub> | **20** | 5 | <sub>Luxembourg</sub> |
-| 330 | [Nicolas BEURIOT](https://github.com/nbeuriot) <sub>&#64;nbeuriot</sub> | **20** | 4 | <sub>Heinerscheid, Clervaux, Luxembu…</sub> |
-| 331 | [Aleksandr](https://github.com/alexff91) <sub>&#64;alexff91</sub> | **19** | 97 | <sub>Luxembourg</sub> |
-| 332 | [Paul Aromolaran](https://github.com/PaulAroo) <sub>&#64;PaulAroo</sub> | **19** | 63 | <sub>Luxembourg</sub> |
-| 333 | [Daniel Gray](https://github.com/danielthegray) <sub>&#64;danielthegray</sub> | **19** | 62 | <sub>Luxembourg</sub> |
-| 334 | [Fabrice Croiseaux](https://github.com/fcroiseaux) <sub>&#64;fcroiseaux</sub> | **19** | 54 | <sub>Luxembourg</sub> |
-| 335 | [Carlos Vega](https://github.com/carlosvega) <sub>&#64;carlosvega</sub> | **19** | 36 | <sub>Luxembourg</sub> |
-| 336 | [Marco Rodrigues](https://github.com/gothicx) <sub>&#64;gothicx</sub> | **19** | 33 | <sub>Luxembourg</sub> |
-| 337 | [Mr. VyM](https://github.com/MrVyM) <sub>&#64;MrVyM</sub> | **19** | 27 | <sub>Luxembourg</sub> |
-| 338 | [Stefan Penchev](https://github.com/StefanPenchev05) <sub>&#64;StefanPenchev05</sub> | **19** | 27 | <sub>Luxembourg</sub> |
-| 339 | [Michaël Garrez](https://github.com/Babacooll) <sub>&#64;Babacooll</sub> | **19** | 25 | <sub>Luxembourg</sub> |
-| 340 | [Imil Ziyaztdinov](https://github.com/imilka) <sub>&#64;imilka</sub> | **19** | 23 | <sub>Luxembourg</sub> |
-| 341 | [Vicente Coelho](https://github.com/viceda-s) <sub>&#64;viceda-s</sub> | **19** | 22 | <sub>Luxembourg</sub> |
-| 342 | [Abel Bisch](https://github.com/apollocreed) <sub>&#64;apollocreed</sub> | **19** | 21 | <sub>Luxembourg</sub> |
-| 343 | [Frédéric Clavert](https://github.com/inactinique) <sub>&#64;inactinique</sub> | **19** | 19 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
-| 344 | [Sven Skyth Henriksen](https://github.com/Sven-Skyth-Henriksen) <sub>&#64;Sven-Skyth-Henriksen</sub> | **19** | 16 | <sub>Luxembourg</sub> |
-| 345 | [Caio Mello](https://github.com/caiocmello) <sub>&#64;caiocmello</sub> | **19** | 15 | <sub>Luxembourg</sub> |
-| 346 | [Joseph HALTER](https://github.com/JosephHalter) <sub>&#64;JosephHalter</sub> | **19** | 15 | <sub>Luxembourg</sub> |
-| 347 | [Benoît Frisch](https://github.com/benoitfrisch) <sub>&#64;benoitfrisch</sub> | **19** | 13 | <sub>Luxembourg</sub> |
-| 348 | [Hacer Bilü](https://github.com/hbilu) <sub>&#64;hbilu</sub> | **19** | 12 | <sub>Luxembourg</sub> |
-| 349 | [Vulpes](https://github.com/VulpesSARL) <sub>&#64;VulpesSARL</sub> | **19** | 12 | <sub>Luxembourg</sub> |
-| 350 | [Ilovemyhouse](https://github.com/Ilovemyhous) <sub>&#64;Ilovemyhous</sub> | **19** | 10 | <sub>Luxembourg</sub> |
-| 351 | [the-juju](https://github.com/the-juju) <sub>&#64;the-juju</sub> | **19** | 5 | <sub>Luxembourg</sub> |
-| 352 | [Yannis Rousochatzakis](https://github.com/rousso) <sub>&#64;rousso</sub> | **19** | 4 | <sub>Luxembourg</sub> |
-| 353 | [schopenhauer](https://github.com/schopenhauer) <sub>&#64;schopenhauer</sub> | **19** | 4 | <sub>Luxembourg</sub> |
-| 354 | [Pierrick Vandenbroucke](https://github.com/pvandenbroucke) <sub>&#64;pvandenbroucke</sub> | **19** | 2 | <sub>Luxembourg</sub> |
-| 355 | [Boubker Boulahdid](https://github.com/bboulahdid) <sub>&#64;bboulahdid</sub> | **19** | 1 | <sub>Luxembourg</sub> |
-| 356 | [Julien Boucaron](https://github.com/boucaron) <sub>&#64;boucaron</sub> | **18** | 159 | <sub>Luxembourg</sub> |
-| 357 | [Piotr Nowak](https://github.com/pnowak2) <sub>&#64;pnowak2</sub> | **18** | 54 | <sub>Luxembourg</sub> |
-| 358 | [krufab](https://github.com/krufab) <sub>&#64;krufab</sub> | **18** | 47 | <sub>Luxembourg</sub> |
-| 359 | [Claudio Cimarelli](https://github.com/ClaudioCimarelli) <sub>&#64;ClaudioCimarelli</sub> | **18** | 45 | <sub>Luxembourg</sub> |
-| 360 | [Florian Sey](https://github.com/sey) <sub>&#64;sey</sub> | **18** | 40 | <sub>Luxembourg</sub> |
-| 361 | [Titcheu Yamdjeu Pierre Wilfried](https://github.com/TYPW1) <sub>&#64;TYPW1</sub> | **18** | 36 | <sub>Luxembourg</sub> |
-| 362 | [Julien](https://github.com/jstuyck) <sub>&#64;jstuyck</sub> | **18** | 33 | <sub>Luxembourg</sub> |
-| 363 | [Noé Jager](https://github.com/elnukakujo) <sub>&#64;elnukakujo</sub> | **18** | 27 | <sub>Luxembourg, Luxembourg</sub> |
-| 364 | [Guillaume Bour](https://github.com/guillaumebour) <sub>&#64;guillaumebour</sub> | **18** | 23 | <sub>Luxembourg</sub> |
-| 365 | [Jimmy Chen Ma](https://github.com/Qwesaqwes) <sub>&#64;Qwesaqwes</sub> | **18** | 21 | <sub>Luxembourg</sub> |
-| 366 | [Ahmed Ragab](https://github.com/Ragabov) <sub>&#64;Ragabov</sub> | **18** | 21 | <sub>Luxembourg</sub> |
-| 367 | [adam](https://github.com/SignedAdam) <sub>&#64;SignedAdam</sub> | **18** | 21 | <sub>Luxembourg</sub> |
-| 368 | [Vaibhav Mangroliya](https://github.com/Vaibhavkkm) <sub>&#64;Vaibhavkkm</sub> | **18** | 20 | <sub>Luxembourg</sub> |
-| 369 | [Nilgoon](https://github.com/nsoroush) <sub>&#64;nsoroush</sub> | **18** | 17 | <sub>Luxembourg</sub> |
-| 370 | [oHunewald](https://github.com/oHunewald) <sub>&#64;oHunewald</sub> | **18** | 15 | <sub>Luxembourg</sub> |
-| 371 | [Iurii Rychkov](https://github.com/rychkov) <sub>&#64;rychkov</sub> | **18** | 14 | <sub>Luxembourg</sub> |
-| 372 | [Federico Salvioli](https://github.com/salvioli) <sub>&#64;salvioli</sub> | **18** | 13 | <sub>Luxembourg</sub> |
-| 373 | [Hugues Esc&#95;](https://github.com/h-escoffier) <sub>&#64;h-escoffier</sub> | **18** | 12 | <sub>Luxembourg</sub> |
-| 374 | [Mészáros Mátyás](https://github.com/mmatyi) <sub>&#64;mmatyi</sub> | **18** | 12 | <sub>Luxembourg</sub> |
-| 375 | [Olivier Nizet](https://github.com/onizet) <sub>&#64;onizet</sub> | **18** | 9 | <sub>Luxembourg</sub> |
-| 376 | [Márcio Pais](https://github.com/MarcioPais) <sub>&#64;MarcioPais</sub> | **18** | 5 | <sub>Luxembourg</sub> |
-| 377 | [Niccolo&#39; Gentile](https://github.com/Nicklg92) <sub>&#64;Nicklg92</sub> | **18** | 4 | <sub>Luxembourg</sub> |
-| 378 | [Chavdar Ivanov](https://github.com/chivanov) <sub>&#64;chivanov</sub> | **18** | 2 | <sub>Luxembourg</sub> |
-| 379 | [Bertrand Choubert](https://github.com/bchoubert) <sub>&#64;bchoubert</sub> | **17** | 82 | <sub>Luxembourg</sub> |
-| 380 | [Bruno Pacheco](https://github.com/brunopacheco1) <sub>&#64;brunopacheco1</sub> | **17** | 79 | <sub>Luxembourg</sub> |
-| 381 | [UnKabaraQuiDev](https://github.com/UnKabaraQuiDev) <sub>&#64;UnKabaraQuiDev</sub> | **17** | 46 | <sub>Luxemburg</sub> |
-| 382 | [Ticruz](https://github.com/ticruz38) <sub>&#64;ticruz38</sub> | **17** | 43 | <sub>Luxembourg</sub> |
-| 383 | [Jordan Becker](https://github.com/habovh) <sub>&#64;habovh</sub> | **17** | 40 | <sub>Luxembourg</sub> |
-| 384 | [Adrien Pellegrini](https://github.com/pellea) <sub>&#64;pellea</sub> | **17** | 27 | <sub>Luxembourg</sub> |
-| 385 | [Amirhossein Daraei](https://github.com/amirdaraee) <sub>&#64;amirdaraee</sub> | **17** | 26 | <sub>Luxembourg</sub> |
-| 386 | [JJW](https://github.com/JJWRoeloffs) <sub>&#64;JJWRoeloffs</sub> | **17** | 25 | <sub>Luxembourg</sub> |
-| 387 | [Hugo Di Paolo](https://github.com/hugodipaolo) <sub>&#64;hugodipaolo</sub> | **17** | 24 | <sub>Luxembourg</sub> |
-| 388 | [Oliver Aarnikoivu](https://github.com/oaarnikoivu) <sub>&#64;oaarnikoivu</sub> | **17** | 19 | <sub>Luxembourg</sub> |
-| 389 | [Tugce Vatansever Gunduz](https://github.com/TugceVG) <sub>&#64;TugceVG</sub> | **17** | 19 | <sub>Luxembourg</sub> |
-| 390 | [Hasan Al-Jawaheri](https://github.com/Hasan-Jawaheri) <sub>&#64;Hasan-Jawaheri</sub> | **17** | 18 | <sub>Luxembourg</sub> |
-| 391 | [Adrian Hacar Sobrino](https://github.com/adrihacar) <sub>&#64;adrihacar</sub> | **17** | 16 | <sub>Luxembourg</sub> |
-| 392 | [sayeh hiba](https://github.com/SayehHiba) <sub>&#64;SayehHiba</sub> | **17** | 16 | <sub>Luxembourg</sub> |
-| 393 | [Y.S.](https://github.com/eliz-amst) <sub>&#64;eliz-amst</sub> | **17** | 10 | <sub>Luxembourg</sub> |
-| 394 | [Benoît Godard](https://github.com/g0di) <sub>&#64;g0di</sub> | **17** | 10 | <sub>Luxembourg</sub> |
-| 395 | [mitch0z](https://github.com/mitchoz) <sub>&#64;mitchoz</sub> | **17** | 10 | <sub>Luxembourg</sub> |
-| 396 | [Ehsan Ranjbari](https://github.com/EhsanRanjbari) <sub>&#64;EhsanRanjbari</sub> | **17** | 7 | <sub>Luxembourg</sub> |
-| 397 | [Quentin Decoudier](https://github.com/qntn) <sub>&#64;qntn</sub> | **17** | 3 | <sub>Luxembourg</sub> |
-| 398 | [Maël](https://github.com/Mael-Kehl) <sub>&#64;Mael-Kehl</sub> | **17** | 2 | <sub>Luxembourg</sub> |
-| 399 | [Tudor](https://github.com/tudorst) <sub>&#64;tudorst</sub> | **17** | 2 | <sub>Luxembourg</sub> |
-| 400 | [François Bertrand](https://github.com/francois-bertrand) <sub>&#64;francois-bertrand</sub> | **17** | 1 | <sub>Luxembourg</sub> |
-| 401 | [Igor Gavelyuk](https://github.com/igavelyuk) <sub>&#64;igavelyuk</sub> | **16** | 177 | <sub>Luxembourg, Mersch</sub> |
-| 402 | [Karmugilan Jayachandiran](https://github.com/mukiljchandiran) <sub>&#64;mukiljchandiran</sub> | **16** | 55 | <sub>Luxembourg</sub> |
-| 403 | [Vu Tien Khang](https://github.com/kvutien) <sub>&#64;kvutien</sub> | **16** | 51 | <sub>Luxembourg</sub> |
-| 404 | [Sebastien Schaeffler](https://github.com/sebschaeffler) <sub>&#64;sebschaeffler</sub> | **16** | 47 | <sub>Luxembourg</sub> |
-| 405 | [Aaron](https://github.com/Aran30) <sub>&#64;Aran30</sub> | **16** | 39 | <sub>Luxembourg</sub> |
-| 406 | [Mengxi He](https://github.com/mengxihe) <sub>&#64;mengxihe</sub> | **16** | 37 | <sub>Luxembourg</sub> |
-| 407 | [Catalin Codes](https://github.com/catalincodes) <sub>&#64;catalincodes</sub> | **16** | 35 | <sub>Luxembourg</sub> |
-| 408 | [Timo Modeen](https://github.com/timomod) <sub>&#64;timomod</sub> | **16** | 35 | <sub>Luxembourg</sub> |
-| 409 | [Pedro Queirós](https://github.com/PedroMTQ) <sub>&#64;PedroMTQ</sub> | **16** | 25 | <sub>Luxembourg</sub> |
-| 410 | [Ng Wei Meng](https://github.com/ngweimeng) <sub>&#64;ngweimeng</sub> | **16** | 24 | <sub>Luxembourg</sub> |
-| 411 | [Jeff Hemmen](https://github.com/JeffHemmen) <sub>&#64;JeffHemmen</sub> | **16** | 23 | <sub>Luxembourg</sub> |
-| 412 | [Jose Andres Millan Romera](https://github.com/JoseAndresMR) <sub>&#64;JoseAndresMR</sub> | **16** | 20 | <sub>Luxembourg</sub> |
-| 413 | [Dan Durbaca](https://github.com/DanDurbaca) <sub>&#64;DanDurbaca</sub> | **16** | 16 | <sub>Luxembourg</sub> |
-| 414 | [Saseth](https://github.com/Stalh) <sub>&#64;Stalh</sub> | **16** | 14 | <sub>Luxembourg</sub> |
-| 415 | [Steven Ribeiro](https://github.com/Stev24) <sub>&#64;Stev24</sub> | **16** | 14 | <sub>Luxembourg</sub> |
-| 416 | [Miguel Fonseca](https://github.com/fmmfonseca) <sub>&#64;fmmfonseca</sub> | **16** | 13 | <sub>Luxembourg</sub> |
-| 417 | [Olivier PIERRE](https://github.com/oxeron) <sub>&#64;oxeron</sub> | **16** | 11 | <sub>Luxembourg</sub> |
-| 418 | [diant](https://github.com/diant) <sub>&#64;diant</sub> | **16** | 10 | <sub>Luxembourg</sub> |
-| 419 | [Pacifique Cishiku Mukuna](https://github.com/pacifiquecishiku) <sub>&#64;pacifiquecishiku</sub> | **16** | 1 | <sub>Luxembourg</sub> |
-| 420 | [Oswald De Riemaecker](https://github.com/oswaldderiemaecker) <sub>&#64;oswaldderiemaecker</sub> | **15** | 215 | <sub>Luxembourg</sub> |
-| 421 | [Sam Blausten](https://github.com/sblausten) <sub>&#64;sblausten</sub> | **15** | 74 | <sub>Luxembourg</sub> |
-| 422 | [Sergii Gulenok](https://github.com/ashenwolf) <sub>&#64;ashenwolf</sub> | **15** | 57 | <sub>Luxembourg</sub> |
-| 423 | [Filtoid](https://github.com/filtoid) <sub>&#64;filtoid</sub> | **15** | 54 | <sub>Luxembourg</sub> |
-| 424 | [Oleksandr Yushchak](https://github.com/coderbit-net) <sub>&#64;coderbit-net</sub> | **15** | 51 | <sub>Luxembourg</sub> |
-| 425 | [&#95;LiamAttard](https://github.com/liamattard) <sub>&#64;liamattard</sub> | **15** | 42 | <sub>Luxembourg</sub> |
-| 426 | [Vincent Simonin](https://github.com/fanshan) <sub>&#64;fanshan</sub> | **15** | 41 | <sub>Luxembourg</sub> |
-| 427 | [Michel Kremer](https://github.com/kremi151) <sub>&#64;kremi151</sub> | **15** | 41 | <sub>Luxembourg</sub> |
-| 428 | [Mauro Michielon](https://github.com/michimau) <sub>&#64;michimau</sub> | **15** | 41 | <sub>Luxembourg</sub> |
-| 429 | [Ricard](https://github.com/ricard-inho) <sub>&#64;ricard-inho</sub> | **15** | 37 | <sub>Luxembourg</sub> |
-| 430 | [reinhardt1053](https://github.com/reinhardt1053) <sub>&#64;reinhardt1053</sub> | **15** | 34 | <sub>Luxembourg</sub> |
-| 431 | [Afshin Khadangi](https://github.com/akhadangi) <sub>&#64;akhadangi</sub> | **15** | 30 | <sub>Luxembourg, Luxembourg</sub> |
-| 432 | [Boris Bliznioukov](https://github.com/blib) <sub>&#64;blib</sub> | **15** | 30 | <sub>Luxembourg</sub> |
-| 433 | [Ilya Arzhannikov](https://github.com/xandox) <sub>&#64;xandox</sub> | **15** | 30 | <sub>Luxembourg</sub> |
-| 434 | [Norias1011](https://github.com/Norias1011) <sub>&#64;Norias1011</sub> | **15** | 26 | <sub>Luxembourg</sub> |
-| 435 | [Tom Pillot](https://github.com/ozon2) <sub>&#64;ozon2</sub> | **15** | 26 | <sub>Luxembourg</sub> |
-| 436 | [Julius Caesar](https://github.com/jul6art) <sub>&#64;jul6art</sub> | **15** | 22 | <sub>Luxembourg</sub> |
-| 437 | [Renan Rocha](https://github.com/renan-brasilio) <sub>&#64;renan-brasilio</sub> | **15** | 19 | <sub>Luxembourg</sub> |
-| 438 | [Yekaterina Abileva](https://github.com/kabileva) <sub>&#64;kabileva</sub> | **15** | 16 | <sub>Luxembourg</sub> |
-| 439 | [Thiago Klein Reque](https://github.com/tkreque) <sub>&#64;tkreque</sub> | **15** | 15 | <sub>Luxembourg</sub> |
-| 440 | [Fernando Reis](https://github.com/reisfe) <sub>&#64;reisfe</sub> | **15** | 14 | <sub>Luxembourg</sub> |
-| 441 | [Fábio Murilo](https://github.com/fabiomurilo121) <sub>&#64;fabiomurilo121</sub> | **15** | 13 | <sub>Luxembourg</sub> |
-| 442 | [Michael](https://github.com/michaelbremec) <sub>&#64;michaelbremec</sub> | **15** | 13 | <sub>Luxembourg</sub> |
-| 443 | [Ruslan Baidan](https://github.com/ruslanbaidan) <sub>&#64;ruslanbaidan</sub> | **15** | 9 | <sub>Luxembourg</sub> |
-| 444 | [Davide Corradini](https://github.com/davidecorradini) <sub>&#64;davidecorradini</sub> | **15** | 6 | <sub>Luxembourg, Luxembourg</sub> |
-| 445 | [Ivan Budnyk](https://github.com/jeanbou) <sub>&#64;jeanbou</sub> | **15** | 5 | <sub>Luxembourg</sub> |
-| 446 | [Bertrand Lorentz](https://github.com/bertrand-lorentz) <sub>&#64;bertrand-lorentz</sub> | **15** | 4 | <sub>Luxembourg</sub> |
-| 447 | [marcilioLemos](https://github.com/marcilioLemos) <sub>&#64;marcilioLemos</sub> | **15** | 2 | <sub>Luxembourg</sub> |
-| 448 | [Marco Alecci](https://github.com/MarcoAlecci) <sub>&#64;MarcoAlecci</sub> | **15** | 2 | <sub>Luxembourg</sub> |
-| 449 | [Georges Jentgen](https://github.com/polysign) <sub>&#64;polysign</sub> | **15** | 2 | <sub>Luxembourg</sub> |
-| 450 | [Rafael Parola](https://github.com/rafaelparola) <sub>&#64;rafaelparola</sub> | **15** | 2 | <sub>Luxembourg</sub> |
-| 451 | [Alexey Globchastyy](https://github.com/globchastyy) <sub>&#64;globchastyy</sub> | **15** | 1 | <sub>Luxembourg</sub> |
-| 452 | [İbrahim S. Akarçeşme](https://github.com/saitakarcesme) <sub>&#64;saitakarcesme</sub> | **14** | 124 | <sub>Luxembourg</sub> |
-| 453 | [Ludovic Temgoua Abanda](https://github.com/icemc) <sub>&#64;icemc</sub> | **14** | 100 | <sub>Esch-Sur-Alzette, Luxembourg</sub> |
-| 454 | [Saddam Hossain](https://github.com/imsaddam) <sub>&#64;imsaddam</sub> | **14** | 56 | <sub>Luxembourg</sub> |
-| 455 | [Andrey Lechev](https://github.com/leechy) <sub>&#64;leechy</sub> | **14** | 55 | <sub>Olm, Luxembourg</sub> |
-| 456 | [Kursat Aker](https://github.com/kursataker) <sub>&#64;kursataker</sub> | **14** | 41 | <sub>Luxembourg</sub> |
-| 457 | [Remi J. Minnebo](https://github.com/remiminnebo) <sub>&#64;remiminnebo</sub> | **14** | 41 | <sub>Luxembourg</sub> |
-| 458 | [toma](https://github.com/x1on9f31) <sub>&#64;x1on9f31</sub> | **14** | 39 | <sub>Luxembourg</sub> |
-| 459 | [Yann Hoffmann](https://github.com/Yann21) <sub>&#64;Yann21</sub> | **14** | 37 | <sub>Luxembourg, Luxembourg</sub> |
-| 460 | [Renaud Chardin](https://github.com/Charon11) <sub>&#64;Charon11</sub> | **14** | 34 | <sub>Luxembourg</sub> |
-| 461 | [Olivier Gérardin](https://github.com/ogerardin) <sub>&#64;ogerardin</sub> | **14** | 33 | <sub>Luxembourg</sub> |
-| 462 | [Daniel Murphy](https://github.com/gromperen) <sub>&#64;gromperen</sub> | **14** | 32 | <sub>Luxembourg</sub> |
-| 463 | [Hemanth Kakarla](https://github.com/hemanth-git) <sub>&#64;hemanth-git</sub> | **14** | 32 | <sub>Luxembourg</sub> |
-| 464 | [Jędrzej](https://github.com/jbszczepaniak) <sub>&#64;jbszczepaniak</sub> | **14** | 30 | <sub>Luxembourg, Luxembourg</sub> |
-| 465 | [Sylvain](https://github.com/syarra) <sub>&#64;syarra</sub> | **14** | 30 | <sub>Luxembourg</sub> |
-| 466 | [Luis Filipe](https://github.com/LuisFilipePires) <sub>&#64;LuisFilipePires</sub> | **14** | 25 | <sub>Luxembourg</sub> |
-| 467 | [Luis del Amo](https://github.com/delamux) <sub>&#64;delamux</sub> | **14** | 23 | <sub>Luxembourg</sub> |
-| 468 | [Nasreddine FLITI](https://github.com/gasper60ti) <sub>&#64;gasper60ti</sub> | **14** | 21 | <sub>Luxembourg</sub> |
-| 469 | [Francesco Grella](https://github.com/phranq0) <sub>&#64;phranq0</sub> | **14** | 20 | <sub>Kirchberg, Luxembourg</sub> |
-| 470 | [Mikhail Bakulin](https://github.com/mikemadisonweb) <sub>&#64;mikemadisonweb</sub> | **14** | 19 | <sub>Luxembourg</sub> |
-| 471 | [Rabiya Cyl](https://github.com/Rabiya-cyl) <sub>&#64;Rabiya-cyl</sub> | **14** | 17 | <sub>Luxembourg</sub> |
-| 472 | [Bacem Etteib](https://github.com/bacemtayeb) <sub>&#64;bacemtayeb</sub> | **14** | 14 | <sub>Luxembourg</sub> |
-| 473 | [Joel Bout](https://github.com/jbout) <sub>&#64;jbout</sub> | **14** | 14 | <sub>Luxembourg</sub> |
-| 474 | [Yves Glodt](https://github.com/yglodt) <sub>&#64;yglodt</sub> | **14** | 14 | <sub>Luxembourg</sub> |
-| 475 | [Daniel Neu](https://github.com/danielneu) <sub>&#64;danielneu</sub> | **14** | 7 | <sub>Luxembourg</sub> |
-| 476 | [Ricardo Miguez](https://github.com/ricardomiguez) <sub>&#64;ricardomiguez</sub> | **14** | 7 | <sub>Luxembourg, Luxembourg</sub> |
-| 477 | [Thomas Hartmann](https://github.com/thomashartmann) <sub>&#64;thomashartmann</sub> | **14** | 6 | <sub>Luxembourg</sub> |
-| 478 | [Jose Sosa](https://github.com/josesosajs) <sub>&#64;josesosajs</sub> | **14** | 4 | <sub>Luxembourg</sub> |
-| 479 | [LaV](https://github.com/lvenier) <sub>&#64;lvenier</sub> | **14** | 4 | <sub>Luxembourg</sub> |
-| 480 | [Yann Trevin](https://github.com/Yann-Trevin) <sub>&#64;Yann-Trevin</sub> | **14** | 0 | <sub>Luxembourg</sub> |
-| 481 | [Yasha Zare](https://github.com/yasha-zare) <sub>&#64;yasha-zare</sub> | **14** | 0 | <sub>Luxembourg</sub> |
-| 482 | [Mohtashem Makhdoomi](https://github.com/Mohatashem) <sub>&#64;Mohatashem</sub> | **13** | 62 | <sub>Esch-Sur-Alzette, Luxembourg</sub> |
-| 483 | [David Somers](https://github.com/omz13) <sub>&#64;omz13</sub> | **13** | 53 | <sub>Luxembourg</sub> |
-| 484 | [Ed](https://github.com/dominusmi) <sub>&#64;dominusmi</sub> | **13** | 44 | <sub>Luxembourg</sub> |
-| 485 | [Christophe Kamphaus](https://github.com/kamphaus) <sub>&#64;kamphaus</sub> | **13** | 33 | <sub>Luxembourg</sub> |
-| 486 | [Paul T. Kühner](https://github.com/schnellerhase) <sub>&#64;schnellerhase</sub> | **13** | 33 | <sub>Luxembourg</sub> |
-| 487 | [Geert Van Campenhout](https://github.com/Shutsen) <sub>&#64;Shutsen</sub> | **13** | 30 | <sub>Luxembourg</sub> |
-| 488 | [Quincy Kwende](https://github.com/quincykwende) <sub>&#64;quincykwende</sub> | **13** | 27 | <sub>Luxembourg</sub> |
-| 489 | [Khadija Mustafa](https://github.com/KhadijaTheAnalyst) <sub>&#64;KhadijaTheAnalyst</sub> | **13** | 26 | <sub>Luxembourg</sub> |
-| 490 | [Patrick Weber](https://github.com/petzlux) <sub>&#64;petzlux</sub> | **13** | 25 | <sub>Luxembourg</sub> |
-| 491 | [Diem Bui](https://github.com/diem-ai) <sub>&#64;diem-ai</sub> | **13** | 23 | <sub>Luxembourg</sub> |
-| 492 | [Gil Biren](https://github.com/biren9) <sub>&#64;biren9</sub> | **13** | 19 | <sub>Luxembourg</sub> |
-| 493 | [Murat Aydogdu](https://github.com/bymurat) <sub>&#64;bymurat</sub> | **13** | 17 | <sub>Luxembourg</sub> |
-| 494 | [Romang](https://github.com/eromang) <sub>&#64;eromang</sub> | **13** | 16 | <sub>Luxembourg</sub> |
-| 495 | [Alegal](https://github.com/alegal200) <sub>&#64;alegal200</sub> | **13** | 15 | <sub>Luxembourg</sub> |
-| 496 | [Alistair Plum](https://github.com/plumaj) <sub>&#64;plumaj</sub> | **13** | 15 | <sub>Luxembourg</sub> |
-| 497 | [Stefan Winter](https://github.com/restena-sw) <sub>&#64;restena-sw</sub> | **13** | 15 | <sub>Luxembourg</sub> |
-| 498 | [Anshul Sharma](https://github.com/anshul119) <sub>&#64;anshul119</sub> | **13** | 14 | <sub>Luxembourg</sub> |
-| 499 | [Gregory Wawszyniak Dumont](https://github.com/gregWDumont) <sub>&#64;gregWDumont</sub> | **13** | 14 | <sub>Luxembourg</sub> |
-| 500 | [Jérôme Wagener](https://github.com/jeromewagener) <sub>&#64;jeromewagener</sub> | **13** | 13 | <sub>Luxembourg</sub> |
+| 326 | [PROVIDENT QUANTUM TECH](https://github.com/qryptalabs) <sub>&#64;qryptalabs</sub> | **20** | 12 | <sub>Luxemburgo</sub> |
+| 327 | [Thomas Binsfeld (ACSONE)](https://github.com/ThomasBinsfeld) <sub>&#64;ThomasBinsfeld</sub> | **20** | 12 | <sub>Luxembourg</sub> |
+| 328 | [bouil](https://github.com/bouil) <sub>&#64;bouil</sub> | **20** | 6 | <sub>Luxembourg</sub> |
+| 329 | [Cédric Pigeon (Kolmio)](https://github.com/Cedric-Pigeon) <sub>&#64;Cedric-Pigeon</sub> | **20** | 5 | <sub>Oberpallen(Luxembourg)</sub> |
+| 330 | [Anita Lucchesi](https://github.com/lucchesia) <sub>&#64;lucchesia</sub> | **20** | 5 | <sub>Luxembourg</sub> |
+| 331 | [Nicolas BEURIOT](https://github.com/nbeuriot) <sub>&#64;nbeuriot</sub> | **20** | 4 | <sub>Heinerscheid, Clervaux, Luxembu…</sub> |
+| 332 | [Aleksandr](https://github.com/alexff91) <sub>&#64;alexff91</sub> | **19** | 97 | <sub>Luxembourg</sub> |
+| 333 | [Paul Aromolaran](https://github.com/PaulAroo) <sub>&#64;PaulAroo</sub> | **19** | 63 | <sub>Luxembourg</sub> |
+| 334 | [Daniel Gray](https://github.com/danielthegray) <sub>&#64;danielthegray</sub> | **19** | 62 | <sub>Luxembourg</sub> |
+| 335 | [Fabrice Croiseaux](https://github.com/fcroiseaux) <sub>&#64;fcroiseaux</sub> | **19** | 54 | <sub>Luxembourg</sub> |
+| 336 | [Carlos Vega](https://github.com/carlosvega) <sub>&#64;carlosvega</sub> | **19** | 36 | <sub>Luxembourg</sub> |
+| 337 | [Marco Rodrigues](https://github.com/gothicx) <sub>&#64;gothicx</sub> | **19** | 33 | <sub>Luxembourg</sub> |
+| 338 | [Mr. VyM](https://github.com/MrVyM) <sub>&#64;MrVyM</sub> | **19** | 27 | <sub>Luxembourg</sub> |
+| 339 | [Stefan Penchev](https://github.com/StefanPenchev05) <sub>&#64;StefanPenchev05</sub> | **19** | 27 | <sub>Luxembourg</sub> |
+| 340 | [Michaël Garrez](https://github.com/Babacooll) <sub>&#64;Babacooll</sub> | **19** | 25 | <sub>Luxembourg</sub> |
+| 341 | [Imil Ziyaztdinov](https://github.com/imilka) <sub>&#64;imilka</sub> | **19** | 23 | <sub>Luxembourg</sub> |
+| 342 | [Vicente Coelho](https://github.com/viceda-s) <sub>&#64;viceda-s</sub> | **19** | 22 | <sub>Luxembourg</sub> |
+| 343 | [Abel Bisch](https://github.com/apollocreed) <sub>&#64;apollocreed</sub> | **19** | 21 | <sub>Luxembourg</sub> |
+| 344 | [Frédéric Clavert](https://github.com/inactinique) <sub>&#64;inactinique</sub> | **19** | 19 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
+| 345 | [Sven Skyth Henriksen](https://github.com/Sven-Skyth-Henriksen) <sub>&#64;Sven-Skyth-Henriksen</sub> | **19** | 16 | <sub>Luxembourg</sub> |
+| 346 | [Caio Mello](https://github.com/caiocmello) <sub>&#64;caiocmello</sub> | **19** | 15 | <sub>Luxembourg</sub> |
+| 347 | [Joseph HALTER](https://github.com/JosephHalter) <sub>&#64;JosephHalter</sub> | **19** | 15 | <sub>Luxembourg</sub> |
+| 348 | [Benoît Frisch](https://github.com/benoitfrisch) <sub>&#64;benoitfrisch</sub> | **19** | 13 | <sub>Luxembourg</sub> |
+| 349 | [Hacer Bilü](https://github.com/hbilu) <sub>&#64;hbilu</sub> | **19** | 12 | <sub>Luxembourg</sub> |
+| 350 | [Vulpes](https://github.com/VulpesSARL) <sub>&#64;VulpesSARL</sub> | **19** | 12 | <sub>Luxembourg</sub> |
+| 351 | [Ilovemyhouse](https://github.com/Ilovemyhous) <sub>&#64;Ilovemyhous</sub> | **19** | 10 | <sub>Luxembourg</sub> |
+| 352 | [the-juju](https://github.com/the-juju) <sub>&#64;the-juju</sub> | **19** | 5 | <sub>Luxembourg</sub> |
+| 353 | [Yannis Rousochatzakis](https://github.com/rousso) <sub>&#64;rousso</sub> | **19** | 4 | <sub>Luxembourg</sub> |
+| 354 | [schopenhauer](https://github.com/schopenhauer) <sub>&#64;schopenhauer</sub> | **19** | 4 | <sub>Luxembourg</sub> |
+| 355 | [Pierrick Vandenbroucke](https://github.com/pvandenbroucke) <sub>&#64;pvandenbroucke</sub> | **19** | 2 | <sub>Luxembourg</sub> |
+| 356 | [Boubker Boulahdid](https://github.com/bboulahdid) <sub>&#64;bboulahdid</sub> | **19** | 1 | <sub>Luxembourg</sub> |
+| 357 | [Julien Boucaron](https://github.com/boucaron) <sub>&#64;boucaron</sub> | **18** | 159 | <sub>Luxembourg</sub> |
+| 358 | [Piotr Nowak](https://github.com/pnowak2) <sub>&#64;pnowak2</sub> | **18** | 54 | <sub>Luxembourg</sub> |
+| 359 | [krufab](https://github.com/krufab) <sub>&#64;krufab</sub> | **18** | 47 | <sub>Luxembourg</sub> |
+| 360 | [Claudio Cimarelli](https://github.com/ClaudioCimarelli) <sub>&#64;ClaudioCimarelli</sub> | **18** | 45 | <sub>Luxembourg</sub> |
+| 361 | [Florian Sey](https://github.com/sey) <sub>&#64;sey</sub> | **18** | 40 | <sub>Luxembourg</sub> |
+| 362 | [Titcheu Yamdjeu Pierre Wilfried](https://github.com/TYPW1) <sub>&#64;TYPW1</sub> | **18** | 36 | <sub>Luxembourg</sub> |
+| 363 | [Julien](https://github.com/jstuyck) <sub>&#64;jstuyck</sub> | **18** | 33 | <sub>Luxembourg</sub> |
+| 364 | [Noé Jager](https://github.com/elnukakujo) <sub>&#64;elnukakujo</sub> | **18** | 27 | <sub>Luxembourg, Luxembourg</sub> |
+| 365 | [Guillaume Bour](https://github.com/guillaumebour) <sub>&#64;guillaumebour</sub> | **18** | 23 | <sub>Luxembourg</sub> |
+| 366 | [Jimmy Chen Ma](https://github.com/Qwesaqwes) <sub>&#64;Qwesaqwes</sub> | **18** | 21 | <sub>Luxembourg</sub> |
+| 367 | [Ahmed Ragab](https://github.com/Ragabov) <sub>&#64;Ragabov</sub> | **18** | 21 | <sub>Luxembourg</sub> |
+| 368 | [adam](https://github.com/SignedAdam) <sub>&#64;SignedAdam</sub> | **18** | 21 | <sub>Luxembourg</sub> |
+| 369 | [Vaibhav Mangroliya](https://github.com/Vaibhavkkm) <sub>&#64;Vaibhavkkm</sub> | **18** | 20 | <sub>Luxembourg</sub> |
+| 370 | [Nilgoon](https://github.com/nsoroush) <sub>&#64;nsoroush</sub> | **18** | 17 | <sub>Luxembourg</sub> |
+| 371 | [oHunewald](https://github.com/oHunewald) <sub>&#64;oHunewald</sub> | **18** | 15 | <sub>Luxembourg</sub> |
+| 372 | [Iurii Rychkov](https://github.com/rychkov) <sub>&#64;rychkov</sub> | **18** | 14 | <sub>Luxembourg</sub> |
+| 373 | [Federico Salvioli](https://github.com/salvioli) <sub>&#64;salvioli</sub> | **18** | 13 | <sub>Luxembourg</sub> |
+| 374 | [Hugues Esc&#95;](https://github.com/h-escoffier) <sub>&#64;h-escoffier</sub> | **18** | 12 | <sub>Luxembourg</sub> |
+| 375 | [Mészáros Mátyás](https://github.com/mmatyi) <sub>&#64;mmatyi</sub> | **18** | 12 | <sub>Luxembourg</sub> |
+| 376 | [Olivier Nizet](https://github.com/onizet) <sub>&#64;onizet</sub> | **18** | 9 | <sub>Luxembourg</sub> |
+| 377 | [Márcio Pais](https://github.com/MarcioPais) <sub>&#64;MarcioPais</sub> | **18** | 5 | <sub>Luxembourg</sub> |
+| 378 | [Niccolo&#39; Gentile](https://github.com/Nicklg92) <sub>&#64;Nicklg92</sub> | **18** | 4 | <sub>Luxembourg</sub> |
+| 379 | [Chavdar Ivanov](https://github.com/chivanov) <sub>&#64;chivanov</sub> | **18** | 2 | <sub>Luxembourg</sub> |
+| 380 | [Bertrand Choubert](https://github.com/bchoubert) <sub>&#64;bchoubert</sub> | **17** | 82 | <sub>Luxembourg</sub> |
+| 381 | [Bruno Pacheco](https://github.com/brunopacheco1) <sub>&#64;brunopacheco1</sub> | **17** | 79 | <sub>Luxembourg</sub> |
+| 382 | [UnKabaraQuiDev](https://github.com/UnKabaraQuiDev) <sub>&#64;UnKabaraQuiDev</sub> | **17** | 46 | <sub>Luxemburg</sub> |
+| 383 | [Ticruz](https://github.com/ticruz38) <sub>&#64;ticruz38</sub> | **17** | 43 | <sub>Luxembourg</sub> |
+| 384 | [Jordan Becker](https://github.com/habovh) <sub>&#64;habovh</sub> | **17** | 40 | <sub>Luxembourg</sub> |
+| 385 | [Adrien Pellegrini](https://github.com/pellea) <sub>&#64;pellea</sub> | **17** | 27 | <sub>Luxembourg</sub> |
+| 386 | [Amirhossein Daraei](https://github.com/amirdaraee) <sub>&#64;amirdaraee</sub> | **17** | 26 | <sub>Luxembourg</sub> |
+| 387 | [JJW](https://github.com/JJWRoeloffs) <sub>&#64;JJWRoeloffs</sub> | **17** | 25 | <sub>Luxembourg</sub> |
+| 388 | [Hugo Di Paolo](https://github.com/hugodipaolo) <sub>&#64;hugodipaolo</sub> | **17** | 24 | <sub>Luxembourg</sub> |
+| 389 | [Oliver Aarnikoivu](https://github.com/oaarnikoivu) <sub>&#64;oaarnikoivu</sub> | **17** | 19 | <sub>Luxembourg</sub> |
+| 390 | [Tugce Vatansever Gunduz](https://github.com/TugceVG) <sub>&#64;TugceVG</sub> | **17** | 19 | <sub>Luxembourg</sub> |
+| 391 | [Hasan Al-Jawaheri](https://github.com/Hasan-Jawaheri) <sub>&#64;Hasan-Jawaheri</sub> | **17** | 18 | <sub>Luxembourg</sub> |
+| 392 | [Adrian Hacar Sobrino](https://github.com/adrihacar) <sub>&#64;adrihacar</sub> | **17** | 16 | <sub>Luxembourg</sub> |
+| 393 | [sayeh hiba](https://github.com/SayehHiba) <sub>&#64;SayehHiba</sub> | **17** | 16 | <sub>Luxembourg</sub> |
+| 394 | [Y.S.](https://github.com/eliz-amst) <sub>&#64;eliz-amst</sub> | **17** | 10 | <sub>Luxembourg</sub> |
+| 395 | [Benoît Godard](https://github.com/g0di) <sub>&#64;g0di</sub> | **17** | 10 | <sub>Luxembourg</sub> |
+| 396 | [mitch0z](https://github.com/mitchoz) <sub>&#64;mitchoz</sub> | **17** | 10 | <sub>Luxembourg</sub> |
+| 397 | [Ehsan Ranjbari](https://github.com/EhsanRanjbari) <sub>&#64;EhsanRanjbari</sub> | **17** | 7 | <sub>Luxembourg</sub> |
+| 398 | [Quentin Decoudier](https://github.com/qntn) <sub>&#64;qntn</sub> | **17** | 3 | <sub>Luxembourg</sub> |
+| 399 | [Maël](https://github.com/Mael-Kehl) <sub>&#64;Mael-Kehl</sub> | **17** | 2 | <sub>Luxembourg</sub> |
+| 400 | [Tudor](https://github.com/tudorst) <sub>&#64;tudorst</sub> | **17** | 2 | <sub>Luxembourg</sub> |
+| 401 | [François Bertrand](https://github.com/francois-bertrand) <sub>&#64;francois-bertrand</sub> | **17** | 1 | <sub>Luxembourg</sub> |
+| 402 | [Igor Gavelyuk](https://github.com/igavelyuk) <sub>&#64;igavelyuk</sub> | **16** | 177 | <sub>Luxembourg, Mersch</sub> |
+| 403 | [Karmugilan Jayachandiran](https://github.com/mukiljchandiran) <sub>&#64;mukiljchandiran</sub> | **16** | 55 | <sub>Luxembourg</sub> |
+| 404 | [Vu Tien Khang](https://github.com/kvutien) <sub>&#64;kvutien</sub> | **16** | 51 | <sub>Luxembourg</sub> |
+| 405 | [Sebastien Schaeffler](https://github.com/sebschaeffler) <sub>&#64;sebschaeffler</sub> | **16** | 47 | <sub>Luxembourg</sub> |
+| 406 | [Aaron](https://github.com/Aran30) <sub>&#64;Aran30</sub> | **16** | 39 | <sub>Luxembourg</sub> |
+| 407 | [Mengxi He](https://github.com/mengxihe) <sub>&#64;mengxihe</sub> | **16** | 37 | <sub>Luxembourg</sub> |
+| 408 | [Catalin Codes](https://github.com/catalincodes) <sub>&#64;catalincodes</sub> | **16** | 35 | <sub>Luxembourg</sub> |
+| 409 | [Timo Modeen](https://github.com/timomod) <sub>&#64;timomod</sub> | **16** | 35 | <sub>Luxembourg</sub> |
+| 410 | [Pedro Queirós](https://github.com/PedroMTQ) <sub>&#64;PedroMTQ</sub> | **16** | 25 | <sub>Luxembourg</sub> |
+| 411 | [Ng Wei Meng](https://github.com/ngweimeng) <sub>&#64;ngweimeng</sub> | **16** | 24 | <sub>Luxembourg</sub> |
+| 412 | [Jeff Hemmen](https://github.com/JeffHemmen) <sub>&#64;JeffHemmen</sub> | **16** | 23 | <sub>Luxembourg</sub> |
+| 413 | [Jose Andres Millan Romera](https://github.com/JoseAndresMR) <sub>&#64;JoseAndresMR</sub> | **16** | 20 | <sub>Luxembourg</sub> |
+| 414 | [Dan Durbaca](https://github.com/DanDurbaca) <sub>&#64;DanDurbaca</sub> | **16** | 16 | <sub>Luxembourg</sub> |
+| 415 | [Saseth](https://github.com/Stalh) <sub>&#64;Stalh</sub> | **16** | 14 | <sub>Luxembourg</sub> |
+| 416 | [Steven Ribeiro](https://github.com/Stev24) <sub>&#64;Stev24</sub> | **16** | 14 | <sub>Luxembourg</sub> |
+| 417 | [Miguel Fonseca](https://github.com/fmmfonseca) <sub>&#64;fmmfonseca</sub> | **16** | 13 | <sub>Luxembourg</sub> |
+| 418 | [Olivier PIERRE](https://github.com/oxeron) <sub>&#64;oxeron</sub> | **16** | 11 | <sub>Luxembourg</sub> |
+| 419 | [diant](https://github.com/diant) <sub>&#64;diant</sub> | **16** | 10 | <sub>Luxembourg</sub> |
+| 420 | [Pacifique Cishiku Mukuna](https://github.com/pacifiquecishiku) <sub>&#64;pacifiquecishiku</sub> | **16** | 1 | <sub>Luxembourg</sub> |
+| 421 | [Oswald De Riemaecker](https://github.com/oswaldderiemaecker) <sub>&#64;oswaldderiemaecker</sub> | **15** | 215 | <sub>Luxembourg</sub> |
+| 422 | [Sam Blausten](https://github.com/sblausten) <sub>&#64;sblausten</sub> | **15** | 74 | <sub>Luxembourg</sub> |
+| 423 | [Sergii Gulenok](https://github.com/ashenwolf) <sub>&#64;ashenwolf</sub> | **15** | 57 | <sub>Luxembourg</sub> |
+| 424 | [Filtoid](https://github.com/filtoid) <sub>&#64;filtoid</sub> | **15** | 54 | <sub>Luxembourg</sub> |
+| 425 | [Oleksandr Yushchak](https://github.com/coderbit-net) <sub>&#64;coderbit-net</sub> | **15** | 51 | <sub>Luxembourg</sub> |
+| 426 | [&#95;LiamAttard](https://github.com/liamattard) <sub>&#64;liamattard</sub> | **15** | 42 | <sub>Luxembourg</sub> |
+| 427 | [Vincent Simonin](https://github.com/fanshan) <sub>&#64;fanshan</sub> | **15** | 41 | <sub>Luxembourg</sub> |
+| 428 | [Michel Kremer](https://github.com/kremi151) <sub>&#64;kremi151</sub> | **15** | 41 | <sub>Luxembourg</sub> |
+| 429 | [Mauro Michielon](https://github.com/michimau) <sub>&#64;michimau</sub> | **15** | 41 | <sub>Luxembourg</sub> |
+| 430 | [Ricard](https://github.com/ricard-inho) <sub>&#64;ricard-inho</sub> | **15** | 37 | <sub>Luxembourg</sub> |
+| 431 | [reinhardt1053](https://github.com/reinhardt1053) <sub>&#64;reinhardt1053</sub> | **15** | 34 | <sub>Luxembourg</sub> |
+| 432 | [Afshin Khadangi](https://github.com/akhadangi) <sub>&#64;akhadangi</sub> | **15** | 30 | <sub>Luxembourg, Luxembourg</sub> |
+| 433 | [Boris Bliznioukov](https://github.com/blib) <sub>&#64;blib</sub> | **15** | 30 | <sub>Luxembourg</sub> |
+| 434 | [Ilya Arzhannikov](https://github.com/xandox) <sub>&#64;xandox</sub> | **15** | 30 | <sub>Luxembourg</sub> |
+| 435 | [Norias1011](https://github.com/Norias1011) <sub>&#64;Norias1011</sub> | **15** | 26 | <sub>Luxembourg</sub> |
+| 436 | [Tom Pillot](https://github.com/ozon2) <sub>&#64;ozon2</sub> | **15** | 26 | <sub>Luxembourg</sub> |
+| 437 | [Julius Caesar](https://github.com/jul6art) <sub>&#64;jul6art</sub> | **15** | 22 | <sub>Luxembourg</sub> |
+| 438 | [Renan Rocha](https://github.com/renan-brasilio) <sub>&#64;renan-brasilio</sub> | **15** | 19 | <sub>Luxembourg</sub> |
+| 439 | [Yekaterina Abileva](https://github.com/kabileva) <sub>&#64;kabileva</sub> | **15** | 16 | <sub>Luxembourg</sub> |
+| 440 | [Thiago Klein Reque](https://github.com/tkreque) <sub>&#64;tkreque</sub> | **15** | 15 | <sub>Luxembourg</sub> |
+| 441 | [Fernando Reis](https://github.com/reisfe) <sub>&#64;reisfe</sub> | **15** | 14 | <sub>Luxembourg</sub> |
+| 442 | [Fábio Murilo](https://github.com/fabiomurilo121) <sub>&#64;fabiomurilo121</sub> | **15** | 13 | <sub>Luxembourg</sub> |
+| 443 | [Michael](https://github.com/michaelbremec) <sub>&#64;michaelbremec</sub> | **15** | 13 | <sub>Luxembourg</sub> |
+| 444 | [Ruslan Baidan](https://github.com/ruslanbaidan) <sub>&#64;ruslanbaidan</sub> | **15** | 9 | <sub>Luxembourg</sub> |
+| 445 | [Davide Corradini](https://github.com/davidecorradini) <sub>&#64;davidecorradini</sub> | **15** | 6 | <sub>Luxembourg, Luxembourg</sub> |
+| 446 | [Ivan Budnyk](https://github.com/jeanbou) <sub>&#64;jeanbou</sub> | **15** | 5 | <sub>Luxembourg</sub> |
+| 447 | [Bertrand Lorentz](https://github.com/bertrand-lorentz) <sub>&#64;bertrand-lorentz</sub> | **15** | 4 | <sub>Luxembourg</sub> |
+| 448 | [marcilioLemos](https://github.com/marcilioLemos) <sub>&#64;marcilioLemos</sub> | **15** | 2 | <sub>Luxembourg</sub> |
+| 449 | [Marco Alecci](https://github.com/MarcoAlecci) <sub>&#64;MarcoAlecci</sub> | **15** | 2 | <sub>Luxembourg</sub> |
+| 450 | [Georges Jentgen](https://github.com/polysign) <sub>&#64;polysign</sub> | **15** | 2 | <sub>Luxembourg</sub> |
+| 451 | [Rafael Parola](https://github.com/rafaelparola) <sub>&#64;rafaelparola</sub> | **15** | 2 | <sub>Luxembourg</sub> |
+| 452 | [Alexey Globchastyy](https://github.com/globchastyy) <sub>&#64;globchastyy</sub> | **15** | 1 | <sub>Luxembourg</sub> |
+| 453 | [İbrahim S. Akarçeşme](https://github.com/saitakarcesme) <sub>&#64;saitakarcesme</sub> | **14** | 124 | <sub>Luxembourg</sub> |
+| 454 | [Ludovic Temgoua Abanda](https://github.com/icemc) <sub>&#64;icemc</sub> | **14** | 100 | <sub>Esch-Sur-Alzette, Luxembourg</sub> |
+| 455 | [Saddam Hossain](https://github.com/imsaddam) <sub>&#64;imsaddam</sub> | **14** | 56 | <sub>Luxembourg</sub> |
+| 456 | [Andrey Lechev](https://github.com/leechy) <sub>&#64;leechy</sub> | **14** | 55 | <sub>Olm, Luxembourg</sub> |
+| 457 | [Kursat Aker](https://github.com/kursataker) <sub>&#64;kursataker</sub> | **14** | 41 | <sub>Luxembourg</sub> |
+| 458 | [Remi J. Minnebo](https://github.com/remiminnebo) <sub>&#64;remiminnebo</sub> | **14** | 41 | <sub>Luxembourg</sub> |
+| 459 | [toma](https://github.com/x1on9f31) <sub>&#64;x1on9f31</sub> | **14** | 39 | <sub>Luxembourg</sub> |
+| 460 | [Yann Hoffmann](https://github.com/Yann21) <sub>&#64;Yann21</sub> | **14** | 37 | <sub>Luxembourg, Luxembourg</sub> |
+| 461 | [Renaud Chardin](https://github.com/Charon11) <sub>&#64;Charon11</sub> | **14** | 34 | <sub>Luxembourg</sub> |
+| 462 | [Olivier Gérardin](https://github.com/ogerardin) <sub>&#64;ogerardin</sub> | **14** | 33 | <sub>Luxembourg</sub> |
+| 463 | [Daniel Murphy](https://github.com/gromperen) <sub>&#64;gromperen</sub> | **14** | 32 | <sub>Luxembourg</sub> |
+| 464 | [Hemanth Kakarla](https://github.com/hemanth-git) <sub>&#64;hemanth-git</sub> | **14** | 32 | <sub>Luxembourg</sub> |
+| 465 | [Jędrzej](https://github.com/jbszczepaniak) <sub>&#64;jbszczepaniak</sub> | **14** | 30 | <sub>Luxembourg, Luxembourg</sub> |
+| 466 | [Sylvain](https://github.com/syarra) <sub>&#64;syarra</sub> | **14** | 30 | <sub>Luxembourg</sub> |
+| 467 | [Luis Filipe](https://github.com/LuisFilipePires) <sub>&#64;LuisFilipePires</sub> | **14** | 25 | <sub>Luxembourg</sub> |
+| 468 | [Luis del Amo](https://github.com/delamux) <sub>&#64;delamux</sub> | **14** | 23 | <sub>Luxembourg</sub> |
+| 469 | [Nasreddine FLITI](https://github.com/gasper60ti) <sub>&#64;gasper60ti</sub> | **14** | 21 | <sub>Luxembourg</sub> |
+| 470 | [Francesco Grella](https://github.com/phranq0) <sub>&#64;phranq0</sub> | **14** | 20 | <sub>Kirchberg, Luxembourg</sub> |
+| 471 | [Mikhail Bakulin](https://github.com/mikemadisonweb) <sub>&#64;mikemadisonweb</sub> | **14** | 19 | <sub>Luxembourg</sub> |
+| 472 | [Rabiya Cyl](https://github.com/Rabiya-cyl) <sub>&#64;Rabiya-cyl</sub> | **14** | 17 | <sub>Luxembourg</sub> |
+| 473 | [Bacem Etteib](https://github.com/bacemtayeb) <sub>&#64;bacemtayeb</sub> | **14** | 14 | <sub>Luxembourg</sub> |
+| 474 | [Joel Bout](https://github.com/jbout) <sub>&#64;jbout</sub> | **14** | 14 | <sub>Luxembourg</sub> |
+| 475 | [Yves Glodt](https://github.com/yglodt) <sub>&#64;yglodt</sub> | **14** | 14 | <sub>Luxembourg</sub> |
+| 476 | [Daniel Neu](https://github.com/danielneu) <sub>&#64;danielneu</sub> | **14** | 7 | <sub>Luxembourg</sub> |
+| 477 | [Ricardo Miguez](https://github.com/ricardomiguez) <sub>&#64;ricardomiguez</sub> | **14** | 7 | <sub>Luxembourg, Luxembourg</sub> |
+| 478 | [Thomas Hartmann](https://github.com/thomashartmann) <sub>&#64;thomashartmann</sub> | **14** | 6 | <sub>Luxembourg</sub> |
+| 479 | [Jose Sosa](https://github.com/josesosajs) <sub>&#64;josesosajs</sub> | **14** | 4 | <sub>Luxembourg</sub> |
+| 480 | [LaV](https://github.com/lvenier) <sub>&#64;lvenier</sub> | **14** | 4 | <sub>Luxembourg</sub> |
+| 481 | [Yann Trevin](https://github.com/Yann-Trevin) <sub>&#64;Yann-Trevin</sub> | **14** | 0 | <sub>Luxembourg</sub> |
+| 482 | [Yasha Zare](https://github.com/yasha-zare) <sub>&#64;yasha-zare</sub> | **14** | 0 | <sub>Luxembourg</sub> |
+| 483 | [Mohtashem Makhdoomi](https://github.com/Mohatashem) <sub>&#64;Mohatashem</sub> | **13** | 62 | <sub>Esch-Sur-Alzette, Luxembourg</sub> |
+| 484 | [David Somers](https://github.com/omz13) <sub>&#64;omz13</sub> | **13** | 53 | <sub>Luxembourg</sub> |
+| 485 | [Ed](https://github.com/dominusmi) <sub>&#64;dominusmi</sub> | **13** | 44 | <sub>Luxembourg</sub> |
+| 486 | [Christophe Kamphaus](https://github.com/kamphaus) <sub>&#64;kamphaus</sub> | **13** | 33 | <sub>Luxembourg</sub> |
+| 487 | [Paul T. Kühner](https://github.com/schnellerhase) <sub>&#64;schnellerhase</sub> | **13** | 33 | <sub>Luxembourg</sub> |
+| 488 | [Geert Van Campenhout](https://github.com/Shutsen) <sub>&#64;Shutsen</sub> | **13** | 30 | <sub>Luxembourg</sub> |
+| 489 | [Quincy Kwende](https://github.com/quincykwende) <sub>&#64;quincykwende</sub> | **13** | 27 | <sub>Luxembourg</sub> |
+| 490 | [Khadija Mustafa](https://github.com/KhadijaTheAnalyst) <sub>&#64;KhadijaTheAnalyst</sub> | **13** | 26 | <sub>Luxembourg</sub> |
+| 491 | [Patrick Weber](https://github.com/petzlux) <sub>&#64;petzlux</sub> | **13** | 25 | <sub>Luxembourg</sub> |
+| 492 | [Diem Bui](https://github.com/diem-ai) <sub>&#64;diem-ai</sub> | **13** | 23 | <sub>Luxembourg</sub> |
+| 493 | [Gil Biren](https://github.com/biren9) <sub>&#64;biren9</sub> | **13** | 19 | <sub>Luxembourg</sub> |
+| 494 | [Murat Aydogdu](https://github.com/bymurat) <sub>&#64;bymurat</sub> | **13** | 17 | <sub>Luxembourg</sub> |
+| 495 | [Romang](https://github.com/eromang) <sub>&#64;eromang</sub> | **13** | 16 | <sub>Luxembourg</sub> |
+| 496 | [Alegal](https://github.com/alegal200) <sub>&#64;alegal200</sub> | **13** | 15 | <sub>Luxembourg</sub> |
+| 497 | [Alistair Plum](https://github.com/plumaj) <sub>&#64;plumaj</sub> | **13** | 15 | <sub>Luxembourg</sub> |
+| 498 | [Stefan Winter](https://github.com/restena-sw) <sub>&#64;restena-sw</sub> | **13** | 15 | <sub>Luxembourg</sub> |
+| 499 | [Anshul Sharma](https://github.com/anshul119) <sub>&#64;anshul119</sub> | **13** | 14 | <sub>Luxembourg</sub> |
+| 500 | [Gregory Wawszyniak Dumont](https://github.com/gregWDumont) <sub>&#64;gregWDumont</sub> | **13** | 14 | <sub>Luxembourg</sub> |
 
 </details>
 
@@ -1148,256 +1148,256 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Vinicius Filgueiras Filho](https://github.com/Vinicoreia) <sub>&#64;Vinicoreia</sub> | **13** | 12 | <sub>Luxembourg</sub> |
-| 502 | [Denis Gervalle](https://github.com/dgervalle) <sub>&#64;dgervalle</sub> | **13** | 11 | <sub>Luxembourg</sub> |
-| 503 | [Sean Swezey](https://github.com/smswz) <sub>&#64;smswz</sub> | **13** | 11 | <sub>Luxembourg</sub> |
-| 504 | [Yannick Poirier](https://github.com/ypo) <sub>&#64;ypo</sub> | **13** | 10 | <sub>Luxembourg</sub> |
-| 505 | [Issam](https://github.com/Issaaaaaaaaam) <sub>&#64;Issaaaaaaaaam</sub> | **13** | 8 | <sub>Belval, Luxembourg</sub> |
-| 506 | [Nathan Laurent](https://github.com/NathanLaurent) <sub>&#64;NathanLaurent</sub> | **13** | 5 | <sub>Luxembourg</sub> |
-| 507 | [Roberto Bernardelli](https://github.com/robertobernardelli) <sub>&#64;robertobernardelli</sub> | **13** | 5 | <sub>Luxembourg</sub> |
-| 508 | [Dmitrii Petukhov](https://github.com/donmutti) <sub>&#64;donmutti</sub> | **13** | 4 | <sub>Luxembourg</sub> |
-| 509 | [Jonathan Basse](https://github.com/JonBasse) <sub>&#64;JonBasse</sub> | **13** | 4 | <sub>Luxembourg</sub> |
-| 510 | [Pandu Abbiyuarsyah](https://github.com/abbiyuarsyah) <sub>&#64;abbiyuarsyah</sub> | **13** | 3 | <sub>Luxembourg</sub> |
-| 511 | [diff-arch](https://github.com/diff-arch) <sub>&#64;diff-arch</sub> | **13** | 2 | <sub>Luxembourg</sub> |
-| 512 | [Fariddun Kholmatov](https://github.com/QubitScript) <sub>&#64;QubitScript</sub> | **13** | 1 | <sub>Luxembourg</sub> |
-| 513 | [Sascha Busser](https://github.com/firedz) <sub>&#64;firedz</sub> | **13** | 0 | <sub>LUXEMBOURG</sub> |
-| 514 | [Zak](https://github.com/zakariahere) <sub>&#64;zakariahere</sub> | **12** | 83 | <sub>Luxembourg</sub> |
-| 515 | [Balázs Zubák](https://github.com/grosmar) <sub>&#64;grosmar</sub> | **12** | 64 | <sub>Luxembourg</sub> |
-| 516 | [Daniel4SE](https://github.com/Daniel4SE) <sub>&#64;Daniel4SE</sub> | **12** | 61 | <sub>Luxembourg</sub> |
-| 517 | [André Cardoso](https://github.com/AndreLuiz-Cardoso) <sub>&#64;AndreLuiz-Cardoso</sub> | **12** | 47 | <sub>Luxembourg</sub> |
-| 518 | [Prateek Gupta](https://github.com/SmokeShine) <sub>&#64;SmokeShine</sub> | **12** | 44 | <sub>Luxembourg</sub> |
-| 519 | [Ismaël Ech-cherrate](https://github.com/E-Ismail) <sub>&#64;E-Ismail</sub> | **12** | 37 | <sub>Luxembourg</sub> |
-| 520 | [Guillaume-Jean Herbiet](https://github.com/gjherbiet) <sub>&#64;gjherbiet</sub> | **12** | 37 | <sub>Luxembourg</sub> |
-| 521 | [Nicolas Guelfi](https://github.com/nicolasguelfi) <sub>&#64;nicolasguelfi</sub> | **12** | 35 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
-| 522 | [Jaime](https://github.com/chacoff) <sub>&#64;chacoff</sub> | **12** | 31 | <sub>Luxembourg</sub> |
-| 523 | [Eugeniu Marinescu](https://github.com/uxigene) <sub>&#64;uxigene</sub> | **12** | 30 | <sub>Luxembourg</sub> |
-| 524 | [ArmenSL](https://github.com/ArmenSl) <sub>&#64;ArmenSl</sub> | **12** | 27 | <sub>Luxembourg</sub> |
-| 525 | [Adem Ait Fonollà](https://github.com/ademait) <sub>&#64;ademait</sub> | **12** | 26 | <sub>Esch-Sur-Alzette, Luxembourg</sub> |
-| 526 | [csimi](https://github.com/csimi) <sub>&#64;csimi</sub> | **12** | 23 | <sub>Luxembourg</sub> |
-| 527 | [Pierre Bernard](https://github.com/bepip) <sub>&#64;bepip</sub> | **12** | 21 | <sub>Luxembourg</sub> |
-| 528 | [Frederic Culot](https://github.com/culot) <sub>&#64;culot</sub> | **12** | 21 | <sub>Luxembourg</sub> |
-| 529 | [François Bechet](https://github.com/flipflop133) <sub>&#64;flipflop133</sub> | **12** | 21 | <sub>Luxembourg</sub> |
-| 530 | [PierrickPochelu](https://github.com/PierrickPochelu) <sub>&#64;PierrickPochelu</sub> | **12** | 21 | <sub>Luxembourg</sub> |
-| 531 | [Alex](https://github.com/Sashimee) <sub>&#64;Sashimee</sub> | **12** | 21 | <sub>Luxembourg</sub> |
-| 532 | [Nolan](https://github.com/nocyb) <sub>&#64;nocyb</sub> | **12** | 20 | <sub>Luxembourg</sub> |
-| 533 | [Phoenix](https://github.com/LegendPhoenix66) <sub>&#64;LegendPhoenix66</sub> | **12** | 19 | <sub>Luxembourg</sub> |
-| 534 | [Sacha Bartholme](https://github.com/sbarthol) <sub>&#64;sbarthol</sub> | **12** | 19 | <sub>Luxembourg</sub> |
-| 535 | [Carlo S. Sartori](https://github.com/cssartori) <sub>&#64;cssartori</sub> | **12** | 17 | <sub>Luxembourg</sub> |
-| 536 | [Benjamin Noureux](https://github.com/n0uben) <sub>&#64;n0uben</sub> | **12** | 17 | <sub>Luxembourg, Luxembourg</sub> |
-| 537 | [Adam Drescher](https://github.com/dressiadam) <sub>&#64;dressiadam</sub> | **12** | 16 | <sub>Luxembourg</sub> |
-| 538 | [Chenxiang Zhang](https://github.com/orientino) <sub>&#64;orientino</sub> | **12** | 16 | <sub>Luxembourg</sub> |
-| 539 | [François Honoré](https://github.com/acsonefho) <sub>&#64;acsonefho</sub> | **12** | 14 | <sub>Luxembourg</sub> |
-| 540 | [Diaa Radwan](https://github.com/diaa) <sub>&#64;diaa</sub> | **12** | 13 | <sub>Luxembourg</sub> |
-| 541 | [Jérémy](https://github.com/libertjeremy) <sub>&#64;libertjeremy</sub> | **12** | 13 | <sub>Luxembourg</sub> |
-| 542 | [Lucas Zebrowsky](https://github.com/lucaszebrowsky) <sub>&#64;lucaszebrowsky</sub> | **12** | 12 | <sub>Luxembourg</sub> |
-| 543 | [Martin Sejas](https://github.com/martinsejas) <sub>&#64;martinsejas</sub> | **12** | 12 | <sub>Luxembourg</sub> |
-| 544 | [Kadir Akpolat](https://github.com/AkpolatKadir) <sub>&#64;AkpolatKadir</sub> | **12** | 11 | <sub>Luxembourg, Luxembourg</sub> |
-| 545 | [Dimitris Mallis](https://github.com/dimitrismallis) <sub>&#64;dimitrismallis</sub> | **12** | 10 | <sub>Luxembourg</sub> |
-| 546 | [Veselin Nikolaev](https://github.com/veselinnikolaev) <sub>&#64;veselinnikolaev</sub> | **12** | 9 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
-| 547 | [j fer](https://github.com/fdjean) <sub>&#64;fdjean</sub> | **12** | 7 | <sub>Luxembourg</sub> |
-| 548 | [Nath](https://github.com/PelicanMaster) <sub>&#64;PelicanMaster</sub> | **12** | 7 | <sub>Luxembourg</sub> |
-| 549 | [Mohamed Ettaibi](https://github.com/ettaibi) <sub>&#64;ettaibi</sub> | **12** | 4 | <sub>Luxembourg</sub> |
-| 550 | [Michele Aquaro](https://github.com/maquaro) <sub>&#64;maquaro</sub> | **12** | 3 | <sub>Luxembourg</sub> |
-| 551 | [nawfel](https://github.com/nawfelcoding42) <sub>&#64;nawfelcoding42</sub> | **12** | 1 | <sub>Luxembourg</sub> |
-| 552 | [Benjamin Peyresaubes](https://github.com/BenPeyr) <sub>&#64;BenPeyr</sub> | **12** | 0 | <sub>Luxembourg</sub> |
-| 553 | [Aleksandr](https://github.com/krastykovyaz) <sub>&#64;krastykovyaz</sub> | **11** | 169 | <sub>Luxembourg</sub> |
-| 554 | [Andrey Maznyak](https://github.com/andreymaznyak) <sub>&#64;andreymaznyak</sub> | **11** | 81 | <sub>Luxembourg</sub> |
-| 555 | [mousticke.eth](https://github.com/Mousticke) <sub>&#64;Mousticke</sub> | **11** | 53 | <sub>Luxembourg</sub> |
-| 556 | [Velichko Anton](https://github.com/tonyvelichko) <sub>&#64;tonyvelichko</sub> | **11** | 50 | <sub>Luxembourg</sub> |
-| 557 | [Chris Josten](https://github.com/HenkKalkwater) <sub>&#64;HenkKalkwater</sub> | **11** | 48 | <sub>Luxembourg</sub> |
-| 558 | [Alex the Emperor Penguin](https://github.com/PeterAlfonsLoch) <sub>&#64;PeterAlfonsLoch</sub> | **11** | 47 | <sub>Luxembourg</sub> |
-| 559 | [Yohan Jarosz](https://github.com/yjarosz) <sub>&#64;yjarosz</sub> | **11** | 44 | <sub>Luxembourg</sub> |
-| 560 | [Cyril Cecchinel](https://github.com/ulrich06) <sub>&#64;ulrich06</sub> | **11** | 32 | <sub>Luxembourg, Luxembourg</sub> |
-| 561 | [Yassine Sedrani](https://github.com/yaayes) <sub>&#64;yaayes</sub> | **11** | 31 | <sub>Luxembourg</sub> |
-| 562 | [marvinav](https://github.com/marvinav) <sub>&#64;marvinav</sub> | **11** | 24 | <sub>Luxembourg</sub> |
-| 563 | [Omkar Sanjay Desai](https://github.com/omkardesai2827) <sub>&#64;omkardesai2827</sub> | **11** | 22 | <sub>Luxembourg</sub> |
-| 564 | [Christophe Grosjean](https://github.com/itoche) <sub>&#64;itoche</sub> | **11** | 20 | <sub>Luxembourg</sub> |
-| 565 | [Hazem Fahmy](https://github.com/hazemfahmyy) <sub>&#64;hazemfahmyy</sub> | **11** | 19 | <sub>Luxembourg</sub> |
-| 566 | [Mina Naseh](https://github.com/mina-naseh) <sub>&#64;mina-naseh</sub> | **11** | 18 | <sub>Luxembourg</sub> |
-| 567 | [Alin Baciu](https://github.com/Logomorph) <sub>&#64;Logomorph</sub> | **11** | 15 | <sub>Luxembourg</sub> |
-| 568 | [Philippe Chepy](https://github.com/PhilippeChepy) <sub>&#64;PhilippeChepy</sub> | **11** | 15 | <sub>Luxembourg</sub> |
-| 569 | [polarnix](https://github.com/qolarnix) <sub>&#64;qolarnix</sub> | **11** | 15 | <sub>luxembourg</sub> |
-| 570 | [OneWave](https://github.com/elharirymatteo) <sub>&#64;elharirymatteo</sub> | **11** | 13 | <sub>Luxembourg</sub> |
-| 571 | [Steve Ludovicy](https://github.com/FireFoxIXI) <sub>&#64;FireFoxIXI</sub> | **11** | 13 | <sub>Luxembourg</sub> |
-| 572 | [Matteo](https://github.com/mattc-try) <sub>&#64;mattc-try</sub> | **11** | 13 | <sub>Luxembourg</sub> |
-| 573 | [Albert Solà Roca](https://github.com/albertsolaroca) <sub>&#64;albertsolaroca</sub> | **11** | 12 | <sub>Luxembourg</sub> |
-| 574 | [Sébastien DUPIRE](https://github.com/Kyoku57) <sub>&#64;Kyoku57</sub> | **11** | 12 | <sub>Luxembourg</sub> |
-| 575 | [Fares Qdr](https://github.com/faresqdr) <sub>&#64;faresqdr</sub> | **11** | 9 | <sub>Luxembourg</sub> |
-| 576 | [Diana Melo](https://github.com/DianaMelo) <sub>&#64;DianaMelo</sub> | **11** | 8 | <sub>Luxembourg</sub> |
-| 577 | [Giovanni Pascuzzi](https://github.com/Giunco171) <sub>&#64;Giunco171</sub> | **11** | 8 | <sub>Luxembourg</sub> |
-| 578 | [Sergei Mikhailov](https://github.com/wazelin) <sub>&#64;wazelin</sub> | **11** | 8 | <sub>Luxembourg</sub> |
-| 579 | [Jérôme Bogaerts](https://github.com/bugalot) <sub>&#64;bugalot</sub> | **11** | 7 | <sub>Luxembourg</sub> |
-| 580 | [FIRAT YILDIRIM](https://github.com/thefiratyildirim) <sub>&#64;thefiratyildirim</sub> | **11** | 7 | <sub>Luxembourg</sub> |
-| 581 | [Carlos Bueno](https://github.com/kinderbueno360) <sub>&#64;kinderbueno360</sub> | **11** | 6 | <sub>Luxembourg</sub> |
-| 582 | [Jorge Charry](https://github.com/jacharrym) <sub>&#64;jacharrym</sub> | **11** | 5 | <sub>Luxembourg</sub> |
-| 583 | [Daniel Marín](https://github.com/dmar1n) <sub>&#64;dmar1n</sub> | **11** | 4 | <sub>Luxembourg</sub> |
-| 584 | [Michael G.](https://github.com/Xawirses) <sub>&#64;Xawirses</sub> | **11** | 4 | <sub>Luxembourg</sub> |
-| 585 | [Aleksei Shirokov](https://github.com/alexfromearth) <sub>&#64;alexfromearth</sub> | **11** | 2 | <sub>Luxembourg, Luxembourg</sub> |
-| 586 | [André](https://github.com/estavadormir) <sub>&#64;estavadormir</sub> | **11** | 2 | <sub>Luxembourg</sub> |
-| 587 | [Xavier-Robert FRANÇOIS](https://github.com/XRFrancois) <sub>&#64;XRFrancois</sub> | **11** | 2 | <sub>Luxembourg</sub> |
-| 588 | [yvanneopixl](https://github.com/yvanneopixl) <sub>&#64;yvanneopixl</sub> | **11** | 2 | <sub>Luxembourg</sub> |
-| 589 | [Max](https://github.com/nourcy) <sub>&#64;nourcy</sub> | **11** | 1 | <sub>Luxembourg</sub> |
-| 590 | [Camilo SUAREZ](https://github.com/cas91010491) <sub>&#64;cas91010491</sub> | **10** | 103 | <sub>Luxembourg</sub> |
-| 591 | [Raoul Thill](https://github.com/rthill) <sub>&#64;rthill</sub> | **10** | 57 | <sub>Luxembourg</sub> |
-| 592 | [Ashish Meshram (Meet)](https://github.com/meetashish) <sub>&#64;meetashish</sub> | **10** | 48 | <sub>Luxembourg</sub> |
-| 593 | [Shehbaz Tariq](https://github.com/ShehbazTariq) <sub>&#64;ShehbazTariq</sub> | **10** | 47 | <sub>Luxembourg</sub> |
-| 594 | [Alexandre L.](https://github.com/aleblanc) <sub>&#64;aleblanc</sub> | **10** | 44 | <sub>Luxembourg</sub> |
-| 595 | [Leonor Brigas](https://github.com/LeonorBrigas) <sub>&#64;LeonorBrigas</sub> | **10** | 41 | <sub>Luxembourg</sub> |
-| 596 | [Gene Pauly](https://github.com/gene-pavlovsky) <sub>&#64;gene-pavlovsky</sub> | **10** | 40 | <sub>Luxembourg</sub> |
-| 597 | [Juan Vivas](https://github.com/juanlvo) <sub>&#64;juanlvo</sub> | **10** | 36 | <sub>Luxembourg</sub> |
-| 598 | [Lamia Selmane](https://github.com/Lamiaselm) <sub>&#64;Lamiaselm</sub> | **10** | 35 | <sub>Luxembourg</sub> |
-| 599 | [Frank Lazzarini](https://github.com/flazzarini) <sub>&#64;flazzarini</sub> | **10** | 33 | <sub>Luxembourg</sub> |
-| 600 | [Daniel Pérez](https://github.com/dapp1990) <sub>&#64;dapp1990</sub> | **10** | 32 | <sub>Luxembourg</sub> |
-| 601 | [Karim TIT](https://github.com/karimtito) <sub>&#64;karimtito</sub> | **10** | 32 | <sub>Luxembourg, Luxembourg</sub> |
-| 602 | [daxis](https://github.com/daxisunder) <sub>&#64;daxisunder</sub> | **10** | 27 | <sub>Luxembourg</sub> |
-| 603 | [Iván Alfonso](https://github.com/ivan-alfonso) <sub>&#64;ivan-alfonso</sub> | **10** | 26 | <sub>Luxembourg</sub> |
-| 604 | [Joymangul Jensen Selwyn](https://github.com/JoymangulJensen) <sub>&#64;JoymangulJensen</sub> | **10** | 24 | <sub>Luxembourg</sub> |
-| 605 | [Morgan Dubois](https://github.com/MorganDbs) <sub>&#64;MorganDbs</sub> | **10** | 24 | <sub>Foetz, Luxembourg</sub> |
-| 606 | [Vanessa Pereira](https://github.com/vanessa-pereira) <sub>&#64;vanessa-pereira</sub> | **10** | 23 | <sub>Luxembourg</sub> |
-| 607 | [Joshua Bines](https://github.com/JBines) <sub>&#64;JBines</sub> | **10** | 22 | <sub>Luxembourg</sub> |
-| 608 | [Axel Royer](https://github.com/AxelRoyer) <sub>&#64;AxelRoyer</sub> | **10** | 20 | <sub>Luxembourg</sub> |
-| 609 | [Dimitris Kiziridis](https://github.com/dkiziridis) <sub>&#64;dkiziridis</sub> | **10** | 20 | <sub>Luxembourg</sub> |
-| 610 | [Milad Mirzaei](https://github.com/Milad-Mrz) <sub>&#64;Milad-Mrz</sub> | **10** | 19 | <sub>Luxembourg</sub> |
-| 611 | [Bobby Spencer](https://github.com/BbDgtl) <sub>&#64;BbDgtl</sub> | **10** | 18 | <sub>Grevenmacher, Luxembourg</sub> |
-| 612 | [João Pardal](https://github.com/Joao8bit) <sub>&#64;Joao8bit</sub> | **10** | 18 | <sub>Luxembourg</sub> |
-| 613 | [Rim Sleimi](https://github.com/Rim-chan) <sub>&#64;Rim-chan</sub> | **10** | 17 | <sub>Luxembourg</sub> |
-| 614 | [Daniel Reynaud](https://github.com/reynadan) <sub>&#64;reynadan</sub> | **10** | 16 | <sub>Luxembourg</sub> |
-| 615 | [Marcus Lauritsen](https://github.com/Marcusln) <sub>&#64;Marcusln</sub> | **10** | 14 | <sub>Luxembourg</sub> |
-| 616 | [Armin Rauschenberger](https://github.com/rauschenberger) <sub>&#64;rauschenberger</sub> | **10** | 14 | <sub>Luxembourg</sub> |
-| 617 | [Iman Gowhari](https://github.com/gowhari) <sub>&#64;gowhari</sub> | **10** | 13 | <sub>Luxembourg</sub> |
-| 618 | [Ben Bausch](https://github.com/BenBausch) <sub>&#64;BenBausch</sub> | **10** | 10 | <sub>Luxembourg</sub> |
-| 619 | [Raphaël](https://github.com/Rapfff) <sub>&#64;Rapfff</sub> | **10** | 9 | <sub>Luxembourg</sub> |
-| 620 | [Harry](https://github.com/acuity-motel) <sub>&#64;acuity-motel</sub> | **10** | 8 | <sub>Luxembourg</sub> |
-| 621 | [Rajat Singh](https://github.com/iamsinghrajat) <sub>&#64;iamsinghrajat</sub> | **10** | 8 | <sub>Luxembourg</sub> |
-| 622 | [Patric Bechtel](https://github.com/patric42) <sub>&#64;patric42</sub> | **10** | 8 | <sub>Luxembourg</sub> |
-| 623 | [Kevin Clemens](https://github.com/wbaclemens) <sub>&#64;wbaclemens</sub> | **10** | 8 | <sub>Luxembourg</sub> |
-| 624 | [Guillaume STEIN](https://github.com/GuillaumeSTEIN) <sub>&#64;GuillaumeSTEIN</sub> | **10** | 6 | <sub>Luxembourg</sub> |
-| 625 | [Sascha Vincent Kurowski](https://github.com/svkurowski) <sub>&#64;svkurowski</sub> | **10** | 6 | <sub>Luxembourg</sub> |
-| 626 | [José Papaianni](https://github.com/josepapaianni) <sub>&#64;josepapaianni</sub> | **10** | 5 | <sub>Luxembourg</sub> |
-| 627 | [Alper Kaplan](https://github.com/kaplanalper) <sub>&#64;kaplanalper</sub> | **10** | 4 | <sub>Luxembourg</sub> |
-| 628 | [David Maoujoud](https://github.com/davidmaoujoud) <sub>&#64;davidmaoujoud</sub> | **10** | 3 | <sub>Luxembourg</sub> |
-| 629 | [Gilles P. Bailleux](https://github.com/bailleux) <sub>&#64;bailleux</sub> | **10** | 1 | <sub>Luxembourg</sub> |
-| 630 | [Kevin Pereira](https://github.com/Kevin-JP) <sub>&#64;Kevin-JP</sub> | **10** | 0 | <sub>Luxembourg</sub> |
-| 631 | [Jean Remacle](https://github.com/jeanremacle) <sub>&#64;jeanremacle</sub> | **9** | 112 | <sub>Luxembourg</sub> |
-| 632 | [Praveen Orvakanti](https://github.com/porvakanti) <sub>&#64;porvakanti</sub> | **9** | 99 | <sub>Luxembourg</sub> |
-| 633 | [Prasad ADHAV](https://github.com/prasadadhav) <sub>&#64;prasadadhav</sub> | **9** | 59 | <sub>Belval, Luxembourg</sub> |
-| 634 | [Altay](https://github.com/altay13) <sub>&#64;altay13</sub> | **9** | 49 | <sub>Luxembourg</sub> |
-| 635 | [Patrick R.](https://github.com/masterries) <sub>&#64;masterries</sub> | **9** | 43 | <sub>Luxemburg</sub> |
-| 636 | [Anand Shah](https://github.com/anandshah123) <sub>&#64;anandshah123</sub> | **9** | 42 | <sub>Luxembourg</sub> |
-| 637 | [Fabiano Zonta](https://github.com/fabianozonta) <sub>&#64;fabianozonta</sub> | **9** | 42 | <sub>Luxembourg</sub> |
-| 638 | [Nicolas Hefti](https://github.com/nicolashefti) <sub>&#64;nicolashefti</sub> | **9** | 41 | <sub>Luxembourg</sub> |
-| 639 | [Allan Silva](https://github.com/allandemiranda) <sub>&#64;allandemiranda</sub> | **9** | 38 | <sub>Luxembourg, Luxembourg</sub> |
-| 640 | [Pavel Brylov](https://github.com/pavelbrylov) <sub>&#64;pavelbrylov</sub> | **9** | 37 | <sub>Luxembourg</sub> |
-| 641 | [Pierrick Kinif](https://github.com/pkinif) <sub>&#64;pkinif</sub> | **9** | 36 | <sub>Luxembourg</sub> |
-| 642 | [Daniel Gareev](https://github.com/lowlypalace) <sub>&#64;lowlypalace</sub> | **9** | 34 | <sub>Luxembourg</sub> |
-| 643 | [Sunil GOULAMHOUSSEN](https://github.com/SnyDrive) <sub>&#64;SnyDrive</sub> | **9** | 33 | <sub>Luxembourg</sub> |
-| 644 | [Anthony](https://github.com/Fen0l) <sub>&#64;Fen0l</sub> | **9** | 32 | <sub>Luxembourg</sub> |
-| 645 | [NinoxDz](https://github.com/NinoxDz) <sub>&#64;NinoxDz</sub> | **9** | 29 | <sub>luxembourg</sub> |
-| 646 | [Shaman Narayanasamy](https://github.com/shaman-narayanasamy) <sub>&#64;shaman-narayanasamy</sub> | **9** | 29 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
-| 647 | [Amal&#95;AKLI](https://github.com/Amal-AK) <sub>&#64;Amal-AK</sub> | **9** | 28 | <sub>Luxembourg</sub> |
-| 648 | [Andrey Lebedev](https://github.com/Andremoniy) <sub>&#64;Andremoniy</sub> | **9** | 28 | <sub>Luxembourg</sub> |
-| 649 | [Hugo Costa](https://github.com/hugoncosta) <sub>&#64;hugoncosta</sub> | **9** | 28 | <sub>Luxembourg</sub> |
-| 650 | [Jean-Claude Feltes](https://github.com/jean-claudeF) <sub>&#64;jean-claudeF</sub> | **9** | 27 | <sub>Luxembourg</sub> |
-| 651 | [Giovanni Prisco](https://github.com/Gprisco) <sub>&#64;Gprisco</sub> | **9** | 25 | <sub>Luxembourg</sub> |
-| 652 | [Lourenco Steve](https://github.com/loust333) <sub>&#64;loust333</sub> | **9** | 24 | <sub>Luxembourg</sub> |
-| 653 | [Nimish Chaudhari](https://github.com/nimishchaudhari) <sub>&#64;nimishchaudhari</sub> | **9** | 24 | <sub>Luxembourg</sub> |
-| 654 | [nouhin](https://github.com/nouhin) <sub>&#64;nouhin</sub> | **9** | 23 | <sub>Luxembourg</sub> |
-| 655 | [Azein](https://github.com/Azein) <sub>&#64;Azein</sub> | **9** | 20 | <sub>Luxembourg</sub> |
-| 656 | [Adrien Bouvais](https://github.com/MrBounty) <sub>&#64;MrBounty</sub> | **9** | 20 | <sub>Luxembourg</sub> |
-| 657 | [Dave](https://github.com/Dave-van-der-Meer) <sub>&#64;Dave-van-der-Meer</sub> | **9** | 19 | <sub>Luxembourg</sub> |
-| 658 | [Laimis Šilkaitis](https://github.com/MasterOfGibberish) <sub>&#64;MasterOfGibberish</sub> | **9** | 19 | <sub>Luxembourg</sub> |
-| 659 | [Mathieu Leclaire](https://github.com/matleclaire) <sub>&#64;matleclaire</sub> | **9** | 19 | <sub>Luxembourg</sub> |
-| 660 | [Mohit Mahajan](https://github.com/mohit-mhjn) <sub>&#64;mohit-mhjn</sub> | **9** | 19 | <sub>Luxembourg</sub> |
-| 661 | [Ezhilmathi Krishnasamy](https://github.com/ezhilmathik) <sub>&#64;ezhilmathik</sub> | **9** | 18 | <sub>Luxembourg</sub> |
-| 662 | [Julian WITTISCHE](https://github.com/julian-wittische) <sub>&#64;julian-wittische</sub> | **9** | 18 | <sub>Luxembourg</sub> |
-| 663 | [Oghale Ekaba](https://github.com/orghale) <sub>&#64;orghale</sub> | **9** | 18 | <sub>Luxembourg</sub> |
-| 664 | [Felix Gasiaux](https://github.com/felixgasiaux) <sub>&#64;felixgasiaux</sub> | **9** | 17 | <sub>Luxembourg</sub> |
-| 665 | [Affid](https://github.com/Affid) <sub>&#64;Affid</sub> | **9** | 16 | <sub>Luxembourg</sub> |
-| 666 | [Henri HOYEZ](https://github.com/Henri-Hoyez) <sub>&#64;Henri-Hoyez</sub> | **9** | 16 | <sub>Luxembourg</sub> |
-| 667 | [xyrxw](https://github.com/xyrxw) <sub>&#64;xyrxw</sub> | **9** | 16 | <sub>Luxembourg</sub> |
-| 668 | [Lionel Lecaque](https://github.com/llecaque) <sub>&#64;llecaque</sub> | **9** | 15 | <sub>Capellen, Luxembourg</sub> |
-| 669 | [Pit](https://github.com/n3ur0mancer) <sub>&#64;n3ur0mancer</sub> | **9** | 15 | <sub>Luxembourg</sub> |
-| 670 | [Philip Pencal](https://github.com/philippencal) <sub>&#64;philippencal</sub> | **9** | 15 | <sub>Luxembourg</sub> |
-| 671 | [Christian Grévisse](https://github.com/cgrevisse) <sub>&#64;cgrevisse</sub> | **9** | 14 | <sub>Luxembourg</sub> |
-| 672 | [Ehab Hassan Hussein](https://github.com/EHHS) <sub>&#64;EHHS</sub> | **9** | 14 | <sub>Luxembourg</sub> |
-| 673 | [Matei Gabriel Cosa](https://github.com/MateiCosa) <sub>&#64;MateiCosa</sub> | **9** | 13 | <sub>Luxembourg</sub> |
-| 674 | [Alfredo Mungo](https://github.com/moongoal) <sub>&#64;moongoal</sub> | **9** | 13 | <sub>Luxembourg</sub> |
-| 675 | [Ozan Cihangir](https://github.com/ocihangir) <sub>&#64;ocihangir</sub> | **9** | 13 | <sub>Luxembourg</sub> |
-| 676 | [Barbara MMCS](https://github.com/BarbaraMMCS) <sub>&#64;BarbaraMMCS</sub> | **9** | 12 | <sub>Luxembourg</sub> |
-| 677 | [Therenas](https://github.com/ClaudeMetz) <sub>&#64;ClaudeMetz</sub> | **9** | 10 | <sub>Luxemburg</sub> |
-| 678 | [Aurélien Savart](https://github.com/AurelienSavart) <sub>&#64;AurelienSavart</sub> | **9** | 9 | <sub>Luxembourg</sub> |
-| 679 | [devcut](https://github.com/devcut) <sub>&#64;devcut</sub> | **9** | 9 | <sub>Foetz, Luxembourg</sub> |
-| 680 | [laurabernardy](https://github.com/laurabernardy) <sub>&#64;laurabernardy</sub> | **9** | 8 | <sub>Luxembourg</sub> |
-| 681 | [Frank Broy](https://github.com/FBroy) <sub>&#64;FBroy</sub> | **9** | 7 | <sub>Luxembourg</sub> |
-| 682 | [Mindaugas Kurlavičius](https://github.com/mkurlavicius) <sub>&#64;mkurlavicius</sub> | **9** | 7 | <sub>Luxembourg</sub> |
-| 683 | [Daniel](https://github.com/Rany300) <sub>&#64;Rany300</sub> | **9** | 7 | <sub>Luxembourg</sub> |
-| 684 | [MY₿ONK](https://github.com/mybonk) <sub>&#64;mybonk</sub> | **9** | 6 | <sub>Luxembourg</sub> |
-| 685 | [Pedro Lima](https://github.com/Pedro-g-Lima) <sub>&#64;Pedro-g-Lima</sub> | **9** | 5 | <sub>Luxembourg</sub> |
-| 686 | [Mhd Ali ALSHIKH KHALIL](https://github.com/adler-1994) <sub>&#64;adler-1994</sub> | **9** | 4 | <sub>Luxembourg</sub> |
-| 687 | [Fabio Knoll](https://github.com/FabioKnoll) <sub>&#64;FabioKnoll</sub> | **9** | 4 | <sub>Luxembourg</sub> |
-| 688 | [Robin Köstler](https://github.com/robinkoestler) <sub>&#64;robinkoestler</sub> | **9** | 4 | <sub>Luxembourg, Luxembourg</sub> |
-| 689 | [Laura Trivino](https://github.com/Drakadriel) <sub>&#64;Drakadriel</sub> | **9** | 3 | <sub>Luxembourg</sub> |
-| 690 | [Maryam Rahimi](https://github.com/mrym-rhm) <sub>&#64;mrym-rhm</sub> | **9** | 3 | <sub>Luxembourg</sub> |
-| 691 | [Ga Ry](https://github.com/to4dy) <sub>&#64;to4dy</sub> | **9** | 3 | <sub>Luxembourg</sub> |
-| 692 | [Sezan Oral](https://github.com/SezanMert) <sub>&#64;SezanMert</sub> | **9** | 2 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
-| 693 | [Marc Weydert](https://github.com/uvbkq) <sub>&#64;uvbkq</sub> | **9** | 2 | <sub>Luxembourg</sub> |
-| 694 | [Let&#39;s Just leave](https://github.com/0xArKrant) <sub>&#64;0xArKrant</sub> | **9** | 1 | <sub>Luxembourg</sub> |
-| 695 | [Max](https://github.com/atlaz) <sub>&#64;atlaz</sub> | **9** | 1 | <sub>Luxembourg</sub> |
-| 696 | [borisfba](https://github.com/borisfba) <sub>&#64;borisfba</sub> | **9** | 1 | <sub>Luxembourg</sub> |
-| 697 | [Diogo Cordas](https://github.com/DiogoJCA) <sub>&#64;DiogoJCA</sub> | **9** | 1 | <sub>Esch-sur-Alzette - Luxembourg</sub> |
-| 698 | [Hasib Skrijelj](https://github.com/hasibskrijelj) <sub>&#64;hasibskrijelj</sub> | **9** | 0 | <sub>Luxembourg</sub> |
-| 699 | [Nicolas d&#39;Oreye](https://github.com/ndoreye) <sub>&#64;ndoreye</sub> | **9** | 0 | <sub>Luxembourg</sub> |
-| 700 | [Ka](https://github.com/KaSt) <sub>&#64;KaSt</sub> | **8** | 147 | <sub>Luxembourg</sub> |
-| 701 | [jdh-observer](https://github.com/jdh-observer) <sub>&#64;jdh-observer</sub> | **8** | 72 | <sub>Luxembourg</sub> |
-| 702 | [arnoeb.eth](https://github.com/arnaud-eb) <sub>&#64;arnaud-eb</sub> | **8** | 60 | <sub>Luxembourg</sub> |
-| 703 | [Navin kumar](https://github.com/navinspm) <sub>&#64;navinspm</sub> | **8** | 59 | <sub>Luxembourg</sub> |
-| 704 | [Christoph Meier](https://github.com/meier-christoph) <sub>&#64;meier-christoph</sub> | **8** | 45 | <sub>Luxembourg</sub> |
-| 705 | [Fabian Rami](https://github.com/iotFab) <sub>&#64;iotFab</sub> | **8** | 44 | <sub>Luxembourg</sub> |
-| 706 | [Vasily Pyatykh](https://github.com/ivastly) <sub>&#64;ivastly</sub> | **8** | 44 | <sub>Luxembourg</sub> |
-| 707 | [Colin Ries](https://github.com/RieCo432) <sub>&#64;RieCo432</sub> | **8** | 34 | <sub>Luxemburg</sub> |
-| 708 | [Manu Mouton](https://github.com/manumouton) <sub>&#64;manumouton</sub> | **8** | 31 | <sub>Luxembourg</sub> |
-| 709 | [Federico](https://github.com/fedus) <sub>&#64;fedus</sub> | **8** | 26 | <sub>Luxembourg</sub> |
-| 710 | [macskas](https://github.com/macskas) <sub>&#64;macskas</sub> | **8** | 25 | <sub>Luxembourg, Luxembourg</sub> |
-| 711 | [Ange Chierchia](https://github.com/nighcrawl) <sub>&#64;nighcrawl</sub> | **8** | 25 | <sub>Luxembourg</sub> |
-| 712 | [Julien Fauville](https://github.com/fauvillej) <sub>&#64;fauvillej</sub> | **8** | 24 | <sub>Luxembourg</sub> |
-| 713 | [Maxence Warzecha](https://github.com/laguiz) <sub>&#64;laguiz</sub> | **8** | 24 | <sub>Luxembourg</sub> |
-| 714 | [FitashUlHaq](https://github.com/FitashUlHaq) <sub>&#64;FitashUlHaq</sub> | **8** | 23 | <sub>Luxembourg</sub> |
-| 715 | [Sharadindu ADHIKARI](https://github.com/shar107) <sub>&#64;shar107</sub> | **8** | 23 | <sub>luxembourg</sub> |
-| 716 | [brams](https://github.com/ibndiaye) <sub>&#64;ibndiaye</sub> | **8** | 22 | <sub>Luxembourg</sub> |
-| 717 | [Jacob](https://github.com/jacquesCedric) <sub>&#64;jacquesCedric</sub> | **8** | 22 | <sub>Luxembourg, Luxembourg</sub> |
-| 718 | [Bruno Klein](https://github.com/brunoklein) <sub>&#64;brunoklein</sub> | **8** | 20 | <sub>Luxembourg</sub> |
-| 719 | [Jan Dentler](https://github.com/DentOpt) <sub>&#64;DentOpt</sub> | **8** | 20 | <sub>Luxembourg</sub> |
-| 720 | [Yewei](https://github.com/Etamin) <sub>&#64;Etamin</sub> | **8** | 20 | <sub>Luxembourg</sub> |
-| 721 | [Shoaib](https://github.com/muhammadshoaib) <sub>&#64;muhammadshoaib</sub> | **8** | 19 | <sub>Luxembourg</sub> |
-| 722 | [Denis Wetzler](https://github.com/wetzlerdenis) <sub>&#64;wetzlerdenis</sub> | **8** | 19 | <sub>Luxembourg</sub> |
-| 723 | [Serge Wagener](https://github.com/Foxi352) <sub>&#64;Foxi352</sub> | **8** | 18 | <sub>Luxembourg</sub> |
-| 724 | [Atmane TAOUSSI](https://github.com/atidevs) <sub>&#64;atidevs</sub> | **8** | 16 | <sub>Luxembourg</sub> |
-| 725 | [Fedor Chikhachev](https://github.com/FChikh) <sub>&#64;FChikh</sub> | **8** | 16 | <sub>Belval, Luxembourg</sub> |
-| 726 | [Luan Cardoso dos Santos](https://github.com/lCardosoSantos) <sub>&#64;lCardosoSantos</sub> | **8** | 16 | <sub>Luxembourg</sub> |
-| 727 | [Jean-Sébastien](https://github.com/jssottet) <sub>&#64;jssottet</sub> | **8** | 15 | <sub>Luxembourg</sub> |
-| 728 | [Vyacheslav](https://github.com/nickygrey) <sub>&#64;nickygrey</sub> | **8** | 15 | <sub>Luxembourg</sub> |
-| 729 | [Bruno Belvedere](https://github.com/BelvedereHenrique) <sub>&#64;BelvedereHenrique</sub> | **8** | 14 | <sub>Luxembourg</sub> |
-| 730 | [Dimitris Paximadakis](https://github.com/dimitrispax) <sub>&#64;dimitrispax</sub> | **8** | 14 | <sub>Luxembourg</sub> |
-| 731 | [Isabella Ramírez](https://github.com/irborrero) <sub>&#64;irborrero</sub> | **8** | 13 | <sub>Luxembourg</sub> |
-| 732 | [Leonardo Cruciani](https://github.com/Naarsk) <sub>&#64;Naarsk</sub> | **8** | 13 | <sub>Luxembourg, LU</sub> |
-| 733 | [kissed](https://github.com/kissedcode) <sub>&#64;kissedcode</sub> | **8** | 12 | <sub>Luxembourg</sub> |
-| 734 | [Raphaël Ollando](https://github.com/Resethel) <sub>&#64;Resethel</sub> | **8** | 12 | <sub>Luxembourg</sub> |
-| 735 | [Mathieu S.](https://github.com/iceablemedia) <sub>&#64;iceablemedia</sub> | **8** | 11 | <sub>Luxembourg</sub> |
-| 736 | [Panagiotis Valsamis](https://github.com/ValsamisP) <sub>&#64;ValsamisP</sub> | **8** | 11 | <sub>Luxembourg</sub> |
-| 737 | [Miguet Gauthier](https://github.com/ULG23) <sub>&#64;ULG23</sub> | **8** | 10 | <sub>Luxembourg</sub> |
-| 738 | [Stefanos Karageorgiou](https://github.com/karageorge) <sub>&#64;karageorge</sub> | **8** | 8 | <sub>Luxembourg</sub> |
-| 739 | [Tom Theisen](https://github.com/muling-tt) <sub>&#64;muling-tt</sub> | **8** | 8 | <sub>Luxembourg</sub> |
-| 740 | [J.Ruckert](https://github.com/RuckertSolutions) <sub>&#64;RuckertSolutions</sub> | **8** | 8 | <sub>Luxembourg</sub> |
-| 741 | [Emmanuel Duplay](https://github.com/eeduplay) <sub>&#64;eeduplay</sub> | **8** | 7 | <sub>Luxembourg</sub> |
-| 742 | [Kayhan](https://github.com/kayhan-latifzadeh) <sub>&#64;kayhan-latifzadeh</sub> | **8** | 7 | <sub>Luxembourg</sub> |
-| 743 | [Micael Leal](https://github.com/micaelleal890) <sub>&#64;micaelleal890</sub> | **8** | 7 | <sub>Luxemburg</sub> |
-| 744 | [Codzign](https://github.com/kodiii) <sub>&#64;kodiii</sub> | **8** | 6 | <sub>Luxembourg</sub> |
-| 745 | [Thomas](https://github.com/akta54) <sub>&#64;akta54</sub> | **8** | 5 | <sub>Luxembourg</sub> |
-| 746 | [Miguel Olivares-Mendez](https://github.com/miguelolivaresmendez) <sub>&#64;miguelolivaresmendez</sub> | **8** | 5 | <sub>Luxembourg</sub> |
-| 747 | [w3houde](https://github.com/pixodeo) <sub>&#64;pixodeo</sub> | **8** | 5 | <sub>Luxembourg</sub> |
-| 748 | [Silvio](https://github.com/Silvio-Br) <sub>&#64;Silvio-Br</sub> | **8** | 5 | <sub>Luxembourg</sub> |
-| 749 | [Vandendaele Alexis](https://github.com/avandendaele) <sub>&#64;avandendaele</sub> | **8** | 4 | <sub>Luxembourg</sub> |
-| 750 | [Max Dehaut](https://github.com/MaxDehaut) <sub>&#64;MaxDehaut</sub> | **8** | 4 | <sub>Luxembourg</sub> |
+| 501 | [Jérôme Wagener](https://github.com/jeromewagener) <sub>&#64;jeromewagener</sub> | **13** | 13 | <sub>Luxembourg</sub> |
+| 502 | [Vinicius Filgueiras Filho](https://github.com/Vinicoreia) <sub>&#64;Vinicoreia</sub> | **13** | 12 | <sub>Luxembourg</sub> |
+| 503 | [Denis Gervalle](https://github.com/dgervalle) <sub>&#64;dgervalle</sub> | **13** | 11 | <sub>Luxembourg</sub> |
+| 504 | [Sean Swezey](https://github.com/smswz) <sub>&#64;smswz</sub> | **13** | 11 | <sub>Luxembourg</sub> |
+| 505 | [Yannick Poirier](https://github.com/ypo) <sub>&#64;ypo</sub> | **13** | 10 | <sub>Luxembourg</sub> |
+| 506 | [Issam](https://github.com/Issaaaaaaaaam) <sub>&#64;Issaaaaaaaaam</sub> | **13** | 8 | <sub>Belval, Luxembourg</sub> |
+| 507 | [Nathan Laurent](https://github.com/NathanLaurent) <sub>&#64;NathanLaurent</sub> | **13** | 5 | <sub>Luxembourg</sub> |
+| 508 | [Roberto Bernardelli](https://github.com/robertobernardelli) <sub>&#64;robertobernardelli</sub> | **13** | 5 | <sub>Luxembourg</sub> |
+| 509 | [Dmitrii Petukhov](https://github.com/donmutti) <sub>&#64;donmutti</sub> | **13** | 4 | <sub>Luxembourg</sub> |
+| 510 | [Jonathan Basse](https://github.com/JonBasse) <sub>&#64;JonBasse</sub> | **13** | 4 | <sub>Luxembourg</sub> |
+| 511 | [Pandu Abbiyuarsyah](https://github.com/abbiyuarsyah) <sub>&#64;abbiyuarsyah</sub> | **13** | 3 | <sub>Luxembourg</sub> |
+| 512 | [diff-arch](https://github.com/diff-arch) <sub>&#64;diff-arch</sub> | **13** | 2 | <sub>Luxembourg</sub> |
+| 513 | [Fariddun Kholmatov](https://github.com/QubitScript) <sub>&#64;QubitScript</sub> | **13** | 1 | <sub>Luxembourg</sub> |
+| 514 | [Sascha Busser](https://github.com/firedz) <sub>&#64;firedz</sub> | **13** | 0 | <sub>LUXEMBOURG</sub> |
+| 515 | [Zak](https://github.com/zakariahere) <sub>&#64;zakariahere</sub> | **12** | 83 | <sub>Luxembourg</sub> |
+| 516 | [Balázs Zubák](https://github.com/grosmar) <sub>&#64;grosmar</sub> | **12** | 64 | <sub>Luxembourg</sub> |
+| 517 | [Daniel4SE](https://github.com/Daniel4SE) <sub>&#64;Daniel4SE</sub> | **12** | 61 | <sub>Luxembourg</sub> |
+| 518 | [André Cardoso](https://github.com/AndreLuiz-Cardoso) <sub>&#64;AndreLuiz-Cardoso</sub> | **12** | 47 | <sub>Luxembourg</sub> |
+| 519 | [Prateek Gupta](https://github.com/SmokeShine) <sub>&#64;SmokeShine</sub> | **12** | 44 | <sub>Luxembourg</sub> |
+| 520 | [Ismaël Ech-cherrate](https://github.com/E-Ismail) <sub>&#64;E-Ismail</sub> | **12** | 37 | <sub>Luxembourg</sub> |
+| 521 | [Guillaume-Jean Herbiet](https://github.com/gjherbiet) <sub>&#64;gjherbiet</sub> | **12** | 37 | <sub>Luxembourg</sub> |
+| 522 | [Nicolas Guelfi](https://github.com/nicolasguelfi) <sub>&#64;nicolasguelfi</sub> | **12** | 35 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
+| 523 | [Jaime](https://github.com/chacoff) <sub>&#64;chacoff</sub> | **12** | 31 | <sub>Luxembourg</sub> |
+| 524 | [Eugeniu Marinescu](https://github.com/uxigene) <sub>&#64;uxigene</sub> | **12** | 30 | <sub>Luxembourg</sub> |
+| 525 | [ArmenSL](https://github.com/ArmenSl) <sub>&#64;ArmenSl</sub> | **12** | 27 | <sub>Luxembourg</sub> |
+| 526 | [Adem Ait Fonollà](https://github.com/ademait) <sub>&#64;ademait</sub> | **12** | 26 | <sub>Esch-Sur-Alzette, Luxembourg</sub> |
+| 527 | [csimi](https://github.com/csimi) <sub>&#64;csimi</sub> | **12** | 23 | <sub>Luxembourg</sub> |
+| 528 | [Pierre Bernard](https://github.com/bepip) <sub>&#64;bepip</sub> | **12** | 21 | <sub>Luxembourg</sub> |
+| 529 | [Frederic Culot](https://github.com/culot) <sub>&#64;culot</sub> | **12** | 21 | <sub>Luxembourg</sub> |
+| 530 | [François Bechet](https://github.com/flipflop133) <sub>&#64;flipflop133</sub> | **12** | 21 | <sub>Luxembourg</sub> |
+| 531 | [PierrickPochelu](https://github.com/PierrickPochelu) <sub>&#64;PierrickPochelu</sub> | **12** | 21 | <sub>Luxembourg</sub> |
+| 532 | [Alex](https://github.com/Sashimee) <sub>&#64;Sashimee</sub> | **12** | 21 | <sub>Luxembourg</sub> |
+| 533 | [Nolan](https://github.com/nocyb) <sub>&#64;nocyb</sub> | **12** | 20 | <sub>Luxembourg</sub> |
+| 534 | [Phoenix](https://github.com/LegendPhoenix66) <sub>&#64;LegendPhoenix66</sub> | **12** | 19 | <sub>Luxembourg</sub> |
+| 535 | [Sacha Bartholme](https://github.com/sbarthol) <sub>&#64;sbarthol</sub> | **12** | 19 | <sub>Luxembourg</sub> |
+| 536 | [Carlo S. Sartori](https://github.com/cssartori) <sub>&#64;cssartori</sub> | **12** | 17 | <sub>Luxembourg</sub> |
+| 537 | [Benjamin Noureux](https://github.com/n0uben) <sub>&#64;n0uben</sub> | **12** | 17 | <sub>Luxembourg, Luxembourg</sub> |
+| 538 | [Adam Drescher](https://github.com/dressiadam) <sub>&#64;dressiadam</sub> | **12** | 16 | <sub>Luxembourg</sub> |
+| 539 | [Chenxiang Zhang](https://github.com/orientino) <sub>&#64;orientino</sub> | **12** | 16 | <sub>Luxembourg</sub> |
+| 540 | [François Honoré](https://github.com/acsonefho) <sub>&#64;acsonefho</sub> | **12** | 14 | <sub>Luxembourg</sub> |
+| 541 | [Diaa Radwan](https://github.com/diaa) <sub>&#64;diaa</sub> | **12** | 13 | <sub>Luxembourg</sub> |
+| 542 | [Jérémy](https://github.com/libertjeremy) <sub>&#64;libertjeremy</sub> | **12** | 13 | <sub>Luxembourg</sub> |
+| 543 | [Lucas Zebrowsky](https://github.com/lucaszebrowsky) <sub>&#64;lucaszebrowsky</sub> | **12** | 12 | <sub>Luxembourg</sub> |
+| 544 | [Martin Sejas](https://github.com/martinsejas) <sub>&#64;martinsejas</sub> | **12** | 12 | <sub>Luxembourg</sub> |
+| 545 | [Kadir Akpolat](https://github.com/AkpolatKadir) <sub>&#64;AkpolatKadir</sub> | **12** | 11 | <sub>Luxembourg, Luxembourg</sub> |
+| 546 | [Dimitris Mallis](https://github.com/dimitrismallis) <sub>&#64;dimitrismallis</sub> | **12** | 10 | <sub>Luxembourg</sub> |
+| 547 | [Veselin Nikolaev](https://github.com/veselinnikolaev) <sub>&#64;veselinnikolaev</sub> | **12** | 9 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
+| 548 | [j fer](https://github.com/fdjean) <sub>&#64;fdjean</sub> | **12** | 7 | <sub>Luxembourg</sub> |
+| 549 | [Nath](https://github.com/PelicanMaster) <sub>&#64;PelicanMaster</sub> | **12** | 7 | <sub>Luxembourg</sub> |
+| 550 | [Mohamed Ettaibi](https://github.com/ettaibi) <sub>&#64;ettaibi</sub> | **12** | 4 | <sub>Luxembourg</sub> |
+| 551 | [Michele Aquaro](https://github.com/maquaro) <sub>&#64;maquaro</sub> | **12** | 3 | <sub>Luxembourg</sub> |
+| 552 | [nawfel](https://github.com/nawfelcoding42) <sub>&#64;nawfelcoding42</sub> | **12** | 1 | <sub>Luxembourg</sub> |
+| 553 | [Benjamin Peyresaubes](https://github.com/BenPeyr) <sub>&#64;BenPeyr</sub> | **12** | 0 | <sub>Luxembourg</sub> |
+| 554 | [Aleksandr](https://github.com/krastykovyaz) <sub>&#64;krastykovyaz</sub> | **11** | 169 | <sub>Luxembourg</sub> |
+| 555 | [Andrey Maznyak](https://github.com/andreymaznyak) <sub>&#64;andreymaznyak</sub> | **11** | 81 | <sub>Luxembourg</sub> |
+| 556 | [mousticke.eth](https://github.com/Mousticke) <sub>&#64;Mousticke</sub> | **11** | 53 | <sub>Luxembourg</sub> |
+| 557 | [Velichko Anton](https://github.com/tonyvelichko) <sub>&#64;tonyvelichko</sub> | **11** | 50 | <sub>Luxembourg</sub> |
+| 558 | [Chris Josten](https://github.com/HenkKalkwater) <sub>&#64;HenkKalkwater</sub> | **11** | 48 | <sub>Luxembourg</sub> |
+| 559 | [Alex the Emperor Penguin](https://github.com/PeterAlfonsLoch) <sub>&#64;PeterAlfonsLoch</sub> | **11** | 47 | <sub>Luxembourg</sub> |
+| 560 | [Yohan Jarosz](https://github.com/yjarosz) <sub>&#64;yjarosz</sub> | **11** | 44 | <sub>Luxembourg</sub> |
+| 561 | [Cyril Cecchinel](https://github.com/ulrich06) <sub>&#64;ulrich06</sub> | **11** | 32 | <sub>Luxembourg, Luxembourg</sub> |
+| 562 | [Yassine Sedrani](https://github.com/yaayes) <sub>&#64;yaayes</sub> | **11** | 31 | <sub>Luxembourg</sub> |
+| 563 | [marvinav](https://github.com/marvinav) <sub>&#64;marvinav</sub> | **11** | 24 | <sub>Luxembourg</sub> |
+| 564 | [Omkar Sanjay Desai](https://github.com/omkardesai2827) <sub>&#64;omkardesai2827</sub> | **11** | 22 | <sub>Luxembourg</sub> |
+| 565 | [Christophe Grosjean](https://github.com/itoche) <sub>&#64;itoche</sub> | **11** | 20 | <sub>Luxembourg</sub> |
+| 566 | [Hazem Fahmy](https://github.com/hazemfahmyy) <sub>&#64;hazemfahmyy</sub> | **11** | 19 | <sub>Luxembourg</sub> |
+| 567 | [Mina Naseh](https://github.com/mina-naseh) <sub>&#64;mina-naseh</sub> | **11** | 18 | <sub>Luxembourg</sub> |
+| 568 | [Alin Baciu](https://github.com/Logomorph) <sub>&#64;Logomorph</sub> | **11** | 15 | <sub>Luxembourg</sub> |
+| 569 | [Philippe Chepy](https://github.com/PhilippeChepy) <sub>&#64;PhilippeChepy</sub> | **11** | 15 | <sub>Luxembourg</sub> |
+| 570 | [polarnix](https://github.com/qolarnix) <sub>&#64;qolarnix</sub> | **11** | 15 | <sub>luxembourg</sub> |
+| 571 | [OneWave](https://github.com/elharirymatteo) <sub>&#64;elharirymatteo</sub> | **11** | 13 | <sub>Luxembourg</sub> |
+| 572 | [Steve Ludovicy](https://github.com/FireFoxIXI) <sub>&#64;FireFoxIXI</sub> | **11** | 13 | <sub>Luxembourg</sub> |
+| 573 | [Matteo](https://github.com/mattc-try) <sub>&#64;mattc-try</sub> | **11** | 13 | <sub>Luxembourg</sub> |
+| 574 | [Albert Solà Roca](https://github.com/albertsolaroca) <sub>&#64;albertsolaroca</sub> | **11** | 12 | <sub>Luxembourg</sub> |
+| 575 | [Sébastien DUPIRE](https://github.com/Kyoku57) <sub>&#64;Kyoku57</sub> | **11** | 12 | <sub>Luxembourg</sub> |
+| 576 | [Fares Qdr](https://github.com/faresqdr) <sub>&#64;faresqdr</sub> | **11** | 9 | <sub>Luxembourg</sub> |
+| 577 | [Diana Melo](https://github.com/DianaMelo) <sub>&#64;DianaMelo</sub> | **11** | 8 | <sub>Luxembourg</sub> |
+| 578 | [Giovanni Pascuzzi](https://github.com/Giunco171) <sub>&#64;Giunco171</sub> | **11** | 8 | <sub>Luxembourg</sub> |
+| 579 | [Sergei Mikhailov](https://github.com/wazelin) <sub>&#64;wazelin</sub> | **11** | 8 | <sub>Luxembourg</sub> |
+| 580 | [Jérôme Bogaerts](https://github.com/bugalot) <sub>&#64;bugalot</sub> | **11** | 7 | <sub>Luxembourg</sub> |
+| 581 | [FIRAT YILDIRIM](https://github.com/thefiratyildirim) <sub>&#64;thefiratyildirim</sub> | **11** | 7 | <sub>Luxembourg</sub> |
+| 582 | [Carlos Bueno](https://github.com/kinderbueno360) <sub>&#64;kinderbueno360</sub> | **11** | 6 | <sub>Luxembourg</sub> |
+| 583 | [Jorge Charry](https://github.com/jacharrym) <sub>&#64;jacharrym</sub> | **11** | 5 | <sub>Luxembourg</sub> |
+| 584 | [Daniel Marín](https://github.com/dmar1n) <sub>&#64;dmar1n</sub> | **11** | 4 | <sub>Luxembourg</sub> |
+| 585 | [Michael G.](https://github.com/Xawirses) <sub>&#64;Xawirses</sub> | **11** | 4 | <sub>Luxembourg</sub> |
+| 586 | [Aleksei Shirokov](https://github.com/alexfromearth) <sub>&#64;alexfromearth</sub> | **11** | 2 | <sub>Luxembourg, Luxembourg</sub> |
+| 587 | [André](https://github.com/estavadormir) <sub>&#64;estavadormir</sub> | **11** | 2 | <sub>Luxembourg</sub> |
+| 588 | [Xavier-Robert FRANÇOIS](https://github.com/XRFrancois) <sub>&#64;XRFrancois</sub> | **11** | 2 | <sub>Luxembourg</sub> |
+| 589 | [yvanneopixl](https://github.com/yvanneopixl) <sub>&#64;yvanneopixl</sub> | **11** | 2 | <sub>Luxembourg</sub> |
+| 590 | [Max](https://github.com/nourcy) <sub>&#64;nourcy</sub> | **11** | 1 | <sub>Luxembourg</sub> |
+| 591 | [Camilo SUAREZ](https://github.com/cas91010491) <sub>&#64;cas91010491</sub> | **10** | 103 | <sub>Luxembourg</sub> |
+| 592 | [Raoul Thill](https://github.com/rthill) <sub>&#64;rthill</sub> | **10** | 57 | <sub>Luxembourg</sub> |
+| 593 | [Ashish Meshram (Meet)](https://github.com/meetashish) <sub>&#64;meetashish</sub> | **10** | 48 | <sub>Luxembourg</sub> |
+| 594 | [Shehbaz Tariq](https://github.com/ShehbazTariq) <sub>&#64;ShehbazTariq</sub> | **10** | 47 | <sub>Luxembourg</sub> |
+| 595 | [Alexandre L.](https://github.com/aleblanc) <sub>&#64;aleblanc</sub> | **10** | 44 | <sub>Luxembourg</sub> |
+| 596 | [Leonor Brigas](https://github.com/LeonorBrigas) <sub>&#64;LeonorBrigas</sub> | **10** | 41 | <sub>Luxembourg</sub> |
+| 597 | [Gene Pauly](https://github.com/gene-pavlovsky) <sub>&#64;gene-pavlovsky</sub> | **10** | 40 | <sub>Luxembourg</sub> |
+| 598 | [Juan Vivas](https://github.com/juanlvo) <sub>&#64;juanlvo</sub> | **10** | 36 | <sub>Luxembourg</sub> |
+| 599 | [Lamia Selmane](https://github.com/Lamiaselm) <sub>&#64;Lamiaselm</sub> | **10** | 35 | <sub>Luxembourg</sub> |
+| 600 | [Frank Lazzarini](https://github.com/flazzarini) <sub>&#64;flazzarini</sub> | **10** | 33 | <sub>Luxembourg</sub> |
+| 601 | [Daniel Pérez](https://github.com/dapp1990) <sub>&#64;dapp1990</sub> | **10** | 32 | <sub>Luxembourg</sub> |
+| 602 | [Karim TIT](https://github.com/karimtito) <sub>&#64;karimtito</sub> | **10** | 32 | <sub>Luxembourg, Luxembourg</sub> |
+| 603 | [daxis](https://github.com/daxisunder) <sub>&#64;daxisunder</sub> | **10** | 27 | <sub>Luxembourg</sub> |
+| 604 | [Iván Alfonso](https://github.com/ivan-alfonso) <sub>&#64;ivan-alfonso</sub> | **10** | 26 | <sub>Luxembourg</sub> |
+| 605 | [Joymangul Jensen Selwyn](https://github.com/JoymangulJensen) <sub>&#64;JoymangulJensen</sub> | **10** | 24 | <sub>Luxembourg</sub> |
+| 606 | [Morgan Dubois](https://github.com/MorganDbs) <sub>&#64;MorganDbs</sub> | **10** | 24 | <sub>Foetz, Luxembourg</sub> |
+| 607 | [Vanessa Pereira](https://github.com/vanessa-pereira) <sub>&#64;vanessa-pereira</sub> | **10** | 23 | <sub>Luxembourg</sub> |
+| 608 | [Joshua Bines](https://github.com/JBines) <sub>&#64;JBines</sub> | **10** | 22 | <sub>Luxembourg</sub> |
+| 609 | [Axel Royer](https://github.com/AxelRoyer) <sub>&#64;AxelRoyer</sub> | **10** | 20 | <sub>Luxembourg</sub> |
+| 610 | [Dimitris Kiziridis](https://github.com/dkiziridis) <sub>&#64;dkiziridis</sub> | **10** | 20 | <sub>Luxembourg</sub> |
+| 611 | [Milad Mirzaei](https://github.com/Milad-Mrz) <sub>&#64;Milad-Mrz</sub> | **10** | 19 | <sub>Luxembourg</sub> |
+| 612 | [Bobby Spencer](https://github.com/BbDgtl) <sub>&#64;BbDgtl</sub> | **10** | 18 | <sub>Grevenmacher, Luxembourg</sub> |
+| 613 | [João Pardal](https://github.com/Joao8bit) <sub>&#64;Joao8bit</sub> | **10** | 18 | <sub>Luxembourg</sub> |
+| 614 | [Rim Sleimi](https://github.com/Rim-chan) <sub>&#64;Rim-chan</sub> | **10** | 17 | <sub>Luxembourg</sub> |
+| 615 | [Daniel Reynaud](https://github.com/reynadan) <sub>&#64;reynadan</sub> | **10** | 16 | <sub>Luxembourg</sub> |
+| 616 | [Marcus Lauritsen](https://github.com/Marcusln) <sub>&#64;Marcusln</sub> | **10** | 14 | <sub>Luxembourg</sub> |
+| 617 | [Armin Rauschenberger](https://github.com/rauschenberger) <sub>&#64;rauschenberger</sub> | **10** | 14 | <sub>Luxembourg</sub> |
+| 618 | [Iman Gowhari](https://github.com/gowhari) <sub>&#64;gowhari</sub> | **10** | 13 | <sub>Luxembourg</sub> |
+| 619 | [Ben Bausch](https://github.com/BenBausch) <sub>&#64;BenBausch</sub> | **10** | 10 | <sub>Luxembourg</sub> |
+| 620 | [Raphaël](https://github.com/Rapfff) <sub>&#64;Rapfff</sub> | **10** | 9 | <sub>Luxembourg</sub> |
+| 621 | [Harry](https://github.com/acuity-motel) <sub>&#64;acuity-motel</sub> | **10** | 8 | <sub>Luxembourg</sub> |
+| 622 | [Rajat Singh](https://github.com/iamsinghrajat) <sub>&#64;iamsinghrajat</sub> | **10** | 8 | <sub>Luxembourg</sub> |
+| 623 | [Patric Bechtel](https://github.com/patric42) <sub>&#64;patric42</sub> | **10** | 8 | <sub>Luxembourg</sub> |
+| 624 | [Kevin Clemens](https://github.com/wbaclemens) <sub>&#64;wbaclemens</sub> | **10** | 8 | <sub>Luxembourg</sub> |
+| 625 | [Guillaume STEIN](https://github.com/GuillaumeSTEIN) <sub>&#64;GuillaumeSTEIN</sub> | **10** | 6 | <sub>Luxembourg</sub> |
+| 626 | [Sascha Vincent Kurowski](https://github.com/svkurowski) <sub>&#64;svkurowski</sub> | **10** | 6 | <sub>Luxembourg</sub> |
+| 627 | [José Papaianni](https://github.com/josepapaianni) <sub>&#64;josepapaianni</sub> | **10** | 5 | <sub>Luxembourg</sub> |
+| 628 | [Alper Kaplan](https://github.com/kaplanalper) <sub>&#64;kaplanalper</sub> | **10** | 4 | <sub>Luxembourg</sub> |
+| 629 | [David Maoujoud](https://github.com/davidmaoujoud) <sub>&#64;davidmaoujoud</sub> | **10** | 3 | <sub>Luxembourg</sub> |
+| 630 | [Gilles P. Bailleux](https://github.com/bailleux) <sub>&#64;bailleux</sub> | **10** | 1 | <sub>Luxembourg</sub> |
+| 631 | [Kevin Pereira](https://github.com/Kevin-JP) <sub>&#64;Kevin-JP</sub> | **10** | 0 | <sub>Luxembourg</sub> |
+| 632 | [Jean Remacle](https://github.com/jeanremacle) <sub>&#64;jeanremacle</sub> | **9** | 112 | <sub>Luxembourg</sub> |
+| 633 | [Praveen Orvakanti](https://github.com/porvakanti) <sub>&#64;porvakanti</sub> | **9** | 99 | <sub>Luxembourg</sub> |
+| 634 | [Prasad ADHAV](https://github.com/prasadadhav) <sub>&#64;prasadadhav</sub> | **9** | 59 | <sub>Belval, Luxembourg</sub> |
+| 635 | [Altay](https://github.com/altay13) <sub>&#64;altay13</sub> | **9** | 49 | <sub>Luxembourg</sub> |
+| 636 | [Patrick R.](https://github.com/masterries) <sub>&#64;masterries</sub> | **9** | 43 | <sub>Luxemburg</sub> |
+| 637 | [Anand Shah](https://github.com/anandshah123) <sub>&#64;anandshah123</sub> | **9** | 42 | <sub>Luxembourg</sub> |
+| 638 | [Fabiano Zonta](https://github.com/fabianozonta) <sub>&#64;fabianozonta</sub> | **9** | 42 | <sub>Luxembourg</sub> |
+| 639 | [Nicolas Hefti](https://github.com/nicolashefti) <sub>&#64;nicolashefti</sub> | **9** | 41 | <sub>Luxembourg</sub> |
+| 640 | [Allan Silva](https://github.com/allandemiranda) <sub>&#64;allandemiranda</sub> | **9** | 38 | <sub>Luxembourg, Luxembourg</sub> |
+| 641 | [Pavel Brylov](https://github.com/pavelbrylov) <sub>&#64;pavelbrylov</sub> | **9** | 37 | <sub>Luxembourg</sub> |
+| 642 | [Pierrick Kinif](https://github.com/pkinif) <sub>&#64;pkinif</sub> | **9** | 36 | <sub>Luxembourg</sub> |
+| 643 | [Daniel Gareev](https://github.com/lowlypalace) <sub>&#64;lowlypalace</sub> | **9** | 34 | <sub>Luxembourg</sub> |
+| 644 | [Sunil GOULAMHOUSSEN](https://github.com/SnyDrive) <sub>&#64;SnyDrive</sub> | **9** | 33 | <sub>Luxembourg</sub> |
+| 645 | [Anthony](https://github.com/Fen0l) <sub>&#64;Fen0l</sub> | **9** | 32 | <sub>Luxembourg</sub> |
+| 646 | [NinoxDz](https://github.com/NinoxDz) <sub>&#64;NinoxDz</sub> | **9** | 29 | <sub>luxembourg</sub> |
+| 647 | [Shaman Narayanasamy](https://github.com/shaman-narayanasamy) <sub>&#64;shaman-narayanasamy</sub> | **9** | 29 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
+| 648 | [Amal&#95;AKLI](https://github.com/Amal-AK) <sub>&#64;Amal-AK</sub> | **9** | 28 | <sub>Luxembourg</sub> |
+| 649 | [Andrey Lebedev](https://github.com/Andremoniy) <sub>&#64;Andremoniy</sub> | **9** | 28 | <sub>Luxembourg</sub> |
+| 650 | [Hugo Costa](https://github.com/hugoncosta) <sub>&#64;hugoncosta</sub> | **9** | 28 | <sub>Luxembourg</sub> |
+| 651 | [Jean-Claude Feltes](https://github.com/jean-claudeF) <sub>&#64;jean-claudeF</sub> | **9** | 27 | <sub>Luxembourg</sub> |
+| 652 | [Giovanni Prisco](https://github.com/Gprisco) <sub>&#64;Gprisco</sub> | **9** | 25 | <sub>Luxembourg</sub> |
+| 653 | [Lourenco Steve](https://github.com/loust333) <sub>&#64;loust333</sub> | **9** | 24 | <sub>Luxembourg</sub> |
+| 654 | [Nimish Chaudhari](https://github.com/nimishchaudhari) <sub>&#64;nimishchaudhari</sub> | **9** | 24 | <sub>Luxembourg</sub> |
+| 655 | [nouhin](https://github.com/nouhin) <sub>&#64;nouhin</sub> | **9** | 23 | <sub>Luxembourg</sub> |
+| 656 | [Azein](https://github.com/Azein) <sub>&#64;Azein</sub> | **9** | 20 | <sub>Luxembourg</sub> |
+| 657 | [Adrien Bouvais](https://github.com/MrBounty) <sub>&#64;MrBounty</sub> | **9** | 20 | <sub>Luxembourg</sub> |
+| 658 | [Dave](https://github.com/Dave-van-der-Meer) <sub>&#64;Dave-van-der-Meer</sub> | **9** | 19 | <sub>Luxembourg</sub> |
+| 659 | [Laimis Šilkaitis](https://github.com/MasterOfGibberish) <sub>&#64;MasterOfGibberish</sub> | **9** | 19 | <sub>Luxembourg</sub> |
+| 660 | [Mathieu Leclaire](https://github.com/matleclaire) <sub>&#64;matleclaire</sub> | **9** | 19 | <sub>Luxembourg</sub> |
+| 661 | [Mohit Mahajan](https://github.com/mohit-mhjn) <sub>&#64;mohit-mhjn</sub> | **9** | 19 | <sub>Luxembourg</sub> |
+| 662 | [Ezhilmathi Krishnasamy](https://github.com/ezhilmathik) <sub>&#64;ezhilmathik</sub> | **9** | 18 | <sub>Luxembourg</sub> |
+| 663 | [Julian WITTISCHE](https://github.com/julian-wittische) <sub>&#64;julian-wittische</sub> | **9** | 18 | <sub>Luxembourg</sub> |
+| 664 | [Oghale Ekaba](https://github.com/orghale) <sub>&#64;orghale</sub> | **9** | 18 | <sub>Luxembourg</sub> |
+| 665 | [Felix Gasiaux](https://github.com/felixgasiaux) <sub>&#64;felixgasiaux</sub> | **9** | 17 | <sub>Luxembourg</sub> |
+| 666 | [Affid](https://github.com/Affid) <sub>&#64;Affid</sub> | **9** | 16 | <sub>Luxembourg</sub> |
+| 667 | [Henri HOYEZ](https://github.com/Henri-Hoyez) <sub>&#64;Henri-Hoyez</sub> | **9** | 16 | <sub>Luxembourg</sub> |
+| 668 | [xyrxw](https://github.com/xyrxw) <sub>&#64;xyrxw</sub> | **9** | 16 | <sub>Luxembourg</sub> |
+| 669 | [Lionel Lecaque](https://github.com/llecaque) <sub>&#64;llecaque</sub> | **9** | 15 | <sub>Capellen, Luxembourg</sub> |
+| 670 | [Pit](https://github.com/n3ur0mancer) <sub>&#64;n3ur0mancer</sub> | **9** | 15 | <sub>Luxembourg</sub> |
+| 671 | [Philip Pencal](https://github.com/philippencal) <sub>&#64;philippencal</sub> | **9** | 15 | <sub>Luxembourg</sub> |
+| 672 | [Christian Grévisse](https://github.com/cgrevisse) <sub>&#64;cgrevisse</sub> | **9** | 14 | <sub>Luxembourg</sub> |
+| 673 | [Ehab Hassan Hussein](https://github.com/EHHS) <sub>&#64;EHHS</sub> | **9** | 14 | <sub>Luxembourg</sub> |
+| 674 | [Matei Gabriel Cosa](https://github.com/MateiCosa) <sub>&#64;MateiCosa</sub> | **9** | 13 | <sub>Luxembourg</sub> |
+| 675 | [Alfredo Mungo](https://github.com/moongoal) <sub>&#64;moongoal</sub> | **9** | 13 | <sub>Luxembourg</sub> |
+| 676 | [Ozan Cihangir](https://github.com/ocihangir) <sub>&#64;ocihangir</sub> | **9** | 13 | <sub>Luxembourg</sub> |
+| 677 | [Barbara MMCS](https://github.com/BarbaraMMCS) <sub>&#64;BarbaraMMCS</sub> | **9** | 12 | <sub>Luxembourg</sub> |
+| 678 | [Therenas](https://github.com/ClaudeMetz) <sub>&#64;ClaudeMetz</sub> | **9** | 10 | <sub>Luxemburg</sub> |
+| 679 | [Aurélien Savart](https://github.com/AurelienSavart) <sub>&#64;AurelienSavart</sub> | **9** | 9 | <sub>Luxembourg</sub> |
+| 680 | [devcut](https://github.com/devcut) <sub>&#64;devcut</sub> | **9** | 9 | <sub>Foetz, Luxembourg</sub> |
+| 681 | [laurabernardy](https://github.com/laurabernardy) <sub>&#64;laurabernardy</sub> | **9** | 8 | <sub>Luxembourg</sub> |
+| 682 | [Frank Broy](https://github.com/FBroy) <sub>&#64;FBroy</sub> | **9** | 7 | <sub>Luxembourg</sub> |
+| 683 | [Mindaugas Kurlavičius](https://github.com/mkurlavicius) <sub>&#64;mkurlavicius</sub> | **9** | 7 | <sub>Luxembourg</sub> |
+| 684 | [Daniel](https://github.com/Rany300) <sub>&#64;Rany300</sub> | **9** | 7 | <sub>Luxembourg</sub> |
+| 685 | [MY₿ONK](https://github.com/mybonk) <sub>&#64;mybonk</sub> | **9** | 6 | <sub>Luxembourg</sub> |
+| 686 | [Pedro Lima](https://github.com/Pedro-g-Lima) <sub>&#64;Pedro-g-Lima</sub> | **9** | 5 | <sub>Luxembourg</sub> |
+| 687 | [Mhd Ali ALSHIKH KHALIL](https://github.com/adler-1994) <sub>&#64;adler-1994</sub> | **9** | 4 | <sub>Luxembourg</sub> |
+| 688 | [Fabio Knoll](https://github.com/FabioKnoll) <sub>&#64;FabioKnoll</sub> | **9** | 4 | <sub>Luxembourg</sub> |
+| 689 | [Robin Köstler](https://github.com/robinkoestler) <sub>&#64;robinkoestler</sub> | **9** | 4 | <sub>Luxembourg, Luxembourg</sub> |
+| 690 | [Laura Trivino](https://github.com/Drakadriel) <sub>&#64;Drakadriel</sub> | **9** | 3 | <sub>Luxembourg</sub> |
+| 691 | [Maryam Rahimi](https://github.com/mrym-rhm) <sub>&#64;mrym-rhm</sub> | **9** | 3 | <sub>Luxembourg</sub> |
+| 692 | [Ga Ry](https://github.com/to4dy) <sub>&#64;to4dy</sub> | **9** | 3 | <sub>Luxembourg</sub> |
+| 693 | [Sezan Oral](https://github.com/SezanMert) <sub>&#64;SezanMert</sub> | **9** | 2 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
+| 694 | [Marc Weydert](https://github.com/uvbkq) <sub>&#64;uvbkq</sub> | **9** | 2 | <sub>Luxembourg</sub> |
+| 695 | [Let&#39;s Just leave](https://github.com/0xArKrant) <sub>&#64;0xArKrant</sub> | **9** | 1 | <sub>Luxembourg</sub> |
+| 696 | [Max](https://github.com/atlaz) <sub>&#64;atlaz</sub> | **9** | 1 | <sub>Luxembourg</sub> |
+| 697 | [borisfba](https://github.com/borisfba) <sub>&#64;borisfba</sub> | **9** | 1 | <sub>Luxembourg</sub> |
+| 698 | [Diogo Cordas](https://github.com/DiogoJCA) <sub>&#64;DiogoJCA</sub> | **9** | 1 | <sub>Esch-sur-Alzette - Luxembourg</sub> |
+| 699 | [Hasib Skrijelj](https://github.com/hasibskrijelj) <sub>&#64;hasibskrijelj</sub> | **9** | 0 | <sub>Luxembourg</sub> |
+| 700 | [Nicolas d&#39;Oreye](https://github.com/ndoreye) <sub>&#64;ndoreye</sub> | **9** | 0 | <sub>Luxembourg</sub> |
+| 701 | [Ka](https://github.com/KaSt) <sub>&#64;KaSt</sub> | **8** | 147 | <sub>Luxembourg</sub> |
+| 702 | [jdh-observer](https://github.com/jdh-observer) <sub>&#64;jdh-observer</sub> | **8** | 72 | <sub>Luxembourg</sub> |
+| 703 | [arnoeb.eth](https://github.com/arnaud-eb) <sub>&#64;arnaud-eb</sub> | **8** | 60 | <sub>Luxembourg</sub> |
+| 704 | [Navin kumar](https://github.com/navinspm) <sub>&#64;navinspm</sub> | **8** | 59 | <sub>Luxembourg</sub> |
+| 705 | [Christoph Meier](https://github.com/meier-christoph) <sub>&#64;meier-christoph</sub> | **8** | 45 | <sub>Luxembourg</sub> |
+| 706 | [Fabian Rami](https://github.com/iotFab) <sub>&#64;iotFab</sub> | **8** | 44 | <sub>Luxembourg</sub> |
+| 707 | [Vasily Pyatykh](https://github.com/ivastly) <sub>&#64;ivastly</sub> | **8** | 44 | <sub>Luxembourg</sub> |
+| 708 | [Colin Ries](https://github.com/RieCo432) <sub>&#64;RieCo432</sub> | **8** | 34 | <sub>Luxemburg</sub> |
+| 709 | [Manu Mouton](https://github.com/manumouton) <sub>&#64;manumouton</sub> | **8** | 31 | <sub>Luxembourg</sub> |
+| 710 | [Federico](https://github.com/fedus) <sub>&#64;fedus</sub> | **8** | 26 | <sub>Luxembourg</sub> |
+| 711 | [macskas](https://github.com/macskas) <sub>&#64;macskas</sub> | **8** | 25 | <sub>Luxembourg, Luxembourg</sub> |
+| 712 | [Ange Chierchia](https://github.com/nighcrawl) <sub>&#64;nighcrawl</sub> | **8** | 25 | <sub>Luxembourg</sub> |
+| 713 | [Julien Fauville](https://github.com/fauvillej) <sub>&#64;fauvillej</sub> | **8** | 24 | <sub>Luxembourg</sub> |
+| 714 | [Maxence Warzecha](https://github.com/laguiz) <sub>&#64;laguiz</sub> | **8** | 24 | <sub>Luxembourg</sub> |
+| 715 | [FitashUlHaq](https://github.com/FitashUlHaq) <sub>&#64;FitashUlHaq</sub> | **8** | 23 | <sub>Luxembourg</sub> |
+| 716 | [Sharadindu ADHIKARI](https://github.com/shar107) <sub>&#64;shar107</sub> | **8** | 23 | <sub>luxembourg</sub> |
+| 717 | [brams](https://github.com/ibndiaye) <sub>&#64;ibndiaye</sub> | **8** | 22 | <sub>Luxembourg</sub> |
+| 718 | [Jacob](https://github.com/jacquesCedric) <sub>&#64;jacquesCedric</sub> | **8** | 22 | <sub>Luxembourg, Luxembourg</sub> |
+| 719 | [Bruno Klein](https://github.com/brunoklein) <sub>&#64;brunoklein</sub> | **8** | 20 | <sub>Luxembourg</sub> |
+| 720 | [Jan Dentler](https://github.com/DentOpt) <sub>&#64;DentOpt</sub> | **8** | 20 | <sub>Luxembourg</sub> |
+| 721 | [Yewei](https://github.com/Etamin) <sub>&#64;Etamin</sub> | **8** | 20 | <sub>Luxembourg</sub> |
+| 722 | [Shoaib](https://github.com/muhammadshoaib) <sub>&#64;muhammadshoaib</sub> | **8** | 19 | <sub>Luxembourg</sub> |
+| 723 | [Denis Wetzler](https://github.com/wetzlerdenis) <sub>&#64;wetzlerdenis</sub> | **8** | 19 | <sub>Luxembourg</sub> |
+| 724 | [Serge Wagener](https://github.com/Foxi352) <sub>&#64;Foxi352</sub> | **8** | 18 | <sub>Luxembourg</sub> |
+| 725 | [Atmane TAOUSSI](https://github.com/atidevs) <sub>&#64;atidevs</sub> | **8** | 16 | <sub>Luxembourg</sub> |
+| 726 | [Fedor Chikhachev](https://github.com/FChikh) <sub>&#64;FChikh</sub> | **8** | 16 | <sub>Belval, Luxembourg</sub> |
+| 727 | [Luan Cardoso dos Santos](https://github.com/lCardosoSantos) <sub>&#64;lCardosoSantos</sub> | **8** | 16 | <sub>Luxembourg</sub> |
+| 728 | [Jean-Sébastien](https://github.com/jssottet) <sub>&#64;jssottet</sub> | **8** | 15 | <sub>Luxembourg</sub> |
+| 729 | [Vyacheslav](https://github.com/nickygrey) <sub>&#64;nickygrey</sub> | **8** | 15 | <sub>Luxembourg</sub> |
+| 730 | [Bruno Belvedere](https://github.com/BelvedereHenrique) <sub>&#64;BelvedereHenrique</sub> | **8** | 14 | <sub>Luxembourg</sub> |
+| 731 | [Dimitris Paximadakis](https://github.com/dimitrispax) <sub>&#64;dimitrispax</sub> | **8** | 14 | <sub>Luxembourg</sub> |
+| 732 | [Isabella Ramírez](https://github.com/irborrero) <sub>&#64;irborrero</sub> | **8** | 13 | <sub>Luxembourg</sub> |
+| 733 | [Leonardo Cruciani](https://github.com/Naarsk) <sub>&#64;Naarsk</sub> | **8** | 13 | <sub>Luxembourg, LU</sub> |
+| 734 | [kissed](https://github.com/kissedcode) <sub>&#64;kissedcode</sub> | **8** | 12 | <sub>Luxembourg</sub> |
+| 735 | [Raphaël Ollando](https://github.com/Resethel) <sub>&#64;Resethel</sub> | **8** | 12 | <sub>Luxembourg</sub> |
+| 736 | [Mathieu S.](https://github.com/iceablemedia) <sub>&#64;iceablemedia</sub> | **8** | 11 | <sub>Luxembourg</sub> |
+| 737 | [Panagiotis Valsamis](https://github.com/ValsamisP) <sub>&#64;ValsamisP</sub> | **8** | 11 | <sub>Luxembourg</sub> |
+| 738 | [Miguet Gauthier](https://github.com/ULG23) <sub>&#64;ULG23</sub> | **8** | 10 | <sub>Luxembourg</sub> |
+| 739 | [Stefanos Karageorgiou](https://github.com/karageorge) <sub>&#64;karageorge</sub> | **8** | 8 | <sub>Luxembourg</sub> |
+| 740 | [Tom Theisen](https://github.com/muling-tt) <sub>&#64;muling-tt</sub> | **8** | 8 | <sub>Luxembourg</sub> |
+| 741 | [J.Ruckert](https://github.com/RuckertSolutions) <sub>&#64;RuckertSolutions</sub> | **8** | 8 | <sub>Luxembourg</sub> |
+| 742 | [Emmanuel Duplay](https://github.com/eeduplay) <sub>&#64;eeduplay</sub> | **8** | 7 | <sub>Luxembourg</sub> |
+| 743 | [Kayhan](https://github.com/kayhan-latifzadeh) <sub>&#64;kayhan-latifzadeh</sub> | **8** | 7 | <sub>Luxembourg</sub> |
+| 744 | [Micael Leal](https://github.com/micaelleal890) <sub>&#64;micaelleal890</sub> | **8** | 7 | <sub>Luxemburg</sub> |
+| 745 | [Codzign](https://github.com/kodiii) <sub>&#64;kodiii</sub> | **8** | 6 | <sub>Luxembourg</sub> |
+| 746 | [Thomas](https://github.com/akta54) <sub>&#64;akta54</sub> | **8** | 5 | <sub>Luxembourg</sub> |
+| 747 | [Miguel Olivares-Mendez](https://github.com/miguelolivaresmendez) <sub>&#64;miguelolivaresmendez</sub> | **8** | 5 | <sub>Luxembourg</sub> |
+| 748 | [w3houde](https://github.com/pixodeo) <sub>&#64;pixodeo</sub> | **8** | 5 | <sub>Luxembourg</sub> |
+| 749 | [Silvio](https://github.com/Silvio-Br) <sub>&#64;Silvio-Br</sub> | **8** | 5 | <sub>Luxembourg</sub> |
+| 750 | [Vandendaele Alexis](https://github.com/avandendaele) <sub>&#64;avandendaele</sub> | **8** | 4 | <sub>Luxembourg</sub> |
 
 </details>
 
@@ -1406,256 +1406,256 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Andrei Zaichikov](https://github.com/misterious-mister-x) <sub>&#64;misterious-mister-x</sub> | **8** | 3 | <sub>Luxembourg</sub> |
-| 752 | [Jérôme Van Herpe](https://github.com/Hybrid) <sub>&#64;Hybrid</sub> | **8** | 2 | <sub>Luxembourg</sub> |
-| 753 | [Kaan SARICA](https://github.com/kaansarica) <sub>&#64;kaansarica</sub> | **8** | 2 | <sub>Luxembourg</sub> |
-| 754 | [Loïc Motheu](https://github.com/Logic-py) <sub>&#64;Logic-py</sub> | **8** | 2 | <sub>Luxembourg</sub> |
-| 755 | [Maschlax](https://github.com/Maschlax) <sub>&#64;Maschlax</sub> | **8** | 2 | <sub>Luxembourg</sub> |
-| 756 | [johnwilson911](https://github.com/johnwilson911) <sub>&#64;johnwilson911</sub> | **8** | 1 | <sub>Luxembourg</sub> |
-| 757 | [Pedro Muñoz](https://github.com/pedromgarcia) <sub>&#64;pedromgarcia</sub> | **8** | 1 | <sub>Luxembourg</sub> |
-| 758 | [Philippe Schmidt (ACSONE)](https://github.com/phschmidt) <sub>&#64;phschmidt</sub> | **8** | 1 | <sub>Kehlen (Luxembourg)</sub> |
-| 759 | [Oliveira dos Santos André](https://github.com/AcroshotDoesUrDay) <sub>&#64;AcroshotDoesUrDay</sub> | **8** | 0 | <sub>Luxembourg</sub> |
-| 760 | [Christopher Henard](https://github.com/christopherhenard) <sub>&#64;christopherhenard</sub> | **8** | 0 | <sub>Luxembourg, Luxembourg</sub> |
-| 761 | [Wim Stalmans](https://github.com/wstalmans1) <sub>&#64;wstalmans1</sub> | **7** | 94 | <sub>Luxembourg</sub> |
-| 762 | [Sahbaaz Ansari](https://github.com/SkyWarrior123) <sub>&#64;SkyWarrior123</sub> | **7** | 88 | <sub>Luxemburg</sub> |
-| 763 | [Abdallah IBRAHIM](https://github.com/AbdallahCoptan) <sub>&#64;AbdallahCoptan</sub> | **7** | 86 | <sub>Luxembourg</sub> |
-| 764 | [Mohammed Adams](https://github.com/moadams847) <sub>&#64;moadams847</sub> | **7** | 82 | <sub>Esch, Luxembourg</sub> |
-| 765 | [Milos Ojdanic](https://github.com/Ojda22) <sub>&#64;Ojda22</sub> | **7** | 76 | <sub>Luxembourg City</sub> |
-| 766 | [Yasin ERKAN](https://github.com/yasin-erkan) <sub>&#64;yasin-erkan</sub> | **7** | 75 | <sub>Luxembourg</sub> |
-| 767 | [Rickdana](https://github.com/rickdana) <sub>&#64;rickdana</sub> | **7** | 57 | <sub>Luxembourg</sub> |
-| 768 | [Thomas Defise](https://github.com/tdefise) <sub>&#64;tdefise</sub> | **7** | 56 | <sub>Luxembourg</sub> |
-| 769 | [Mats Brorsson](https://github.com/matsbror) <sub>&#64;matsbror</sub> | **7** | 50 | <sub>Luxembourg</sub> |
-| 770 | [Dat Nguyen](https://github.com/DatDaiGia) <sub>&#64;DatDaiGia</sub> | **7** | 39 | <sub>Belval, Luxembourg</sub> |
-| 771 | [Paul-Adrien](https://github.com/buffalodebile) <sub>&#64;buffalodebile</sub> | **7** | 38 | <sub>Luxembourg</sub> |
-| 772 | [Vilen Jumutc](https://github.com/jumutc) <sub>&#64;jumutc</sub> | **7** | 33 | <sub>Luxembourg</sub> |
-| 773 | [nvdx](https://github.com/nvandamme) <sub>&#64;nvandamme</sub> | **7** | 32 | <sub>Luxembourg</sub> |
-| 774 | [Jonathan Hiben](https://github.com/jhiben) <sub>&#64;jhiben</sub> | **7** | 29 | <sub>Luxembourg</sub> |
-| 775 | [Kevin Kraemer](https://github.com/krake747) <sub>&#64;krake747</sub> | **7** | 29 | <sub>Luxembourg</sub> |
-| 776 | [MayaLb](https://github.com/mayalb) <sub>&#64;mayalb</sub> | **7** | 29 | <sub>Luxembourg</sub> |
-| 777 | [Tim Strasser](https://github.com/timstrasser) <sub>&#64;timstrasser</sub> | **7** | 29 | <sub>Luxembourg</sub> |
-| 778 | [Prashanth Rajasekaran](https://github.com/rprashanthatwork) <sub>&#64;rprashanthatwork</sub> | **7** | 27 | <sub>Luxembourg</sub> |
-| 779 | [Pit Wenkin](https://github.com/PitWenkin) <sub>&#64;PitWenkin</sub> | **7** | 23 | <sub>Luxembourg</sub> |
-| 780 | [Kevin Rosamont](https://github.com/krosamont) <sub>&#64;krosamont</sub> | **7** | 22 | <sub>Luxembourg</sub> |
-| 781 | [Marco L. Abreu](https://github.com/marcolabreu) <sub>&#64;marcolabreu</sub> | **7** | 22 | <sub>Luxembourg</sub> |
-| 782 | [Luis Nascimento](https://github.com/luisfn) <sub>&#64;luisfn</sub> | **7** | 21 | <sub>Luxembourg</sub> |
-| 783 | [Alejandro Tinto](https://github.com/attinto) <sub>&#64;attinto</sub> | **7** | 20 | <sub>Luxembourg</sub> |
-| 784 | [Xavier Besseron](https://github.com/besserox) <sub>&#64;besserox</sub> | **7** | 20 | <sub>Luxembourg</sub> |
-| 785 | [Georgios Varisteas](https://github.com/georgios-v) <sub>&#64;georgios-v</sub> | **7** | 20 | <sub>Luxembourg</sub> |
-| 786 | [Gilles Wetzel](https://github.com/wetgi) <sub>&#64;wetgi</sub> | **7** | 20 | <sub>Luxemburg</sub> |
-| 787 | [Andrei Matracaru](https://github.com/amatracaru) <sub>&#64;amatracaru</sub> | **7** | 19 | <sub>Luxembourg</sub> |
-| 788 | [Ammar Mirza](https://github.com/AmmarMZ) <sub>&#64;AmmarMZ</sub> | **7** | 19 | <sub>Luxembourg</sub> |
-| 789 | [Dorian Joubaud](https://github.com/DorianJoubaud) <sub>&#64;DorianJoubaud</sub> | **7** | 19 | <sub>Luxembourg</sub> |
-| 790 | [Yaroslav](https://github.com/memerchik) <sub>&#64;memerchik</sub> | **7** | 19 | <sub>Luxembourg</sub> |
-| 791 | [Mirko Guarnier](https://github.com/pastinepolenta) <sub>&#64;pastinepolenta</sub> | **7** | 19 | <sub>Luxembourg</sub> |
-| 792 | [Daniel Wahl](https://github.com/DanielWahl) <sub>&#64;DanielWahl</sub> | **7** | 18 | <sub>Luxembourg</sub> |
-| 793 | [Andreï V. Kostyrka](https://github.com/Fifis) <sub>&#64;Fifis</sub> | **7** | 18 | <sub>Luxembourg</sub> |
-| 794 | [Gleb](https://github.com/gag) <sub>&#64;gag</sub> | **7** | 18 | <sub>Luxembourg</sub> |
-| 795 | [Oscar Mischler](https://github.com/Sabofxx) <sub>&#64;Sabofxx</sub> | **7** | 18 | <sub>Luxembourg</sub> |
-| 796 | [egoettelmann](https://github.com/egoettelmann) <sub>&#64;egoettelmann</sub> | **7** | 17 | <sub>Luxembourg</sub> |
-| 797 | [Postolovski Dragan](https://github.com/tabsoverspaces) <sub>&#64;tabsoverspaces</sub> | **7** | 16 | <sub>Luxembourg</sub> |
-| 798 | [ztsv](https://github.com/ztsv-av) <sub>&#64;ztsv-av</sub> | **7** | 15 | <sub>Luxembourg</sub> |
-| 799 | [Giulio Manuzzi](https://github.com/giumanuz) <sub>&#64;giumanuz</sub> | **7** | 13 | <sub>Luxembourg</sub> |
-| 800 | [claudio](https://github.com/ManCla) <sub>&#64;ManCla</sub> | **7** | 13 | <sub>Luxembourg, Luxembourg</sub> |
-| 801 | [Dylan Santos](https://github.com/SantosDylan) <sub>&#64;SantosDylan</sub> | **7** | 13 | <sub>Luxembourg</sub> |
-| 802 | [Antoine Assaf](https://github.com/aeassaf) <sub>&#64;aeassaf</sub> | **7** | 12 | <sub>Luxembourg</sub> |
-| 803 | [Max](https://github.com/alfredtorch) <sub>&#64;alfredtorch</sub> | **7** | 12 | <sub>Luxembourg</sub> |
-| 804 | [Alex](https://github.com/VoxCrafterLP) <sub>&#64;VoxCrafterLP</sub> | **7** | 12 | <sub>Luxembourg</sub> |
-| 805 | [Andy Sushket](https://github.com/AndySushket) <sub>&#64;AndySushket</sub> | **7** | 11 | <sub>Luxembourg</sub> |
-| 806 | [Jerome](https://github.com/EastSideKenny) <sub>&#64;EastSideKenny</sub> | **7** | 11 | <sub>Luxembourg</sub> |
-| 807 | [Yann Milin](https://github.com/ymilin) <sub>&#64;ymilin</sub> | **7** | 11 | <sub>Luxembourg</sub> |
-| 808 | [Yuejun Guo](https://github.com/Yuejun-GUO) <sub>&#64;Yuejun-GUO</sub> | **7** | 11 | <sub>Luxembourg</sub> |
-| 809 | [Stuart Walker](https://github.com/batecsw) <sub>&#64;batecsw</sub> | **7** | 10 | <sub>Luxembourg</sub> |
-| 810 | [Hugo De Grossi](https://github.com/hugo-degrossi) <sub>&#64;hugo-degrossi</sub> | **7** | 10 | <sub>Luxembourg</sub> |
-| 811 | [ZhenZhi](https://github.com/zhenzhis) <sub>&#64;zhenzhis</sub> | **7** | 10 | <sub>Luxembourg</sub> |
-| 812 | [Daniel Michulke](https://github.com/dmichulke) <sub>&#64;dmichulke</sub> | **7** | 9 | <sub>Luxembourg</sub> |
-| 813 | [caio](https://github.com/ooiac) <sub>&#64;ooiac</sub> | **7** | 9 | <sub>Luxembourg</sub> |
-| 814 | [Raoni Lourenco](https://github.com/raonilourenco) <sub>&#64;raonilourenco</sub> | **7** | 9 | <sub>Luxembourg</sub> |
-| 815 | [Andrei Vigna](https://github.com/andreivigna) <sub>&#64;andreivigna</sub> | **7** | 8 | <sub>Luxembourg</sub> |
-| 816 | [Twisto](https://github.com/EuphoriaLux) <sub>&#64;EuphoriaLux</sub> | **7** | 8 | <sub>Luxembourg</sub> |
-| 817 | [JP](https://github.com/jipema) <sub>&#64;jipema</sub> | **7** | 8 | <sub>Luxembourg</sub> |
-| 818 | [Mike](https://github.com/KywoSkylake) <sub>&#64;KywoSkylake</sub> | **7** | 8 | <sub>Luxembourg</sub> |
-| 819 | [Mehmet Dogan](https://github.com/doganmehmet) <sub>&#64;doganmehmet</sub> | **7** | 7 | <sub>Luxembourg</sub> |
-| 820 | [Gilles Braun](https://github.com/gillesbraun) <sub>&#64;gillesbraun</sub> | **7** | 7 | <sub>Luxembourg</sub> |
-| 821 | [sti291271](https://github.com/sti291271) <sub>&#64;sti291271</sub> | **7** | 7 | <sub>luxembourg</sub> |
-| 822 | [Victor](https://github.com/ViktorLepage) <sub>&#64;ViktorLepage</sub> | **7** | 7 | <sub>Luxembourg</sub> |
-| 823 | [Alexandre Jozwicki](https://github.com/AlexJozwicki) <sub>&#64;AlexJozwicki</sub> | **7** | 6 | <sub>Luxembourg</sub> |
-| 824 | [Arthur](https://github.com/arthurjgs) <sub>&#64;arthurjgs</sub> | **7** | 6 | <sub>Luxembourg</sub> |
-| 825 | [Aleksei Kobzarev](https://github.com/cooocky) <sub>&#64;cooocky</sub> | **7** | 6 | <sub>Luxembourg</sub> |
-| 826 | [Sockthing](https://github.com/socklessthing) <sub>&#64;socklessthing</sub> | **7** | 6 | <sub>Luxembourg</sub> |
-| 827 | [Alexander Fedorov](https://github.com/DartMoto) <sub>&#64;DartMoto</sub> | **7** | 5 | <sub>Luxembourg</sub> |
-| 828 | [Marco Almada](https://github.com/MarcoAlmada) <sub>&#64;MarcoAlmada</sub> | **7** | 5 | <sub>Luxembourg</sub> |
-| 829 | [Sousa Ivan](https://github.com/sousaivan99) <sub>&#64;sousaivan99</sub> | **7** | 5 | <sub>Luxembourg</sub> |
-| 830 | [Elliot Rasch](https://github.com/T0ille) <sub>&#64;T0ille</sub> | **7** | 5 | <sub>Luxembourg</sub> |
-| 831 | [Rhainas](https://github.com/ViltardLeo) <sub>&#64;ViltardLeo</sub> | **7** | 5 | <sub>Luxembourg</sub> |
-| 832 | [∞ Lolmy](https://github.com/xlolmyy) <sub>&#64;xlolmyy</sub> | **7** | 5 | <sub>Luxembourg</sub> |
-| 833 | [Hugo COSSA](https://github.com/cossa-hugo) <sub>&#64;cossa-hugo</sub> | **7** | 4 | <sub>Luxembourg</sub> |
-| 834 | [Imane HOCINE](https://github.com/ImaneHCN) <sub>&#64;ImaneHCN</sub> | **7** | 4 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
-| 835 | [David Naramski](https://github.com/naramski) <sub>&#64;naramski</sub> | **7** | 4 | <sub>Luxembourg</sub> |
-| 836 | [fabioalvespinto](https://github.com/profabioalvespinto) <sub>&#64;profabioalvespinto</sub> | **7** | 4 | <sub>Luxembourg</sub> |
-| 837 | [Roman Malizderskyi](https://github.com/roma-derski) <sub>&#64;roma-derski</sub> | **7** | 4 | <sub>Luxembourg</sub> |
-| 838 | [Rui Lopes](https://github.com/ruimlopes) <sub>&#64;ruimlopes</sub> | **7** | 4 | <sub>Luxembourg</sub> |
-| 839 | [Ziya Alper Genç](https://github.com/ziyagenc) <sub>&#64;ziyagenc</sub> | **7** | 4 | <sub>Luxembourg</sub> |
-| 840 | [Mariam Narchemashvili](https://github.com/marienarche) <sub>&#64;marienarche</sub> | **7** | 3 | <sub>Luxembourg</sub> |
-| 841 | [Nicla M. Notarangelo](https://github.com/niclanota) <sub>&#64;niclanota</sub> | **7** | 3 | <sub>Luxembourg</sub> |
-| 842 | [Roozbeh Qorbanian](https://github.com/roozbehqorbanian) <sub>&#64;roozbehqorbanian</sub> | **7** | 3 | <sub>Luxembourg</sub> |
-| 843 | [Amandine D](https://github.com/aduclos2016) <sub>&#64;aduclos2016</sub> | **7** | 2 | <sub>Luxembourg</sub> |
-| 844 | [Mathieu François](https://github.com/mathieufrncs) <sub>&#64;mathieufrncs</sub> | **7** | 2 | <sub>Luxembourg</sub> |
-| 845 | [Vahid Dabbagh](https://github.com/vahiddabbagh) <sub>&#64;vahiddabbagh</sub> | **7** | 2 | <sub>Luxembourg</sub> |
-| 846 | [Max Nussbaum](https://github.com/valnar012) <sub>&#64;valnar012</sub> | **7** | 1 | <sub>Luxembourg</sub> |
-| 847 | [Cox Davy](https://github.com/brainframe-me) <sub>&#64;brainframe-me</sub> | **7** | 0 | <sub>Luxembourg</sub> |
-| 848 | [Lucas Schaefer](https://github.com/LucasSchaefer) <sub>&#64;LucasSchaefer</sub> | **7** | 0 | <sub>Luxembourg</sub> |
-| 849 | [Li Xin](https://github.com/lx6317648) <sub>&#64;lx6317648</sub> | **6** | 244 | <sub>162 avenue de Ia Fayencerie,Lux…</sub> |
-| 850 | [Ahmed](https://github.com/AhmedHamedTN) <sub>&#64;AhmedHamedTN</sub> | **6** | 151 | <sub>Luxembourg</sub> |
-| 851 | [Zsolt KOVACS](https://github.com/zsoltkovacs) <sub>&#64;zsoltkovacs</sub> | **6** | 104 | <sub>Luxembourg</sub> |
-| 852 | [Mohamed Adel](https://github.com/ElJAZRY) <sub>&#64;ElJAZRY</sub> | **6** | 48 | <sub>Luxembourg</sub> |
-| 853 | [Łukasz Ozimek](https://github.com/lukaszozimek) <sub>&#64;lukaszozimek</sub> | **6** | 45 | <sub>Luxembourg</sub> |
-| 854 | [Erf](https://github.com/Esquive) <sub>&#64;Esquive</sub> | **6** | 42 | <sub>Luxembourg</sub> |
-| 855 | [Ramkumar](https://github.com/nkdram) <sub>&#64;nkdram</sub> | **6** | 37 | <sub>Luxembourg</sub> |
-| 856 | [Eugene Kuzmenko](https://github.com/thealjey) <sub>&#64;thealjey</sub> | **6** | 29 | <sub>Peppange, Luxembourg</sub> |
-| 857 | [Giorgos](https://github.com/gioargyr) <sub>&#64;gioargyr</sub> | **6** | 28 | <sub>Belval, Luxembourg</sub> |
-| 858 | [Liliana Madeira Grigor](https://github.com/GrigorLiliana) <sub>&#64;GrigorLiliana</sub> | **6** | 28 | <sub>Luxembourg</sub> |
-| 859 | [Johann Bernez](https://github.com/Naaooj) <sub>&#64;Naaooj</sub> | **6** | 28 | <sub>Luxembourg</sub> |
-| 860 | [Arthur](https://github.com/ArthurMJ96) <sub>&#64;ArthurMJ96</sub> | **6** | 27 | <sub>Luxemburg</sub> |
-| 861 | [oznshn](https://github.com/oznshn) <sub>&#64;oznshn</sub> | **6** | 27 | <sub>Luxembourg</sub> |
-| 862 | [Devi Khositashvili](https://github.com/dkhos17) <sub>&#64;dkhos17</sub> | **6** | 26 | <sub>Luxembourg</sub> |
-| 863 | [Kabir Singla](https://github.com/Kabir1618) <sub>&#64;Kabir1618</sub> | **6** | 24 | <sub>Luxembourg</sub> |
-| 864 | [Odran](https://github.com/OdranHUSSON) <sub>&#64;OdranHUSSON</sub> | **6** | 24 | <sub>Luxembourg</sub> |
-| 865 | [Steve Muller](https://github.com/stevemuller04) <sub>&#64;stevemuller04</sub> | **6** | 23 | <sub>Luxembourg</sub> |
-| 866 | [Jeremy](https://github.com/dagrate) <sub>&#64;dagrate</sub> | **6** | 22 | <sub>Luxembourg</sub> |
-| 867 | [Zanetti Fabien](https://github.com/Fabz29) <sub>&#64;Fabz29</sub> | **6** | 22 | <sub>Luxembourg</sub> |
-| 868 | [Hugo Jahnke](https://github.com/Nekika) <sub>&#64;Nekika</sub> | **6** | 22 | <sub>Luxembourg, Luxembourg</sub> |
-| 869 | [Aqila](https://github.com/Aqila-Farahmand) <sub>&#64;Aqila-Farahmand</sub> | **6** | 20 | <sub>Luxembourg</sub> |
-| 870 | [Andrea](https://github.com/andretsilo) <sub>&#64;andretsilo</sub> | **6** | 19 | <sub>Luxembourg</sub> |
-| 871 | [Ilya Kontaev](https://github.com/ikontaev) <sub>&#64;ikontaev</sub> | **6** | 19 | <sub>Luxembourg</sub> |
-| 872 | [Tahar Adam AMAIRI](https://github.com/T-amairi) <sub>&#64;T-amairi</sub> | **6** | 19 | <sub>Luxembourg</sub> |
-| 873 | [Nyko](https://github.com/Gotman08) <sub>&#64;Gotman08</sub> | **6** | 17 | <sub>Luxembourg</sub> |
-| 874 | [Federico](https://github.com/pngised) <sub>&#64;pngised</sub> | **6** | 17 | <sub>Luxembourg</sub> |
-| 875 | [Cristian Bregant](https://github.com/cristianbregant) <sub>&#64;cristianbregant</sub> | **6** | 16 | <sub>Luxembourg</sub> |
-| 876 | [estti379](https://github.com/estti379) <sub>&#64;estti379</sub> | **6** | 16 | <sub>Luxembourg</sub> |
-| 877 | [Lyahn HUANG](https://github.com/Lyahn-Huang) <sub>&#64;Lyahn-Huang</sub> | **6** | 16 | <sub>Luxembourg</sub> |
-| 878 | [Arthur Clément](https://github.com/arthclement) <sub>&#64;arthclement</sub> | **6** | 15 | <sub>Differdange, Luxembourg</sub> |
-| 879 | [Joel Claw](https://github.com/Joel-Claw) <sub>&#64;Joel-Claw</sub> | **6** | 15 | <sub>Luxembourg</sub> |
-| 880 | [Dhia Battikh](https://github.com/LOH-puzik) <sub>&#64;LOH-puzik</sub> | **6** | 15 | <sub>Luxembourg</sub> |
-| 881 | [Eleftherios Kousourakis](https://github.com/kousourakis) <sub>&#64;kousourakis</sub> | **6** | 14 | <sub>Luxembourg</sub> |
-| 882 | [Diane Remmy](https://github.com/remmyd) <sub>&#64;remmyd</sub> | **6** | 14 | <sub>Luxembourg</sub> |
-| 883 | [Christophe](https://github.com/mccricri) <sub>&#64;mccricri</sub> | **6** | 13 | <sub>Luxembourg</sub> |
-| 884 | [Patrick Silva](https://github.com/oliveira-da-silva-patrick) <sub>&#64;oliveira-da-silva-patrick</sub> | **6** | 13 | <sub>Luxembourg</sub> |
-| 885 | [Md Rahman](https://github.com/shadiqaust) <sub>&#64;shadiqaust</sub> | **6** | 13 | <sub>Luxembourg</sub> |
-| 886 | [CedricHerzog](https://github.com/CedricHerzog) <sub>&#64;CedricHerzog</sub> | **6** | 12 | <sub>Luxembourg</sub> |
-| 887 | [Diogo](https://github.com/DiogoF-Hub) <sub>&#64;DiogoF-Hub</sub> | **6** | 12 | <sub>Luxembourg</sub> |
-| 888 | [Indig3na](https://github.com/indig3na) <sub>&#64;indig3na</sub> | **6** | 12 | <sub>Luxembourg</sub> |
-| 889 | [Sven Cannivy](https://github.com/svencan) <sub>&#64;svencan</sub> | **6** | 12 | <sub>Luxembourg</sub> |
-| 890 | [Yves Maurer](https://github.com/ymaurer) <sub>&#64;ymaurer</sub> | **6** | 12 | <sub>Luxembourg</sub> |
-| 891 | [Florian Philippi](https://github.com/Flowinger) <sub>&#64;Flowinger</sub> | **6** | 11 | <sub>Luxembourg</sub> |
-| 892 | [Sascha Herzinger](https://github.com/sherzinger) <sub>&#64;sherzinger</sub> | **6** | 11 | <sub>Luxembourg</sub> |
-| 893 | [Kęstutis Triponis](https://github.com/ktriponis) <sub>&#64;ktriponis</sub> | **6** | 9 | <sub>Luxembourg</sub> |
-| 894 | [Marium Majid](https://github.com/mariummajid12) <sub>&#64;mariummajid12</sub> | **6** | 9 | <sub>Luxembourg</sub> |
-| 895 | [Muhammad Shaheer](https://github.com/shaheer34mts) <sub>&#64;shaheer34mts</sub> | **6** | 9 | <sub>Luxembourg</sub> |
-| 896 | [Ari Groisman](https://github.com/arigroisman) <sub>&#64;arigroisman</sub> | **6** | 8 | <sub>Luxembourg</sub> |
-| 897 | [Frank Gelhausen](https://github.com/Fulanko) <sub>&#64;Fulanko</sub> | **6** | 8 | <sub>Luxembourg</sub> |
-| 898 | [Dani](https://github.com/danielgarciasanchez) <sub>&#64;danielgarciasanchez</sub> | **6** | 7 | <sub>Luxembourg</sub> |
-| 899 | [d](https://github.com/davft) <sub>&#64;davft</sub> | **6** | 7 | <sub>Luxembourg</sub> |
-| 900 | [Ivan Slepchenko](https://github.com/ivan-slepchenko) <sub>&#64;ivan-slepchenko</sub> | **6** | 7 | <sub>Luxembourg</sub> |
-| 901 | [Konstantinos Tsirkou](https://github.com/ktsirkou) <sub>&#64;ktsirkou</sub> | **6** | 7 | <sub>Luxembourg</sub> |
-| 902 | [Andrey Mulenkov](https://github.com/MulixBF) <sub>&#64;MulixBF</sub> | **6** | 5 | <sub>Luxembourg</sub> |
-| 903 | [Thibaut SCHURCH](https://github.com/schurcht) <sub>&#64;schurcht</sub> | **6** | 5 | <sub>Luxembourg</sub> |
-| 904 | [Mimi Lee](https://github.com/biumiamy) <sub>&#64;biumiamy</sub> | **6** | 4 | <sub>Luxembourg</sub> |
-| 905 | [Eric Reboisson](https://github.com/ericreboisson) <sub>&#64;ericreboisson</sub> | **6** | 4 | <sub>Luxembourg</sub> |
-| 906 | [Ido Somekh](https://github.com/idosom) <sub>&#64;idosom</sub> | **6** | 4 | <sub>Luxembourg</sub> |
-| 907 | [Marc Linster](https://github.com/marclinster) <sub>&#64;marclinster</sub> | **6** | 4 | <sub>Luxembourg</sub> |
-| 908 | [Maria Pires Pacheco](https://github.com/mariapirespacheco) <sub>&#64;mariapirespacheco</sub> | **6** | 4 | <sub>Luxemburg</sub> |
-| 909 | [Pontus Öwre](https://github.com/owre) <sub>&#64;owre</sub> | **6** | 4 | <sub>Luxembourg</sub> |
-| 910 | [Shohreh Haddadan](https://github.com/shohre10539) <sub>&#64;shohre10539</sub> | **6** | 4 | <sub>Luxembourg</sub> |
-| 911 | [Joris Moine](https://github.com/ZombiRaptor) <sub>&#64;ZombiRaptor</sub> | **6** | 4 | <sub>Luxembourg</sub> |
-| 912 | [Clément Bock](https://github.com/bockc) <sub>&#64;bockc</sub> | **6** | 3 | <sub>Luxembourg</sub> |
-| 913 | [Tiago Gonçalves](https://github.com/gontiago92) <sub>&#64;gontiago92</sub> | **6** | 3 | <sub>Luxembourg</sub> |
-| 914 | [Alvaro](https://github.com/acorugedo) <sub>&#64;acorugedo</sub> | **6** | 2 | <sub>Luxembourg</sub> |
-| 915 | [ssignore](https://github.com/dbnomics-stata) <sub>&#64;dbnomics-stata</sub> | **6** | 2 | <sub>Luxembourg</sub> |
-| 916 | [Quaeft](https://github.com/Quaeft) <sub>&#64;Quaeft</sub> | **6** | 2 | <sub>Luxembourg</sub> |
-| 917 | [Kevin Danthine](https://github.com/superuserC) <sub>&#64;superuserC</sub> | **6** | 2 | <sub>Luxembourg</sub> |
-| 918 | [Tiago Sousa](https://github.com/tjisousa) <sub>&#64;tjisousa</sub> | **6** | 2 | <sub>Luxembourg</sub> |
-| 919 | [Anna Schritz](https://github.com/anna291) <sub>&#64;anna291</sub> | **6** | 1 | <sub>Strassen, Luxembourg</sub> |
-| 920 | [Hayder Al-Hraishawi](https://github.com/hayder-hussein) <sub>&#64;hayder-hussein</sub> | **6** | 1 | <sub>Luxembourg</sub> |
-| 921 | [Vincent Castelain](https://github.com/vcastelain) <sub>&#64;vcastelain</sub> | **6** | 1 | <sub>Luxembourg</sub> |
-| 922 | [ComradeAkei](https://github.com/ComradeAkei) <sub>&#64;ComradeAkei</sub> | **6** | 0 | <sub>Marxberg</sub> |
-| 923 | [Kevin](https://github.com/kboumedal) <sub>&#64;kboumedal</sub> | **6** | 0 | <sub>Luxembourg</sub> |
-| 924 | [Ionut Mihai Sandu](https://github.com/mike-ionut-mihai-sandu-tao) <sub>&#64;mike-ionut-mihai-sandu-tao</sub> | **6** | 0 | <sub>Luxembourg</sub> |
-| 925 | [KollyJ](https://github.com/collawolley) <sub>&#64;collawolley</sub> | **5** | 275 | <sub>Luxembourg</sub> |
-| 926 | [Sapphira (saphie) Abayomi](https://github.com/sabay04) <sub>&#64;sabay04</sub> | **5** | 263 | <sub>Luxembourg</sub> |
-| 927 | [Orce MARINKOVSKI](https://github.com/orcema) <sub>&#64;orcema</sub> | **5** | 165 | <sub>Luxembourg</sub> |
-| 928 | [Mark Burton](https://github.com/MarkZither) <sub>&#64;MarkZither</sub> | **5** | 108 | <sub>Luxembourg</sub> |
-| 929 | [Matteo Makovec](https://github.com/MatteoMakovec) <sub>&#64;MatteoMakovec</sub> | **5** | 80 | <sub>Luxembourg</sub> |
-| 930 | [Michaël](https://github.com/mic0331) <sub>&#64;mic0331</sub> | **5** | 62 | <sub>Luxembourg</sub> |
-| 931 | [Mohamed Khalil LABIDI](https://github.com/mklkun) <sub>&#64;mklkun</sub> | **5** | 62 | <sub>Luxembourg</sub> |
-| 932 | [Khushboo Gehi](https://github.com/khushboo-gehi) <sub>&#64;khushboo-gehi</sub> | **5** | 59 | <sub>Luxembourg</sub> |
-| 933 | [rogozinds](https://github.com/rogozinds) <sub>&#64;rogozinds</sub> | **5** | 40 | <sub>Luxembourg</sub> |
-| 934 | [Andrew Friday](https://github.com/devdrewski) <sub>&#64;devdrewski</sub> | **5** | 38 | <sub>L-4360 Esch-sur-Alzette, Luxemb…</sub> |
-| 935 | [Abdelhak](https://github.com/abdelhak-ajbouni) <sub>&#64;abdelhak-ajbouni</sub> | **5** | 36 | <sub>Luxembourg</sub> |
-| 936 | [Mike Schilling](https://github.com/bindstone) <sub>&#64;bindstone</sub> | **5** | 34 | <sub>Luxembourg</sub> |
-| 937 | [Raikibul Hasan](https://github.com/rakiiibul) <sub>&#64;rakiiibul</sub> | **5** | 34 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
-| 938 | [Xavier Sanchez](https://github.com/Anomaliszt) <sub>&#64;Anomaliszt</sub> | **5** | 33 | <sub>Luxembourg</sub> |
-| 939 | [Imran Mnts](https://github.com/imranMnts) <sub>&#64;imranMnts</sub> | **5** | 33 | <sub>Luxembourg</sub> |
-| 940 | [Attilio Pittelli](https://github.com/leo-ai-for-trading) <sub>&#64;leo-ai-for-trading</sub> | **5** | 33 | <sub>Luxembourg</sub> |
-| 941 | [Pavan Kumar KN](https://github.com/Pavan-Kumar-KN) <sub>&#64;Pavan-Kumar-KN</sub> | **5** | 32 | <sub>Luxembourg</sub> |
-| 942 | [Nick Schrader](https://github.com/nschrader) <sub>&#64;nschrader</sub> | **5** | 31 | <sub>Luxembourg</sub> |
-| 943 | [Thibault Savenkoff](https://github.com/Thibault-Savenkoff) <sub>&#64;Thibault-Savenkoff</sub> | **5** | 30 | <sub>Luxembourg</sub> |
-| 944 | [Alberto Valdes Rey](https://github.com/Ledsav) <sub>&#64;Ledsav</sub> | **5** | 29 | <sub>Luxembourg</sub> |
-| 945 | [hutchx86](https://github.com/hutchx86) <sub>&#64;hutchx86</sub> | **5** | 28 | <sub>Luxembourg</sub> |
-| 946 | [Pierre Schrepel](https://github.com/Toolito) <sub>&#64;Toolito</sub> | **5** | 28 | <sub>Luxembourg</sub> |
-| 947 | [Zakaria Akil](https://github.com/zakil-02) <sub>&#64;zakil-02</sub> | **5** | 28 | <sub>Luxembourg</sub> |
-| 948 | [Inder Pal Singh](https://github.com/indersingh17188) <sub>&#64;indersingh17188</sub> | **5** | 26 | <sub>Luxembourg</sub> |
-| 949 | [Joseph Longworth, PhD](https://github.com/JosephLongworth) <sub>&#64;JosephLongworth</sub> | **5** | 26 | <sub>Luxembourg</sub> |
-| 950 | [Evgeny Zotov](https://github.com/EZotoff) <sub>&#64;EZotoff</sub> | **5** | 25 | <sub>Luxembourg</sub> |
-| 951 | [Gregory Kieffer](https://github.com/bwets) <sub>&#64;bwets</sub> | **5** | 24 | <sub>Luxembourg</sub> |
-| 952 | [Onyx Leroy](https://github.com/OnyxALeroy) <sub>&#64;OnyxALeroy</sub> | **5** | 22 | <sub>Luxembourg, Luxembourg</sub> |
-| 953 | [Julien Antony](https://github.com/SeriousJul) <sub>&#64;SeriousJul</sub> | **5** | 22 | <sub>Luxembourg</sub> |
-| 954 | [Saifeddine Mahjoub](https://github.com/smahjoub) <sub>&#64;smahjoub</sub> | **5** | 22 | <sub>Luxembourg</sub> |
-| 955 | [drash-course](https://github.com/drash-course) <sub>&#64;drash-course</sub> | **5** | 21 | <sub>Luxembourg</sub> |
-| 956 | [Jean-Pol Landrain](https://github.com/jplandrain) <sub>&#64;jplandrain</sub> | **5** | 20 | <sub>Luxembourg</sub> |
-| 957 | [George Miscalencu](https://github.com/miscalencu) <sub>&#64;miscalencu</sub> | **5** | 20 | <sub>Luxembourg</sub> |
-| 958 | [Jakub Pavelek](https://github.com/jpavelek) <sub>&#64;jpavelek</sub> | **5** | 19 | <sub>Luxembourg</sub> |
-| 959 | [Mateus Aubin](https://github.com/mateusaubin) <sub>&#64;mateusaubin</sub> | **5** | 19 | <sub>Luxembourg</sub> |
-| 960 | [apuzikov](https://github.com/aupuzikov) <sub>&#64;aupuzikov</sub> | **5** | 18 | <sub>Luxembourg</sub> |
-| 961 | [Jacek Kubicki](https://github.com/jacnik) <sub>&#64;jacnik</sub> | **5** | 18 | <sub>Luxembourg</sub> |
-| 962 | [Limbania Fagalde](https://github.com/limbaniafagalde) <sub>&#64;limbaniafagalde</sub> | **5** | 18 | <sub>Luxembourg</sub> |
-| 963 | [Mauro Dalle Lucca Tosi](https://github.com/maurodlt) <sub>&#64;maurodlt</sub> | **5** | 17 | <sub>Luxembourg</sub> |
-| 964 | [Rafael Baldin](https://github.com/RafBal) <sub>&#64;RafBal</sub> | **5** | 17 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
-| 965 | [Nikolaos Ballas](https://github.com/cirix) <sub>&#64;cirix</sub> | **5** | 16 | <sub>Luxembourg</sub> |
-| 966 | [Flaviene Scheidt de Cristo](https://github.com/FlavScheidt) <sub>&#64;FlavScheidt</sub> | **5** | 16 | <sub>Luxembourg</sub> |
-| 967 | [nlqxdev](https://github.com/nlqxdev) <sub>&#64;nlqxdev</sub> | **5** | 16 | <sub>Luxembourg</sub> |
-| 968 | [Inés Martínez](https://github.com/cafeolee) <sub>&#64;cafeolee</sub> | **5** | 14 | <sub>Luxembourg</sub> |
-| 969 | [Jean-Sébastien CONAN](https://github.com/jsconan) <sub>&#64;jsconan</sub> | **5** | 14 | <sub>Luxembourg</sub> |
-| 970 | [Quentin Francavilla](https://github.com/quentin-francavilla-git) <sub>&#64;quentin-francavilla-git</sub> | **5** | 14 | <sub>Luxembourg</sub> |
-| 971 | [Sébastien Boxho](https://github.com/SBoxho) <sub>&#64;SBoxho</sub> | **5** | 14 | <sub>Luxembourg</sub> |
-| 972 | [Abhijith S](https://github.com/abhi-jith23) <sub>&#64;abhi-jith23</sub> | **5** | 13 | <sub>Luxembourg</sub> |
-| 973 | [Christian Dengler](https://github.com/denglerchr) <sub>&#64;denglerchr</sub> | **5** | 13 | <sub>Luxemburg</sub> |
-| 974 | [Nelaye](https://github.com/Nelaye) <sub>&#64;Nelaye</sub> | **5** | 13 | <sub>Luxembourg</sub> |
-| 975 | [tojb](https://github.com/tojb) <sub>&#64;tojb</sub> | **5** | 13 | <sub>Luxembourg</sub> |
-| 976 | [Dev Anand](https://github.com/devanandR) <sub>&#64;devanandR</sub> | **5** | 12 | <sub>Luxembourg</sub> |
-| 977 | [Paul Newton](https://github.com/paulknewton) <sub>&#64;paulknewton</sub> | **5** | 12 | <sub>Luxembourg</sub> |
-| 978 | [Parvin](https://github.com/prviin) <sub>&#64;prviin</sub> | **5** | 12 | <sub>Luxembourg</sub> |
-| 979 | [suadou](https://github.com/suadou) <sub>&#64;suadou</sub> | **5** | 12 | <sub>Luxembourg</sub> |
-| 980 | [André Luiz Machado](https://github.com/andreluizmachado) <sub>&#64;andreluizmachado</sub> | **5** | 11 | <sub>Luxembourg</sub> |
-| 981 | [Ciarán John Hagen](https://github.com/CiaranHagen) <sub>&#64;CiaranHagen</sub> | **5** | 11 | <sub>Luxembourg</sub> |
-| 982 | [Jannik Krämer](https://github.com/jannik-kraemer) <sub>&#64;jannik-kraemer</sub> | **5** | 11 | <sub>Luxembourg</sub> |
-| 983 | [Abel Kevin Ngaleu](https://github.com/kevin-it237) <sub>&#64;kevin-it237</sub> | **5** | 11 | <sub>Luxembourg</sub> |
-| 984 | [Kiyoshy Nakamura](https://github.com/Kiyoshy) <sub>&#64;Kiyoshy</sub> | **5** | 11 | <sub>Luxembourg, Luxembourg</sub> |
-| 985 | [Luca Lamorte](https://github.com/lucasimone) <sub>&#64;lucasimone</sub> | **5** | 11 | <sub>Luxembourg</sub> |
-| 986 | [Mohamed Amine BEN JOMAA](https://github.com/medabj) <sub>&#64;medabj</sub> | **5** | 11 | <sub>Luxembourg</sub> |
-| 987 | [Marco Giberna](https://github.com/mgiberna) <sub>&#64;mgiberna</sub> | **5** | 11 | <sub>Luxembourg</sub> |
-| 988 | [Pierre-Olivier VERSCHOORE](https://github.com/povtux) <sub>&#64;povtux</sub> | **5** | 11 | <sub>Luxembourg</sub> |
-| 989 | [Yanislav Lyubomirov Velikov](https://github.com/yani0514) <sub>&#64;yani0514</sub> | **5** | 11 | <sub>Luxembourg</sub> |
-| 990 | [Guillaume Muller](https://github.com/gmuller-dev) <sub>&#64;gmuller-dev</sub> | **5** | 10 | <sub>Luxembourg</sub> |
-| 991 | [Hanin](https://github.com/HaninAyadi) <sub>&#64;HaninAyadi</sub> | **5** | 10 | <sub>Luxembourg</sub> |
-| 992 | [Jean LX1WJ](https://github.com/jewelux) <sub>&#64;jewelux</sub> | **5** | 10 | <sub>Luxembourg</sub> |
-| 993 | [Alberto](https://github.com/mrwalakala) <sub>&#64;mrwalakala</sub> | **5** | 10 | <sub>Luxembourg</sub> |
-| 994 | [pdubois](https://github.com/pdubois) <sub>&#64;pdubois</sub> | **5** | 10 | <sub>Luxembourg</sub> |
-| 995 | [Rsh](https://github.com/RiccardoSale) <sub>&#64;RiccardoSale</sub> | **5** | 10 | <sub>Luxembourg</sub> |
-| 996 | [Shiva Hanifi](https://github.com/shivahanifi) <sub>&#64;shivahanifi</sub> | **5** | 10 | <sub>Luxembourg</sub> |
-| 997 | [Octavio Daio](https://github.com/sun2dayo) <sub>&#64;sun2dayo</sub> | **5** | 10 | <sub>Luxembourg</sub> |
-| 998 | [Vladyslav Vodopianov](https://github.com/vodvlad) <sub>&#64;vodvlad</sub> | **5** | 10 | <sub>Luxembourg</sub> |
-| 999 | [Alejandro García](https://github.com/Ale-g-g) <sub>&#64;Ale-g-g</sub> | **5** | 9 | <sub>Luxembourg</sub> |
-| 1000 | [Ana Luiza Ferrer](https://github.com/analuizaferrer) <sub>&#64;analuizaferrer</sub> | **5** | 9 | <sub>Luxembourg</sub> |
+| 751 | [Max Dehaut](https://github.com/MaxDehaut) <sub>&#64;MaxDehaut</sub> | **8** | 4 | <sub>Luxembourg</sub> |
+| 752 | [Andrei Zaichikov](https://github.com/misterious-mister-x) <sub>&#64;misterious-mister-x</sub> | **8** | 3 | <sub>Luxembourg</sub> |
+| 753 | [Jérôme Van Herpe](https://github.com/Hybrid) <sub>&#64;Hybrid</sub> | **8** | 2 | <sub>Luxembourg</sub> |
+| 754 | [Kaan SARICA](https://github.com/kaansarica) <sub>&#64;kaansarica</sub> | **8** | 2 | <sub>Luxembourg</sub> |
+| 755 | [Loïc Motheu](https://github.com/Logic-py) <sub>&#64;Logic-py</sub> | **8** | 2 | <sub>Luxembourg</sub> |
+| 756 | [Maschlax](https://github.com/Maschlax) <sub>&#64;Maschlax</sub> | **8** | 2 | <sub>Luxembourg</sub> |
+| 757 | [johnwilson911](https://github.com/johnwilson911) <sub>&#64;johnwilson911</sub> | **8** | 1 | <sub>Luxembourg</sub> |
+| 758 | [Pedro Muñoz](https://github.com/pedromgarcia) <sub>&#64;pedromgarcia</sub> | **8** | 1 | <sub>Luxembourg</sub> |
+| 759 | [Philippe Schmidt (ACSONE)](https://github.com/phschmidt) <sub>&#64;phschmidt</sub> | **8** | 1 | <sub>Kehlen (Luxembourg)</sub> |
+| 760 | [Oliveira dos Santos André](https://github.com/AcroshotDoesUrDay) <sub>&#64;AcroshotDoesUrDay</sub> | **8** | 0 | <sub>Luxembourg</sub> |
+| 761 | [Christopher Henard](https://github.com/christopherhenard) <sub>&#64;christopherhenard</sub> | **8** | 0 | <sub>Luxembourg, Luxembourg</sub> |
+| 762 | [Wim Stalmans](https://github.com/wstalmans1) <sub>&#64;wstalmans1</sub> | **7** | 94 | <sub>Luxembourg</sub> |
+| 763 | [Sahbaaz Ansari](https://github.com/SkyWarrior123) <sub>&#64;SkyWarrior123</sub> | **7** | 88 | <sub>Luxemburg</sub> |
+| 764 | [Abdallah IBRAHIM](https://github.com/AbdallahCoptan) <sub>&#64;AbdallahCoptan</sub> | **7** | 86 | <sub>Luxembourg</sub> |
+| 765 | [Mohammed Adams](https://github.com/moadams847) <sub>&#64;moadams847</sub> | **7** | 82 | <sub>Esch, Luxembourg</sub> |
+| 766 | [Milos Ojdanic](https://github.com/Ojda22) <sub>&#64;Ojda22</sub> | **7** | 76 | <sub>Luxembourg City</sub> |
+| 767 | [Yasin ERKAN](https://github.com/yasin-erkan) <sub>&#64;yasin-erkan</sub> | **7** | 75 | <sub>Luxembourg</sub> |
+| 768 | [Rickdana](https://github.com/rickdana) <sub>&#64;rickdana</sub> | **7** | 57 | <sub>Luxembourg</sub> |
+| 769 | [Thomas Defise](https://github.com/tdefise) <sub>&#64;tdefise</sub> | **7** | 56 | <sub>Luxembourg</sub> |
+| 770 | [Mats Brorsson](https://github.com/matsbror) <sub>&#64;matsbror</sub> | **7** | 50 | <sub>Luxembourg</sub> |
+| 771 | [Dat Nguyen](https://github.com/DatDaiGia) <sub>&#64;DatDaiGia</sub> | **7** | 39 | <sub>Belval, Luxembourg</sub> |
+| 772 | [Paul-Adrien](https://github.com/buffalodebile) <sub>&#64;buffalodebile</sub> | **7** | 38 | <sub>Luxembourg</sub> |
+| 773 | [Vilen Jumutc](https://github.com/jumutc) <sub>&#64;jumutc</sub> | **7** | 33 | <sub>Luxembourg</sub> |
+| 774 | [nvdx](https://github.com/nvandamme) <sub>&#64;nvandamme</sub> | **7** | 32 | <sub>Luxembourg</sub> |
+| 775 | [Jonathan Hiben](https://github.com/jhiben) <sub>&#64;jhiben</sub> | **7** | 29 | <sub>Luxembourg</sub> |
+| 776 | [Kevin Kraemer](https://github.com/krake747) <sub>&#64;krake747</sub> | **7** | 29 | <sub>Luxembourg</sub> |
+| 777 | [MayaLb](https://github.com/mayalb) <sub>&#64;mayalb</sub> | **7** | 29 | <sub>Luxembourg</sub> |
+| 778 | [Tim Strasser](https://github.com/timstrasser) <sub>&#64;timstrasser</sub> | **7** | 29 | <sub>Luxembourg</sub> |
+| 779 | [Prashanth Rajasekaran](https://github.com/rprashanthatwork) <sub>&#64;rprashanthatwork</sub> | **7** | 27 | <sub>Luxembourg</sub> |
+| 780 | [Pit Wenkin](https://github.com/PitWenkin) <sub>&#64;PitWenkin</sub> | **7** | 23 | <sub>Luxembourg</sub> |
+| 781 | [Kevin Rosamont](https://github.com/krosamont) <sub>&#64;krosamont</sub> | **7** | 22 | <sub>Luxembourg</sub> |
+| 782 | [Marco L. Abreu](https://github.com/marcolabreu) <sub>&#64;marcolabreu</sub> | **7** | 22 | <sub>Luxembourg</sub> |
+| 783 | [Luis Nascimento](https://github.com/luisfn) <sub>&#64;luisfn</sub> | **7** | 21 | <sub>Luxembourg</sub> |
+| 784 | [Alejandro Tinto](https://github.com/attinto) <sub>&#64;attinto</sub> | **7** | 20 | <sub>Luxembourg</sub> |
+| 785 | [Xavier Besseron](https://github.com/besserox) <sub>&#64;besserox</sub> | **7** | 20 | <sub>Luxembourg</sub> |
+| 786 | [Georgios Varisteas](https://github.com/georgios-v) <sub>&#64;georgios-v</sub> | **7** | 20 | <sub>Luxembourg</sub> |
+| 787 | [Gilles Wetzel](https://github.com/wetgi) <sub>&#64;wetgi</sub> | **7** | 20 | <sub>Luxemburg</sub> |
+| 788 | [Andrei Matracaru](https://github.com/amatracaru) <sub>&#64;amatracaru</sub> | **7** | 19 | <sub>Luxembourg</sub> |
+| 789 | [Ammar Mirza](https://github.com/AmmarMZ) <sub>&#64;AmmarMZ</sub> | **7** | 19 | <sub>Luxembourg</sub> |
+| 790 | [Dorian Joubaud](https://github.com/DorianJoubaud) <sub>&#64;DorianJoubaud</sub> | **7** | 19 | <sub>Luxembourg</sub> |
+| 791 | [Yaroslav](https://github.com/memerchik) <sub>&#64;memerchik</sub> | **7** | 19 | <sub>Luxembourg</sub> |
+| 792 | [Mirko Guarnier](https://github.com/pastinepolenta) <sub>&#64;pastinepolenta</sub> | **7** | 19 | <sub>Luxembourg</sub> |
+| 793 | [Daniel Wahl](https://github.com/DanielWahl) <sub>&#64;DanielWahl</sub> | **7** | 18 | <sub>Luxembourg</sub> |
+| 794 | [Andreï V. Kostyrka](https://github.com/Fifis) <sub>&#64;Fifis</sub> | **7** | 18 | <sub>Luxembourg</sub> |
+| 795 | [Gleb](https://github.com/gag) <sub>&#64;gag</sub> | **7** | 18 | <sub>Luxembourg</sub> |
+| 796 | [Oscar Mischler](https://github.com/Sabofxx) <sub>&#64;Sabofxx</sub> | **7** | 18 | <sub>Luxembourg</sub> |
+| 797 | [egoettelmann](https://github.com/egoettelmann) <sub>&#64;egoettelmann</sub> | **7** | 17 | <sub>Luxembourg</sub> |
+| 798 | [Postolovski Dragan](https://github.com/tabsoverspaces) <sub>&#64;tabsoverspaces</sub> | **7** | 16 | <sub>Luxembourg</sub> |
+| 799 | [ztsv](https://github.com/ztsv-av) <sub>&#64;ztsv-av</sub> | **7** | 15 | <sub>Luxembourg</sub> |
+| 800 | [Giulio Manuzzi](https://github.com/giumanuz) <sub>&#64;giumanuz</sub> | **7** | 13 | <sub>Luxembourg</sub> |
+| 801 | [claudio](https://github.com/ManCla) <sub>&#64;ManCla</sub> | **7** | 13 | <sub>Luxembourg, Luxembourg</sub> |
+| 802 | [Dylan Santos](https://github.com/SantosDylan) <sub>&#64;SantosDylan</sub> | **7** | 13 | <sub>Luxembourg</sub> |
+| 803 | [Antoine Assaf](https://github.com/aeassaf) <sub>&#64;aeassaf</sub> | **7** | 12 | <sub>Luxembourg</sub> |
+| 804 | [Max](https://github.com/alfredtorch) <sub>&#64;alfredtorch</sub> | **7** | 12 | <sub>Luxembourg</sub> |
+| 805 | [Alex](https://github.com/VoxCrafterLP) <sub>&#64;VoxCrafterLP</sub> | **7** | 12 | <sub>Luxembourg</sub> |
+| 806 | [Andy Sushket](https://github.com/AndySushket) <sub>&#64;AndySushket</sub> | **7** | 11 | <sub>Luxembourg</sub> |
+| 807 | [Jerome](https://github.com/EastSideKenny) <sub>&#64;EastSideKenny</sub> | **7** | 11 | <sub>Luxembourg</sub> |
+| 808 | [Yann Milin](https://github.com/ymilin) <sub>&#64;ymilin</sub> | **7** | 11 | <sub>Luxembourg</sub> |
+| 809 | [Yuejun Guo](https://github.com/Yuejun-GUO) <sub>&#64;Yuejun-GUO</sub> | **7** | 11 | <sub>Luxembourg</sub> |
+| 810 | [Stuart Walker](https://github.com/batecsw) <sub>&#64;batecsw</sub> | **7** | 10 | <sub>Luxembourg</sub> |
+| 811 | [Hugo De Grossi](https://github.com/hugo-degrossi) <sub>&#64;hugo-degrossi</sub> | **7** | 10 | <sub>Luxembourg</sub> |
+| 812 | [ZhenZhi](https://github.com/zhenzhis) <sub>&#64;zhenzhis</sub> | **7** | 10 | <sub>Luxembourg</sub> |
+| 813 | [Daniel Michulke](https://github.com/dmichulke) <sub>&#64;dmichulke</sub> | **7** | 9 | <sub>Luxembourg</sub> |
+| 814 | [caio](https://github.com/ooiac) <sub>&#64;ooiac</sub> | **7** | 9 | <sub>Luxembourg</sub> |
+| 815 | [Raoni Lourenco](https://github.com/raonilourenco) <sub>&#64;raonilourenco</sub> | **7** | 9 | <sub>Luxembourg</sub> |
+| 816 | [Andrei Vigna](https://github.com/andreivigna) <sub>&#64;andreivigna</sub> | **7** | 8 | <sub>Luxembourg</sub> |
+| 817 | [Twisto](https://github.com/EuphoriaLux) <sub>&#64;EuphoriaLux</sub> | **7** | 8 | <sub>Luxembourg</sub> |
+| 818 | [JP](https://github.com/jipema) <sub>&#64;jipema</sub> | **7** | 8 | <sub>Luxembourg</sub> |
+| 819 | [Mike](https://github.com/KywoSkylake) <sub>&#64;KywoSkylake</sub> | **7** | 8 | <sub>Luxembourg</sub> |
+| 820 | [Mehmet Dogan](https://github.com/doganmehmet) <sub>&#64;doganmehmet</sub> | **7** | 7 | <sub>Luxembourg</sub> |
+| 821 | [Gilles Braun](https://github.com/gillesbraun) <sub>&#64;gillesbraun</sub> | **7** | 7 | <sub>Luxembourg</sub> |
+| 822 | [sti291271](https://github.com/sti291271) <sub>&#64;sti291271</sub> | **7** | 7 | <sub>luxembourg</sub> |
+| 823 | [Victor](https://github.com/ViktorLepage) <sub>&#64;ViktorLepage</sub> | **7** | 7 | <sub>Luxembourg</sub> |
+| 824 | [Alexandre Jozwicki](https://github.com/AlexJozwicki) <sub>&#64;AlexJozwicki</sub> | **7** | 6 | <sub>Luxembourg</sub> |
+| 825 | [Arthur](https://github.com/arthurjgs) <sub>&#64;arthurjgs</sub> | **7** | 6 | <sub>Luxembourg</sub> |
+| 826 | [Aleksei Kobzarev](https://github.com/cooocky) <sub>&#64;cooocky</sub> | **7** | 6 | <sub>Luxembourg</sub> |
+| 827 | [Sockthing](https://github.com/socklessthing) <sub>&#64;socklessthing</sub> | **7** | 6 | <sub>Luxembourg</sub> |
+| 828 | [Alexander Fedorov](https://github.com/DartMoto) <sub>&#64;DartMoto</sub> | **7** | 5 | <sub>Luxembourg</sub> |
+| 829 | [Marco Almada](https://github.com/MarcoAlmada) <sub>&#64;MarcoAlmada</sub> | **7** | 5 | <sub>Luxembourg</sub> |
+| 830 | [Sousa Ivan](https://github.com/sousaivan99) <sub>&#64;sousaivan99</sub> | **7** | 5 | <sub>Luxembourg</sub> |
+| 831 | [Elliot Rasch](https://github.com/T0ille) <sub>&#64;T0ille</sub> | **7** | 5 | <sub>Luxembourg</sub> |
+| 832 | [Rhainas](https://github.com/ViltardLeo) <sub>&#64;ViltardLeo</sub> | **7** | 5 | <sub>Luxembourg</sub> |
+| 833 | [∞ Lolmy](https://github.com/xlolmyy) <sub>&#64;xlolmyy</sub> | **7** | 5 | <sub>Luxembourg</sub> |
+| 834 | [Hugo COSSA](https://github.com/cossa-hugo) <sub>&#64;cossa-hugo</sub> | **7** | 4 | <sub>Luxembourg</sub> |
+| 835 | [Imane HOCINE](https://github.com/ImaneHCN) <sub>&#64;ImaneHCN</sub> | **7** | 4 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
+| 836 | [David Naramski](https://github.com/naramski) <sub>&#64;naramski</sub> | **7** | 4 | <sub>Luxembourg</sub> |
+| 837 | [fabioalvespinto](https://github.com/profabioalvespinto) <sub>&#64;profabioalvespinto</sub> | **7** | 4 | <sub>Luxembourg</sub> |
+| 838 | [Roman Malizderskyi](https://github.com/roma-derski) <sub>&#64;roma-derski</sub> | **7** | 4 | <sub>Luxembourg</sub> |
+| 839 | [Rui Lopes](https://github.com/ruimlopes) <sub>&#64;ruimlopes</sub> | **7** | 4 | <sub>Luxembourg</sub> |
+| 840 | [Ziya Alper Genç](https://github.com/ziyagenc) <sub>&#64;ziyagenc</sub> | **7** | 4 | <sub>Luxembourg</sub> |
+| 841 | [Mariam Narchemashvili](https://github.com/marienarche) <sub>&#64;marienarche</sub> | **7** | 3 | <sub>Luxembourg</sub> |
+| 842 | [Nicla M. Notarangelo](https://github.com/niclanota) <sub>&#64;niclanota</sub> | **7** | 3 | <sub>Luxembourg</sub> |
+| 843 | [Roozbeh Qorbanian](https://github.com/roozbehqorbanian) <sub>&#64;roozbehqorbanian</sub> | **7** | 3 | <sub>Luxembourg</sub> |
+| 844 | [Amandine D](https://github.com/aduclos2016) <sub>&#64;aduclos2016</sub> | **7** | 2 | <sub>Luxembourg</sub> |
+| 845 | [Mathieu François](https://github.com/mathieufrncs) <sub>&#64;mathieufrncs</sub> | **7** | 2 | <sub>Luxembourg</sub> |
+| 846 | [Vahid Dabbagh](https://github.com/vahiddabbagh) <sub>&#64;vahiddabbagh</sub> | **7** | 2 | <sub>Luxembourg</sub> |
+| 847 | [Max Nussbaum](https://github.com/valnar012) <sub>&#64;valnar012</sub> | **7** | 1 | <sub>Luxembourg</sub> |
+| 848 | [Cox Davy](https://github.com/brainframe-me) <sub>&#64;brainframe-me</sub> | **7** | 0 | <sub>Luxembourg</sub> |
+| 849 | [Lucas Schaefer](https://github.com/LucasSchaefer) <sub>&#64;LucasSchaefer</sub> | **7** | 0 | <sub>Luxembourg</sub> |
+| 850 | [Li Xin](https://github.com/lx6317648) <sub>&#64;lx6317648</sub> | **6** | 244 | <sub>162 avenue de Ia Fayencerie,Lux…</sub> |
+| 851 | [Ahmed](https://github.com/AhmedHamedTN) <sub>&#64;AhmedHamedTN</sub> | **6** | 151 | <sub>Luxembourg</sub> |
+| 852 | [Zsolt KOVACS](https://github.com/zsoltkovacs) <sub>&#64;zsoltkovacs</sub> | **6** | 104 | <sub>Luxembourg</sub> |
+| 853 | [Mohamed Adel](https://github.com/ElJAZRY) <sub>&#64;ElJAZRY</sub> | **6** | 48 | <sub>Luxembourg</sub> |
+| 854 | [Łukasz Ozimek](https://github.com/lukaszozimek) <sub>&#64;lukaszozimek</sub> | **6** | 45 | <sub>Luxembourg</sub> |
+| 855 | [Erf](https://github.com/Esquive) <sub>&#64;Esquive</sub> | **6** | 42 | <sub>Luxembourg</sub> |
+| 856 | [Ramkumar](https://github.com/nkdram) <sub>&#64;nkdram</sub> | **6** | 37 | <sub>Luxembourg</sub> |
+| 857 | [Eugene Kuzmenko](https://github.com/thealjey) <sub>&#64;thealjey</sub> | **6** | 29 | <sub>Peppange, Luxembourg</sub> |
+| 858 | [Giorgos](https://github.com/gioargyr) <sub>&#64;gioargyr</sub> | **6** | 28 | <sub>Belval, Luxembourg</sub> |
+| 859 | [Liliana Madeira Grigor](https://github.com/GrigorLiliana) <sub>&#64;GrigorLiliana</sub> | **6** | 28 | <sub>Luxembourg</sub> |
+| 860 | [Johann Bernez](https://github.com/Naaooj) <sub>&#64;Naaooj</sub> | **6** | 28 | <sub>Luxembourg</sub> |
+| 861 | [Arthur](https://github.com/ArthurMJ96) <sub>&#64;ArthurMJ96</sub> | **6** | 27 | <sub>Luxemburg</sub> |
+| 862 | [oznshn](https://github.com/oznshn) <sub>&#64;oznshn</sub> | **6** | 27 | <sub>Luxembourg</sub> |
+| 863 | [Devi Khositashvili](https://github.com/dkhos17) <sub>&#64;dkhos17</sub> | **6** | 26 | <sub>Luxembourg</sub> |
+| 864 | [Kabir Singla](https://github.com/Kabir1618) <sub>&#64;Kabir1618</sub> | **6** | 24 | <sub>Luxembourg</sub> |
+| 865 | [Odran](https://github.com/OdranHUSSON) <sub>&#64;OdranHUSSON</sub> | **6** | 24 | <sub>Luxembourg</sub> |
+| 866 | [Steve Muller](https://github.com/stevemuller04) <sub>&#64;stevemuller04</sub> | **6** | 23 | <sub>Luxembourg</sub> |
+| 867 | [Jeremy](https://github.com/dagrate) <sub>&#64;dagrate</sub> | **6** | 22 | <sub>Luxembourg</sub> |
+| 868 | [Zanetti Fabien](https://github.com/Fabz29) <sub>&#64;Fabz29</sub> | **6** | 22 | <sub>Luxembourg</sub> |
+| 869 | [Hugo Jahnke](https://github.com/Nekika) <sub>&#64;Nekika</sub> | **6** | 22 | <sub>Luxembourg, Luxembourg</sub> |
+| 870 | [Aqila](https://github.com/Aqila-Farahmand) <sub>&#64;Aqila-Farahmand</sub> | **6** | 20 | <sub>Luxembourg</sub> |
+| 871 | [Andrea](https://github.com/andretsilo) <sub>&#64;andretsilo</sub> | **6** | 19 | <sub>Luxembourg</sub> |
+| 872 | [Ilya Kontaev](https://github.com/ikontaev) <sub>&#64;ikontaev</sub> | **6** | 19 | <sub>Luxembourg</sub> |
+| 873 | [Tahar Adam AMAIRI](https://github.com/T-amairi) <sub>&#64;T-amairi</sub> | **6** | 19 | <sub>Luxembourg</sub> |
+| 874 | [Nyko](https://github.com/Gotman08) <sub>&#64;Gotman08</sub> | **6** | 17 | <sub>Luxembourg</sub> |
+| 875 | [Federico](https://github.com/pngised) <sub>&#64;pngised</sub> | **6** | 17 | <sub>Luxembourg</sub> |
+| 876 | [Cristian Bregant](https://github.com/cristianbregant) <sub>&#64;cristianbregant</sub> | **6** | 16 | <sub>Luxembourg</sub> |
+| 877 | [estti379](https://github.com/estti379) <sub>&#64;estti379</sub> | **6** | 16 | <sub>Luxembourg</sub> |
+| 878 | [Lyahn HUANG](https://github.com/Lyahn-Huang) <sub>&#64;Lyahn-Huang</sub> | **6** | 16 | <sub>Luxembourg</sub> |
+| 879 | [Arthur Clément](https://github.com/arthclement) <sub>&#64;arthclement</sub> | **6** | 15 | <sub>Differdange, Luxembourg</sub> |
+| 880 | [Joel Claw](https://github.com/Joel-Claw) <sub>&#64;Joel-Claw</sub> | **6** | 15 | <sub>Luxembourg</sub> |
+| 881 | [Dhia Battikh](https://github.com/LOH-puzik) <sub>&#64;LOH-puzik</sub> | **6** | 15 | <sub>Luxembourg</sub> |
+| 882 | [Eleftherios Kousourakis](https://github.com/kousourakis) <sub>&#64;kousourakis</sub> | **6** | 14 | <sub>Luxembourg</sub> |
+| 883 | [Diane Remmy](https://github.com/remmyd) <sub>&#64;remmyd</sub> | **6** | 14 | <sub>Luxembourg</sub> |
+| 884 | [Christophe](https://github.com/mccricri) <sub>&#64;mccricri</sub> | **6** | 13 | <sub>Luxembourg</sub> |
+| 885 | [Patrick Silva](https://github.com/oliveira-da-silva-patrick) <sub>&#64;oliveira-da-silva-patrick</sub> | **6** | 13 | <sub>Luxembourg</sub> |
+| 886 | [Md Rahman](https://github.com/shadiqaust) <sub>&#64;shadiqaust</sub> | **6** | 13 | <sub>Luxembourg</sub> |
+| 887 | [CedricHerzog](https://github.com/CedricHerzog) <sub>&#64;CedricHerzog</sub> | **6** | 12 | <sub>Luxembourg</sub> |
+| 888 | [Diogo](https://github.com/DiogoF-Hub) <sub>&#64;DiogoF-Hub</sub> | **6** | 12 | <sub>Luxembourg</sub> |
+| 889 | [Indig3na](https://github.com/indig3na) <sub>&#64;indig3na</sub> | **6** | 12 | <sub>Luxembourg</sub> |
+| 890 | [Sven Cannivy](https://github.com/svencan) <sub>&#64;svencan</sub> | **6** | 12 | <sub>Luxembourg</sub> |
+| 891 | [Yves Maurer](https://github.com/ymaurer) <sub>&#64;ymaurer</sub> | **6** | 12 | <sub>Luxembourg</sub> |
+| 892 | [Florian Philippi](https://github.com/Flowinger) <sub>&#64;Flowinger</sub> | **6** | 11 | <sub>Luxembourg</sub> |
+| 893 | [Sascha Herzinger](https://github.com/sherzinger) <sub>&#64;sherzinger</sub> | **6** | 11 | <sub>Luxembourg</sub> |
+| 894 | [Kęstutis Triponis](https://github.com/ktriponis) <sub>&#64;ktriponis</sub> | **6** | 9 | <sub>Luxembourg</sub> |
+| 895 | [Marium Majid](https://github.com/mariummajid12) <sub>&#64;mariummajid12</sub> | **6** | 9 | <sub>Luxembourg</sub> |
+| 896 | [Muhammad Shaheer](https://github.com/shaheer34mts) <sub>&#64;shaheer34mts</sub> | **6** | 9 | <sub>Luxembourg</sub> |
+| 897 | [Ari Groisman](https://github.com/arigroisman) <sub>&#64;arigroisman</sub> | **6** | 8 | <sub>Luxembourg</sub> |
+| 898 | [Frank Gelhausen](https://github.com/Fulanko) <sub>&#64;Fulanko</sub> | **6** | 8 | <sub>Luxembourg</sub> |
+| 899 | [Dani](https://github.com/danielgarciasanchez) <sub>&#64;danielgarciasanchez</sub> | **6** | 7 | <sub>Luxembourg</sub> |
+| 900 | [d](https://github.com/davft) <sub>&#64;davft</sub> | **6** | 7 | <sub>Luxembourg</sub> |
+| 901 | [Ivan Slepchenko](https://github.com/ivan-slepchenko) <sub>&#64;ivan-slepchenko</sub> | **6** | 7 | <sub>Luxembourg</sub> |
+| 902 | [Konstantinos Tsirkou](https://github.com/ktsirkou) <sub>&#64;ktsirkou</sub> | **6** | 7 | <sub>Luxembourg</sub> |
+| 903 | [Andrey Mulenkov](https://github.com/MulixBF) <sub>&#64;MulixBF</sub> | **6** | 5 | <sub>Luxembourg</sub> |
+| 904 | [Thibaut SCHURCH](https://github.com/schurcht) <sub>&#64;schurcht</sub> | **6** | 5 | <sub>Luxembourg</sub> |
+| 905 | [Mimi Lee](https://github.com/biumiamy) <sub>&#64;biumiamy</sub> | **6** | 4 | <sub>Luxembourg</sub> |
+| 906 | [Eric Reboisson](https://github.com/ericreboisson) <sub>&#64;ericreboisson</sub> | **6** | 4 | <sub>Luxembourg</sub> |
+| 907 | [Ido Somekh](https://github.com/idosom) <sub>&#64;idosom</sub> | **6** | 4 | <sub>Luxembourg</sub> |
+| 908 | [Marc Linster](https://github.com/marclinster) <sub>&#64;marclinster</sub> | **6** | 4 | <sub>Luxembourg</sub> |
+| 909 | [Maria Pires Pacheco](https://github.com/mariapirespacheco) <sub>&#64;mariapirespacheco</sub> | **6** | 4 | <sub>Luxemburg</sub> |
+| 910 | [Pontus Öwre](https://github.com/owre) <sub>&#64;owre</sub> | **6** | 4 | <sub>Luxembourg</sub> |
+| 911 | [Shohreh Haddadan](https://github.com/shohre10539) <sub>&#64;shohre10539</sub> | **6** | 4 | <sub>Luxembourg</sub> |
+| 912 | [Joris Moine](https://github.com/ZombiRaptor) <sub>&#64;ZombiRaptor</sub> | **6** | 4 | <sub>Luxembourg</sub> |
+| 913 | [Clément Bock](https://github.com/bockc) <sub>&#64;bockc</sub> | **6** | 3 | <sub>Luxembourg</sub> |
+| 914 | [Tiago Gonçalves](https://github.com/gontiago92) <sub>&#64;gontiago92</sub> | **6** | 3 | <sub>Luxembourg</sub> |
+| 915 | [Alvaro](https://github.com/acorugedo) <sub>&#64;acorugedo</sub> | **6** | 2 | <sub>Luxembourg</sub> |
+| 916 | [ssignore](https://github.com/dbnomics-stata) <sub>&#64;dbnomics-stata</sub> | **6** | 2 | <sub>Luxembourg</sub> |
+| 917 | [Quaeft](https://github.com/Quaeft) <sub>&#64;Quaeft</sub> | **6** | 2 | <sub>Luxembourg</sub> |
+| 918 | [Kevin Danthine](https://github.com/superuserC) <sub>&#64;superuserC</sub> | **6** | 2 | <sub>Luxembourg</sub> |
+| 919 | [Tiago Sousa](https://github.com/tjisousa) <sub>&#64;tjisousa</sub> | **6** | 2 | <sub>Luxembourg</sub> |
+| 920 | [Anna Schritz](https://github.com/anna291) <sub>&#64;anna291</sub> | **6** | 1 | <sub>Strassen, Luxembourg</sub> |
+| 921 | [Hayder Al-Hraishawi](https://github.com/hayder-hussein) <sub>&#64;hayder-hussein</sub> | **6** | 1 | <sub>Luxembourg</sub> |
+| 922 | [Vincent Castelain](https://github.com/vcastelain) <sub>&#64;vcastelain</sub> | **6** | 1 | <sub>Luxembourg</sub> |
+| 923 | [ComradeAkei](https://github.com/ComradeAkei) <sub>&#64;ComradeAkei</sub> | **6** | 0 | <sub>Marxberg</sub> |
+| 924 | [Kevin](https://github.com/kboumedal) <sub>&#64;kboumedal</sub> | **6** | 0 | <sub>Luxembourg</sub> |
+| 925 | [Ionut Mihai Sandu](https://github.com/mike-ionut-mihai-sandu-tao) <sub>&#64;mike-ionut-mihai-sandu-tao</sub> | **6** | 0 | <sub>Luxembourg</sub> |
+| 926 | [KollyJ](https://github.com/collawolley) <sub>&#64;collawolley</sub> | **5** | 275 | <sub>Luxembourg</sub> |
+| 927 | [Sapphira (saphie) Abayomi](https://github.com/sabay04) <sub>&#64;sabay04</sub> | **5** | 263 | <sub>Luxembourg</sub> |
+| 928 | [Orce MARINKOVSKI](https://github.com/orcema) <sub>&#64;orcema</sub> | **5** | 165 | <sub>Luxembourg</sub> |
+| 929 | [Mark Burton](https://github.com/MarkZither) <sub>&#64;MarkZither</sub> | **5** | 108 | <sub>Luxembourg</sub> |
+| 930 | [Matteo Makovec](https://github.com/MatteoMakovec) <sub>&#64;MatteoMakovec</sub> | **5** | 80 | <sub>Luxembourg</sub> |
+| 931 | [Michaël](https://github.com/mic0331) <sub>&#64;mic0331</sub> | **5** | 62 | <sub>Luxembourg</sub> |
+| 932 | [Mohamed Khalil LABIDI](https://github.com/mklkun) <sub>&#64;mklkun</sub> | **5** | 62 | <sub>Luxembourg</sub> |
+| 933 | [Khushboo Gehi](https://github.com/khushboo-gehi) <sub>&#64;khushboo-gehi</sub> | **5** | 59 | <sub>Luxembourg</sub> |
+| 934 | [rogozinds](https://github.com/rogozinds) <sub>&#64;rogozinds</sub> | **5** | 40 | <sub>Luxembourg</sub> |
+| 935 | [Andrew Friday](https://github.com/devdrewski) <sub>&#64;devdrewski</sub> | **5** | 38 | <sub>L-4360 Esch-sur-Alzette, Luxemb…</sub> |
+| 936 | [Abdelhak](https://github.com/abdelhak-ajbouni) <sub>&#64;abdelhak-ajbouni</sub> | **5** | 36 | <sub>Luxembourg</sub> |
+| 937 | [Mike Schilling](https://github.com/bindstone) <sub>&#64;bindstone</sub> | **5** | 34 | <sub>Luxembourg</sub> |
+| 938 | [Raikibul Hasan](https://github.com/rakiiibul) <sub>&#64;rakiiibul</sub> | **5** | 34 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
+| 939 | [Xavier Sanchez](https://github.com/Anomaliszt) <sub>&#64;Anomaliszt</sub> | **5** | 33 | <sub>Luxembourg</sub> |
+| 940 | [Imran Mnts](https://github.com/imranMnts) <sub>&#64;imranMnts</sub> | **5** | 33 | <sub>Luxembourg</sub> |
+| 941 | [Attilio Pittelli](https://github.com/leo-ai-for-trading) <sub>&#64;leo-ai-for-trading</sub> | **5** | 33 | <sub>Luxembourg</sub> |
+| 942 | [Pavan Kumar KN](https://github.com/Pavan-Kumar-KN) <sub>&#64;Pavan-Kumar-KN</sub> | **5** | 32 | <sub>Luxembourg</sub> |
+| 943 | [Nick Schrader](https://github.com/nschrader) <sub>&#64;nschrader</sub> | **5** | 31 | <sub>Luxembourg</sub> |
+| 944 | [Thibault Savenkoff](https://github.com/Thibault-Savenkoff) <sub>&#64;Thibault-Savenkoff</sub> | **5** | 30 | <sub>Luxembourg</sub> |
+| 945 | [Alberto Valdes Rey](https://github.com/Ledsav) <sub>&#64;Ledsav</sub> | **5** | 29 | <sub>Luxembourg</sub> |
+| 946 | [hutchx86](https://github.com/hutchx86) <sub>&#64;hutchx86</sub> | **5** | 28 | <sub>Luxembourg</sub> |
+| 947 | [Pierre Schrepel](https://github.com/Toolito) <sub>&#64;Toolito</sub> | **5** | 28 | <sub>Luxembourg</sub> |
+| 948 | [Zakaria Akil](https://github.com/zakil-02) <sub>&#64;zakil-02</sub> | **5** | 28 | <sub>Luxembourg</sub> |
+| 949 | [Inder Pal Singh](https://github.com/indersingh17188) <sub>&#64;indersingh17188</sub> | **5** | 26 | <sub>Luxembourg</sub> |
+| 950 | [Joseph Longworth, PhD](https://github.com/JosephLongworth) <sub>&#64;JosephLongworth</sub> | **5** | 26 | <sub>Luxembourg</sub> |
+| 951 | [Evgeny Zotov](https://github.com/EZotoff) <sub>&#64;EZotoff</sub> | **5** | 25 | <sub>Luxembourg</sub> |
+| 952 | [Gregory Kieffer](https://github.com/bwets) <sub>&#64;bwets</sub> | **5** | 24 | <sub>Luxembourg</sub> |
+| 953 | [Onyx Leroy](https://github.com/OnyxALeroy) <sub>&#64;OnyxALeroy</sub> | **5** | 22 | <sub>Luxembourg, Luxembourg</sub> |
+| 954 | [Julien Antony](https://github.com/SeriousJul) <sub>&#64;SeriousJul</sub> | **5** | 22 | <sub>Luxembourg</sub> |
+| 955 | [Saifeddine Mahjoub](https://github.com/smahjoub) <sub>&#64;smahjoub</sub> | **5** | 22 | <sub>Luxembourg</sub> |
+| 956 | [drash-course](https://github.com/drash-course) <sub>&#64;drash-course</sub> | **5** | 21 | <sub>Luxembourg</sub> |
+| 957 | [Jean-Pol Landrain](https://github.com/jplandrain) <sub>&#64;jplandrain</sub> | **5** | 20 | <sub>Luxembourg</sub> |
+| 958 | [George Miscalencu](https://github.com/miscalencu) <sub>&#64;miscalencu</sub> | **5** | 20 | <sub>Luxembourg</sub> |
+| 959 | [Silvio Cardoso](https://github.com/scardoso-lu) <sub>&#64;scardoso-lu</sub> | **5** | 20 | <sub>Luxemburgo</sub> |
+| 960 | [Jakub Pavelek](https://github.com/jpavelek) <sub>&#64;jpavelek</sub> | **5** | 19 | <sub>Luxembourg</sub> |
+| 961 | [Mateus Aubin](https://github.com/mateusaubin) <sub>&#64;mateusaubin</sub> | **5** | 19 | <sub>Luxembourg</sub> |
+| 962 | [apuzikov](https://github.com/aupuzikov) <sub>&#64;aupuzikov</sub> | **5** | 18 | <sub>Luxembourg</sub> |
+| 963 | [Jacek Kubicki](https://github.com/jacnik) <sub>&#64;jacnik</sub> | **5** | 18 | <sub>Luxembourg</sub> |
+| 964 | [Limbania Fagalde](https://github.com/limbaniafagalde) <sub>&#64;limbaniafagalde</sub> | **5** | 18 | <sub>Luxembourg</sub> |
+| 965 | [Mauro Dalle Lucca Tosi](https://github.com/maurodlt) <sub>&#64;maurodlt</sub> | **5** | 17 | <sub>Luxembourg</sub> |
+| 966 | [Rafael Baldin](https://github.com/RafBal) <sub>&#64;RafBal</sub> | **5** | 17 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
+| 967 | [Nikolaos Ballas](https://github.com/cirix) <sub>&#64;cirix</sub> | **5** | 16 | <sub>Luxembourg</sub> |
+| 968 | [Flaviene Scheidt de Cristo](https://github.com/FlavScheidt) <sub>&#64;FlavScheidt</sub> | **5** | 16 | <sub>Luxembourg</sub> |
+| 969 | [nlqxdev](https://github.com/nlqxdev) <sub>&#64;nlqxdev</sub> | **5** | 16 | <sub>Luxembourg</sub> |
+| 970 | [Inés Martínez](https://github.com/cafeolee) <sub>&#64;cafeolee</sub> | **5** | 14 | <sub>Luxembourg</sub> |
+| 971 | [Jean-Sébastien CONAN](https://github.com/jsconan) <sub>&#64;jsconan</sub> | **5** | 14 | <sub>Luxembourg</sub> |
+| 972 | [Quentin Francavilla](https://github.com/quentin-francavilla-git) <sub>&#64;quentin-francavilla-git</sub> | **5** | 14 | <sub>Luxembourg</sub> |
+| 973 | [Sébastien Boxho](https://github.com/SBoxho) <sub>&#64;SBoxho</sub> | **5** | 14 | <sub>Luxembourg</sub> |
+| 974 | [Abhijith S](https://github.com/abhi-jith23) <sub>&#64;abhi-jith23</sub> | **5** | 13 | <sub>Luxembourg</sub> |
+| 975 | [Christian Dengler](https://github.com/denglerchr) <sub>&#64;denglerchr</sub> | **5** | 13 | <sub>Luxemburg</sub> |
+| 976 | [Nelaye](https://github.com/Nelaye) <sub>&#64;Nelaye</sub> | **5** | 13 | <sub>Luxembourg</sub> |
+| 977 | [tojb](https://github.com/tojb) <sub>&#64;tojb</sub> | **5** | 13 | <sub>Luxembourg</sub> |
+| 978 | [Dev Anand](https://github.com/devanandR) <sub>&#64;devanandR</sub> | **5** | 12 | <sub>Luxembourg</sub> |
+| 979 | [Paul Newton](https://github.com/paulknewton) <sub>&#64;paulknewton</sub> | **5** | 12 | <sub>Luxembourg</sub> |
+| 980 | [Parvin](https://github.com/prviin) <sub>&#64;prviin</sub> | **5** | 12 | <sub>Luxembourg</sub> |
+| 981 | [suadou](https://github.com/suadou) <sub>&#64;suadou</sub> | **5** | 12 | <sub>Luxembourg</sub> |
+| 982 | [André Luiz Machado](https://github.com/andreluizmachado) <sub>&#64;andreluizmachado</sub> | **5** | 11 | <sub>Luxembourg</sub> |
+| 983 | [Ciarán John Hagen](https://github.com/CiaranHagen) <sub>&#64;CiaranHagen</sub> | **5** | 11 | <sub>Luxembourg</sub> |
+| 984 | [Jannik Krämer](https://github.com/jannik-kraemer) <sub>&#64;jannik-kraemer</sub> | **5** | 11 | <sub>Luxembourg</sub> |
+| 985 | [Abel Kevin Ngaleu](https://github.com/kevin-it237) <sub>&#64;kevin-it237</sub> | **5** | 11 | <sub>Luxembourg</sub> |
+| 986 | [Kiyoshy Nakamura](https://github.com/Kiyoshy) <sub>&#64;Kiyoshy</sub> | **5** | 11 | <sub>Luxembourg, Luxembourg</sub> |
+| 987 | [Luca Lamorte](https://github.com/lucasimone) <sub>&#64;lucasimone</sub> | **5** | 11 | <sub>Luxembourg</sub> |
+| 988 | [Mohamed Amine BEN JOMAA](https://github.com/medabj) <sub>&#64;medabj</sub> | **5** | 11 | <sub>Luxembourg</sub> |
+| 989 | [Marco Giberna](https://github.com/mgiberna) <sub>&#64;mgiberna</sub> | **5** | 11 | <sub>Luxembourg</sub> |
+| 990 | [Pierre-Olivier VERSCHOORE](https://github.com/povtux) <sub>&#64;povtux</sub> | **5** | 11 | <sub>Luxembourg</sub> |
+| 991 | [Yanislav Lyubomirov Velikov](https://github.com/yani0514) <sub>&#64;yani0514</sub> | **5** | 11 | <sub>Luxembourg</sub> |
+| 992 | [Hanin](https://github.com/HaninAyadi) <sub>&#64;HaninAyadi</sub> | **5** | 10 | <sub>Luxembourg</sub> |
+| 993 | [Jean LX1WJ](https://github.com/jewelux) <sub>&#64;jewelux</sub> | **5** | 10 | <sub>Luxembourg</sub> |
+| 994 | [Alberto](https://github.com/mrwalakala) <sub>&#64;mrwalakala</sub> | **5** | 10 | <sub>Luxembourg</sub> |
+| 995 | [pdubois](https://github.com/pdubois) <sub>&#64;pdubois</sub> | **5** | 10 | <sub>Luxembourg</sub> |
+| 996 | [Rsh](https://github.com/RiccardoSale) <sub>&#64;RiccardoSale</sub> | **5** | 10 | <sub>Luxembourg</sub> |
+| 997 | [Shiva Hanifi](https://github.com/shivahanifi) <sub>&#64;shivahanifi</sub> | **5** | 10 | <sub>Luxembourg</sub> |
+| 998 | [Octavio Daio](https://github.com/sun2dayo) <sub>&#64;sun2dayo</sub> | **5** | 10 | <sub>Luxembourg</sub> |
+| 999 | [Vladyslav Vodopianov](https://github.com/vodvlad) <sub>&#64;vodvlad</sub> | **5** | 10 | <sub>Luxembourg</sub> |
+| 1000 | [Alejandro García](https://github.com/Ale-g-g) <sub>&#64;Ale-g-g</sub> | **5** | 9 | <sub>Luxembourg</sub> |
 
 </details>
 
@@ -1680,8 +1680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,759 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 4 of 144 in round 1.
+- Organizations are excluded. 1,771 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 7 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 603</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 611</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,14 +214,14 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/carlosal1015"><img src="https://avatars.githubusercontent.com/u/21283014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosal1015"><b>Oromion</b></a><br><sub>&#64;carlosal1015</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>436</b></td>
 <td align="right">644</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/BracoZS"><img src="https://avatars.githubusercontent.com/u/100613002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BracoZS"><b>BracoZS</b></a><br><sub>&#64;BracoZS</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>418</b></td>
 <td align="right">32</td>
 <td><sub>Peru</sub></td>
 </tr>
@@ -235,23 +235,23 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/marco-soria"><img src="https://avatars.githubusercontent.com/u/138739751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marco-soria"><b>Marco Soria</b></a><br><sub>&#64;marco-soria</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">225</td>
 <td><sub>Huancayo, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/jhondevcode"><img src="https://avatars.githubusercontent.com/u/74926296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhondevcode"><b>Jhon Fernandez</b></a><br><sub>&#64;jhondevcode</sub></td>
+<td align="right"><b>371</b></td>
+<td align="right">39</td>
+<td><sub>Perú</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/hpneo"><img src="https://avatars.githubusercontent.com/u/611699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hpneo"><b>Gustavo Leon</b></a><br><sub>&#64;hpneo</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">161</td>
 <td><sub>Lima - Perú</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/jhondevcode"><img src="https://avatars.githubusercontent.com/u/74926296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhondevcode"><b>Jhon Fernandez</b></a><br><sub>&#64;jhondevcode</sub></td>
-<td align="right"><b>364</b></td>
-<td align="right">39</td>
-<td><sub>Perú</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -740,7 +740,7 @@
 | 106 | [Diego Matienzo](https://github.com/diegomc365) <sub>&#64;diegomc365</sub> | **125** | 13 | <sub>Lima-Perú</sub> |
 | 107 | [Jose Mascaro](https://github.com/JoseMascaros) <sub>&#64;JoseMascaros</sub> | **124** | 10 | <sub>Lima, Peru</sub> |
 | 108 | [Nilton pv](https://github.com/NPollito) <sub>&#64;NPollito</sub> | **124** | 3 | <sub>Perú</sub> |
-| 109 | [Tito Hinostroza](https://github.com/t-edson) <sub>&#64;t-edson</sub> | **122** | 64 | <sub>Lima - Perú</sub> |
+| 109 | [Tito Hinostroza](https://github.com/t-edson) <sub>&#64;t-edson</sub> | **123** | 64 | <sub>Lima - Perú</sub> |
 | 110 | [Andres Ghersi](https://github.com/aghersidev) <sub>&#64;aghersidev</sub> | **122** | 21 | <sub>Lima, Peru</sub> |
 | 111 | [Jeanmartin Pachas Villa](https://github.com/JeanmartinPV) <sub>&#64;JeanmartinPV</sub> | **121** | 14 | <sub>Chincha - Perú</sub> |
 | 112 | [Jaen Figueroa](https://github.com/jaenfigueroa) <sub>&#64;jaenfigueroa</sub> | **120** | 108 | <sub>Perú</sub> |

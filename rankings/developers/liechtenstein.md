@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><a href="https://github.com/jukindle"><img src="https://avatars.githubusercontent.com/u/32697515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jukindle"><b>Julien Kindle</b></a><br><sub>&#64;jukindle</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>Schaan</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 498</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟢 222</sub></a> |
+| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 498</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟢 221</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><a href="https://github.com/trebormc"><img src="https://avatars.githubusercontent.com/u/3789323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trebormc"><b>Robert Menetray</b></a><br><sub>&#64;trebormc</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | 105 | [Rafa Madolell Vargas](https://github.com/insanerask77) <sub>&#64;insanerask77</sub> | **5** | 59 | <sub>Andorra</sub> |
 | 106 | [Paul Matencio](https://github.com/PaulMatencio) <sub>&#64;PaulMatencio</sub> | **5** | 59 | <sub>Andorra</sub> |
 | 107 | [Marta Sanchez](https://github.com/MartaSanchez) <sub>&#64;MartaSanchez</sub> | **5** | 21 | <sub>Andorra</sub> |
-| 108 | [Jorge Gomes](https://github.com/Spiderbezno) <sub>&#64;Spiderbezno</sub> | **5** | 20 | <sub>La Massana</sub> |
+| 108 | [Jorge Gomes](https://github.com/Spiderbezno) <sub>&#64;Spiderbezno</sub> | **5** | 21 | <sub>La Massana</sub> |
 | 109 | [Miguel](https://github.com/MigueldeHaroce) <sub>&#64;MigueldeHaroce</sub> | **5** | 12 | <sub>Andorra, La Massana</sub> |
 | 110 | [Luke Prochazka](https://github.com/tap1r) <sub>&#64;tap1r</sub> | **5** | 12 | <sub>Andorra</sub> |
 | 111 | [jose luis de las heras](https://github.com/luminemotus) <sub>&#64;luminemotus</sub> | **5** | 7 | <sub>andorra</sub> |

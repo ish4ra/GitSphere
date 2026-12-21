@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 701</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/dioptx"><img src="https://avatars.githubusercontent.com/u/20043465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dioptx"><b>Dennis P</b></a><br><sub>&#64;dioptx</sub></td>
-<td align="right"><b>3,596</b></td>
+<td align="right"><b>3,592</b></td>
 <td align="right">55</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/chrismitsdev"><img src="https://avatars.githubusercontent.com/u/74709087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrismitsdev"><b>Chris Mitsiaris</b></a><br><sub>&#64;chrismitsdev</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>437</b></td>
 <td align="right">14</td>
 <td><sub>Alexandroupoli, Greece</sub></td>
 </tr>
@@ -353,31 +353,31 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/Geoxor"><img src="https://avatars.githubusercontent.com/u/34042825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geoxor"><b>George Tsotsos</b></a><br><sub>&#64;Geoxor</sub></td>
-<td align="right"><b>384</b></td>
-<td align="right">26</td>
-<td><sub>Florina, Greece</sub></td>
+<td><a href="https://github.com/maxbyz"><img src="https://avatars.githubusercontent.com/u/13717208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxbyz"><b>Gkoran Stoilkovits</b></a><br><sub>&#64;maxbyz</sub></td>
+<td align="right"><b>387</b></td>
+<td align="right">1,528</td>
+<td><sub>Porto Heli, GREECE</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/SpySioutis"><img src="https://avatars.githubusercontent.com/u/92426132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpySioutis"><b>Spyridon Sioutis</b></a><br><sub>&#64;SpySioutis</sub></td>
-<td align="right"><b>382</b></td>
-<td align="right">17</td>
-<td><sub>Athens, Greece</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/Swordpdf"><img src="https://avatars.githubusercontent.com/u/201261494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swordpdf"><b>Sword</b></a><br><sub>&#64;Swordpdf</sub></td>
-<td align="right"><b>382</b></td>
+<td align="right"><b>387</b></td>
 <td align="right">6</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
+<td align="right">50</td>
+<td><a href="https://github.com/Geoxor"><img src="https://avatars.githubusercontent.com/u/34042825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geoxor"><b>George Tsotsos</b></a><br><sub>&#64;Geoxor</sub></td>
+<td align="right"><b>385</b></td>
+<td align="right">26</td>
+<td><sub>Florina, Greece</sub></td>
+</tr>
+<tr>
 <td align="right">51</td>
-<td><a href="https://github.com/maxbyz"><img src="https://avatars.githubusercontent.com/u/13717208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxbyz"><b>Gkoran Stoilkovits</b></a><br><sub>&#64;maxbyz</sub></td>
-<td align="right"><b>381</b></td>
-<td align="right">1,528</td>
-<td><sub>Porto Heli, GREECE</sub></td>
+<td><a href="https://github.com/SpySioutis"><img src="https://avatars.githubusercontent.com/u/92426132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpySioutis"><b>Spyridon Sioutis</b></a><br><sub>&#64;SpySioutis</sub></td>
+<td align="right"><b>385</b></td>
+<td align="right">17</td>
+<td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

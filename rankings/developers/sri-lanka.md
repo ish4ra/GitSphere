@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 678</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,21 +312,21 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/cusaldmsr"><img src="https://avatars.githubusercontent.com/u/93433729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cusaldmsr"><b>Kusal Damsara</b></a><br><sub>&#64;cusaldmsr</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>422</b></td>
 <td align="right">59</td>
 <td><sub>Matara , Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/sirinath"><img src="https://avatars.githubusercontent.com/u/637415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirinath"><b>Suminda Sirinath Salpitikorala Dharmasena</b></a><br><sub>&#64;sirinath</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>403</b></td>
 <td align="right">170</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/udan-insith"><img src="https://avatars.githubusercontent.com/u/217428075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/udan-insith"><b>Udan Insith</b></a><br><sub>&#64;udan-insith</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>403</b></td>
 <td align="right">50</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -347,21 +347,21 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/dineshpiyasamara"><img src="https://avatars.githubusercontent.com/u/64399401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dineshpiyasamara"><b>Dinesh Piyasamara</b></a><br><sub>&#64;dineshpiyasamara</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">56</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/krish"><img src="https://avatars.githubusercontent.com/u/7134232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krish"><b>Krish</b></a><br><sub>&#64;krish</sub></td>
-<td align="right"><b>365</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">52</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Mavros-Lykos"><img src="https://avatars.githubusercontent.com/u/87313168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mavros-Lykos"><b>Charaka Hashan</b></a><br><sub>&#64;Mavros-Lykos</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>361</b></td>
 <td align="right">56</td>
 <td><sub>Veyangoda, Sri Lanka</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,257 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,269 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

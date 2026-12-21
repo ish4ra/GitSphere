@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dr-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 640</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dr-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 643</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/foocker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foocker/AIGC"><b>foocker/AIGC</b></a><br><sub>扩散模型算法基础、训练、实验、部署、seedream5.5、seedance2.5、Qwen-image全方案梳理和宋飏扩散模型原理一书翻译。https://foocker.github.io/AIGC/</sub></td>
-<td align="right"><b>54</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">4</td>
 <td>TeX</td>
 </tr>
@@ -740,7 +740,7 @@
 | HTML | 8 | ███▊ | 108 | #26 <a href="https://github.com/smithexauceyayama/PORTFOLIO">smithexauceyayama/PORTFOLIO</a> |
 | JavaScript | 7 | ███▎ | 137 | #21 <a href="https://github.com/Y5neKO/Suo5forNodejs">Y5neKO/Suo5forNodejs</a> |
 | TypeScript | 7 | ███▎ | 84 | #27 <a href="https://github.com/Bienfait-ijambo/nuxt-ecommerce">Bienfait-ijambo/nuxt-ecommerce</a> |
-| TeX | 3 | █▍ | 254 | #10 <a href="https://github.com/foocker/mmdetection-code-analysis">foocker/mmdetection-code-analysis</a> |
+| TeX | 3 | █▍ | 255 | #10 <a href="https://github.com/foocker/mmdetection-code-analysis">foocker/mmdetection-code-analysis</a> |
 | Shell | 3 | █▍ | 97 | #16 <a href="https://github.com/jdodds/aif">jdodds/aif</a> |
 | Vue | 2 | █ | 339 | #2 <a href="https://github.com/donmbelembe/vue-dragscroll">donmbelembe/vue-dragscroll</a> |
 | Java | 2 | █ | 297 | #4 <a href="https://github.com/Y5neKO/ShiroEXP">Y5neKO/ShiroEXP</a> |

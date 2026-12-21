@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 692</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 697</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/purcell"><img src="https://avatars.githubusercontent.com/u/5636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/purcell"><b>Steve Purcell</b></a><br><sub>&#64;purcell</sub></td>
-<td align="right"><b>3,276</b></td>
+<td align="right"><b>3,277</b></td>
 <td align="right">1,048</td>
 <td><sub>Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/tashfeenahmed"><img src="https://avatars.githubusercontent.com/u/9307356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tashfeenahmed"><b>Tashfeen</b></a><br><sub>&#64;tashfeenahmed</sub></td>
-<td align="right"><b>2,749</b></td>
+<td align="right"><b>2,760</b></td>
 <td align="right">44</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/lmammino"><img src="https://avatars.githubusercontent.com/u/205629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmammino"><b>Luciano Mammino</b></a><br><sub>&#64;lmammino</sub></td>
-<td align="right"><b>1,634</b></td>
+<td align="right"><b>1,633</b></td>
 <td align="right">359</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
+<td align="right"><b>427</b></td>
+<td align="right">57</td>
+<td><sub>Dublin, Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/rougeth"><img src="https://avatars.githubusercontent.com/u/431892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rougeth"><b>Marco Rougeth</b></a><br><sub>&#64;rougeth</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">62</td>
 <td><sub>Dublin</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
-<td align="right"><b>423</b></td>
-<td align="right">57</td>
-<td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -528,17 +528,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/timmyomahony"><img src="https://avatars.githubusercontent.com/u/615149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timmyomahony"><b>Timmy O&#39;Mahony</b></a><br><sub>&#64;timmyomahony</sub></td>
+<td align="right"><b>402</b></td>
+<td align="right">40</td>
+<td><sub>Dublin, Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/0xnobody"><img src="https://avatars.githubusercontent.com/u/12972841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xnobody"><b>Adam Niezabitowski</b></a><br><sub>&#64;0xnobody</sub></td>
 <td align="right"><b>402</b></td>
 <td align="right">23</td>
 <td><sub>Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/timmyomahony"><img src="https://avatars.githubusercontent.com/u/615149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timmyomahony"><b>Timmy O&#39;Mahony</b></a><br><sub>&#64;timmyomahony</sub></td>
-<td align="right"><b>401</b></td>
-<td align="right">40</td>
-<td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -870,7 +870,7 @@
 | 236 | [Niall Maher](https://github.com/NiallJoeMaher) <sub>&#64;NiallJoeMaher</sub> | **152** | 64 | <sub>Dublin, Ireland</sub> |
 | 237 | [Sergii Ivashchenko](https://github.com/sivaschenko) <sub>&#64;sivaschenko</sub> | **152** | 43 | <sub>Dublin</sub> |
 | 238 | [Cássio Molin](https://github.com/cassiomolin) <sub>&#64;cassiomolin</sub> | **152** | 14 | <sub>Dublin, Ireland</sub> |
-| 239 | [Chris Hokamp](https://github.com/chrishokamp) <sub>&#64;chrishokamp</sub> | **151** | 82 | <sub>Dublin, Ireland</sub> |
+| 239 | [Chris Hokamp](https://github.com/chrishokamp) <sub>&#64;chrishokamp</sub> | **150** | 82 | <sub>Dublin, Ireland</sub> |
 | 240 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **149** | 160 | <sub>Dublin, Ireland</sub> |
 | 241 | [Massimiliano Pronesti](https://github.com/mspronesti) <sub>&#64;mspronesti</sub> | **149** | 42 | <sub>Dublin, Ireland</sub> |
 | 242 | [Oguzhan](https://github.com/oguzhane) <sub>&#64;oguzhane</sub> | **148** | 77 | <sub>Dublin</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,271 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,290 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

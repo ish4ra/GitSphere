@@ -683,6 +683,15 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/iMusynx"><img src="https://avatars.githubusercontent.com/u/40123877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iMusynx"><b>Mu</b></a><br><sub>&#64;iMusynx · 4 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">3</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/DaRealDanube"><img src="https://avatars.githubusercontent.com/u/241244708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaRealDanube"><b>Danube Mappings</b></a><br><sub>&#64;DaRealDanube · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">18</td>
@@ -691,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/DPRKCERT"><img src="https://avatars.githubusercontent.com/u/86535093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DPRKCERT"><b>Democratic People&#39;s Republic of Korea Computer Emergency Response Team</b></a><br><sub>&#64;DPRKCERT · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">16</td>
@@ -700,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/useRnotfound1222"><img src="https://avatars.githubusercontent.com/u/214900831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/useRnotfound1222"><b>BroodjeFufu</b></a><br><sub>&#64;useRnotfound1222 · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">16</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/gaga-rgb"><img src="https://avatars.githubusercontent.com/u/283162253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaga-rgb"><b>gaga-rgb</b></a><br><sub>&#64;gaga-rgb · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">12</td>
@@ -718,22 +727,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/SleekZ"><img src="https://avatars.githubusercontent.com/u/40346672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SleekZ"><b>SleekZ</b></a><br><sub>&#64;SleekZ · 31 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/iMusynx"><img src="https://avatars.githubusercontent.com/u/40123877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iMusynx"><b>Mu</b></a><br><sub>&#64;iMusynx · 4 followers</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">2</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1085,7 +1085,7 @@
 | 🥇 | [Insert text here](https://github.com/YourLocalAndroidNerd) <sub>&#64;YourLocalAndroidNerd</sub> | **15** | #67 |
 | 🥈 | [BlurryRect](https://github.com/blurryrect) <sub>&#64;blurryrect</sub> | **9** | #23 |
 | 🥉 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #55 |
-| 4 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **7** | #79 |
+| 4 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **7** | #74 |
 | 5 | [Ewing](https://github.com/EwingYangs) <sub>&#64;EwingYangs</sub> | **6** | #29 |
 | 6 | [Lurben Flurbenstein](https://github.com/mdlsvensson) <sub>&#64;mdlsvensson</sub> | **4** | #1 |
 | 7 | [1zumiSagiri](https://github.com/1zumiSagiri) <sub>&#64;1zumiSagiri</sub> | **4** | #35 |
@@ -1102,7 +1102,7 @@
 - **Measured:** 565 of 565 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 100 of 130 in round 1.
+- **Location discovery:** term 103 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

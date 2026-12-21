@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/tiagorspires"><img src="https://avatars.githubusercontent.com/u/65879894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagorspires"><b>Tiago Pires</b></a><br><sub>&#64;tiagorspires</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>

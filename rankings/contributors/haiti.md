@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>323</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>323</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HT.json">JSON</a>
 
 </div>
 
@@ -940,25 +940,25 @@
 | 104 | [Kouzen](https://github.com/kouzen-sikse) <sub>&#64;kouzen-sikse</sub> | **28** | 26 | 0 | 0 | 0 |
 | 105 | [Christine Ceant](https://github.com/Christinecdev) <sub>&#64;Christinecdev</sub> | **28** | 24 | 0 | 0 | 0 |
 | 106 | [Abdiel AZEMAR](https://github.com/Jackal-glitch) <sub>&#64;Jackal-glitch</sub> | **27** | 20 | 0 | 0 | 0 |
-| 107 | [Rudmyr François](https://github.com/rudmyrfrancois525-blip) <sub>&#64;rudmyrfrancois525-blip</sub> | **27** | 15 | 0 | 0 | 0 |
-| 108 | [David Kernizan](https://github.com/daknizan) <sub>&#64;daknizan</sub> | **27** | 13 | 0 | 0 | 0 |
-| 109 | [Venslee Schmei Ludovic Merilan](https://github.com/vensleemerilan) <sub>&#64;vensleemerilan</sub> | **26** | 22 | 0 | 0 | 0 |
-| 110 | [Joas Sanon](https://github.com/joassanon) <sub>&#64;joassanon</sub> | **26** | 19 | 3 | 0 | 0 |
+| 107 | [Joas Sanon](https://github.com/joassanon) <sub>&#64;joassanon</sub> | **27** | 19 | 3 | 0 | 0 |
+| 108 | [Rudmyr François](https://github.com/rudmyrfrancois525-blip) <sub>&#64;rudmyrfrancois525-blip</sub> | **27** | 15 | 0 | 0 | 0 |
+| 109 | [David Kernizan](https://github.com/daknizan) <sub>&#64;daknizan</sub> | **27** | 13 | 0 | 0 | 0 |
+| 110 | [Venslee Schmei Ludovic Merilan](https://github.com/vensleemerilan) <sub>&#64;vensleemerilan</sub> | **26** | 22 | 0 | 0 | 0 |
 | 111 | [Stephane Etienne](https://github.com/Stephen707) <sub>&#64;Stephen707</sub> | **24** | 17 | 0 | 0 | 0 |
-| 112 | [Shaddai Myddyne Pierre](https://github.com/shameli2003) <sub>&#64;shameli2003</sub> | **24** | 9 | 2 | 0 | 0 |
-| 113 | [Jacques (Jax) Wainright](https://github.com/acejrafael) <sub>&#64;acejrafael</sub> | **23** | 21 | 1 | 0 | 0 |
-| 114 | [&#64;kervens](https://github.com/kervensorima) <sub>&#64;kervensorima</sub> | **23** | 20 | 2 | 0 | 0 |
-| 115 | [Smide ALEXIS](https://github.com/Smithy-22) <sub>&#64;Smithy-22</sub> | **22** | 22 | 0 | 0 | 0 |
-| 116 | [Virlus Jeanty](https://github.com/vjeanty02) <sub>&#64;vjeanty02</sub> | **22** | 19 | 0 | 0 | 0 |
-| 117 | [Frantzdy DORILUS](https://github.com/frantzdydorilus) <sub>&#64;frantzdydorilus</sub> | **22** | 19 | 0 | 0 | 0 |
-| 118 | [CeloHT](https://github.com/CeloHTTeam) <sub>&#64;CeloHTTeam</sub> | **22** | 18 | 0 | 0 | 0 |
-| 119 | [Roodkenley Terveus](https://github.com/roodterveus-dev) <sub>&#64;roodterveus-dev</sub> | **22** | 16 | 0 | 0 | 0 |
-| 120 | [plagtech](https://github.com/Plag-509-5) <sub>&#64;Plag-509-5</sub> | **22** | 11 | 2 | 0 | 0 |
-| 121 | [Clivens Renevil](https://github.com/clivensrenevil-cell) <sub>&#64;clivensrenevil-cell</sub> | **21** | 14 | 2 | 0 | 0 |
-| 122 | [JW Apple Store](https://github.com/JW-250-Cell) <sub>&#64;JW-250-Cell</sub> | **20** | 18 | 0 | 0 | 0 |
-| 123 | [TchenleySD06](https://github.com/TchenleySD06) <sub>&#64;TchenleySD06</sub> | **20** | 17 | 0 | 0 | 0 |
-| 124 | [MPKenley](https://github.com/MPKenley) <sub>&#64;MPKenley</sub> | **19** | 16 | 0 | 0 | 0 |
-| 125 | [Ilmo Emmanuel](https://github.com/ilmoemmanuel) <sub>&#64;ilmoemmanuel</sub> | **19** | 13 | 0 | 0 | 0 |
+| 112 | [Ilmo Emmanuel](https://github.com/ilmoemmanuel) <sub>&#64;ilmoemmanuel</sub> | **24** | 16 | 0 | 0 | 0 |
+| 113 | [Shaddai Myddyne Pierre](https://github.com/shameli2003) <sub>&#64;shameli2003</sub> | **24** | 9 | 2 | 0 | 0 |
+| 114 | [Jacques (Jax) Wainright](https://github.com/acejrafael) <sub>&#64;acejrafael</sub> | **23** | 21 | 1 | 0 | 0 |
+| 115 | [&#64;kervens](https://github.com/kervensorima) <sub>&#64;kervensorima</sub> | **23** | 20 | 2 | 0 | 0 |
+| 116 | [Smide ALEXIS](https://github.com/Smithy-22) <sub>&#64;Smithy-22</sub> | **22** | 22 | 0 | 0 | 0 |
+| 117 | [Virlus Jeanty](https://github.com/vjeanty02) <sub>&#64;vjeanty02</sub> | **22** | 19 | 0 | 0 | 0 |
+| 118 | [Frantzdy DORILUS](https://github.com/frantzdydorilus) <sub>&#64;frantzdydorilus</sub> | **22** | 19 | 0 | 0 | 0 |
+| 119 | [CeloHT](https://github.com/CeloHTTeam) <sub>&#64;CeloHTTeam</sub> | **22** | 18 | 0 | 0 | 0 |
+| 120 | [Roodkenley Terveus](https://github.com/roodterveus-dev) <sub>&#64;roodterveus-dev</sub> | **22** | 16 | 0 | 0 | 0 |
+| 121 | [plagtech](https://github.com/Plag-509-5) <sub>&#64;Plag-509-5</sub> | **22** | 11 | 2 | 0 | 0 |
+| 122 | [Clivens Renevil](https://github.com/clivensrenevil-cell) <sub>&#64;clivensrenevil-cell</sub> | **21** | 14 | 2 | 0 | 0 |
+| 123 | [JW Apple Store](https://github.com/JW-250-Cell) <sub>&#64;JW-250-Cell</sub> | **20** | 18 | 0 | 0 | 0 |
+| 124 | [TchenleySD06](https://github.com/TchenleySD06) <sub>&#64;TchenleySD06</sub> | **20** | 17 | 0 | 0 | 0 |
+| 125 | [MPKenley](https://github.com/MPKenley) <sub>&#64;MPKenley</sub> | **19** | 16 | 0 | 0 | 0 |
 | 126 | [Dwency Dorsen&#39;N RENÉ](https://github.com/Dwency) <sub>&#64;Dwency</sub> | **18** | 17 | 0 | 0 | 0 |
 | 127 | [Dorelien Ernsley](https://github.com/Nei-D1) <sub>&#64;Nei-D1</sub> | **18** | 17 | 0 | 0 | 0 |
 | 128 | [Theo Shadley Valembrun](https://github.com/Theo-Valembrun) <sub>&#64;Theo-Valembrun</sub> | **18** | 12 | 1 | 0 | 0 |

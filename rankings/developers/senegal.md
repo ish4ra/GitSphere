@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 589</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 593</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -777,10 +777,10 @@
 | 143 | [THackSRT](https://github.com/THackSRT) <sub>&#64;THackSRT</sub> | **32** | 86 | <sub>Senegal</sub> |
 | 144 | [Mouhamed El Malick Hanne](https://github.com/mouhamedhanne) <sub>&#64;mouhamedhanne</sub> | **32** | 63 | <sub>Dakar</sub> |
 | 145 | [Mouhamadou Moustapha SISSOKHO](https://github.com/sissokho) <sub>&#64;sissokho</sub> | **32** | 52 | <sub>Thies, Senegal</sub> |
-| 146 | [lU](https://github.com/lucien-loua) <sub>&#64;lucien-loua</sub> | **32** | 15 | <sub>Dakar, Senegal</sub> |
-| 147 | [Ousmane BA](https://github.com/Ousmane-ba) <sub>&#64;Ousmane-ba</sub> | **32** | 11 | <sub>Dakar, Senegal</sub> |
-| 148 | [Abdou TOP](https://github.com/abdotop) <sub>&#64;abdotop</sub> | **31** | 22 | <sub>Senegal</sub> |
-| 149 | [Emmanuel Ebeh](https://github.com/manuelebeh) <sub>&#64;manuelebeh</sub> | **31** | 21 | <sub>Dakar, Sénégal</sub> |
+| 146 | [Emmanuel Ebeh](https://github.com/manuelebeh) <sub>&#64;manuelebeh</sub> | **32** | 21 | <sub>Dakar, Sénégal</sub> |
+| 147 | [lU](https://github.com/lucien-loua) <sub>&#64;lucien-loua</sub> | **32** | 15 | <sub>Dakar, Senegal</sub> |
+| 148 | [Ousmane BA](https://github.com/Ousmane-ba) <sub>&#64;Ousmane-ba</sub> | **32** | 11 | <sub>Dakar, Senegal</sub> |
+| 149 | [Abdou TOP](https://github.com/abdotop) <sub>&#64;abdotop</sub> | **31** | 22 | <sub>Senegal</sub> |
 | 150 | [MamDrame](https://github.com/MamDrame) <sub>&#64;MamDrame</sub> | **31** | 11 | <sub>Dakar, Sénégal</sub> |
 | 151 | [Aboubakrine DIALLO](https://github.com/AbubakrSaadiq) <sub>&#64;AbubakrSaadiq</sub> | **31** | 2 | <sub>Cité keur gorgui Dakar Sénégal</sub> |
 | 152 | [Moussa Ndour DSI at INTech Group](https://github.com/touskar) <sub>&#64;touskar</sub> | **30** | 72 | <sub>Dakar</sub> |
@@ -791,10 +791,10 @@
 | 157 | [Mohamed Camara GUEYE](https://github.com/katakeynii) <sub>&#64;katakeynii</sub> | **29** | 142 | <sub>Dakar, Senegal</sub> |
 | 158 | [Muhirwa Salomon](https://github.com/Muhirwakyeyune) <sub>&#64;Muhirwakyeyune</sub> | **29** | 50 | <sub>Senegal</sub> |
 | 159 | [Joe Pierre](https://github.com/joe-pierre) <sub>&#64;joe-pierre</sub> | **29** | 45 | <sub>Senegal</sub> |
-| 160 | [0xDar&#95;rius](https://github.com/Dar-rius) <sub>&#64;Dar-rius</sub> | **29** | 34 | <sub>Senegal. Dakar</sub> |
-| 161 | [Ndjebayi Damaris Stephanie](https://github.com/ndams55) <sub>&#64;ndams55</sub> | **29** | 28 | <sub>Mbour, Senegal</sub> |
-| 162 | [Moustapha Dieye](https://github.com/Dieye-code) <sub>&#64;Dieye-code</sub> | **29** | 27 | <sub>HLM Grand Médine, Dakar, Sénégal</sub> |
-| 163 | [Mbaye Jacques Diop](https://github.com/MJdiop) <sub>&#64;MJdiop</sub> | **28** | 46 | <sub>Dakar SN</sub> |
+| 160 | [Ndjebayi Damaris Stephanie](https://github.com/ndams55) <sub>&#64;ndams55</sub> | **29** | 28 | <sub>Mbour, Senegal</sub> |
+| 161 | [Moustapha Dieye](https://github.com/Dieye-code) <sub>&#64;Dieye-code</sub> | **29** | 27 | <sub>HLM Grand Médine, Dakar, Sénégal</sub> |
+| 162 | [Mbaye Jacques Diop](https://github.com/MJdiop) <sub>&#64;MJdiop</sub> | **28** | 46 | <sub>Dakar SN</sub> |
+| 163 | [0xDar&#95;rius](https://github.com/Dar-rius) <sub>&#64;Dar-rius</sub> | **28** | 34 | <sub>Senegal. Dakar</sub> |
 | 164 | [Fatou Fall Ndiaye](https://github.com/faatound) <sub>&#64;faatound</sub> | **28** | 26 | <sub>Dakar</sub> |
 | 165 | [Djiby Seck](https://github.com/DjibySec4) <sub>&#64;DjibySec4</sub> | **28** | 6 | <sub>Dakar</sub> |
 | 166 | [Souleymane DIALLO](https://github.com/sdley) <sub>&#64;sdley</sub> | **27** | 91 | <sub>Dakar, Senegal</sub> |

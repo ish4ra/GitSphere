@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 500</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/altinthaqi"><img src="https://avatars.githubusercontent.com/u/63049327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altinthaqi"><b>Altin Thaci</b></a><br><sub>&#64;altinthaqi</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">18</td>
-<td><sub>Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/GzimAsani"><img src="https://avatars.githubusercontent.com/u/62705947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GzimAsani"><b>Gzim Asani</b></a><br><sub>&#64;GzimAsani</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">79</td>
 <td><sub>Pristina, Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/altinthaqi"><img src="https://avatars.githubusercontent.com/u/63049327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altinthaqi"><b>Altin Thaci</b></a><br><sub>&#64;altinthaqi</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">18</td>
+<td><sub>Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

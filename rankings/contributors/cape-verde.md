@@ -522,8 +522,8 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/tiagorspires"><img src="https://avatars.githubusercontent.com/u/65879894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagorspires"><b>Tiago Pires</b></a><br><sub>&#64;tiagorspires · 11 followers</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">35</td>
+<td align="right"><b>61</b></td>
+<td align="right">36</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">8</td>

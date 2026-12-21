@@ -811,7 +811,7 @@
 | 177 | [blurhyun](https://github.com/blurhyun) <sub>&#64;blurhyun</sub> | **3** | 41 | <sub>Laos</sub> |
 | 178 | [Kicks Me](https://github.com/Kicks-Me) <sub>&#64;Kicks-Me</sub> | **3** | 38 | <sub>Laos</sub> |
 | 179 | [Korivsed YOTSAIY](https://github.com/korvised) <sub>&#64;korvised</sub> | **3** | 33 | <sub>Vientiane, LAOS</sub> |
-| 180 | [Maxon Torres](https://github.com/maxontorres) <sub>&#64;maxontorres</sub> | **3** | 30 | <sub>Vientiane, Laos</sub> |
+| 180 | [Maxon Torres](https://github.com/maxontorres) <sub>&#64;maxontorres</sub> | **3** | 31 | <sub>Vientiane, Laos</sub> |
 | 181 | [Phounn](https://github.com/Phounn) <sub>&#64;Phounn</sub> | **3** | 30 | <sub>Laos</sub> |
 | 182 | [chansoukitv](https://github.com/chansoukitv) <sub>&#64;chansoukitv</sub> | **3** | 25 | <sub>laos</sub> |
 | 183 | [khamtay kongmanh](https://github.com/KT246) <sub>&#64;KT246</sub> | **3** | 25 | <sub>Vientiane, Laos</sub> |
@@ -879,7 +879,7 @@
 | 245 | [Khamteun](https://github.com/Teuntodev) <sub>&#64;Teuntodev</sub> | **3** | 0 | <sub>laos</sub> |
 | 246 | [xone](https://github.com/xone-sps) <sub>&#64;xone-sps</sub> | **2** | 46 | <sub>Vientiane</sub> |
 | 247 | [Lenglee Vaja](https://github.com/Lenglee-vaja) <sub>&#64;Lenglee-vaja</sub> | **2** | 42 | <sub>Vientiane, Laos</sub> |
-| 248 | [SULIXAY VILAIPHONE (罗意)](https://github.com/luoyi-321) <sub>&#64;luoyi-321</sub> | **2** | 29 | <sub>Vientian Laos</sub> |
+| 248 | [SULIXAY VILAIPHONE (罗意)](https://github.com/luoyi-321) <sub>&#64;luoyi-321</sub> | **2** | 30 | <sub>Vientian Laos</sub> |
 | 249 | [longyang](https://github.com/mrlongyang) <sub>&#64;mrlongyang</sub> | **2** | 26 | <sub>laos</sub> |
 | 250 | [Phoutsathone LASEE](https://github.com/phout-pp) <sub>&#64;phout-pp</sub> | **2** | 22 | <sub>Vientiane, LAO</sub> |
 
@@ -1374,7 +1374,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 695 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 97 of 112 in round 1.
+- **Location discovery:** term 100 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 543</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 549</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prp-e"><b>Muhammadreza Haghiri</b></a><br><sub>&#64;prp-e</sub></td>
 <td align="right"><b>398</b></td>
-<td align="right">347</td>
+<td align="right">348</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
@@ -437,52 +437,52 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/ozyern"><img src="https://avatars.githubusercontent.com/u/239429285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozyern"><b>Aditya Jha</b></a><br><sub>&#64;ozyern</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">0</td>
+<td><sub>Ghar</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/orthodoc"><img src="https://avatars.githubusercontent.com/u/302414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orthodoc"><b>Biswajit Dutta Baruah</b></a><br><sub>&#64;orthodoc</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">73</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/ghulamostafa"><img src="https://avatars.githubusercontent.com/u/3088262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghulamostafa"><b>Ghulam Mustafa</b></a><br><sub>&#64;ghulamostafa</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">35</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/bixcl"><img src="https://avatars.githubusercontent.com/u/79052125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bixcl"><b>Ali</b></a><br><sub>&#64;bixcl</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">26</td>
 <td><sub>oman</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/mohdrasbi"><img src="https://avatars.githubusercontent.com/u/24537202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohdrasbi"><b>Mohamed Al-Rasbi</b></a><br><sub>&#64;mohdrasbi</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">20</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/AlWadhahi"><img src="https://avatars.githubusercontent.com/u/42168393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlWadhahi"><b>Firas</b></a><br><sub>&#64;AlWadhahi</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">5</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/HaithamLeo"><img src="https://avatars.githubusercontent.com/u/73870784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaithamLeo"><b>Haitham AL Khamiasi</b></a><br><sub>&#64;HaithamLeo</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">8</td>
 <td><sub>Oman</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/ozyern"><img src="https://avatars.githubusercontent.com/u/239429285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozyern"><b>Aditya Jha</b></a><br><sub>&#64;ozyern</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">0</td>
-<td><sub>Ghar</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>

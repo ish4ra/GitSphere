@@ -762,8 +762,8 @@
 | 128 | [Isaac Fountain](https://github.com/isaacfountain242) <sub>&#64;isaacfountain242</sub> | **2** | 10 | <sub>Bahamas</sub> |
 | 129 | [Corey Mckenzie](https://github.com/CoreyMckenzie) <sub>&#64;CoreyMckenzie</sub> | **2** | 9 | <sub>Nassau, The Bahamas</sub> |
 | 130 | [Emmanuel Alcime](https://github.com/EmmanuelAlcime) <sub>&#64;EmmanuelAlcime</sub> | **2** | 9 | <sub>Nassau, The Bahamas</sub> |
-| 131 | [Rico](https://github.com/whereIsRico) <sub>&#64;whereIsRico</sub> | **2** | 8 | <sub>The Bahamas, New Providence</sub> |
-| 132 | [Brandon Morrison](https://github.com/bmo242) <sub>&#64;bmo242</sub> | **2** | 7 | <sub>Nassau, Bahamas</sub> |
+| 131 | [Brandon Morrison](https://github.com/bmo242) <sub>&#64;bmo242</sub> | **2** | 8 | <sub>Nassau, Bahamas</sub> |
+| 132 | [Rico](https://github.com/whereIsRico) <sub>&#64;whereIsRico</sub> | **2** | 8 | <sub>The Bahamas, New Providence</sub> |
 | 133 | [von](https://github.com/davonrolle) <sub>&#64;davonrolle</sub> | **2** | 6 | <sub>Bahamas</sub> |
 | 134 | [KSSOMSMIL3S](https://github.com/KSSOMSMIL3S) <sub>&#64;KSSOMSMIL3S</sub> | **2** | 6 | <sub>The Bahamas</sub> |
 | 135 | [Caynetic](https://github.com/caynetic) <sub>&#64;caynetic</sub> | **2** | 5 | <sub>Nassau, Bahamas</sub> |
