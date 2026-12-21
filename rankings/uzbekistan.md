@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/sozo"><b>professorDeveloper/sozo</b></a><br><sub>Sozo focuses on a cinematic mobile experience: fast browsing, clean visuals, smooth playback, and a layout that feels m…</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">16</td>
 <td>Dart</td>
 </tr>
@@ -748,7 +748,7 @@
 | Vue | 2 | ▋ | 529 | #17 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
 | FreeBASIC | 2 | ▋ | 318 | #32 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Jupyter Notebook | 2 | ▋ | 244 | #47 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
-| Dart | 2 | ▋ | 213 | #59 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
+| Dart | 2 | ▋ | 214 | #59 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | HTML | 2 | ▋ | 201 | #62 <a href="https://github.com/aislam23/links">aislam23/links</a> |
 | C# | 2 | ▋ | 155 | #92 <a href="https://github.com/AntonovAnton/math.evaluation">AntonovAnton/math.evaluation</a> |
 | Ruby | 1 | ▎ | 287 | #27 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |

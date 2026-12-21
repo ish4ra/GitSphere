@@ -5,7 +5,7 @@
 "country": {"code":"MT","name":"Malta","slug":"malta"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":69,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":36,"terms":104,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":69,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":39,"terms":104,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzMjQ4NDM4MQ==","name":"free-for-dev","nameWithOwner":"ripienaar/free-for-dev","url":"https://github.com/ripienaar/free-for-dev","description":"A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev","stars":145926,"forks":15881,"primaryLanguage":"HTML","license":null,"createdAt":"2015-03-18T21:06:26Z","pushedAt":"2026-12-18T20:02:07Z","archived":false,"owner":{"login":"ripienaar","name":"R.I.Pienaar","type":"User","url":"https://github.com/ripienaar","location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk1MTUyNzE4","name":"mutant","nameWithOwner":"mbj/mutant","url":"https://github.com/mbj/mutant","description":"Mutation testing for Ruby. AI writes your code. AI writes your tests. But who tests the tests?","stars":2221,"forks":161,"primaryLanguage":"Ruby","license":{"spdxId":"NOASSERTION"},"createdAt":"2012-07-23T14:18:46Z","pushedAt":"2026-12-16T22:16:34Z","archived":false,"owner":{"login":"mbj","name":"Markus Schirp","type":"User","url":"https://github.com/mbj","location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzOTk3NDU5ODg=","name":"cluster","nameWithOwner":"dfroberg/cluster","url":"https://github.com/dfroberg/cluster","description":"Lab Cluster - Kubernetes (k3s) cluster managed by GitOps (Flux). Built on Proxmox using Terraform amd Ansible.","stars":69,"forks":13,"primaryLanguage":"HCL","license":{"spdxId":"Unlicense"},"createdAt":"2021-08-25T08:30:21Z","pushedAt":"2026-12-18T03:30:30Z","archived":false,"owner":{"login":"dfroberg","name":"Danny Froberg","type":"User","url":"https://github.com/dfroberg","location":"Gozo, Malta","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMDE4NzI1NA==","name":"language-tags","nameWithOwner":"mattcg/language-tags","url":"https://github.com/mattcg/language-tags","description":"A Swiss Army knife for language tags.","stars":69,"forks":11,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2013-05-21T03:38:24Z","pushedAt":"2025-07-07T13:41:45Z","archived":false,"owner":{"login":"mattcg","name":"Matthew Caruana Galizia","type":"User","url":"https://github.com/mattcg","location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "756f5440cd8eb76b",
-"updatedAt": "2026-12-21T00:11:45.231Z",
+"contentHash": "e133a51912f38c09",
+"updatedAt": "2026-12-21T00:56:08.790Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-21T00:11:45.231Z"
+"generatedAt": "2026-12-21T00:56:08.790Z"
 }

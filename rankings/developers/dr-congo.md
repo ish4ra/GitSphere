@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 601</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
 
 </div>
 
@@ -804,7 +804,7 @@
 | 170 | [&#95;tegrakmd](https://github.com/tegrakmd) <sub>&#64;tegrakmd</sub> | **15** | 34 | <sub>DRC 🇨🇩</sub> |
 | 171 | [Rebecca Tshikadile](https://github.com/beckyo6) <sub>&#64;beckyo6</sub> | **15** | 10 | <sub>DRC</sub> |
 | 172 | [Bienv VASIMA](https://github.com/bienv-007) <sub>&#64;bienv-007</sub> | **15** | 8 | <sub>Butembo, DRC</sub> |
-| 173 | [felicien mukamba](https://github.com/felicienmukamba) <sub>&#64;felicienmukamba</sub> | **14** | 117 | <sub>bukavu</sub> |
+| 173 | [felicien mukamba](https://github.com/felicienmukamba) <sub>&#64;felicienmukamba</sub> | **14** | 118 | <sub>bukavu</sub> |
 | 174 | [Ben Kanku Barthélemy](https://github.com/VirgoCoachman) <sub>&#64;VirgoCoachman</sub> | **14** | 68 | <sub>Lubumbashi, Haut-Katanga, DRC</sub> |
 | 175 | [docre](https://github.com/docre170) <sub>&#64;docre170</sub> | **14** | 39 | <sub>kinshasa/RDC</sub> |
 | 176 | [Exousia KASEKA](https://github.com/duc243) <sub>&#64;duc243</sub> | **14** | 39 | <sub>Kinshasa - DRC</sub> |

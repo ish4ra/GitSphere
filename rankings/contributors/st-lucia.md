@@ -35,18 +35,18 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/Euchie23"><img src="https://avatars.githubusercontent.com/u/113702536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Euchie23"><b>Euchie Jn Pierre</b></a><br><sub>&#64;Euchie23 · 0 followers</sub></td>
-<td align="right"><b>1,125</b></td>
-<td align="right">1,123</td>
+<td><a href="https://github.com/jamalss"><img src="https://avatars.githubusercontent.com/u/24252609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamalss"><b>Jamal Samuel</b></a><br><sub>&#64;jamalss · 1 followers</sub></td>
+<td align="right"><b>1,143</b></td>
+<td align="right">1,126</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/jamalss"><img src="https://avatars.githubusercontent.com/u/24252609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamalss"><b>Jamal Samuel</b></a><br><sub>&#64;jamalss · 1 followers</sub></td>
-<td align="right"><b>1,121</b></td>
-<td align="right">1,104</td>
+<td><a href="https://github.com/Euchie23"><img src="https://avatars.githubusercontent.com/u/113702536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Euchie23"><b>Euchie Jn Pierre</b></a><br><sub>&#64;Euchie23 · 0 followers</sub></td>
+<td align="right"><b>1,125</b></td>
+<td align="right">1,123</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

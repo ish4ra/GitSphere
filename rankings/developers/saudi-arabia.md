@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 536</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 544</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/Abobkeryousif"><img src="https://avatars.githubusercontent.com/u/102430706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abobkeryousif"><b>Abobker Yousif</b></a><br><sub>&#64;Abobkeryousif</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">33</td>
+<td><sub>Riyadh</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/mohammad2012191"><img src="https://avatars.githubusercontent.com/u/31598094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammad2012191"><b>Mohamed Eltahir</b></a><br><sub>&#64;mohammad2012191</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">12</td>
 <td><sub>Saudi Arabia</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/Abobkeryousif"><img src="https://avatars.githubusercontent.com/u/102430706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abobkeryousif"><b>Abobker Yousif</b></a><br><sub>&#64;Abobkeryousif</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">33</td>
-<td><sub>Riyadh</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/Ali-Hassan-Ali"><img src="https://avatars.githubusercontent.com/u/69222334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-Hassan-Ali"><b>Ali Hassan Ali</b></a><br><sub>&#64;Ali-Hassan-Ali</sub></td>
-<td align="right"><b>135</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">59</td>
 <td><sub>Riyadh, Kingdom of Saudi Arabia</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,044 attributed developers are tracked; the cutoff is 14 followers.
+- Organizations are excluded. 2,076 attributed developers are tracked; the cutoff is 14 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

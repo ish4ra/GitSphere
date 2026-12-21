@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 514</sub> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 518</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>514</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>518</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BF.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–514
+### Ranks 101–518
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1156,214 +1156,218 @@
 | 312 | [SAWADOGO](https://github.com/SAWADOGOE) <sub>&#64;SAWADOGOE</sub> | **11** | 9 | 0 | 0 | 0 |
 | 313 | [Fidèle Coulibaly](https://github.com/fidelecoulibaly022-fzl) <sub>&#64;fidelecoulibaly022-fzl</sub> | **11** | 9 | 0 | 0 | 0 |
 | 314 | [Chris Francis KOMPAORE](https://github.com/FrancisKOMPAORE) <sub>&#64;FrancisKOMPAORE</sub> | **11** | 9 | 0 | 0 | 0 |
-| 315 | [Edan Zoung](https://github.com/edanzoung) <sub>&#64;edanzoung</sub> | **11** | 8 | 0 | 0 | 0 |
-| 316 | [Ibrahim Ouedraogo](https://github.com/IbrahimOued) <sub>&#64;IbrahimOued</sub> | **11** | 8 | 0 | 0 | 0 |
-| 317 | [Gael Cheriff Conseiga](https://github.com/cheriff-art-code) <sub>&#64;cheriff-art-code</sub> | **11** | 8 | 0 | 0 | 0 |
-| 318 | [Rodrigue](https://github.com/rodriguemidbel) <sub>&#64;rodriguemidbel</sub> | **11** | 8 | 0 | 0 | 0 |
-| 319 | [ilboudocr](https://github.com/ilboudocr) <sub>&#64;ilboudocr</sub> | **11** | 8 | 0 | 0 | 0 |
-| 320 | [Pilabre Juvenal](https://github.com/JuveGeek) <sub>&#64;JuveGeek</sub> | **11** | 7 | 1 | 0 | 0 |
-| 321 | [Banissi Basile](https://github.com/Basilebanissi) <sub>&#64;Basilebanissi</sub> | **11** | 7 | 1 | 0 | 0 |
-| 322 | [Jean-Francois Zouba](https://github.com/Shazam72) <sub>&#64;Shazam72</sub> | **11** | 7 | 0 | 1 | 0 |
-| 323 | [Hyacinte Ouédraogo](https://github.com/hyacinte-dev) <sub>&#64;hyacinte-dev</sub> | **11** | 7 | 0 | 0 | 0 |
-| 324 | [Hien Yirmaalo Vctorien Marie](https://github.com/georgirs57-star) <sub>&#64;georgirs57-star</sub> | **11** | 6 | 0 | 0 | 0 |
-| 325 | [ZOUNGRANA Elkana Wendpanga](https://github.com/zelkanawendpanga-hash) <sub>&#64;zelkanawendpanga-hash</sub> | **11** | 6 | 0 | 0 | 0 |
-| 326 | [Khalil Bechir Kotoko OUATTARA](https://github.com/kb-ouattara) <sub>&#64;kb-ouattara</sub> | **11** | 5 | 1 | 0 | 2 |
-| 327 | [Ouedraogo inoussa](https://github.com/ouedraogoin22) <sub>&#64;ouedraogoin22</sub> | **11** | 4 | 0 | 0 | 4 |
-| 328 | [BAZIE Balele Bienvenue](https://github.com/Balelee) <sub>&#64;Balelee</sub> | **10** | 10 | 0 | 0 | 0 |
-| 329 | [DABONE](https://github.com/EricDabone) <sub>&#64;EricDabone</sub> | **10** | 8 | 0 | 0 | 0 |
-| 330 | [Rayangnewinde Aristide OUEDRAOGO](https://github.com/OUEDRAOGOAristide) <sub>&#64;OUEDRAOGOAristide</sub> | **10** | 7 | 0 | 0 | 0 |
-| 331 | [Adamou NIKIEMA](https://github.com/adamounikiema) <sub>&#64;adamounikiema</sub> | **10** | 6 | 0 | 0 | 0 |
-| 332 | [Mouhammad Amine NAPON](https://github.com/Nepturn-ux) <sub>&#64;Nepturn-ux</sub> | **10** | 6 | 0 | 0 | 0 |
-| 333 | [Stéphane HIEMBO](https://github.com/HIEMBO226) <sub>&#64;HIEMBO226</sub> | **10** | 6 | 0 | 0 | 0 |
-| 334 | [INGENIEUR EVRARD TONDE](https://github.com/tondeevrard2023-hub) <sub>&#64;tondeevrard2023-hub</sub> | **10** | 1 | 1 | 1 | 1 |
-| 335 | [Simpore Elie](https://github.com/simporeelie) <sub>&#64;simporeelie</sub> | **9** | 8 | 0 | 0 | 0 |
-| 336 | [Hamadoum Tamboura](https://github.com/hamadoumtambour104-sketch) <sub>&#64;hamadoumtambour104-sketch</sub> | **9** | 7 | 0 | 0 | 0 |
-| 337 | [Amza sawadogo](https://github.com/Sawadogo-amza) <sub>&#64;Sawadogo-amza</sub> | **9** | 7 | 0 | 0 | 0 |
-| 338 | [ZONGO Olivier](https://github.com/Olivier659) <sub>&#64;Olivier659</sub> | **9** | 6 | 0 | 0 | 0 |
-| 339 | [Lawabien Osée Joyce TOE](https://github.com/joycetoe) <sub>&#64;joycetoe</sub> | **9** | 6 | 0 | 0 | 0 |
-| 340 | [Emile Napon](https://github.com/EmileNapon) <sub>&#64;EmileNapon</sub> | **9** | 3 | 0 | 0 | 0 |
-| 341 | [MALO Otis](https://github.com/MALO-Otis) <sub>&#64;MALO-Otis</sub> | **9** | 3 | 1 | 0 | 1 |
-| 342 | [Azaria KABORE](https://github.com/Uzziah1) <sub>&#64;Uzziah1</sub> | **9** | 3 | 0 | 0 | 0 |
-| 343 | [Ferdinand KOURA](https://github.com/ferdinand7-koura) <sub>&#64;ferdinand7-koura</sub> | **8** | 7 | 0 | 0 | 0 |
-| 344 | [izongo52](https://github.com/izongo52) <sub>&#64;izongo52</sub> | **8** | 7 | 0 | 0 | 0 |
-| 345 | [Shariifah](https://github.com/Shariifah) <sub>&#64;Shariifah</sub> | **8** | 7 | 0 | 0 | 0 |
-| 346 | [GASTON BONKOUNGOU](https://github.com/taonsa) <sub>&#64;taonsa</sub> | **8** | 7 | 0 | 0 | 0 |
-| 347 | [Ben&#95;Idriss](https://github.com/Benidriss64) <sub>&#64;Benidriss64</sub> | **8** | 6 | 0 | 0 | 0 |
-| 348 | [Jérémy Nadieba](https://github.com/jeremynadieba38-cloud) <sub>&#64;jeremynadieba38-cloud</sub> | **8** | 6 | 0 | 0 | 0 |
-| 349 | [Amon Moce Rodolphe BAZONGO](https://github.com/amonmoce) <sub>&#64;amonmoce</sub> | **8** | 5 | 0 | 0 | 0 |
-| 350 | [Mohamed Zongo](https://github.com/Mohamed-zongoSA) <sub>&#64;Mohamed-zongoSA</sub> | **8** | 5 | 1 | 0 | 0 |
-| 351 | [Eude](https://github.com/eudedexteur-netizen) <sub>&#64;eudedexteur-netizen</sub> | **8** | 5 | 1 | 0 | 0 |
-| 352 | [Tougma Wifried](https://github.com/daltonnightmare) <sub>&#64;daltonnightmare</sub> | **8** | 4 | 0 | 0 | 1 |
-| 353 | [ILBOUDO SOULEYMANE](https://github.com/JokerAphro17) <sub>&#64;JokerAphro17</sub> | **7** | 6 | 0 | 0 | 0 |
-| 354 | [BALIMA Baga Alita Oceane Audrey](https://github.com/obalima-cell) <sub>&#64;obalima-cell</sub> | **7** | 6 | 0 | 0 | 0 |
-| 355 | [WAONGO Abdoulaye Aziz](https://github.com/waongoaziz) <sub>&#64;waongoaziz</sub> | **7** | 5 | 0 | 0 | 0 |
-| 356 | [Souleymane ZONGO](https://github.com/Souleymane997) <sub>&#64;Souleymane997</sub> | **7** | 5 | 0 | 0 | 0 |
-| 357 | [MOUMOUNI&#95;DEV&#95;BF](https://github.com/moumouni-dev-bf) <sub>&#64;moumouni-dev-bf</sub> | **7** | 5 | 0 | 0 | 0 |
-| 358 | [Sissoko Ali](https://github.com/sissokoali2010-art) <sub>&#64;sissokoali2010-art</sub> | **7** | 5 | 0 | 0 | 0 |
-| 359 | [Jacques DARGA](https://github.com/jacquesdarga) <sub>&#64;jacquesdarga</sub> | **7** | 4 | 0 | 0 | 1 |
-| 360 | [haruna24](https://github.com/haruna24) <sub>&#64;haruna24</sub> | **7** | 4 | 0 | 0 | 2 |
-| 361 | [Koami Crédo](https://github.com/koami-at-k0ntrast) <sub>&#64;koami-at-k0ntrast</sub> | **7** | 4 | 0 | 0 | 0 |
-| 362 | [Philippe Mosse](https://github.com/mossephilippe5-afk) <sub>&#64;mossephilippe5-afk</sub> | **7** | 4 | 0 | 0 | 0 |
-| 363 | [Nana groupe](https://github.com/nanaatif8-art) <sub>&#64;nanaatif8-art</sub> | **7** | 3 | 0 | 0 | 1 |
-| 364 | [Osiris](https://github.com/Osiris-bf1) <sub>&#64;Osiris-bf1</sub> | **7** | 2 | 2 | 2 | 0 |
-| 365 | [Franck William KABORE](https://github.com/Franckywilli) <sub>&#64;Franckywilli</sub> | **7** | 2 | 0 | 0 | 3 |
-| 366 | [Mohamed Wilfrid](https://github.com/Mohamed6225) <sub>&#64;Mohamed6225</sub> | **7** | 1 | 0 | 0 | 0 |
-| 367 | [Serge Innocent](https://github.com/sergeinnocent) <sub>&#64;sergeinnocent</sub> | **7** | 0 | 0 | 0 | 0 |
-| 368 | [Valentin ZONGO](https://github.com/Valentin327) <sub>&#64;Valentin327</sub> | **6** | 6 | 0 | 0 | 0 |
-| 369 | [Estel&#95;Pak](https://github.com/estelp) <sub>&#64;estelp</sub> | **6** | 5 | 0 | 0 | 0 |
-| 370 | [Patricia Bouda](https://github.com/Patricia-Bouda) <sub>&#64;Patricia-Bouda</sub> | **6** | 5 | 0 | 0 | 0 |
-| 371 | [Adalou NIAONE](https://github.com/Agowin-dev) <sub>&#64;Agowin-dev</sub> | **6** | 5 | 0 | 0 | 0 |
-| 372 | [Alex COMPAORE](https://github.com/COMPAORE886) <sub>&#64;COMPAORE886</sub> | **6** | 5 | 0 | 0 | 0 |
-| 373 | [Nemmata SANFO](https://github.com/NemmaDev) <sub>&#64;NemmaDev</sub> | **6** | 4 | 0 | 0 | 0 |
-| 374 | [Noaga Nadieba](https://github.com/noaganadieba94-pixel) <sub>&#64;noaganadieba94-pixel</sub> | **6** | 4 | 0 | 0 | 0 |
-| 375 | [Aboubacar&#95;WAGUE](https://github.com/aboub-ctrl) <sub>&#64;aboub-ctrl</sub> | **6** | 4 | 0 | 0 | 0 |
-| 376 | [Gomkoudougou Franck Rachid KABORE](https://github.com/GFranck-Tech) <sub>&#64;GFranck-Tech</sub> | **6** | 4 | 0 | 0 | 0 |
-| 377 | [Lucas Pierre Kevin DOAMBA](https://github.com/KEV-in-DEV) <sub>&#64;KEV-in-DEV</sub> | **6** | 4 | 0 | 0 | 0 |
-| 378 | [LANKOANDE Y. Mahomed](https://github.com/LankMHD) <sub>&#64;LankMHD</sub> | **6** | 3 | 0 | 0 | 0 |
-| 379 | [SOME Arsène Lévi](https://github.com/lgndKid) <sub>&#64;lgndKid</sub> | **6** | 3 | 0 | 0 | 0 |
-| 380 | [Barry Shop](https://github.com/HAMADOU131) <sub>&#64;HAMADOU131</sub> | **6** | 3 | 0 | 0 | 0 |
-| 381 | [&#64;zidama](https://github.com/szidama) <sub>&#64;szidama</sub> | **6** | 3 | 0 | 0 | 0 |
-| 382 | [Abdoul Wahab DIANDA](https://github.com/diandaabdoulwahab) <sub>&#64;diandaabdoulwahab</sub> | **6** | 3 | 0 | 0 | 0 |
-| 383 | [Ouedraogo](https://github.com/ouedraogofaysal236-blip) <sub>&#64;ouedraogofaysal236-blip</sub> | **6** | 1 | 0 | 0 | 0 |
-| 384 | [IsmaGUIRE](https://github.com/haagrah) <sub>&#64;haagrah</sub> | **5** | 4 | 0 | 0 | 0 |
-| 385 | [Jean Wendepouiré Sawadogo](https://github.com/Jean-wendepouire) <sub>&#64;Jean-wendepouire</sub> | **5** | 4 | 0 | 0 | 0 |
-| 386 | [mario niki](https://github.com/nikiema-marius) <sub>&#64;nikiema-marius</sub> | **5** | 4 | 0 | 0 | 0 |
-| 387 | [Ibrahim Bako](https://github.com/ibrahim-bako) <sub>&#64;ibrahim-bako</sub> | **5** | 4 | 0 | 1 | 0 |
-| 388 | [Oula Emmanuel OUATTARA](https://github.com/OulaOuattara) <sub>&#64;OulaOuattara</sub> | **5** | 4 | 0 | 0 | 0 |
-| 389 | [Alphonse Sawadogo](https://github.com/Alphonse6767) <sub>&#64;Alphonse6767</sub> | **5** | 4 | 0 | 0 | 0 |
-| 390 | [Cottereau Fabienne SAWADOGO](https://github.com/cottereausdg) <sub>&#64;cottereausdg</sub> | **5** | 4 | 0 | 0 | 0 |
-| 391 | [Tiendrebeogo Guetawende Elvis Nathannael](https://github.com/Elvisnathannael226) <sub>&#64;Elvisnathannael226</sub> | **5** | 4 | 0 | 0 | 0 |
-| 392 | [S. CLOVIS](https://github.com/STJC1) <sub>&#64;STJC1</sub> | **5** | 4 | 0 | 0 | 0 |
-| 393 | [KONE Abdoul Kader](https://github.com/kak1219Coder) <sub>&#64;kak1219Coder</sub> | **5** | 3 | 0 | 0 | 0 |
-| 394 | [Nana Jeremie](https://github.com/Nanajeremie) <sub>&#64;Nanajeremie</sub> | **5** | 3 | 1 | 0 | 0 |
-| 395 | [Wendpouiré Franck ZANGRE](https://github.com/zangrefranck03-lgtm) <sub>&#64;zangrefranck03-lgtm</sub> | **5** | 3 | 0 | 0 | 0 |
-| 396 | [Lino99](https://github.com/Alino999) <sub>&#64;Alino999</sub> | **5** | 3 | 0 | 0 | 0 |
-| 397 | [OUATTARA Hamza Badroudînne](https://github.com/Nobody1582) <sub>&#64;Nobody1582</sub> | **5** | 3 | 0 | 0 | 0 |
-| 398 | [salim&#95;billa](https://github.com/salimbilla) <sub>&#64;salimbilla</sub> | **5** | 3 | 0 | 0 | 0 |
-| 399 | [BAGA Joseph](https://github.com/Baga-code) <sub>&#64;Baga-code</sub> | **5** | 3 | 0 | 0 | 0 |
-| 400 | [CodeWithRihana](https://github.com/CodeWithRihana) <sub>&#64;CodeWithRihana</sub> | **5** | 3 | 0 | 0 | 0 |
-| 401 | [thom&#95;kwr](https://github.com/data-is-xauusd) <sub>&#64;data-is-xauusd</sub> | **5** | 3 | 0 | 0 | 0 |
-| 402 | [Fr3shDev](https://github.com/Fr3skezza) <sub>&#64;Fr3skezza</sub> | **5** | 3 | 0 | 0 | 0 |
-| 403 | [ElielSolver](https://github.com/itsthecreator) <sub>&#64;itsthecreator</sub> | **5** | 2 | 0 | 3 | 0 |
-| 404 | [Eliezer Boonsdawende KIERA](https://github.com/eliezerkiera) <sub>&#64;eliezerkiera</sub> | **5** | 2 | 0 | 0 | 0 |
-| 405 | [Adama Traoré](https://github.com/at2553277-lgtm) <sub>&#64;at2553277-lgtm</sub> | **5** | 2 | 0 | 0 | 0 |
-| 406 | [Esaïe Ouedraogo](https://github.com/esaieouedraogo845-cmyk) <sub>&#64;esaieouedraogo845-cmyk</sub> | **5** | 2 | 0 | 0 | 0 |
-| 407 | [MAMADOU KONE COUTURIER - PDG RIVCA SARL](https://github.com/Rivca5) <sub>&#64;Rivca5</sub> | **5** | 2 | 0 | 0 | 0 |
-| 408 | [Issoufkapa05](https://github.com/sboukayo5-sketch) <sub>&#64;sboukayo5-sketch</sub> | **5** | 2 | 0 | 0 | 0 |
-| 409 | [karwara41-blip](https://github.com/karwara41-blip) <sub>&#64;karwara41-blip</sub> | **5** | 1 | 0 | 0 | 1 |
-| 410 | [Tony Darel Zongo](https://github.com/Sword0-Z) <sub>&#64;Sword0-Z</sub> | **5** | 1 | 0 | 0 | 0 |
-| 411 | [YAMEOGO Rasmané](https://github.com/yamrasmane) <sub>&#64;yamrasmane</sub> | **5** | 1 | 0 | 0 | 0 |
-| 412 | [JeanJacques23](https://github.com/Jean-23) <sub>&#64;Jean-23</sub> | **5** | 0 | 0 | 0 | 0 |
-| 413 | [Dyma](https://github.com/Dyma54) <sub>&#64;Dyma54</sub> | **5** | 0 | 0 | 0 | 0 |
-| 414 | [Gerald BARY](https://github.com/geraldbary) <sub>&#64;geraldbary</sub> | **4** | 3 | 0 | 0 | 0 |
-| 415 | [KABORE Pawendtaore Landry](https://github.com/Fiama226) <sub>&#64;Fiama226</sub> | **4** | 3 | 0 | 0 | 0 |
-| 416 | [BATIONO](https://github.com/Abdoul2008) <sub>&#64;Abdoul2008</sub> | **4** | 3 | 0 | 0 | 0 |
-| 417 | [Daakor Guy Kévin SOME](https://github.com/daakor-kevsom) <sub>&#64;daakor-kevsom</sub> | **4** | 3 | 0 | 0 | 0 |
-| 418 | [&#64;KADIOGO](https://github.com/kadleon) <sub>&#64;kadleon</sub> | **4** | 3 | 0 | 0 | 0 |
-| 419 | [kentechfaso](https://github.com/kentechfaso) <sub>&#64;kentechfaso</sub> | **4** | 3 | 0 | 0 | 0 |
-| 420 | [LaurenceSOME](https://github.com/LaurenceSOME) <sub>&#64;LaurenceSOME</sub> | **4** | 3 | 0 | 0 | 0 |
-| 421 | [Cheick Himran El Fadel Moundi](https://github.com/MCHEF98) <sub>&#64;MCHEF98</sub> | **4** | 3 | 0 | 0 | 0 |
-| 422 | [Traore Zakaria](https://github.com/jackitraore1) <sub>&#64;jackitraore1</sub> | **4** | 2 | 0 | 0 | 0 |
-| 423 | [BCESMO international](https://github.com/Bcesmo) <sub>&#64;Bcesmo</sub> | **4** | 2 | 0 | 0 | 0 |
-| 424 | [HY8RID GROUP](https://github.com/HybridYield) <sub>&#64;HybridYield</sub> | **4** | 2 | 0 | 0 | 0 |
-| 425 | [BAKO Payon](https://github.com/kouson-code) <sub>&#64;kouson-code</sub> | **4** | 2 | 0 | 0 | 0 |
-| 426 | [Bance Gnitogna Narcisse](https://github.com/Modre93) <sub>&#64;Modre93</sub> | **4** | 2 | 0 | 0 | 0 |
-| 427 | [Miracle Zidouemba](https://github.com/Miracle-Zidouemba) <sub>&#64;Miracle-Zidouemba</sub> | **4** | 1 | 1 | 0 | 1 |
-| 428 | [ZONGO Elvis](https://github.com/bureau-ing) <sub>&#64;bureau-ing</sub> | **4** | 1 | 1 | 0 | 0 |
-| 429 | [Félixsen](https://github.com/felix966-nwf) <sub>&#64;felix966-nwf</sub> | **4** | 1 | 0 | 0 | 1 |
-| 430 | [Wendlassida](https://github.com/Wendlassida172) <sub>&#64;Wendlassida172</sub> | **4** | 1 | 0 | 0 | 0 |
-| 431 | [André Sékou ZONGO](https://github.com/time-bandite) <sub>&#64;time-bandite</sub> | **4** | 0 | 0 | 0 | 0 |
-| 432 | [Lengam jean bonaventure](https://github.com/rikudosama) <sub>&#64;rikudosama</sub> | **4** | 0 | 0 | 0 | 0 |
-| 433 | [Abdoul Aziz BONKOUNGOU](https://github.com/azizYaaba) <sub>&#64;azizYaaba</sub> | **4** | 0 | 0 | 0 | 0 |
-| 434 | [Kientega](https://github.com/mkient) <sub>&#64;mkient</sub> | **3** | 3 | 0 | 0 | 0 |
-| 435 | [Noutin F. Michodigni](https://github.com/noutin2020) <sub>&#64;noutin2020</sub> | **3** | 3 | 0 | 0 | 0 |
-| 436 | [MANO Yenouhanma](https://github.com/yenouhanma) <sub>&#64;yenouhanma</sub> | **3** | 3 | 0 | 0 | 0 |
-| 437 | [Sheila Kambou](https://github.com/Sheila-Kambou01) <sub>&#64;Sheila-Kambou01</sub> | **3** | 2 | 0 | 0 | 0 |
-| 438 | [Issaka OUEDRAOGO](https://github.com/ISSAKAO) <sub>&#64;ISSAKAO</sub> | **3** | 2 | 1 | 0 | 0 |
-| 439 | [Moctar COMPAORE](https://github.com/MoctarCompaore) <sub>&#64;MoctarCompaore</sub> | **3** | 2 | 0 | 0 | 0 |
-| 440 | [YONLI D. Steve Brendone](https://github.com/Duc-Steve) <sub>&#64;Duc-Steve</sub> | **3** | 2 | 0 | 0 | 0 |
-| 441 | [Halilou Soro](https://github.com/soro06) <sub>&#64;soro06</sub> | **3** | 2 | 0 | 0 | 0 |
-| 442 | [Romaric OUEDRAOGO](https://github.com/RomaFirst) <sub>&#64;RomaFirst</sub> | **3** | 2 | 0 | 0 | 0 |
-| 443 | [Alimatou Héma](https://github.com/ahema-88) <sub>&#64;ahema-88</sub> | **3** | 2 | 0 | 0 | 0 |
-| 444 | [Lessi Lassina COULIBALY](https://github.com/zeroburn32) <sub>&#64;zeroburn32</sub> | **3** | 2 | 0 | 0 | 0 |
-| 445 | [Matrix Foundation](https://github.com/THE-MATRIX-777) <sub>&#64;THE-MATRIX-777</sub> | **3** | 1 | 0 | 0 | 0 |
-| 446 | [Mimbouré Yara](https://github.com/MimboureYara) <sub>&#64;MimboureYara</sub> | **3** | 1 | 0 | 0 | 0 |
-| 447 | [BAMOGO](https://github.com/bamogokevin55-design) <sub>&#64;bamogokevin55-design</sub> | **3** | 1 | 0 | 0 | 0 |
-| 448 | [celestin zongo](https://github.com/zcelestin) <sub>&#64;zcelestin</sub> | **3** | 1 | 2 | 0 | 0 |
-| 449 | [Tongooma Wenceslas Ilboudo](https://github.com/IlboudoWenceslas) <sub>&#64;IlboudoWenceslas</sub> | **3** | 1 | 0 | 0 | 0 |
-| 450 | [Ouoba](https://github.com/prospere96) <sub>&#64;prospere96</sub> | **3** | 1 | 0 | 0 | 0 |
-| 451 | [BATIONO Ulrich Rachid Kevin](https://github.com/ulrich-bationo) <sub>&#64;ulrich-bationo</sub> | **3** | 1 | 0 | 0 | 0 |
-| 452 | [YABO](https://github.com/Yush226) <sub>&#64;Yush226</sub> | **3** | 1 | 2 | 0 | 0 |
-| 453 | [MBOY NWA O&#39; TOWN](https://github.com/artistemboy1-jpg) <sub>&#64;artistemboy1-jpg</sub> | **3** | 1 | 0 | 0 | 0 |
-| 454 | [DIMBAYO SARE](https://github.com/DIMBAYO) <sub>&#64;DIMBAYO</sub> | **3** | 1 | 0 | 0 | 0 |
-| 455 | [evil.&#95;.larry](https://github.com/evillarry-sudo) <sub>&#64;evillarry-sudo</sub> | **3** | 1 | 0 | 0 | 0 |
-| 456 | [FOREST SAWADOGO](https://github.com/forestsawadogo87-dev) <sub>&#64;forestsawadogo87-dev</sub> | **3** | 1 | 0 | 0 | 0 |
-| 457 | [Hadotech](https://github.com/hadotechAI) <sub>&#64;hadotechAI</sub> | **3** | 1 | 0 | 0 | 0 |
-| 458 | [Compaore Adama](https://github.com/innovlamailgoldlamail-png) <sub>&#64;innovlamailgoldlamail-png</sub> | **3** | 1 | 0 | 0 | 0 |
-| 459 | [Issa Ouattara](https://github.com/iscolafia55-ux) <sub>&#64;iscolafia55-ux</sub> | **3** | 1 | 0 | 0 | 0 |
-| 460 | [Birimpo Nasif E. Lankoande](https://github.com/lankbirimpo23) <sub>&#64;lankbirimpo23</sub> | **3** | 1 | 0 | 0 | 0 |
-| 461 | [Sinali Dionou](https://github.com/sinaloid) <sub>&#64;sinaloid</sub> | **3** | 0 | 0 | 0 | 0 |
-| 462 | [SOUGRINOMA SERVAIS SAWADOGO](https://github.com/sougrinoma-sawadogo) <sub>&#64;sougrinoma-sawadogo</sub> | **3** | 0 | 0 | 0 | 0 |
-| 463 | [TOUGMA](https://github.com/TOUGMA) <sub>&#64;TOUGMA</sub> | **3** | 0 | 0 | 0 | 0 |
-| 464 | [Kiswendsida Boris OUEDRAOGO](https://github.com/LangCultureC) <sub>&#64;LangCultureC</sub> | **3** | 0 | 0 | 0 | 0 |
-| 465 | [Salif Tonde](https://github.com/Tonde-salif) <sub>&#64;Tonde-salif</sub> | **3** | 0 | 0 | 0 | 0 |
-| 466 | [Sory Ronald](https://github.com/SoryRonald) <sub>&#64;SoryRonald</sub> | **2** | 2 | 0 | 0 | 0 |
-| 467 | [Moussier Cissé](https://github.com/Moussier24) <sub>&#64;Moussier24</sub> | **2** | 2 | 0 | 0 | 0 |
-| 468 | [Nicolas THIOMBIANO](https://github.com/Nicolas67Tesla) <sub>&#64;Nicolas67Tesla</sub> | **2** | 2 | 0 | 0 | 0 |
-| 469 | [ZEMBA](https://github.com/renezemba) <sub>&#64;renezemba</sub> | **2** | 2 | 0 | 0 | 0 |
-| 470 | [KINI Biè Honoré](https://github.com/honokini) <sub>&#64;honokini</sub> | **2** | 1 | 0 | 0 | 0 |
-| 471 | [zangaflex](https://github.com/zangaflexdev) <sub>&#64;zangaflexdev</sub> | **2** | 1 | 0 | 0 | 0 |
-| 472 | [MoMo](https://github.com/MoMo-Formation) <sub>&#64;MoMo-Formation</sub> | **2** | 1 | 0 | 0 | 0 |
-| 473 | [abdoulkaderkonfe](https://github.com/abdoulkderkonfe) <sub>&#64;abdoulkderkonfe</sub> | **2** | 1 | 0 | 0 | 0 |
-| 474 | [SOUDOH WILLIAM ADMADJI](https://github.com/AzanyahCoder07) <sub>&#64;AzanyahCoder07</sub> | **2** | 1 | 0 | 0 | 0 |
-| 475 | [gbenidriss](https://github.com/gbenidriss) <sub>&#64;gbenidriss</sub> | **2** | 1 | 0 | 0 | 0 |
-| 476 | [WOS](https://github.com/KingWOS) <sub>&#64;KingWOS</sub> | **2** | 1 | 0 | 0 | 0 |
-| 477 | [Dramane SOMBIE](https://github.com/SOMBIE-Dramane) <sub>&#64;SOMBIE-Dramane</sub> | **2** | 1 | 0 | 0 | 0 |
-| 478 | [Sosthene226](https://github.com/sosthene226) <sub>&#64;sosthene226</sub> | **2** | 1 | 0 | 0 | 0 |
-| 479 | [Germain OUEDRAOGO](https://github.com/germainodg) <sub>&#64;germainodg</sub> | **2** | 0 | 0 | 0 | 0 |
-| 480 | [Effren Ouedraogo](https://github.com/Eff4real) <sub>&#64;Eff4real</sub> | **2** | 0 | 0 | 0 | 0 |
-| 481 | [S. Barbara OUEDRAOGO](https://github.com/sombewendin) <sub>&#64;sombewendin</sub> | **2** | 0 | 2 | 0 | 0 |
-| 482 | [BANOGO](https://github.com/tbanogo) <sub>&#64;tbanogo</sub> | **2** | 0 | 0 | 0 | 0 |
-| 483 | [Eloi Bassole](https://github.com/eloibassole) <sub>&#64;eloibassole</sub> | **2** | 0 | 0 | 0 | 0 |
-| 484 | [Gyslain OUEDRAOGO](https://github.com/Mcfree7) <sub>&#64;Mcfree7</sub> | **2** | 0 | 0 | 0 | 0 |
-| 485 | [Clement Kabore](https://github.com/kade9ylnc1hk) <sub>&#64;kade9ylnc1hk</sub> | **2** | 0 | 0 | 0 | 0 |
-| 486 | [Zongo Kevin Dimitri Kuka](https://github.com/kevin2001boss) <sub>&#64;kevin2001boss</sub> | **2** | 0 | 0 | 0 | 0 |
-| 487 | [campusdelia](https://github.com/lecampusdelia-ux) <sub>&#64;lecampusdelia-ux</sub> | **2** | 0 | 0 | 0 | 0 |
-| 488 | [Childeric Kiswendsida Yameogo](https://github.com/Lalabrook) <sub>&#64;Lalabrook</sub> | **1** | 1 | 0 | 0 | 0 |
-| 489 | [tramesglobal](https://github.com/tramesglobal) <sub>&#64;tramesglobal</sub> | **1** | 1 | 0 | 0 | 0 |
-| 490 | [Theophilus&#95;Bosomtwe](https://github.com/theobosomtwe) <sub>&#64;theobosomtwe</sub> | **1** | 0 | 0 | 0 | 0 |
-| 491 | [Nkuna Charles](https://github.com/leaston) <sub>&#64;leaston</sub> | **1** | 0 | 0 | 0 | 0 |
-| 492 | [Imbro](https://github.com/imbro) <sub>&#64;imbro</sub> | **1** | 0 | 0 | 0 | 0 |
-| 493 | [SIDIBE YOUNOUSSA](https://github.com/syounoussa) <sub>&#64;syounoussa</sub> | **1** | 0 | 0 | 0 | 0 |
-| 494 | [Ezéchias-Kouda](https://github.com/Mr-BrainGit) <sub>&#64;Mr-BrainGit</sub> | **1** | 0 | 0 | 0 | 0 |
-| 495 | [Fernand Ouedraogo](https://github.com/ofernand21) <sub>&#64;ofernand21</sub> | **1** | 0 | 0 | 0 | 0 |
-| 496 | [Lank-karim](https://github.com/Lank-karim) <sub>&#64;Lank-karim</sub> | **1** | 0 | 0 | 0 | 0 |
-| 497 | [Ouedraogo John](https://github.com/Pegdwende-Jean) <sub>&#64;Pegdwende-Jean</sub> | **1** | 0 | 0 | 0 | 0 |
-| 498 | [Yacouba Compaoré](https://github.com/yacou-demo) <sub>&#64;yacou-demo</sub> | **1** | 0 | 0 | 0 | 0 |
-| 499 | [DEGBEY C. David](https://github.com/degbeydavid) <sub>&#64;degbeydavid</sub> | **1** | 0 | 0 | 0 | 1 |
-| 500 | [BONZI Philippe S](https://github.com/philippe-darkshad) <sub>&#64;philippe-darkshad</sub> | **1** | 0 | 0 | 0 | 0 |
+| 315 | [Oeufs Faso](https://github.com/oeufclub) <sub>&#64;oeufclub</sub> | **11** | 9 | 0 | 0 | 0 |
+| 316 | [Edan Zoung](https://github.com/edanzoung) <sub>&#64;edanzoung</sub> | **11** | 8 | 0 | 0 | 0 |
+| 317 | [Ibrahim Ouedraogo](https://github.com/IbrahimOued) <sub>&#64;IbrahimOued</sub> | **11** | 8 | 0 | 0 | 0 |
+| 318 | [Gael Cheriff Conseiga](https://github.com/cheriff-art-code) <sub>&#64;cheriff-art-code</sub> | **11** | 8 | 0 | 0 | 0 |
+| 319 | [Rodrigue](https://github.com/rodriguemidbel) <sub>&#64;rodriguemidbel</sub> | **11** | 8 | 0 | 0 | 0 |
+| 320 | [ilboudocr](https://github.com/ilboudocr) <sub>&#64;ilboudocr</sub> | **11** | 8 | 0 | 0 | 0 |
+| 321 | [Pilabre Juvenal](https://github.com/JuveGeek) <sub>&#64;JuveGeek</sub> | **11** | 7 | 1 | 0 | 0 |
+| 322 | [Banissi Basile](https://github.com/Basilebanissi) <sub>&#64;Basilebanissi</sub> | **11** | 7 | 1 | 0 | 0 |
+| 323 | [Jean-Francois Zouba](https://github.com/Shazam72) <sub>&#64;Shazam72</sub> | **11** | 7 | 0 | 1 | 0 |
+| 324 | [Hyacinte Ouédraogo](https://github.com/hyacinte-dev) <sub>&#64;hyacinte-dev</sub> | **11** | 7 | 0 | 0 | 0 |
+| 325 | [Hien Yirmaalo Vctorien Marie](https://github.com/georgirs57-star) <sub>&#64;georgirs57-star</sub> | **11** | 6 | 0 | 0 | 0 |
+| 326 | [ZOUNGRANA Elkana Wendpanga](https://github.com/zelkanawendpanga-hash) <sub>&#64;zelkanawendpanga-hash</sub> | **11** | 6 | 0 | 0 | 0 |
+| 327 | [Khalil Bechir Kotoko OUATTARA](https://github.com/kb-ouattara) <sub>&#64;kb-ouattara</sub> | **11** | 5 | 1 | 0 | 2 |
+| 328 | [Ouedraogo inoussa](https://github.com/ouedraogoin22) <sub>&#64;ouedraogoin22</sub> | **11** | 4 | 0 | 0 | 4 |
+| 329 | [BAZIE Balele Bienvenue](https://github.com/Balelee) <sub>&#64;Balelee</sub> | **10** | 10 | 0 | 0 | 0 |
+| 330 | [DABONE](https://github.com/EricDabone) <sub>&#64;EricDabone</sub> | **10** | 8 | 0 | 0 | 0 |
+| 331 | [Rayangnewinde Aristide OUEDRAOGO](https://github.com/OUEDRAOGOAristide) <sub>&#64;OUEDRAOGOAristide</sub> | **10** | 7 | 0 | 0 | 0 |
+| 332 | [Adamou NIKIEMA](https://github.com/adamounikiema) <sub>&#64;adamounikiema</sub> | **10** | 6 | 0 | 0 | 0 |
+| 333 | [Mouhammad Amine NAPON](https://github.com/Nepturn-ux) <sub>&#64;Nepturn-ux</sub> | **10** | 6 | 0 | 0 | 0 |
+| 334 | [Stéphane HIEMBO](https://github.com/HIEMBO226) <sub>&#64;HIEMBO226</sub> | **10** | 6 | 0 | 0 | 0 |
+| 335 | [INGENIEUR EVRARD TONDE](https://github.com/tondeevrard2023-hub) <sub>&#64;tondeevrard2023-hub</sub> | **10** | 1 | 1 | 1 | 1 |
+| 336 | [Simpore Elie](https://github.com/simporeelie) <sub>&#64;simporeelie</sub> | **9** | 8 | 0 | 0 | 0 |
+| 337 | [Hamadoum Tamboura](https://github.com/hamadoumtambour104-sketch) <sub>&#64;hamadoumtambour104-sketch</sub> | **9** | 7 | 0 | 0 | 0 |
+| 338 | [Amza sawadogo](https://github.com/Sawadogo-amza) <sub>&#64;Sawadogo-amza</sub> | **9** | 7 | 0 | 0 | 0 |
+| 339 | [ZONGO Olivier](https://github.com/Olivier659) <sub>&#64;Olivier659</sub> | **9** | 6 | 0 | 0 | 0 |
+| 340 | [Lawabien Osée Joyce TOE](https://github.com/joycetoe) <sub>&#64;joycetoe</sub> | **9** | 6 | 0 | 0 | 0 |
+| 341 | [Emile Napon](https://github.com/EmileNapon) <sub>&#64;EmileNapon</sub> | **9** | 3 | 0 | 0 | 0 |
+| 342 | [MALO Otis](https://github.com/MALO-Otis) <sub>&#64;MALO-Otis</sub> | **9** | 3 | 1 | 0 | 1 |
+| 343 | [Azaria KABORE](https://github.com/Uzziah1) <sub>&#64;Uzziah1</sub> | **9** | 3 | 0 | 0 | 0 |
+| 344 | [Ferdinand KOURA](https://github.com/ferdinand7-koura) <sub>&#64;ferdinand7-koura</sub> | **8** | 7 | 0 | 0 | 0 |
+| 345 | [izongo52](https://github.com/izongo52) <sub>&#64;izongo52</sub> | **8** | 7 | 0 | 0 | 0 |
+| 346 | [Shariifah](https://github.com/Shariifah) <sub>&#64;Shariifah</sub> | **8** | 7 | 0 | 0 | 0 |
+| 347 | [GASTON BONKOUNGOU](https://github.com/taonsa) <sub>&#64;taonsa</sub> | **8** | 7 | 0 | 0 | 0 |
+| 348 | [Ben&#95;Idriss](https://github.com/Benidriss64) <sub>&#64;Benidriss64</sub> | **8** | 6 | 0 | 0 | 0 |
+| 349 | [Jérémy Nadieba](https://github.com/jeremynadieba38-cloud) <sub>&#64;jeremynadieba38-cloud</sub> | **8** | 6 | 0 | 0 | 0 |
+| 350 | [Amon Moce Rodolphe BAZONGO](https://github.com/amonmoce) <sub>&#64;amonmoce</sub> | **8** | 5 | 0 | 0 | 0 |
+| 351 | [Mohamed Zongo](https://github.com/Mohamed-zongoSA) <sub>&#64;Mohamed-zongoSA</sub> | **8** | 5 | 1 | 0 | 0 |
+| 352 | [Eude](https://github.com/eudedexteur-netizen) <sub>&#64;eudedexteur-netizen</sub> | **8** | 5 | 1 | 0 | 0 |
+| 353 | [Tougma Wifried](https://github.com/daltonnightmare) <sub>&#64;daltonnightmare</sub> | **8** | 4 | 0 | 0 | 1 |
+| 354 | [ILBOUDO SOULEYMANE](https://github.com/JokerAphro17) <sub>&#64;JokerAphro17</sub> | **7** | 6 | 0 | 0 | 0 |
+| 355 | [BALIMA Baga Alita Oceane Audrey](https://github.com/obalima-cell) <sub>&#64;obalima-cell</sub> | **7** | 6 | 0 | 0 | 0 |
+| 356 | [WAONGO Abdoulaye Aziz](https://github.com/waongoaziz) <sub>&#64;waongoaziz</sub> | **7** | 5 | 0 | 0 | 0 |
+| 357 | [Souleymane ZONGO](https://github.com/Souleymane997) <sub>&#64;Souleymane997</sub> | **7** | 5 | 0 | 0 | 0 |
+| 358 | [MOUMOUNI&#95;DEV&#95;BF](https://github.com/moumouni-dev-bf) <sub>&#64;moumouni-dev-bf</sub> | **7** | 5 | 0 | 0 | 0 |
+| 359 | [Sissoko Ali](https://github.com/sissokoali2010-art) <sub>&#64;sissokoali2010-art</sub> | **7** | 5 | 0 | 0 | 0 |
+| 360 | [Jacques DARGA](https://github.com/jacquesdarga) <sub>&#64;jacquesdarga</sub> | **7** | 4 | 0 | 0 | 1 |
+| 361 | [haruna24](https://github.com/haruna24) <sub>&#64;haruna24</sub> | **7** | 4 | 0 | 0 | 2 |
+| 362 | [Koami Crédo](https://github.com/koami-at-k0ntrast) <sub>&#64;koami-at-k0ntrast</sub> | **7** | 4 | 0 | 0 | 0 |
+| 363 | [Philippe Mosse](https://github.com/mossephilippe5-afk) <sub>&#64;mossephilippe5-afk</sub> | **7** | 4 | 0 | 0 | 0 |
+| 364 | [Nana groupe](https://github.com/nanaatif8-art) <sub>&#64;nanaatif8-art</sub> | **7** | 3 | 0 | 0 | 1 |
+| 365 | [Osiris](https://github.com/Osiris-bf1) <sub>&#64;Osiris-bf1</sub> | **7** | 2 | 2 | 2 | 0 |
+| 366 | [Franck William KABORE](https://github.com/Franckywilli) <sub>&#64;Franckywilli</sub> | **7** | 2 | 0 | 0 | 3 |
+| 367 | [Mohamed Wilfrid](https://github.com/Mohamed6225) <sub>&#64;Mohamed6225</sub> | **7** | 1 | 0 | 0 | 0 |
+| 368 | [Serge Innocent](https://github.com/sergeinnocent) <sub>&#64;sergeinnocent</sub> | **7** | 0 | 0 | 0 | 0 |
+| 369 | [Valentin ZONGO](https://github.com/Valentin327) <sub>&#64;Valentin327</sub> | **6** | 6 | 0 | 0 | 0 |
+| 370 | [Estel&#95;Pak](https://github.com/estelp) <sub>&#64;estelp</sub> | **6** | 5 | 0 | 0 | 0 |
+| 371 | [Patricia Bouda](https://github.com/Patricia-Bouda) <sub>&#64;Patricia-Bouda</sub> | **6** | 5 | 0 | 0 | 0 |
+| 372 | [Adalou NIAONE](https://github.com/Agowin-dev) <sub>&#64;Agowin-dev</sub> | **6** | 5 | 0 | 0 | 0 |
+| 373 | [Alex COMPAORE](https://github.com/COMPAORE886) <sub>&#64;COMPAORE886</sub> | **6** | 5 | 0 | 0 | 0 |
+| 374 | [Nemmata SANFO](https://github.com/NemmaDev) <sub>&#64;NemmaDev</sub> | **6** | 4 | 0 | 0 | 0 |
+| 375 | [Noaga Nadieba](https://github.com/noaganadieba94-pixel) <sub>&#64;noaganadieba94-pixel</sub> | **6** | 4 | 0 | 0 | 0 |
+| 376 | [Aboubacar&#95;WAGUE](https://github.com/aboub-ctrl) <sub>&#64;aboub-ctrl</sub> | **6** | 4 | 0 | 0 | 0 |
+| 377 | [Gomkoudougou Franck Rachid KABORE](https://github.com/GFranck-Tech) <sub>&#64;GFranck-Tech</sub> | **6** | 4 | 0 | 0 | 0 |
+| 378 | [Lucas Pierre Kevin DOAMBA](https://github.com/KEV-in-DEV) <sub>&#64;KEV-in-DEV</sub> | **6** | 4 | 0 | 0 | 0 |
+| 379 | [LANKOANDE Y. Mahomed](https://github.com/LankMHD) <sub>&#64;LankMHD</sub> | **6** | 3 | 0 | 0 | 0 |
+| 380 | [SOME Arsène Lévi](https://github.com/lgndKid) <sub>&#64;lgndKid</sub> | **6** | 3 | 0 | 0 | 0 |
+| 381 | [Barry Shop](https://github.com/HAMADOU131) <sub>&#64;HAMADOU131</sub> | **6** | 3 | 0 | 0 | 0 |
+| 382 | [&#64;zidama](https://github.com/szidama) <sub>&#64;szidama</sub> | **6** | 3 | 0 | 0 | 0 |
+| 383 | [Abdoul Wahab DIANDA](https://github.com/diandaabdoulwahab) <sub>&#64;diandaabdoulwahab</sub> | **6** | 3 | 0 | 0 | 0 |
+| 384 | [Ouedraogo](https://github.com/ouedraogofaysal236-blip) <sub>&#64;ouedraogofaysal236-blip</sub> | **6** | 1 | 0 | 0 | 0 |
+| 385 | [IsmaGUIRE](https://github.com/haagrah) <sub>&#64;haagrah</sub> | **5** | 4 | 0 | 0 | 0 |
+| 386 | [Jean Wendepouiré Sawadogo](https://github.com/Jean-wendepouire) <sub>&#64;Jean-wendepouire</sub> | **5** | 4 | 0 | 0 | 0 |
+| 387 | [mario niki](https://github.com/nikiema-marius) <sub>&#64;nikiema-marius</sub> | **5** | 4 | 0 | 0 | 0 |
+| 388 | [Ibrahim Bako](https://github.com/ibrahim-bako) <sub>&#64;ibrahim-bako</sub> | **5** | 4 | 0 | 1 | 0 |
+| 389 | [Oula Emmanuel OUATTARA](https://github.com/OulaOuattara) <sub>&#64;OulaOuattara</sub> | **5** | 4 | 0 | 0 | 0 |
+| 390 | [Alphonse Sawadogo](https://github.com/Alphonse6767) <sub>&#64;Alphonse6767</sub> | **5** | 4 | 0 | 0 | 0 |
+| 391 | [Cottereau Fabienne SAWADOGO](https://github.com/cottereausdg) <sub>&#64;cottereausdg</sub> | **5** | 4 | 0 | 0 | 0 |
+| 392 | [Tiendrebeogo Guetawende Elvis Nathannael](https://github.com/Elvisnathannael226) <sub>&#64;Elvisnathannael226</sub> | **5** | 4 | 0 | 0 | 0 |
+| 393 | [S. CLOVIS](https://github.com/STJC1) <sub>&#64;STJC1</sub> | **5** | 4 | 0 | 0 | 0 |
+| 394 | [KONE Abdoul Kader](https://github.com/kak1219Coder) <sub>&#64;kak1219Coder</sub> | **5** | 3 | 0 | 0 | 0 |
+| 395 | [Nana Jeremie](https://github.com/Nanajeremie) <sub>&#64;Nanajeremie</sub> | **5** | 3 | 1 | 0 | 0 |
+| 396 | [Wendpouiré Franck ZANGRE](https://github.com/zangrefranck03-lgtm) <sub>&#64;zangrefranck03-lgtm</sub> | **5** | 3 | 0 | 0 | 0 |
+| 397 | [Lino99](https://github.com/Alino999) <sub>&#64;Alino999</sub> | **5** | 3 | 0 | 0 | 0 |
+| 398 | [OUATTARA Hamza Badroudînne](https://github.com/Nobody1582) <sub>&#64;Nobody1582</sub> | **5** | 3 | 0 | 0 | 0 |
+| 399 | [salim&#95;billa](https://github.com/salimbilla) <sub>&#64;salimbilla</sub> | **5** | 3 | 0 | 0 | 0 |
+| 400 | [BAGA Joseph](https://github.com/Baga-code) <sub>&#64;Baga-code</sub> | **5** | 3 | 0 | 0 | 0 |
+| 401 | [CodeWithRihana](https://github.com/CodeWithRihana) <sub>&#64;CodeWithRihana</sub> | **5** | 3 | 0 | 0 | 0 |
+| 402 | [thom&#95;kwr](https://github.com/data-is-xauusd) <sub>&#64;data-is-xauusd</sub> | **5** | 3 | 0 | 0 | 0 |
+| 403 | [Fr3shDev](https://github.com/Fr3skezza) <sub>&#64;Fr3skezza</sub> | **5** | 3 | 0 | 0 | 0 |
+| 404 | [ElielSolver](https://github.com/itsthecreator) <sub>&#64;itsthecreator</sub> | **5** | 2 | 0 | 3 | 0 |
+| 405 | [Eliezer Boonsdawende KIERA](https://github.com/eliezerkiera) <sub>&#64;eliezerkiera</sub> | **5** | 2 | 0 | 0 | 0 |
+| 406 | [Adama Traoré](https://github.com/at2553277-lgtm) <sub>&#64;at2553277-lgtm</sub> | **5** | 2 | 0 | 0 | 0 |
+| 407 | [Esaïe Ouedraogo](https://github.com/esaieouedraogo845-cmyk) <sub>&#64;esaieouedraogo845-cmyk</sub> | **5** | 2 | 0 | 0 | 0 |
+| 408 | [MAMADOU KONE COUTURIER - PDG RIVCA SARL](https://github.com/Rivca5) <sub>&#64;Rivca5</sub> | **5** | 2 | 0 | 0 | 0 |
+| 409 | [Issoufkapa05](https://github.com/sboukayo5-sketch) <sub>&#64;sboukayo5-sketch</sub> | **5** | 2 | 0 | 0 | 0 |
+| 410 | [karwara41-blip](https://github.com/karwara41-blip) <sub>&#64;karwara41-blip</sub> | **5** | 1 | 0 | 0 | 1 |
+| 411 | [Tony Darel Zongo](https://github.com/Sword0-Z) <sub>&#64;Sword0-Z</sub> | **5** | 1 | 0 | 0 | 0 |
+| 412 | [YAMEOGO Rasmané](https://github.com/yamrasmane) <sub>&#64;yamrasmane</sub> | **5** | 1 | 0 | 0 | 0 |
+| 413 | [JeanJacques23](https://github.com/Jean-23) <sub>&#64;Jean-23</sub> | **5** | 0 | 0 | 0 | 0 |
+| 414 | [Dyma](https://github.com/Dyma54) <sub>&#64;Dyma54</sub> | **5** | 0 | 0 | 0 | 0 |
+| 415 | [Gerald BARY](https://github.com/geraldbary) <sub>&#64;geraldbary</sub> | **4** | 3 | 0 | 0 | 0 |
+| 416 | [KABORE Pawendtaore Landry](https://github.com/Fiama226) <sub>&#64;Fiama226</sub> | **4** | 3 | 0 | 0 | 0 |
+| 417 | [BATIONO](https://github.com/Abdoul2008) <sub>&#64;Abdoul2008</sub> | **4** | 3 | 0 | 0 | 0 |
+| 418 | [Daakor Guy Kévin SOME](https://github.com/daakor-kevsom) <sub>&#64;daakor-kevsom</sub> | **4** | 3 | 0 | 0 | 0 |
+| 419 | [&#64;KADIOGO](https://github.com/kadleon) <sub>&#64;kadleon</sub> | **4** | 3 | 0 | 0 | 0 |
+| 420 | [kentechfaso](https://github.com/kentechfaso) <sub>&#64;kentechfaso</sub> | **4** | 3 | 0 | 0 | 0 |
+| 421 | [LaurenceSOME](https://github.com/LaurenceSOME) <sub>&#64;LaurenceSOME</sub> | **4** | 3 | 0 | 0 | 0 |
+| 422 | [Cheick Himran El Fadel Moundi](https://github.com/MCHEF98) <sub>&#64;MCHEF98</sub> | **4** | 3 | 0 | 0 | 0 |
+| 423 | [Ouattara&#95;Husseine](https://github.com/OuattaraHusseine) <sub>&#64;OuattaraHusseine</sub> | **4** | 3 | 0 | 0 | 0 |
+| 424 | [Traore Zakaria](https://github.com/jackitraore1) <sub>&#64;jackitraore1</sub> | **4** | 2 | 0 | 0 | 0 |
+| 425 | [BCESMO international](https://github.com/Bcesmo) <sub>&#64;Bcesmo</sub> | **4** | 2 | 0 | 0 | 0 |
+| 426 | [HY8RID GROUP](https://github.com/HybridYield) <sub>&#64;HybridYield</sub> | **4** | 2 | 0 | 0 | 0 |
+| 427 | [BAKO Payon](https://github.com/kouson-code) <sub>&#64;kouson-code</sub> | **4** | 2 | 0 | 0 | 0 |
+| 428 | [Bance Gnitogna Narcisse](https://github.com/Modre93) <sub>&#64;Modre93</sub> | **4** | 2 | 0 | 0 | 0 |
+| 429 | [Sakande Cheik Omar](https://github.com/omarsakande969-dotcom) <sub>&#64;omarsakande969-dotcom</sub> | **4** | 2 | 0 | 0 | 0 |
+| 430 | [Miracle Zidouemba](https://github.com/Miracle-Zidouemba) <sub>&#64;Miracle-Zidouemba</sub> | **4** | 1 | 1 | 0 | 1 |
+| 431 | [ZONGO Elvis](https://github.com/bureau-ing) <sub>&#64;bureau-ing</sub> | **4** | 1 | 1 | 0 | 0 |
+| 432 | [Félixsen](https://github.com/felix966-nwf) <sub>&#64;felix966-nwf</sub> | **4** | 1 | 0 | 0 | 1 |
+| 433 | [Wendlassida](https://github.com/Wendlassida172) <sub>&#64;Wendlassida172</sub> | **4** | 1 | 0 | 0 | 0 |
+| 434 | [André Sékou ZONGO](https://github.com/time-bandite) <sub>&#64;time-bandite</sub> | **4** | 0 | 0 | 0 | 0 |
+| 435 | [Lengam jean bonaventure](https://github.com/rikudosama) <sub>&#64;rikudosama</sub> | **4** | 0 | 0 | 0 | 0 |
+| 436 | [Abdoul Aziz BONKOUNGOU](https://github.com/azizYaaba) <sub>&#64;azizYaaba</sub> | **4** | 0 | 0 | 0 | 0 |
+| 437 | [Kientega](https://github.com/mkient) <sub>&#64;mkient</sub> | **3** | 3 | 0 | 0 | 0 |
+| 438 | [Noutin F. Michodigni](https://github.com/noutin2020) <sub>&#64;noutin2020</sub> | **3** | 3 | 0 | 0 | 0 |
+| 439 | [MANO Yenouhanma](https://github.com/yenouhanma) <sub>&#64;yenouhanma</sub> | **3** | 3 | 0 | 0 | 0 |
+| 440 | [Sheila Kambou](https://github.com/Sheila-Kambou01) <sub>&#64;Sheila-Kambou01</sub> | **3** | 2 | 0 | 0 | 0 |
+| 441 | [Issaka OUEDRAOGO](https://github.com/ISSAKAO) <sub>&#64;ISSAKAO</sub> | **3** | 2 | 1 | 0 | 0 |
+| 442 | [Moctar COMPAORE](https://github.com/MoctarCompaore) <sub>&#64;MoctarCompaore</sub> | **3** | 2 | 0 | 0 | 0 |
+| 443 | [YONLI D. Steve Brendone](https://github.com/Duc-Steve) <sub>&#64;Duc-Steve</sub> | **3** | 2 | 0 | 0 | 0 |
+| 444 | [Halilou Soro](https://github.com/soro06) <sub>&#64;soro06</sub> | **3** | 2 | 0 | 0 | 0 |
+| 445 | [Romaric OUEDRAOGO](https://github.com/RomaFirst) <sub>&#64;RomaFirst</sub> | **3** | 2 | 0 | 0 | 0 |
+| 446 | [Alimatou Héma](https://github.com/ahema-88) <sub>&#64;ahema-88</sub> | **3** | 2 | 0 | 0 | 0 |
+| 447 | [Lessi Lassina COULIBALY](https://github.com/zeroburn32) <sub>&#64;zeroburn32</sub> | **3** | 2 | 0 | 0 | 0 |
+| 448 | [Matrix Foundation](https://github.com/THE-MATRIX-777) <sub>&#64;THE-MATRIX-777</sub> | **3** | 1 | 0 | 0 | 0 |
+| 449 | [Mimbouré Yara](https://github.com/MimboureYara) <sub>&#64;MimboureYara</sub> | **3** | 1 | 0 | 0 | 0 |
+| 450 | [BAMOGO](https://github.com/bamogokevin55-design) <sub>&#64;bamogokevin55-design</sub> | **3** | 1 | 0 | 0 | 0 |
+| 451 | [celestin zongo](https://github.com/zcelestin) <sub>&#64;zcelestin</sub> | **3** | 1 | 2 | 0 | 0 |
+| 452 | [Tongooma Wenceslas Ilboudo](https://github.com/IlboudoWenceslas) <sub>&#64;IlboudoWenceslas</sub> | **3** | 1 | 0 | 0 | 0 |
+| 453 | [Ouoba](https://github.com/prospere96) <sub>&#64;prospere96</sub> | **3** | 1 | 0 | 0 | 0 |
+| 454 | [BATIONO Ulrich Rachid Kevin](https://github.com/ulrich-bationo) <sub>&#64;ulrich-bationo</sub> | **3** | 1 | 0 | 0 | 0 |
+| 455 | [YABO](https://github.com/Yush226) <sub>&#64;Yush226</sub> | **3** | 1 | 2 | 0 | 0 |
+| 456 | [MBOY NWA O&#39; TOWN](https://github.com/artistemboy1-jpg) <sub>&#64;artistemboy1-jpg</sub> | **3** | 1 | 0 | 0 | 0 |
+| 457 | [DIMBAYO SARE](https://github.com/DIMBAYO) <sub>&#64;DIMBAYO</sub> | **3** | 1 | 0 | 0 | 0 |
+| 458 | [evil.&#95;.larry](https://github.com/evillarry-sudo) <sub>&#64;evillarry-sudo</sub> | **3** | 1 | 0 | 0 | 0 |
+| 459 | [FOREST SAWADOGO](https://github.com/forestsawadogo87-dev) <sub>&#64;forestsawadogo87-dev</sub> | **3** | 1 | 0 | 0 | 0 |
+| 460 | [Hadotech](https://github.com/hadotechAI) <sub>&#64;hadotechAI</sub> | **3** | 1 | 0 | 0 | 0 |
+| 461 | [Compaore Adama](https://github.com/innovlamailgoldlamail-png) <sub>&#64;innovlamailgoldlamail-png</sub> | **3** | 1 | 0 | 0 | 0 |
+| 462 | [Issa Ouattara](https://github.com/iscolafia55-ux) <sub>&#64;iscolafia55-ux</sub> | **3** | 1 | 0 | 0 | 0 |
+| 463 | [Birimpo Nasif E. Lankoande](https://github.com/lankbirimpo23) <sub>&#64;lankbirimpo23</sub> | **3** | 1 | 0 | 0 | 0 |
+| 464 | [Sinali Dionou](https://github.com/sinaloid) <sub>&#64;sinaloid</sub> | **3** | 0 | 0 | 0 | 0 |
+| 465 | [SOUGRINOMA SERVAIS SAWADOGO](https://github.com/sougrinoma-sawadogo) <sub>&#64;sougrinoma-sawadogo</sub> | **3** | 0 | 0 | 0 | 0 |
+| 466 | [TOUGMA](https://github.com/TOUGMA) <sub>&#64;TOUGMA</sub> | **3** | 0 | 0 | 0 | 0 |
+| 467 | [Kiswendsida Boris OUEDRAOGO](https://github.com/LangCultureC) <sub>&#64;LangCultureC</sub> | **3** | 0 | 0 | 0 | 0 |
+| 468 | [Salif Tonde](https://github.com/Tonde-salif) <sub>&#64;Tonde-salif</sub> | **3** | 0 | 0 | 0 | 0 |
+| 469 | [Sory Ronald](https://github.com/SoryRonald) <sub>&#64;SoryRonald</sub> | **2** | 2 | 0 | 0 | 0 |
+| 470 | [Moussier Cissé](https://github.com/Moussier24) <sub>&#64;Moussier24</sub> | **2** | 2 | 0 | 0 | 0 |
+| 471 | [Nicolas THIOMBIANO](https://github.com/Nicolas67Tesla) <sub>&#64;Nicolas67Tesla</sub> | **2** | 2 | 0 | 0 | 0 |
+| 472 | [ZEMBA](https://github.com/renezemba) <sub>&#64;renezemba</sub> | **2** | 2 | 0 | 0 | 0 |
+| 473 | [KINI Biè Honoré](https://github.com/honokini) <sub>&#64;honokini</sub> | **2** | 1 | 0 | 0 | 0 |
+| 474 | [zangaflex](https://github.com/zangaflexdev) <sub>&#64;zangaflexdev</sub> | **2** | 1 | 0 | 0 | 0 |
+| 475 | [MoMo](https://github.com/MoMo-Formation) <sub>&#64;MoMo-Formation</sub> | **2** | 1 | 0 | 0 | 0 |
+| 476 | [abdoulkaderkonfe](https://github.com/abdoulkderkonfe) <sub>&#64;abdoulkderkonfe</sub> | **2** | 1 | 0 | 0 | 0 |
+| 477 | [SOUDOH WILLIAM ADMADJI](https://github.com/AzanyahCoder07) <sub>&#64;AzanyahCoder07</sub> | **2** | 1 | 0 | 0 | 0 |
+| 478 | [gbenidriss](https://github.com/gbenidriss) <sub>&#64;gbenidriss</sub> | **2** | 1 | 0 | 0 | 0 |
+| 479 | [WOS](https://github.com/KingWOS) <sub>&#64;KingWOS</sub> | **2** | 1 | 0 | 0 | 0 |
+| 480 | [Dramane SOMBIE](https://github.com/SOMBIE-Dramane) <sub>&#64;SOMBIE-Dramane</sub> | **2** | 1 | 0 | 0 | 0 |
+| 481 | [Sosthene226](https://github.com/sosthene226) <sub>&#64;sosthene226</sub> | **2** | 1 | 0 | 0 | 0 |
+| 482 | [Germain OUEDRAOGO](https://github.com/germainodg) <sub>&#64;germainodg</sub> | **2** | 0 | 0 | 0 | 0 |
+| 483 | [Effren Ouedraogo](https://github.com/Eff4real) <sub>&#64;Eff4real</sub> | **2** | 0 | 0 | 0 | 0 |
+| 484 | [S. Barbara OUEDRAOGO](https://github.com/sombewendin) <sub>&#64;sombewendin</sub> | **2** | 0 | 2 | 0 | 0 |
+| 485 | [BANOGO](https://github.com/tbanogo) <sub>&#64;tbanogo</sub> | **2** | 0 | 0 | 0 | 0 |
+| 486 | [Eloi Bassole](https://github.com/eloibassole) <sub>&#64;eloibassole</sub> | **2** | 0 | 0 | 0 | 0 |
+| 487 | [Gyslain OUEDRAOGO](https://github.com/Mcfree7) <sub>&#64;Mcfree7</sub> | **2** | 0 | 0 | 0 | 0 |
+| 488 | [Clement Kabore](https://github.com/kade9ylnc1hk) <sub>&#64;kade9ylnc1hk</sub> | **2** | 0 | 0 | 0 | 0 |
+| 489 | [Zongo Kevin Dimitri Kuka](https://github.com/kevin2001boss) <sub>&#64;kevin2001boss</sub> | **2** | 0 | 0 | 0 | 0 |
+| 490 | [campusdelia](https://github.com/lecampusdelia-ux) <sub>&#64;lecampusdelia-ux</sub> | **2** | 0 | 0 | 0 | 0 |
+| 491 | [MOUSTAPHA BAKOUAN - GitHub](https://github.com/mustaphabakouan) <sub>&#64;mustaphabakouan</sub> | **2** | 0 | 0 | 0 | 0 |
+| 492 | [Childeric Kiswendsida Yameogo](https://github.com/Lalabrook) <sub>&#64;Lalabrook</sub> | **1** | 1 | 0 | 0 | 0 |
+| 493 | [tramesglobal](https://github.com/tramesglobal) <sub>&#64;tramesglobal</sub> | **1** | 1 | 0 | 0 | 0 |
+| 494 | [Theophilus&#95;Bosomtwe](https://github.com/theobosomtwe) <sub>&#64;theobosomtwe</sub> | **1** | 0 | 0 | 0 | 0 |
+| 495 | [Nkuna Charles](https://github.com/leaston) <sub>&#64;leaston</sub> | **1** | 0 | 0 | 0 | 0 |
+| 496 | [Imbro](https://github.com/imbro) <sub>&#64;imbro</sub> | **1** | 0 | 0 | 0 | 0 |
+| 497 | [SIDIBE YOUNOUSSA](https://github.com/syounoussa) <sub>&#64;syounoussa</sub> | **1** | 0 | 0 | 0 | 0 |
+| 498 | [Ezéchias-Kouda](https://github.com/Mr-BrainGit) <sub>&#64;Mr-BrainGit</sub> | **1** | 0 | 0 | 0 | 0 |
+| 499 | [Fernand Ouedraogo](https://github.com/ofernand21) <sub>&#64;ofernand21</sub> | **1** | 0 | 0 | 0 | 0 |
+| 500 | [Lank-karim](https://github.com/Lank-karim) <sub>&#64;Lank-karim</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
 <details>
-<summary><b>Ranks 501–514</b></summary>
+<summary><b>Ranks 501–518</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [Idrissa OUEDRAOGO](https://github.com/Rabassia) <sub>&#64;Rabassia</sub> | **1** | 0 | 0 | 0 | 0 |
-| 502 | [&#95;&#95;undefined](https://github.com/Ackerman-cloud) <sub>&#64;Ackerman-cloud</sub> | **1** | 0 | 0 | 0 | 0 |
-| 503 | [Bethel Ngakoutou](https://github.com/Bethel226) <sub>&#64;Bethel226</sub> | **1** | 0 | 0 | 0 | 0 |
-| 504 | [Midan Hamidou SAWADOGO](https://github.com/MIDANDEV) <sub>&#64;MIDANDEV</sub> | **1** | 0 | 0 | 0 | 0 |
-| 505 | [Taariam Technologie](https://github.com/TaariamTechnologie) <sub>&#64;TaariamTechnologie</sub> | **1** | 0 | 0 | 0 | 0 |
-| 506 | [Andre Sekou](https://github.com/aszongo) <sub>&#64;aszongo</sub> | **1** | 0 | 0 | 0 | 0 |
-| 507 | [sidoine-dev](https://github.com/Ulqui-dev) <sub>&#64;Ulqui-dev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 508 | [Youn100fo](https://github.com/YounGH2019) <sub>&#64;YounGH2019</sub> | **1** | 0 | 0 | 0 | 0 |
-| 509 | [Ali SANA](https://github.com/alisanaa) <sub>&#64;alisanaa</sub> | **1** | 0 | 0 | 0 | 0 |
-| 510 | [Leo](https://github.com/Leonard0AKOBA) <sub>&#64;Leonard0AKOBA</sub> | **1** | 0 | 0 | 0 | 0 |
-| 511 | [Masotouo](https://github.com/Masotouo) <sub>&#64;Masotouo</sub> | **1** | 0 | 0 | 0 | 0 |
-| 512 | [Ousséni OUEDRAOGO](https://github.com/moeilab) <sub>&#64;moeilab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 513 | [BORO SIMON](https://github.com/simonboro-svs) <sub>&#64;simonboro-svs</sub> | **1** | 0 | 0 | 0 | 0 |
-| 514 | [THeBID](https://github.com/thebid-sarl) <sub>&#64;thebid-sarl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 501 | [Ouedraogo John](https://github.com/Pegdwende-Jean) <sub>&#64;Pegdwende-Jean</sub> | **1** | 0 | 0 | 0 | 0 |
+| 502 | [Yacouba Compaoré](https://github.com/yacou-demo) <sub>&#64;yacou-demo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 503 | [DEGBEY C. David](https://github.com/degbeydavid) <sub>&#64;degbeydavid</sub> | **1** | 0 | 0 | 0 | 1 |
+| 504 | [BONZI Philippe S](https://github.com/philippe-darkshad) <sub>&#64;philippe-darkshad</sub> | **1** | 0 | 0 | 0 | 0 |
+| 505 | [Idrissa OUEDRAOGO](https://github.com/Rabassia) <sub>&#64;Rabassia</sub> | **1** | 0 | 0 | 0 | 0 |
+| 506 | [&#95;&#95;undefined](https://github.com/Ackerman-cloud) <sub>&#64;Ackerman-cloud</sub> | **1** | 0 | 0 | 0 | 0 |
+| 507 | [Bethel Ngakoutou](https://github.com/Bethel226) <sub>&#64;Bethel226</sub> | **1** | 0 | 0 | 0 | 0 |
+| 508 | [Midan Hamidou SAWADOGO](https://github.com/MIDANDEV) <sub>&#64;MIDANDEV</sub> | **1** | 0 | 0 | 0 | 0 |
+| 509 | [Taariam Technologie](https://github.com/TaariamTechnologie) <sub>&#64;TaariamTechnologie</sub> | **1** | 0 | 0 | 0 | 0 |
+| 510 | [Andre Sekou](https://github.com/aszongo) <sub>&#64;aszongo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 511 | [sidoine-dev](https://github.com/Ulqui-dev) <sub>&#64;Ulqui-dev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 512 | [Youn100fo](https://github.com/YounGH2019) <sub>&#64;YounGH2019</sub> | **1** | 0 | 0 | 0 | 0 |
+| 513 | [Ali SANA](https://github.com/alisanaa) <sub>&#64;alisanaa</sub> | **1** | 0 | 0 | 0 | 0 |
+| 514 | [Leo](https://github.com/Leonard0AKOBA) <sub>&#64;Leonard0AKOBA</sub> | **1** | 0 | 0 | 0 | 0 |
+| 515 | [Masotouo](https://github.com/Masotouo) <sub>&#64;Masotouo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 516 | [Ousséni OUEDRAOGO](https://github.com/moeilab) <sub>&#64;moeilab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 517 | [BORO SIMON](https://github.com/simonboro-svs) <sub>&#64;simonboro-svs</sub> | **1** | 0 | 0 | 0 | 0 |
+| 518 | [THeBID](https://github.com/thebid-sarl) <sub>&#64;thebid-sarl</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1427,7 +1431,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 779 of 1,056 discovered developers (277 awaiting measurement).
+- **Measured:** 788 of 1,056 discovered developers (268 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 88 of 115 in round 1.

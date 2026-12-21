@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 514</sub></a> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 518</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BF.json">JSON</a>
 
 </div>
 
@@ -876,7 +876,7 @@
 | 242 | [Aleksei](https://github.com/b0rdra1) <sub>&#64;b0rdra1</sub> | **3** | 0 | <sub>Burkina Faso</sub> |
 | 243 | [Kelly Adediha](https://github.com/KellyAdediha) <sub>&#64;KellyAdediha</sub> | **3** | 0 | <sub>Ouagadougou, BURKINA FASO</sub> |
 | 244 | [BriscoPeas](https://github.com/BriscoPeas93) <sub>&#64;BriscoPeas93</sub> | **2** | 56 | <sub>Ouagadougou</sub> |
-| 245 | [Salam Ouedraogo](https://github.com/ouedraogo-salam) <sub>&#64;ouedraogo-salam</sub> | **2** | 53 | <sub>Burkina Faso</sub> |
+| 245 | [Salam Ouedraogo](https://github.com/ouedraogo-salam) <sub>&#64;ouedraogo-salam</sub> | **2** | 54 | <sub>Burkina Faso</sub> |
 | 246 | [Bethel Ngakoutou](https://github.com/Bethel226) <sub>&#64;Bethel226</sub> | **2** | 50 | <sub>Ouagadougou</sub> |
 | 247 | [Sigmales](https://github.com/Sigmales) <sub>&#64;Sigmales</sub> | **2** | 41 | <sub>Burkina-Faso</sub> |
 | 248 | [TOUGMA](https://github.com/TOUGMA) <sub>&#64;TOUGMA</sub> | **2** | 41 | <sub>Ouagadougou</sub> |

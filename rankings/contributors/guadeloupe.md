@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Gaelle-charles"><img src="https://avatars.githubusercontent.com/u/54911761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gaelle-charles"><b>Gaëlle CHARLES-BELAMOUR</b></a><br><sub>&#64;Gaelle-charles · 7 followers</sub></td>
-<td align="right"><b>1,401</b></td>
-<td align="right">1,377</td>
-<td align="right">21</td>
+<td align="right"><b>1,403</b></td>
+<td align="right">1,378</td>
+<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -216,9 +216,9 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/sype"><img src="https://avatars.githubusercontent.com/u/1100203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sype"><b>Sebastien Pincemail</b></a><br><sub>&#64;sype · 7 followers</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">32</td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -796,8 +796,8 @@
 | 4 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **237** | #8 |
 | 5 | [Nobody](https://github.com/TearsOfCloud) <sub>&#64;TearsOfCloud</sub> | **110** | #11 |
 | 6 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **109** | #7 |
-| 7 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **24** | #22 |
-| 8 | [Gaëlle CHARLES-BELAMOUR](https://github.com/Gaelle-charles) <sub>&#64;Gaelle-charles</sub> | **21** | #3 |
+| 7 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **25** | #22 |
+| 8 | [Gaëlle CHARLES-BELAMOUR](https://github.com/Gaelle-charles) <sub>&#64;Gaelle-charles</sub> | **22** | #3 |
 | 9 | [FWICSS](https://github.com/FWICSS) <sub>&#64;FWICSS</sub> | **19** | #4 |
 | 10 | [Tomy DACALOR](https://github.com/Tomc1x) <sub>&#64;Tomc1x</sub> | **19** | #18 |
 

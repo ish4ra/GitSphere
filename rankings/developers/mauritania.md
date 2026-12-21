@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/LeminEly"><img src="https://avatars.githubusercontent.com/u/208537302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeminEly"><b>Lemin</b></a><br><sub>&#64;LeminEly</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">46</td>
+<td align="right">48</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
@@ -779,7 +779,7 @@
 | 145 | [Yahya MACIRE](https://github.com/yahyamacire) <sub>&#64;yahyamacire</sub> | **4** | 0 | <sub>Mauritanie</sub> |
 | 146 | [saeedbark](https://github.com/saeedbark) <sub>&#64;saeedbark</sub> | **3** | 74 | <sub>mauritania</sub> |
 | 147 | [Mbaye Adboul Kalidou](https://github.com/Mbaye01) <sub>&#64;Mbaye01</sub> | **3** | 53 | <sub>Mauritania</sub> |
-| 148 | [Gheith](https://github.com/cheikhtourad19) <sub>&#64;cheikhtourad19</sub> | **3** | 49 | <sub>Mauritania</sub> |
+| 148 | [Mohamed Elgheith](https://github.com/cheikhtourad19) <sub>&#64;cheikhtourad19</sub> | **3** | 49 | <sub>Mauritania</sub> |
 | 149 | [Abdrazagh babana](https://github.com/AbdouNavaa) <sub>&#64;AbdouNavaa</sub> | **3** | 43 | <sub>Arafat Nouakchott Sud Mauritania</sub> |
 | 150 | [CHAIEB Adel](https://github.com/chaieb-adel) <sub>&#64;chaieb-adel</sub> | **3** | 35 | <sub>Nouakchott : Mauritania</sub> |
 | 151 | [sidattBelkhair](https://github.com/sidattBelkhair) <sub>&#64;sidattBelkhair</sub> | **3** | 35 | <sub>Nuakchott , Mauritanie</sub> |
@@ -1145,7 +1145,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 473 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 92 of 104 in round 1.
+- **Location discovery:** term 95 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

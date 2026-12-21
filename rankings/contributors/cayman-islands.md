@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/dcimring"><img src="https://avatars.githubusercontent.com/u/3776891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcimring"><b>Daniel</b></a><br><sub>&#64;dcimring · 15 followers</sub></td>
-<td align="right"><b>1,141</b></td>
-<td align="right">1,100</td>
+<td align="right"><b>1,145</b></td>
+<td align="right">1,104</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/HamoonSoleimani"><img src="https://avatars.githubusercontent.com/u/24842101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HamoonSoleimani"><b>Hamoon Soleimani</b></a><br><sub>&#64;HamoonSoleimani · 18 followers</sub></td>
+<td><a href="https://github.com/HamoonSoleimani"><img src="https://avatars.githubusercontent.com/u/24842101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HamoonSoleimani"><b>Hamoon Soleimani</b></a><br><sub>&#64;HamoonSoleimani · 17 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">79</td>
 <td align="right">0</td>
@@ -306,10 +306,10 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/shinchann221"><img src="https://avatars.githubusercontent.com/u/54511328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shinchann221"><b>Paras Jain</b></a><br><sub>&#64;shinchann221 · 4 followers</sub></td>
-<td align="right"><b>45</b></td>
+<td align="right"><b>43</b></td>
 <td align="right">16</td>
-<td align="right">17</td>
-<td align="right">9</td>
+<td align="right">16</td>
+<td align="right">8</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -867,7 +867,7 @@
 | 🥉 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **40** | #5 |
 | 4 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **32** | #1 |
 | 5 | [André Ogle](https://github.com/andreogle) <sub>&#64;andreogle</sub> | **10** | #11 |
-| 6 | [Paras Jain](https://github.com/shinchann221) <sub>&#64;shinchann221</sub> | **9** | #32 |
+| 6 | [Paras Jain](https://github.com/shinchann221) <sub>&#64;shinchann221</sub> | **8** | #32 |
 | 7 | [Damola Olutoke](https://github.com/Adedamola18) <sub>&#64;Adedamola18</sub> | **3** | #13 |
 | 8 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **1** | #2 |
 | 9 | [Anton Parygin](https://github.com/aramir) <sub>&#64;aramir</sub> | **1** | #45 |

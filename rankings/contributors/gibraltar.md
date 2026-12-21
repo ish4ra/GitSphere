@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/sproates"><img src="https://avatars.githubusercontent.com/u/218187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sproates"><b>sproates</b></a><br><sub>&#64;sproates · 4 followers</sub></td>
-<td align="right"><b>2,568</b></td>
+<td align="right"><b>2,702</b></td>
 <td align="right">1,184</td>
-<td align="right">1,219</td>
+<td align="right">1,352</td>
 <td align="right">27</td>
-<td align="right">126</td>
+<td align="right">127</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -746,7 +746,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **2,234** | #1 |
-| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **1,219** | #3 |
+| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **1,352** | #3 |
 | 🥉 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **807** | #2 |
 | 4 | [Harry Northam](https://github.com/harrynortham) <sub>&#64;harrynortham</sub> | **541** | #4 |
 | 5 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **80** | #8 |
@@ -777,7 +777,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **750** | #2 |
-| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **126** | #3 |
+| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **127** | #3 |
 | 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **33** | #1 |
 | 4 | [Kieren](https://github.com/kierennicolas) <sub>&#64;kierennicolas</sub> | **13** | #19 |
 | 5 | [James Caruana](https://github.com/jcaruana09) <sub>&#64;jcaruana09</sub> | **11** | #22 |

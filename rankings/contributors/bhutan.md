@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 790</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 321</sub> |
+| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 790</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 321</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>321</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>321</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
 
 </div>
 
@@ -36,26 +36,26 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Kzoeps"><img src="https://avatars.githubusercontent.com/u/36099147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kzoeps"><b>Karma Zoepa Yoezer</b></a><br><sub>&#64;Kzoeps · 31 followers</sub></td>
-<td align="right"><b>3,675</b></td>
-<td align="right">2,935</td>
-<td align="right">611</td>
+<td align="right"><b>3,794</b></td>
+<td align="right">3,017</td>
+<td align="right">648</td>
 <td align="right">69</td>
 <td align="right">43</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Joi"><img src="https://avatars.githubusercontent.com/u/19930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joi"><b>Joi Ito</b></a><br><sub>&#64;Joi · 132 followers</sub></td>
-<td align="right"><b>2,087</b></td>
-<td align="right">1,620</td>
-<td align="right">243</td>
+<td align="right"><b>2,215</b></td>
+<td align="right">1,716</td>
+<td align="right">271</td>
 <td align="right">3</td>
-<td align="right">183</td>
+<td align="right">187</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/yesheytenzin"><img src="https://avatars.githubusercontent.com/u/133156653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesheytenzin"><b>Yeshey Tenzin</b></a><br><sub>&#64;yesheytenzin · 19 followers</sub></td>
-<td align="right"><b>1,281</b></td>
-<td align="right">1,151</td>
+<td align="right"><b>1,332</b></td>
+<td align="right">1,200</td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">46</td>
@@ -1173,8 +1173,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Karma Zoepa Yoezer](https://github.com/Kzoeps) <sub>&#64;Kzoeps</sub> | **611** | #2 |
-| 🥈 | [Joi Ito](https://github.com/Joi) <sub>&#64;Joi</sub> | **243** | #3 |
+| 🥇 | [Karma Zoepa Yoezer](https://github.com/Kzoeps) <sub>&#64;Kzoeps</sub> | **648** | #2 |
+| 🥈 | [Joi Ito](https://github.com/Joi) <sub>&#64;Joi</sub> | **271** | #3 |
 | 🥉 | [Sangay Thinley](https://github.com/sangayt1997) <sub>&#64;sangayt1997</sub> | **230** | #5 |
 | 4 | [Sundra Builds](https://github.com/Bomjan) <sub>&#64;Bomjan</sub> | **200** | #6 |
 | 5 | [Choedra Gyamtsho](https://github.com/Choedra) <sub>&#64;Choedra</sub> | **126** | #8 |
@@ -1209,7 +1209,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Joi Ito](https://github.com/Joi) <sub>&#64;Joi</sub> | **183** | #3 |
+| 🥇 | [Joi Ito](https://github.com/Joi) <sub>&#64;Joi</sub> | **187** | #3 |
 | 🥈 | [Sangay Thinley](https://github.com/sangayt1997) <sub>&#64;sangayt1997</sub> | **69** | #5 |
 | 🥉 | [Yeshey Tenzin](https://github.com/yesheytenzin) <sub>&#64;yesheytenzin</sub> | **46** | #4 |
 | 4 | [Karma Zoepa Yoezer](https://github.com/Kzoeps) <sub>&#64;Kzoeps</sub> | **43** | #2 |
@@ -1225,8 +1225,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 784 of 790 discovered developers (6 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 790 of 790 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

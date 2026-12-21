@@ -6,9 +6,9 @@
 "terms": {"count":92,"fingerprint":"92:89775872"},
 "termIndex": 16,
 "specIndex": 0,
-"active": {"term":"Maputo","kind":"users","queue":[{"metric":[0,1],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T06:32:52.588Z","stats":{"splits":26,"leaves":26,"pages":36}},
+"active": {"term":"Maputo","kind":"users","queue":[{"metric":[0,1],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T06:32:52.588Z","stats":{"splits":26,"leaves":26,"pages":42}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":198,"pages":145,"accounts":3568},
+"stats": {"requests":204,"pages":151,"accounts":3868},
 "updatedAt": "2026-12-18T06:32:52.588Z"
 }

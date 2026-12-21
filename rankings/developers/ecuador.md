@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -269,24 +269,24 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/elkuku"><img src="https://avatars.githubusercontent.com/u/33978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elkuku"><b>Nikolai Plath</b></a><br><sub>&#64;elkuku</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">201</td>
-<td><sub>Atacames - Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/NicoSerranoP"><img src="https://avatars.githubusercontent.com/u/38594836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NicoSerranoP"><b>Nico Serrano</b></a><br><sub>&#64;NicoSerranoP</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">45</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/vasanza"><img src="https://avatars.githubusercontent.com/u/12642226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasanza"><b>vasanza</b></a><br><sub>&#64;vasanza</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">35</td>
 <td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/elkuku"><img src="https://avatars.githubusercontent.com/u/33978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elkuku"><b>Nikolai Plath</b></a><br><sub>&#64;elkuku</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">202</td>
+<td><sub>Atacames - Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1639,7 +1639,7 @@
 | 981 | [Alex](https://github.com/AlexCuencaM) <sub>&#64;AlexCuencaM</sub> | **8** | 52 | <sub>Guayaquil, Ecuador</sub> |
 | 982 | [Jorge Rivadeneira Cevallos](https://github.com/JorgeRivadeneira) <sub>&#64;JorgeRivadeneira</sub> | **8** | 52 | <sub>Ecuador</sub> |
 | 983 | [al3w0f205](https://github.com/al3w0f205) <sub>&#64;al3w0f205</sub> | **8** | 48 | <sub>Quito, Ecuador</sub> |
-| 984 | [Darwin Leonardo Diaz González](https://github.com/Darwin4050E) <sub>&#64;Darwin4050E</sub> | **8** | 47 | <sub>Ecuador</sub> |
+| 984 | [Darwin Leonardo Diaz González](https://github.com/Darwin4050E) <sub>&#64;Darwin4050E</sub> | **8** | 48 | <sub>Ecuador</sub> |
 | 985 | [Gabriel Morales](https://github.com/evilsmoon) <sub>&#64;evilsmoon</sub> | **8** | 47 | <sub>Quito, Ecuador</sub> |
 | 986 | [Anderson Sinaluisa](https://github.com/andersonSinaluisa) <sub>&#64;andersonSinaluisa</sub> | **8** | 46 | <sub>Ecuador</sub> |
 | 987 | [John Villavicencio](https://github.com/jjvillavicencio) <sub>&#64;jjvillavicencio</sub> | **8** | 46 | <sub>Loja, Ecuador</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 550</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 557</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1255,11 +1255,11 @@
 | 605 | [Mohammad Abdalrazzak](https://github.com/mohrazzak) <sub>&#64;mohrazzak</sub> | **4** | 18 | <sub>Aleppo, Syria</sub> |
 | 606 | [Saleh Hayek](https://github.com/saleh1995) <sub>&#64;saleh1995</sub> | **4** | 18 | <sub>Homs, Syria</sub> |
 | 607 | [Ali](https://github.com/Ali354) <sub>&#64;Ali354</sub> | **4** | 17 | <sub>Damascus - Syria</sub> |
-| 608 | [Mamoun Salousi](https://github.com/MamounSa) <sub>&#64;MamounSa</sub> | **4** | 17 | <sub>hama/syria</sub> |
-| 609 | [Abd Sattout](https://github.com/AbdSattout) <sub>&#64;AbdSattout</sub> | **4** | 16 | <sub>Syria</sub> |
-| 610 | [Adnan Kafri](https://github.com/AdnanKafri) <sub>&#64;AdnanKafri</sub> | **4** | 16 | <sub>Syria, Hama</sub> |
-| 611 | [Baraa Mardini](https://github.com/BaraaMardini) <sub>&#64;BaraaMardini</sub> | **4** | 16 | <sub>Damascus, Syria</sub> |
-| 612 | [hala kmon](https://github.com/halakamon) <sub>&#64;halakamon</sub> | **4** | 16 | <sub>Syria</sub> |
+| 608 | [hala kmon](https://github.com/halakamon) <sub>&#64;halakamon</sub> | **4** | 17 | <sub>Syria</sub> |
+| 609 | [Mamoun Salousi](https://github.com/MamounSa) <sub>&#64;MamounSa</sub> | **4** | 17 | <sub>hama/syria</sub> |
+| 610 | [Abd Sattout](https://github.com/AbdSattout) <sub>&#64;AbdSattout</sub> | **4** | 16 | <sub>Syria</sub> |
+| 611 | [Adnan Kafri](https://github.com/AdnanKafri) <sub>&#64;AdnanKafri</sub> | **4** | 16 | <sub>Syria, Hama</sub> |
+| 612 | [Baraa Mardini](https://github.com/BaraaMardini) <sub>&#64;BaraaMardini</sub> | **4** | 16 | <sub>Damascus, Syria</sub> |
 | 613 | [MAMOUN ALMOUSA](https://github.com/MAMOUN1993) <sub>&#64;MAMOUN1993</sub> | **4** | 16 | <sub>Syria -Hama</sub> |
 | 614 | [Obadah AboEssa](https://github.com/ObadahEssa881) <sub>&#64;ObadahEssa881</sub> | **4** | 16 | <sub>Damascus, Syria</sub> |
 | 615 | [waed hamdo sheikh](https://github.com/waedsheikh) <sub>&#64;waedsheikh</sub> | **4** | 16 | <sub>Aleppo, Syria</sub> |

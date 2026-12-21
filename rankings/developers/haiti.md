@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 780</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
+| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 780</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>780</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>780</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HT.json">JSON</a>
 
 </div>
 
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/FalandyJEAN"><img src="https://avatars.githubusercontent.com/u/128002258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FalandyJEAN"><b>Falandy Jean</b></a><br><sub>&#64;FalandyJEAN</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">96</td>
+<td><sub>Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/jumoyz"><img src="https://avatars.githubusercontent.com/u/16882414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jumoyz"><b>Junior MOISE</b></a><br><sub>&#64;jumoyz</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">90</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/joassanon"><img src="https://avatars.githubusercontent.com/u/43215267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joassanon"><b>Joas Sanon</b></a><br><sub>&#64;joassanon</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">63</td>
 <td><sub>Port-au-prince, Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/vjeanty02"><img src="https://avatars.githubusercontent.com/u/61328054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjeanty02"><b>Virlus Jeanty</b></a><br><sub>&#64;vjeanty02</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">46</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/IziDevSpot"><img src="https://avatars.githubusercontent.com/u/23127917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IziDevSpot"><b>Sergot Ismael Chery</b></a><br><sub>&#64;IziDevSpot</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">32</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/bendy2509"><img src="https://avatars.githubusercontent.com/u/135654002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bendy2509"><b>Bendy SERVILUS</b></a><br><sub>&#64;bendy2509</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">25</td>
 <td><sub>Cap-Haïtien, Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/LoyCassin"><img src="https://avatars.githubusercontent.com/u/25519348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LoyCassin"><b>Estefania Bode</b></a><br><sub>&#64;LoyCassin</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">9</td>
-<td><sub>Mrazport, Haiti</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Montissol Stevens](https://github.com/Cyberboyht) <sub>&#64;Cyberboyht</sub> | **7** | 5 | <sub>2em Ruelle Nazon,Port-au-prince…</sub> |
-| 102 | [Celo-HaiTi &amp; FreClean](https://github.com/CeloHaiTiFreClean) <sub>&#64;CeloHaiTiFreClean</sub> | **7** | 4 | <sub>Haiti</sub> |
-| 103 | [Fabrice Marcelin](https://github.com/fabricemarcelin) <sub>&#64;fabricemarcelin</sub> | **7** | 3 | <sub>Haiti</sub> |
-| 104 | [Falandy Jean](https://github.com/FalandyJEAN) <sub>&#64;FalandyJEAN</sub> | **6** | 96 | <sub>Haiti</sub> |
+| 101 | [Estefania Bode](https://github.com/LoyCassin) <sub>&#64;LoyCassin</sub> | **7** | 9 | <sub>Mrazport, Haiti</sub> |
+| 102 | [Montissol Stevens](https://github.com/Cyberboyht) <sub>&#64;Cyberboyht</sub> | **7** | 5 | <sub>2em Ruelle Nazon,Port-au-prince…</sub> |
+| 103 | [Celo-HaiTi &amp; FreClean](https://github.com/CeloHaiTiFreClean) <sub>&#64;CeloHaiTiFreClean</sub> | **7** | 4 | <sub>Haiti</sub> |
+| 104 | [Fabrice Marcelin](https://github.com/fabricemarcelin) <sub>&#64;fabricemarcelin</sub> | **7** | 3 | <sub>Haiti</sub> |
 | 105 | [Cleevens CHARLEMAGNE](https://github.com/CleevensCharlemagne) <sub>&#64;CleevensCharlemagne</sub> | **6** | 72 | <sub>Haiti</sub> |
 | 106 | [Kendy Elisca](https://github.com/Kendyelisca) <sub>&#64;Kendyelisca</sub> | **6** | 60 | <sub>Haiti</sub> |
 | 107 | [lrichcard](https://github.com/lrichcard) <sub>&#64;lrichcard</sub> | **6** | 39 | <sub>Port-au-prince( Haiti)</sub> |

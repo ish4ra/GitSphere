@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sierra-leone.md">👥<br><sub>Developers</sub><br><sub>🟢 824</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 371</sub> |
+| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sierra-leone.md">👥<br><sub>Developers</sub><br><sub>🟢 824</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 372</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>371</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>372</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SL.json">JSON</a>
 
 </div>
 
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Dumbuya1475"><img src="https://avatars.githubusercontent.com/u/148585277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dumbuya1475"><b>Mohamed Super Dumbuy</b></a><br><sub>&#64;Dumbuya1475 · 18 followers</sub></td>
+<td><a href="https://github.com/Dumbuya1475"><img src="https://avatars.githubusercontent.com/u/148585277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dumbuya1475"><b>Mohamed Super Dumbuy</b></a><br><sub>&#64;Dumbuya1475 · 17 followers</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">150</td>
 <td align="right">2</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–371
+### Ranks 101–372
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–371</b></summary>
+<summary><b>Ranks 251–372</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1201,18 +1201,19 @@
 | 357 | [Innocent KARERA](https://github.com/ikarera) <sub>&#64;ikarera</sub> | **1** | 0 | 0 | 0 | 0 |
 | 358 | [SHEKU DINNEH KAMARA](https://github.com/kamarashekudinneh) <sub>&#64;kamarashekudinneh</sub> | **1** | 0 | 0 | 0 | 0 |
 | 359 | [pessima&#95;au](https://github.com/pessima-au) <sub>&#64;pessima-au</sub> | **1** | 0 | 0 | 0 | 0 |
-| 360 | [TILT](https://github.com/tourismislifetours) <sub>&#64;tourismislifetours</sub> | **1** | 0 | 0 | 0 | 0 |
-| 361 | [Adams Momoh](https://github.com/Adamssmomoh) <sub>&#64;Adamssmomoh</sub> | **1** | 0 | 0 | 0 | 0 |
-| 362 | [Babs Johnson](https://github.com/BabsJ) <sub>&#64;BabsJ</sub> | **1** | 0 | 0 | 0 | 0 |
-| 363 | [Favour Cole](https://github.com/favourcole9) <sub>&#64;favourcole9</sub> | **1** | 0 | 1 | 0 | 0 |
-| 364 | [Jkingsleyvandi](https://github.com/Jkingsleyvandi) <sub>&#64;Jkingsleyvandi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 365 | [Adikalie Bangura](https://github.com/kambiaboy) <sub>&#64;kambiaboy</sub> | **1** | 0 | 0 | 0 | 0 |
-| 366 | [ALHASSAN MOHAMED BARRIE](https://github.com/lamzeenoah001) <sub>&#64;lamzeenoah001</sub> | **1** | 0 | 0 | 0 | 0 |
-| 367 | [Edmondson&#95;Alex&#95;Bangura](https://github.com/Lex2222774) <sub>&#64;Lex2222774</sub> | **1** | 0 | 0 | 0 | 0 |
-| 368 | [Taisia Hathaway](https://github.com/mysteryengineer7) <sub>&#64;mysteryengineer7</sub> | **1** | 0 | 0 | 0 | 0 |
-| 369 | [Tejan Salam Kamara](https://github.com/Salam-Tec) <sub>&#64;Salam-Tec</sub> | **1** | 0 | 0 | 0 | 0 |
-| 370 | [Sampha-cloud](https://github.com/Sampha-cloud) <sub>&#64;Sampha-cloud</sub> | **1** | 0 | 0 | 0 | 0 |
-| 371 | [Sahid Kamara](https://github.com/SKamara84) <sub>&#64;SKamara84</sub> | **1** | 0 | 0 | 0 | 0 |
+| 360 | [Tejan Sonnie](https://github.com/tejansonniy112-dotcom) <sub>&#64;tejansonniy112-dotcom</sub> | **1** | 0 | 0 | 0 | 0 |
+| 361 | [TILT](https://github.com/tourismislifetours) <sub>&#64;tourismislifetours</sub> | **1** | 0 | 0 | 0 | 0 |
+| 362 | [Adams Momoh](https://github.com/Adamssmomoh) <sub>&#64;Adamssmomoh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 363 | [Babs Johnson](https://github.com/BabsJ) <sub>&#64;BabsJ</sub> | **1** | 0 | 0 | 0 | 0 |
+| 364 | [Favour Cole](https://github.com/favourcole9) <sub>&#64;favourcole9</sub> | **1** | 0 | 1 | 0 | 0 |
+| 365 | [Jkingsleyvandi](https://github.com/Jkingsleyvandi) <sub>&#64;Jkingsleyvandi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 366 | [Adikalie Bangura](https://github.com/kambiaboy) <sub>&#64;kambiaboy</sub> | **1** | 0 | 0 | 0 | 0 |
+| 367 | [ALHASSAN MOHAMED BARRIE](https://github.com/lamzeenoah001) <sub>&#64;lamzeenoah001</sub> | **1** | 0 | 0 | 0 | 0 |
+| 368 | [Edmondson&#95;Alex&#95;Bangura](https://github.com/Lex2222774) <sub>&#64;Lex2222774</sub> | **1** | 0 | 0 | 0 | 0 |
+| 369 | [Taisia Hathaway](https://github.com/mysteryengineer7) <sub>&#64;mysteryengineer7</sub> | **1** | 0 | 0 | 0 | 0 |
+| 370 | [Tejan Salam Kamara](https://github.com/Salam-Tec) <sub>&#64;Salam-Tec</sub> | **1** | 0 | 0 | 0 | 0 |
+| 371 | [Sampha-cloud](https://github.com/Sampha-cloud) <sub>&#64;Sampha-cloud</sub> | **1** | 0 | 0 | 0 | 0 |
+| 372 | [Sahid Kamara](https://github.com/SKamara84) <sub>&#64;SKamara84</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1276,7 +1277,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 689 of 824 discovered developers (135 awaiting measurement).
+- **Measured:** 697 of 824 discovered developers (127 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

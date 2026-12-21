@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 719</sub></a> |
+| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/arcanis"><img src="https://avatars.githubusercontent.com/u/1037931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arcanis"><b>Maël Nison</b></a><br><sub>&#64;arcanis</sub></td>
-<td align="right"><b>1,958</b></td>
+<td align="right"><b>1,959</b></td>
 <td align="right">348</td>
 <td><sub>Nantes, France</sub></td>
 </tr>
@@ -961,7 +961,7 @@
 | 319 | [Jeremie Deray](https://github.com/artivis) <sub>&#64;artivis</sub> | **571** | 130 | <sub>France</sub> |
 | 320 | [Processus](https://github.com/ProcessusT) <sub>&#64;ProcessusT</sub> | **571** | 68 | <sub>Reims, France</sub> |
 | 321 | [Julien Voisin](https://github.com/jvoisin) <sub>&#64;jvoisin</sub> | **570** | 41 | <sub>France</sub> |
-| 322 | [Edouard Griffiths](https://github.com/f4exb) <sub>&#64;f4exb</sub> | **567** | 54 | <sub>Antibes, France</sub> |
+| 322 | [Edouard Griffiths](https://github.com/f4exb) <sub>&#64;f4exb</sub> | **568** | 54 | <sub>Antibes, France</sub> |
 | 323 | [Sam Hocevar](https://github.com/samhocevar) <sub>&#64;samhocevar</sub> | **566** | 42 | <sub>Paris, France</sub> |
 | 324 | [Dr PhilMorph](https://github.com/ccadic) <sub>&#64;ccadic</sub> | **565** | 251 | <sub>France, Europe</sub> |
 | 325 | [Moumouni BELEM](https://github.com/belem2050) <sub>&#64;belem2050</sub> | **565** | 25 | <sub>France</sub> |
@@ -1062,7 +1062,7 @@
 | 420 | [Erick Ghaumez](https://github.com/rxlabz) <sub>&#64;rxlabz</sub> | **448** | 83 | <sub>Lyon, France</sub> |
 | 421 | [Michaël Benesty](https://github.com/pommedeterresautee) <sub>&#64;pommedeterresautee</sub> | **447** | 33 | <sub>Paris, France</sub> |
 | 422 | [Alexandre BODIN](https://github.com/alexandrebodin) <sub>&#64;alexandrebodin</sub> | **445** | 92 | <sub>France</sub> |
-| 423 | [Mickaël Canouil](https://github.com/mcanouil) <sub>&#64;mcanouil</sub> | **444** | 134 | <sub>Lille, France</sub> |
+| 423 | [Mickaël Canouil](https://github.com/mcanouil) <sub>&#64;mcanouil</sub> | **444** | 133 | <sub>Lille, France</sub> |
 | 424 | [natrix&#95;dev](https://github.com/natrixdev) <sub>&#64;natrixdev</sub> | **442** | 230 | <sub>France</sub> |
 | 425 | [pyditt](https://github.com/pyditt) <sub>&#64;pyditt</sub> | **442** | 1 | <sub>France</sub> |
 | 426 | [Tugdual Grall](https://github.com/tgrall) <sub>&#64;tgrall</sub> | **441** | 214 | <sub>Nantes, France</sub> |

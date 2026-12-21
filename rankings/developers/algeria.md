@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 645</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 653</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -749,18 +749,18 @@
 | 115 | [Mohammed Benotmane](https://github.com/Mohammed-Benotmane) <sub>&#64;Mohammed-Benotmane</sub> | **139** | 52 | <sub>Oran,Algeria</sub> |
 | 116 | [Abdallah Mehiz](https://github.com/abdallahmehiz) <sub>&#64;abdallahmehiz</sub> | **139** | 29 | <sub>Algeria</sub> |
 | 117 | [Ayman Nedjmeddine](https://github.com/IOAyman) <sub>&#64;IOAyman</sub> | **138** | 118 | <sub>Algeria</sub> |
-| 118 | [Amine Khelifi](https://github.com/emilywrightdev) <sub>&#64;emilywrightdev</sub> | **138** | 16 | <sub>Algiers, Algeria</sub> |
-| 119 | [Zineb Yousfi](https://github.com/Zineb-Yousfi) <sub>&#64;Zineb-Yousfi</sub> | **138** | 5 | <sub>Algeria</sub> |
+| 118 | [Zineb Yousfi](https://github.com/Zineb-Yousfi) <sub>&#64;Zineb-Yousfi</sub> | **138** | 5 | <sub>Algeria</sub> |
+| 119 | [Amine Khelifi](https://github.com/emilywrightdev) <sub>&#64;emilywrightdev</sub> | **137** | 16 | <sub>Algiers, Algeria</sub> |
 | 120 | [Ray Den](https://github.com/abdorayden) <sub>&#64;abdorayden</sub> | **136** | 44 | <sub>Algeria/Oran</sub> |
 | 121 | [Rafa Houssam](https://github.com/rafa-houssam) <sub>&#64;rafa-houssam</sub> | **135** | 30 | <sub>Algeria</sub> |
-| 122 | [Haitham Aouati](https://github.com/haithamaouati) <sub>&#64;haithamaouati</sub> | **134** | 60 | <sub>Algeria</sub> |
-| 123 | [Mokrane Abdelmalek](https://github.com/m0kr4n3) <sub>&#64;m0kr4n3</sub> | **134** | 33 | <sub>algiers, Algeria</sub> |
-| 124 | [Mohamed Amine Griche](https://github.com/AM-77) <sub>&#64;AM-77</sub> | **132** | 24 | <sub>Algiers</sub> |
-| 125 | [👩💻](https://github.com/nour060) <sub>&#64;nour060</sub> | **132** | 5 | <sub>Bejaia - Algeria</sub> |
-| 126 | [Sim sim](https://github.com/simsim-ai-2026) <sub>&#64;simsim-ai-2026</sub> | **131** | 26 | <sub>algeria</sub> |
-| 127 | [Oussama Bouchikhi](https://github.com/oussamabouchikhi) <sub>&#64;oussamabouchikhi</sub> | **129** | 79 | <sub>Oran, Algeria</sub> |
-| 128 | [Lylia Nezli](https://github.com/nezlicodes) <sub>&#64;nezlicodes</sub> | **129** | 49 | <sub>Algiers, Algeria</sub> |
-| 129 | [Mohamed Benabdelghani](https://github.com/MOHAMEDB999) <sub>&#64;MOHAMEDB999</sub> | **129** | 14 | <sub>Bab Ezzouar, Algiers 🇩🇿</sub> |
+| 122 | [Sim sim](https://github.com/simsim-ai-2026) <sub>&#64;simsim-ai-2026</sub> | **135** | 26 | <sub>algeria</sub> |
+| 123 | [Mohamed Benabdelghani](https://github.com/MOHAMEDB999) <sub>&#64;MOHAMEDB999</sub> | **135** | 14 | <sub>Bab Ezzouar, Algiers 🇩🇿</sub> |
+| 124 | [Haitham Aouati](https://github.com/haithamaouati) <sub>&#64;haithamaouati</sub> | **134** | 40 | <sub>Algeria</sub> |
+| 125 | [Mokrane Abdelmalek](https://github.com/m0kr4n3) <sub>&#64;m0kr4n3</sub> | **134** | 33 | <sub>algiers, Algeria</sub> |
+| 126 | [Mohamed Amine Griche](https://github.com/AM-77) <sub>&#64;AM-77</sub> | **132** | 24 | <sub>Algiers</sub> |
+| 127 | [👩💻](https://github.com/nour060) <sub>&#64;nour060</sub> | **132** | 5 | <sub>Bejaia - Algeria</sub> |
+| 128 | [Oussama Bouchikhi](https://github.com/oussamabouchikhi) <sub>&#64;oussamabouchikhi</sub> | **129** | 79 | <sub>Oran, Algeria</sub> |
+| 129 | [Lylia Nezli](https://github.com/nezlicodes) <sub>&#64;nezlicodes</sub> | **129** | 49 | <sub>Algiers, Algeria</sub> |
 | 130 | [Mohamed Abdelhakim Hacine](https://github.com/mohamed00736) <sub>&#64;mohamed00736</sub> | **127** | 84 | <sub>Algiers</sub> |
 | 131 | [🎀 sɪʟᴠᴇʀ ᴛᴇᴀʀs 💌](https://github.com/SW3ETRELIGI0N) <sub>&#64;SW3ETRELIGI0N</sub> | **127** | 0 | <sub>♢ Safe serv. Near or below BSD…</sub> |
 | 132 | [Abdennacer](https://github.com/Abdennacerbld) <sub>&#64;Abdennacerbld</sub> | **126** | 7 | <sub>Algerie</sub> |

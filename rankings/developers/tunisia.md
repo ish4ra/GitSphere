@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 542</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -712,15 +712,15 @@
 <td align="right">99</td>
 <td><a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anis-marrouchi"><b>Anis Marrouchi</b></a><br><sub>&#64;anis-marrouchi</sub></td>
 <td align="right"><b>141</b></td>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/atefBB"><img src="https://avatars.githubusercontent.com/u/10966925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atefBB"><b>Atef Ben Ali</b></a><br><sub>&#64;atefBB</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">792</td>
-<td><sub>Douz, Tunisia</sub></td>
+<td><a href="https://github.com/mouna0404"><img src="https://avatars.githubusercontent.com/u/72932545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouna0404"><b>Mouna TABARKI</b></a><br><sub>&#64;mouna0404</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">16</td>
+<td><sub>Tunisia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Mouna TABARKI](https://github.com/mouna0404) <sub>&#64;mouna0404</sub> | **137** | 16 | <sub>Tunisia</sub> |
-| 102 | [Jaafar Harabi](https://github.com/jaafar-harabi) <sub>&#64;jaafar-harabi</sub> | **136** | 54 | <sub>Tunisia</sub> |
+| 101 | [Jaafar Harabi](https://github.com/jaafar-harabi) <sub>&#64;jaafar-harabi</sub> | **140** | 54 | <sub>Tunisia</sub> |
+| 102 | [Atef Ben Ali](https://github.com/atefBB) <sub>&#64;atefBB</sub> | **137** | 792 | <sub>Douz, Tunisia</sub> |
 | 103 | [Mohamed Jeridi](https://github.com/amadich) <sub>&#64;amadich</sub> | **134** | 109 | <sub>Ariana, Tunisia</sub> |
 | 104 | [B0u3Zizi](https://github.com/B0u3Zizi) <sub>&#64;B0u3Zizi</sub> | **134** | 0 | <sub>Tunisia</sub> |
 | 105 | [Mohamed Maatallah](https://github.com/Zephkek) <sub>&#64;Zephkek</sub> | **131** | 26 | <sub>Tunisia</sub> |

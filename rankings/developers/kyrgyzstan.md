@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 423</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KG.json">JSON</a>
 
 </div>
 
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/jumasheff"><img src="https://avatars.githubusercontent.com/u/3319967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jumasheff"><b>murat</b></a><br><sub>&#64;jumasheff</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">81</td>
-<td><sub>Kyrgyzstan</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/dontsovcmc"><img src="https://avatars.githubusercontent.com/u/6192152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dontsovcmc"><b>Evgeny Dontsov</b></a><br><sub>&#64;dontsovcmc</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">64</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/jumasheff"><img src="https://avatars.githubusercontent.com/u/3319967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jumasheff"><b>murat</b></a><br><sub>&#64;jumasheff</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">81</td>
+<td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>

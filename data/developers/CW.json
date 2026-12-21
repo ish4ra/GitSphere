@@ -12,7 +12,7 @@
   {"rank":3,"id":"MDQ6VXNlcjE4NDAyNg==","login":"dwarfland","name":"marc hoffman","url":"https://github.com/dwarfland","avatarUrl":"https://avatars.githubusercontent.com/u/184026?s=80&v=4","followers":63,"publicRepos":24,"location":"Curaçao","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":4,"id":"MDQ6VXNlcjc3OTE4Mw==","login":"plopezbarbosa","name":"Pierre López Barbosa","url":"https://github.com/plopezbarbosa","avatarUrl":"https://avatars.githubusercontent.com/u/779183?s=80&v=4","followers":61,"publicRepos":1,"location":"Curaçao","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":5,"id":"MDQ6VXNlcjcwNDk=","login":"weyert","name":"Weyert de Boer","url":"https://github.com/weyert","avatarUrl":"https://avatars.githubusercontent.com/u/7049?s=80&v=4","followers":43,"publicRepos":269,"location":"London, Curaçao","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
-  {"rank":6,"id":"U_kgDOEEdZEQ","login":"Whale-io","name":"Whale.io","url":"https://github.com/Whale-io","avatarUrl":"https://avatars.githubusercontent.com/u/273111313?s=80&v=4","followers":34,"publicRepos":1,"location":"Curacao","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":6,"id":"U_kgDOEEdZEQ","login":"Whale-io","name":"Whale.io","url":"https://github.com/Whale-io","avatarUrl":"https://avatars.githubusercontent.com/u/273111313?s=80&v=4","followers":34,"publicRepos":1,"location":"Curacao","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":7,"id":"MDQ6VXNlcjI3NjQ1OA==","login":"rascoop","name":"Richard Scoop","url":"https://github.com/rascoop","avatarUrl":"https://avatars.githubusercontent.com/u/276458?s=80&v=4","followers":33,"publicRepos":31,"location":"Curaçao, Dutch Caribbean","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":8,"id":"MDQ6VXNlcjQxNjMwMw==","login":"jentanbernardus","name":"Jentan Bernardus","url":"https://github.com/jentanbernardus","avatarUrl":"https://avatars.githubusercontent.com/u/416303?s=80&v=4","followers":25,"publicRepos":422,"location":"Curaçao","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":9,"id":"MDQ6VXNlcjU5NjEx","login":"frankgeerlings","name":"Frank Geerlings","url":"https://github.com/frankgeerlings","avatarUrl":"https://avatars.githubusercontent.com/u/59611?s=80&v=4","followers":22,"publicRepos":35,"location":"Curaçao","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -93,8 +93,8 @@
   {"rank":84,"id":"U_kgDOD1kDZw","login":"wsueducw","name":"Western State University (WSU)","url":"https://github.com/wsueducw","avatarUrl":"https://avatars.githubusercontent.com/u/257491815?s=80&v=4","followers":0,"publicRepos":0,"location":"Western State University Cas Coraweg 105 Curaçao, Kingdom of the Netherlands Postal Code: CW0001","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":85,"id":"U_kgDODH_8jA","login":"Zenzi-Zunder","name":"Zenzi Zunder","url":"https://github.com/Zenzi-Zunder","avatarUrl":"https://avatars.githubusercontent.com/u/209714316?s=80&v=4","followers":0,"publicRepos":0,"location":"Willemstad, Curaçao","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "3159957aa16dfc7d",
-"updatedAt": "2026-12-20T21:24:31.689Z",
+"contentHash": "0389257a86ce87b0",
+"updatedAt": "2026-12-21T00:56:08.790Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-20T21:24:31.689Z"
+"generatedAt": "2026-12-21T00:56:08.790Z"
 }

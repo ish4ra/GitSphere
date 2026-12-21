@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
@@ -116,10 +116,10 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/lukehefson"><img src="https://avatars.githubusercontent.com/u/1469659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukehefson"><b>Luke Hefson</b></a><br><sub>&#64;lukehefson · 272 followers</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">174</td>
-<td align="right">26</td>
+<td><a href="https://github.com/lukehefson"><img src="https://avatars.githubusercontent.com/u/1469659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukehefson"><b>Luke Hefson</b></a><br><sub>&#64;lukehefson · 273 followers</sub></td>
+<td align="right"><b>206</b></td>
+<td align="right">162</td>
+<td align="right">25</td>
 <td align="right">1</td>
 <td align="right">16</td>
 </tr>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/toonkii"><img src="https://avatars.githubusercontent.com/u/1540302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toonkii"><b>Thomas Clarke</b></a><br><sub>&#64;toonkii · 0 followers</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">164</td>
+<td align="right"><b>172</b></td>
+<td align="right">167</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/yourbloodyvalentine"><img src="https://avatars.githubusercontent.com/u/150941076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yourbloodyvalentine"><b>𝗮𝗿𝗰𝗵𝗶𝗲</b></a><br><sub>&#64;yourbloodyvalentine · 139 followers</sub></td>
+<td><a href="https://github.com/yourbloodyvalentine"><img src="https://avatars.githubusercontent.com/u/150941076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yourbloodyvalentine"><b>𝗮𝗿𝗰𝗵𝗶𝗲</b></a><br><sub>&#64;yourbloodyvalentine · 138 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">93</td>
 <td align="right">0</td>
@@ -990,7 +990,7 @@
 | 6 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **36** | #19 |
 | 7 | [NexusPlatform](https://github.com/BobbyCave246) <sub>&#64;BobbyCave246</sub> | **36** | #25 |
 | 8 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **27** | #26 |
-| 9 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **26** | #11 |
+| 9 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **25** | #11 |
 | 10 | [Ian Hambleton](https://github.com/ianhambleton) <sub>&#64;ianhambleton</sub> | **24** | #2 |
 
 </details>

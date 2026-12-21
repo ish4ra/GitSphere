@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/bkina1"><img src="https://avatars.githubusercontent.com/u/124517876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bkina1"><b>Boubacar Kina</b></a><br><sub>&#64;bkina1</sub></td>
-<td align="right"><b>26</b></td>
+<td align="right"><b>25</b></td>
 <td align="right">66</td>
 <td><sub>Niger</sub></td>
 </tr>
@@ -430,31 +430,31 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/barayaa"><img src="https://avatars.githubusercontent.com/u/57943808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barayaa"><b>barayaa</b></a><br><sub>&#64;barayaa</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">67</td>
+<td><sub>Niger</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/Kounou25"><img src="https://avatars.githubusercontent.com/u/126075768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kounou25"><b>Kounou Gilbert</b></a><br><sub>&#64;Kounou25</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">38</td>
 <td><sub>Niamey,Niger</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/codelive227"><img src="https://avatars.githubusercontent.com/u/200808872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codelive227"><b>codelive227</b></a><br><sub>&#64;codelive227</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">8</td>
 <td><sub>Niamey Niger</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/saadou-habou"><img src="https://avatars.githubusercontent.com/u/144931043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saadou-habou"><b>Saadou Habou Mousal Ach Ari</b></a><br><sub>&#64;saadou-habou</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>Niamey</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/barayaa"><img src="https://avatars.githubusercontent.com/u/57943808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barayaa"><b>barayaa</b></a><br><sub>&#64;barayaa</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">67</td>
-<td><sub>Niger</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>

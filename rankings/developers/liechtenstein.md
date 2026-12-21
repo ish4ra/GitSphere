@@ -227,24 +227,24 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/gufertum"><img src="https://avatars.githubusercontent.com/u/550133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gufertum"><b>gufertum</b></a><br><sub>&#64;gufertum</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">27</td>
+<td><sub>Liechtenstein</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/laabidiRayen"><img src="https://avatars.githubusercontent.com/u/117037061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laabidiRayen"><b>Rayen laabidi</b></a><br><sub>&#64;laabidiRayen</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">13</td>
 <td><sub>Vaduz</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/bernhardw"><img src="https://avatars.githubusercontent.com/u/919880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernhardw"><b>Bernhard Wanger</b></a><br><sub>&#64;bernhardw</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Vaduz, Liechtenstein</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/gufertum"><img src="https://avatars.githubusercontent.com/u/550133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gufertum"><b>gufertum</b></a><br><sub>&#64;gufertum</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">27</td>
-<td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

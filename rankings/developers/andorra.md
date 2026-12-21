@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco</sub></td>
 <td align="right"><b>291</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/acastellana"><img src="https://avatars.githubusercontent.com/u/4104509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acastellana"><b>Albert Castellana</b></a><br><sub>&#64;acastellana</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">60</td>
+<td align="right">62</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

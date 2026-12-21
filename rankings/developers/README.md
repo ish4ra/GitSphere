@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **167,980** developers ranked
+**250** countries and territories · **167,978** developers ranked
 
 <sub>🟢 124 published · 🟡 126 provisional</sub>
 
@@ -35,7 +35,7 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 | 8 | 🇯🇵 <a href="./japan.md">Japan</a> | **412k** | █▊ | <sub>&#64;antfu · 41k</sub> |
 | 9 | 🇸🇬 <a href="./singapore.md">Singapore</a> | **344k** | █▌ | <sub>&#64;yyx990803 · 111k</sub> |
 | 10 | 🇫🇷 <a href="./france.md">France</a> | **337k** | █▍ | <sub>&#64;elder-plinius · 26k</sub> |
-| 11 | 🇹🇷 <a href="./turkiye.md">Türkiye</a> | **282k** | █▎ | <sub>&#64;metatimeofficial · 18k</sub> |
+| 11 | 🇹🇷 <a href="./turkiye.md">Türkiye</a> | **277k** | █▏ | <sub>&#64;metatimeofficial · 18k</sub> |
 | 12 | 🇦🇺 <a href="./australia.md">Australia</a> | **255k** | █▏ | <sub>&#64;nicknochnack · 13k</sub> |
 | 13 | 🇪🇸 <a href="./spain.md">Spain</a> | **241k** | █ | <sub>&#64;mouredev · 38k</sub> |
 | 14 | 🇳🇱 <a href="./netherlands.md">Netherlands</a> | **216k** | ▉ | <sub>&#64;lucasmontano · 9.7k</sub> |
@@ -121,7 +121,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 2 | 🇮🇳 [India](./india.md) | 🟢 1,000 | 601k | <sub>&#64;hiteshchoudhary · 62k</sub> |
 | 3 | 🇯🇵 [Japan](./japan.md) | 🟢 1,000 | 412k | <sub>&#64;antfu · 41k</sub> |
 | 4 | 🇸🇬 [Singapore](./singapore.md) | 🟡 1,000 | 344k | <sub>&#64;yyx990803 · 111k</sub> |
-| 5 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 1,000 | 282k | <sub>&#64;metatimeofficial · 18k</sub> |
+| 5 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 1,000 | 277k | <sub>&#64;metatimeofficial · 18k</sub> |
 | 6 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟡 1,000 | 184k | <sub>&#64;htr-tech · 13k</sub> |
 | 7 | 🇰🇷 [South Korea](./south-korea.md) | 🟢 1,000 | 151k | <sub>&#64;jojoldu · 6.7k</sub> |
 | 8 | 🇮🇷 [Iran](./iran.md) | 🟢 1,000 | 143k | <sub>&#64;Ali-hey-0 · 14k</sub> |
@@ -158,12 +158,12 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 39 | 🇴🇲 [Oman](./oman.md) | 🟡 1,000 | 8.9k | <sub>&#64;Aslemammad · 894</sub> |
 | 40 | 🇸🇾 [Syria](./syria.md) | 🟡 1,000 | 8.5k | <sub>&#64;meory101 · 728</sub> |
 | 41 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 1,000 | 7.4k | <sub>&#64;tortuvshin · 1.7k</sub> |
-| 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 5.3k | <sub>&#64;ken0225 · 428</sub> |
+| 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 5.2k | <sub>&#64;ken0225 · 428</sub> |
 | 43 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 793 | 4.6k | <sub>&#64;Kemalstudio · 248</sub> |
 | 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 1,000 | 4.5k | <sub>&#64;abdullokhonz · 435</sub> |
 | 45 | 🇧🇭 [Bahrain](./bahrain.md) | 🟢 1,000 | 3.8k | <sub>&#64;walidshaari · 720</sub> |
 | 46 | 🇲🇻 [Maldives](./maldives.md) | 🟢 888 | 3.5k | <sub>&#64;CustomIcon · 208</sub> |
-| 47 | 🇱🇦 [Laos](./laos.md) | 🟡 696 | 2.0k | <sub>&#64;esticrayon · 615</sub> |
+| 47 | 🇱🇦 [Laos](./laos.md) | 🟡 695 | 2.0k | <sub>&#64;esticrayon · 615</sub> |
 | 48 | 🇰🇵 [North Korea](./north-korea.md) | 🟡 565 | 1.8k | <sub>&#64;lijiaxing1997 · 218</sub> |
 | 49 | 🇧🇹 [Bhutan](./bhutan.md) | 🟢 790 | 1.8k | <sub>&#64;kinleyrabgay · 138</sub> |
 | 50 | 🇧🇳 [Brunei](./brunei.md) | 🟢 350 | 1.0k | <sub>&#64;notanonymouse · 192</sub> |
@@ -292,7 +292,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 8 | 🇵🇾 [Paraguay](./paraguay.md) | 🟡 1,000 | 14k | <sub>&#64;matiasinsaurralde · 2.1k</sub> |
 | 9 | 🇻🇪 [Venezuela](./venezuela.md) | 🟡 1,000 | 13k | <sub>&#64;luisdgd07 · 575</sub> |
 | 10 | 🇧🇴 [Bolivia](./bolivia.md) | 🟡 1,000 | 13k | <sub>&#64;Frosmin · 2.5k</sub> |
-| 11 | 🇬🇾 [Guyana](./guyana.md) | 🟢 281 | 5.2k | <sub>&#64;evboMC · 531</sub> |
+| 11 | 🇬🇾 [Guyana](./guyana.md) | 🟢 280 | 5.1k | <sub>&#64;evboMC · 531</sub> |
 | 12 | 🇸🇷 [Suriname](./suriname.md) | 🟢 267 | 1.2k | <sub>&#64;ragnarok22 · 118</sub> |
 | 13 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟢 81 | 1.0k | <sub>&#64;Equim-chan · 449</sub> |
 | 14 | 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟢 18 | 16 | <sub>&#64;trrt54999 · 6</sub> |

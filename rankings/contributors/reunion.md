@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>188</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>188</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/alwyn974"><img src="https://avatars.githubusercontent.com/u/47529956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alwyn974"><b>Alwyn974</b></a><br><sub>&#64;alwyn974 · 51 followers</sub></td>
-<td align="right"><b>1,573</b></td>
-<td align="right">1,496</td>
-<td align="right">76</td>
+<td align="right"><b>1,641</b></td>
+<td align="right">1,550</td>
+<td align="right">90</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/em-majowska"><img src="https://avatars.githubusercontent.com/u/74716532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/em-majowska"><b>Ewa Majowska</b></a><br><sub>&#64;em-majowska · 0 followers</sub></td>
-<td align="right"><b>440</b></td>
-<td align="right">362</td>
+<td align="right"><b>438</b></td>
+<td align="right">361</td>
 <td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1040,7 +1040,7 @@
 | 6 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **139** | #7 |
 | 7 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **127** | #20 |
 | 8 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **120** | #5 |
-| 9 | [Alwyn974](https://github.com/alwyn974) <sub>&#64;alwyn974</sub> | **76** | #4 |
+| 9 | [Alwyn974](https://github.com/alwyn974) <sub>&#64;alwyn974</sub> | **90** | #4 |
 | 10 | [Marc-André Lureau](https://github.com/elmarco) <sub>&#64;elmarco</sub> | **74** | #6 |
 
 </details>

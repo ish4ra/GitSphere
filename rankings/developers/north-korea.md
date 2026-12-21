@@ -836,7 +836,7 @@
 | 202 | [Wrobins69](https://github.com/Wrobins69) <sub>&#64;Wrobins69</sub> | **1** | 0 | <sub>North Korea</sub> |
 | 203 | [denduednue](https://github.com/denduednue) <sub>&#64;denduednue</sub> | **0** | 121 | <sub>Pyongyang</sub> |
 | 204 | [Radless0](https://github.com/Radless0) <sub>&#64;Radless0</sub> | **0** | 66 | <sub>North Korea</sub> |
-| 205 | [Emka](https://github.com/uferis) <sub>&#64;uferis</sub> | **0** | 48 | <sub>North Korea</sub> |
+| 205 | [Emka](https://github.com/uferis) <sub>&#64;uferis</sub> | **0** | 49 | <sub>North Korea</sub> |
 | 206 | [alektpicardal](https://github.com/alektpicardal) <sub>&#64;alektpicardal</sub> | **0** | 39 | <sub>North Korea (I&#39;m kidding)</sub> |
 | 207 | [fislysandi](https://github.com/fislysandi) <sub>&#64;fislysandi</sub> | **0** | 35 | <sub>north korea</sub> |
 | 208 | [Goat Party](https://github.com/goatparty) <sub>&#64;goatparty</sub> | **0** | 27 | <sub>North Korea</sub> |

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:50:41.568Z",
 "terms": {"count":94,"fingerprint":"94:f5041b3c"},
-"termIndex": 51,
-"specIndex": 1,
-"active": null,
+"termIndex": 54,
+"specIndex": 0,
+"active": {"term":"Nouvelle France","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T00:27:15.409Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":198,"pages":170,"accounts":2323},
-"updatedAt": "2026-12-20T16:23:47.213Z"
+"stats": {"requests":204,"pages":176,"accounts":2374},
+"updatedAt": "2026-12-21T00:27:15.409Z"
 }

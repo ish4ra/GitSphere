@@ -6,9 +6,9 @@
 "terms": {"count":155,"fingerprint":"155:dcfeedf0"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Netherlands","kind":"users","queue":[{"metric":[18,19],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[12,17],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:41.643Z","stats":{"splits":30,"leaves":28,"pages":165}},
+"active": {"term":"Netherlands","kind":"users","queue":[{"metric":[17,17],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[15,16],"created":null,"cursor":null,"page":1},{"metric":[12,14],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:41.643Z","stats":{"splits":32,"leaves":29,"pages":169}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":195,"pages":165,"accounts":7237},
+"stats": {"requests":201,"pages":169,"accounts":7411},
 "updatedAt": "2026-11-24T01:04:41.643Z"
 }

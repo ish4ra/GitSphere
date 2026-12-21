@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:07:27.499Z",
 "terms": {"count":141,"fingerprint":"141:c635ec38"},
-"termIndex": 18,
+"termIndex": 20,
 "specIndex": 0,
-"active": {"term":"Gaza Strip","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-20T20:14:43.462Z","stats":{"pages":3}},
+"active": {"term":"Nablus","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T00:31:05.224Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":198,"pages":168,"accounts":5540},
-"updatedAt": "2026-12-20T20:14:43.462Z"
+"stats": {"requests":204,"pages":174,"accounts":5651},
+"updatedAt": "2026-12-21T00:31:05.224Z"
 }

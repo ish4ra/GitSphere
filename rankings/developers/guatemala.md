@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 541</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 546</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GT.json">JSON</a>
 
 </div>
 
@@ -192,30 +192,30 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/acwilan"><img src="https://avatars.githubusercontent.com/u/317590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acwilan"><b>Andres Rovira</b></a><br><sub>&#64;acwilan</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">83</td>
+<td><sub>Guatemala</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/llealgt"><img src="https://avatars.githubusercontent.com/u/10162801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llealgt"><b>Luis Fernando Leal</b></a><br><sub>&#64;llealgt</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">65</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/bryan-ignacio"><img src="https://avatars.githubusercontent.com/u/67883618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryan-ignacio"><b>Bryan Ignacio</b></a><br><sub>&#64;bryan-ignacio</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">0</td>
 <td><sub>Guatemala City</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/itrjwyss"><img src="https://avatars.githubusercontent.com/u/10361746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itrjwyss"><b>Mercedes Wyss</b></a><br><sub>&#64;itrjwyss</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">5</td>
-<td><sub>Guatemala</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/acwilan"><img src="https://avatars.githubusercontent.com/u/317590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acwilan"><b>Andres Rovira</b></a><br><sub>&#64;acwilan</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">83</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Guatemala City | 87 | ████████ | #26 <a href="https://github.com/bryan-ignacio">&#64;bryan-ignacio</a> |
+| Guatemala City | 87 | ████████ | #27 <a href="https://github.com/bryan-ignacio">&#64;bryan-ignacio</a> |
 | Quetzaltenango | 24 | ██▎ | #20 <a href="https://github.com/elmergustavo">&#64;elmergustavo</a> |
 | Ciudad de Guatemala | 15 | █▍ | #164 <a href="https://github.com/estuardodev">&#64;estuardodev</a> |
 | Antigua Guatemala | 5 | ▌ | #264 <a href="https://github.com/roboli">&#64;roboli</a> |

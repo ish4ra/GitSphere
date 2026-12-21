@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/KNkoe"><img src="https://avatars.githubusercontent.com/u/39955467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KNkoe"><b>Katleho Nkoe</b></a><br><sub>&#64;KNkoe</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><sub>Maseru</sub></td>
 </tr>
 <tr>

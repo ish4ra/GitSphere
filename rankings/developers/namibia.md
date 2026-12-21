@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 404</sub></a> |
+| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 408</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -38,17 +38,17 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/anthonytenna"><img src="https://avatars.githubusercontent.com/u/182427410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonytenna"><b>Იᰍ ant</b></a><br><sub>&#64;anthonytenna</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">1</td>
+<td><sub>bakery/utdr/aus</sub></td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/longsizhuo"><img src="https://avatars.githubusercontent.com/u/114939201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longsizhuo"><b>Siz Long</b></a><br><sub>&#64;longsizhuo</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">51</td>
 <td><sub>Aus</sub></td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/anthonytenna"><img src="https://avatars.githubusercontent.com/u/182427410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonytenna"><b>Იᰍ ant</b></a><br><sub>&#64;anthonytenna</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">1</td>
-<td><sub>bakery/utdr/aus</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,391 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 56 of 91 in round 1.
+- **Location discovery:** term 59 of 91 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

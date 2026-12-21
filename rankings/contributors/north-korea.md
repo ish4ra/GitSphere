@@ -170,21 +170,21 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/DillerOFire"><img src="https://avatars.githubusercontent.com/u/47590233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DillerOFire"><b>VerpaSRP</b></a><br><sub>&#64;DillerOFire · 14 followers</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">171</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/parkjin-hyok"><img src="https://avatars.githubusercontent.com/u/339192521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/parkjin-hyok"><b>ℙ𝕒𝕣𝕜 𝕁𝕚𝕟 ℍ𝕪𝕠𝕜 🥷 (景星勳章).</b></a><br><sub>&#64;parkjin-hyok · 7 followers</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">102</td>
 <td align="right">26</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/DillerOFire"><img src="https://avatars.githubusercontent.com/u/47590233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DillerOFire"><b>VerpaSRP</b></a><br><sub>&#64;DillerOFire · 14 followers</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">166</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/lijiaxing1997"><img src="https://avatars.githubusercontent.com/u/34918652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lijiaxing1997"><b>lijiaxing1997</b></a><br><sub>&#64;lijiaxing1997 · 218 followers</sub></td>
-<td align="right"><b>47</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">25</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1054,7 +1054,7 @@
 | 🥉 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **68** | #13 |
 | 4 | [ShrimpScript](https://github.com/ShrimpScript) <sub>&#64;ShrimpScript</sub> | **61** | #10 |
 | 5 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **30** | #24 |
-| 6 | [ℙ𝕒𝕣𝕜 𝕁𝕚𝕟 ℍ𝕪𝕠𝕜 🥷 (景星勳章).](https://github.com/parkjin-hyok) <sub>&#64;parkjin-hyok</sub> | **26** | #18 |
+| 6 | [ℙ𝕒𝕣𝕜 𝕁𝕚𝕟 ℍ𝕪𝕠𝕜 🥷 (景星勳章).](https://github.com/parkjin-hyok) <sub>&#64;parkjin-hyok</sub> | **26** | #17 |
 | 7 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **23** | #21 |
 | 8 | [cowboy](https://github.com/youcodecowboy) <sub>&#64;youcodecowboy</sub> | **16** | #27 |
 | 9 | [1zumiSagiri](https://github.com/1zumiSagiri) <sub>&#64;1zumiSagiri</sub> | **16** | #35 |

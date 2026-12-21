@@ -934,14 +934,14 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [ALYTV](https://github.com/Nikodeam) <sub>&#64;Nikodeam</sub> | **2** | 0 | 0 | 0 | 0 |
-| 102 | [Ben](https://github.com/beosiris) <sub>&#64;beosiris</sub> | **2** | 0 | 0 | 0 | 2 |
-| 103 | [Alex Mattelon](https://github.com/alexmattelon) <sub>&#64;alexmattelon</sub> | **2** | 0 | 0 | 0 | 1 |
-| 104 | [Malcoder](https://github.com/malcolmmontag-create) <sub>&#64;malcolmmontag-create</sub> | **2** | 0 | 0 | 0 | 0 |
-| 105 | [fedeinmc](https://github.com/fedeinmc) <sub>&#64;fedeinmc</sub> | **2** | 0 | 0 | 0 | 0 |
-| 106 | [MergedWithoutTests](https://github.com/Shanttxs) <sub>&#64;Shanttxs</sub> | **2** | 0 | 0 | 0 | 0 |
-| 107 | [Timo Zimmermann](https://github.com/jz222) <sub>&#64;jz222</sub> | **1** | 1 | 0 | 0 | 0 |
-| 108 | [Jean-Christophe BURNOT](https://github.com/zertawz) <sub>&#64;zertawz</sub> | **1** | 0 | 0 | 0 | 1 |
+| 101 | [Ben](https://github.com/beosiris) <sub>&#64;beosiris</sub> | **2** | 0 | 0 | 0 | 2 |
+| 102 | [Alex Mattelon](https://github.com/alexmattelon) <sub>&#64;alexmattelon</sub> | **2** | 0 | 0 | 0 | 1 |
+| 103 | [Malcoder](https://github.com/malcolmmontag-create) <sub>&#64;malcolmmontag-create</sub> | **2** | 0 | 0 | 0 | 0 |
+| 104 | [fedeinmc](https://github.com/fedeinmc) <sub>&#64;fedeinmc</sub> | **2** | 0 | 0 | 0 | 0 |
+| 105 | [MergedWithoutTests](https://github.com/Shanttxs) <sub>&#64;Shanttxs</sub> | **2** | 0 | 0 | 0 | 0 |
+| 106 | [Timo Zimmermann](https://github.com/jz222) <sub>&#64;jz222</sub> | **1** | 1 | 0 | 0 | 0 |
+| 107 | [Jean-Christophe BURNOT](https://github.com/zertawz) <sub>&#64;zertawz</sub> | **1** | 0 | 0 | 0 | 1 |
+| 108 | [ALYTV](https://github.com/Nikodeam) <sub>&#64;Nikodeam</sub> | **1** | 0 | 0 | 0 | 0 |
 | 109 | [Julien Corsini](https://github.com/juliencorsini) <sub>&#64;juliencorsini</sub> | **1** | 0 | 0 | 0 | 1 |
 | 110 | [Hugo NALLET](https://github.com/hugonallet) <sub>&#64;hugonallet</sub> | **1** | 0 | 0 | 0 | 1 |
 | 111 | [Pierre-Yves Taczynski](https://github.com/py-taczynski-mtmc) <sub>&#64;py-taczynski-mtmc</sub> | **1** | 0 | 0 | 0 | 0 |

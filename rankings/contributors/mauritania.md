@@ -125,6 +125,15 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/cheikhtourad19"><img src="https://avatars.githubusercontent.com/u/123180393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheikhtourad19"><b>Mohamed Elgheith</b></a><br><sub>&#64;cheikhtourad19 · 3 followers</sub></td>
+<td align="right"><b>356</b></td>
+<td align="right">335</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/12ahm-c"><img src="https://avatars.githubusercontent.com/u/206128620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/12ahm-c"><b>ahmed ismail</b></a><br><sub>&#64;12ahm-c · 2 followers</sub></td>
 <td align="right"><b>353</b></td>
 <td align="right">309</td>
@@ -133,22 +142,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Hashimi01"><img src="https://avatars.githubusercontent.com/u/175608995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hashimi01"><b>Hashimi El Hashimi</b></a><br><sub>&#64;Hashimi01 · 6 followers</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">322</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/cheikhtourad19"><img src="https://avatars.githubusercontent.com/u/123180393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheikhtourad19"><b>Gheith</b></a><br><sub>&#64;cheikhtourad19 · 3 followers</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">296</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -180,7 +180,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/LeminEly"><img src="https://avatars.githubusercontent.com/u/208537302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeminEly"><b>Lemin</b></a><br><sub>&#64;LeminEly · 33 followers</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">175</td>
 <td align="right">25</td>
 <td align="right">0</td>
@@ -1167,7 +1167,7 @@
 - **Measured:** 473 of 473 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 92 of 104 in round 1.
+- **Location discovery:** term 95 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/Nem0oo"><img src="https://avatars.githubusercontent.com/u/3356265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nem0oo"><b>Guillaume COURTOT</b></a><br><sub>&#64;Nem0oo</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><sub>New-Caledonia</sub></td>
 </tr>
 <tr>

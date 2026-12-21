@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 640</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 646</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -807,12 +807,12 @@
 | 173 | [Felix Kreuk](https://github.com/felixkreuk) <sub>&#64;felixkreuk</sub> | **140** | 21 | <sub>Israel</sub> |
 | 174 | [Yaniv Efraim](https://github.com/yanivefraim) <sub>&#64;yanivefraim</sub> | **139** | 175 | <sub>Israel</sub> |
 | 175 | [Matan Dobrushin](https://github.com/matandobr) <sub>&#64;matandobr</sub> | **139** | 22 | <sub>Israel</sub> |
-| 176 | [Ori](https://github.com/orikad) <sub>&#64;orikad</sub> | **138** | 24 | <sub>Israel</sub> |
+| 176 | [Itay Almog](https://github.com/Itay2805) <sub>&#64;Itay2805</sub> | **138** | 62 | <sub>Israel</sub> |
 | 177 | [Shlomi Assaf](https://github.com/shlomiassaf) <sub>&#64;shlomiassaf</sub> | **137** | 107 | <sub>Haifa, Israel</sub> |
 | 178 | [Aviram Hassan](https://github.com/aviramha) <sub>&#64;aviramha</sub> | **137** | 99 | <sub>Tel Aviv, Israel</sub> |
-| 179 | [Itay Almog](https://github.com/Itay2805) <sub>&#64;Itay2805</sub> | **137** | 62 | <sub>Israel</sub> |
-| 180 | [Elior Tabeka](https://github.com/eliortabeka) <sub>&#64;eliortabeka</sub> | **135** | 34 | <sub>Modi&#39;in, Israel</sub> |
-| 181 | [Guy](https://github.com/guy-4444) <sub>&#64;guy-4444</sub> | **134** | 227 | <sub>Tel Aviv, Israel</sub> |
+| 179 | [Ori](https://github.com/orikad) <sub>&#64;orikad</sub> | **136** | 24 | <sub>Israel</sub> |
+| 180 | [Guy](https://github.com/guy-4444) <sub>&#64;guy-4444</sub> | **135** | 227 | <sub>Tel Aviv, Israel</sub> |
+| 181 | [Elior Tabeka](https://github.com/eliortabeka) <sub>&#64;eliortabeka</sub> | **135** | 34 | <sub>Modi&#39;in, Israel</sub> |
 | 182 | [Avrumy](https://github.com/vrumger) <sub>&#64;vrumger</sub> | **134** | 82 | <sub>Herzliya, Israel</sub> |
 | 183 | [Ido Cohen](https://github.com/idoco) <sub>&#64;idoco</sub> | **133** | 54 | <sub>Tel Aviv</sub> |
 | 184 | [Yonatan Levin](https://github.com/parahall) <sub>&#64;parahall</sub> | **133** | 39 | <sub>Israel</sub> |

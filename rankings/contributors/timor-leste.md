@@ -98,28 +98,28 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/zemalay"><img src="https://avatars.githubusercontent.com/u/11711338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zemalay"><b>Geovannio Frederico de Jesus Vinhas</b></a><br><sub>&#64;zemalay · 13 followers</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">201</td>
-<td align="right">30</td>
+<td><a href="https://github.com/JabesNelma"><img src="https://avatars.githubusercontent.com/u/211218107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JabesNelma"><b>Jay</b></a><br><sub>&#64;JabesNelma · 5 followers</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">184</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/amandio-eto"><img src="https://avatars.githubusercontent.com/u/79157197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amandio-eto"><b>Jose Amandio de Almeida</b></a><br><sub>&#64;amandio-eto · 10 followers</sub></td>
-<td align="right"><b>213</b></td>
-<td align="right">209</td>
-<td align="right">0</td>
+<td><a href="https://github.com/zemalay"><img src="https://avatars.githubusercontent.com/u/11711338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zemalay"><b>Geovannio Frederico de Jesus Vinhas</b></a><br><sub>&#64;zemalay · 13 followers</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">199</td>
+<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/JabesNelma"><img src="https://avatars.githubusercontent.com/u/211218107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JabesNelma"><b>Jay</b></a><br><sub>&#64;JabesNelma · 5 followers</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">153</td>
-<td align="right">8</td>
+<td><a href="https://github.com/amandio-eto"><img src="https://avatars.githubusercontent.com/u/79157197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amandio-eto"><b>Jose Amandio de Almeida</b></a><br><sub>&#64;amandio-eto · 10 followers</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">209</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -743,7 +743,7 @@
 | 5 | [Florentino Pinto](https://github.com/Floren-pinto) <sub>&#64;Floren-pinto</sub> | **38** | #12 |
 | 6 | [Onorio de Jesus Afonso](https://github.com/marobo) <sub>&#64;marobo</sub> | **34** | #8 |
 | 7 | [Hugo Moniz do Rego](https://github.com/hugomonizdorego) <sub>&#64;hugomonizdorego</sub> | **32** | #15 |
-| 8 | [Geovannio Frederico de Jesus Vinhas](https://github.com/zemalay) <sub>&#64;zemalay</sub> | **30** | #9 |
+| 8 | [Geovannio Frederico de Jesus Vinhas](https://github.com/zemalay) <sub>&#64;zemalay</sub> | **30** | #10 |
 | 9 | [Onósio Aleixo da Conceição](https://github.com/Odoly23) <sub>&#64;Odoly23</sub> | **30** | #13 |
 | 10 | [Julião Martins](https://github.com/juliaomartins) <sub>&#64;juliaomartins</sub> | **13** | #2 |
 
