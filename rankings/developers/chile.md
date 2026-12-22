@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 745</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,51 +619,51 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/hcarrasc"><img src="https://avatars.githubusercontent.com/u/153291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hcarrasc"><b>Héctor Carrasco</b></a><br><sub>&#64;hcarrasc</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">39</td>
+<td><sub>Concepción, Chile</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/jaabell"><img src="https://avatars.githubusercontent.com/u/5404696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaabell"><b>Jose A. Abell</b></a><br><sub>&#64;jaabell</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">38</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/ehernandezvilla"><img src="https://avatars.githubusercontent.com/u/16871400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehernandezvilla"><b>Eduardo Hernández Villa</b></a><br><sub>&#64;ehernandezvilla</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">72</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
+<td><a href="https://github.com/wdelcant"><img src="https://avatars.githubusercontent.com/u/99770820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wdelcant"><b>Wilson Del Canto Cepeda</b></a><br><sub>&#64;wdelcant</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">74</td>
+<td><sub>Chile</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/sebastianbreguel"><img src="https://avatars.githubusercontent.com/u/62109266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastianbreguel"><b>Seba Breguel</b></a><br><sub>&#64;sebastianbreguel</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">14</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><a href="https://github.com/hcarrasc"><img src="https://avatars.githubusercontent.com/u/153291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hcarrasc"><b>Héctor Carrasco</b></a><br><sub>&#64;hcarrasc</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">39</td>
-<td><sub>Concepción, Chile</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/vladimiracunadev-create"><img src="https://avatars.githubusercontent.com/u/244009933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladimiracunadev-create"><b>Vladimir Acuña Valdebenito DEV</b></a><br><sub>&#64;vladimiracunadev-create</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">161</td>
-<td><sub>Chile</sub></td>
-</tr>
-<tr>
 <td align="right">91</td>
-<td><a href="https://github.com/sporella"><img src="https://avatars.githubusercontent.com/u/34949487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sporella"><b>Stephanie Orellana Bello</b></a><br><sub>&#64;sporella</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">80</td>
+<td><a href="https://github.com/vladimiracunadev-create"><img src="https://avatars.githubusercontent.com/u/244009933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladimiracunadev-create"><b>Vladimir Acuña Valdebenito DEV</b></a><br><sub>&#64;vladimiracunadev-create</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">163</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/wdelcant"><img src="https://avatars.githubusercontent.com/u/99770820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wdelcant"><b>Wilson Del Canto Cepeda</b></a><br><sub>&#64;wdelcant</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">74</td>
+<td><a href="https://github.com/sporella"><img src="https://avatars.githubusercontent.com/u/34949487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sporella"><b>Stephanie Orellana Bello</b></a><br><sub>&#64;sporella</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">80</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
@@ -1029,12 +1029,12 @@
 | 387 | [Jorge Luis Ortiz Fuentes](https://github.com/jorgeortizfuentes) <sub>&#64;jorgeortizfuentes</sub> | **58** | 24 | <sub>Santiago, Chile</sub> |
 | 388 | [Boris Quiroz](https://github.com/boris) <sub>&#64;boris</sub> | **58** | 20 | <sub>Santiago, Chile</sub> |
 | 389 | [Justo Miguel Vargas](https://github.com/justomiguel) <sub>&#64;justomiguel</sub> | **57** | 1,124 | <sub>Santiago de Chile, Región Metro…</sub> |
-| 390 | [Pablo Schaffner](https://github.com/puntorigen) <sub>&#64;puntorigen</sub> | **57** | 168 | <sub>Santiago, Chile</sub> |
-| 391 | [Benjamín Miranda](https://github.com/bxnjadev) <sub>&#64;bxnjadev</sub> | **57** | 48 | <sub>Chile</sub> |
-| 392 | [Ricardo Yepez](https://github.com/ricardoyepezz) <sub>&#64;ricardoyepezz</sub> | **57** | 46 | <sub>Chile</sub> |
-| 393 | [Ignacio Tolosa](https://github.com/itolosa) <sub>&#64;itolosa</sub> | **57** | 42 | <sub>Santiago, Chile</sub> |
-| 394 | [adigenova](https://github.com/adigenova) <sub>&#64;adigenova</sub> | **57** | 19 | <sub>Chile</sub> |
-| 395 | [Bastián Mavrakis Córdova](https://github.com/bamavrakis) <sub>&#64;bamavrakis</sub> | **57** | 18 | <sub>Chile</sub> |
+| 390 | [Benjamín Miranda](https://github.com/bxnjadev) <sub>&#64;bxnjadev</sub> | **57** | 48 | <sub>Chile</sub> |
+| 391 | [Ricardo Yepez](https://github.com/ricardoyepezz) <sub>&#64;ricardoyepezz</sub> | **57** | 46 | <sub>Chile</sub> |
+| 392 | [Ignacio Tolosa](https://github.com/itolosa) <sub>&#64;itolosa</sub> | **57** | 42 | <sub>Santiago, Chile</sub> |
+| 393 | [adigenova](https://github.com/adigenova) <sub>&#64;adigenova</sub> | **57** | 19 | <sub>Chile</sub> |
+| 394 | [Bastián Mavrakis Córdova](https://github.com/bamavrakis) <sub>&#64;bamavrakis</sub> | **57** | 18 | <sub>Chile</sub> |
+| 395 | [Pablo Schaffner](https://github.com/puntorigen) <sub>&#64;puntorigen</sub> | **56** | 168 | <sub>Santiago, Chile</sub> |
 | 396 | [Cris Hernandez](https://github.com/crishernandezmaps) <sub>&#64;crishernandezmaps</sub> | **56** | 134 | <sub>Santiago, Chile</sub> |
 | 397 | [Miguel Cantillana](https://github.com/mcantillana) <sub>&#64;mcantillana</sub> | **56** | 126 | <sub>Chile</sub> |
 | 398 | [César Cancino](https://github.com/peligro) <sub>&#64;peligro</sub> | **56** | 125 | <sub>Chile</sub> |

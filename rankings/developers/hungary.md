@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 744</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 751</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -733,9 +733,9 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Jonatan Kaiser](https://github.com/Yxonyx) <sub>&#64;Yxonyx</sub> | **126** | 14 | <sub>Budapest</sub> |
-| 102 | [Siddharth Joshi](https://github.com/dr34mhacks) <sub>&#64;dr34mhacks</sub> | **125** | 47 | <sub>Desk</sub> |
-| 103 | [Denilson Tavares](https://github.com/Denilson-Semedo) <sub>&#64;Denilson-Semedo</sub> | **125** | 31 | <sub>Budapest, Hungary</sub> |
-| 104 | [Mark Vincze](https://github.com/markvincze) <sub>&#64;markvincze</sub> | **124** | 108 | <sub>Budapest</sub> |
+| 102 | [Denilson Tavares](https://github.com/Denilson-Semedo) <sub>&#64;Denilson-Semedo</sub> | **125** | 31 | <sub>Budapest, Hungary</sub> |
+| 103 | [Mark Vincze](https://github.com/markvincze) <sub>&#64;markvincze</sub> | **124** | 108 | <sub>Budapest</sub> |
+| 104 | [Siddharth Joshi](https://github.com/dr34mhacks) <sub>&#64;dr34mhacks</sub> | **124** | 47 | <sub>Desk</sub> |
 | 105 | [István Ujj-Mészáros](https://github.com/istvan-ujjmeszaros) <sub>&#64;istvan-ujjmeszaros</sub> | **124** | 26 | <sub>Hungary</sub> |
 | 106 | [Sipos Miklos](https://github.com/siposm) <sub>&#64;siposm</sub> | **123** | 59 | <sub>Budapest, Hungary</sub> |
 | 107 | [Lajos Papp](https://github.com/lalyos) <sub>&#64;lalyos</sub> | **122** | 510 | <sub>Budapest</sub> |
@@ -959,7 +959,7 @@
 | 317 | [6nz](https://github.com/6nz) <sub>&#64;6nz</sub> | **50** | 15 | <sub>Hungary</sub> |
 | 318 | [Tivadar György Nagy](https://github.com/Benedicht) <sub>&#64;Benedicht</sub> | **50** | 14 | <sub>Hungary</sub> |
 | 319 | [Zalan Toth](https://github.com/zlaval) <sub>&#64;zlaval</sub> | **49** | 99 | <sub>Taksony, Hungary</sub> |
-| 320 | [Rózsa Zoltán](https://github.com/rozsazoltan) <sub>&#64;rozsazoltan</sub> | **49** | 40 | <sub>Hungary</sub> |
+| 320 | [Rózsa Zoltán](https://github.com/rozsazoltan) <sub>&#64;rozsazoltan</sub> | **49** | 41 | <sub>Hungary</sub> |
 | 321 | [Adam Bender](https://github.com/bendera) <sub>&#64;bendera</sub> | **49** | 25 | <sub>Budapest, Hungary</sub> |
 | 322 | [Ahmed Harmouche](https://github.com/wpmed92) <sub>&#64;wpmed92</sub> | **49** | 21 | <sub>Pécs, Hungary</sub> |
 | 323 | [Bence Szász](https://github.com/benceszasz) <sub>&#64;benceszasz</sub> | **49** | 16 | <sub>Hungary</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 613</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 618</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -360,38 +360,38 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/CL0UDVEIL"><img src="https://avatars.githubusercontent.com/u/122629336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CL0UDVEIL"><b>. Pip ︵︵︵ 🩸</b></a><br><sub>&#64;CL0UDVEIL</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">1</td>
-<td><sub>𐐩 : Usually Island , docks , md area</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/gaiabulous"><img src="https://avatars.githubusercontent.com/u/188392206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaiabulous"><b>˚⟡🔮 ◞ gaia / elly / earth</b></a><br><sub>&#64;gaiabulous</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">0</td>
 <td><sub>📍﹒ you will usually see me in the solarballs a…</sub></td>
 </tr>
 <tr>
+<td align="right">50</td>
+<td><a href="https://github.com/CL0UDVEIL"><img src="https://avatars.githubusercontent.com/u/122629336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CL0UDVEIL"><b>. Pip ︵︵︵ 🩸</b></a><br><sub>&#64;CL0UDVEIL</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">1</td>
+<td><sub>𐐩 : Usually Island , docks , md area</sub></td>
+</tr>
+<tr>
 <td align="right">51</td>
 <td><a href="https://github.com/jamestomasino"><img src="https://avatars.githubusercontent.com/u/201422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamestomasino"><b>James Tomasino</b></a><br><sub>&#64;jamestomasino</sub></td>
 <td align="right"><b>167</b></td>
-<td align="right">165</td>
+<td align="right">166</td>
 <td><sub>Mosfellsbær, Iceland</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/starciel"><img src="https://avatars.githubusercontent.com/u/142946320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starciel"><b>ciel 𓇼</b></a><br><sub>&#64;starciel</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">1</td>
-<td><sub>market ; island</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/BjarniRunar"><img src="https://avatars.githubusercontent.com/u/3943592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BjarniRunar"><b>Bjarni Rúnar Einarsson</b></a><br><sub>&#64;BjarniRunar</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">33</td>
 <td><sub>Reykjavík, Iceland</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/starciel"><img src="https://avatars.githubusercontent.com/u/142946320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starciel"><b>ciel 𓇼</b></a><br><sub>&#64;starciel</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">1</td>
+<td><sub>market ; island</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -402,29 +402,29 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/theheartbreaking"><img src="https://avatars.githubusercontent.com/u/204607250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theheartbreaking"><b>‿◞ heath / netzach ֪ ♡</b></a><br><sub>&#64;theheartbreaking</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">1</td>
-<td><sub>﹒⌗ . home island, limbus, dtlr/ut, hoyo areas !…</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/CrystalsFalling"><img src="https://avatars.githubusercontent.com/u/210673694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrystalsFalling"><b>⋆. 𐙚 ˚𝓓𝓲𝓶𝓸𝓻𝓲𝓶ꭿ⁀➴𝓲𝓼𝓼𝔂 ₊ ⊹ּ ֶָ֢.𖹭𓍲﹋﹋ֶָ֢⊹𐙚 ꒱</b></a><br><sub>&#64;CrystalsFalling</sub></td>
-<td align="right"><b>162</b></td>
+<td align="right"><b>161</b></td>
 <td align="right">0</td>
 <td><sub>☆ . safe serv 1 ..~ ch area ..~ sometimesss isl…</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/phayes"><img src="https://avatars.githubusercontent.com/u/207037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phayes"><b>Patrick Hayes</b></a><br><sub>&#64;phayes</sub></td>
 <td align="right"><b>160</b></td>
-<td align="right">169</td>
+<td align="right">170</td>
 <td><sub>Vancouver Island</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/theheartbreaking"><img src="https://avatars.githubusercontent.com/u/204607250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theheartbreaking"><b>‿◞ heath / netzach ֪ ♡</b></a><br><sub>&#64;theheartbreaking</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">1</td>
+<td><sub>﹒⌗ . home island, limbus, dtlr/ut, hoyo areas !…</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/encryptedforest"><img src="https://avatars.githubusercontent.com/u/252250762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encryptedforest"><b>☆&#42;: Crypt .</b></a><br><sub>&#64;encryptedforest</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">0</td>
 <td><sub>🍥 - most likely at hermit hill , docks or isla…</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,005 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,039 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 2 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"MU","name":"Mauritius","slug":"mauritius"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1346,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":66,"terms":94,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1346,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":69,"terms":94,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjIyNjMwNjg0","login":"Abdur-rahmaanJ","name":"Abdur-Rahmaan Janhangeer","url":"https://github.com/Abdur-rahmaanJ","avatarUrl":"https://avatars.githubusercontent.com/u/22630684?s=80&v=4","followers":730,"publicRepos":455,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDQ6VXNlcjY0NjA1Mzk=","login":"marclamberti","name":"Marc Lamberti","url":"https://github.com/marclamberti","avatarUrl":"https://avatars.githubusercontent.com/u/6460539?s=80&v=4","followers":630,"publicRepos":49,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -822,7 +822,7 @@
   {"rank":813,"id":"MDQ6VXNlcjc1Mjk4MzU0","login":"BilalMP","name":"Bilal","url":"https://github.com/BilalMP","avatarUrl":"https://avatars.githubusercontent.com/u/75298354?s=80&v=4","followers":0,"publicRepos":29,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":814,"id":"MDQ6VXNlcjUwODg3MjQz","login":"hamzashoukat94","name":"Hamza Shoukat","url":"https://github.com/hamzashoukat94","avatarUrl":"https://avatars.githubusercontent.com/u/50887243?s=80&v=4","followers":0,"publicRepos":29,"location":"Port Louis, Mauritius","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":815,"id":"U_kgDOCIt6pA","login":"amyaaz22","name":"altruisticode22amyaaz.au","url":"https://github.com/amyaaz22","avatarUrl":"https://avatars.githubusercontent.com/u/143358628?s=80&v=4","followers":0,"publicRepos":27,"location":"Port-Louis, Mauritius","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
-  {"rank":816,"id":"U_kgDOBh1Uig","login":"GuiPro0408","name":"Guillaume Juste","url":"https://github.com/GuiPro0408","avatarUrl":"https://avatars.githubusercontent.com/u/102585482?s=80&v=4","followers":0,"publicRepos":27,"location":"Cap Malheureux, Mauritius","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
+  {"rank":816,"id":"U_kgDOBh1Uig","login":"GuiPro0408","name":"Guillaume Juste","url":"https://github.com/GuiPro0408","avatarUrl":"https://avatars.githubusercontent.com/u/102585482?s=80&v=4","followers":0,"publicRepos":27,"location":"Cap Malheureux, Mauritius","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":817,"id":"U_kgDOB1_gRA","login":"sasatee","name":"sarvam seetohul","url":"https://github.com/sasatee","avatarUrl":"https://avatars.githubusercontent.com/u/123723844?s=80&v=4","followers":0,"publicRepos":27,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":818,"id":"U_kgDODlCTEQ","login":"uzowurumauritius-rgb","name":"Chibuzor Moses Uzowuru","url":"https://github.com/uzowurumauritius-rgb","avatarUrl":"https://avatars.githubusercontent.com/u/240161553?s=80&v=4","followers":0,"publicRepos":27,"location":"Pamplemousses, Mauritius","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":819,"id":"MDQ6VXNlcjI2MTE0NzQ=","login":"vambroise","name":"Valery Ambroise","url":"https://github.com/vambroise","avatarUrl":"https://avatars.githubusercontent.com/u/2611474?s=80&v=4","followers":0,"publicRepos":27,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQyNDYwMzQw","login":"wasiim4","name":"Wasiim Gukhool","url":"https://github.com/wasiim4","avatarUrl":"https://avatars.githubusercontent.com/u/42460340?s=80&v=4","followers":0,"publicRepos":5,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOBc8wtw","login":"Adrien-7","name":"Adrien Alassoo","url":"https://github.com/Adrien-7","avatarUrl":"https://avatars.githubusercontent.com/u/97464503?s=80&v=4","followers":0,"publicRepos":4,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "b9229968a23cdd2a",
-"updatedAt": "2026-12-21T23:56:58.898Z",
+"contentHash": "f95156f665ebf154",
+"updatedAt": "2026-12-22T01:18:23.027Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T23:56:58.898Z"
+"generatedAt": "2026-12-22T01:18:23.027Z"
 }

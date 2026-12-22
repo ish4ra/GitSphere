@@ -997,16 +997,16 @@
 | 161 | [Tandjigora Mohamed](https://github.com/Mohva-kira) <sub>&#64;Mohva-kira</sub> | **16** | 10 | 0 | 0 | 0 |
 | 162 | [Panga Azazia](https://github.com/Panga-az) <sub>&#64;Panga-az</sub> | **15** | 14 | 0 | 0 | 0 |
 | 163 | [YayaDev](https://github.com/Yt027) <sub>&#64;Yt027</sub> | **15** | 13 | 0 | 0 | 0 |
-| 164 | [Bah Keita](https://github.com/Bakeita) <sub>&#64;Bakeita</sub> | **15** | 10 | 0 | 0 | 0 |
-| 165 | [Oliver Queen](https://github.com/OliverQueen18) <sub>&#64;OliverQueen18</sub> | **15** | 0 | 0 | 0 | 0 |
-| 166 | [Fatoumata FOLE](https://github.com/fatou82) <sub>&#64;fatou82</sub> | **14** | 12 | 0 | 0 | 0 |
-| 167 | [Aly Niambele](https://github.com/niambelealy57-hub) <sub>&#64;niambelealy57-hub</sub> | **14** | 10 | 0 | 0 | 0 |
-| 168 | [Hamady SISSOKO](https://github.com/Hamady794) <sub>&#64;Hamady794</sub> | **14** | 9 | 0 | 0 | 1 |
-| 169 | [Mr Robot](https://github.com/camara-eng) <sub>&#64;camara-eng</sub> | **14** | 0 | 0 | 0 | 0 |
-| 170 | [TOUNKARA Diagui](https://github.com/tounkaradiagui) <sub>&#64;tounkaradiagui</sub> | **13** | 13 | 0 | 0 | 0 |
-| 171 | [TRAORE ADAMA SEYDOU](https://github.com/adamstrvor) <sub>&#64;adamstrvor</sub> | **13** | 13 | 0 | 0 | 0 |
-| 172 | [MrSakine](https://github.com/MrSakine) <sub>&#64;MrSakine</sub> | **13** | 12 | 0 | 0 | 0 |
-| 173 | [Doumbia Mahamadou](https://github.com/molobala) <sub>&#64;molobala</sub> | **13** | 11 | 0 | 0 | 0 |
+| 164 | [Doumbia Mahamadou](https://github.com/molobala) <sub>&#64;molobala</sub> | **15** | 12 | 0 | 0 | 0 |
+| 165 | [Bah Keita](https://github.com/Bakeita) <sub>&#64;Bakeita</sub> | **15** | 10 | 0 | 0 | 0 |
+| 166 | [Oliver Queen](https://github.com/OliverQueen18) <sub>&#64;OliverQueen18</sub> | **15** | 0 | 0 | 0 | 0 |
+| 167 | [Fatoumata FOLE](https://github.com/fatou82) <sub>&#64;fatou82</sub> | **14** | 12 | 0 | 0 | 0 |
+| 168 | [Aly Niambele](https://github.com/niambelealy57-hub) <sub>&#64;niambelealy57-hub</sub> | **14** | 10 | 0 | 0 | 0 |
+| 169 | [Hamady SISSOKO](https://github.com/Hamady794) <sub>&#64;Hamady794</sub> | **14** | 9 | 0 | 0 | 1 |
+| 170 | [Mr Robot](https://github.com/camara-eng) <sub>&#64;camara-eng</sub> | **14** | 0 | 0 | 0 | 0 |
+| 171 | [TOUNKARA Diagui](https://github.com/tounkaradiagui) <sub>&#64;tounkaradiagui</sub> | **13** | 13 | 0 | 0 | 0 |
+| 172 | [TRAORE ADAMA SEYDOU](https://github.com/adamstrvor) <sub>&#64;adamstrvor</sub> | **13** | 13 | 0 | 0 | 0 |
+| 173 | [MrSakine](https://github.com/MrSakine) <sub>&#64;MrSakine</sub> | **13** | 12 | 0 | 0 | 0 |
 | 174 | [Elhadji](https://github.com/elhdiagne3) <sub>&#64;elhdiagne3</sub> | **13** | 11 | 0 | 0 | 0 |
 | 175 | [Modibo Kane NIARE](https://github.com/modibokniare) <sub>&#64;modibokniare</sub> | **13** | 10 | 0 | 0 | 0 |
 | 176 | [Abdourhamane](https://github.com/sawane8) <sub>&#64;sawane8</sub> | **13** | 9 | 1 | 0 | 0 |
@@ -1022,14 +1022,14 @@
 | 186 | [Mamady KONATE](https://github.com/Plasm05280) <sub>&#64;Plasm05280</sub> | **11** | 8 | 0 | 0 | 0 |
 | 187 | [IA adama](https://github.com/Adama-ai) <sub>&#64;Adama-ai</sub> | **11** | 8 | 0 | 0 | 0 |
 | 188 | [Amadou Maiga](https://github.com/Amadou21) <sub>&#64;Amadou21</sub> | **11** | 7 | 3 | 0 | 0 |
-| 189 | [Oliver](https://github.com/oliviertina29) <sub>&#64;oliviertina29</sub> | **11** | 6 | 2 | 0 | 0 |
-| 190 | [Software without nails and glue](https://github.com/Kumiko-ware) <sub>&#64;Kumiko-ware</sub> | **11** | 0 | 0 | 0 | 0 |
-| 191 | [YaMoustapha](https://github.com/Moustapha1957) <sub>&#64;Moustapha1957</sub> | **10** | 10 | 0 | 0 | 0 |
-| 192 | [Ibrahim Bilaly Dicko](https://github.com/ddicko) <sub>&#64;ddicko</sub> | **10** | 8 | 0 | 0 | 0 |
-| 193 | [Fanta Maiga](https://github.com/Fanta-Maiga) <sub>&#64;Fanta-Maiga</sub> | **10** | 8 | 0 | 0 | 0 |
-| 194 | [Ampinrin Sagara](https://github.com/AmpinrinSagara) <sub>&#64;AmpinrinSagara</sub> | **10** | 7 | 0 | 0 | 1 |
-| 195 | [Valentin Mouctar](https://github.com/africabuilding25-eng) <sub>&#64;africabuilding25-eng</sub> | **10** | 7 | 0 | 0 | 0 |
-| 196 | [bizchat-pro](https://github.com/togolatogolaadama87-cpu) <sub>&#64;togolatogolaadama87-cpu</sub> | **10** | 6 | 0 | 0 | 1 |
+| 189 | [Software without nails and glue](https://github.com/Kumiko-ware) <sub>&#64;Kumiko-ware</sub> | **11** | 0 | 0 | 0 | 0 |
+| 190 | [YaMoustapha](https://github.com/Moustapha1957) <sub>&#64;Moustapha1957</sub> | **10** | 10 | 0 | 0 | 0 |
+| 191 | [Ibrahim Bilaly Dicko](https://github.com/ddicko) <sub>&#64;ddicko</sub> | **10** | 8 | 0 | 0 | 0 |
+| 192 | [Fanta Maiga](https://github.com/Fanta-Maiga) <sub>&#64;Fanta-Maiga</sub> | **10** | 8 | 0 | 0 | 0 |
+| 193 | [Ampinrin Sagara](https://github.com/AmpinrinSagara) <sub>&#64;AmpinrinSagara</sub> | **10** | 7 | 0 | 0 | 1 |
+| 194 | [Valentin Mouctar](https://github.com/africabuilding25-eng) <sub>&#64;africabuilding25-eng</sub> | **10** | 7 | 0 | 0 | 0 |
+| 195 | [bizchat-pro](https://github.com/togolatogolaadama87-cpu) <sub>&#64;togolatogolaadama87-cpu</sub> | **10** | 6 | 0 | 0 | 1 |
+| 196 | [Oliver](https://github.com/oliviertina29) <sub>&#64;oliviertina29</sub> | **10** | 5 | 2 | 0 | 0 |
 | 197 | [Amadu Askofare](https://github.com/amaduasko) <sub>&#64;amaduasko</sub> | **10** | 4 | 0 | 0 | 0 |
 | 198 | [seydou](https://github.com/seydoudoum) <sub>&#64;seydoudoum</sub> | **10** | 2 | 0 | 0 | 0 |
 | 199 | [ADIAWIAKOYE](https://github.com/ADIAWIAKOYE) <sub>&#64;ADIAWIAKOYE</sub> | **9** | 7 | 0 | 0 | 0 |

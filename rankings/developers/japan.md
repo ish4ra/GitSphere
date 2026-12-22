@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 810</sub></a> |
+| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 816</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>41,074</b></td>
+<td align="right"><b>41,114</b></td>
 <td align="right">390</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
@@ -1406,10 +1406,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Fumiaki Kinoshita](https://github.com/fumieval) <sub>&#64;fumieval</sub> | **286** | 224 | <sub>Tokyo</sub> |
-| 752 | [Toshiki Teramura](https://github.com/termoshtt) <sub>&#64;termoshtt</sub> | **286** | 160 | <sub>Japan</sub> |
-| 753 | [DeKu](https://github.com/dev-yakuza) <sub>&#64;dev-yakuza</sub> | **286** | 76 | <sub>Japan</sub> |
-| 754 | [Mohammad Taha Fakharian](https://github.com/tahafkh) <sub>&#64;tahafkh</sub> | **286** | 27 | <sub>Okinawa, Japan</sub> |
+| 751 | [Toshiki Teramura](https://github.com/termoshtt) <sub>&#64;termoshtt</sub> | **286** | 160 | <sub>Japan</sub> |
+| 752 | [DeKu](https://github.com/dev-yakuza) <sub>&#64;dev-yakuza</sub> | **286** | 76 | <sub>Japan</sub> |
+| 753 | [Mohammad Taha Fakharian](https://github.com/tahafkh) <sub>&#64;tahafkh</sub> | **286** | 27 | <sub>Okinawa, Japan</sub> |
+| 754 | [Fumiaki Kinoshita](https://github.com/fumieval) <sub>&#64;fumieval</sub> | **285** | 224 | <sub>Tokyo</sub> |
 | 755 | [ktr](https://github.com/ktr0731) <sub>&#64;ktr0731</sub> | **285** | 136 | <sub>Tokyo, Japan</sub> |
 | 756 | [Masashi Sakurai](https://github.com/kiwanami) <sub>&#64;kiwanami</sub> | **285** | 47 | <sub>Fukuoka, Japan</sub> |
 | 757 | [sakai taigo](https://github.com/sakai1250) <sub>&#64;sakai1250</sub> | **285** | 31 | <sub>Japan-Aichi</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,437 attributed developers are tracked; the cutoff is 230 followers.
+- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 230 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

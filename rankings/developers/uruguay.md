@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 602</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 605</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -878,7 +878,7 @@
 | 244 | [Maximiliano José Sorribas](https://github.com/mjsorribas) <sub>&#64;mjsorribas</sub> | **34** | 1,091 | <sub>Montevideo, Uruguay</sub> |
 | 245 | [Joaquin Vigna](https://github.com/BRJoaquin) <sub>&#64;BRJoaquin</sub> | **34** | 47 | <sub>Montevideo, Uruguay</sub> |
 | 246 | [Litoxperaloca (Pablo Pignolo)](https://github.com/litoxperaloca) <sub>&#64;litoxperaloca</sub> | **34** | 32 | <sub>Montevideo, Uruguay</sub> |
-| 247 | [Jeremias Erba](https://github.com/JeremiasInCode) <sub>&#64;JeremiasInCode</sub> | **34** | 29 | <sub>Uruguay.</sub> |
+| 247 | [Jeremias Erba](https://github.com/JeremiasInCode) <sub>&#64;JeremiasInCode</sub> | **34** | 30 | <sub>Uruguay.</sub> |
 | 248 | [Adrian De León](https://github.com/adriandleon) <sub>&#64;adriandleon</sub> | **34** | 27 | <sub>Montevideo, Uruguay</sub> |
 | 249 | [Santiago Fernández](https://github.com/TotiFlame) <sub>&#64;TotiFlame</sub> | **34** | 25 | <sub>Uruguay</sub> |
 | 250 | [Diego Lautaro Guarise Lopez](https://github.com/Diego-Guarise) <sub>&#64;Diego-Guarise</sub> | **34** | 23 | <sub>Canelones, Uruguay</sub> |

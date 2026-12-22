@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 581</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 587</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -213,31 +213,31 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/RoaaK95"><img src="https://avatars.githubusercontent.com/u/101067760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoaaK95"><b>Roaa Khaldoon</b></a><br><sub>&#64;RoaaK95</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">34</td>
+<td><sub>Baghdad, Iraq</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/kurdi-dev"><img src="https://avatars.githubusercontent.com/u/74567273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurdi-dev"><b>Walid R. Rashed</b></a><br><sub>&#64;kurdi-dev</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">37</td>
 <td><sub>As Sulaymaniyah, Kurdistan Region, Iraq</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/JADE3E"><img src="https://avatars.githubusercontent.com/u/264783980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JADE3E"><b>&#42;:･ﾟ✧&#42;:･ﾟ JADE! &#42;:･ﾟ✧&#42;:･ﾟ</b></a><br><sub>&#64;JADE3E</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">3</td>
 <td><sub>Can be found close by spawn, JJK, Gachikuta, KN…</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Asiasama710"><img src="https://avatars.githubusercontent.com/u/105972942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asiasama710"><b>Asia sama</b></a><br><sub>&#64;Asiasama710</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">32</td>
 <td><sub>Iraq - Baghdad</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/RoaaK95"><img src="https://avatars.githubusercontent.com/u/101067760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoaaK95"><b>Roaa Khaldoon</b></a><br><sub>&#64;RoaaK95</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">34</td>
-<td><sub>Baghdad, Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Erbil | 110 | ████████ | #19 <a href="https://github.com/ShahramShakiba">&#64;ShahramShakiba</a> |
 | Baghdad | 91 | ██████▋ | #1 <a href="https://github.com/Aziz-AXG">&#64;Aziz-AXG</a> |
-| Iraq - Baghdad | 18 | █▎ | #30 <a href="https://github.com/Asiasama710">&#64;Asiasama710</a> |
+| Iraq - Baghdad | 18 | █▎ | #31 <a href="https://github.com/Asiasama710">&#64;Asiasama710</a> |
 | Sulaymaniyah | 14 | █ | #32 <a href="https://github.com/broosk1993">&#64;broosk1993</a> |
 | Iraq-Baghdad | 13 | █ | #2 <a href="https://github.com/sajjad-salam">&#64;sajjad-salam</a> |
 | Mosul | 9 | ▋ | #42 <a href="https://github.com/devfalah">&#64;devfalah</a> |

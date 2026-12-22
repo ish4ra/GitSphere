@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 650</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 657</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/godz1llla"><img src="https://avatars.githubusercontent.com/u/150043338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godz1llla"><b>Gubaidulla Orynbekov</b></a><br><sub>&#64;godz1llla</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">3</td>
 <td><sub>Kazakhstan, Kyzylorda</sub></td>
 </tr>
@@ -826,14 +826,14 @@
 | 192 | [Beknur](https://github.com/mrbelka12000) <sub>&#64;mrbelka12000</sub> | **42** | 46 | <sub>Kazakhstan/Astana</sub> |
 | 193 | [Vladislav](https://github.com/Lazynx) <sub>&#64;Lazynx</sub> | **42** | 39 | <sub>Almaty Kazakhstan</sub> |
 | 194 | [Binur Konarbai](https://github.com/binchik) <sub>&#64;binchik</sub> | **42** | 36 | <sub>Kazakhstan, Almaty</sub> |
-| 195 | [askhat](https://github.com/askhat) <sub>&#64;askhat</sub> | **42** | 35 | <sub>Kazakhstan</sub> |
-| 196 | [Bizhan Ashykhatov](https://github.com/bizhanchik) <sub>&#64;bizhanchik</sub> | **42** | 35 | <sub>Astana, Kazakhstan</sub> |
-| 197 | [Aikyn Ibrayev](https://github.com/aiqyyn1) <sub>&#64;aiqyyn1</sub> | **42** | 24 | <sub>Almaty, Kazakhstan</sub> |
-| 198 | [Mikhail Saidov](https://github.com/mikhailsdv) <sub>&#64;mikhailsdv</sub> | **42** | 23 | <sub>Almaty, Kazakhstan</sub> |
-| 199 | [Temirlan Shagyrov](https://github.com/Temirtator) <sub>&#64;Temirtator</sub> | **42** | 7 | <sub>Almaty, Kazakhstan</sub> |
-| 200 | [Yerassyl](https://github.com/yeunikey) <sub>&#64;yeunikey</sub> | **41** | 71 | <sub>Kazakhstan, Astana</sub> |
-| 201 | [Satbaldiyev Turarbek](https://github.com/elitekbtu) <sub>&#64;elitekbtu</sub> | **41** | 49 | <sub>Almaty, Kazakhstan</sub> |
-| 202 | [Mikhail Gorokhoov](https://github.com/magorokhoov) <sub>&#64;magorokhoov</sub> | **41** | 37 | <sub>Kazakhstan</sub> |
+| 195 | [Aikyn Ibrayev](https://github.com/aiqyyn1) <sub>&#64;aiqyyn1</sub> | **42** | 24 | <sub>Almaty, Kazakhstan</sub> |
+| 196 | [Mikhail Saidov](https://github.com/mikhailsdv) <sub>&#64;mikhailsdv</sub> | **42** | 23 | <sub>Almaty, Kazakhstan</sub> |
+| 197 | [Temirlan Shagyrov](https://github.com/Temirtator) <sub>&#64;Temirtator</sub> | **42** | 7 | <sub>Almaty, Kazakhstan</sub> |
+| 198 | [Yerassyl](https://github.com/yeunikey) <sub>&#64;yeunikey</sub> | **41** | 71 | <sub>Kazakhstan, Astana</sub> |
+| 199 | [Satbaldiyev Turarbek](https://github.com/elitekbtu) <sub>&#64;elitekbtu</sub> | **41** | 49 | <sub>Almaty, Kazakhstan</sub> |
+| 200 | [Mikhail Gorokhoov](https://github.com/magorokhoov) <sub>&#64;magorokhoov</sub> | **41** | 37 | <sub>Kazakhstan</sub> |
+| 201 | [askhat](https://github.com/askhat) <sub>&#64;askhat</sub> | **41** | 35 | <sub>Kazakhstan</sub> |
+| 202 | [Bizhan Ashykhatov](https://github.com/bizhanchik) <sub>&#64;bizhanchik</sub> | **41** | 35 | <sub>Astana, Kazakhstan</sub> |
 | 203 | [Alexandr](https://github.com/blacknode305) <sub>&#64;blacknode305</sub> | **41** | 10 | <sub>Karaganda, Kazakhstan</sub> |
 | 204 | [Alexander Nefedov](https://github.com/montreal91) <sub>&#64;montreal91</sub> | **40** | 53 | <sub>Astana, Kazakhstan</sub> |
 | 205 | [Viktor Suprun](https://github.com/POPSuL) <sub>&#64;POPSuL</sub> | **40** | 52 | <sub>Aktau, Kazakhstan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,198 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,209 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

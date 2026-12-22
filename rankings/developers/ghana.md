@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 709</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 715</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/Manuel2u"><img src="https://avatars.githubusercontent.com/u/99878100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manuel2u"><b>Emmanuel Dodoo</b></a><br><sub>&#64;Manuel2u</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">98</td>
 <td><sub>Accra,Ghana</sub></td>
 </tr>
@@ -493,38 +493,38 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/JohananOppongAmoateng"><img src="https://avatars.githubusercontent.com/u/88411614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohananOppongAmoateng"><b>Johanan Oppong Amoateng</b></a><br><sub>&#64;JohananOppongAmoateng</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">97</td>
+<td><sub>Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/MusheAbdulHakim"><img src="https://avatars.githubusercontent.com/u/58814410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MusheAbdulHakim"><b>Mushe Abdul-Hakim</b></a><br><sub>&#64;MusheAbdulHakim</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">34</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><a href="https://github.com/atok624"><img src="https://avatars.githubusercontent.com/u/84607674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atok624"><b>Nicholas Amissah</b></a><br><sub>&#64;atok624</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">49</td>
-<td><sub>Ghana</sub></td>
-</tr>
-<tr>
 <td align="right">70</td>
 <td><a href="https://github.com/justice-tieku"><img src="https://avatars.githubusercontent.com/u/172638530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justice-tieku"><b>JUSTICE TIEKU</b></a><br><sub>&#64;justice-tieku</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">34</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/atok624"><img src="https://avatars.githubusercontent.com/u/84607674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atok624"><b>Nicholas Amissah</b></a><br><sub>&#64;atok624</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">49</td>
+<td><sub>Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/mychidarko"><img src="https://avatars.githubusercontent.com/u/26604242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mychidarko"><b>Michael Darko</b></a><br><sub>&#64;mychidarko</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">101</td>
 <td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/JohananOppongAmoateng"><img src="https://avatars.githubusercontent.com/u/88411614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohananOppongAmoateng"><b>Johanan Oppong Amoateng</b></a><br><sub>&#64;JohananOppongAmoateng</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">97</td>
-<td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>

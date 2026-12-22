@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 751</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 752</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/vitor1914"><img src="https://avatars.githubusercontent.com/u/83549174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitor1914"><b>Israel Garajau</b></a><br><sub>&#64;vitor1914</sub></td>
-<td align="right"><b>2,102</b></td>
+<td align="right"><b>2,119</b></td>
 <td align="right">57</td>
 <td><sub>Brasil, Distrito federal, Brasília</sub></td>
 </tr>
@@ -765,7 +765,7 @@
 | 131 | [André Luis Gomes](https://github.com/andrelugomes) <sub>&#64;andrelugomes</sub> | **1,696** | 65 | <sub>Ibaté</sub> |
 | 132 | [Vinicius Souza](https://github.com/vsouza) <sub>&#64;vsouza</sub> | **1,683** | 47 | <sub>Brazil</sub> |
 | 133 | [Paulo Gonçalves](https://github.com/PauloGoncalvesBH) <sub>&#64;PauloGoncalvesBH</sub> | **1,681** | 59 | <sub>Brasil</sub> |
-| 134 | [Waldemar Neto](https://github.com/waldemarnt) <sub>&#64;waldemarnt</sub> | **1,663** | 40 | <sub>Brazil</sub> |
+| 134 | [Waldemar Neto](https://github.com/waldemarnt) <sub>&#64;waldemarnt</sub> | **1,662** | 40 | <sub>Brazil</sub> |
 | 135 | [Jaydson Gomes](https://github.com/jaydson) <sub>&#64;jaydson</sub> | **1,660** | 123 | <sub>Porto Alegre, Brazil</sub> |
 | 136 | [Wilson Freitas](https://github.com/wilsonfreitas) <sub>&#64;wilsonfreitas</sub> | **1,659** | 125 | <sub>São Paulo, Brazil</sub> |
 | 137 | [Kevin Oliveira](https://github.com/kvnol) <sub>&#64;kvnol</sub> | **1,657** | 184 | <sub>Santo André, SP</sub> |

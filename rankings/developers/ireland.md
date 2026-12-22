@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 741</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 746</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/lmammino"><img src="https://avatars.githubusercontent.com/u/205629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmammino"><b>Luciano Mammino</b></a><br><sub>&#64;lmammino</sub></td>
-<td align="right"><b>1,633</b></td>
+<td align="right"><b>1,632</b></td>
 <td align="right">359</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -832,25 +832,25 @@
 | 198 | [Amr Thabet](https://github.com/AmrThabet) <sub>&#64;AmrThabet</sub> | **170** | 4 | <sub>Ireland</sub> |
 | 199 | [Ali Vakilzade](https://github.com/aliva) <sub>&#64;aliva</sub> | **168** | 23 | <sub>Dublin</sub> |
 | 200 | [Thom Troy](https://github.com/ttroy50) <sub>&#64;ttroy50</sub> | **167** | 26 | <sub>Dublin, Ireland</sub> |
-| 201 | [Diego Barreiro Perez](https://github.com/barreeeiroo) <sub>&#64;barreeeiroo</sub> | **166** | 33 | <sub>Dublin, IE</sub> |
-| 202 | [Aditya Gupta](https://github.com/adityastic) <sub>&#64;adityastic</sub> | **165** | 111 | <sub>Dublin, Ireland</sub> |
+| 201 | [Aditya Gupta](https://github.com/adityastic) <sub>&#64;adityastic</sub> | **166** | 111 | <sub>Dublin, Ireland</sub> |
+| 202 | [Diego Barreiro Perez](https://github.com/barreeeiroo) <sub>&#64;barreeeiroo</sub> | **166** | 33 | <sub>Dublin, IE</sub> |
 | 203 | [Jack Clarke](https://github.com/Jackojc) <sub>&#64;Jackojc</sub> | **165** | 61 | <sub>Ireland</sub> |
 | 204 | [Günay Mert Karadoğan](https://github.com/gmertk) <sub>&#64;gmertk</sub> | **165** | 43 | <sub>Ireland</sub> |
 | 205 | [Eduardo Bruno](https://github.com/eduardolbruno) <sub>&#64;eduardolbruno</sub> | **165** | 15 | <sub>Dublin, Ireland</sub> |
 | 206 | [Karl Matthias](https://github.com/relistan) <sub>&#64;relistan</sub> | **164** | 88 | <sub>Dublin, Ireland</sub> |
-| 207 | [cybercoder](https://github.com/Barqawiz) <sub>&#64;Barqawiz</sub> | **164** | 48 | <sub>Dublin</sub> |
-| 208 | [Deep Bhattacharyya](https://github.com/coderick14) <sub>&#64;coderick14</sub> | **164** | 23 | <sub>Dublin</sub> |
-| 209 | [Ruben Bartelink](https://github.com/bartelink) <sub>&#64;bartelink</sub> | **163** | 84 | <sub>Dublin, Ireland</sub> |
-| 210 | [Brian Quinn](https://github.com/BDQ) <sub>&#64;BDQ</sub> | **163** | 79 | <sub>Dublin, Ireland</sub> |
-| 211 | [GoldenSky](https://github.com/Gamr13) <sub>&#64;Gamr13</sub> | **163** | 30 | <sub>Ireland</sub> |
-| 212 | [Jim Duggan](https://github.com/JimDuggan) <sub>&#64;JimDuggan</sub> | **162** | 88 | <sub>Galway, Ireland.</sub> |
-| 213 | [Christian Ledermann](https://github.com/cleder) <sub>&#64;cleder</sub> | **162** | 73 | <sub>Tuam, Ireland</sub> |
-| 214 | [Harry van Haaren](https://github.com/harryhaaren) <sub>&#64;harryhaaren</sub> | **162** | 59 | <sub>Ireland</sub> |
+| 207 | [Ruben Bartelink](https://github.com/bartelink) <sub>&#64;bartelink</sub> | **163** | 84 | <sub>Dublin, Ireland</sub> |
+| 208 | [Brian Quinn](https://github.com/BDQ) <sub>&#64;BDQ</sub> | **163** | 79 | <sub>Dublin, Ireland</sub> |
+| 209 | [GoldenSky](https://github.com/Gamr13) <sub>&#64;Gamr13</sub> | **163** | 30 | <sub>Ireland</sub> |
+| 210 | [Deep Bhattacharyya](https://github.com/coderick14) <sub>&#64;coderick14</sub> | **163** | 23 | <sub>Dublin</sub> |
+| 211 | [Jim Duggan](https://github.com/JimDuggan) <sub>&#64;JimDuggan</sub> | **162** | 88 | <sub>Galway, Ireland.</sub> |
+| 212 | [Christian Ledermann](https://github.com/cleder) <sub>&#64;cleder</sub> | **162** | 73 | <sub>Tuam, Ireland</sub> |
+| 213 | [Harry van Haaren](https://github.com/harryhaaren) <sub>&#64;harryhaaren</sub> | **162** | 59 | <sub>Ireland</sub> |
+| 214 | [cybercoder](https://github.com/Barqawiz) <sub>&#64;Barqawiz</sub> | **162** | 51 | <sub>Dublin</sub> |
 | 215 | [Lucas Rabelo](https://github.com/marreapato) <sub>&#64;marreapato</sub> | **161** | 65 | <sub>Ireland</sub> |
 | 216 | [Andrew Pruski](https://github.com/dbafromthecold) <sub>&#64;dbafromthecold</sub> | **161** | 53 | <sub>Ireland</sub> |
-| 217 | [Pamir](https://github.com/Pamir) <sub>&#64;Pamir</sub> | **160** | 260 | <sub>Dublin</sub> |
-| 218 | [Steffen Müller](https://github.com/tsee) <sub>&#64;tsee</sub> | **160** | 116 | <sub>Dublin, Ireland</sub> |
-| 219 | [Chris Manson](https://github.com/mansona) <sub>&#64;mansona</sub> | **159** | 338 | <sub>Wicklow, Ireland</sub> |
+| 217 | [Chris Manson](https://github.com/mansona) <sub>&#64;mansona</sub> | **160** | 338 | <sub>Wicklow, Ireland</sub> |
+| 218 | [Pamir](https://github.com/Pamir) <sub>&#64;Pamir</sub> | **160** | 260 | <sub>Dublin</sub> |
+| 219 | [Steffen Müller](https://github.com/tsee) <sub>&#64;tsee</sub> | **160** | 118 | <sub>Dublin, Ireland</sub> |
 | 220 | [Sadhbh Code](https://github.com/sadhbh-c0d3) <sub>&#64;sadhbh-c0d3</sub> | **158** | 22 | <sub>Ireland</sub> |
 | 221 | [Robert James Gabriel](https://github.com/RobertJGabriel) <sub>&#64;RobertJGabriel</sub> | **157** | 45 | <sub>Ireland</sub> |
 | 222 | [Dan Kerimdzhanov](https://github.com/kerimdzhanov) <sub>&#64;kerimdzhanov</sub> | **157** | 21 | <sub>Dublin, Ireland</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,330 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,331 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

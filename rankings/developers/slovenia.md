@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 670</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 676</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/refaktor"><img src="https://avatars.githubusercontent.com/u/1375005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refaktor"><b>Refaktor</b></a><br><sub>&#64;refaktor</sub></td>
-<td align="right"><b>163</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">45</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -848,16 +848,16 @@
 | 214 | [David Licen](https://github.com/davision) <sub>&#64;davision</sub> | **35** | 60 | <sub>Slovenia, Europe</sub> |
 | 215 | [Denis Veg](https://github.com/denvit) <sub>&#64;denvit</sub> | **35** | 29 | <sub>Gornja Radgona, Slovenia</sub> |
 | 216 | [Tadej Magajna](https://github.com/tadejmagajna) <sub>&#64;tadejmagajna</sub> | **35** | 24 | <sub>Ljubljana, Slovenija</sub> |
-| 217 | [Marko Grešak](https://github.com/markogresak) <sub>&#64;markogresak</sub> | **35** | 16 | <sub>Ljubljana, Slovenia</sub> |
-| 218 | [nikec](https://github.com/niikeec) <sub>&#64;niikeec</sub> | **35** | 15 | <sub>Slovenia</sub> |
-| 219 | [Viris](https://github.com/viris) <sub>&#64;viris</sub> | **35** | 15 | <sub>Slovenia</sub> |
-| 220 | [Nejc Jezeršek](https://github.com/njezersek) <sub>&#64;njezersek</sub> | **34** | 70 | <sub>Slovenia</sub> |
-| 221 | [Matej Gomboc](https://github.com/MatejGomboc) <sub>&#64;MatejGomboc</sub> | **34** | 53 | <sub>Maribor, Slovenia</sub> |
-| 222 | [Janez Sedeljšak](https://github.com/JanezSedeljsak) <sub>&#64;JanezSedeljsak</sub> | **34** | 46 | <sub>Slovenia</sub> |
-| 223 | [Jan Plazovnik](https://github.com/JanPlazovnik) <sub>&#64;JanPlazovnik</sub> | **34** | 38 | <sub>Slovenia</sub> |
-| 224 | [Anže Časar](https://github.com/acasar) <sub>&#64;acasar</sub> | **34** | 37 | <sub>Ljubljana, Slovenia</sub> |
-| 225 | [Klemen Kogovšek](https://github.com/kkogovsek) <sub>&#64;kkogovsek</sub> | **34** | 37 | <sub>Ljubljana, Slovenia</sub> |
-| 226 | [George Byte](https://github.com/georgebyte) <sub>&#64;georgebyte</sub> | **34** | 19 | <sub>Slovenia</sub> |
+| 217 | [nikec](https://github.com/niikeec) <sub>&#64;niikeec</sub> | **35** | 15 | <sub>Slovenia</sub> |
+| 218 | [Viris](https://github.com/viris) <sub>&#64;viris</sub> | **35** | 15 | <sub>Slovenia</sub> |
+| 219 | [Nejc Jezeršek](https://github.com/njezersek) <sub>&#64;njezersek</sub> | **34** | 70 | <sub>Slovenia</sub> |
+| 220 | [Matej Gomboc](https://github.com/MatejGomboc) <sub>&#64;MatejGomboc</sub> | **34** | 53 | <sub>Maribor, Slovenia</sub> |
+| 221 | [Janez Sedeljšak](https://github.com/JanezSedeljsak) <sub>&#64;JanezSedeljsak</sub> | **34** | 46 | <sub>Slovenia</sub> |
+| 222 | [Jan Plazovnik](https://github.com/JanPlazovnik) <sub>&#64;JanPlazovnik</sub> | **34** | 38 | <sub>Slovenia</sub> |
+| 223 | [Anže Časar](https://github.com/acasar) <sub>&#64;acasar</sub> | **34** | 37 | <sub>Ljubljana, Slovenia</sub> |
+| 224 | [Klemen Kogovšek](https://github.com/kkogovsek) <sub>&#64;kkogovsek</sub> | **34** | 37 | <sub>Ljubljana, Slovenia</sub> |
+| 225 | [George Byte](https://github.com/georgebyte) <sub>&#64;georgebyte</sub> | **34** | 19 | <sub>Slovenia</sub> |
+| 226 | [Marko Grešak](https://github.com/markogresak) <sub>&#64;markogresak</sub> | **34** | 16 | <sub>Ljubljana, Slovenia</sub> |
 | 227 | [CoinPennant](https://github.com/coinpennant) <sub>&#64;coinpennant</sub> | **34** | 8 | <sub>Slovenia</sub> |
 | 228 | [Daniel Šori (Hawton)](https://github.com/dhawton) <sub>&#64;dhawton</sub> | **33** | 111 | <sub>Ljubljana, Slovenia</sub> |
 | 229 | [Jan Likar](https://github.com/JanLikar) <sub>&#64;JanLikar</sub> | **33** | 73 | <sub>Slovenia</sub> |

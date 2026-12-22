@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 610</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 616</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -213,65 +213,65 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Wanderajonah"><img src="https://avatars.githubusercontent.com/u/91031148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wanderajonah"><b>wanderajonah</b></a><br><sub>&#64;Wanderajonah</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">25</td>
-<td><sub>Kampala, Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/innocentmukjr"><img src="https://avatars.githubusercontent.com/u/230938414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innocentmukjr"><b>Mukwaya Innocent Junior</b></a><br><sub>&#64;innocentmukjr</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">19</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/iamtutumo"><img src="https://avatars.githubusercontent.com/u/7942491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamtutumo"><b>Tutu Moses</b></a><br><sub>&#64;iamtutumo</sub></td>
 <td align="right"><b>167</b></td>
-<td align="right">459</td>
+<td align="right">460</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
+<td align="right">30</td>
+<td><a href="https://github.com/Wanderajonah"><img src="https://avatars.githubusercontent.com/u/91031148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wanderajonah"><b>wanderajonah</b></a><br><sub>&#64;Wanderajonah</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">25</td>
+<td><sub>Kampala, Uganda</sub></td>
+</tr>
+<tr>
 <td align="right">31</td>
+<td><a href="https://github.com/Tumworobere"><img src="https://avatars.githubusercontent.com/u/57252352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tumworobere"><b>Annah Tumworobere</b></a><br><sub>&#64;Tumworobere</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">93</td>
+<td><sub>Kampala,Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/HassanBahati"><img src="https://avatars.githubusercontent.com/u/65954740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HassanBahati"><b>Hassan Bahati</b></a><br><sub>&#64;HassanBahati</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">261</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
+<td><a href="https://github.com/keithndiema"><img src="https://avatars.githubusercontent.com/u/226254351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithndiema"><b>Keith Ndiema</b></a><br><sub>&#64;keithndiema</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">7</td>
+<td><sub>Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/Bkroland19"><img src="https://avatars.githubusercontent.com/u/65455750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bkroland19"><b>Bukenya Kizza Roland</b></a><br><sub>&#64;Bkroland19</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">175</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
-<td><a href="https://github.com/Tumworobere"><img src="https://avatars.githubusercontent.com/u/57252352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tumworobere"><b>Annah Tumworobere</b></a><br><sub>&#64;Tumworobere</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">93</td>
-<td><sub>Kampala,Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/microsoftjulius"><img src="https://avatars.githubusercontent.com/u/32195353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/microsoftjulius"><b>microsoft julius</b></a><br><sub>&#64;microsoftjulius</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">74</td>
 <td><sub>Kawempe kampala</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/wkambale"><img src="https://avatars.githubusercontent.com/u/43061081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wkambale"><b>Wesley Kambale</b></a><br><sub>&#64;wkambale</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">60</td>
-<td><sub>Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/keithndiema"><img src="https://avatars.githubusercontent.com/u/226254351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithndiema"><b>Keith Ndiema</b></a><br><sub>&#64;keithndiema</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">7</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>

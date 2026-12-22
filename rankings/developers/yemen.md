@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 599</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 604</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1638,10 +1638,10 @@
 | 980 | [0xZeref](https://github.com/naoafb) <sub>&#64;naoafb</sub> | **2** | 14 | <sub>Yemen</sub> |
 | 981 | [Eng. Omar Abdulaziz AL-Btra&#39;a](https://github.com/omar11batra) <sub>&#64;omar11batra</sub> | **2** | 14 | <sub>Yemen - Sana&#39;a</sub> |
 | 982 | [مخزن النوباني للتجارة العامة](https://github.com/00967773933721) <sub>&#64;00967773933721</sub> | **2** | 13 | <sub>اليمن</sub> |
-| 983 | [FALAH FATHEL](https://github.com/FALAHFATHEL) <sub>&#64;FALAHFATHEL</sub> | **2** | 13 | <sub>Yemen</sub> |
-| 984 | [Malik.A.Alhemiry](https://github.com/i0ot4) <sub>&#64;i0ot4</sub> | **2** | 13 | <sub>Yemen, Sana&#96;a</sub> |
-| 985 | [Ibrahim](https://github.com/ibrahim-devlab) <sub>&#64;ibrahim-devlab</sub> | **2** | 13 | <sub>Yemen</sub> |
-| 986 | [Amgad Sadiq AL&#95;daly](https://github.com/77amgaed-blip) <sub>&#64;77amgaed-blip</sub> | **2** | 12 | <sub>اليمن</sub> |
+| 983 | [Amgad Sadiq AL&#95;daly](https://github.com/77amgaed-blip) <sub>&#64;77amgaed-blip</sub> | **2** | 13 | <sub>اليمن</sub> |
+| 984 | [FALAH FATHEL](https://github.com/FALAHFATHEL) <sub>&#64;FALAHFATHEL</sub> | **2** | 13 | <sub>Yemen</sub> |
+| 985 | [Malik.A.Alhemiry](https://github.com/i0ot4) <sub>&#64;i0ot4</sub> | **2** | 13 | <sub>Yemen, Sana&#96;a</sub> |
+| 986 | [Ibrahim](https://github.com/ibrahim-devlab) <sub>&#64;ibrahim-devlab</sub> | **2** | 13 | <sub>Yemen</sub> |
 | 987 | [Abdullah Shamsan](https://github.com/Abdullah773903529) <sub>&#64;Abdullah773903529</sub> | **2** | 12 | <sub>Sana&#39;a Yemen</sub> |
 | 988 | [aiman](https://github.com/aim45an) <sub>&#64;aim45an</sub> | **2** | 12 | <sub>Taiz</sub> |
 | 989 | [Fatehi A.Thabit](https://github.com/alqadasifathi) <sub>&#64;alqadasifathi</sub> | **2** | 12 | <sub>Yemen, Sanaa</sub> |

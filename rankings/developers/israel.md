@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 748</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 755</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -764,7 +764,7 @@
 | 130 | [Yuri Slobodyanyuk](https://github.com/yuriskinfo) <sub>&#64;yuriskinfo</sub> | **173** | 16 | <sub>Israel</sub> |
 | 131 | [Ofek Ashery](https://github.com/ofekashery) <sub>&#64;ofekashery</sub> | **172** | 50 | <sub>Israel</sub> |
 | 132 | [weizman](https://github.com/weizman) <sub>&#64;weizman</sub> | **169** | 77 | <sub>Israel</sub> |
-| 133 | [Shaked Zychlinski](https://github.com/shakedzy) <sub>&#64;shakedzy</sub> | **169** | 56 | <sub>Tel Aviv, Israel</sub> |
+| 133 | [Shaked Zychlinski](https://github.com/shakedzy) <sub>&#64;shakedzy</sub> | **169** | 57 | <sub>Tel Aviv, Israel</sub> |
 | 134 | [Rotem Tamir](https://github.com/rotemtam) <sub>&#64;rotemtam</sub> | **168** | 62 | <sub>Israel</sub> |
 | 135 | [Paul Walsh](https://github.com/pwalsh) <sub>&#64;pwalsh</sub> | **168** | 6 | <sub>Tel Aviv</sub> |
 | 136 | [Amitai Burstein](https://github.com/amitaibu) <sub>&#64;amitaibu</sub> | **167** | 176 | <sub>Tel-Aviv, Israel</sub> |
@@ -776,9 +776,9 @@
 | 142 | [Sagie Gur-Ari](https://github.com/sagiegurari) <sub>&#64;sagiegurari</sub> | **163** | 54 | <sub>Israel</sub> |
 | 143 | [Elie Gambache](https://github.com/kdroidFilter) <sub>&#64;kdroidFilter</sub> | **162** | 92 | <sub>Jerusalem Israel</sub> |
 | 144 | [Alon Valadji](https://github.com/alonronin) <sub>&#64;alonronin</sub> | **161** | 135 | <sub>Israel</sub> |
-| 145 | [Elon Gliksberg](https://github.com/elongl) <sub>&#64;elongl</sub> | **160** | 65 | <sub>Israel</sub> |
-| 146 | [Emmanuel Ferdman](https://github.com/emmanuel-ferdman) <sub>&#64;emmanuel-ferdman</sub> | **160** | 28 | <sub>Israel</sub> |
-| 147 | [Mosh Feu](https://github.com/moshfeu) <sub>&#64;moshfeu</sub> | **159** | 181 | <sub>Israel</sub> |
+| 145 | [Emmanuel Ferdman](https://github.com/emmanuel-ferdman) <sub>&#64;emmanuel-ferdman</sub> | **160** | 28 | <sub>Israel</sub> |
+| 146 | [Mosh Feu](https://github.com/moshfeu) <sub>&#64;moshfeu</sub> | **159** | 181 | <sub>Israel</sub> |
+| 147 | [Elon Gliksberg](https://github.com/elongl) <sub>&#64;elongl</sub> | **159** | 65 | <sub>Israel</sub> |
 | 148 | [Fil Sviatoslav 🇺🇦🇮🇱](https://github.com/filsv) <sub>&#64;filsv</sub> | **159** | 28 | <sub>Tel Aviv</sub> |
 | 149 | [Omri Bahumi](https://github.com/omribahumi) <sub>&#64;omribahumi</sub> | **157** | 29 | <sub>Israel</sub> |
 | 150 | [Shaked](https://github.com/shaked6540) <sub>&#64;shaked6540</sub> | **157** | 5 | <sub>Israel</sub> |

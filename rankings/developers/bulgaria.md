@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 756</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 762</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -742,12 +742,12 @@
 | 108 | [Petar Ivaylov Ivanov](https://github.com/petarivanovv9) <sub>&#64;petarivanovv9</sub> | **174** | 44 | <sub>Sofia, Bulgaria</sub> |
 | 109 | [Dobromir Hristov](https://github.com/dobromir-hristov) <sub>&#64;dobromir-hristov</sub> | **171** | 67 | <sub>Bulgaria</sub> |
 | 110 | [Vladimir Alexiev](https://github.com/VladimirAlexiev) <sub>&#64;VladimirAlexiev</sub> | **170** | 126 | <sub>Bulgaria</sub> |
-| 111 | [Salif Mehmed](https://github.com/salif) <sub>&#64;salif</sub> | **170** | 84 | <sub>Bulgaria</sub> |
+| 111 | [Salif Mehmed](https://github.com/salif) <sub>&#64;salif</sub> | **170** | 85 | <sub>Bulgaria</sub> |
 | 112 | [Trifon Trifonov](https://github.com/triffon) <sub>&#64;triffon</sub> | **169** | 124 | <sub>Sofia, Bulgaria</sub> |
 | 113 | [Ivan Yonkov](https://github.com/RoYaLBG) <sub>&#64;RoYaLBG</sub> | **164** | 36 | <sub>Sofia, Bulgaria</sub> |
 | 114 | [Slavomir Kaslev](https://github.com/skaslev) <sub>&#64;skaslev</sub> | **162** | 61 | <sub>Sofia, Bulgaria</sub> |
 | 115 | [Simeon Radivoev](https://github.com/simeonradivoev) <sub>&#64;simeonradivoev</sub> | **160** | 67 | <sub>Plovdiv, Bulgaria</sub> |
-| 116 | [Nikolay Vitkov](https://github.com/Lightning00Blade) <sub>&#64;Lightning00Blade</sub> | **159** | 26 | <sub>Plovdiv, Bulgaria</sub> |
+| 116 | [Nikolay Vitkov](https://github.com/Lightning00Blade) <sub>&#64;Lightning00Blade</sub> | **160** | 26 | <sub>Plovdiv, Bulgaria</sub> |
 | 117 | [Ivan Vasilev](https://github.com/ivan-vasilev) <sub>&#64;ivan-vasilev</sub> | **159** | 13 | <sub>Sofia, Bulgaria</sub> |
 | 118 | [Stoyan Cheresharov](https://github.com/wingman007) <sub>&#64;wingman007</sub> | **158** | 53 | <sub>Bulgaria</sub> |
 | 119 | [Ivaylo Bachvarov](https://github.com/Ivaylo-Bachvarov) <sub>&#64;Ivaylo-Bachvarov</sub> | **157** | 2 | <sub>Sofia Bulgaria</sub> |

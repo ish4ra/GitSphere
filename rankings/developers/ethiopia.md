@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 753</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -549,37 +549,37 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/amranraja"><img src="https://avatars.githubusercontent.com/u/301527169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amranraja"><b>Zekaria M.</b></a><br><sub>&#64;amranraja</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">1</td>
+<td><sub>Addis Ababa, Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/sitiabdulaziz11"><img src="https://avatars.githubusercontent.com/u/113891119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitiabdulaziz11"><b>siti abdulaziz</b></a><br><sub>&#64;sitiabdulaziz11</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">44</td>
 <td><sub>Ethiopia, Addis Ababa</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/lleull"><img src="https://avatars.githubusercontent.com/u/138756889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lleull"><b>Leul Mekonnen</b></a><br><sub>&#64;lleull</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">40</td>
 <td><sub>Addis Abeba, ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vernu"><b>vernu</b></a><br><sub>&#64;vernu</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">28</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/BitcoinBirr"><img src="https://avatars.githubusercontent.com/u/87287532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BitcoinBirr"><b>BitcoinBirr</b></a><br><sub>&#64;BitcoinBirr</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">18</td>
-<td><sub>Addis Ababa, Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/amranraja"><img src="https://avatars.githubusercontent.com/u/301527169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amranraja"><b>Zekaria M.</b></a><br><sub>&#64;amranraja</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">1</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>

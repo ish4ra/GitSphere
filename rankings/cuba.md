@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 695</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 700</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/cuban-opensourcers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cuban-opensourcers/cuban-restricted"><b>cuban-opensourcers/cuban-restricted</b></a><br><sub>Awesome list about tech sites/services restricted for Cuba</sub></td>
-<td align="right"><b>79</b></td>
+<td align="right"><b>78</b></td>
 <td align="right">24</td>
 <td>—</td>
 </tr>
@@ -736,7 +736,7 @@
 | Shell | 8 | ██▍ | 313 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
 | JavaScript | 7 | ██▏ | 196 | #28 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
 | TypeScript | 7 | ██▏ | 195 | #24 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
-| No language detected | 6 | █▊ | 428 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
+| No language detected | 6 | █▊ | 427 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
 | Dart | 6 | █▊ | 180 | #25 <a href="https://github.com/todo-devs/todo_v1">todo-devs/todo&#95;v1</a> |
 | C++ | 5 | █▌ | 788 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
 | Rust | 5 | █▌ | 581 | #3 <a href="https://github.com/sdleffler/tarpit-rs">sdleffler/tarpit-rs</a> |

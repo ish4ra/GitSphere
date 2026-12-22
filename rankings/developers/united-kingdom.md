@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 739</sub></a> |
+| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 746</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/danielroe"><img src="https://avatars.githubusercontent.com/u/28706372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielroe"><b>Daniel Roe</b></a><br><sub>&#64;danielroe</sub></td>
-<td align="right"><b>6,119</b></td>
+<td align="right"><b>6,120</b></td>
 <td align="right">921</td>
 <td><sub>Edinburgh, UK</sub></td>
 </tr>
@@ -948,7 +948,7 @@
 | 306 | [Ivan](https://github.com/yfgeek) <sub>&#64;yfgeek</sub> | **1,027** | 51 | <sub>Birmingham, United Kingdom</sub> |
 | 307 | [Sam](https://github.com/conaticus) <sub>&#64;conaticus</sub> | **1,019** | 42 | <sub>United Kingdom</sub> |
 | 308 | [Leo Ostera](https://github.com/leostera) <sub>&#64;leostera</sub> | **1,018** | 534 | <sub>London, UK</sub> |
-| 309 | [chris](https://github.com/softchris) <sub>&#64;softchris</sub> | **1,012** | 294 | <sub>London</sub> |
+| 309 | [chris](https://github.com/softchris) <sub>&#64;softchris</sub> | **1,011** | 294 | <sub>London</sub> |
 | 310 | [sole](https://github.com/sole) <sub>&#64;sole</sub> | **1,011** | 246 | <sub>London, UK</sub> |
 | 311 | [Alan Richardson](https://github.com/eviltester) <sub>&#64;eviltester</sub> | **1,010** | 118 | <sub>London, England</sub> |
 | 312 | [Neil Mitchell](https://github.com/ndmitchell) <sub>&#64;ndmitchell</sub> | **1,008** | 150 | <sub>Cambridge, UK</sub> |
@@ -1100,8 +1100,8 @@
 | 458 | [Erisa A](https://github.com/Erisa) <sub>&#64;Erisa</sub> | **738** | 118 | <sub>England, UK</sub> |
 | 459 | [Seyi Onifade](https://github.com/xyluz) <sub>&#64;xyluz</sub> | **738** | 103 | <sub>England</sub> |
 | 460 | [Alexandru Rosianu](https://github.com/aluxian) <sub>&#64;aluxian</sub> | **733** | 177 | <sub>United Kingdom</sub> |
-| 461 | [Lj V. Miranda](https://github.com/ljvmiranda921) <sub>&#64;ljvmiranda921</sub> | **730** | 37 | <sub>United Kingdom</sub> |
-| 462 | [Vehan Hemsara](https://github.com/Hemsara) <sub>&#64;Hemsara</sub> | **729** | 58 | <sub>United Kingdom</sub> |
+| 461 | [Vehan Hemsara](https://github.com/Hemsara) <sub>&#64;Hemsara</sub> | **729** | 58 | <sub>United Kingdom</sub> |
+| 462 | [Lj V. Miranda](https://github.com/ljvmiranda921) <sub>&#64;ljvmiranda921</sub> | **729** | 37 | <sub>United Kingdom</sub> |
 | 463 | [Martin Costello](https://github.com/martincostello) <sub>&#64;martincostello</sub> | **728** | 223 | <sub>London, UK</sub> |
 | 464 | [Phil Hawksworth](https://github.com/philhawksworth) <sub>&#64;philhawksworth</sub> | **725** | 493 | <sub>London</sub> |
 | 465 | [Neil Lawrence](https://github.com/lawrennd) <sub>&#64;lawrennd</sub> | **723** | 201 | <sub>Cambridge, UK</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,466 attributed developers are tracked; the cutoff is 386 followers.
+- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 386 followers.
 - **Location discovery:** term 0 of 192 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

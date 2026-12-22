@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 691</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/srcnalt"><img src="https://avatars.githubusercontent.com/u/3163281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srcnalt"><b>Sercan (Sarge) Altundas</b></a><br><sub>&#64;srcnalt</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">74</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -836,11 +836,11 @@
 | 202 | [Janne Hietamäki](https://github.com/jannehietamaki) <sub>&#64;jannehietamaki</sub> | **56** | 60 | <sub>Tallinn, Estonia</sub> |
 | 203 | [Lars Eckart](https://github.com/LarsEckart) <sub>&#64;LarsEckart</sub> | **55** | 254 | <sub>Tartu, Estonia</sub> |
 | 204 | [Vladimir Sobolev](https://github.com/350d) <sub>&#64;350d</sub> | **55** | 61 | <sub>Tallinn</sub> |
-| 205 | [Indrek Juhkam](https://github.com/indrekj) <sub>&#64;indrekj</sub> | **55** | 13 | <sub>Estonia</sub> |
-| 206 | [Ahmed Aboumalwa](https://github.com/ahmedengu) <sub>&#64;ahmedengu</sub> | **54** | 99 | <sub>Tallinn, Estonia</sub> |
-| 207 | [Martin Valba](https://github.com/Martinvlba) <sub>&#64;Martinvlba</sub> | **54** | 72 | <sub>Parnu, Estonia</sub> |
-| 208 | [Andrea Laretto](https://github.com/iwilare) <sub>&#64;iwilare</sub> | **54** | 37 | <sub>Tallinn, Estonia</sub> |
-| 209 | [Jürgen Viljaste](https://github.com/viljaste) <sub>&#64;viljaste</sub> | **54** | 31 | <sub>Tallinn, Estonia</sub> |
+| 205 | [Jürgen Viljaste](https://github.com/viljaste) <sub>&#64;viljaste</sub> | **55** | 31 | <sub>Tallinn, Estonia</sub> |
+| 206 | [Indrek Juhkam](https://github.com/indrekj) <sub>&#64;indrekj</sub> | **55** | 13 | <sub>Estonia</sub> |
+| 207 | [Ahmed Aboumalwa](https://github.com/ahmedengu) <sub>&#64;ahmedengu</sub> | **54** | 99 | <sub>Tallinn, Estonia</sub> |
+| 208 | [Martin Valba](https://github.com/Martinvlba) <sub>&#64;Martinvlba</sub> | **54** | 72 | <sub>Parnu, Estonia</sub> |
+| 209 | [Andrea Laretto](https://github.com/iwilare) <sub>&#64;iwilare</sub> | **54** | 37 | <sub>Tallinn, Estonia</sub> |
 | 210 | [Thales Ribeiro](https://github.com/thalessr) <sub>&#64;thalessr</sub> | **54** | 26 | <sub>Tallinn, Estonia</sub> |
 | 211 | [Jaan Jahilo](https://github.com/jaanjah) <sub>&#64;jaanjah</sub> | **54** | 25 | <sub>Estonia</sub> |
 | 212 | [Arash Tabrizian](https://github.com/atabrizian) <sub>&#64;atabrizian</sub> | **54** | 21 | <sub>Tallinn, Estonia</sub> |
@@ -953,7 +953,7 @@
 | 311 | [Onis Emem](https://github.com/oniso20) <sub>&#64;oniso20</sub> | **40** | 59 | <sub>Tallinn, Estonia</sub> |
 | 312 | [Vitaly Svyatyuk](https://github.com/VitalySvyatyuk) <sub>&#64;VitalySvyatyuk</sub> | **40** | 57 | <sub>Tallinn</sub> |
 | 313 | [Serge](https://github.com/herkyl) <sub>&#64;herkyl</sub> | **40** | 54 | <sub>Tallinn, Estonia</sub> |
-| 314 | [Mikk Martin](https://github.com/mikkmartin) <sub>&#64;mikkmartin</sub> | **40** | 31 | <sub>Tallinn, Estonia</sub> |
+| 314 | [Mikk Martin](https://github.com/mikkmartin) <sub>&#64;mikkmartin</sub> | **40** | 32 | <sub>Tallinn, Estonia</sub> |
 | 315 | [Daniil Popov](https://github.com/int02h) <sub>&#64;int02h</sub> | **40** | 30 | <sub>Tallinn</sub> |
 | 316 | [Tarvo R.](https://github.com/Tarpsvo) <sub>&#64;Tarpsvo</sub> | **40** | 27 | <sub>Tallinn, Estonia</sub> |
 | 317 | [neitinifyy](https://github.com/neitinifyy) <sub>&#64;neitinifyy</sub> | **40** | 16 | <sub>Estonia</sub> |

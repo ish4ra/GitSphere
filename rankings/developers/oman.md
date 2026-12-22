@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 584</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/salahalmahmeed"><img src="https://avatars.githubusercontent.com/u/301924676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahalmahmeed"><b>Mohammad</b></a><br><sub>&#64;salahalmahmeed</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">1</td>
 <td><sub>Sultan Qaboos, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/v0xtekz"><img src="https://avatars.githubusercontent.com/u/202356740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0xtekz"><b>𝑽𝒐𝒙/𝑨𝒎𝒊𝒕𝒚. 𖤐</b></a><br><sub>&#64;v0xtekz</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>160</b></td>
 <td align="right">1</td>
 <td><sub>(𝐼 𝑑𝑜 𝑁𝑂𝑇 𝑠𝑢𝑝𝑝𝑜𝑟𝑡 𝑣𝑖𝑣𝑧𝑖𝑒𝑝𝑜…</sub></td>
 </tr>
@@ -430,17 +430,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/ozyern"><img src="https://avatars.githubusercontent.com/u/239429285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozyern"><b>Aditya Jha</b></a><br><sub>&#64;ozyern</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">0</td>
+<td><sub>Ghar</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/leytzher"><img src="https://avatars.githubusercontent.com/u/830054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leytzher"><b>Leytzher</b></a><br><sub>&#64;leytzher</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">120</td>
 <td><sub>Oman</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/ozyern"><img src="https://avatars.githubusercontent.com/u/239429285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozyern"><b>Aditya Jha</b></a><br><sub>&#64;ozyern</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
-<td><sub>Ghar</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,537 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 41 of 46 in round 2.
+- **Location discovery:** term 44 of 46 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

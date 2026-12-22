@@ -5,7 +5,7 @@
 "country": {"code":"KH","name":"Cambodia","slug":"cambodia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":42,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":8,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":42,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":11,"terms":174,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjY2Njg5NTE=","name":"react-native-raw-bottom-sheet","nameWithOwner":"nysamnang/react-native-raw-bottom-sheet","url":"https://github.com/nysamnang/react-native-raw-bottom-sheet","description":"Add Your Own Component To Bottom Sheet Whatever You Want (Android and iOS)","stars":1203,"forks":190,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2019-01-20T14:12:34Z","pushedAt":"2024-05-02T04:21:59Z","archived":false,"owner":{"login":"nysamnang","name":"NY Samnang","type":"User","url":"https://github.com/nysamnang","location":"Phnom Penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"R_kgDOGnj9pg","name":"storypad","nameWithOwner":"theachoem/storypad","url":"https://github.com/theachoem/storypad","description":"An open source diary & journal app with over 100k downloads 🪴","stars":1066,"forks":140,"primaryLanguage":"Dart","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-01-03T16:59:26Z","pushedAt":"2026-12-15T17:41:45Z","archived":false,"owner":{"login":"theachoem","name":"Thea Choem","type":"User","url":"https://github.com/theachoem","location":"Phnom Penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-22"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOMq3hOw","name":"vocal","nameWithOwner":"seanghay/vocal","url":"https://github.com/seanghay/vocal","description":"A vocal source separation","stars":42,"forks":5,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2024-08-31T09:29:18Z","pushedAt":"2025-02-02T09:33:42Z","archived":false,"owner":{"login":"seanghay","name":"Seanghay Yath","type":"User","url":"https://github.com/seanghay","location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOO3su6g","name":"PALM-LAY-Multi-Script-Cross-Regional-Dataset-for-Layout-Analysis","nameWithOwner":"back-kh/PALM-LAY-Multi-Script-Cross-Regional-Dataset-for-Layout-Analysis","url":"https://github.com/back-kh/PALM-LAY-Multi-Script-Cross-Regional-Dataset-for-Layout-Analysis","description":"[ICDAR-2025] PALM-LAY is the first unified, cross-regional annotated dataset specifically designed for layout analysis of historical palm leaf manuscripts.","stars":42,"forks":3,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2025-06-07T13:55:20Z","pushedAt":"2026-06-08T18:01:49Z","archived":false,"owner":{"login":"back-kh","name":"Nimol Thuon","type":"User","url":"https://github.com/back-kh","location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-19"}
 ],
-"contentHash": "ae6c2359e42d6a72",
-"updatedAt": "2026-12-22T00:37:54.702Z",
+"contentHash": "95bf3f85a17786fd",
+"updatedAt": "2026-12-22T01:18:23.027Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-22T00:37:54.702Z"
+"generatedAt": "2026-12-22T01:18:23.027Z"
 }

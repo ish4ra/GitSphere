@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 755</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 761</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -876,9 +876,9 @@
 | 242 | [Christopher](https://github.com/skllcrn) <sub>&#64;skllcrn</sub> | **167** | 6 | <sub>Norway</sub> |
 | 243 | [Lars Ivar Hatledal](https://github.com/markaren) <sub>&#64;markaren</sub> | **166** | 51 | <sub>Norway</sub> |
 | 244 | [Felipe Espinoza](https://github.com/fespinoza) <sub>&#64;fespinoza</sub> | **166** | 50 | <sub>Sandefjord, Norway</sub> |
-| 245 | [Mathias Rørvik](https://github.com/mathiasror) <sub>&#64;mathiasror</sub> | **166** | 25 | <sub>Oslo, Norway</sub> |
-| 246 | [Alfred E. Heggestad](https://github.com/alfredh) <sub>&#64;alfredh</sub> | **166** | 0 | <sub>Oslo</sub> |
-| 247 | [Daniel Christensen](https://github.com/BobTheShoplifter) <sub>&#64;BobTheShoplifter</sub> | **165** | 33 | <sub>Norway</sub> |
+| 245 | [Alfred E. Heggestad](https://github.com/alfredh) <sub>&#64;alfredh</sub> | **166** | 0 | <sub>Oslo</sub> |
+| 246 | [Daniel Christensen](https://github.com/BobTheShoplifter) <sub>&#64;BobTheShoplifter</sub> | **165** | 33 | <sub>Norway</sub> |
+| 247 | [Mathias Rørvik](https://github.com/mathiasror) <sub>&#64;mathiasror</sub> | **165** | 25 | <sub>Oslo, Norway</sub> |
 | 248 | [Peder Bergebakken Sundt](https://github.com/pbsds) <sub>&#64;pbsds</sub> | **163** | 116 | <sub>Norway, Trondheim</sub> |
 | 249 | [Atle Mo](https://github.com/atlemo) <sub>&#64;atlemo</sub> | **163** | 13 | <sub>Nesodden, Norway</sub> |
 | 250 | [Exordium](https://github.com/ExordiumX) <sub>&#64;ExordiumX</sub> | **163** | 10 | <sub>Norway</sub> |
@@ -1447,25 +1447,25 @@
 | 789 | [Vlad Dragomir](https://github.com/VladDrgm) <sub>&#64;VladDrgm</sub> | **56** | 53 | <sub>Oslo, Norway</sub> |
 | 790 | [Daniel Isaksen](https://github.com/dunielpls) <sub>&#64;dunielpls</sub> | **56** | 29 | <sub>Trondheim, Norway</sub> |
 | 791 | [Vegard Solheim Theriault](https://github.com/vegather) <sub>&#64;vegather</sub> | **56** | 24 | <sub>Oslo</sub> |
-| 792 | [Sarah Fullmer](https://github.com/fullmers) <sub>&#64;fullmers</sub> | **56** | 13 | <sub>Oslo, Norway</sub> |
-| 793 | [Krisztian Balog](https://github.com/kbalog) <sub>&#64;kbalog</sub> | **56** | 11 | <sub>Stavanger, Norway</sub> |
-| 794 | [Knut Urdalen](https://github.com/knut) <sub>&#64;knut</sub> | **56** | 8 | <sub>Notodden, NORWAY</sub> |
-| 795 | [Kåre Halvorsen](https://github.com/Zenta) <sub>&#64;Zenta</sub> | **56** | 6 | <sub>Norway, Stavanger</sub> |
-| 796 | [Erik Nymo Bohne](https://github.com/erikbohne) <sub>&#64;erikbohne</sub> | **56** | 0 | <sub>Trondheim</sub> |
-| 797 | [Model &amp; WordPress Developer](https://github.com/JannineVanFrisks) <sub>&#64;JannineVanFrisks</sub> | **56** | 0 | <sub>Sandnes,Norway</sub> |
-| 798 | [Joar Heimonen](https://github.com/Slenderman00) <sub>&#64;Slenderman00</sub> | **56** | 0 | <sub>Oslo</sub> |
-| 799 | [Prakhar Srivastav](https://github.com/PrakharSrivastav) <sub>&#64;PrakharSrivastav</sub> | **55** | 122 | <sub>Oslo, Norway</sub> |
-| 800 | [Eivind Norling](https://github.com/EwyBoy) <sub>&#64;EwyBoy</sub> | **55** | 121 | <sub>Norway</sub> |
-| 801 | [Kent Daleng](https://github.com/chinatsu) <sub>&#64;chinatsu</sub> | **55** | 98 | <sub>Oslo, Norway</sub> |
-| 802 | [Liam Svanåsbakken Crouch](https://github.com/petterroea) <sub>&#64;petterroea</sub> | **55** | 81 | <sub>Norway</sub> |
-| 803 | [Sindre Gulseth](https://github.com/sgulseth) <sub>&#64;sgulseth</sub> | **55** | 68 | <sub>Oslo, Norway</sub> |
-| 804 | [Sirillion](https://github.com/Sirillion) <sub>&#64;Sirillion</sub> | **55** | 51 | <sub>Norway</sub> |
-| 805 | [Ole Henrik Stabell](https://github.com/Hennamann) <sub>&#64;Hennamann</sub> | **55** | 49 | <sub>Stavanger, Norway</sub> |
-| 806 | [Erik Weber](https://github.com/eriweb) <sub>&#64;eriweb</sub> | **55** | 40 | <sub>Hamar, Norway</sub> |
-| 807 | [Petter Karlsrud](https://github.com/ptrkrlsrd) <sub>&#64;ptrkrlsrd</sub> | **55** | 26 | <sub>Norway</sub> |
-| 808 | [Peder Smith](https://github.com/SmithPeder) <sub>&#64;SmithPeder</sub> | **55** | 23 | <sub>Oslo, Norway</sub> |
-| 809 | [Stian Gudmundsen Høiland](https://github.com/stianhoiland) <sub>&#64;stianhoiland</sub> | **55** | 23 | <sub>Norway</sub> |
-| 810 | [Isak Hjertenes Vik](https://github.com/isakvik) <sub>&#64;isakvik</sub> | **55** | 20 | <sub>Norway</sub> |
+| 792 | [Isak Hjertenes Vik](https://github.com/isakvik) <sub>&#64;isakvik</sub> | **56** | 20 | <sub>Norway</sub> |
+| 793 | [Sarah Fullmer](https://github.com/fullmers) <sub>&#64;fullmers</sub> | **56** | 13 | <sub>Oslo, Norway</sub> |
+| 794 | [Krisztian Balog](https://github.com/kbalog) <sub>&#64;kbalog</sub> | **56** | 11 | <sub>Stavanger, Norway</sub> |
+| 795 | [Knut Urdalen](https://github.com/knut) <sub>&#64;knut</sub> | **56** | 8 | <sub>Notodden, NORWAY</sub> |
+| 796 | [Kåre Halvorsen](https://github.com/Zenta) <sub>&#64;Zenta</sub> | **56** | 6 | <sub>Norway, Stavanger</sub> |
+| 797 | [Erik Nymo Bohne](https://github.com/erikbohne) <sub>&#64;erikbohne</sub> | **56** | 0 | <sub>Trondheim</sub> |
+| 798 | [Model &amp; WordPress Developer](https://github.com/JannineVanFrisks) <sub>&#64;JannineVanFrisks</sub> | **56** | 0 | <sub>Sandnes,Norway</sub> |
+| 799 | [Joar Heimonen](https://github.com/Slenderman00) <sub>&#64;Slenderman00</sub> | **56** | 0 | <sub>Oslo</sub> |
+| 800 | [Prakhar Srivastav](https://github.com/PrakharSrivastav) <sub>&#64;PrakharSrivastav</sub> | **55** | 122 | <sub>Oslo, Norway</sub> |
+| 801 | [Eivind Norling](https://github.com/EwyBoy) <sub>&#64;EwyBoy</sub> | **55** | 121 | <sub>Norway</sub> |
+| 802 | [Kent Daleng](https://github.com/chinatsu) <sub>&#64;chinatsu</sub> | **55** | 98 | <sub>Oslo, Norway</sub> |
+| 803 | [Liam Svanåsbakken Crouch](https://github.com/petterroea) <sub>&#64;petterroea</sub> | **55** | 81 | <sub>Norway</sub> |
+| 804 | [Sindre Gulseth](https://github.com/sgulseth) <sub>&#64;sgulseth</sub> | **55** | 68 | <sub>Oslo, Norway</sub> |
+| 805 | [Sirillion](https://github.com/Sirillion) <sub>&#64;Sirillion</sub> | **55** | 51 | <sub>Norway</sub> |
+| 806 | [Ole Henrik Stabell](https://github.com/Hennamann) <sub>&#64;Hennamann</sub> | **55** | 49 | <sub>Stavanger, Norway</sub> |
+| 807 | [Erik Weber](https://github.com/eriweb) <sub>&#64;eriweb</sub> | **55** | 40 | <sub>Hamar, Norway</sub> |
+| 808 | [Petter Karlsrud](https://github.com/ptrkrlsrd) <sub>&#64;ptrkrlsrd</sub> | **55** | 26 | <sub>Norway</sub> |
+| 809 | [Peder Smith](https://github.com/SmithPeder) <sub>&#64;SmithPeder</sub> | **55** | 23 | <sub>Oslo, Norway</sub> |
+| 810 | [Stian Gudmundsen Høiland](https://github.com/stianhoiland) <sub>&#64;stianhoiland</sub> | **55** | 23 | <sub>Norway</sub> |
 | 811 | [Erik Melton](https://github.com/ErikMelton) <sub>&#64;ErikMelton</sub> | **55** | 19 | <sub>Oslo, Norway</sub> |
 | 812 | [Olaf Rosendahl](https://github.com/olros) <sub>&#64;olros</sub> | **55** | 19 | <sub>Oslo, Norway</sub> |
 | 813 | [Web64](https://github.com/web64) <sub>&#64;web64</sub> | **55** | 18 | <sub>Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,180 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,194 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

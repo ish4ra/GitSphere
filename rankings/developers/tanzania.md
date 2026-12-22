@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 609</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 614</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -192,45 +192,45 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/jackkweyunga"><img src="https://avatars.githubusercontent.com/u/75433841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackkweyunga"><b>Jackson Kweyunga</b></a><br><sub>&#64;jackkweyunga</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">107</td>
-<td><sub>Dar es salaam - Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/rijkerd"><img src="https://avatars.githubusercontent.com/u/18520338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rijkerd"><b>Ricardo Rushatsi</b></a><br><sub>&#64;rijkerd</sub></td>
-<td align="right"><b>162</b></td>
+<td align="right"><b>161</b></td>
 <td align="right">29</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
 </tr>
 <tr>
+<td align="right">26</td>
+<td><a href="https://github.com/jackkweyunga"><img src="https://avatars.githubusercontent.com/u/75433841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackkweyunga"><b>Jackson Kweyunga</b></a><br><sub>&#64;jackkweyunga</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">107</td>
+<td><sub>Dar es salaam - Tanzania</sub></td>
+</tr>
+<tr>
 <td align="right">27</td>
+<td><a href="https://github.com/ALTUM-02"><img src="https://avatars.githubusercontent.com/u/253796738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALTUM-02"><b>Altum02</b></a><br><sub>&#64;ALTUM-02</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">8</td>
+<td><sub>Dodoma - Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/SamSpeedX"><img src="https://avatars.githubusercontent.com/u/109700174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamSpeedX"><b>SAM OCHU</b></a><br><sub>&#64;SamSpeedX</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">86</td>
 <td><sub>Dodoma Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/cleven12"><img src="https://avatars.githubusercontent.com/u/168540659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cleven12"><b>cleven</b></a><br><sub>&#64;cleven12</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">73</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Kingbryden"><img src="https://avatars.githubusercontent.com/u/97206481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kingbryden"><b>Brian vicent kessy</b></a><br><sub>&#64;Kingbryden</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">14</td>
 <td><sub>Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/ALTUM-02"><img src="https://avatars.githubusercontent.com/u/253796738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALTUM-02"><b>Altum02</b></a><br><sub>&#64;ALTUM-02</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">8</td>
-<td><sub>Dodoma - Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1671,11 +1671,11 @@
 | Dodoma | 29 | ▋ | #7 <a href="https://github.com/isaka-james">&#64;isaka-james</a> |
 | Dar es salaam Tanzania | 29 | ▋ | #93 <a href="https://github.com/dbrax">&#64;dbrax</a> |
 | Dar-es-salaam | 25 | ▋ | #109 <a href="https://github.com/badger-99">&#64;badger-99</a> |
-| Dar es salaam - Tanzania | 14 | ▍ | #25 <a href="https://github.com/jackkweyunga">&#64;jackkweyunga</a> |
+| Dar es salaam - Tanzania | 14 | ▍ | #26 <a href="https://github.com/jackkweyunga">&#64;jackkweyunga</a> |
 | Mbeya | 14 | ▍ | #38 <a href="https://github.com/Edwingudfriend">&#64;Edwingudfriend</a> |
 | Zanzibar | 12 | ▎ | #183 <a href="https://github.com/ahmad1284">&#64;ahmad1284</a> |
 | Arusha Tanzania | 10 | ▎ | #51 <a href="https://github.com/zechtz">&#64;zechtz</a> |
-| Dodoma Tanzania | 7 | ▏ | #27 <a href="https://github.com/SamSpeedX">&#64;SamSpeedX</a> |
+| Dodoma Tanzania | 7 | ▏ | #28 <a href="https://github.com/SamSpeedX">&#64;SamSpeedX</a> |
 | Dar es salaam-Tanzania | 6 | ▏ | #77 <a href="https://github.com/deogemini">&#64;deogemini</a> |
 | Dar-es-salaam Tanzania | 5 | ▏ | #166 <a href="https://github.com/luqmantuke">&#64;luqmantuke</a> |
 | Dodoma-Tanzania | 4 | ▏ | #8 <a href="https://github.com/tarxemo">&#64;tarxemo</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 810</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 817</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -851,15 +851,15 @@
 | 217 | [Mathias Stearn](https://github.com/RedBeard0531) <sub>&#64;RedBeard0531</sub> | **174** | 77 | <sub>Copenhagen</sub> |
 | 218 | [Paris Nakita Kejser](https://github.com/parisnakitakejser) <sub>&#64;parisnakitakejser</sub> | **174** | 39 | <sub>Denmark</sub> |
 | 219 | [Manjaro](https://github.com/kalachbeg) <sub>&#64;kalachbeg</sub> | **174** | 9 | <sub>Denmark</sub> |
-| 220 | [Eduard Kyvenko](https://github.com/halfzebra) <sub>&#64;halfzebra</sub> | **170** | 194 | <sub>Copenhagen, Denmark</sub> |
+| 220 | [Eduard Kyvenko](https://github.com/halfzebra) <sub>&#64;halfzebra</sub> | **170** | 193 | <sub>Copenhagen, Denmark</sub> |
 | 221 | [Ruben Fonseca](https://github.com/rubenfonseca) <sub>&#64;rubenfonseca</sub> | **170** | 100 | <sub>Copenhagen, Denmark</sub> |
 | 222 | [Robert Larsen](https://github.com/RobertLarsen) <sub>&#64;RobertLarsen</sub> | **170** | 22 | <sub>Aalborg, Denmark</sub> |
-| 223 | [Cem Turan](https://github.com/cem2ran) <sub>&#64;cem2ran</sub> | **169** | 158 | <sub>Copenhagen</sub> |
-| 224 | [Sebastiaan Janssen](https://github.com/nul800sebastiaan) <sub>&#64;nul800sebastiaan</sub> | **169** | 65 | <sub>København, Denmark</sub> |
-| 225 | [João Pedro Fonseca](https://github.com/Jpfonseca) <sub>&#64;Jpfonseca</sub> | **169** | 28 | <sub>Copenhagen</sub> |
+| 223 | [Sebastiaan Janssen](https://github.com/nul800sebastiaan) <sub>&#64;nul800sebastiaan</sub> | **169** | 65 | <sub>København, Denmark</sub> |
+| 224 | [Cem Turan](https://github.com/cem2ran) <sub>&#64;cem2ran</sub> | **168** | 158 | <sub>Copenhagen</sub> |
+| 225 | [João Pedro Fonseca](https://github.com/Jpfonseca) <sub>&#64;Jpfonseca</sub> | **168** | 28 | <sub>Copenhagen</sub> |
 | 226 | [Markus Wüstenberg](https://github.com/markuswustenberg) <sub>&#64;markuswustenberg</sub> | **168** | 27 | <sub>Aarhus, Denmark</sub> |
 | 227 | [Daniel Schmidt](https://github.com/thebuilder) <sub>&#64;thebuilder</sub> | **167** | 108 | <sub>Copenhagen</sub> |
-| 228 | [Anders Bech Mellson](https://github.com/mellson) <sub>&#64;mellson</sub> | **166** | 97 | <sub>Svendborg, Denmark</sub> |
+| 228 | [Anders Bech Mellson](https://github.com/mellson) <sub>&#64;mellson</sub> | **167** | 97 | <sub>Svendborg, Denmark</sub> |
 | 229 | [Kenneth Geisshirt](https://github.com/kneth) <sub>&#64;kneth</sub> | **166** | 60 | <sub>Copenhagen, Denmark</sub> |
 | 230 | [David Himmelstrup](https://github.com/lemmih) <sub>&#64;lemmih</sub> | **165** | 92 | <sub>Copenhagen</sub> |
 | 231 | [Claus Due](https://github.com/NamelessCoder) <sub>&#64;NamelessCoder</sub> | **163** | 46 | <sub>Denmark</sub> |
@@ -867,8 +867,8 @@
 | 233 | [Rasmus Wriedt Larsen](https://github.com/RasmusWL) <sub>&#64;RasmusWL</sub> | **160** | 44 | <sub>Copenhagen, Denmark</sub> |
 | 234 | [Malene Trab](https://github.com/MTrab) <sub>&#64;MTrab</sub> | **160** | 36 | <sub>Grenaa, Denmark</sub> |
 | 235 | [Joen A.](https://github.com/jasmussen) <sub>&#64;jasmussen</sub> | **159** | 12 | <sub>Denmark</sub> |
-| 236 | [Srđan Rašić](https://github.com/srdanrasic) <sub>&#64;srdanrasic</sub> | **158** | 29 | <sub>Copenhagen</sub> |
-| 237 | [Kim Jørgensen](https://github.com/KimJorgensen) <sub>&#64;KimJorgensen</sub> | **158** | 8 | <sub>Aarhus, Denmark</sub> |
+| 236 | [Kim Jørgensen](https://github.com/KimJorgensen) <sub>&#64;KimJorgensen</sub> | **159** | 8 | <sub>Aarhus, Denmark</sub> |
+| 237 | [Srđan Rašić](https://github.com/srdanrasic) <sub>&#64;srdanrasic</sub> | **158** | 29 | <sub>Copenhagen</sub> |
 | 238 | [Isabelle Augenstein](https://github.com/isabelleaugenstein) <sub>&#64;isabelleaugenstein</sub> | **158** | 4 | <sub>Copenhagen, Denmark</sub> |
 | 239 | [Eduardo Sorribas](https://github.com/sorribas) <sub>&#64;sorribas</sub> | **157** | 119 | <sub>Copenhagen, Denmark</sub> |
 | 240 | [Mathias Sønderskov Schaltz](https://github.com/Sonderwoods) <sub>&#64;Sonderwoods</sub> | **157** | 34 | <sub>Copenhagen, Denmark</sub> |
@@ -1203,7 +1203,7 @@
 | 553 | [Per Thykjaer Jensen (PETJ)](https://github.com/asathoor) <sub>&#64;asathoor</sub> | **73** | 225 | <sub>Aarhus, Denmark</sub> |
 | 554 | [Lukasz Dynowski](https://github.com/ldynia) <sub>&#64;ldynia</sub> | **73** | 126 | <sub>Copenhagen, Denmark</sub> |
 | 555 | [Martin Koppehel](https://github.com/martin31821) <sub>&#64;martin31821</sub> | **73** | 84 | <sub>Haderslev, Denmark</sub> |
-| 556 | [Lasse Hansen](https://github.com/HLasse) <sub>&#64;HLasse</sub> | **73** | 59 | <sub>Aarhus, Denmark</sub> |
+| 556 | [Lasse Hansen](https://github.com/HLasse) <sub>&#64;HLasse</sub> | **73** | 60 | <sub>Aarhus, Denmark</sub> |
 | 557 | [Claus Vium](https://github.com/cvium) <sub>&#64;cvium</sub> | **73** | 40 | <sub>Copenhagen, Denmark</sub> |
 | 558 | [Mohammad Zain Abbas](https://github.com/mohammadzainabbas) <sub>&#64;mohammadzainabbas</sub> | **72** | 140 | <sub>Copenhagen, Denmark</sub> |
 | 559 | [Jamshid Eftekhari](https://github.com/jamshideftekhari) <sub>&#64;jamshideftekhari</sub> | **72** | 106 | <sub>Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,339 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,340 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

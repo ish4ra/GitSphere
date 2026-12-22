@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 529</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 535</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -904,10 +904,10 @@
 | 262 | [Luis Alain](https://github.com/Luis-Alain) <sub>&#64;Luis-Alain</sub> | **7** | 10 | <sub>Panama</sub> |
 | 263 | [Adam Eisenman](https://github.com/0xDigitalOil) <sub>&#64;0xDigitalOil</sub> | **7** | 9 | <sub>Panama City, Panamá</sub> |
 | 264 | [Jesson Grajales](https://github.com/Jason31j) <sub>&#64;Jason31j</sub> | **7** | 9 | <sub>Panama</sub> |
-| 265 | [Óscar Enríquez Carmona](https://github.com/stibiumz) <sub>&#64;stibiumz</sub> | **7** | 9 | <sub>Panama</sub> |
-| 266 | [Jahir Campos](https://github.com/JahirCDev) <sub>&#64;JahirCDev</sub> | **7** | 8 | <sub>Panama</sub> |
-| 267 | [Kevin Chavarría](https://github.com/wuzupKev) <sub>&#64;wuzupKev</sub> | **7** | 7 | <sub>Panama</sub> |
-| 268 | [Juanra Núñez](https://github.com/juanra) <sub>&#64;juanra</sub> | **7** | 6 | <sub>Panama</sub> |
+| 265 | [Juanra Núñez](https://github.com/juanra) <sub>&#64;juanra</sub> | **7** | 9 | <sub>Panama</sub> |
+| 266 | [Óscar Enríquez Carmona](https://github.com/stibiumz) <sub>&#64;stibiumz</sub> | **7** | 9 | <sub>Panama</sub> |
+| 267 | [Jahir Campos](https://github.com/JahirCDev) <sub>&#64;JahirCDev</sub> | **7** | 8 | <sub>Panama</sub> |
+| 268 | [Kevin Chavarría](https://github.com/wuzupKev) <sub>&#64;wuzupKev</sub> | **7** | 7 | <sub>Panama</sub> |
 | 269 | [Xeux Innovations](https://github.com/xeux) <sub>&#64;xeux</sub> | **7** | 5 | <sub>Panama</sub> |
 | 270 | [Gerardo Valderrama](https://github.com/genrique14) <sub>&#64;genrique14</sub> | **7** | 3 | <sub>Panama</sub> |
 | 271 | [ptyx507](https://github.com/ptyx507) <sub>&#64;ptyx507</sub> | **7** | 3 | <sub>Panama</sub> |
@@ -1683,7 +1683,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,518 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 50 of 81 in round 1.
+- **Location discovery:** term 53 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

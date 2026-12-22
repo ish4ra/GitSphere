@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/PremChapagain"><img src="https://avatars.githubusercontent.com/u/47587012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PremChapagain"><b>Prem Chapagain</b></a><br><sub>&#64;PremChapagain</sub></td>
-<td align="right"><b>13,955</b></td>
+<td align="right"><b>13,954</b></td>
 <td align="right">2</td>
 <td><sub>kathmandu</sub></td>
 </tr>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/sujansubedi89"><img src="https://avatars.githubusercontent.com/u/153894689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sujansubedi89"><b>Sujan Subedi</b></a><br><sub>&#64;sujansubedi89</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">26</td>
+<td><sub>Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/V35HR4J"><img src="https://avatars.githubusercontent.com/u/54109630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/V35HR4J"><b>Veshraj Ghimire</b></a><br><sub>&#64;V35HR4J</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">52</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/dealbisac"><img src="https://avatars.githubusercontent.com/u/16040759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dealbisac"><b>Dipendra Bahadur Chand</b></a><br><sub>&#64;dealbisac</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">107</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/PrameshKarki"><img src="https://avatars.githubusercontent.com/u/54496134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrameshKarki"><b>Pramesh Karki</b></a><br><sub>&#64;PrameshKarki</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">82</td>
 <td><sub>Kathmandu,Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/siddhantbhattarai"><img src="https://avatars.githubusercontent.com/u/94698034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siddhantbhattarai"><b>Siddhant Bhattarai</b></a><br><sub>&#64;siddhantbhattarai</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">142</td>
 <td><sub>New Baneshwor, Kathmandu Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/mohmadalamansari"><img src="https://avatars.githubusercontent.com/u/99948460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohmadalamansari"><b>Rehan Alam</b></a><br><sub>&#64;mohmadalamansari</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">26</td>
-<td><sub>NePal</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Sujan Subedi](https://github.com/sujansubedi89) <sub>&#64;sujansubedi89</sub> | **155** | 26 | <sub>Nepal</sub> |
+| 101 | [Rehan Alam](https://github.com/mohmadalamansari) <sub>&#64;mohmadalamansari</sub> | **155** | 26 | <sub>NePal</sub> |
 | 102 | [Ankur Gajurel](https://github.com/ankurgajurel) <sub>&#64;ankurgajurel</sub> | **154** | 36 | <sub>Kathmandu, Nepal</sub> |
 | 103 | [suman-kumar-goit](https://github.com/suman-goit) <sub>&#64;suman-goit</sub> | **154** | 14 | <sub>nepal</sub> |
 | 104 | [Kakarot](https://github.com/kinahubofficial) <sub>&#64;kinahubofficial</sub> | **153** | 2 | <sub>Kathmandu,Nepal</sub> |
@@ -1290,7 +1290,7 @@
 | 640 | [Prakash](https://github.com/poudelprakash) <sub>&#64;poudelprakash</sub> | **42** | 102 | <sub>Kathmandu, Nepal</sub> |
 | 641 | [Azens](https://github.com/azens1995) <sub>&#64;azens1995</sub> | **42** | 71 | <sub>Kathmandu, Nepal</sub> |
 | 642 | [Rajesh bhusal](https://github.com/bhusal-rj) <sub>&#64;bhusal-rj</sub> | **42** | 66 | <sub>Kathmandu,Nepal</sub> |
-| 643 | [Dhiraj Sharma](https://github.com/sharmadhiraj) <sub>&#64;sharmadhiraj</sub> | **42** | 61 | <sub>Kathmandu, Nepal</sub> |
+| 643 | [Dhiraj Sharma](https://github.com/sharmadhiraj) <sub>&#64;sharmadhiraj</sub> | **42** | 64 | <sub>Kathmandu, Nepal</sub> |
 | 644 | [Prashant Koirala](https://github.com/prashantkoirala465) <sub>&#64;prashantkoirala465</sub> | **42** | 59 | <sub>Kathmandu, Nepal</sub> |
 | 645 | [Anish Silwal Khatri](https://github.com/silwalanish) <sub>&#64;silwalanish</sub> | **42** | 55 | <sub>Banepa, Nepal</sub> |
 | 646 | [Bijay Josi](https://github.com/wwwbijay) <sub>&#64;wwwbijay</sub> | **42** | 51 | <sub>Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,286 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,291 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

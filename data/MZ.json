@@ -5,7 +5,7 @@
 "country": {"code":"MZ","name":"Mozambique","slug":"mozambique"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":9,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":71,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":92,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":9,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":71,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":22,"terms":92,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk4NTIwOTU0OA==","name":"adfilt","nameWithOwner":"DandelionSprout/adfilt","url":"https://github.com/DandelionSprout/adfilt","description":"The place where I, DandelionSprout, store my web filter lists for countless topics, including my Nordic adblock list. As simple as that, really.","stars":2339,"forks":190,"primaryLanguage":"Adblock Filter List","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-03-16T15:09:28Z","pushedAt":"2026-12-21T17:06:26Z","archived":false,"owner":{"login":"DandelionSprout","name":"Imre Eilertsen","type":"User","url":"https://github.com/DandelionSprout","location":"A chair.","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"R_kgDOVK4n5w","name":"lig","nameWithOwner":"KevenGoncalves/lig","url":"https://github.com/KevenGoncalves/lig","description":"IDE-style autocomplete for your terminal on macOS, Linux and Windows.","stars":433,"forks":25,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-10-15T12:35:34Z","pushedAt":"2026-12-14T07:06:47Z","archived":false,"owner":{"login":"KevenGoncalves","name":"Keven Gonçalves","type":"User","url":"https://github.com/KevenGoncalves","location":"Beira, Sofala, Mozambique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNTEwNzU2ODk=","name":"js-script-ubuntu","nameWithOwner":"joseseie/js-script-ubuntu","url":"https://github.com/joseseie/js-script-ubuntu","description":"Script com configurações completa do servidor web linux ubuntu, desde a instalação do nginx , SSL até ao deploy automatizado","stars":9,"forks":14,"primaryLanguage":"Shell","license":{"spdxId":"MIT"},"createdAt":"2018-10-01T11:10:45Z","pushedAt":"2025-11-25T12:47:15Z","archived":false,"owner":{"login":"joseseie","name":"Jose Seie","type":"User","url":"https://github.com/joseseie","location":"Maputo, Mozambique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMjYyOTcyMTU=","name":"imagefs","nameWithOwner":"henck/imagefs","url":"https://github.com/henck/imagefs","description":"imagefs allows you to create a file on your hard disk (or any other drive) and treat it as if it were a floppy disk. imagefs lets you copy files onto and delet…","stars":9,"forks":4,"primaryLanguage":"Shell","license":{"spdxId":"MIT"},"createdAt":"2018-03-22T07:35:44Z","pushedAt":"2018-03-22T07:57:09Z","archived":false,"owner":{"login":"henck","name":"Alexander van Oostenrijk","type":"User","url":"https://github.com/henck","location":"Maputo, Mozambique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "f570a637cdd08e98",
-"updatedAt": "2026-12-21T23:56:58.898Z",
+"contentHash": "2dfaecf708405009",
+"updatedAt": "2026-12-22T01:18:23.027Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-21T23:56:58.898Z"
+"generatedAt": "2026-12-22T01:18:23.027Z"
 }

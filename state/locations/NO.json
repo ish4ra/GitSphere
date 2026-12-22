@@ -6,9 +6,9 @@
 "terms": {"count":167,"fingerprint":"167:8ea6b62d"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Norway","kind":"users","queue":[{"metric":[4,4],"created":["2017-04-28T00:32:27Z","2026-11-24T01:04:53Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:26Z"],"cursor":null,"page":1},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:53.471Z","stats":{"splits":35,"leaves":32,"pages":188}},
+"active": {"term":"Norway","kind":"users","queue":[{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:26Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:53.471Z","stats":{"splits":35,"leaves":33,"pages":194}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":223,"pages":188,"accounts":8185},
+"stats": {"requests":229,"pages":194,"accounts":8459},
 "updatedAt": "2026-11-24T01:04:53.471Z"
 }

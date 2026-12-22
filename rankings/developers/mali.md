@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><a href="https://github.com/molobala"><img src="https://avatars.githubusercontent.com/u/29891783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molobala"><b>Doumbia Mahamadou</b></a><br><sub>&#64;molobala</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>

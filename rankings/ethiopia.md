@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 753</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Furniture-App-UI"><b>devefy/Flutter-Furniture-App-UI</b></a></td>
-<td align="right"><b>79</b></td>
-<td align="right">26</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><img src="https://github.com/KhalidShikur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhalidShikur/OpenSUSE-Linux-Documentation"><b>KhalidShikur/OpenSUSE-Linux-Documentation</b></a><br><sub>Operating System and System Programming course Individual Assignment with System Call Implementation.</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">0</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Furniture-App-UI"><b>devefy/Flutter-Furniture-App-UI</b></a></td>
+<td align="right"><b>78</b></td>
+<td align="right">26</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">53</td>

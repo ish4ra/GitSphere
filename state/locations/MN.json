@@ -6,9 +6,9 @@
 "terms": {"count":152,"fingerprint":"152:80a2b438"},
 "termIndex": 44,
 "specIndex": 0,
-"active": {"term":"Ulaanbaatar","kind":"users","queue":[{"metric":[1526,3051],"created":null,"cursor":null,"page":1},{"metric":[0,1525],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-20T16:23:39.353Z","stats":{"splits":16,"leaves":15,"pages":15}},
+"active": {"term":"Ulaanbaatar","kind":"users","queue":[{"metric":[191,381],"created":null,"cursor":null,"page":1},{"metric":[0,190],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-20T16:23:39.353Z","stats":{"splits":19,"leaves":18,"pages":18}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":228,"pages":183,"accounts":2933},
+"stats": {"requests":234,"pages":186,"accounts":2935},
 "updatedAt": "2026-12-20T16:23:39.353Z"
 }

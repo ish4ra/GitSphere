@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:49:00.735Z",
 "terms": {"count":161,"fingerprint":"161:151a06d9"},
-"termIndex": 20,
-"specIndex": 0,
-"active": {"term":"Mandalay","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T17:35:08.930Z","stats":{"pages":8}},
+"termIndex": 21,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":228,"pages":197,"accounts":6775},
-"updatedAt": "2026-12-21T17:35:08.930Z"
+"stats": {"requests":234,"pages":203,"accounts":6994},
+"updatedAt": "2026-12-22T00:57:25.615Z"
 }

@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sharkdp"><img src="https://avatars.githubusercontent.com/u/4209276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharkdp"><b>David Peter</b></a><br><sub>&#64;sharkdp</sub></td>
-<td align="right"><b>8,592</b></td>
+<td align="right"><b>8,593</b></td>
 <td align="right">124</td>
 <td><sub>Stuttgart, Germany</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/peterbourgon"><img src="https://avatars.githubusercontent.com/u/114509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterbourgon"><b>Peter Bourgon</b></a><br><sub>&#64;peterbourgon</sub></td>
-<td align="right"><b>3,303</b></td>
+<td align="right"><b>3,305</b></td>
 <td align="right">58</td>
 <td><sub>Berlin</sub></td>
 </tr>
@@ -1277,8 +1277,8 @@
 | 627 | [Ethan Frey](https://github.com/ethanfrey) <sub>&#64;ethanfrey</sub> | **500** | 70 | <sub>Berlin, Germany</sub> |
 | 628 | [Shahriar Shahrabi](https://github.com/IRCSS) <sub>&#64;IRCSS</sub> | **500** | 43 | <sub>Berlin</sub> |
 | 629 | [Xaymar](https://github.com/Xaymar) <sub>&#64;Xaymar</sub> | **499** | 76 | <sub>Germany</sub> |
-| 630 | [billy rennekamp](https://github.com/okwme) <sub>&#64;okwme</sub> | **497** | 162 | <sub>Berlin</sub> |
-| 631 | [Mathias Meyer](https://github.com/roidrage) <sub>&#64;roidrage</sub> | **497** | 135 | <sub>Berlin, Germany</sub> |
+| 630 | [Mathias Meyer](https://github.com/roidrage) <sub>&#64;roidrage</sub> | **498** | 135 | <sub>Berlin, Germany</sub> |
+| 631 | [billy rennekamp](https://github.com/okwme) <sub>&#64;okwme</sub> | **497** | 162 | <sub>Berlin</sub> |
 | 632 | [Florentin / 珞辰](https://github.com/ecklf) <sub>&#64;ecklf</sub> | **497** | 134 | <sub>Munich, Germany</sub> |
 | 633 | [Coding-Crashkurse](https://github.com/Coding-Crashkurse) <sub>&#64;Coding-Crashkurse</sub> | **496** | 300 | <sub>Germany, Munich</sub> |
 | 634 | [Fabian Bader](https://github.com/f-bader) <sub>&#64;f-bader</sub> | **495** | 95 | <sub>Hamburg, Germany</sub> |

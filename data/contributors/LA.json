@@ -5,7 +5,7 @@
 "country": {"code":"LA","name":"Laos","slug":"laos"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":695,"measuredAccounts":695,"measurementBacklog":0,"window":{"from":"2025-12-20T16:00:00Z","to":"2026-12-20T16:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":103,"terms":112,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":695,"measuredAccounts":695,"measurementBacklog":0,"window":{"from":"2025-12-20T16:00:00Z","to":"2026-12-20T16:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":106,"terms":112,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjU4ODE3Mjg5","login":"huevangxp","name":"Hue Vang","url":"https://github.com/huevangxp","avatarUrl":"https://avatars.githubusercontent.com/u/58817289?s=80&v=4","followers":21,"publicRepos":171,"location":"laos","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20","contributions":{"public":2681,"commits":2667,"pullRequests":1,"reviews":0,"issues":0,"repositories":13,"windowFrom":"2025-12-20T16:00:00Z","windowTo":"2026-12-20T16:00:00Z","measuredOn":"2026-12-20"}},
   {"rank":2,"id":"MDQ6VXNlcjUzMzYxOQ==","login":"hippietrail","name":"Andrew Dunbar","url":"https://github.com/hippietrail","avatarUrl":"https://avatars.githubusercontent.com/u/533619?s=80&v=4","followers":39,"publicRepos":144,"location":"Vientiane, Laos","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21","contributions":{"public":2590,"commits":1073,"pullRequests":724,"reviews":172,"issues":575,"repositories":37,"windowFrom":"2025-12-21T18:00:00Z","windowTo":"2026-12-21T18:00:00Z","measuredOn":"2026-12-21"}},
@@ -291,8 +291,8 @@
   {"rank":282,"id":"MDQ6VXNlcjcwODg1MDU4","login":"Taithong","name":"Dueo","url":"https://github.com/Taithong","avatarUrl":"https://avatars.githubusercontent.com/u/70885058?s=80&v=4","followers":0,"publicRepos":12,"location":"Vientiane, Laos","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-21T08:00:00Z","windowTo":"2026-12-21T08:00:00Z","measuredOn":"2026-12-21"}},
   {"rank":283,"id":"U_kgDOECgUHg","login":"z113772460-sudo","name":"国旗哥哥","url":"https://github.com/z113772460-sudo","avatarUrl":"https://avatars.githubusercontent.com/u/271062046?s=80&v=4","followers":0,"publicRepos":0,"location":"laos","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-20T16:00:00Z","windowTo":"2026-12-20T16:00:00Z","measuredOn":"2026-12-20"}}
 ],
-"contentHash": "d503305da4eb53c8",
-"updatedAt": "2026-12-21T19:55:22.652Z",
+"contentHash": "ccdda2243cdb7200",
+"updatedAt": "2026-12-22T01:18:23.027Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T19:55:22.652Z"
+"generatedAt": "2026-12-22T01:18:23.027Z"
 }

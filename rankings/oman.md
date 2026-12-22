@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 584</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/ozyern.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozyern/exhale"><b>ozyern/exhale</b></a><br><sub>A breath of fresh air for your music. A premium, open-source Android music player featuring a fluid Liquid Glass UI.</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">5</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/HosseinShabani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HosseinShabani/svelte-checkbox"><b>HosseinShabani/svelte-checkbox</b></a><br><sub>A checkbox component for Svelte (Cool animation, Customizable).</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">12</td>
 <td>Svelte</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/ozyern.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozyern/exhale"><b>ozyern/exhale</b></a><br><sub>A breath of fresh air for your music. A premium, open-source Android music player featuring a fluid Liquid Glass UI.</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">5</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -749,7 +749,7 @@
 | C++ | 1 | ▍ | 322 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
 | Go | 1 | ▍ | 157 | #12 <a href="https://github.com/Zerx0r/dvenom">Zerx0r/dvenom</a> |
 | C | 1 | ▍ | 100 | #17 <a href="https://github.com/truthofmatthew/ronevis">truthofmatthew/ronevis</a> |
-| Svelte | 1 | ▍ | 76 | #21 <a href="https://github.com/HosseinShabani/svelte-checkbox">HosseinShabani/svelte-checkbox</a> |
+| Svelte | 1 | ▍ | 76 | #22 <a href="https://github.com/HosseinShabani/svelte-checkbox">HosseinShabani/svelte-checkbox</a> |
 | QML | 1 | ▍ | 59 | #28 <a href="https://github.com/foxoman/pdftoword">foxoman/pdftoword</a> |
 | Tree-sitter Query | 1 | ▍ | 53 | #29 <a href="https://github.com/foxoman/zed-nim">foxoman/zed-nim</a> |
 | Java | 1 | ▍ | 36 | #38 <a href="https://github.com/sweelam/api-design-and-management-talk">sweelam/api-design-and-management-talk</a> |
@@ -767,7 +767,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 16 stars; 150 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
-- **Location discovery:** term 41 of 46 in round 2.
+- **Location discovery:** term 44 of 46 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
