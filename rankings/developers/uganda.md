@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 711</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 714</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UG.json">JSON</a>
 
 </div>
 
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/PerezChris99"><img src="https://avatars.githubusercontent.com/u/48088622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerezChris99"><b>Perez Chris</b></a><br><sub>&#64;PerezChris99</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">8</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/zielinskikrzysz"><img src="https://avatars.githubusercontent.com/u/301914916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zielinskikrzysz"><b>Mugisha</b></a><br><sub>&#64;zielinskikrzysz</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">1</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/markocira"><img src="https://avatars.githubusercontent.com/u/284610149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markocira"><b>Mark Ocira</b></a><br><sub>&#64;markocira</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">12</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>

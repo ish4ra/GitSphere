@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 851</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 857</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;84k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;84k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CL.json">JSON</a>
 
 </div>
 
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/sudachen"><img src="https://avatars.githubusercontent.com/u/1428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudachen"><b>Alexey Sudachen</b></a><br><sub>&#64;sudachen</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">166</td>
 <td><sub>Chile</sub></td>
 </tr>
@@ -486,23 +486,23 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/DerSarco"><img src="https://avatars.githubusercontent.com/u/64336008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DerSarco"><b>Carlos Muñoz</b></a><br><sub>&#64;DerSarco</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">61</td>
-<td><sub>Chile</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/bidah"><img src="https://avatars.githubusercontent.com/u/1574028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bidah"><b>Rodrigo Figueroa</b></a><br><sub>&#64;bidah</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">391</td>
 <td><sub>Maitencillo, Valparaiso, Chile.</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/galenzo17"><img src="https://avatars.githubusercontent.com/u/9113159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galenzo17"><b>Agustin Bereciartua Castillo</b></a><br><sub>&#64;galenzo17</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">101</td>
+<td><sub>Chile</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/DerSarco"><img src="https://avatars.githubusercontent.com/u/64336008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DerSarco"><b>Carlos Muñoz</b></a><br><sub>&#64;DerSarco</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">61</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
@@ -830,8 +830,8 @@
 | 196 | [z411](https://github.com/z411) <sub>&#64;z411</sub> | **93** | 30 | <sub>Chile</sub> |
 | 197 | [Ignacio Castro](https://github.com/ignaciocastro) <sub>&#64;ignaciocastro</sub> | **93** | 13 | <sub>Chile</sub> |
 | 198 | [Gustavo Antunes](https://github.com/gantunesr) <sub>&#64;gantunesr</sub> | **93** | 8 | <sub>Stgo - Chile</sub> |
-| 199 | [Francisco Alfaro Medina](https://github.com/fralfaro) <sub>&#64;fralfaro</sub> | **92** | 141 | <sub>Chile</sub> |
-| 200 | [Eduardo](https://github.com/eriverosr) <sub>&#64;eriverosr</sub> | **92** | 23 | <sub>Chile</sub> |
+| 199 | [Eduardo](https://github.com/eriverosr) <sub>&#64;eriverosr</sub> | **92** | 23 | <sub>Chile</sub> |
+| 200 | [Francisco Alfaro Medina](https://github.com/fralfaro) <sub>&#64;fralfaro</sub> | **91** | 143 | <sub>Chile</sub> |
 | 201 | [Deus lo Vult](https://github.com/Lostovayne) <sub>&#64;Lostovayne</sub> | **91** | 58 | <sub>Chile</sub> |
 | 202 | [Gustavo Veloso](https://github.com/gjmveloso) <sub>&#64;gjmveloso</sub> | **90** | 5 | <sub>Santiago, Chile</sub> |
 | 203 | [Omar Olivares Urrutia](https://github.com/ofou) <sub>&#64;ofou</sub> | **90** | 0 | <sub>Patagonia 🇨🇱</sub> |

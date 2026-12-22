@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>187</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>187</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/pquentin"><img src="https://avatars.githubusercontent.com/u/42327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pquentin"><b>Quentin Pradet</b></a><br><sub>&#64;pquentin · 191 followers</sub></td>
+<td><a href="https://github.com/pquentin"><img src="https://avatars.githubusercontent.com/u/42327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pquentin"><b>Quentin Pradet</b></a><br><sub>&#64;pquentin · 192 followers</sub></td>
 <td align="right"><b>617</b></td>
 <td align="right">156</td>
 <td align="right">183</td>

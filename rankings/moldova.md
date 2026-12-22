@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 669</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 675</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/opentelemetry-go-extra"><b>uptrace/opentelemetry-go-extra</b></a><br><sub>OpenTelemetry instrumentations for Go</sub></td>
-<td align="right"><b>362</b></td>
-<td align="right">78</td>
+<td align="right"><b>363</b></td>
+<td align="right">77</td>
 <td>Go</td>
 </tr>
 <tr>

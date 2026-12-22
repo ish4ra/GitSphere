@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>321</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>321</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
 
 </div>
 
@@ -948,13 +948,13 @@
 | 112 | [Arun Sanyasi](https://github.com/Druk-Logix) <sub>&#64;Druk-Logix</sub> | **22** | 17 | 0 | 0 | 0 |
 | 113 | [Sangay Dorji](https://github.com/sangay33) <sub>&#64;sangay33</sub> | **22** | 16 | 0 | 0 | 2 |
 | 114 | [Pramod Tamang](https://github.com/pramodtng) <sub>&#64;pramodtng</sub> | **21** | 18 | 0 | 0 | 0 |
-| 115 | [Tshering Norphel](https://github.com/N0rphel) <sub>&#64;N0rphel</sub> | **20** | 15 | 1 | 0 | 0 |
-| 116 | [Sangay Wangchen](https://github.com/sangay84-leof) <sub>&#64;sangay84-leof</sub> | **20** | 14 | 0 | 0 | 0 |
-| 117 | [Nanda Kumar Gurung](https://github.com/Nanda-maker) <sub>&#64;Nanda-maker</sub> | **19** | 18 | 0 | 0 | 0 |
-| 118 | [Tenzin Jigme](https://github.com/tenzinjigme576) <sub>&#64;tenzinjigme576</sub> | **19** | 13 | 0 | 0 | 0 |
-| 119 | [Nidup Dorji](https://github.com/Nidup21) <sub>&#64;Nidup21</sub> | **19** | 6 | 0 | 0 | 0 |
-| 120 | [Tshering Nidup](https://github.com/nidupt8050-source) <sub>&#64;nidupt8050-source</sub> | **19** | 3 | 1 | 0 | 3 |
-| 121 | [Sonam Wangchuk](https://github.com/SonamWangchuk77jr) <sub>&#64;SonamWangchuk77jr</sub> | **18** | 18 | 0 | 0 | 0 |
+| 115 | [Sonam Wangchuk](https://github.com/SonamWangchuk77jr) <sub>&#64;SonamWangchuk77jr</sub> | **20** | 20 | 0 | 0 | 0 |
+| 116 | [Tshering Norphel](https://github.com/N0rphel) <sub>&#64;N0rphel</sub> | **20** | 15 | 1 | 0 | 0 |
+| 117 | [Sangay Wangchen](https://github.com/sangay84-leof) <sub>&#64;sangay84-leof</sub> | **20** | 14 | 0 | 0 | 0 |
+| 118 | [Nanda Kumar Gurung](https://github.com/Nanda-maker) <sub>&#64;Nanda-maker</sub> | **19** | 18 | 0 | 0 | 0 |
+| 119 | [Tenzin Jigme](https://github.com/tenzinjigme576) <sub>&#64;tenzinjigme576</sub> | **19** | 13 | 0 | 0 | 0 |
+| 120 | [Nidup Dorji](https://github.com/Nidup21) <sub>&#64;Nidup21</sub> | **19** | 6 | 0 | 0 | 0 |
+| 121 | [Tshering Nidup](https://github.com/nidupt8050-source) <sub>&#64;nidupt8050-source</sub> | **19** | 3 | 1 | 0 | 3 |
 | 122 | [palden](https://github.com/PaldenDuckpa) <sub>&#64;PaldenDuckpa</sub> | **18** | 18 | 0 | 0 | 0 |
 | 123 | [Budhi Man Gurung](https://github.com/budhi-98) <sub>&#64;budhi-98</sub> | **18** | 17 | 0 | 0 | 0 |
 | 124 | [Karma T.](https://github.com/ktyangden) <sub>&#64;ktyangden</sub> | **18** | 15 | 0 | 0 | 0 |
@@ -1218,7 +1218,7 @@
 | 7 | [Karma Wangchuk Titung](https://github.com/karma96-WT) <sub>&#64;karma96-WT</sub> | **3** | #26 |
 | 8 | [Chetan Timsina](https://github.com/ChetanTimsina) <sub>&#64;ChetanTimsina</sub> | **3** | #29 |
 | 9 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **3** | #39 |
-| 10 | [Tshering Nidup](https://github.com/nidupt8050-source) <sub>&#64;nidupt8050-source</sub> | **3** | #120 |
+| 10 | [Tshering Nidup](https://github.com/nidupt8050-source) <sub>&#64;nidupt8050-source</sub> | **3** | #121 |
 
 </details>
 

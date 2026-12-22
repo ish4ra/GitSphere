@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MW.json">JSON</a>
 
 </div>
 
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/macneil265"><img src="https://avatars.githubusercontent.com/u/33123884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macneil265"><b>Mac Neil</b></a><br><sub>&#64;macneil265</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">4</td>
 <td><sub>Lilongwe</sub></td>
 </tr>
@@ -951,9 +951,9 @@
 | 309 | [Phillip Jake Sosola](https://github.com/jake90059) <sub>&#64;jake90059</sub> | **9** | 6 | <sub>Lilongwe Malawi</sub> |
 | 310 | [Black Kankhwangwa Kasema](https://github.com/kankhwangwa) <sub>&#64;kankhwangwa</sub> | **9** | 6 | <sub>Malawi, Lilongwe</sub> |
 | 311 | [Christie](https://github.com/christachristie22) <sub>&#64;christachristie22</sub> | **9** | 4 | <sub>Blantyre, Malawi</sub> |
-| 312 | [Chief Haven](https://github.com/chiefhaven) <sub>&#64;chiefhaven</sub> | **9** | 3 | <sub>Lilongwe</sub> |
-| 313 | [Willie Kasakula](https://github.com/FreeWillie265) <sub>&#64;FreeWillie265</sub> | **9** | 3 | <sub>Lilongwe, Malawi</sub> |
-| 314 | [Shabban Dafter](https://github.com/Ayoze98) <sub>&#64;Ayoze98</sub> | **9** | 1 | <sub>Lilongwe, Malawi</sub> |
+| 312 | [Willie Kasakula](https://github.com/FreeWillie265) <sub>&#64;FreeWillie265</sub> | **9** | 3 | <sub>Lilongwe, Malawi</sub> |
+| 313 | [Shabban Dafter](https://github.com/Ayoze98) <sub>&#64;Ayoze98</sub> | **9** | 1 | <sub>Lilongwe, Malawi</sub> |
+| 314 | [Chief Haven](https://github.com/chiefhaven) <sub>&#64;chiefhaven</sub> | **9** | 1 | <sub>Lilongwe</sub> |
 | 315 | [Arnold Chimkomola](https://github.com/Chimkomola) <sub>&#64;Chimkomola</sub> | **9** | 1 | <sub>Lilongwe Malawi</sub> |
 | 316 | [muhibrah](https://github.com/danielndhlovu) <sub>&#64;danielndhlovu</sub> | **8** | 61 | <sub>malawi</sub> |
 | 317 | [Kondwani Nantchito](https://github.com/KhoGusher) <sub>&#64;KhoGusher</sub> | **8** | 47 | <sub>Malawi</sub> |

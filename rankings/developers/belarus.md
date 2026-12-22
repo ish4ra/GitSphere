@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 629</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 631</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
 
 </div>
 
@@ -934,7 +934,7 @@
 | 292 | [Andrei Shostsik](https://github.com/AndreiShostik) <sub>&#64;AndreiShostik</sub> | **22** | 11 | <sub>Belarus</sub> |
 | 293 | [Vasili](https://github.com/CocaColaBear) <sub>&#64;CocaColaBear</sub> | **22** | 7 | <sub>Belarus, Minsk</sub> |
 | 294 | [Aleksey Tolstikov](https://github.com/atolstikov) <sub>&#64;atolstikov</sub> | **22** | 5 | <sub>Minsk, Belarus</sub> |
-| 295 | [Jonathan Steadman](https://github.com/ToothedTomb) <sub>&#64;ToothedTomb</sub> | **21** | 73 | <sub>belarus</sub> |
+| 295 | [Jonathan Steadman](https://github.com/ToothedTomb) <sub>&#64;ToothedTomb</sub> | **21** | 74 | <sub>belarus</sub> |
 | 296 | [xLeapProtocol](https://github.com/xLeapProtocol) <sub>&#64;xLeapProtocol</sub> | **21** | 55 | <sub>Minsk, Belarus</sub> |
 | 297 | [Mikhail Matveichuk](https://github.com/MihailMatveichuk) <sub>&#64;MihailMatveichuk</sub> | **21** | 40 | <sub>Minsk, Belarus</sub> |
 | 298 | [Mikalai Kryvusha](https://github.com/MikalaiKryvusha) <sub>&#64;MikalaiKryvusha</sub> | **21** | 40 | <sub>Belarus, Minsk</sub> |

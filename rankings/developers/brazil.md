@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 805</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 801</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gustavoguanabara"><img src="https://avatars.githubusercontent.com/u/8683378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a><br><sub>&#64;gustavoguanabara</sub></td>
-<td align="right"><b>118,972</b></td>
+<td align="right"><b>119,000</b></td>
 <td align="right">16</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickWendel"><b>Erick Wendel</b></a><br><sub>&#64;ErickWendel</sub></td>
-<td align="right"><b>11,425</b></td>
+<td align="right"><b>11,427</b></td>
 <td align="right">370</td>
 <td><sub>São Paulo - Brazil</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoasASantos"><b>Joas A Santos</b></a><br><sub>&#64;JoasASantos</sub></td>
-<td align="right"><b>5,851</b></td>
+<td align="right"><b>5,861</b></td>
 <td align="right">330</td>
 <td><sub>Brasil</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/JeffersonRPM"><img src="https://avatars.githubusercontent.com/u/48998618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeffersonRPM"><b>Jefferson Martines</b></a><br><sub>&#64;JeffersonRPM</sub></td>
-<td align="right"><b>3,713</b></td>
+<td align="right"><b>3,714</b></td>
 <td align="right">31</td>
 <td><sub>SP - Brasil</sub></td>
 </tr>
@@ -985,7 +985,7 @@
 | 343 | [Jose Carlos Macoratti](https://github.com/macoratti) <sub>&#64;macoratti</sub> | **823** | 119 | <sub>São Paulo</sub> |
 | 344 | [Theo Goulart](https://github.com/TheoGoulart333) <sub>&#64;TheoGoulart333</sub> | **822** | 22 | <sub>Brasil</sub> |
 | 345 | [Henrique](https://github.com/h-ssiqueira) <sub>&#64;h-ssiqueira</sub> | **820** | 53 | <sub>Brazil</sub> |
-| 346 | [Bernardo Ferrari](https://github.com/bernaferrari) <sub>&#64;bernaferrari</sub> | **813** | 71 | <sub>Curitiba / Paraná / Brasil</sub> |
+| 346 | [Bernardo Ferrari](https://github.com/bernaferrari) <sub>&#64;bernaferrari</sub> | **814** | 71 | <sub>Curitiba / Paraná / Brasil</sub> |
 | 347 | [Thiago Pires](https://github.com/thiagopac) <sub>&#64;thiagopac</sub> | **809** | 69 | <sub>Belo Horizonte, MG</sub> |
 | 348 | [Klaus Ferreira](https://github.com/KlausEverWalkingDev) <sub>&#64;KlausEverWalkingDev</sub> | **809** | 8 | <sub>Blumenau, SC, Brazil</sub> |
 | 349 | [Gabriel Rodrigues Couto](https://github.com/gabrielrcouto) <sub>&#64;gabrielrcouto</sub> | **807** | 40 | <sub>Campinas, Brazil</sub> |

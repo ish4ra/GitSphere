@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 662</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 665</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HN.json">JSON</a>
 
 </div>
 
@@ -1282,7 +1282,7 @@
 | 632 | [Gerson Medina](https://github.com/gergmedina) <sub>&#64;gergmedina</sub> | **4** | 0 | <sub>Honduras</sub> |
 | 633 | [Alejandro Lopez](https://github.com/o5c4r93) <sub>&#64;o5c4r93</sub> | **4** | 0 | <sub>Honduras</sub> |
 | 634 | [Valentín Flores](https://github.com/vfiii) <sub>&#64;vfiii</sub> | **4** | 0 | <sub>Honduras</sub> |
-| 635 | [Desire Delmy Vargas Tinoco](https://github.com/desivar) <sub>&#64;desivar</sub> | **3** | 73 | <sub>La Paz, La Paz, Honduras</sub> |
+| 635 | [Desire Delmy Vargas Tinoco](https://github.com/desivar) <sub>&#64;desivar</sub> | **3** | 75 | <sub>La Paz, La Paz, Honduras</sub> |
 | 636 | [Emanuel Sosa](https://github.com/emanuelesausosa) <sub>&#64;emanuelesausosa</sub> | **3** | 60 | <sub>Tegucigalpa, Honduras</sub> |
 | 637 | [Allan Aguilar](https://github.com/allanaguilar) <sub>&#64;allanaguilar</sub> | **3** | 58 | <sub>Honduras</sub> |
 | 638 | [Rafael Santos](https://github.com/rasantos24) <sub>&#64;rasantos24</sub> | **3** | 57 | <sub>San Pedro Sula, Honduras</sub> |

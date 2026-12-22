@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>778</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>778</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ML.json">JSON</a>
 
 </div>
 
@@ -521,66 +521,66 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/Balde44-art"><img src="https://avatars.githubusercontent.com/u/179757869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Balde44-art"><b>Balde44-art</b></a><br><sub>&#64;Balde44-art</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">9</td>
-<td><sub>Bamako,Mali</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/alou"><img src="https://avatars.githubusercontent.com/u/353938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alou"><b>Alou</b></a><br><sub>&#64;alou</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/SekouSallah"><img src="https://avatars.githubusercontent.com/u/125995875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SekouSallah"><b>Sékou Sow</b></a><br><sub>&#64;SekouSallah</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">84</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/hamoudi223"><img src="https://avatars.githubusercontent.com/u/166921709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamoudi223"><b>Dream</b></a><br><sub>&#64;hamoudi223</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">62</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/ibrahim10sy"><img src="https://avatars.githubusercontent.com/u/98362531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahim10sy"><b>Ibrahim sy</b></a><br><sub>&#64;ibrahim10sy</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">62</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/macktb"><img src="https://avatars.githubusercontent.com/u/42482243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macktb"><b>Mamadou Makadji DIARRA</b></a><br><sub>&#64;macktb</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">43</td>
 <td><sub>Bamako - MALI</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/daouSam"><img src="https://avatars.githubusercontent.com/u/88547071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daouSam"><b>Samba Daou</b></a><br><sub>&#64;daouSam</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">33</td>
 <td><sub>Mali, Bamako</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/striderking9"><img src="https://avatars.githubusercontent.com/u/63275356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/striderking9"><b>striderking9</b></a><br><sub>&#64;striderking9</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">23</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/abs-223"><img src="https://avatars.githubusercontent.com/u/177324232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abs-223"><b>Amadou Batié Sidibé</b></a><br><sub>&#64;abs-223</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">17</td>
 <td><sub>Mali</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/Balde44-art"><img src="https://avatars.githubusercontent.com/u/179757869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Balde44-art"><b>Balde44-art</b></a><br><sub>&#64;Balde44-art</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">12</td>
+<td><sub>Bamako,Mali</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>439</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>439</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RE.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/pquentin"><img src="https://avatars.githubusercontent.com/u/42327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pquentin"><b>Quentin Pradet</b></a><br><sub>&#64;pquentin</sub></td>
-<td align="right"><b>191</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">205</td>
 <td><sub>La Réunion</sub></td>
 </tr>

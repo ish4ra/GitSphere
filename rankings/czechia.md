@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 980</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -382,9 +382,9 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/tarpetos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarpetos/mimvox"><b>tarpetos/mimvox</b></a><br><sub>Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your…</sub></td>
-<td align="right"><b>2,610</b></td>
-<td align="right">274</td>
-<td>Python</td>
+<td align="right"><b>2,704</b></td>
+<td align="right">285</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/ocetnik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocetnik/react-native-background-timer"><b>ocetnik/react-native-background-timer</b></a><br><sub>Emit event periodically (even when app is in the background)</sub></td>
-<td align="right"><b>1,648</b></td>
+<td align="right"><b>1,647</b></td>
 <td align="right">231</td>
 <td>Java</td>
 </tr>
@@ -735,13 +735,13 @@
 | C++ | 13 | ████████ | 53k | #6 <a href="https://github.com/prusa3d/PrusaSlicer">prusa3d/PrusaSlicer</a> |
 | JavaScript | 13 | ████████ | 44k | #13 <a href="https://github.com/dbgate/dbgate">dbgate/dbgate</a> |
 | TypeScript | 11 | ██████▊ | 34k | #11 <a href="https://github.com/panva/jose">panva/jose</a> |
-| Python | 10 | ██████▏ | 57k | #1 <a href="https://github.com/agent0ai/agent-zero">agent0ai/agent-zero</a> |
+| Python | 9 | █████▌ | 55k | #1 <a href="https://github.com/agent0ai/agent-zero">agent0ai/agent-zero</a> |
 | PHP | 8 | ████▉ | 41k | #3 <a href="https://github.com/phpstan/phpstan">phpstan/phpstan</a> |
 | Java | 7 | ████▎ | 23k | #19 <a href="https://github.com/jindrapetrik/jpexs-decompiler">jindrapetrik/jpexs-decompiler</a> |
 | No language detected | 6 | ███▊ | 37k | #5 <a href="https://github.com/jnv/lists">jnv/lists</a> |
 | C# | 5 | ███▏ | 25k | #2 <a href="https://github.com/JosefNemec/Playnite">JosefNemec/Playnite</a> |
 | C | 5 | ███▏ | 12k | #27 <a href="https://github.com/dvorka/hstr">dvorka/hstr</a> |
-| Rust | 3 | █▉ | 14k | #7 <a href="https://github.com/jpochyla/psst">jpochyla/psst</a> |
+| Rust | 4 | ██▌ | 17k | #7 <a href="https://github.com/jpochyla/psst">jpochyla/psst</a> |
 | Go | 2 | █▎ | 9.3k | #16 <a href="https://github.com/dundee/gdu">dundee/gdu</a> |
 | Swift | 2 | █▎ | 3.2k | #81 <a href="https://github.com/Brightify/Cuckoo">Brightify/Cuckoo</a> |
 | Jupyter Notebook | 1 | ▋ | 7.5k | #12 <a href="https://github.com/coells/100days">coells/100days</a> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 700</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;57k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;57k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
 
 </div>
 
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/sbsigur"><img src="https://avatars.githubusercontent.com/u/15013568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbsigur"><b>Sævar Bergur Sigurgeirsson</b></a><br><sub>&#64;sbsigur</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">2</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -898,9 +898,9 @@
 | 256 | [☆ Jane &#124;&#124; #1 mitya main —☆](https://github.com/TheTrueForgetMeNotMyosotisScorpioides) <sub>&#64;TheTrueForgetMeNotMyosotisScorpioides</sub> | **37** | 3 | <sub>Iceland, Random discord servers…</sub> |
 | 257 | [Vitalii Filiuchkov](https://github.com/philyuchkoff) <sub>&#64;philyuchkoff</sub> | **36** | 68 | <sub>Bering Island - Kamchatka - Mos…</sub> |
 | 258 | [Steinn Eldjárn Sigurðarson](https://github.com/steinnes) <sub>&#64;steinnes</sub> | **36** | 66 | <sub>Reykjavik, Iceland</sub> |
-| 259 | [Björn Þór Jónsson](https://github.com/bthj) <sub>&#64;bthj</sub> | **36** | 63 | <sub>Reykjavík, Iceland</sub> |
-| 260 | [Arthur Brugière](https://github.com/RoiArthurB) <sub>&#64;RoiArthurB</sub> | **36** | 61 | <sub>Null Island</sub> |
-| 261 | [Hjörvar Ingi](https://github.com/Hjorvar) <sub>&#64;Hjorvar</sub> | **36** | 28 | <sub>Iceland</sub> |
+| 259 | [Arthur Brugière](https://github.com/RoiArthurB) <sub>&#64;RoiArthurB</sub> | **36** | 61 | <sub>Null Island</sub> |
+| 260 | [Hjörvar Ingi](https://github.com/Hjorvar) <sub>&#64;Hjorvar</sub> | **36** | 28 | <sub>Iceland</sub> |
+| 261 | [Björn Þór Jónsson](https://github.com/bthj) <sub>&#64;bthj</sub> | **35** | 63 | <sub>Reykjavík, Iceland</sub> |
 | 262 | [Aidil Baihaqi](https://github.com/aidilbaihaqi) <sub>&#64;aidilbaihaqi</sub> | **35** | 53 | <sub>Bintan, Riau Island</sub> |
 | 263 | [Sofa](https://github.com/SlumberDemon) <sub>&#64;SlumberDemon</sub> | **35** | 42 | <sub>Sofa Island</sub> |
 | 264 | [Cameron Rye](https://github.com/cameronrye) <sub>&#64;cameronrye</sub> | **35** | 30 | <sub>Null Island</sub> |

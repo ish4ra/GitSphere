@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 768</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;125k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;125k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZA.json">JSON</a>
 
 </div>
 
@@ -605,59 +605,59 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/Teamcode96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teamcode96/autodesk-docs"><b>Teamcode96/autodesk-docs</b></a><br><sub>Autodesk Docs; cloud document management for construction teams; drawing sets, version control and review workflows. Pr…</sub></td>
+<td align="right"><b>395</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/Igorwu06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Igorwu06/ujam-virtual-drummer-solid-2"><b>Igorwu06/ujam-virtual-drummer-solid-2</b></a><br><sub>Ujam Virtual Drummer Solid 2 is a drum instrument plugin for Windows DAWs. Includes 5 drum kits, 138 styles and built-i…</sub></td>
+<td align="right"><b>389</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/xXxTheDarkprogramerxXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xXxTheDarkprogramerxXx/PS4_Tools"><b>xXxTheDarkprogramerxXx/PS4&#95;Tools</b></a><br><sub>Collection Of Open Source PS4 Tools all in one Library All Written in C#</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">47</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Razor12911.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Razor12911/xtool"><b>Razor12911/xtool</b></a> <sub>archived</sub><br><sub>Just some tool repackers like to use...</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">44</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><img src="https://github.com/Teamcode96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teamcode96/autodesk-docs"><b>Teamcode96/autodesk-docs</b></a><br><sub>Autodesk Docs; cloud document management for construction teams; drawing sets, version control and review workflows. Pr…</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">0</td>
-<td>Rust</td>
+<td align="right">88</td>
+<td><img src="https://github.com/arriemeijer-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arriemeijer-creator/AeroJAX"><b>arriemeijer-creator/AeroJAX</b></a><br><sub>AeroJAX: A differentiable, structure-preserving framework for real-time flow simulation, control, and inverse design. A…</sub></td>
+<td align="right"><b>368</b></td>
+<td align="right">38</td>
+<td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Restioson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Restioson/xtra"><b>Restioson/xtra</b></a><br><sub>🎭 A tiny actor framework</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">41</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/arriemeijer-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arriemeijer-creator/AeroJAX"><b>arriemeijer-creator/AeroJAX</b></a><br><sub>AeroJAX: A differentiable, structure-preserving framework for real-time flow simulation, control, and inverse design. A…</sub></td>
-<td align="right"><b>364</b></td>
-<td align="right">38</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/Asjas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asjas/prisma-redis-middleware"><b>Asjas/prisma-redis-middleware</b></a> <sub>archived</sub><br><sub>Prisma Middleware for caching queries in Redis</sub></td>
-<td align="right"><b>359</b></td>
-<td align="right">34</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">90</td>
 <td><img src="https://github.com/hfjooste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hfjooste/UltimateStarterKit"><b>hfjooste/UltimateStarterKit</b></a><br><sub>The Ultimate Starter Kit plugin to speed up development of Unreal Engine games</sub></td>
-<td align="right"><b>359</b></td>
+<td align="right"><b>360</b></td>
 <td align="right">31</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/Igorwu06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Igorwu06/ujam-virtual-drummer-solid-2"><b>Igorwu06/ujam-virtual-drummer-solid-2</b></a><br><sub>Ujam Virtual Drummer Solid 2 is a drum instrument plugin for Windows DAWs. Includes 5 drum kits, 138 styles and built-i…</sub></td>
-<td align="right"><b>358</b></td>
-<td align="right">0</td>
-<td>Rust</td>
+<td><img src="https://github.com/Asjas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asjas/prisma-redis-middleware"><b>Asjas/prisma-redis-middleware</b></a> <sub>archived</sub><br><sub>Prisma Middleware for caching queries in Redis</sub></td>
+<td align="right"><b>359</b></td>
+<td align="right">34</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -735,7 +735,7 @@
 | Python | 23 | ████████ | 15k | #14 <a href="https://github.com/alexmojaki/heartrate">alexmojaki/heartrate</a> |
 | JavaScript | 9 | ███▏ | 22k | #2 <a href="https://github.com/olivernn/lunr.js">olivernn/lunr.js</a> |
 | No language detected | 9 | ███▏ | 13k | #3 <a href="https://github.com/limbopro/Paolujichang">limbopro/Paolujichang</a> |
-| Rust | 9 | ███▏ | 6.1k | #16 <a href="https://github.com/rossmacarthur/sheldon">rossmacarthur/sheldon</a> |
+| Rust | 9 | ███▏ | 6.2k | #16 <a href="https://github.com/rossmacarthur/sheldon">rossmacarthur/sheldon</a> |
 | TypeScript | 7 | ██▍ | 16k | #1 <a href="https://github.com/cobusgreyling/loop-engineering">cobusgreyling/loop-engineering</a> |
 | Dart | 5 | █▊ | 7.2k | #6 <a href="https://github.com/FilledStacks/flutter-tutorials">FilledStacks/flutter-tutorials</a> |
 | Java | 5 | █▊ | 5.1k | #10 <a href="https://github.com/sannies/mp4parser">sannies/mp4parser</a> |
@@ -755,7 +755,7 @@
 | Ruby | 1 | ▍ | 536 | #57 <a href="https://github.com/danini-the-panini/mittsu">danini-the-panini/mittsu</a> |
 | Vue | 1 | ▍ | 523 | #60 <a href="https://github.com/ThaumRystra/DiceCloud">ThaumRystra/DiceCloud</a> |
 | Kotlin | 1 | ▍ | 432 | #75 <a href="https://github.com/ricknout/android-mdc-theming">ricknout/android-mdc-theming</a> |
-| Pascal | 1 | ▍ | 373 | #85 <a href="https://github.com/Razor12911/xtool">Razor12911/xtool</a> |
+| Pascal | 1 | ▍ | 373 | #87 <a href="https://github.com/Razor12911/xtool">Razor12911/xtool</a> |
 | AutoHotkey | 1 | ▍ | 340 | #100 <a href="https://github.com/schalkburger/ExplorerF11Fix">schalkburger/ExplorerF11Fix</a> |
 
 </details>

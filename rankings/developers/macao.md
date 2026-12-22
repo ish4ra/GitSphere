@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 558</sub></a> |
+| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 559</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MO.json">JSON</a>
 
 </div>
 
@@ -682,23 +682,23 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/liuxiaolei88"><img src="https://avatars.githubusercontent.com/u/62240650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liuxiaolei88"><b>XiaoLeiLiu</b></a><br><sub>&#64;liuxiaolei88</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">16</td>
+<td><sub>Macau</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/Yandong024"><img src="https://avatars.githubusercontent.com/u/90548926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yandong024"><b>Yandong</b></a><br><sub>&#64;Yandong024</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">9</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/comus"><img src="https://avatars.githubusercontent.com/u/1200981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/comus"><b>Comus Leong</b></a><br><sub>&#64;comus</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">111</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/liuxiaolei88"><img src="https://avatars.githubusercontent.com/u/62240650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liuxiaolei88"><b>XiaoLeiLiu</b></a><br><sub>&#64;liuxiaolei88</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">16</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>

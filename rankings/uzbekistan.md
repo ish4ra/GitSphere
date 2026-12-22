@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 713</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 719</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,36 +150,36 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/pandeyfeng7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pandeyfeng7/alien-skin-exposure-x7"><b>pandeyfeng7/alien-skin-exposure-x7</b></a><br><sub>For photographers editing film emulation presets, Alien Skin Exposure X7 is the Windows app that applies analog film lo…</sub></td>
+<td align="right"><b>395</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/Sbozkurt41.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sbozkurt41/luxion-keyshot-2025"><b>Sbozkurt41/luxion-keyshot-2025</b></a><br><sub>Luxion KeyShot 2025 is a real-time 3D rendering and product visualization app for Windows. Supports GPU ray tracing, pr…</sub></td>
+<td align="right"><b>393</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/IDEGROUP1990.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDEGROUP1990/native-instruments-solid-eq"><b>IDEGROUP1990/native-instruments-solid-eq</b></a><br><sub>Native Instruments Solid Eq; parametric equalizer plugin for the Windows desktop; four-band EQ, low and high shelving f…</sub></td>
+<td align="right"><b>392</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/nixos-config"><b>Andrey0189/nixos-config</b></a><br><sub>❄️ My old NixOS configuration files</sub></td>
 <td align="right"><b>391</b></td>
 <td align="right">30</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><img src="https://github.com/Sbozkurt41.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sbozkurt41/luxion-keyshot-2025"><b>Sbozkurt41/luxion-keyshot-2025</b></a><br><sub>Luxion KeyShot 2025 is a real-time 3D rendering and product visualization app for Windows. Supports GPU ray tracing, pr…</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/pandeyfeng7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pandeyfeng7/alien-skin-exposure-x7"><b>pandeyfeng7/alien-skin-exposure-x7</b></a><br><sub>For photographers editing film emulation presets, Alien Skin Exposure X7 is the Windows app that applies analog film lo…</sub></td>
-<td align="right"><b>363</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/IDEGROUP1990.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDEGROUP1990/native-instruments-solid-eq"><b>IDEGROUP1990/native-instruments-solid-eq</b></a><br><sub>Native Instruments Solid Eq; parametric equalizer plugin for the Windows desktop; four-band EQ, low and high shelving f…</sub></td>
-<td align="right"><b>362</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">23</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/creative-director-skill"><b>smixs/creative-director-skill</b></a><br><sub>World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Ca…</sub></td>
-<td align="right"><b>361</b></td>
+<td align="right"><b>365</b></td>
 <td align="right">80</td>
 <td>Python</td>
 </tr>
@@ -733,14 +733,14 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 28 | ████████ | 13k | #1 <a href="https://github.com/keylase/nvidia-patch">keylase/nvidia-patch</a> |
-| Rust | 7 | ██ | 1.6k | #20 <a href="https://github.com/Sbozkurt41/luxion-keyshot-2025">Sbozkurt41/luxion-keyshot-2025</a> |
+| Rust | 7 | ██ | 1.7k | #19 <a href="https://github.com/pandeyfeng7/alien-skin-exposure-x7">pandeyfeng7/alien-skin-exposure-x7</a> |
 | No language detected | 7 | ██ | 1.4k | #11 <a href="https://github.com/ramziddin/solid-skills">ramziddin/solid-skills</a> |
 | JavaScript | 6 | █▊ | 4.3k | #2 <a href="https://github.com/AHEKOT/ComfyUI_VNCCS">AHEKOT/ComfyUI&#95;VNCCS</a> |
 | TypeScript | 6 | █▊ | 2.6k | #6 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
 | Kotlin | 6 | █▊ | 988 | #29 <a href="https://github.com/getspherelabs/anypass-kmp">getspherelabs/anypass-kmp</a> |
 | Java | 5 | █▍ | 2.5k | #5 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
 | CSS | 4 | █▏ | 443 | #56 <a href="https://github.com/anvarnarz/anvarnarz.github.io">anvarnarz/anvarnarz.github.io</a> |
-| Nix | 3 | ▉ | 798 | #19 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
+| Nix | 3 | ▉ | 798 | #22 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
 | PHP | 3 | ▉ | 402 | #33 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | Shell | 2 | ▋ | 1.8k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
 | C++ | 2 | ▋ | 995 | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |

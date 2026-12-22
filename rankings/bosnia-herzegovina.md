@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 611</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 615</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/base-stack"><b>code-forge-io/base-stack</b></a><br><sub>The best way to start your react-router v7 project</sub></td>
-<td align="right"><b>365</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">66</td>
 <td>TypeScript</td>
 </tr>

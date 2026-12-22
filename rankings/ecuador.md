@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 804</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 811</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -171,22 +171,22 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/GuptaAminata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuptaAminata/cartoon-animator-5-pipeline"><b>GuptaAminata/cartoon-animator-5-pipeline</b></a><br><sub>Reallusion&#39;s Cartoon Animator 5 Pipeline packages the studio&#39;s 2D animation suite for Windows production workflows, wit…</sub></td>
-<td align="right"><b>363</b></td>
+<td><img src="https://github.com/Jain-naledi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jain-naledi/world-machine-basic"><b>Jain-naledi/world-machine-basic</b></a><br><sub>World Machine Basic; procedural terrain generation for Windows desktop; node-based erosion, fractal noise layering and…</sub></td>
+<td align="right"><b>396</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/shirley-fisher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirley-fisher/autodesk-autocad-map-3d-2026"><b>shirley-fisher/autodesk-autocad-map-3d-2026</b></a><br><sub>Autodesk AutoCAD Map 3D 2026 is Autodesk&#39;s GIS-focused CAD platform for Windows, combining map data with drafting tools…</sub></td>
-<td align="right"><b>362</b></td>
+<td><img src="https://github.com/GuptaAminata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuptaAminata/cartoon-animator-5-pipeline"><b>GuptaAminata/cartoon-animator-5-pipeline</b></a><br><sub>Reallusion&#39;s Cartoon Animator 5 Pipeline packages the studio&#39;s 2D animation suite for Windows production workflows, wit…</sub></td>
+<td align="right"><b>395</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/Jain-naledi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jain-naledi/world-machine-basic"><b>Jain-naledi/world-machine-basic</b></a><br><sub>World Machine Basic; procedural terrain generation for Windows desktop; node-based erosion, fractal noise layering and…</sub></td>
-<td align="right"><b>361</b></td>
+<td><img src="https://github.com/shirley-fisher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirley-fisher/autodesk-autocad-map-3d-2026"><b>shirley-fisher/autodesk-autocad-map-3d-2026</b></a><br><sub>Autodesk AutoCAD Map 3D 2026 is Autodesk&#39;s GIS-focused CAD platform for Windows, combining map data with drafting tools…</sub></td>
+<td align="right"><b>394</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/dmgk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmgk/faker"><b>dmgk/faker</b></a><br><sub>A library for generating fake data such as names, addresses, and phone numbers.</sub></td>
 <td align="right"><b>356</b></td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td>Go</td>
 </tr>
 <tr>

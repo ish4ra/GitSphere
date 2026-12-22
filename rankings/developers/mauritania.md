@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mauritania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 473</sub> | <a href="../contributors/mauritania.md">🔥<br><sub>Contributors</sub><br><sub>🟢 260</sub></a> |
+| <a href="../mauritania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 473</sub> | <a href="../contributors/mauritania.md">🔥<br><sub>Contributors</sub><br><sub>🟢 259</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>473</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>473</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MR.json">JSON</a>
 
 </div>
 
@@ -866,7 +866,7 @@
 | 232 | [Alibyh](https://github.com/alibyh) <sub>&#64;alibyh</sub> | **1** | 20 | <sub>Nouakchott-Mauritania</sub> |
 | 233 | [BABA AHMED EL BEKAY](https://github.com/TheRootBaba) <sub>&#64;TheRootBaba</sub> | **1** | 20 | <sub>Muaritania, Nouakchott</sub> |
 | 234 | [Ahmed Amar](https://github.com/Amar161995) <sub>&#64;Amar161995</sub> | **1** | 19 | <sub>Nouakchott</sub> |
-| 235 | [Mohamed Mahmoud](https://github.com/m-mahmoud-dev) <sub>&#64;m-mahmoud-dev</sub> | **1** | 19 | <sub>Nouakchott</sub> |
+| 235 | [Mohamed Mahmoud](https://github.com/m-mahmoud-dev) <sub>&#64;m-mahmoud-dev</sub> | **1** | 18 | <sub>Nouakchott</sub> |
 | 236 | [meymed](https://github.com/MeymedAly) <sub>&#64;MeymedAly</sub> | **1** | 18 | <sub>Nouakchott</sub> |
 | 237 | [Magloire](https://github.com/BUNKEMBOMAMPINDU) <sub>&#64;BUNKEMBOMAMPINDU</sub> | **1** | 15 | <sub>Mauritanie</sub> |
 | 238 | [Cheikh Tijani](https://github.com/cheikhTijani) <sub>&#64;cheikhTijani</sub> | **1** | 15 | <sub>Nouakchott, Mauritania</sub> |

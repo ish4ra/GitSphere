@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../french-guiana.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/french-guiana.md">👥<br><sub>Developers</sub><br><sub>🟢 80</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 31</sub> |
+| <a href="../french-guiana.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/french-guiana.md">👥<br><sub>Developers</sub><br><sub>🟢 80</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 32</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>31</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>32</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
 
 </div>
 
@@ -296,6 +296,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/Nathanski973"><img src="https://avatars.githubusercontent.com/u/165038499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nathanski973"><b>Nathan Morel</b></a><br><sub>&#64;Nathanski973 · 1 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/aesdra83"><img src="https://avatars.githubusercontent.com/u/296563447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aesdra83"><b>Esdra ALEXIS</b></a><br><sub>&#64;aesdra83 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

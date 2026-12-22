@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 683</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;38k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;38k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UY.json">JSON</a>
 
 </div>
 
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/davidmonterocrespo24"><img src="https://avatars.githubusercontent.com/u/47928504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidmonterocrespo24"><b>David Montero Crespo</b></a><br><sub>&#64;davidmonterocrespo24</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">241</td>
 <td><sub>Uruguay</sub></td>
 </tr>
@@ -758,7 +758,7 @@
 | 124 | [Pablo Tedesco](https://github.com/tedesco8) <sub>&#64;tedesco8</sub> | **56** | 51 | <sub>Montevideo, Uruguay</sub> |
 | 125 | [Diego Algorta](https://github.com/oboxodo) <sub>&#64;oboxodo</sub> | **56** | 49 | <sub>Montevideo, Uruguay.</sub> |
 | 126 | [Pablo Ricco](https://github.com/pricco) <sub>&#64;pricco</sub> | **56** | 5 | <sub>Montevideo, Uruguay</sub> |
-| 127 | [Pedro Magalhães](https://github.com/pedrosgmagalhaes) <sub>&#64;pedrosgmagalhaes</sub> | **55** | 83 | <sub>Uruguay</sub> |
+| 127 | [Pedro Magalhães](https://github.com/pedrosgmagalhaes) <sub>&#64;pedrosgmagalhaes</sub> | **55** | 84 | <sub>Uruguay</sub> |
 | 128 | [Ignacio Pankowski](https://github.com/nachop51) <sub>&#64;nachop51</sub> | **55** | 69 | <sub>Salinas, Canelones, Uruguay</sub> |
 | 129 | [Fernanda Díaz](https://github.com/feruzu) <sub>&#64;feruzu</sub> | **55** | 37 | <sub>Uruguay</sub> |
 | 130 | [Romina Suarez](https://github.com/rowasc) <sub>&#64;rowasc</sub> | **54** | 54 | <sub>Montevideo,Uruguay</sub> |
@@ -839,13 +839,13 @@
 | 205 | [Gonzalo Duarte](https://github.com/duartegonzaloariel) <sub>&#64;duartegonzaloariel</sub> | **39** | 43 | <sub>Uruguay</sub> |
 | 206 | [Juan Manuel Azambuja](https://github.com/juanazam) <sub>&#64;juanazam</sub> | **39** | 38 | <sub>Montevideo, Uruguay</sub> |
 | 207 | [Guillermo Céspedes Tabárez](https://github.com/dertin) <sub>&#64;dertin</sub> | **39** | 36 | <sub>Uruguay</sub> |
-| 208 | [Florencia Mestre](https://github.com/FloLys) <sub>&#64;FloLys</sub> | **39** | 20 | <sub>Montevideo, Uruguay</sub> |
-| 209 | [Agustín Pérez](https://github.com/Agustin3100) <sub>&#64;Agustin3100</sub> | **39** | 13 | <sub>Montevideo, Uruguay</sub> |
-| 210 | [N1ghtStorm](https://github.com/N1ghtStorm) <sub>&#64;N1ghtStorm</sub> | **38** | 128 | <sub>Uruguay</sub> |
-| 211 | [Guzman Monne](https://github.com/guzmonne) <sub>&#64;guzmonne</sub> | **38** | 104 | <sub>Montevideo, Uruguay</sub> |
-| 212 | [Agustina Corvo](https://github.com/aguscorvo) <sub>&#64;aguscorvo</sub> | **38** | 35 | <sub>Montevideo, Uruguay</sub> |
-| 213 | [Nicolas Castellanos](https://github.com/nicastelo) <sub>&#64;nicastelo</sub> | **38** | 30 | <sub>Montevideo, Uruguay</sub> |
-| 214 | [German Alvarez](https://github.com/germanalvarez15) <sub>&#64;germanalvarez15</sub> | **38** | 26 | <sub>Montevideo,Uruguay</sub> |
+| 208 | [German Alvarez](https://github.com/germanalvarez15) <sub>&#64;germanalvarez15</sub> | **39** | 26 | <sub>Montevideo,Uruguay</sub> |
+| 209 | [Florencia Mestre](https://github.com/FloLys) <sub>&#64;FloLys</sub> | **39** | 20 | <sub>Montevideo, Uruguay</sub> |
+| 210 | [Agustín Pérez](https://github.com/Agustin3100) <sub>&#64;Agustin3100</sub> | **39** | 13 | <sub>Montevideo, Uruguay</sub> |
+| 211 | [N1ghtStorm](https://github.com/N1ghtStorm) <sub>&#64;N1ghtStorm</sub> | **38** | 128 | <sub>Uruguay</sub> |
+| 212 | [Guzman Monne](https://github.com/guzmonne) <sub>&#64;guzmonne</sub> | **38** | 104 | <sub>Montevideo, Uruguay</sub> |
+| 213 | [Agustina Corvo](https://github.com/aguscorvo) <sub>&#64;aguscorvo</sub> | **38** | 35 | <sub>Montevideo, Uruguay</sub> |
+| 214 | [Nicolas Castellanos](https://github.com/nicastelo) <sub>&#64;nicastelo</sub> | **38** | 30 | <sub>Montevideo, Uruguay</sub> |
 | 215 | [Simón Pintos](https://github.com/SimonPintos8) <sub>&#64;SimonPintos8</sub> | **38** | 8 | <sub>Uruguay</sub> |
 | 216 | [Hernán García](https://github.com/hernancur) <sub>&#64;hernancur</sub> | **38** | 6 | <sub>Uruguay</sub> |
 | 217 | [Mateo Kruk](https://github.com/MateoKruk) <sub>&#64;MateoKruk</sub> | **38** | 6 | <sub>Montevideo, Uruguay</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,225 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,251 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

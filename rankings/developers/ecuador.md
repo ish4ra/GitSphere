@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 804</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 811</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/dmgk"><img src="https://avatars.githubusercontent.com/u/5332688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmgk"><b>Dmitri Goutnik</b></a><br><sub>&#64;dmgk</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">14</td>
-<td><sub>Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/adrianeguez"><img src="https://avatars.githubusercontent.com/u/5687655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianeguez"><b>Adrian Eguez</b></a><br><sub>&#64;adrianeguez</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">140</td>
 <td><sub>Quito, Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/dmgk"><img src="https://avatars.githubusercontent.com/u/5332688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmgk"><b>Dmitri Goutnik</b></a><br><sub>&#64;dmgk</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">14</td>
+<td><sub>Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>

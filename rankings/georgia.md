@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 683</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -355,13 +355,13 @@
 <td align="right">48</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-android"><b>h-mdm/hmdm-android</b></a><br><sub>Mobile Device Management (MDM) System for Android (mobile agent - launcher). Used for silent app installation and sendi…</sub></td>
 <td align="right"><b>383</b></td>
-<td align="right">214</td>
+<td align="right">217</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/alexandrius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexandrius/react-native_3d_store"><b>alexandrius/react-native&#95;3d&#95;store</b></a></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/dakenf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dakenf/diffusers.js"><b>dakenf/diffusers.js</b></a><br><sub>diffusers implementation for node.js and browser</sub></td>
 <td align="right"><b>356</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/sokomishalov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokomishalov/skraper"><b>sokomishalov/skraper</b></a><br><sub>Kotlin/Java library and cli tool for scraping posts and media from various sources with neither authorization nor full…</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">49</td>
 <td>HTML</td>
 </tr>

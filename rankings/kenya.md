@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 789</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 796</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -262,66 +262,66 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/mishrarashid2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishrarashid2000/sgo-mistika-boutique"><b>mishrarashid2000/sgo-mistika-boutique</b></a><br><sub>Sgo Mistika Boutique is a color grading and finishing suite for post-production on Windows. Covers node-based grading,…</sub></td>
+<td align="right"><b>398</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/coremoonlabs9448.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coremoonlabs9448/mixxx-2-4"><b>coremoonlabs9448/mixxx-2-4</b></a><br><sub>Mixxx 2.4 is the open-source DJ software maintained by a volunteer community for live mixing and library management, wi…</sub></td>
+<td align="right"><b>396</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/shan-sanchez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shan-sanchez/eastwest-voices-of-soul"><b>shan-sanchez/eastwest-voices-of-soul</b></a><br><sub>Eastwest Voices Of Soul is a soul and gospel vocal sample library for music production on Windows. Includes lead vocal…</sub></td>
+<td align="right"><b>396</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/Stackcommitsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stackcommitsoft/blender-4-3"><b>Stackcommitsoft/blender-4-3</b></a><br><sub>Blender 4.3 is open source 3D creation software that models, sculpts, and renders animation and visual effects for film…</sub></td>
+<td align="right"><b>394</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/High-repo-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/High-repo-hub/movavi-slideshow-maker-2025"><b>High-repo-hub/movavi-slideshow-maker-2025</b></a><br><sub>Movavi Slideshow Maker 2025 builds on the company&#39;s slideshow editor for Windows, with an expanded transitions library…</sub></td>
+<td align="right"><b>391</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/design-sparx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/design-sparx/mantine-analytics-dashboard"><b>design-sparx/mantine-analytics-dashboard</b></a><br><sub>A free, open source, Next 16, React 19 admin dashboard template created using Mantine 9</sub></td>
 <td align="right"><b>386</b></td>
 <td align="right">82</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">41</td>
 <td><img src="https://github.com/miracuthbert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miracuthbert/saas-boilerplate"><b>miracuthbert/saas-boilerplate</b></a><br><sub>SaaS boilerplate built in Laravel, Bootstrap 4 and VueJs.</sub></td>
 <td align="right"><b>384</b></td>
 <td align="right">151</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">42</td>
 <td><img src="https://github.com/saisilinus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saisilinus/node-express-mongoose-typescript-boilerplate"><b>saisilinus/node-express-mongoose-typescript-boilerplate</b></a><br><sub>A boilerplate for making production-ready RESTful APIs using Node.js, TypeScript, Express, and Mongoose</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">101</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">43</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/vet-management-system"><b>JohnMwendwa/vet-management-system</b></a><br><sub>This is an admin dashboard built for managing hospital/vet services</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/coremoonlabs9448.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coremoonlabs9448/mixxx-2-4"><b>coremoonlabs9448/mixxx-2-4</b></a><br><sub>Mixxx 2.4 is the open-source DJ software maintained by a volunteer community for live mixing and library management, wi…</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/shan-sanchez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shan-sanchez/eastwest-voices-of-soul"><b>shan-sanchez/eastwest-voices-of-soul</b></a><br><sub>Eastwest Voices Of Soul is a soul and gospel vocal sample library for music production on Windows. Includes lead vocal…</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/mishrarashid2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishrarashid2000/sgo-mistika-boutique"><b>mishrarashid2000/sgo-mistika-boutique</b></a><br><sub>Sgo Mistika Boutique is a color grading and finishing suite for post-production on Windows. Covers node-based grading,…</sub></td>
-<td align="right"><b>358</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/Stackcommitsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stackcommitsoft/blender-4-3"><b>Stackcommitsoft/blender-4-3</b></a><br><sub>Blender 4.3 is open source 3D creation software that models, sculpts, and renders animation and visual effects for film…</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><img src="https://github.com/High-repo-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/High-repo-hub/movavi-slideshow-maker-2025"><b>High-repo-hub/movavi-slideshow-maker-2025</b></a><br><sub>Movavi Slideshow Maker 2025 builds on the company&#39;s slideshow editor for Windows, with an expanded transitions library…</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -736,7 +736,7 @@
 | TypeScript | 12 | ██████▉ | 6.7k | #4 <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition">st3v3nmw/obsidian-spaced-repetition</a> |
 | No language detected | 11 | ██████▎ | 12k | #2 <a href="https://github.com/dan1471/FREE-openai-api-keys">dan1471/FREE-openai-api-keys</a> |
 | Python | 11 | ██████▎ | 6.0k | #10 <a href="https://github.com/ranjian0/building_tools">ranjian0/building&#95;tools</a> |
-| Rust | 11 | ██████▎ | 3.8k | #26 <a href="https://github.com/etemesi254/zune-image">etemesi254/zune-image</a> |
+| Rust | 11 | ██████▎ | 4.0k | #26 <a href="https://github.com/etemesi254/zune-image">etemesi254/zune-image</a> |
 | Kotlin | 9 | █████▏ | 3.1k | #18 <a href="https://github.com/VictorKabata/Notflix">VictorKabata/Notflix</a> |
 | PHP | 5 | ██▉ | 3.2k | #7 <a href="https://github.com/JohnTroony/php-webshells">JohnTroony/php-webshells</a> |
 | C# | 4 | ██▎ | 928 | #69 <a href="https://github.com/MeshackMusundi/SignalChat">MeshackMusundi/SignalChat</a> |

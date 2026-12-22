@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 781</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 786</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;114k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Kotlin &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;114k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Kotlin &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SK.json">JSON</a>
 
 </div>
 
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/framework"><b>totaljs/framework</b></a><br><sub>Node.js framework</sub></td>
 <td align="right"><b>4,348</b></td>
-<td align="right">437</td>
+<td align="right">438</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Commons"><b>SimpleMobileTools/Simple-Commons</b></a><br><sub>Some helper functions and shared resources to be used only by the simple apps suite.</sub></td>
 <td align="right"><b>376</b></td>
-<td align="right">365</td>
+<td align="right">364</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Flashlight"><b>SimpleMobileTools/Simple-Flashlight</b></a><br><sub>A simple modern flashlight with SOS, stroboscope &amp; bright display, has no ads.</sub></td>
 <td align="right"><b>372</b></td>
-<td align="right">177</td>
+<td align="right">176</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/JAndrassy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JAndrassy/WiFiEspAT"><b>JAndrassy/WiFiEspAT</b></a><br><sub>Arduino networking library. Standard Arduino WiFi networking API over ESP8266 or ESP32 AT commands.</sub></td>
-<td align="right"><b>363</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">49</td>
 <td>C++</td>
 </tr>
@@ -705,7 +705,7 @@
 <td align="right">98</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Keyboard"><b>SimpleMobileTools/Simple-Keyboard</b></a><br><sub>Easy keyboard for inserting all kinds of texts, special characters and numbers.</sub></td>
 <td align="right"><b>359</b></td>
-<td align="right">123</td>
+<td align="right">122</td>
 <td>Kotlin</td>
 </tr>
 <tr>

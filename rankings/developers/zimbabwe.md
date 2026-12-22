@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 691</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 695</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZW.json">JSON</a>
 
 </div>
 
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/skyridertk"><img src="https://avatars.githubusercontent.com/u/18192375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyridertk"><b>Tanaka I Kahwai</b></a><br><sub>&#64;skyridertk</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>199</b></td>
 <td align="right">46</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
@@ -910,7 +910,7 @@
 | 268 | [Tafara Prince](https://github.com/tafaraprince) <sub>&#64;tafaraprince</sub> | **15** | 11 | <sub>Harare Zimbabwe</sub> |
 | 269 | [Iconic tech developer](https://github.com/iconictech-dev) <sub>&#64;iconictech-dev</sub> | **15** | 5 | <sub>Zimbabwe</sub> |
 | 270 | [Willard Chisipo](https://github.com/wchisipo) <sub>&#64;wchisipo</sub> | **15** | 4 | <sub>54 Jason Moyo Ave, Harare, Zimb…</sub> |
-| 271 | [Tinashe Chihoro](https://github.com/tinashechihoro) <sub>&#64;tinashechihoro</sub> | **14** | 93 | <sub>Zimbabwe</sub> |
+| 271 | [Tinashe Chihoro](https://github.com/tinashechihoro) <sub>&#64;tinashechihoro</sub> | **14** | 92 | <sub>Zimbabwe</sub> |
 | 272 | [Tashinga Duke Chizengwe](https://github.com/duke4-4) <sub>&#64;duke4-4</sub> | **14** | 59 | <sub>Harare</sub> |
 | 273 | [wm](https://github.com/spaghettiwews) <sub>&#64;spaghettiwews</sub> | **14** | 48 | <sub>Harare, Zimbabwe</sub> |
 | 274 | [Patty](https://github.com/Mabvuu) <sub>&#64;Mabvuu</sub> | **14** | 47 | <sub>Zimbabwe</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,020 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 2,060 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 13 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

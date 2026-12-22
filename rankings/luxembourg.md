@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 723</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 726</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,38 +276,38 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/Client-sdk30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Client-sdk30/realflow-10"><b>Client-sdk30/realflow-10</b></a><br><sub>Realflow 10 is Next Limit&#39;s fluid simulation suite for VFX and product design artists, with GPU-accelerated solving and…</sub></td>
+<td align="right"><b>391</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/libpopcnt"><b>kimwalisch/libpopcnt</b></a><br><sub>🚀 Fast C/C++ bit population count library</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">42</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/pymoveit2"><b>AndrejOrsula/pymoveit2</b></a><br><sub>Python interface for MoveIt 2</sub></td>
 <td align="right"><b>370</b></td>
 <td align="right">113</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/primecount"><b>kimwalisch/primecount</b></a><br><sub>🚀 Fast prime counting function library</sub></td>
-<td align="right"><b>369</b></td>
+<td align="right"><b>370</b></td>
 <td align="right">51</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/costezki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/costezki/awesome-nlprojects"><b>costezki/awesome-nlprojects</b></a><br><sub>List of projects related to Natural Language Processing (NLP) that make a geek smile for they exist</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">89</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/Client-sdk30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Client-sdk30/realflow-10"><b>Client-sdk30/realflow-10</b></a><br><sub>Realflow 10 is Next Limit&#39;s fluid simulation suite for VFX and product design artists, with GPU-accelerated solving and…</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -739,7 +739,7 @@
 | PHP | 7 | ██▋ | 2.7k | #20 <a href="https://github.com/alaouy/YouTube">alaouy/YouTube</a> |
 | Java | 5 | █▉ | 7.6k | #6 <a href="https://github.com/Vedenin/useful-java-links">Vedenin/useful-java-links</a> |
 | C++ | 5 | █▉ | 2.5k | #14 <a href="https://github.com/kimwalisch/primesieve">kimwalisch/primesieve</a> |
-| Rust | 5 | █▉ | 2.0k | #15 <a href="https://github.com/kunai-project/kunai">kunai-project/kunai</a> |
+| Rust | 5 | █▉ | 2.1k | #15 <a href="https://github.com/kunai-project/kunai">kunai-project/kunai</a> |
 | JavaScript | 4 | █▌ | 2.0k | #13 <a href="https://github.com/koosoli/ESPHomeDesigner">koosoli/ESPHomeDesigner</a> |
 | C# | 4 | █▌ | 1.9k | #19 <a href="https://github.com/paillave/Etl.Net">paillave/Etl.Net</a> |
 | C | 4 | █▌ | 1.2k | #27 <a href="https://github.com/andreafabrizi/prism">andreafabrizi/prism</a> |

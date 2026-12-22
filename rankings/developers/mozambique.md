@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 660</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 663</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MZ.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jose-bone"><img src="https://avatars.githubusercontent.com/u/79787418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose-bone"><b>José Boné</b></a><br><sub>&#64;jose-bone</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">52</td>
 <td><sub>Quelimane, Mozambique</sub></td>
 </tr>
@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/bernardoaa"><img src="https://avatars.githubusercontent.com/u/88674937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernardoaa"><b>Bernardo Assumane</b></a><br><sub>&#64;bernardoaa</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">7</td>
-<td><sub>Maputo - Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/vybraan"><img src="https://avatars.githubusercontent.com/u/74556942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vybraan"><b>Ailton Baúque</b></a><br><sub>&#64;vybraan</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">78</td>
 <td><sub>Maputo</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/bernardoaa"><img src="https://avatars.githubusercontent.com/u/88674937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernardoaa"><b>Bernardo Assumane</b></a><br><sub>&#64;bernardoaa</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">7</td>
+<td><sub>Maputo - Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1670,7 +1670,7 @@
 | Moçambique | 59 | █▎ | #30 <a href="https://github.com/heliocarlitos">&#64;heliocarlitos</a> |
 | Beira | 32 | ▋ | #11 <a href="https://github.com/kelven939">&#64;kelven939</a> |
 | Matola | 21 | ▍ | #15 <a href="https://github.com/ltsaiete">&#64;ltsaiete</a> |
-| Maputo - Mozambique | 20 | ▍ | #35 <a href="https://github.com/bernardoaa">&#64;bernardoaa</a> |
+| Maputo - Mozambique | 20 | ▍ | #36 <a href="https://github.com/bernardoaa">&#64;bernardoaa</a> |
 | Maputo-Mozambique | 16 | ▍ | #65 <a href="https://github.com/Jay-Ubisse">&#64;Jay-Ubisse</a> |
 | Quelimane | 9 | ▏ | #9 <a href="https://github.com/jose-bone">&#64;jose-bone</a> |
 | Nampula | 9 | ▏ | #21 <a href="https://github.com/EMEDE2014">&#64;EMEDE2014</a> |

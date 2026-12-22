@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>211</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>211</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
 
 </div>
 
@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/Help-How-Do-I-Code"><img src="https://avatars.githubusercontent.com/u/188911726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Help-How-Do-I-Code"><b>Help</b></a><br><sub>&#64;Help-How-Do-I-Code · 0 followers</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">40</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/qunalpha"><img src="https://avatars.githubusercontent.com/u/194751071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qunalpha"><b>Quna</b></a><br><sub>&#64;qunalpha · 2 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">38</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Jaison-Rico"><img src="https://avatars.githubusercontent.com/u/109643749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jaison-Rico"><b>Jaison-Rico</b></a><br><sub>&#64;Jaison-Rico · 1 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">36</td>
@@ -448,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/dixie-normus1"><img src="https://avatars.githubusercontent.com/u/203909749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dixie-normus1"><b>Dixie Normus</b></a><br><sub>&#64;dixie-normus1 · 0 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">37</td>
@@ -457,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/ZuyuanTian"><img src="https://avatars.githubusercontent.com/u/104542431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZuyuanTian"><b>Z-one Tian</b></a><br><sub>&#64;ZuyuanTian · 1 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">28</td>
@@ -466,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/RhysSands"><img src="https://avatars.githubusercontent.com/u/184562641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RhysSands"><b>Rhys Sands</b></a><br><sub>&#64;RhysSands · 0 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">36</td>
@@ -475,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/tsung-sc"><img src="https://avatars.githubusercontent.com/u/70376376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsung-sc"><b>Tsung</b></a><br><sub>&#64;tsung-sc · 8 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">31</td>
@@ -484,7 +493,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/tarasmatsyk"><img src="https://avatars.githubusercontent.com/u/4949627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarasmatsyk"><b>Taras Matsyk</b></a><br><sub>&#64;tarasmatsyk · 33 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">25</td>
@@ -493,7 +502,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Foxtrot81"><img src="https://avatars.githubusercontent.com/u/202002480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Foxtrot81"><b>Namit Kaushik</b></a><br><sub>&#64;Foxtrot81 · 6 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">24</td>
@@ -502,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Rachxlouise"><img src="https://avatars.githubusercontent.com/u/252795065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rachxlouise"><b>Rachel Louise</b></a><br><sub>&#64;Rachxlouise · 0 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
@@ -511,19 +520,10 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/williamskabore"><img src="https://avatars.githubusercontent.com/u/298585158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/williamskabore"><b>Williams R.D. KABORE</b></a><br><sub>&#64;williamskabore · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">30</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/Help-How-Do-I-Code"><img src="https://avatars.githubusercontent.com/u/188911726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Help-How-Do-I-Code"><b>Help</b></a><br><sub>&#64;Help-How-Do-I-Code · 0 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1064,7 +1064,7 @@
 | 7 | [cowboy](https://github.com/youcodecowboy) <sub>&#64;youcodecowboy</sub> | **25** | #24 |
 | 8 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **22** | #23 |
 | 9 | [1zumiSagiri](https://github.com/1zumiSagiri) <sub>&#64;1zumiSagiri</sub> | **16** | #34 |
-| 10 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **15** | #54 |
+| 10 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **15** | #55 |
 
 </details>
 
@@ -1073,9 +1073,9 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #54 |
+| 🥇 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #55 |
 | 🥈 | [小陈](https://github.com/AmbitiousJun) <sub>&#64;AmbitiousJun</sub> | **2** | #9 |
-| 🥉 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **2** | #52 |
+| 🥉 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **2** | #53 |
 | 4 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **1** | #14 |
 | 5 | [lavrent](https://github.com/lavrentious) <sub>&#64;lavrentious</sub> | **1** | #22 |
 | 6 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **1** | #25 |
@@ -1091,7 +1091,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Insert text here](https://github.com/YourLocalAndroidNerd) <sub>&#64;YourLocalAndroidNerd</sub> | **15** | #67 |
 | 🥈 | [BlurryRect](https://github.com/blurryrect) <sub>&#64;blurryrect</sub> | **9** | #21 |
-| 🥉 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #54 |
+| 🥉 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #55 |
 | 4 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **7** | #74 |
 | 5 | [Ewing](https://github.com/EwingYangs) <sub>&#64;EwingYangs</sub> | **6** | #29 |
 | 6 | [Lurben Flurbenstein](https://github.com/mdlsvensson) <sub>&#64;mdlsvensson</sub> | **4** | #1 |

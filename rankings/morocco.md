@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 813</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 818</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;119k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;119k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MA.json">JSON</a>
 
 </div>
 
@@ -388,59 +388,59 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/DianeMorris07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DianeMorris07/nemetschek-vectorworks-spotlight-2026"><b>DianeMorris07/nemetschek-vectorworks-spotlight-2026</b></a><br><sub>Nemetschek Vectorworks Spotlight 2026; entertainment design and lighting CAD for Windows desktop; fixture libraries, pl…</sub></td>
+<td align="right"><b>394</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/Santofer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Santofer/Remindian"><b>Santofer/Remindian</b></a><br><sub>Sync Obsidian Tasks or TaskNotes with Apple Reminders or Things 3 — two-way sync, surgical edits, tag mapping, menu-bar…</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">26</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/hakivvi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakivvi/CVE-2022-29464"><b>hakivvi/CVE-2022-29464</b></a><br><sub>WSO2 RCE (CVE-2022-29464) exploit and writeup.</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">83</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/php-flasher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/php-flasher/php-flasher"><b>php-flasher/php-flasher</b></a><br><sub>The main repository for PHPFlasher, a PHP library that makes it easy to add customizable notification messages to your…</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">22</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/xM0kht4r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xM0kht4r/VEN0m-Ransomware"><b>xM0kht4r/VEN0m-Ransomware</b></a><br><sub>Fully undetectable and evasive ransomware written in Rust, leveraging a BYOVD technique to disable AV/EDR solutions on…</sub></td>
 <td align="right"><b>374</b></td>
-<td align="right">94</td>
+<td align="right">93</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/StateViews"><b>medyo/StateViews</b></a><br><sub>Create &amp; Show progress, data or error views, the easy way!</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">36</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/melbahja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melbahja/seo"><b>melbahja/seo</b></a><br><sub>🐘 Simple PHP library to help developers 🍻 do better on-page SEO optimization 🤖</sub></td>
 <td align="right"><b>366</b></td>
-<td align="right">56</td>
+<td align="right">55</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/salimk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salimk/Rcrawler"><b>salimk/Rcrawler</b></a><br><sub>An R web crawler and scraper</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">91</td>
 <td>R</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/DianeMorris07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DianeMorris07/nemetschek-vectorworks-spotlight-2026"><b>DianeMorris07/nemetschek-vectorworks-spotlight-2026</b></a><br><sub>Nemetschek Vectorworks Spotlight 2026; entertainment design and lighting CAD for Windows desktop; fixture libraries, pl…</sub></td>
-<td align="right"><b>363</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -751,8 +751,8 @@
 | PLSQL | 1 | ▋ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
 | Kotlin | 1 | ▋ | 607 | #35 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
 | C# | 1 | ▋ | 509 | #37 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
-| Swift | 1 | ▋ | 380 | #53 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
-| R | 1 | ▋ | 363 | #59 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |
+| Swift | 1 | ▋ | 383 | #54 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
+| R | 1 | ▋ | 363 | #60 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |
 | OCaml | 1 | ▋ | 322 | #66 <a href="https://github.com/mirleft/ocaml-tls">mirleft/ocaml-tls</a> |
 | Blade | 1 | ▋ | 307 | #73 <a href="https://github.com/sheafui/components">sheafui/components</a> |
 | Astro | 1 | ▋ | 297 | #76 <a href="https://github.com/geeksblabla/geeksblabla.community">geeksblabla/geeksblabla.community</a> |

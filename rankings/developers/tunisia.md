@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 725</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 729</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;77k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;77k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TN.json">JSON</a>
 
 </div>
 
@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/AbirLassoued"><img src="https://avatars.githubusercontent.com/u/110464596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbirLassoued"><b>Abir Lassoued</b></a><br><sub>&#64;AbirLassoued</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">20</td>
-<td><sub>Tunisia</sub></td>
+<td><a href="https://github.com/WaelHammali"><img src="https://avatars.githubusercontent.com/u/281763475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelHammali"><b>Wael Hammali</b></a><br><sub>&#64;WaelHammali</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">18</td>
+<td><sub>Tunis, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/WaelHammali"><img src="https://avatars.githubusercontent.com/u/281763475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelHammali"><b>Wael Hammali</b></a><br><sub>&#64;WaelHammali</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">18</td>
-<td><sub>Tunis, Tunisia</sub></td>
+<td><a href="https://github.com/AbirLassoued"><img src="https://avatars.githubusercontent.com/u/110464596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbirLassoued"><b>Abir Lassoued</b></a><br><sub>&#64;AbirLassoued</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">20</td>
+<td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -846,9 +846,9 @@
 | 212 | [AbdelMonaam Aouini](https://github.com/Abdel-Monaam-Aouini) <sub>&#64;Abdel-Monaam-Aouini</sub> | **65** | 66 | <sub>kairouan ,tunisia</sub> |
 | 213 | [Houssemeddine Souissi](https://github.com/HoussemTN) <sub>&#64;HoussemTN</sub> | **65** | 61 | <sub>Tunisia</sub> |
 | 214 | [Omar khecharem](https://github.com/Omar-khecharem) <sub>&#64;Omar-khecharem</sub> | **65** | 45 | <sub>Tunisia</sub> |
-| 215 | [Fahd Rahali](https://github.com/fahdrahali) <sub>&#64;fahdrahali</sub> | **64** | 59 | <sub>Tunisia</sub> |
-| 216 | [Yosra Skhiri](https://github.com/YosraSkhiri) <sub>&#64;YosraSkhiri</sub> | **64** | 8 | <sub>Tunisia</sub> |
-| 217 | [Halim Boussada](https://github.com/halim-boussada) <sub>&#64;halim-boussada</sub> | **63** | 132 | <sub>Tunisia</sub> |
+| 215 | [Halim Boussada](https://github.com/halim-boussada) <sub>&#64;halim-boussada</sub> | **64** | 132 | <sub>Tunisia</sub> |
+| 216 | [Fahd Rahali](https://github.com/fahdrahali) <sub>&#64;fahdrahali</sub> | **64** | 59 | <sub>Tunisia</sub> |
+| 217 | [Yosra Skhiri](https://github.com/YosraSkhiri) <sub>&#64;YosraSkhiri</sub> | **64** | 8 | <sub>Tunisia</sub> |
 | 218 | [Ben Youssef Wael](https://github.com/waelby99) <sub>&#64;waelby99</sub> | **63** | 88 | <sub>La Sokra, Ariena, Tunisia</sub> |
 | 219 | [Chehir Dhawedi](https://github.com/thevexx) <sub>&#64;thevexx</sub> | **63** | 74 | <sub>Tunisia</sub> |
 | 220 | [hedi](https://github.com/hedi72) <sub>&#64;hedi72</sub> | **63** | 69 | <sub>Tunisia</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,150 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,172 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

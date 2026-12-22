@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 823</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 830</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RW.json">JSON</a>
 
 </div>
 
@@ -31,15 +31,15 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><img src="https://github.com/East-app-light.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/East-app-light/red-giant-keying-suite"><b>East-app-light/red-giant-keying-suite</b></a><br><sub>Red Giant Keying Suite; chroma key and matte extraction plugin set for Windows desktop; keying, spill suppression, edge…</sub></td>
-<td align="right"><b>358</b></td>
+<td><img src="https://github.com/Gardner-zeynep06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gardner-zeynep06/telestream-wirecast-gear"><b>Gardner-zeynep06/telestream-wirecast-gear</b></a><br><sub>Captures and encodes multi-camera live streams for broadcast and events on the Windows hardware appliance Telestream Wi…</sub></td>
+<td align="right"><b>392</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><img src="https://github.com/Gardner-zeynep06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gardner-zeynep06/telestream-wirecast-gear"><b>Gardner-zeynep06/telestream-wirecast-gear</b></a><br><sub>Captures and encodes multi-camera live streams for broadcast and events on the Windows hardware appliance Telestream Wi…</sub></td>
-<td align="right"><b>356</b></td>
+<td><img src="https://github.com/East-app-light.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/East-app-light/red-giant-keying-suite"><b>East-app-light/red-giant-keying-suite</b></a><br><sub>Red Giant Keying Suite; chroma key and matte extraction plugin set for Windows desktop; keying, spill suppression, edge…</sub></td>
+<td align="right"><b>389</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -500,227 +500,227 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/Yann-J.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yann-J/n8n-nodes-browser"><b>Yann-J/n8n-nodes-browser</b></a></td>
+<td align="right"><b>22</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/descholar-ceo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/descholar-ceo/boiler"><b>descholar-ceo/boiler</b></a> <sub>archived</sub><br><sub>boiler is an application that helps you to generate a project&#39;s boilerplate very easily. You don&#39;t need to waste your f…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/pacifiquem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacifiquem/lin"><b>pacifiquem/lin</b></a><br><sub>Manage terminal session commands with an ease!</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/divinecharlotte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divinecharlotte/leader-board-project"><b>divinecharlotte/leader-board-project</b></a></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/ikuzweelisa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikuzweelisa/code_copilot"><b>ikuzweelisa/code&#95;copilot</b></a><br><sub>AProgramming Assistant</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/ikuzweelisa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikuzweelisa/next-auth-example"><b>ikuzweelisa/next-auth-example</b></a><br><sub>🔐Example of Multi Factor Authentication in next Js with Next-auth</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/byishimwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byishimwe/quad"><b>byishimwe/quad</b></a><br><sub>Quad: A student-only social entertainment platform with real-time posts, chats, stories, polls, and rich personalizatio…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/divinecharlotte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divinecharlotte/portifolio-setup"><b>divinecharlotte/portifolio-setup</b></a><br><sub>This is This is an educational project designed to teach Micronauts how to make a website that highlights and showcases…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Edouard144.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edouard144/Gerayo"><b>Edouard144/Gerayo</b></a><br><sub>This app will make the life of you driver Safe.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/elyse502.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elyse502/prescripto"><b>elyse502/prescripto</b></a><br><sub>Full Stack Doctor Appointment Booking system</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">16</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/pacifiquem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacifiquem/RFID"><b>pacifiquem/RFID</b></a><br><sub>read, write, memory-map, data-storage &amp; RFID transaction SYSTEM.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/divinecharlotte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divinecharlotte/capstoneproject1"><b>divinecharlotte/capstoneproject1</b></a></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/divinecharlotte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divinecharlotte/divinecharlotte"><b>divinecharlotte/divinecharlotte</b></a></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Edouard144.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edouard144/12X-Chat"><b>Edouard144/12X-Chat</b></a><br><sub>this is a chatting app for a group of 12 people max, secure, fast and flexible!</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Timtech4u.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Timtech4u/flask-firestore"><b>Timtech4u/flask-firestore</b></a><br><sub>Building a Flask(Python) CRUD API with Firestore(Firebase) and Deploying on Cloud Run.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Timtech4u.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Timtech4u/employee-manager"><b>Timtech4u/employee-manager</b></a><br><sub>A Multitenant App for Employees Mangement and Available Jobs (WIP) - Built with Django Multitenancy, DRF &amp; VueJS...</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/jazzybruno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jazzybruno/Spring-Boot-Template"><b>jazzybruno/Spring-Boot-Template</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Edouard144.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edouard144/system-prime"><b>Edouard144/system-prime</b></a><br><sub>My Portfolio</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/ZLouisMiguel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZLouisMiguel/hint-errors"><b>ZLouisMiguel/hint-errors</b></a><br><sub>JavaScript errors done right</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Chiki-tella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chiki-tella/CommunityPulse"><b>Chiki-tella/CommunityPulse</b></a><br><sub>The first of SYNORA!!!!! CP!!!! a full-stack system with React native, Spring Boot and PostgreSQL to support a mobile a…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/heloise-dot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heloise-dot/waterapi"><b>heloise-dot/waterapi</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/MUBIRUKEYE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUBIRUKEYE/SalesPro-_SRMS"><b>MUBIRUKEYE/SalesPro-&#95;SRMS</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/MUBIRUKEYE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUBIRUKEYE/stock_management"><b>MUBIRUKEYE/stock&#95;management</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/MUBIRUKEYE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUBIRUKEYE/Supply_Net-SCMS"><b>MUBIRUKEYE/Supply&#95;Net-SCMS</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/MUBIRUKEYE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUBIRUKEYE/swiftwheels"><b>MUBIRUKEYE/swiftwheels</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/divinecharlotte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divinecharlotte/javascript-capstone"><b>divinecharlotte/javascript-capstone</b></a><br><sub>In this project we used JavaScript to make websites dynamic and build basic single-page apps. using ES6 syntax, modules…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ikuzweelisa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikuzweelisa/express-auth-example"><b>ikuzweelisa/express-auth-example</b></a><br><sub>🔐Example of two factor authentication in Express Js And React</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Alicade123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alicade123/Linux---Shell---Scripting"><b>Alicade123/Linux---Shell---Scripting</b></a><br><sub>A collection of Linux exercises and Bash scripting practice, covering file management, permissions, automation, and sys…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Ange884.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ange884/forge"><b>Ange884/forge</b></a><br><sub>Showcasing my work, skills, and creative projects.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/cielo-b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cielo-b/chatBot"><b>cielo-b/chatBot</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Divine-ui-009.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Divine-ui-009/Agaciro_web"><b>Divine-ui-009/Agaciro&#95;web</b></a><br><sub>Agaciro Ventures Shob web</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/EuniceAtete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EuniceAtete/Fashion-Page"><b>EuniceAtete/Fashion-Page</b></a><br><sub>A simple HTML + CSS website about fashion trends and some outfits...</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Gold-art-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gold-art-ai/syn"><b>Gold-art-ai/syn</b></a></td>
-<td align="right"><b>19</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,28 +728,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by TypeScript (30 repositories)</summary>
+<summary><b>18 languages</b> — led by TypeScript (31 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 30 | ████████ | 2.3k | #1 <a href="https://github.com/DivinPrince/quickinbox">DivinPrince/quickinbox</a> |
-| JavaScript | 18 | ████▊ | 543 | #16 <a href="https://github.com/gracelungu/cosprite">gracelungu/cosprite</a> |
-| Python | 12 | ███▎ | 494 | #19 <a href="https://github.com/API-Imperfect/django-real-estate">API-Imperfect/django-real-estate</a> |
+| TypeScript | 31 | ████████ | 2.4k | #1 <a href="https://github.com/DivinPrince/quickinbox">DivinPrince/quickinbox</a> |
+| JavaScript | 18 | ████▋ | 543 | #16 <a href="https://github.com/gracelungu/cosprite">gracelungu/cosprite</a> |
+| Python | 11 | ██▉ | 475 | #19 <a href="https://github.com/API-Imperfect/django-real-estate">API-Imperfect/django-real-estate</a> |
 | Dart | 10 | ██▋ | 1.8k | #4 <a href="https://github.com/david-legend/foodybite">david-legend/foodybite</a> |
-| Rust | 4 | █▏ | 1.1k | #2 <a href="https://github.com/East-app-light/red-giant-keying-suite">East-app-light/red-giant-keying-suite</a> |
-| HTML | 4 | █▏ | 231 | #17 <a href="https://github.com/izzymeker23/batman-arkham-knight-nsfw-mod">izzymeker23/batman-arkham-knight-nsfw-m…</a> |
-| Kotlin | 4 | █▏ | 203 | #21 <a href="https://github.com/isakaro/kwik-ui-android">isakaro/kwik-ui-android</a> |
+| Rust | 4 | █ | 1.2k | #2 <a href="https://github.com/Gardner-zeynep06/telestream-wirecast-gear">Gardner-zeynep06/telestream-wirecast-ge…</a> |
+| HTML | 4 | █ | 231 | #17 <a href="https://github.com/izzymeker23/batman-arkham-knight-nsfw-mod">izzymeker23/batman-arkham-knight-nsfw-m…</a> |
+| Kotlin | 4 | █ | 203 | #21 <a href="https://github.com/isakaro/kwik-ui-android">isakaro/kwik-ui-android</a> |
 | PHP | 3 | ▊ | 64 | #56 <a href="https://github.com/thepiratehub/online-bus-ticket">thepiratehub/online-bus-ticket</a> |
 | No language detected | 2 | ▌ | 217 | #11 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
 | Go | 2 | ▌ | 99 | #25 <a href="https://github.com/pacifiquem/awesome-go">pacifiquem/awesome-go</a> |
 | C++ | 2 | ▌ | 85 | #28 <a href="https://github.com/pacifiquem/awesome-algorithms">pacifiquem/awesome-algorithms</a> |
 | C | 2 | ▌ | 44 | #67 <a href="https://github.com/elpacificmb/alx-low_level_programming">elpacificmb/alx-low&#95;level&#95;programming</a> |
-| CSS | 2 | ▌ | 41 | #75 <a href="https://github.com/divinecharlotte/portifolio-setup">divinecharlotte/portifolio-setup</a> |
+| CSS | 2 | ▌ | 41 | #76 <a href="https://github.com/divinecharlotte/portifolio-setup">divinecharlotte/portifolio-setup</a> |
 | Jupyter Notebook | 1 | ▎ | 23 | #63 <a href="https://github.com/heyaudace/ml-bias-fairness">heyaudace/ml-bias-fairness</a> |
 | SCSS | 1 | ▎ | 23 | #64 <a href="https://github.com/WoComtoQC/wocomtoqc.github.io">WoComtoQC/wocomtoqc.github.io</a> |
-| Java | 1 | ▎ | 20 | #84 <a href="https://github.com/jazzybruno/Spring-Boot-Template">jazzybruno/Spring-Boot-Template</a> |
-| Swift | 1 | ▎ | 20 | #88 <a href="https://github.com/heloise-dot/waterapi">heloise-dot/waterapi</a> |
-| Shell | 1 | ▎ | 19 | #95 <a href="https://github.com/Alicade123/Linux---Shell---Scripting">Alicade123/Linux---Shell---Scripting</a> |
+| Java | 1 | ▎ | 20 | #85 <a href="https://github.com/jazzybruno/Spring-Boot-Template">jazzybruno/Spring-Boot-Template</a> |
+| Swift | 1 | ▎ | 20 | #89 <a href="https://github.com/heloise-dot/waterapi">heloise-dot/waterapi</a> |
+| Shell | 1 | ▎ | 19 | #96 <a href="https://github.com/Alicade123/Linux---Shell---Scripting">Alicade123/Linux---Shell---Scripting</a> |
 
 </details>
 
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
-- 79 multi-repository owners are queued for expansion.
+- 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 8 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

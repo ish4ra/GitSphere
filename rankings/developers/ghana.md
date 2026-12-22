@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 832</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 839</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;67k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;67k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GH.json">JSON</a>
 
 </div>
 
@@ -320,21 +320,21 @@
 <td align="right">43</td>
 <td><a href="https://github.com/wesoamo"><img src="https://avatars.githubusercontent.com/u/159663475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesoamo"><b>agah enoch wesoamo</b></a><br><sub>&#64;wesoamo</sub></td>
 <td align="right"><b>198</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td><sub>Ghana, Kumasi</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Morkporkpor"><img src="https://avatars.githubusercontent.com/u/110994343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morkporkpor"><b>Divine</b></a><br><sub>&#64;Morkporkpor</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">6</td>
+<td><a href="https://github.com/noahalorwu"><img src="https://avatars.githubusercontent.com/u/7665391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahalorwu"><b>Noah Alorwu</b></a><br><sub>&#64;noahalorwu</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">26</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/noahalorwu"><img src="https://avatars.githubusercontent.com/u/7665391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahalorwu"><b>Noah Alorwu</b></a><br><sub>&#64;noahalorwu</sub></td>
+<td><a href="https://github.com/Morkporkpor"><img src="https://avatars.githubusercontent.com/u/110994343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morkporkpor"><b>Divine</b></a><br><sub>&#64;Morkporkpor</sub></td>
 <td align="right"><b>195</b></td>
-<td align="right">26</td>
+<td align="right">6</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/Clifftech123"><img src="https://avatars.githubusercontent.com/u/89735381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clifftech123"><b>Isaiah Clifford Opoku</b></a><br><sub>&#64;Clifftech123</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">147</td>
-<td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/duhowise"><img src="https://avatars.githubusercontent.com/u/17531922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duhowise"><b>Wise Duho</b></a><br><sub>&#64;duhowise</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">203</td>
 <td><sub>Tema,Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/Clifftech123"><img src="https://avatars.githubusercontent.com/u/89735381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clifftech123"><b>Isaiah Clifford Opoku</b></a><br><sub>&#64;Clifftech123</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">147</td>
+<td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -793,16 +793,16 @@
 | 159 | [Dennis Appiah](https://github.com/dennisappiah) <sub>&#64;dennisappiah</sub> | **99** | 9 | <sub>Accra, Ghana</sub> |
 | 160 | [Robert Loterh](https://github.com/rloterh) <sub>&#64;rloterh</sub> | **98** | 88 | <sub>Accra Ghana</sub> |
 | 161 | [Kwabena Twumasi](https://github.com/angelotheman) <sub>&#64;angelotheman</sub> | **98** | 72 | <sub>Accra, Ghana</sub> |
-| 162 | [Stephen Annor](https://github.com/braincee) <sub>&#64;braincee</sub> | **97** | 59 | <sub>Accra, Ghana</sub> |
-| 163 | [augustine](https://github.com/augustineayeh) <sub>&#64;augustineayeh</sub> | **97** | 25 | <sub>Tema, Ghana</sub> |
-| 164 | [Samuel Dwomoh](https://github.com/Samuel-Dwomoh) <sub>&#64;Samuel-Dwomoh</sub> | **97** | 4 | <sub>Accra, Ghana</sub> |
-| 165 | [Kofi Asare-Amankwah](https://github.com/KAsare1) <sub>&#64;KAsare1</sub> | **96** | 55 | <sub>Tema, Ghana</sub> |
-| 166 | [boybenson](https://github.com/boybenson) <sub>&#64;boybenson</sub> | **96** | 16 | <sub>Accra, Ghana</sub> |
-| 167 | [cirlorm](https://github.com/champ3oy) <sub>&#64;champ3oy</sub> | **95** | 33 | <sub>Ghana</sub> |
-| 168 | [Barnabas Nomo](https://github.com/Kowus) <sub>&#64;Kowus</sub> | **94** | 172 | <sub>Ghana</sub> |
-| 169 | [Collins Nyame](https://github.com/kofinyame-py) <sub>&#64;kofinyame-py</sub> | **94** | 6 | <sub>Ghana</sub> |
-| 170 | [Joy Ayitey](https://github.com/CharaD7) <sub>&#64;CharaD7</sub> | **93** | 351 | <sub>Ghana, Accra</sub> |
-| 171 | [Apungu Raymond](https://github.com/Raymond-ap) <sub>&#64;Raymond-ap</sub> | **93** | 84 | <sub>Ghana, Accra</sub> |
+| 162 | [augustine](https://github.com/augustineayeh) <sub>&#64;augustineayeh</sub> | **97** | 25 | <sub>Tema, Ghana</sub> |
+| 163 | [Samuel Dwomoh](https://github.com/Samuel-Dwomoh) <sub>&#64;Samuel-Dwomoh</sub> | **97** | 4 | <sub>Accra, Ghana</sub> |
+| 164 | [boybenson](https://github.com/boybenson) <sub>&#64;boybenson</sub> | **96** | 16 | <sub>Accra, Ghana</sub> |
+| 165 | [Stephen Annor](https://github.com/braincee) <sub>&#64;braincee</sub> | **95** | 59 | <sub>Accra, Ghana</sub> |
+| 166 | [cirlorm](https://github.com/champ3oy) <sub>&#64;champ3oy</sub> | **95** | 33 | <sub>Ghana</sub> |
+| 167 | [Barnabas Nomo](https://github.com/Kowus) <sub>&#64;Kowus</sub> | **94** | 172 | <sub>Ghana</sub> |
+| 168 | [Collins Nyame](https://github.com/kofinyame-py) <sub>&#64;kofinyame-py</sub> | **94** | 6 | <sub>Ghana</sub> |
+| 169 | [Joy Ayitey](https://github.com/CharaD7) <sub>&#64;CharaD7</sub> | **93** | 351 | <sub>Ghana, Accra</sub> |
+| 170 | [Apungu Raymond](https://github.com/Raymond-ap) <sub>&#64;Raymond-ap</sub> | **93** | 84 | <sub>Ghana, Accra</sub> |
+| 171 | [Kofi Asare-Amankwah](https://github.com/KAsare1) <sub>&#64;KAsare1</sub> | **93** | 55 | <sub>Tema, Ghana</sub> |
 | 172 | [Raindolf owusu](https://github.com/raindolf) <sub>&#64;raindolf</sub> | **93** | 37 | <sub>Accra,Ghana</sub> |
 | 173 | [Lloyd Theophilus Osabutey-Anikon](https://github.com/lloyd-theophilus) <sub>&#64;lloyd-theophilus</sub> | **92** | 37 | <sub>Accra, Ghana</sub> |
 | 174 | [Samuel Etsiakoh](https://github.com/baiden) <sub>&#64;baiden</sub> | **90** | 47 | <sub>Accra, Ghana</sub> |
@@ -1671,7 +1671,7 @@
 | Accra-Ghana | 29 | ▋ | #110 <a href="https://github.com/cosbyDeveloper">&#64;cosbyDeveloper</a> |
 | Kumasi | 28 | ▌ | #9 <a href="https://github.com/Williano">&#64;Williano</a> |
 | Accra - Ghana | 23 | ▌ | #2 <a href="https://github.com/Netcode-Hub">&#64;Netcode-Hub</a> |
-| Tema | 15 | ▎ | #49 <a href="https://github.com/duhowise">&#64;duhowise</a> |
+| Tema | 15 | ▎ | #48 <a href="https://github.com/duhowise">&#64;duhowise</a> |
 | Tamale | 8 | ▏ | #196 <a href="https://github.com/blackdante101">&#64;blackdante101</a> |
 | Ghana-Accra | 8 | ▏ | #373 <a href="https://github.com/samcuxx">&#64;samcuxx</a> |
 | Kumasi - Ghana | 6 | ▏ | #294 <a href="https://github.com/ellaboevans">&#64;ellaboevans</a> |

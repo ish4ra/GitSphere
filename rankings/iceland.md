@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 700</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;161k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;162k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IS.json">JSON</a>
 
 </div>
 
@@ -360,38 +360,38 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/adriana-rivera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriana-rivera/orchestral-tools-sineplayer"><b>adriana-rivera/orchestral-tools-sineplayer</b></a><br><sub>For composers and sound designers, Orchestral Tools Sineplayer is the Windows sampler that streams sample libraries wit…</sub></td>
+<td align="right"><b>396</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/jeremybarbet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeremybarbet/react-native-portalize"><b>jeremybarbet/react-native-portalize</b></a><br><sub>The simplest way to render anything on top of the rest.</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/ncatlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncatlin/rgat"><b>ncatlin/rgat</b></a><br><sub>An instruction trace visualisation tool for dynamic program analysis</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">32</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/phayes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phayes/freeport"><b>phayes/freeport</b></a><br><sub>Get a free and open tcp port that is ready to use</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">39</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/birkir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/birkir/hekla"><b>birkir/hekla</b></a><br><sub>Hekla for Hacker News (open source React Native app)</sub></td>
 <td align="right"><b>365</b></td>
 <td align="right">70</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/adriana-rivera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriana-rivera/orchestral-tools-sineplayer"><b>adriana-rivera/orchestral-tools-sineplayer</b></a><br><sub>For composers and sound designers, Orchestral Tools Sineplayer is the Windows sampler that streams sample libraries wit…</sub></td>
-<td align="right"><b>363</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -741,7 +741,7 @@
 | PHP | 4 | ██ | 2.6k | #17 <a href="https://github.com/driftingly/rector-laravel">driftingly/rector-laravel</a> |
 | Ruby | 4 | ██ | 1.6k | #32 <a href="https://github.com/ueno-llc/react-native-starter">ueno-llc/react-native-starter</a> |
 | C++ | 4 | ██ | 1.5k | #33 <a href="https://github.com/SuprDewd/CompetitiveProgramming">SuprDewd/CompetitiveProgramming</a> |
-| Rust | 4 | ██ | 1.1k | #53 <a href="https://github.com/adriana-rivera/orchestral-tools-sineplayer">adriana-rivera/orchestral-tools-sinepla…</a> |
+| Rust | 4 | ██ | 1.1k | #49 <a href="https://github.com/adriana-rivera/orchestral-tools-sineplayer">adriana-rivera/orchestral-tools-sinepla…</a> |
 | Clojure | 3 | █▌ | 8.2k | #3 <a href="https://github.com/technomancy/leiningen">technomancy/leiningen</a> |
 | No language detected | 3 | █▌ | 3.5k | #10 <a href="https://github.com/technomancy/emacs-starter-kit">technomancy/emacs-starter-kit</a> |
 | HTML | 3 | █▌ | 1.4k | #31 <a href="https://github.com/jh3y/driveway">jh3y/driveway</a> |
@@ -752,7 +752,7 @@
 | TeX | 1 | ▌ | 922 | #21 <a href="https://github.com/SuprDewd/T-414-AFLV">SuprDewd/T-414-AFLV</a> |
 | Vue | 1 | ▌ | 410 | #46 <a href="https://github.com/penguin-statistics/frontend-v2">penguin-statistics/frontend-v2</a> |
 | Mathematica | 1 | ▌ | 403 | #48 <a href="https://github.com/szhorvat/MaTeX">szhorvat/MaTeX</a> |
-| C# | 1 | ▌ | 371 | #50 <a href="https://github.com/ncatlin/rgat">ncatlin/rgat</a> |
+| C# | 1 | ▌ | 371 | #51 <a href="https://github.com/ncatlin/rgat">ncatlin/rgat</a> |
 | Shell | 1 | ▌ | 331 | #56 <a href="https://github.com/phunterlau/wangfeng-rnn">phunterlau/wangfeng-rnn</a> |
 | Solidity | 1 | ▌ | 243 | #77 <a href="https://github.com/imbue-bit/no_JIT">imbue-bit/no&#95;JIT</a> |
 | Jupyter Notebook | 1 | ▌ | 223 | #83 <a href="https://github.com/DahnJ/H3-Pandas">DahnJ/H3-Pandas</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FO.json">JSON</a>
 
 </div>
 
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/eydunn"><img src="https://avatars.githubusercontent.com/u/9845199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eydunn"><b>Eyðun Nielsen</b></a><br><sub>&#64;eydunn · 11 followers</sub></td>
+<td><a href="https://github.com/eydunn"><img src="https://avatars.githubusercontent.com/u/9845199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eydunn"><b>Eyðun Nielsen</b></a><br><sub>&#64;eydunn · 12 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">13</td>
 <td align="right">0</td>
@@ -261,10 +261,10 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/raccoonio"><img src="https://avatars.githubusercontent.com/u/196249315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raccoonio"><b>tanuko</b></a><br><sub>&#64;raccoonio · 0 followers</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td align="right">1</td>
-<td align="right">32</td>
+<td align="right">29</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -658,7 +658,7 @@
 | 🥇 | [Julius á Rógvi Biskopstø](https://github.com/jbiskur) <sub>&#64;jbiskur</sub> | **33** | #8 |
 | 🥈 | [Jóhann Østerø](https://github.com/suuunly) <sub>&#64;suuunly</sub> | **33** | #10 |
 | 🥉 | [Brian Bischoff](https://github.com/argilzar) <sub>&#64;argilzar</sub> | **32** | #19 |
-| 4 | [tanuko](https://github.com/raccoonio) <sub>&#64;raccoonio</sub> | **32** | #27 |
+| 4 | [tanuko](https://github.com/raccoonio) <sub>&#64;raccoonio</sub> | **29** | #27 |
 | 5 | [Brian E](https://github.com/Brian-ED) <sub>&#64;Brian-ED</sub> | **24** | #4 |
 | 6 | [Halla W. Reinert](https://github.com/hallareinert) <sub>&#64;hallareinert</sub> | **10** | #30 |
 | 7 | [Alex Henning Johannessen](https://github.com/ahjohannessen) <sub>&#64;ahjohannessen</sub> | **6** | #12 |

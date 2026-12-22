@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 899</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -465,136 +465,136 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/Laur403.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laur403/ujam-virtual-bassist-rowdy-2"><b>Laur403/ujam-virtual-bassist-rowdy-2</b></a><br><sub>Plays fingerstyle and pick bass lines driven by MIDI patterns in the Windows plugin Ujam Virtual Bassist Rowdy 2.</sub></td>
+<td align="right"><b>398</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/zhbozkurt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhbozkurt/toon-boom-harmony-24-advanced"><b>zhbozkurt/toon-boom-harmony-24-advanced</b></a><br><sub>Toon Boom Animation&#39;s Harmony 24 Advanced provides 2D rigging and frame-by-frame animation for studios, with deformatio…</sub></td>
+<td align="right"><b>398</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/ForgeSkyRiver9440.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ForgeSkyRiver9440/vmix-pro"><b>ForgeSkyRiver9440/vmix-pro</b></a><br><sub>Vmix Pro; live video production and switching software for the Windows desktop; multi-camera mixing, NDI input support…</sub></td>
+<td align="right"><b>396</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/Svetlanagibson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Svetlanagibson/lost-marble-moho-pro-14"><b>Svetlanagibson/lost-marble-moho-pro-14</b></a><br><sub>Lost Marble Moho Pro 14; 2D vector animation suite for Windows desktop; bone rigging, smart mesh deform and frame-by-fr…</sub></td>
+<td align="right"><b>395</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/LukmanDogan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukmanDogan/adobe-substance-3d-designer-2026"><b>LukmanDogan/adobe-substance-3d-designer-2026</b></a><br><sub>Adobe Substance 3D Designer 2026; procedural material authoring tool for Windows desktop; node-based graph editing, PBR…</sub></td>
+<td align="right"><b>392</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/omer-brown.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omer-brown/spitfire-audio-albion-solstice"><b>omer-brown/spitfire-audio-albion-solstice</b></a><br><sub>Spitfire Audio Albion Solstice is a sample library that layers folk and orchestral instruments into cinematic scoring t…</sub></td>
+<td align="right"><b>392</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/petersonantonio476.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petersonantonio476/magix-vegas-dvd-architect"><b>petersonantonio476/magix-vegas-dvd-architect</b></a><br><sub>For DVD authors burning finished discs, Magix Vegas DVD Architect builds menus, timelines, and encodes authored project…</sub></td>
+<td align="right"><b>391</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/romana81.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romana81/avid-newscutter"><b>romana81/avid-newscutter</b></a><br><sub>Avid Newscutter is a broadcast news editing system for Windows workstations. Supports story-centric editing, NRCS rundo…</sub></td>
+<td align="right"><b>391</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/gonzalezguo1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gonzalezguo1987/zynewave-podium-4"><b>gonzalezguo1987/zynewave-podium-4</b></a><br><sub>For audio engineers arranging multitrack sessions, Zynewave Podium 4 is the Windows DAW that combines a modular mixer w…</sub></td>
+<td align="right"><b>388</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/shixzie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shixzie/nlp"><b>shixzie/nlp</b></a><br><sub>&#91;UNMANTEINED&#93; Extract values from strings and fill your structs with nlp.</sub></td>
 <td align="right"><b>386</b></td>
 <td align="right">32</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Edu4rdSHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edu4rdSHL/fly-to-podman"><b>Edu4rdSHL/fly-to-podman</b></a><br><sub>Migrate from Docker to Podman.</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">10</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">75</td>
 <td><img src="https://github.com/marlonlom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marlonlom/timeago"><b>marlonlom/timeago</b></a><br><sub>Simple java library for displaying dates as relative time ago language.</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">79</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">76</td>
 <td><img src="https://github.com/MakinGiants.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MakinGiants/awesome-android-learner"><b>MakinGiants/awesome-android-learner</b></a> <sub>archived</sub><br><sub>Awesome for mobile dev learning</sub></td>
 <td align="right"><b>375</b></td>
 <td align="right">37</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">77</td>
 <td><img src="https://github.com/stormtrooper96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stormtrooper96/books"><b>stormtrooper96/books</b></a></td>
 <td align="right"><b>369</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/Laur403.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laur403/ujam-virtual-bassist-rowdy-2"><b>Laur403/ujam-virtual-bassist-rowdy-2</b></a><br><sub>Plays fingerstyle and pick bass lines driven by MIDI patterns in the Windows plugin Ujam Virtual Bassist Rowdy 2.</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/zhbozkurt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhbozkurt/toon-boom-harmony-24-advanced"><b>zhbozkurt/toon-boom-harmony-24-advanced</b></a><br><sub>Toon Boom Animation&#39;s Harmony 24 Advanced provides 2D rigging and frame-by-frame animation for studios, with deformatio…</sub></td>
-<td align="right"><b>364</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">71</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Mteheran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mteheran/api-colombia"><b>Mteheran/api-colombia</b></a><br><sub>Public api that contains info about Colombia, departments, cities, tourists places and presidents</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">39</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/Svetlanagibson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Svetlanagibson/lost-marble-moho-pro-14"><b>Svetlanagibson/lost-marble-moho-pro-14</b></a><br><sub>Lost Marble Moho Pro 14; 2D vector animation suite for Windows desktop; bone rigging, smart mesh deform and frame-by-fr…</sub></td>
-<td align="right"><b>363</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/LukmanDogan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukmanDogan/adobe-substance-3d-designer-2026"><b>LukmanDogan/adobe-substance-3d-designer-2026</b></a><br><sub>Adobe Substance 3D Designer 2026; procedural material authoring tool for Windows desktop; node-based graph editing, PBR…</sub></td>
-<td align="right"><b>362</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">74</td>
+<td align="right">79</td>
 <td><img src="https://github.com/jm3s4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jm3s4/angular-boilerplate"><b>jm3s4/angular-boilerplate</b></a> <sub>archived</sub><br><sub>Straightforward Angular starter</sub></td>
 <td align="right"><b>361</b></td>
-<td align="right">111</td>
+<td align="right">110</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
-<td><img src="https://github.com/petersonantonio476.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petersonantonio476/magix-vegas-dvd-architect"><b>petersonantonio476/magix-vegas-dvd-architect</b></a><br><sub>For DVD authors burning finished discs, Magix Vegas DVD Architect builds menus, timelines, and encodes authored project…</sub></td>
-<td align="right"><b>360</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">76</td>
+<td align="right">80</td>
 <td><img src="https://github.com/dcu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcu/mongodb_exporter"><b>dcu/mongodb&#95;exporter</b></a><br><sub>MongoDB exporter for prometheus.io</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">209</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><img src="https://github.com/romana81.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romana81/avid-newscutter"><b>romana81/avid-newscutter</b></a><br><sub>Avid Newscutter is a broadcast news editing system for Windows workstations. Supports story-centric editing, NRCS rundo…</sub></td>
-<td align="right"><b>359</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/jahir.dev"><b>jahirfiquitiva/jahir.dev</b></a><br><sub>My (previous) personal website ☻ – Built using Next.js, TypeScript, Tailwind CSS and MDX</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/ForgeSkyRiver9440.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ForgeSkyRiver9440/vmix-pro"><b>ForgeSkyRiver9440/vmix-pro</b></a><br><sub>Vmix Pro; live video production and switching software for the Windows desktop; multi-camera mixing, NDI input support…</sub></td>
-<td align="right"><b>358</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/omer-brown.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omer-brown/spitfire-audio-albion-solstice"><b>omer-brown/spitfire-audio-albion-solstice</b></a><br><sub>Spitfire Audio Albion Solstice is a sample library that layers folk and orchestral instruments into cinematic scoring t…</sub></td>
-<td align="right"><b>358</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/kmilo17pet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmilo17pet/QuarkTS"><b>kmilo17pet/QuarkTS</b></a><br><sub>An open-source OS for embedded applications that supports prioritized cooperative scheduling, time control, inter-task…</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">66</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/gonzalezguo1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gonzalezguo1987/zynewave-podium-4"><b>gonzalezguo1987/zynewave-podium-4</b></a><br><sub>For audio engineers arranging multitrack sessions, Zynewave Podium 4 is the Windows DAW that combines a modular mixer w…</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 14 | ████████ | 12k | #3 <a href="https://github.com/aqlaboratory/openfold">aqlaboratory/openfold</a> |
 | No language detected | 12 | ██████▉ | 8.3k | #6 <a href="https://github.com/GTRONICK/QSS">GTRONICK/QSS</a> |
-| Rust | 11 | ██████▎ | 4.6k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
+| Rust | 11 | ██████▎ | 4.9k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
 | JavaScript | 10 | █████▊ | 6.6k | #10 <a href="https://github.com/sdkcarlos/artyom.js">sdkcarlos/artyom.js</a> |
 | TypeScript | 9 | █████▏ | 4.7k | #23 <a href="https://github.com/elpapi42/pi-observational-memory">elpapi42/pi-observational-memory</a> |
 | Java | 8 | ████▋ | 5.0k | #8 <a href="https://github.com/proyecto26/react-native-inappbrowser">proyecto26/react-native-inappbrowser</a> |
@@ -744,7 +744,7 @@
 | PHP | 3 | █▊ | 2.9k | #5 <a href="https://github.com/santigarcor/laratrust">santigarcor/laratrust</a> |
 | Lua | 3 | █▊ | 2.3k | #14 <a href="https://github.com/savq/melange-nvim">savq/melange-nvim</a> |
 | C | 3 | █▊ | 1.1k | #53 <a href="https://github.com/sld-columbia/esp">sld-columbia/esp</a> |
-| Go | 3 | █▊ | 1.1k | #64 <a href="https://github.com/shixzie/nlp">shixzie/nlp</a> |
+| Go | 3 | █▊ | 1.1k | #73 <a href="https://github.com/shixzie/nlp">shixzie/nlp</a> |
 | HTML | 2 | █▏ | 1.1k | #35 <a href="https://github.com/DiegoRBaquero/BTorrent">DiegoRBaquero/BTorrent</a> |
 | Vim Script | 1 | ▋ | 3.6k | #2 <a href="https://github.com/tomasr/molokai">tomasr/molokai</a> |
 | Ruby | 1 | ▋ | 1.1k | #12 <a href="https://github.com/amro/gibbon">amro/gibbon</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>421</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;46k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>421</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;46k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
 
 </div>
 
@@ -945,12 +945,12 @@
 | 109 | [Erkin Ovlyagulyyev](https://github.com/erknvl) <sub>&#64;erknvl</sub> | **53** | 38 | 10 | 2 | 0 |
 | 110 | [AhmedDev](https://github.com/ahmedbatyrovv) <sub>&#64;ahmedbatyrovv</sub> | **52** | 44 | 2 | 0 | 1 |
 | 111 | [RaDo](https://github.com/rado31) <sub>&#64;rado31</sub> | **51** | 47 | 1 | 0 | 0 |
-| 112 | [Jasur Babajanow](https://github.com/jasurbabajanow) <sub>&#64;jasurbabajanow</sub> | **50** | 46 | 0 | 0 | 0 |
-| 113 | [Leminos](https://github.com/mxhm11cr) <sub>&#64;mxhm11cr</sub> | **49** | 42 | 0 | 0 | 3 |
-| 114 | [Perman Hudaynazarov](https://github.com/Petya2603) <sub>&#64;Petya2603</sub> | **48** | 45 | 0 | 0 | 0 |
-| 115 | [Ilyas Seisov](https://github.com/ilyasseisov) <sub>&#64;ilyasseisov</sub> | **46** | 41 | 0 | 0 | 1 |
-| 116 | [Yslam.shop.china](https://github.com/yslam077) <sub>&#64;yslam077</sub> | **45** | 35 | 0 | 0 | 0 |
-| 117 | [Suxanoff](https://github.com/The-Suhan) <sub>&#64;The-Suhan</sub> | **44** | 42 | 0 | 0 | 0 |
+| 112 | [Leminos](https://github.com/mxhm11cr) <sub>&#64;mxhm11cr</sub> | **49** | 42 | 0 | 0 | 3 |
+| 113 | [Perman Hudaynazarov](https://github.com/Petya2603) <sub>&#64;Petya2603</sub> | **48** | 45 | 0 | 0 | 0 |
+| 114 | [Ilyas Seisov](https://github.com/ilyasseisov) <sub>&#64;ilyasseisov</sub> | **46** | 41 | 0 | 0 | 1 |
+| 115 | [Yslam.shop.china](https://github.com/yslam077) <sub>&#64;yslam077</sub> | **45** | 35 | 0 | 0 | 0 |
+| 116 | [Suxanoff](https://github.com/The-Suhan) <sub>&#64;The-Suhan</sub> | **44** | 42 | 0 | 0 | 0 |
+| 117 | [Jasur Babajanow](https://github.com/jasurbabajanow) <sub>&#64;jasurbabajanow</sub> | **44** | 40 | 0 | 0 | 0 |
 | 118 | [Dragon-LV](https://github.com/Dragon-0609) <sub>&#64;Dragon-0609</sub> | **44** | 38 | 0 | 0 | 2 |
 | 119 | [Dowran Rowshenow](https://github.com/DowranRowshenow) <sub>&#64;DowranRowshenow</sub> | **43** | 37 | 2 | 0 | 0 |
 | 120 | [Atajan](https://github.com/w01kn3w) <sub>&#64;w01kn3w</sub> | **42** | 29 | 10 | 0 | 0 |
@@ -1329,7 +1329,7 @@
 - **Measured:** 793 of 793 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 96 of 132 in round 2.
+- **Location discovery:** term 99 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

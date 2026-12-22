@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/liberatricebaizer"><img src="https://avatars.githubusercontent.com/u/92096502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liberatricebaizer"><b>liberatrice bayizere</b></a><br><sub>&#64;liberatricebaizer</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">19</td>
 <td><sub>Bujumbura Burundi</sub></td>
 </tr>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/albin488"><img src="https://avatars.githubusercontent.com/u/83889589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albin488"><b>albin tabara</b></a><br><sub>&#64;albin488</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>burundi</sub></td>
 </tr>
 <tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 843</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 848</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;140k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;140k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NP.json">JSON</a>
 
 </div>
 
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/bhimrazy"><img src="https://avatars.githubusercontent.com/u/46085301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bhimrazy"><b>Bhimraj Yadav</b></a><br><sub>&#64;bhimrazy</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">189</td>
 <td><sub>Kathmandu,NP</sub></td>
 </tr>
@@ -1193,20 +1193,20 @@
 | 543 | [Bishal Panta](https://github.com/bishal0602) <sub>&#64;bishal0602</sub> | **48** | 21 | <sub>Kathmandu, Nepal</sub> |
 | 544 | [Aestina Katwal](https://github.com/AestinaK) <sub>&#64;AestinaK</sub> | **48** | 15 | <sub>Jhapa. Nepal</sub> |
 | 545 | [Aakash Dhakal](https://github.com/aakashdhakal) <sub>&#64;aakashdhakal</sub> | **48** | 12 | <sub>Nepal</sub> |
-| 546 | [Krishna Shrestha](https://github.com/krishnalalstha) <sub>&#64;krishnalalstha</sub> | **47** | 132 | <sub>kathmandu,Nepal</sub> |
-| 547 | [Sumiran Dahal](https://github.com/sumdahl) <sub>&#64;sumdahl</sub> | **47** | 93 | <sub>Nepal</sub> |
-| 548 | [Ujjwal](https://github.com/Uzithei) <sub>&#64;Uzithei</sub> | **47** | 84 | <sub>Nepal</sub> |
-| 549 | [Abhishek Panthee](https://github.com/abhishekpanthee) <sub>&#64;abhishekpanthee</sub> | **47** | 58 | <sub>Nepal</sub> |
-| 550 | [G-Tech Official](https://github.com/gtech-official08) <sub>&#64;gtech-official08</sub> | **47** | 54 | <sub>Bagmati, Kathmandu, Nepal</sub> |
-| 551 | [Roshan Lamichhane](https://github.com/roshanlc) <sub>&#64;roshanlc</sub> | **47** | 47 | <sub>Nepal</sub> |
-| 552 | [Prasant Paudel](https://github.com/4lch3mis7) <sub>&#64;4lch3mis7</sub> | **47** | 37 | <sub>Nepal</sub> |
-| 553 | [Sandesh G.C.](https://github.com/gcsandesh) <sub>&#64;gcsandesh</sub> | **47** | 31 | <sub>Nepal</sub> |
-| 554 | [Anisha Dahal](https://github.com/Anishadahal) <sub>&#64;Anishadahal</sub> | **47** | 25 | <sub>Kathmandu, Nepal</sub> |
-| 555 | [Paras Shrestha](https://github.com/BecomingParas) <sub>&#64;BecomingParas</sub> | **47** | 22 | <sub>Nepal</sub> |
-| 556 | [Prashansa Shrestha](https://github.com/prashansa-shrestha) <sub>&#64;prashansa-shrestha</sub> | **47** | 19 | <sub>Lalitpur, Nepal</sub> |
-| 557 | [Er. Sushant Poudel](https://github.com/sushantpoudel58) <sub>&#64;sushantpoudel58</sub> | **47** | 7 | <sub>Butwal, Nepal</sub> |
-| 558 | [Xitiz Basnet](https://github.com/xitizbasnet) <sub>&#64;xitizbasnet</sub> | **46** | 454 | <sub>Kathmandu, Nepal</sub> |
-| 559 | [Saugat Rimal](https://github.com/saugat-rimal) <sub>&#64;saugat-rimal</sub> | **46** | 136 | <sub>Kathmandu, Nepal</sub> |
+| 546 | [Sumiran Dahal](https://github.com/sumdahl) <sub>&#64;sumdahl</sub> | **47** | 93 | <sub>Nepal</sub> |
+| 547 | [Ujjwal](https://github.com/Uzithei) <sub>&#64;Uzithei</sub> | **47** | 84 | <sub>Nepal</sub> |
+| 548 | [Abhishek Panthee](https://github.com/abhishekpanthee) <sub>&#64;abhishekpanthee</sub> | **47** | 58 | <sub>Nepal</sub> |
+| 549 | [G-Tech Official](https://github.com/gtech-official08) <sub>&#64;gtech-official08</sub> | **47** | 54 | <sub>Bagmati, Kathmandu, Nepal</sub> |
+| 550 | [Roshan Lamichhane](https://github.com/roshanlc) <sub>&#64;roshanlc</sub> | **47** | 47 | <sub>Nepal</sub> |
+| 551 | [Prasant Paudel](https://github.com/4lch3mis7) <sub>&#64;4lch3mis7</sub> | **47** | 37 | <sub>Nepal</sub> |
+| 552 | [Sandesh G.C.](https://github.com/gcsandesh) <sub>&#64;gcsandesh</sub> | **47** | 31 | <sub>Nepal</sub> |
+| 553 | [Anisha Dahal](https://github.com/Anishadahal) <sub>&#64;Anishadahal</sub> | **47** | 25 | <sub>Kathmandu, Nepal</sub> |
+| 554 | [Paras Shrestha](https://github.com/BecomingParas) <sub>&#64;BecomingParas</sub> | **47** | 22 | <sub>Nepal</sub> |
+| 555 | [Prashansa Shrestha](https://github.com/prashansa-shrestha) <sub>&#64;prashansa-shrestha</sub> | **47** | 19 | <sub>Lalitpur, Nepal</sub> |
+| 556 | [Er. Sushant Poudel](https://github.com/sushantpoudel58) <sub>&#64;sushantpoudel58</sub> | **47** | 7 | <sub>Butwal, Nepal</sub> |
+| 557 | [Xitiz Basnet](https://github.com/xitizbasnet) <sub>&#64;xitizbasnet</sub> | **46** | 454 | <sub>Kathmandu, Nepal</sub> |
+| 558 | [Saugat Rimal](https://github.com/saugat-rimal) <sub>&#64;saugat-rimal</sub> | **46** | 136 | <sub>Kathmandu, Nepal</sub> |
+| 559 | [Krishna Shrestha](https://github.com/krishnalalstha) <sub>&#64;krishnalalstha</sub> | **46** | 132 | <sub>kathmandu,Nepal</sub> |
 | 560 | [Bikram Tuladhar](https://github.com/bikramtuladhar) <sub>&#64;bikramtuladhar</sub> | **46** | 117 | <sub>Lalitpur, Nepal</sub> |
 | 561 | [Utsav bhattarai](https://github.com/utsavdotdev) <sub>&#64;utsavdotdev</sub> | **46** | 86 | <sub>Nepal</sub> |
 | 562 | [Sachin Rai](https://github.com/sachinkiranti) <sub>&#64;sachinkiranti</sub> | **46** | 81 | <sub>Kathmandu, Nepal</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>503</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>503</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JE.json">JSON</a>
 
 </div>
 
@@ -521,164 +521,164 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/gnathoi"><img src="https://avatars.githubusercontent.com/u/92539658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gnathoi"><b>Nathaniel Hey</b></a><br><sub>&#64;gnathoi</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">25</td>
-<td><sub>Jersey, Channel Islands</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/Tim-gubski"><img src="https://avatars.githubusercontent.com/u/34976482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tim-gubski"><b>Tim Gubski</b></a><br><sub>&#64;Tim-gubski</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">24</td>
 <td><sub>Princeton New Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/cyberkryption"><img src="https://avatars.githubusercontent.com/u/2984044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberkryption"><b>Cyberkryption</b></a><br><sub>&#64;cyberkryption</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">22</td>
 <td><sub>Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/AlaraBread"><img src="https://avatars.githubusercontent.com/u/59781761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlaraBread"><b>Alara Bread</b></a><br><sub>&#64;AlaraBread</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">20</td>
 <td><sub>the good part of new jersey</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Movarrin"><img src="https://avatars.githubusercontent.com/u/12075077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Movarrin"><b>Andrew J Dittman</b></a><br><sub>&#64;Movarrin</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">20</td>
 <td><sub>Central Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/ehwhydubya"><img src="https://avatars.githubusercontent.com/u/4327721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehwhydubya"><b>Ashley Williams</b></a><br><sub>&#64;ehwhydubya</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">15</td>
 <td><sub>South Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/annieeeeyxy"><img src="https://avatars.githubusercontent.com/u/160445718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annieeeeyxy"><b>Annie Ye</b></a><br><sub>&#64;annieeeeyxy</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">13</td>
 <td><sub>Beijing / Princeton New Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/EvilPeanut"><img src="https://avatars.githubusercontent.com/u/820781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvilPeanut"><b>Reece Lecrivain</b></a><br><sub>&#64;EvilPeanut</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">11</td>
 <td><sub>Jersey, Channel Islands</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/markjfine"><img src="https://avatars.githubusercontent.com/u/28349323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markjfine"><b>markjfine</b></a><br><sub>&#64;markjfine</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td><sub>Sometimes Virginia, sometimes New Jersey.</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/KarissaMaria"><img src="https://avatars.githubusercontent.com/u/162644566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarissaMaria"><b>Princess Princess Princess Dutchess Princess Lordasis Karissa Maria</b></a><br><sub>&#64;KarissaMaria</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td><sub>Kearny New Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/goobisanubis21"><img src="https://avatars.githubusercontent.com/u/69410816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goobisanubis21"><b>Anthony Parrino</b></a><br><sub>&#64;goobisanubis21</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">43</td>
 <td><sub>Belmar New Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Eve-Carruthers"><img src="https://avatars.githubusercontent.com/u/194459435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eve-Carruthers"><b>Eve Carruthers</b></a><br><sub>&#64;Eve-Carruthers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">21</td>
 <td><sub>Jersey, Channel Islands</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/Lee-Carre"><img src="https://avatars.githubusercontent.com/u/83581502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lee-Carre"><b>Lee Carré</b></a><br><sub>&#64;Lee-Carre</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">21</td>
 <td><sub>Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/PaulBrotherton"><img src="https://avatars.githubusercontent.com/u/50803674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulBrotherton"><b>PaulBrotherton</b></a><br><sub>&#64;PaulBrotherton</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">17</td>
 <td><sub>Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/jkustra92-zz"><img src="https://avatars.githubusercontent.com/u/16453910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkustra92-zz"><b>Jessica Kustra</b></a><br><sub>&#64;jkustra92-zz</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">15</td>
 <td><sub>jersey</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/bharath-viz"><img src="https://avatars.githubusercontent.com/u/39288305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bharath-viz"><b>Bharath Sunkavalli</b></a><br><sub>&#64;bharath-viz</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">14</td>
 <td><sub>Whippany New Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/frankieramirez"><img src="https://avatars.githubusercontent.com/u/915310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankieramirez"><b>Frankie Ramirez</b></a><br><sub>&#64;frankieramirez</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">11</td>
 <td><sub>South Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/comeonism"><img src="https://avatars.githubusercontent.com/u/11824403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/comeonism"><b>Aleks Baklanovs</b></a><br><sub>&#64;comeonism</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/bearpig"><img src="https://avatars.githubusercontent.com/u/2751207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bearpig"><b>Robbie Andrews</b></a><br><sub>&#64;bearpig</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td><sub>Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/YezikTech"><img src="https://avatars.githubusercontent.com/u/86253078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YezikTech"><b>YezikTech</b></a><br><sub>&#64;YezikTech</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td><sub>Jersey, Channel Islands</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/MHotton"><img src="https://avatars.githubusercontent.com/u/5606217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MHotton"><b>Myles</b></a><br><sub>&#64;MHotton</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td><sub>Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/samjamead"><img src="https://avatars.githubusercontent.com/u/3154415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samjamead"><b>Sam Mead</b></a><br><sub>&#64;samjamead</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">30</td>
 <td><sub>Grouville, Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/NumerousHats"><img src="https://avatars.githubusercontent.com/u/5008313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NumerousHats"><b>Michael Andrec</b></a><br><sub>&#64;NumerousHats</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">29</td>
 <td><sub>Scenic Central New Jersey</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/gnathoi"><img src="https://avatars.githubusercontent.com/u/92539658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gnathoi"><b>Nathaniel Hey</b></a><br><sub>&#64;gnathoi</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">25</td>
+<td><sub>Jersey, Channel Islands</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1173,7 +1173,7 @@
 | Jersey (JE) | 5 | ▉ | #333 <a href="https://github.com/bratalexander">&#64;bratalexander</a> |
 | Jersey CI | 4 | ▋ | #45 <a href="https://github.com/SCCMOG">&#64;SCCMOG</a> |
 | Jersey (Channel Islands) | 4 | ▋ | #46 <a href="https://github.com/tomtitherington">&#64;tomtitherington</a> |
-| Princeton New Jersey | 4 | ▋ | #73 <a href="https://github.com/Tim-gubski">&#64;Tim-gubski</a> |
+| Princeton New Jersey | 4 | ▋ | #72 <a href="https://github.com/Tim-gubski">&#64;Tim-gubski</a> |
 | Somewhere in New Jersey | 4 | ▋ | #111 <a href="https://github.com/robert-eby">&#64;robert-eby</a> |
 | North New Jersey | 4 | ▋ | #273 <a href="https://github.com/Condecker">&#64;Condecker</a> |
 

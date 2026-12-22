@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 574</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 576</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TJ.json">JSON</a>
 
 </div>
 
@@ -1118,8 +1118,8 @@
 | 476 | [Акбаров Акбар](https://github.com/GRUMM7506) <sub>&#64;GRUMM7506</sub> | **3** | 30 | <sub>Tajikistan, Dushanbe</sub> |
 | 477 | [Dilshod Mirzoev](https://github.com/mdilshod1994) <sub>&#64;mdilshod1994</sub> | **3** | 29 | <sub>Dushanbe</sub> |
 | 478 | [Igor Zhuravkov](https://github.com/zhuravkovigor) <sub>&#64;zhuravkovigor</sub> | **3** | 29 | <sub>Dushanbe</sub> |
-| 479 | [Abu Tolib](https://github.com/abumutolib) <sub>&#64;abumutolib</sub> | **3** | 27 | <sub>Tajikistan, Hisor</sub> |
-| 480 | [Abdulloh Ashurov](https://github.com/Krekker0101) <sub>&#64;Krekker0101</sub> | **3** | 27 | <sub>Tajikistan</sub> |
+| 479 | [Abdulloh Ashurov](https://github.com/Krekker0101) <sub>&#64;Krekker0101</sub> | **3** | 28 | <sub>Tajikistan</sub> |
+| 480 | [Abu Tolib](https://github.com/abumutolib) <sub>&#64;abumutolib</sub> | **3** | 27 | <sub>Tajikistan, Hisor</sub> |
 | 481 | [Bakha](https://github.com/bakha) <sub>&#64;bakha</sub> | **3** | 26 | <sub>Tajikistan, Dushanbe</sub> |
 | 482 | [Khudobakhsh](https://github.com/Kulob) <sub>&#64;Kulob</sub> | **3** | 23 | <sub>Tajikistan</sub> |
 | 483 | [mega94](https://github.com/mega94) <sub>&#64;mega94</sub> | **3** | 23 | <sub>Khujand Tajikistan</sub> |
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,312 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 88 of 97 in round 1.
+- **Location discovery:** term 91 of 97 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

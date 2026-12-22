@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>62</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>62</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AX.json">JSON</a>
 
 </div>
 
@@ -242,15 +242,6 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/osjoholm"><img src="https://avatars.githubusercontent.com/u/26536962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osjoholm"><b>Oscar Sjöholm</b></a><br><sub>&#64;osjoholm · 0 followers</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">27</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/tommybarden"><img src="https://avatars.githubusercontent.com/u/40164022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommybarden"><b>tommybarden</b></a><br><sub>&#64;tommybarden · 1 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">25</td>
@@ -259,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/joakim-ha"><img src="https://avatars.githubusercontent.com/u/68053006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakim-ha"><b>Joakim Isaksson</b></a><br><sub>&#64;joakim-ha · 18 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">21</td>
@@ -268,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/janlindblom"><img src="https://avatars.githubusercontent.com/u/154438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janlindblom"><b>Jan Lindblom</b></a><br><sub>&#64;janlindblom · 16 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">15</td>
@@ -277,11 +268,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/MelkerValve"><img src="https://avatars.githubusercontent.com/u/324000143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelkerValve"><b>Edsel</b></a><br><sub>&#64;MelkerValve · 0 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">14</td>
-<td align="right">4</td>
+<td align="right"><b>24</b></td>
+<td align="right">15</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/osjoholm"><img src="https://avatars.githubusercontent.com/u/26536962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osjoholm"><b>Oscar Sjöholm</b></a><br><sub>&#64;osjoholm · 0 followers</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">18</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

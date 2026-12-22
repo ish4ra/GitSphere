@@ -72,7 +72,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 19 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 100 | 8.4k | <sub>blockcypher/explorer · ★ 1.2k</sub> |
 | 20 | 🇿🇲 [Zambia](./zambia.md) | 🟡 100 | 7.7k | <sub>malgamves/CommunityWriterPrograms · ★ 4.2k</sub> |
 | 21 | 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟡 100 | 7.5k | <sub>MalvinTechInfo/MALVIN-XD · ★ 1.6k</sub> |
-| 22 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 100 | 7.3k | <sub>DivinPrince/quickinbox · ★ 447</sub> |
+| 22 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 100 | 7.4k | <sub>DivinPrince/quickinbox · ★ 447</sub> |
 | 23 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 100 | 5.6k | <sub>DandelionSprout/adfilt · ★ 2.3k</sub> |
 | 24 | 🇳🇦 [Namibia](./namibia.md) | 🟡 100 | 4.4k | <sub>dolotech/ebook · ★ 2.1k</sub> |
 | 25 | 🇸🇴 [Somalia](./somalia.md) | 🟡 100 | 3.7k | <sub>Cabdulahi/pish · ★ 263</sub> |
@@ -135,7 +135,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 16 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟢 100 | 169k | <sub>htr-tech/zphisher · ★ 18k</sub> |
 | 17 | 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟢 100 | 125k | <sub>0xAX/linux-insides · ★ 34k</sub> |
 | 18 | 🇮🇷 [Iran](./iran.md) | 🟢 100 | 123k | <sub>amir1376/ab-download-manager · ★ 20k</sub> |
-| 19 | 🇵🇭 [Philippines](./philippines.md) | 🟢 100 | 117k | <sub>audreyfeldroy/favicon-cheat-sheet · ★ 9.9k</sub> |
+| 19 | 🇵🇭 [Philippines](./philippines.md) | 🟢 100 | 118k | <sub>audreyfeldroy/favicon-cheat-sheet · ★ 9.9k</sub> |
 | 20 | 🇲🇾 [Malaysia](./malaysia.md) | 🟢 100 | 111k | <sub>MoonTechLab/LunaTV · ★ 11k</sub> |
 | 21 | 🇦🇲 [Armenia](./armenia.md) | 🟢 100 | 93k | <sub>nopSolutions/nopCommerce · ★ 10k</sub> |
 | 22 | 🇱🇰 [Sri Lanka](./sri-lanka.md) | 🟢 100 | 89k | <sub>neutralinojs/neutralinojs · ★ 8.7k</sub> |
@@ -204,7 +204,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 27 | 🇭🇺 [Hungary](./hungary.md) | 🟢 100 | 184k | <sub>HelloZeroNet/ZeroNet · ★ 19k</sub> |
 | 28 | 🇲🇹 [Malta](./malta.md) | 🟢 100 | 170k | <sub>ripienaar/free-for-dev · ★ 146k</sub> |
 | 29 | 🇷🇸 [Serbia](./serbia.md) | 🟢 100 | 166k | <sub>milanm/DevOps-Roadmap · ★ 21k</sub> |
-| 30 | 🇮🇸 [Iceland](./iceland.md) | 🟢 100 | 161k | <sub>asgeirtj/system&#95;prompts&#95;leaks · ★ 75k</sub> |
+| 30 | 🇮🇸 [Iceland](./iceland.md) | 🟢 100 | 162k | <sub>asgeirtj/system&#95;prompts&#95;leaks · ★ 75k</sub> |
 | 31 | 🇧🇾 [Belarus](./belarus.md) | 🟢 100 | 135k | <sub>boykopovar/AnyPS5 · ★ 64k</sub> |
 | 32 | 🇸🇰 [Slovakia](./slovakia.md) | 🟢 100 | 114k | <sub>haad/proxychains · ★ 8.0k</sub> |
 | 33 | 🇱🇹 [Lithuania](./lithuania.md) | 🟢 100 | 107k | <sub>epicmaxco/vuestic-admin · ★ 11k</sub> |

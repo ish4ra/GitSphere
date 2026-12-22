@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>887</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>887</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MV.json">JSON</a>
 
 </div>
 
@@ -948,9 +948,9 @@
 | 306 | [Adam Dawood](https://github.com/BlazeMV) <sub>&#64;BlazeMV</sub> | **1** | 18 | <sub>Malé, Maldives</sub> |
 | 307 | [Mohamed Wishan](https://github.com/wuksoy) <sub>&#64;wuksoy</sub> | **1** | 14 | <sub>Maldives</sub> |
 | 308 | [Ashaal Atheef](https://github.com/ashaalatheef021) <sub>&#64;ashaalatheef021</sub> | **1** | 13 | <sub>Maldives</sub> |
-| 309 | [Ahmed Shaamil](https://github.com/Enxyphered) <sub>&#64;Enxyphered</sub> | **1** | 11 | <sub>Maldives</sub> |
-| 310 | [Ismaeel.MI](https://github.com/LEH004) <sub>&#64;LEH004</sub> | **1** | 11 | <sub>Maldives</sub> |
-| 311 | [abunawwaar](https://github.com/abunawwaar) <sub>&#64;abunawwaar</sub> | **1** | 10 | <sub>Maldives</sub> |
+| 309 | [abunawwaar](https://github.com/abunawwaar) <sub>&#64;abunawwaar</sub> | **1** | 12 | <sub>Maldives</sub> |
+| 310 | [Ahmed Shaamil](https://github.com/Enxyphered) <sub>&#64;Enxyphered</sub> | **1** | 11 | <sub>Maldives</sub> |
+| 311 | [Ismaeel.MI](https://github.com/LEH004) <sub>&#64;LEH004</sub> | **1** | 11 | <sub>Maldives</sub> |
 | 312 | [Anoo555](https://github.com/Anoo555) <sub>&#64;Anoo555</sub> | **1** | 10 | <sub>Maldives</sub> |
 | 313 | [Ayaal Ali](https://github.com/ayol377) <sub>&#64;ayol377</sub> | **1** | 10 | <sub>Maldives</sub> |
 | 314 | [ahmed shifau](https://github.com/chipaau) <sub>&#64;chipaau</sub> | **1** | 10 | <sub>Maldives</sub> |

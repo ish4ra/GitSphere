@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 836</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 843</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/VehanRajintha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VehanRajintha/Free-Unlimited-Google-Cloud-Backup-Magisk-Module"><b>VehanRajintha/Free-Unlimited-Google-Cloud-Backup-Magisk-Module</b></a><br><sub>This is a Magisk module and from this you can get Unlimited Google Cloud Storage to backup Photos and Videos on your de…</sub></td>
-<td align="right"><b>389</b></td>
+<td align="right"><b>390</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
@@ -424,8 +424,8 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/darkalphaxteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkalphaxteam/CYBER-X-WHATSAPP-BOT"><b>darkalphaxteam/CYBER-X-WHATSAPP-BOT</b></a><br><sub>A 3ʳᵈ Party user bot for WhatsApp. Developed by &#64;darkalphaxteam</sub></td>
-<td align="right"><b>384</b></td>
-<td align="right">2,500</td>
+<td align="right"><b>385</b></td>
+<td align="right">2,499</td>
 <td>JavaScript</td>
 </tr>
 <tr>

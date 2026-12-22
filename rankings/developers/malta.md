@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 600</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MT.json">JSON</a>
 
 </div>
 
@@ -827,17 +827,17 @@
 | 193 | [Stephan Galea](https://github.com/fairmutex) <sub>&#64;fairmutex</sub> | **17** | 18 | <sub>Malta</sub> |
 | 194 | [Verified Human](https://github.com/brumargues) <sub>&#64;brumargues</sub> | **17** | 5 | <sub>Malta</sub> |
 | 195 | [Luke Vassallo](https://github.com/LukeVassallo) <sub>&#64;LukeVassallo</sub> | **17** | 5 | <sub>Malta</sub> |
-| 196 | [Ian Jamieson](https://github.com/jimjamdev) <sub>&#64;jimjamdev</sub> | **16** | 66 | <sub>Malta</sub> |
-| 197 | [Zim](https://github.com/zimejin) <sub>&#64;zimejin</sub> | **16** | 39 | <sub>Malta</sub> |
-| 198 | [Matthias Fenech](https://github.com/tiasmt) <sub>&#64;tiasmt</sub> | **16** | 38 | <sub>Malta</sub> |
-| 199 | [Kiana Alessandra Villaera](https://github.com/K-Winkles) <sub>&#64;K-Winkles</sub> | **16** | 19 | <sub>Malta</sub> |
-| 200 | [Joseph Portelli](https://github.com/lostsource) <sub>&#64;lostsource</sub> | **16** | 17 | <sub>Malta</sub> |
-| 201 | [Raúl Almeida](https://github.com/raulalmeidatarazona) <sub>&#64;raulalmeidatarazona</sub> | **16** | 13 | <sub>Malta</sub> |
-| 202 | [Emin Inanc Unlu](https://github.com/einancunlu) <sub>&#64;einancunlu</sub> | **16** | 10 | <sub>Malta</sub> |
-| 203 | [Maxo](https://github.com/maxorlovsky) <sub>&#64;maxorlovsky</sub> | **16** | 5 | <sub>Malta</sub> |
-| 204 | [Alicia Parra](https://github.com/aliciaparra) <sub>&#64;aliciaparra</sub> | **16** | 0 | <sub>Malta</sub> |
-| 205 | [Peter Molnar](https://github.com/petermolnar-dev) <sub>&#64;petermolnar-dev</sub> | **15** | 102 | <sub>Malta</sub> |
-| 206 | [Pablo Maria Martelletti](https://github.com/pmartelletti) <sub>&#64;pmartelletti</sub> | **15** | 88 | <sub>Malta</sub> |
+| 196 | [Zim](https://github.com/zimejin) <sub>&#64;zimejin</sub> | **16** | 39 | <sub>Malta</sub> |
+| 197 | [Matthias Fenech](https://github.com/tiasmt) <sub>&#64;tiasmt</sub> | **16** | 38 | <sub>Malta</sub> |
+| 198 | [Kiana Alessandra Villaera](https://github.com/K-Winkles) <sub>&#64;K-Winkles</sub> | **16** | 19 | <sub>Malta</sub> |
+| 199 | [Joseph Portelli](https://github.com/lostsource) <sub>&#64;lostsource</sub> | **16** | 17 | <sub>Malta</sub> |
+| 200 | [Raúl Almeida](https://github.com/raulalmeidatarazona) <sub>&#64;raulalmeidatarazona</sub> | **16** | 13 | <sub>Malta</sub> |
+| 201 | [Emin Inanc Unlu](https://github.com/einancunlu) <sub>&#64;einancunlu</sub> | **16** | 10 | <sub>Malta</sub> |
+| 202 | [Maxo](https://github.com/maxorlovsky) <sub>&#64;maxorlovsky</sub> | **16** | 5 | <sub>Malta</sub> |
+| 203 | [Alicia Parra](https://github.com/aliciaparra) <sub>&#64;aliciaparra</sub> | **16** | 0 | <sub>Malta</sub> |
+| 204 | [Peter Molnar](https://github.com/petermolnar-dev) <sub>&#64;petermolnar-dev</sub> | **15** | 102 | <sub>Malta</sub> |
+| 205 | [Pablo Maria Martelletti](https://github.com/pmartelletti) <sub>&#64;pmartelletti</sub> | **15** | 88 | <sub>Malta</sub> |
+| 206 | [Ian Jamieson](https://github.com/jimjamdev) <sub>&#64;jimjamdev</sub> | **15** | 66 | <sub>Malta</sub> |
 | 207 | [Luca Tabone](https://github.com/tabone) <sub>&#64;tabone</sub> | **15** | 44 | <sub>Malta</sub> |
 | 208 | [Reuben Sammut](https://github.com/reubensammut) <sub>&#64;reubensammut</sub> | **15** | 31 | <sub>Malta</sub> |
 | 209 | [Gabriel Caruana](https://github.com/Gabb1995) <sub>&#64;Gabb1995</sub> | **15** | 25 | <sub>Malta</sub> |

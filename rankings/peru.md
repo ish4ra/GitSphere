@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 757</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 763</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;73k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;73k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PE.json">JSON</a>
 
 </div>
 
@@ -290,38 +290,38 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/WhatsOSINT"><b>HackUnderway/WhatsOSINT</b></a><br><sub>View data of a WhatsApp number, including its status, photo, etc. 🕵🏽♂️</sub></td>
-<td align="right"><b>384</b></td>
-<td align="right">77</td>
-<td>Python</td>
+<td><img src="https://github.com/gunesmohamed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gunesmohamed/heavyocity-symphonic-destruction"><b>gunesmohamed/heavyocity-symphonic-destruction</b></a><br><sub>Heavyocity Symphonic Destruction is a virtual instrument library that layers distorted hybrid orchestral ensembles for…</sub></td>
+<td align="right"><b>388</b></td>
+<td align="right">0</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit.nvim"><b>CoreyKaylor/diffbandit.nvim</b></a><br><sub>A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map chan…</sub></td>
+<td align="right"><b>385</b></td>
+<td align="right">14</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/WhatsOSINT"><b>HackUnderway/WhatsOSINT</b></a><br><sub>View data of a WhatsApp number, including its status, photo, etc. 🕵🏽♂️</sub></td>
+<td align="right"><b>384</b></td>
+<td align="right">78</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/sashirestela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sashirestela/simple-openai"><b>sashirestela/simple-openai</b></a><br><sub>A Java library to use the OpenAI Api in the simplest possible way.</sub></td>
 <td align="right"><b>380</b></td>
 <td align="right">55</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit.nvim"><b>CoreyKaylor/diffbandit.nvim</b></a><br><sub>A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map chan…</sub></td>
-<td align="right"><b>379</b></td>
-<td align="right">11</td>
-<td>Lua</td>
-</tr>
-<tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/aleckrh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleckrh/laravel-sb-admin-2"><b>aleckrh/laravel-sb-admin-2</b></a><br><sub>⚡ Laravel 13, 12, 11, 10, 9, 8 + SB Admin 2</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">127</td>
 <td>Blade</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><img src="https://github.com/gunesmohamed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gunesmohamed/heavyocity-symphonic-destruction"><b>gunesmohamed/heavyocity-symphonic-destruction</b></a><br><sub>Heavyocity Symphonic Destruction is a virtual instrument library that layers distorted hybrid orchestral ensembles for…</sub></td>
-<td align="right"><b>358</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -749,10 +749,10 @@
 | C# | 3 | █▋ | 1.3k | #19 <a href="https://github.com/PieroCastillo/Aura.UI">PieroCastillo/Aura.UI</a> |
 | Go | 3 | █▋ | 602 | #60 <a href="https://github.com/bregydoc/gtranslate">bregydoc/gtranslate</a> |
 | Handlebars | 2 | █▏ | 1.3k | #21 <a href="https://github.com/godofredoninja/simply">godofredoninja/simply</a> |
-| Rust | 2 | █▏ | 547 | #43 <a href="https://github.com/gunesmohamed/heavyocity-symphonic-destruction">gunesmohamed/heavyocity-symphonic-destr…</a> |
+| Rust | 2 | █▏ | 577 | #39 <a href="https://github.com/gunesmohamed/heavyocity-symphonic-destruction">gunesmohamed/heavyocity-symphonic-destr…</a> |
 | Vala | 1 | ▌ | 5.9k | #2 <a href="https://github.com/alainm23/planify">alainm23/planify</a> |
-| Lua | 1 | ▌ | 379 | #41 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
-| Blade | 1 | ▌ | 377 | #42 <a href="https://github.com/aleckrh/laravel-sb-admin-2">aleckrh/laravel-sb-admin-2</a> |
+| Lua | 1 | ▌ | 385 | #40 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
+| Blade | 1 | ▌ | 377 | #43 <a href="https://github.com/aleckrh/laravel-sb-admin-2">aleckrh/laravel-sb-admin-2</a> |
 | Emacs Lisp | 1 | ▌ | 356 | #44 <a href="https://github.com/emacs-pe/docker-tramp.el">emacs-pe/docker-tramp.el</a> |
 | Ruby | 1 | ▌ | 326 | #47 <a href="https://github.com/continuum/active_importer">continuum/active&#95;importer</a> |
 | Pascal | 1 | ▌ | 264 | #55 <a href="https://github.com/elbereth/DragonUnPACKer">elbereth/DragonUnPACKer</a> |

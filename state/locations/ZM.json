@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-24T21:26:04.663Z",
 "terms": {"count":83,"fingerprint":"83:f4b6730a"},
 "termIndex": 17,
-"specIndex": 0,
-"active": {"term":"Northwestern","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-22T14:30:56.161Z","stats":{"pages":1}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":256,"pages":197,"accounts":5756},
-"updatedAt": "2026-12-22T14:30:56.161Z"
+"stats": {"requests":262,"pages":203,"accounts":6026},
+"updatedAt": "2026-12-22T19:37:23.364Z"
 }

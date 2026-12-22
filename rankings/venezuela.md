@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 720</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><img src="https://github.com/martinberlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinberlin/cale-idf"><b>martinberlin/cale-idf</b></a><br><sub>CalEPD is an Epaper component driver for the ESP-IDF framework with GFX and font support, optional touch interface, com…</sub></td>
+<td align="right"><b>358</b></td>
+<td align="right">32</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/searchbox.nvim"><b>VonHeikemen/searchbox.nvim</b></a><br><sub>Start your search from a more comfortable place, say the upper right corner?</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">5</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><img src="https://github.com/martinberlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinberlin/cale-idf"><b>martinberlin/cale-idf</b></a><br><sub>CalEPD is an Epaper component driver for the ESP-IDF framework with GFX and font support, optional touch interface, com…</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">32</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">15</td>

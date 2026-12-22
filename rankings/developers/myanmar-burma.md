@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 676</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 678</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MM.json">JSON</a>
 
 </div>
 
@@ -1060,7 +1060,7 @@
 | 418 | [Thaw Htin Aung](https://github.com/ThawHtin26) <sub>&#64;ThawHtin26</sub> | **14** | 2 | <sub>Myanmar</sub> |
 | 419 | [K8ant](https://github.com/K8ant) <sub>&#64;K8ant</sub> | **14** | 0 | <sub>Myanmar</sub> |
 | 420 | [maihengxing999](https://github.com/maihengxing999) <sub>&#64;maihengxing999</sub> | **13** | 727 | <sub>Myanmar, North Shan State, Muse.</sub> |
-| 421 | [Hein Htet Aung](https://github.com/h2a26) <sub>&#64;h2a26</sub> | **13** | 95 | <sub>Yangon, Myanmar</sub> |
+| 421 | [Hein Htet Aung](https://github.com/h2a26) <sub>&#64;h2a26</sub> | **13** | 96 | <sub>Yangon, Myanmar</sub> |
 | 422 | [Than Htike Aung](https://github.com/thanhitkeaung09) <sub>&#64;thanhitkeaung09</sub> | **13** | 84 | <sub>Mandalay</sub> |
 | 423 | [Ar Kar Lin](https://github.com/devarkarr) <sub>&#64;devarkarr</sub> | **13** | 69 | <sub>Thingangyun , Yangon , Myanmar</sub> |
 | 424 | [Shane Khant Aung (roxorz)](https://github.com/shanekhantaun9) <sub>&#64;shanekhantaun9</sub> | **13** | 63 | <sub>Myanmar</sub> |

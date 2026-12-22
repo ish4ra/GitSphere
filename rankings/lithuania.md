@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 683</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 687</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;107k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;107k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LT.json">JSON</a>
 
 </div>
 
@@ -493,108 +493,108 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/jvitkauskas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvitkauskas/m-flasher"><b>jvitkauskas/m-flasher</b></a></td>
+<td align="right"><b>404</b></td>
+<td align="right">19</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/bring-shrubbery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bring-shrubbery/use-cookie-consent"><b>bring-shrubbery/use-cookie-consent</b></a><br><sub>Smol (~1kB gzipped) hook for managing GDPR cookie consent state.</sub></td>
 <td align="right"><b>402</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/it-incubator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/it-incubator/musicfun-react-all-stacks"><b>it-incubator/musicfun-react-all-stacks</b></a><br><sub>Musicfun - state management showcase</sub></td>
 <td align="right"><b>399</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/gytis-ivaskevicius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gytis-ivaskevicius/high-quality-nix-content"><b>gytis-ivaskevicius/high-quality-nix-content</b></a><br><sub>GitHub repository containing highest quality Nix/NixOS content</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">26</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Nercury.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nercury/rust-and-opengl-lessons"><b>Nercury/rust-and-opengl-lessons</b></a><br><sub>Collection of example code for learning OpenGL in Rust</sub></td>
 <td align="right"><b>394</b></td>
 <td align="right">49</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
+<td><img src="https://github.com/TriRamirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TriRamirez/distrokid-desktop"><b>TriRamirez/distrokid-desktop</b></a><br><sub>Distrokid Desktop is a music distribution app for releasing tracks to streaming platforms from Windows. Includes releas…</sub></td>
+<td align="right"><b>394</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/m-khvoinitsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-khvoinitsky/dark-background-light-text-extension"><b>m-khvoinitsky/dark-background-light-text-extension</b></a><br><sub>Firefox addon that turns every page colors into &quot;light text on dark background&quot;</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/dod-playground"><b>aras-p/dod-playground</b></a><br><sub>Sample OOP/ECS/DOD project (C++) for an internal Unity lecture in 2018</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">49</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">74</td>
-<td><img src="https://github.com/jvitkauskas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvitkauskas/m-flasher"><b>jvitkauskas/m-flasher</b></a></td>
-<td align="right"><b>381</b></td>
-<td align="right">15</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/zmedelis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zmedelis/bosquet"><b>zmedelis/bosquet</b></a><br><sub>Tooling to build LLM applications: prompt templating and composition, agents, LLM memory, and other instruments for bui…</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">28</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/quassum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quassum/SwiftUI-Tooltip"><b>quassum/SwiftUI-Tooltip</b></a><br><sub>Easy Tooltip for your SwiftUI Project</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">46</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/smol-v"><b>aras-p/smol-v</b></a><br><sub>SMOL-V: like Vulkan/Khronos SPIR-V, but smaller.</sub></td>
 <td align="right"><b>370</b></td>
 <td align="right">23</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/kedder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kedder/ofxstatement"><b>kedder/ofxstatement</b></a><br><sub>Tool to convert proprietary bank statement to OFX format, suitable for importing to GnuCash or other personal finance a…</sub></td>
 <td align="right"><b>369</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Miceuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Miceuz/PlantWateringAlarm"><b>Miceuz/PlantWateringAlarm</b></a><br><sub>A soil humidity level sensor based on ATTINY44. Uses capacitive sensing.</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">83</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/jasonbaciulis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasonbaciulis/javascript-understanding-the-weird-parts"><b>jasonbaciulis/javascript-understanding-the-weird-parts</b></a><br><sub>Notes from the JavaScript course by Tony Alicea</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">113</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/TitasGailius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TitasGailius/nova-search-relations"><b>TitasGailius/nova-search-relations</b></a><br><sub>This package allow you to include relationship columns into Laravel Nova search query.</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">41</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/TriRamirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TriRamirez/distrokid-desktop"><b>TriRamirez/distrokid-desktop</b></a><br><sub>Distrokid Desktop is a music distribution app for releasing tracks to streaming platforms from Windows. Includes releas…</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -741,7 +741,7 @@
 | JavaScript | 5 | ██▉ | 4.9k | #6 <a href="https://github.com/viliusle/miniPaint">viliusle/miniPaint</a> |
 | No language detected | 5 | ██▉ | 2.1k | #40 <a href="https://github.com/podo/awesome-framer">podo/awesome-framer</a> |
 | Vue | 4 | ██▎ | 19k | #1 <a href="https://github.com/epicmaxco/vuestic-admin">epicmaxco/vuestic-admin</a> |
-| Rust | 4 | ██▎ | 1.5k | #71 <a href="https://github.com/Nercury/rust-and-opengl-lessons">Nercury/rust-and-opengl-lessons</a> |
+| Rust | 4 | ██▎ | 1.5k | #68 <a href="https://github.com/jvitkauskas/m-flasher">jvitkauskas/m-flasher</a> |
 | C# | 3 | █▊ | 5.5k | #7 <a href="https://github.com/aras-p/UnityGaussianSplatting">aras-p/UnityGaussianSplatting</a> |
 | C | 3 | █▊ | 2.9k | #14 <a href="https://github.com/aras-p/glsl-optimizer">aras-p/glsl-optimizer</a> |
 | HTML | 3 | █▊ | 1.5k | #33 <a href="https://github.com/CreativeIT/material-dashboard-lite">CreativeIT/material-dashboard-lite</a> |
@@ -755,8 +755,8 @@
 | Zig | 1 | ▋ | 590 | #43 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
 | Kotlin | 1 | ▋ | 569 | #46 <a href="https://github.com/olshevski/compose-navigation-reimagined">olshevski/compose-navigation-reimagined</a> |
 | CoffeeScript | 1 | ▋ | 447 | #63 <a href="https://github.com/Nedomas/databound">Nedomas/databound</a> |
-| Clojure | 1 | ▋ | 377 | #75 <a href="https://github.com/zmedelis/bosquet">zmedelis/bosquet</a> |
-| Jupyter Notebook | 1 | ▋ | 368 | #79 <a href="https://github.com/Miceuz/PlantWateringAlarm">Miceuz/PlantWateringAlarm</a> |
+| Clojure | 1 | ▋ | 377 | #76 <a href="https://github.com/zmedelis/bosquet">zmedelis/bosquet</a> |
+| Jupyter Notebook | 1 | ▋ | 368 | #80 <a href="https://github.com/Miceuz/PlantWateringAlarm">Miceuz/PlantWateringAlarm</a> |
 | MDX | 1 | ▋ | 326 | #92 <a href="https://github.com/bring-shrubbery/squircle-js">bring-shrubbery/squircle-js</a> |
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 683</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,38 +248,38 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/Softpatchtree70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softpatchtree70/gb-studio"><b>Softpatchtree70/gb-studio</b></a><br><sub>Gb Studio is a retro adventure game creator that lets you build Game Boy-style RPGs with a visual scripting interface a…</sub></td>
+<td align="right"><b>396</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/pandeyyong85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pandeyyong85/soundtrap-for-education"><b>pandeyyong85/soundtrap-for-education</b></a><br><sub>For music educators and students, Soundtrap For Education is the browser based studio that lets classes record and coll…</sub></td>
+<td align="right"><b>395</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/Tintef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tintef/react-google-places-autocomplete"><b>Tintef/react-google-places-autocomplete</b></a><br><sub>React Google Places Autocomplete input -- fully customizable</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">167</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">36</td>
 <td><img src="https://github.com/ismamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismamz/next-transition-router"><b>ismamz/next-transition-router</b></a><br><sub>Easily add animated transitions between pages using Next.js App Router and your favorite animation library.</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">23</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">37</td>
 <td><img src="https://github.com/effectussoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/effectussoftware/react-custom-roulette"><b>effectussoftware/react-custom-roulette</b></a><br><sub>Repository for the react-custom-roulette library</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">141</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/pandeyyong85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pandeyyong85/soundtrap-for-education"><b>pandeyyong85/soundtrap-for-education</b></a><br><sub>For music educators and students, Soundtrap For Education is the browser based studio that lets classes record and coll…</sub></td>
-<td align="right"><b>362</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/Softpatchtree70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softpatchtree70/gb-studio"><b>Softpatchtree70/gb-studio</b></a><br><sub>Gb Studio is a retro adventure game creator that lets you build Game Boy-style RPGs with a visual scripting interface a…</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -735,7 +735,7 @@
 | TypeScript | 20 | ████████ | 29k | #1 <a href="https://github.com/diegomura/react-pdf">diegomura/react-pdf</a> |
 | Python | 17 | ██████▊ | 13k | #3 <a href="https://github.com/omab/python-social-auth">omab/python-social-auth</a> |
 | JavaScript | 15 | ██████ | 5.7k | #14 <a href="https://github.com/hernansartorio/react-nice-dates">hernansartorio/react-nice-dates</a> |
-| Rust | 6 | ██▍ | 2.0k | #25 <a href="https://github.com/pythonlover02/volt-gui">pythonlover02/volt-gui</a> |
+| Rust | 6 | ██▍ | 2.1k | #25 <a href="https://github.com/pythonlover02/volt-gui">pythonlover02/volt-gui</a> |
 | Ruby | 4 | █▋ | 2.3k | #9 <a href="https://github.com/ElMassimo/vite_ruby">ElMassimo/vite&#95;ruby</a> |
 | Shell | 4 | █▋ | 2.0k | #11 <a href="https://github.com/pote/gpm">pote/gpm</a> |
 | C# | 4 | █▋ | 1.3k | #29 <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton">HorusSoftwareUY/Xamarin.Forms.Skeleton</a> |

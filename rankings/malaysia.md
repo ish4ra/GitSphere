@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 832</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;111k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;111k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MY.json">JSON</a>
 
 </div>
 
@@ -549,24 +549,24 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/patchslow7594.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patchslow7594/blackmagic-atem-software-control"><b>patchslow7594/blackmagic-atem-software-control</b></a><br><sub>Blackmagic Atem Software Control; live production switcher control for the Windows desktop; multiviewer monitoring, vis…</sub></td>
+<td align="right"><b>392</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/arinltte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arinltte/latte"><b>arinltte/latte</b></a><br><sub>Just Download Anything.</sub></td>
-<td align="right"><b>366</b></td>
+<td align="right"><b>365</b></td>
 <td align="right">25</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/boonsuen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boonsuen/process-scheduling-solver"><b>boonsuen/process-scheduling-solver</b></a><br><sub>Generate gantt chart and calculate turnaround time and waiting time for various CPU scheduling algorithms.</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">62</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/patchslow7594.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patchslow7594/blackmagic-atem-software-control"><b>patchslow7594/blackmagic-atem-software-control</b></a><br><sub>Blackmagic Atem Software Control; live production switcher control for the Windows desktop; multiviewer monitoring, vis…</sub></td>
-<td align="right"><b>358</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -751,7 +751,7 @@
 | MATLAB | 2 | █▋ | 1.4k | #39 <a href="https://github.com/cs-chan/Total-Text-Dataset">cs-chan/Total-Text-Dataset</a> |
 | Objective-C | 2 | █▋ | 1.4k | #26 <a href="https://github.com/jefferyleo/f.lux">jefferyleo/f.lux</a> |
 | Ruby | 2 | █▋ | 1.1k | #36 <a href="https://github.com/mkhairi/materialize-sass">mkhairi/materialize-sass</a> |
-| Rust | 2 | █▋ | 947 | #49 <a href="https://github.com/Amjad50/plastic">Amjad50/plastic</a> |
+| Rust | 2 | █▋ | 981 | #49 <a href="https://github.com/Amjad50/plastic">Amjad50/plastic</a> |
 | C | 2 | █▋ | 836 | #53 <a href="https://github.com/kaiserfarrell/malware">kaiserfarrell/malware</a> |
 | Lua | 2 | █▋ | 714 | #70 <a href="https://github.com/Blacksuan19/init.nvim">Blacksuan19/init.nvim</a> |
 | Odin | 1 | ▊ | 3.2k | #6 <a href="https://github.com/pluk-inc/markdown-preview">pluk-inc/markdown-preview</a> |

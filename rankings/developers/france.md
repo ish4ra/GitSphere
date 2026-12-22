@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 954</sub></a> |
+| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/noraj"><img src="https://avatars.githubusercontent.com/u/16578570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noraj"><b>Alexandre ZANNI</b></a><br><sub>&#64;noraj</sub></td>
-<td align="right"><b>2,435</b></td>
+<td align="right"><b>2,436</b></td>
 <td align="right">745</td>
 <td><sub>FRANCE</sub></td>
 </tr>
@@ -747,7 +747,7 @@
 | 113 | [Julien Danjou](https://github.com/jd) <sub>&#64;jd</sub> | **1,299** | 126 | <sub>Toulouse, France</sub> |
 | 114 | [Vincent Bernat](https://github.com/vincentbernat) <sub>&#64;vincentbernat</sub> | **1,287** | 441 | <sub>Paris, France</sub> |
 | 115 | [eric](https://github.com/dexeril974) <sub>&#64;dexeril974</sub> | **1,274** | 2 | <sub>FRANCE</sub> |
-| 116 | [Max T.](https://github.com/MoOx) <sub>&#64;MoOx</sub> | **1,269** | 161 | <sub>Toulouse, France</sub> |
+| 116 | [Max T.](https://github.com/MoOx) <sub>&#64;MoOx</sub> | **1,268** | 161 | <sub>Toulouse, France</sub> |
 | 117 | [Maxence](https://github.com/WaRtr0) <sub>&#64;WaRtr0</sub> | **1,268** | 21 | <sub>Lyon, France</sub> |
 | 118 | [Laurent](https://github.com/dweatherston11) <sub>&#64;dweatherston11</sub> | **1,266** | 64 | <sub>Bordeaux, France</sub> |
 | 119 | [ptitSeb](https://github.com/ptitSeb) <sub>&#64;ptitSeb</sub> | **1,262** | 65 | <sub>France</sub> |
@@ -927,8 +927,8 @@
 | 285 | [Haroen Viaene](https://github.com/Haroenv) <sub>&#64;Haroenv</sub> | **631** | 806 | <sub>Paris, France</sub> |
 | 286 | [Camille](https://github.com/contatosolario) <sub>&#64;contatosolario</sub> | **630** | 52 | <sub>Lyon, France</sub> |
 | 287 | [Florian Morel](https://github.com/ayamflow) <sub>&#64;ayamflow</sub> | **629** | 74 | <sub>Nantes, France</sub> |
-| 288 | [Timothée Mazzucotelli](https://github.com/pawamoy) <sub>&#64;pawamoy</sub> | **626** | 116 | <sub>France</sub> |
-| 289 | [Alain Hélaïli](https://github.com/helaili) <sub>&#64;helaili</sub> | **626** | 81 | <sub>Paris</sub> |
+| 288 | [Alain Hélaïli](https://github.com/helaili) <sub>&#64;helaili</sub> | **626** | 81 | <sub>Paris</sub> |
+| 289 | [Timothée Mazzucotelli](https://github.com/pawamoy) <sub>&#64;pawamoy</sub> | **625** | 116 | <sub>France</sub> |
 | 290 | [Damien Arrachequesne](https://github.com/darrachequesne) <sub>&#64;darrachequesne</sub> | **623** | 73 | <sub>Lille, France</sub> |
 | 291 | [Guillaume Dalle](https://github.com/gdalle) <sub>&#64;gdalle</sub> | **620** | 195 | <sub>Paris</sub> |
 | 292 | [jpauli](https://github.com/jpauli) <sub>&#64;jpauli</sub> | **620** | 22 | <sub>France</sub> |
@@ -1331,7 +1331,7 @@
 | 681 | [Alain Chautard](https://github.com/alcfeoh) <sub>&#64;alcfeoh</sub> | **308** | 82 | <sub>Lorient, France</sub> |
 | 682 | [Matthieu Bacconnier](https://github.com/Neamar) <sub>&#64;Neamar</sub> | **307** | 182 | <sub>France</sub> |
 | 683 | [Yann Esposito](https://github.com/yogsototh) <sub>&#64;yogsototh</sub> | **307** | 164 | <sub>France</sub> |
-| 684 | [Louis Abraham](https://github.com/louisabraham) <sub>&#64;louisabraham</sub> | **306** | 136 | <sub>Paris</sub> |
+| 684 | [Louis Abraham](https://github.com/louisabraham) <sub>&#64;louisabraham</sub> | **307** | 136 | <sub>Paris</sub> |
 | 685 | [Sébastien Rombauts](https://github.com/SRombauts) <sub>&#64;SRombauts</sub> | **306** | 105 | <sub>Paris (France)</sub> |
 | 686 | [xavier dupré](https://github.com/sdpython) <sub>&#64;sdpython</sub> | **306** | 78 | <sub>paris</sub> |
 | 687 | [Yann Henon](https://github.com/yhenon) <sub>&#64;yhenon</sub> | **306** | 12 | <sub>Antibes, France</sub> |

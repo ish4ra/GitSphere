@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>442</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>442</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GM.json">JSON</a>
 
 </div>
 
@@ -862,19 +862,19 @@
 | 228 | [YUSUPHA JAMMEH](https://github.com/yusuphajammeh) <sub>&#64;yusuphajammeh</sub> | **0** | 6 | <sub>Serekunda, The Gambia</sub> |
 | 229 | [Bubacarr Fatty](https://github.com/bubacarrfatty) <sub>&#64;bubacarrfatty</sub> | **0** | 5 | <sub>Banjul, The Gambia</sub> |
 | 230 | [ChocolateFrost](https://github.com/ChocolateFrost) <sub>&#64;ChocolateFrost</sub> | **0** | 5 | <sub>Gambia</sub> |
-| 231 | [Alieu Jah](https://github.com/elonmuskjr) <sub>&#64;elonmuskjr</sub> | **0** | 5 | <sub>Gambia</sub> |
-| 232 | [Fatou Samba](https://github.com/FSamba1) <sub>&#64;FSamba1</sub> | **0** | 5 | <sub>Banjul</sub> |
-| 233 | [Ibraheem Solo](https://github.com/Ibraheem-Solo) <sub>&#64;Ibraheem-Solo</sub> | **0** | 5 | <sub>Gambia</sub> |
-| 234 | [olayinka olajuwon](https://github.com/Juxtdiamond) <sub>&#64;Juxtdiamond</sub> | **0** | 5 | <sub>gambia</sub> |
-| 235 | [Haruna Kongiz](https://github.com/kongiz) <sub>&#64;kongiz</sub> | **0** | 5 | <sub>Banjul The Gambia</sub> |
-| 236 | [mathema](https://github.com/konteh-utg) <sub>&#64;konteh-utg</sub> | **0** | 5 | <sub>Kairaba Avenue, The Gambia</sub> |
-| 237 | [KoziarzGaming476soon](https://github.com/KoziarzGaming476soon) <sub>&#64;KoziarzGaming476soon</sub> | **0** | 5 | <sub>Gambia</sub> |
-| 238 | [Malick Jallow](https://github.com/Malick895) <sub>&#64;Malick895</sub> | **0** | 5 | <sub>Serrekunda, Kairaba Avenue, The…</sub> |
-| 239 | [MCodeManuel](https://github.com/Manuel3039) <sub>&#64;Manuel3039</sub> | **0** | 5 | <sub>The Gambia</sub> |
-| 240 | [Mutarr jallow](https://github.com/mutarrj493-byte) <sub>&#64;mutarrj493-byte</sub> | **0** | 5 | <sub>The Gambia</sub> |
-| 241 | [stavrosdanyamirny](https://github.com/stavrosdanyamirny) <sub>&#64;stavrosdanyamirny</sub> | **0** | 5 | <sub>Gambia (GM)</sub> |
-| 242 | [David&#95;Dave](https://github.com/3307934) <sub>&#64;3307934</sub> | **0** | 4 | <sub>Banjul</sub> |
-| 243 | [Sully](https://github.com/colleysulayman914-sketch) <sub>&#64;colleysulayman914-sketch</sub> | **0** | 4 | <sub>The Gambia</sub> |
+| 231 | [Sully](https://github.com/colleysulayman914-sketch) <sub>&#64;colleysulayman914-sketch</sub> | **0** | 5 | <sub>The Gambia</sub> |
+| 232 | [Alieu Jah](https://github.com/elonmuskjr) <sub>&#64;elonmuskjr</sub> | **0** | 5 | <sub>Gambia</sub> |
+| 233 | [Fatou Samba](https://github.com/FSamba1) <sub>&#64;FSamba1</sub> | **0** | 5 | <sub>Banjul</sub> |
+| 234 | [Ibraheem Solo](https://github.com/Ibraheem-Solo) <sub>&#64;Ibraheem-Solo</sub> | **0** | 5 | <sub>Gambia</sub> |
+| 235 | [olayinka olajuwon](https://github.com/Juxtdiamond) <sub>&#64;Juxtdiamond</sub> | **0** | 5 | <sub>gambia</sub> |
+| 236 | [Haruna Kongiz](https://github.com/kongiz) <sub>&#64;kongiz</sub> | **0** | 5 | <sub>Banjul The Gambia</sub> |
+| 237 | [mathema](https://github.com/konteh-utg) <sub>&#64;konteh-utg</sub> | **0** | 5 | <sub>Kairaba Avenue, The Gambia</sub> |
+| 238 | [KoziarzGaming476soon](https://github.com/KoziarzGaming476soon) <sub>&#64;KoziarzGaming476soon</sub> | **0** | 5 | <sub>Gambia</sub> |
+| 239 | [Malick Jallow](https://github.com/Malick895) <sub>&#64;Malick895</sub> | **0** | 5 | <sub>Serrekunda, Kairaba Avenue, The…</sub> |
+| 240 | [MCodeManuel](https://github.com/Manuel3039) <sub>&#64;Manuel3039</sub> | **0** | 5 | <sub>The Gambia</sub> |
+| 241 | [Mutarr jallow](https://github.com/mutarrj493-byte) <sub>&#64;mutarrj493-byte</sub> | **0** | 5 | <sub>The Gambia</sub> |
+| 242 | [stavrosdanyamirny](https://github.com/stavrosdanyamirny) <sub>&#64;stavrosdanyamirny</sub> | **0** | 5 | <sub>Gambia (GM)</sub> |
+| 243 | [David&#95;Dave](https://github.com/3307934) <sub>&#64;3307934</sub> | **0** | 4 | <sub>Banjul</sub> |
 | 244 | [ecomma](https://github.com/ecomma) <sub>&#64;ecomma</sub> | **0** | 4 | <sub>Gambia</sub> |
 | 245 | [Gibril Jammeh](https://github.com/gjammeh) <sub>&#64;gjammeh</sub> | **0** | 4 | <sub>The Gambia</sub> |
 | 246 | [Seedia Nyassi](https://github.com/jack1a2b) <sub>&#64;jack1a2b</sub> | **0** | 4 | <sub>Gambia</sub> |
@@ -1101,7 +1101,7 @@
 | The Gambia 🇬🇲 | 4 | ▎ | #7 <a href="https://github.com/pabicamz">&#64;pabicamz</a> |
 | Serrekunda | 4 | ▎ | #131 <a href="https://github.com/feller23">&#64;feller23</a> |
 | Busumbala | 4 | ▎ | #208 <a href="https://github.com/Dijadiju">&#64;Dijadiju</a> |
-| Banjul The Gambia | 4 | ▎ | #235 <a href="https://github.com/kongiz">&#64;kongiz</a> |
+| Banjul The Gambia | 4 | ▎ | #236 <a href="https://github.com/kongiz">&#64;kongiz</a> |
 | 7 - 8 Madiba Mall | 3 | ▏ | #81 <a href="https://github.com/saidybarry">&#64;saidybarry</a> |
 | Kairaba Avenue | 3 | ▏ | #87 <a href="https://github.com/Konteh">&#64;Konteh</a> |
 | Gunjur | 3 | ▏ | #88 <a href="https://github.com/mamudou1">&#64;mamudou1</a> |

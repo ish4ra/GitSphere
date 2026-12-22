@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 788</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 793</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -579,28 +579,28 @@
 <td align="right">80</td>
 <td><img src="https://github.com/jk1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jk1/Gradle-License-Report"><b>jk1/Gradle-License-Report</b></a><br><sub>A plugin for generating reports about the licenses of third party software using Gradle</sub></td>
 <td align="right"><b>385</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td>Groovy</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/aporetic"><b>protesilaos/aporetic</b></a><br><sub>Aporetic fonts are a custom build of Iosevka with different style and metrics than the default. This is the successor t…</sub></td>
+<td><img src="https://github.com/Johnsheng1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johnsheng1/cf-ai-TGbot"><b>Johnsheng1/cf-ai-TGbot</b></a><br><sub>CF-ai-TGbot is a customizable Telegram bot powered by Node.js, integrating Cloudflare AI Gateway for smart, context-awa…</sub></td>
 <td align="right"><b>379</b></td>
-<td align="right">7</td>
-<td>—</td>
+<td align="right">11</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/Johnsheng1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johnsheng1/cf-ai-TGbot"><b>Johnsheng1/cf-ai-TGbot</b></a><br><sub>CF-ai-TGbot is a customizable Telegram bot powered by Node.js, integrating Cloudflare AI Gateway for smart, context-awa…</sub></td>
-<td align="right"><b>378</b></td>
-<td align="right">11</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/aporetic"><b>protesilaos/aporetic</b></a><br><sub>Aporetic fonts are a custom build of Iosevka with different style and metrics than the default. This is the successor t…</sub></td>
+<td align="right"><b>379</b></td>
+<td align="right">6</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/FiltersRegistry"><b>AdguardTeam/FiltersRegistry</b></a><br><sub>Known filters subscriptions transformed for better compatibility with AdGuard</sub></td>
 <td align="right"><b>376</b></td>
-<td align="right">76</td>
+<td align="right">75</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
@@ -627,8 +627,8 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/divalue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divalue/Awesome-RealityKit"><b>divalue/Awesome-RealityKit</b></a><br><sub>Awesome projects and resources about RealityKit</sub></td>
-<td align="right"><b>368</b></td>
-<td align="right">21</td>
+<td align="right"><b>369</b></td>
+<td align="right">22</td>
 <td>—</td>
 </tr>
 <tr>

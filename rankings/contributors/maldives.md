@@ -1081,9 +1081,9 @@
 | 245 | [Inba](https://github.com/Inbavaran) <sub>&#64;Inbavaran</sub> | **5** | 3 | 0 | 0 | 0 |
 | 246 | [Afsah Nasir](https://github.com/glomyst) <sub>&#64;glomyst</sub> | **5** | 2 | 0 | 2 | 0 |
 | 247 | [Ismail Zahee](https://github.com/xahy) <sub>&#64;xahy</sub> | **5** | 0 | 0 | 0 | 0 |
-| 248 | [Fazal](https://github.com/mfzl) <sub>&#64;mfzl</sub> | **5** | 0 | 0 | 0 | 0 |
-| 249 | [Ahmed Naxeem](https://github.com/naxeem) <sub>&#64;naxeem</sub> | **4** | 4 | 0 | 0 | 0 |
-| 250 | [Fauzaan Shareef](https://github.com/mfauzaanshareef) <sub>&#64;mfauzaanshareef</sub> | **4** | 4 | 0 | 0 | 0 |
+| 248 | [Anjum9694](https://github.com/Anjum9694) <sub>&#64;Anjum9694</sub> | **5** | 0 | 1 | 0 | 2 |
+| 249 | [Fazal](https://github.com/mfzl) <sub>&#64;mfzl</sub> | **5** | 0 | 0 | 0 | 0 |
+| 250 | [Ahmed Naxeem](https://github.com/naxeem) <sub>&#64;naxeem</sub> | **4** | 4 | 0 | 0 | 0 |
 
 </details>
 
@@ -1092,15 +1092,15 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Abo Ryhan](https://github.com/aboryhan) <sub>&#64;aboryhan</sub> | **4** | 4 | 0 | 0 | 0 |
-| 252 | [Maadh](https://github.com/itsMaadh) <sub>&#64;itsMaadh</sub> | **4** | 3 | 0 | 0 | 0 |
-| 253 | [Ahmed Yaniu Areef](https://github.com/Wibblist) <sub>&#64;Wibblist</sub> | **4** | 3 | 1 | 0 | 0 |
-| 254 | [Nazwan Ali](https://github.com/QuantumByteWizard) <sub>&#64;QuantumByteWizard</sub> | **4** | 3 | 0 | 0 | 0 |
-| 255 | [Joodh999](https://github.com/joodh999) <sub>&#64;joodh999</sub> | **4** | 3 | 0 | 0 | 0 |
-| 256 | [Baibers Marouf Salameh](https://github.com/abovlimits-star) <sub>&#64;abovlimits-star</sub> | **4** | 2 | 0 | 0 | 0 |
-| 257 | [Ismail Shareef](https://github.com/jinseyn) <sub>&#64;jinseyn</sub> | **4** | 2 | 0 | 0 | 0 |
-| 258 | [Sinaan Haadi](https://github.com/sinaanhaadi) <sub>&#64;sinaanhaadi</sub> | **4** | 1 | 0 | 0 | 0 |
-| 259 | [Anjum9694](https://github.com/Anjum9694) <sub>&#64;Anjum9694</sub> | **4** | 0 | 1 | 0 | 1 |
+| 251 | [Fauzaan Shareef](https://github.com/mfauzaanshareef) <sub>&#64;mfauzaanshareef</sub> | **4** | 4 | 0 | 0 | 0 |
+| 252 | [Abo Ryhan](https://github.com/aboryhan) <sub>&#64;aboryhan</sub> | **4** | 4 | 0 | 0 | 0 |
+| 253 | [Maadh](https://github.com/itsMaadh) <sub>&#64;itsMaadh</sub> | **4** | 3 | 0 | 0 | 0 |
+| 254 | [Ahmed Yaniu Areef](https://github.com/Wibblist) <sub>&#64;Wibblist</sub> | **4** | 3 | 1 | 0 | 0 |
+| 255 | [Nazwan Ali](https://github.com/QuantumByteWizard) <sub>&#64;QuantumByteWizard</sub> | **4** | 3 | 0 | 0 | 0 |
+| 256 | [Joodh999](https://github.com/joodh999) <sub>&#64;joodh999</sub> | **4** | 3 | 0 | 0 | 0 |
+| 257 | [Baibers Marouf Salameh](https://github.com/abovlimits-star) <sub>&#64;abovlimits-star</sub> | **4** | 2 | 0 | 0 | 0 |
+| 258 | [Ismail Shareef](https://github.com/jinseyn) <sub>&#64;jinseyn</sub> | **4** | 2 | 0 | 0 | 0 |
+| 259 | [Sinaan Haadi](https://github.com/sinaanhaadi) <sub>&#64;sinaanhaadi</sub> | **4** | 1 | 0 | 0 | 0 |
 | 260 | [CWRIEmv Ecovation](https://github.com/CWRIEmv) <sub>&#64;CWRIEmv</sub> | **4** | 0 | 0 | 1 | 0 |
 | 261 | [Ahmed Ali](https://github.com/ajaaibu) <sub>&#64;ajaaibu</sub> | **3** | 2 | 0 | 0 | 0 |
 | 262 | [farxad](https://github.com/infosecjunky) <sub>&#64;infosecjunky</sub> | **3** | 2 | 0 | 0 | 0 |

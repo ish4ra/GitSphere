@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 780</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -388,66 +388,66 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/sigittech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigittech/movavi-video-editor-2025-business"><b>sigittech/movavi-video-editor-2025-business</b></a><br><sub>Movavi Video Editor 2025 Business gives small teams the company&#39;s timeline editing suite on Windows, with built-in scre…</sub></td>
+<td align="right"><b>393</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/judithroy33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judithroy33/xsplit-vcam-premium"><b>judithroy33/xsplit-vcam-premium</b></a><br><sub>For streamers and remote presenters, Xsplit Vcam Premium is the Windows app that replaces your webcam feed with a virtu…</sub></td>
+<td align="right"><b>392</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/Dhruvdesign93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dhruvdesign93/eastwest-hollywood-solo-cello"><b>Dhruvdesign93/eastwest-hollywood-solo-cello</b></a><br><sub>Eastwest Hollywood Solo Cello; sampled solo cello instrument for the Windows desktop; expressive legato, vibrato contro…</sub></td>
+<td align="right"><b>390</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/poojaalvarez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poojaalvarez/filmora-business"><b>poojaalvarez/filmora-business</b></a><br><sub>Filmora Business is a video editing suite for teams that lets editors produce, review, and manage branded video project…</sub></td>
+<td align="right"><b>389</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/bojan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bojan/xcode-one"><b>bojan/xcode-one</b></a><br><sub>Atom One Dark and One Light themes for Xcode</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">36</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">58</td>
 <td><img src="https://github.com/trco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trco/django-bootstrap-modal-forms"><b>trco/django-bootstrap-modal-forms</b></a><br><sub>A Django plugin for creating AJAX driven forms in Bootstrap modal.</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">134</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">59</td>
 <td><img src="https://github.com/luksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luksa/kubectl-plugins"><b>luksa/kubectl-plugins</b></a><br><sub>My own plugins for kubectl</sub></td>
-<td align="right"><b>373</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">70</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">60</td>
 <td><img src="https://github.com/uskudnik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uskudnik/amazon-glacier-cmd-interface"><b>uskudnik/amazon-glacier-cmd-interface</b></a><br><sub>Command line interface for Amazon Glacier</sub></td>
 <td align="right"><b>370</b></td>
 <td align="right">91</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">61</td>
 <td><img src="https://github.com/tinrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinrab/spidey"><b>tinrab/spidey</b></a><br><sub>A Microservices and GraphQL based online store</sub></td>
 <td align="right"><b>369</b></td>
 <td align="right">56</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/sigittech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigittech/movavi-video-editor-2025-business"><b>sigittech/movavi-video-editor-2025-business</b></a><br><sub>Movavi Video Editor 2025 Business gives small teams the company&#39;s timeline editing suite on Windows, with built-in scre…</sub></td>
-<td align="right"><b>367</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/poojaalvarez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poojaalvarez/filmora-business"><b>poojaalvarez/filmora-business</b></a><br><sub>Filmora Business is a video editing suite for teams that lets editors produce, review, and manage branded video project…</sub></td>
-<td align="right"><b>360</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/judithroy33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judithroy33/xsplit-vcam-premium"><b>judithroy33/xsplit-vcam-premium</b></a><br><sub>For streamers and remote presenters, Xsplit Vcam Premium is the Windows app that replaces your webcam feed with a virtu…</sub></td>
-<td align="right"><b>359</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/Dhruvdesign93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dhruvdesign93/eastwest-hollywood-solo-cello"><b>Dhruvdesign93/eastwest-hollywood-solo-cello</b></a><br><sub>Eastwest Hollywood Solo Cello; sampled solo cello instrument for the Windows desktop; expressive legato, vibrato contro…</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -742,7 +742,7 @@
 | No language detected | 4 | █▌ | 5.6k | #6 <a href="https://github.com/AndrewStetsenko/tech-jobs-with-relocation">AndrewStetsenko/tech-jobs-with-relocati…</a> |
 | C# | 4 | █▌ | 2.4k | #24 <a href="https://github.com/rdvojmoc/DinkToPdf">rdvojmoc/DinkToPdf</a> |
 | Shell | 4 | █▌ | 2.2k | #30 <a href="https://github.com/bokysan/docker-postfix">bokysan/docker-postfix</a> |
-| Rust | 4 | █▌ | 1.4k | #58 <a href="https://github.com/sigittech/movavi-video-editor-2025-business">sigittech/movavi-video-editor-2025-busi…</a> |
+| Rust | 4 | █▌ | 1.6k | #53 <a href="https://github.com/sigittech/movavi-video-editor-2025-business">sigittech/movavi-video-editor-2025-busi…</a> |
 | Swift | 3 | █▏ | 5.6k | #5 <a href="https://github.com/buresdv/Cork">buresdv/Cork</a> |
 | SCSS | 3 | █▏ | 4.8k | #10 <a href="https://github.com/matejlatin/Gutenberg">matejlatin/Gutenberg</a> |
 | OCaml | 2 | ▊ | 1.9k | #18 <a href="https://github.com/andrejbauer/plzoo">andrejbauer/plzoo</a> |
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 232 stars; 150 attributed candidates are tracked.
 - 82 multi-repository owners are queued for expansion.
-- **Location discovery:** term 15 of 220 in round 1.
+- **Location discovery:** term 18 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 875</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 883</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ET.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ET.json">JSON</a>
 
 </div>
 
@@ -80,24 +80,24 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Adidas-Shoes-Ecommerce-App-UI"><b>devefy/Flutter-Adidas-Shoes-Ecommerce-App-UI</b></a></td>
-<td align="right"><b>374</b></td>
-<td align="right">143</td>
-<td>Dart</td>
+<td><img src="https://github.com/bestfree06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestfree06/otoy-octanerender-2025"><b>bestfree06/otoy-octanerender-2025</b></a><br><sub>Renders physically based GPU and hybrid path-traced scenes with AI denoising and OctaneMaterial workflows in the Window…</sub></td>
+<td align="right"><b>395</b></td>
+<td align="right">0</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ellisvirginia115.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellisvirginia115/skylum-noiseless-ai"><b>ellisvirginia115/skylum-noiseless-ai</b></a><br><sub>Skylum Noiseless Ai is a noise reduction plugin that removes digital noise from photos while preserving fine detail, fo…</sub></td>
-<td align="right"><b>359</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/bestfree06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestfree06/otoy-octanerender-2025"><b>bestfree06/otoy-octanerender-2025</b></a><br><sub>Renders physically based GPU and hybrid path-traced scenes with AI denoising and OctaneMaterial workflows in the Window…</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">0</td>
-<td>Rust</td>
+<td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Adidas-Shoes-Ecommerce-App-UI"><b>devefy/Flutter-Adidas-Shoes-Ecommerce-App-UI</b></a></td>
+<td align="right"><b>374</b></td>
+<td align="right">143</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -737,7 +737,7 @@
 | Python | 11 | █████▉ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
 | PHP | 11 | █████▉ | 994 | #20 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | TypeScript | 10 | █████▍ | 1.1k | #13 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
-| Rust | 9 | ████▊ | 6.1k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
+| Rust | 9 | ████▊ | 6.2k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | No language detected | 8 | ████▎ | 742 | #16 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | C++ | 5 | ██▋ | 316 | #72 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | JavaScript | 4 | ██▏ | 368 | #23 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |

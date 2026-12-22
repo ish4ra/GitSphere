@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 608</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 612</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PA.json">JSON</a>
 
 </div>
 
@@ -742,7 +742,7 @@
 | 108 | [Johann González](https://github.com/johanngonzalez) <sub>&#64;johanngonzalez</sub> | **17** | 1 | <sub>Panama</sub> |
 | 109 | [Bryan Thomas](https://github.com/bryanjtc) <sub>&#64;bryanjtc</sub> | **16** | 73 | <sub>Panama</sub> |
 | 110 | [Sergio Barria](https://github.com/sergiobarria) <sub>&#64;sergiobarria</sub> | **16** | 57 | <sub>Panama, Panama</sub> |
-| 111 | [jason cai](https://github.com/jasoncai0) <sub>&#64;jasoncai0</sub> | **16** | 54 | <sub>8635 ,Jerold Knoll ,West Albert…</sub> |
+| 111 | [jason cai](https://github.com/jasoncai0) <sub>&#64;jasoncai0</sub> | **16** | 56 | <sub>8635 ,Jerold Knoll ,West Albert…</sub> |
 | 112 | [Fabrizio Sgura](https://github.com/xiloss) <sub>&#64;xiloss</sub> | **16** | 46 | <sub>Panama</sub> |
 | 113 | [Yusuf Rawat](https://github.com/Yusuf007R) <sub>&#64;Yusuf007R</sub> | **16** | 37 | <sub>Panama</sub> |
 | 114 | [Javier Feliu](https://github.com/wanderindev) <sub>&#64;wanderindev</sub> | **16** | 6 | <sub>Panama City, Panama</sub> |

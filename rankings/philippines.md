@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 850</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;117k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;118k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PH.json">JSON</a>
 
 </div>
 
@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/Annarivera34.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Annarivera34/strezov-sampling-thunder-ensemble-brass"><b>Annarivera34/strezov-sampling-thunder-ensemble-brass</b></a><br><sub>Strezov Sampling Thunder Ensemble Brass; cinematic brass ensemble library for the Windows desktop; layered low brass se…</sub></td>
+<td align="right"><b>394</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/martinjohn08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinjohn08/adobe-photoshop-elements-2026"><b>martinjohn08/adobe-photoshop-elements-2026</b></a><br><sub>Adobe Photoshop Elements 2026 is consumer photo editing software that organizes, retouches, and shares images from a si…</sub></td>
+<td align="right"><b>394</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/AnimMouse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnimMouse/ffmpeg-autobuild"><b>AnimMouse/ffmpeg-autobuild</b></a><br><sub>Automated nonfree builds of FFmpeg for Windows using GitHub Actions</sub></td>
 <td align="right"><b>386</b></td>
 <td align="right">27</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/goldcoders-corp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldcoders-corp/vuetified"><b>goldcoders-corp/vuetified</b></a><br><sub>Laravel Starter App Using Vue ,Vuetify, and InertiaJS.</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">80</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/warengonzaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warengonzaga/css-text-portrait-builder"><b>warengonzaga/css-text-portrait-builder</b></a><br><sub>A popular pure CSS text portrait builder for your loved ones. 🥰</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">79</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
+<td><img src="https://github.com/icedman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icedman/dash2dock-lite"><b>icedman/dash2dock-lite</b></a><br><sub>A minimal and animated implementation of dash to dock</sub></td>
+<td align="right"><b>372</b></td>
+<td align="right">76</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/mamertofabian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamertofabian/mcp-everything-search"><b>mamertofabian/mcp-everything-search</b></a></td>
 <td align="right"><b>372</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/gambitph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gambitph/Titan-Framework"><b>gambitph/Titan-Framework</b></a><br><sub>The easiest to use WordPress option framework.</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">127</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/macalinao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macalinao/ghfollowers"><b>macalinao/ghfollowers</b></a><br><sub>:octocat: Get GitHub followers.</sub></td>
 <td align="right"><b>370</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/icedman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icedman/dash2dock-lite"><b>icedman/dash2dock-lite</b></a><br><sub>A minimal and animated implementation of dash to dock</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">76</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/johndavedecano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johndavedecano/laragym"><b>johndavedecano/laragym</b></a><br><sub>A laravel gym management system</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">195</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/guerzon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guerzon/vaultwarden"><b>guerzon/vaultwarden</b></a><br><sub>Helm chart for Vaultwarden, the (unofficial) Bitwarden-compatible server written in Rust</sub></td>
-<td align="right"><b>368</b></td>
-<td align="right">119</td>
-<td>Go Template</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/martinjohn08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinjohn08/adobe-photoshop-elements-2026"><b>martinjohn08/adobe-photoshop-elements-2026</b></a><br><sub>Adobe Photoshop Elements 2026 is consumer photo editing software that organizes, retouches, and shares images from a si…</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>26 languages</b> — led by JavaScript (18 repositories)</summary>
+<summary><b>25 languages</b> — led by JavaScript (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -736,7 +736,7 @@
 | TypeScript | 14 | ██████▎ | 12k | #14 <a href="https://github.com/lodev09/react-native-true-sheet">lodev09/react-native-true-sheet</a> |
 | PHP | 11 | ████▉ | 12k | #3 <a href="https://github.com/yajra/laravel-datatables">yajra/laravel-datatables</a> |
 | No language detected | 10 | ████▌ | 18k | #1 <a href="https://github.com/audreyfeldroy/favicon-cheat-sheet">audreyfeldroy/favicon-cheat-sheet</a> |
-| Rust | 7 | ███▏ | 12k | #5 <a href="https://github.com/ivanceras/svgbob">ivanceras/svgbob</a> |
+| Rust | 8 | ███▌ | 13k | #5 <a href="https://github.com/ivanceras/svgbob">ivanceras/svgbob</a> |
 | Python | 5 | ██▎ | 7.2k | #4 <a href="https://github.com/audreyfeldroy/cookiecutter-pypackage">audreyfeldroy/cookiecutter-pypackage</a> |
 | C# | 4 | █▊ | 2.1k | #63 <a href="https://github.com/accntech/shad-ui">accntech/shad-ui</a> |
 | HTML | 3 | █▍ | 3.4k | #17 <a href="https://github.com/AeolusUX/ArkOS-R3XS">AeolusUX/ArkOS-R3XS</a> |
@@ -757,7 +757,6 @@
 | Swift | 1 | ▌ | 600 | #61 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
 | Typst | 1 | ▌ | 519 | #69 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
 | Verilog | 1 | ▌ | 498 | #74 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
-| Go Template | 1 | ▌ | 368 | #99 <a href="https://github.com/guerzon/vaultwarden">guerzon/vaultwarden</a> |
 
 </details>
 
@@ -766,7 +765,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 366 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 368 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

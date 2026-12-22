@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 714</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -262,52 +262,52 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/SvetlanaZheng3950.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvetlanaZheng3950/foundry-colorway-2"><b>SvetlanaZheng3950/foundry-colorway-2</b></a><br><sub>For designers building color systems, Foundry Colorway 2 is the app that generates accessible palettes and exports them…</sub></td>
+<td align="right"><b>395</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/tree-fox-stone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tree-fox-stone/eastwest-symphonic-choirs"><b>tree-fox-stone/eastwest-symphonic-choirs</b></a><br><sub>Eastwest Symphonic Choirs delivers the company&#39;s sampled choir library for film and game scoring on Windows, with word-…</sub></td>
+<td align="right"><b>393</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/wijayaana05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wijayaana05/heavyocity-scoring-guitars-2"><b>wijayaana05/heavyocity-scoring-guitars-2</b></a><br><sub>Heavyocity Scoring Guitars 2; cinematic guitar sample library for the Windows desktop; layered six-string and twelve-st…</sub></td>
+<td align="right"><b>392</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/yazeed44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazeed44/MultiImagePicker"><b>yazeed44/MultiImagePicker</b></a> <sub>archived</sub><br><sub>A library to pick multi images in Android</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">97</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Yarob50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yarob50/Tarmeez-React-Course"><b>Yarob50/Tarmeez-React-Course</b></a><br><sub>كل الأكواد الخاصة بسلسلة رياكت مقسمة في الفروع حسب الدرس</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">119</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">40</td>
 <td><img src="https://github.com/zaidalyafeai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaidalyafeai/Notebooks"><b>zaidalyafeai/Notebooks</b></a><br><sub>Machine learning notebooks in different subjects optimized to run in google collaboratory</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">79</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><img src="https://github.com/SvetlanaZheng3950.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvetlanaZheng3950/foundry-colorway-2"><b>SvetlanaZheng3950/foundry-colorway-2</b></a><br><sub>For designers building color systems, Foundry Colorway 2 is the app that generates accessible palettes and exports them…</sub></td>
-<td align="right"><b>368</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHTikTok"><b>BandarHL/BHTikTok</b></a><br><sub>An awesome tweak for TikTok!</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">198</td>
-<td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/tree-fox-stone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tree-fox-stone/eastwest-symphonic-choirs"><b>tree-fox-stone/eastwest-symphonic-choirs</b></a><br><sub>Eastwest Symphonic Choirs delivers the company&#39;s sampled choir library for film and game scoring on Windows, with word-…</sub></td>
-<td align="right"><b>364</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">41</td>
-<td><img src="https://github.com/wijayaana05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wijayaana05/heavyocity-scoring-guitars-2"><b>wijayaana05/heavyocity-scoring-guitars-2</b></a><br><sub>Heavyocity Scoring Guitars 2; cinematic guitar sample library for the Windows desktop; layered six-string and twelve-st…</sub></td>
-<td align="right"><b>361</b></td>
-<td align="right">0</td>
-<td>Rust</td>
+<td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHTikTok"><b>BandarHL/BHTikTok</b></a><br><sub>An awesome tweak for TikTok!</sub></td>
+<td align="right"><b>367</b></td>
+<td align="right">200</td>
+<td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -318,406 +318,406 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/FatoomRe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FatoomRe/Tech-Books"><b>FatoomRe/Tech-Books</b></a><br><sub>This Repository will contain an updated list of Tech books across various fields</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">108</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><img src="https://github.com/SaudiOpenSourceCommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS"><b>SaudiOpenSourceCommunity/SaudiOSS</b></a><br><sub>قائمة بالمشاريع السعودية المفتوحة المصدر</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">82</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/BDROID"><b>BotolMehedi/BDROID</b></a><br><sub>ANDROID BOTNET &#124; ANDROID RAT &#124; EASY TO USE &#124; EASY TO CONTROL &#124; WITHOUT ROOT &#124; REMOTELY CONTROL ANDROID 2022</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">110</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><img src="https://github.com/moalamri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moalamri/vscode-inline-fold"><b>moalamri/vscode-inline-fold</b></a><br><sub>A custom decorator that &quot;fold&quot; matching content in single line</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><img src="https://github.com/OthmanAba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OthmanAba/TeamFortress2"><b>OthmanAba/TeamFortress2</b></a><br><sub>TF2 Source Code leaked on 22/4/2020</sub></td>
 <td align="right"><b>324</b></td>
 <td align="right">126</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><img src="https://github.com/hadialqattan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadialqattan/pycln"><b>hadialqattan/pycln</b></a><br><sub>A formatter for finding and removing unused import statements.</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Mosaibah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mosaibah/oreilly-ingest"><b>Mosaibah/oreilly-ingest</b></a><br><sub>Oreilly Downloader (PDF, EPUB, Markdown, JSON, Text)</sub></td>
 <td align="right"><b>303</b></td>
 <td align="right">74</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><img src="https://github.com/drmakerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drmakerr/DrPasswords"><b>drmakerr/DrPasswords</b></a><br><sub>Open-source physical password manager built with ESP32-S3 with HID typing and TOTP support.</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">48</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><img src="https://github.com/AzizAK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzizAK/react-native-detector"><b>AzizAK/react-native-detector</b></a><br><sub>a screenshot detector for react native</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">40</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><img src="https://github.com/mcanini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcanini/SysML-reading-list"><b>mcanini/SysML-reading-list</b></a><br><sub>Systems for ML/AI &amp; ML/AI for Systems paper reading list: A curated reading list of computer science research for work…</sub></td>
 <td align="right"><b>289</b></td>
 <td align="right">40</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><img src="https://github.com/KAUST-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KAUST-Academy/2025_Artificial-Intelligence-Summer"><b>KAUST-Academy/2025&#95;Artificial-Intelligence-Summer</b></a><br><sub>KAUST Academy Artificial Intelligence Summer 2025</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">37</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><img src="https://github.com/paulgavrikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgavrikov/xiaomi-miband-android"><b>paulgavrikov/xiaomi-miband-android</b></a><br><sub>Access Xiaomi MiBand from Android (4.3+) via Bluetooth LE.</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">100</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><img src="https://github.com/rn0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rn0x/altaqwaa-desktop"><b>rn0x/altaqwaa-desktop</b></a><br><sub>التقوى &#124; تطبيق إسلامي لسطح المكتب يعمل على انظمة التشغيل ويندوز ولينكس</sub></td>
 <td align="right"><b>278</b></td>
 <td align="right">35</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><img src="https://github.com/obahareth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obahareth/are-you-es5"><b>obahareth/are-you-es5</b></a><br><sub>A package to help you find out which of your node&#95;modules aren&#39;t ES5 so you can add them to your Webpack/Rollup/Parcel…</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Hamed-Hasan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamed-Hasan/Online-Booking-Management"><b>Hamed-Hasan/Online-Booking-Management</b></a><br><sub>🏠🗺️ Chisfis: A Next.js template for all your booking needs! 🎉 Features 30+ pages, 🌓 Dark/Light modes, 🗺️ Google Ma…</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">132</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Abdulrah33m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdulrah33m/Cl0neMast3r"><b>Abdulrah33m/Cl0neMast3r</b></a><br><sub>Git all your favorite tools in one click</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">103</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><img src="https://github.com/alhazmy13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alhazmy13/MediaPicker"><b>alhazmy13/MediaPicker</b></a> <sub>archived</sub><br><sub>Media Picker is an Android Libary that lets you to select multiple images or video</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">84</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><img src="https://github.com/WindVChen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindVChen/DiffAttack"><b>WindVChen/DiffAttack</b></a><br><sub>An unrestricted attack based on diffusion models that can achieve both good transferability and imperceptibility.</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><img src="https://github.com/rn0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rn0x/Quran-Data"><b>rn0x/Quran-Data</b></a><br><sub>يوفر المشروع قواعد البيانات للقرآن الكريم بصيغ متعددة مثل JSON و CSV و SQLite، ويشمل أيضًا واجهة برمجة تطبيقات (API) لع…</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">50</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/b2k4"><b>BotolMehedi/b2k4</b></a><br><sub>B2K4 - New Facebook OLD Id Cloner Tool &#124; 2003-2011 Facebook Account Cloner &#124; Custom Cloner Maker &#124; Number + UID Cloner…</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><img src="https://github.com/alhazmy13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alhazmy13/Synology-NAS-monitoring"><b>alhazmy13/Synology-NAS-monitoring</b></a><br><sub>influxDB, Grafana, snmp and telegraf</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">29</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Dream1Works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dream1Works/Re-TeleVIP"><b>Dream1Works/Re-TeleVIP</b></a><br><sub>Revived: TeleVIP. Module that adds Premium and Ad-Blocking features to Telegram. Educational.</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><img src="https://github.com/zaidalyafeai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaidalyafeai/AttentioNN"><b>zaidalyafeai/AttentioNN</b></a><br><sub>All about attention in neural networks. Soft attention, attention maps, local and global attention and multi-head atten…</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">32</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><img src="https://github.com/xsoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsoh/moment-hijri"><b>xsoh/moment-hijri</b></a><br><sub>A Hijri calendar (Based on Umm al-Qura calculations) plugin for moment.js</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">88</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><img src="https://github.com/davidrpugh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidrpugh/pyeconomics"><b>davidrpugh/pyeconomics</b></a><br><sub>Computational economics in Python</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">82</td>
 <td>Fortran</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/AbdulRhmanAlfaifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdulRhmanAlfaifi/Fennec"><b>AbdulRhmanAlfaifi/Fennec</b></a><br><sub>Artifact collection tool for &#42;nix systems</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">20</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/minafarideleia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minafarideleia/complete_advanced_flutter"><b>minafarideleia/complete&#95;advanced&#95;flutter</b></a></td>
 <td align="right"><b>221</b></td>
 <td align="right">124</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/zefr0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zefr0x/ianny"><b>zefr0x/ianny</b></a><br><sub>Desktop utility that helps preventing repetitive strain injuries by keeping track of usage patterns and periodically in…</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">7</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/xlmnxp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xlmnxp/Qocker"><b>xlmnxp/Qocker</b></a><br><sub>Qocker is a user-friendly GUI application for managing Docker containers. Built with PyQt5, it provides an intuitive in…</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/mengdi-li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mengdi-li/awesome-RLAIF"><b>mengdi-li/awesome-RLAIF</b></a><br><sub>A continually updated list of literature on Reinforcement Learning from AI Feedback (RLAIF)</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/bint"><b>BotolMehedi/bint</b></a><br><sub>INTERNATIONAL FACEBOOK ACCOUNT CRACKER</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">34</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Moorad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moorad/youtube-video-downloader"><b>Moorad/youtube-video-downloader</b></a></td>
 <td align="right"><b>201</b></td>
 <td align="right">135</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Barakat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Barakat/CVE-2019-16098"><b>Barakat/CVE-2019-16098</b></a> <sub>archived</sub><br><sub>Local privilege escalation PoC exploit for CVE-2019-16098</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">58</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/sajjadjaved01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sajjadjaved01/iptv"><b>sajjadjaved01/iptv</b></a><br><sub>Android project for live streaming IPTV</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">90</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/mahmoudrabie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahmoudrabie/agentic-ai"><b>mahmoudrabie/agentic-ai</b></a><br><sub>Agentic AI research papers, benchmarks, frameworks, and tools curated across 24 domains.</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/mohamedsabil83.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedsabil83/filament-forms-tinyeditor"><b>mohamedsabil83/filament-forms-tinyeditor</b></a> <sub>archived</sub><br><sub>A TinyMce Editor component for filament</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">50</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/yazeed44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazeed44/social-media-detector-api"><b>yazeed44/social-media-detector-api</b></a><br><sub>This api would allow you to check if a phone number has a certain social media app</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">32</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Hawzen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hawzen/I-found-a-seashell-in-the-middle-of-the-desert"><b>Hawzen/I-found-a-seashell-in-the-middle-of-the-desert</b></a></td>
 <td align="right"><b>192</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/bytecool2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytecool2/hofa-iq-series"><b>bytecool2/hofa-iq-series</b></a><br><sub>Hofa Iq Series; modular acoustic treatment system for Windows desktop; broadband absorption, diffusion panels, bass tra…</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/rayed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rayed/django_crud"><b>rayed/django&#95;crud</b></a><br><sub>Django CRUD Example Apps</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">121</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/ChenYuHo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYuHo/handwriting.js"><b>ChenYuHo/handwriting.js</b></a><br><sub>A simple API access to the handwriting recognition service of Google IME</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><img src="https://github.com/yfukasawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yfukasawa/LongQC"><b>yfukasawa/LongQC</b></a><br><sub>LongQC is a tool for the data quality control of the PacBio and ONT long reads.</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">19</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/net-team07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/net-team07/softube-tsar-1-reverb"><b>net-team07/softube-tsar-1-reverb</b></a><br><sub>Models spring, plate and hall reverb spaces with modulation and filtering controls in the Windows plugin Softube Tsar 1…</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Pilarprice02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pilarprice02/mathworks-polyspace-2024b"><b>Pilarprice02/mathworks-polyspace-2024b</b></a><br><sub>Mathworks Polyspace 2024B provides the company&#39;s static code analysis for C and C++ verification, run as a Windows clie…</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/vectozavr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vectozavr/pseudo3DEngine"><b>vectozavr/pseudo3DEngine</b></a><br><sub>Simple pseudo-3d engine implementation. This code allows you to make two dimensional map and draw pseudo 3D image using…</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">34</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/obahareth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obahareth/my-mac-os"><b>obahareth/my-mac-os</b></a><br><sub>List of applications and tools that make my macOS experience amazing, inspired by https://github.com/nikitavoloboev/my-…</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/5alidz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5alidz/tiny-schema-validator"><b>5alidz/tiny-schema-validator</b></a><br><sub>JSON schema validator</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Dev-Salem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dev-Salem/notat"><b>Dev-Salem/notat</b></a><br><sub>a simple note-taking app with a markdown editor, built with Flutter and Firebase</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">16</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/SallaApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SallaApp/ZATCA"><b>SallaApp/ZATCA</b></a><br><sub>An unofficial package maintained by Salla to help developers to implement ZATCA (Fatoora) QR code easily which required…</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">82</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/paulgavrikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgavrikov/xiaomi-miband-cocoa"><b>paulgavrikov/xiaomi-miband-cocoa</b></a><br><sub>Access Xiaomi MiBand from OS X via Bluetooth LE.</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">41</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Touseefelahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Touseefelahi/GigeVision"><b>Touseefelahi/GigeVision</b></a><br><sub>Simple GigeVision implementation, GVSP, GVCP protocol implemented</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">52</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/tavern-labs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavern-labs-ai/persona-ai-sdk"><b>tavern-labs-ai/persona-ai-sdk</b></a><br><sub>Persona AI SDK: default personas, durable character memory, and Bedrock/OpenAI adapters in one package.</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Jaseemakhtar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaseemakhtar/ComposeCG"><b>Jaseemakhtar/ComposeCG</b></a></td>
 <td align="right"><b>167</b></td>
 <td align="right">7</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/SEAbdulbasit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEAbdulbasit/KMP-Compose-Template"><b>SEAbdulbasit/KMP-Compose-Template</b></a><br><sub>This repo is a template from getting started with Compose Multiplatform or Kotlin Multiplatform with support for Androi…</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">14</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/company-website"><b>HossamGouda/company-website</b></a></td>
 <td align="right"><b>165</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/Discord-Bots-Hack"><b>REVENGE977/Discord-Bots-Hack</b></a><br><sub>Discord Bots Hacking</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">122</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Shoogn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shoogn/OAuth20Server"><b>Shoogn/OAuth20Server</b></a><br><sub>This is OAtuh 2.0 Server and OpenId Connect Provider, implemented by ASP.NET Core</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">74</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/control-panel"><b>HossamGouda/control-panel</b></a></td>
+<td align="right"><b>164</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/ecommerce"><b>HossamGouda/ecommerce</b></a><br><sub>ecommerce</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 17 | ████████ | 8.2k | #3 <a href="https://github.com/Matrix07ksa/Brute_Force">Matrix07ksa/Brute&#95;Force</a> |
-| Rust | 10 | ████▊ | 3.1k | #16 <a href="https://github.com/xlmnxp/blue-recorder">xlmnxp/blue-recorder</a> |
-| No language detected | 9 | ████▎ | 5.7k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
+| Rust | 10 | ████▊ | 3.2k | #16 <a href="https://github.com/xlmnxp/blue-recorder">xlmnxp/blue-recorder</a> |
+| No language detected | 8 | ███▊ | 5.4k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
 | TypeScript | 8 | ███▊ | 2.9k | #8 <a href="https://github.com/REVENGE977/stremio-enhanced">REVENGE977/stremio-enhanced</a> |
 | JavaScript | 8 | ███▊ | 2.4k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
 | Jupyter Notebook | 6 | ██▉ | 3.2k | #4 <a href="https://github.com/ialhashim/DenseDepth">ialhashim/DenseDepth</a> |
@@ -745,17 +745,17 @@
 | Go | 3 | █▍ | 1.5k | #19 <a href="https://github.com/cc1a2b/JShunter">cc1a2b/JShunter</a> |
 | Shell | 3 | █▍ | 1.1k | #25 <a href="https://github.com/orangci/walls">orangci/walls</a> |
 | Dart | 3 | █▍ | 849 | #28 <a href="https://github.com/YazeedAlKhalaf/Flutter_Installer">YazeedAlKhalaf/Flutter&#95;Installer</a> |
-| C++ | 3 | █▍ | 823 | #47 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
-| Objective-C | 2 | █ | 933 | #18 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
+| C++ | 3 | █▍ | 823 | #46 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
+| HTML | 3 | █▍ | 493 | #96 <a href="https://github.com/HossamGouda/company-website">HossamGouda/company-website</a> |
+| Objective-C | 2 | █ | 934 | #18 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
 | Swift | 2 | █ | 751 | #17 <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu">KarimEbrahemAbdelaziz/SwiftyMenu</a> |
-| HTML | 2 | █ | 329 | #97 <a href="https://github.com/HossamGouda/company-website">HossamGouda/company-website</a> |
 | Ruby | 1 | ▌ | 503 | #22 <a href="https://github.com/usmanbashir/haikunator">usmanbashir/haikunator</a> |
 | Objective-C++ | 1 | ▌ | 420 | #32 <a href="https://github.com/WadhahEssam/react-native-theme-switch-animation">WadhahEssam/react-native-theme-switch-a…</a> |
-| Astro | 1 | ▌ | 345 | #44 <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS">SaudiOpenSourceCommunity/SaudiOSS</a> |
-| Fortran | 1 | ▌ | 224 | #67 <a href="https://github.com/davidrpugh/pyeconomics">davidrpugh/pyeconomics</a> |
-| Makefile | 1 | ▌ | 181 | #87 <a href="https://github.com/vectozavr/pseudo3DEngine">vectozavr/pseudo3DEngine</a> |
-| C# | 1 | ▌ | 169 | #93 <a href="https://github.com/Touseefelahi/GigeVision">Touseefelahi/GigeVision</a> |
-| SCSS | 1 | ▌ | 164 | #99 <a href="https://github.com/Shoogn/OAuth20Server">Shoogn/OAuth20Server</a> |
+| Astro | 1 | ▌ | 345 | #43 <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS">SaudiOpenSourceCommunity/SaudiOSS</a> |
+| Fortran | 1 | ▌ | 224 | #66 <a href="https://github.com/davidrpugh/pyeconomics">davidrpugh/pyeconomics</a> |
+| Makefile | 1 | ▌ | 181 | #86 <a href="https://github.com/vectozavr/pseudo3DEngine">vectozavr/pseudo3DEngine</a> |
+| C# | 1 | ▌ | 169 | #92 <a href="https://github.com/Touseefelahi/GigeVision">Touseefelahi/GigeVision</a> |
+| SCSS | 1 | ▌ | 164 | #98 <a href="https://github.com/Shoogn/OAuth20Server">Shoogn/OAuth20Server</a> |
 
 </details>
 
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 164 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 164 stars; 149 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 802</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,80 +423,80 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/rojasmonica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rojasmonica/imagine-line-deckadance-2"><b>rojasmonica/imagine-line-deckadance-2</b></a><br><sub>Imagine Line Deckadance 2 is a DJ mixing and performance software for Windows. Supports four-deck playback, VST plugin…</sub></td>
+<td align="right"><b>392</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/Turner2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Turner2005/steinberg-cubase-14-pro"><b>Turner2005/steinberg-cubase-14-pro</b></a><br><sub>Steinberg Cubase 14 Pro is a digital audio workstation for recording, mixing and editing on Windows. Includes VST 3 plu…</sub></td>
+<td align="right"><b>391</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/riverkernelrepo6734.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riverkernelrepo6734/xln-audio-addictive-keys"><b>riverkernelrepo6734/xln-audio-addictive-keys</b></a><br><sub>Xln Audio Addictive Keys; virtual keyboard instrument for the Windows desktop; acoustic piano, electric piano and uprig…</sub></td>
+<td align="right"><b>390</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/Armen101.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Armen101/AudioRecordView"><b>Armen101/AudioRecordView</b></a><br><sub>A flexible, efficient library written in Kotlin for drawing real wave forms while recording. Free, easy and convenient…</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">41</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">62</td>
 <td><img src="https://github.com/sergei-mironov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergei-mironov/xkb-switch"><b>sergei-mironov/xkb-switch</b></a><br><sub>Switch your X keyboard layouts from the command line</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">40</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">63</td>
 <td><img src="https://github.com/djmelik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djmelik/archey"><b>djmelik/archey</b></a><br><sub>Archey is a system information tool written in Python.</sub></td>
 <td align="right"><b>388</b></td>
 <td align="right">115</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">64</td>
 <td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/custom-floating-action-button"><b>robertlevonyan/custom-floating-action-button</b></a> <sub>archived</sub><br><sub>This view is for replacement of standard Floating Action Button from Google Support Library. It is easy to use, customi…</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">50</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Kaaveh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaaveh/ComposeNews"><b>Kaaveh/ComposeNews</b></a><br><sub>A playground about best practices, using updated libraries and solutions in the Android world!</sub></td>
 <td align="right"><b>380</b></td>
 <td align="right">62</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">66</td>
 <td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/camerax-demo"><b>robertlevonyan/camerax-demo</b></a><br><sub>A sample camera app with CameraX API from Android Jetpack</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">97</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">67</td>
 <td><img src="https://github.com/JaneySprings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaneySprings/DotNet.Meteor"><b>JaneySprings/DotNet.Meteor</b></a><br><sub>A VSCode extension that can run and debug .NET MAUI apps</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">17</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">68</td>
 <td><img src="https://github.com/gevorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gevorg/http-auth"><b>gevorg/http-auth</b></a><br><sub>Node.js package for HTTP basic and digest access authentication.</sub></td>
 <td align="right"><b>370</b></td>
 <td align="right">69</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/rojasmonica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rojasmonica/imagine-line-deckadance-2"><b>rojasmonica/imagine-line-deckadance-2</b></a><br><sub>Imagine Line Deckadance 2 is a DJ mixing and performance software for Windows. Supports four-deck playback, VST plugin…</sub></td>
-<td align="right"><b>362</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/riverkernelrepo6734.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riverkernelrepo6734/xln-audio-addictive-keys"><b>riverkernelrepo6734/xln-audio-addictive-keys</b></a><br><sub>Xln Audio Addictive Keys; virtual keyboard instrument for the Windows desktop; acoustic piano, electric piano and uprig…</sub></td>
-<td align="right"><b>360</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/Turner2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Turner2005/steinberg-cubase-14-pro"><b>Turner2005/steinberg-cubase-14-pro</b></a><br><sub>Steinberg Cubase 14 Pro is a digital audio workstation for recording, mixing and editing on Windows. Includes VST 3 plu…</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -741,7 +741,7 @@
 | Jupyter Notebook | 6 | ███▎ | 5.7k | #9 <a href="https://github.com/ai-forever/Kandinsky-2">ai-forever/Kandinsky-2</a> |
 | C++ | 5 | ██▋ | 7.3k | #3 <a href="https://github.com/unum-cloud/USearch">unum-cloud/USearch</a> |
 | No language detected | 5 | ██▋ | 5.6k | #4 <a href="https://github.com/ivbeg/awesome-status-pages">ivbeg/awesome-status-pages</a> |
-| Rust | 4 | ██▏ | 1.3k | #66 <a href="https://github.com/rojasmonica/imagine-line-deckadance-2">rojasmonica/imagine-line-deckadance-2</a> |
+| Rust | 4 | ██▏ | 1.4k | #58 <a href="https://github.com/rojasmonica/imagine-line-deckadance-2">rojasmonica/imagine-line-deckadance-2</a> |
 | HTML | 3 | █▋ | 4.1k | #7 <a href="https://github.com/modularcode/modular-admin-html">modularcode/modular-admin-html</a> |
 | C | 3 | █▋ | 4.0k | #10 <a href="https://github.com/vtereshkov/umka-lang">vtereshkov/umka-lang</a> |
 | Swift | 3 | █▋ | 3.7k | #6 <a href="https://github.com/khoren93/SwiftHub">khoren93/SwiftHub</a> |
